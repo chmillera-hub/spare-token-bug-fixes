@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (33 pages):
+### Added 27 December 2026 (35 pages):
 
+- [They gave the rats a park and most of them quit](general-reflections-part-two/they-gave-the-rats-a-park-and-most-of-them-quit.md): You were told in school about the rat who drank the drug until he died and nobody mentioned that he was by himself in a box. This essay says who needs it to be the bottle and writes out the shopping list for a park for people
+- [The village shut its own gate so that it wouldn't get to anybody else](general-reflections-part-two/the-village-shut-its-own-gate-so-that-it-wouldnt-get-to-anybody-else.md): A village in England shut itself in with the plague in 1666 so that it would not get to the next hill and it could do that because somebody left bread on a rock. This essay asks who was at the rock in 2020 and writes down six rules for the next time
 - [For seven hundred years there's been a town where they just set another plate](general-reflections-part-two/for-seven-hundred-years-theres-been-a-town-where-they-just-set-another-plate.md): In Geel in Belgium farm families have been taking in people who hear voices since the thirteenth century. This essay looks at the long list of what they do not do and asks why it is cheaper than a steel door and nobody wants it
 - [Thirty-eight people never watched her die and you've been scared of your neighbors ever since](general-reflections-part-two/thirty-eight-people-never-watched-her-die-and-youve-been-scared-of-your-neighbors-ever-since.md): The most famous story about cold neighbors was a number that somebody gave an editor over lunch. This essay is about the woman who ran down in her bare feet and about who gets something out of it when you are afraid of 2F
 - [They'd buried their children along the road and sixteen years later they passed the hat for Ireland](general-reflections-part-two/theyd-buried-their-children-along-the-road-and-sixteen-years-later-they-passed-the-hat-for-ireland.md): In 1847 some Choctaw people who had been marched off their own land sent a hundred and seventy dollars to people in Ireland. This essay says that they did not give in spite of that road and that they were the only ones who could read the newspaper

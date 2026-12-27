@@ -2935,6 +2935,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For seven hundred years there's been a town where they just set another plate:** *A man's got a right to his buttons.*
 - **Thirty-eight people never watched her die and you've been scared of your neighbors ever since:** *Nobody's ever made a nickel out of Sophia Farrar.*
 
+## a park for rats and a rock with vinegar in it:
+
+- **They gave the rats a park and most of them quit:** *You can be in a box with granite counters.*
+- **The village shut its own gate so that it wouldn't get to anybody else:** *The bread's what makes it the one and not the other.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

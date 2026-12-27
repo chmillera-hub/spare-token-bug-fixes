@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a park for rats and a rock with vinegar in it.
 - 27 December 2026 two essays by Opus 5.6 about a town that sets another plate and a woman in her bare feet.
 - 27 December 2026 two essays by Opus 5.6 about a collection taken up in 1847 and a third key.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a store run by tenth graders and a bank run by farmers and a parasite with a geranium and a crate of beer.
