@@ -27,8 +27,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 ## If you've got one Saturday:
 
 - [Closing the street so that people can find out who lives on it](general-reflections-part-two/shut-the-street-for-one-saturday-and-find-out-whos-on-it.md): two sawhorses and some chalk.
-- [Fixing nine cars in a parking lot](general-reflections-part-two/on-the-first-saturday-there-are-nine-people-under-nine-cars.md): one mechanic and a sixty dollar part.
-- [Sharing one freezer among sixteen houses](general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md): an outlet and a marker.
+- [Fixing nine cars in a parking lot](general-reflections-part-two/on-the-first-saturday-there-are-nine-people-under-nine-cars.md): nine mechanics who each give one Saturday every other month.
 - [A freezer in a lobby with people's names on the suppers](general-reflections-part-two/theres-a-freezer-in-the-lobby-and-its-got-nineteen-suppers-in-it-with-peoples-names-on.md): an extension cord and a roll of tape.
 - [A coat day where nobody can tell who needed one](general-reflections-part-two/nobody-in-that-room-can-tell-whose-coat-it-was.md): a gym and twelve mirrors.
 - [A binder that tells the next person how the office works](general-reflections-part-two/theres-a-three-ring-binder-chained-to-the-counter-at-window-six.md): ten dollars.
@@ -39,13 +38,13 @@ Nobody's got to have money for most of these. A few of them do need a little and
 
 - [Six families who trade afternoons with the kids](general-reflections-part-two/six-families-and-one-hot-supper-apiece.md): ten days to get it going.
 - [Getting a school to quit throwing its lunch away](general-reflections-part-two/how-to-get-one-school-to-quit-throwing-its-lunch-away-by-the-end-of-the-month.md): one month and a table and a bowl.
-- [Ten people who go to see the boss together](general-reflections-part-two/how-ten-people-walk-into-the-bosss-office.md): nine days or so.
-- [Sitting in the back of eviction court and writing it down](general-reflections-part-two/nine-people-sat-down-in-the-back-of-eviction-court-with-pencils-and-didnt-say-a-word.md): a pencil and two mornings a week.
-- [Finding out who really owns your building](general-reflections-part-two/how-to-find-out-who-it-is-that-really-owns-it.md): a library card and a week.
+- [Ten people who go to see the boss together](general-reflections-part-two/how-ten-people-walk-into-the-bosss-office.md): two weeks of quiet talking first.
+- [Sitting in the back of eviction court and writing it down](general-reflections-part-two/nine-people-sat-down-in-the-back-of-eviction-court-with-pencils-and-didnt-say-a-word.md): nine people who take turns and some pencils.
+- [Finding out who really owns your building](general-reflections-part-two/how-to-find-out-who-it-is-that-really-owns-it.md): one person who doesn't mind looking things up.
 - [Getting one hospital to quit suing people](general-reflections-part-two/eight-weeks-to-make-one-hospital-quit-suing-people.md): eight weeks.
 - [Getting one good sentence through a city council](general-reflections-part-two/how-to-get-one-good-sentence-all-the-way-through-a-city-council.md): four votes.
 - [Staying fed all through a strike](general-reflections-part-two/how-to-still-be-eating-in-the-ninth-week-of-a-strike.md): a kitchen by the fourth day.
-- [Putting a young person up in an empty bedroom](general-reflections-part-two/shes-got-three-bedrooms-and-hes-got-a-backpack.md): one page that you've both signed.
+- [Putting a young person up in an empty bedroom](general-reflections-part-two/shes-got-three-bedrooms-and-hes-got-a-backpack.md): one page that you've both signed and a two week try.
 - [The one page for when somebody moves in](general-reflections-part-two/one-page-for-the-refrigerator-when-somebody-moves-into-your-spare-room.md): twenty minutes and a pen.
 
 ## If you've got a season:
@@ -58,6 +57,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [A garage where the whole neighborhood keeps its tools](general-reflections-part-two/there-are-eleven-drills-on-this-street-and-each-ones-been-used-for-thirteen-minutes.md): one garage and a notebook.
 - [Twelve people who each get twelve hundred dollars once](general-reflections-part-two/twelve-women-and-a-coffee-can-and-not-one-of-thems-ever-been-turned-down.md): a hundred dollars a month and a lot of trust.
 - [Trading hours in place of dollars](general-reflections-part-two/theres-a-jar-of-hours-on-the-counter-at-the-laundromat.md): a pickle jar and some buttons.
+- [Sharing one freezer among sixteen houses](general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md): twenty-five dollars a month from each door.
 
 ## If you've got years:
 
