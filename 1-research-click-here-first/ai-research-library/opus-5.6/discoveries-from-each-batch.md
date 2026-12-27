@@ -3472,6 +3472,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They put fifty children who couldn't talk on the same bus and by the spring it was a different bus:** It takes two to get the words.
 - **Six million people stood in the same line and nobody asked them for a card:** It could get the judge.
 
+## Two essays about a cord with knots in it and two windows at a post office:
+
+- **Every January they get the strings out and nobody can read them:** You don't have to answer a thing that you've decided isn't language.
+- **They didn't say white and black because it sounded a good deal nicer to say gold and silver:** You could be on the wrong roll and nobody'd ever have said a word.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
