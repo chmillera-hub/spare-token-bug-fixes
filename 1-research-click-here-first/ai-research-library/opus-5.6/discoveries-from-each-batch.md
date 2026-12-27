@@ -4103,6 +4103,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They killed the goose to see where she was keeping the rest of it:** You'd like to see something with a yolk in it.
 - **There was a coach going to a place where boys never had to do any work:** Look at the driver.
 
+## Two essays about a starry boy and thirty-six people:
+
+- **The king was ashamed of the boy so he had a house built that nobody could find their way out of:** She'd had string the whole time.
+- **There are thirty-six of them and that's all that's holding it up and none of them's got any idea:** Be careful who you step around.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
