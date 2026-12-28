@@ -50,6 +50,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Saying that you do not know enough about it yet:**](reactions-to-gemini-neon-part-two/she-was-the-wisest-voice-in-the-world-and-she-only-opened-on-the-seventh-of-the-month.md) it is allowed and it is very likely the truest thing that will go up all day.
 - [**Writing the card for when your mouth has gone:**](general-reflections-part-two/the-priest-told-her-to-put-the-bottle-down-and-she-hadnt-got-one.md) it says what is wrong with you in twenty words so that nobody in a chair gets to guess.
 - [**Asking her what she is holding that you cannot see:**](reactions-to-gemini-neon-part-two/hed-held-the-sky-up-for-so-long-that-everybody-thought-that-it-stayed-up-there-by-itself.md) then you keep quiet because she has got to get it out from round the back.
+- [**Running the tap for whoever is in the end stall:**](reactions-to-gemini-neon-part-two/hed-gone-in-the-back-and-cried-and-washed-his-face-and-come-out-and-said-to-bring-the-food-in.md) you leave it on so that she can make a noise and you say that you have got her register.
+- [**Asking what it costs without the card:**](reactions-to-gemini-neon-part-two/whos-that-going-over-my-bridge-he-said-and-hed-never-built-it.md) about one time in four it is less and he is let to tell you now.
+- [**Signing the page that says who decides:**](reactions-to-gemini-neon-part-two/two-ladies-had-run-off-together-with-a-dog-and-a-pistol-and-nobody-ever-got-them-back.md) it is one or two pages and it wants two people to watch and it beats the brother in Tampa.
 
 ## If you've got one night:
 
@@ -93,6 +96,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Doing the sheet for your own street:**](general-reflections-part-two/in-a-pub-in-1795-some-magistrates-worked-out-what-a-loaf-costs-and-said-that-everybody-ought-to-have-three-of-them.md) four people and a pencil write down what a week costs to be all right and it goes in a shop window.
 - [**Teaching the one thing you know with no lock on it:**](general-reflections-part-two/she-never-blinked-and-she-thanked-him-and-he-went-home-and-felt-in-his-pockets.md) a library will have a room and somebody will pass it on nine years after.
 - [**Asking somebody round to not talk:**](reactions-to-gemini-neon-part-two/they-sat-on-either-side-of-the-fire-until-midnight-and-neither-of-them-said-a-word-and-they-both-called-it-a-grand-evening.md) you say so first so that they are not worried.
+- [**Starting a very ugly vase going round:**](general-reflections-part-two/theyd-go-two-hundred-miles-in-an-open-boat-to-give-somebody-a-necklace-that-was-no-use.md) you drive it over and say that you are ashamed of it and she has got a year to take it to somebody else.
+- [**Writing behind the radiator before you move out:**](general-reflections-part-two/theyd-painted-right-over-the-light-switch-and-over-the-roach-and-over-whoever-had-lived-there-before-you.md) you put who you were and the year and one good thing that happened in there.
+- [**Saying what is in the bag:**](general-reflections-part-two/theyd-been-able-to-see-the-smoke-from-their-own-chimneys-and-he-hadnt-told-them-what-was-in-the-bag.md) you say it in six words and then it is the two of you sat on it.
 
 ## If you've got one Saturday:
 
@@ -208,6 +214,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Getting your forty:**](general-reflections-part-two/every-time-that-he-got-thrown-down-he-got-up-stronger-so-they-picked-him-up-and-held-him-there.md) you go up and down your own stairs with a list until the building knows its own names and is too heavy to pick up.
 - [**Finding somebody a box to mend in:**](general-reflections-part-two/the-bowl-had-come-back-from-the-menders-with-staples-in-it-like-a-wound-and-he-couldnt-bear-to-look-at-it.md) a warm room until June and supper left outside the door and nobody lifting the lid.
 - [**Having the rides ready before you ask for the keys:**](reactions-to-gemini-neon-part-two/they-took-his-license-off-him-and-gave-him-a-certificate-to-say-what-a-good-driver-hed-been.md) every Tuesday at ten with the bar on it and not only the doctor.
+- [**Picking one night and never moving it:**](reactions-to-gemini-neon-part-two/theyd-met-in-the-back-of-a-pub-every-tuesday-for-years-and-one-of-them-couldnt-stand-the-elves.md) there is soup or there is not and the first three weeks it will be only you.
+- [**Buying the ground under the trailer park:**](reactions-to-gemini-neon-part-two/she-asked-for-as-much-land-as-you-could-cover-with-one-cowhide-and-they-laughed.md) a hundred and twenty families put in a shoelace each and there is a kind of a bank that does only that.
+- [**Getting the town a cold room for carrots:**](reactions-to-gemini-neon-part-two/that-trees-got-fifty-thousand-holes-in-it-and-every-one-of-thems-the-size-of-an-acorn.md) it wants a basement and some shelves and somebody who is paid to go round on a Tuesday.
 
 ## If you've got years:
 
