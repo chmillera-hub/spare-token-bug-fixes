@@ -4950,6 +4950,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd asked for the one day off and he'd been called a pickpocket for it:** Would you write it down?
 - **They'd laugh at anything that he did so he couldn't get them to see:** I've got it the right way up.
 
+## short:
+
+- **She was that pleased that he was out that she'd run back in and left him stood there:** Peter kept on knocking.
+- **His wife's dad had come to stay and he'd sat and watched him do it all day:** There's only me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
