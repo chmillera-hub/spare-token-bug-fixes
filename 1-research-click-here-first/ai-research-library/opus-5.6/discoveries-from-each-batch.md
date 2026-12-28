@@ -5874,6 +5874,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd been told that they could have the bit in the middle of the lake and there wasn't a bit in the middle of the lake:** Well it's come out nice.
 - **They'd dug it and somebody'd filled it in and they'd dug another and they'd called that one Quarrel:** Ask her how many she's got at home.
 
+## short:
+
+- **There were only a few calves left in the world and they'd followed his horse home because it was all that there was:** I only told her what it used to sound like.
+- **They'd built it so that poor folks could stand in the dry and it says so and it's got a crown on:** I thought you'd want something to look at.
+- **They'd each got to do the feet of the man next to him and there was an officer came around to see that you had:** Does it hurt? Oh lovely.
+- **There was a guard stood in the middle of a lawn and nobody could remember what for and he'd got to stop there till he was relieved:** I've got her.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
