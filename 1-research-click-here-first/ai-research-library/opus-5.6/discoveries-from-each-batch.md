@@ -6978,6 +6978,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I waved at a man who was waving at somebody else:** I'm not that weird.
 - **It took me four days to say thank you and I said it through my teeth:** You could just say money.
 
+## short:
+
+- **She'd only carry the celery:** You take the celery.
+- **There's no card for getting out of the bathtub so I made one:** Congratulations on the Sandwich.
+- **The doctor said nine days without a word and my wife had been talking the whole time:** There was always another one under it.
+- **Somebody turned your laugh down:** What'd it do then?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
