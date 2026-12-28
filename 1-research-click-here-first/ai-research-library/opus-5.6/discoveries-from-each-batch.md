@@ -5785,6 +5785,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd come to put six families out in the rain and the policeman had asked them if he could see the bit of paper:** How d'you have it? Runny?
 - **He'd told his wife that he'd be back by Friday and he'd took a room in the next street for twenty years:** I'd sooner have you late.
 
+## short:
+
+- **She'd drawn it out in matches on the rug and they told her that she'd do more for the war selling kisses:** Well what's that got to do with the tram?
+- **They'd found a lump of green rock with a cog in it and nobody'd believe that anybody back then was that clever:** Do it nice.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
