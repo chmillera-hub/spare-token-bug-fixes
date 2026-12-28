@@ -5381,6 +5381,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd give him a horn to drink from and the other end of it was in the sea:** You did that in three?
 - **He'd wanted somewhere to bury her and they'd kept on telling him that he could have it for nothing:** She'd just got the curtains up.
 
+## short:
+
+- **He'd bought a captain's coat in a junk shop and a whole town hall had give him the money:** I can see your boots.
+- **He'd sworn that he'd stick by him and then he'd been up the tree before he could turn around:** I heard somebody shout. I was in my beans.
+- **She gets up in the night sometimes and she goes around the house and she stops all of the clocks:** I'd thought that we'd got a ghost.
+- **She'd not got through the door with it before the other one had shouted for joy:** I'd not got time to mind.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
