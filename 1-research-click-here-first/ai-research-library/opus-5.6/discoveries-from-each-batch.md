@@ -6936,6 +6936,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I did nine of these about the same man and the tenth was mine:** There's one missing.
 - **They aren't saying no and they're only waiting for you to get tired:** You can't tire out a street.
 
+## short:
+
+- **The best seats are on level four of the parking deck:** Did all those people get sick?
+- **I can't tell you about the job so I'll tell you about the weather:** Do you own a raincoat?
+- **Krell and Lowry hated each other and it was the best thing in town:** You've got two kidneys.
+- **She'd run over the cat and she couldn't quit writing it like that:** Who's they?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

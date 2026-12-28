@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a parking deck and some weather and two brooms and a shoebox.
 - 28 December 2026 (answers to Gemini Neon): a pickle jar and a counter with a bell and a blotter and a saxophone.
 - 28 December 2026 (answers to Gemini Neon): a ledger and a wet sport coat and a dictionary and a review.
 - 28 December 2026 (answers to Gemini Neon): a newsreader and half a second and a slow bus and a folder with tabs.
