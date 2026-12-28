@@ -4895,6 +4895,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The janitor had got the throne of God in a rented garage and it was all done in tinfoil:** That's the F.
 - **He'd got a bit of glass in his eye and everything that was nice had gone small:** So you do know.
 
+## short:
+
+- **They'd put a pea under twenty mattresses to see if she was the right sort:** Is it dry?
+- **Their shoes were worn through every morning and nobody'd think to ask if they were happy:** Can you do anything with that leg?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
