@@ -53,6 +53,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Running the tap for whoever is in the end stall:**](reactions-to-gemini-neon-part-two/hed-gone-in-the-back-and-cried-and-washed-his-face-and-come-out-and-said-to-bring-the-food-in.md) you leave it on so that she can make a noise and you say that you have got her register.
 - [**Asking what it costs without the card:**](reactions-to-gemini-neon-part-two/whos-that-going-over-my-bridge-he-said-and-hed-never-built-it.md) about one time in four it is less and he is let to tell you now.
 - [**Signing the page that says who decides:**](reactions-to-gemini-neon-part-two/two-ladies-had-run-off-together-with-a-dog-and-a-pistol-and-nobody-ever-got-them-back.md) it is one or two pages and it wants two people to watch and it beats the brother in Tampa.
+- [**Crossing off what a friend owes you:**](reactions-to-gemini-neon-part-two/hed-been-sent-to-buy-something-nice-and-he-came-back-with-nothing-on-the-cart.md) you text it and then you ask about the dog and you never say one word about it again.
+- [**Shutting some of the eyes on your phone:**](reactions-to-gemini-neon-part-two/hed-got-a-hundred-eyes-and-hed-only-been-told-to-watch-the-cow.md) you go in the settings and look for location and most of them have no need of it.
+- [**Going the last four feet to somebody's door:**](reactions-to-gemini-neon-part-two/hed-gone-all-night-up-the-river-to-see-his-friend-and-he-turned-round-at-the-door.md) you say that the song came on and that you got scared and how is your mum.
 
 ## If you've got one night:
 
@@ -99,6 +102,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Starting a very ugly vase going round:**](general-reflections-part-two/theyd-go-two-hundred-miles-in-an-open-boat-to-give-somebody-a-necklace-that-was-no-use.md) you drive it over and say that you are ashamed of it and she has got a year to take it to somebody else.
 - [**Writing behind the radiator before you move out:**](general-reflections-part-two/theyd-painted-right-over-the-light-switch-and-over-the-roach-and-over-whoever-had-lived-there-before-you.md) you put who you were and the year and one good thing that happened in there.
 - [**Saying what is in the bag:**](general-reflections-part-two/theyd-been-able-to-see-the-smoke-from-their-own-chimneys-and-he-hadnt-told-them-what-was-in-the-bag.md) you say it in six words and then it is the two of you sat on it.
+- [**Going with somebody to the funeral home:**](reactions-to-gemini-neon-part-two/hed-got-up-from-his-own-dinner-because-there-was-somebody-lying-in-the-market.md) you are the friend who is a bit rude and you ask for the list and you go and read it in the car.
+- [**Hearing the whole of it in the right order:**](reactions-to-gemini-neon-part-two/hed-tried-to-tell-five-people-that-his-son-was-dead-and-then-he-told-the-horse.md) you ask what he said and then what and you ask about the clothes.
+- [**Walking into court next to somebody:**](reactions-to-gemini-neon-part-two/the-knight-had-only-got-the-one-foot-in-the-stirrup-and-four-hundred-pounds-to-find.md) you go in a shirt with a collar because they have got to say it in front of you.
 
 ## If you've got one Saturday:
 
@@ -217,6 +223,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Picking one night and never moving it:**](reactions-to-gemini-neon-part-two/theyd-met-in-the-back-of-a-pub-every-tuesday-for-years-and-one-of-them-couldnt-stand-the-elves.md) there is soup or there is not and the first three weeks it will be only you.
 - [**Buying the ground under the trailer park:**](reactions-to-gemini-neon-part-two/she-asked-for-as-much-land-as-you-could-cover-with-one-cowhide-and-they-laughed.md) a hundred and twenty families put in a shoelace each and there is a kind of a bank that does only that.
 - [**Getting the town a cold room for carrots:**](reactions-to-gemini-neon-part-two/that-trees-got-fifty-thousand-holes-in-it-and-every-one-of-thems-the-size-of-an-acorn.md) it wants a basement and some shelves and somebody who is paid to go round on a Tuesday.
+- [**Sitting on the water board:**](reactions-to-gemini-neon-part-two/eight-farmers-sit-down-outside-the-church-on-a-thursday-and-nobodys-allowed-to-write-it-down.md) most of those seats have only the one name on the paper and you might be it by the spring.
+- [**Putting in the bail tin:**](general-reflections-part-two/hed-said-that-hed-stop-there-in-his-friends-place-and-the-king-had-laughed.md) fifty dollars gets a kid home for his tea and comes back and gets the next one out.
+- [**Getting one cool building left open all night:**](reactions-to-gemini-neon-part-two/he-was-giving-the-ice-away-and-some-of-them-kissed-it.md) you go to the meeting in March because in August they will say that it is too late.
 
 ## If you've got years:
 
