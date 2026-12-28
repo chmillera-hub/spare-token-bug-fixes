@@ -5960,6 +5960,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been told that he was an ass and he was so upset that nobody'd wrote it down:** What did you lose?
 - **His dad'd come to see her and he'd been ever so polite and he'd asked her if she'd mind breaking her own heart:** Did he do the voice?
 
+## short:
+
+- **Her dad'd stopped singing when she was fourteen and it was thirty years before she'd got it all wrote down why:** D'you know who I saw today?
+- **They'd made him a wife out of flowers and nobody'd asked the flowers:** I'd not have liked to stop either.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
