@@ -6442,6 +6442,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had the dog for eleven days and he'd not told anybody about the chip:** She can have two.
 - **You're all facing the same way and nobody has to say anything:** You're on four.
 
+## short:
+
+- **Every night somebody looks in Clemmie's bag to see what sort of a person she is:** What's in your bag?
+- **The tissue box would like to say that it's sorry:** I'm made for spills.
+- **The ones who are left in the kitchen:** Do you wash?
+- **You'd have liked her if you'd met her:** You don't go fishing in a puddle.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
