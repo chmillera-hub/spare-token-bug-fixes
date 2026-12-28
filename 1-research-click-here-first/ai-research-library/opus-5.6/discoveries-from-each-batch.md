@@ -5551,6 +5551,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd gone all that way to ask his old friend for help and he'd come home without asking:** I could hear you crunching.
 - **They'd been friends for life and then somebody'd walked down the middle of them in a hat:** What sort of a feather?
 
+## short:
+
+- **They'd had sixteen of them at the meeting to make the world and nobody'd thought to say that she'd not been asked:** You'd got no bends in it.
+- **They'd had him up in front of the Guru because he'd been giving water to the wrong side:** I missed!
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
