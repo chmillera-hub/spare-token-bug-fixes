@@ -6109,6 +6109,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd opened a shop that sold other people's Tuesdays and there was one that nobody'd ever put back:** It's quite a big chair.
 - **The minutes of the meeting that the birds had about the man who'd put the spikes up:** He'd never charged anybody for a cliff.
 
+## short:
+
+- **The trial of a loaf of bread that let itself be took:** She said sorry to the bread.
+- **Tonight's weather for indoors with some brightness later in the kitchen:** Toast gone.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
