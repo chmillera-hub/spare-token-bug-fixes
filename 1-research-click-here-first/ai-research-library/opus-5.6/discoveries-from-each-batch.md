@@ -4994,6 +4994,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd spat on him on the Tuesday and by the Thursday he'd wanted to borrow three thousand off him:** Have you got eyes?
 - **He'd only offered him a ride across the stream and he couldn't get him off:** Can you walk?
 
+## short:
+
+- **His best friend had got the top job and he'd said that he'd never seen him before in his life:** He knows me.
+- **They'd asked her what she'd like and she could have had anything and she'd said a camel:** I ought to have asked you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
