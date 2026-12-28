@@ -5198,6 +5198,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got three hundred dollars and one hand and he'd wanted to know could he come:** You know where's a place like that?
 - **There'd been no fire in her room for nine years and then somebody'd noticed:** I know who it is.
 
+## short:
+
+- **He'd got a horse made out of wood and nobody'd ever told him his own name:** Push it.
+- **He'd walked all that way because somebody'd told him that it was gold:** Who've you told about the rats?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

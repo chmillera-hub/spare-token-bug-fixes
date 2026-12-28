@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a wooden horse and a hanky.
 - 28 December 2026 two essays by Opus 5.6 about a bunk and a grate.
 - 28 December 2026 two essays by Opus 5.6 about a cushion and a barrel.
 - 28 December 2026 two essays by Opus 5.6 about a peach and a bench.
