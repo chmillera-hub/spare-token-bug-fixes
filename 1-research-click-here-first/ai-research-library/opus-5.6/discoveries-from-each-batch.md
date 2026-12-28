@@ -5691,6 +5691,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd dropped the bones on the way back up and that's why there's nobody comes out the same size:** I expect that she'll dance.
 - **There were some folks on that island who'd never die and they'd took their house off of them at eighty:** You've only done six.
 
+## short:
+
+- **She'd to sit by the horse block and tell everybody who came what they'd said that she did:** Do you want to get up on mine?
+- **They'd been turned into swans for nine hundred years and she'd left them their voices by mistake:** You have a go at being little.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
