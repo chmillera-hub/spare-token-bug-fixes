@@ -6678,6 +6678,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I took all of the peanut butter:** Somebody out there's awful scared.
 - **You can see the door from down there:** Is it any good down there?
 
+## short:
+
+- **They've got a box of ugly mugs out in back and you're allowed to break them:** Have you got any more of that in you?
+- **I've painted eleven thousand rooms the same color and then she handed me the orange:** I eat pretty slow.
+- **My sauce takes six hours and he wants his plain:** You can look underneath.
+- **The housing office has got to interview everybody who's going to live there and one of them's a cat:** She gets birds.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
