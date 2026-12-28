@@ -6263,6 +6263,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What gets swept up at Delacourt's of a Saturday:** This isn't yours Frank.
 - **The kitchen tables have walked to the capitol and they're blocking the steps:** That's jam. That was a good day.
 
+## short:
+
+- **The babies held a press conference and they've brought their own translator:** Who did yours?
+- **The mountain moved over:** You could ask it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
