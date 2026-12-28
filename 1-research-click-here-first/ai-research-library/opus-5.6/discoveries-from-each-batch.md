@@ -5412,6 +5412,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd swore that she'd never tell a living soul so he'd said well tell it to the stove then:** It's only soot.
 - **They'd fought for two days and he'd not told the lad who he was because he'd thought it was a trick:** You drink the same.
 
+## short:
+
+- **He'd walked for ten days to stop a war and when he'd done it they'd not let him in out of the rain:** You can tell your gran to unpack it.
+- **Thirty birds had gone to find a king to tell them what to do and there'd only been a mirror:** Did you put yourself in?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
