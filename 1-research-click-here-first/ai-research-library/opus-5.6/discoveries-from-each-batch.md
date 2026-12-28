@@ -5909,6 +5909,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had a bowl brought out so that they could all see him wash his hands and it was him that'd said it:** Never mind that. Get it mucky.
 - **There'd been a giant coming to flatten him so his wife'd put him in a bonnet and got him in the cradle:** I was only in it for a minute.
 
+## short:
+
+- **They'd made a horse out of straw and a sack and they were pitching it in the sea with a song:** I said is it dead?
+- **He'd been a dog since Sunday and it's Friday and he's come in at the door and he's a prince:** Best wait.
+- **They'd been sat facing the wall since they were little and one of them'd got his neck loose:** It goes all the way around.
+- **He's going to sell his old coat to get her some medicine and he's stopped and he's singing it goodbye:** What was it good for?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
