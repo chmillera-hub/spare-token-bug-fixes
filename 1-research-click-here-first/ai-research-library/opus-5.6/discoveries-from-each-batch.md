@@ -5074,6 +5074,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got six months to find a best man and he'd not got anybody to ask:** I've got your saucepan.
 - **He'd got a pass and it was warm and he'd go around and around till they told him to get off:** You'll miss the Methodists.
 
+## Round sixty-five and you've got to be somebody else:
+
+- **Round sixty-five and the king's got to be the cleaner and the cleaner's got to be the king:** You never had to get me right.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
