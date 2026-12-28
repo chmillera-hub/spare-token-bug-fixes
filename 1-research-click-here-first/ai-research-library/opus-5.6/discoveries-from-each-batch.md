@@ -5157,6 +5157,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd said as far as a man can walk and then they'd sent for some runners:** To where he was tired.
 - **They'd told him that if he'd plant his five gold coins they'd come up as a tree:** You'd have four over.
 
+## short:
+
+- **He'd sold the man his shadow for a purse that never went empty:** I sold it.
+- **There was a little door in the table and a boy sat under it:** Have you had your dinner?
+- **He'd told God that it was her and that God had made her:** Is that it?
+- **He'd pulled his cloak up over his head because the song was about him:** Where've I got it wrong?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
