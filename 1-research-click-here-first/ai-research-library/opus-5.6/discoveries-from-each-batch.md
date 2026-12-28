@@ -6154,6 +6154,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put it all on a goat and somebody'd ought to have asked the goat how it got on:** It's not that heavy Abba.
 - **There's not one comma in this and I've been asked how I manage:** What do you do when you want to take a breath?
 
+## short:
+
+- **The scarecrow'd been told what he was for and nobody'd asked the crows:** Is that it? Is that what you do?
+- **The senator's been sick so the dummy went on without him:** I never knew who I was on about.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
