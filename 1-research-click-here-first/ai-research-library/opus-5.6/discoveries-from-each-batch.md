@@ -6671,6 +6671,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was the boy who paid for everybody's lunch:** But why can't they just have it?
 - **Harriet's selling the house and you've got to stay for supper:** Do you like plums?
 
+## short:
+
+- **My job is to stand outside of the supper and be late:** You've got to let folks be the one who's all right.
+- **I've sat across from her for a year and neither one has said a word and I'd know her anywhere:** There's no place in this house to be lonely with somebody.
+- **I took all of the peanut butter:** Somebody out there's awful scared.
+- **You can see the door from down there:** Is it any good down there?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
