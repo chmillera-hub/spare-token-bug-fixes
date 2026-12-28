@@ -5183,6 +5183,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got three years for the driving and fifteen for the cheek:** What'd you have give him if he'd said sir?
 - **He'd took two steps before he'd got in the cart:** It's a different thing altogether is a cart with two in it.
 
+## short:
+
+- **She'd said that she could be a very good woman if she'd got five thousand a year:** I've been up for about twenty-six years.
+- **He'd took the trouble to be born and he'd not done one thing since:** It's never them who take the trouble.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
