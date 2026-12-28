@@ -6303,6 +6303,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd asked for four o'clock on a Saturday and it'd cost them everything that they'd got:** Look what's holding it up.
 - **There's a bus stop and there's never been a bus:** What number do you want?
 
+## short:
+
+- **They'd put in a claim for a hundred and thirty-two and it was at thirty pounds each:** What's she called?
+- **He'd got two fingers left on that hand that'd do as they were told:** I was on my way to something else.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
