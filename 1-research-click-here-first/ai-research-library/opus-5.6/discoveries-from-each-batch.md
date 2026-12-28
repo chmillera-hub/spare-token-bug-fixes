@@ -6288,6 +6288,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'll only light if there's two of you holding it:** You weren't.
 - **The word MINE got out in the night and there's a reward:** It's where I am.
 
+## short:
+
+- **Your heart's wrote to you and it says that it isn't cross:** I'm very good at bears.
+- **I'm the ninth stone up and about a third of the way along:** They've both got the same ears.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
