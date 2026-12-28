@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): some jam and some tongs and a turnip and a fish.
 - 28 December 2026 (answers to Gemini Neon): a pudding and a pencil and a ladder and thirty shirts.
 - 28 December 2026 (answers to Gemini Neon): a blue mug and an oops can and some noodles and a cat.
 - 28 December 2026 (answers to Gemini Neon): a mailbox and a snail and eleven jars and a rug.

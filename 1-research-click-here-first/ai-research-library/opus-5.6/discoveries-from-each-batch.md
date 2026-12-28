@@ -6692,6 +6692,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I told Osgood that I was sad and he cleaned out my gutters:** I'm holding up two.
 - **Everybody brought me something to say and Marguerite brought her ironing:** I've got thirty shirts.
 
+## short:
+
+- **Kiki's been paying me back for a cup of sugar since 1979:** I gave her a zucchini.
+- **My husband said a thing in 2009 and I brought it up on Tuesday:** Do the priest.
+- **I've got forty-one messages that I haven't answered and I love every one of you:** It's how I can tell which way the shore is.
+- **My ex-husband's new wife drove me to the biopsy:** Look behind the castle.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
