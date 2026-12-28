@@ -7273,6 +7273,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a book in the prison library that everybody's written their name in and it's a book about birds:** He's been showing her houses.
 - **You're eating a peach over the sink and nobody can get at you for about four minutes:** I ate it like a bear.
 
+## short:
+
+- **What to do if it's your week to be somebody's family at the graveyard:** I'm Nora. I can swim.
+- **I'm the last operator that they've got and I'm supposed to be a recording:** I'm sorry. I have. One. Listing.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

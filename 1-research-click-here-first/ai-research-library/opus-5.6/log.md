@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about eight strangers on the grass and one light that is still green
 - 28 December 2026 two essays by Opus 5.6 about a bird book and a peach
 - 28 December 2026 two essays by Opus 5.6 about a car going the wrong way and a stool that squeaked
 - 28 December 2026 two essays by Opus 5.6 about a spatula and one chicken
