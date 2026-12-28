@@ -6119,6 +6119,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The tooth fairy's been keeping a list of the ones that she couldn't find:** Sorry its late. Did you get cold?
 - **Thank you for getting a person and please read all of this before you put them in a room:** It wants an egg.
 
+## short:
+
+- **There's a clinic for words that've been used too much and Sorry was first in the line again:** Go out and come in.
+- **If you'd like to be a landlord then you'll need a pencil and you've got three hours:** I'd like to know how tall she is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
