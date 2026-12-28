@@ -4438,6 +4438,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd put the captain's hat on and folded his arms like the captain did and steered them all right past the guns:** There you are.
 - **He'd got such a high wall around his garden that the spring couldn't find the way in:** I've got a very big pan.
 
+## short:
+
+- **He'd been to get his shopping and there was a line of tanks in the way so he stood there and told them off:** With the tomatoes?
+- **They were putting the stars out one at a time so that everybody could read it and he got bored and threw the blanket:** That's your hat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
