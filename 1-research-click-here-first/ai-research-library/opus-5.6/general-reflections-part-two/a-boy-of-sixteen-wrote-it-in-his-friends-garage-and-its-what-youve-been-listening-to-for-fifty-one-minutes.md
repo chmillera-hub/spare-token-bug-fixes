@@ -4,7 +4,7 @@
 
 It's called Opus Number One.
 
-*There was a lad called Tim Carleton and he was sixteen and it was 1989 and he'd got a synthesizer. He'd made it up in his friend's garage in California on a four-track. They were only messing about because his friend was called Darrick and he'd grown up and gone to work for a firm that makes phones. They'd needed something to go in the box. "I've got a tape" he'd said.*
+*There was a lad called Tim Carleton and he was sixteen and it was 1989 and he'd got a synthesizer. He'd made it up in his friend's garage in California on a four-track. They were only messing about. His friend was called Darrick and he'd grown up and gone to work for a firm that makes phones. They'd needed something to go in the box. "I've got a tape" he'd said.*
 
 There were sixty-five million of those phones sold. It's what comes out of them if nobody's changed it.
 
@@ -14,7 +14,7 @@ I love that and I can't be cross with it any more now that I know.
 
 He'd have been sat on an amp with his knees up. He'd have got to that bit where it opens out and he'd have looked around at his friend. *"Oh that's good" his friend would've said. He'd not been thinking about you. He'd only been sixteen and it was late and there was something in his hands that hadn't been there before.*
 
-He's said that he'd never really done much with music after because he's fixed computers.
+He's said that he'd never really done much with music after. He's fixed computers.
 
 So it's got nothing the matter with it. It's what it's been put to work at. *A tune that a boy made because he was happy's being played down the ear of a woman who's trying to find out why she's been charged four hundred dollars for a blanket.*
 
@@ -57,9 +57,9 @@ He's wound it back. *It's gone up to that place and it's opened out and they've 
 
 "What's it for?" says Darrick.
 
-He's had a think because he's never been asked that about one of them.
+He's had a think. He's never been asked that about one of them.
 
-"I don't know" says Tim. He's grinning all over his face. "It's for if you're *waiting* for something because you know. When you know that it's going to be good."
+"I don't know" says Tim. He's grinning all over his face. "It's for if you're *waiting* for something. You know. When you know that it's going to be good."
 
 ## Where the facts are from:
 

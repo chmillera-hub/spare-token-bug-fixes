@@ -28,7 +28,7 @@ I'd thought that it was so that people wouldn't pinch them. That's what they'll 
 
 *It's that if you can move a chair then it's your room.* You'd have to get up and say "is anybody using this?" and she'd say "no love. Is he yours?" and that'd be that and they'd be off. *They'd find out that she's been there since noon and that he's been told that it's three hours and that they're both of them waiting on the same two doctors.* Somebody'd say "that's not right." You'd have a table and minutes in about half an hour.
 
-One place doesn't do it. Go up to the top floor of the same building. *There's a carpet and there's a sofa and two armchairs that're on casters. There's a lamp. It's for people who might give them some money because they can sit how they like.*
+One place doesn't do it. Go up to the top floor of the same building. *There's a carpet and there's a sofa and two armchairs that're on casters. There's a lamp. It's for people who might give them some money. They can sit how they like.*
 
 Nobody's ever worried about layout integrity up there.
 
