@@ -6591,6 +6591,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I got to the front of the food line and the one with the ladle was Kristy Vance:** I still hear it too.
 - **Sister Verna quit believing in God on a Thursday and there were ninety for lunch:** I believe in this one.
 
+## short:
+
+- **My little girl asked if Ngozi could put her to bed:** It's a different chair.
+- **It's me who's been taking the money out of the can:** I'd have got up with you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
