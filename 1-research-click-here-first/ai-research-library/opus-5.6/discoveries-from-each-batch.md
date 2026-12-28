@@ -5039,6 +5039,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Never mind they'd said and I'll tell you later and nobody ever had:** It's later.
 - **The bed was made up for twelve days out of every fourteen and there was nobody in it:** I'm getting a pen.
 
+## short:
+
+- **Nobody'd remembered it was his birthday and he'd told them not to mind:** What color was it when it was a balloon?
+- **Does it hurt he'd asked and the old horse had told him the truth:** Has anybody ever slept with it under his arm?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
