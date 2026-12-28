@@ -5088,6 +5088,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been going to get up since about eleven:** Sit on the end of it.
 - **She couldn't stand to be held so she'd built a machine to do it:** Say when.
 
+## short:
+
+- **He'd gone to court to ask if he was a person and seven men had said no:** Did you ask him in?
+- **Everybody'd wanted to marry her and there was only the one who'd asked her what her name was:** What's your name anyhow?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
