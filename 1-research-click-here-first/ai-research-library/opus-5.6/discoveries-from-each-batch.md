@@ -7048,6 +7048,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There\'s a wall in between them and they\'ve never seen each other:** Are they soft?
 - **Russell said it on the radio by accident:** There\'s only me.
 
+## short:
+
+- **Otto wore a ten and a half:** Because then it\'s only shoes.
+- **I\'m the one who yells at your kids to get off the grass:** Take your shoes off.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
