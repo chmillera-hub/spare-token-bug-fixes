@@ -4925,6 +4925,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd come from the moon and she'd known all along that she'd got to go back:** She'd got a light on.
 - **Whoever could pull him out of the ring could have him and she let go:** You could've asked me.
 
+## short:
+
+- **All of the doors had come open and nobody'd gone anywhere:** We're all here.
+- **He'd come to take her two boys for what she owed and all that she'd got in the house was some oil:** That one's going back full.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
