@@ -4378,6 +4378,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd dug up a sea monster and the gentleman who bought it said thank you to himself:** How are you spelling it?
 - **The king could get out of dying if he found somebody else to do it and he went around and asked:** Who's we?
 
+## short:
+
+- **They'd come in their Sunday best to ask for a vote and somebody'd sharpened the swords the week before:** Let them see it.
+- **Every time that he got thrown down he got up stronger so they picked him up and held him there:** It's all the one piece.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
