@@ -4870,6 +4870,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where do we put the meter the banker'd said and that was the end of it:** What's the catch?
 - **They'd opened a grocery store so that nobody would know what was going on in the back:** I'd always thought that it'd be bigger.
 
+## short:
+
+- **He'd built it out of straw because straw's what the man on the road had got:** What do you think Mom's got?
+- **They'd thought that the house was haunted and it was a little girl who wanted to go home:** In a minute.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
