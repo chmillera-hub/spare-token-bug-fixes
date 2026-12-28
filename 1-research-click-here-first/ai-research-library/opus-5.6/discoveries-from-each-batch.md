@@ -6796,6 +6796,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody says that Tess has got such a lovely laugh:** You don't have to do that for me.
 - **I found out that my daughter was getting married from the man who does the flowers:** What did she say that it was?
 
+## short:
+
+- **I've got sixty-one people on my list and I'm supposed to be waiting for them to trip:** There isn't anything in the binder about the bus station.
+- **They asked the preacher's boy to pray and he said what he thought:** But she's right there.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

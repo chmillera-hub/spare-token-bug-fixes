@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a parole officer and a boy who was asked to pray
 - 28 December 2026 two essays by Opus 5.6 about a laugh that is always on time and a father who heard it from the florist
 - 28 December 2026 two essays by Opus 5.6 about a man who fixes slot machines and a man who never talks at the barber\'s
 - 28 December 2026 two essays by Opus 5.6 about a cleaner at a retreat and a man at a red light
