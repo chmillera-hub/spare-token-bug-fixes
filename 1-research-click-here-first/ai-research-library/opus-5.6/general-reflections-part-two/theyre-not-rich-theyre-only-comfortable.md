@@ -36,7 +36,7 @@ Somebody has gone to a lot of trouble so that he'd not have to know. I think tha
 
 He says it like he's been left out of something and he was and he paid for that.
 
-You take the word *discomfort.* You'll hear it from him if anybody brings this up at supper. "I'm a little uncomfortable with where this is going" he'll say and everybody looks at the fish. And that ends it. The rule's's a strange sort of a rule if you hold it up to the light. One man's a little uncomfortable and so they've got to stop talking about the ones who are cold. His feeling's got a seat at the table and their feet haven't.
+You take the word *discomfort.* You'll hear it from him if anybody brings this up at supper. "I'm a little uncomfortable with where this is going" he'll say and everybody looks at the fish. And that ends it. It's a strange sort of a rule if you hold it up to the light. One man's a little uncomfortable and so they've got to stop talking about the ones who are cold. His feeling's got a seat at the table and their feet haven't.
 
 ## The girl with the tray:
 

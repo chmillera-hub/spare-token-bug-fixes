@@ -16,7 +16,7 @@
 
 Most people'll show you the ribs and the big eyes and there's a violin.
 
-And you'd expect for it to be noble or you'd expect for it to be terrible and nobody mentions that it's so *dull.* Being hungry's's about the dullest thing that can happen to a person. There used to be a whole circus going on in there and you had opinions about bridges. You'd lie awake about whether God had a sense of humor and you'd got a theory about your neighbor and you could do the voices from a movie. And it all goes out of your head a room at a time like when they're shutting up a hotel for the winter and there's just the one bulb left on in the kitchen and it's shining on a loaf.
+And you'd expect for it to be noble or you'd expect for it to be terrible and nobody mentions that it's so *dull.* Being hungry's about the dullest thing that can happen to a person. There used to be a whole circus going on in there and you had opinions about bridges. You'd lie awake about whether God had a sense of humor and you'd got a theory about your neighbor and you could do the voices from a movie. And it all goes out of your head a room at a time like when they're shutting up a hotel for the winter and there's just the one bulb left on in the kitchen and it's shining on a loaf.
 
 You can't get past the loaf because it's in all of the rooms. You'll start in on something else and you're walking along and you turn a corner and there's the loaf.
 
