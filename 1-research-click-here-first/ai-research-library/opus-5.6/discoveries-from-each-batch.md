@@ -6532,6 +6532,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Linnea can always go home:** It's like being somebody's vacation.
 - **Rowland's in chair four and Idris is in chair five:** I've had to listen to it.
 
+## short:
+
+- **In Little Harrow it was Nerys's week to be sad and she wasn't:** I'm November.
+- **Otis doesn't do anything:** Lives here.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
