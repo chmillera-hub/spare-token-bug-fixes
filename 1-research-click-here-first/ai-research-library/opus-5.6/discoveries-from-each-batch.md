@@ -4701,6 +4701,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every time that he'd eaten somebody he'd grow and so he was always as thin as a rail:** He'd not know what to do.
 - **They'd made a much better bird and it only knew the one song:** Has anybody had any breakfast?
 
+## short:
+
+- **He'd had a flower that was worth more than the ship on the side of his herring:** What's it for?
+- **He'd cut down every tree in North Dakota and he was ever so good natured about it:** Don't tell him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
