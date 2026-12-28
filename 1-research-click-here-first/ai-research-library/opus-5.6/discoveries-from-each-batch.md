@@ -4453,6 +4453,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She lived over her grandmother's shed for seven years and watched her children through a hole as big as an eyelet:** I've had to fold.
 - **The last bird that they'd got left was for telling their own side to stop:** Hello dear friend.
 
+## short:
+
+- **He'd had it in a drawer for thirty years because he was frightened that they'd laugh:** I can feel us going.
+- **She was meant to be at home being a widow and she was out in the road with bells on:** You go left first.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
