@@ -5979,6 +5979,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd had fourteen and she'd said so and there were two of them up in the clouds with their bows out:** I've got nineteen.
 - **He'd got seven girls and no dinner and there were two ladies lost in the wood who only wanted a lift:** Is it for now or is it for Saturday?
 
+## short:
+
+- **He'd come to do the experiments and the lady'd told him to have his dinner with the coachman:** What good's a baby?
+- **There'd been a priest at the table with gravy on his chin and he'd told him that he'd have the lad who drives the plow know more of it than him:** I never did know what sort of flower.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
