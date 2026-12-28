@@ -4860,6 +4860,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd took in washing for seventy-five years and she'd got a hundred and fifty thousand dollars:** I know how long it is.
 - **He'd wrote out the bill for her because his boss had told him to and it had only took a minute:** I couldn't be easy.
 
+## short:
+
+- **He'd sent nine pages of sums to a stranger and said that he was starving:** Inside?
+- **She'd fed him his dinner with a spoon while he polished the mirror and she'd counted the stars after:** It's like where somebody's breathed on it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
