@@ -4761,6 +4761,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd made up his mind to be good and he sat there with the letter in his hand:** At least I'd know somebody.
 - **There's a whole building and all that it does is not do it:** Did they forget you?
 
+## short:
+
+- **Everybody said that he looked better and one lad held his feet up:** Why wouldn't I? You're sick.
+- **The old man told him that people would sooner have bread and he'd said nothing:** Have you eaten?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
