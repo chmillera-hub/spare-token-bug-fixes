@@ -6766,6 +6766,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They took the chair away from her because it was more efficient:** You can't get two seconds for nothing. It's got to have been somebody's.
 - **They shut the detention room and put a stove in it and now everybody wants to be bad:** Nobody writes on a turnip.
 
+## short:
+
+- **I read the meters and I know who's sitting in the dark:** He thought that I'd be pleased.
+- **Two boys had one pair of skates between them and it was the best winter of their lives:** He'd seen that there was a skate missing. He hadn't seen what was there.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
