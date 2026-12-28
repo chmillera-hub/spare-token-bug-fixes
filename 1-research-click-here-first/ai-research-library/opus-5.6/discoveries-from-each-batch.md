@@ -5247,6 +5247,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd bet his wife on the dice and she'd sent back to ask who he'd lost first:** I think that you're nobody's.
 - **He could fix anybody in the whole world and he'd got the one that wouldn't close:** My mom just blows on it.
 
+## short:
+
+- **He couldn't get the word out and so his arm had said it for him:** I'll come in on the chorus.
+- **The king had gone out in the field and ate grass and he'd come back better:** You were never any trouble.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
