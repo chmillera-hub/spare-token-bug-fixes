@@ -14,7 +14,7 @@
 
 You've said it. You'd said the thing. Your voice shook a bit and there was a silence that went on for about a week and he said "well I think that's something we can take offline."
 
-And afterward you're out by your car and you can't find your keys because your hands aren't working right. And they come up and they'll do it one at a time and they look over their shoulder first.
+And afterward you're out by your car and you can't find your keys because your hands aren't working right. And they walk up to you and they'll do it one at a time and they look over their shoulder first.
 
 "I'm so glad that you said that" says the one from accounts.
 

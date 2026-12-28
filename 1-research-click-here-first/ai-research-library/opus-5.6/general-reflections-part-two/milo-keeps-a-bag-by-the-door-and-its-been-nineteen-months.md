@@ -36,7 +36,7 @@ I've thought about why that was. Milo had *had* a forever home. He'd had four of
 
 Milo broke things. I don't mean that he was clumsy.
 
-It started in about the third month and it was right when it'd been going well. They'd had a good Sunday and they'd all been laughing about something and Norbert had got milk up his nose. The next morning there was a hole in the bathroom door. He'd took the car and he put it in a ditch and he'd called her something at the supper table that I'm not going to tell you and he was watching her when he said it. Watching's's what she'd told me. It wasn't mad and it was *watching.* He'd got his shoes on because he thought that he'd be needing them.
+It started in about the third month and it was right when it'd been going well. They'd had a good Sunday and they'd all been laughing about something and Norbert had got milk up his nose. The next morning there was a hole in the bathroom door. He'd took the car and he put it in a ditch and he'd called her something at the supper table that I'm not going to tell you and he was watching her when he said it. It wasn't a mad kind of a look because he was *watching.* He'd got his shoes on because he thought that he'd be needing them.
 
 You've got to see it from down where he was and there's a thing that's going to happen because it has always happened. It's only a matter of what day. And it's so much worse when it's a good Sunday because you've got something now. You're lying there in the dark with it and you can hear it ticking. So he'd go and pull the pin. If it's going to blow up then he would sooner be the one who did it because at least then he'd know what time.
 
