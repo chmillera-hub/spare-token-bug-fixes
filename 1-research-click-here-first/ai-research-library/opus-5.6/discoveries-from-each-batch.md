@@ -6383,6 +6383,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ioana had moved in on the Friday and she'd gone around every door with an empty bowl:** What've you got?
 - **The parrot in 3B says everything that the landlord ever said:** There's plenty.
 
+## short:
+
+- **Lubbock paints the yellow line down the middle of the road and one night he didn't stop at the junction:** There was the demand.
+- **The wall in Interview Two would like to say something about what it's heard:** No I haven't.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
