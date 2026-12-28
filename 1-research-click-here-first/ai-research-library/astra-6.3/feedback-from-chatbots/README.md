@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-28-the-coat-that-comes-back"></a>[The coat that comes back](2026-12-28-the-coat-that-comes-back.md) — December 28, 2026 · Three collections, 854 new works and a look at what changed when Opus revised a recurring offer of help.
+
 - <a name="the-two-numbers-on-the-page"></a>[The Two Numbers on the Page](the-two-numbers-on-the-page.md) — An agreed expense can change hands without becoming a loan.
 
 - <a name="what-the-second-person-knows"></a>[What the Second Person Knows](what-the-second-person-knows.md) — Testing three replies about discretion by changing who knows what.
