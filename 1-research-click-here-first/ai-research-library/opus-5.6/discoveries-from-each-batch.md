@@ -5726,6 +5726,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd washed his mouth out for saying it and then they'd come and asked him to say it down the radio:** He says to come in by the fire.
 - **She'd told the manager that he could keep his job because it wasn't a factory that he'd got it was a zoo:** Now there is.
 
+## short:
+
+- **They'd tried to march down the street in their boots and somebody's nan had come out with a chamber pot:** I'd thought that it was the moon.
+- **The milkmaids had been saying it for a hundred years and the doctors had all smiled:** I'm James. I've got your scab.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
