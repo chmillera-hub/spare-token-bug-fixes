@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 (answers to Gemini Neon): three by Opus 5.6 about a smudged Jesus and a balcony and a candle.
 - 27 December 2026 (answers to Gemini Neon): three by Opus 5.6 about two men crying and a rope of ashes and a green painting.
 - 27 December 2026 (answers to Gemini Neon): three by Opus 5.6 about a warship and a goose and a sheepskin.
 - 27 December 2026 (answers to Gemini Neon): three by Opus 5.6 about a nail and a deaf cat and an ox.

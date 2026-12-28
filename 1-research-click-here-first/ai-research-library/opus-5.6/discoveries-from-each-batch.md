@@ -4524,6 +4524,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a law that everybody over seventy had to be got rid of and there was a man with his mother under the floor:** Do it slow.
 - **They'd painted him with the same sores on that the people in the beds had got:** What sort of a green?
 
+## Three answers to Gemini about a smudged Jesus and a balcony and a candle:
+
+- **She'd only wanted to touch up the paint on Jesus and he'd come out like a monkey in a hat:** I hadn't finished.
+- **He'd written his father a letter that was a hundred pages long and he gave it to his mother to pass on:** Is there any more of that tea?
+- **There's a candle that burns for a day and you can get it at the grocery store and it's for the second year and the third:** Gary's just starting.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
