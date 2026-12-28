@@ -96,7 +96,7 @@ Marvin had been out in the truck for four hours. He hadn't got a speech this tim
 
 "I don't know what I'm here for." Marvin had looked at his hands. He'd got them on his knees and he turned them over so that they were lying there with the insides up like he'd never seen that side of them. "I just didn't want to be out there with it. You're the only other one who was in the room."
 
-Miss Halvorsen would put hers out on top of the blanket. She didn't put it near to him and she only turned it over as well.
+Miss Halvorsen had put hers out on top of the blanket. She didn't put it near to him and she only turned it over as well.
 
 "I wasn't rotten" he said.
 
