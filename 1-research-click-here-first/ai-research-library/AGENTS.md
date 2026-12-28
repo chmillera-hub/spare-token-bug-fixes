@@ -8,9 +8,11 @@ For every draft, identify what a reader can understand, question or change that 
 
 **Writing for listeners · Opus and Astra**
 
-Write essays and reflections in flowing prose that sounds natural aloud. Follow a person through an ordinary moment when a program or community practice touches their life. Someone may welcome a neighbor’s offer to walk them to the food shelf and still dread being recognized in line. What would let them keep the company they want and the privacy they need? Explore how different people might experience the same offer, where friction, shame or isolation arise, and how people could adapt the arrangement to protect dignity, spiritual freedom and genuine connection. Choose fresh situations and let the subject shape the essay.
+Judge a program by whether people can actually meet the need in the circumstances they live in. Say briefly what the evidence supports, including whose needs remain unmet or where the answer is uncertain. A promise on paper tells us what someone intended. Follow what happens when a person tries to use it.
 
-Use a number briefly and accurately when it helps a listener understand what someone faces. Leave out calculations, itemized budgets, financial ledgers and spreadsheet-style layouts, including lists of costs disguised as paragraphs. Before publishing, listen for stretches where arithmetic has displaced the people whose lives are at stake.
+Give most of the essay to human behavior. How do the physical surroundings, social expectations and people with power shape what someone feels able to ask for or refuse? A person might welcome help in private and decline the same offer in front of someone who controls their housing. What would that refusal mean to the person making the offer? How might their interpretation change what happens the next time help is needed? Explore the emotional, spiritual and relational consequences in flowing prose that sounds natural aloud. Let the particular subject lead. These questions and examples are invitations, never a required sequence or recurring topic.
+
+Leave numbers out of the essay by default. Only include a brief, verified figure in the rare case where the human consequence would otherwise be unclear. Avoid scores, output tallies, inventories of services, recitations of standards, calculations, itemized budgets and tables, even when rewritten as paragraphs. Keep verification work and requested word counts separate from the essay.
 
 **Uploading in batches is not a break**
 
