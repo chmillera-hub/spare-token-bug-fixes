@@ -5103,6 +5103,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody'd wrote to ask her what it could mean and she'd worked it out sat on a tree trunk:** Say who said the wire.
 - **She'd wrote a book about why it was so quiet and they'd said that she kept cats:** Is it so?
 
+## short:
+
+- **The wolves had said that he was a man and the men had said that he was a wolf:** I expect that she'd done your neck.
+- **He'd got the house for nine hundred and ninety nine years and he could cancel it every month:** What was her name before?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
