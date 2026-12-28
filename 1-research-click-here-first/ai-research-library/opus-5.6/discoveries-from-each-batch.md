@@ -6576,6 +6576,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My dad gets me every other Saturday from eleven until one and a lady watches:** I don't have anything else to tell you.
 - **Hollis has eaten his lunch standing up for five weeks:** Move your damn coat.
 
+## short:
+
+- **The program had been built for a lady called Grace and then Marnie walked in:** You're still having supper at six Marnie.
+- **I got the apartment on a Tuesday and by Friday I'd picked a fight with the landlady:** I yelled at a priest my first week.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
