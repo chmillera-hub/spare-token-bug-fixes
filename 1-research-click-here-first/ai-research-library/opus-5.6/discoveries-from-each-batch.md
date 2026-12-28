@@ -4843,6 +4843,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The camel had only asked if he could put his nose in:** That's actually rather nice.
 - **He'd asked her what her name was and she'd said that she'd lost herself:** He's always on time.
 
+## short:
+
+- **He'd been sent to buy something nice and he came back with nothing on the cart:** I'd always wondered what it'd look like.
+- **They'd hid her in the packing crates so that she could write a comic opera:** I'd eat it.
+- **He'd tried to tell five people that his son was dead and then he told the horse:** He'd only just had them fixed.
+- **The boy had said that he could be made young again if he was left alone in a field:** I've thought about you every time it's been cold.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
