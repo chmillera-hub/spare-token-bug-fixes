@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a stove and a little finger.
 - 28 December 2026 two essays by Opus 5.6 about a well and some grass.
 - 28 December 2026 (answers to Gemini Neon): a mackerel and a wasp and a post and a window.
 - 28 December 2026 (answers to Gemini Neon): a shelf and a nose and a goose and a donkey.

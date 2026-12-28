@@ -5407,6 +5407,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd say that there's nobody alive who'd not have put their hand out and he'd have been right:** How many wells are there?
 - **He'd run with the gazelles and then they'd give him some bread and the gazelles had gone off without him:** I didn't know which sort.
 
+## short:
+
+- **She'd swore that she'd never tell a living soul so he'd said well tell it to the stove then:** It's only soot.
+- **They'd fought for two days and he'd not told the lad who he was because he'd thought it was a trick:** You drink the same.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
