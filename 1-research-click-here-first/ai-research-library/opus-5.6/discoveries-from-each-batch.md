@@ -5895,6 +5895,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king couldn't hear them so he'd had a chair made with lions on it and they'd to get down and tell it to the lion:** What sort does a lion have?
 - **He'd got a great big pack on his back and he couldn't get it off and everybody'd told him what he ought to do about it:** I never looked.
 
+## short:
+
+- **She'd got the prettiest little parlor that he'd ever seen and it was up a winding stair:** You tell her there's a fish'll do a trick.
+- **It'd been going on for that long that nobody knew what it was about and it'd ate all of the money:** I'm a sweepin of it.
+- **They'd gone halves on the hunting and the lion had cut it up into four and he'd had them all:** Where's my other five and a half?
+- **It'd been nothing to get in and they'd done you a ticket on a bit of pot and there was a sheet pulled over for the sun:** I did that.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
