@@ -7014,6 +7014,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You\'d ask him about his truck:** And then don\'t go.
 - **The bench where you\'re not supposed to smoke:** Who\'ve you got?
 
+## short:
+
+- **The scout was eleven minutes late and it had never been late before:** I'd like to know how it got fixed so that I'm the one who's let in out of the cold.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
