@@ -5078,6 +5078,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-five and the king's got to be the cleaner and the cleaner's got to be the king:** You never had to get me right.
 
+## short:
+
+- **He'd been on an island by himself for three years and all that he wanted was some cheese:** Who are you? I'm Jim.
+- **He'd dug for three years to get to the sea and he'd come up in somebody else's cell:** Have you had your bread?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
