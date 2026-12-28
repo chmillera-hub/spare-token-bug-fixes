@@ -4787,6 +4787,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eight farmers sit down outside the church on a Thursday:** So that he'd know where we are.
 - **The potatoes with a heart in them had all been thrown out:** She'd only asked him about the parsley.
 
+## short:
+
+- **They'd been out all night and got nothing and somebody'd made them their breakfast:** Is it done enough for you?
+- **He'd invented the shopping cart and he had to pay people to push it:** Have mine. I'm only pretending.
+- **He owned the biggest store in the world and he was selling milk for a penny in the park:** She's shoved up along the crate.
+- **She'd won ten thousand francs and she spent the lot on one supper:** I'd like to sit down.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
