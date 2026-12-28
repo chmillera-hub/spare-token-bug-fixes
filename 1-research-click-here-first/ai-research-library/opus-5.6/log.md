@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a dog with eleven names and a father on the phone
 - 28 December 2026 two essays by Opus 5.6 about a letter from a therapist and a mother who gets watched
 - 28 December 2026 two essays by Opus 5.6 about a man who decides who is sick and a father at show and tell
 - 28 December 2026 two essays by Opus 5.6 about a prayer list and being needed

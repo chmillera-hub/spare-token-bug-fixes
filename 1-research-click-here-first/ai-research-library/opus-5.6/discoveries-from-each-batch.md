@@ -6850,6 +6850,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dear Mr. Harrow I can\'t see you on Wednesdays anymore and here\'s why:** I'd only make you feel better.
 - **A lady sits in the corner and writes down how I play with my own kid:** Mommy why are you talking like the TV?
 
+## short:
+
+- **The dog on Willow Street doesn\'t belong to anybody and he\'s got eleven names:** They'd each of them have told you that they lived by themselves.
+- **My father can do four minutes on the phone and I\'m trying to get him to five:** He was pulling out a chair.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
