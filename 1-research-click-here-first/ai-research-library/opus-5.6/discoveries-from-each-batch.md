@@ -6456,6 +6456,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mrs. Rosamund Fipps has got an opinion about your pants:** Did somebody sell you those?
 - **The spare room had been ready since about four o'clock:** I was going to do you an egg.
 
+## short:
+
+- **Dilwyn had been bad at the accordion for four years and then he'd been nothing at it for thirty:** That was you all right.
+- **He'd sat two seats back from the man in the green hat for six years:** You'd have had to say a hat.
+- **She'd said no in the same voice that she'd use to ask you for the salt:** Would you like a bag?
+- **She walks you out to the car in her slippers:** I'm going.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
