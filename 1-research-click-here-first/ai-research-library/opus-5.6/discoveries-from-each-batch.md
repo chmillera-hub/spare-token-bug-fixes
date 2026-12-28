@@ -6845,6 +6845,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My job is to decide if you\'re sick enough and they\'d like for me to say no:** Nobody ever has called me up about a no.
 - **Ramsey brought his dad for show and tell and his dad hadn\'t got anything to show:** You look at him.
 
+## short:
+
+- **Dear Mr. Harrow I can\'t see you on Wednesdays anymore and here\'s why:** I'd only make you feel better.
+- **A lady sits in the corner and writes down how I play with my own kid:** Mommy why are you talking like the TV?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
