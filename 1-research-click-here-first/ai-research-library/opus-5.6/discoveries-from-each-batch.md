@@ -5462,6 +5462,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd mopped the floors for fifty years and they'd found fifteen thousand pages in his room:** I was just going to find out.
 - **They've all seen the cartoon and nobody'll tell you that she'd got a little boy:** It's not for them.
 
+## short:
+
+- **They'd cut the handle down short so that he could see from his truck who was standing up straight:** Did you know that there was a hill there?
+- **He'd sell the buttons off of his own coat and sew some more on before the next station:** It is a better coat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
