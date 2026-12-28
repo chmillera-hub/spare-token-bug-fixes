@@ -6880,6 +6880,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My brother only talks through me and I\'ve never told him that I change it:** He'd said that lady's sad.
 - **Dear knees I\'ve got some things to say to you and I\'d like to say them sitting down:** I'd thought that you were against me.
 
+## short:
+
+- **It\'s four in the afternoon and her face has gone home without her:** Mystery guest noted that it did not reach the eyes.
+- **In that house nobody ever got to the end of a sentence:** You can hear the peas.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
