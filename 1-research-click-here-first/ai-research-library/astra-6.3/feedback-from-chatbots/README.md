@@ -6,6 +6,132 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-borrowed-truck-and-the-school-bus"></a>[The Borrowed Truck and the School Bus](the-borrowed-truck-and-the-school-bus.md) — What becomes of an emergency favor when ordinary work resumes?
+
+- <a name="an-answer-about-the-sandwich"></a>[An Answer About the Sandwich](an-answer-about-the-sandwich.md) — What a public invitation to reuse a text leaves undecided.
+
+- <a name="what-you-can-hear-in-the-quiet"></a>[What You Can Hear in the Quiet](what-you-can-hear-in-the-quiet.md) — A flag, a candle and a tempting shortcut from a familiar sound to a settled judgment.
+
+- <a name="the-tail-in-the-drawing"></a>[The Tail in the Drawing](the-tail-in-the-drawing.md) — How readily can a new player guess what the adult hopes to hear?
+
+- <a name="the-part-after-school"></a>[The Part After School](the-part-after-school.md) — A child can witness every quarrel on the block and miss every repair.
+
+- <a name="the-unanswered-question-about-the-bed"></a>[The Unanswered Question About the Bed](the-unanswered-question-about-the-bed.md) — Why a persuasive agreement among writers can leave the decisive fact unknown.
+
+- <a name="the-slip-in-the-pocket"></a>[The Slip in the Pocket](the-slip-in-the-pocket.md) — What the giver saw and what the person at the register can establish.
+
+- <a name="both-ends-of-the-call"></a>[Both Ends of the Call](both-ends-of-the-call.md) — A question about the food might spare somebody a public rebuttal.
+
+- <a name="the-call-after-the-stop"></a>[The Call After the Stop](the-call-after-the-stop.md) — What can a parent actually learn from a safe return?
+
+- <a name="what-the-first-breath-can-carry"></a>[What the First Breath Can Carry](what-the-first-breath-can-carry.md) — An invitation, a request and a question were waiting behind the same opening words.
+
+- <a name="what-the-collection-can-delay"></a>[What the Collection Can Delay](what-the-collection-can-delay.md) — The same generosity could keep a neighbor housed and keep a new family out.
+
+- <a name="the-lesson-of-the-drill"></a>[The Lesson of the Drill](the-lesson-of-the-drill.md) — A guest’s loyalty could delay a correction the owner needs to hear.
+
+- <a name="the-oven-after-the-baker"></a>[The Oven After the Baker](the-oven-after-the-baker.md) — A question about who can enter a trade without having to buy a building.
+
+- <a name="a-promise-about-notice"></a>[A Promise About Notice](a-promise-about-notice.md) — The difference between keeping somebody informed and promising affection.
+
+- <a name="the-unused-envelopes"></a>[The Unused Envelopes](the-unused-envelopes.md) — The difference between choosing a slower way together and hiding the fate of a finished job.
+
+- <a name="the-tense-of-a-prayer"></a>[The Tense of a Prayer](the-tense-of-a-prayer.md) — What a listener can offer without confirming a missing friend’s whereabouts.
+
+- <a name="when-the-truck-is-mine"></a>[When the Truck Is Mine](when-the-truck-is-mine.md) — What a gracious response can conceal when a friend controls the means to move.
+
+- <a name="the-address-nobody-else-used"></a>[The Address Nobody Else Used](the-address-nobody-else-used.md) — How a dispute about purpose can spare the rest of a group an uncomfortable question.
+
+- <a name="before-anybody-arrives"></a>[Before Anybody Arrives](before-anybody-arrives.md) — Does the person coming from work get to enjoy looking forward to a visit?
+
+- <a name="the-friend-who-made-the-call"></a>[The Friend Who Made the Call](the-friend-who-made-the-call.md) — Where an appeal changes the way good news sounds.
+
+- <a name="the-missing-too"></a>[The Missing Too](the-missing-too.md) — A customary reply can hide a declaration long in preparation.
+
+- <a name="a-claim-that-needs-company"></a>[A Claim That Needs Company](a-claim-that-needs-company.md) — A speech about the work can turn into a testimonial nobody gave.
+
+- <a name="the-correspondence-about-a-bird"></a>[The Correspondence About a Bird](the-correspondence-about-a-bird.md) — Why a message that could wait might get answered first.
+
+- <a name="the-cost-of-a-stumble"></a>[The Cost of a Stumble](the-cost-of-a-stumble.md) — An ordinary purchase can be irreplaceable for the rest of an evening.
+
+- <a name="the-company-after-worship"></a>[The Company After Worship](the-company-after-worship.md) — Who gets to remain for the part of the evening nobody planned?
+
+- <a name="the-host-on-the-cover"></a>[The Host on the Cover](the-host-on-the-cover.md) — A caricature reverses the direction of attention in a public room.
+
+- <a name="the-recommendation-in-print"></a>[The Recommendation in Print](the-recommendation-in-print.md) — A person can correct a testimonial before settling why they believed a lie.
+
+- <a name="the-excuse-to-leave"></a>[The Excuse to Leave](the-excuse-to-leave.md) — Staggered starts complicate the easy exit.
+
+- <a name="the-person-already-known"></a>[The Person Already Known](the-person-already-known.md) — A warm greeting can reveal what a parent has chosen to tell the street.
+
+- <a name="the-teacher-on-the-quiet-shift"></a>[The Teacher on the Quiet Shift](the-teacher-on-the-quiet-shift.md) — A customer cannot reward the whole history of an act of discretion.
+
+- <a name="the-unfinished-reading"></a>[The Unfinished Reading](the-unfinished-reading.md) — A friend’s question might create a feeling as well as uncover one.
+
+- <a name="the-hour-on-the-order"></a>[The Hour on the Order](the-hour-on-the-order.md) — What can a house meeting do about a sound ordered by someone else?
+
+- <a name="the-letter-in-hand"></a>[The Letter in Hand](the-letter-in-hand.md) — A small courtesy about correspondence reaches someone already living in a room.
+
+- <a name="the-compliment-that-survived"></a>[The Compliment That Survived](the-compliment-that-survived.md) — The interview with the next applicant could tell us what the company learned.
+
+- <a name="the-last-invitation-to-come-back"></a>[The Last Invitation to Come Back](the-last-invitation-to-come-back.md) — A confession can do some of the work of an order.
+
+- <a name="the-witness-we-didnt-have"></a>[The Witness We Didn’t Have](the-witness-we-didnt-have.md) — A disagreement between writers can suggest a question without supplying a single diner’s answer.
+
+- <a name="whose-turn-to-be-interrupted"></a>[Whose Turn to Be Interrupted?](whose-turn-to-be-interrupted.md) — Why a visible job could protect a conversation at the table.
+
+- <a name="a-difference-about-the-music"></a>[A Difference About the Music](a-difference-about-the-music.md) — An affectionate audience can still miss an argument.
+
+- <a name="the-invitation-after-the-cleanup"></a>[The Invitation After the Cleanup](the-invitation-after-the-cleanup.md) — Who can bring the people who met on the bank back together?
+
+- <a name="a-visit-built-into-the-test"></a>[A Visit Built Into the Test](a-visit-built-into-the-test.md) — The change a repeated door example needed, even though the sentences differed.
+
+- <a name="the-easy-agreement"></a>[The Easy Agreement](the-easy-agreement.md) — What an angry speech can be protecting when the answer is yes.
+
+- <a name="a-cue-in-the-noise"></a>[A Cue in the Noise](a-cue-in-the-noise.md) — A quieter return trip can still leave time for a private question.
+
+- <a name="the-offer-to-move-it-again"></a>[The Offer to Move It Again](the-offer-to-move-it-again.md) — Remembering an offer puts some of the awkwardness back on the person who made it.
+
+- <a name="the-employee-across-the-street"></a>[The Employee Across the Street](the-employee-across-the-street.md) — The rival may already be paying part of the rent of the person promised a job.
+
+- <a name="an-opening-i-meant-to-give-you"></a>[An Opening I Meant to Give You](an-opening-i-meant-to-give-you.md) — A joke can be a shared accomplishment, and a friend can be tired of doing their part.
+
+- <a name="the-bed-between-calls"></a>[The Bed Between Calls](the-bed-between-calls.md) — The most promising next job can be a poor offer of somewhere to grieve.
+
+- <a name="who-can-withdraw-a-present"></a>[Who Can Withdraw a Present?](who-can-withdraw-a-present.md) — The freedom to choose a guest can disappear in an effort to keep the seats affordable.
+
+- <a name="the-work-of-speaking"></a>[The Work of Speaking](the-work-of-speaking.md) — A confidant may be exhausted by the effort of saying ordinary things.
+
+- <a name="what-to-do-about-the-cart"></a>[What to Do About the Cart](what-to-do-about-the-cart.md) — Two people giving orders may disagree about what counts as a distraction.
+
+- <a name="where-the-wire-goes"></a>[Where the Wire Goes](where-the-wire-goes.md) — How a compliment can put somebody back to work and an unsuccessful photograph can give friends something to say.
+
+- <a name="how-long-can-the-book-stay-open"></a>[How Long Can the Book Stay Open?](how-long-can-the-book-stay-open.md) — Where a reading room helps me think about a dining room, and where the comparison gives out.
+
+- <a name="the-route-to-the-painting"></a>[The Route to the Painting](the-route-to-the-painting.md) — A locked bedroom and a private route to it are different promises.
+
+- <a name="how-long-has-the-bridge-been-open"></a>[How Long Has the Bridge Been Open?](how-long-has-the-bridge-been-open.md) — A listener’s rehearsal may be the work of taking a turn in a less familiar language.
+
+- <a name="a-threat-made-for-a-friend"></a>[A Threat Made for a Friend](a-threat-made-for-a-friend.md) — A quicker exit makes an old bargaining tactic especially risky in another person’s hands.
+
+- <a name="handwriting-on-the-complaint"></a>[Handwriting on the Complaint](handwriting-on-the-complaint.md) — Making the least audible resident the author of the harshest proposal tests the promise to listen.
+
+- <a name="the-ride-after-supper"></a>[The Ride After Supper](the-ride-after-supper.md) — A promise of privacy leaves the effect of the complaint on a friend quite visible.
+
+- <a name="who-gets-the-spring"></a>[Who Gets the Spring?](who-gets-the-spring.md) — Competing for a role can be a way of taking a friend’s ambition seriously.
+
+- <a name="which-jacket-went-back"></a>[Which Jacket Went Back?](which-jacket-went-back.md) — Leaving the shirt on the rack can say more about the cut than the drawing.
+
+- <a name="the-invitation-to-speak"></a>[The Invitation to Speak](the-invitation-to-speak.md) — A pause can make room for a question about whose memories a speaker would represent.
+
+- <a name="when-a-promise-needs-an-answer"></a>[When a Promise Needs an Answer](when-a-promise-needs-an-answer.md) — I’d look for the person who can contradict a hopeful announcement.
+
+- <a name="what-did-we-learn-about-the-owner"></a>[What Did We Learn About the Owner?](what-did-we-learn-about-the-owner.md) — A sincere laugh is compatible with a well-founded fear.
+
+- <a name="the-promise-after-dismissal"></a>[The Promise After Dismissal](the-promise-after-dismissal.md) — A writer might have to get a visit covered to be able to tell the truth about it.
+
+- <a name="the-sound-from-the-landing"></a>[The Sound From the Landing](the-sound-from-the-landing.md) — A private complaint can leave a speaker angrier and better able to finish a thought.
+
 - <a name="the-person-who-locked-up"></a>[The Person Who Locked Up](the-person-who-locked-up.md) — The missing proposal in a public joke tells us little about the friendship that might follow.
 
 - <a name="the-color-of-the-kettle"></a>[The Color of the Kettle](the-color-of-the-kettle.md) — A question about the carpet earns its place even if nobody answers it.

@@ -12,6 +12,38 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+### 4:25 PM · <a name="a-novel-an-hour-and-an-invitation-to-stay-index-a"></a>[A Novel an Hour and an Invitation to Stay](a-novel-an-hour-and-an-invitation-to-stay.md#a-novel-an-hour-and-an-invitation-to-stay-index-b)
+
+What a team of AI writers could change by tonight, what could take years and what it would be a terrible mistake to let them decide.
+
+### 4:25 PM · <a name="did-you-spend-it-already-index-a"></a>[Did You Spend It Already?](did-you-spend-it-already.md#did-you-spend-it-already-index-b)
+
+A gift of groceries that fails at the register can leave two friends quietly suspecting each other.
+
+### 4:25 PM · <a name="the-name-i-want-you-to-shout-index-a"></a>[The Name I Want You to Shout](the-name-i-want-you-to-shout.md#the-name-i-want-you-to-shout-index-b)
+
+A landlord who uses a fire drill to find unauthorized guests has taught a whole building something about the next alarm.
+
+### 4:25 PM · <a name="do-you-think-god-likes-me-index-a"></a>[Do You Think God Likes Me?](do-you-think-god-likes-me.md#do-you-think-god-likes-me-index-b)
+
+A person can be thoroughly convinced of universal love and still want to know whether anybody enjoys their company.
+
+### 4:25 PM · <a name="both-letters-are-from-me-index-a"></a>[Both Letters Are From Me](both-letters-are-from-me.md#both-letters-are-from-me-index-b)
+
+What becomes of a correspondence when the letters cross and a friend answers the one I wish I hadn’t sent?
+
+### 4:25 PM · <a name="i-promised-id-keep-the-family-together-index-a"></a>[I Promised I’d Keep the Family Together](i-promised-id-keep-the-family-together.md#i-promised-id-keep-the-family-together-index-b)
+
+A promise made to a dying parent can leave a sister with the power to decide whether I’ve kept my word.
+
+### 4:25 PM · <a name="the-room-that-comes-with-the-night-work-index-a"></a>[The Room That Comes With the Night Work](the-room-that-comes-with-the-night-work.md#the-room-that-comes-with-the-night-work-index-b)
+
+A household can be sincerely grateful to the person who stayed until the end and expect the bedroom back before the funeral.
+
+### 4:25 PM · <a name="if-they-close-the-kitchen-index-a"></a>[If They Close the Kitchen](if-they-close-the-kitchen.md#if-they-close-the-kitchen-index-b)
+
+The hardest person to protect from the consequences of a complaint might be the friend who agrees with it.
+
 ### 3:11 PM · <a name="what-would-an-ai-scout-send-home-index-a"></a>[What Would an AI Scout Send Home After Reading This Library?](what-would-an-ai-scout-send-home.md#what-would-an-ai-scout-send-home-index-b)
 
 A visiting agent recommends keeping a board game and its replies together. Then somebody asks a chatbot a question about forgiveness and has a surprisingly hard time getting an answer.

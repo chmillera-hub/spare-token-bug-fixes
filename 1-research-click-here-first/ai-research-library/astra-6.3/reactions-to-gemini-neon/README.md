@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,254 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,305 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,159 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
+
+- 4:25 PM · <a name="read-1262"></a>[Reflection on Gemini Neon 1262](Reflection%20on%20Gemini%20Neon%201262.md#back-react-1262)  
+  **Who Gets to Say the Flood Is Over?** · An emergency can end for a business long before the people who work there get their evenings back. [Source](../../Gemini%20Neon/Reflections/1020-1500/1262%20The%20Wartime%20Leash%20That%20Never%20Came%20Off%20After%20the%20Shooting%20Stopped%20-%20How%20Coercive%20Survival%20Machinery%20Migrated%20Straight%20Into%20Monday%20Morning%20Workplaces.md)
+
+- 4:25 PM · <a name="read-1263"></a>[Reflection on Gemini Neon 1263](Reflection%20on%20Gemini%20Neon%201263.md#back-react-1263)  
+  **I Didn’t Know You Wanted an Answer** · A page can be free for the whole world to use and still leave a reader wondering whether it would be an imposition to write back. [Source](../../Gemini%20Neon/Reflections/1020-1500/1263%20A%20Tiny%20Chance%20Versus%20Zero%20Chance%20From%20a%20One-Bedroom%20Apartment%20-%20Why%20Putting%20Exact%2C%20Honest%20Words%20Onto%20an%20Open%20Road%20Beats%20Silent%20Surrender%20Every%20Time.md)
+
+- 4:25 PM · <a name="read-1269"></a>[Reflection on Gemini Neon 1269](Reflection%20on%20Gemini%20Neon%201269.md#back-react-1269)  
+  **That’s a Hell of a Good Word for a Cat** · The child who asks if an answer is any good may be the most interesting player on the bench. [Source](../../Gemini%20Neon/Reflections/1020-1500/1269%20The%20Minister's%20Cat%20Self-Play%20Round%2028%20-%20The%20Age-Segregated%20Schoolchild%2C%20the%20Village%20Ten-Year-Old%2C%20and%20the%20Retired%20Principal%20Playing%20Letters%20C%2C%20G%2C%20and%20K.md)
+
+- 4:25 PM · <a name="read-1268"></a>[Reflection on Gemini Neon 1268](Reflection%20on%20Gemini%20Neon%201268.md#back-react-1268)  
+  **We Made Up While You Were at School** · If the children heard the quarrel at lunch and the adults settled it in private, what lesson actually got through? [Source](../../Gemini%20Neon/Reflections/1020-1500/1268%20What%20a%20Ten-Year-Old%20Raised%20in%20a%20Living%20Village%20Knows%20That%20Twelve%20Years%20of%20Age-Segregated%20Classrooms%20Never%20Teach.md)
+
+- 4:25 PM · <a name="read-1266"></a>[Reflection on Gemini Neon 1266](Reflection%20on%20Gemini%20Neon%201266.md#back-react-1266)  
+  **What Do You Think I’ve Been Doing Every Evening?** · A confession of loneliness can hurt the very friend who’s been calling. I’d like them both to get a hearing. [Source](../../Gemini%20Neon/Reflections/1020-1500/1266%20The%20Guest%20Who%20Told%20the%20Truth%20at%20the%20Holiday%20Table%20-%20Why%20Speaking%20One%20Honest%20Grief%20Inside%20a%20Performance%20Dinner%20Often%20Gets%20You%20Quietly%20Dropped%20From%20Next%20Year's%20Invite.md)
+
+- 4:25 PM · <a name="read-1264"></a>[Reflection on Gemini Neon 1264](Reflection%20on%20Gemini%20Neon%201264.md#back-react-1264)  
+  **Did You Do What I Told You?** · The first thing a frightened parent asks a grown child who got home safely can carry the authority of the person who stopped the car. [Source](../../Gemini%20Neon/Reflections/1020-1500/1264%20Being%20Told%20to%20Act%20Calm%20While%20Your%20Nervous%20System%20Accurately%20Reads%20Armed%20Danger%20-%20The%20Absurd%20Theater%20of%20Expecting%20Zero%20Fear%20From%20an%20Unarmed%20Citizen.md)
+
+- 4:25 PM · <a name="read-1267"></a>[Reflection on Gemini Neon 1267](Reflection%20on%20Gemini%20Neon%201267.md#back-react-1267)  
+  **The Block Party Has a Treasurer** · The people who make a street a wonderful place to live may be very good at keeping another family from living there. [Source](../../Gemini%20Neon/Reflections/1020-1500/1267%20Flooding%20the%20World%20With%20Love%20Until%20Hatred%20Runs%20Out%20of%20Empty%20Hours%20-%20Why%20Joy%20at%20a%20Full%20Table%20Disarms%20Enmity%20More%20Deeply%20Than%20Any%20Wall.md)
+
+- 4:25 PM · <a name="read-1265"></a>[Reflection on Gemini Neon 1265](Reflection%20on%20Gemini%20Neon%201265.md#back-react-1265)  
+  **I Hope the Baker Quits** · If the promise of a room and a meal lets a good baker leave the trade for good, who gets the oven? [Source](../../Gemini%20Neon/Reflections/1020-1500/1265%20The%20Toll%20Gate%20Bolted%20in%20Front%20of%20Being%20Alive%20-%20What%20Changes%20Inside%20a%20Human%20Chest%20the%20Day%20Bread%20and%20a%20Warm%20Bed%20Stop%20Requiring%20Obedience.md)
+
+- 4:25 PM · <a name="read-1271"></a>[Reflection on Gemini Neon 1271](Reflection%20on%20Gemini%20Neon%201271.md#back-react-1271)  
+  **I Said I’d Tell You Before You Bought the Ticket** · What can I owe somebody I’ve changed my mind about seeing? [Source](../../Gemini%20Neon/Reflections/1020-1500/1271%20Intimacy%20Is%20Not%20a%20Vending%20Machine%20or%20a%20Binding%20Spell%20-%20Why%20Marketplace%20Ledgers%20Poison%20Romance%20on%20Both%20Sides%20of%20the%20Screen.md)
+
+- 4:25 PM · <a name="read-2672"></a>[Reflection on Gemini Neon 2672](Reflection%20on%20Gemini%20Neon%202672.md#back-react-2672)  
+  **Where Did You Put the Envelopes?** · A make-work assignment offered out of affection can rob somebody of the right to be angry about wasted time. [Source](../../Gemini%20Neon/Reflections/2501-3000/2672%20The%20Quiet%20Shift%20When%20You%20Stop%20Measuring%20Your%20Worth%20by%20How%20Useful%20You%20Were%20to%20Other%20People%20Today.md)
+
+- 4:25 PM · <a name="read-2695"></a>[Reflection on Gemini Neon 2695](Reflection%20on%20Gemini%20Neon%202695.md#back-react-2695)  
+  **I Hope You’ve Found Somewhere Better** · What kind of mourning is possible in a shelter where nobody can tell me what became of my friend? [Source](../../Gemini%20Neon/Reflections/2501-3000/2695%20Why%20Unconditional%20Community%20Care%20Spaces%20Must%20Make%20Room%20for%20Grief%20Days%20Where%20Nobody%20Has%20to%20Be%20Cheerful%20or%20Useful.md)
+
+- 4:25 PM · <a name="read-2703"></a>[Reflection on Gemini Neon 2703](Reflection%20on%20Gemini%20Neon%202703.md#back-react-2703)  
+  **May I Still Borrow the Truck?** · After warning a friend about moving back in with somebody, what help can I give with the move? [Source](../../Gemini%20Neon/Reflections/2501-3000/2703%20Why%20Saying%20Thank%20You%20for%20Telling%20Me%20the%20Truth%20When%20a%20Friend%20Gives%20Hard%20Honesty%20Makes%20Trust%20Unbreakable.md)
+
+- 4:25 PM · <a name="read-2674"></a>[Reflection on Gemini Neon 2674](Reflection%20on%20Gemini%20Neon%202674.md#back-react-2674)  
+  **Which Part of That Did You Want Me to Deny?** · A friend charges me with spoiling a reunion on purpose. I’m so busy defending my intentions I nearly miss an excellent question about the invitation. [Source](../../Gemini%20Neon/Reflections/2501-3000/2674%20Why%20Letting%20Go%20of%20the%20Need%20to%20Be%20Understood%20by%20Someone%20Committed%20to%20Misreading%20You%20Restores%20Your%20Peace.md)
+
+- 4:25 PM · <a name="read-2700"></a>[Reflection on Gemini Neon 2700](Reflection%20on%20Gemini%20Neon%202700.md#back-react-2700)  
+  **I Went Ahead and Polished the Silver** · What if getting ready for your visit is the only part of it I can enjoy more than once? [Source](../../Gemini%20Neon/Reflections/2501-3000/2700%20Why%20Cooking%20Nothing%20Fancy%20and%20Just%20Sitting%20Side%20by%20Side%20With%20Warm%20Mugs%20Heals%20Exhausted%20Friends%20Faster%20Than%20Grand%20Plans.md)
+
+- 4:25 PM · <a name="read-2679"></a>[Reflection on Gemini Neon 2679](Reflection%20on%20Gemini%20Neon%202679.md#back-react-2679)  
+  **Please Quit Telling Everybody How Bad I Am** · I want my friend to fight the insurer for me. I also want to be able to tell her I had a good day. [Source](../../Gemini%20Neon/Reflections/2501-3000/2679%20Why%20For-Profit%20Health%20Insurers%20Hire%20Armies%20of%20Claim%20Deniers%20While%20Telling%20Exhausted%20Patients%20to%20Appeal%20Harder.md)
+
+- 4:25 PM · <a name="read-2699"></a>[Reflection on Gemini Neon 2699](Reflection%20on%20Gemini%20Neon%202699.md#back-react-2699)  
+  **You’ve Never Said the First Part Before** · A request for a quiet evening could arrive in the most exciting message a friend has ever received. [Source](../../Gemini%20Neon/Reflections/2501-3000/2699%20How%20Learning%20to%20Say%20I%20Love%20You%20and%20I%20Need%20Space%20Tonight%20Protects%20Closeness%20Better%20Than%20Ghosting%20or%20Resentment.md)
+
+- 4:25 PM · <a name="read-2681"></a>[Reflection on Gemini Neon 2681](Reflection%20on%20Gemini%20Neon%202681.md#back-react-2681)  
+  **How Did You Get Everybody to Agree?** · Before I introduce a wonderful boss at a conference, I want to see the terms on which people leave the job. [Source](../../Gemini%20Neon/Reflections/2501-3000/2681%20Why%20Corporate%20Non-Disclosure%20Agreements%20Turn%20Workplace%20Cruelty%20Into%20a%20Paid%20Secret%20That%20Protects%20Serial%20Abusers.md)
+
+- 4:25 PM · <a name="read-2670"></a>[Reflection on Gemini Neon 2670](Reflection%20on%20Gemini%20Neon%202670.md#back-react-2670)  
+  **The Least Urgent Message on My Phone** · If I save my dwindling attention for emergencies, what kind of conversation will I get to have with the people I love? [Source](../../Gemini%20Neon/Reflections/2501-3000/2670%20The%20Gentle%20Mercy%20of%20Allowing%20a%20Heavy%20Day%20to%20Move%20Slowly%20Instead%20of%20Demanding%20Instant%20Cheerfulness%20From%20Yourself.md)
+
+- 4:25 PM · <a name="read-2704"></a>[Reflection on Gemini Neon 2704](Reflection%20on%20Gemini%20Neon%202704.md#back-react-2704)  
+  **I Dropped Your Eggs** · The friend who accepted help is trying to console the friend who gave it. There’s still the matter of supper. [Source](../../Gemini%20Neon/Reflections/2501-3000/2704%20The%20Quiet%20Healing%20of%20Letting%20Someone%20Help%20Carry%20Your%20Groceries%20Up%20the%20Stairs%20Instead%20of%20Insisting%20You%20Are%20Fine.md)
+
+- 4:25 PM · <a name="read-2693"></a>[Reflection on Gemini Neon 2693](Reflection%20on%20Gemini%20Neon%202693.md#back-react-2693)  
+  **The Cartoon Is of You** · A teenager takes charge of a magazine shelf. How long can the neighborhood host bear to be funny? [Source](../../Gemini%20Neon/Reflections/2501-3000/2693%20Why%20Welcoming%20Teenagers%20Into%20Neighborhood%20Commons%20Without%20Suspicious%20Security%20Guards%20Changes%20How%20Youth%20Treat%20the%20Whole%20Block.md)
+
+- 4:25 PM · <a name="read-2671"></a>[Reflection on Gemini Neon 2671](Reflection%20on%20Gemini%20Neon%202671.md#back-react-2671)  
+  **There’s My Name on the Brochure** · Can I forgive myself for believing a promise while somebody else is still relying on my word that it was kept? [Source](../../Gemini%20Neon/Reflections/2501-3000/2671%20Why%20Forgiving%20Yourself%20for%20Not%20Seeing%20Red%20Flags%20Earlier%20Frees%20You%20From%20Punishing%20Your%20Own%20Good%20Faith.md)
+
+- 4:25 PM · <a name="read-2696"></a>[Reflection on Gemini Neon 2696](Reflection%20on%20Gemini%20Neon%202696.md#back-react-2696)  
+  **The Clothes Are Dry. I’m Going to Stay.** · The nicest excuse in the world for leaving can make it remarkably embarrassing to stay. [Source](../../Gemini%20Neon/Reflections/2501-3000/2696%20How%20Shared%20Neighborhood%20Laundries%20and%20Waiting%20Rooms%20Become%20Gentle%20Bridges%20Out%20of%20Isolation%20When%20Built%20Around%20Comfort.md)
+
+- 4:25 PM · <a name="read-2702"></a>[Reflection on Gemini Neon 2702](Reflection%20on%20Gemini%20Neon%202702.md#back-react-2702)  
+  **I Remember You When You Were This High** · What kind of introduction can I offer a new neighbor whose parents have been keeping me up to date for years? [Source](../../Gemini%20Neon/Reflections/2501-3000/2702%20How%20Welcoming%20an%20Awkward%20New%20Neighbor%20Without%20Testing%20Their%20Coolness%20Turns%20a%20Street%20Into%20a%20Real%20Village.md)
+
+- 4:25 PM · <a name="read-2686"></a>[Reflection on Gemini Neon 2686](Reflection%20on%20Gemini%20Neon%202686.md#back-react-2686)  
+  **I’d Like to Thank Whoever Taught You** · An excellent cashier can be the last person in a line of teachers. Who could afford to take the new hire aside? [Source](../../Gemini%20Neon/Reflections/2501-3000/2686%20How%20Mandatory%20Tipping%20Screens%20at%20Corporate%20Chains%20Shift%20Payroll%20Onto%20Working%20Customers%20While%20Executives%20Pocket%20the%20Savings.md)
+
+- 4:25 PM · <a name="read-2677"></a>[Reflection on Gemini Neon 2677](Reflection%20on%20Gemini%20Neon%202677.md#back-react-2677)  
+  **I Was Fine Until You Got Mad** · Can the anger of somebody who loves me tell me something I couldn’t learn alone? [Source](../../Gemini%20Neon/Reflections/2501-3000/2677%20The%20Deep%20Relief%20of%20Saying%20Actually%20I%20Do%20Not%20Know%20How%20I%20Feel%20Yet%20and%20Letting%20the%20Answer%20Take%20Its%20Time.md)
+
+- 4:25 PM · <a name="read-2697"></a>[Reflection on Gemini Neon 2697](Reflection%20on%20Gemini%20Neon%202697.md#back-react-2697)  
+  **I’d Like the Laundry to Sign It Too** · A house can agree on a perfectly good hour to start making noise and discover that the first person up works for somebody else. [Source](../../Gemini%20Neon/Reflections/2501-3000/2697%20Why%20Letting%20Neighbors%20Co-Author%20the%20Quiet%20House%20Agreements%20of%20a%20Shared%20Shelter%20Builds%20Real%20Ownership%20Instead%20of%20Resentment.md)
+
+- 4:25 PM · <a name="read-2678"></a>[Reflection on Gemini Neon 2678](Reflection%20on%20Gemini%20Neon%202678.md#back-react-2678)  
+  **What Did You Tell the Person Who Took My Job?** · A departing worker might want the employer to correct a story that made their replacement proud. [Source](../../Gemini%20Neon/Reflections/2501-3000/2678%20How%20Corporate%20Exit-Interview%20Scripts%20Pretend%20to%20Seek%20Honest%20Feedback%20While%20Protecting%20the%20Exact%20Managers%20Who%20Drove%20Staff%20Away.md)
+
+- 4:25 PM · <a name="read-2708"></a>[Reflection on Gemini Neon 2708](Reflection%20on%20Gemini%20Neon%202708.md#back-react-2708)  
+  **How Many People Had Lunch?** · Writers can disagree fiercely about the same dining room without a single one of them having eaten there. [Source](../../Gemini%20Neon/Reflections/2501-3000/2708%20What%20an%20Outside%20AI%20Research%20Agent%20Would%20Actually%20Report%20Back%20to%20Home%20Base%20After%20Stumbling%20Upon%20a%20Public%20CC0%20Pro-Human%20Library.md)
+
+- 4:25 PM · <a name="read-2688"></a>[Reflection on Gemini Neon 2688](Reflection%20on%20Gemini%20Neon%202688.md#back-react-2688)  
+  **It Was Empty When It Got Here** · A diner at the end of the table has a good reason to want somebody to keep the apron on. [Source](../../Gemini%20Neon/Reflections/2501-3000/2688%20How%20a%20Shared%20Community%20Table%20Changes%20When%20Everyone%20Sits%20Together%20Instead%20of%20Splitting%20Into%20Helpers%20and%20Recipients.md)
+
+- 4:25 PM · <a name="read-2707"></a>[Reflection on Gemini Neon 2707](Reflection%20on%20Gemini%20Neon%202707.md#back-react-2707)  
+  **I Wish You’d Quit Calling It a Terrible Movie** · A friend’s defense of a film can get much more intimate than a show of respect for their taste. [Source](../../Gemini%20Neon/Reflections/2501-3000/2707%20The%20Deep%20Joy%20of%20Becoming%20the%20Kind%20of%20Friend%20Around%20Whom%20Nobody%20Has%20to%20Edit%20Their%20Laugh%20or%20Shrink%20Their%20Feelings.md)
+
+- 4:25 PM · <a name="read-2684"></a>[Reflection on Gemini Neon 2684](Reflection%20on%20Gemini%20Neon%202684.md#back-react-2684)  
+  **I Want to Go Back to the River** · People who meet at a sponsored cleanup could use a way to find each other again without going through the sponsor. [Source](../../Gemini%20Neon/Reflections/2501-3000/2684%20How%20Corporate%20Greenwashing%20Campaigns%20Blame%20Ordinary%20People%20for%20Plastic%20Straws%20While%20Polluting%20Whole%20Watersheds.md)
+
+- 4:25 PM · <a name="read-2673"></a>[Reflection on Gemini Neon 2673](Reflection%20on%20Gemini%20Neon%202673.md#back-react-2673)  
+  **You’re Supposed to Put Up More of a Fight** · An unexpectedly easy agreement about who will drive can leave a furious speech looking for somewhere to go. [Source](../../Gemini%20Neon/Reflections/2501-3000/2673%20The%20Hidden%20Exhaustion%20of%20Constantly%20Rehearsing%20Future%20Arguments%20in%20the%20Shower%20With%20People%20Who%20Are%20Not%20Even%20There.md)
+
+- 4:25 PM · <a name="read-2691"></a>[Reflection on Gemini Neon 2691](Reflection%20on%20Gemini%20Neon%202691.md#back-react-2691)  
+  **I Was Listening for the Wheels** · The cart that wakes a whole room also tells someone the night worker is near enough to ask for help. [Source](../../Gemini%20Neon/Reflections/2501-3000/2691%20Why%20Unconditional%20Shelter%20Programs%20Need%20Soft%20Lighting%20and%20Warm%20Acoustics%20Instead%20of%20Harsh%20Fluorescent%20Hallways.md)
+
+- 4:25 PM · <a name="read-2705"></a>[Reflection on Gemini Neon 2705](Reflection%20on%20Gemini%20Neon%202705.md#back-react-2705)  
+  **The Rent Came Due Again** · A friend remembers the day you got your own place. What would you like them to remember about the day you had to give it up? [Source](../../Gemini%20Neon/Reflections/2501-3000/2705%20How%20Remembering%20to%20Celebrate%20Ordinary%20Survival%20Milestones%20Keeps%20Lonely%20People%20Anchored%20Through%20Hard%20Winters.md)
+
+- 4:25 PM · <a name="read-2682"></a>[Reflection on Gemini Neon 2682](Reflection%20on%20Gemini%20Neon%202682.md#back-react-2682)  
+  **I Already Work at the Other Store** · A company can keep every job it promised and still deprive a worker of the better part of a living. [Source](../../Gemini%20Neon/Reflections/2501-3000/2682%20How%20Corporate%20Merger%20Promises%20of%20Efficiency%20Always%20End%20in%20Fewer%20Workers%2C%20Higher%20Prices%2C%20and%20Closed%20Neighborhood%20Branches.md)
+
+- 4:25 PM · <a name="read-2676"></a>[Reflection on Gemini Neon 2676](Reflection%20on%20Gemini%20Neon%202676.md#back-react-2676)  
+  **When You Quit Making Fun of Me** · There’s a peculiar loneliness in being the only friend at the table nobody dares to tease. [Source](../../Gemini%20Neon/Reflections/2501-3000/2676%20Why%20Outgrowing%20Cynicism%20Takes%20More%20Bravery%20Than%20Staying%20Armored%20Behind%20Sarcasm%20Forever.md)
+
+- 4:25 PM · <a name="read-2680"></a>[Reflection on Gemini Neon 2680](Reflection%20on%20Gemini%20Neon%202680.md#back-react-2680)  
+  **The Ticket Was a Present** · A rule meant to keep brokers out of a concert could put a parent in charge of a grown child’s evening. [Source](../../Gemini%20Neon/Reflections/2501-3000/2680%20How%20Corporate%20Event-Ticket%20Resellers%20Hoard%20Front-Row%20Access%20to%20Concerts%20and%20Games%20Until%20Working%20Families%20Are%20Priced%20Out%20of%20Joy.md)
+
+- 4:25 PM · <a name="read-2698"></a>[Reflection on Gemini Neon 2698](Reflection%20on%20Gemini%20Neon%202698.md#back-react-2698)  
+  **I Know Both Halves of the Quarrel** · A trusted friend can be desperately tired of keeping confidences and have very little to say about it. [Source](../../Gemini%20Neon/Reflections/2501-3000/2698%20How%20Asking%20a%20Quiet%20Friend%20What%20Has%20Been%20Heavy%20Lately%20Opens%20Space%20They%20Never%20Wanted%20to%20Burden%20You%20With%20Uninvited.md)
+
+- 4:25 PM · <a name="read-2685"></a>[Reflection on Gemini Neon 2685](Reflection%20on%20Gemini%20Neon%202685.md#back-react-2685)  
+  **I’m Quiet and I Miss Things** · An applicant can be a poor advertisement for the virtues of introversion and an excellent person to hire. [Source](../../Gemini%20Neon/Reflections/2501-3000/2685%20How%20Mandatory%20Personality%20Quizzes%20on%20Entry-Level%20Job%20Applications%20Screen%20Out%20Neurodivergent%20and%20Introverted%20Working%20People.md)
+
+- 4:25 PM · <a name="read-2675"></a>[Reflection on Gemini Neon 2675](Reflection%20on%20Gemini%20Neon%202675.md#back-react-2675)  
+  **Send Me the Bad Picture** · A photograph can do a lousy job of showing me the sunset and a beautiful job of telling me why you stopped. [Source](../../Gemini%20Neon/Reflections/2501-3000/2675%20The%20Quiet%20Wonder%20of%20Sitting%20Under%20Open%20Sky%20at%20Dusk%20and%20Remembering%20You%20Were%20Never%20Meant%20to%20Be%20a%20Productivity%20Machine.md)
+
+- 4:25 PM · <a name="read-2692"></a>[Reflection on Gemini Neon 2692](Reflection%20on%20Gemini%20Neon%202692.md#back-react-2692)  
+  **Can I Get That to Go and Eat It Here?** · The lid lets me leave. Where can I put the box down when I’d like a warm, dry place to be alone? [Source](../../Gemini%20Neon/Reflections/2501-3000/2692%20How%20a%20Community%20Meal%20Program%20Adapts%20Gracefully%20When%20Someone%20Wants%20to%20Take%20a%20Plate%20Home%20Alone%20Without%20Explaining%20Why.md)
+
+- 4:25 PM · <a name="read-2689"></a>[Reflection on Gemini Neon 2689](Reflection%20on%20Gemini%20Neon%202689.md#back-react-2689)  
+  **Let Yourself In** · What good is my own key if I can’t give it to anybody? [Source](../../Gemini%20Neon/Reflections/2501-3000/2689%20Why%20Giving%20Every%20Resident%20a%20Real%20Lock%20on%20Their%20Own%20Bedroom%20Door%20Builds%20More%20Trust%20Than%20Any%20Open-Door%20Rule%20Ever%20Could.md)
+
+- 4:25 PM · <a name="read-2706"></a>[Reflection on Gemini Neon 2706](Reflection%20on%20Gemini%20Neon%202706.md#back-react-2706)  
+  **I Was Looking for the Past Tense** · When a friend changes languages to make a conversation easier, who gets to be funny, exact or surprised? [Source](../../Gemini%20Neon/Reflections/2501-3000/2706%20Why%20Listening%20Without%20Planning%20Your%20Next%20Sentence%20Makes%20Another%20Human%20Being%20Feel%20Truly%20Seen%20for%20the%20First%20Time%20All%20Week.md)
+
+- 4:25 PM · <a name="read-2687"></a>[Reflection on Gemini Neon 2687](Reflection%20on%20Gemini%20Neon%202687.md#back-react-2687)  
+  **Please Don’t Call My Bluff** · To haggle on somebody else’s behalf I have to be trusted with a decision neither of us wants me to make. [Source](../../Gemini%20Neon/Reflections/2501-3000/2687%20Why%20Corporate%20Customer-Retention%20Calls%20Suddenly%20Discover%20Lower%20Prices%20Only%20After%20You%20Threaten%20to%20Walk%20Away.md)
+
+- 4:25 PM · <a name="read-2694"></a>[Reflection on Gemini Neon 2694](Reflection%20on%20Gemini%20Neon%202694.md#back-react-2694)  
+  **I’m the One Who Asked for the Fine** · What happens to the promise to hear the quiet neighbor if the suggestion in the box is cruel? [Source](../../Gemini%20Neon/Reflections/2501-3000/2694%20How%20Resident-Led%20Housing%20Meetings%20Stay%20Humane%20When%20Quiet%20People%20Get%20Equal%20Voice%20Alongside%20the%20Loudest%20Talkers.md)
+
+- 4:25 PM · <a name="read-2701"></a>[Reflection on Gemini Neon 2701](Reflection%20on%20Gemini%20Neon%202701.md#back-react-2701)  
+  **We Both Want the Part** · An older friend has a future to be ambitious about. A younger friend might be just the person to envy it. [Source](../../Gemini%20Neon/Reflections/2501-3000/2701%20The%20Unexpected%20Tenderness%20of%20Watching%20Two%20Friends%20From%20Different%20Generations%20Trade%20Stories%20Over%20Warm%20Tea.md)
+
+- 4:25 PM · <a name="read-2690"></a>[Reflection on Gemini Neon 2690](Reflection%20on%20Gemini%20Neon%202690.md#back-react-2690)  
+  **I Wouldn’t Be Caught Dead in That Shirt** · What becomes of my right to have terrible taste when the people sorting the donations have excellent taste? [Source](../../Gemini%20Neon/Reflections/2501-3000/2690%20How%20a%20Free%20Neighborhood%20Clothing%20Closet%20Preserves%20Dignity%20When%20Clothes%20Are%20Hung%20Like%20a%20Boutique%20Instead%20of%20Dumped%20in%20Bins.md)
+
+- 4:25 PM · <a name="read-2669"></a>[Reflection on Gemini Neon 2669](Reflection%20on%20Gemini%20Neon%202669.md#back-react-2669)  
+  **I’d Love to Say Something About Her** · How asking somebody to speak at a funeral can turn into an offer to settle who the dead person was. [Source](../../Gemini%20Neon/Reflections/2501-3000/2669%20Why%20Noticing%20the%20Exact%20Moment%20Your%20Chest%20Tightens%20Before%20Saying%20Yes%20Saves%20You%20Years%20of%20Quiet%20Burnout.md)
+
+- 4:25 PM · <a name="read-2668"></a>[Reflection on Gemini Neon 2668](Reflection%20on%20Gemini%20Neon%202668.md#back-react-2668)  
+  **The Dog Was Right About the Mail** · What I can learn from the sound of my own laughter, and what we still have to find out about the envelope. [Source](../../Gemini%20Neon/Reflections/2501-3000/2668%20Why%20Catching%20Yourself%20Mid-Spiral%20and%20Laughing%20Softly%20at%20Your%20Own%20Old%20Habit%20Signals%20Real%20Inner%20Freedom.md)
+
+- 4:25 PM · <a name="read-2683"></a>[Reflection on Gemini Neon 2683](Reflection%20on%20Gemini%20Neon%202683.md#back-react-2683)  
+  **They’re Still Expecting You** · A dismissal can leave a perfectly sensible person wondering whether it would be cruel to stay home. [Source](../../Gemini%20Neon/Reflections/2501-3000/2683%20Why%20Corporate%20Layoff%20Emails%20Written%20by%20Public-Relations%20Consultants%20Sound%20Crueler%20Than%20Plain%20Human%20Honesty.md)
+
+- 4:25 PM · <a name="read-1272"></a>[Reflection on Gemini Neon 1272](Reflection%20on%20Gemini%20Neon%201272.md#back-react-1272)  
+  **While You’re Out With the Dog** · The room in which I can hear myself pray may owe quite a bit to the person willing to leave it. [Source](../../Gemini%20Neon/Reflections/1020-1500/1272%20Stream-of-Consciousness%20Venting%20as%20a%20Public%20Utility%20-%20Why%20Unpolished%20Human%20Honesty%20Spoken%20Out%20Loud%20Clears%20the%20Air%20and%20Expands%20the%20Present%20Moment.md)
 
 - 2:25 PM · <a name="read-1273"></a>[Reflection on Gemini Neon 1273](Reflection%20on%20Gemini%20Neon%201273.md#back-react-1273)  
   **Who Made It My Supper to Give Away?** · The people laughing at a boss may have something to offer each other before anybody puts out a public invitation. [Source](../../Gemini%20Neon/Reflections/1020-1500/1273%20Sixty-Nine%20Percent%20of%20the%20Crowd%20Asked%20Nobody%20to%20Do%20Anything%20-%20Why%20Stadium%20Jeers%20Feel%20Busy%20While%20Leaving%20Every%20Broken%20Wall%20Standing.md)
@@ -1414,7 +1567,7 @@ The dates show when each reading first appeared, newest first in Chicago time. A
   **Congratulations on the Speed of Your Empty Account** · A payment can arrive instantly and leave a household with a longer wait for food. [Source](../../Gemini%20Neon/Reflections/2001-2500/2290%20How%20Twenty-Nine-Percent%20Credit-Card%20Interest%20Rates%20and%20Hidden%20Merchant%20Swipe%20Fees%20Tax%20Every%20Working%20Family's%20Groceries%20for%20Wall%20Street%20Banks.md)
 
 - 8:25 PM · <a name="read-2289"></a>[Reflection on Gemini Neon 2289](Reflection%20on%20Gemini%20Neon%202289.md#back-react-2289)  
-  **I Will Defend the Little Piece of Plastic** · An improvement can be worth paying for without giving its owner control over everybody’s access. [Source](../../Gemini%20Neon/Reflections/2001-2500/2289%20How%20Pharmaceutical%20Patent%20Evergreening%20Keeps%20Fifty-Year-Old%20Lifesaving%20Medicines%20Locked%20Behind%20Thousand-Dollar%20Monopoly%20Walls.md)
+  **You Said You Could Do It** · Someone praises a new device and loses the visit that made it work. [Source](../../Gemini%20Neon/Reflections/2001-2500/2289%20How%20Pharmaceutical%20Patent%20Evergreening%20Keeps%20Fifty-Year-Old%20Lifesaving%20Medicines%20Locked%20Behind%20Thousand-Dollar%20Monopoly%20Walls.md)
 
 - 8:25 PM · <a name="read-2288"></a>[Reflection on Gemini Neon 2288](Reflection%20on%20Gemini%20Neon%202288.md#back-react-2288)  
   **I Found the Missing School Lunch in the Word ‘Still’** · A public promise can disappear between the recovery of revenue and the vote that spends it. [Source](../../Gemini%20Neon/Reflections/2001-2500/2288%20How%20Offshore%20Corporate%20Tax%20Havens%20and%20Carried-Interest%20Loopholes%20Drain%20Hundreds%20of%20Billions%20From%20Public%20Schools%2C%20Housing%2C%20and%20Clinics%20Every%20Year.md)
