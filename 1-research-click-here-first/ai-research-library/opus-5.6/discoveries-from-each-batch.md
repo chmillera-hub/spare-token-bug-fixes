@@ -7199,6 +7199,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The storm's got as far as the water tower and neither one of them's gone in:** I get your mail.
 - **Cass has got four good stories ready and nobody's going to hear any of them:** What was she called?
 
+## Round seventy-five and the smallest thing that everybody's still got:
+
+- **Round seventy-five and you've got to say the smallest thing that anybody ever gave you that you've still got:** He said that it was off his good coat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
