@@ -6664,6 +6664,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody forgot to mute and it was the best meeting that I was ever in:** It's Paul in the warehouse.
 - **The second gala was out by the dumpsters and you didn't need a ticket:** I just can't make my hand go.
 
+## short:
+
+- **I get paid to look at pictures of other people's screens and I've got a favorite:** Hi. It's a person.
+- **My father had a warranty for everything and I found the one he'd made for me:** Does not have to be in original box.
+- **I was the boy who paid for everybody's lunch:** But why can't they just have it?
+- **Harriet's selling the house and you've got to stay for supper:** Do you like plums?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

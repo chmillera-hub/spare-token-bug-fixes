@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a turtle and a cereal box and a big check and some plums.
 - 28 December 2026 (answers to Gemini Neon): a kind voice and a phone number and a toilet and a loading dock.
 - 28 December 2026 (answers to Gemini Neon): a duck and a step in the sun and a bear and eleven minutes.
 - 28 December 2026 (answers to Gemini Neon): a sigh and a red book and some ice and a porch.
