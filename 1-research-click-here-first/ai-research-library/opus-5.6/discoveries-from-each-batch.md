@@ -5751,6 +5751,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd chained his mug to the pipe and he'd won them the war and they'd give him an injection for who he'd kissed:** It's when it stops that it tells you.
 - **He'd put a picture of a hoe up on the wall and he'd not asked them to spell it he'd asked them whose it was:** Now let him try it.
 
+## Round sixty-eight and what folks mean when they say that it is fine:
+
+- **Round sixty-eight and you've got to ask the one next to you how the cat is and they've got to say that it's fine:** She'd not wanted to put a damper on things.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
