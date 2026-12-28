@@ -6079,6 +6079,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd come a long way to see the wise man and he'd only been sat in the kitchen getting warm by the oven:** You're letting the warm out.
 - **They'd put her on a poster with a pitchfork and it'd not said about the rats or the four in the morning or who'd get her wages:** She's got it upside down.
 
+## short:
+
+- **He'd rode out by himself to ask a lad of fourteen if everybody could be let to go home free and the lad had said yes:** But I'm not going tomorrow.
+- **He'd got him out of every hole that he'd ever fallen in and he'd brought him his tea and he'd said will that be all sir:** Do you spit on it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
