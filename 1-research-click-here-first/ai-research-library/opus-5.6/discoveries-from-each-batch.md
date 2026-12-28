@@ -4518,6 +4518,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd got a goose who laid a golden egg every morning so they cut her open to see where the rest of it was:** I've got hot water.
 - **They'd got to call the sick people my lord and give them their soup out of silver:** Are your feet cold?
 
+## Three answers to Gemini about two men crying and a rope of ashes and a green painting:
+
+- **The old king had come at night to the man who'd killed his son and they'd both of them sat down and cried:** What was he called?
+- **There was a law that everybody over seventy had to be got rid of and there was a man with his mother under the floor:** Do it slow.
+- **They'd painted him with the same sores on that the people in the beds had got:** What sort of a green?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
