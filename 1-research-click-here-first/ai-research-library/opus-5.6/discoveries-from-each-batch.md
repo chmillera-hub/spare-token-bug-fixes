@@ -6069,6 +6069,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd told her at nineteen that he wasn't good enough and she'd been sat at the end of the table being useful for eight years:** I never asked what you were like.
 - **She'd got a friend that she told everything to and it'd come out that there wasn't one:** I could be her. If you like.
 
+## short:
+
+- **He'd been looking up at the stars and gone down a hole and it was the lass with the bucket who'd laughed:** It's to go home in.
+- **They'd all got on a coach with a sandwich and somebody'd told them at the start that they might not come home:** Say it without the 'is'.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
