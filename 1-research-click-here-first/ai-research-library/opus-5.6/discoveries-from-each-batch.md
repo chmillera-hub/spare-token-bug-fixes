@@ -5004,6 +5004,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The actor was crying his eyes out over somebody who'd been dead for two thousand years:** You start off with the feet.
 - **He couldn't get to the bit where he was born because somebody kept on coming in:** You'd got as far as he sat you down.
 
+## short:
+
+- **They'd shown her to people for money when she was alive and they'd gone on doing it after:** What've you got in the case?
+- **The dog and the monkey hated each other and he'd only got the one bag of dumplings:** Break it in half.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
