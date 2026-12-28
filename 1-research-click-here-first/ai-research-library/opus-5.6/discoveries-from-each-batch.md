@@ -4676,6 +4676,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It wouldn't say good morning back and so he hit it and that was his hand gone:** I was born in a briar patch.
 - **They'd got snouts on and they were still crying like men:** There's somebody in there.
 
+## short:
+
+- **The devil said that he'd only lose if he ever wanted something to stay:** I'll show him where to sit.
+- **He'd peeled it right down to find out what was in the middle:** What on earth have you been eating?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
