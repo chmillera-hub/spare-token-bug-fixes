@@ -6685,6 +6685,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My sauce takes six hours and he wants his plain:** You can look underneath.
 - **The housing office has got to interview everybody who's going to live there and one of them's a cat:** She gets birds.
 
+## short:
+
+- **I went in the walk-in to cry and there was already somebody in there:** Tell me who you hate.
+- **I haven't been out of my room since Thursday and I can tell you everybody who's been by:** I've got no place for this red nine.
+- **I told Osgood that I was sad and he cleaned out my gutters:** I'm holding up two.
+- **Everybody brought me something to say and Marguerite brought her ironing:** I've got thirty shirts.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
