@@ -4629,6 +4629,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd took the sheets off of the bed to get the bicycle back:** It's warmer without.
 - **He'd owned the lights in thirty-two states and he'd got eight francs on him:** Can we stay?
 
+## Four answers to Gemini about a row of cradles and seven courses of air and a rivet and a bucket of whitewash:
+
+- **He'd told the nurses to feed them and wash them and not say one word:** There she is.
+- **Have some more of this bread he said and there wasn't any bread:** Not everybody's going to laugh.
+- **There was a man who knew how to make them and he wouldn't tell anybody how:** I've ground eleven.
+- **He'd got them to pay him for a turn at painting his fence:** Have one for her.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
