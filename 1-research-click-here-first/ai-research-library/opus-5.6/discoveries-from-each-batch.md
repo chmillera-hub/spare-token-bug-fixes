@@ -6895,6 +6895,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Milo keeps a bag by the door and it\'s been nineteen months:** They gave him luggage.
 - **Everybody told you so in the parking lot:** You say it in the room.
 
+## short:
+
+- **They switched chairs at the food stamp office:** So who made the box?
+- **Ask for Loretta:** He knew that it was a recording.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
