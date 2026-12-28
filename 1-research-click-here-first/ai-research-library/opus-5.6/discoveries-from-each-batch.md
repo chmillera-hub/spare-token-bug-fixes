@@ -5536,6 +5536,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's got to go down to the bottom of the sea and comb her hair because she's got no fingers:** It's been driving me mad.
 - **He'd gone out on the road to find a godfather for his thirteenth and he'd turned God down:** So there's no need for you to hurry.
 
+## short:
+
+- **They'd made a man out of mud to look after them and nobody'd thought what he'd do on his day off:** Is that what you're called?
+- **He'd only cut grass and he'd sent a bracelet to a princess and then he couldn't get them to stop:** I'd not been able to wave back.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
