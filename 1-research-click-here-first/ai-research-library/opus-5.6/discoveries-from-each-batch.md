@@ -5790,6 +5790,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd drawn it out in matches on the rug and they told her that she'd do more for the war selling kisses:** Well what's that got to do with the tram?
 - **They'd found a lump of green rock with a cog in it and nobody'd believe that anybody back then was that clever:** Do it nice.
 
+## short:
+
+- **She'd got a job digging the hole and she'd not been let to see who it was for:** The lass wanted to marry me.
+- **There were two pictures and you could have the pair and everybody'd only looked at the one:** It looks as if it's pleased.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
