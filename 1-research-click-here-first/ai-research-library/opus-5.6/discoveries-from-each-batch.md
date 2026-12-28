@@ -5472,6 +5472,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put on their oldest shoes and took some mouldy bread so as he'd not know they lived next door:** He ate my hat.
 - **She'd said that he need never get old and he'd gone down to the beach every day and cried:** It does if you're lucky.
 
+## Round sixty-seven and whose excuse gets believed:
+
+- **Round sixty-seven and you're late and you've got to blame it on the cat:** It's the sort that they don't believe.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
