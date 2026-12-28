@@ -7283,6 +7283,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I go to strangers' graduations and I shout for the ones who get the small clap:** He is now.
 - **You've woken up and the thing's not on your chest:** They get closer together.
 
+## short:
+
+- **There are seven old men at table four and there's a new one standing by the pie:** I was a dentist.
+- **I do people's hair for the last time and I talk to them the whole way through:** It goes under. Everyone does it over.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
