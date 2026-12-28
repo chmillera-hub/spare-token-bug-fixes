@@ -5437,6 +5437,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got as far as hearing her say that she'd never marry him and he'd gone before the next bit:** I'd got to breathe!
 - **They'd gone on at her about her hair till she'd got the scissors and then they'd all laughed:** I'd red hair.
 
+## short:
+
+- **He'd sat down in the middle of the two armies and he'd said I'm not doing it:** Is it your belly?
+- **She'd bought him some toys and she'd got in past the porter with a veil on because it was his birthday:** It's sensible.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
