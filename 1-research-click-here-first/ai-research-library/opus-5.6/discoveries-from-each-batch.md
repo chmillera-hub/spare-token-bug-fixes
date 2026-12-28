@@ -5845,6 +5845,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got three pumpkin seeds in her pocket and she'd said that they'd hang on till the Friday:** You keep the birds off.
 - **He'd wrote that there wasn't a place laid for them and he'd got a very good dinner in front of him at the time:** If you'd just shift along sir.
 
+## short:
+
+- **He'd drawn a jail where you could never tell if they were looking and he's sat in a cupboard with his own hat on:** You mind that for me.
+- **He'd got his name on the front of the book and there was a lass who'd knocked on every one of those doors for him:** That's not a hole. That's where I was born.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
