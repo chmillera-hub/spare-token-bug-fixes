@@ -5516,6 +5516,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She sews their names in so as they'll get their own cardigan back:** I've come to ask if you want the W or the Billy.
 - **They'd kept one man on to sweep it and he swept it for eleven months with nobody in it:** You've missed a bit.
 
+## short:
+
+- **He'd go around in January with the bell on and they'd all come out to see if he'd gone mad:** Have you got a cup?
+- **She'd got nineteen words to put in a biscuit and nobody'd ever wrote back:** Do it in twenty.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
