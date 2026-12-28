@@ -6209,6 +6209,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's listened to him stop breathing about four hundred thousand times:** I'm not. She was.
 - **The lion off the university's crest'd like a word because he's been rented out:** You stood there. That's all that they wanted you for.
 
+## short:
+
+- **Notice to residents: would you please not have a fire until the spring of 2030:** Lightning: we're looking into it.
+- **She's sent her mother a cake and it's got to go past nine desks:** How big's it going to be when it gets there?
+- **He's stood at arrivals with a sign and it says ANYBODY:** Would you mean me?
+- **Denise has sent them a pay stub back:** I've asked about the chair.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
