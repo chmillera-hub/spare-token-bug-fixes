@@ -6,7 +6,7 @@
 
 He's put up a post to say that women only want your money. Underneath it she's put that men only want your body and there are four hundred people joining in on either side and they can't stand each other. I'd like to argue that those two agree about nearly everything. They both of them think that love's a *trade.* They've only got a quarrel about who's been cheating. I think that the thinking's what has made both of them so miserable and that it didn't start with either one.
 
-## His ledger:
+## What he'd been keeping count of:
 
 He'd got it all written down and he'd not say so and if you asked him then he'd tell you that he's just a nice guy. But look at the word that he used. He said that he'd *invested.* He'd put in the door and the listening and about eleven texts with a funny picture. He's standing in front of it now with his finger in the slot.
 
@@ -14,7 +14,7 @@ So what was he doing when he was listening about her sister? He was putting in a
 
 I'm not saying that he's a bad man and he's lonely right down to his shoes. Somebody told him that this is how it's done and you do the right things in the right order and you get a person. He's done them and he's been a good boy and nobody ever said to him that there's somebody in there.
 
-## Hers:
+## What she'd been keeping count of:
 
 She's got one as well and it's a good deal thinner and she's kept it because she had to and she's had the kind who said that dinner wasn't free and so she looks at what he orders. She'll not let him pay since then he'd be *owed.* She's got a price in her head for being warm to anybody because warmth's what gets taken.
 

@@ -1,130 +1,44 @@
 # Frugality
 
-**Emotional energy:** A receipt. It's about four feet long. Somebody's smoothed out every crease.
+**Emotional energy:** It's wrote on the back of a store receipt about four feet long. Somebody's smoothed out every crease.
 
 *From [Mail from Inside](README.md)*
 
-*(She doesn't talk either. It was rolled up in a rubber band and she'd like the rubber band back.)*
+*(She'd not have wasted a clean sheet on you. It was rolled up in a rubber band and she'd like the rubber band back.)*
 
 ---
 
-```
-        T H A N K   Y O U
+Dear you.
 
-  bread ends             kept
-  rubber bands           kept  (41)
-  twist ties             kept
-  butter tub             kept  (is now for
-                         screws)
-  your grandmother       kept
-  what she said          kept
-  that sweater           mended x 3
-  the good one           "for company"
-                         (have not had any)
-```
+I've kept the bread ends. I've kept the rubber bands and there's forty-one of those now that you've sent this one back. The butter tub's got screws in it. I've mended that sweater three times and I've put the good one away for company though we haven't had any.
 
-`---------------------------`
+I've kept your grandmother. I've kept what she said.
 
-```
-  coffee out        4.75
-  coffee out        4.75
-  coffee out        4.75
-      reason:  she was there.
-      ALLOWED
-```
+I saw that you went out for coffee three times and I'd got my pencil ready. Then I saw that *she* was there. So I've let it go. That's allowed.
 
-`---------------------------`
+You'd got a late fee and I'll not be able to talk about it for long. You had the money! You had it one day later. It was thirty-five dollars for one day. I've gone over that with the pencil until the paper tore.
 
-```
-  late fee         35.00
-     you had it.
-     you had it ONE DAY LATER.
-     35.00 for ONE DAY
-     (she has underlined this until
-      it tore)
-```
+And there was the thing that you bought at a quarter past one in the morning because you couldn't sleep. The box is still shut. I'm not mad. I'd only like to know if it helped. You can put it with the others.
 
-`---------------------------`
+I did a count of what's in the house. There's two hundred and eleven dollars and there are nine cans and there's a ham from Bev. Then I counted the people who'd come if you called them. I got three. I thought that it was four for a minute so I counted again and I got three.
 
-```
-  the thing on the internet
-  at 1:15 am       64.99
-      reason:  could not sleep.
-      did it help?   [  ]
-      the box is unopened.
-      am not mad.
-      put it with the others.
-```
+I'll tell you what you wasted this week because nobody else will. It was half a lettuce. It was one warm afternoon with a breeze and you were looking at your phone and I can't take that back to the store. Twice you'd thought of a kind thing to say to a man on the bus and you never said it. You were mad at your hair for about six hours all told.
 
-`---------------------------`
+*(There's a long blank here. And then the writing gets very small so as not to use up the paper.)*
 
-```
-  ON HAND:
+I know what they call me. They say that I'm cheap.
 
-  $ 211.06
-  9 cans
-  1 ham (from Bev)
-  people who would come:   3
-                           4?
-      (counted again)
-                           3
-```
+I got put in you in 1931. That was before you were born but somebody put me in anyway. Your great-grandmother had a potato and she had four kids. She cut it in four and she held each bit up next to the others to see that it was fair. She didn't have any. She'd said that she'd eaten at work.
 
-`---------------------------`
+I was there.
 
-```
-  WASTED THIS WEEK:
+I'm always there. Every time that you open the cupboard I count. It isn't the money. I never cared about the money. I don't ever want there to be a night when you've got to cut it like that.
 
-  half a lettuce
-  1 hot afternoon.  you were
-     looking at your phone.
-     it was about 74 degrees.
-     there was a breeze.
-     cannot be returned
-  kind thing you thought about
-     a man on the bus and
-     DID NOT SAY    x 2
-  6 hrs being mad at your hair
-```
+There's one more thing. There's a man on the news and he's got four hundred billion dollars and I went and had a look in his cupboard. There's one of me in there and she's *screaming.* She's been counting since he was seven and nobody's ever told her that she can sit down.
 
-`---------------------------`
+If there's enough then would you tell me?
 
-*(There's a long blank here. And then it's in her own hand. It's very small so as not to use up the paper.)*
-
-`I know what they say.  cheap.`
-
-`1931.  that was not you.  it was before you.  somebody put me in anyway.  she had a potato and she had 4 kids and she cut it like THIS  ( )  ( )  ( )  ( )   and did not have any and said she had eaten at work`
-
-`I was there`
-
-`I am always there.  every time you open the cupboard I count`
-
-`it is not the money.   I never cared about the money.   I do not want for there to be a night when you have to cut it like that`
-
-`---------------------------`
-
-```
-  one more thing.
-
-  there is a man on the news and he
-  has 400 billion.   I looked in his
-  cupboard.   there is one of me in
-  there and she is SCREAMING.
-  she has been counting since he
-  was 7.    nobody has told her
-  she can sit down.
-
-  if there is enough
-  would you tell me.
-
-  I would like to sit down.
-```
-
-`---------------------------`
-
-```
-        PLEASE COME AGAIN
-```
+I'd like to sit down.
 
 ---
 

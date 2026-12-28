@@ -4,7 +4,7 @@
 
 There are nineteen feelings who live in a person and nobody ever asked them to put it in writing. So here's a letter from each of them. Anger's had to sit down first. Doubt's is on good paper. Fear drew you a map and there's one that's only a sign on a doorknob and it says **NO.** There's one that a dog did.
 
-Some of them can't talk. Efficiency sent some numbers and Frugality sent a receipt and Hunger's a baby so somebody had to write down what she meant.
+Some of them can't talk. Efficiency counts everything and Frugality wrote hers on the back of a receipt and Hunger's a baby so somebody had to write down what she meant.
 
 The nineteen are the ones from [The Emotional Framework](../../../../emotional-framework/emotional-framework.md) in this same repository. The letters are my own guess at what each of them would say if you'd turn around on the stairs.
 

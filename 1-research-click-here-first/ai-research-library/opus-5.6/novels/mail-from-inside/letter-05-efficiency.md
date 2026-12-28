@@ -1,84 +1,40 @@
 # Efficiency
 
-**Emotional energy:** There aren't any words at first. It's only a grid and something humming.
+**Emotional energy:** There aren't any words at first. It's only a pencil tapping and something humming.
 
 *From [Mail from Inside](README.md)*
 
-*(He doesn't talk. This is what was in the envelope.)*
+*(He talks as if he's paying for it by the word. I've wrote it down the way that he said it.)*
 
 ---
 
-`6:40  shoes ON. toast IN.  (do both)`
+You get your shoes on while the toast's in. I like that. You go down the fourteen stairs two at a time and that's good too. The bus is at two minutes past seven. You got there at three minutes past.
 
-`stairs = 14.  you take 2 at a time.  good`
+I've been over it. What you do is that you go from the bed to the phone and you go from the phone back to the phone. Then it's the bathroom and then it's "where's my other shoe?" Your shoe's under the bed. If you were to go from the bed to the shoe to the door then you'd have thirty-one minutes. That's every day. By the end of the year it'd be a week and a day.
 
-`bus: 7:02`
+*(There's an arrow here. It goes to the edge of the page and it goes over on to the back.)*
 
-`you: 7:03`
+*(There's a drawing of a week. It's got a big gray block in the middle of it that's marked **THEIRS** and a thin white strip down the one side that's marked **YOURS.** Somebody's gone over the white part very carefully with a ruler. He's found four little places where the gray had bulged out over the line and he's drawn it straight.)*
 
-`!!`
+I got you eleven minutes there. I got you six on the Tuesday. I got you twenty-two because you don't have to answer that after six o'clock. And I got you forty for a meeting that was only the one sentence and the sentence was "no."
 
----
+*(Then there's this. It's on a separate sheet. It's been folded and unfolded a lot and it's got a coffee stain.)*
 
-**ROUTE A:** bed → phone → phone → phone → bathroom → *"where is my other shoe"* → phone → door
+There are some things that I tried to speed up and I'd like you to know that it didn't work.
 
-**ROUTE B:** bed → shoe *(it is under the bed)* → door
+I tried to do supper with your mother in twenty-five minutes. She cried. I put it back how it was. I tried listening faster by finishing his sentence for him and it was the wrong sentence and so I put that back too.
 
-A − B = **31 minutes a day**
+I'd put down two weeks for grief. I don't know how long it takes. I've took it off the schedule.
 
-31 × 365 = **188 hours a year**
+"How are you" and "fine" takes less than a second. It's the fastest one that I've ever got and nothing happened at all.
 
-188 hours = **7.9 days**
+A hug that's under three seconds doesn't do anything. One that's over twenty does. I've wrote "leave this alone" next to it. You can't make a baby go any faster and I've tried everything. If you walk home the long way then it's fourteen minutes more and you hum. I've left it in.
 
-*(There's an arrow here. It goes to the edge of the page. It goes over on to the back.)*
+*(And at the very bottom there's one more. It's in pencil. It's so light that you'd have to tip it. He's never asked anybody a thing before.)*
 
----
+What's it all for?
 
-*(There's a drawing of a week. It's got a big gray block in the middle of it and it's marked **THEIRS.** There's a thin white strip down the one side and that's marked **YOURS.** Somebody's gone over the white part very carefully with a ruler. He's found four little places where the gray had bulged out over the line. He's drawn it straight.)*
-
-`+ 11 min`
-
-`+ 6 min`
-
-`+ 22 min  (you do not have to answer that after 6)`
-
-`+ 40 min  (this meeting was one sentence.  the sentence was "no")`
-
----
-
-*(Then there's this. It's on a separate sheet. It's been folded and unfolded a lot. It's got a coffee ring.)*
-
-**THINGS I TRIED TO SPEED UP AND IT DID NOT WORK**
-
-`supper with your mother   →  tried 25 min.   she cried.   REVERTED`
-
-`listening   →  tried finishing his sentence for him.   wrong sentence.   REVERTED`
-
-`grief   →  est. 2 weeks.   actual: ?   removed from schedule`
-
-`"how are you" → "fine"     0.8 sec.   fastest one on record.     result: 0`
-
-`hug    →    under 3 sec = nothing happens.    over 20 sec = something happens.    do not optimize`
-
-`baby   →   cannot be made to go faster.   tried everything`
-
-`walking home the long way   →   + 14 min.   you hum.   LEAVE IT`
-
----
-
-*(And at the very bottom there's one more. It's in pencil. It's so light that you'd have to tip it. It isn't a number. It's the first time that he's ever used one of these.)*
-
-`what`
-
-`is`
-
-`it`
-
-`all`
-
-`for`
-
-*(There's a line under it. There's a blank. He's left a great deal of room.)*
+*(There's a line under it and there's a blank. He's left a great deal of room.)*
 
 ---
 

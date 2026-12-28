@@ -4,7 +4,7 @@
 
 I'd like to make the case for having her put back. There used to be one in every small town in this country and she'd sat at a board with a lot of cords and if you'd picked up the phone then you got a *human being* before you got anything else. She'd say that Doc's not at home and that he's out at the Ferrises' and she'd call him there. A machine had done away with all of that by about 1970 and it was a wonderful machine. Now you can reach anybody on earth except for whoever it is that you need. So here's a plan for a town of about six thousand and it costs what one police car does.
 
-## A morning out of the ledger:
+## One morning with Dot:
 
 - **8:10:** water's pouring through a ceiling on Pine and she's got a baby in there. *Sent the Kowalski boy and he's got a shutoff key and he's four doors down.*
 - **8:25:** a man who won't give his name wants to know if there's any work. *Told him that the orchard's short two and that Bea's driving out there at nine. He said he hadn't got boots. Size eleven. Called the church.*

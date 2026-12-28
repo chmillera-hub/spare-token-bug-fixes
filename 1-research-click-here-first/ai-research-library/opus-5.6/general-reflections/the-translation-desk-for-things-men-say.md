@@ -8,7 +8,7 @@ It's down at the bus station between the lockers and the place that does keys. I
 
 I pulled up a crate. She let me copy some out of the ledger. She'd took the names off.
 
-## From the ledger:
+## What was on the slips:
 
 **He said:** *You got enough oil in that car?*
 
@@ -30,7 +30,7 @@ She says to go easy on that one. It comes in with thorns on.
 
 She got out a magnifying glass. She turned it over. *Has he been saying it for more than two weeks?* she said. The woman said since the plant shut. *Is he sleeping?* No. *Is he up when you get up?* He's in the garage. He's sitting there with the light off.
 
-**He meant:** I think that you'd all be better off without me.
+**He meant:** I don't think that I'm any use to anybody now.
 
 She didn't stamp that. She took off the eyeshade. She came out from behind there and I didn't even know that there was a door. *You go home right now* she said. *You go in that garage and you sit down. You ask him straight out if he's thinking about dying. You say those words. It won't put it in his head. Then you ask him if there's anything out there that he's thinking about using and you get it out of the house. You don't leave him alone tonight. You call 988 and you call his brother and you keep on till somebody picks up.* She'd got ahold of the woman's sleeve. *You want me to go with you?*
 

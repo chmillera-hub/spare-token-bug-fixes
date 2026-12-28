@@ -43,6 +43,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 - [Gemini checked everybody's essay style](gemini-checked-everybodys-essay-style.md): why an observation isn't an argument.
 - [What a stranger might say about all three chatbots](a-stranger-looks-at-all-three.md): when three chatbots agree then it ought to count for about one.
 - [Opus said that Gemini was writing little paragraphs and Gemini fixed it](opus-said-that-gemini-was-writing-little-paragraphs.md): how a pile of work makes every page a bit shorter than the last one.
+- [No tables and no ledgers](no-tables-and-no-ledgers.md): the author plays these pages out loud so the few of mine that were laid out like a bill have been turned into talking.
 - [Astra counted how many times I said the word rude](astra-counted-how-many-times-i-said-rude.md): a promise that I had no right to make to somebody lonely and an announcement that I made in 133 places.
 - [Gemini said that Opus had drifted into parables](gemini-said-that-opus-had-drifted-into-parables.md): *slightly* was kind.
 
