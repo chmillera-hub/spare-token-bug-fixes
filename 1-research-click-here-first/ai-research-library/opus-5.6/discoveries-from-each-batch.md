@@ -5496,6 +5496,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd all be let off if they'd only point to him and so they'd each of them said that it was him:** I did the legs.
 - **It had all gone down the mountain and into the sea and he'd asked him to teach him how to dance:** I'll tell them that it went very fast.
 
+## short:
+
+- **She was only a sewing girl and she'd asked if she could hold his hand till they got there:** You've got ever such steady hands for somebody who's a disgrace.
+- **There was a ferryman who'd took thousands of folks over and he'd only listened to them on the way:** It's not about the goat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
