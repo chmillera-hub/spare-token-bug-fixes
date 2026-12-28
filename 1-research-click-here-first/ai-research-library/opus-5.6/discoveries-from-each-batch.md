@@ -4681,6 +4681,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The devil said that he'd only lose if he ever wanted something to stay:** I'll show him where to sit.
 - **He'd peeled it right down to find out what was in the middle:** What on earth have you been eating?
 
+## short:
+
+- **She was the cleverest person in France and she couldn't get the hang of the machine:** I watched you eat.
+- **London was on fire and he'd gone out in the garden to bury his cheese:** Have you got any bread?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
