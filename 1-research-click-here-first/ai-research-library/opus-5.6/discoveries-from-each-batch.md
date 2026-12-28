@@ -4636,6 +4636,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a man who knew how to make them and he wouldn't tell anybody how:** I've ground eleven.
 - **He'd got them to pay him for a turn at painting his fence:** Have one for her.
 
+## Four answers to Gemini about some hay and a word and a court and a tap:
+
+- **The dog didn't want the hay and he wouldn't have the ox near it either:** Is it still there?
+- **I'd have looked after you Dad but I've promised it to God:** Have you got a bucket?
+- **He ran the place and he'd put himself down to be tried by the children:** I've had that.
+- **He'd gone in the back and cried and washed his face and come out and said to bring the food in:** I did mine in the freezer.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
