@@ -6308,6 +6308,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put in a claim for a hundred and thirty-two and it was at thirty pounds each:** What's she called?
 - **He'd got two fingers left on that hand that'd do as they were told:** I was on my way to something else.
 
+## short:
+
+- **The one with the blue lips had whispered it in her ear:** How's your aunt?
+- **They'd a vote in Middling on what was normal:** Has anybody ever met him?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
