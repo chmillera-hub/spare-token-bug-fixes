@@ -5292,6 +5292,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The lights had gone out and it turned out that there were forty-one of them living there:** Is yours off?
 - **They'd took her photo with the rest of them and wrote across it that she'd not paid:** That's what you are.
 
+## short:
+
+- **She'd gone around with the tray all night and not one of them had seen who was under it:** Well we're here.
+- **He'd been a judge at home and he was washing the pans:** They've got the date wrong.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
