@@ -6999,6 +6999,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I needed a ride to chemo and I\'d sooner have asked for a kidney:** You had something that I could\'ve done.
 - **He said that he\'d call:** Then it's eight.
 
+## short:
+
+- **I go through my husband\'s pockets because of what he brings home:** I'd like to show you some things.
+- **They needed four hundred people to look as if they knew each other:** Peas and carrots.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
