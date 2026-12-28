@@ -4464,6 +4464,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was the most hated man in town and he'd climbed up a tree that had been put there for the poor:** What was his name?
 - **Somebody had stopped to count the fish and there were a hundred and fifty-three of them:** Sit nearer in.
 
+## Three answers to Gemini about a fiddle in the snow and a cursed town and some red shoes:
+
+- **The ant told him that he ought to have thought of that before he started singing:** Budge up.
+- **He'd put a curse on the ground so that nobody could ever build there again and people did have to live somewhere:** Is that water?
+- **She'd put on some shoes that wouldn't stop and all that anybody could tell her was that she shouldn't have wanted them:** Do the other one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
