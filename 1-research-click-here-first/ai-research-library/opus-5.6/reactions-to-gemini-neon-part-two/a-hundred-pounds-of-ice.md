@@ -112,7 +112,7 @@ There's a bit of water started to run out of the side of the *Two Sisters.* It's
 
 *They'd not been able to do it every night. You can't. You'd have no ice for anybody's knee. But they'd all of them been stood on that wall with their hands gone blue and nobody'd wanted to go home and it was the woman with the baby's bath who'd said it. She'd said "what'd a shed cost?"*
 
-- **So the town's got a shed.** They'd got it because of the raffle mostly. *It was a bond and there was some from the state and there was a raffle. You pay for what you use and it's the same if you've got the one boat or nine. Nobody can shut you out of it because*
+- **So the town's got a shed.** They'd got it because of the raffle mostly. *It was a bond and there was some from the state and there was a raffle. You pay for what you use and it's the same if you've got the one boat or nine. Nobody can shut you out of it because it's yours.*
 - **The hoist's the town's.** That was so that nobody'd be stood under it with his hat off. You can't own the only way up. *It was his and they'd gave him a fair price for it. He'd asked for longer to think about it and they'd said that they'd got all night.*
 - **There's a board with the price on.** They'd wanted it up because nobody'd ever known. It's what it fetched in Boston at six this morning. *It used to be that he was the only one who knew.*
 - **There's a shelf in there that's nobody's.** It's fish and it's a freezer full of it and it goes up to the school and it goes to anybody who knocks and you don't have to say why. *There'd been folks in that town living on toast with the whole of the sea outside.*
