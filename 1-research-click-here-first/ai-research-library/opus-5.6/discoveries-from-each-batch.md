@@ -6950,6 +6950,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They turned the screen around and then the two of them had to look at each other:** I thought you were mad at me.
 - **The Department of Please Don't Go:** You've got to have your coat on.
 
+## short:
+
+- **Fourteen years I had that ladle:** I was only facing the wrong way.
+- **Click:** Did he holler for you?
+- **I'm a green dress and I've been in this bin since June:** Who put you in here?
+- **The lights in the shelter are a B flat and I tune pianos:** A body's going to believe the door.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
