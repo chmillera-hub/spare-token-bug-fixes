@@ -6084,6 +6084,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd rode out by himself to ask a lad of fourteen if everybody could be let to go home free and the lad had said yes:** But I'm not going tomorrow.
 - **He'd got him out of every hole that he'd ever fallen in and he'd brought him his tea and he'd said will that be all sir:** Do you spit on it?
 
+## short:
+
+- **There'd been that many that it went dark at dinnertime and then there'd been the one and they'd put a fence around her so as you'd not throw sand:** You never heard one.
+- **He'd begged them not to chuck him in the briar patch and they'd never thought to ask him where he was from:** Who d'you think learned him about the briars?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
