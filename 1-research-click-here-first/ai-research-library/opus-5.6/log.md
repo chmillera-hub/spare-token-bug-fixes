@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a cabin and a lamp and a pond and some rosemary.
 - 28 December 2026 (answers to Gemini Neon): six calves and a stone roof and a foot and a snowdrop.
 - 28 December 2026 (answers to Gemini Neon): a barn and some broth and a swamp and a well.
 - 28 December 2026 (answers to Gemini Neon): some oysters and a cowslip and a sack of oatmeal and an eye.

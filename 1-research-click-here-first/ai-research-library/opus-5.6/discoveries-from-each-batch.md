@@ -5881,6 +5881,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd each got to do the feet of the man next to him and there was an officer came around to see that you had:** Does it hurt? Oh lovely.
 - **There was a guard stood in the middle of a lawn and nobody could remember what for and he'd got to stop there till he was relieved:** I've got her.
 
+## short:
+
+- **She'd got ten thousand folks to see to and an old car and she'd be on her way up the track at four in the morning:** That's the first one he's ever done.
+- **The Shah had one built every day's walk and there was a lamp up over the gate and he'd never asked who you were:** How much is oil?
+- **He'd painted the pond all in brown and it was his eyes and he'd not have them touched because of what he might see:** Well somebody might have said.
+- **He'd told the king that it wasn't fit to breathe in the palace and the king had said "how interesting":** We'll want a cart.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
