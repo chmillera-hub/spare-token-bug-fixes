@@ -5232,6 +5232,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd found some money in the mud and she'd give away five of the six buns:** You were always very careful.
 - **He was ever so humble and he'd wrote it all down in a little book:** And we had such a lot of betters!
 
+## short:
+
+- **He'd been sent to Death's house and there'd been nobody in for three days:** He'd only got elephants.
+- **They'd all spoke the one language and he'd had them making bricks with it:** What's this?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
