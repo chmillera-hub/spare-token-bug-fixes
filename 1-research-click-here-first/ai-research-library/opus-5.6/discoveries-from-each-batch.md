@@ -4500,6 +4500,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd come out of the bushes with nothing on but a branch and all of the girls ran except the one:** Have you seen Ray?
 - **There was a dragon asleep on all of it and somebody had come in and taken one cup:** It goes to you.
 
+## Three answers to Gemini about a tortoise and a shaken coat and some dead souls:
+
+- **Every time that he got to where the tortoise had been it'd moved up a bit:** Aren't you coming?
+- **There was a great cry went up from the people and their wives and it was about the interest:** Are you going to stand there?
+- **He went around buying up dead men because on paper they were as good as live ones:** He does boots.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
