@@ -5770,6 +5770,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A man had come around to count her goats and she'd asked him if anybody'd counted his mother:** He'll never get that out.
 - **There were vacancies when he'd called up and there weren't any when he'd walked in at the door:** I'm not walking up that by myself.
 
+## short:
+
+- **They'd seen to his legs so as he'd stop there and go on making them cups:** You've put that one in upside down.
+- **He'd had an inquiry to find out who it was and the old man had told him on the first morning:** You're going to be late for your tea.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
