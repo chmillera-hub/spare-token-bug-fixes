@@ -7288,6 +7288,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are seven old men at table four and there's a new one standing by the pie:** I was a dentist.
 - **I do people's hair for the last time and I talk to them the whole way through:** It goes under. Everyone does it over.
 
+## short:
+
+- **She calls me um and I've been answering to it for three years:** lives here.
+- **I take the school pictures and I've kept all of the ones that nobody ordered:** What did you have for breakfast?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
