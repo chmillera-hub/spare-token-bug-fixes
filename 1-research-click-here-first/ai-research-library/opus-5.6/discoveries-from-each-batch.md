@@ -4771,6 +4771,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dogs had gone for him and the man who minded the pigs called them off:** Shall we go and find him?
 - **There was only the one bed left at the inn and it had a harpooner in it:** You kick.
 
+## short:
+
+- **They'd sewn a letter on her and she'd gone and done it in gold:** I've got room.
+- **He'd woke up as a beetle and he was worried about the ten to five train:** Budge up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
