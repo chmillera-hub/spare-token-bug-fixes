@@ -5974,6 +5974,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bread'd been put up and he'd told them that if it was up to him they'd not get a crumb and then he'd asked them for their votes:** I'd bring him an egg and he'd look at it.
 - **He'd been set to stir it for a year and a day and there were three drops gone on his thumb and he'd sucked it:** You could sit down here.
 
+## short:
+
+- **She'd had fourteen and she'd said so and there were two of them up in the clouds with their bows out:** I've got nineteen.
+- **He'd got seven girls and no dinner and there were two ladies lost in the wood who only wanted a lift:** Is it for now or is it for Saturday?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
