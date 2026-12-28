@@ -4458,6 +4458,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had it in a drawer for thirty years because he was frightened that they'd laugh:** I can feel us going.
 - **She was meant to be at home being a widow and she was out in the road with bells on:** You go left first.
 
+## Three answers to Gemini about a full barn and a low branch and a hundred and fifty-three fish:
+
+- **Joseph had filled every barn in Egypt and when the people came for it he sold it to them:** What's it want?
+- **He was the most hated man in town and he'd climbed up a tree that had been put there for the poor:** What was his name?
+- **Somebody had stopped to count the fish and there were a hundred and fifty-three of them:** Sit nearer in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
