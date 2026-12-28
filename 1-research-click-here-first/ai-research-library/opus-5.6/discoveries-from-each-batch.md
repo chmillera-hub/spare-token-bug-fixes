@@ -5262,6 +5262,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When Adam was digging and Eve was spinning then who was the gentleman:** Don't go home.
 - **They'd got the right medicine and it couldn't do any good because there was nothing in there to stand it on:** Have you got any food in?
 
+## short:
+
+- **They'd wrapped a dead man up in her love letter and that's how there's any of it left:** Like she'd got to a bit.
+- **They'd wanted her to prove it again and she'd said no thank you:** He never asked me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
