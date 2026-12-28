@@ -7263,6 +7263,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two grown men aren't speaking and it's over a spatula:** I did say help! You sent me a ham!
 - **There are eleven boys in Elspeth's kitchen and she's got one chicken:** Say that it's me and that I'm not speaking to him.
 
+## short:
+
+- **I take people's cars back for the bank and last night I drove one home:** Bunny's driving.
+- **You said that it hurts and she's pulled up a chair:** I bet that it does.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
