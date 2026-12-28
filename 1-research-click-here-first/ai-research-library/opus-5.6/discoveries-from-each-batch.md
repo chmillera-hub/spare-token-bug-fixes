@@ -7033,6 +7033,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I bring the red envelopes and I know who isn\'t opening them:** You hand it to the left.
 - **Forty minutes early:** What time did she say?
 
+## short:
+
+- **Everybody lowers their voice when you say the economy:** Could you tell me what her name is?
+- **Haskell\'s fifty-eight and he sleeps with the light on:** I\'m here.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
