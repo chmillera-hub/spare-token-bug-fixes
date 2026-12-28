@@ -4347,6 +4347,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd sat in that cave for twelve years to see God and he'd gone past it on the way out:** That was a nice foot.
 - **They'd both of them come for the body and when they pulled the sheet off there wasn't one:** Smell that.
 
+## short:
+
+- **He'd be the best student that you ever had and you'd be frightened every time that he put his hand up:** I have been over this with him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
