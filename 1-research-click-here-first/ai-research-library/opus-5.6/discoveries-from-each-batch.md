@@ -4930,6 +4930,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **All of the doors had come open and nobody'd gone anywhere:** We're all here.
 - **He'd come to take her two boys for what she owed and all that she'd got in the house was some oil:** That one's going back full.
 
+## short:
+
+- **He'd been lying next to it for thirty-eight years and there was nobody to put him in:** Hold on to my neck.
+- **He'd only been gone three years and when he got home there was grass where his house was:** He's caught up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
