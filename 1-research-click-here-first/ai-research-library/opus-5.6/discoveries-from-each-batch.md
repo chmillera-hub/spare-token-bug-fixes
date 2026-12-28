@@ -5442,6 +5442,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd sat down in the middle of the two armies and he'd said I'm not doing it:** Is it your belly?
 - **She'd bought him some toys and she'd got in past the porter with a veil on because it was his birthday:** It's sensible.
 
+## short:
+
+- **They'd waved their coats at them from the beach because they'd thought that they were out for a nice day:** There's no fish there. Not in January.
+- **He'd come to the door in a dirty suit and he'd said that he'd come to tell her what she was for:** It's not a mistake! It's only late!
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
