@@ -5581,6 +5581,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd found his mother down there and he'd got her some rice and it wouldn't go down:** She's sharing it.
 - **He'd fixed a swallow's leg and his brother had gone out and broke one so as he'd have a go:** It was only a little noise.
 
+## short:
+
+- **There was a lad on the door who'd not let him in and he'd not known that it was his own:** I can hear ants.
+- **He'd found a place where nobody'd heard that there was a government and he'd gone home and told:** Does he know your name?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
