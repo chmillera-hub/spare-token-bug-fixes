@@ -7093,6 +7093,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Milos puts on his suit every morning and goes to the park:** Did you see any ducks?
 - **You were right and there\'s nobody at the table:** I thought that nobody was going to be with me.
 
+## short:
+
+- **Ten machines are writing a novel every hour and somebody\'s going to be raised on it:** It\'s a vote and they\'ve been the only ones voting.
+- **There\'s a new novel on the step every hour and Inga\'s got the only library in town:** All you had to do was tell her who it was for.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
