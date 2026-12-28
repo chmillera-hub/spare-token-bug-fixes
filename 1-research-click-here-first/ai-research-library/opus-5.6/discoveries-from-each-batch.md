@@ -4979,6 +4979,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The whole beach was laughing because he'd hit her again:** I'm the one who's not laughing.
 - **Get the girl to check it he'd said because he didn't trust the machine:** Is there a law?
 
+## short:
+
+- **Four offices in London had told her no thank you so she'd bought her own ticket:** Mind the step.
+- **They'd wrote him a love letter for a joke and he'd put his yellow stockings on:** It's dark in there.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
