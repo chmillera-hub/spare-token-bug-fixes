@@ -4780,6 +4780,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-three and whoever's got the cat on them can't get up:** I'd a look at her.
 
+## short:
+
+- **Jack got five beans for the cow:** What's she called?
+- **They'd carried their milk to the station for years and one morning they poured it out:** What do you feed her?
+- **Eight farmers sit down outside the church on a Thursday:** So that he'd know where we are.
+- **The potatoes with a heart in them had all been thrown out:** She'd only asked him about the parsley.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
