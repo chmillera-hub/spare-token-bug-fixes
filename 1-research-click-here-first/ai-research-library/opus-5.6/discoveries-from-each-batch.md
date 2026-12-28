@@ -5629,6 +5629,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were nineteen of them in the road in Denver and they'd got out of their chairs and lain down:** I'd just like to go around.
 - **He'd made her a machine so that she could write him a letter without her mom having to do it for her:** I don't think that I've any news.
 
+## short:
+
+- **They'd kept on sending them home till there was one woman with a bag who went around and knocked:** She says who does yours?
+- **You could have the water for nothing if you'd bought a beer first:** There's a cup. It's around the side.
+- **A lad of twelve had told the bishop that he'd come to build a bridge and they'd all fell about:** Now it's a yard and a bit.
+- **Their shoes were wore right through every morning and he'd locked the door himself:** You could hear the band not knowing what to do.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a card on a shelf and a horse and a bridge and some shoes.
 - 28 December 2026 (answers to Gemini Neon): a scar and four stones and a bus and a letter C.
 - 28 December 2026 (answers to Gemini Neon): some wind and a wooden cow and a stool and a flat string.
 - 28 December 2026 (answers to Gemini Neon): a green frock and a watering can and a hole in the floor and a thumb.
