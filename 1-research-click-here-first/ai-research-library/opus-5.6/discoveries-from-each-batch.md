@@ -6029,6 +6029,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd asked her what a horse was and she'd lived with them all her life and she'd not been able to tell him:** He's seeing if you've a definition.
 - **The porridge had been burned so nobody'd ate it and she'd ordered them all some bread and cheese and she'd had to say sorry for it:** It turned out that it was today.
 
+## short:
+
+- **He'd got a way of doing it with his arm so that a thing'd be gone and he'd never have to have it mentioned again:** Were there any like me?
+- **He'd been left in a basket and he'd swept the step and he'd told the birds that he was sorry but they'd got to go:** Is she hungry?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
