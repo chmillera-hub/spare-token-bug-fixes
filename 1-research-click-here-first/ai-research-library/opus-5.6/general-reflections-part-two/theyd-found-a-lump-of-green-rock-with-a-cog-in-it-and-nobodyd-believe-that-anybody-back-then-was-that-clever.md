@@ -14,7 +14,7 @@
 
 *So it was a hundred years till they'd got it under the right sort of X-ray. There's thirty wheels and there might have been thirty-seven. You'd a handle on the side. You'd turn it and it'd go around and it'd tell you where the sun was and it'd do you the moon. It'd do the moon going a bit quicker and a bit slower the way that she does and they'd done that with a pin in a slot. You could look up an eclipse in eighteen years' time and it'd say what color. And there's a little dial for the games so as you'd not miss the wrestling.*
 
-*The writing on it's as small as this so They've had to do it letter by letter and it's a sort of an instruction book. "The spiral is divided into" it says.*
+*The writing on it's as small as this so they've had to do it letter by letter and it's a sort of an instruction book. "The spiral is divided into" it says.*
 
 *Somebody'd sat there with a file. He'd done every one of those teeth by hand and there's two hundred and twenty-three on the one wheel.*
 
