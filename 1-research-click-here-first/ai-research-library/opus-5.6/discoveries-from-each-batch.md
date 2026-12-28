@@ -6144,6 +6144,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Being of sound mind and having no money to speak of she'd like it to go as follows:** She'd like for you to stop.
 - **God's put in for a job on nights and the lad who does the interviews isn't sure about the gap:** That one's not plugged in.
 
+## short:
+
+- **Somebody else's dream came through his door and he was in it:** Is that your only cup?
+- **There's a wax lady in the window at Fairley's and she's had a better winter than he has:** That's 'come in.'
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
