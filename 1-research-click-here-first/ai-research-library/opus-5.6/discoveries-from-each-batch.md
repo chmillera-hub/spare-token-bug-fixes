@@ -7088,6 +7088,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I\'ve been wearing somebody else\'s coat since the Hendersons\' party:** Say something to somebody.
 - **His son moved out in August and he\'s fixed every hinge in the house:** I planed your door.
 
+## short:
+
+- **Milos puts on his suit every morning and goes to the park:** Did you see any ducks?
+- **You were right and there\'s nobody at the table:** I thought that nobody was going to be with me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
