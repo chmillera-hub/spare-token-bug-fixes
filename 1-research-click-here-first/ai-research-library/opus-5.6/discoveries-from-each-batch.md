@@ -5237,6 +5237,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been sent to Death's house and there'd been nobody in for three days:** He'd only got elephants.
 - **They'd all spoke the one language and he'd had them making bricks with it:** What's this?
 
+## short:
+
+- **Only the one man had ever said come and sit up here and he was the wrong one:** I'd been shouting since you came on.
+- **They'd had a shilling stopped out of their pay so that he could have a statue:** It's your turn for the feather.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
