@@ -4794,6 +4794,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He owned the biggest store in the world and he was selling milk for a penny in the park:** She's shoved up along the crate.
 - **She'd won ten thousand francs and she spent the lot on one supper:** I'd like to sit down.
 
+## short:
+
+- **He'd got all of the wheat in the world for about six months:** It's some rich idiot.
+- **He'd played the bassoon to the worms and they weren't interested:** Do they know who you are?
+- **Might I have a bit of earth she'd said and he'd gone white:** You'd better have some proper boots.
+- **He'd walked seventy miles to an aunt who'd never liked him:** I should wash him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
