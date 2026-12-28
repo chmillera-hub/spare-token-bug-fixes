@@ -6248,6 +6248,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy and you've got to say what was the last thing that you said before you got here:** I waited forty minutes for myself and I never picked up.
 
+## short:
+
+- **From the first of June everybody'd got to have it on the front of their shirt:** You've got to put a zero then. It's the law.
+- **A short history of Line and how to find it:** They've just been put in the wrong order.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
