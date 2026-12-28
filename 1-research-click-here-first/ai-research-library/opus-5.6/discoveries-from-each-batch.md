@@ -5935,6 +5935,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd smelled the dinner and they'd charged him for it so he'd let them have a listen to his money:** What's wrong with your arm?
 - **She'd been sent home with all the flowers because there was a war on and a soldier'd asked her for a cigarette:** I thought that it'd be quicker.
 
+## short:
+
+- **He'd worked out the stars by himself and he'd wrote to a man who owned folks to ask him if he'd heard:** It's never been late once.
+- **They'd only gone in to say a prayer of a Monday and they'd each come out with a candle and you can't hit anybody with those:** Would you hold this?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
