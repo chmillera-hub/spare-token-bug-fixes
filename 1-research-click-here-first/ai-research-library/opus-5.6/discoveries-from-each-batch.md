@@ -5601,6 +5601,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The big ones had all had a go at fetching the fire and it was a spider who'd done it with a pot on her back:** I never thought to ask what it'd like to be carried in.
 - **He'd been gone for three weeks and it was three hundred years and he'd leaned over to help shift a stone:** Put it here where I can feel it.
 
+## short:
+
+- **They'd give him a tin box with the whole of the village in it and told him to look after that:** It was dry when you gave it me.
+- **They'd walked for three days to get to the water and it was bitter so they'd called it that:** It's all right if you like tree.
+- **The big shiny ones had all said that they didn't do that sort of a train:** I know that you could.
+- **He'd been putting acorns in with an iron rod and nobody'd known that it was anybody:** I'd used to be able to hear them from here.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
