@@ -5093,6 +5093,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd gone to court to ask if he was a person and seven men had said no:** Did you ask him in?
 - **Everybody'd wanted to marry her and there was only the one who'd asked her what her name was:** What's your name anyhow?
 
+## short:
+
+- **The bear had come on a boat by himself and somebody'd tied a label on him:** That's where you live.
+- **He'd killed an old woman to see if he was special and it was a girl with nothing who'd sat down next to him:** What was she like?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
