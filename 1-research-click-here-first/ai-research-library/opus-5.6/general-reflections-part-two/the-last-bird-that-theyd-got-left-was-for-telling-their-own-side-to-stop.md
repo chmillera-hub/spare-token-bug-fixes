@@ -14,7 +14,7 @@ The bird'd gone up and landed on a branch and she'd sat there. You would.
 
 The soldiers'd thrown stones at her. They'd yelled so a soldier'd climbed up the tree and shaken it. *And she's off and every German in that valley's stood up and shot at her because they knew what it meant.* The men in the hole'd seen her go down and they'd seen her get up again.
 
-The pigeon did twenty-five miles in about half an hour. She'd come in to the loft and the bell'd called and there was a man who'd come to see. The bird was on her back and she'd got a hole through her chest that you could have put a quarter in. She was blind in one eye. *And her leg was hanging on by a string and it was the one that had the tube on it.*
+The pigeon did twenty-five miles in about half an hour. She'd come in to the loft and the bell'd rung and there was a man who'd come to see. The bird was on her back and she'd got a hole through her chest that you could have put a quarter in. She was blind in one eye. *And her leg was hanging on by a string and it was the one that had the tube on it.*
 
 The guns stopped. A hundred and ninety-four of them walked out.
 

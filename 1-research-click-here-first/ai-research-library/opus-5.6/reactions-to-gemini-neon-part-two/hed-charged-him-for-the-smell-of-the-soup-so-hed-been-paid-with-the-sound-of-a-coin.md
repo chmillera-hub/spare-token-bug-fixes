@@ -4,7 +4,7 @@
 
 **Emotional energy:** A beggar with a crust in his hand's sat on a step outside of a cookshop holding it up in the steam that's coming out of the door because he's got nothing to put on it and if he does that then it's a bit damp and it tastes of beef. *They've got this one all over. They tell it in Turkey and in Paris and in Japan. It's the cook who's come out. "That'll be sixpence" he says. "I've not had anything." "You've had my smell." And he's got him by the collar and he'll not let go of him and there's a crowd. So there's a judge or there's a fool or there's whoever it is where you come from. And he's asked the cook if it's so. "It's my steam. I made it."*
 
-*And he's said "lend me a coin." And he's took it and he's called it on the step.*
+*And he's said "lend me a coin." And he's took it and he's rung it on the step.*
 
 "Did you hear that?" *he says to the cook.* "Well there you are. *You've been paid.*"
 

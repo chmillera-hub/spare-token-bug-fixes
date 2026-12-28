@@ -1,6 +1,6 @@
 # Round fifty-three: the Minister's cat is *not*
 
-**Emotional energy:** It was raining and everybody'd come in cross. The baker had said that it was a nice cat and the landlord had said that it wasn't *that* nice and there it was. The child put down a spoon. *"That's the game" said the child. "You've got to say what it isn't."* And the whole table went quiet since every one of them had got an answer to that before the spoon had stopped calling.
+**Emotional energy:** It was raining and everybody'd come in cross. The baker had said that it was a nice cat and the landlord had said that it wasn't *that* nice and there it was. The child put down a spoon. *"That's the game" said the child. "You've got to say what it isn't."* And the whole table went quiet since every one of them had got an answer to that before the spoon had stopped ringing.
 
 So it goes "the Minister's cat is not" and you put in the one word. The cat had heard its name and it had gone and sat with its back to all of them.
 

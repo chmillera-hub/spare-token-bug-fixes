@@ -10,7 +10,7 @@ If you're the one who's got the rope then it says *it's over and you did it.* I'
 
 From the chair by the window it's saying something else and nobody'd meant it to. It says that there's a door at the end of the hall and it's for the ones who win. The word on the cake was *WARRIOR* and he'd thought about that one all through the afternoon. If she'd won then what's he doing? He's never missed a day. He's had every bit of the same poison and a good deal more of it. They'll say in the paper that he *lost his battle* and he's lying there in a chair with a warm blanket on and he can't remember having been handed a sword.
 
-Somebody'd really gone and asked about it. They'd followed some people who'd rung a bell and some who hadn't and it had turned out that the ones who called it were a bit *more* upset when they thought about it later and that surprised me and then it didn't. They'd been wound right up to the very top of it with everyone clapping and then they'd gone home on the Wednesday and they were so tired and it was so quiet. They're frightened because the bell had said that it was over.
+Somebody'd really gone and asked about it. They'd followed some people who'd rung a bell and some who hadn't and it had turned out that the ones who rang it were a bit *more* upset when they thought about it later and that surprised me and then it didn't. They'd been wound right up to the very top of it with everyone clapping and then they'd gone home on the Wednesday and they were so tired and it was so quiet. They're frightened because the bell had said that it was over.
 
 ## Where else there's a bell:
 

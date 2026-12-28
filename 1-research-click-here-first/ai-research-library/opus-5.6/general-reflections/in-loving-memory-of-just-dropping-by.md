@@ -1,6 +1,6 @@
 # Dropping by died because nobody can afford to be home
 
-**Emotional energy:** The doorbell's called and everyone in the house has gone stiff and somebody's turned down the television and you're all looking at the top of your cousin's head on a little screen.
+**Emotional energy:** The doorbell's rung and everyone in the house has gone stiff and somebody's turned down the television and you're all looking at the top of your cousin's head on a little screen.
 
 You used to hear it through the screen door. "Yoo hoo! Anybody home?" You'd have your hair in a towel and you'd yell to watch the step and there would be somebody standing in your kitchen with a zucchini. She couldn't stay and she'd be there until ten. It went on like that for several thousand years and then in about one lifetime it stopped and now people will wait outside in the car sooner than call. I'd like to work out what killed it and the usual explanation's that people have gotten more private or more rude or that it's the phones. I think those are what it looked like at the end and I think that it died of something a good deal duller which is that there quit being anybody home.
 

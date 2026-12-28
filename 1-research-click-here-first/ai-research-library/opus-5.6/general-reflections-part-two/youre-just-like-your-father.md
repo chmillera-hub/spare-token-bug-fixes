@@ -1,6 +1,6 @@
 # "You're just like your father"
 
-**Emotional energy:** The cupboard door's still swinging and your own voice is still calling off of the plates and your mother's looking at you with a face that you've seen before and it was never pointed at you.
+**Emotional energy:** The cupboard door's still swinging and your own voice is still ringing off of the plates and your mother's looking at you with a face that you've seen before and it was never pointed at you.
 
 She said it quietly and it's what he remembered and he was fifteen and he'd only slammed a door. But his father had been a man who began with doors. So when the boy heard those five words he looked down at his own hand and it had a stranger's knuckles on it and he's thirty-eight now and he hasn't raised his voice since. People think that he's the calmest man they've ever met. I've made him up out of a good many letters and in all of them it turns out that he's never had any children and that his wife believes it's because of money. I'd like to say some things to him about the sentence because I think that he's been serving out a term for something that he never did.
 

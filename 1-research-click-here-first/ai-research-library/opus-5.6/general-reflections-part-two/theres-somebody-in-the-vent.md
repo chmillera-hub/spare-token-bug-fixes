@@ -1,6 +1,6 @@
 # There's somebody in the vent
 
-**Emotional energy:** The door's a slab and it goes *chunk* and there's that long calling afterward that you get inside of a bell. A kid of nineteen's standing in the middle of eight feet by ten with a roll of toilet paper and a blanket that smells like bleach and he hasn't moved for nine minutes. Then somebody says *hey.* It's a man's voice and it's quite close and there's nobody there.
+**Emotional energy:** The door's a slab and it goes *chunk* and there's that long ringing afterward that you get inside of a bell. A kid of nineteen's standing in the middle of eight feet by ten with a roll of toilet paper and a blanket that smells like bleach and he hasn't moved for nine minutes. Then somebody says *hey.* It's a man's voice and it's quite close and there's nobody there.
 
 "Get down here by the vent" says the voice.
 
