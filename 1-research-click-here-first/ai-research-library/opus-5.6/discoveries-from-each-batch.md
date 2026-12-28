@@ -6522,6 +6522,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Alasdair's been talking since ten past seven:** What color was the kettle?
 - **I'm the one at number six:** They're going to try you with cake.
 
+## short:
+
+- **Her children were back in the kitchen and they'd called her Coral:** I never knew the words.
+- **Septimus built the place and now he's stood in the doorway of it:** It wants salt.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
