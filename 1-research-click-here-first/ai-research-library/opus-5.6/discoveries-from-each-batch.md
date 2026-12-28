@@ -6039,6 +6039,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd come up to London in his good hat to see the lad that he'd brought up and the lad'd sooner have paid him to stop at home:** It's got to be one that you can drop.
 - **They'd got him in a cell to wait and there'd been a lady come in through the wall with her frock torn and she'd told his friends to get out:** She doesn't half go on at you.
 
+## short:
+
+- **He'd got a new bird named after him and he'd wrote that it was the lad who cooked his rice who'd found it:** He's done the feet wrong.
+- **She could run faster than any of them and he'd got her to stop by dropping something nice in front of her:** There'd never been one of them asked me for a run.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
