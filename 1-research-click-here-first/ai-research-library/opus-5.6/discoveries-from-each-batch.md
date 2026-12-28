@@ -7243,6 +7243,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I turn off people's water for the city and I've got very bad at it lately:** Is there anything that leaks?
 - **Somebody said take your time and they meant it and you've had to go and sit down:** You must have said anyway to about four thousand people.
 
+## short:
+
+- **I drive a shower around on a truck and I'd like to tell you what goes down the drain:** I want to see if I'm still there.
+- **There's a light on and she's going to tell you that she was only reading:** She's got the book upside down.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
