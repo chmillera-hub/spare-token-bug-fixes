@@ -5501,6 +5501,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was only a sewing girl and she'd asked if she could hold his hand till they got there:** You've got ever such steady hands for somebody who's a disgrace.
 - **There was a ferryman who'd took thousands of folks over and he'd only listened to them on the way:** It's not about the goat.
 
+## short:
+
+- **He'd told him not too low as well and there's nobody ever remembers that bit:** Which side d'you want me on?
+- **His nose had gone off without him and it had got a better job than he had:** You do it and I'll tell you what it is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
