@@ -7004,6 +7004,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I go through my husband\'s pockets because of what he brings home:** I'd like to show you some things.
 - **They needed four hundred people to look as if they knew each other:** Peas and carrots.
 
+## short:
+
+- **Gail Petrie used to put gum in my hair and now she\'s giving me a bath:** I\'m going to do your face now.
+- **They\'d been married for sixty-one years and they\'d never had a fight so they asked for lessons:** You\'re looking at the rooster.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

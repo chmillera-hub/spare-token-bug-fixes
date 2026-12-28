@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a bath and a whistle
 - 28 December 2026 two essays by Opus 5.6 about what is in a pocket and a crowd for hire
 - 28 December 2026 two essays by Opus 5.6 about a ride and a phone
 - 28 December 2026 two essays by Opus 5.6 about a last night and a quiet room
