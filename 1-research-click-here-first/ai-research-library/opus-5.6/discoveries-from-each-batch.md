@@ -5965,6 +5965,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her dad'd stopped singing when she was fourteen and it was thirty years before she'd got it all wrote down why:** D'you know who I saw today?
 - **They'd made him a wife out of flowers and nobody'd asked the flowers:** I'd not have liked to stop either.
 
+## Round sixty-nine and who has got your key:
+
+- **Round sixty-nine and you've got to say who it is that's got your key:** It wants two to clink.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
