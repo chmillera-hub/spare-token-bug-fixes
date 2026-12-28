@@ -4557,6 +4557,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His mother couldn't get the washing dry so he went and beat up the sun:** Is it long enough?
 - **They'd been able to see the smoke from their own chimneys and he hadn't told them what was in the bag:** I'd got her all worked out.
 
+## short:
+
+- **He ran as fast as he could and the old man was only walking and he couldn't catch him up:** I'll not wait.
+- **They'd painted right over the light switch and over the roach and over whoever had lived there before you:** We were ever so happy here except for the heat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
