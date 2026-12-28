@@ -6400,6 +6400,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dirt had gone to see the doctor:** Lunch.
 - **Drawer 40112:** She's got a name.
 
+## short:
+
+- **Eustace and Ferdy hadn't spoke since 1998 and the sap was running:** You've got Dad's ears.
+- **They'd locked up the greenhouse at the high school in 2003 and nobody'd told the plants:** You're on Becky's.
+- **There's nine blocks between Nadia and a tomato and she knows every one of them:** There used to be coffee.
+- **The first thing that Mrs. Cosima Bell shows you is what's not there:** Don't push.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
