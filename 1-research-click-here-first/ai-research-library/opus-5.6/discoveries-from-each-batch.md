@@ -6323,6 +6323,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's three men at the border and they say that they're following a star:** I'd panicked.
 - **The statues get down at about ten past three:** I'm who there isn't one of.
 
+## short:
+
+- **The dog'd like it read into the record:** You've not cleared a thing. You've spread it.
+- **Answers five cents:** Is he tired?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
