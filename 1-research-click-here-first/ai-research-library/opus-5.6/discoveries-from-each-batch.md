@@ -4875,6 +4875,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd built it out of straw because straw's what the man on the road had got:** What do you think Mom's got?
 - **They'd thought that the house was haunted and it was a little girl who wanted to go home:** In a minute.
 
+## short:
+
+- **She'd walked right through the middle of a war to ask the enemy for her baby:** Tell her that somebody ought to cut its nails.
+- **He'd never met his dad and there was a chair with nobody in it:** I'm what there is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
