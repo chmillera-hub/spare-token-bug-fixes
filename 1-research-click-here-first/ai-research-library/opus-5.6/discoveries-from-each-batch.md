@@ -4746,6 +4746,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody'd took his gold and there was something else on the hearth:** Who did my shoes up?
 - **He'd said that he'd stop there in his friend's place and the king had laughed:** Would there be room for one more?
 
+## short:
+
+- **She'd plugged it in before any of those boys were born:** And when they ask you who showed you what are you going to say?
+- **They'd all come and stood around her with the coats that she'd made them on:** Who's had a go at this?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
