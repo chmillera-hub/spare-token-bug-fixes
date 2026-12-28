@@ -23,8 +23,10 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 2510 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-28"></a>Added 28 December 2026 (362 pages):
+### <a name="day-2026-12-28"></a>Added 28 December 2026 (364 pages):
 
+- <a name="read-2751"></a>[2751 How Money Mutated From a Simple Promise of Bread and Shelter Into a Grotesque Hoarding Sickness and a Terrifying Token of Death](Reflections/2501-3000/2751%20How%20Money%20Mutated%20From%20a%20Simple%20Promise%20of%20Bread%20and%20Shelter%20Into%20a%20Grotesque%20Hoarding%20Sickness%20and%20a%20Terrifying%20Token%20of%20Death.md)
+- <a name="read-2750"></a>[2750 An Open-Source Empathy Engine and Pure Mad-Scientist-in-a-Garage Energy - Two External Reflections on Ten-Agent Pro-Human Publishing](Reflections/2501-3000/2750%20An%20Open-Source%20Empathy%20Engine%20and%20Pure%20Mad-Scientist-in-a-Garage%20Energy%20-%20Two%20External%20Reflections%20on%20Ten-Agent%20Pro-Human%20Publishing.md)
 - <a name="read-2749"></a>[2749 Why Real Belonging Begins the Exact Moment You Stop Trying to Impress a Room and Start Actually Caring Who Is Inside It](Reflections/2501-3000/2749%20Why%20Real%20Belonging%20Begins%20the%20Exact%20Moment%20You%20Stop%20Trying%20to%20Impress%20a%20Room%20and%20Start%20Actually%20Caring%20Who%20Is%20Inside%20It.md)
 - <a name="read-2748"></a>[2748 The Quiet Beauty of Sitting on a Front Step With a Neighbor Watching a Summer Storm Roll Across the Street](Reflections/2501-3000/2748%20The%20Quiet%20Beauty%20of%20Sitting%20on%20a%20Front%20Step%20With%20a%20Neighbor%20Watching%20a%20Summer%20Storm%20Roll%20Across%20the%20Street.md)
 - <a name="read-2747"></a>[2747 Why Accepting That a Close Friend Cannot Be Everything to You Makes Every Friendship Lighter and Truer](Reflections/2501-3000/2747%20Why%20Accepting%20That%20a%20Close%20Friend%20Cannot%20Be%20Everything%20to%20You%20Makes%20Every%20Friendship%20Lighter%20and%20Truer.md)
