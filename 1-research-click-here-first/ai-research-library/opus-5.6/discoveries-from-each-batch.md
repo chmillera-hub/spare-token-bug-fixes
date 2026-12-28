@@ -4671,6 +4671,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-two whatever you say about the cat somebody's going to ask you since when:** When you said to put my boots in with yours.
 
+## short:
+
+- **It wouldn't say good morning back and so he hit it and that was his hand gone:** I was born in a briar patch.
+- **They'd got snouts on and they were still crying like men:** There's somebody in there.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
