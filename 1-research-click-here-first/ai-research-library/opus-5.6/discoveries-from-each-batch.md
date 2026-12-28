@@ -5930,6 +5930,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got one biscuit left to last him the day and he'd shoved it in the other fellow's hand:** You'd be doing me a favor.
 - **The beams had all gone in the dining hall and there was an old fellow took his cap off and said we were wondering when you'd ask:** What do I say?
 
+## short:
+
+- **He'd smelled the dinner and they'd charged him for it so he'd let them have a listen to his money:** What's wrong with your arm?
+- **She'd been sent home with all the flowers because there was a war on and a soldier'd asked her for a cigarette:** I thought that it'd be quicker.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
