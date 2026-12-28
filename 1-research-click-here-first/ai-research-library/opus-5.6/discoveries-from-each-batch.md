@@ -7156,6 +7156,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Junie's eleven and she's the only one who goes to the meeting:** You always want to get the second.
 - **Teo hasn't said anything since the update:** He says no a lot.
 
+## short:
+
+- **Nadine's on a plan and she's filled in the boxes herself:** From what to what?
+- **I'm a box of cereal and there's something that I'd like to get off of my chest:** There isn't any barn.
+- **You've got to ask somebody out loud for it now and he's eighty:** Mine'll be worse.
+- **He's the voice on the radio who says that help is on the way and his mother's called the number:** I was the nice one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
