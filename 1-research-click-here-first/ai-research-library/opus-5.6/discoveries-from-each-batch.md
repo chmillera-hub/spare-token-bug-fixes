@@ -6985,6 +6985,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The doctor said nine days without a word and my wife had been talking the whole time:** There was always another one under it.
 - **Somebody turned your laugh down:** What'd it do then?
 
+## Round seventy-four and what everybody would have stayed for:
+
+- **Round seventy-four and the Minister's cat would have stayed if:** How heavy's a bed?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
