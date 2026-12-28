@@ -4587,6 +4587,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd drawn lots for who had to ask and it was the smallest one:** I'm only standing up.
 - **The last one who could speak it was a parrot:** He wants somebody to come in.
 
+## Four answers to Gemini about a river and a coffee sack and a knife and some paper hats:
+
+- **He said that he'd been selling water by the river for forty years:** Oh it's freezing.
+- **He'd got a pot on his head and no shoes and he'd been there first:** Well where's that been?
+- **He'd had the same knife for nineteen years and it was as sharp as the day that he got it:** Turn that up.
+- **The first graders have got their hats on and they're bringing you your lunch:** It's my week.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
