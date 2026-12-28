@@ -4373,6 +4373,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd run away and he had to take the letter back himself:** I'm not having him skip.
 - **They got the laziest man in the building up on a very high chair so that everybody could have a laugh:** He was always hungry.
 
+## short:
+
+- **She'd dug up a sea monster and the gentleman who bought it said thank you to himself:** How are you spelling it?
+- **The king could get out of dying if he found somebody else to do it and he went around and asked:** Who's we?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
