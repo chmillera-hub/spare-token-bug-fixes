@@ -4482,6 +4482,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For six hundred years after the lions there were families living in the Colosseum and somebody had a chicken in the arch:** It's for keeping the wet off.
 - **Sixty thousand people didn't pay the rent for thirteen months and they kept the checks in somebody's apartment:** I had to find my pen.
 
+## Three answers to Gemini about a shovel and a pot of fire and a lamb:
+
+- **There's a verse in the Bible about taking a shovel with you and it's the kindest thing in the whole chapter:** I'll do you a row.
+- **There was one fire in the town that belonged to everybody and if yours went out then you took your pot and went and got some:** Walk. Don't run.
+- **He told the king a story about a man who'd only got the one lamb and he waited for him to get angry:** Mind Lamar.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
