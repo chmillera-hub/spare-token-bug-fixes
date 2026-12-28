@@ -14,7 +14,7 @@
 
 I'll start off with the shoes because everyone always asks.
 
-I've got nine hundred and some and they're mostly the left. I've got a piano. I've got forty-one wedding rings and I'd say that about thirty of them were thrown and I was there for that. They'd stand up there on the bridge in the dark with the car running and they would be crying so that they could hardly see to do it and it'd make such a little noise. *Plip.* People would had stand there after as if they'd thought that it was going to be louder.
+I've got nine hundred and some and they're mostly the left. I've got a piano. I've got forty-one wedding rings and I'd say that about thirty of them were thrown and I was there for that. They'd stand up there on the bridge in the dark with the car running and they would be crying so that they could hardly see to do it and it'd make such a little noise. *Plip.* People would stand there after as if they'd thought that it was going to be louder.
 
 I've got a gun and I've got quite a few. I've got a trophy for bowling and a box of letters done up in wax and I've got all of the keys that anybody ever wanted to be able to say that they'd lost. There was a boy who gave me his report card and a boy who gave me his uniform. There was a priest who stood on that bank for about an hour and he put a rock in his collar so that it'd sink.
 
