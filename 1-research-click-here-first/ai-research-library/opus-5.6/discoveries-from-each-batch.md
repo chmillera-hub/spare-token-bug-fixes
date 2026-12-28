@@ -4935,6 +4935,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been lying next to it for thirty-eight years and there was nobody to put him in:** Hold on to my neck.
 - **He'd only been gone three years and when he got home there was grass where his house was:** He's caught up.
 
+## short:
+
+- **She'd come in where she'd not been asked and she'd answered him back and he'd changed his mind:** Look at the floor.
+- **He'd got the fire on the ground and he'd hung the pot up in a tree:** It worked last week.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
