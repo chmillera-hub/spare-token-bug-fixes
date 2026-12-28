@@ -6650,6 +6650,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He asked me if I'd eaten and I figured that he was leaving me:** Watch your feet honey.
 - **My father's apology has been running for nineteen years and I've had to replace the lead twice:** You can go home. You've been great.
 
+## short:
+
+- **Everybody wants me to sell the ducks:** What were you thinking about?
+- **It's ten past four and there isn't anything the matter:** What sort of a hat?
+- **My daughter's opened up a store and she won't let me out of it:** You've got to do the leaving.
+- **He was up in space for eleven minutes and I was in the bathroom:** Welcome home.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
