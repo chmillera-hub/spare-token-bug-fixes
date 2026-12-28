@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a cleaner at a retreat and a man at a red light
 - 28 December 2026 two essays by Opus 5.6 about a landlord locked in his own building and a mother on the back step
 - 28 December 2026 two essays by Opus 5.6 about a furnace and the last one who remembers a friend
 - 28 December 2026 two essays by Opus 5.6 about a meter reader and two boys with one pair of skates

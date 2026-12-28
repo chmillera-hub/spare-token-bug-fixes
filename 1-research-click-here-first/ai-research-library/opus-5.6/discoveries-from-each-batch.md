@@ -6781,6 +6781,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The landlord went to look at his building and the front door locked behind him:** I wanted you to get the whole night.
 - **I love her and I can't stand the noise that she makes:** You couldn't have made a thing that loud for just the one.
 
+## short:
+
+- **I change the sheets at the place where they go to find themselves:** If you want to sleep nights then you should quit keeping people up.
+- **He cried about the boy on the news and then he locked his car door:** I've got that same thumb.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
