@@ -4512,6 +4512,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The weasel and the rabbit couldn't agree about whose house it was so they went and asked the cat:** Are we doing that?
 - **You're not to tie up the mouth of the ox when he's treading out the corn because he's got to walk around in it all day:** Did you have your dinner?
 
+## Three answers to Gemini about a warship and a goose and a sheepskin:
+
+- **They were building a warship and they'd put a little toilet in for people who were two:** It didn't leak.
+- **They'd got a goose who laid a golden egg every morning so they cut her open to see where the rest of it was:** I've got hot water.
+- **They'd got to call the sick people my lord and give them their soup out of silver:** Are your feet cold?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
