@@ -6527,6 +6527,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her children were back in the kitchen and they'd called her Coral:** I never knew the words.
 - **Septimus built the place and now he's stood in the doorway of it:** It wants salt.
 
+## short:
+
+- **Linnea can always go home:** It's like being somebody's vacation.
+- **Rowland's in chair four and Idris is in chair five:** I've had to listen to it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
