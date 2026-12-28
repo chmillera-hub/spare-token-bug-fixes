@@ -5108,6 +5108,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The wolves had said that he was a man and the men had said that he was a wolf:** I expect that she'd done your neck.
 - **He'd got the house for nine hundred and ninety nine years and he could cancel it every month:** What was her name before?
 
+## short:
+
+- **There wasn't a blacksmith in the whole of the country and you'd got to go down to the enemy to get your plow done:** With what?
+- **He'd go on ahead of everybody and plant the trees and he'd be gone before there was an apple:** I'd only come to do the fence.
+- **They'd to keep dancing or they'd not get any dinner and the last ones up got the money:** I was sick of wanting you to fall.
+- **Every Tuesday forty children came to dinner and they'd got the same plates as him:** I'll have this bit and you have that bit.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
