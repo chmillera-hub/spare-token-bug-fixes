@@ -6571,6 +6571,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy-two and the Minister's cat is jealous of:** I've got a cupboard with nothing in it but the right one.
 
+## short:
+
+- **My dad gets me every other Saturday from eleven until one and a lady watches:** I don't have anything else to tell you.
+- **Hollis has eaten his lunch standing up for five weeks:** Move your damn coat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
