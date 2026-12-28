@@ -5945,6 +5945,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There'd been some lovely little folks in the sun who never did a thing and he'd not thought to ask who did their shoes:** It's got a new strap on.
 - **The river'd got in with his dogs and when they'd been fetched out there wasn't one of them that knew what the bell was for:** That's not coming in.
 
+## short:
+
+- **She'd got the rent book in the one hand and she'd come up the stairs herself to see if the faucet was fixed:** You've come.
+- **They'd had a lovely song about the girls coming out of the factory with a smoke and nobody'd gone in to see what it was like:** Does she like onion?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
