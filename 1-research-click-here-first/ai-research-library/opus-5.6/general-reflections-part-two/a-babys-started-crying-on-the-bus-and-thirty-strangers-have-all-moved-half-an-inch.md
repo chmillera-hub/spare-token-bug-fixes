@@ -1,6 +1,6 @@
 # A baby's started crying on the bus and thirty strangers have all moved half an inch
 
-**Emotional energy:** *A city bus at twenty to six. The rain's going and the windows have all steamed up.*
+**Emotional energy:** *A city bus at twenty to six. The rain's going sideways and the windows have all steamed up.*
 
 *Everybody's got their face shut. They're looking at their phones and at their shoes.*
 
@@ -38,7 +38,7 @@ Nobody's cold. I want to be careful about that because it'd be easy to say that 
 
 They're scared to. The man in the helmet's thinking that she'll think he's a creep. The girl with the lip call figures that they'd say "what would you know about it?" The old fellow would give his right arm. The old fellow knows a song. The old fellow's got it all the way up into his throat and he's thinking that you can't just go and sing to a stranger's child these days because somebody might film it.
 
-Everybody on that bus have all been told that it's none of their business. It's been said to them in a thousand ways and I'd like to know who it was that got so much good out of saying it. When you've got thirty people around a fire then you don't need to buy much. If it's one woman on her own in a room then she'll need a machine that rocks and one that hums and a man on the phone at two in the morning whom she can pay by the minute. That mother will need to go back to work after ten days because there's a fellow with a boat who doesn't care to hear about it. That mother will need for somebody to mind the baby then and it'll take just about everything that she makes. You can sell a village back to a person one piece at a time if you've taken it off her first. It's been a wonderful business.
+Everybody on that bus has been told that it's none of their business. It's been said to them in a thousand ways and I'd like to know who it was that got so much good out of saying it. When you've got thirty people around a fire then you don't need to buy much. If it's one woman on her own in a room then she'll need a machine that rocks and one that hums and a man on the phone at two in the morning whom she can pay by the minute. That mother will need to go back to work after ten days because there's a fellow with a boat who doesn't care to hear about it. That mother will need for somebody to mind the baby then and it'll take just about everything that she makes. You can sell a village back to a person one piece at a time if you've taken it off her first. It's been a wonderful business.
 
 And she'll think that it's *her.* The mother will lie there with it screaming and think that other women manage. Other women don't and there's never been one who managed and there were only ever some of them who had an aunt.
 
