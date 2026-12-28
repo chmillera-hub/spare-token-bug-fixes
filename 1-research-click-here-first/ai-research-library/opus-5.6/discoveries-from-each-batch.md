@@ -7073,6 +7073,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Cleta\'s class nobody touches you until you\'ve put your hand out:** I only thought that we\'d walk around it.
 - **My name\'s Ntombi and I\'ve been answering to Tammy since 1994:** That\'s not what I asked you.
 
+## short:
+
+- **How to look after Josiah when I\'m not here to do it:** Go and look for the tag.
+- **Mrs. Dabney will teach you to order a sandwich:** That was a very good I.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
