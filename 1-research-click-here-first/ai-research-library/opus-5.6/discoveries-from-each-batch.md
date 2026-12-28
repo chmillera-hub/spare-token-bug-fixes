@@ -5297,6 +5297,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd gone around with the tray all night and not one of them had seen who was under it:** Well we're here.
 - **He'd been a judge at home and he was washing the pans:** They've got the date wrong.
 
+## short:
+
+- **He'd got hands like shovels and they'd called him up to come and hold somebody:** You just be warm.
+- **She'd hung up four hundred coats and there was a letter in one of them:** I thought it was only me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
