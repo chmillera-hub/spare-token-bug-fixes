@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a missing chair and a detention room with a stove
 - 28 December 2026 two essays by Opus 5.6 about three sisters and a truck and a night clerk at a county motel
 - 28 December 2026 two essays by Opus 5.6 about a bad hospice volunteer and an emergency contact
 - 28 December 2026 two essays by Opus 5.6 about a boy who apologizes to desks and a judge who remembers a muffin
