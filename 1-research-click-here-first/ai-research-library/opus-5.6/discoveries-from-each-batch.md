@@ -6468,6 +6468,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The pan had been soaking since Sunday:** I'm not the maid.
 - **Nobody could stand Cormac and he knew it:** Is that how far it is for everybody?
 
+## short:
+
+- **Everybody said that nobody was keeping count:** That's you again.
+- **He'd got everything that he'd asked for and he was hiding from it in the bathroom:** I'm full.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
