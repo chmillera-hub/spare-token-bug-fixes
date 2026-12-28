@@ -7191,6 +7191,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Odile's going in nine days and she's got two friends who've never met:** I've been hoarding.
 - **Rupert's a banker and he's been told that he's a turnip:** It depends how you feel.
 
+## short:
+
+- **I've got a temperature of a hundred and two and somebody's been on my porch:** I was passing.
+- **Ishaan says that he had a big lunch:** I thought you'd gone off me.
+- **Dear Hester you're fired from eight of the jobs that I'd given you:** I would have loved a hot dog.
+- **The storm's got as far as the water tower and neither one of them's gone in:** I get your mail.
+- **Cass has got four good stories ready and nobody's going to hear any of them:** What was she called?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
