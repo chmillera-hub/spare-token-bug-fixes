@@ -7278,6 +7278,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What to do if it's your week to be somebody's family at the graveyard:** I'm Nora. I can swim.
 - **I'm the last operator that they've got and I'm supposed to be a recording:** I'm sorry. I have. One. Listing.
 
+## short:
+
+- **I go to strangers' graduations and I shout for the ones who get the small clap:** He is now.
+- **You've woken up and the thing's not on your chest:** They get closer together.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
