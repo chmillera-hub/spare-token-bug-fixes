@@ -7018,6 +7018,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The scout was eleven minutes late and it had never been late before:** I'd like to know how it got fixed so that I'm the one who's let in out of the cold.
 
+## short:
+
+- **He only says it when he\'s drunk so I wait up:** They\'d took the key and they left the lock.
+- **Everybody went to Wilma\'s husband\'s funeral and nobody went to my divorce:** I\'d give you all of the hams.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
