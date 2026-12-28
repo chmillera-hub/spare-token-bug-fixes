@@ -5736,6 +5736,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd come apart and he'd seen where they went and he only did the weather:** Shove up then. Before it gets any worse.
 - **Her name wasn't on the door and she'd been in there seven years working out what it is that never gets lost:** You turn it around and you see what doesn't change.
 
+## short:
+
+- **They'd made the cloth for everybody's coats and when their kids got off the train there were only four of them had one on:** It goes around and it goes under and there's a little pull.
+- **There were five thousand kids stopped the bridge and there was a fellow with a patch on his eye who told them to be kind to the ladies:** It's all right. We're not reading it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
