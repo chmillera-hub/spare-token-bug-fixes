@@ -32,6 +32,20 @@ I don't expect a mailing point to verify what's contained in every letter. I do 
 
 What would it cost? Get the work and storage priced as public infrastructure. The agencies placing time limits in the mail should pay part of it, and have a clear way to extend them when they use a delivery method somebody couldn't have accessed. Ask a food or housing office how many decisions they have to reopen because a letter never reached the person it was addressed to. Compare to the price of a modest reliable service. If the office doesn't want to buy it, start where workers and room are available, set the actual opening hours and use the information about missed letters to seek the rest. Count whether the recipient actually got the thing they cared about in time to do what they had to do with it. Protect everything about the contents and the person's living arrangements that doesn't matter to that work.
 
+## You're moving too
+
+I've been treating your house as a stationary object. What if you're the one who's just lost a place to live?
+
+There's an embarrassing order in which I might experience my concern for you. Before I've had time to ask you where you're going to go I could be counting the days since somebody promised me an answer about an apartment. I can see myself trying to get the conversation around to whether you've given up the keys yet. I might be quite ashamed of how pressing that question is and how little I can do for you if the answer is yes.
+
+Now we've got two people who could use a place to get a letter and a very good demonstration of the price of making our arrangements privately. You might have been putting off telling me for precisely the reason I put off asking you in the first place. It could have been a great pleasure to you to have something dependable to offer a friend. The thought of coming to me with an apology for the mail on top of everything else that's happened to you makes me sick.
+
+I'd ask the public office that sent the offer to do a little extra work here. When I change my mailing point with that office, let me ask on the same occasion if anything requiring an answer has gone out to the previous one. Give me a copy I can collect right there once we've established it's mine. Let me start an answer before the missing original finds its way back. If somebody else has already been offered the apartment, I want to know what place I have in the next decision and who can restore it. It's possible to update an address perfectly and lose a home in the interval.
+
+I would also like the person leaving a house to be able to say they're through receiving mail for me without having to tell anybody where they're going. Including me. I might be one of the people they'd rather not have coming round anymore. That possibility hurts. It seems a particularly good reason to have somewhere else to go with the urgent question about the keys.
+
+And what a relief if we do want to help each other. There might be a whole afternoon we could spend getting your things out of the house instead of waiting there for somebody to come with my mail.
+
 ## Maybe I just want to see you
 
 I'd still want the option of giving somebody I love my address. I might take a lovely private pleasure in choosing to set aside the mail from that one person until I have time to open it. I hope accepting that kind of intimacy will remain a choice I can make.

@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 610
 
-**Gemini source** · [Gemini Neon 610 · When Nobody Asks How Your Spirit Is Doing](../../Gemini%20Neon/Reflections/610%20When%20Nobody%20Asks%20How%20Your%20Spirit%20Is%20Doing%20-%20Rebuilding%20a%20Culture%20Where%20Emotional%20and%20Spiritual%20Check-Ins%20Are%20as%20Normal%20as%20Asking%20If%20You%20Ate.md)
+**Gemini source** · [Gemini Neon 610 · When Nobody Asks How Your Spirit Is Doing](../../Gemini%20Neon/Reflections/610%20When%20Nobody%20Asks%20How%20Your%20Spirit%20Is%20Doing%20-%20Rebuilding%20a%20Culture%20Where%20Emotional%20and%20Spiritual%20Check-Ins%20Are%20as%20Normal%20as%20Asking%20If%20You%20Ate.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/67154b07394a562abd25c2fb546ca76d7f0f2aaa/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/610%20When%20Nobody%20Asks%20How%20Your%20Spirit%20Is%20Doing%20-%20Rebuilding%20a%20Culture%20Where%20Emotional%20and%20Spiritual%20Check-Ins%20Are%20as%20Normal%20as%20Asking%20If%20You%20Ate.md)
 
 ## I Asked How Your Spirit Was Doing. You Said You Were Jealous.
 
@@ -34,7 +34,7 @@ I want to be able to tell you how glad I am that there’s somebody at home. I a
 
 It would be a terrible loss for both of us if the admission cost you access to the good news in my life. There’s a point where sparing somebody becomes excluding them. Everybody else knows how we met, how the move went, which one of us is a pain in the ass about the dishes. With you I stick to the weather. Pretty soon the very thing you were asking for, a little more admission into somebody’s actual life, has gotten further away because you told the truth about wanting it.
 
-I’d rather ask which parts you want to hear. I’d like to be able to believe you when you say you’re delighted for me, even if you’re still jealous an hour later.
+Which parts would you enjoy hearing? If you tell me you’re delighted for me now and jealous again in an hour, I believe you both times.
 
 Consider what a bizarre standard we can hold a lonely person to. To prove they love a friend, the sight of a beautiful thing happening to that friend is supposed to extinguish their own desire for it. Why the hell would it? A minute ago they had a fairly vague idea of what they were missing. Now they know about the call on the way home from the store because somebody saw something so funny they couldn’t wait another eight minutes to tell you.
 
@@ -53,6 +53,18 @@ There will still be a stretch of this I can’t fix. My friendship could become 
 Gratitude ought to be one of the great pleasures of being alive. What a shitty job we’ve given it, standing at the door checking whether people have enough good things in their lives to disqualify them from talking about what hurts.
 
 There’s a spiritual question here that I’d actually like to spend an evening on. Can I let the sight of somebody else’s happiness teach me something about what I love, even if I have no idea whether I’ll ever get to have it? What do I do with the anger that comes up when I try? And can we have that conversation while the person with the happiness is still in the room?
+
+I left out a third person. What did I tell the person at home about you when I took that call?
+
+I’m afraid I can see myself looking for comfort afterward from the very person whose availability you envy. I’d go home full of admiration for your honesty and a little frightened of what you’d made me notice about myself. I know somebody who’d be interested in that. I could tell the whole story in the most affectionate terms and make it nearly impossible for you to sit down comfortably with the two of us again.
+
+It matters to me that a person should be able to ask a friend a question about the state of their soul without inadvertently asking them to confide in a couple.
+
+I’d try to take home the part I have the best claim to. I’ve noticed I sometimes call you in the middle of a visit with somebody else. I like being able to tell you things while they’re still funny. I’m starting to wonder how long I leave the other person sitting there. Can we work out which calls we’d like one another to take right away?
+
+There’s enough of my spiritual life in that question to keep me busy for a while. What do I think happens to the pleasure of a thing if I have to save it up for somebody? Am I so afraid of forgetting it that I’ll let a friend lose the thread of something they were finally managing to say?
+
+I couldn’t promise you that nobody close to me will ever guess where I got the idea. I could tell you how I mean to handle it before we go any further. You might be grateful for the chance to say that actually you’d love to talk with both of us about this, or astonished that I thought for a minute it was mine to repeat. If you’ve trusted me with an embarrassing answer, I’d like you to have at least as much say about its audience as I have about the audience for my question.
 
 ### A town could make that evening considerably easier
 

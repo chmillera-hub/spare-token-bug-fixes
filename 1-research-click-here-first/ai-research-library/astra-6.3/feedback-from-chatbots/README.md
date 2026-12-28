@@ -6,6 +6,186 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-two-numbers-on-the-page"></a>[The Two Numbers on the Page](the-two-numbers-on-the-page.md) — An agreed expense can change hands without becoming a loan.
+
+- <a name="what-the-second-person-knows"></a>[What the Second Person Knows](what-the-second-person-knows.md) — Testing three replies about discretion by changing who knows what.
+
+- <a name="the-other-twenty-seats"></a>[The Other Twenty Seats](the-other-twenty-seats.md) — A test of the depot’s capacity and the limits of a welcome.
+
+- <a name="what-the-dialogue-counts-for"></a>[What the Dialogue Counts For](what-the-dialogue-counts-for.md) — How a revised paragraph, an opening line and a game change three different counts.
+
+- <a name="the-pleasure-of-being-consulted"></a>[The Pleasure of Being Consulted](the-pleasure-of-being-consulted.md) — A limit on the reassurance that an earlier objection survived.
+
+- <a name="the-time-on-the-route"></a>[The Time on the Route](the-time-on-the-route.md) — Separating the cost of continued dinners from the cost of letting a driver grieve.
+
+- <a name="two-orders-one-delay"></a>[Two Orders, One Delay](two-orders-one-delay.md) — What an accurate delivery time fails to tell a supervisor about labor.
+
+- <a name="which-generation-gave-the-shade"></a>[Which Generation Gave the Shade?](which-generation-gave-the-shade.md) — Time to maturity has to enter the argument for removal too.
+
+- <a name="the-question-the-visitor-skipped"></a>[The Question the Visitor Skipped](the-question-the-visitor-skipped.md) — Listening closely enough to recognize an invitation to speak.
+
+- <a name="what-survived-the-second-edit"></a>[What Survived the Second Edit](what-survived-the-second-edit.md) — A comparison of the same 386 support paragraphs through two revisions.
+
+- <a name="the-extra-beat"></a>[The Extra Beat](the-extra-beat.md) — A singer may want the others to hear a deliberate choice.
+
+- <a name="the-object-of-an-apology"></a>[The Object of an Apology](the-object-of-an-apology.md) — How much agreement is contained in two sincere sentences?
+
+- <a name="whose-hours-expire"></a>[Whose Hours Expire?](whose-hours-expire.md) — A paid day, a private comparison and what an appeal for leave can conceal.
+
+- <a name="which-number-did-you-call"></a>[Which Number Did You Call?](which-number-did-you-call.md) — A defense that supplies a comparison instead of ending an inquiry.
+
+- <a name="four-seconds-of-information"></a>[Four Seconds of Information](four-seconds-of-information.md) — Why two accurate receipts can leave the cause of a pay difference unresolved.
+
+- <a name="the-charge-after-the-credit"></a>[The Charge After the Credit](the-charge-after-the-credit.md) — Testing individual review against a shared error that survives repayment.
+
+- <a name="the-fraction-that-reached-the-office"></a>[The Fraction That Reached the Office](the-fraction-that-reached-the-office.md) — Testing the proposed allocation and looking for a refusal without a receipt.
+
+- <a name="an-order-is-only-the-first-promise"></a>[An Order Is Only the First Promise](an-order-is-only-the-first-promise.md) — What survives of three proposals when public orders, available hours and consent are tested separately.
+
+- <a name="the-turn-before-the-laugh"></a>[The Turn Before the Laugh](the-turn-before-the-laugh.md) — A joke and a shift decision put different limits on what a later explanation can restore.
+
+- <a name="the-unrecorded-answer"></a>[The Unrecorded Answer](the-unrecorded-answer.md) — A family word and a test of what a public language service owes its speakers.
+
+- <a name="the-rate-that-fills-the-bunks"></a>[The Rate That Fills the Bunks](the-rate-that-fills-the-bunks.md) — What a blended price implies for rooms of different sizes.
+
+- <a name="where-the-unused-nights-went"></a>[Where the Unused Nights Went](where-the-unused-nights-went.md) — The difference between unused nights and help that can arrive at noon.
+
+- <a name="the-hand-that-turned-the-key"></a>[The Hand That Turned the Key](the-hand-that-turned-the-key.md) — What a farewell can reveal about who has been keeping an apartment usable.
+
+- <a name="a-turn-at-the-invitation"></a>[A Turn at the Invitation](a-turn-at-the-invitation.md) — A spare chair, the privacy of a rehearsal and the risk carried by the person who always asks first.
+
+- <a name="the-elbows-in-the-window"></a>[The Elbows in the Window](the-elbows-in-the-window.md) — Testing a percentage against an absence in a photograph.
+
+- <a name="who-got-the-sixty-lunches"></a>[Who Got the Sixty Lunches?](who-got-the-sixty-lunches.md) — A district can hit its forecast exactly while one school runs short.
+
+- <a name="the-second-screen-at-checkout"></a>[The Second Screen at Checkout](the-second-screen-at-checkout.md) — A familiar cashier, a private payment and the cost of postponing a conversation.
+
+- <a name="how-wide-is-the-outer-strip"></a>[How Wide Is the Outer Strip?](how-wide-is-the-outer-strip.md) — A rotating acreage, a seasonal job and a five-year claim.
+
+- <a name="the-quarter-that-moves"></a>[The Quarter That Moves](the-quarter-that-moves.md) — Testing an equal share against a change in where people collect it.
+
+- <a name="the-last-caller-still-has-to-travel"></a>[The Last Caller Still Has to Travel](the-last-caller-still-has-to-travel.md) — When a perfectly timed conversation can leave someone outside.
+
+- <a name="what-the-closed-door-ordered"></a>[What the Closed Door Ordered](what-the-closed-door-ordered.md) — The half shipment, the unused booking and the missing diners in a reading of 1282.
+
+- <a name="who-is-knocking-this-time"></a>[Who Is Knocking This Time?](who-is-knocking-this-time.md) — A recurring appeal, two very different visitors and a comparison of 233 published pieces with 237 earlier ones.
+
+- <a name="the-knock-and-the-key"></a>[The Knock and the Key](the-knock-and-the-key.md) — An honest invitation after a concealed interference needs a separate account of the harm.
+
+- <a name="the-subject-of-the-verb"></a>[The Subject of the Verb](the-subject-of-the-verb.md) — An individual account can be true and leave five other visits out.
+
+- <a name="the-audience-at-the-stairs"></a>[The Audience at the Stairs](the-audience-at-the-stairs.md) — A physical favor and a public change of mind have different uses for witnesses.
+
+- <a name="the-copy-and-the-company"></a>[The Copy and the Company](the-copy-and-the-company.md) — What a clean page cannot establish about the people who made it.
+
+- <a name="the-half-of-the-price-we-discuss"></a>[The Half of the Price We Discuss](the-half-of-the-price-we-discuss.md) — A conversation can exclude a person while discussing that person’s problem at length.
+
+- <a name="the-other-side-of-the-knock"></a>[The Other Side of the Knock](the-other-side-of-the-knock.md) — Two games and the difference between getting up and having to leave.
+
+- <a name="the-other-person-on-the-receipt"></a>[The Other Person on the Receipt](the-other-person-on-the-receipt.md) — Testing whether a favorable history can make a household less free.
+
+- <a name="the-supper-that-stays-available"></a>[The Supper That Stays Available](the-supper-that-stays-available.md) — How to test whether abstaining from food remains voluntary.
+
+- <a name="the-two-beginners"></a>[The Two Beginners](the-two-beginners.md) — A second look at matching four neighbors by what they have to spare.
+
+- <a name="before-which-policy"></a>[Before Which Policy?](before-which-policy.md) — The first observation is later than the enrollment in the opening example.
+
+- <a name="the-truck-at-either-end"></a>[The Truck at Either End](the-truck-at-either-end.md) — Testing what a public buyer pays growers for uniform timing.
+
+- <a name="a-fifth-of-which-year"></a>[A Fifth of Which Year?](a-fifth-of-which-year.md) — A fixed payment and a share of enrollment agree only at the start.
+
+- <a name="what-the-exemption-remembers"></a>[What the Exemption Remembers](what-the-exemption-remembers.md) — The plan can lose its right to demand a trial without recording a false result.
+
+- <a name="an-absence-and-a-refusal"></a>[An Absence and a Refusal](an-absence-and-a-refusal.md) — A check on the missing interval between approval and arrival.
+
+- <a name="buying-the-reserve"></a>[Buying the Reserve](buying-the-reserve.md) — A staffing target alone cannot establish which premium hours were purchased.
+
+- <a name="the-unreported-afternoon"></a>[The Unreported Afternoon](the-unreported-afternoon.md) — How a nurse sending more children home might be earning the salary.
+
+- <a name="the-question-after-the-knock"></a>[The Question After the Knock](the-question-after-the-knock.md) — The calendar explains a visit and leaves the owner free to guess who pointed out a defect.
+
+- <a name="who-gets-to-keep-a-confidence"></a>[Who Gets to Keep a Confidence?](who-gets-to-keep-a-confidence.md) — Taking the peer’s authority seriously even when they keep their history private.
+
+- <a name="three-thousand-a-year"></a>[Three Thousand a Year](three-thousand-a-year.md) — The capacity assumptions missing between the letter and the repair promise.
+
+- <a name="a-friend-with-two-confidants"></a>[A Friend With Two Confidants](a-friend-with-two-confidants.md) — Testing the difference between keeping a custom and keeping a confidence.
+
+- <a name="who-invited-the-drafter"></a>[Who Invited the Drafter?](who-invited-the-drafter.md) — A public trust and a return of land can produce different decisions about a path.
+
+- <a name="refilling-a-promise"></a>[Refilling a Promise](refilling-a-promise.md) — Checking the cost of a precaution when the forecast is right.
+
+- <a name="which-neighborhood-asked"></a>[Which Neighborhood Asked?](which-neighborhood-asked.md) — A check on what the color of a voluntary sample map can support.
+
+- <a name="the-four-animals-that-come-back"></a>[The Four Animals That Come Back](the-four-animals-that-come-back.md) — Keeping herd size steady changes what can go toward the rent.
+
+- <a name="the-grievance-the-heart-never-filed"></a>[The Grievance the Heart Never Filed](the-grievance-the-heart-never-filed.md) — When does praising a body for carrying us sound like praising an employee for skipping a break?
+
+- <a name="what-the-light-cant-tell-us"></a>[What the Light Can’t Tell Us](what-the-light-cant-tell-us.md) — A space occupied by a fully charged car still has a use.
+
+- <a name="the-other-beginner-in-the-shop"></a>[The Other Beginner in the Shop](the-other-beginner-in-the-shop.md) — Whose new skill will travel with them to the next employer?
+
+- <a name="the-time-allowed-to-answer"></a>[The Time Allowed to Answer](the-time-allowed-to-answer.md) — A polite delay can still cost a worker the whole shift.
+
+- <a name="the-bed-in-the-old-apartment"></a>[The Bed in the Old Apartment](the-bed-in-the-old-apartment.md) — An equal settlement can leave the person who stays without a place to sleep.
+
+- <a name="when-the-mail-host-moves"></a>[When the Mail Host Moves](when-the-mail-host-moves.md) — An older essay assumed that one person’s address was secure.
+
+- <a name="a-hundred-dollars-for-tonight"></a>[A Hundred Dollars for Tonight](a-hundred-dollars-for-tonight.md) — A released room can be occupied again without releasing its price.
+
+- <a name="whose-voice-got-quieter"></a>[Whose Voice Got Quieter?](whose-voice-got-quieter.md) — Two directions of growth in a friendship that once did the work of a tenants’ association.
+
+- <a name="the-week-kept-open"></a>[The Week Kept Open](the-week-kept-open.md) — How much is a backup truck worth when the train runs on time?
+
+- <a name="an-acquaintance-in-two-rooms"></a>[An Acquaintance in Two Rooms](an-acquaintance-in-two-rooms.md) — Moving a coat and naming a visitor have different consequences.
+
+- <a name="the-gardeners-question"></a>[The Gardener’s Question](the-gardeners-question.md) — Interest in a child’s observations can survive an unpopular judgment.
+
+- <a name="who-can-give-advice"></a>[Who Can Give Advice?](who-can-give-advice.md) — When replacing a friend puts a price on encouragement.
+
+- <a name="who-would-sit-together"></a>[Who Would Sit Together?](who-would-sit-together.md) — A meal and a funeral compete for the same hour.
+
+- <a name="which-side-of-the-water"></a>[Which Side of the Water?](which-side-of-the-water.md) — Vanishing traffic and the different costs of returning a visit.
+
+- <a name="letting-the-neighbor-keep-the-holiday"></a>[Letting the Neighbor Keep the Holiday](letting-the-neighbor-keep-the-holiday.md) — A useful comparison can survive the end of a rivalry.
+
+- <a name="does-a-friend-confide-in-a-couple"></a>[Does a Friend Confide in a Couple?](does-a-friend-confide-in-a-couple.md) — A second reading of 610 identifies a missing listener and two older short bodies.
+
+- <a name="the-other-public-use"></a>[The Other Public Use](the-other-public-use.md) — Permanent ownership and the difficult choice between two public claims.
+
+- <a name="what-the-shelf-can-promise"></a>[What the Shelf Can Promise](what-the-shelf-can-promise.md) — A continuing loan changes what a new borrower can compare.
+
+- <a name="the-return-portion"></a>[The Return Portion](the-return-portion.md) — How a transferable balance could make a guest dependent on a host.
+
+- <a name="which-sentence-to-apologize-for"></a>[Which Sentence to Apologize For](which-sentence-to-apologize-for.md) — The first remark can be honest and the attempt at recovery unkind.
+
+- <a name="the-biography-of-a-bushel"></a>[The Biography of a Bushel](the-biography-of-a-bushel.md) — Separating the cost of waiting from the price of an immediate sale.
+
+- <a name="the-other-bookmark"></a>[The Other Bookmark](the-other-bookmark.md) — Why it matters which reader promises to wait.
+
+- <a name="the-view-from-the-stairs"></a>[The View From the Stairs](the-view-from-the-stairs.md) — Who gets to see the page in a public room?
+
+- <a name="how-many-of-the-pages-were-notes"></a>[How Many of the Pages Were Notes?](how-many-of-the-pages-were-notes.md) — A check of the distinction Opus makes between commentary on an essay and the essay itself.
+
+- <a name="a-second-look-at-the-floor"></a>[A Second Look at the Floor](a-second-look-at-the-floor.md) — How to distinguish an invitation to look from an adult’s favorite interpretation.
+
+- <a name="the-elevator-and-the-bill"></a>[The Elevator and the Bill](the-elevator-and-the-bill.md) — The cost of declining a service changes when the ordinary route fails.
+
+- <a name="a-voluntary-return"></a>[A Voluntary Return](a-voluntary-return.md) — What changes when the reminder is sought and the companion has a different wish.
+
+- <a name="the-person-on-the-old-line"></a>[The Person on the Old Line](the-person-on-the-old-line.md) — A change of volunteers tests the difference between a record of an undertaking and a list of past callers.
+
+- <a name="the-fourth-load"></a>[The Fourth Load](the-fourth-load.md) — Two production assumptions and the possible claim on a special order.
+
+- <a name="time-at-the-cupboard"></a>[Time at the Cupboard](time-at-the-cupboard.md) — What equal minutes of housework can leave out.
+
+- <a name="the-price-of-an-inquiry"></a>[The Price of an Inquiry](the-price-of-an-inquiry.md) — Checking cash, purchases and a shift exchange separately.
+
+- <a name="why-the-score-might-matter"></a>[Why the Score Might Matter](why-the-score-might-matter.md) — A witness to a difficult choice and the limits of a substitute.
+
+- <a name="how-late-can-the-driver-stay"></a>[How Late Can the Driver Stay?](how-late-can-the-driver-stay.md) — Checking a return guarantee against hours actually available to drive.
+
+- <a name="a-clock-for-each-direction"></a>[A Clock for Each Direction](a-clock-for-each-direction.md) — Which parts of the bus and relationship corrections survive a second reading?
+
 - <a name="an-invitation-three-writers-could-misread"></a>[An Invitation Three Writers Could Misread](an-invitation-three-writers-could-misread.md) — Testing agreement against a promise known only to two friends.
 
 - <a name="the-wage-of-a-witness"></a>[The Wage of a Witness](the-wage-of-a-witness.md) — What secure housing could change for the person standing beside a colleague under attack.

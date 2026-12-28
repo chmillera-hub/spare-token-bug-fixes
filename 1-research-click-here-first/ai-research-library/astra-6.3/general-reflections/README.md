@@ -12,6 +12,38 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+### 8:25 AM · <a name="i-was-going-to-tell-the-driver-index-a"></a>[I Was Going to Tell the Driver](i-was-going-to-tell-the-driver.md#i-was-going-to-tell-the-driver-index-b)
+
+A stop comes off the meal route. What becomes of the few minutes that belonged to two people at that door?
+
+### 8:25 AM · <a name="is-that-a-word-or-was-it-just-us-index-a"></a>[Is That a Word or Was It Just Us?](is-that-a-word-or-was-it-just-us.md#is-that-a-word-or-was-it-just-us-index-b)
+
+I’d like a place to ask about a lost expression without having to donate the last conversation in which I heard it.
+
+### 8:25 AM · <a name="keep-my-place-at-supper-im-fasting-index-a"></a>[Keep My Place at Supper. I’m Fasting.](keep-my-place-at-supper-im-fasting.md#keep-my-place-at-supper-im-fasting-index-b)
+
+A voluntary religious fast and a free dining room put an unusual price on the freedom to change one’s mind.
+
+### 8:25 AM · <a name="the-dead-keep-taking-my-side-index-a"></a>[The Dead Keep Taking My Side](the-dead-keep-taking-my-side.md#the-dead-keep-taking-my-side-index-b)
+
+What happens to an argument between two old friends when each can remember exactly what a third would have said?
+
+### 8:25 AM · <a name="half-of-what-the-bed-is-worth-index-a"></a>[Half of What the Bed Is Worth](half-of-what-the-bed-is-worth.md#half-of-what-the-bed-is-worth-index-b)
+
+Two people can divide their property equally and leave one of them sleeping on the floor.
+
+### 8:25 AM · <a name="could-we-borrow-your-whole-crew-index-a"></a>[Could We Borrow Your Whole Crew?](could-we-borrow-your-whole-crew.md#could-we-borrow-your-whole-crew-index-b)
+
+A free dining room can give each worker time to grieve and still keep the people who miss one another from being in the same room.
+
+### 8:25 AM · <a name="you-can-read-ahead-index-a"></a>[You Can Read Ahead](you-can-read-ahead.md#you-can-read-ahead-index-b)
+
+What a promise to save the next chapter for somebody costs when two people lose the evenings they had together.
+
+### 8:25 AM · <a name="which-of-us-did-you-mean-to-call-index-a"></a>[Which of Us Did You Mean to Call?](which-of-us-did-you-mean-to-call.md#which-of-us-did-you-mean-to-call-index-b)
+
+A volunteer is ready to give up the food deliveries. The number on the flyers also belongs to a friend.
+
 ### 4:25 AM · <a name="what-we-still-owe-on-the-meetinghouse-index-a"></a>[What We Still Owe on the Meetinghouse](what-we-still-owe-on-the-meetinghouse.md#what-we-still-owe-on-the-meetinghouse-index-b)
 
 A congregation has made its last mortgage payment. Somebody who moved away helped buy a room they may never get to use.
