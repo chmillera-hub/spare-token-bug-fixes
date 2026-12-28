@@ -6493,6 +6493,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Aloysius hasn't let anybody finish a sentence since the soup:** I'm only going to have it be quiet.
 - **She'd not believed a word of it for years and she'd got down on the lino anyhow:** I don't think you're there.
 
+## Round seventy-one and what nobody noticed:
+
+- **Round seventy-one and you've got to say what you're good at that nobody's ever noticed:** I'm good at going home before anybody has to ask me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
