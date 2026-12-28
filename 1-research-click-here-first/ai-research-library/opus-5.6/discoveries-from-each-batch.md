@@ -6771,6 +6771,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I read the meters and I know who's sitting in the dark:** He thought that I'd be pleased.
 - **Two boys had one pair of skates between them and it was the best winter of their lives:** He'd seen that there was a skate missing. He hadn't seen what was there.
 
+## short:
+
+- **He never wrote down how to light the furnace:** Not 30.
+- **I'm the only one left who knew Kip:** I find that I'm more careful crossing the road.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
