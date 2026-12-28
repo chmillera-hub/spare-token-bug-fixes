@@ -4572,6 +4572,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They wanted to know what to do about the footprints so they had four men carry him:** Not a mark.
 - **He'd sold what was behind the mill and it was his daughter:** Go and see if he can carry wood.
 
+## short:
+
+- **The Bible gives you the names of two midwives and it never says who the Pharaoh was:** I'd hardly got my coat off.
+- **They'd go two hundred miles in an open boat to give somebody a necklace that was no use:** I can't have it in the house another minute.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
