@@ -18,7 +18,7 @@ The plan had one hole in it and nobody pointed it out. Five thousand people were
 
 Jesus didn't argue with them about how much there was. What he did was to move the problem from *them* to *you.*
 
-I think that this is a stranger thing to do than multiplying bread. A minute before there'd been five thousand separate people who were each short of a supper. Now there was one supper that was short and it belonged to everybody who was standing there. Nothing in the baskets had changed.
+I think that this is a stranger thing to do than multiplying bread. A minute before there'd been five thousand separate people who were each short of a supper. There was one supper that was short and it belonged to everybody who was standing there. Nothing in the baskets had changed.
 
 So they had to go and find out what there was. As one of the four tells it that's when a boy turns up with five barley loaves and two fish. Barley was what poor people ate. I've always liked it that somebody had to *ask* before anybody knew that he had a lunch. As long as the plan was for each person to look after himself he'd have had no reason to say so. In fact he'd have had every reason to sit on it.
 

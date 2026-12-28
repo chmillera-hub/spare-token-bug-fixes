@@ -14,7 +14,7 @@
 
 ## They'd have gone home without it:
 
-*That's nearly the only nice thing that anybody ever says about Heraclitus. Now he was a crosspatch and he'd not talk to the town and he'd sooner play knucklebones with the kids he said. And he's got the one lovely line and it's about an oven.*
+*That's nearly the only nice thing that anybody ever says about Heraclitus. He was a crosspatch and he'd not talk to the town and he'd sooner play knucklebones with the kids he said. And he's got the one lovely line and it's about an oven.*
 
 *It's "as well." That's the bit and it's not that there's none in the temple. And it's that they've got a pan on.*
 

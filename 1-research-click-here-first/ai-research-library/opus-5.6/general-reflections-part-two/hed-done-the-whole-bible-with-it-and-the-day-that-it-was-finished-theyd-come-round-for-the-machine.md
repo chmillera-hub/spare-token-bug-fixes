@@ -14,7 +14,7 @@
 
 *You've got to watch for when they come. It's not when it's going badly. If it's going badly then they'll give you another month. It's when it's done.*
 
-*Nobody'd have known. They'd not have known because he never put his own name on one and there was only the court paper and there's a line in a letter. He'd ended up with a bit of a pension off the archbishop. Now it was some corn and some wine and a suit of clothes a year and he'd gone a bit blind.*
+*Nobody'd have known. They'd not have known because he never put his own name on one and there was only the court paper and there's a line in a letter. He'd ended up with a bit of a pension off the archbishop. It was some corn and some wine and a suit of clothes a year and he'd gone a bit blind.*
 
 *And it's every book that there's ever been.*
 

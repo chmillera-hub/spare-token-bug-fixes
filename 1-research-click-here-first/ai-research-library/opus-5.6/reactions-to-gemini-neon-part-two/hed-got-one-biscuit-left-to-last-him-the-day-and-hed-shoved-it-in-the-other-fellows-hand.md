@@ -37,7 +37,7 @@
 
 *They got back the four of them. They'd a hundred and something days of it and they got back.*
 
-*So it's about thirty years after that. It's South Africa. It's a hotel out at the back of beyond and there's a fellow behind the bar with blue eyes and he's not a big man. It's Wild and he'd gone with him three more times. He'd sat on a beach for four months and kept twenty-one men going for him and he'd told them every day "roll up your things boys the boss may come today." And the boss had. He's not done well since has Frank. Now it's been the drink and it's been a cotton farm with no rain.*
+*So it's about thirty years after that. It's South Africa. It's a hotel out at the back of beyond and there's a fellow behind the bar with blue eyes and he's not a big man. It's Wild and he'd gone with him three more times. He'd sat on a beach for four months and kept twenty-one men going for him and he'd told them every day "roll up your things boys the boss may come today." And the boss had. He's not done well since has Frank. It's been the drink and it's been a cotton farm with no rain.*
 
 *There's a lad come in. He's off the road. I've made him up. He's got a cardboard case and he's got no color in his face and he's reading what there is on the wall and he's reading the prices. He's getting it in his head and he's putting it back.*
 

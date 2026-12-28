@@ -18,7 +18,7 @@ What they owe isn't on the sheet and when he'd asked about it once then the girl
 
 He'd skipped it and done the other eighteen and by ten past two there wasn't anything left on there.
 
-His mother's seventy-nine and she hadn't said a word to him although he'd been over on Sunday! She'd made a roast. Now he was thinking about how they'd eaten at four o'clock with the lamp off and she'd said it was *restful* and she'd had her sweater on. He'd noticed that the freezer was unplugged and she said that it had been making a noise. That made about six things in a row and he's a man who works with electricity and he'd had seconds.
+His mother's seventy-nine and she hadn't said a word to him although he'd been over on Sunday! She'd made a roast. He was thinking about how they'd eaten at four o'clock with the lamp off and she'd said it was *restful* and she'd had her sweater on. He'd noticed that the freezer was unplugged and she said that it had been making a noise. That made about six things in a row and he's a man who works with electricity and he'd had seconds.
 
 People think that the poor are always asking. What you'd find out if you did his job with your eyes open is how well they hide it. She'd been embarrassed in front of *him.* She knew what he did for a living and thought that it'd get him in some kind of trouble.
 

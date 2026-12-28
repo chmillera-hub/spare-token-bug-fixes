@@ -20,7 +20,7 @@
 
 *There was one lady who'd run the whole thing and she was called Lady Denman and she'd got up and she'd gone. She'd resigned that same day.*
 
-*It took them till 2008 to get a badge because nobody'd thought. They were eighty-odd. Now there was a good few had to have it pinned on by their granddaughter.*
+*It took them till 2008 to get a badge because nobody'd thought. They were eighty-odd. There was a good few had to have it pinned on by their granddaughter.*
 
 *You'll remember when it was "essential." There was a lass on a till called Jazmin and she'd got a bit of plastic in front of her and they'd clap. It was on the sidewalk and it was pans and there was a banner. "HEROES WORK HERE." It was two dollars more an hour and it stopped on the Saturday. The banner was up till August. They'd lost their manager to it.*
 

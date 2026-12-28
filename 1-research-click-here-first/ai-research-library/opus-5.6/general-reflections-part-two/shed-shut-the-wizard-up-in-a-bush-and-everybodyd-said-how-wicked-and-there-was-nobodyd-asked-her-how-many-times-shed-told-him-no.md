@@ -37,7 +37,7 @@
 - **To the table:** *what did you see? No I know he won the war. What did you* see?
 - **If you'd said it nicely and you'd said it plain** and you'd gone home and it'd followed you on the boat and then it was you that they were all cross with then *I'd have walked around it with you. I've got nine of my own. Sit down and get your breath.* Call 988 because they'll believe it about the boat. There's nobody there who thinks that he's a dear old thing. You could just say "I should've done something different" and I'd like to hear what.
 
-*It's gone dark. Gawain's gone. Now he'd promised that he'd tell them. She's come back has Nimue and she'd left her shoes.*
+*It's gone dark. Gawain's gone. He'd promised that he'd tell them. She's come back has Nimue and she'd left her shoes.*
 
 *She's not a girl now. She'd gone on and looked after that king when there was nobody else would and she'd kept him from being killed the once or twice. They don't tell you that one and she's got a gray bit at the front.*
 

@@ -14,7 +14,7 @@ Somebody'd noticed that a joke isn't as funny by yourself and you can try it. Wa
 
 Laughing's not what you do when a thing's funny and it's what you do *at someone.* It's older than talking and apes have got it. It means something like *I'm all right and you're all right and did you see that?* It's a hand that's put out. I'd call it the smallest unit of company that there is.
 
-So these fellows had got a country where people used to sit on one another's porches. Now they were going indoors one at a time to look at a box. And they could tell that something was going wrong with the jokes. What was wrong was that *there wasn't anybody there.* They could've written it up in the newspaper as an emergency. What they did was to put the people in the box.
+So these fellows had got a country where people used to sit on one another's porches. They were going indoors one at a time to look at a box. And they could tell that something was going wrong with the jokes. What was wrong was that *there wasn't anybody there.* They could've written it up in the newspaper as an emergency. What they did was to put the people in the box.
 
 ## What it's like to be fooled by it:
 

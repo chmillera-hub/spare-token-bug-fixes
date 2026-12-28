@@ -59,7 +59,7 @@ The stove man had finished up and it was only the igniter. He'd wiped his hands 
 
 Nobody'd ever told her that and she'd gone over next to him to look.
 
-She'd had that picture up since October and she'd gone by it forty times a day and every time she'd looked at it around the word. Now she was tipping her head to one side and then to the other.
+She'd had that picture up since October and she'd gone by it forty times a day and every time she'd looked at it around the word. She was tipping her head to one side and then to the other.
 
 "She *does*" said her mother and it was right up there over the P.
 

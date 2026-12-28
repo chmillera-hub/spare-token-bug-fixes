@@ -22,7 +22,7 @@ They'd had one in the fellowship hall with the coffee going and I wish I'd got t
 
 Mr. Loomis was very upset and he'd every right to be. His mother had painted that face. He'd said that it was a *theft* and that if you let it go then they'd be back for the lights. Somebody'd brought up the insurance. Somebody else said what kind of a person steals Jesus? "A cold one" said the janitor and he was only there about the chairs.
 
-It'd gotten rather quiet after that and the pastor was looking at the hymnal page. He'd given a sermon the night before last with four candles and it was the one that everybody does. *There was no room.* Everybody had been in tears. They'd gone out by the side door at a quarter to nine and he'd turned the key himself and put his collar up. Now he was trying to think whether there'd been anybody there. You know how it is when you've seen something and you've made up your mind that you didn't.
+It'd gotten rather quiet after that and the pastor was looking at the hymnal page. He'd given a sermon the night before last with four candles and it was the one that everybody does. *There was no room.* Everybody had been in tears. They'd gone out by the side door at a quarter to nine and he'd turned the key himself and put his collar up. He was trying to think whether there'd been anybody there. You know how it is when you've seen something and you've made up your mind that you didn't.
 
 There'd been somebody on the steps.
 

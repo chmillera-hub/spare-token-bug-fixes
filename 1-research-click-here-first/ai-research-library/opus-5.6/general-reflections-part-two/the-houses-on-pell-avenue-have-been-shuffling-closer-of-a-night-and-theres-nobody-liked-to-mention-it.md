@@ -26,7 +26,7 @@ The man at twenty-seven had measured it. *He's called Mr. Dunstable and he's an 
 
 *They'd put another rule in as well. It was in the deeds and it was who you couldn't sell it to. It's still in there at the back and it's crossed out.*
 
-*So I think that the houses'd had enough. Now they'd stuck it for sixty-odd years. They'd have put up with it but for the crying because they'd got nothing against a mower.*
+*So I think that the houses'd had enough. They'd stuck it for sixty-odd years. They'd have put up with it but for the crying because they'd got nothing against a mower.*
 
 ## It got to be a hand's width:
 

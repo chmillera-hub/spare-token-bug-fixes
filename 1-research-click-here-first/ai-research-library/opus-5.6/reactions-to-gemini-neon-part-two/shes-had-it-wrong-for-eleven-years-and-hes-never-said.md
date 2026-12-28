@@ -24,7 +24,7 @@ I believe that a good many people are living in that. Think of a woman of fifty 
 
 On the second day it would've cost nothing. He'd have told her that he takes it black and she'd have laughed.
 
-By the second month it's a bit awkward and he'd have to say why he had been drinking it. In the second year it's a confession. Now it's been eleven of them and if he told her then she'd have to go back through twenty-six hundred mornings and take the shine off of every one. *She'd been wrong and he'd watched her do it.* It gets heavier the longer you carry it and the reason you're carrying it is that it's heavy.
+By the second month it's a bit awkward and he'd have to say why he had been drinking it. In the second year it's a confession. It's been eleven of them and if he told her then she'd have to go back through twenty-six hundred mornings and take the shine off of every one. *She'd been wrong and he'd watched her do it.* It gets heavier the longer you carry it and the reason you're carrying it is that it's heavy.
 
 So he's protecting her and he'd tell you that he is. I think if you'd got him alone then there's something else in the bottom of the cup and he's afraid of what's under it. As long as it's three sugars then there's a fellow she's glad to see. If he said who he was then he'd have to find out whether she'd be glad to see that one.
 

@@ -18,7 +18,7 @@ At ten in the morning he got dropped off with the sleeping bag under his arm.
 
 He could hear from the walk that there was a television and somebody's voice with an edge on it about a sponge and it was no worse than any other Saturday. He had stood there on the mat that he'd stood on about four thousand times and all at once he could *hear* it. The sad part's in there because if you've always lived by a train then you don't know that there's a train. They'd given him some quiet for one night and now he's going to hear it for as long as he lives there and that's nine more years.
 
-You could say that it'd have been kinder never to have shown him. I don't think so. The wrong idea that he'd been carrying around is the one that does people in and it's *it's me.* If every house was like that then it must be that he was a clumsy and noisy sort of boy whom people had to holler at. Now he'd spilled it at the Garcias' with the very same arm. *Whoops.* So it wasn't the soup and it wasn't him.
+You could say that it'd have been kinder never to have shown him. I don't think so. The wrong idea that he'd been carrying around is the one that does people in and it's *it's me.* If every house was like that then it must be that he was a clumsy and noisy sort of boy whom people had to holler at. He'd spilled it at the Garcias' with the very same arm. *Whoops.* So it wasn't the soup and it wasn't him.
 
 Now he'd got hold of a fact and it was that somebody could be tired and have bills and have soup on his shoes and not do that. Once you know that there's such a thing then they can't ever quite get it away from you. Ask grown people how they got out from under a house like that and a good many of them won't say a counselor. They'll tell you about somebody's kitchen.
 

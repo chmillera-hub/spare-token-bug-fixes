@@ -12,7 +12,7 @@ She's got to have one because that's how it's set up. *It's underneath. It's alw
 
 *And there's this list.*
 
-*It's in the back of the book. It began with a lad called Omari in the winter of whenever it was. And she'd smelled it and it was a front one! It was a good strong one and it was coming up off of a parking lot behind a gym. So she'd gone down and there wasn't a house. It was a Honda. There's a mom in the front with the seat back and there were three of them across the back under a sleeping bag and there was a lad in the middle. Now he'd got his head on a coat.*
+*It's in the back of the book. It began with a lad called Omari in the winter of whenever it was. And she'd smelled it and it was a front one! It was a good strong one and it was coming up off of a parking lot behind a gym. So she'd gone down and there wasn't a house. It was a Honda. There's a mom in the front with the seat back and there were three of them across the back under a sleeping bag and there was a lad in the middle. He'd got his head on a coat.*
 
 *She'd gone around that car four times. She couldn't find a pillow.*
 
@@ -34,7 +34,7 @@ She's got to have one because that's how it's set up. *It's underneath. It's alw
 
 *They'd both had a drink.*
 
-*And she'd got to wondering what a pillow was. You'd not think about it. You'd think that it was for your head. But she'd been in under a good many millions of them and she'd say that it's the only bit of a house that's just yours. It's that you can put a thing under it at night and it'll be there and there'll be somebody who came and that's all that she'd ever been. Now she'd been what you'd get for having a* place.
+*And she'd got to wondering what a pillow was. You'd not think about it. You'd think that it was for your head. But she'd been in under a good many millions of them and she'd say that it's the only bit of a house that's just yours. It's that you can put a thing under it at night and it'll be there and there'll be somebody who came and that's all that she'd ever been. She'd been what you'd get for having a* place.
 
 *She'd not liked that because it's not what she'd signed up for. She'd thought that she was for having a tooth.*
 

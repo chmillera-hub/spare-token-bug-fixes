@@ -20,7 +20,7 @@ But he couldn't tell which day it was going to be. Nobody can and it doesn't loo
 
 I've thought about why it's got to be *in his hand.*
 
-If you go up to somebody in that state with nothing then you've got to have a reason. "Are you all right?" She'd say that she's fine. Everybody does. Now she's been noticed and she'll move farther off and it's a perfectly good question and I'd never tell anyone not to ask it and he got to it in the end I expect. But you've got to be standing there first.
+If you go up to somebody in that state with nothing then you've got to have a reason. "Are you all right?" She'd say that she's fine. Everybody does. She's been noticed and she'll move farther off and it's a perfectly good question and I'd never tell anyone not to ask it and he got to it in the end I expect. But you've got to be standing there first.
 
 A cup of coffee's a reason. It's hot and he's holding it out and it'd be rude not to. "I got one too many. It's a cold one isn't it?" She's taken it before she's thought. Then she's got something in her hands that's warm and she's got to hold it with two of them so that it won't spill. She's got to stay put until it's cool enough to drink and he sits down since a person's got to sit someplace. Nobody's said a word yet about how she is and she's been given about eleven minutes and somebody's shoulder.
 

@@ -14,11 +14,11 @@
 
 *You can't take a bus. You've got to be on somebody's lips for that. You can't knock very loud because there's nothing to you. And it'd gone to where she lived and it was only four miles and she'd moved out on the Saturday. There was a man in there with a dog and he'd said "what's this?" and he'd put it back out on the step.*
 
-*So it'd asked. Now it'd asked at the shop and she'd gone to her sister's. It'd got to the sister's by the spring. And there was a wedding on and it'd stood at the back and it'd seen her. She'd got a yellow frock on and she was laughing at something and there was a bit where she'd stopped and she'd looked at the door. And it was as if she'd thought that there was somebody there. It'd got its hand up.*
+*So it'd asked. It'd asked at the shop and she'd gone to her sister's. It'd got to the sister's by the spring. And there was a wedding on and it'd stood at the back and it'd seen her. She'd got a yellow frock on and she was laughing at something and there was a bit where she'd stopped and she'd looked at the door. And it was as if she'd thought that there was somebody there. It'd got its hand up.*
 
 *And they'd had a photo took and she'd gone.*
 
-*It was like that.* It'd be a month behind or it'd be a street out. *She'd had a baby and it'd got there when the cot was being took down. And she'd had a bad year in 1991 and it'd known that because you could feel it for about nine miles and it'd ran. It'd ran the whole way and she'd told somebody "it's what I'm like. Now it's been said to me before." And it was on the wrong side of a hospital door with its nose up against it.*
+*It was like that.* It'd be a month behind or it'd be a street out. *She'd had a baby and it'd got there when the cot was being took down. And she'd had a bad year in 1991 and it'd known that because you could feel it for about nine miles and it'd ran. It'd ran the whole way and she'd told somebody "it's what I'm like. It's been said to me before." And it was on the wrong side of a hospital door with its nose up against it.*
 
 *"It wasn't so!" it was shouting. "He never thought so! He was only frit!"*
 

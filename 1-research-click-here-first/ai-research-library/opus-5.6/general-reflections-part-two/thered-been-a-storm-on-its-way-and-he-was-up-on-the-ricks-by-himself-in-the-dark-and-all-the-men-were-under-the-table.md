@@ -41,7 +41,7 @@
 
 *He's nearly done. It's five in the morning. And it's fetching down and he's as wet as a fish. There's just the one bit left to do and he's lying across it with his arms out because the wind's got under.*
 
-*It comes to him that he'd been up a rick before. It was eight months back and there was one alight and he'd put it out and it was how he'd got the job. Now it was for the same woman. "And for a futile love of the same woman" Hardy says.*
+*It comes to him that he'd been up a rick before. It was eight months back and there was one alight and he'd put it out and it was how he'd got the job. It was for the same woman. "And for a futile love of the same woman" Hardy says.*
 
 *There's one of them's woke up. He's a lad called Cain and he's sixteen and he was called that because his mom'd got it muddled which one was which. He's come out of the barn holding on to the wall and he's as green as the sky was.*
 

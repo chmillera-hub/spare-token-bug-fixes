@@ -24,7 +24,7 @@ It was a woman in 2C and all that she'd wanted was to borrow a bucket.
 
 Her ceiling had let go at last and she went across the hall in her robe and the man there said "is it the bathroom?" She said "how did you know?" He didn't say anything. He took her in and turned on the light and there it was over his tub and it was more like Florida. They both started to laugh and couldn't stop and then she was crying.
 
-What went through her wasn't exactly anger or it wasn't at first. She's told people that it was like when you've been lost for hours in the woods and you hear a dog. *It isn't me.* For four years she'd believed that she'd got a bad apartment since she was the sort of person who gets a bad apartment. Now there were two and it couldn't be about her.
+What went through her wasn't exactly anger or it wasn't at first. She's told people that it was like when you've been lost for hours in the woods and you hear a dog. *It isn't me.* For four years she'd believed that she'd got a bad apartment since she was the sort of person who gets a bad apartment. There were two and it couldn't be about her.
 
 They tried the next door. By midnight there were nine people in the hall in their slippers and somebody'd brought out a pot of rice.
 

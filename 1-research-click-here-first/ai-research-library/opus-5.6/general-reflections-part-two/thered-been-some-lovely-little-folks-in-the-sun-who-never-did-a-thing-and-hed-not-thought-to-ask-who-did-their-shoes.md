@@ -14,7 +14,7 @@
 
 *And they come up of a night when there's no moon. The Eloi all sleep in a heap. They'll not talk about it. It's that they've been* kept. *It's like you'd keep a field of something.*
 
-*He's a clever man and it's took him a week and he's worked it out. And it was him! It was his lot and it was London. They'd had the nice ones up on top and they'd put the rest in the basement. There was the kitchen and there was the underground and there was the pit. And they'd left them down there. Now they'd left them for that long that they'd forgot there was anybody down there.*
+*He's a clever man and it's took him a week and he's worked it out. And it was him! It was his lot and it was London. They'd had the nice ones up on top and they'd put the rest in the basement. There was the kitchen and there was the underground and there was the pit. And they'd left them down there. They'd left them for that long that they'd forgot there was anybody down there.*
 
 *Folks say that it's a monster story. I'd say that it's a story about a* bell. *There's a bell on a wall in those houses. You'd pull on it and it'd come. It'd be hot and it'd have a cloth over it. And you'd never once think about the stairs.*
 
@@ -37,7 +37,7 @@
 - **To the yacht:** *can you hear that? No you wouldn't. It's got a very quiet engine.*
 - **If it's you that's down there** and it's going "thud thud" and they're all up there with flowers on and you'd thought that there was nobody'd ever so much as lifted up the lid then *hello. Hello down there. I've got a lamp and I've turned it down so as it'll not hurt your eyes. What are you called?* Call 988 because they're up at that time and they'd like to know. You can do it on your break and you can do it with a text. I hope that there's a door tonight at the top of some stairs and somebody's stuck their foot in it.
 
-*There's a little one in the book. She's an Eloi and she's called Weena. And she'd got into bother once and there were all of them stood there and there was nobody'd got a hand out. They'd forgot how because there was never any call for it. And he'd gone and got her. She'd gave him some flowers for it. Now she'd put them in his pocket because she'd never seen a pocket and she'd thought that that was what it was for.*
+*There's a little one in the book. She's an Eloi and she's called Weena. And she'd got into bother once and there were all of them stood there and there was nobody'd got a hand out. They'd forgot how because there was never any call for it. And he'd gone and got her. She'd gave him some flowers for it. She'd put them in his pocket because she'd never seen a pocket and she'd thought that that was what it was for.*
 
 *She's frightened of the wells because they all are. She goes around them. But I'd have liked her to.*
 
@@ -59,7 +59,7 @@
 
 *There's a bit of a scrabbling. It's a long way down. And it's coming up a rung at a time and it's stopping and it's coming up and there's a hand. It's as white as a mushroom. It's got hold of the last rung just where the sun stops and it's not going to go any further than that.*
 
-*It's got a sandal in it. Now it's been done and it's got a new strap on.*
+*It's got a sandal in it. It's been done and it's got a new strap on.*
 
 *She's looking at it. She's looking at the hand. It's got a thimble on.*
 

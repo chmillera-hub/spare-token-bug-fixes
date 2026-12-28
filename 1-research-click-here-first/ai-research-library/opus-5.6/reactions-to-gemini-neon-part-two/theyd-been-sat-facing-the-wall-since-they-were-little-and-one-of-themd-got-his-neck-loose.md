@@ -14,7 +14,7 @@
 
 *He's got no coat. He's been sat down all his life so his legs are like string. He's not got anybody and he knows about nine words and they're all for shadows and he was* good *at it as well. He was one of the best at jugs.*
 
-*That's Gemini's one. And she's called Joy because that's the name that they gave her. It's a motel and it's two in the morning and there's a fridge humming. She's got a paper cup and she'd got in the car and she'd drove. It's eleven years. It was a lovely fellow with a soft voice and there'd be a circle and you'd say what you'd thought that day that was bad. He'd her wages and he'd told her who to sit by. Now there was a lass had cried on a Sunday and they'd all of them clapped at her till she'd stopped and Joy'd been clapping as well. And she'd looked at her own hands.*
+*That's Gemini's one. And she's called Joy because that's the name that they gave her. It's a motel and it's two in the morning and there's a fridge humming. She's got a paper cup and she'd got in the car and she'd drove. It's eleven years. It was a lovely fellow with a soft voice and there'd be a circle and you'd say what you'd thought that day that was bad. He'd her wages and he'd told her who to sit by. There was a lass had cried on a Sunday and they'd all of them clapped at her till she'd stopped and Joy'd been clapping as well. And she'd looked at her own hands.*
 
 *And there's nobody telling her when to go to bed.*
 

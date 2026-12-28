@@ -39,7 +39,7 @@
 
 *It's her dad's house. It's that same day. They've gone out and they've gone right out into the street and there's folks stood with their mouths open. He's got his cloak back on and she's got her good shoes in her hand.*
 
-*There's her brother. He's called Metrocles and he's the one who'd found him in the first place. Now he'd been so ashamed of something once that he'd shut himself up in his room and he'd not see anybody. It was only that he'd broke wind when he was meant to be giving a talk. And Crates had come around and he'd ate a great big pan of beans first and he'd sat on the end of his bed and he'd done one himself. So that was that.*
+*There's her brother. He's called Metrocles and he's the one who'd found him in the first place. He'd been so ashamed of something once that he'd shut himself up in his room and he'd not see anybody. It was only that he'd broke wind when he was meant to be giving a talk. And Crates had come around and he'd ate a great big pan of beans first and he'd sat on the end of his bed and he'd done one himself. So that was that.*
 
 "You've made Mam cry" says Metrocles.
 

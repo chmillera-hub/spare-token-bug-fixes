@@ -22,7 +22,7 @@
 
 *Somebody'd thought ahead there as well. I'd like you to know that. It does work.*
 
-*And you'd not get that now because there's them with the quarter. They've got a thing that's called a "quarter" and it's three months and they can't see over the edge of it. He'd have had those oaks down by the March and he'd have had a bonus. Now he'd have been gone to another college by the time that the roof came in.*
+*And you'd not get that now because there's them with the quarter. They've got a thing that's called a "quarter" and it's three months and they can't see over the edge of it. He'd have had those oaks down by the March and he'd have had a bonus. He'd have been gone to another college by the time that the roof came in.*
 
 - **Put it in on the hot side first.** It's that side that hasn't got any because of him so you'd get the map out and you'd do it by the red pencil. That's where they're owed. *It's not a present. It's ninety years late.*
 - **Water it.** It'll go in a week else because it's got no roots yet. That's what they forget. There's a lovely picture took with a mayor and a spade and it's a dead stick by August. *You want one lad and a van and it's three summers. It's to be a wage.*

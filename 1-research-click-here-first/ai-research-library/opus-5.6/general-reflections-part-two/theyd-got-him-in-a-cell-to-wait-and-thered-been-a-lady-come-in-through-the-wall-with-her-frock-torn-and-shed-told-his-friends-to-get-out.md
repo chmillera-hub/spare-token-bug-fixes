@@ -41,7 +41,7 @@
 - **To the king:** *there's a lady to see you. She's walked in. She's got a bit tore off her frock and she'd like it back.*
 - **If you did right and look where you are** and there's only those come around who'd like to help you be sorry then *shove up. I'm not going to say that it's a wheel. I've got a corner of something and it's clean. Come here. Hold still.* Call 988 because they can come in through a wall. They'll do it at any time that there is. They'll ask you who that is that's talking then.
 
-*There's a lad does the slops. He's called Marco and he's fifteen and he's not to talk to him. Now he's been in and out of there every morning since the fall. And there's always somebody he could swear. You'd hear the two of them. You'd hear a lady. And you'd open the door and it's only him.*
+*There's a lad does the slops. He's called Marco and he's fifteen and he's not to talk to him. He's been in and out of there every morning since the fall. And there's always somebody he could swear. You'd hear the two of them. You'd hear a lady. And you'd open the door and it's only him.*
 
 *He's got the bucket. He's stood there.*
 
