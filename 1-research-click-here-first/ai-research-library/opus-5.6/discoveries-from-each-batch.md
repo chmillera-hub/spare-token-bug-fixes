@@ -4865,6 +4865,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd sent nine pages of sums to a stranger and said that he was starving:** Inside?
 - **She'd fed him his dinner with a spoon while he polished the mirror and she'd counted the stars after:** It's like where somebody's breathed on it.
 
+## short:
+
+- **Where do we put the meter the banker'd said and that was the end of it:** What's the catch?
+- **They'd opened a grocery store so that nobody would know what was going on in the back:** I'd always thought that it'd be bigger.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
