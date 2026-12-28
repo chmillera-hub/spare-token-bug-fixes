@@ -5571,6 +5571,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd shut herself in a cave and it was the laughing that had fetched her out:** It's gone through the tub.
 - **She'd looked at how many of them there were and her head had come apart:** How many are there of them?
 
+## short:
+
+- **He'd told the bishop what the lady said and the bishop had told him to come back another day:** Did you sleep all right?
+- **They'd made some people out of wood and it was the saucepans that had complained:** Is that sap?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
