@@ -6139,6 +6139,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Census form for anybody who's ever been counted and not been asked:** How far d'you think that is? On a bus?
 - **The minute's silence that wouldn't finish:** Honk.
 
+## short:
+
+- **Being of sound mind and having no money to speak of she'd like it to go as follows:** She'd like for you to stop.
+- **God's put in for a job on nights and the lad who does the interviews isn't sure about the gap:** That one's not plugged in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
