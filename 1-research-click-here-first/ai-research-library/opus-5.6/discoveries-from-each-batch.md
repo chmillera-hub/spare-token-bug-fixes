@@ -6820,6 +6820,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The judge said not to talk about it with anybody and Winifred said that wouldn\'t be a problem:** It was the first time that there'd been a reason.
 - **Roscoe can\'t take a compliment and the whole street\'s been trying since May:** I didn't say it to the paint.
 
+## short:
+
+- **My kid asked me at a red light why I don\'t have any friends:** Does he know that you still like him?
+- **I\'m the one who goes in and tells the family:** It wasn't weather.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
