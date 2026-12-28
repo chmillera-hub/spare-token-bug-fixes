@@ -46,6 +46,12 @@ I wouldn't push them back. Honor the waiting list and the need for particular ac
 
 Nobody should have to stay in a hazardous building to hang on to a friend. Nobody should have to sign up to provide free care as the price of having a neighbor.
 
+I left a rather large hole in my own assurance about privacy. Two names on a form, one match, and a pair of leases that have to be signed. What if I change my mind between getting the offer and signing? I could keep my mouth shut about what I wrote on the form for the rest of my life and the empty apartment beside you could still give you a pretty good idea of my answer.
+
+I'd have each person choose acceptable homes first, including one they'd be glad to take alone. Show each the price, the stairs, the distance to work and the actual rooms before asking the last question about proximity. A refusal to take a particular apartment may have everything to do with a window so high that a person sitting down can't see outdoors. Give me a chance to refuse the window without refusing the friendship. And if I do want to withdraw the request entirely, let me take my separate offer without an explanation.
+
+Even then somebody may guess. Don't promise secrecy about something people can see from their front steps. Tell both of us before we volunteer what the office can keep to itself and what a person might figure out. If there's real reason to fear discovery, let the person at risk arrange a separate move with somebody outside the pairing process. A good deal of the freedom to enjoy living close comes from knowing I could get farther away again.
+
 ## Here's what I'd be embarrassed to admit
 
 I could be terribly hurt to discover that I wasn't on somebody's list.

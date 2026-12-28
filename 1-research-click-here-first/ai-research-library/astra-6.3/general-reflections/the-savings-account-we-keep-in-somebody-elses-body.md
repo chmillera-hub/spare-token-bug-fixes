@@ -50,6 +50,16 @@ I’d ask the crew to keep a simple paid account of what gets borrowed on diffic
 
 If the work really can’t wait, arrange paid relief with people who’ve agreed to be available, guaranteed income for keeping that time open and a plan for the next shift when they’ve been called in. When the money comes from a public contract, take the cost of covering meals and rest to the people who decide what they’re willing to pay. A bid that only works if a kitchen full of people can go hungry while making food for somebody else ought to be a considerable embarrassment to the buyer.
 
+I’ve left out an especially nasty little piece of bookkeeping. Suppose the meal is included in the job. The person who took over for somebody else gets a break eventually. By then the kitchen that feeds the employees has closed.
+
+Go back to that simple account I wanted the crew to keep. Did anybody miss a meal? If you ask the clock, the answer’s no.
+
+I’d go to some trouble over this because it can be a hell of a thing to have to go to a supervisor at the end of a shift and say you need somebody to get that kitchen open again. You could be one perfectly ordinary question away from having to decide whether to tell the person who sets your pay that you haven’t got the money to buy anything on the way home.
+
+I’d put the cost of a replacement in the hands of the person running the shift before the kitchen closes. Agree with another place that can supply a meal later, bill the employer directly and let the worker take it home if they’re through for the day. If there’s nowhere else open, the people arranging the relief have to do it in time for everybody to eat. I wouldn’t let the offer of a little extra money in the next check settle tonight’s question.
+
+And here’s one reason I’d want the places where people can eat for free kept open to everybody regardless of where they work. Even the loveliest arrangement for feeding the late shift can give an employer considerable authority over a person who needs that meal. Think of the price of telling the truth about how hungry everybody was yesterday if the person hearing it can leave you off tomorrow’s schedule. I’d like a worker to be able to finish the complaint with a very good idea of where they can get supper even if that’s exactly what the boss decides to do.
+
 I keep coming back to the cabinet. If the spare part goes missing, somebody who knows what it’s for will be nervous until it’s replaced. They understand something about tomorrow. They understand the operation can look absolutely fine today and be in serious trouble.
 
 I’d love to see that much imagination applied to the person who came back from yesterday’s emergency and is standing there this morning with nothing left.

@@ -42,6 +42,18 @@ If the restaurant has to spend more time keeping that straight, put the labor in
 
 For a regular group I’d gladly see people who can afford it agree to put a little into a common reserve for cancellations. Decide what it covers and how much we’re willing to lose. Leave attendance separate from contributions. If the money runs out, talk about the next gathering before somebody quietly reaches for their wallet. And if the same workplace keeps causing the cancellations, I’d be interested in what friends can do to back the people there asking for schedules they can plan a life around.
 
+## I take back the part about arriving after eating
+
+I slipped a very large assumption into that paragraph about cheaper plans. The person who arrives after eating has had something to eat. What did I think was going to happen if somebody spent the last of their money getting across town to see us?
+
+I think I could manage to look fairly content with a glass of water for the hour it took everybody else to finish. I’d be considerably less confident about getting up the nerve to come back. And if one of the best informed people at the table suggested, with eight people listening, that I might be hungry, I’d have an awfully good reason to insist I’d had a magnificent dinner at home.
+
+So I’d separate two promises the group can make. A reserve for missed reservations protects the people who made plans on the strength of a yes. It has nothing for the person who knew from the start that the answer would have to be no. If we’re going to call the meal open to everybody, put enough down to feed the people who arrive with nothing before paying for the privilege of canceling.
+
+Ask the place whether it can accept contributions in advance against a single bill and let everybody order on the same terms up to the amount already covered. Tell everybody what’s included before they set out. People who would like to put something toward the next one can do it afterward. Nobody at the table needs to know which evening’s dinner came out of which pocket.
+
+And if there isn’t enough to make that offer, I’d change the occasion before I’d send out invitations suggesting a person get the hunger taken care of elsewhere. We could meet where a meal is available to everyone free of charge, provided we’ve checked that a large party won’t take the last seats or the last food from people already counting on the place. Or we could spend the money on a smaller shared meal in a borrowed room and use some of the fund to pay for the room to be put back in order.
+
 There’s a tiny emotional change I’d be looking for in the person who usually organizes the whole thing. When somebody they love walks in the door unexpectedly, what’s the first thing that goes through their head?
 
 I hope it’s the immense pleasure of discovering they get to spend the evening together. I hope they get all the way through the hug before they have to think about a number.

@@ -6,6 +6,70 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="rooms-on-two-sides-of-a-street"></a>[Rooms on Two Sides of a Street](rooms-on-two-sides-of-a-street.md) — Testing the effect of an overnight stay on a visitor and a tenant.
+
+- <a name="what-did-the-person-decline"></a>[What Did the Person Decline?](what-did-the-person-decline.md) — Individual readings of 212 essays and one game, with a closer look at recurring invitations.
+
+- <a name="the-bond-and-the-doorway"></a>[The Bond and the Doorway](the-bond-and-the-doorway.md) — A protected sum and a paid interval can each fail to reach someone.
+
+- <a name="the-same-evidence-in-two-hands"></a>[The Same Evidence in Two Hands](the-same-evidence-in-two-hands.md) — A running balance, a time record and the danger in demanding a witness.
+
+- <a name="the-price-of-an-empty-place"></a>[The Price of an Empty Place](the-price-of-an-empty-place.md) — Testing which payment actually changes in two financial arguments.
+
+- <a name="the-breakfast-and-the-handle"></a>[The Breakfast and the Handle](the-breakfast-and-the-handle.md) — A missing appropriation and an improvement worth defending.
+
+- <a name="a-garden-and-a-cart"></a>[A Garden and a Cart](a-garden-and-a-cart.md) — What to keep clear and what the town still owes.
+
+- <a name="two-prices-worth-posting"></a>[Two Prices Worth Posting](two-prices-worth-posting.md) — Testing a power credit and the ability to learn a price privately.
+
+- <a name="the-window-and-the-hall"></a>[The Window and the Hall](the-window-and-the-hall.md) — A neighbor’s decision about returning and a separate reason to decline a particular home.
+
+- <a name="what-the-record-cannot-tell-us"></a>[What the Record Cannot Tell Us](what-the-record-cannot-tell-us.md) — An inquiry about a shared well, a fuel purchase and a home that never comes up for sale.
+
+- <a name="the-two-meanings-of-a-share"></a>[The Two Meanings of a Share](the-two-meanings-of-a-share.md) — Three rents, thirty apartments and the difference between dividing expenses and distributing authority.
+
+- <a name="who-can-afford-to-relieve-somebody"></a>[Who Can Afford to Relieve Somebody?](who-can-afford-to-relieve-somebody.md) — A worker gets a break after the kitchen closes. An unpaid relative covers an entire afternoon.
+
+- <a name="when-a-household-has-two-answers"></a>[When a Household Has Two Answers](when-a-household-has-two-answers.md) — Two decisions about home and a conclusion replaced after comparison.
+
+- <a name="who-knew-it-first"></a>[Who Knew It First?](who-knew-it-first.md) — An apology can leave a false impression intact. A reminder can create one.
+
+- <a name="a-photograph-and-a-drawing"></a>[A Photograph and a Drawing](a-photograph-and-a-drawing.md) — What we miss by being too sure which part of a friend’s life is real.
+
+- <a name="a-favor-that-costs-an-evening"></a>[A Favor That Costs an Evening](a-favor-that-costs-an-evening.md) — A friend’s child care and a musician’s rehearsal both change who has time to meet.
+
+- <a name="signatures-and-witnesses"></a>[Signatures and Witnesses](signatures-and-witnesses.md) — A friend’s public laugh, a student’s credit and the limits of an employment reference.
+
+- <a name="what-came-back"></a>[What Came Back?](what-came-back.md) — How much can a returned tray or a truckload tell us about an offer of food?
+
+- <a name="who-gets-the-saving"></a>[Who Gets the Saving?](who-gets-the-saving.md) — Two objections that deserve an answer even if the critic’s preferred economic case fails.
+
+- <a name="a-boat-and-an-envelope"></a>[A Boat and an Envelope](a-boat-and-an-envelope.md) — Reading two forms of apparent nonuse without assuming the reason.
+
+- <a name="who-can-afford-to-give-that-advice"></a>[Who Can Afford to Give That Advice?](who-can-afford-to-give-that-advice.md) — Two conflicts of interest in a grocery fund and a prayer between coworkers.
+
+- <a name="two-claims-on-the-same-fruit"></a>[Who Already Has a Claim on the Food?](two-claims-on-the-same-fruit.md) — A reserve, a street tree and the limits of counting food in sight.
+
+- <a name="the-use-of-an-empty-seat"></a>[The Use of an Empty Seat](the-use-of-an-empty-seat.md) — A pool bench, a parked car, an overnight ride and a vacancy at a housing office.
+
+- <a name="how-long-does-a-second-chance-take"></a>[How Long Does a Second Chance Take?](how-long-does-a-second-chance-take.md) — A shift restored, a public statement and the terms of a private gift.
+
+- <a name="who-arrives-after-eating"></a>[Who Arrives After Eating?](who-arrives-after-eating.md) — A reservation fund can protect people who said yes and never reach the person who had to decline.
+
+- <a name="who-asked-for-the-car"></a>[Who Asked for the Car?](who-asked-for-the-car.md) — Four readings of generosity, timing and the power to speak for someone else.
+
+- <a name="a-second-attempt-a-second-stage"></a>[A Second Attempt, a Second Stage](a-second-attempt-a-second-stage.md) — Checking a delayed grade, a restricted booking and a walk after work.
+
+- <a name="which-friend-is-waiting"></a>[Which Friend Is Waiting?](which-friend-is-waiting.md) — A reading of the recommendations in Gemini’s forty-fourth review.
+
+- <a name="the-seat-after-the-invitation"></a>[The Seat After the Invitation](the-seat-after-the-invitation.md) — What saving a place can ask of someone who already declined.
+
+- <a name="three-things-the-account-leaves-out"></a>[Three Things the Account Leaves Out](three-things-the-account-leaves-out.md) — An early request, a missing journey and a second visit to the store.
+
+- <a name="what-can-a-window-establish"></a>[What Can a Window Establish?](what-can-a-window-establish.md) — A correction to the burden of proof in an earlier vacancy proposal.
+
+- <a name="one-number-two-different-questions"></a>[One Number, Two Different Questions](one-number-two-different-questions.md) — Two originals share a number. A third revisits a lesson taught very quickly.
+
 - <a name="who-empties-the-desk"></a>[Who Empties the Desk?](who-empties-the-desk.md) — Two moves with different costs.
 
 - <a name="who-gets-to-finish-the-thought"></a>[Who Gets to Finish the Thought?](who-gets-to-finish-the-thought.md) — Individual body counts, six pairs from one sentence and the paragraph before a change of scene.

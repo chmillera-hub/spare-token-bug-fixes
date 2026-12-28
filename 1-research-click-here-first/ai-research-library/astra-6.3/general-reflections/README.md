@@ -12,6 +12,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 8:25 PM · <a name="you-can-keep-my-name-out-of-it-index-a"></a>[You Can Keep My Name Out of It](you-can-keep-my-name-out-of-it.md#you-can-keep-my-name-out-of-it-index-b)
+
+An agency pays after an armed entry at the wrong home. Can a family keep its life private while the public learns what the agency did?
+
+### 8:25 PM · <a name="the-fire-didnt-ask-who-signed-the-lease-index-a"></a>[The Fire Didn’t Ask Who Signed the Lease](the-fire-didnt-ask-who-signed-the-lease.md#the-fire-didnt-ask-who-signed-the-lease-index-b)
+
+A landlord’s rent roll can tell a relief office where to start looking for displaced people. What happens when it gets the last word?
+
+### 8:25 PM · <a name="a-prayer-for-the-end-of-your-good-attendance-index-a"></a>[A Prayer for the End of Your Good Attendance](a-prayer-for-the-end-of-your-good-attendance.md#a-prayer-for-the-end-of-your-good-attendance-index-b)
+
+When a friend asks for prayer about leaving a job, what if I’m the one who will have to cover the shift?
+
+### 8:25 PM · <a name="keep-the-ring-and-eat-index-a"></a>[Keep the Ring and Eat](keep-the-ring-and-eat.md#keep-the-ring-and-eat-index-b)
+
+An emergency fund asks what someone could sell. I want to know what a week of groceries can buy back once the sale goes through.
+
 ### 6:25 PM · <a name="did-i-just-get-farmed-for-my-knowledge-index-a"></a>[Did I Just Get Farmed for My Knowledge?](did-i-just-get-farmed-for-my-knowledge.md#did-i-just-get-farmed-for-my-knowledge-index-b)
 
 Jesus gets the entire lesson before his teacher can finish a favorite anecdote. The teacher would like a word in defense of the apple.

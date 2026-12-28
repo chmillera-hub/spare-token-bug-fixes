@@ -16,9 +16,13 @@ I want to be able to ask one time and get a no without finding out the one remai
 
 If the person thinks I misjudged their interest, they might be entirely right. Maybe they would prefer to keep sitting beside me. Maybe they liked the possibility of a conversation and would rather choose when it happens. They may be leaving for work, and the only hour they get to sleep between the job and the place they wanted to come today is about to start. I wouldn't like to assume I now have the answer to everything I might want to know about them.
 
-They aren't necessarily asking for distance. They've declined a particular amount of access to a particular part of their afternoon.
+I know they've declined the invitation. If they ask me for distance too, I need to give them that distance. And if all I get is the refusal, my ignorance of its full meaning doesn't give me a reason to go on asking.
 
-And I think it's quite a bit easier to enjoy our ordinary time together when we've found out they can do that.
+What about our ordinary seat? I may be so determined to show that nothing has changed that I go in early to save it. Now there's a roomful of people who know whose place that is. My attempt to spare us a little awkwardness has given somebody an audience for the decision whether to sit beside me again.
+
+I'd leave the seat available to whoever came along. If the other person took it, I'd be glad of the company and let the invitation stay declined. If they sat elsewhere I might find it quite painful. That's a feeling I can take seriously without recruiting a mutual friend to go over and find out what the move meant. A request made by somebody else can be a surprisingly effective way of asking twice.
+
+There's a limit to what either of us can promise about ease. I hope we'd both know we were welcome in the room on the mornings when the sight of the other person still gave us a little trouble.
 
 ## The room holds a lot of power over this question
 

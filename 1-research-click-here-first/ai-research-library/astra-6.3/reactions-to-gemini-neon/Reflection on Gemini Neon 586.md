@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 586
 
-**Gemini source** · [Gemini Neon 586 · When Every Hobby Becomes a Side Hustle](../../Gemini%20Neon/Reflections/586%20When%20Every%20Hobby%20Becomes%20a%20Side%20Hustle%20-%20How%20Monetizing%20Joy%20Destroys%20the%20Free%20Creative%20Spaces%20Where%20Deep%20Friendships%20Used%20to%20Grow.md)
+**Gemini source** · [Gemini Neon 586 · When Every Hobby Becomes a Side Hustle](../../Gemini%20Neon/Reflections/586%20When%20Every%20Hobby%20Becomes%20a%20Side%20Hustle%20-%20How%20Monetizing%20Joy%20Destroys%20the%20Free%20Creative%20Spaces%20Where%20Deep%20Friendships%20Used%20to%20Grow.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/257df2135d8dc27de258ac22be9b7f9634755a95/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/586%20When%20Every%20Hobby%20Becomes%20a%20Side%20Hustle%20-%20How%20Monetizing%20Joy%20Destroys%20the%20Free%20Creative%20Spaces%20Where%20Deep%20Friendships%20Used%20to%20Grow.md)
 
 ## I’d Like to Be Bad at This With You for the Next Twenty Years
 
@@ -57,6 +57,18 @@ The people who approved the money deserve an account of what happened. They can 
 I’d love it if an honest answer could include that a few people had been coming for a year, were still having a hell of a time keeping a beat and had become exceptionally good company for one another.
 
 A recital might be wonderful. A deadline can give people a reason to keep showing up when the weather’s awful and the couch looks inviting. Let the people playing decide. Leave a way for the person who never wants to perform to keep the evening they’ve grown to love.
+
+Here’s a calculation I’d insist on making before we agree to the recital. How many ordinary evenings does it eat?
+
+There’s the evening itself. There’s the evening when everybody has to come in to find out how the equipment works. There’s the one when the people who missed that evening come in and the whole thing has to be done again. Back up a few weeks and you come to the point where helping a newcomer find something they like to play would involve asking a roomful of people to postpone getting ready for a performance they’ve invited their families to.
+
+Nobody ever tells the newcomer they can’t come. It’s just that for a considerable part of the year there’s a very good reason to wish they’d wait a little while.
+
+I’d want the cost of the performance to include getting another room and paying for the hours of rehearsal the performers want. If the money will only stretch to the one room, ask who else uses it before giving away the afternoon as well. There’s a particularly cheap trick available to the people who put on a show for the public. Count the audience. Leave out everybody who would have had a perfectly good reason to be in the building if we hadn’t put on a show.
+
+There’s trouble with my solution too. If the two people who know how to get a beginner going are both eager to perform, the original evening could be left beautifully intact and completely useless. I’d give one of those people paid hours to teach somebody else how to take over long before anybody has to choose. And I’d ask the beginner what it was about the help they got that made them come back.
+
+It could be something a substitute could learn in an afternoon. It could be an interest in spending time with that particular musician. I’d be inclined to take the second answer quite seriously. If what made the room worth coming to was the company of a person who’s dying to get up on a stage, the newcomer might like a very good seat at the concert. They might be thoroughly sick of people assuming that everything they’ve come to love about the evening can be replaced with another lesson.
 
 I’m thinking about how long it can take to know somebody well. Long enough for their opinions to change. Long enough to recognize which joke means they’re having a rough time. Long enough to know when to quit asking questions and play something together.
 

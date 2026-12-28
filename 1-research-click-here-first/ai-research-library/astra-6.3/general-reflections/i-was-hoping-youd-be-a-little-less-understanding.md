@@ -52,6 +52,16 @@ I don’t get to demand you keep Thursday open forever as a demonstration of you
 
 I can come to you. I can pay for the things I asked you to arrange. I can quit promising what I don’t control. I can make a specific effort to be the one who finds the next time and have something better to offer than the hope of a quiet night at work. I can be honest with you if there’s nothing I can see changing for a long while and let you decide what you want to do with that.
 
+I want to go back to the money for a minute. Suppose you’ve already paid somebody to look after a child. You quite reasonably intend to pay them for the whole evening even if you send them home. They turned down other work to be available to you. Now I’ve offered to cover it.
+
+How do you suppose I’m going to come up with the money?
+
+I have a perfectly dreadful answer available to me. The next time I’m asked to stay late I could use the hours. I could spend the very next evening we’d managed to get together working off the cost of missing the last one. If the extra pay comes to less than it cost you to be free, we could have a pretty lively little business going here in which three people work longer and longer hours to arrange a conversation that keeps receding into the distance.
+
+I think the company that decided at the last minute to buy my evening should have to buy the part of it that was already sold. I’d have it pay a substantial fixed amount for changing an agreed departure on short notice, over and above the money for the time worked. Give it to everybody who stays. Keep the right to go home. I wouldn’t send you to the payroll office with a receipt and a birth certificate to demonstrate that my friend had a sufficiently expensive life. I wouldn’t give up the claim if you’d been free to see me for nothing.
+
+It’s quite possible that even with the extra money you’d prefer to keep the sitter and go out with somebody else. I hope I could manage to wish you a good evening. It might do me some good to sit with the discovery that the company could pay for everything we’d arranged and still be in no position to obtain another chance for me to be the person you wanted to see.
+
 And I can let you know what I was hoping would happen when we got together.
 
 There’s something almost physically comforting to me in the thought of two people on the phone for a few minutes comparing the elaborate, incompatible plans each of them had for how to use the first hour. You had something you were dying to tell me too. We’d have had a hell of a time deciding who got to go first.
