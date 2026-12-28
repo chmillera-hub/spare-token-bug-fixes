@@ -7170,6 +7170,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tilda and Hollister are having a fight about paprika:** It all tastes like somebody else decided.
 - **The pan's been in the sink since Tuesday and there are nine people not saying anything about it:** If I leave it then I know that I'm home.
 
+## short:
+
+- **Amparo gets paid to sit on the porch and Rolf's been there for three days:** Let me get my shoes.
+- **Zeke's hiding behind the cereal because he was supposed to bring the chairs:** It pulls to the left.
+- **Philomena's bought another sack of flour that she doesn't need:** I'm only admiring the wallpaper.
+- **Lena's been trying to say something for ten minutes and she's got a voice like a moth:** Don't row for her.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
