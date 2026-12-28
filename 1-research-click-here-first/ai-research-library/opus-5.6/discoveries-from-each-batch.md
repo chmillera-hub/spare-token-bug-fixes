@@ -4383,6 +4383,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd come in their Sunday best to ask for a vote and somebody'd sharpened the swords the week before:** Let them see it.
 - **Every time that he got thrown down he got up stronger so they picked him up and held him there:** It's all the one piece.
 
+## short:
+
+- **In a pub in 1795 some magistrates worked out what a loaf costs and said that everybody ought to have three of them:** He's drawing two more lines.
+- **He'd asked the demons to leave and he'd shouted at them and then he asked them if they'd like some tea:** On and off.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
