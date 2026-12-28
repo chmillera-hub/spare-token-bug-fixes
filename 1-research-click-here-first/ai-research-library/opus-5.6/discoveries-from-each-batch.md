@@ -5374,6 +5374,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a law in the Bible about what you're to let the ox have while he's working:** You've missed a bit.
 - **He'd asked him to write the name down for him and it was his own name:** You'd asked me to.
 
+## short:
+
+- **He'd found out how to stop it hurting so he'd dyed it pink to keep anybody from knowing:** Only I've got a sister.
+- **He'd got the whole of the coast and he couldn't sleep for their bit with the lime trees on:** We thought that it was the sea.
+- **They'd give him a horn to drink from and the other end of it was in the sea:** You did that in three?
+- **He'd wanted somewhere to bury her and they'd kept on telling him that he could have it for nothing:** She'd just got the curtains up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
