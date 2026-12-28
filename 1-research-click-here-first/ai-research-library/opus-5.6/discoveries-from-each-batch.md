@@ -5272,6 +5272,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody was frightened of the old man next door and she'd gone and kissed him:** It's been wrong in that book for thirty years.
 - **They'd put street signs up on it and called it Hoover Valley:** That's a nice bit of pointing.
 
+## short:
+
+- **She'd typed it before anybody in the whole country had heard it:** When you all breathe in.
+- **He'd hooked it up in the dark and there was a bottle in the back that was still warm:** Come and hold the torch.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
