@@ -6348,6 +6348,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Dorseys had hired a referee for Sunday dinner:** They're still playing.
 - **What Nilda was putting in behind the yews:** It's from the bishop.
 
+## short:
+
+- **Mr. Whitlow has got to knock on all of them again and this time he's got to bring something:** Then you can move.
+- **The Oskans have got forty words for it and you've been trying to manage with one:** Which one?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
