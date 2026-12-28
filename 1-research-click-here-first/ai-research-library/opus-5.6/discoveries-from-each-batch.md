@@ -5164,6 +5164,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd told God that it was her and that God had made her:** Is that it?
 - **He'd pulled his cloak up over his head because the song was about him:** Where've I got it wrong?
 
+## short:
+
+- **He'd sent him a letter by snail and it was four days getting there:** I'm just having it.
+- **They'd had a row about where the laundry was to go and it was the best day of his life:** I'm holding the chair.
+- **He'd been let to look at it from the top of the hill:** Both feet.
+- **They'd said that he looked very well and it was the sixth of October:** I've got all of these to do.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
