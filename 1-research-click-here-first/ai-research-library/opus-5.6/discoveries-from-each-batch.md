@@ -6099,6 +6099,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was in bed with a mirror over her and she'd painted the thing that they all said you oughtn't to look at:** You've got a wart.
 - **There's a woman in the basement of a bus station and she's got everything that anybody ever stopped feeling on a shelf:** I'd thought oh.
 
+## short:
+
+- **Every house has got to send somebody to stand in the square for an hour with what they'd not want the rest to know:** He does keys.
+- **A letter from the bottom step to whoever keeps on saying that people should climb:** You'll want your hands for the rail.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
