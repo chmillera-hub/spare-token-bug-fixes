@@ -5820,6 +5820,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd drawn a bit of paper with three crowns on and he'd told them that whoever had got it was Swedish:** I'd not like to have to explain the fish.
 - **They'd gone off with no parade because black wasn't a color in the rainbow and they'd turned out to be the best that there was:** She'll have put a clean pillowcase on.
 
+## short:
+
+- **He'd drawn some circles in the sand and there was a war going on around him and he'd said mind my circles:** Have you got a can?
+- **He'd wrote that you were to be a mountain and he'd seen a cab horse being hit and he'd put his arms around its neck:** Did he get some water?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
