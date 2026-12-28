@@ -5701,6 +5701,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three kings had knocked and asked her to come and she'd said that she'd only just do the floor:** You can stop here till you're sure.
 - **There was a big box and a little box and she'd took the big one and she'd not got it as far as the gate:** You'd come in and you'd say hello to the bird.
 
+## short:
+
+- **He'd run the whole way to tell them that they'd won and there was nobody'd thought to ask if he wanted a drink:** I could have five minutes.
+- **There were only the two legs left and it said on it to look at everything that he'd done:** They'll have had a boss.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
