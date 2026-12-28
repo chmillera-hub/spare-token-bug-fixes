@@ -6552,6 +6552,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tibor's giving complaining lessons at the bus stop:** You don't start with the dead. You start with the soup.
 - **Constance owns the building and she's hiding in the pantry:** You've got me.
 
+## short:
+
+- **A man whom I don't know has gone to sleep on my shoulder:** I can't feel it at all.
+- **It's Lottie's second week and nobody's brought her anything:** Did you have the scissors?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
