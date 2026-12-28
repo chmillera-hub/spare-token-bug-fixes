@@ -73,7 +73,7 @@ You'd be surprised how long it took anybody to answer that. **It'd got out in fr
 - **They've took the bolts off the outsides of things.** You've got to have a very good reason for a bolt that's on the outside. *There's a number for whoever's on the wrong side of one and it's 1-800-799-7233 and there's somebody up.*
 - **There's one night a year.** It's the ninth. *It's only for the front doors and you don't have to. You take your chain off and you put the hall light on. It's so that if there's a Mr. Prewitt in your building then somebody'll walk in on him by mistake.*
 
-*Dominic's got a key. It's only for the one room and it's over a dry cleaner's. He'd stood there with it the first night and he'd locked himself in because He'd never had one from that side and he'd done it about nine times.*
+*Dominic's got a key. It's only for the one room and it's over a dry cleaner's. He'd stood there with it the first night and he'd locked himself in because he'd never had one from that side and he'd done it about nine times.*
 
 *Then he'd gone down and he'd propped the street door with his bit of cardboard because he'd remembered that there's an overhang.*
 
