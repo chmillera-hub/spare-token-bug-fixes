@@ -4567,6 +4567,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got the sun in a box in the back room and everybody was falling over things:** Was that your foot?
 - **He'd been on his own for fifteen years and he saw one footprint and he built a wall:** I've got a thing.
 
+## short:
+
+- **They wanted to know what to do about the footprints so they had four men carry him:** Not a mark.
+- **He'd sold what was behind the mill and it was his daughter:** Go and see if he can carry wood.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
