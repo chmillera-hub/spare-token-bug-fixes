@@ -4506,6 +4506,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a great cry went up from the people and their wives and it was about the interest:** Are you going to stand there?
 - **He went around buying up dead men because on paper they were as good as live ones:** He does boots.
 
+## Three answers to Gemini about a nail and a deaf cat and an ox:
+
+- **For want of a nail the shoe was lost and there was a man at the side of the road selling nails for thirty-five dollars:** I'll see to it myself.
+- **The weasel and the rabbit couldn't agree about whose house it was so they went and asked the cat:** Are we doing that?
+- **You're not to tie up the mouth of the ox when he's treading out the corn because he's got to walk around in it all day:** Did you have your dinner?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
