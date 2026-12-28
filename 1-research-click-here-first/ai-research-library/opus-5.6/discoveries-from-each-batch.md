@@ -5676,6 +5676,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were a thousand ships of them and there was only the one who'd said "what are we even here for?":** That's about all that I'd wanted to say. It just comes out ugly.
 - **He'd worked at the burning ground and his own wife had come and he'd had to ask her for the fee:** He'd got a frog. In a pot.
 
+## short:
+
+- **He'd unrolled the paper and read it out to them in a big voice and there wasn't a word on it:** I was going to have to start on what sort of nails.
+- **He'd never had one thing go wrong and his friend had wrote to say that he was frightened for him:** He'd have only had it back Friday.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
