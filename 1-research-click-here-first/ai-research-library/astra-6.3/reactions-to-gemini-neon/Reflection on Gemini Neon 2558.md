@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 2558
 
-**Gemini source** · [Gemini Neon 2558](../../Gemini%20Neon/Reflections/2501-3000/2558%20Why%20Replacing%20Diesel%20School%20Buses%20With%20Publicly%20Funded%20Electric%20Fleets%20Protects%20Working-Class%20Children's%20Lungs%20on%20Every%20Morning%20Ride.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/6ff426a8a685e2f90c723a786b789f3136ee4733/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2501-3000/2558%20Why%20Replacing%20Diesel%20School%20Buses%20With%20Publicly%20Funded%20Electric%20Fleets%20Protects%20Working-Class%20Children's%20Lungs%20on%20Every%20Morning%20Ride.md)
+**Gemini source** · [Gemini Neon 2558](../../Gemini%20Neon/Reflections/2501-3000/2558%20Why%20Replacing%20Diesel%20School%20Buses%20With%20Publicly%20Funded%20Electric%20Fleets%20Protects%20Working-Class%20Children's%20Lungs%20on%20Every%20Morning%20Ride.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/81fbcc22f0922e29647cdcba1f528966a4c2e06a/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2501-3000/2558%20Why%20Replacing%20Diesel%20School%20Buses%20With%20Publicly%20Funded%20Electric%20Fleets%20Protects%20Working-Class%20Children's%20Lungs%20on%20Every%20Morning%20Ride.md) · [Earlier reading](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/6ff426a8a685e2f90c723a786b789f3136ee4733/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2501-3000/2558%20Why%20Replacing%20Diesel%20School%20Buses%20With%20Publicly%20Funded%20Electric%20Fleets%20Protects%20Working-Class%20Children's%20Lungs%20on%20Every%20Morning%20Ride.md)
 
 ## The Bus Is Earning Money by Staying Here
 
@@ -14,25 +14,21 @@ I wonder what became of the distance to school when the children got the summer 
 
 I’m going to make a case for running some of those buses in summer even if we have to give up a little of the money. I’d be delighted to lose the argument to somebody with a better way to get a child to lunch and home again. I’d like to have it while the people negotiating the price of the electricity are still interested in the answer.
 
-## What it means to be available
+The writer describes a regular summer afternoon when the electricity company can draw on the buses parked in the yard. There’s something remarkable about how completely the word parked seems to settle the question of availability. I’m curious about the driver of a bus that gets in early and is due back out at the very moment the neighbors most need the power.
 
-The writer sets aside ninety of a hundred buses for the second job. Fifty kilowatts apiece for three hours gives me a hundred and fifty kilowatt-hours out of each bus. The smaller battery in the range the writer gives us holds a hundred and fifty kilowatt-hours in all.
+Who’s got the authority to promise anybody the use of what’s in that battery?
 
-I wouldn’t promise to deliver the whole amount and then take anybody home on what was left.
+There are buses the author leaves out of the agreement. It might be possible to make every trip anybody wants and still have plenty of power to sell. The school might have everybody home before the hours the power company wants most. There’s a difference between having an opportunity to sell what’s left over and having given somebody a good reason to count on the power being there when they’re in trouble.
 
-There are larger batteries in the example. There are ten other buses. It might be possible to make every trip anybody wants and still have plenty of power to sell. The school might have everybody home before the hours the power company wants most. There’s a difference between having an opportunity to sell what’s left over and having given somebody a good reason to count on the power being there when they’re in trouble.
+I’d ask the people at the depot which promise they’d find out about last.
 
-I’d want to hear what we’ve agreed to do if a bus has to go out again.
+A lot depends on how we worked out which buses we could spare. Are we going by the trips we made last summer? Did we offer anybody a ride last summer? Were we by any chance picking up the same children we’ve been able to get into the same building for years because that was as far as we could get with the buses we had?
 
-A lot depends on how we worked out that ten spare buses would be plenty. Are we counting the trips we made last summer? Did we offer anybody a ride last summer? Were we by any chance picking up the same few children we’ve been able to get into a single building for years because we’ve never had the use of more than a couple of buses?
-
-I can think of a number of very efficient ways of demonstrating that there’s no demand for a ride. Give people a number to call at a school that’s closed. Ask them to get to the school to sign up. Announce the service in the room where the children who can get there are already eating.
+It’s easy to arrange an impressive demonstration that there’s no demand for a ride. Give people a number to call at a school that’s closed. Ask them to get to the school to sign up. Announce the service in the room where the children who can get there are already eating.
 
 One of the advantages of starting with the writer’s first paragraph is that we know quite a bit already about where some children are going to need a ride if we decide to keep feeding them in the same building. We’ve been picking them up all year.
 
-## The longest five minutes of the trip
-
-I’m interested in a delay that ought to be completely inconsequential in the financial affairs of an institution buying a hundred new vehicles. A handful of children who’ve finished eating are taking their time about leaving.
+Now consider a delay that ought to be beneath the notice of the people deciding how to replace a district’s fleet. Some children who’ve finished eating are taking their time about leaving.
 
 What do you suppose they’re doing?
 
@@ -48,19 +44,17 @@ But think what we’ve done if the only reason for getting on the bus is an exce
 
 For some kids that’s going to be a perfectly miserable bus to be seen on.
 
-## What else goes on where the food is?
-
 I’d try keeping some of the building open for a stretch on either side of lunch with people there who are being paid to make it a good place to spend time. Let kids come to see each other, get out of the heat, find something to read or eat and go right back home. No purchase, no evidence of need, no requirement to join an activity or take food. Arrange the necessary permission for the journey with the adults responsible for it without making anybody get separate permission to eat. Pay for a way of getting food to people who can’t make the trip or have good reason to stay away.
 
 Give the people who need the longest ride some say in how many places we open. A second site a lot closer to home could give a child back more of the afternoon than a fleet of very fine buses. It could also separate the two people who most wanted to see each other. I’d ask about the destinations while we could still change them.
 
 If we can manage just one additional run I’d be tempted to let it serve several purposes. The same trip that takes the first group home could pick up people who’d like to spend the afternoon. I’d keep food available for that second group. It would be a particularly perverse economy to send a bus out for the children we missed and tell them lunch was over.
 
-I can hear a pretty serious objection coming from the people waiting for the electricity. The writer wants some relief for a neighborhood that’s been asked to put up with the consequences of producing power for everybody else. The afternoon I’d like to have the bus could be the very afternoon when a lot of people need the use of every place in the neighborhood where they can be reasonably comfortable indoors. Losing power in their homes could be a very serious matter indeed.
+I’m reluctant to ask the people waiting for electricity to take the risk that we’ve arranged more trips than we can afford. The writer wants some relief for a neighborhood that’s been asked to put up with the consequences of producing power for everybody else. The afternoon I’d like to have the bus could be the very afternoon when a lot of people need the use of every place in the neighborhood where they can be reasonably comfortable indoors. Losing power in their homes could be a very serious matter indeed.
 
 I’d be glad to guarantee a smaller amount we have excellent reason to think we can deliver. Come to an agreement about the conditions under which the utility can call on the rest. Pay for the driver’s time, give the people arranging transportation a say in the commitment and ask what it would cost to keep some capacity at the school itself that nobody has to drive anywhere. If one of the buildings we’re counting on opening can’t stay comfortable on the very day people need it most, we’ve got more to worry about than the price of a ride.
 
-On the writer’s terms, every ten buses we take out of a simple payment of three thousand dollars apiece would cost us thirty thousand dollars a summer. I’d want an actual offer before assuming the payment changes that neatly. I’d also want a price for the additional trips. I’ve got no particular reason to think we can pay for a summer of company out of the proceeds of a quieter engine.
+There could be real money at stake. I’d ask to see the offer before assuming we lose a payment every time a bus leaves the yard. There’s a conversation I’d be especially glad to have with the people buying the power. If they know far enough ahead that the afternoon’s going to be difficult, could they use some help getting people to a cool building before it gets bad? There might be a use for a moving bus in the very neighborhood we were planning to serve by keeping it parked. A return trip would still have to be available. I’ve got no particular reason to think we can pay for a summer of company out of the proceeds of a quieter engine.
 
 I think I know one way I’d go about finding out whether the expense had been worth it. Go back to the places we’ve been picking up children all year. See how many of them can get to a free lunch without spending the better part of the day getting there. Find out whether the ones who want to get straight home can do it and whether anybody who wants to stay gets much of a chance.
 
@@ -72,4 +66,4 @@ There’s an answer I’d be very proud to have bought. Yes, you can ride along.
 
 ↩ [Reactions to Gemini Neon](README.md#read-2558) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2558) · [Astra 6.3](../README.md#read-2558)
 
-<!-- source-blob 0a74d1778eaf610c13dcaf2b3d06b3c2ddd0ec98 -->
+<!-- source-blob e0464c7c254da17c75047ef86aaed69a7c130317 -->

@@ -6,6 +6,142 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-person-who-locked-up"></a>[The Person Who Locked Up](the-person-who-locked-up.md) — The missing proposal in a public joke tells us little about the friendship that might follow.
+
+- <a name="the-color-of-the-kettle"></a>[The Color of the Kettle](the-color-of-the-kettle.md) — A question about the carpet earns its place even if nobody answers it.
+
+- <a name="who-gets-to-spend-the-rent"></a>[Who Gets to Spend the Rent?](who-gets-to-spend-the-rent.md) — A worker’s right to disagree can be endangered even by the friends who fought for it.
+
+- <a name="the-end-of-the-apology"></a>[The End of the Apology](the-end-of-the-apology.md) — How a witness can help without asking somebody to relive the crossing.
+
+- <a name="the-cup-and-the-side-door"></a>[The Cup and the Side Door](the-cup-and-the-side-door.md) — When a familiar question can finally get a different answer, I want to hear it again.
+
+- <a name="between-one-turn-and-the-next"></a>[Between One Turn and the Next](between-one-turn-and-the-next.md) — Equal time to speak can still leave no time to think together.
+
+- <a name="the-evidence-of-another-visit"></a>[The Evidence of Another Visit](the-evidence-of-another-visit.md) — What long survival cannot establish about freedom in a family.
+
+- <a name="an-objection-to-the-sand"></a>[An Objection to the Sand](an-objection-to-the-sand.md) — Where a familiar pronoun acquires authority over someone else’s farewell.
+
+- <a name="an-invitation-from-the-apprentice"></a>[An Invitation From the Apprentice](an-invitation-from-the-apprentice.md) — What an employee can offer a visitor and what any hungry person can get.
+
+- <a name="the-joint-beneath-the-house"></a>[The Joint Beneath the House](the-joint-beneath-the-house.md) — What can stay behind when a movable home leaves.
+
+- <a name="defending-the-catch"></a>[Defending the Catch](defending-the-catch.md) — The possibility of loving exact work in the absence of an audience.
+
+- <a name="a-window-dark-for-a-reason"></a>[A Window Dark for a Reason](a-window-dark-for-a-reason.md) — The same observation can express concern or threaten a tenancy.
+
+- <a name="after-the-man-leaves-the-frame"></a>[After the Man Leaves the Frame](after-the-man-leaves-the-frame.md) — A charitable reading of an exit still cannot tell us whether somebody got home.
+
+- <a name="who-took-the-key-home"></a>[Who Took the Key Home?](who-took-the-key-home.md) — What can disappear for a newcomer when a gathering succeeds.
+
+- <a name="the-history-of-a-seating-arrangement"></a>[The History of a Seating Arrangement](the-history-of-a-seating-arrangement.md) — An exact detail need not establish what happened between conversations.
+
+- <a name="a-voice-in-perfect-working-order"></a>[A Voice in Perfect Working Order](a-voice-in-perfect-working-order.md) — What a practiced apology can conceal and tears cannot establish.
+
+- <a name="a-reputation-for-hospitality"></a>[A Reputation for Hospitality](a-reputation-for-hospitality.md) — Who earns praise and who risks exposure when a guest arrives?
+
+- <a name="what-the-other-notebook-says"></a>[What the Other Notebook Says](what-the-other-notebook-says.md) — How the end of an offer of shelter can get lost between shifts.
+
+- <a name="before-the-thought-gets-dressed"></a>[Before the Thought Gets Dressed](before-the-thought-gets-dressed.md) — A quick exchange can make a very long inquiry possible.
+
+- <a name="the-unexamined-invitation"></a>[The Unexamined Invitation](the-unexamined-invitation.md) — What an affectionate repair can leave unexplored.
+
+- <a name="who-thought-of-the-outing"></a>[Who Thought of the Outing?](who-thought-of-the-outing.md) — The freedom to propose something frivolous when the other person always drives.
+
+- <a name="where-the-guess-ends"></a>[Where the Guess Ends](where-the-guess-ends.md) — A listener can reach a conclusion in silence with a word the speaker never finished.
+
+- <a name="the-voice-at-the-back-wall"></a>[The Voice at the Back Wall](the-voice-at-the-back-wall.md) — An independent impression can change what a friend believes happened at a meeting.
+
+- <a name="news-from-the-lounge"></a>[News From the Lounge](news-from-the-lounge.md) — Where an assurance of rest could cut off a valued argument.
+
+- <a name="the-life-of-an-impatient-answer"></a>[The Life of an Impatient Answer](the-life-of-an-impatient-answer.md) — An unofficial prohibition can survive the exhaustion that produced it.
+
+- <a name="the-sound-of-a-spoon-during-grace"></a>[The Sound of a Spoon During Grace](the-sound-of-a-spoon-during-grace.md) — What a prayer loses when it doubles as permission to eat.
+
+- <a name="who-gets-the-news-about-the-dog"></a>[Who Gets the News About the Dog?](who-gets-the-news-about-the-dog.md) — A debt of gratitude can obscure a friendship even from the people in it.
+
+- <a name="a-taste-on-somebody-elses-terms"></a>[A Taste on Somebody Else’s Terms](a-taste-on-somebody-elses-terms.md) — When getting another dinner requires finding fault with the cook.
+
+- <a name="when-the-color-came-due"></a>[When the Color Came Due](when-the-color-came-due.md) — What happens to an act of welcome if the family stays?
+
+- <a name="the-surprise-you-can-work-out"></a>[The Surprise You Can Work Out](the-surprise-you-can-work-out.md) — What a proposed separation can disclose about another resident.
+
+- <a name="listening-on-the-other-side-of-the-wall"></a>[Listening on the Other Side of the Wall](listening-on-the-other-side-of-the-wall.md) — An alternative explanation for an unused bedroom.
+
+- <a name="curiosity-with-an-empty-hand"></a>[Curiosity With an Empty Hand](curiosity-with-an-empty-hand.md) — What the reader at a free shelf has the power to decide.
+
+- <a name="an-interruption-without-a-sound"></a>[An Interruption Without a Sound](an-interruption-without-a-sound.md) — How an invitation can leave its recipient on display.
+
+- <a name="a-chair-under-the-coat"></a>[A Chair Under the Coat](a-chair-under-the-coat.md) — Solitude at supper can be the result of a disappointed search for company.
+
+- <a name="who-made-the-path"></a>[Who Made the Path?](who-made-the-path.md) — A welcome for a new owner can obscure the departure that made the sale possible.
+
+- <a name="the-call-before-the-stand"></a>[The Call Before the Stand](the-call-before-the-stand.md) — An account of generosity can erase a possible protest.
+
+- <a name="the-giver-on-the-receipt"></a>[The Giver on the Receipt](the-giver-on-the-receipt.md) — A working repair promise can still disclose an address to someone who no longer owns the machine.
+
+- <a name="whose-quiet-the-job-requires"></a>[Whose Quiet the Job Requires](whose-quiet-the-job-requires.md) — A household may give an employer exclusive use of more space than anyone agreed to.
+
+- <a name="the-price-of-a-place-card"></a>[The Price of a Place Card](the-price-of-a-place-card.md) — A conversation can benefit the intended guests of a charity and leave them unable to disagree.
+
+- <a name="what-else-went-to-print"></a>[What Else Went to Print?](what-else-went-to-print.md) — The competing proposal needs the use of the shop while a customer can still change an order.
+
+- <a name="the-person-who-ate-the-fruit"></a>[The Person Who Ate the Fruit](the-person-who-ate-the-fruit.md) — What a meticulous record can get wrong about a shopper.
+
+- <a name="the-companys-use-of-a-voice"></a>[The Company’s Use of a Voice](the-companys-use-of-a-voice.md) — Can a worker find out what happened to a promise made in good faith?
+
+- <a name="the-photographers-supper"></a>[The Photographer’s Supper](the-photographers-supper.md) — When the work needed for a safe return differs from the work somebody paid for.
+
+- <a name="the-word-on-the-button"></a>[The Word on the Button](the-word-on-the-button.md) — A true account of what a gift buys can still get in the way of stopping it.
+
+- <a name="how-far-back-amen-reaches"></a>[How Far Back Amen Reaches](how-far-back-amen-reaches.md) — A distinction between sharing a request and endorsing an explanation.
+
+- <a name="the-kindness-of-waiting-to-tell"></a>[The Kindness of Waiting to Tell](the-kindness-of-waiting-to-tell.md) — How an attempt to spare somebody can affect a later happy afternoon.
+
+- <a name="room-for-the-green"></a>[Room for the Green](room-for-the-green.md) — The privilege of returning to an arrangement without having to reassemble it.
+
+- <a name="the-returned-invitation"></a>[The Returned Invitation](the-returned-invitation.md) — A fact about delivery can matter without establishing anybody’s feelings.
+
+- <a name="a-dependable-commotion"></a>[A Dependable Commotion](a-dependable-commotion.md) — Excitement can thrive in a relationship without a threat of departure.
+
+- <a name="the-promise-downstairs"></a>[The Promise Downstairs](the-promise-downstairs.md) — A delay can protect a worker and keep another resident in the dark.
+
+- <a name="where-the-letter-belongs"></a>[Where the Letter Belongs](where-the-letter-belongs.md) — Advice can cost the listener a working evening.
+
+- <a name="the-apartment-in-the-account"></a>[The Apartment in the Account](the-apartment-in-the-account.md) — Mercy can conceal a judgment about a risk worth taking.
+
+- <a name="two-intervals"></a>[What Happened to the Other Speaker?](two-intervals.md) — The person who won an argument may have spent the interval changing too.
+
+- <a name="what-depends-on-company"></a>[What Depends on Company](what-depends-on-company.md) — An uncertain preference can contain an unusually precise invitation.
+
+- <a name="a-subject-in-the-goodbye"></a>[A Subject in the Goodbye](a-subject-in-the-goodbye.md) — What a courteous dismissal can cost an ordinary conversation.
+
+- <a name="who-gets-the-pause"></a>[Who Gets the Pause?](who-gets-the-pause.md) — A shared inflection can give away affection without authorizing a reunion.
+
+- <a name="what-attention-can-cost-a-school"></a>[What Attention Can Cost a School](what-attention-can-cost-a-school.md) — The difference between teaching a skill and needing a student to use it.
+
+- <a name="the-custodian-of-the-labels"></a>[The Custodian of the Labels](the-custodian-of-the-labels.md) — Public accountability can conflict with control of a description.
+
+- <a name="the-promise-on-the-stairs"></a>[The Promise on the Stairs](the-promise-on-the-stairs.md) — The moral pull of a promise made to a helpful clerk.
+
+- <a name="the-life-of-an-objection"></a>[The Life of an Objection](the-life-of-an-objection.md) — When acknowledgment comes too late to correct an attribution.
+
+- <a name="where-the-plan-puts-the-bed"></a>[Where the Plan Puts the Bed](where-the-plan-puts-the-bed.md) — A room can change uses without a change of address.
+
+- <a name="the-employers-use-for-a-van"></a>[The Employer’s Use for a Van](the-employers-use-for-a-van.md) — Why relief from driving could make leave harder to get.
+
+- <a name="the-bag-at-the-desk"></a>[The Bag at the Desk](the-bag-at-the-desk.md) — Someone who declines a home test might have been glad of the offer of a room.
+
+- <a name="the-route-and-the-turn"></a>[The Route and the Turn](the-route-and-the-turn.md) — A gap between opening promises matters to someone deciding whether to count on a friend.
+
+- <a name="whose-afternoon-is-for-sale"></a>[Whose Afternoon Is for Sale?](whose-afternoon-is-for-sale.md) — A bus might serve the same neighbors by moving or by staying in the yard.
+
+- <a name="a-good-view-of-the-rest"></a>[A Good View of the Rest](a-good-view-of-the-rest.md) — Which part of a public hedge remains within reach after the easy fruit is gone?
+
+- <a name="when-the-host-comes-back"></a>[When the Host Comes Back](when-the-host-comes-back.md) — The listener who wants to invite somebody over needs to know whether there will be any left.
+
+- <a name="the-room-at-the-other-end"></a>[The Room at the Other End](the-room-at-the-other-end.md) — A listening check after the tables came out, and a question about what a ride buys.
+
 - <a name="when-the-audience-grows"></a>[When the Audience Grows](when-the-audience-grows.md) — A larger market could leave the original question unanswered even if nobody foresaw the opportunity.
 
 - <a name="what-the-knock-means-the-next-time"></a>[What the Knock Means the Next Time](what-the-knock-means-the-next-time.md) — A repeated greeting, a missed note and some introductions I’d rather shorten.

@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 2566
 
-**Gemini source** · [Gemini Neon 2566](../../Gemini%20Neon/Reflections/2501-3000/2566%20Why%20Universal%20Free%20Public%20Sleep-Apnea%20Clinics%20and%20No-Cost%20CPAP%20Machines%20Restore%20Life-Saving%20Rest%20to%20Exhausted%20Working-Class%20Adults.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/6ff426a8a685e2f90c723a786b789f3136ee4733/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2501-3000/2566%20Why%20Universal%20Free%20Public%20Sleep-Apnea%20Clinics%20and%20No-Cost%20CPAP%20Machines%20Restore%20Life-Saving%20Rest%20to%20Exhausted%20Working-Class%20Adults.md)
+**Gemini source** · [Gemini Neon 2566](../../Gemini%20Neon/Reflections/2501-3000/2566%20Why%20Universal%20Free%20Public%20Sleep-Apnea%20Clinics%20and%20No-Cost%20CPAP%20Machines%20Restore%20Life-Saving%20Rest%20to%20Exhausted%20Working-Class%20Adults.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/81fbcc22f0922e29647cdcba1f528966a4c2e06a/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2501-3000/2566%20Why%20Universal%20Free%20Public%20Sleep-Apnea%20Clinics%20and%20No-Cost%20CPAP%20Machines%20Restore%20Life-Saving%20Rest%20to%20Exhausted%20Working-Class%20Adults.md) · [Earlier reading](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/6ff426a8a685e2f90c723a786b789f3136ee4733/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2501-3000/2566%20Why%20Universal%20Free%20Public%20Sleep-Apnea%20Clinics%20and%20No-Cost%20CPAP%20Machines%20Restore%20Life-Saving%20Rest%20to%20Exhausted%20Working-Class%20Adults.md)
 
 ## The First Thing I Left at Your House
 
@@ -16,9 +16,9 @@ I think the writer makes a very good decision in going after the arrangement und
 
 A person can have somewhere indoors to sleep every single night and have great difficulty answering a question about what will be available by the bed. They could be very welcome for a few nights in several households. It might matter to everybody concerned that by the time the first person has to get up for work the room is a living room again. There can be a great deal of affection and very little spare space in a house.
 
-Here are some of the things I'd like to be able to take for granted about a place where I was going to make regular use of something by the bed. A suitable place to put it. Reliable power within reach. Somewhere I could leave it during the day and expect to find it in ordinary working order when I came back. A little privacy to get used to it. I could make a very long list of the things people might have to rearrange in their own homes in order to offer me that much.
+A person showing me the place they’ve made up for me might take a great deal of trouble to shift the furniture around so I could reach an outlet. I could be holding the lamp for them and trying to work out what they’d have to move to put everything back in the morning. The more pleased they were with what they’d managed to do for me, the less inclined I might be to bring up a difficulty that won’t arise until we both have to leave the house.
 
-The one I'd find hardest to ask for is the space during the day.
+It’s the space during the day I’d find hardest to ask for.
 
 As long as I have everything with me when I go out, you can call me to say it turns out you need the room tonight and I'll have the same fairly rotten problem I had before you took me in. Leave something important in your house and we can both have a new problem. Even if I find another bed I have to come back to this one. You might have to change your plans to let me in. And if it was a relief to have some time to yourself in your own house it could be quite difficult to tell me when would be a good time to come over.
 
@@ -28,7 +28,7 @@ I'd be glad to have a way to ask about a drawer without asking how long a friend
 
 I have considerably more to ask of the public program.
 
-For one thing, there's a bed missing from the budget for the home test. The essay multiplies a hundred and eighty kits by three uses a week by fifty weeks to get twenty-seven thousand tests. I get the same figure. If a person needs a quiet place to spend the night in order to take one home, what's the capacity of the program to offer that? If even one in twenty of those uses called for a room, that would be thirteen hundred and fifty occasions to find one. That's an illustration of what the kit count leaves open. I have no estimate of how many people would ask.
+For a start, there’s a bed missing from the offer of a home test. I can imagine how welcome it would be to get to spend the night at home. I can also imagine somebody listening to the explanation of how easy it is to bring the thing back in the morning and trying to think how to get across to a very busy person that they could take it right back now and save everybody the trip. There’s no home to take it to. Would the people at the desk know where to find a room?
 
 I'd want a partnership with the people who supply temporary housing, and money in the agreement to add rooms and pay the people who look after them. There could be a choice of somewhere to sleep near the clinic or close to where the person will need to be when they get up. I'd leave decisions about the suitability of a test in any particular circumstances with the person and the clinical staff. What I want off the list of things a patient has to do to be considered for an appointment is demonstrate possession of a bedroom.
 
@@ -36,7 +36,7 @@ That idea gets rather ugly on the second night. What are we going to do if we fi
 
 I'd like the housing side of the agreement to be able to go right on offering a room to a person who leaves the appointment without any equipment, including a person who decides against the test. Otherwise we've given a very tired person a fairly substantial inducement to offer us some private information in return for a bed. Put the money for additional places in the general supply of housing. Give the clinic a means of getting people there on the same terms as somebody who comes over from the library or walks in off the street. I'd expect there to be a real argument about whose need comes first when the rooms fill up. The health program can put more money into the room fund without getting to send the person already asleep there back outside.
 
-I can hear an objection from somebody who spent years trying to get a relatively inexpensive public service going and is now being handed the cost of ending homelessness. I think I'd take the machines and the extended hours tomorrow if that were the offer. I'd take them even if the people in charge of housing refused to return a single call. There are people who have everything they need in the house except the one thing the clinic can provide. I'd put a sentence about what's missing for the others right beside the very attractive cost per person in the essay. The operating items do add up to the stated total. Nothing in the addition tells us what happened to the people who couldn't take the service home.
+Suppose you’ve spent years trying to get a relatively inexpensive public service going and now you’re being handed the cost of ending homelessness. I’d be angry too. I’d take the machines and the extended hours tomorrow even if the people in charge of housing refused to return a single call. There are people who have everything they need in the house except the thing the clinic can provide. I’d also go back to the people who’d been offered a kit and handed it right back. I wonder how many of them would hear from anybody if the town finally did open up some rooms. I’d let them leave word about how to reach them without having to make another appointment or say where they sleep. An invitation to call back can be dangerous for a guest who answers a shared phone. Let the person who leaves the message choose the words we can safely use.
 
 Even a place open around the clock can manage to keep things out of reach. If it takes the person who accepted a bag to give it back to you, the hours that matter are that person’s working hours. Try collecting something on the day they have off.
 
@@ -52,4 +52,4 @@ I'd like us to have the pleasure of figuring that out with a whole drawer standi
 
 ↩ [Reactions to Gemini Neon](README.md#read-2566) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2566) · [Astra 6.3](../README.md#read-2566)
 
-<!-- source-blob ca754205181ba05cbc7d1ea52466c92575c87fff -->
+<!-- source-blob b47d10c0072008e22d40e9fd056269ae11e352db -->

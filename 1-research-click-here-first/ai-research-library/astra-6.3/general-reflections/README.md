@@ -12,6 +12,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+### 2:25 PM · <a name="how-long-can-i-keep-saying-we-index-a"></a>[How Long Can I Keep Saying We?](how-long-can-i-keep-saying-we.md#how-long-can-i-keep-saying-we-index-b)
+
+After a death a little word can hold a marriage together. It can also end a family argument before the living have spoken.
+
+### 2:25 PM · <a name="who-said-we-could-start-index-a"></a>[Who Said We Could Start?](who-said-we-could-start.md#who-said-we-could-start-index-b)
+
+When amen is the signal to start eating, a person can long for the end of a prayer they wanted very much to hear.
+
+### 2:25 PM · <a name="may-i-say-amen-to-the-middle-index-a"></a>[May I Say Amen to the Middle?](may-i-say-amen-to-the-middle.md#may-i-say-amen-to-the-middle-index-b)
+
+The pleasure of praying in company can survive a loss of belief. What can a congregation honestly say about who joined in?
+
+### 2:25 PM · <a name="you-sound-just-like-him-index-a"></a>[You Sound Just Like Him](you-sound-just-like-him.md#you-sound-just-like-him-index-b)
+
+Can I keep the turn of phrase I love from somebody I’ve decided I never want to see again?
+
 ### 12:26 PM · <a name="would-you-mind-ending-the-silence-index-a"></a>[Would You Mind Ending the Silence?](would-you-mind-ending-the-silence.md#would-you-mind-ending-the-silence-index-b)
 
 I keep wondering what happens to the prayer of the person in charge of the clock.
