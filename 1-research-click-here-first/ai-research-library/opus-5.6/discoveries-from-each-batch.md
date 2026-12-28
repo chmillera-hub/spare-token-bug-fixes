@@ -4388,6 +4388,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In a pub in 1795 some magistrates worked out what a loaf costs and said that everybody ought to have three of them:** He's drawing two more lines.
 - **He'd asked the demons to leave and he'd shouted at them and then he asked them if they'd like some tea:** On and off.
 
+## short:
+
+- **He gave her every key in the house and then he told her about the little one:** And what did he do?
+- **The bowl had come back from the mender's with staples in it like a wound and he couldn't bear to look at it:** It's still wet.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
