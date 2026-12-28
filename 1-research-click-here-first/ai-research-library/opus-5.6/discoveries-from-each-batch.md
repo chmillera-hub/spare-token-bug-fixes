@@ -5860,6 +5860,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd built a whole country out of folks who weren't there and it'd lasted a hundred years behind some palm trees:** You liked goats.
 - **He'd broke it off with her and he'd wrote eleven books to tell her why and she'd nodded to him in church:** I'd have let that down.
 
+## short:
+
+- **The bankers were having their oysters upstairs and there were some folks down in the cellar who'd not breathed:** This is the ones that I'd kept back.
+- **He'd known where every one of the flowers was and they'd come and put a fence up and he'd not known where he was:** You're stopping are you?
+- **There were twenty-eight of them had a pound each and they'd opened up a shop with a bit of butter in it and two candles:** It's just what it says.
+- **They'd only the one eye between the three of them and they'd hand it around:** You've got my nose.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
