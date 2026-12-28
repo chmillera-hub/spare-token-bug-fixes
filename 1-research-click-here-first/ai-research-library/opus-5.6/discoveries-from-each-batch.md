@@ -6174,6 +6174,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Lower Addle the money goes off by the Friday:** Oh you poor man. Did nobody tell you that you've got to use it?
 - **They'd asked twelve seven-year-olds to be the jury because everybody else'd had dealings with him:** Where's the more from?
 
+## short:
+
+- **They've got forty-one jars of apple butter locked up in the evidence room:** It wasn't quiet.
+- **They were told to go home and slop the hogs so they'd got themselves a goat:** All right then.
+- **They'd put the beavers in a box and dropped them out of an airplane and one of them kept on getting back in:** He'd get back in the box by himself.
+- **The wasps'd like to make a complaint about the new cider press:** I ought to say that some of us've had a drink.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
