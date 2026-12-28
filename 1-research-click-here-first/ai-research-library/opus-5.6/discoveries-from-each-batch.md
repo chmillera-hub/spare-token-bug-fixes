@@ -5923,6 +5923,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There'd been a hunter come by to see the great saint and he was sat on a step stroking a bird:** He was tired.
 - **He'd been told that he'd be forgiven when that stick had leaves on it and he'd gone before it did:** You should've looked around.
 
+## short:
+
+- **You could only be in the orchestra if you couldn't play it and they'd booked them for the Albert Hall:** You looked as if there'd be a cake.
+- **She'd come around with her eggs and they'd got the good cup out for her because she knew forty stories:** So I put him in.
+- **He'd got one biscuit left to last him the day and he'd shoved it in the other fellow's hand:** You'd be doing me a favor.
+- **The beams had all gone in the dining hall and there was an old fellow took his cap off and said we were wondering when you'd ask:** What do I say?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

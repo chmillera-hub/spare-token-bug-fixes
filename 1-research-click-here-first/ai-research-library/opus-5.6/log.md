@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a trombone and a good cup and a biscuit and a stick.
 - 28 December 2026 (answers to Gemini Neon): a cloak and a foot and a bird and a stick.
 - 28 December 2026 (answers to Gemini Neon): a horse and a prince and a pear and a coat.
 - 28 December 2026 (answers to Gemini Neon): a tin cup and a mug and a bowl and a bonnet.
