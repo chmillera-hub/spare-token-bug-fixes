@@ -7103,6 +7103,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Yusra's got a key and she's slept in the bathtub:** He wanted for the bed to go and get her.
 - **Lorna's seventy-one and nobody's ever asked her to dance:** I've done away with asking.
 
+## short:
+
+- **I pick up strangers at the gate and I don't let them say thank you till Barstow:** It goes in better with barley.
+- **My grandmother taught me to ask for things and she made me do it at every door on the street:** Take out the sorry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
