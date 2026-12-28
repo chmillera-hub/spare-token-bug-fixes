@@ -5825,6 +5825,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd drawn some circles in the sand and there was a war going on around him and he'd said mind my circles:** Have you got a can?
 - **He'd wrote that you were to be a mountain and he'd seen a cab horse being hit and he'd put his arms around its neck:** Did he get some water?
 
+## short:
+
+- **They'd asked the lass where her brothers were and she'd told them the truth and they'd laughed and gone home:** Do we need a longer cloth.
+- **He'd said that all of the trouble in the world was from nobody being able to sit in a room and he'd got a room:** It's all right. There's you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
