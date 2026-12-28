@@ -5388,6 +5388,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She gets up in the night sometimes and she goes around the house and she stops all of the clocks:** I'd thought that we'd got a ghost.
 - **She'd not got through the door with it before the other one had shouted for joy:** I'd not got time to mind.
 
+## short:
+
+- **He'd took him up to the top of the hill to say it and then he couldn't say it:** Will it be a high shelf?
+- **You sit a bit off the fox had told him and you don't say anything and tomorrow you sit a bit nearer:** That's my nose.
+- **The king had looked out of the window on the day after Christmas and there was somebody after sticks:** I'll share with him.
+- **He'd only been shouting at the ceiling he said after and four of them had gone and got their horses:** You could go and tell him one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
