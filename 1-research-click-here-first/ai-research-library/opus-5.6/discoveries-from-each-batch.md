@@ -4726,6 +4726,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put a hat up on a pole and you'd got to bow to it:** It's got a pigeon on.
 - **She'd given him the string and he'd left her asleep on the beach:** She thought of it herself.
 
+## short:
+
+- **He'd carved her just how he wanted and then she opened her eyes:** I've only just started.
+- **He wasn't a surgeon and there were sixteen men bleeding on the deck:** I'm not going anywhere.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
