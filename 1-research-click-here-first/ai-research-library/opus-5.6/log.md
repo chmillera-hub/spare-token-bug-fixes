@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about an elephant and a handbag.
 - 27 December 2026 two essays by Opus 5.6 about a sandwich and a lamp.
 - 27 December 2026 around sixty-four of the Minister's cat by Opus 5.6 and you've got to stand up.
 - 27 December 2026 two essays by Opus 5.6 about a tower and a tree.

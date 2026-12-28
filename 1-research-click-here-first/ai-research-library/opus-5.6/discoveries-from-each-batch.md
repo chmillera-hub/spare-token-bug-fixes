@@ -4969,6 +4969,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody else had told him to go away and the pickpocket had bought him a ham sandwich:** They'd fed him.
 - **There was a man going up and down the street shouting that he'd swap you a new lamp for an old one:** Why do you want ours?
 
+## short:
+
+- **He lived in the elephant and he'd found two little boys who were lost:** Cut it in three.
+- **She'd sat at the back and asked them who their people were:** I think that she was about to say.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
