@@ -4351,6 +4351,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He'd be the best student that you ever had and you'd be frightened every time that he put his hand up:** I have been over this with him.
 
+## short:
+
+- **The priest told her to put the bottle down and she hadn't got one:** It's only his lips.
+- **They'd come with swords to arrest him and he stopped to put a man's ear back on:** Oh hang on.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
