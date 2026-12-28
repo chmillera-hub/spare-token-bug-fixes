@@ -6124,6 +6124,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a clinic for words that've been used too much and Sorry was first in the line again:** Go out and come in.
 - **If you'd like to be a landlord then you'll need a pencil and you've got three hours:** I'd like to know how tall she is.
 
+## short:
+
+- **The echo's handed its notice in and it's told them why:** I was going to ask you.
+- **Tonight on Win Your Own Rent we've got a dinner lady from Akron and she's looking very nervous:** Well that's everybody.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
