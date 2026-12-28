@@ -5064,6 +5064,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were sixty-one pairs on the shelf that nobody'd ever come back for:** She might've been held up.
 - **They'd not said a word to each other about it for thirty years and it was the thing that they'd got:** What time?
 
+## short:
+
+- **He'd got a tummy ache every time that they'd started to shout:** He's sat down to see how it ends.
+- **She'd bought the pencils again and there was a new sign out the front:** You taught my brother.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
