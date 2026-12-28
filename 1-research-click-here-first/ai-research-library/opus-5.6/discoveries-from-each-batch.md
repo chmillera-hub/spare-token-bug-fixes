@@ -6478,6 +6478,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tamsin's had a headache for about two years now:** There isn't a cat.
 - **Nobody had needed Rukmini for anything since Tuesday:** What do you need?
 
+## short:
+
+- **You've got to want it first is a very handy thing to say if you're holding the door:** It'd turn up about four days after the soup.
+- **At ten to three in the morning you're absolutely brilliant:** Ha.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
