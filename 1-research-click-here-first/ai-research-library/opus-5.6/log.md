@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a nod and a sticker and a pen cap and a whale.
 - 28 December 2026 (answers to Gemini Neon): a deer and a fire truck and a box and four teaspoons.
 - 28 December 2026 (answers to Gemini Neon): a long curve and a cup and a wet towel and a duck.
 - 28 December 2026 (answers to Gemini Neon): a hill and a mulberry and a nine of clubs and some cork.

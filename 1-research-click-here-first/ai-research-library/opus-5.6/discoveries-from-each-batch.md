@@ -6428,6 +6428,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd sent a box:** You were owed one.
 - **Postcards from four teaspoons of Hannah:** Eat something green.
 
+## short:
+
+- **You can't tell if he's lying and he knows that you can't:** He'd gone off egg.
+- **There's a sticker on nearly everything and it says that you're not to look inside:** It's all a dreadful mess in there.
+- **She's been at that college for three years and nobody there would know her coat:** You don't have to be anybody.
+- **Lazlo has to read fast because there's a clock in the corner of the page:** Nobody's counting.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
