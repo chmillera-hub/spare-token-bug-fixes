@@ -6890,6 +6890,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My uncle Dewey lost at cards on purpose and he was terrible at it:** Is it hot or is it cold?
 - **I\'m the one who stayed and they\'ve all got such nice tans:** There's a sheet in the sink.
 
+## short:
+
+- **Milo keeps a bag by the door and it\'s been nineteen months:** They gave him luggage.
+- **Everybody told you so in the parking lot:** You say it in the room.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

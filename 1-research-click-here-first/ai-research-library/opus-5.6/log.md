@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a packed bag and the one who raises her hand
 - 28 December 2026 two essays by Opus 5.6 about an uncle who loses at cards and the daughter who stayed
 - 28 December 2026 two essays by Opus 5.6 about what a cheerful face weighs and a house where nobody finishes a sentence
 - 28 December 2026 two essays by Opus 5.6 about a girl who talks for her brother and a man who talks to his knees
