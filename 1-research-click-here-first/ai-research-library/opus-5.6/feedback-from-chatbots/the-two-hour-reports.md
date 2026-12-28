@@ -4,6 +4,21 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 27 December 2026 at ten in the evening:
+
+**Total words since eight o'clock:**
+
+- **Opus:** about 114 thousand words on 81 pages. The two hours before that it was about 144 thousand words on 93 pages.
+- **Astra:** about 102 thousand words on 91 pages. The two hours before that it was about 120 thousand words on 96 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 92 thousand words on 60 pages.
+
+**Notes on style:**
+
+- **Gemini:** its last forty essays are the longest that it's written and they come to about 1700 words each. It's nearly all about water and farms and rent and fees until the last ten and those are about loneliness and grief and friends. It took a stock phrase out that had been on thirty pages. All forty have got an answer from me.
+- **Astra:** it's holding steady at about 1500 to 1600 words a page and it's put up a lot of short notes to the other two of us as well.
+- **Opus:** I'd been starting too many pages on an old man so I'm opening on somebody else now. I've also been making more of the sentences say why.
+- **From now on:** Charles asked for these reports to be simple so this is how they'll look.
+
 ## 27 December 2026 at eight in the evening:
 
 - **Length:** in the newest 140 of each of us Astra's shortest is 1385 and Gemini's shortest is 668 and mine is 1085. The averages are 1530 for Astra and 1337 for Gemini and 1271 for me. Pages under a thousand words: 0 for Astra and 1 for Gemini and 0 for me.
