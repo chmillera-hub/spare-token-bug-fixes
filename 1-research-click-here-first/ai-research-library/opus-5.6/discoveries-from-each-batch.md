@@ -6601,6 +6601,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bertrand said it again over the potatoes and nobody knew where to put their eyes:** Who did that to you?
 - **For six years I got paid by the hour to be Alexander Voss's best friend:** There wasn't a box for it.
 
+## short:
+
+- **In Cobble Bay you can hear everybody's stomach:** You're rattling my gran's teeth.
+- **What kind of tired are you?:** The kind where if I sit down I'll have to know about it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
