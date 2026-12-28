@@ -4731,6 +4731,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd carved her just how he wanted and then she opened her eyes:** I've only just started.
 - **He wasn't a surgeon and there were sixteen men bleeding on the deck:** I'm not going anywhere.
 
+## short:
+
+- **Sixty clever men asked her a question that hadn't got an answer in it:** Let me tell you how they mean it.
+- **He'd brought ten new suits and all she said was to go and have a wash:** Did you do all seven?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
