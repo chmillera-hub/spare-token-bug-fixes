@@ -30,7 +30,7 @@ The thirty dollars is worth looking at as well. What the company sells is that s
 
 ## What about being robbed:
 
-*A sensible woman could say that this is a lovely picture of 1955 and that she's had a key stolen. It was a cousin who took her mother's calls. People get hurt by somebody who had the key far more often than by a stranger with a crowbar and she'd be mad to hand one to a neighbor whom she's met twice.*
+*A sensible woman could say that this is a lovely picture of 1955 and that she's had a key stolen. It was a cousin who took her mother's rings. People get hurt by somebody who had the key far more often than by a stranger with a crowbar and she'd be mad to hand one to a neighbor whom she's met twice.*
 
 She's right about the numbers and I'd never tell her to give it to anybody. If someone's been hurt by a person who had a key then keeping all of them in her own pocket might be the best thing that she's ever done for herself. What I'd say is that she's found out how large a thing a key is and that she found out in the worst way. So she doesn't owe one to anyone.
 

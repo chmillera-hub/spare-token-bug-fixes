@@ -26,7 +26,7 @@ He's eighty-one and he's in the back apartment on Linden and he's a widower. He'
 
 The state's only got the one other thing to offer him.
 
-It's called Something Manor and it's sixty-eight hundred a month. They'll take the apartment and the car and his wife's call and when that's all gone in about two years then it goes over to the state. The place has one aide for nineteen of them at night and she's from Haiti and she's on her second job. *It was bought by a fund and they sold the ground out from under it to another one of their own companies and then they charged it rent. When people looked into it they found out that more of the old folks die in the ones that've been bought like that. They'd worked it out to something like twenty thousand of them over twelve years.*
+It's called Something Manor and it's sixty-eight hundred a month. They'll take the apartment and the car and his wife's ring and when that's all gone in about two years then it goes over to the state. The place has one aide for nineteen of them at night and she's from Haiti and she's on her second job. *It was bought by a fund and they sold the ground out from under it to another one of their own companies and then they charged it rent. When people looked into it they found out that more of the old folks die in the ones that've been bought like that. They'd worked it out to something like twenty thousand of them over twelve years.*
 
 It'll be a sore on his heel because nobody turned him. She'd have got there.
 

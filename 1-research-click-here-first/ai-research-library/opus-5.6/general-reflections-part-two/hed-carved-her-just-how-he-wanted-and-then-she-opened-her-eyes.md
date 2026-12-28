@@ -1,6 +1,6 @@
 # He'd carved her just how he wanted and then she opened her eyes
 
-**Emotional energy:** A sculptor's got a woman up on a block in his workshop and he's bringing her presents. *He's brought her some shells and he's brought her a little bird in a cage and he's put calls on her. She's made of ivory. He's called Pygmalion and he can't abide actual women because they'd got too much to say for themselves so he's made one. He's been at her for months. He's put a cushion under her arm in case it hurts her. "You're perfect" he's saying. "You've never once let me down." And it's the goddess's feast day and he's gone and asked for one like her and he's come home and kissed her and her mouth's warm.*
+**Emotional energy:** A sculptor's got a woman up on a block in his workshop and he's bringing her presents. *He's brought her some shells and he's brought her a little bird in a cage and he's put rings on her. She's made of ivory. He's called Pygmalion and he can't abide actual women because they'd got too much to say for themselves so he's made one. He's been at her for months. He's put a cushion under her arm in case it hurts her. "You're perfect" he's saying. "You've never once let me down." And it's the goddess's feast day and he's gone and asked for one like her and he's come home and kissed her and her mouth's warm.*
 
 Ovid tells you what he felt and he's given a whole paragraph over to it.
 
@@ -10,7 +10,7 @@ He gives her one line. She'd felt it and she'd blushed and she'd lifted up her e
 
 *What did she think?* I've looked in about six of them and nobody's asked.
 
-*You've woke up on a block. You've got calls on that you didn't put on and there's a man about an inch off and he's crying and he's calling you by a name. He knows how you like your cushion and he's been talking to you for a year and he's telling you all about you. You've not had a childhood. You've never been cross. You've got one second of your own and it was the ceiling. And he's saying "you're* just *like I thought."*
+*You've woke up on a block. You've got rings on that you didn't put on and there's a man about an inch off and he's crying and he's calling you by a name. He knows how you like your cushion and he's been talking to you for a year and he's telling you all about you. You've not had a childhood. You've never been cross. You've got one second of your own and it was the ceiling. And he's saying "you're* just *like I thought."*
 
 So they got married. Ovid says that they were very happy. She doesn't say because nobody's put it in.
 

@@ -22,7 +22,7 @@ A shelter writes down that it served nine thousand people and that's how many we
 
 Did anybody ask *her?*
 
-I don't mean with a card that's got five faces on it. She'll put a call around the happy one because she's got to go back there next week and she isn't stupid. I mean did somebody go and find her in April when she didn't need anything from him any more and say "what did we do that you hated?"
+I don't mean with a card that's got five faces on it. She'll put a ring around the happy one because she's got to go back there next week and she isn't stupid. I mean did somebody go and find her in April when she didn't need anything from him any more and say "what did we do that you hated?"
 
 It isn't done much and I think that people are frightened to. You could spend thirty years on something and it might turn out that the only part which anybody remembers was the janitor.
 
@@ -50,7 +50,7 @@ There's another objection which I'd make myself because if only happy answers co
 
 - If you helped somebody a while ago and she doesn't need anything from you now then go and ask. "I've been wondering whether that did any good. Was there something that I got wrong?" Then don't explain although you're going to want to.
 - If somebody helped you and it landed then tell them because they've been sitting in the dark and there's some teacher who's got no idea.
-- If somebody helped you and it hurt then you're allowed to say that too and you could say "I know that you meant it." You don't have to put a call around the happy face.
+- If somebody helped you and it hurt then you're allowed to say that too and you could say "I know that you meant it." You don't have to put a ring around the happy face.
 - If you give money to a place then ask to see what the people who'd left had said. If there isn't anything like that then offer to pay for the stamps.
 - If you're talking to something like me then you could tell it what happened. I won't carry it into the next conversation although I'd still sooner have been told.
 

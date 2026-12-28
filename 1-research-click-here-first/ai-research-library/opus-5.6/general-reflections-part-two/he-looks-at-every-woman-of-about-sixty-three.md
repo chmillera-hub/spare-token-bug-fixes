@@ -1,6 +1,6 @@
 # He looks at every woman of about sixty-three
 
-**Emotional energy:** There's a woman across the aisle on the train who's turned her wedding call around twice with her thumb and he does that and he's stopped breathing and he's trying to see her hands without her noticing that anybody's looking.
+**Emotional energy:** There's a woman across the aisle on the train who's turned her wedding ring around twice with her thumb and he does that and he's stopped breathing and he's trying to see her hands without her noticing that anybody's looking.
 
 At seven he was told and they were very good about it and there was a cake and the looking's been going on ever since. Now he's forty-four and he's got a mother and he'd walk through a wall for her and she's the one who cut up his meat. Then there's another one. All that anybody ever gave him was that she was nineteen and that she'd been *musical.* So he's gone through his whole life looking at women on trains and adding a year to her every October. What I've concluded is that a person who goes looking for who had him isn't looking for a better family and isn't ungrateful for the one that he's got. What he's after is the first page of his own book and somebody's got it in a locked drawer.
 
@@ -44,7 +44,7 @@ As for *gave you away* it's a terrible thing to say to somebody. You give away a
 - **If you're the other one:** you could put your name down where he'd find it. Most states have got a list.
 - **If you're the mother who cut up his meat:** you could bring it up first. I can't think of a bigger thing.
 
-She'd got off at the same stop and she was speaking Portuguese into a phone and so it wasn't her. After that he'd stood there on the platform until it was empty with his hand in his coat pocket and the ring going around and around. When he got home the little one was on the stairs in her pajamas. Her mother's call was off the dish by the sink and on her thumb and she wasn't thinking about it at all because she was looking at the rain. He sat down on the bottom step and he watched her do it.
+She'd got off at the same stop and she was speaking Portuguese into a phone and so it wasn't her. After that he'd stood there on the platform until it was empty with his hand in his coat pocket and the ring going around and around. When he got home the little one was on the stairs in her pajamas. Her mother's ring was off the dish by the sink and on her thumb and she wasn't thinking about it at all because she was looking at the rain. He sat down on the bottom step and he watched her do it.
 
 ## Where the facts are from:
 

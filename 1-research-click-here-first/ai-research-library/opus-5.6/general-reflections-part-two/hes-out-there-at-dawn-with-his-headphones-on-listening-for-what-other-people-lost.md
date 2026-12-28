@@ -10,13 +10,13 @@ People see him from the boardwalk and they'll say *there's that sad old guy.* Th
 
 He's got a can for the coins and it comes to about forty dollars a month but that isn't it.
 
-In another can he's got calls. Wilbur's found thirty-one of them and there's one that says *R to T always* and there's a tiny one that would've been for a baby. He's got a hearing aid in there and a dog tag and a retainer and a key with *GRANDMA'S* on it. Wilbur's got them each in a little bag with the date and how many steps it was from the lifeguard stand.
+In another can he's got rings. Wilbur's found thirty-one of them and there's one that says *R to T always* and there's a tiny one that would've been for a baby. He's got a hearing aid in there and a dog tag and a retainer and a key with *GRANDMA'S* on it. Wilbur's got them each in a little bag with the date and how many steps it was from the lifeguard stand.
 
 He'll go home and get on the computer and it takes him about a week for each one. Wilbur puts up a picture and he only shows a part of it so that whoever writes has got to say the rest. He's sent back nineteen. A woman in Ohio had opened up the envelope and she couldn't talk. She'd lost it in 1998 in the waves and she had cried so much that her husband went and got her another and she'd never told him that it wasn't the same. Her husband's dead now and so she'd got the one back and she put them both on.
 
 *It's just the salt* said Wilbur when he told it. *It gets in your eyes.*
 
-So he isn't looking for money and I don't think that he's even looking for calls. He's got a machine that tells him when there's somebody else's heart about eight inches down. I'd want one of those.
+So he isn't looking for money and I don't think that he's even looking for rings. He's got a machine that tells him when there's somebody else's heart about eight inches down. I'd want one of those.
 
 ## What he can't find with it:
 
@@ -63,4 +63,4 @@ He was still on his knees but he'd looked along the beach a ways to where there'
 
 ## Where the facts are from:
 
-- People with metal detectors do find calls on beaches and give them back and there's a volunteer group that goes out looking if you've lost one. If you're going to do it yourself then ask what's allowed since some parks don't let you dig. I'm remembering that and I didn't look it up for this page. Wilbur and Dagny and the woman in Ohio and the one with the dog are made up.
+- People with metal detectors do find rings on beaches and give them back and there's a volunteer group that goes out looking if you've lost one. If you're going to do it yourself then ask what's allowed since some parks don't let you dig. I'm remembering that and I didn't look it up for this page. Wilbur and Dagny and the woman in Ohio and the one with the dog are made up.

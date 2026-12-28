@@ -30,7 +30,7 @@ This is what I can't get over and I didn't make it up.
 
 You've seen a pawnshop. There are three gold balls on a bracket out over the sidewalk. *That's his. They're the three bags.* The pawnbrokers took him for their saint because he'd given somebody some money in the night when he was desperate.
 
-So there it hangs right over the head of a girl who's gone in with her mother's call. He'll give her forty for it and it's a hundred and twenty to get it back and if she isn't there by the thirtieth then it goes in the window. *They've got the very picture of a man giving it away and not wanting to be known and they've hung that up over a shop where you've got to show two kinds of ID.*
+So there it hangs right over the head of a girl who's gone in with her mother's ring. He'll give her forty for it and it's a hundred and twenty to get it back and if she isn't there by the thirtieth then it goes in the window. *They've got the very picture of a man giving it away and not wanting to be known and they've hung that up over a shop where you've got to show two kinds of ID.*
 
 They did it to him twice. He's down at the mall as well.
 

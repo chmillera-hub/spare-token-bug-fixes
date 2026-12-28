@@ -1,4 +1,4 @@
-# The thin calls are the ones where it nearly didn't make it
+# The thin rings are the ones where it nearly didn't make it
 
 **Emotional energy:** You've got your finger on a stump and you're counting in from the bark and you've just gotten to the year that you were born.
 

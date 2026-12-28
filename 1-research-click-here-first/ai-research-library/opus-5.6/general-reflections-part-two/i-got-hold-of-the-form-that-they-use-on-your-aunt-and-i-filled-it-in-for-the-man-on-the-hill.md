@@ -1,6 +1,6 @@
 # I got hold of the form that they use on your aunt and I filled it in for the man on the hill
 
-**Emotional energy:** A code inspector named Dolores is sitting in a city car with the heater on and she's got two addresses on her clipboard for this morning. *The first one's a little brown house with a couch on the porch and you can't see in at the windows. She's been there four times so she knows to stand back from the door so that the old lady can get a look at her. She's got a form with nine photographs on it of the same living room and it goes from clean to where it's up to the ceiling and you put a call around the one that it's like. She's filled in about two thousand of them and she's a kind woman and it wears on her. She looks at the second address and it's up on the hill. It's got to be a mistake because there's a gate.*
+**Emotional energy:** A code inspector named Dolores is sitting in a city car with the heater on and she's got two addresses on her clipboard for this morning. *The first one's a little brown house with a couch on the porch and you can't see in at the windows. She's been there four times so she knows to stand back from the door so that the old lady can get a look at her. She's got a form with nine photographs on it of the same living room and it goes from clean to where it's up to the ceiling and you put a ring around the one that it's like. She's filled in about two thousand of them and she's a kind woman and it wears on her. She looks at the second address and it's up on the hill. It's got to be a mistake because there's a gate.*
 
 Nobody's ever sent her up there. I'd like to.
 
@@ -12,7 +12,7 @@ I don't mean that they'd go in with a ram because nobody needs a ram for this. *
 
 At the brown house it's the bathtub because it's full of magazines.
 
-On the hill he's got eleven houses with sixty-one bedrooms and he slept in four of them last year. The kitchen in Aspen's got two ovens that have never been turned on and they've still got the little booklets in them. *A woman comes in on Fridays and dusts them. She's got her two girls on a pullout at her sister's.* So I'd have to put a call around number nine because it's up to the ceiling in there. It's only that it's bedrooms.
+On the hill he's got eleven houses with sixty-one bedrooms and he slept in four of them last year. The kitchen in Aspen's got two ovens that have never been turned on and they've still got the little booklets in them. *A woman comes in on Fridays and dusts them. She's got her two girls on a pullout at her sister's.* So I'd have to put a ring around number nine because it's up to the ceiling in there. It's only that it's bedrooms.
 
 ## Section two is whether anybody can get out:
 

@@ -26,7 +26,7 @@ They hardly go out. *It's a funny thing but folks'd bring them back in ten minut
 
 *He was a lady called Mrs. Salcedo. She's fifty-eight and it's ten to five and it's black and he's got her knees.*
 
-*It's the cold that he'd noticed first because it's in the bed. The breath's coming out. Now there's a pan on the stove with some water in and it's been going all night for the damp to have something to do. She's got four calls and there's one that works. He's lit it with her hand. The hand's got a crack in it by the thumb and it opens up.*
+*It's the cold that he'd noticed first because it's in the bed. The breath's coming out. Now there's a pan on the stove with some water in and it's been going all night for the damp to have something to do. She's got four rings and there's one that works. He's lit it with her hand. The hand's got a crack in it by the thumb and it opens up.*
 
 *She's not cross. That's what he couldn't make out and she's counting. It's going around and around in there like a tap. It's eleven and it's six and it's if she walks there then that's two seventy. And it was in when she woke up and it was in when she did her teeth. There's a lad asleep in the next bed and she's looking at his feet stuck out of the end and there's a thing went through her that nearly had him over. It was that he'd grown.*
 

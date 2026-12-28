@@ -56,7 +56,7 @@ They've all stood and had a look at one another. *They'd started to laugh. It wa
 
 ## A burden:
 
-It's the widow's turn. She's a good while finding it and she'd got her hands in her lap and she's turning her call around.
+It's the widow's turn. She's a good while finding it and she'd got her hands in her lap and she's turning her ring around.
 
 "The Minister's cat's a *burden*" she says. "It's not a proper describing word but it'll have to do."
 

@@ -26,7 +26,7 @@ And it's done like Milo's was. *It's what it cost and then a bit on top. So you 
 
 They'd all voted for it and it took them about an hour. It was that lot and it was the other lot and they shook hands because there's a bit of it made in every single one of their districts and that's not luck.
 
-*And two weeks before that they'd stood there and said that there's nothing in the pot. "I wish that we could." The bridge that the school bus goes over has got a net under it. A girl's on a base in Texas and her husband's a corporal and he's away and she's in the line at the food bank with his kid on her hip. It's his own outfit that's got the ninety thousand dollar calls.* So don't let anybody tell you that it's for him.
+*And two weeks before that they'd stood there and said that there's nothing in the pot. "I wish that we could." The bridge that the school bus goes over has got a net under it. A girl's on a base in Texas and her husband's a corporal and he's away and she's in the line at the food bank with his kid on her hip. It's his own outfit that's got the ninety thousand dollar rings.* So don't let anybody tell you that it's for him.
 
 - **Ask the price of the rings.** You don't have to know anything about planes. "What's that in it? What'd it be at the hardware?" Write it to whoever's got your vote and ask them to write back with the number.
 - **Look for who's got the drawings.** You can't fix it without them because nobody'll tell you what's inside. It's the trick in nearly everything. If only one of them's let to fix it then you never bought it.

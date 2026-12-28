@@ -1,6 +1,6 @@
 # Their shoes were worn through every morning and nobody'd think to ask if they were happy
 
-**Emotional energy:** A king's stood in his nightshirt outside a bedroom door that he's locked himself and he's holding a dancing shoe up to the light and he can see his own finger through the bottom. *There's twelve of them lined up. He's got twelve daughters and they sleep in the one room with their beds in a row and he bolts it on them every night. And every morning they've got the soles danced out. "Where have you been?" "Nowhere Papa." They've got calls under their eyes so he's gone and put a notice up. "Whoever finds out where they go can have one and he can have the kingdom. If he's not found out in three nights then I'll have his head off."*
+**Emotional energy:** A king's stood in his nightshirt outside a bedroom door that he's locked himself and he's holding a dancing shoe up to the light and he can see his own finger through the bottom. *There's twelve of them lined up. He's got twelve daughters and they sleep in the one room with their beds in a row and he bolts it on them every night. And every morning they've got the soles danced out. "Where have you been?" "Nowhere Papa." They've got rings under their eyes so he's gone and put a notice up. "Whoever finds out where they go can have one and he can have the kingdom. If he's not found out in three nights then I'll have his head off."*
 
 A good few princes have had a go. None of them's been seen since.
 

@@ -27,7 +27,7 @@
 *He's going to do it a seventh time. He'll go right through.*
 
 - **Have somebody in.** You can't see it yourself because you're too near. It's not so as they'll say it's good. It's because you've been looking at it for that long that it's not a shelf any more and they'll say "oh a shelf!" *Have them put a mug on it.*
-- **Look for the foot.** There's always a bit that's right. You got it right by accident and you were thinking about your dinner. *You draw a call around that and then you leave the whole corner alone.*
+- **Look for the foot.** There's always a bit that's right. You got it right by accident and you were thinking about your dinner. *You draw a ring around that and then you leave the whole corner alone.*
 - **Leave one thing wrong and do it on purpose.** Then it's over so you can sleep. There's weavers who are said to put in a crooked one because it's only God who does it straight. *I'd say that it's so the cat's got somewhere to start.*
 - **Never give a kid "could do better."** You say what they did. "You've done the dog's ear going back. How did you know that it did that?" *She'll do eleven dogs.*
 - **Have fives.** Give them out. He's done it all year and he's not been off so it's a five and there's to be some money with it. *You were only ever not giving them because it'd cost you.*

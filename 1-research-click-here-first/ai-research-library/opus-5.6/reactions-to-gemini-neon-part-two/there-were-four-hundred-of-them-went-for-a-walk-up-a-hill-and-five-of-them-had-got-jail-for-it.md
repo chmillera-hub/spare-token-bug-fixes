@@ -18,7 +18,7 @@
 
 *You can go up there now. It was the first big park that they'd had made. The duke's grandson had got up on a stage when it was seventy years on and he'd said that he was sorry.*
 
-*So Gemini's got a lake. It's ninety-six degrees and it's the July and there's Tasha and she's got three of them in the back with a call around their tummies. She's been right around it and it's eleven miles. "Residents Only." "No Access." There's a fence and it goes right down in the* water *so as you'd not wade around. *There's a lad with a radio. "It's private ma'am."*
+*So Gemini's got a lake. It's ninety-six degrees and it's the July and there's Tasha and she's got three of them in the back with a ring around their tummies. She's been right around it and it's eleven miles. "Residents Only." "No Access." There's a fence and it goes right down in the* water *so as you'd not wade around. *There's a lad with a radio. "It's private ma'am."*
 
 *It's a lake! Who made it? It's as old as the ice. The law says it's everybody's up to where it gets to when it's full. It's been in the law since the Romans and there's a fellow'd had the road end closed and he'd put a boathouse on it. It was at a meeting on a Tuesday at ten in the morning.*
 

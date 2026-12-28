@@ -1,4 +1,4 @@
-# There's a three call binder chained to the counter at window six
+# There's a three ring binder chained to the counter at window six
 
 **Emotional energy:** It's the benefits office and it's got that light in it and a man with a ticket in his hand has just been told that he'll need form 1121. He says "what's that?" The clerk's already pushed the button for the next one. He's standing there with his mouth a little open and people are going around him like water around a rock. Then he sees that there's something hanging on a chain at the end of the counter. It's a fat old binder with coffee on it and somebody's written on the front in marker **READ THIS FIRST. IT'S FROM THE LAST PERSON.**
 

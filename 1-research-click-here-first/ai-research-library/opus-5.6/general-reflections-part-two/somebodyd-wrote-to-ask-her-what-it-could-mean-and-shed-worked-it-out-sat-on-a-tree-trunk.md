@@ -31,7 +31,7 @@ And the bomb was made out of what she'd found on that log. *They'd asked her to 
 - **Write it down with the date on.** You'll want it because Craig believes it himself by now. If you're Priya then send it around after. *"Just to go over what I'd suggested." It's a horrible thing to have to do.*
 - **Put it right when it's safe to.** Don't leave it because she'll be waiting for you to. I'd say that's the one that he'd got wrong. *There might've been a time when you couldn't say. And then there was a day that you could and you'd let it go by. Call her up. "It was you. I ought to have said."*
 - **Don't put anybody down as an assistant** unless she'd say that she was one.
-- **Give somebody your mother's call.** He'd done that and all. *Folks are more than the one thing. If you've somebody who's got to go in the night then think what you've got that's small.*
+- **Give somebody your mother's ring.** He'd done that and all. *Folks are more than the one thing. If you've somebody who's got to go in the night then think what you've got that's small.*
 - **Say no to the bomb.** You're let to because it's your hands. She'd got no job and no coat and they'd have had her in New Mexico with a house. *You're let to have worked something out and not like what they're doing with it.*
 - **If you've had to leave with two cases** then call 211 and ask who sees to folks who've come from somewhere else because there's generally somebody and he'll have a coat.
 - **To the three men in the room:** *how far did you get with the sum?*

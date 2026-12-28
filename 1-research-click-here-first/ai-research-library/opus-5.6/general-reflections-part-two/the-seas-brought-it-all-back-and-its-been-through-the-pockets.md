@@ -16,7 +16,7 @@ There were the bottles. *Four hundred and six of them had got a letter in. And t
 
 *There were some shoes. You'd look away because they were very little and they were in twos. I'd not say anything about those because nobody did. There were some life jackets that'd been sold to folks for forty dollars apiece and they'd got packing foam in and you could push your thumb right through. And it'd put those by themselves. And it'd put a ring of white stones around. There were four thousand of them and it'd put a stone for each and they'd every one of them been a person who was only trying to get to somewhere with a door that shut.*
 
-*There were a good many folks stood by that call for the whole of the day with their hats off. And there was a man who'd voted against letting them land and he'd got there at about noon. And he was still there when it got dark and he'd got one of the stones in his hand and he was turning it over.*
+*There were a good many folks stood by that ring for the whole of the day with their hats off. And there was a man who'd voted against letting them land and he'd got there at about noon. And he was still there when it got dark and he'd got one of the stones in his hand and he was turning it over.*
 
 ## Then you'd got to the big stuff:
 

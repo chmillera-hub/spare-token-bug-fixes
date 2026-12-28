@@ -6,7 +6,7 @@
 
 *I know* she says. *It's the ring or it's the finger.*
 
-His name's Bartholomew and I made him up. It was a wasp and it was nobody's fault but what I haven't been able to put down is that it's the *call* that's doing it. There isn't anything the matter with the ring because it's just what it was on the day that she'd put it on him. It's gold and it's a perfect circle and it's got their names on the inside and it's going to take his finger off because the finger's changed and the ring can't.
+His name's Bartholomew and I made him up. It was a wasp and it was nobody's fault but what I haven't been able to put down is that it's the *ring* that's doing it. There isn't anything the matter with the ring because it's just what it was on the day that she'd put it on him. It's gold and it's a perfect circle and it's got their names on the inside and it's going to take his finger off because the finger's changed and the ring can't.
 
 ## Good things that don't stretch:
 
@@ -16,7 +16,7 @@ There's a promise like *I'll never put you in one of those places.* She'd meant 
 
 There's a rule at a school that nobody can miss more than ten days and it was put in by a woman who loved those kids since she couldn't stand to see one fall behind. Then there's a boy whose mother's dying and a letter goes out on day eleven and it's got a court date on it.
 
-One's a law about who can live in what kind of a house and there's a church with a line in its book and there's a way that a family's always done Christmas. Every one of those was slid on by somebody who'd loved something and it fit like a dream. *Then something swelled.* A person got sick or he lost his work or she fell in love with somebody they hadn't planned on. And they're all standing around the paper sheet saying *but it's a very good call.*
+One's a law about who can live in what kind of a house and there's a church with a line in its book and there's a way that a family's always done Christmas. Every one of those was slid on by somebody who'd loved something and it fit like a dream. *Then something swelled.* A person got sick or he lost his work or she fell in love with somebody they hadn't planned on. And they're all standing around the paper sheet saying *but it's a very good ring.*
 
 It is. That's what makes it so terrible because if it was a piece of wire then you'd have had it off of there an hour ago.
 
@@ -24,7 +24,7 @@ It is. That's what makes it so terrible because if it was a piece of wire then y
 
 She's done about sixty of these and she's got a way of doing it.
 
-She doesn't argue with him about whether it's a good call. She doesn't say *it's only a thing.* She'd said *tell me about her* and she'd put a wet cold cloth on his hand while he did it. She wound some string around and tried to slide it off with soap because you'd always try that first but it wouldn't go. So then she told him just what she was about to do and that it'd take about a minute and it wouldn't touch his skin.
+She doesn't argue with him about whether it's a good ring. She doesn't say *it's only a thing.* She'd said *tell me about her* and she'd put a wet cold cloth on his hand while he did it. She wound some string around and tried to slide it off with soap because you'd always try that first but it wouldn't go. So then she told him just what she was about to do and that it'd take about a minute and it wouldn't touch his skin.
 
 And she said *you'll keep it. They can fix that. It'll have a little line in it.*
 
@@ -61,4 +61,4 @@ He was looking at his finger and there was a groove there as white as paper that
 
 ## Where the facts are from:
 
-- Emergency rooms do have a small hand saw for cutting calls and it's got a guard that goes under so that it won't touch the skin and string and soap often get tried first. Jewelers can fix one that's been cut. Fifty-two years is nearly nineteen thousand mornings. I'm remembering that and I didn't look it up for this page. Bartholomew and his wife and the nurse are made up.
+- Emergency rooms do have a small hand saw for cutting rings and it's got a guard that goes under so that it won't touch the skin and string and soap often get tried first. Jewelers can fix one that's been cut. Fifty-two years is nearly nineteen thousand mornings. I'm remembering that and I didn't look it up for this page. Bartholomew and his wife and the nurse are made up.

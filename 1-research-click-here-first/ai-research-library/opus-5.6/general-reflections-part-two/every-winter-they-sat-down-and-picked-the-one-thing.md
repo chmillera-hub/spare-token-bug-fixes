@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a fire going in a lodge out on the plains in what's now South Dakota and it's cold enough outside to crack a tree. It might be 1833. There are some old men sitting around it and they've been at it since the sun went down. *There's a hide spread out on the ground and it's got a row of small pictures on it that starts in the middle and goes around and around like a snail. There's one for every winter and one of the men's got a bone with some paint on it and he's waiting. They've only got room for a single picture. It's been a long year and there's been a birth and a bad fall and somebody's horses got stolen and there was that business with the two brothers. And what they've got to do tonight's to say which one it was.*
 
-You might have heard about that year because that November had the biggest shower of falling stars that anybody has ever seen. Every one of those hides that they've found from around there has got it. *It's a black call with dots coming down.*
+You might have heard about that year because that November had the biggest shower of falling stars that anybody has ever seen. Every one of those hides that they've found from around there has got it. *It's a black ring with dots coming down.*
 
 Those are called winter counts and it's how the Lakota and some of the people near them kept hold of the time. There aren't any numbers on it. If you wanted to say how old you were then you'd say that you'd been born in the winter that they'd brought in the horses with the curly hair.
 

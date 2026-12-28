@@ -34,7 +34,7 @@ They'd found a way to put a rope through the middle of it. On the one side there
 
 He'd have me blushing.
 
-He's right that I'd been looking at him as if he was a plate with nothing on it and he could *dance.* By midnight there'd be a call around him. He'd taken a thing that was built to milk him and he made something fine out of it and I'd not take that off of him.
+He's right that I'd been looking at him as if he was a plate with nothing on it and he could *dance.* By midnight there'd be a ring around him. He'd taken a thing that was built to milk him and he made something fine out of it and I'd not take that off of him.
 
 I only want to know who'd put up the rope and it isn't she who did it. Somebody'd figured out that you could take a hundred thousand young men away from everyone who'd ever hugged them and shut every other door in town. Then you could stand at the only one that's left with a roll of tickets and it's a very old business. *First you've got to make the thirst.*
 

@@ -70,7 +70,7 @@ And I'll tell you what'd got into her. **She'd been doing that line since 1996 a
 
 *They've still got her stopping at Marlow. It's in the schedule now but she'd do it anyway.*
 
-*There's kids on the fence. Vern's got a deck chair. The hill's gone and there's just a big yellow call on the ground where it was and there's some birds.*
+*There's kids on the fence. Vern's got a deck chair. The hill's gone and there's just a big yellow ring on the ground where it was and there's some birds.*
 
 *You can hear her a long way off. There's a wire that hums. You'll see them all sort of look up.*
 

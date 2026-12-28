@@ -2,9 +2,9 @@
 
 **Emotional energy:** There are eleven kids on the rug in a ring and the first one's got her hand cupped around her mouth. She's whispered it and it's gone to the next ear and he's screwed up his face and passed it on. You can watch it travel. By the time that it's gotten all of the way around to Barnaby he's laughing so hard that he can't say it. *The purple goose ate my mother.* The girl who began it is scandalized. She'd said *the people upstairs are moving.*
 
-It's a wonderful game and everybody loses in just the same way and nobody ever did anything wrong. If you went and asked them one at a time then every kid in that call would tell you that he'd said what he heard. They'd swear to it and it'd be true. *It's only that each of them had fixed it a little.*
+It's a wonderful game and everybody loses in just the same way and nobody ever did anything wrong. If you went and asked them one at a time then every kid in that ring would tell you that he'd said what he heard. They'd swear to it and it'd be true. *It's only that each of them had fixed it a little.*
 
-I'd like to walk you around a different call because I think that a lot of what gets done to people comes out like that goose.
+I'd like to walk you around a different ring because I think that a lot of what gets done to people comes out like that goose.
 
 ## How it went around:
 
@@ -18,7 +18,7 @@ And it's got to a young man named Crispin at twenty past nine and he's at the do
 
 ## Everybody'd fixed it a little:
 
-I've gone around that call a number of times looking for the villain and I can't find him.
+I've gone around that ring a number of times looking for the villain and I can't find him.
 
 Every one of them had put in one small thing and it was always out of fear. He was scared of the lawyers and she was scared of the marshal and that one didn't want to be asked why. If you'd held up any one of those sheets next to the one before it then you'd have said that it was about the same. It's only when you lay the first one next to the last that your hair stands up. *It had lost a bit of its heat at each hand that it went through and what gets to the door is stone cold.* And it goes that way every time. You'd think that by pure luck it'd come out kinder now and then. You'd think there'd be somebody in there who heard *make every effort* and passed it on as *open the gym.* But nobody's ever been called into an office for being too careful so it can only roll the one way.
 

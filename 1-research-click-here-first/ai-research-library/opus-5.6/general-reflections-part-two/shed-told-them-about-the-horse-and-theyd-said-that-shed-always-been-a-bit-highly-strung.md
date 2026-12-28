@@ -20,7 +20,7 @@ Nobody could win that. I've been around it and there isn't a way in.
 
 ## Everybody's got one at work:
 
-An engineer'd been on the phone since the afternoon and it was a night in January of 1986. It was going to be cold in Florida. *There's a rubber call that goes hard if it's cold. He'd got it on a chart. He'd said it as plainly as you can say a thing. "Don't launch." And somebody on the other end of the line had told his boss to take off his engineering hat and put on his management one.* He'd gone home and he'd said to his wife that it was going to blow up. He was thirty years getting over having been right.
+An engineer'd been on the phone since the afternoon and it was a night in January of 1986. It was going to be cold in Florida. *There's a rubber ring that goes hard if it's cold. He'd got it on a chart. He'd said it as plainly as you can say a thing. "Don't launch." And somebody on the other end of the line had told his boss to take off his engineering hat and put on his management one.* He'd gone home and he'd said to his wife that it was going to blow up. He was thirty years getting over having been right.
 
 A nurse had put it in writing about a doctor and she'd put it in writing again. *She's "got a history" with him now.* A mother in Flint'd stood up at a meeting with a bottle and it was brown and they'd told her that it was safe. They'd told her that she was the only one. "You've got to relax" somebody'd said.
 

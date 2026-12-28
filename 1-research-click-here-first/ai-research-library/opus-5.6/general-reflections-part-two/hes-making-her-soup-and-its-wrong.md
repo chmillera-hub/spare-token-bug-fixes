@@ -1,6 +1,6 @@
 # He's making her soup and it's wrong
 
-**Emotional energy:** You've got her card propped up against the flour with a brown call on the corner of it and you've done everything that it says and you've tasted it and it's soup and it isn't *it.*
+**Emotional energy:** You've got her card propped up against the flour with a brown ring on the corner of it and you've done everything that it says and you've tasted it and it's soup and it isn't *it.*
 
 His wife had been dead for about five months when Ellis got the box down. In forty-three years he'd made toast and he'd made coffee and once when she had the flu he'd made something with a can. The box was tin and it had roosters on it and the cards were in her handwriting. He found the one for the soup that she did on Sundays when it was raining. Ellis is a careful man because he used to repair instruments and so he followed it to the letter. I've made him up but I've read about so many men like him that I could nearly tell you what he had on. With the spoon in his hand he went over the card again to see which part he'd left out. There's another page about [a granddaughter with a card like that](she-wrote-down-the-recipe-and-left-something-out.md) and what it says is that a hand on top of yours is what got left off. This one's about what happens when it's the husband who's holding the card.
 

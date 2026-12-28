@@ -1,6 +1,6 @@
 # He told her that it was because she breathes
 
-**Emotional energy:** The bathroom's about as big as a closet and there's a man in a nice jacket standing in the door of it with a tablet. He hasn't put a foot in. Over the tub the wall's gone black and it's got a sort of fur. It's up in the corner and down along the seam and it's on the ceiling in calls like somebody'd put down a wet glass. Isaura's behind him in the hall with her little boy on her hip and the boy's got a noise. You could hear it over the fan. "It's condensation" says the man "and it's a *lifestyle* thing. You're cooking and you're drying clothes in here. And there's four of you breathing."
+**Emotional energy:** The bathroom's about as big as a closet and there's a man in a nice jacket standing in the door of it with a tablet. He hasn't put a foot in. Over the tub the wall's gone black and it's got a sort of fur. It's up in the corner and down along the seam and it's on the ceiling in rings like somebody'd put down a wet glass. Isaura's behind him in the hall with her little boy on her hip and the boy's got a noise. You could hear it over the fan. "It's condensation" says the man "and it's a *lifestyle* thing. You're cooking and you're drying clothes in here. And there's four of you breathing."
 
 He'd shown her on the tablet and there's a leaflet.
 

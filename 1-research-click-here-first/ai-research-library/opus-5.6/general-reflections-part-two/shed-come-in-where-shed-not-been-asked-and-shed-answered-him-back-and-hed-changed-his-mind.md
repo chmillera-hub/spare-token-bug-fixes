@@ -28,7 +28,7 @@ She'd took his own table off of him and she'd moved in under it.
 
 *He'd said that there's a house with children in it and there's dogs outside. And she's said "no they're* in. *They're under the table. I've seen them. Everybody's got one and I'll tell you something else about that table and it's that there's stuff dropping off it the whole time. You needn't stop feeding the children. You've not got to choose. There's that much bread that it's all over the floor."*
 
-I think that it's the best answer that anybody ever gave him. A good many clever men had tried it with him and he'd run calls around them. *And it's a mom with her hair in her eyes and nobody's even wrote down what she was called.*
+I think that it's the best answer that anybody ever gave him. A good many clever men had tried it with him and he'd run rings around them. *And it's a mom with her hair in her eyes and nobody's even wrote down what she was called.*
 
 And he's changed his mind. It's there. *"For saying that" he says. He's not said "for your faith" in this one. It's for what she* said. *"For saying that you can go home. It's gone out of her."*
 

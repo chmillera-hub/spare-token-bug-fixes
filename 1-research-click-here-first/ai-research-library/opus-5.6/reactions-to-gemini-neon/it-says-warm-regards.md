@@ -55,7 +55,7 @@ I'd only tell her that it makes it worse. If she's got to write it then she coul
 ## Doing yours:
 
 - If you've got one of these then get a pen and go down it a line at a time and write underneath what it *does.* You'll feel your back straighten because you aren't mad and the letter isn't nice.
-- Look for the date and for the number and put a call around both. How much they're allowed to raise it by and how long you've got depend on where you live. Call 211 for a legal aid office before the week's out.
+- Look for the date and for the number and put a ring around both. How much they're allowed to raise it by and how long you've got depend on where you live. Call 211 for a legal aid office before the week's out.
 - Take it across the hall because they've got one as well and theirs went out at four in the morning too. Nine people with the same letter are a different matter from one.
 - If you're asked to sign off on a letter like that then read it out loud to somebody whom you respect. If you can't get to the end of it then it isn't finished.
 

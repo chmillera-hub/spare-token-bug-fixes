@@ -32,7 +32,7 @@ I've been in both of their heads since I had to make them up.
 
 Eulalia's thinking that the other one got all of the good of him and she'd had him at twenty-six when he drank. She'd gone through all of that and she'd raised two kids on it. Then he quits and he learns to cook and it's for someone in *slippers.* She'd never signed since if she signed then it would be as if it had been nothing.
 
-Mathilde's thinking that she's never going to be anybody. It's fourteen years and she's got no call and she isn't in the pictures. When his mother died she'd sat in the back and she'd told him once that it didn't matter and he had believed her. *If he dies in there then I won't even be a widow. There isn't a word for what I'll be.*
+Mathilde's thinking that she's never going to be anybody. It's fourteen years and she's got no ring and she isn't in the pictures. When his mother died she'd sat in the back and she'd told him once that it didn't matter and he had believed her. *If he dies in there then I won't even be a widow. There isn't a word for what I'll be.*
 
 So there's only the one man and each of them's sure that it's the other who has got him. He isn't in either one's hands and he's in there with the machine.
 

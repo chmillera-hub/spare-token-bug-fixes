@@ -6,7 +6,7 @@ I'd like to go through those eleven minutes one at a time because I think that s
 
 ## Minute by minute:
 
-**One.** She's told the nearest person and it happened to be a man with a neck tattoo who was running the ring toss. "Four years old and a green shirt with a tractor." Forty calls have gone on the ground and so has he.
+**One.** She's told the nearest person and it happened to be a man with a neck tattoo who was running the ring toss. "Four years old and a green shirt with a tractor." Forty rings have gone on the ground and so has he.
 
 **Two.** *Green shirt with a tractor* has gotten to the Ferris wheel and it's going from mouth to mouth and it's moving faster than anybody could run. The wheel's stopped and the boy who works it has sent up a teenager in the empty car so that she can look down.
 

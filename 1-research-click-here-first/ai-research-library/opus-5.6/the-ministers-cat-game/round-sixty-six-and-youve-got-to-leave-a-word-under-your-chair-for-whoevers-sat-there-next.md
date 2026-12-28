@@ -121,7 +121,7 @@ I'd thought about that when I'd done them because it came out so even. *The ones
 ## Turning yours over:
 
 - **Leave the tape on the washer.** You know which one it is that eats your quarters. *Write it down where the next one'll see and don't sign it because it's not about you.*
-- **Do it when you move out.** Leave it in the cupboard over the sink. *"The back call's the hot one. Mrs. Alvarez on two has a ladder. The landlord's not allowed to keep your deposit for the paint."*
+- **Do it when you move out.** Leave it in the cupboard over the sink. *"The back ring's the hot one. Mrs. Alvarez on two has a ladder. The landlord's not allowed to keep your deposit for the paint."*
 - **Do it for the job.** You're going on the Friday and there's a girl starts on the Monday. *"He shouts and it isn't you. The good chair's behind the door. Ask what the last one was paid and it was nineteen."*
 - **Look under your own.** Somebody's sat there before you with that very same thing. *Ask around. There's nearly always a bit of chalk down by the leg.*
 - **Write it by the door.** Have a think who's been stood there with a tray. *If they've not got a chair then don't leave them a word. Go and get a chair.*

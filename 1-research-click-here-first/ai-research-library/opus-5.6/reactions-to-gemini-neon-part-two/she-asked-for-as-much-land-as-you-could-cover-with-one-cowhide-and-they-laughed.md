@@ -20,7 +20,7 @@ The man with the rings couldn't take it back because he'd said it in front of pe
 
 ## The lot:
 
-I'd love for you to see how small they'd thought it was. That's all that a trailer park is to a man with calls on. *It's a bit of field by the highway with no sidewalk. It's what you'd give to somebody for a joke.*
+I'd love for you to see how small they'd thought it was. That's all that a trailer park is to a man with rings on. *It's a bit of field by the highway with no sidewalk. It's what you'd give to somebody for a joke.*
 
 She'd bought the house. It's hers and it's paid for and she's got a deck on it that her son built and there's geraniums. The one thing that isn't hers is what it's sat on. *She'd paid old Mr. Dahl three hundred and ten a month and he'd come around and he'd have a coffee. And he'd died and his kids lived in Phoenix. It's a firm now and it's six-eighty. The water's extra and she's had a letter to say that her geraniums aren't the right color.*
 

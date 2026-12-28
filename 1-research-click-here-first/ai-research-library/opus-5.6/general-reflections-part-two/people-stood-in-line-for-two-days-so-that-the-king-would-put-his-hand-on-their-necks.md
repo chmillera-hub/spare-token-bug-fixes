@@ -14,7 +14,7 @@ He hadn't got anything in them and we know what it was. It was a kind of tubercu
 
 So the clever ones have always laughed. "It was all in their heads!"
 
-I'd like you to go back and look at that boy. *Nobody'd touched him in three years.* His mother'd have done the cloth and she'd have done it quickly because it hurt him. Everybody else had stepped back. And here's a man with calls on who's got bare hands and he's put them right on the place and he's done it in front of the whole room.
+I'd like you to go back and look at that boy. *Nobody'd touched him in three years.* His mother'd have done the cloth and she'd have done it quickly because it hurt him. Everybody else had stepped back. And here's a man with rings on who's got bare hands and he's put them right on the place and he's done it in front of the whole room.
 
 *I don't know what that does to a neck. I've got a good idea of what it'd do to a boy.*
 

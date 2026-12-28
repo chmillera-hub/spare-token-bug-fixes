@@ -1,6 +1,6 @@
 # He said that there was another way she could take care of it
 
-**Emotional energy:** Mr Petrie's sitting on the arm of her couch and she hadn't asked him to sit. She's got the envelope in her hand and it's sixty dollars short and he's looking at it and he's smiling and he hasn't taken it. *You know we could work something out* he says. *You and me.* Her daughter's in the next room with the cartoons on and he's got her key on that call and she can see it. It's the one with the green tape.
+**Emotional energy:** Mr Petrie's sitting on the arm of her couch and she hadn't asked him to sit. She's got the envelope in her hand and it's sixty dollars short and he's looking at it and he's smiling and he hasn't taken it. *You know we could work something out* he says. *You and me.* Her daughter's in the next room with the cartoons on and he's got her key on that ring and she can see it. It's the one with the green tape.
 
 That man's going to say later on that it was a joke. So I'd like to go through this slowly and say what it is because it's done on purpose to sound like nothing.
 

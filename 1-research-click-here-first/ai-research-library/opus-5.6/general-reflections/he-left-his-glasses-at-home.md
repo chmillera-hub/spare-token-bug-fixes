@@ -8,7 +8,7 @@ A man says that he left his glasses at home and asks whether you could just tell
 
 He's got about forty of those. His hand's hurt and so you'd better write it down or else he'll take that home and look it over. In a restaurant he orders whatever the man ahead of him had. The shape of his own street name's been memorized and at church he moves his lips. When they gave him a phone that talks he went out to the truck and cried.
 
-He's done all of that every single day since about second grade. If you consider what it takes then he may well be the sharpest person whom you'll ever meet since he's been running a spy call by himself for forty-six years.
+He's done all of that every single day since about second grade. If you consider what it takes then he may well be the sharpest person whom you'll ever meet since he's been running a spy ring by himself for forty-six years.
 
 ## The day that it happened:
 

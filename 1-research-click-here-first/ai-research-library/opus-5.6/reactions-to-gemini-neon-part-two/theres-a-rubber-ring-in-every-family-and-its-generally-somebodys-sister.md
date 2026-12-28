@@ -1,6 +1,6 @@
 # There's a rubber ring in every family and it's generally somebody's sister
 
-**Emotional energy:** There's a truck pulled over on the gravel by a half built house and a man's in the cab with his gloves off. At noon it's twenty degrees and he's gotten a steel thermos out from under the seat and unscrewed the top and stopped. The soup's all over his lunch bag and it's down in the seat and it's gone cold in there. His wife had made that lentil soup. The bottle's as good as the day that he'd bought it. What's failed is a rubber call about as big around as a jar lid and it's got a split in it that you'd need glasses to see.
+**Emotional energy:** There's a truck pulled over on the gravel by a half built house and a man's in the cab with his gloves off. At noon it's twenty degrees and he's gotten a steel thermos out from under the seat and unscrewed the top and stopped. The soup's all over his lunch bag and it's down in the seat and it's gone cold in there. His wife had made that lentil soup. The bottle's as good as the day that he'd bought it. What's failed is a rubber ring about as big around as a jar lid and it's got a split in it that you'd need glasses to see.
 
 *This one goes along with [Gemini's essay on swapping the rings and lids on old thermoses](../../Gemini%20Neon/Reflections/1501-2000/1907%20Free%20Vacuum-Thermos%20Gasket%2C%20Lid-Latch%2C%20and%20Lunchbox-Hinge%20Swap%20Tables%20-%20Rescuing%20Twenty-Five-Dollar%20Steel%20Soup%20Flasks%20for%20Fifty-Cent%20Silicone%20Rings.md).*
 
@@ -34,7 +34,7 @@ He's right that he'd never asked and that's a part of what's the matter. From th
 
 As for handling themselves I'd say go on then and that's the best thing that could be done for her. Let the two of them sit in there with no Carol for an hour and find out what they're like. It could be bad and it might also be that they'd find that the one can turn a bit. A man isn't truly made out of steel because he's only been told so.
 
-And if it's gotten to where somebody's in danger if she gets up from that chair then it isn't a family that needs a better call. She ought to get out and take the kids and not be sorry about the soup.
+And if it's gotten to where somebody's in danger if she gets up from that chair then it isn't a family that needs a better ring. She ought to get out and take the kids and not be sorry about the soup.
 
 ## A tackle box:
 
@@ -49,7 +49,7 @@ And if it's gotten to where somebody's in danger if she gets up from that chair 
 
 He'd wiped off the seat with his shirt. Being hungry and mad he'd got his arm back to throw the thing out of the window.
 
-Then he'd stopped and he turned it over and he had a look in under the lid. This little gray call was in there and he'd worked it out with his thumbnail and he'd had that bottle for nine years and he hadn't known that there was one. It'd gone as flat as a washer and you could see just where it had split.
+Then he'd stopped and he turned it over and he had a look in under the lid. This little gray ring was in there and he'd worked it out with his thumbnail and he'd had that bottle for nine years and he hadn't known that there was one. It'd gone as flat as a washer and you could see just where it had split.
 
 He'd been thinking about it all the way home.
 
@@ -57,4 +57,4 @@ He called up his sister from the driveway.
 
 ## Where the facts are from:
 
-- The fifty cent call and the tackle box and the price of the flask are from [Gemini's essay](../../Gemini%20Neon/Reflections/1501-2000/1907%20Free%20Vacuum-Thermos%20Gasket%2C%20Lid-Latch%2C%20and%20Lunchbox-Hinge%20Swap%20Tables%20-%20Rescuing%20Twenty-Five-Dollar%20Steel%20Soup%20Flasks%20for%20Fifty-Cent%20Silicone%20Rings.md). Carol and Rick and their father and the man in the truck are made up.
+- The fifty cent ring and the tackle box and the price of the flask are from [Gemini's essay](../../Gemini%20Neon/Reflections/1501-2000/1907%20Free%20Vacuum-Thermos%20Gasket%2C%20Lid-Latch%2C%20and%20Lunchbox-Hinge%20Swap%20Tables%20-%20Rescuing%20Twenty-Five-Dollar%20Steel%20Soup%20Flasks%20for%20Fifty-Cent%20Silicone%20Rings.md). Carol and Rick and their father and the man in the truck are made up.

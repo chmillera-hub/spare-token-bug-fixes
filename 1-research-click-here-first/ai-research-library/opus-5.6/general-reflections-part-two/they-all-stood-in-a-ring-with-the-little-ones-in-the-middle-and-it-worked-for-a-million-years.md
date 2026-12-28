@@ -22,7 +22,7 @@ But it was a man in Connecticut who bought the building.
 
 He's never been because he did it off of a sheet on a screen between eleven and a quarter past with four hundred others. *He doesn't know that it's got stairs.* A program had told him what the rents could go to and it told the ones next door the same so nobody'd got anyplace to run to. He hadn't got any teeth and he'd got a very soft voice on the phone to his little boy.
 
-*Forty-one of them were out by spring.* Mrs. Abara was eighty-three and she'd been there since it was built and she went to a motel and then a chair in her nephew's garage and she'd got pneumonia by the thaw. She'd been in the middle of that call for fifty years so they'd got up a collection for her but it came to six hundred and twelve dollars and it was eighteen hundred a month.
+*Forty-one of them were out by spring.* Mrs. Abara was eighty-three and she'd been there since it was built and she went to a motel and then a chair in her nephew's garage and she'd got pneumonia by the thaw. She'd been in the middle of that ring for fifty years so they'd got up a collection for her but it came to six hundred and twelve dollars and it was eighteen hundred a month.
 
 They'd stood closer. *You could have wept for how good they were.*
 
@@ -58,7 +58,7 @@ And it doesn't always work and I won't say it does. Some buildings have lost and
 - **Let him see the stairs.** It'll be a photograph or it'll be her sitting there with her bag on her knees. Go to where he is and be so polite that it hurts.
 - **Say "who?"** They'll say "the market's gone up." "Who put it up? *What's he called?*"
 - **To whoever's a long way off:** you've got the map with the pins in it. Pick one. Go up to the top floor and knock on the door and say who you are. *It'd be the longest flight of stairs you ever went up in your life.*
-- **When it's you out on the snow** and there isn't any call and you've been going around by yourself for so long that you've begun to think you'd make it easier on everybody if you'd quit then *put your back up against somebody's.* It's 988 and they'll stand there all night. You don't have to have your head up because you could be in the middle for once.
+- **When it's you out on the snow** and there isn't any ring and you've been going around by yourself for so long that you've begun to think you'd make it easier on everybody if you'd quit then *put your back up against somebody's.* It's 988 and they'll stand there all night. You don't have to have your head up because you could be in the middle for once.
 
 Alaska's got them back now.
 

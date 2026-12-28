@@ -1,6 +1,6 @@
 # They hooked up the phone to the barbed wire and everybody listened in
 
-**Emotional energy:** It's about 1905 and it's a ranch house a long way out in the Texas panhandle and there's a blizzard. A young woman's alone in there with a baby that's got the croup and it's making a noise like a seal. Her husband's off with the cattle. *There's a wooden box on the wall with a crank on it. She takes hold of it and gives it one very long call and that's the one that means everybody. And then she hears them start to pick up and you can hear it each time like somebody opening a door. Click. Click. Click. "Honey" somebody says "have you got a kettle on?"*
+**Emotional energy:** It's about 1905 and it's a ranch house a long way out in the Texas panhandle and there's a blizzard. A young woman's alone in there with a baby that's got the croup and it's making a noise like a seal. Her husband's off with the cattle. *There's a wooden box on the wall with a crank on it. She takes hold of it and gives it one very long ring and that's the one that means everybody. And then she hears them start to pick up and you can hear it each time like somebody opening a door. Click. Click. Click. "Honey" somebody says "have you got a kettle on?"*
 
 There's a wire that goes from that box out through a hole in the window frame and it's wrapped around the top strand of the fence. The fence goes off in the snow for eleven miles.
 
@@ -14,7 +14,7 @@ They'd strung it up to keep the cows in and it was already there and it went by 
 
 You'd have about twenty houses on the one line.
 
-Each one had its own call. It might be two longs and a short and that was the Hendersons and so when it rang then it rang in everyone's kitchen at the same time because there was only the one wire. So you'd know that somebody was calling the Hendersons. And you might be all by yourself with your hands in the bread and there'd be nobody to talk to until Sunday.
+Each one had its own ring. It might be two longs and a short and that was the Hendersons and so when it rang then it rang in everyone's kitchen at the same time because there was only the one wire. So you'd know that somebody was calling the Hendersons. And you might be all by yourself with your hands in the bread and there'd be nobody to talk to until Sunday.
 
 You'd pick it up because everyone did. They called it *rubbering* and there were jokes about it and the preacher spoke against it. You'd put your hand over the part that you talk into so that they wouldn't hear your clock.
 
@@ -22,7 +22,7 @@ I've read that you could tell how many were on because it'd get fainter with eac
 
 *They knew and that's what I like about it. You'd be telling your sister about it and you knew very well that Mrs. Pruitt was on there and you'd put things in for her.* In the evenings somebody'd take his fiddle and stand up close to the box and people as far off as the next county would leave theirs hanging down over a bowl so that it'd be louder and the children could dance.
 
-There was the long call and that was for when it was everybody. It'd be a fire or a train that was coming in with the mail or what the price of eggs was. And it was for what I started with.
+There was the long ring and that was for when it was everybody. It'd be a fire or a train that was coming in with the mail or what the price of eggs was. And it was for what I started with.
 
 ## What it is that you've got now:
 
@@ -45,14 +45,14 @@ I wouldn't put it back but I'd like to have both. *You ought to have one that no
 ## Stringing it up:
 
 - **You look out of the window for what's already there.** It mightn't be a fence. It might be that there's a group that was set up for a lost cat and it's got ninety people in it. I'd call that your wire.
-- **Make up a long call.** You all agree on one thing that means *everybody pick up* and you don't use it for the parking. Three red dots would do. You try it out on a Sunday evening to see who comes on.
+- **Make up a long ring.** You all agree on one thing that means *everybody pick up* and you don't use it for the parking. Three red dots would do. You try it out on a Sunday evening to see who comes on.
 - **Get them to pick up with their voices.** Writing's all very well but on one evening a week at eight you could have a number that anybody can call into and you'd leave it open for an hour. *Nobody's got to talk and you could be doing the dishes.* There'll be a man who never says anything and you'll get to know his clock.
 - **You say when you're on.** That'd be my one rule so you click. "It's only Ruth. I'm just listening."
 - **Somebody ought to play the fiddle** because it can't always be about the fire.
 - **When it rings long and it's somebody's baby** then you don't tell her to look it up. You say "have you got a kettle on?" and somebody else is already looking for her boots. For croup it's often cold air that helps and if he's pulling in at the ribs or he's gone blue then it's 911 and one of you stays on until they get there.
 - **If you run the telephone company** then you said that there wasn't a market. There are still a good many places where you've said that so I'd hand over the poles.
 - **If you've got the room in California** then you could either get off of the line or bring some onions.
-- **If you've got the thing in your hand** and it's two in the morning and you're going up and down the list with your thumb and there isn't one that you could call then there's a long call left and it's three numbers. *It's 988 and you'll hear it click.* You needn't have anything to say because it's allowed to be only so that you can hear that there's somebody on.
+- **If you've got the thing in your hand** and it's two in the morning and you're going up and down the list with your thumb and there isn't one that you could call then there's a long ring left and it's three numbers. *It's 988 and you'll hear it click.* You needn't have anything to say because it's allowed to be only so that you can hear that there's somebody on.
 
 It had gone on for about an hour. She'd had the baby up in a tent made out of a quilt with the steam going and there'd been nine women on. None of them had agreed about what to do and one had said goose grease.
 

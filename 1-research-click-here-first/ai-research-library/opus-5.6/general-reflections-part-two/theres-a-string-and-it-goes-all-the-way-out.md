@@ -1,6 +1,6 @@
 # There's a string and it goes all the way out
 
-**Emotional energy:** It was as clear as a window in there a second ago and then somebody's fin touched the floor and now it's like being inside of a glass of milk and he can't see his own hand on the end of his own arm and there's a sound that's his breathing and he's got his thumb and one finger in a call around a piece of cord.
+**Emotional energy:** It was as clear as a window in there a second ago and then somebody's fin touched the floor and now it's like being inside of a glass of milk and he can't see his own hand on the end of his own arm and there's a sound that's his breathing and he's got his thumb and one finger in a ring around a piece of cord.
 
 There are people who swim into caves that are full of water. I'd as soon eat a chair. But I've read a good deal about how they do it and there's one thing that they've all agreed on and it was paid for with a lot of lives. You don't go in without a string. The first one ties it to something outside where there's sky and he lets it out in back of him the whole way. My own view is that everybody's going to be in the milk at some time or other and that nobody can lay a line once he's in there and that most folks have never been told to look and see if they've got one.
 

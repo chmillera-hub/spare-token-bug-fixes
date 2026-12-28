@@ -57,7 +57,7 @@ There's a woman on the next mat to where his was. She's been there nineteen year
 
 "It's high" says the man.
 
-*A sort of a breath's gone around. Somebody's shouted because it's stirring. You can see it from here. It's started over by the far side and it's coming across in calls.*
+*A sort of a breath's gone around. Somebody's shouted because it's stirring. You can see it from here. It's started over by the far side and it's coming across in rings.*
 
 They're all of them trying to get to the edge.
 

@@ -10,7 +10,7 @@
 
 ## There'd be thirty of them on the one wire:
 
-*When it rang then it rang in the lot. You'd each got your own call. It'd be two long and a short for you. And everybody picked up! You weren't meant to. You'd hear the clicks. "I know that you're there Vera." They'd have a time of a night when they'd all get on. There was a fellow with a fiddle and he'd play it down the phone. Somebody'd read out the paper. There were women out there who'd not seen another woman since the March and they'd have it off the hook on the table with some baby breathing in it all the way across the county.*
+*When it rang then it rang in the lot. You'd each got your own ring. It'd be two long and a short for you. And everybody picked up! You weren't meant to. You'd hear the clicks. "I know that you're there Vera." They'd have a time of a night when they'd all get on. There was a fellow with a fiddle and he'd play it down the phone. Somebody'd read out the paper. There were women out there who'd not seen another woman since the March and they'd have it off the hook on the table with some baby breathing in it all the way across the county.*
 
 *It'd go off when it rained. A cow'd lean on it. Then you'd got to get on your horse and go and find the cow.*
 
@@ -27,7 +27,7 @@
 - **Give him your password.** You've got it and next door's not. *Put it on a card because he'd never ask. "It's MuddyBoots with a capital."*
 - **Have it left on at the library.** They can leave it running all night because it's on anyhow. *You can sit in a warm lobby instead of a burger lot. They'll lend you a little box to take home as well.*
 - **Tell them that the map's wrong.** They'll not know because they've never been up there. *You can go on it and you put in "I haven't." It's the FCC's. You get your whole road to do it on the one night because it's what the money goes by.*
-- **Call around.** I mean on the phone because it's still got a voice in it. *You'd each got your own call. Two long and a short. "I only wanted to see if you'd got anybody there." You could have six of you on at the one time and not one of you with anything to say.*
+- **Call around.** I mean on the phone because it's still got a voice in it. *You'd each got your own ring. Two long and a short. "I only wanted to see if you'd got anybody there." You could have six of you on at the one time and not one of you with anything to say.*
 - **Pick up and say so.** If you're listening then say. *"It's only Vera." They'd sooner know because it's company.*
 - **If they've cut it off** and it's the bill then ask for "Lifeline" because it's a bit off every month if you're on the food stamps. *It's 211 if it's the food as well.*
 - **To the man in the nice shoes:** *you're in the way of the horse.*

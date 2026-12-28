@@ -20,7 +20,7 @@ Everything's got one. There's a form for help with the rent and it'll be turned 
 
 There are people who did everything right for a year. They'd filled it in and they stood in line and they'd smiled and it came apart in their hands and they've been told that there's something the matter with *them.* They'd had the wrong yellow bag.
 
-What it takes is a woman with calls on. It's one second of somebody who's made that mistake herself in 1988 and hasn't forgotten what it was like to stand at the stove with it all over her fingers.
+What it takes is a woman with rings on. It's one second of somebody who's made that mistake herself in 1988 and hasn't forgotten what it was like to stand at the stove with it all over her fingers.
 
 And it's got to be her. The store can't do it because they'll sell you whichever one you pick up and the bag can't. A machine might tell you if you knew to ask but the trouble with the wrong flour is that you *don't know that there's a question.* She'd seen it from twelve feet off. She'd seen the phone and the bag and a face that was all lit up and about to have a bad evening.
 

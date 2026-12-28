@@ -22,7 +22,7 @@ There's a table like that and you've been playing it since you were born. She's 
 
 ## What the little pendulum's for:
 
-There's a weight on a string in there with a call around it.
+There's a weight on a string in there with a ring around it.
 
 It's to see if you've shoved and it can't tell why you did. It doesn't know that it was your last quarter. All it knows is that something moved that isn't supposed to and it shuts off the whole works. And here's what I'd put in lights myself. *It never measures the table.* It's hung so that it takes the six and a half degrees for straight down. As far as that little weight can tell the machine's as level as a pond and the only thing that's crooked in there's the kid.
 

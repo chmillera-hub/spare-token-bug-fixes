@@ -34,7 +34,7 @@ If you wanted to learn how to belong then you could do a good deal worse than to
 
 I'd dance at that wedding all night. Two people promising to look after each other in front of everybody is one of the best things that human beings do. The promise doesn't need for anyone else to be a leftover because joy isn't cut from a loaf. And nobody did mean anything by the seating and that's what makes it such a good photograph. When people arrange a room without thinking then you can see what they think.
 
-As for the tax rules I'd be all for helping whoever's raising children. In many countries the help goes to the *call* though. A pair of rich people with no kids gets it and an aunt who's bringing up her sister's boy may have a fight on her hands.
+As for the tax rules I'd be all for helping whoever's raising children. In many countries the help goes to the *ring* though. A pair of rich people with no kids gets it and an aunt who's bringing up her sister's boy may have a fight on her hands.
 
 There's a cost to the couples in this arrangement that they don't often see. If a town is laid out in pairs then a person who loses the other half loses the town as well. Widows report that invitations dry up within months because a table for six looks odd with five. So every married person at that wedding is one phone call away from table eleven and might like to make it a good one while there's time.
 

@@ -18,7 +18,7 @@ They're facing the front although there's nothing at the front. *There's a desk 
 
 So somebody'd drawn that because nobody makes a room like that by accident. He'd have been given a room and a number and he's put eighty-four people in it in rows and there isn't one of them who can look at another one without turning around. You've got folk in there on the worst night of their lives. *There's a girl whose dad's gone through those doors. There's a lad with his hand in a towel. There's an old fellow who'd only come in with chest pains and he's called nobody because he didn't want to be a bother.* They'll be in there for seven hours.
 
-If you'd only given them eighty-four chairs then I can tell you what they'd have done with them. They'd have had them in calls by about ten past three.
+If you'd only given them eighty-four chairs then I can tell you what they'd have done with them. They'd have had them in rings by about ten past three.
 
 ## You'll find it all over when you start looking:
 

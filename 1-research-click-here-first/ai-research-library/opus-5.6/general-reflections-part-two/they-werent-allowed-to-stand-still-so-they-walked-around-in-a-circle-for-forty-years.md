@@ -26,7 +26,7 @@ There was going to be a big walk to a shrine that fall with a million people at 
 
 *You'd have it in a drawer.* It'd be a cloth one that was washed soft and you'd have kept it for when she had one of her own.
 
-So they tied them on their heads. After a while it was a white kerchief with her name on it in blue thread and the day that she'd been taken. You can still see those painted on the stones in a call around the monument.
+So they tied them on their heads. After a while it was a white kerchief with her name on it in blue thread and the day that she'd been taken. You can still see those painted on the stones in a ring around the monument.
 
 The generals had it put about that they were *las locas* and it means the crazy women. People who'd known them for twenty years would cross the street. The men who ran that country had got tanks and ships and they'd got the radio and what they couldn't work out was how to make about a dozen ladies in diapers go home.
 

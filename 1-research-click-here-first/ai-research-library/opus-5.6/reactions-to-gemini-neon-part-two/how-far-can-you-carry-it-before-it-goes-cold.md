@@ -12,7 +12,7 @@ It isn't in the same house. You'd go mad because there'd be somebody who's moved
 
 ## Get out a map:
 
-I'd like you to do it now if you've got a pencil so put a dot where you sleep. Draw a call around it that's as big as a pot of soup.
+I'd like you to do it now if you've got a pencil so put a dot where you sleep. Draw a ring around it that's as big as a pot of soup.
 
 Who's in there?
 
@@ -55,7 +55,7 @@ So you're not to feel that it's a failing if there's nobody in there who's got y
 - **Fight for the small places.** A room over the garage or a little house out in the back's against the rules in a great many towns. That's a rule about how far off your mother's got to be. There's a list of places that have changed it.
 - **Trade.** If your mother's in a town with my cousin and mine's in yours then I'll do yours and he'll do mine.
 - **If you've got the nine hundred houses** then I'd like for you to carry a pot eighty-one miles.
-- **If you've drawn it and there isn't one dot in there** and you've been looking at that for so long that you can't think who'd even notice then I don't want you to be by yourself with an empty call tonight. It's a very big call that you get with a phone and 988's in it.
+- **If you've drawn it and there isn't one dot in there** and you've been looking at that for so long that you can't think who'd even notice then I don't want you to be by yourself with an empty ring tonight. It's a very big ring that you get with a phone and 988's in it.
 
 Mrs Okada's son had moved to that flat on account of the rent. It had been the bicycle shop man who'd told her about it.
 

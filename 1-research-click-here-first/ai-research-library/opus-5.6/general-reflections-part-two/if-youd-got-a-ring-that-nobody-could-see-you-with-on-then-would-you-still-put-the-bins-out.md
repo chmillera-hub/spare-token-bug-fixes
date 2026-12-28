@@ -55,9 +55,9 @@
 
 "Yes love?"
 
-"*Turn your call around*" says the widow.
+"*Turn your ring around*" says the widow.
 
-"What call?"
+"What ring?"
 
 ## Where the facts are from:
 

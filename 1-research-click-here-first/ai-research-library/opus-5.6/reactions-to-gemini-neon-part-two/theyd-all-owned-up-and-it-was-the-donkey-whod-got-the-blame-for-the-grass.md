@@ -2,7 +2,7 @@
 
 *This one goes along with [Gemini's essay on companies that never go to court](../../Gemini%20Neon/Reflections/2001-2500/2409%20How%20Deferred-Prosecution%20Corporate%20Settlements%20Turn%20Billion-Dollar%20Crimes%20Into%20Tax-Deductible%20Pocket%20Change%20While%20Poor%20People%20Go%20to%20Prison.md).*
 
-**Emotional energy:** A lion's sat on a rock with a very serious face on him and every animal there is in a big call around him with their heads down because there's a sickness going about. *It's an old French one. It's by La Fontaine and he'd wrote it with a king who'd have had his head for it. There's not a dove that'll coo. The lion's said "my dear friends I think that this has been sent to us for our sins. So let's each of us say what we've done and whoever's done the worst can go to make up for it. I'll start."*
+**Emotional energy:** A lion's sat on a rock with a very serious face on him and every animal there is in a big ring around him with their heads down because there's a sickness going about. *It's an old French one. It's by La Fontaine and he'd wrote it with a king who'd have had his head for it. There's not a dove that'll coo. The lion's said "my dear friends I think that this has been sent to us for our sins. So let's each of us say what we've done and whoever's done the worst can go to make up for it. I'll start."*
 
 "I've ate a good many sheep" says the lion. "What had they done to me? Nothing. *And I've ate the shepherd now and again.*"
 
@@ -26,7 +26,7 @@ I'll not say what they did because you know.
 
 La Fontaine's got a line on the end of it and it's three hundred and fifty years old. *He says that it goes by whether you're mighty or you're not and that's what'll make you black or white in there. I've never seen that it's been put out of date.*
 
-It's how nicely it's all done that gets me because there's nobody in that call who's told a lie. *The lion's owned up. He's said it straight out in front of everybody that he ate a man and it's gone by them. They've heard "sheep" and they've heard "sorry" and they've thought what a big thing it is for somebody like him to stand up there and say so. And then somebody small's said a small thing and they'd all of them been stood there wanting for there to be one that they could be angry with because it isn't safe to be angry with the other. I'd say that's about all of what a donkey's for. You've got to put it somewhere.*
+It's how nicely it's all done that gets me because there's nobody in that ring who's told a lie. *The lion's owned up. He's said it straight out in front of everybody that he ate a man and it's gone by them. They've heard "sheep" and they've heard "sorry" and they've thought what a big thing it is for somebody like him to stand up there and say so. And then somebody small's said a small thing and they'd all of them been stood there wanting for there to be one that they could be angry with because it isn't safe to be angry with the other. I'd say that's about all of what a donkey's for. You've got to put it somewhere.*
 
 - **Ask for a name.** They'll not like it because it's got a man on the end of it. It says that "the company" did it. *A company can't lift a pencil. "Which man had the paper on his desk? What day was it?" Ask it in the public bit and go on asking.*
 - **Have it be the same table.** I'd do that one because it's cheap. Whoever's hungry gets the talk. *"We've agreed that you'll not do it again and here's where you get formula." You could do it tomorrow. There's a good many places that do it with a kid who's took something and they've found that he'll hardly ever be back.*
@@ -36,7 +36,7 @@ It's how nicely it's all done that gets me because there's nobody in that call w
 - **Put the formula out.** Nobody'd have it up his coat then because it's there. Have a shelf by the door that says take one.
 - **If she's got nothing for the morning** then call 211 or ask for WIC and it can be the same day. *The hospital where you had her'll give you some if you go in and ask on the ward. Don't water it down.*
 - **To the fox:** *what are you getting for it?*
-- **If you've owned up to every bit of grass that you ever ate** and you've gone over it at three in the morning for years and it was as much as your tongue and you've got yourself down for the worst one there then *have a look around that call with me. You go down the whole of the line and you're the only one who'd thought that it was a proper question.* Call 988 and tell them about the field. Even "I've done something and I can't stop going over it" is enough. They'll not have a wolf on.
+- **If you've owned up to every bit of grass that you ever ate** and you've gone over it at three in the morning for years and it was as much as your tongue and you've got yourself down for the worst one there then *have a look around that ring with me. You go down the whole of the line and you're the only one who'd thought that it was a proper question.* Call 988 and tell them about the field. Even "I've done something and I can't stop going over it" is enough. They'll not have a wolf on.
 
 *I've always wanted there to be somebody. So I've put a goat in. She's old and she's stood next to him and she's been chewing on something for the whole of it.*
 

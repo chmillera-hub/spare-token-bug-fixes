@@ -24,9 +24,9 @@ Reporters who were there put down that they'd seen grown men crying. She'd said 
 
 I'd like to look at the four months.
 
-Nobody had told Etta that it was all right. There's the policeman and he'd got daughters and he'd have liked to do something. There was the man at the charity in a good warm room and he'd shown her the rule. *Each one of them had handed it on to somebody else as nicely as you'd pass the salt.* You could have gone around that call until spring and you'd have been thanked for your concern every single time.
+Nobody had told Etta that it was all right. There's the policeman and he'd got daughters and he'd have liked to do something. There was the man at the charity in a good warm room and he'd shown her the rule. *Each one of them had handed it on to somebody else as nicely as you'd pass the salt.* You could have gone around that ring until spring and you'd have been thanked for your concern every single time.
 
-You know that call because you've been on hold in it. There's a lady on your street with a heater that's sparking and it isn't the landlord's department and it isn't the city's and the fire people can't come until there's a fire. There are eleven agencies and every one of them's got a mission on the wall about caring in a nice typeface. They've got a man whose whole job's to work out whose job it isn't.
+You know that ring because you've been on hold in it. There's a lady on your street with a heater that's sparking and it isn't the landlord's department and it isn't the city's and the fire people can't come until there's a fire. There are eleven agencies and every one of them's got a mission on the wall about caring in a nice typeface. They've got a man whose whole job's to work out whose job it isn't.
 
 And I'd say it to whoever sets those up because he's not stupid. *He's found out that you needn't ever say no.* You only have to draw the lines so that there's a gap between them that's just about as wide as a child.
 

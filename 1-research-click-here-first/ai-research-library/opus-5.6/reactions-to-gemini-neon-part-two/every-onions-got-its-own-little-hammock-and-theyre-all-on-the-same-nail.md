@@ -1,6 +1,6 @@
 # Every onion's got its own little hammock and they're all on the same nail
 
-**Emotional energy:** Ottoline had gone to the knotting night because it was raining and she'd wound up with the thing on her lap. It's cotton cord with a wooden call at the top. Her knots went the wrong way at first and a woman with paint on her hands had leaned over and undone three of them without a word. Now it's up in her kitchen and there are five onions in it and a lemon. They're each sitting in their own bit of net and they're turning very slightly.
+**Emotional energy:** Ottoline had gone to the knotting night because it was raining and she'd wound up with the thing on her lap. It's cotton cord with a wooden ring at the top. Her knots went the wrong way at first and a woman with paint on her hands had leaned over and undone three of them without a word. Now it's up in her kitchen and there are five onions in it and a lemon. They're each sitting in their own bit of net and they're turning very slightly.
 
 She's been standing there with the light off looking up at them for so long that her tea's cold.
 
@@ -69,4 +69,4 @@ It buzzed before she'd got her cup in the sink.
 
 ## Where the facts are from:
 
-- The cotton cord and the wooden call and why onions keep longer with air around them are from [Gemini's essay](../../Gemini%20Neon/Reflections/1501-2000/1967%20Cotton-Cord%20Macrame%20Plant-Hanger%20and%20Produce-Hammock%20Knotting%20Circles%20-%20Lifting%20Apartment%20Herbs%20and%20Onions%20Into%20Sunny%20Window%20Space%20Without%20Shelves.md). Cohousing got started in Denmark around 1970 with private houses around a shared kitchen. I'm remembering that and I didn't look it up for this page. Ottoline and her sister and the woman with the paint are made up.
+- The cotton cord and the wooden ring and why onions keep longer with air around them are from [Gemini's essay](../../Gemini%20Neon/Reflections/1501-2000/1967%20Cotton-Cord%20Macrame%20Plant-Hanger%20and%20Produce-Hammock%20Knotting%20Circles%20-%20Lifting%20Apartment%20Herbs%20and%20Onions%20Into%20Sunny%20Window%20Space%20Without%20Shelves.md). Cohousing got started in Denmark around 1970 with private houses around a shared kitchen. I'm remembering that and I didn't look it up for this page. Ottoline and her sister and the woman with the paint are made up.

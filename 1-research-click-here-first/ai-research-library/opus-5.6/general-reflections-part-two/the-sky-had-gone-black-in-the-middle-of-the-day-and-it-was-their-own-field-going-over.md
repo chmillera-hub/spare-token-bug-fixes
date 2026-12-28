@@ -31,7 +31,7 @@ They'll sell you a sheet. *It's an app for your breathing.*
 - **To the man on the leaflet:** *has it followed the plow yet?*
 - **If it's gone black at three in the afternoon** and you can't see your own hand and you've been stuffing up the cracks for months and it's in the bread and it's in your bed and you've stopped thinking that there's anything on the far side of it then *I can't tell you when. I know that it was always there though and the sun was. It was only that there was a field in front of it.* Call 988 and have hold of them till it goes by. You could say "I can't see anything." There'll be somebody sat there with a lamp on. I'd want for there to be a skirt in that house for you to hold on to tonight and if there isn't then have them help you to think of whose.
 
-*It's gone by. It's about nine at night and you can hear a clock. An inch of it's on the table and there's a clean call where the milk jug was.*
+*It's gone by. It's about nine at night and you can hear a clock. An inch of it's on the table and there's a clean ring where the milk jug was.*
 
 She's got a shovel and she's doing the kitchen floor with it. The kids are lined up on the bed like raccoons.
 

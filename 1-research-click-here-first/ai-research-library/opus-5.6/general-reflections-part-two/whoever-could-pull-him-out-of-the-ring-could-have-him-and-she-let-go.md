@@ -30,7 +30,7 @@ I'd say that it's the best test that there is because nobody can put it on and I
 
 *You'd have it with two people who've split up. You've got the lad on a Friday with his bag. "Tell your father." "Did your mother say?" You've each got a lawyer and you've each got a hand. You love him! I'm not saying that you don't. He's six and he's got a stomachache every Thursday.*
 
-And they'll do it to a whole lot of them at once. *Two lots of grown men in ties will shut the whole thing down and there's no milk money. "We're doing this for the children." "No* we *are." The chalk call's got four million of them in it.* You look and see who's let go. It's never the ones who're on the television about it.
+And they'll do it to a whole lot of them at once. *Two lots of grown men in ties will shut the whole thing down and there's no milk money. "We're doing this for the children." "No* we *are." The chalk ring's got four million of them in it.* You look and see who's let go. It's never the ones who're on the television about it.
 
 It does cost you though so I'd not have you think that it's a trick. *She'd not known that he was testing. She'd thought that she was losing him. She'd stood there and let go of the only thing that she'd got in the world so that it'd not hurt him and nobody'd told her that there was a clever man up there who'd seen.*
 

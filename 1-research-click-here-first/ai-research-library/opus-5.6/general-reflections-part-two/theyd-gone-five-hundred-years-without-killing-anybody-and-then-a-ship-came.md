@@ -1,6 +1,6 @@
 # They'd gone five hundred years without killing anybody and then a ship came
 
-**Emotional energy:** It's December of 1835 and that's summertime on a cold low green island a long way out from New Zealand. There are about a thousand men sitting on the ground in a big call and they've been at it for three days. Everyone's very tired because some people have landed on the beach with guns and hatchets and they've already killed a girl. *One of the young men stands up and he's crying. "It was never meant for this" he says "and Nunuku didn't know about this." And an old man who's got no teeth waits until he's done and he says that it was a promise.*
+**Emotional energy:** It's December of 1835 and that's summertime on a cold low green island a long way out from New Zealand. There are about a thousand men sitting on the ground in a big ring and they've been at it for three days. Everyone's very tired because some people have landed on the beach with guns and hatchets and they've already killed a girl. *One of the young men stands up and he's crying. "It was never meant for this" he says "and Nunuku didn't know about this." And an old man who's got no teeth waits until he's done and he says that it was a promise.*
 
 I believe that people being gentle is the best thing about them and I've put that on about two thousand pages. So I think that I owe you this one because it's what everybody who thinks that I'm a fool would bring up if they knew about it.
 

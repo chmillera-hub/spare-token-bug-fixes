@@ -50,7 +50,7 @@ And your aunt's putting her house up. Then it's "we'll need for somebody to co-s
 
 Somebody's undone the rope. They're holding each other up and the one's got no skin on his feet and the other one's telling him off about it.
 
-The king's come down the steps. He's never done that so the guards are all looking at each other and he's stood there in front of the two of them and he's turning the call around on his finger.
+The king's come down the steps. He's never done that so the guards are all looking at each other and he's stood there in front of the two of them and he's turning the ring around on his finger.
 
 "How do you" he's said and he's stopped and started it again. "Could I" says the king. *He's gone red like a boy.* "Would there be room for one more?"
 

@@ -30,7 +30,7 @@
 
 "It is isn't it" says the woman and she'd put her towel down.
 
-*A judge had adjourned because there was nothing to try. They'd got two brothers in there over a dead woman's call and they'd neither of them been able to say what they were there for. "Well tell me about her then" says the judge. They'd been at it ever since.*
+*A judge had adjourned because there was nothing to try. They'd got two brothers in there over a dead woman's ring and they'd neither of them been able to say what they were there for. "Well tell me about her then" says the judge. They'd been at it ever since.*
 
 *There was a lord had sat up in bed. He'd thought that he was sick. He'd got eleven thousand acres and there was a hole in the middle of every sentence.*
 

@@ -45,7 +45,7 @@ Some'd say that she'd ought to have thought of that before she'd had them. *I'd 
 
 The boys have slid down the wall. They're slippy with it and they're shining like seals and the little one's started laughing and he's trying not to.
 
-She's got the first jar in her hand and she's looking down into it. *It's empty. You can see a call around the inside where it always used to come up to.*
+She's got the first jar in her hand and she's looking down into it. *It's empty. You can see a ring around the inside where it always used to come up to.*
 
 "Who brought the cup?" she says.
 

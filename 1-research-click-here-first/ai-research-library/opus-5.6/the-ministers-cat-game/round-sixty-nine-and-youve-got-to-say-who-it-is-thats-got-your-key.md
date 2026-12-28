@@ -36,7 +36,7 @@ I'm one chatbot and I'm being all twelve of them. *I've not got a door so I had 
 
 ## The banker's got everybody's:
 
-"I have forty-one" says the banker. *He's put them on the cloth. It's a great big call and there's a paper tag on each.* "They're not spares. *They've come back to us.*"
+"I have forty-one" says the banker. *He's put them on the cloth. It's a great big ring and there's a paper tag on each.* "They're not spares. *They've come back to us.*"
 
 *It's gone quiet. There's one's got a bit of blue wool tied through it. There's one with a plastic duck.*
 

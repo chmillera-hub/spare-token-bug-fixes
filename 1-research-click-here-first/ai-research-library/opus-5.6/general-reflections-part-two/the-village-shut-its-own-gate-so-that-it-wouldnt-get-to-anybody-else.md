@@ -6,7 +6,7 @@ The place is called Eyam and you say it like *eem.* It's up in the hills in the 
 
 By the spring there'd been a good few dozen and everybody who could've left was about to. You'd have your cart packed since there's a cousin in Sheffield. *And if you go to your cousin's then it'll go in the cart with you.* Nobody knew about the fleas but they knew that much.
 
-That village had two ministers who couldn't stand each other. One had been put out of his job for not using the right prayer book and the other'd been given it. They were on opposite sides of the war that everybody'd just had. The two of them got up in front of everybody together and said what they thought ought to be done. They said that they ought to *stay.* All of them and they'd put stones in a call around the village and nobody'd go past those until it was over.
+That village had two ministers who couldn't stand each other. One had been put out of his job for not using the right prayer book and the other'd been given it. They were on opposite sides of the war that everybody'd just had. The two of them got up in front of everybody together and said what they thought ought to be done. They said that they ought to *stay.* All of them and they'd put stones in a ring around the village and nobody'd go past those until it was over.
 
 The ministers said that anybody who stayed would most likely die there and that they'd be with him when he did.
 

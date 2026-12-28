@@ -14,7 +14,7 @@ So he said "well then pay *them* that."
 
 It was bus tokens to begin with and then it was food.
 
-I love how they got hold of the food. There were small farmers in a call around that city and they'd had too much of everything that year. It was going to be plowed under because it wouldn't have paid for the gas to bring it in. *So you'd got a hill with nothing to eat on it and you'd got a field where they were burying carrots and they were nine miles apart.* Nobody had ever drawn a line between the two of them since the carrots were at the Department of one thing and the hill was at the Department of something else.
+I love how they got hold of the food. There were small farmers in a ring around that city and they'd had too much of everything that year. It was going to be plowed under because it wouldn't have paid for the gas to bring it in. *So you'd got a hill with nothing to eat on it and you'd got a field where they were burying carrots and they were nine miles apart.* Nobody had ever drawn a line between the two of them since the carrots were at the Department of one thing and the hill was at the Department of something else.
 
 So the city bought the carrots off of the farmers for cheap and put them on the back of the truck that was going to the hill anyhow. You'd bring down about four pounds of trash and you'd walk back up with a pound of something green. The creek got clean and the farmers got paid and there was soup. I've read that the kids stopped being sick as often.
 

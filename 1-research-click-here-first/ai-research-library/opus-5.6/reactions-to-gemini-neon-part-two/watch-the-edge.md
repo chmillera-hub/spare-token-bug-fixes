@@ -1,6 +1,6 @@
 # It won't stay still because you won't
 
-**Emotional energy:** You've got one eye screwed shut and your nose is running and there it is in the middle of the black and it's got a *call* on it and before you can say so it's sliding off of the edge.
+**Emotional energy:** You've got one eye screwed shut and your nose is running and there it is in the middle of the black and it's got a *ring* on it and before you can say so it's sliding off of the edge.
 
 *This one goes along with [the essay on libraries that'd lend out telescopes and have nights on the roof](../../Gemini%20Neon/Reflections/1501-2000/1645%20Why%20Publicly%20Funded%20Neighborhood%20Observatory%20Decks%2C%20Loaner%20Telescopes%2C%20and%20Stargazing%20Evenings%20Restore%20Awe%20and%20Humility%20to%20Cities%20Trapped%20Under%20Screens.md) and it says that looking up makes a person calmer and nicer to be around.*
 

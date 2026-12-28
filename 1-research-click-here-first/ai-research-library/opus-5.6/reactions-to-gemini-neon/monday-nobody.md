@@ -40,7 +40,7 @@ So I haven't got a way of handing it to him and I won't act as though it was his
 - If you do get one from somebody who hasn't had any then let *him* be the one who lets go. At about three seconds everybody pats and gets off. Stay on for a bit if he does. Somewhere after that there's a sort of a sigh and he gets heavier and that's the nerves sitting up.
 - If somebody says no then the answer's a cheerful "all right" and nobody ever has to say why.
 
-He's still got the card in his wallet from the spring and there's one line with a call around it and you'd have to know him rather well before he'd tell you. *Saturday was a child of about four. She fell asleep on the bus and her head went down on my arm and I went eleven stops past mine.*
+He's still got the card in his wallet from the spring and there's one line with a ring around it and you'd have to know him rather well before he'd tell you. *Saturday was a child of about four. She fell asleep on the bus and her head went down on my arm and I went eleven stops past mine.*
 
 ## Where the facts are from:
 
