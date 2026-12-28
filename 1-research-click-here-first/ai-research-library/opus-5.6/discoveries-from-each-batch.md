@@ -5541,6 +5541,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd made a man out of mud to look after them and nobody'd thought what he'd do on his day off:** Is that what you're called?
 - **He'd only cut grass and he'd sent a bracelet to a princess and then he couldn't get them to stop:** I'd not been able to wave back.
 
+## short:
+
+- **She'd been pulling her own feathers out to make the cloth and she'd asked him not to look:** I was only holding it up.
+- **He was seven and he couldn't walk and somebody'd said something about his mother's leaves:** It was nice. So I didn't stop.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
