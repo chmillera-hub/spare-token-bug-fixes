@@ -4582,6 +4582,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He heard her crying through the wall of the inn and in the morning he said that he couldn't stop:** Then they'll think that you're mine.
 - **She'd sat down on the floor with them and picked rope:** You want to roll it.
 
+## short:
+
+- **They'd drawn lots for who had to ask and it was the smallest one:** I'm only standing up.
+- **The last one who could speak it was a parrot:** He wants somebody to come in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
