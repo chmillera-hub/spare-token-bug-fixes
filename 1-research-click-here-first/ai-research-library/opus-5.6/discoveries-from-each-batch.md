@@ -6905,6 +6905,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody\'d asked me where anything was since the spring:** Well you want the trains.
 - **Your brother-in-law has never been angry in his life and he\'d like you to know it:** What kind of a bike was it?
 
+## short:
+
+- **My report is on what my dad does by Blythe age ten:** You say doors.
+- **Burl believed in God and Lester didn\'t and there was Franz\'s garage to do:** Then nobody\'s lying to me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
