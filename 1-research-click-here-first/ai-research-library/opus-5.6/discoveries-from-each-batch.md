@@ -7318,6 +7318,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The school that threw me out has got no heat and they've sent for me:** you turn this one first.
 - **You've been gone for three years and the dog's just got it:** he's asking.
 
+## short:
+
+- **There's one ambulance and I've got two of you on the line:** go in your nightie.
+- **It turns out that my grandfather was the one who went in:** nobody asked.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
