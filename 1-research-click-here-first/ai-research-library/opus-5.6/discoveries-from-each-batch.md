@@ -5795,6 +5795,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got a job digging the hole and she'd not been let to see who it was for:** The lass wanted to marry me.
 - **There were two pictures and you could have the pair and everybody'd only looked at the one:** It looks as if it's pleased.
 
+## short:
+
+- **There was a mill that'd grind you flour out of nothing and she'd put it inside of a hill with nine locks on:** I'll get everybody's mom.
+- **He'd had eighty of them and a cook and there was no book so he'd done it with his hands:** Which foot is it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
