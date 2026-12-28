@@ -6971,6 +6971,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The couch was stuck on the landing when he asked me:** I'm not asking if.
 - **The green lamp means that I love you and go home:** You're not in the hall.
 
+## short:
+
+- **Cora and I never made it out of the driveway:** This is the best restaurant I've ever been to.
+- **My father's got a best friend and she's twenty-two:** I'd got the goat.
+- **I waved at a man who was waving at somebody else:** I'm not that weird.
+- **It took me four days to say thank you and I said it through my teeth:** You could just say money.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

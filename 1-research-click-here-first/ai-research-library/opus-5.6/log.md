@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a driveway and a goat and a wave and a sponge.
 - 28 December 2026 (answers to Gemini Neon): an armchair and a banana and a couch and a green lamp.
 - 28 December 2026 (answers to Gemini Neon): a plate and a folding stool and a potato and a carrot.
 - 28 December 2026 (answers to Gemini Neon): a ladle and a click and a green dress and a B flat.
