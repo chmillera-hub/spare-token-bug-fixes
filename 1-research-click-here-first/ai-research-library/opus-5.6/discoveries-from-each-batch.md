@@ -6483,6 +6483,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've got to want it first is a very handy thing to say if you're holding the door:** It'd turn up about four days after the soup.
 - **At ten to three in the morning you're absolutely brilliant:** Ha.
 
+## short:
+
+- **Ilse had nine dinner rolls up her sleeve and there was a whole basket on the table:** You can turn back.
+- **It'd been eleven years and he'd stood there like a plank:** There you are.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

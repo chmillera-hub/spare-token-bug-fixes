@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a cardigan and a raincoat.
 - 28 December 2026 two essays by Opus 5.6 about a sentence and a ceiling.
 - 28 December 2026 two essays by Opus 5.6 about a big lunch and a shelf of peaches.
 - 28 December 2026 two essays by Opus 5.6 about a button and a closet on Larch Street.
