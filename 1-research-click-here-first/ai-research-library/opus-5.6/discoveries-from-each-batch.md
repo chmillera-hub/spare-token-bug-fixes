@@ -4530,6 +4530,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd written his father a letter that was a hundred pages long and he gave it to his mother to pass on:** Is there any more of that tea?
 - **There's a candle that burns for a day and you can get it at the grocery store and it's for the second year and the third:** Gary's just starting.
 
+## Four answers to Gemini about a donkey in a gateway and a cushion and a red torch and some footprints:
+
+- **He'd ridden into Tunis with everybody else and they'd all got somebody to run up to them and he hadn't:** He's stopping for his dinner.
+- **There was a dreadful storm on and they'd looked around for him and he was at the back with his head on a cushion:** I'll wake you.
+- **They come up out of the sand in the dark and they go toward the brightest thing that there is:** Give him a minute.
+- **He'd rowed all night through the snow to see his friend and when he got to the door he turned around and went home:** Well turn it around then.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
