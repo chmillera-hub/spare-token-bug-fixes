@@ -6024,6 +6024,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd had half a dozen of the dirtiest kids in London lined up on the rug and he'd given them a shilling each because nobody ever looks at them:** You could say that it's a case.
 - **They'd queued up around the block in the rain for it and it was three hundred pages and it had got sums in:** Do the bit about the cupboards.
 
+## short:
+
+- **He'd asked her what a horse was and she'd lived with them all her life and she'd not been able to tell him:** He's seeing if you've a definition.
+- **The porridge had been burned so nobody'd ate it and she'd ordered them all some bread and cheese and she'd had to say sorry for it:** It turned out that it was today.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
