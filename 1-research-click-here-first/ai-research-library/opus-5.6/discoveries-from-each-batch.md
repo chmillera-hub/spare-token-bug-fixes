@@ -4542,6 +4542,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd told them about the horse and they'd said that she'd always been a bit highly strung:** It coughed.
 - **It was about a pig to begin with and by the end of it there were a dozen of them in the ground:** You do mine.
 
+## short:
+
+- **He could have all of the land that he could walk around by sundown and he'd just seen another nice bit:** You're on it.
+- **He'd asked the teacher to put his mind at rest and the teacher said to go and fetch it:** You'd better ask it in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
