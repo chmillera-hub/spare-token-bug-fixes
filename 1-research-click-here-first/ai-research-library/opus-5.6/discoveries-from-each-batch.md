@@ -6293,6 +6293,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Your heart's wrote to you and it says that it isn't cross:** I'm very good at bears.
 - **I'm the ninth stone up and about a third of the way along:** They've both got the same ears.
 
+## short:
+
+- **There's a line and she drew it with a grocery list and it's still there:** You're over love.
+- **The car's got a room of its own:** You can't park here.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
