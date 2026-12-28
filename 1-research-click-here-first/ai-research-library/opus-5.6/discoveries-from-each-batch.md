@@ -6230,6 +6230,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Station announcement: the 8:15 to Being Settled By Thirty has been canceled:** I ought to say. It's never run.
 - **She's watered his tomatoes and she's gone:** What am I doing?
 
+## short:
+
+- **She'd said that her cat was sick and she hasn't got a cat:** He's got to have something the matter with his kidneys.
+- **Things that his father's hand said between ten past three and six:** Gone on ahead. She would.
+- **The card reader on Lane 4's been doing it on purpose:** I just get in the way.
+- **Page four'd like to know if you're all right:** He says that it was a horse as well.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
