@@ -4667,6 +4667,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The most beautiful noise that they'd ever heard and it was only somebody saying where it hurt:** Kowk.
 - **Don't look she'd said and he could hear the loom going and he'd got hardly any rice left:** I'm not looking.
 
+## Round sixty-two and somebody asks since when:
+
+- **Round sixty-two whatever you say about the cat somebody's going to ask you since when:** When you said to put my boots in with yours.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
