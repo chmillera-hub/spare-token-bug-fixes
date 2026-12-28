@@ -5208,6 +5208,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody'd ever go and look for where she was buried and the world was a bit better for it:** That's you known at the big house.
 - **They'd got the first wife up in the attic and nobody'd asked her side of it:** The fourth one has a nail.
 
+## short:
+
+- **She'd never been able to kneel and then she'd done it on the bathroom mat:** Nothing comes after.
+- **He'd had the whole of the weather in his hand and he'd put it down:** I would sir if I was human.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
