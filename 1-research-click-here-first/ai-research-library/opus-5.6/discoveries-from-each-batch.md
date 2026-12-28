@@ -6059,6 +6059,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had a drop in his porridge and he'd sold his wife to a sailor for five guineas and there was nobody in the tent had said don't:** I've got a very good memory.
 - **They'd got a petition that was that big that it'd wanted four horses and they'd been told they could have three cabs:** How d'you do an H?
 
+## short:
+
+- **They'd gave away the farm because it was all going to be over on the Tuesday and it'd got light on the Wednesday the same as it always does:** I've got two forks.
+- **She could've had anybody and she'd said that she'd have the one with the hump and the bag and he'd told her to have a good look first:** It's sort of all of it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
