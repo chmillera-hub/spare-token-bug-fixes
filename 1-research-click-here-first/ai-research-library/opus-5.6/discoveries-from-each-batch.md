@@ -6721,6 +6721,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Randy Pickett would like to be my friend:** I was there. I don't need for him to have been.
 - **If you ask Elwood the way to the highway then you'd better have a full tank:** There's a woman in the phone who's never wrong and she doesn't know a thing about the chain.
 
+## short:
+
+- **Mr. Cobb would like it known that he hates the singing:** Now all I can hear is me.
+- **He'd only got excited about a bridge:** You're supposed to do it about something that's for sale.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
