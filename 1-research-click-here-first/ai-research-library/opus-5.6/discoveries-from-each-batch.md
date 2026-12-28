@@ -4989,6 +4989,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd took a tune that everybody knew already and he'd put the truth in it:** What's in your head now?
 - **She'd been that far gone in heaven that she'd still got hold of the frying pan:** Pass us that rag.
 
+## short:
+
+- **He'd spat on him on the Tuesday and by the Thursday he'd wanted to borrow three thousand off him:** Have you got eyes?
+- **He'd only offered him a ride across the stream and he couldn't get him off:** Can you walk?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
