@@ -4537,6 +4537,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They come up out of the sand in the dark and they go toward the brightest thing that there is:** Give him a minute.
 - **He'd rowed all night through the snow to see his friend and when he got to the door he turned around and went home:** Well turn it around then.
 
+## short:
+
+- **She'd told them about the horse and they'd said that she'd always been a bit highly strung:** It coughed.
+- **It was about a pig to begin with and by the end of it there were a dozen of them in the ground:** You do mine.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
