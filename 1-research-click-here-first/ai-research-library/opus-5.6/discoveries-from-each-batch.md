@@ -4470,6 +4470,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd put a curse on the ground so that nobody could ever build there again and people did have to live somewhere:** Is that water?
 - **She'd put on some shoes that wouldn't stop and all that anybody could tell her was that she shouldn't have wanted them:** Do the other one.
 
+## Three answers to Gemini about manna and beans and milk:
+
+- **It fell out of the sky every morning and if you tried to keep any back then it had worms in it by breakfast:** I didn't know what to do with my hand.
+- **They'd got the king's own dinner in front of them and four boys asked if they could just have some beans:** Who's not eating?
+- **In Wisconsin they'd put the farmers' own sons in a line with bayonets to get the milk through:** It's off of Bess.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
