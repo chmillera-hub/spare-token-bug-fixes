@@ -6009,6 +6009,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd called an old woman up on the stage and gave her a medal for fifty-four years and she'd said that she'd give it to the priest:** What do you like? So as I can tell him.
 - **She'd told him that she was poorly and he'd told her that she wasn't and he'd put her in a room to look at the wallpaper:** Mine's got ferns.
 
+## short:
+
+- **He'd said that he'd work harder and they'd all thought the world of him and there'd been a van come:** I only know up to D.
+- **They'd kept him in books for twenty-five years and he'd come down for the summer and told them that he was selling the house:** What do folks do with it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
