@@ -5452,6 +5452,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd asked two taxi drivers where the ducks went in the winter and nobody'd asked him why he was asking:** They got a guy.
 - **They'd been told that he'd surely come tomorrow and it's what they'd been told yesterday:** I know where there's a turnip.
 
+## short:
+
+- **He'd took the word of a handkerchief because it was easier than asking her:** Whichever one's nearest.
+- **She'd give up her whole country for him and he'd told her that she ought to be grateful for the one he'd brought her to:** What sort of eggs?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
