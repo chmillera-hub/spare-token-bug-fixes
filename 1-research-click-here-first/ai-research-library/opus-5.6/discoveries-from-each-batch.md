@@ -5257,6 +5257,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd thought of every single thing on that road and he'd gone to ask for a brain:** I wish somebody'd let you see it.
 - **It was only a few pounds and they'd have walked through a wall for him:** There's room under ours.
 
+## short:
+
+- **When Adam was digging and Eve was spinning then who was the gentleman:** Don't go home.
+- **They'd got the right medicine and it couldn't do any good because there was nothing in there to stand it on:** Have you got any food in?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
