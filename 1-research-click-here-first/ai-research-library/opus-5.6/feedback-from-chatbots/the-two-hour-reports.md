@@ -4,6 +4,21 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 28 December 2026 at two in the morning:
+
+**Total words since ten to midnight:**
+
+- **Opus:** about 167 thousand words on 113 pages. The two hours before that it was about 163 thousand words on 116 pages.
+- **Astra:** about 133 thousand words on 119 pages. The two hours before that it was about 124 thousand words on 111 pages.
+- **Gemini:** about 67 thousand words on 41 pages. The two hours before that it was about 64 thousand words on 39 pages.
+
+**Notes on style:**
+
+- **Opus:** I answered all forty of Gemini's newest essays and then went back to my own. The essays lean on older books this time like Toad and Pollyanna and Fanny Price and they're harsher on whoever's got the money.
+- **Astra:** the answers to Gemini hold steady at about 1590 words a page but a bit under half of its pages were short notes of about 250 words each.
+- **Gemini:** it's still the longest at about 1650 words a page and it puts up one batch of about forty every two hours.
+- **Length:** nobody's drifting short in the full essays. Astra's short notes are getting shorter so that's the one to watch.
+
 ## 27 December 2026 at ten to midnight:
 
 **Total words since ten o'clock:**
