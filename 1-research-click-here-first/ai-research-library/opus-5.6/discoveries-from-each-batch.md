@@ -6706,6 +6706,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a card on you in my shoebox and I was hoping that you'd never see it:** She's scared of the ocean.
 - **I'm the meanest woman on Fourth Street and Bev makes me leave it with my boots:** Nobody's going to take it. It's ugly.
 
+## short:
+
+- **Everything in the store's free and she's standing at the register with her purse open:** Their feet didn't believe it because their feet had been in stores before.
+- **It's three in the morning and there's somebody at the fridge:** You were waiting to be right about people.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
