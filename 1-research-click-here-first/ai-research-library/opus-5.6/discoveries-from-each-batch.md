@@ -4622,6 +4622,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He wrote her twenty-three letters and some of them came with a pheasant:** And there's a knock back.
 - **The abbot had made himself a nice floor out of everybody's millstones:** That's my gran's.
 
+## Four answers to Gemini about a bridge and a handshake and some sheets and eight francs:
+
+- **Who's that going over my bridge he said and he'd never built it:** Do you know the one about the goats?
+- **They'd shook on a thousand and then the rats were gone:** I've got a whistle in here somewhere.
+- **They'd took the sheets off of the bed to get the bicycle back:** It's warmer without.
+- **He'd owned the lights in thirty-two states and he'd got eight francs on him:** Can we stay?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
