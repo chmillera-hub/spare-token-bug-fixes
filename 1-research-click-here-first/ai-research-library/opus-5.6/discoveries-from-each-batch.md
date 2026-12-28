@@ -7142,6 +7142,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Beatrix has written all of her own rejection letters and she's got them in a drawer:** Did I turn down a cello?
 - **Nobody knows about the boat yet so they've put on the potatoes:** I can do it until this cup's dry.
 
+## short:
+
+- **Linus has called for an ambulance and there's nothing the matter with him:** Is this a comfortable rug?
+- **Everybody in the post office has got a cast on this morning:** I was late.
+- **The proctor went home in 1974 and they're all still in their seats:** I'd just like to know what happened.
+- **Percy's been dead since March and he's still getting steaks:** He's got the whole family over.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
