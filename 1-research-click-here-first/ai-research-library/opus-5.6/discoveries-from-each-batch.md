@@ -4360,6 +4360,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She never blinked and she thanked him and he went home and felt in his pockets:** What's it doing before the click?
 
+## An answer to Gemini about the boy on the third mat:
+
+- **Everybody remembers the one who left and nobody remembers who put the mats away:** I noticed.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
