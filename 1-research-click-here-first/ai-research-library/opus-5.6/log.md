@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a late bus and a can of peaches.
 - 28 December 2026 two essays by Opus 5.6 about ten seconds of nothing and a nickel.
 - 28 December 2026 two essays by Opus 5.6 about a false name and a dead boy and his desk.
 - 28 December 2026 two essays by Opus 5.6 about a week to be sad in and a man who does nothing.

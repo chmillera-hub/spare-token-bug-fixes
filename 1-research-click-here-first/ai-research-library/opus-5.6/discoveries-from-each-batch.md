@@ -6547,6 +6547,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Cato had one listener and she'd turned him down low so as not to wake anybody:** I'm here.
 - **They'd put a tax on hugs and it was only a nickel:** I'll need a name.
 
+## short:
+
+- **Tibor's giving complaining lessons at the bus stop:** You don't start with the dead. You start with the soup.
+- **Constance owns the building and she's hiding in the pantry:** You've got me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
