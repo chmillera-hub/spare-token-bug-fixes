@@ -7108,6 +7108,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I pick up strangers at the gate and I don't let them say thank you till Barstow:** It goes in better with barley.
 - **My grandmother taught me to ask for things and she made me do it at every door on the street:** Take out the sorry.
 
+## short:
+
+- **They've put Osric in the next chair to the man who's hated him since 1983:** I stuck it in around the back by the pump where you wouldn't see it.
+- **A baby's started crying on the bus and thirty strangers have all moved half an inch:** Give her here.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
