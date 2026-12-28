@@ -90,7 +90,7 @@ You wouldn't believe the noise in there. You'd get some old gal with her glasses
 
 It isn't all of it nonsense and there's some that are real and there's some that are bad. Mrs. Whitlow's was the house and it got very quiet for that one. But she'd got eleven people around her when she heard it and there were nineteen days still on it. If it had been in the box then she'd have found out from the truck.
 
-We burn the ones we're let to and he's got a drum out back.
+They burn the ones that they're let to and he's got a drum out back.
 
 I went by his place Tuesday and he was up on his own roof with a hammer. I'd got a slick one for him.
 

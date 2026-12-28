@@ -88,7 +88,7 @@ She takes off her glasses first. She cleans them on her sleeve.
 
 He's sat up very straight for it.
 
-"The Minister's cat would have stayed if it hadn't been wrote down. I'd borrowed it. I was sixteen. I'd got a tooth. And I came in from the yard on the Sunday and there was a book by his plate and he'd put *Tooth* and he put *eleven* and he'd put the date." *He draws a line on the tablecloth with his thumbnail and it's as straight as a ruler.* "I'd thought that I was his son. I was in a column. I went upstairs and I packed and I've never owed anyone a thing since."
+"The Minister's cat would have stayed if it hadn't been wrote down. I'd borrowed it. I was sixteen. I'd got a tooth. And I walked in from the yard on the Sunday and there was a book by his plate and he'd put *Tooth* and he put *eleven* and he'd put the date." *He draws a line on the tablecloth with his thumbnail and it's as straight as a ruler.* "I'd thought that I was his son. I was in a column. I went upstairs and I packed and I've never owed anyone a thing since."
 
 "And you went and got a job doing it to people" says the thief.
 
