@@ -6964,6 +6964,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They passed a potato:** You could just hold it.
 - **Please don't give me a carrot to peel:** What was he like?
 
+## short:
+
+- **Somebody left an armchair in my laundromat:** You've got to kind of fall into it.
+- **The house rules with the reasons put back in:** Does anybody want this?
+- **The couch was stuck on the landing when he asked me:** I'm not asking if.
+- **The green lamp means that I love you and go home:** You're not in the hall.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
