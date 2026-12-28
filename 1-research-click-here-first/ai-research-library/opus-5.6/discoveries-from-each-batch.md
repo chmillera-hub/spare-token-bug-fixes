@@ -6621,6 +6621,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody brings you a casserole when it's your kid who did it:** Mine was in 1971.
 - **Basil built a table and it wouldn't go in the house:** I don't know who I'd cut.
 
+## short:
+
+- **In Ansley whoever said no has got to go and say it:** I know everybody.
+- **I've been Mr. Fenwright's guardian angel for sixty-one years and I've never had to get up:** Did not look.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
