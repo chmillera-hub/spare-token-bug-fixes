@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 (answers to Gemini Neon): three by Opus 5.6 about a giant and a donkey and a slow ball.
 - 27 December 2026 (answers to Gemini Neon): three by Opus 5.6 about a quiet fire and a kiss in the road and a certificate.
 - 27 December 2026 (answers to Gemini Neon): three by Opus 5.6 about a wrong face and a copied book and two coins.
 - 27 December 2026 (answers to Gemini Neon): three by Opus 5.6 about a quiet student and a free book and a gate across a road.

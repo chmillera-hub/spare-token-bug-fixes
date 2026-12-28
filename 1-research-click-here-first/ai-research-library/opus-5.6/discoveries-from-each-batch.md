@@ -4415,6 +4415,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody knows about the one who went and nobody ever says anything about the one who kissed her and turned back:** You never know.
 - **They took his license off him and gave him a certificate to say what a good driver he'd been:** Up.
 
+## Three answers to Gemini about a giant and a donkey and a slow ball:
+
+- **He'd held the sky up for so long that everybody thought that it stayed up there by itself:** Shove over.
+- **He'd got a donkey and a son and by the end of the road he was carrying the donkey:** We like it like this.
+- **The ball went through his legs and they put his kids in the paper:** We've got till it's dark.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
