@@ -4393,6 +4393,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He gave her every key in the house and then he told her about the little one:** And what did he do?
 - **The bowl had come back from the mender's with staples in it like a wound and he couldn't bear to look at it:** It's still wet.
 
+## Round sixty-one and they go in twos:
+
+- **Round sixty-one and you've got to find one word that's true of the both of you:** It was only a ceiling.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
