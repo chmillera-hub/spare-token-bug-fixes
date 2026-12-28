@@ -62,6 +62,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Tapping on her car window outside of the food stamp office:**](general-reflections-part-two/hed-took-two-steps-before-hed-got-in-the-cart.md) you go over and you tell her which window has the nice lady on it.
 - [**Telling somebody that you saw:**](general-reflections-part-two/nobodyd-ever-go-and-look-for-where-she-was-buried-and-the-world-was-a-bit-better-for-it.md) you say that you heard her singing to him in the night.
 - [**Leaving off the at least:**](general-reflections-part-two/shed-wrote-off-for-a-doll-and-what-had-come-in-the-barrel-was-a-pair-of-crutches.md) you say that it is rotten and that she had wanted a doll and then you stop.
+- [**Taking the grovel out of a form:**](general-reflections-part-two/he-was-ever-so-humble-and-hed-wrote-it-all-down-in-a-little-book.md) you cross out the box where they have got to say how grateful they are.
+- [**Looking at who is under the tray:**](general-reflections-part-two/shed-gone-round-with-the-tray-all-night-and-not-one-of-them-had-seen-who-was-under-it.md) you take your napkin and you ask her what she is called.
+- [**Going to see somebody who is poorly:**](general-reflections-part-two/hed-told-them-that-he-was-poorly-so-that-somebodyd-come-and-nobodyd-wanted-to-go.md) you go up and you say that you did not know what to say.
 
 ## If you've got one night:
 
@@ -117,6 +120,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Opening up the church when it is freezing:**](general-reflections-part-two/shed-never-been-able-to-kneel-and-then-shed-done-it-on-the-bathroom-mat.md) you want some mats and a pot and two people who will stop up.
 - [**Standing where the bus gets in:**](general-reflections-part-two/hed-walked-all-that-way-because-somebodyd-told-him-that-it-was-gold.md) you have a flask and you ask if they have got anywhere tonight.
 - [**Asking her what she says:**](general-reflections-part-two/theyd-got-the-first-wife-up-in-the-attic-and-nobodyd-asked-her-side-of-it.md) you go and find whoever you have been told is crazy and you hear it from the beginning.
+- [**Having the whole building in the courtyard:**](general-reflections-part-two/the-lights-had-gone-out-and-it-turned-out-that-there-were-forty-one-of-them-living-there.md) you do not have to wait for a power cut because you can only knock on nine doors and say bring a chop.
+- [**Standing close together with what you have got:**](general-reflections-part-two/there-were-five-of-them-with-oil-and-five-without-and-nobodyd-thought-of-standing-close-together.md) you find out how many of you there are and how few lamps you would need.
+- [**Being warm for somebody small:**](general-reflections-part-two/hed-got-hands-like-shovels-and-theyd-rung-him-up-to-come-and-hold-somebody.md) you ring the hospital and ask if they have cuddlers and how you get to be one.
 
 ## If you've got one Saturday:
 
@@ -244,6 +250,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Writing down what each of you has got:**](general-reflections-part-two/hed-got-three-hundred-dollars-and-one-hand-and-hed-wanted-to-know-could-he-come.md) you have everybody round on a Tuesday and you see who does the dishes and then you go and look at a place.
 - [**Mending tail lights in a church car park:**](general-reflections-part-two/hed-got-three-years-for-the-driving-and-fifteen-for-the-cheek.md) you want a box of bulbs and a fellow with a screwdriver on a Saturday.
 - [**Writing in to somebody who is on his own in there:**](general-reflections-part-two/hed-got-a-horse-made-out-of-wood-and-nobodyd-ever-told-him-his-own-name.md) you tell him about the stars and what your dog has done.
+- [**Putting the dinner in with the pills:**](general-reflections-part-two/theyd-got-the-right-medicine-and-it-couldnt-do-any-good-because-there-was-nothing-in-there-to-stand-it-on.md) you want one doctor and one kitchen and somebody who will carry it up.
+- [**Finding out who is washing the pans:**](general-reflections-part-two/hed-been-a-judge-at-home-and-he-was-washing-the-pans.md) you ask round what everybody used to be and then you see who can sign for them.
+- [**Paying off what the kids owe at school:**](general-reflections-part-two/theyd-took-her-photo-with-the-rest-of-them-and-wrote-across-it-that-shed-not-paid.md) you ring the office and ask what it comes to and nobody has got to say whose it was.
 
 ## If you've got years:
 
