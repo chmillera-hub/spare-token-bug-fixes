@@ -5213,6 +5213,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd never been able to kneel and then she'd done it on the bathroom mat:** Nothing comes after.
 - **He'd had the whole of the weather in his hand and he'd put it down:** I would sir if I was human.
 
+## Round sixty-six and it's for whoever's sat there next:
+
+- **Round sixty-six and you've got to leave a word under your chair for whoever's sat there next:** I've put 'yes' says the king.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
