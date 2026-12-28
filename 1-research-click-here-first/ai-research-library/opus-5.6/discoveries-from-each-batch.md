@@ -7293,6 +7293,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She calls me um and I've been answering to it for three years:** lives here.
 - **I take the school pictures and I've kept all of the ones that nobody ordered:** What did you have for breakfast?
 
+## short:
+
+- **You've got my old number and my dad still calls it:** it's trying to rain.
+- **There's a basement where nobody's allowed to give you any advice:** I heard that.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
