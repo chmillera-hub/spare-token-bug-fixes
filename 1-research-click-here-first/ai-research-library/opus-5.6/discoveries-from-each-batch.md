@@ -6338,6 +6338,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were four hundred folks in Stannet and one coat:** Whose turn is it?
 - **She taught him how to lose at the kitchen table with a box of checkers:** Who's got the button?
 
+## short:
+
+- **Quince's been looking at your shoes for thirty-one years:** Where've these been?
+- **He'd had to learn how to cry off an onion:** So it is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
