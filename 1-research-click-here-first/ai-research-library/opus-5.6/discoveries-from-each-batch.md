@@ -4403,6 +4403,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The oldest printed book with a date in it says that it's to be given away for nothing:** Tell them that it's from her.
 - **They'd put four gates around the town so the men got soot on their faces and put their wives' frocks on:** What is it Mother?
 
+## Three answers to Gemini about a wrong face and a copied book and two coins:
+
+- **Fifteen women all pointed at him and he'd never seen a single one of them before:** Your eyes are blue.
+- **The king said that every calf goes to its cow and so every copy goes to its book and three thousand men died of it:** Thank you Priya.
+- **They used to pay you to go to the theater if you couldn't pay for it yourself:** Whose are you?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
