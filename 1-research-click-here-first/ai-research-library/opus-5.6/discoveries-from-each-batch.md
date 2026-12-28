@@ -5019,6 +5019,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd asked to live for ever and she'd forgot to say how:** What's it smell of?
 - **They'd won the bet and nobody'd thought to say well done to her:** What's to become of her?
 
+## short:
+
+- **He'd sold their stockings for thirty four years and now they'd ate the orange:** You've got juice on your chin.
+- **He'd fixed the wall of the college all day and they'd never let him in at the gate:** What's your trade?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
