@@ -5810,6 +5810,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's been taking blood for twenty-six years and she's never had one that said "oh don't bother":** Is that me?
 - **He's got a fork that he hits on his knee and he can tell which house has got nobody left in it to play:** Don't you dare.
 
+## short:
+
+- **He writes the words along the bottom for folks who can't hear it and he'd not known what to put for the bit where nobody spoke:** She's giving him a go at saying it first.
+- **Nobody turns up to the nine o'clock one but the man with the spade so he says a few words himself:** He used to hold the gate for people.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
