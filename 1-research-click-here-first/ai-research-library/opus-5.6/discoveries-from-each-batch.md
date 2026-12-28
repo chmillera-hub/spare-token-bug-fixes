@@ -7078,6 +7078,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How to look after Josiah when I\'m not here to do it:** Go and look for the tag.
 - **Mrs. Dabney will teach you to order a sandwich:** That was a very good I.
 
+## short:
+
+- **He\'s got two wives on the one stone and somebody\'s got to sort out the flowers:** Nobody ever said about a fifth.
+- **I\'ve been engaged since 1993:** It\'s only a birthday party.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
