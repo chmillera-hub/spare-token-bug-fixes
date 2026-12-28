@@ -6657,6 +6657,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My daughter's opened up a store and she won't let me out of it:** You've got to do the leaving.
 - **He was up in space for eleven minutes and I was in the bathroom:** Welcome home.
 
+## short:
+
+- **I'm the voice that tells you that your call is important:** He said that it sounded like I'd done something.
+- **Everybody in town buys their groceries as Stasia Kowalski:** Use mine. I don't eat so much.
+- **Somebody forgot to mute and it was the best meeting that I was ever in:** It's Paul in the warehouse.
+- **The second gala was out by the dumpsters and you didn't need a ticket:** I just can't make my hand go.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
