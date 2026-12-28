@@ -4368,6 +4368,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He looked his old student up at midnight and she'd got three robots and they were on about their nine-hundredth novel:** You've left your lights on!
 
+## short:
+
+- **He'd run away and he had to take the letter back himself:** I'm not having him skip.
+- **They got the laziest man in the building up on a very high chair so that everybody could have a laugh:** He was always hungry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
