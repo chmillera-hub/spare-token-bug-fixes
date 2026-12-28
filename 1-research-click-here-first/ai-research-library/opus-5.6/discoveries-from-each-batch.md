@@ -7298,6 +7298,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've got my old number and my dad still calls it:** it's trying to rain.
 - **There's a basement where nobody's allowed to give you any advice:** I heard that.
 
+## short:
+
+- **You've got to do the worst day of your life again for the lady with the clipboard:** nobody asks him does he drink.
+- **You've been in everybody's house tonight and you can't get out of the car at yours:** hello my darling. What's happened?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
