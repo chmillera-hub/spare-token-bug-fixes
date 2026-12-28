@@ -5009,6 +5009,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd shown her to people for money when she was alive and they'd gone on doing it after:** What've you got in the case?
 - **The dog and the monkey hated each other and he'd only got the one bag of dumplings:** Break it in half.
 
+## short:
+
+- **The sky had gone black in the middle of the day and it was their own field going over:** Who pulled it up?
+- **It was a very clever joke and everybody had laughed and then they'd seen her face:** Do the duke.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
