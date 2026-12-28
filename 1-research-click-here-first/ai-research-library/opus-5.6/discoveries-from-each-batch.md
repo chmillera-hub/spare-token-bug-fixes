@@ -4691,6 +4691,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He knew the word to start it and nobody'd told him the word to make it stop:** We lost the piano.
 - **He'd been a mountain and he could feel somebody chipping at his feet:** Drafty.
 
+## short:
+
+- **Eight hundred people had a guess at the ox and every one of them was wrong:** He stood on my foot.
+- **He'd told them the biggest secret there was and they'd asked if there was any tea:** Is it like with rabbits?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
