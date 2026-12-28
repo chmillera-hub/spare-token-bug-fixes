@@ -6333,6 +6333,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody had to be the first one who ever said sorry:** You can sit at the back.
 - **The god of doorways is only about four inches tall:** Is it me and you?
 
+## short:
+
+- **There were four hundred folks in Stannet and one coat:** Whose turn is it?
+- **She taught him how to lose at the kitchen table with a box of checkers:** Who's got the button?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
