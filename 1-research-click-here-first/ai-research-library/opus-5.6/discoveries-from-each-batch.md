@@ -5546,6 +5546,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd been pulling her own feathers out to make the cloth and she'd asked him not to look:** I was only holding it up.
 - **He was seven and he couldn't walk and somebody'd said something about his mother's leaves:** It was nice. So I didn't stop.
 
+## short:
+
+- **He'd gone all that way to ask his old friend for help and he'd come home without asking:** I could hear you crunching.
+- **They'd been friends for life and then somebody'd walked down the middle of them in a hat:** What sort of a feather?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
