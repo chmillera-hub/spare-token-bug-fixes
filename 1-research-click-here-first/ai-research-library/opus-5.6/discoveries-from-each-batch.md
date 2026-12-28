@@ -5432,6 +5432,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been cut into fourteen bits and she'd gone up and down the river till she'd got thirteen:** There's never anybody comes in with the lot.
 - **They'd said that he was mad because he'd put her name in a song and they'd shut her up in a tent for it:** You spelled it wrong.
 
+## short:
+
+- **He'd got as far as hearing her say that she'd never marry him and he'd gone before the next bit:** I'd got to breathe!
+- **They'd gone on at her about her hair till she'd got the scissors and then they'd all laughed:** I'd red hair.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
