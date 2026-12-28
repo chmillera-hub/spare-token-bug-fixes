@@ -5282,6 +5282,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd called the wrong number and he'd not had the heart to say:** Did it stand up?
 - **He was the one who says press two and he couldn't get through to himself:** A bit more sorry.
 
+## short:
+
+- **She wrote the ones for people who'd got nobody to write it:** I'd always meant to go and say hello.
+- **They'd got a light that could do it for nothing and it didn't know anybody's name:** You've got them on the wrong feet Marcus.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
