@@ -7163,6 +7163,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've got to ask somebody out loud for it now and he's eighty:** Mine'll be worse.
 - **He's the voice on the radio who says that help is on the way and his mother's called the number:** I was the nice one.
 
+## short:
+
+- **I'm the man who got you to say entitlement like it was a dirty word:** Say it how it was before I'd got to it.
+- **It's ten to three and the door's on the latch for you:** Nils is asleep.
+- **Tilda and Hollister are having a fight about paprika:** It all tastes like somebody else decided.
+- **The pan's been in the sink since Tuesday and there are nine people not saying anything about it:** If I leave it then I know that I'm home.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
