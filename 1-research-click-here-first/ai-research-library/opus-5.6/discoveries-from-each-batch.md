@@ -5287,6 +5287,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She wrote the ones for people who'd got nobody to write it:** I'd always meant to go and say hello.
 - **They'd got a light that could do it for nothing and it didn't know anybody's name:** You've got them on the wrong feet Marcus.
 
+## short:
+
+- **The lights had gone out and it turned out that there were forty-one of them living there:** Is yours off?
+- **They'd took her photo with the rest of them and wrote across it that she'd not paid:** That's what you are.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
