@@ -4905,6 +4905,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got some broken plates and he said that he'd had it in his mind to do something big:** You push.
 - **The frog had been promised and she'd got the ball back so she'd run:** He can sit in here.
 
+## short:
+
+- **He'd gone by the wardrobe first to get some old rags:** It was the softest one that there was.
+- **Jam tomorrow the Queen'd said and jam yesterday but never jam today:** Out loud?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
