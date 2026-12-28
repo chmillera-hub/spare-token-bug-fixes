@@ -5586,6 +5586,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a lad on the door who'd not let him in and he'd not known that it was his own:** I can hear ants.
 - **He'd found a place where nobody'd heard that there was a government and he'd gone home and told:** Does he know your name?
 
+## short:
+
+- **They'd all of them walked out of Rome and he'd been sent up the hill to tell them about a stomach:** You'll have to chew.
+- **She'd only wanted a drink for the twins and they'd got in and jumped up and down in it:** You take the heavy one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
