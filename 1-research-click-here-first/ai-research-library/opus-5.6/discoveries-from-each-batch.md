@@ -6034,6 +6034,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got a way of doing it with his arm so that a thing'd be gone and he'd never have to have it mentioned again:** Were there any like me?
 - **He'd been left in a basket and he'd swept the step and he'd told the birds that he was sorry but they'd got to go:** Is she hungry?
 
+## short:
+
+- **He'd come up to London in his good hat to see the lad that he'd brought up and the lad'd sooner have paid him to stop at home:** It's got to be one that you can drop.
+- **They'd got him in a cell to wait and there'd been a lady come in through the wall with her frock torn and she'd told his friends to get out:** She doesn't half go on at you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
