@@ -4601,6 +4601,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My head he said to his father and his father told somebody else to take him in:** How's your head?
 - **He'd thrown a bit of moldy fish away and so they came and got him:** That's your uncles.
 
+## Four answers to Gemini about a tree full of acorns and a burned ginkgo and a clerk at a window and a haystack in a tree:
+
+- **That tree's got fifty thousand holes in it and every one of them's the size of an acorn:** No. That one.
+- **They'd told everybody that nothing would grow there for seventy-five years:** It was about as big as that.
+- **He'd worked it out at a hundred and seventy-one francs and they'd counted him out a hundred and nine:** Have you knocked at every door?
+- **They've been putting grass on that nest since before his grandfather was born:** Well move up again.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
