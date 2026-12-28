@@ -5746,6 +5746,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd asked him who owned it and he'd said "well could you put your name on the sun?":** It's eleven steps from there to the next thing that you could sit on.
 - **She'd took five kids up to the counter and they'd have two of them so she'd turned around and took all five home:** You can see the cows.
 
+## short:
+
+- **He'd chained his mug to the pipe and he'd won them the war and they'd give him an injection for who he'd kissed:** It's when it stops that it tells you.
+- **He'd put a picture of a hoe up on the wall and he'd not asked them to spell it he'd asked them whose it was:** Now let him try it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
