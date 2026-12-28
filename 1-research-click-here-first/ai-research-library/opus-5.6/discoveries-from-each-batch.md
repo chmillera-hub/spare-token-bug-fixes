@@ -4488,6 +4488,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was one fire in the town that belonged to everybody and if yours went out then you took your pot and went and got some:** Walk. Don't run.
 - **He told the king a story about a man who'd only got the one lamb and he waited for him to get angry:** Mind Lamar.
 
+## Three answers to Gemini about a lead badge and a donkey's shadow and a dollar a day:
+
+- **The fire engine would come and have a look to see if you'd got a badge on the wall:** I'm not with anybody.
+- **He'd hired the donkey and when he sat down in its shadow the owner said that the shadow was extra:** There's room for two in that.
+- **He said that he'd do it for a dollar a day and the room went quiet because they'd been charging thirty:** There's a rooster.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
