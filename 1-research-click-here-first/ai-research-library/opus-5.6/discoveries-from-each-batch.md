@@ -4364,6 +4364,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Everybody remembers the one who left and nobody remembers who put the mats away:** I noticed.
 
+## short:
+
+- **He looked his old student up at midnight and she'd got three robots and they were on about their nine-hundredth novel:** You've left your lights on!
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
