@@ -7128,6 +7128,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The wall's thin and Rufus can hear the boy next door asking God for things:** It's going out through the wall to whoever's lying there.
 - **You've got your coat on and nobody's asked you to go:** You never put down the reservoir.
 
+## short:
+
+- **Cormac can't read and somebody's left a page on the seat:** I've read the fire notice so many times that I could marry it.
+- **It's Sunday and nothing's wrong and Ingrid's gone to look for it:** Is it all right if I don't watch?
+- **There's a drum kit for sale on the lawn and the one who wants it is fifteen and he's you:** There was a shoe!
+- **There's a class reunion and somebody's printed the wrong thing on the name tags:** What sort of things?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
