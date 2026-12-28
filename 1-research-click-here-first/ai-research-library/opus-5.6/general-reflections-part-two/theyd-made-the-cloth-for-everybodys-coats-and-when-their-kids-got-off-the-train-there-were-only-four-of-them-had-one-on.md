@@ -20,7 +20,7 @@
 
 *All of the papers had it. You've got those kids stood there in their cotton. So the town said "there's no more kids to leave." There were forty of them at the station with their labels on. And there's police with sticks. They'd hit the mothers and they'd threw them in a truck by their hair with the kids hanging on to them.*
 
-*That was it. It'd gone right around the country in a day because folks'd seen the photos. A lass of fourteen's stood up in Congress and she's called Camella Teoli. She'd had her hair caught in a machine and it'd took her scalp off and she was thirteen. The President's wife was sat there. She'd come for a look.*
+*That was it. It'd gone right around the country in a day because folks'd seen the photos. A lass of fourteen's stood up in Congress and she's called Camella Teoli. She'd had her hair caught in a machine when she was thirteen and she'd been seven months in the hospital. The President's wife was sat there. She'd come for a look.*
 
 *So they'd got the lot. It was fifteen percent and time and a quarter and there was a quarter of a million folks in other mills got a rise as well because the bosses were frightened.*
 
