@@ -5940,6 +5940,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd worked out the stars by himself and he'd wrote to a man who owned folks to ask him if he'd heard:** It's never been late once.
 - **They'd only gone in to say a prayer of a Monday and they'd each come out with a candle and you can't hit anybody with those:** Would you hold this?
 
+## short:
+
+- **There'd been some lovely little folks in the sun who never did a thing and he'd not thought to ask who did their shoes:** It's got a new strap on.
+- **The river'd got in with his dogs and when they'd been fetched out there wasn't one of them that knew what the bell was for:** That's not coming in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
