@@ -7208,6 +7208,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the first week after they tore up the bills and nobody knows what to do with their shoulders:** I used to see your light on.
 - **Somebody's just asked you the way and you've gone all lit up:** If you've got to a house with a blue door then you've gone too far.
 
+## short:
+
+- **It was supposed to be a ticket for supper and somebody's got four hundred billion of them and won't eat:** If all of that money turned back into barley tonight then you'd smell those people from the moon.
+- **There's an old coin in the jar and it can remember when it was bread:** I was a loaf that hadn't happened yet.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
