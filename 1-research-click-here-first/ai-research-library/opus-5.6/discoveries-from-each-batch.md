@@ -7113,6 +7113,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've put Osric in the next chair to the man who's hated him since 1983:** I stuck it in around the back by the pump where you wouldn't see it.
 - **A baby's started crying on the bus and thirty strangers have all moved half an inch:** Give her here.
 
+## short:
+
+- **Papa why's there a lock on the bread?** You put a lock on when you're scared.
+- **There's a hotel that's only open for one night and you can't book it:** Nothing really but I'll sit up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
