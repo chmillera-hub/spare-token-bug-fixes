@@ -6463,6 +6463,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd said no in the same voice that she'd use to ask you for the salt:** Would you like a bag?
 - **She walks you out to the car in her slippers:** I'm going.
 
+## short:
+
+- **The pan had been soaking since Sunday:** I'm not the maid.
+- **Nobody could stand Cormac and he knew it:** Is that how far it is for everybody?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
