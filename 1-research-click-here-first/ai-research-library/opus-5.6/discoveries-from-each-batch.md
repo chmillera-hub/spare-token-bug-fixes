@@ -5521,6 +5521,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd go around in January with the bell on and they'd all come out to see if he'd gone mad:** Have you got a cup?
 - **She'd got nineteen words to put in a biscuit and nobody'd ever wrote back:** Do it in twenty.
 
+## short:
+
+- **He'd got himself out of the bog by his own hair and he'd got the horse out as well:** She does your eggs.
+- **He was ninety and he'd thought that he'd shift the mountain because it was in the way:** Some daft old woman.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
