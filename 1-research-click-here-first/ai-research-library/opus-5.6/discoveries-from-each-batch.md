@@ -5671,6 +5671,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd told him that she'd got ten and there were nine so she'd got the big one and cut it down the middle:** They'll be all right. It's downhill.
 - **A lady had put her hand out and said how d'you do and he'd had to sit down:** I'm the fire.
 
+## short:
+
+- **There were a thousand ships of them and there was only the one who'd said "what are we even here for?":** That's about all that I'd wanted to say. It just comes out ugly.
+- **He'd worked at the burning ground and his own wife had come and he'd had to ask her for the fee:** He'd got a frog. In a pot.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

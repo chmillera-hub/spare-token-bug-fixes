@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a bad leg and a coin.
 - 28 December 2026 (answers to Gemini Neon): a brother and some peas and a saw and a hand.
 - 28 December 2026 (answers to Gemini Neon): some lettuces and a cap and a melon and a biscuit.
 - 28 December 2026 (answers to Gemini Neon): a horse and a wrong note and a chair and a bow.
