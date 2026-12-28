@@ -4721,6 +4721,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was always six o'clock and nobody'd had time to wash the cups:** We'd not known if you'd come.
 - **They'd gone all that way to photograph the moon and somebody happened to look up:** You'll have to hurry.
 
+## short:
+
+- **They'd put a hat up on a pole and you'd got to bow to it:** It's got a pigeon on.
+- **She'd given him the string and he'd left her asleep on the beach:** She thought of it herself.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
