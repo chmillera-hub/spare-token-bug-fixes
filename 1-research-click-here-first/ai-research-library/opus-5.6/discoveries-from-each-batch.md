@@ -5815,6 +5815,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He writes the words along the bottom for folks who can't hear it and he'd not known what to put for the bit where nobody spoke:** She's giving him a go at saying it first.
 - **Nobody turns up to the nine o'clock one but the man with the spade so he says a few words himself:** He used to hold the gate for people.
 
+## short:
+
+- **He'd drawn a bit of paper with three crowns on and he'd told them that whoever had got it was Swedish:** I'd not like to have to explain the fish.
+- **They'd gone off with no parade because black wasn't a color in the rainbow and they'd turned out to be the best that there was:** She'll have put a clean pillowcase on.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
