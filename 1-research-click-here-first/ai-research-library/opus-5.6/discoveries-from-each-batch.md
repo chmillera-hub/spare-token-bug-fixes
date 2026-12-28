@@ -5775,6 +5775,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd seen to his legs so as he'd stop there and go on making them cups:** You've put that one in upside down.
 - **He'd had an inquiry to find out who it was and the old man had told him on the first morning:** You're going to be late for your tea.
 
+## short:
+
+- **He'd gone around the fields pulling the stones up and it was the stones that had said who was owned:** The ox does it by himself.
+- **They'd to do their sums in the language of the ones who'd shut them out and they'd said that they'd not:** It'll look like there's more coming.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
