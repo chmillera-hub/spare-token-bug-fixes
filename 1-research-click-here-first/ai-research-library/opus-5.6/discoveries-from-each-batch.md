@@ -4801,6 +4801,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Might I have a bit of earth she'd said and he'd gone white:** You'd better have some proper boots.
 - **He'd walked seventy miles to an aunt who'd never liked him:** I should wash him.
 
+## short:
+
+- **He'd told her that she'd got a lovely smile and he offered her two gold coins for the front ones:** That's one for you.
+- **He'd only said that he'd give him fifteen minutes:** He's laughing.
+- **You could have the baby if the horse could get up the creek:** I'll have to give you some change.
+- **The lodger had died owing them four pounds and that's how it started:** I'll be one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
