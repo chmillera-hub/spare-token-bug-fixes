@@ -5360,6 +5360,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd been left behind in the snow the pair of them and they'd said well let's not sit here:** I'd got a stick because you'd got a stick.
 - **His lad had said that the bumps gave him a headache so he'd wrapped the wheels up:** Like when you carry me up.
 
+## short:
+
+- **She'd give away her bread and her hat and her coat and there'd been a whole village asleep:** I thought that you were foxes.
+- **There was a spring under his field and the whole of the village knew and not one of them had said:** It's talking.
+- **It was the old lamp's last night and in the morning they'd decide if it was to be melted:** Look. There was a light on him.
+- **The phone company wouldn't come out that far so they'd hooked it up to the fence:** I'm not listening. I was only seeing if it was working.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
