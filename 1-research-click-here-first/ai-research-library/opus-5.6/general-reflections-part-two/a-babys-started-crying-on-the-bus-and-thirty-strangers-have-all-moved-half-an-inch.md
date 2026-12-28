@@ -54,7 +54,7 @@ There was a big woman in a cleaner's tabard across the aisle. The woman in the t
 
 And the girl did it. You'd have thought she'd say no. I think that she was too tired to remember that you're supposed to. The girl handed over that baby like someone who's been holding up a wall.
 
-It was like watching a string get pulled. It had been against the rules and somebody'd done it and there wasn't any thunder. The man in the helmet had got the bag before it hit the floor. The girl with the ring was making a face. It was an *astonishing* face. The girl with the ring had crossed her eyes and she'd got the ring to go up and down and the baby stopped with her mouth wide open to have a look at it. There was somebody who'd got half a banana and there was a boy in a blazer who'd stood up without being told to so that she could sit because x.
+It was like watching a string get pulled. It had been against the rules and somebody'd done it and there wasn't any thunder. The man in the helmet had got the bag before it hit the floor. The girl with the ring was making a face. It was an *astonishing* face. The girl with the ring had crossed her eyes and she'd got the ring to go up and down and the baby stopped with her mouth wide open to have a look at it. There was somebody who'd got half a banana and there was a boy in a blazer who'd stood up without being told to so that she could sit.
 
 "How old?" people were saying. "What's she called? Oh look at her. Oh she's cross."
 

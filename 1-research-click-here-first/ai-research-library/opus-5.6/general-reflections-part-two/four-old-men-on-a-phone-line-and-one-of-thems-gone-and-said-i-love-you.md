@@ -78,7 +78,7 @@ So that's one more reason that I was angry with my hand on the sink. I'd have li
 
 It was six o'clock and there were four men on there and nobody'd ever been so interested in rain.
 
-We did the game and we'd done it twice because nobody wanted to be the one to stop. Dutch had had his valve and he was telling us about it and there was this *thing* on the line the whole time like a fifth fellow. You could tell that Ray was about to go. He'd got his voice up high because x. "Well my dog's here" he said. "I was talking to my dog there last week as a matter of fact. I don't know if anybody."
+We did the game and we'd done it twice because nobody wanted to be the one to stop. Dutch had had his valve and he was telling us about it and there was this *thing* on the line the whole time like a fifth fellow. You could tell that Ray was about to go. He'd got his voice up high. "Well my dog's here" he said. "I was talking to my dog there last week as a matter of fact. I don't know if anybody."
 
 "Ray" said Dutch.
 

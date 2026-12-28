@@ -16,7 +16,7 @@
 
 "There isn't" said the nurse.
 
-"Put him in the closet because x."
+"Put him in the closet."
 
 "Hello Leopold" said Osric.
 

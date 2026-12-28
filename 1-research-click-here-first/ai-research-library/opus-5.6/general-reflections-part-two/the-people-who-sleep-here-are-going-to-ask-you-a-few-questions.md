@@ -4,7 +4,7 @@
 
 *On the other side there are five people. One's got a hospital bracelet on. One's knitting.*
 
-*"Sit wherever you want to" says the man in the middle. "But not there because x. That's the leaky one."*
+*"Sit wherever you want to" says the man in the middle. "But not there. That's the leaky one."*
 
 *They're made up. It's a shelter for ninety and these are the ones who do the hiring.*
 
@@ -58,7 +58,7 @@ You could see her get to the end of the folder. It isn't a pretty thing to watch
 
 Mr. Kwabena looked up.
 
-"I had one" she said. "In Dayton. I used to go around by the laundry so I'd miss him because x. He'd wait for me and he'd want to tell me about his bowels. It was every day. And I'd hear him start to say good morning and I'd have my phone up at my ear and there was *nobody on it.*" She'd stopped. She had two red spots on her cheeks. "He died over a weekend. It was me who had to go through his locker. He'd got a Christmas card in it with my name on and it was only September."
+"I had one" she said. "In Dayton. I used to go around by the laundry so I'd miss him. He'd wait for me and he'd want to tell me about his bowels. It was every day. And I'd hear him start to say good morning and I'd have my phone up at my ear and there was *nobody on it.*" She'd stopped. She had two red spots on her cheeks. "He died over a weekend. It was me who had to go through his locker. He'd got a Christmas card in it with my name on and it was only September."
 
 Nobody said a word because nobody was in a hurry.
 

@@ -40,7 +40,7 @@ Her father pressed the button.
 
 Lionel looked up along the aisle. He'd worked it out once on his fingers how a person could stand next to forty kinds of cereal for nine hours and go home and not eat. It had been quite easy sums. He hadn't liked it so he'd put it away.
 
-"It's complicated" he said because x.
+"It's complicated" he said.
 
 I'd like to say a word for him because I've said that too. You say it when you're standing at the edge of something with a child by the hand and you've seen how far down it goes. It isn't complicated. It's only very *steep.*
 
