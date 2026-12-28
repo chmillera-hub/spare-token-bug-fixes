@@ -5322,6 +5322,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd worked for ten years to pay for something that was never worth anything:** You'd got such a lovely mat.
 - **They'd done it every June for that long that nobody could remember what the box was for:** What're we doing?
 
+## short:
+
+- **There was a child in the cellar and the best of them had only walked off:** Nothing's fell down.
+- **The whole town had bribed him and he was only some lad who couldn't pay for his dinner:** They'd had clean caps the whole time in a cupboard.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
