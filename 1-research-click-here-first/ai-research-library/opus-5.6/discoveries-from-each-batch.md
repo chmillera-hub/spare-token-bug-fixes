@@ -6507,6 +6507,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dagmar broke the blue bowl to find out what would happen:** Potatoes?
 - **Everybody's lovely until about the second Tuesday:** I'll be here Friday at four.
 
+## short:
+
+- **Edwina's lovely to anything with four legs:** You've got to look at his shoulder.
+- **Brannock hit Oswin in the mouth at twenty past nine:** Him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
