@@ -7328,6 +7328,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dougal's stuck on the fourth floor and it's going to take nine of them:** I was going this way.
 - **It's a class where you learn how to hear something nice:** thank you and then stop talking.
 
+## Round seventy-six and what sound means somebody's home:
+
+- **Round seventy-six and you've got to say what sound it is that tells you there's somebody home:** I dropped a plate once.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
