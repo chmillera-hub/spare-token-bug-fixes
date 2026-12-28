@@ -4342,6 +4342,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd forgotten the fire and the prayer and where to stand and it was still enough:** Was it sticks?
 - **They said that it was his and he said is that so and picked the baby up:** It's the hop.
 
+## short:
+
+- **He'd sat in that cave for twelve years to see God and he'd gone past it on the way out:** That was a nice foot.
+- **They'd both of them come for the body and when they pulled the sheet off there wasn't one:** Smell that.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
