@@ -5277,6 +5277,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd typed it before anybody in the whole country had heard it:** When you all breathe in.
 - **He'd hooked it up in the dark and there was a bottle in the back that was still warm:** Come and hold the torch.
 
+## short:
+
+- **She'd called the wrong number and he'd not had the heart to say:** Did it stand up?
+- **He was the one who says press two and he couldn't get through to himself:** A bit more sorry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
