@@ -50,8 +50,8 @@ It's how it's arranged because if you had a *building* then you'd have been paid
 
 And the king who'd put John in there wasn't even cross with him and that's in it too. He liked listening to him and he'd used to go down there. *He'd thought that he was ever so interesting and he'd left him in the hole.*
 
-- **Tell her while she's got her ears.** Go because a card'd get lost. Don't do it at a dinner. Go to where she is. *Take the boy's report card if you've still got it and take what you did last week.* "This is what I did with it." Go twice because the first one'll be a shock. She might not know who you are. Do it anyhow.
-- **Run after the two.** Do it because nobody else will. If you've heard somebody say a lovely thing about a person who's gone out of the room then you go after them. "Do you know what he's just said?" It'll take you thirty seconds and you'd be the only one who ever did.
+- **Tell her while she's got her ears.** A card'd get lost. Don't do it at a dinner. Go to where she is. *Take the boy's report card if you've still got it and take what you did last week.* "This is what I did with it." Go twice because the first one'll be a shock. She might not know who you are. Do it anyhow.
+- **Run after the two.** Nobody else will. If you've heard somebody say a lovely thing about a person who's gone out of the room then you go after them. "Do you know what he's just said?" It'll take you thirty seconds and you'd be the only one who ever did.
 - **If he's asked "was I wrong?"** then don't tell him not to be silly because he isn't. *Tell him three names.* "There's Darnell and there's his sister and there's me."
 - **Go and get him.** I mean what I said. If somebody who taught you is in a hole then you've got a donkey. Is it the light bill? Is it the glasses? Call the home and ask who's in charge of glasses because there's an ombudsman for nursing homes in every state.
 - **Pay them back in rent.** Ask for the third grade to be paid the same as the ones who sell the tap. *Bring the lawyer because he owes her. Have him stand up and read.*

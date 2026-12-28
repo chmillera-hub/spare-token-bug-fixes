@@ -36,7 +36,7 @@ If somebody's getting over something then what've they got to build it out of? T
 
 She'll have given up on it and that's what I'm afraid of because it isn't only her hip. It's come to her three times a day on a tray and it's told her what she's worth.
 
-- **Look at her face.** Do it because it's the only test that there is. Go at a quarter to five and lift the lid. *Take a picture every day for ten days with the date on because one's only a bad day.* Then do the visitors' café and do the board's lunch and lay them out in a row.
+- **Look at her face.** It's the only test that there is. Go at a quarter to five and lift the lid. *Take a picture every day for ten days with the date on because one's only a bad day.* Then do the visitors' café and do the board's lunch and lay them out in a row.
 - **Ask the number.** "What do you spend on raw food for each person for a day?" Ask it in just those words and ask in writing. If it's a nursing home then they've got to have a family council if you want one and the council can ask.
 - **Bring noodles.** Check with the nurse what she's let to have and then do it. *Do two because there's a woman in the next bed who's got nobody and she's smelling it.*
 - **Get Dolores back.** When the contract's up then there's a day when it has to be voted on in public if it's a county place. Come to it. "We'd like stoves. We'd like somebody who lives here on a wage that she could feed herself on." There's hospitals who've gone back to doing it and it came out about the same.

@@ -39,10 +39,10 @@ And a firm in California'll send you a private engine now if you've got the mone
 It's 1710 out there. All that it wants is the birdcage.
 
 - **Say it at the meeting with the year on.** "It took London a hundred and ninety-nine years. How long are we going to be?" *Ask for a state one that'll take anybody.* There's some already and they're called FAIR plans and they're generally a rotten last resort so ask for it to be a proper one that covers the bed.
-- **Call before you sign.** Do it because they count on you not knowing. If you've had the envelope then there's a department of insurance in every state and you can complain to it for nothing. Ask them "was that allowed?" There's often a year after a fire when they're not let to drop you. *Never let it lapse before you've got the next one because the bank'll be in.*
+- **Call before you sign.** They count on you not knowing. If you've had the envelope then there's a department of insurance in every state and you can complain to it for nothing. Ask them "was that allowed?" There's often a year after a fire when they're not let to drop you. *Never let it lapse before you've got the next one because the bank'll be in.*
 - **Do the street.** Some of them'll take you back if you've cleared around it. It's gutters and it's the woodpile and the brush for thirty feet. *He's eighty-four and he can't get up there so go and do his.* If you've got it on paper that the whole of the road's been done then you've something to put on the table.
 - **Have a phone tree with legs on.** Who's not got a car and who's got a wheelchair and who'll not leave the cat? Write it down now and give it to four people and do a practice on a Sunday with ice cream.
-- **Find out where the float is.** Do it because it was yours. They've to say what they've put your money in. Some of the states ask them to and it's a list. *Read it out and stop when you get to the oil.*
+- **Find out where the float is.** It was yours. They've to say what they've put your money in. Some of the states ask them to and it's a list. *Read it out and stop when you get to the oil.*
 - **Pass the bucket for the ones who rent.** If it all goes up then nobody'll give them a thing so have a can.
 - **If it's gone and you're in a motel** then call 211 and ask what there is and call the disaster line which is 800-621-3362. If you've been turned down then *ask again because a great many get turned down the first time for a box that wasn't ticked.*
 - **To the man with the red pencil:** which side of it is your mother's?

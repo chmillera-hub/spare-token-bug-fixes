@@ -44,7 +44,7 @@ Other men had got it to go and they'd made it so that you can't live without it.
 
 The same always seems to happen when there's a thing that somebody's made out of love in a shed. *A man comes along who wasn't there for any of the pushing.*
 
-- **Take it out of the shed.** Do it because it's never going to feel ready. Do it at five in the morning before you've had time to think. *It'll stop. Let it stop in front of people.* You'll find out that it wants another gear and you'd have never found that out in the yard.
+- **Take it out of the shed.** It's never going to feel ready. Do it at five in the morning before you've had time to think. *It'll stop. Let it stop in front of people.* You'll find out that it wants another gear and you'd have never found that out in the yard.
 - **Go and see somebody's mother in it.** Don't say "I'm launching it." Have there be a person at the other end who you'd have been going to see anyhow. "We're bringing it Sunday. It's a bit rough."
 - **Know what's in your hat.** What have you got on you? If the van's broke and there's eleven dinners in it then who's got a barrow? *It's nearly always something that you've been holding your stocking up with.*
 - **If it's his thing and he's gone to bed on it** then don't tell him that it's good. He'll not have it. Go and use it because that's what he can't argue with. Leave a note.

@@ -36,7 +36,7 @@ It's gone very black.
 
 That farmer'd have liked you to have had it because it's what he got up for and that's what I'd want to get over. There's nobody gets up at four for thirty years with a cow's tail in his face who doesn't care if it gets drunk or not. *And they've got it down so that the only way that he can say so's to pour it out in front of you.*
 
-- **Put the two of them in a room.** Do it because they've never met. It's him who gets nothing for it and it's her who can't afford it. Get a farmer to come to the church hall in town and bring the bill of what he's paid. Have her bring the receipt. *Lay them down next to each other on the one table and see what's in the gap.*
+- **Put the two of them in a room.** They've never met. It's him who gets nothing for it and it's her who can't afford it. Get a farmer to come to the church hall in town and bring the bill of what he's paid. Have her bring the receipt. *Lay them down next to each other on the one table and see what's in the gap.*
 - **Buy it off the gate.** If there's a small dairy that bottles its own then it might be a dollar more. If you've got that then twenty of you could take turns to drive. Ask what he does with what's over.
 - **Get the wrong box.** Ask your state what the plan is for next time that the schools shut. "Can it go in the big cartons? *Who's got to sign so that a truck can go to a food bank and not to a ditch?*" Have that name before you need it because it was three weeks last time.
 - **Ask what's in the pool.** If you're a farmer then you'll know more than I do. There's some who've got up their own plant between forty of them. If it's bad and you've got a note due then there's Farm Aid and they've got a line and it's 800-327-6243.

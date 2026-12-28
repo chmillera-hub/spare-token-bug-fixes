@@ -48,7 +48,7 @@ And I like it that it's not a voice out of the sky and nobody's told off. They'd
 - **Halve the flowers.** Call your sister because one of you's got to. "You have the photographs for a year and then I'll have them. Come and get the big plate because you always had your cake on it."
 - **Let her past with the bucket.** There's somebody who's doing the washing while you're all shouting because ask her what he'd wanted. She'll know what he'd had for his breakfast.
 - **Ask who gave you the stick.** When you're that sure and you're that cross and there's a crowd of you then who was it that'd said? Where's he? *Why isn't he out here in the sun?*
-- **See who's got the same Friday.** Do it because it'll be both of you. Go across the road to the other lot with your rent book open. You'll not need to agree about the frogs.
+- **See who's got the same Friday.** It'll be both of you. Go across the road to the other lot with your rent book open. You'll not need to agree about the frogs.
 - **Go to their do.** If there's a funeral or a feast next door and it's not your sort then go and stand at the back and take something. *You'd be surprised how glad people are to be stood next to.*
 - **If you've not got the bus fare for the funeral** or anything to put on the table after it then say so. There's temples and mosques and churches that'll do the food for anybody and the county's got a fund for burying people and you've to ask because they'll not tell you. Call 211.
 - **To the one in the cool room:** he'd a song about you. It's on the number nine at about ten to five.

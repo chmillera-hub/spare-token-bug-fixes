@@ -50,7 +50,7 @@ He'd not left them a statue and he'd left them a way of doing it. You could do i
 - **Say "we'd hoped" out loud.** What was it that you'd thought was going to happen? You're let to be sad about that as well as about what did because it's gone too. It's a different one and it wants its own mile.
 - **Ask the one who's making as if he's going further.** He'll not ask you because people don't. *"It's nearly dark. Have you got anywhere? Stop and have something."* You can do it on the step if you'd sooner that he didn't come in.
 - **Get hold of him.** If you say it once then he'll say "no no I'm all right." He's got to because they'd had to ask twice.
-- **Do the church with the window.** Go because somebody's got to see it. If it's yours then go and stand at the gate when it's going dark and see who slows down. Take whoever's got the key because he's never stood there.
+- **Do the church with the window.** Somebody's got to see it. If it's yours then go and stand at the gate when it's going dark and see who slows down. Take whoever's got the key because he's never stood there.
 - **Do his hands.** Do it soon because you'll forget the thumbs. Whoever it is that you've lost had a way of doing something. Peel it like he did. *Teach it to a kid who never met him because then there'll be two of you.*
 - **Find out who the other one was.** There's somebody walking along next to Cleopas and I think that it's his wife. There's somebody on every one of those that nobody's written down. What's her name? Write it because nobody has.
 - **If you're the one going on up the road** then you can stop here. Call 211 before it's dark and ask who's got a bed and who's got a table. If you go past the same gate and somebody says "stop" then you're allowed to on the first go.

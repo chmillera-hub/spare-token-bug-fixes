@@ -44,7 +44,7 @@ I'd ask who's ashamed because she isn't.
 - **Look up if you've got a right.** Florida's got a law now that says that a town can't stop you and so has Illinois. A couple of old people in Miami Shores'd fought for it for six years because they'd dug up seventeen years of garden for them. Ask if yours'd like one like that.
 - **Make it look as if you meant it.** I don't say it because you ought to have to. If you've a neat edge and there's a path in between and a sign up then they've a much harder job. *You could put boots on it.*
 - **Get the man with the okra.** If there's to be a hearing then have him there and have every kid who's had a tomato. Have them bring one.
-- **Dig up the town's.** Do it because it's yours. Ask what's in front of the courthouse and what it costs to cut. "We'd like that strip by the flag." They'll likely let you have it because it's one less thing to mow.
+- **Dig up the town's.** It's yours. Ask what's in front of the courthouse and what it costs to cut. "We'd like that strip by the flag." They'll likely let you have it because it's one less thing to mow.
 - **Don't be the one who called.** If you've got one next door to you that's gone to seed then go and knock. *He might've had a stroke. It might be for the bees. "I've got the mower out. Do you want me to run around yours?"*
 - **If the tomatoes were what you'd got** then call 211 and see what there is and ask at the library about a garden plot because there's sometimes one with nobody on it.
 - **To whoever's written it down as "suitable":** what do you have for *your* dinner?

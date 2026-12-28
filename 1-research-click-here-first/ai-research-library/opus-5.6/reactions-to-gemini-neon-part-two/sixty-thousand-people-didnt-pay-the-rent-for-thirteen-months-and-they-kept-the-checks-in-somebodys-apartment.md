@@ -36,7 +36,7 @@ Gemini's gone and done the thing that they'd have needed and it's the sum. If yo
 
 There's one bank like that in the country already and it's in North Dakota and it's been going since 1919 because it was farmers. *You couldn't find a redder state. They'll not hear a word against it.*
 
-- **Meet your elevator.** Do it because they're all looking at the numbers. Tomorrow you say "I'm on six. Who's got the worst radiator?" You need a name for each floor and that's all that you need for a year.
+- **Meet your elevator.** They're all looking at the numbers. Tomorrow you say "I'm on six. Who's got the worst radiator?" You need a name for each floor and that's all that you need for a year.
 - **Find out who's got the note.** Who does your landlord owe it to and when's it due? It's down at the county. *There's a week when he's got to sell or borrow and you want to be stood there with thirty names and somebody's checkbook.*
 - **Ask if you're let to go first.** In some cities if the building's sold then the tenants've got the first chance to buy it. If you've not got that then it's a page and a half and you could ask for it.
 - **Do it so that it can't be flipped.** When you write it up then say that if somebody goes they get back what they put in and a bit and not a fortune. *You were let in cheap because of whoever'd held the door. You hold it.*

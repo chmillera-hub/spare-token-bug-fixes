@@ -50,7 +50,7 @@ It was one year and in 1844 they'd put all of the trusts together and they'd cut
 - **Get the contract before they sign.** They'll have it on the agenda on a Wednesday and vote on the Friday. Ask for ninety days and an accountant who isn't theirs. "How many years is it? How old'll my granddaughter be?" If they won't let you read it then don't let them hear the end of it.
 - **Look for the bit about buses.** There's often a line that says that you've to pay the firm if you fix the free road or put a bus on. *Read that one out twice because nobody ever believes it.*
 - **Fight the hundred and eighty.** Do it because a good many people win. Ask for a hearing and take the envelope with the old address on. A lot of places have got a deal where you pay the three dollars and they drop the rest and they'll not tell you unless you ask.
-- **All of you be Rebecca.** Do it because if it's one woman who's stood up then they'll come for her. If there's three hundred and they've each got the same letter then who are they going to write to? *You can have the bonnet. Leave the axe at home because somebody was behind that door.*
+- **All of you be Rebecca.** If it's one woman who's stood up then they'll come for her. If there's three hundred and they've each got the same letter then who are they going to write to? *You can have the bonnet. Leave the axe at home because somebody was behind that door.*
 - **Carry the bed.** There's a girl on the phone at the toll firm and it wasn't her.
 - **If the toll's come out of dinner** then call 211 and say so because some places have got money for gas or a bus pass.
 - **To Mr. Bullin:** how long would it take you to walk to your work?

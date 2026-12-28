@@ -37,7 +37,7 @@ The ones who've made it work have got more than one and the army's done it for a
 So it isn't that a town can't. It's that *a* town can't and it'd want for there to be eleven towns.
 
 - **Call the next town.** Before you've opened anything find four other places with a dark store and a lot of old ladies. *Have the one buyer and the one truck between you.* It's a phone call from one clerk to another clerk.
-- **Put it on the list.** Do it because a list's harder to shut than a store. When they do the budget then ask for it to go in with the water and the lights. "What did the stoplight make last year?" Say it with a straight face.
+- **Put it on the list.** A list's harder to shut than a store. When they do the budget then ask for it to go in with the water and the lights. "What did the stoplight make last year?" Say it with a straight face.
 - **Say what'd count as working.** Do it on the first day because they'll come and ask you in three years. *Is it that it made money? Or is it that Miss Edna's had an onion?* Write down how many people hadn't got a car and how many of those came in. Have that number in the window because it's the one that counts.
 - **See if there's a school with a stove.** Do it because a kitchen in most towns is buying food by the ton already. The truck's coming anyway so have it bring some more and sell it out of the side door from three until six.
 - **Go on Tuesdays.** If there's a small one that's hanging on near you then do a bit of your shop there. *You'll be paying forty cents more for it and you're buying the lamp in the window.* If you can't spare the forty cents then go in and say hello.
