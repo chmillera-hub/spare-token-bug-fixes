@@ -7223,6 +7223,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Barnaby's got something in his garage and it's kept the street up for nine nights:** It says me too.
 - **All of the money's turned back into barley and there's nowhere to put it:** You're supposed to have people in.
 
+## short:
+
+- **My name's Silas and I've been measuring men for suits for fifty years and I'd like to talk about necks:** I've not got it yet. Hold still.
+- **Her boy won't talk so Annika's bought herself a sword:** Why are you a dwarf?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
