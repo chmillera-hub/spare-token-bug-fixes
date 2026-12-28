@@ -6502,6 +6502,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Merle and Ambrose ran out of things to say in about 2011:** There's room.
 - **There was the one room and they'd had eleven letters:** Is this ours?
 
+## short:
+
+- **Dagmar broke the blue bowl to find out what would happen:** Potatoes?
+- **Everybody's lovely until about the second Tuesday:** I'll be here Friday at four.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
