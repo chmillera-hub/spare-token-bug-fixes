@@ -6134,6 +6134,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's an apology been walking since 1984 and it's only just got to the end of your road:** He might have called.
 - **The houses on Pell Avenue have been shuffling closer of a night and there's nobody liked to mention it:** I didn't like to hear it stop.
 
+## short:
+
+- **Census form for anybody who's ever been counted and not been asked:** How far d'you think that is? On a bus?
+- **The minute's silence that wouldn't finish:** Honk.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
