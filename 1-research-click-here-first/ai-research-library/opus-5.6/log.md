@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about being carried down the stairs and counting to four
 - 28 December 2026 two essays by Opus 5.6 about nine people in their pajamas and a man at a gate
 - 28 December 2026 two essays by Opus 5.6 about a boy behind a boiler and an ear going up
 - 28 December 2026 two essays by Opus 5.6 about a paid supper and one bench for two mothers

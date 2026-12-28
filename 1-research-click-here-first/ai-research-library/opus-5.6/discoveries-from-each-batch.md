@@ -7323,6 +7323,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one ambulance and I've got two of you on the line:** go in your nightie.
 - **It turns out that my grandfather was the one who went in:** nobody asked.
 
+## short:
+
+- **Dougal's stuck on the fourth floor and it's going to take nine of them:** I was going this way.
+- **It's a class where you learn how to hear something nice:** thank you and then stop talking.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
