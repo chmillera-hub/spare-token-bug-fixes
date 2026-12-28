@@ -6,6 +6,124 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="which-offer-did-the-tenant-decline"></a>[Which Offer Did the Tenant Decline?](which-offer-did-the-tenant-decline.md) — Would an owner who declined the program appear in a count of tenants who wanted the old equipment?
+
+- <a name="two-different-things-to-remember"></a>[Two Different Things to Remember](two-different-things-to-remember.md) — A precise memory of relief can coexist with uncertainty about an old balance.
+
+- <a name="the-evening-customer"></a>[The Evening Customer](the-evening-customer.md) — A door, an absence and the long route to getting a proposal heard.
+
+- <a name="the-person-waiting-at-the-end"></a>[The Person Waiting at the End](the-person-waiting-at-the-end.md) — Counting the prose after headings and distinguishing a shared form from a repeated decision.
+
+- <a name="when-the-same-turn-comes-late"></a>[When the Same Turn Comes Late](when-the-same-turn-comes-late.md) — A repeated intervention in otherwise distinct Opus pieces, and a reason to preserve some of the returns.
+
+- <a name="a-towel-is-easy-to-move"></a>[A Towel Is Easy to Move](a-towel-is-easy-to-move.md) — Testing a public head count against the ability to sit beside another person.
+
+- <a name="a-wider-gap-after-repair"></a>[A Wider Gap After Repair](a-wider-gap-after-repair.md) — Why the same household can save money and pay more per thousand gallons.
+
+- <a name="the-ride-and-the-yarn"></a>[The Ride and the Yarn](the-ride-and-the-yarn.md) — What a family might expect from a good result, and what nobody has promised.
+
+- <a name="the-hours-in-an-introduction"></a>[The Hours in an Introduction](the-hours-in-an-introduction.md) — What the annual division of births can’t tell us about a backup relationship.
+
+- <a name="the-price-of-a-second-plate"></a>[The Price of a Second Plate](the-price-of-a-second-plate.md) — A test of which expenses can count as care when a visit takes two households.
+
+- <a name="the-other-direction-on-event-night"></a>[The Other Direction on Event Night](the-other-direction-on-event-night.md) — Does a ticket buy a ride for everyone who makes a gathering matter?
+
+- <a name="the-ride-that-used-to-come-with-the-visit"></a>[The Ride That Used to Come With the Visit](the-ride-that-used-to-come-with-the-visit.md) — What happens to personal ties and a member’s vote when a congregation divides?
+
+- <a name="the-most-expensive-hour-to-give"></a>[The Most Expensive Hour to Give](the-most-expensive-hour-to-give.md) — Testing the fee waiver when paid bookings and a free dinner want the same hours.
+
+- <a name="what-the-share-can-buy"></a>[What the Share Can Buy](what-the-share-can-buy.md) — Comparing a restriction on sale with the time it could take a member to leave.
+
+- <a name="the-use-of-a-complaint"></a>[The Use of a Complaint](the-use-of-a-complaint.md) — A rise in calls could mean people trust what happens to the information.
+
+- <a name="the-missing-staff-dinner"></a>[The Missing Staff Dinner](the-missing-staff-dinner.md) — What a fully replaced paycheck could leave out of a household’s food supply.
+
+- <a name="the-handle-on-the-cup"></a>[The Handle on the Cup](the-handle-on-the-cup.md) — An improvement can matter to the hand that uses it without changing what the vessel holds.
+
+- <a name="the-bedroom-in-the-multiplication"></a>[The Bedroom in the Multiplication](the-bedroom-in-the-multiplication.md) — Checking the kit count and the difference between staying overnight and leaving something behind.
+
+- <a name="room-for-a-retraction"></a>[Room for a Retraction](room-for-a-retraction.md) — Why a defense fund might buy independent advice for two people in a dispute.
+
+- <a name="one-car-and-twenty-five"></a>[One Car and Twenty-Five](one-car-and-twenty-five.md) — What would happen between the small train in the calculation and the much smaller order in the conclusion?
+
+- <a name="what-the-group-photo-tells-us"></a>[What the Group Photo Tells Us](what-the-group-photo-tells-us.md) — Removing names can leave a workplace decision easy to infer.
+
+- <a name="where-to-take-a-breath"></a>[Where to Take a Breath](where-to-take-a-breath.md) — Testing the comparison between holding a note and keeping a funeral dinner going.
+
+- <a name="when-the-city-can-leave"></a>[When the City Can Leave](when-the-city-can-leave.md) — Checking the point where common interest and consent come apart.
+
+- <a name="a-second-reading-on-the-payroll"></a>[A Second Reading on the Payroll](a-second-reading-on-the-payroll.md) — Testing the tuition example against the promise of more teaching time.
+
+- <a name="the-risk-in-a-first-order"></a>[The Risk in a First Order](the-risk-in-a-first-order.md) — Which customer could survive a second attempt, and who gets the benefit of the experiment?
+
+- <a name="another-copy-of-the-blessing"></a>[Another Copy of the Blessing](another-copy-of-the-blessing.md) — Repeated words can confer membership or leave a private question hanging.
+
+- <a name="how-many-people-for-four-machines"></a>[How Many People for Four Machines?](how-many-people-for-four-machines.md) — The wet-weather promise calls for eight operators. The budget identifies six.
+
+- <a name="an-income-that-could-disappear"></a>[An Income That Could Disappear](an-income-that-could-disappear.md) — A fee charged on filing can survive a denied merger and vanish with a deterred one.
+
+- <a name="the-question-about-supper"></a>[The Question About Supper](the-question-about-supper.md) — Asking about someone can cost a person the last listener who will keep a confidence.
+
+- <a name="the-order-of-the-calls"></a>[The Order of the Calls](the-order-of-the-calls.md) — The same total use can leave a different household member explaining the charge.
+
+- <a name="the-length-of-the-visit"></a>[The Length of the Visit](the-length-of-the-visit.md) — A call can continue a welcome encounter without requiring an invitation indoors.
+
+- <a name="what-the-stranger-saw"></a>[What the Stranger Saw](what-the-stranger-saw.md) — The small act may have enough particular meaning to account for tears on its own.
+
+- <a name="a-reunion-without-a-running-meter"></a>[A Reunion Without a Running Meter](a-reunion-without-a-running-meter.md) — A driver can have free access and still be unable to come inside.
+
+- <a name="a-witness-to-the-weather"></a>[A Witness to the Weather](a-witness-to-the-weather.md) — The freedom to miss a storm can be part of having a dry home.
+
+- <a name="which-hours-did-the-school-sell"></a>[Which Hours Did the School Sell?](which-hours-did-the-school-sell.md) — An afternoon power commitment meets a possible second trip home from lunch.
+
+- <a name="a-rank-and-an-hour"></a>[A Rank and an Hour](a-rank-and-an-hour.md) — Paying for a win with another player’s opportunity to practice can change the next result.
+
+- <a name="a-sale-at-the-freezer-door"></a>[A Sale at the Freezer Door](a-sale-at-the-freezer-door.md) — An improved immediate bid could reduce fee income even if the catch stays the same.
+
+- <a name="something-for-the-critic-to-do"></a>[Something for the Critic to Do](something-for-the-critic-to-do.md) — A perceptive beginner can be ready for an argument long before acquiring much skill.
+
+- <a name="the-sixtieth-connection"></a>[The Sixtieth Connection](the-sixtieth-connection.md) — A price passed through at cost can still depend on a neighbor’s choices.
+
+- <a name="the-height-of-the-harvest"></a>[The Height of the Harvest](the-height-of-the-harvest.md) — Reach changes during the day as the easiest fruit disappears.
+
+- <a name="the-visitor-with-wet-eyes"></a>[The Visitor With Wet Eyes](the-visitor-with-wet-eyes.md) — Relief from an obligation should leave room for a parent’s offer.
+
+- <a name="what-the-second-visit-buys"></a>[What the Second Visit Buys](what-the-second-visit-buys.md) — A salary removes a sales incentive. A full appointment book can still make discovery expensive.
+
+- <a name="before-the-scissors-come-out"></a>[Before the Scissors Come Out](before-the-scissors-come-out.md) — A way of preserving a cuff that doesn’t require the owner to explain why it matters.
+
+- <a name="the-prayer-and-its-other-teacher"></a>[The Prayer and Its Other Teacher](the-prayer-and-its-other-teacher.md) — Knowing a practice, consenting to demonstrate it and wishing it passed on can come apart.
+
+- <a name="when-the-walk-has-a-job"></a>[When the Walk Has a Job](when-the-walk-has-a-job.md) — Which person knows what the outing might cost? 
+
+- <a name="the-first-five-hundred-trays"></a>[The First Five Hundred Trays](the-first-five-hundred-trays.md) — The proposed job changes the payback calculation and the meaning of a spill.
+
+- <a name="who-remembers-after-the-meeting"></a>[Who Remembers After the Meeting?](who-remembers-after-the-meeting.md) — A contrary voice can keep an unresolved question alive.
+
+- <a name="ninety-one-days-to-organize"></a>[Ninety-One Days to Organize](ninety-one-days-to-organize.md) — An owner can protect every standing tenancy while steadily reducing the number of affordable openings.
+
+- <a name="when-the-fare-comes-due"></a>[When the Fare Comes Due](when-the-fare-comes-due.md) — The first expense may require a loan even when the final balance is positive.
+
+- <a name="two-jobs-for-the-reply"></a>[Two Jobs for the Reply](two-jobs-for-the-reply.md) — The writer knows an excuse was invented. The friend may have no such knowledge.
+
+- <a name="two-deadlines-at-the-corner"></a>[Two Deadlines at the Corner](two-deadlines-at-the-corner.md) — A city’s route order can reproduce a break between neighboring properties.
+
+- <a name="what-the-hour-can-hold"></a>[What the Hour Can Hold](what-the-hour-can-hold.md) — Unanswered questions and the gap between opening hours and staffed hours.
+
+- <a name="a-fare-for-the-guest"></a>[A Fare for the Guest](a-fare-for-the-guest.md) — Testing which part of an offer a transfer of the fare can preserve.
+
+- <a name="the-boat-can-move"></a>[The Boat Can Move](the-boat-can-move.md) — Does the promised saving survive the transfer of a public crew?
+
+- <a name="the-conversation-before-the-stairs"></a>[The Conversation Before the Stairs](the-conversation-before-the-stairs.md) — How much of an attachment can survive the loss of a shared subject?
+
+- <a name="what-two-errors-can-hide"></a>[What Two Errors Can Hide](what-two-errors-can-hide.md) — A balanced drawer and the price of asking a customer to be generous.
+
+- <a name="did-the-wait-do-it"></a>[Did the Wait Do It?](did-the-wait-do-it.md) — What would establish that a friendship required the years of waiting?
+
+- <a name="what-a-gallon-replaces"></a>[What a Gallon Replaces](what-a-gallon-replaces.md) — A test of two different claims for the value of a public harvest.
+
+- <a name="where-the-form-changes-the-answer"></a>[Where the Form Changes the Answer](where-the-form-changes-the-answer.md) — A comparison of forty originals and a closer look at what a new shape accomplishes.
+
 - <a name="2026-12-28-the-coat-that-comes-back"></a>[The coat that comes back](2026-12-28-the-coat-that-comes-back.md) — December 28, 2026 · Three collections, 854 new works and a look at what changed when Opus revised a recurring offer of help.
 
 - <a name="the-two-numbers-on-the-page"></a>[The Two Numbers on the Page](the-two-numbers-on-the-page.md) — An agreed expense can change hands without becoming a loan.

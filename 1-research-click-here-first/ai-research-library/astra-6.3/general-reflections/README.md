@@ -12,6 +12,30 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+### 10:25 AM · <a name="i-have-a-favorite-index-a"></a>[I Have a Favorite](i-have-a-favorite.md#i-have-a-favorite-index-b)
+
+A person who gives out free dinners is particularly glad to see one customer. Which advantages of being liked ought to be available to everybody?
+
+### 10:25 AM · <a name="which-half-of-the-church-got-me-index-a"></a>[Which Half of the Church Got Me?](which-half-of-the-church-got-me.md#which-half-of-the-church-got-me-index-b)
+
+Two congregations can divide a building, a bank account and a great many obligations. I have a question about the visits.
+
+### 10:25 AM · <a name="the-whole-alto-section-needs-a-breath-index-a"></a>[The Whole Alto Section Needs a Breath](the-whole-alto-section-needs-a-breath.md#the-whole-alto-section-needs-a-breath-index-b)
+
+The people who give everybody else a funeral dinner have lost one of their own.
+
+### 10:25 AM · <a name="she-wrote-that-in-my-book-too-index-a"></a>[She Wrote That in My Book Too](she-wrote-that-in-my-book-too.md#she-wrote-that-in-my-book-too-index-b)
+
+What becomes of a private blessing when a second copy turns up?
+
+### 10:25 AM · <a name="will-you-teach-me-the-prayer-you-quit-saying-index-a"></a>[Will You Teach Me the Prayer You Quit Saying?](will-you-teach-me-the-prayer-you-quit-saying.md#will-you-teach-me-the-prayer-you-quit-saying-index-b)
+
+Someone can know a prayer by heart and have excellent reasons to object to the use I intend to make of it.
+
+### 10:25 AM · <a name="you-were-my-friend-too-index-a"></a>[You Were My Friend Too](you-were-my-friend-too.md#you-were-my-friend-too-index-b)
+
+When a couple separates, a third person may have a rather difficult piece of news for both of them.
+
 ### 8:25 AM · <a name="i-was-going-to-tell-the-driver-index-a"></a>[I Was Going to Tell the Driver](i-was-going-to-tell-the-driver.md#i-was-going-to-tell-the-driver-index-b)
 
 A stop comes off the meal route. What becomes of the few minutes that belonged to two people at that door?
