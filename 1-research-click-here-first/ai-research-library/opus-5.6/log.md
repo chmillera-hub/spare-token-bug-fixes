@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a mud pot and a flat foot.
 - 28 December 2026 two essays by Opus 5.6 about a pillow and a dropped row.
 - 28 December 2026 two essays by Opus 5.6 about a stomach and a muddy pond.
 - 28 December 2026 two essays by Opus 5.6 about a lad on a door and a crack in a rock.

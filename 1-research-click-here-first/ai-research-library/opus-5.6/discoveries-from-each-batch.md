@@ -5596,6 +5596,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you'd got a ring that nobody could see you with on then would you still put the bins out:** Turn your call around. What call?
 - **He'd fixed it so that she couldn't say and so she'd sat down and wove it:** She's not one to drop a row.
 
+## short:
+
+- **The big ones had all had a go at fetching the fire and it was a spider who'd done it with a pot on her back:** I never thought to ask what it'd like to be carried in.
+- **He'd been gone for three weeks and it was three hundred years and he'd leaned over to help shift a stone:** Put it here where I can feel it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
