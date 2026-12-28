@@ -6014,6 +6014,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said that he'd work harder and they'd all thought the world of him and there'd been a van come:** I only know up to D.
 - **They'd kept him in books for twenty-five years and he'd come down for the summer and told them that he was selling the house:** What do folks do with it?
 
+## short:
+
+- **There was a white horse who'd been down the pit for ten years and he'd put his nose on the new one because he smelled of outside:** He's seeing if it's the same.
+- **They'd thrown things at her and then he'd told the kids that she was only unhappy and they'd gone and learned how to say sorry in the night:** I forgot what I say.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
