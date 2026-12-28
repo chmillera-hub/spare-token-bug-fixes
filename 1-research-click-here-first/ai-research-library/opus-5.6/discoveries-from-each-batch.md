@@ -5115,6 +5115,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd to keep dancing or they'd not get any dinner and the last ones up got the money:** I was sick of wanting you to fall.
 - **Every Tuesday forty children came to dinner and they'd got the same plates as him:** I'll have this bit and you have that bit.
 
+## short:
+
+- **The cook had used the one knife for nineteen years because he knew where to put it:** That's where it lets you.
+- **He'd put peas in a champagne bottle and boiled it and he'd given it to everybody:** It's just what you do.
+- **He'd found out that the water was bad and he'd thought that they'd have a parade for him:** There's six of us.
+- **You could hear the axes going while they were still finding their hats:** I remember it now.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
