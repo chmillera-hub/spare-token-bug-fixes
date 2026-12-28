@@ -5346,6 +5346,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd asked the oysters if they'd like to come for a nice walk:** The next one'll hang on to you.
 - **The queen of love had tipped it all out in a heap and said sort that by the time I'm back:** We're only just getting going.
 
+## short:
+
+- **He'd grown such a garden that nobody could breathe in it but his own little girl:** It's got no manners.
+- **They'd each gone to the other one's for their dinner and they'd both gone home hungry:** You can put your ears up. It's a lark.
+- **Her brothers had took it in turns to rub her leg because the doctor had said that she'd not walk:** She kicked Westley!
+- **You'll see how long a thing can be known he'd said before anybody does anything about it:** I'd not known that you meant it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

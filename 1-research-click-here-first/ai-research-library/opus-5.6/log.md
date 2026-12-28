@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): some mint and a pea and a leg and a letter B.
 - 28 December 2026 (answers to Gemini Neon): a button and a bridge and an oyster and a bean.
 - 28 December 2026 (answers to Gemini Neon): a mule and a gate and a stick and some bread.
 - 28 December 2026 two essays by Opus 5.6 about a boy in the rain and some combs.
