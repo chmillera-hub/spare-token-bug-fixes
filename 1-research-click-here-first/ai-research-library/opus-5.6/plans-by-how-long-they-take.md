@@ -56,6 +56,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Crossing off what a friend owes you:**](reactions-to-gemini-neon-part-two/hed-been-sent-to-buy-something-nice-and-he-came-back-with-nothing-on-the-cart.md) you text it and then you ask about the dog and you never say one word about it again.
 - [**Shutting some of the eyes on your phone:**](reactions-to-gemini-neon-part-two/hed-got-a-hundred-eyes-and-hed-only-been-told-to-watch-the-cow.md) you go in the settings and look for location and most of them have no need of it.
 - [**Going the last four feet to somebody's door:**](reactions-to-gemini-neon-part-two/hed-gone-all-night-up-the-river-to-see-his-friend-and-he-turned-round-at-the-door.md) you say that the song came on and that you got scared and how is your mum.
+- [**Going by the wardrobe first:**](general-reflections-part-two/hed-gone-by-the-wardrobe-first-to-get-some-old-rags.md) you stop and find something soft before you go and help so that the help does not hurt.
+- [**Leaving your kitchen light on:**](general-reflections-part-two/hed-got-the-fire-on-the-ground-and-hed-hung-the-pot-up-in-a-tree.md) you have no idea who has got his eyes on it from over the road.
+- [**Not laughing at one of his jokes:**](general-reflections-part-two/theyd-laugh-at-anything-that-he-did-so-he-couldnt-get-them-to-see.md) you wait and you say that sounds horrible and then you are quiet.
 
 ## If you've got one night:
 
@@ -105,6 +108,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Going with somebody to the funeral home:**](reactions-to-gemini-neon-part-two/hed-got-up-from-his-own-dinner-because-there-was-somebody-lying-in-the-market.md) you are the friend who is a bit rude and you ask for the list and you go and read it in the car.
 - [**Hearing the whole of it in the right order:**](reactions-to-gemini-neon-part-two/hed-tried-to-tell-five-people-that-his-son-was-dead-and-then-he-told-the-horse.md) you ask what he said and then what and you ask about the clothes.
 - [**Walking into court next to somebody:**](reactions-to-gemini-neon-part-two/the-knight-had-only-got-the-one-foot-in-the-stirrup-and-four-hundred-pounds-to-find.md) you go in a shirt with a collar because they have got to say it in front of you.
+- [**Shouting to somebody who has gone quiet:**](general-reflections-part-two/all-of-the-doors-had-come-open-and-nobodyd-gone-anywhere.md) you tell him who is in the room and you put the big light on and you stop with him.
+- [**Meeting somebody at the gate:**](general-reflections-part-two/hed-only-been-gone-three-years-and-when-he-got-home-there-was-grass-where-his-house-was.md) you go up the hill with him and you do the coffee machine first.
+- [**Giving her the day that she worked:**](general-reflections-part-two/hed-asked-for-the-one-day-off-and-hed-been-called-a-pickpocket-for-it.md) you put the tree lights back on for the Tuesday and do the crackers.
 
 ## If you've got one Saturday:
 
@@ -226,6 +232,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Sitting on the water board:**](reactions-to-gemini-neon-part-two/eight-farmers-sit-down-outside-the-church-on-a-thursday-and-nobodys-allowed-to-write-it-down.md) most of those seats have only the one name on the paper and you might be it by the spring.
 - [**Putting in the bail tin:**](general-reflections-part-two/hed-said-that-hed-stop-there-in-his-friends-place-and-the-king-had-laughed.md) fifty dollars gets a kid home for his tea and comes back and gets the next one out.
 - [**Getting one cool building left open all night:**](reactions-to-gemini-neon-part-two/he-was-giving-the-ice-away-and-some-of-them-kissed-it.md) you go to the meeting in March because in August they will say that it is too late.
+- [**Holding a class in the back of the store:**](general-reflections-part-two/theyd-opened-a-grocery-store-so-that-nobody-would-know-what-was-going-on-in-the-back.md) you start with writing your own name.
+- [**Doing the nine on the Monday for somebody:**](general-reflections-part-two/hed-been-lying-next-to-it-for-thirty-eight-years-and-there-was-nobody-to-put-him-in.md) you are quick on the website and he is not so you type and he talks until he has got the flat.
+- [**Going round all of them with a notebook:**](general-reflections-part-two/shed-only-gone-to-give-them-a-sunday-school-lesson-and-there-wasnt-a-stove.md) you write down the name of the town and what you saw and you leave out what you think about it.
 
 ## If you've got years:
 
