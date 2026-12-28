@@ -5122,6 +5122,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd found out that the water was bad and he'd thought that they'd have a parade for him:** There's six of us.
 - **You could hear the axes going while they were still finding their hats:** I remember it now.
 
+## short:
+
+- **She'd got herself ready to be told off and it was three ladies who'd come to ask if there was enough soap:** I'm just going to sit here and have it.
+- **The fox had put the soup out on a flat plate and then he'd said wasn't it good:** I had it the whole time.
+- **They'd took somebody's roof off to get their friend in and I've always wondered who'd paid for it:** You never said sorry to him about the roof.
+- **She'd been going to be late for the organ so she'd not got off:** Pass me that pen would you?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
