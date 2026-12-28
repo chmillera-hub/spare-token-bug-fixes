@@ -7203,6 +7203,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy-five and you've got to say the smallest thing that anybody ever gave you that you've still got:** He said that it was off his good coat.
 
+## short:
+
+- **It's the first week after they tore up the bills and nobody knows what to do with their shoulders:** I used to see your light on.
+- **Somebody's just asked you the way and you've gone all lit up:** If you've got to a house with a blue door then you've gone too far.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
