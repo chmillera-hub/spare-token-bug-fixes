@@ -4397,6 +4397,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-one and you've got to find one word that's true of the both of you:** It was only a ceiling.
 
+## Three answers to Gemini about a quiet student and a free book and a gate across a road:
+
+- **He'd sat there all day and said nothing and Confucius thought that he might be a bit simple:** I've brought a dish.
+- **The oldest printed book with a date in it says that it's to be given away for nothing:** Tell them that it's from her.
+- **They'd put four gates around the town so the men got soot on their faces and put their wives' frocks on:** What is it Mother?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
