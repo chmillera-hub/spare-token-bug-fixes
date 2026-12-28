@@ -6313,6 +6313,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The one with the blue lips had whispered it in her ear:** How's your aunt?
 - **They'd a vote in Middling on what was normal:** Has anybody ever met him?
 
+## short:
+
+- **At the dolls' hospital they'll see you straight away:** I hear that somebody was unkind.
+- **There was a man stood on a stool behind the surgeon telling him what to do:** The other direction.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
