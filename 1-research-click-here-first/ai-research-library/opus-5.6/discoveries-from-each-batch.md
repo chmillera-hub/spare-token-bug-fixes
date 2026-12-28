@@ -6989,6 +6989,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy-four and the Minister's cat would have stayed if:** How heavy's a bed?
 
+## short:
+
+- **The last night in the house and somebody wanted to measure him:** Nobody'd ever done me.
+- **You walked in and everybody stopped talking:** Was that about me?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
