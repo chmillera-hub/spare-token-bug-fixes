@@ -5989,6 +5989,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd been let to have a meeting in a church about who'd be let to vote and he'd said that the poorest he's got a life to live:** I've got very bad writing.
 - **He'd a white dinner and twelve gray suits and there was nobody been let in his room for twenty-seven years:** He'd say that it was.
 
+## short:
+
+- **She'd cut six inches off her hair and said that if she'd not learned it by when it had grown back then she'd cut it off again:** What about vinegar?
+- **The cats had gone first and there were all the folks in the village saying that it was only the cats:** Give it out of the pan.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
