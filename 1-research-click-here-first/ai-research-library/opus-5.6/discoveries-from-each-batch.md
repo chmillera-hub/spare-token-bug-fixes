@@ -4696,6 +4696,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eight hundred people had a guess at the ox and every one of them was wrong:** He stood on my foot.
 - **He'd told them the biggest secret there was and they'd asked if there was any tea:** Is it like with rabbits?
 
+## short:
+
+- **Every time that he'd eaten somebody he'd grow and so he was always as thin as a rail:** He'd not know what to do.
+- **They'd made a much better bird and it only knew the one song:** Has anybody had any breakfast?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
