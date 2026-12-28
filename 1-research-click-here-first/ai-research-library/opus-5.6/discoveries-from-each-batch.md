@@ -7068,6 +7068,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I found out that my husband\'s been furious since 1991:** I\'ve been waiting for you.
 - **The Museum of What They Say When It\'s Not So:** It\'s got a click in it.
 
+## short:
+
+- **In Cleta\'s class nobody touches you until you\'ve put your hand out:** I only thought that we\'d walk around it.
+- **My name\'s Ntombi and I\'ve been answering to Tammy since 1994:** That\'s not what I asked you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
