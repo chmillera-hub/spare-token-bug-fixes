@@ -5830,6 +5830,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd asked the lass where her brothers were and she'd told them the truth and they'd laughed and gone home:** Do we need a longer cloth.
 - **He'd said that all of the trouble in the world was from nobody being able to sit in a room and he'd got a room:** It's all right. There's you.
 
+## short:
+
+- **They'd got eleven hands up and he'd said "I don't know if he did it I only think that we ought to talk about it":** Have you got kids?
+- **He'd wrote himself a note to say that he'd got to forget him and he'd stuck it up where he'd see it:** He couldn't say Hartung.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
