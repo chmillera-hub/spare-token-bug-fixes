@@ -4657,6 +4657,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd met in the back of a pub every Tuesday for years and one of them couldn't stand the elves:** It's got one.
 - **His arms had got tired and that was all there was the matter with him:** I can't feel mine.
 
+## short:
+
+- **She was let to be the pope and she still couldn't sleep:** Who's doing that?
+- **She only wanted one seed and every house in the village had got plenty:** Which arm do you want?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
