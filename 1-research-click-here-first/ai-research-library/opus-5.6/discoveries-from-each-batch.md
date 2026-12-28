@@ -6049,6 +6049,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd wrote down what the machine might do if anybody ever finished it and she'd said that it'd only do what you'd told it:** I'd have it do the grates.
 - **There'd been a storm on its way and he was up on the ricks by himself in the dark and all the men were under the table:** I'll hold it anyhow.
 
+## short:
+
+- **He'd took his heart out and put it in an egg and put the egg in a duck so as there'd be nobody could get at it and him included:** There was a dog.
+- **He'd sent word by a lad of eight that he was willing and he'd sat on his cart and waited to be asked what for:** Willing to what?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
