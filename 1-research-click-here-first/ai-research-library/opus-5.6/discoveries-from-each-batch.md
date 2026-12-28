@@ -4836,6 +4836,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been squashed flat the first time and he went around again eight days later:** I'm obliged to any man who visits me.
 - **He'd put his head down for them to do what they liked and he saw who was in the water:** And then one day somebody said it and I was busy.
 
+## short:
+
+- **Somebody'd carved it on a stone that he'd cried the same as he had fifteen years ago:** She'd got one white foot.
+- **He'd gone all night up the river to see his friend and he turned around at the door:** It's a river.
+- **The camel had only asked if he could put his nose in:** That's actually rather nice.
+- **He'd asked her what her name was and she'd said that she'd lost herself:** He's always on time.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
