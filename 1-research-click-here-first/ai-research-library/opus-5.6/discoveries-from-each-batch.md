@@ -6567,6 +6567,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A man went down in aisle nine and I was holding a price gun:** You with the price gun.
 - **Everybody in town knew about the Pruitt boy by the time he was nine:** You look like you're careful.
 
+## Round seventy-two and what everybody is jealous of:
+
+- **Round seventy-two and the Minister's cat is jealous of:** I've got a cupboard with nothing in it but the right one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
