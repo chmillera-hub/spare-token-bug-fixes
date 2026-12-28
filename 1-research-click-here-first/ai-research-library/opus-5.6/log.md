@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): two men with one name and six hundred pairs of boots and a girl in the third row and a boy's voice.
 - 28 December 2026 (answers to Gemini Neon): a man on a rug and a post office full of plaster and an empty chair and thirty steaks.
 - 28 December 2026 (answers to Gemini Neon): a photograph in a jacket and a green pen and a drawer full of letters and a boat that isn't in yet.
 - 28 December 2026 (answers to Gemini Neon): a page on a train and a fly on a Sunday and a drum kit and two hundred name tags.

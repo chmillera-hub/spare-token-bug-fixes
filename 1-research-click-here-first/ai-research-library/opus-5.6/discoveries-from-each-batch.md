@@ -7149,6 +7149,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The proctor went home in 1974 and they're all still in their seats:** I'd just like to know what happened.
 - **Percy's been dead since March and he's still getting steaks:** He's got the whole family over.
 
+## short:
+
+- **There are two men named Cyril Dunn and a computer's got them down as one:** I've been you for a year.
+- **The word was footprint and nobody in the bar knew what it meant:** You could see where everybody'd been.
+- **Junie's eleven and she's the only one who goes to the meeting:** You always want to get the second.
+- **Teo hasn't said anything since the update:** He says no a lot.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
