@@ -7233,6 +7233,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can borrow a grandmother from the library now and Queenie's overdue:** It's only me. Go back to sleep.
 - **They're having the worst fight of their lives and they've got to do it in a whisper:** You're in the building.
 
+## short:
+
+- **You just said sorry to a chair:** There's a good deal of chair behind you.
+- **Fenella's the worst gossip in the county and it's all about how nice you are:** Now you didn't hear it from me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
