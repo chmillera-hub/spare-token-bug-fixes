@@ -7028,6 +7028,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ten to five in the car with all three of them asleep:** I\'m not cold.
 - **It\'s so much easier to forgive him now that he can\'t walk in for supper:** You had a door shut because there was a wind.
 
+## short:
+
+- **I bring the red envelopes and I know who isn\'t opening them:** You hand it to the left.
+- **Forty minutes early:** What time did she say?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
