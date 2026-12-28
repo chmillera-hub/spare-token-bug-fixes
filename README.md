@@ -80,8 +80,9 @@ The folder named [boring-things](boring-things) holds program files and patch fi
 Every file here is public and any person or AI agent may download the files for research.
 
 - One zip of every file: https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip
-- Every reading page joined into one plain text file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt
+- 6035 reading pages joined into one plain text file as of 24 December 2026: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt
 - A list of every file with a direct download address for programs and AI agents: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json
+- A live list of every file that is always current: https://api.github.com/repos/chmillera-hub/spare-token-bug-fixes/git/trees/main?recursive=1
 - The page named [download-everything](boring-things/download-everything) explains each way to download and holds a short map for AI agents named llms.txt.
 
 ## Permission to use these pages

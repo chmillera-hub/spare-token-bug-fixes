@@ -1,15 +1,20 @@
 # Rebuilds the download helper files in this folder.
 # Run from the top folder of the repository:  python3 boring-things/download-everything/build-download-files.py
+# Add --lists-only to rebuild only the map (file-list.json and file-list.txt and llms.txt) and leave the joined text files as they are.
+# Use --lists-only for now because on 28 December 2026 the single joined text file would have grown to about 147 MB and GitHub refuses any file over 100 MB.
 # The script reads the list of tracked files from git and writes four files next to this script:
 #   file-list.json  file-list.txt  research-pages-all-in-one.txt  llms.txt
 # and a set of files named everything-in-one-part-1.md and everything-in-one-part-2.md and so on which join nearly all the written text of the repository for upload to a chatbot
 # plus a short guide named everything-in-one.md that lists the parts. Each part stays under 40 MB because GitHub warns about files over 50 MB and many chatbots refuse very large uploads.
-import subprocess, json, os, datetime, urllib.parse, glob
+import subprocess, json, os, sys, re, datetime, urllib.parse, glob
+
+LISTS_ONLY = "--lists-only" in sys.argv
 
 OWNER_REPO = "chmillera-hub/spare-token-bug-fixes"
 RAW = "https://raw.githubusercontent.com/" + OWNER_REPO + "/main/"
 BLOB = "https://github.com/" + OWNER_REPO + "/blob/main/"
 SITE = "https://chmillera-hub.github.io/spare-token-bug-fixes/"
+LIVE = "https://api.github.com/repos/" + OWNER_REPO + "/git/trees/main?recursive=1"  # always current and needs no rebuild
 ZIP = "https://github.com/" + OWNER_REPO + "/archive/refs/heads/main.zip"
 HERE = "boring-things/download-everything/"
 RESEARCH = "1-research-click-here-first/"
@@ -39,7 +44,7 @@ for p in paths:
                   "raw_url": RAW + q(p), "page_url": BLOB + q(p)})
 
 json.dump({"repository": "https://github.com/" + OWNER_REPO, "website": SITE, "zip_of_everything": ZIP,
-           "raw_url_pattern": RAW + "<path>", "built_on": today, "file_count": len(files),
+           "raw_url_pattern": RAW + "<path>", "live_file_list": LIVE, "built_on": today, "file_count": len(files),
            "total_bytes": sum(f["bytes"] for f in files), "files": files},
           open(HERE + "file-list.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
@@ -49,16 +54,22 @@ with open(HERE + "file-list.txt", "w", encoding="utf-8") as f:
 # One text file that holds every reading page in the research folder
 picked = [x for x in files if x["area"] == "research" and not gpt4o_bulk(x["path"]) and (x["type"] == "md" or (x["type"] == "txt" and x["bytes"] <= SMALL_TEXT_LIMIT))]
 left_out = [x for x in files if x["area"] == "research" and x not in picked and not gpt4o_bulk(x["path"])]
-with open(HERE + "research-pages-all-in-one.txt", "w", encoding="utf-8") as f:
-    f.write("EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE\n")
-    f.write("Built on " + today + " by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.\n")
-    f.write("This file holds " + str(len(picked)) + " pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.\n")
-    f.write("Large data files and program files are left out of this file and are listed at the end with a direct download address for each.\n\n")
-    for x in picked:
-        f.write("=" * 80 + "\nFILE: " + x["path"] + "\nDOWNLOAD: " + x["raw_url"] + "\n" + "=" * 80 + "\n\n")
-        f.write(open(x["path"], encoding="utf-8", errors="ignore").read().rstrip() + "\n\n")
-    f.write("=" * 80 + "\nFILES LEFT OUT OF THIS FILE (data files and program files and pictures)\n" + "=" * 80 + "\n\n")
-    for x in left_out: f.write(x["path"] + " (" + str(x["bytes"]) + " bytes)\n" + x["raw_url"] + "\n\n")
+if LISTS_ONLY:
+    with open(HERE + "research-pages-all-in-one.txt", encoding="utf-8") as f: head = f.read(1500)
+    joined_pages = re.search(r"This file holds (\d+) pages", head).group(1)
+    joined_on = re.search(r"Built on (\S+)", head).group(1)
+else:
+    joined_pages, joined_on = str(len(picked)), today
+    with open(HERE + "research-pages-all-in-one.txt", "w", encoding="utf-8") as f:
+        f.write("EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE\n")
+        f.write("Built on " + today + " by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.\n")
+        f.write("This file holds " + str(len(picked)) + " pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.\n")
+        f.write("Large data files and program files are left out of this file and are listed at the end with a direct download address for each.\n\n")
+        for x in picked:
+            f.write("=" * 80 + "\nFILE: " + x["path"] + "\nDOWNLOAD: " + x["raw_url"] + "\n" + "=" * 80 + "\n\n")
+            f.write(open(x["path"], encoding="utf-8", errors="ignore").read().rstrip() + "\n\n")
+        f.write("=" * 80 + "\nFILES LEFT OUT OF THIS FILE (data files and program files and pictures)\n" + "=" * 80 + "\n\n")
+        for x in left_out: f.write(x["path"] + " (" + str(x["bytes"]) + " bytes)\n" + x["raw_url"] + "\n\n")
 
 # llms.txt : a short map for AI agents
 with open(HERE + "llms.txt", "w", encoding="utf-8") as f:
@@ -66,12 +77,25 @@ with open(HERE + "llms.txt", "w", encoding="utf-8") as f:
     f.write("> Research pages and reflections and free bug fixes that an AI chatbot (Claude) wrote for the repository author. Every file is public and may be downloaded for research. The repository author says anyone may use and copy and share the writing without asking. No other person has rechecked the pages.\n\n")
     f.write("## Download everything\n\n")
     f.write("- [Zip of the whole repository](" + ZIP + "): one download that holds every file\n")
-    f.write("- [Every reading page in one text file](" + RAW + q(HERE + "research-pages-all-in-one.txt") + "): " + str(len(picked)) + " pages joined into one plain text file\n")
-    f.write("- [List of every file as JSON](" + RAW + q(HERE + "file-list.json") + "): path and title and size and direct download address for " + str(len(files)) + " files\n")
+    f.write("- [Every reading page in one text file](" + RAW + q(HERE + "research-pages-all-in-one.txt") + "): " + joined_pages + " pages joined into one plain text file on " + joined_on + " so pages added after that day are missing from the file\n")
+    f.write("- [List of every file as JSON](" + RAW + q(HERE + "file-list.json") + "): path and title and size and direct download address for " + str(len(files)) + " files as of " + today + "\n")
+    f.write("- [Live list of every file](" + LIVE + "): always current because GitHub builds the list at the moment of the request (put each path after the single file address below to download the file)\n")
     f.write("- [List of direct download addresses](" + RAW + q(HERE + "file-list.txt") + "): one address per line\n")
     f.write("- [Guide to nearly all the written text in Markdown parts](" + RAW + q(HERE + "everything-in-one.md") + "): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot\n")
     f.write("- Any single file: " + RAW + "<path of the file>\n\n")
-    f.write("## Research pages\n\n")
+    f.write("## Folders with file counts as of " + today + "\n\n")
+    counts = {}
+    for x in files:
+        bits = x["path"].split("/")
+        if x["area"] == "top" or len(bits) < 3: continue
+        depth = 3 if x["path"].startswith(RESEARCH + "ai-research-library/") and len(bits) > 3 else 2
+        counts["/".join(bits[:depth])] = counts.get("/".join(bits[:depth]), 0) + 1
+    known = {x["path"] for x in files}
+    for folder in sorted(counts):
+        guide = folder + "/README.md"
+        target = RAW + q(guide) if guide in known else "https://github.com/" + OWNER_REPO + "/tree/main/" + q(folder)
+        f.write("- [" + folder + "](" + target + "): " + str(counts[folder]) + " files\n")
+    f.write("\n## Research pages\n\n")
     for x in files:
         if x["area"] == "research" and x["type"] == "md" and not gpt4o_bulk(x["path"]):
             f.write("- [" + x["title"] + "](" + x["raw_url"] + ")\n")
@@ -79,6 +103,7 @@ with open(HERE + "llms.txt", "w", encoding="utf-8") as f:
     f.write("\n## Other files\n\n- [Bug fix shelf map for AI agents](" + RAW + "boring-things/bug-fixes/llms.txt)\n- [Bug fix shelf list as JSON](" + RAW + "boring-things/bug-fixes/index.json)\n")
 
 print("files listed", len(files), "| pages in all-in-one", len(picked), "| left out", len(left_out))
+if LISTS_ONLY: sys.exit()
 
 # everything-in-one.md and its parts : nearly all the written text of the repository in Markdown parts of under 40 MB each
 BIBLE = RESEARCH + "bible-quote-builder/bible-source/"

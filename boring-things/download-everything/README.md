@@ -14,17 +14,18 @@ Anyone may use and copy and share the writing in this repository without asking.
 
 ## The fastest ways to get the files
 
-- **One zip of the whole repository.** This address downloads every file in one zip of about 110 megabytes and the zip always holds the newest version because the hosting service builds the zip at the moment of the download: https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip
-- **Every reading page in one text file.** The file named [research-pages-all-in-one.txt](research-pages-all-in-one.txt) joins 711 reading pages from the research folder into one plain text file of about 14.7 megabytes so a person or an AI agent can read the research with a single download: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt
+- **One zip of the whole repository.** This address downloads every file in one zip of about 400 megabytes and the zip always holds the newest version because the hosting service builds the zip at the moment of the download: https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip
+- **Every reading page in one text file.** The file named [research-pages-all-in-one.txt](research-pages-all-in-one.txt) joins 6035 reading pages from the research folder into one plain text file of about 68 megabytes as of 24 December 2026 so a person or an AI agent can read the research with a single download: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt
 - **Nearly all the written text in Markdown parts for a chatbot.** The guide named [everything-in-one.md](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/download-everything/everything-in-one.md) lists a set of files named everything-in-one-part-1.md and everything-in-one-part-2.md and so on that join the reading pages and reflections and plain text data files and Lean proof files and bug fix notes and the public domain books of the shared source texts folder so that a person can upload one part or every part to a chatbot and ask questions about any topic in the repository. Each part stays under 40 megabytes because GitHub warns about files larger than 50 megabytes and many chatbots refuse very large uploads. The parts with the reading pages come first and the parts with the public domain books come last so a person who wants only the writing can upload the first part alone. The parts leave out videos and pictures and programs and the full text of the Bible. The website skips these files and so each part has only a direct download address that the guide lists: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md
 - **Any single file.** Put the path of a file after this address to download the plain file with no web page around the file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/
 - **A copy with the full history.** A person with the program named git can run the command `git clone https://github.com/chmillera-hub/spare-token-bug-fixes.git` which needs no account and no password.
 
 ## Lists for programs and AI agents
 
+- **Live list that never goes out of date.** The address https://api.github.com/repos/chmillera-hub/spare-token-bug-fixes/git/trees/main?recursive=1 returns the path and size of every file at the moment of the request because GitHub builds the list fresh each time. Put a path from the list after the single file address above to download that file.
 - [file-list.json](file-list.json) lists every file with the path and the title and the size in bytes and a direct download address so a program can pick files without crawling the website.
 - [file-list.txt](file-list.txt) holds one direct download address per line so a download program can fetch every file from the list.
-- [llms.txt](llms.txt) is a short map written for AI agents that starts with the download addresses and then links every research page by title.
+- [llms.txt](llms.txt) is a map written for AI agents that starts with the download addresses and a count of the files in each folder and then links nearly every research page by title.
 
 ## What the one text file leaves out
 
@@ -32,8 +33,10 @@ The one text file holds the pages written for reading. The one text file leaves 
 
 ## How fresh the lists are
 
-The zip address and the git command always give the newest files. The built files in this folder were last rebuilt on 18 December 2026 and show the repository as of that day. A file added after that day is still public and still downloadable and is missing from the lists until the lists are rebuilt.
+The zip address and the git command always give the newest files. The three lists for programs and AI agents (file-list.json and file-list.txt and llms.txt) were last rebuilt on 28 December 2026. The joined text files were last rebuilt on 24 December 2026 and were left alone on 28 December because the single joined text file would have grown to about 147 megabytes and GitHub refuses any file over 100 megabytes. A file added after those days is public and downloadable and appears in the live list right away.
 
 ## How to rebuild the lists
 
-Run this command from the top folder of the repository: `python3 boring-things/download-everything/build-download-files.py`
+Run this command from the top folder of the repository: `python3 boring-things/download-everything/build-download-files.py --lists-only`
+
+The same command without `--lists-only` also rebuilds the joined text files. Leave `--lists-only` in place until the joined text files are split into smaller parts because GitHub would refuse the 147 megabyte file and the upload would fail.
