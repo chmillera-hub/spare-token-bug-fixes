@@ -5098,6 +5098,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bear had come on a boat by himself and somebody'd tied a label on him:** That's where you live.
 - **He'd killed an old woman to see if he was special and it was a girl with nothing who'd sat down next to him:** What was she like?
 
+## short:
+
+- **Somebody'd wrote to ask her what it could mean and she'd worked it out sat on a tree trunk:** Say who said the wire.
+- **She'd wrote a book about why it was so quiet and they'd said that she kept cats:** Is it so?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
