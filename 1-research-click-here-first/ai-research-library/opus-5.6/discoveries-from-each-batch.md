@@ -4662,6 +4662,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was let to be the pope and she still couldn't sleep:** Who's doing that?
 - **She only wanted one seed and every house in the village had got plenty:** Which arm do you want?
 
+## short:
+
+- **The most beautiful noise that they'd ever heard and it was only somebody saying where it hurt:** Kowk.
+- **Don't look she'd said and he could hear the loom going and he'd got hardly any rice left:** I'm not looking.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
