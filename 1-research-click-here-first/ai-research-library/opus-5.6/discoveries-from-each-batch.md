@@ -7043,6 +7043,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Geraldine\'s fifty-nine and it turned out that she\'d never seen the ocean:** Well there it was the whole time.
 - **There ought to be a saint for people who won\'t sit down:** I\'ll wait.
 
+## short:
+
+- **There\'s a wall in between them and they\'ve never seen each other:** Are they soft?
+- **Russell said it on the radio by accident:** There\'s only me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
