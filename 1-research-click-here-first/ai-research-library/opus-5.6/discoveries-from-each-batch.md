@@ -5024,6 +5024,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd sold their stockings for thirty four years and now they'd ate the orange:** You've got juice on your chin.
 - **He'd fixed the wall of the college all day and they'd never let him in at the gate:** What's your trade?
 
+## short:
+
+- **He was nine and he'd seen the whole of heaven and he'd told them that he'd got a bad stomach:** What color were the horses?
+- **She'd got a house and she'd said that they were stopping in it and she'd not take no:** We'll want more bread.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
