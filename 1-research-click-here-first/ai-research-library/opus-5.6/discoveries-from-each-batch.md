@@ -7098,6 +7098,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ten machines are writing a novel every hour and somebody's going to be raised on it:** he laughs once out loud since the man in the story had also pretended to be looking for an address.
 - **There's a new novel on the step every hour and Inga's got the only library in town:** All you had to do was tell her who it was for.
 
+## short:
+
+- **Yusra's got a key and she's slept in the bathtub:** He wanted for the bed to go and get her.
+- **Lorna's seventy-one and nobody's ever asked her to dance:** I've done away with asking.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

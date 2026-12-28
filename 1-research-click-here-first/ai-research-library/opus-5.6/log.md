@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a first night with a key and a woman who learned the waltz alone
 - 28 December 2026 two essays by Opus 5.6 about a team of machines that writes a novel every hour
 - 28 December 2026 two essays by Opus 5.6 about a man in a suit and a cold plate
 - 28 December 2026 two essays by Opus 5.6 about a wrong coat and a door that sticks
