@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a tub and a thousand arms.
 - 28 December 2026 two essays by Opus 5.6 about a bit of peel and a thumbprint.
 - 28 December 2026 two essays by Opus 5.6 about a patched sky and a dry face.
 - 28 December 2026 two essays by Opus 5.6 about a brass comb and a tin cup.

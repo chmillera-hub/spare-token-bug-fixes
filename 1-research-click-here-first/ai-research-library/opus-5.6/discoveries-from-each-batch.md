@@ -5566,6 +5566,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been told as a kid that he couldn't do it any more and he'd forgot that he ever could:** You're the only one who's been.
 - **He'd had a drink while he was making people and he'd never touched a drop of it after:** What do the straight ones do?
 
+## short:
+
+- **She'd shut herself in a cave and it was the laughing that had fetched her out:** It's gone through the tub.
+- **She'd looked at how many of them there were and her head had come apart:** How many are there of them?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
