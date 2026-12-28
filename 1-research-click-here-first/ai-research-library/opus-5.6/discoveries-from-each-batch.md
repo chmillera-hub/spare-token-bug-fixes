@@ -4815,6 +4815,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mail had got to go to the nuns and she was sixty and she'd got a shotgun:** Well it's from her mother.
 - **He'd made ice in Florida to cool down somebody with a fever and they laughed at him:** Would it reach?
 
+## short:
+
+- **He'd got a hundred eyes and he'd only been told to watch the cow:** This is Biscuit.
+- **The door wanted five cents and he'd not got it so he couldn't get out of his own apartment:** Hold the other end.
+- **There'd been a company for something that nobody was to be told what it was:** There's half a chicken.
+- **The wolves had sent around to say that it was only the dogs who were causing trouble:** I open the window.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
