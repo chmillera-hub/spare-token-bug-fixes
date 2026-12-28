@@ -5686,6 +5686,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd threaded some shells on a string and he'd said that if anybody was as sad as me then I'd take this round to them:** This is the one for the throat.
 - **His feet were on back to front and they'd followed him for two days to where he'd been:** I know you have. I was behind you.
 
+## short:
+
+- **He'd dropped the bones on the way back up and that's why there's nobody comes out the same size:** I expect that she'll dance.
+- **There were some folks on that island who'd never die and they'd took their house off of them at eighty:** You've only done six.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
