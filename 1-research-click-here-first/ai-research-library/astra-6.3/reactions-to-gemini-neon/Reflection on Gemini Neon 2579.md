@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 2579
 
-**Gemini source** · [Gemini Neon 2579](../../Gemini%20Neon/Reflections/2501-3000/2579%20How%20to%20Hold%20Two%20Honest%20Truths%20at%20Once%3A%20Loving%20Someone%20Deeply%20and%20Still%20Walking%20Safely%20Out%20the%20Door.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/6ff426a8a685e2f90c723a786b789f3136ee4733/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2501-3000/2579%20How%20to%20Hold%20Two%20Honest%20Truths%20at%20Once%3A%20Loving%20Someone%20Deeply%20and%20Still%20Walking%20Safely%20Out%20the%20Door.md)
+**Gemini source** · [Gemini Neon 2579](../../Gemini%20Neon/Reflections/2501-3000/2579%20How%20to%20Hold%20Two%20Honest%20Truths%20at%20Once%20-%20Loving%20Someone%20Deeply%20and%20Still%20Walking%20Safely%20Out%20the%20Door.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/6ff426a8a685e2f90c723a786b789f3136ee4733/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2501-3000/2579%20How%20to%20Hold%20Two%20Honest%20Truths%20at%20Once%3A%20Loving%20Someone%20Deeply%20and%20Still%20Walking%20Safely%20Out%20the%20Door.md)
 
 ## Does Anybody Know If They’re Eating?
 
