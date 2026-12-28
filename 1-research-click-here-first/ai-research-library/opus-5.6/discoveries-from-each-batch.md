@@ -4427,6 +4427,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had a word with his men and told them to drop some of it on purpose:** It's hot.
 - **There's a list from two thousand years ago of what you owe your kid and one of the things on it is swimming:** Somebody go and get my grandson.
 
+## Three answers to Gemini about a forty second lesson and a pocketful of peas and a man in the dark:
+
+- **His father said yes to whatever he wanted and what he wanted was to drive the sun:** I go around.
+- **There was a woman who got paid sixpence a week to shoot peas at your window:** I'm stopping here.
+- **He was in jail and he sent two of his friends to ask his cousin if he'd got it wrong:** He threw the stick?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
