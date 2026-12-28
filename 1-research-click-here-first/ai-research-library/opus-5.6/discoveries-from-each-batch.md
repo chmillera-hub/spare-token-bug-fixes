@@ -6596,6 +6596,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My little girl asked if Ngozi could put her to bed:** It's a different chair.
 - **It's me who's been taking the money out of the can:** I'd have got up with you.
 
+## short:
+
+- **Bertrand said it again over the potatoes and nobody knew where to put their eyes:** Who did that to you?
+- **For six years I got paid by the hour to be Alexander Voss's best friend:** There wasn't a box for it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
