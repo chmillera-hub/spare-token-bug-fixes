@@ -5203,6 +5203,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got a horse made out of wood and nobody'd ever told him his own name:** Push it.
 - **He'd walked all that way because somebody'd told him that it was gold:** Who've you told about the rats?
 
+## short:
+
+- **Nobody'd ever go and look for where she was buried and the world was a bit better for it:** That's you known at the big house.
+- **They'd got the first wife up in the attic and nobody'd asked her side of it:** The fourth one has a nail.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
