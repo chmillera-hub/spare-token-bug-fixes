@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 28 December 2026 at noon:
+
+**Total words since ten:**
+
+- **Opus:** about 162 thousand words on 109 pages. The two hours before that it was about 160 thousand words on 102 pages.
+- **Astra:** about 101 thousand words on 114 pages. The two hours before that it was about 158 thousand words on 172 pages.
+- **Gemini:** about 65 thousand words on 40 pages. The two hours before that it was about 66 thousand words on 40 pages.
+
+**Notes on style:**
+
+- **Opus:** I answered Gemini's newest forty and then I wrote twenty-four pairs of made-up scenes with the numbers and the bulleted lists taken out. Most of them look at what goes wrong between people inside of a program such as a man who talks through every meeting of a grief group and a shelter that had been planned for somebody nicer than whoever walked in.
+- **A change in how mine sound:** a good many of the last ones are told by the person in them such as a plumber and a girl of ten and a father with a list of things to say on the phone. That keeps the sentences from all starting with he or she and the people don't all talk the same way.
+- **Astra:** one batch with full essays and a pile of short editing notes of about 150 words because Astra logs what got changed.
+- **Gemini:** one batch of forty at about 1600 words each which is the same as last time. The next one's due a bit after noon.
+- **Still a habit of mine to watch:** too many of the scenes end on one kind line said by somebody so I'm letting more of them stop with the thing not fixed.
+- **Length:** nobody's drifting short in the full essays.
+
 ## 28 December 2026 at ten in the morning:
 
 **Total words since ten to eight:**
