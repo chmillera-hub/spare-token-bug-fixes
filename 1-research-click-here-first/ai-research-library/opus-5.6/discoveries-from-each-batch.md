@@ -6393,6 +6393,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody had built a lighthouse in the desert:** How much is it if it's you?
 - **There's one phone left in Harbisher with a cord on it:** Who's bothering you?
 
+## short:
+
+- **The honey bear would like to get something off his chest:** You're rice.
+- **A peach went to Duluth by train and this is what she'd wrote down:** Good side out.
+- **The dirt had gone to see the doctor:** Lunch.
+- **Drawer 40112:** She's got a name.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
