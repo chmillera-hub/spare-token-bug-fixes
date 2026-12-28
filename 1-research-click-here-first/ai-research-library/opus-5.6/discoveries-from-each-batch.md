@@ -6606,6 +6606,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Cobble Bay you can hear everybody's stomach:** You're rattling my gran's teeth.
 - **What kind of tired are you?:** The kind where if I sit down I'll have to know about it.
 
+## short:
+
+- **I got a letter today and I'm the one who wrote it:** I'm not going to lie down.
+- **On the ninth of June nobody could do anything with their face:** How's the boat?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
