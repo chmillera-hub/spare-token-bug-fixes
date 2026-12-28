@@ -5526,6 +5526,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got himself out of the bog by his own hair and he'd got the horse out as well:** She does your eggs.
 - **He was ninety and he'd thought that he'd shift the mountain because it was in the way:** Some daft old woman.
 
+## short:
+
+- **They'd wanted to tie him up and he'd said that he'd let them if somebody'd put their hand in his mouth:** You always cut it too big.
+- **She'd cried at the wall till a piece of it came down and that was how she'd found him:** Is she doing the soup?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
