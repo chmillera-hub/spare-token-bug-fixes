@@ -4552,6 +4552,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A boy of sixteen wrote it in his friend's garage and it's what you've been listening to for fifty-one minutes:** Play it again.
 - **They've joined all of the chairs together so that you can't pull one up to anybody:** Is that grapes?
 
+## short:
+
+- **His mother couldn't get the washing dry so he went and beat up the sun:** Is it long enough?
+- **They'd been able to see the smoke from their own chimneys and he hadn't told them what was in the bag:** I'd got her all worked out.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
