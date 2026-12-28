@@ -6957,6 +6957,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm a green dress and I've been in this bin since June:** Who put you in here?
 - **The lights in the shelter are a B flat and I tune pianos:** A body's going to believe the door.
 
+## short:
+
+- **Nobody knows where Thelma goes with the plate:** I'm not talking though.
+- **They hired me to watch the kids and the kids were watching me:** You've got a sad walk.
+- **They passed a potato:** You could just hold it.
+- **Please don't give me a carrot to peel:** What was he like?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
