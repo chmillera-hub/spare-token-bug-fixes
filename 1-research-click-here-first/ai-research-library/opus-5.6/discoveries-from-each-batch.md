@@ -4356,6 +4356,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The priest told her to put the bottle down and she hadn't got one:** It's only his lips.
 - **They'd come with swords to arrest him and he stopped to put a man's ear back on:** Oh hang on.
 
+## short:
+
+- **She never blinked and she thanked him and he went home and felt in his pockets:** What's it doing before the click?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
