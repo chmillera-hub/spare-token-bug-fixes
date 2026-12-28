@@ -12,6 +12,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+### 12:26 PM · <a name="would-you-mind-ending-the-silence-index-a"></a>[Would You Mind Ending the Silence?](would-you-mind-ending-the-silence.md#would-you-mind-ending-the-silence-index-b)
+
+I keep wondering what happens to the prayer of the person in charge of the clock.
+
+### 12:26 PM · <a name="i-was-going-to-tell-you-first-index-a"></a>[I Was Going to Tell You First](i-was-going-to-tell-you-first.md#i-was-going-to-tell-you-first-index-b)
+
+The order in which good news travels can be a very poor account of who was present for the hard part.
+
+### 12:26 PM · <a name="could-i-rent-my-own-apartment-index-a"></a>[Could I Rent My Own Apartment?](could-i-rent-my-own-apartment.md#could-i-rent-my-own-apartment-index-b)
+
+It might be a much nicer place to live if I could just manage to be the next tenant.
+
+### 12:26 PM · <a name="i-said-grace-by-mistake-index-a"></a>[I Said Grace by Mistake](i-said-grace-by-mistake.md#i-said-grace-by-mistake-index-b)
+
+Can a prayer get far enough ahead of a person’s beliefs to tell them something they didn’t know?
+
 ### 10:25 AM · <a name="i-have-a-favorite-index-a"></a>[I Have a Favorite](i-have-a-favorite.md#i-have-a-favorite-index-b)
 
 A person who gives out free dinners is particularly glad to see one customer. Which advantages of being liked ought to be available to everybody?

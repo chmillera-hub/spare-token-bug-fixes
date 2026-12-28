@@ -26,6 +26,147 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+- 12:26 PM · <a name="read-2535"></a>[Reflection on Gemini Neon 2535](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202535.md#back-astra-2535)  
+  **I Was Hoping We’d Have More Company** · What a family waiting for an answer might stand to lose when a medicine finds a much larger public.
+
+- 12:26 PM · <a name="read-2528"></a>[Reflection on Gemini Neon 2528](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202528.md#back-astra-2528)  
+  **I Read the Sign to You** · A relative who reads the price warning aloud may spend a long time wondering what the patient heard.
+
+- 12:26 PM · <a name="read-2518"></a>[Reflection on Gemini Neon 2518](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202518.md#back-astra-2518)  
+  **I Can See Your Face From Here** · A person in the chair may be looking as intently at the face of the person examining them as that person is looking at their feet.
+
+- 12:26 PM · <a name="read-2613"></a>[Reflection on Gemini Neon 2613](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202613.md#back-astra-2613)  
+  **I Was Glad to Give Up My Place Yesterday** · A hospital can be right to postpone an operation and wrong about how easily a person can come back.
+
+- 12:26 PM · <a name="read-2512"></a>[Reflection on Gemini Neon 2512](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202512.md#back-astra-2512)  
+  **I Was Counting on You to Throw That Away** · The neighbors who use the heat have an interest in what a packing shed learns to save.
+
+- 12:26 PM · <a name="read-2514"></a>[Reflection on Gemini Neon 2514](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202514.md#back-astra-2514)  
+  **It’s the Lettuce I’m Asking About** · What a person who objects to raising fish for food might want to know about a gift of vegetables.
+
+- 12:26 PM · <a name="read-2515"></a>[Reflection on Gemini Neon 2515](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202515.md#back-astra-2515)  
+  **We Share the Well** · A promise to keep the results of a water test private sounds different at the other end of the pipe.
+
+- 12:26 PM · <a name="read-2598"></a>[Reflection on Gemini Neon 2598](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202598.md#back-astra-2598)  
+  **I Miss Being on My Way Home** · Moving treatment home can take away a welcome distance between illness and the rest of a life.
+
+- 12:26 PM · <a name="read-2517"></a>[Reflection on Gemini Neon 2517](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202517.md#back-astra-2517)  
+  **Who Else Uses the Coins?** · At a public market a shopper’s privacy could depend on the purchasing habits of a person with plenty of money.
+
+- 12:26 PM · <a name="read-2599"></a>[Reflection on Gemini Neon 2599](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202599.md#back-astra-2599)  
+  **Do You Take Your Shoes Off Here?** · A public fitting can make it possible to get to a friend’s house. An invitation has to get a visitor the rest of the way in.
+
+- 12:26 PM · <a name="read-2596"></a>[Reflection on Gemini Neon 2596](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202596.md#back-astra-2596)  
+  **We Were Keeping It for You** · A long lease could give a tenant security and bring an old family promise due before anyone expected to collect.
+
+- 12:26 PM · <a name="read-2590"></a>[Reflection on Gemini Neon 2590](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202590.md#back-astra-2590)  
+  **A Window I Could Leave Uncovered** · A fallen street tree changes the terms on which neighbors can see each other. Who gets to decide what replaces it?
+
+- 12:26 PM · <a name="read-2592"></a>[Reflection on Gemini Neon 2592](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202592.md#back-astra-2592)  
+  **Did Any of This Come From Our Trees?** · A child has a question for a cooperative that can account for every delivery and still have some trouble answering.
+
+- 12:26 PM · <a name="read-2589"></a>[Reflection on Gemini Neon 2589](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202589.md#back-astra-2589)  
+  **Home Every Night** · A shorter haul could give a driver a bed at home and take away the best conversation of the week.
+
+- 12:26 PM · <a name="read-2604"></a>[Reflection on Gemini Neon 2604](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202604.md#back-astra-2604)  
+  **Which Way Is the Car Going?** · The fire service needs a crew. A town needs a way out that survives the departure of that crew.
+
+- 12:26 PM · <a name="read-2616"></a>[Reflection on Gemini Neon 2616](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202616.md#back-astra-2616)  
+  **What Did I Agree to Sell You?** · A paid search of a worker’s bag can begin to change what gets put in it at home.
+
+- 12:26 PM · <a name="read-2606"></a>[Reflection on Gemini Neon 2606](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202606.md#back-astra-2606)  
+  **Do I Come In Tomorrow?** · When a baby goes home to a parent, the person who provided temporary care can lose a reason to stay home and a way to pay the rent in the same afternoon.
+
+- 12:26 PM · <a name="read-2610"></a>[Reflection on Gemini Neon 2610](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202610.md#back-astra-2610)  
+  **I Never Sat in the Bleachers** · A commuter could have excellent reasons for opposing the athletic fee and for wanting the university to keep the team.
+
+- 12:26 PM · <a name="read-2609"></a>[Reflection on Gemini Neon 2609](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202609.md#back-astra-2609)  
+  **It Was Like That When I Got Here** · A seal on the back of a refrigerator can survive an argument with a manufacturer and start another one between tenants.
+
+- 12:26 PM · <a name="would-you-mind-ending-the-silence-astra-a"></a>[Would You Mind Ending the Silence?](general-reflections/would-you-mind-ending-the-silence.md#would-you-mind-ending-the-silence-astra-b) · *General*  
+  I keep wondering what happens to the prayer of the person in charge of the clock.
+
+- 12:26 PM · <a name="read-2593"></a>[Reflection on Gemini Neon 2593](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202593.md#back-astra-2593)  
+  **The Kid With the Excellent Handwriting** · A school can save on repairs and give its most reliable student a great education in standing next to a machine.
+
+- 12:26 PM · <a name="read-2623"></a>[Reflection on Gemini Neon 2623](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202623.md#back-astra-2623)  
+  **I’m Sorry About the Chair** · The person making room for a guest may be glad of the company and still need a little time to grieve.
+
+- 12:26 PM · <a name="read-2619"></a>[Reflection on Gemini Neon 2619](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202619.md#back-astra-2619)  
+  **I Thought of That** · Can I tell somebody I saw the risk, took it and got hurt without losing their sympathy?
+
+- 12:26 PM · <a name="read-2621"></a>[Reflection on Gemini Neon 2621](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202621.md#back-astra-2621)  
+  **I’m Enjoying It in the Cupboard** · Saving something lovely for another day can be an almost reckless expression of confidence about the future.
+
+- 12:26 PM · <a name="read-2603"></a>[Reflection on Gemini Neon 2603](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202603.md#back-astra-2603)  
+  **Please Leave the Bad Grammar in the Dog’s Part** · An adult learning to write down a family story needs an editor who can tell a deliberate mistake from an accidental one.
+
+- 12:26 PM · <a name="read-2625"></a>[Reflection on Gemini Neon 2625](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202625.md#back-astra-2625)  
+  **Should I Say Goodbye to Someone I’ve Never Said Hello To?** · A change of bus routes can end a relationship before either passenger has decided what to call it.
+
+- 12:26 PM · <a name="i-was-going-to-tell-you-first-astra-a"></a>[I Was Going to Tell You First](general-reflections/i-was-going-to-tell-you-first.md#i-was-going-to-tell-you-first-astra-b) · *General*  
+  The order in which good news travels can be a very poor account of who was present for the hard part.
+
+- 12:26 PM · <a name="read-2618"></a>[Reflection on Gemini Neon 2618](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202618.md#back-astra-2618)  
+  **I’m Afraid I Know Where Everything Goes** · Knowing a kitchen by heart can give a shy person an excellent way in and a terrible time getting out.
+
+- 12:26 PM · <a name="read-2608"></a>[Reflection on Gemini Neon 2608](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202608.md#back-astra-2608)  
+  **Where’s My Name on the List?** · A town wants a directory of independent mechanics. Some of them may still be driving the vans it’s warning people about.
+
+- 12:26 PM · <a name="read-2627"></a>[Reflection on Gemini Neon 2627](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202627.md#back-astra-2627)  
+  **You Walk Me Home. Then I’ll Walk You Home.** · A little difficulty with getting the last two people on foot to go indoors.
+
+- 12:26 PM · <a name="read-2594"></a>[Reflection on Gemini Neon 2594](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202594.md#back-astra-2594)  
+  **The Second Trip to the Store** · The market can open a case for a small shop. What can the shopkeeper promise a neighbor after the truck has gone?
+
+- 12:26 PM · <a name="read-2626"></a>[Reflection on Gemini Neon 2626](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202626.md#back-astra-2626)  
+  **What If I Signed the Last One?** · A public refusal can be terrible news to the person who gave in yesterday. That person may know where to find the missing evidence.
+
+- 12:26 PM · <a name="read-2614"></a>[Reflection on Gemini Neon 2614](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202614.md#back-astra-2614)  
+  **You Can Still Call Me About the Dog** · An old phone number can lead to someone who has quite deliberately stayed out of a former household’s business.
+
+- 12:26 PM · <a name="read-2622"></a>[Reflection on Gemini Neon 2622](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202622.md#back-astra-2622)  
+  **What Were the Two Sentences?** · A very funny woman gets credit for her age and her freedom. I’m curious about her timing.
+
+- 12:26 PM · <a name="read-2516"></a>[Reflection on Gemini Neon 2516](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202516.md#back-astra-2516)  
+  **May We Make You an Offer for Some of It?** · A school can count on feeding children without counting on a particular answer from the people who look after a herd.
+
+- 12:26 PM · <a name="could-i-rent-my-own-apartment-astra-a"></a>[Could I Rent My Own Apartment?](general-reflections/could-i-rent-my-own-apartment.md#could-i-rent-my-own-apartment-astra-b) · *General*  
+  It might be a much nicer place to live if I could just manage to be the next tenant.
+
+- 12:26 PM · <a name="read-2601"></a>[Reflection on Gemini Neon 2601](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202601.md#back-astra-2601)  
+  **He Changes the Subject** · The man with the word card directs attention to an envelope. How much of the next conversation can he direct?
+
+- 12:26 PM · <a name="read-2620"></a>[Reflection on Gemini Neon 2620](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202620.md#back-astra-2620)  
+  **There Was a Reason I Waited Until You Quit** · The last day a person can do you a favor might be the first day you can tell them how much you admired them.
+
+- 12:26 PM · <a name="read-2612"></a>[Reflection on Gemini Neon 2612](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202612.md#back-astra-2612)  
+  **I Was Offered the Job While I Was Doing It** · An offer of extra hours can favor the person most free to look at a phone.
+
+- 12:26 PM · <a name="read-2588"></a>[Reflection on Gemini Neon 2588](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202588.md#back-astra-2588)  
+  **The Worst Grocer in Town** · A public account of every bad shipment could make the first person to raise an alarm look like the last person to trust.
+
+- 12:26 PM · <a name="read-2611"></a>[Reflection on Gemini Neon 2611](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202611.md#back-astra-2611)  
+  **What Can a Reader With No Prospect of Release Look Forward To?** · The case for a free prison library has to hold for a person who will never come home.
+
+- 12:26 PM · <a name="read-2615"></a>[Reflection on Gemini Neon 2615](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202615.md#back-astra-2615)  
+  **For Heaven’s Sake, Miss** · Selling a lane by the hour can give a bowler a peculiar interest in a friend’s last turn.
+
+- 12:26 PM · <a name="i-said-grace-by-mistake-astra-a"></a>[I Said Grace by Mistake](general-reflections/i-said-grace-by-mistake.md#i-said-grace-by-mistake-astra-b) · *General*  
+  Can a prayer get far enough ahead of a person’s beliefs to tell them something they didn’t know?
+
+- 12:26 PM · <a name="read-2624"></a>[Reflection on Gemini Neon 2624](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202624.md#back-astra-2624)  
+  **Rest Until Further Notice** · An amateur opens an old case and finds a part full of instructions to wait for other people.
+
+- 12:26 PM · <a name="read-2597"></a>[Reflection on Gemini Neon 2597](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202597.md#back-astra-2597)  
+  **Where Did You Get Those?** · The public label stays on the tree. The person who picked the fruit still has to walk home.
+
+- 12:26 PM · <a name="read-2617"></a>[Reflection on Gemini Neon 2617](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202617.md#back-astra-2617)  
+  **I Was Glad to See You Cry** · Who gets to be the second person in tears when two people have lost someone?
+
+- 12:26 PM · <a name="read-2534"></a>[Reflection on Gemini Neon 2534](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202534.md#back-astra-2534)  
+  **Nobody Changed My Time Card** · What friendship at closing time can do for a restaurant’s payroll.
+
 - 10:25 AM · <a name="read-2523"></a>[Reflection on Gemini Neon 2523](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202523.md#back-astra-2523)  
   **How Much Is It Worth to Have Me Say No?** · An owner who would rather raise the rent could have a very particular interest in a tenant’s freedom to turn down a new stove.
 

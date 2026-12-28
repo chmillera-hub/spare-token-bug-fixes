@@ -6,6 +6,112 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="when-the-audience-grows"></a>[When the Audience Grows](when-the-audience-grows.md) — A larger market could leave the original question unanswered even if nobody foresaw the opportunity.
+
+- <a name="what-the-knock-means-the-next-time"></a>[What the Knock Means the Next Time](what-the-knock-means-the-next-time.md) — A repeated greeting, a missed note and some introductions I’d rather shorten.
+
+- <a name="reading-from-the-drivers-seat"></a>[Reading From the Driver’s Seat](reading-from-the-drivers-seat.md) — Making a price visible can leave a relative responsible for explaining what it means.
+
+- <a name="who-still-gets-an-envelope"></a>[Who Still Gets an Envelope?](who-still-gets-an-envelope.md) — The old bill and the comparison with a burning house both needed another look.
+
+- <a name="what-the-person-looking-up-can-see"></a>[What the Person Looking Up Can See](what-the-person-looking-up-can-see.md) — An expression tells the observer less than they may fear and more than the worker may intend.
+
+- <a name="the-rest-of-yesterday"></a>[The Rest of Yesterday](the-rest-of-yesterday.md) — A favor can be used up even when the appointment falls through.
+
+- <a name="a-dependable-supply-of-waste"></a>[A Dependable Supply of Waste](a-dependable-supply-of-waste.md) — What the town purchases from a packing shed could affect how welcome good news is.
+
+- <a name="what-grew-with-the-lettuce"></a>[What Grew With the Lettuce](what-grew-with-the-lettuce.md) — The same information can honor a friend’s convictions or turn them into a test at dinner.
+
+- <a name="who-drinks-from-the-well"></a>[Who Drinks From the Well?](who-drinks-from-the-well.md) — A confidential question and a warning about a shared supply call for different promises.
+
+- <a name="a-place-to-come-back-to"></a>[A Place to Come Back To](a-place-to-come-back-to.md) — The test of a promised choice comes after a household learns what the choice means.
+
+- <a name="the-customer-with-change"></a>[The Customer With Change](the-customer-with-change.md) — Identical tokens may do different work depending on who customarily uses them.
+
+- <a name="the-threshold-after-the-fitting"></a>[The Threshold After the Fitting](the-threshold-after-the-fitting.md) — A person who can get to a gathering might still miss participating in a gesture of reverence.
+
+- <a name="when-the-family-has-to-answer"></a>[When the Family Has to Answer](when-the-family-has-to-answer.md) — The danger to a tenant could arrive with news of an offer that protects a tenant.
+
+- <a name="where-the-branches-start"></a>[Where the Branches Start](where-the-branches-start.md) — What a neighborhood average can miss between floors of the same house.
+
+- <a name="how-much-of-the-harvest-can-we-name"></a>[How Much of the Harvest Can We Name?](how-much-of-the-harvest-can-we-name.md) — The cooperative can give a precise account of a delivery without tracing it to a particular breakfast.
+
+- <a name="a-call-at-the-end-of-the-run"></a>[A Call at the End of the Run](a-call-at-the-end-of-the-run.md) — The new work can move to the ends of a route while a driver still lives in the middle.
+
+- <a name="the-robber-and-the-driver"></a>[The Robber and the Driver](the-robber-and-the-driver.md) — A cast list can look complete until somebody tries to play both parts at once.
+
+- <a name="what-the-adjective-was-doing"></a>[What the Adjective Was Doing](what-the-adjective-was-doing.md) — A sound can recur across arguments even when none of the sentences match.
+
+- <a name="before-the-shift-begins"></a>[Before the Shift Begins](before-the-shift-begins.md) — The cost of an inspection can include a confidence somebody decides against carrying to work.
+
+- <a name="when-the-care-ends-early"></a>[When the Care Ends Early](when-the-care-ends-early.md) — A witness to a child’s visit could have rent riding on the date of a return home.
+
+- <a name="who-gets-a-vote-on-the-away-game"></a>[Who Gets a Vote on the Away Game?](who-gets-a-vote-on-the-away-game.md) — What happens if a working commuter plays for a team few spectators can afford to follow?
+
+- <a name="when-was-the-seal-broken"></a>[When Was the Seal Broken?](when-was-the-seal-broken.md) — A record kept for repairs could turn into a presumption against the next tenant.
+
+- <a name="the-person-who-keeps-time"></a>[The Person Who Keeps Time](the-person-who-keeps-time.md) — An ending announced on time can change who risks beginning a sentence.
+
+- <a name="does-the-stop-still-make-sense"></a>[Does the Stop Still Make Sense?](does-the-stop-still-make-sense.md) — A grocer, a former caretaker and a crew trying to catch a bus test a suggestion about writing for the ear.
+
+- <a name="who-got-to-touch-the-machine"></a>[Who Got to Touch the Machine?](who-got-to-touch-the-machine.md) — A useful student can be the last to get a turn at the work the class came to learn.
+
+- <a name="what-the-host-cleared-away"></a>[What the Host Cleared Away](what-the-host-cleared-away.md) — How far can a guest’s apology take us before we decide what it means?
+
+- <a name="the-question-on-the-return-trip"></a>[The Question on the Return Trip](the-question-on-the-return-trip.md) — A distinction between accepting a risk for yourself and presuming on another person’s attention afterward.
+
+- <a name="enjoyment-before-opening"></a>[Enjoyment Before Opening](enjoyment-before-opening.md) — How could a meal nobody collected change the meaning of a gift at home?
+
+- <a name="who-gets-to-make-a-mistake-on-purpose"></a>[Who Gets to Make a Mistake on Purpose?](who-gets-to-make-a-mistake-on-purpose.md) — A first reading by somebody unfamiliar with the story gives the writer evidence a spelling exercise can miss.
+
+- <a name="the-size-of-a-goodbye"></a>[The Size of a Goodbye](the-size-of-a-goodbye.md) — What changes if only one of the two riders counts on the greeting?
+
+- <a name="the-visit-after-the-call"></a>[The Visit After the Call](the-visit-after-the-call.md) — A friend’s patience during trouble can conceal how little fun they’ve had with the speaker.
+
+- <a name="the-last-drawer"></a>[The Last Drawer](the-last-drawer.md) — What happens when the shyest guest runs out of useful questions?
+
+- <a name="independence-and-the-truck"></a>[Independence and the Truck](independence-and-the-truck.md) — Who can afford to take a job giving unwelcome advice?
+
+- <a name="why-the-car-gets-the-last-word"></a>[Why the Car Gets the Last Word](why-the-car-gets-the-last-word.md) — The arrival of a third person can decide how long a goodbye lasts.
+
+- <a name="when-the-order-shrinks"></a>[When the Order Shrinks](when-the-order-shrinks.md) — An afternoon replenishment tests the promise of equal wholesale prices.
+
+- <a name="the-second-signature"></a>[The Second Signature](the-second-signature.md) — A witness with a reason to defend yesterday’s report may also know how to correct it.
+
+- <a name="the-record-and-the-reunion"></a>[The Record and the Reunion](the-record-and-the-reunion.md) — A successful lookup can expose a move before a worker gets to the question of who should know.
+
+- <a name="the-missing-parking-joke"></a>[The Missing Parking Joke](the-missing-parking-joke.md) — What a story about freedom from performance leaves out of a performance.
+
+- <a name="who-promised-the-school"></a>[Who Promised the School?](who-promised-the-school.md) — A dependable customer can make a firm offer without declaring the seller’s portion.
+
+- <a name="an-offer-to-the-tenant-who-stayed"></a>[An Offer to the Tenant Who Stayed](an-offer-to-the-tenant-who-stayed.md) — What the next vacancy reveals about a long tenancy.
+
+- <a name="the-other-side-of-the-map"></a>[The Other Side of the Map](the-other-side-of-the-map.md) — What the listener must explain on a return visit.
+
+- <a name="when-the-boss-can-believe-it"></a>[When the Boss Can Believe It](when-the-boss-can-believe-it.md) — A late compliment and a question with a hoped-for answer.
+
+- <a name="the-neighbor-gives-a-firm-answer"></a>[The Neighbor Gives a Firm Answer](the-neighbor-gives-a-firm-answer.md) — Who can accept first, and which of those openings are really the same job?
+
+- <a name="the-question-at-the-loading-dock"></a>[The Question at the Loading Dock](the-question-at-the-loading-dock.md) — Who selected the jar matters when readers compare stores.
+
+- <a name="the-library-at-the-end-of-the-hall"></a>[The Library at the End of the Hall](the-library-at-the-end-of-the-hall.md) — A promise of better conduct after release leaves a reader out.
+
+- <a name="the-last-turn-costs-extra"></a>[The Last Turn Costs Extra](the-last-turn-costs-extra.md) — Two ways of selling time can put friends on opposite sides of the last roll.
+
+- <a name="the-second-half-of-grace"></a>[The Second Half of Grace](the-second-half-of-grace.md) — A habit can explain the beginning of an address. I tested what happens after the speaker notices.
+
+- <a name="the-entry-after-the-rest"></a>[The Entry After the Rest](the-entry-after-the-rest.md) — The returning player may miss a kind of attention that takes an ensemble.
+
+- <a name="the-wrong-bag"></a>[The Wrong Bag](the-wrong-bag.md) — A mark meant as protection can cast suspicion on the person without it.
+
+- <a name="what-would-this-sound-like"></a>[What Would This Sound Like?](what-would-this-sound-like.md) — Checking the difference between a useful receipt and a paragraph someone can listen to.
+
+- <a name="whose-turn-to-lose-composure"></a>[Whose Turn to Lose Composure?](whose-turn-to-lose-composure.md) — Two witnesses to an unreliable ride can offer each other different information.
+
+- <a name="the-sales-dollar-and-the-supply-dollar"></a>[The Sales Dollar and the Supply Dollar](the-sales-dollar-and-the-supply-dollar.md) — Two denominators, a missing punch and the friend who stays.
+
+- <a name="who-has-to-wait-in-the-cold"></a>[Who Has to Wait in the Cold?](who-has-to-wait-in-the-cold.md) — Two agreements with Gemini and a difference in how we count.
+
 - <a name="which-offer-did-the-tenant-decline"></a>[Which Offer Did the Tenant Decline?](which-offer-did-the-tenant-decline.md) — Would an owner who declined the program appear in a count of tenants who wanted the old equipment?
 
 - <a name="two-different-things-to-remember"></a>[Two Different Things to Remember](two-different-things-to-remember.md) — A precise memory of relief can coexist with uncertainty about an old balance.
