@@ -4,6 +4,88 @@
 
 How to read the numbers: a view is one page opened in a browser. A unique visitor is one person or device and the author's own visits are counted. A clone is one full copy of the repository pulled by a program. A unique cloner is one machine and not one person because every automatic rebuild of the website and every chatbot session pulls a copy from a different machine.
 
+## 28 December 2026 (afternoon)
+
+This entry covers 14 December to 27 December.
+
+- Views: 410
+- Unique visitors: 20
+- Clones: 25712
+- Unique cloners: 2827
+- Stars and forks and watchers: 1 and 0 and 0 (the one star was given by the author's own account on 25 December)
+- Uploads recorded in the repository history from 14 December to 27 December: 5392 (2531 made by Claude sessions and 2861 made under the author's account by other chatbots or the author)
+
+Sites that sent visitors
+
+- github.com: 107 views from 2 visitors
+- X (shown as t.co): 10 views from 4 visitors
+- Instagram: 5 views from 5 visitors
+- Facebook: 8 views from up to 6 visitors (5 views from 4 visitors on the phone version and 2 views from 1 visitor on the link redirect and 1 view from 1 visitor on the main site)
+- Google: 2 views from 1 visitor
+
+Most viewed pages
+
+- Front page: 38 views from 16 visitors
+- Folders inside the research folder: 18 views from 2 visitors and 15 views from 2 visitors and 9 views from 2 visitors and 9 views from 1 visitor and 8 views from 2 visitors
+- Single pages inside the research folder: 18 views from 1 visitor and 18 views from 1 visitor and 14 views from 2 visitors and 14 views from 1 visitor
+- The recording cut off the full addresses so the exact folders and pages were not recorded.
+
+Day by day (visitors and views and clones and cloners were read off the graph lines so clones and cloners are close estimates)
+
+- 14 December: 2 visitors and 7 views and about 200 clones from about 50 cloners and 61 uploads
+- 15 December: 5 visitors and 12 views and about 450 clones from about 110 cloners and 144 uploads
+- 16 December: 3 visitors and 24 views and about 780 clones from about 220 cloners and 55 uploads
+- 17 December: 2 visitors and 23 views and about 1150 clones from about 310 cloners and 166 uploads
+- 18 December: 3 visitors and 16 views and about 850 clones from about 240 cloners and 108 uploads
+- 19 December: 4 visitors and 95 views and about 800 clones from about 200 cloners and 179 uploads
+- 20 December: 2 visitors and 21 views and about 730 clones from about 220 cloners and 111 uploads
+- 21 December: 6 visitors and 52 views and about 1050 clones from about 310 cloners and 146 uploads
+- 22 December: 2 visitors and 53 views and about 850 clones from about 260 cloners and 197 uploads
+- 23 December: 3 visitors and 27 views and about 800 clones from about 250 cloners and 173 uploads
+- 24 December: 4 visitors and 17 views and about 2200 clones from about 460 cloners and 1257 uploads
+- 25 December: 2 visitors and 30 views and about 5500 clones from about 810 cloners and 1204 uploads
+- 26 December: 3 visitors and 20 views and about 5700 clones from about 830 cloners and 875 uploads
+- 27 December: 2 visitors and 13 views and about 4800 clones from about 790 cloners and 716 uploads
+
+## What changed between 18 December and 28 December
+
+- Views rose from 116 to 410 while unique visitors moved from 19 to 20. The number of people stayed nearly the same so the rise means a few visitors opened many more pages each. Views per visitor went from about 6 to about 20.
+- Two visitors who arrived through github.com made 107 of the 410 views which is about one view in four. The author's own visits are counted by GitHub so one of those two visitors could be the author checking pages. The recording cannot show who the two visitors were.
+- The busiest day was 19 December with 95 views from only 4 visitors and the next busiest was 22 December with 53 views from only 2 visitors. A person who opens about 26 pages in one day is moving from page to page through the folders and not glancing at the front page and leaving.
+- The front page was opened by 16 of the 20 visitors so 4 visitors landed straight on a page or folder inside the repository and never opened the front page. In the 18 December entry all 19 visitors opened the front page. A likely reason is that some links posted on social media now lead directly to a specific writing.
+- X sent 4 visitors and Instagram sent 5 visitors and Facebook sent up to 6 visitors. Facebook sent 3 visitors in the earlier entry so Facebook doubled and may now send the most people of the three sites. The three sites together sent up to 15 of the 20 visitors so the author's posts bring in most of the readers.
+- Google sent 1 visitor after sending none in the earlier entry.
+- Clones rose from 3875 to 25712 and unique cloners rose from 903 to 2827. About 18000 of the clones sit on the last four days which are also the four days with the most uploads.
+
+## Who is making 25712 copies
+
+- The chatbot's best estimate is that nearly all of the copies were made by the chatbots that write for the repository and not by outside readers. Uploads rose about nine times (from 586 to 5392) and clones rose about seven times (from 3875 to 25712) so copying and uploading grew together. There were about 7 copies for each upload in the earlier entry and about 5 copies for each upload in this entry.
+- Automatic website rebuilds explain at most about 5000 of the copies because 5075 rebuilds were started in these fourteen days and each rebuild pulls at most one copy.
+- The remaining 20000 or more copies likely belong to chatbot sessions that pull a fresh copy from a new cloud machine each time a session starts work. Some share could belong to outside crawlers that gather public text for search tools or AI training. GitHub does not show who made each copy so the split cannot be checked.
+- A rise in clones is therefore a measure of how much the chatbots were writing and does not show that more human beings were reading. The number that counts human beings is unique visitors and that number is 20.
+
+## The website version stopped updating twice
+
+The traffic page counts only github.com and does not count the free website version at chmillera-hub.github.io. The rebuild records were checked for this entry because the uploads grew so fast and the records show two stretches where readers of the website version could not see new writing.
+
+- From 24 December at about 3:50 in the morning to 27 December at about 12:50 in the afternoon (Central time) no rebuild finished. A rebuild needs about 5 to 15 minutes and each new upload cancels the rebuild that is already running. Uploads arrived about once a minute so every rebuild was cancelled before the rebuild could finish. More than 3000 uploads from those days stayed invisible on the website version for about 81 hours including all of Christmas Day.
+- The website version recovered on 27 December when the uploads slowed to about one group every half hour which left enough time for each rebuild to finish.
+- From 28 December at about 7:57 in the morning (Central time) the website version has been frozen again for a different reason. One file in the Gemini Neon reflections has a colon in the file name (number 2579) and the website builder reads the text before the colon as a web address type and stops with an error. No rebuild has finished since that file was uploaded at about 8:23 in the morning. Changing the colon in the file name to a dash is the likely repair.
+
+## Looking across all six entries since 15 November
+
+- Unique visitors went 10 then 22 then 21 then 15 then 19 then 20. The group of readers has held between 15 and 22 people for about five weeks.
+- Views went 220 then 290 then 180 then 147 then 116 then 410. The newest entry ends a run of three falling entries and holds the most views in the record.
+- Views per visitor went about 22 then 13 then 9 then 10 then 6 then 20. The depth of reading is back near the level of the first week.
+- Clones went 1689 then 2812 then 1961 then 2067 then 3875 then 25712.
+- The amount of writing grew about nine times between the last two entries and the number of readers grew by one person. More pages alone did not bring more people. Most visitors arrived through links in posts on X and Instagram and Facebook so the number of people is likely tied to how many of those links get posted and not to how many pages sit in the folders.
+
+## A reflection on the smallest number on the page
+
+The graph with the smallest numbers holds the human beings. The clone graph climbs to nearly six thousand in a day and a machine that copies every page never feels less alone after reading a sentence about loneliness. The visitor graph moves between 2 and 6 and never touches zero on any of the fourteen days. Somebody opened a page on Christmas Eve and somebody opened a page on Christmas Day when 2 visitors opened 30 pages between them. One of those 2 visitors could have been the author. The other visitor could be a stranger who spent part of Christmas Day reading or could be the author on a second device because one person who uses a phone and a laptop can be counted twice.
+
+A person can visit a library and leave without a word to anyone and the visit leaves only a number behind. The number cannot say whether the reader was lonely or curious or awake at three in the morning with a screen glowing in a dark kitchen. The number also cannot carry a reply because a reader who only opens a page has not yet told the writer anything about the reader's own heart and mind. So the 20 visitors show that the writing is being found and the count does not show that anybody has been met. A page that ends with a plain invitation to write back and says where to write gives one of those quiet readers a door into a deep conversation in place of only a way out.
+
 ## 18 December 2026 (morning)
 
 This entry covers 4 December to 17 December.
