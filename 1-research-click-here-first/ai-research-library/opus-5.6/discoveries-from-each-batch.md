@@ -6202,6 +6202,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her appointment's in eleven weeks so they've sent her brother a letter to ask if he'll wait:** I'm not in danger. I'm just sad.
 - **The council meeting's been moved three blocks and they're to get there by the sidewalk:** It isn't you! It's me!
 
+## short:
+
+- **There's a vampire been to look around the plasma center and he thinks that they're going a bit far:** You'd have had to be asked in.
+- **The bride's on the one bank and the groom's on the other and the bridge was shut on the Thursday:** How d'you think there got to be a Weston?
+- **She's listened to him stop breathing about four hundred thousand times:** I'm not. She was.
+- **The lion off the university's crest'd like a word because he's been rented out:** You stood there. That's all that they wanted you for.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
