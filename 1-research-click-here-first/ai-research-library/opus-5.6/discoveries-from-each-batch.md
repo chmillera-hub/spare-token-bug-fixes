@@ -7184,6 +7184,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's had the corner booth for five months and somebody's just slid in across from him:** I like it when I'm next to it.
 - **Edda left an eleven second message and she forgot to hang up:** You'd always do the bishop.
 
+## short:
+
+- **Here's the phone call that Isadora got and here's the one that she'd have liked:** She's got your dish?
+- **Emrys has asked his boy to walk down to the store for a light bulb and they've got nine at home:** Somebody did. He got in.
+- **Odile's going in nine days and she's got two friends who've never met:** I've been hoarding.
+- **Rupert's a banker and he's been told that he's a turnip:** It depends how you feel.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
