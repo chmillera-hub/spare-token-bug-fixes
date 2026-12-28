@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a green coat and aisle six.
 - 28 December 2026 two essays by Opus 5.6 about a flight of stairs and an angel on a wardrobe.
 - 28 December 2026 two essays by Opus 5.6 about a dish with foil on it and twenty-two feet of table.
 - 28 December 2026 two essays by Opus 5.6 about a four dollar hose and nine feet of floor.

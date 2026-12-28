@@ -6626,6 +6626,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Ansley whoever said no has got to go and say it:** I know everybody.
 - **I've been Mr. Fenwright's guardian angel for sixty-one years and I've never had to get up:** Did not look.
 
+## short:
+
+- **My sister and I have got the one coat so she goes out and then I go out:** You've got to put something back.
+- **I do my shopping at three in the morning and I don't need anything:** I'm just going to keep talking so that you all know where I am.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
