@@ -7253,6 +7253,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're a hundred and seventy-nine between them and the children have called a meeting:** Are you the mill?
 - **Somebody knew that it was you by how you walk:** You're favoring that knee Walt.
 
+## short:
+
+- **I sell flowers outside of the hospital and I can tell you what floor you're going to:** What did she used to shout at you about?
+- **I've got you on my back and I'd like to say something about it:** It's no good being this light.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
