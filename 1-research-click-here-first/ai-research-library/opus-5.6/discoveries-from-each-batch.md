@@ -7258,6 +7258,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I sell flowers outside of the hospital and I can tell you what floor you're going to:** What did she used to shout at you about?
 - **I've got you on my back and I'd like to say something about it:** It's no good being this light.
 
+## short:
+
+- **Two grown men aren't speaking and it's over a spatula:** I did say help! You sent me a ham!
+- **There are eleven boys in Elspeth's kitchen and she's got one chicken:** Say that it's me and that I'm not speaking to him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
