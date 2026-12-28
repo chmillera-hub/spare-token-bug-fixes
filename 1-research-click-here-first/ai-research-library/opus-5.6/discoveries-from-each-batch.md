@@ -4409,6 +4409,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king said that every calf goes to its cow and so every copy goes to its book and three thousand men died of it:** Thank you Priya.
 - **They used to pay you to go to the theater if you couldn't pay for it yourself:** Whose are you?
 
+## Three answers to Gemini about a quiet fire and a kiss in the road and a certificate:
+
+- **They sat on either side of the fire until midnight and neither of them said a word and they both called it a grand evening:** He's never shut up.
+- **Everybody knows about the one who went and nobody ever says anything about the one who kissed her and turned back:** You never know.
+- **They took his license off him and gave him a certificate to say what a good driver he'd been:** Up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
