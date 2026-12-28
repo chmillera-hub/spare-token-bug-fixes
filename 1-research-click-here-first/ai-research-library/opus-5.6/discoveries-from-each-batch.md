@@ -5476,6 +5476,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-seven and you're late and you've got to blame it on the cat:** It's the sort that they don't believe.
 
+## short:
+
+- **She'd said that she'd always had to count on strangers and it was because of who she'd got at home:** She'll want this for the light.
+- **There was a wedding dress and nine sets of teeth and somebody's mother on the shelf by the door:** He wouldn't let go till I'd wrote it down.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
