@@ -5188,6 +5188,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd said that she could be a very good woman if she'd got five thousand a year:** I've been up for about twenty-six years.
 - **He'd took the trouble to be born and he'd not done one thing since:** It's never them who take the trouble.
 
+## short:
+
+- **They'd not asked him so much about what he'd done as about whether he'd cried:** I keep on having to walk around it.
+- **She'd wrote off for a doll and what had come in the barrel was a pair of crutches:** So did I.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
