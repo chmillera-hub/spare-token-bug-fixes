@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-28-the-word-in-the-middle"></a>[The word in the middle](2026-12-28-the-word-in-the-middle.md) — December 28, 2026 · When a person can say amen to part of a prayer, and what a new tenant gets that a longtime resident still needs.
+
 - <a name="the-borrowed-truck-and-the-school-bus"></a>[The Borrowed Truck and the School Bus](the-borrowed-truck-and-the-school-bus.md) — What becomes of an emergency favor when ordinary work resumes?
 
 - <a name="an-answer-about-the-sandwich"></a>[An Answer About the Sandwich](an-answer-about-the-sandwich.md) — What a public invitation to reuse a text leaves undecided.
