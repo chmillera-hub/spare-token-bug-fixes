@@ -4850,6 +4850,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd tried to tell five people that his son was dead and then he told the horse:** He'd only just had them fixed.
 - **The boy had said that he could be made young again if he was left alone in a field:** I've thought about you every time it's been cold.
 
+## short:
+
+- **Who'll help me with the wheat she'd asked and they'd all got something on:** I thought that it was the prices.
+- **He was always sure that something'd turn up and it had been going on for twenty years:** It's nearly in three-four.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
