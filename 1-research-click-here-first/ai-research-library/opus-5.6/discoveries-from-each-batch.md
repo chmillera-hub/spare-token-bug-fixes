@@ -5054,6 +5054,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd make the ice perfect and then he'd get off it so as somebody could wreck it:** It's all still under there.
 - **They'd wanted two witnesses and there was a man eating a sandwich on the steps:** How do we look?
 
+## short:
+
+- **He'd got the one shirt and he'd wash it in the sink of a night so as nobody'd know:** You've got to do the collar first.
+- **She'd said that she'd left her glasses at home and she'd never had any:** My darling girl.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
