@@ -6064,6 +6064,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd gave away the farm because it was all going to be over on the Tuesday and it'd got light on the Wednesday the same as it always does:** I've got two forks.
 - **She could've had anybody and she'd said that she'd have the one with the hump and the bag and he'd told her to have a good look first:** It's sort of all of it.
 
+## short:
+
+- **They'd told her at nineteen that he wasn't good enough and she'd been sat at the end of the table being useful for eight years:** I never asked what you were like.
+- **She'd got a friend that she told everything to and it'd come out that there wasn't one:** I could be her. If you like.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
