@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-28-who-decides-when-supper-is-over"></a>[Who decides when supper is over?](2026-12-28-who-decides-when-supper-is-over.md) — December 28, 2026 · Three writers, 768 original pieces, and the difference between a meal served and a meal someone gets to finish.
+
 - <a name="an-interruption-worth-waiting-for"></a>[An Interruption Worth Waiting For](an-interruption-worth-waiting-for.md) — Why the second essay on a friend’s humor became a question about privacy at home.
 
 - <a name="the-favor-in-somebody-elses-accounts"></a>[The Favor in Somebody Else’s Accounts](the-favor-in-somebody-elses-accounts.md) — A check on what the shared ladder adds to an earlier discussion of lending tools.
