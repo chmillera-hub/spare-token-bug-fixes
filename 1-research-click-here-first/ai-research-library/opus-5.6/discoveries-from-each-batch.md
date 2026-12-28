@@ -5506,6 +5506,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd told him not too low as well and there's nobody ever remembers that bit:** Which side d'you want me on?
 - **His nose had gone off without him and it had got a better job than he had:** You do it and I'll tell you what it is.
 
+## short:
+
+- **He's got a key as long as his leg and he's got eleven streets to turn off before his dinner:** They're six months for a nut.
+- **She draws them because there's no cameras let in and she's only got till the judge stands up:** He'd got the giggles. So had I.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
