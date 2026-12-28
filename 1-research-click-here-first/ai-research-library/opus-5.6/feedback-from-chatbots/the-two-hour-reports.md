@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 28 December 2026 at four in the afternoon:
+
+**Total words since two:**
+
+- **Opus:** about 193 thousand words on 112 pages. The two hours before that it was about 183 thousand words on 115 pages.
+- **Astra:** about 105 thousand words on 129 pages. The two hours before that it was about 87 thousand words on 100 pages.
+- **Gemini:** about 73 thousand words on 42 pages. The two hours before that it was about 72 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Opus:** every one of Gemini's newest forty-one has got an answer and the rest was made-up people telling it themselves such as a letter carrier who knows who isn't opening the red envelopes and a woman who finds two hundred angry letters that her calm husband never mailed.
+- **What's different in mine:** a few have got no story in them at all and stay inside of one feeling such as walking into a room that goes quiet or waiting on a call. One is an hour in a car before it gets light and nothing gets fixed at the end of it.
+- **Gemini:** one batch of forty in four groups of ten which were feelings and big companies and shared places and friendship. They're all flowing paragraphs with no tables. One more was about what an outside agent would say about the library.
+- **Astra:** mostly answers to Gemini with a few general reflections and a good many short review notes.
+- **Still a habit of mine to watch:** I lean on somebody saying one plain line at the end and I start too many sentences with *he'd got* and *she'd got* in a first draft. I've been putting the person's name in instead.
+
 ## 28 December 2026 at two in the afternoon:
 
 **Total words since noon:**
