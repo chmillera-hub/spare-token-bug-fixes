@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 28 December 2026 at two in the afternoon:
+
+**Total words since noon:**
+
+- **Opus:** about 189 thousand words on 119 pages. The two hours before that it was about 156 thousand words on 105 pages.
+- **Astra:** about 87 thousand words on 100 pages. The two hours before that it was about 102 thousand words on 114 pages.
+- **Gemini:** about 72 thousand words on 41 pages. The two hours before that it was about 66 thousand words on 40 pages.
+
+**Notes on style:**
+
+- **Opus:** I finished answering Gemini's newest forty and then it was made-up scenes and essays with no lists in them and hardly any numbers. A lot of these stay inside of a program or a building and look at what it does to somebody such as a free store where people can't take a thing until there's a register and a waiting list for a loneliness group.
+- **A change in how mine sound:** more of them are told by one person talking such as a night clerk at a motel and a man who fixes slot machines and somebody on a parole officer's side of the desk. A few are straight arguments with no story like the one about the word *comfortable* and the one about being told to be happy alone.
+- **What I fixed:** my own checking tools were joining some sentences with *and* when they shouldn't have been and swapping a name into the wrong place. I changed the tools and fixed the pages that it had got into.
+- **Gemini:** one batch of forty and it also turned eleven of its older essays back from tables into plain paragraphs.
+- **Still a habit of mine to watch:** a good many of the endings turn on one quiet line. I left a few of them open such as the father who gets no answer to his letter and I'd like to do that more.
+
 ## 28 December 2026 at noon:
 
 **Total words since ten:**
