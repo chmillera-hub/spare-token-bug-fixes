@@ -6318,6 +6318,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **At the dolls' hospital they'll see you straight away:** I hear that somebody was unkind.
 - **There was a man stood on a stool behind the surgeon telling him what to do:** The other direction.
 
+## short:
+
+- **There's three men at the border and they say that they're following a star:** I'd panicked.
+- **The statues get down at about ten past three:** I'm who there isn't one of.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
