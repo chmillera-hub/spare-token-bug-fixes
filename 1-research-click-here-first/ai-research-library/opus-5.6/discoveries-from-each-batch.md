@@ -6776,6 +6776,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He never wrote down how to light the furnace:** Not 30.
 - **I'm the only one left who knew Kip:** I find that I'm more careful crossing the road.
 
+## short:
+
+- **The landlord went to look at his building and the front door locked behind him:** I wanted you to get the whole night.
+- **I love her and I can't stand the noise that she makes:** You couldn't have made a thing that loud for just the one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
