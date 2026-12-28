@@ -6278,6 +6278,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Port Verity nobody can tell a lie on a Thursday:** Would you say that again? I'd like my sister to hear it.
 - **To whoever's got this room after me:** Look on the inside of the closet door.
 
+## short:
+
+- **Joy's been picked up for loitering:** She was enjoying herself ma'am. On a corner.
+- **Everybody's shadow stopped at home on the Wednesday:** Has there been a fire?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
