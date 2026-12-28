@@ -5171,6 +5171,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been let to look at it from the top of the hill:** Both feet.
 - **They'd said that he looked very well and it was the sixth of October:** I've got all of these to do.
 
+## short:
+
+- **They'd sent out for the shirt off of a happy man and he'd not got one:** It takes about a minute.
+- **An angel had come and all that it had said was get up and have something to eat:** I had it in Woolworth's.
+- **She'd asked a bit of glass on the wall every morning and it had always told her:** What's it like out?
+- **She'd been stood there for sixteen years and they'd asked for some music:** Nobody move.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
