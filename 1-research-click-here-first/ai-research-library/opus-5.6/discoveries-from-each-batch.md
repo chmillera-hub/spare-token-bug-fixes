@@ -5302,6 +5302,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got hands like shovels and they'd called him up to come and hold somebody:** You just be warm.
 - **She'd hung up four hundred coats and there was a letter in one of them:** I thought it was only me.
 
+## short:
+
+- **They'd got it just right for a week and then one of them had opened his mouth:** Does it itch?
+- **Everybody tells it about how good she was and nobody reads the bit just before:** Did He ask you for it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
