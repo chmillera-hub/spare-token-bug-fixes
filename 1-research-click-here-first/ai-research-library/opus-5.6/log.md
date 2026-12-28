@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a dog called Frisk and four times no and a coat pile and a pan.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about some hay and a word and a court and a tap.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a row of cradles and seven courses of air and a rivet and a bucket of whitewash.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a bridge and a handshake and some sheets and eight francs.

@@ -4643,6 +4643,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He ran the place and he'd put himself down to be tried by the children:** I've had that.
 - **He'd gone in the back and cried and washed his face and come out and said to bring the food in:** I did mine in the freezer.
 
+## Four answers to Gemini about a dog called Frisk and four times no and a coat pile and a pan:
+
+- **Two ladies had run off together with a dog and a pistol and nobody ever got them back:** Have you got Nina Simone in there?
+- **I'm not at all put off said Mr. Collins and she'd told him no four times:** Can I have a donut?
+- **He'd thrown the biggest party on the whole of the island and he was stood on the steps by himself:** Show me where it is.
+- **She'd jumped on the bed in the spare room and there was somebody in it:** It was Desmond.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
