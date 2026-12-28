@@ -5850,6 +5850,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd drawn a jail where you could never tell if they were looking and he's sat in a cupboard with his own hat on:** You mind that for me.
 - **He'd got his name on the front of the book and there was a lass who'd knocked on every one of those doors for him:** That's not a hole. That's where I was born.
 
+## short:
+
+- **He'd said that it was crabs that had told him and there'd been one laid on his back that couldn't get over:** How long've they been doing that?
+- **They'd shoved up close for the warm and they'd got each other with their prickles and so they'd all gone and stood apart:** Fetch what he's leaning on.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
