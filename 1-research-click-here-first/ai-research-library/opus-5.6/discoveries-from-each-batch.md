@@ -5222,6 +5222,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A hand had wrote on the wall at his party and he couldn't read it:** It's what you'd get back.
 - **He'd told them that he was poorly so that somebody'd come and nobody'd wanted to go:** Did you come for the chair?
 
+## short:
+
+- **He'd taught himself off of a statue made out of mud and they'd still wanted paying for it:** Is that all of them?
+- **He'd wanted to be a gentleman and it had all been paid for by the man that he was ashamed of:** I'm glad that you enjoy it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
