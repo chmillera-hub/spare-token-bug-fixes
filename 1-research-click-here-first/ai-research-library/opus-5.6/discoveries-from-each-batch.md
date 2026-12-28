@@ -6830,6 +6830,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Tallow Creek you can pay off a fine by listening to somebody:** I'd say that's about half.
 - **I\'d like to give this back and there isn\'t a window for it:** You're welcome for what?
 
+## short:
+
+- **There\'s a waiting list for the loneliness group and I\'m nineteenth:** I'm waiting.
+- **Nobody could stand Buford and they\'d got his barn up by dark:** You could be sick and mean and wrong about the fence.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
