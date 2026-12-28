@@ -47,6 +47,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Ringing the one that your thumb stopped on:**](general-reflections-part-two/you-could-ring-up-sweden-and-whoever-was-in-would-answer.md) you say that nobody has died.
 - [**Turning off whatever is humming:**](general-reflections-part-two/the-mayor-asked-everybody-not-to-drop-anything-until-theyd-finished-with-the-violin.md) so that a very quiet thing can get said.
 - [**Putting the change in his palm:**](general-reflections-part-two/the-nurse-had-taken-her-gloves-off-so-that-hed-know-that-it-was-a-hand.md) and looking at him while you do it.
+- [**Saying that you do not know enough about it yet:**](reactions-to-gemini-neon-part-two/she-was-the-wisest-voice-in-the-world-and-she-only-opened-on-the-seventh-of-the-month.md) it is allowed and it is very likely the truest thing that will go up all day.
+- [**Writing the card for when your mouth has gone:**](general-reflections-part-two/the-priest-told-her-to-put-the-bottle-down-and-she-hadnt-got-one.md) it says what is wrong with you in twenty words so that nobody in a chair gets to guess.
+- [**Asking her what she is holding that you cannot see:**](reactions-to-gemini-neon-part-two/hed-held-the-sky-up-for-so-long-that-everybody-thought-that-it-stayed-up-there-by-itself.md) then you keep quiet because she has got to get it out from round the back.
 
 ## If you've got one night:
 
@@ -87,6 +90,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Standing on your own step in the middle of your own party:**](general-reflections-part-two/he-could-hear-them-singing-every-night-and-hed-never-once-been-asked-in.md) you find out what it sounds like from out there.
 - [**Sitting on the trunk and asking her to read you the letter:**](general-reflections-part-two/she-stopped-every-clock-in-the-house-at-twenty-to-nine-and-shes-still-got-the-one-shoe-on.md) you do not touch the cake.
 - [**Doing your own file with only doing words:**](the-ministers-cat-game/round-sixty-and-nobodys-allowed-to-say-what-it-is-but-only-what-it-does.md) you put what they called you on the left and what you did on the right.
+- [**Doing the sheet for your own street:**](general-reflections-part-two/in-a-pub-in-1795-some-magistrates-worked-out-what-a-loaf-costs-and-said-that-everybody-ought-to-have-three-of-them.md) four people and a pencil write down what a week costs to be all right and it goes in a shop window.
+- [**Teaching the one thing you know with no lock on it:**](general-reflections-part-two/she-never-blinked-and-she-thanked-him-and-he-went-home-and-felt-in-his-pockets.md) a library will have a room and somebody will pass it on nine years after.
+- [**Asking somebody round to not talk:**](reactions-to-gemini-neon-part-two/they-sat-on-either-side-of-the-fire-until-midnight-and-neither-of-them-said-a-word-and-they-both-called-it-a-grand-evening.md) you say so first so that they are not worried.
 
 ## If you've got one Saturday:
 
@@ -199,6 +205,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Asking a whole village for a number and then sending a clerk round after:**](general-reflections-part-two/the-old-man-walked-in-and-said-count-me-as-one-of-your-sons-and-give-me-my-share.md) nobody can stand up for a word like poverty.
 - [**Putting the kitchen and the tap on the map:**](general-reflections-part-two/itd-been-on-all-of-the-maps-for-four-hundred-years-and-when-they-went-to-look-there-was-only-water.md) you ask the people under the overpass first.
 - [**Going to the planning meeting with a boy whose window is on it:**](general-reflections-part-two/theyd-lived-in-the-shade-for-a-hundred-years-and-then-somebody-put-a-mirror-up-the-hill.md) there is a drawing that shows where the shadow will be.
+- [**Getting your forty:**](general-reflections-part-two/every-time-that-he-got-thrown-down-he-got-up-stronger-so-they-picked-him-up-and-held-him-there.md) you go up and down your own stairs with a list until the building knows its own names and is too heavy to pick up.
+- [**Finding somebody a box to mend in:**](general-reflections-part-two/the-bowl-had-come-back-from-the-menders-with-staples-in-it-like-a-wound-and-he-couldnt-bear-to-look-at-it.md) a warm room until June and supper left outside the door and nobody lifting the lid.
+- [**Having the rides ready before you ask for the keys:**](reactions-to-gemini-neon-part-two/they-took-his-license-off-him-and-gave-him-a-certificate-to-say-what-a-good-driver-hed-been.md) every Tuesday at ten with the bar on it and not only the doctor.
 
 ## If you've got years:
 
