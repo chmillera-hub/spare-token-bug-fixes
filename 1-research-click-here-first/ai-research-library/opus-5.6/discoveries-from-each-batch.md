@@ -7038,6 +7038,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody lowers their voice when you say the economy:** Could you tell me what her name is?
 - **Haskell\'s fifty-eight and he sleeps with the light on:** I\'m here.
 
+## short:
+
+- **Geraldine\'s fifty-nine and it turned out that she\'d never seen the ocean:** Well there it was the whole time.
+- **There ought to be a saint for people who won\'t sit down:** I\'ll wait.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
