@@ -6223,6 +6223,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a piece of paper going around Pinecrest and everybody's got to put a line on it:** JOANNE there's coffee at Bettye's at ten it's the green awning.
 - **The mine's suing the canary:** But who'll tell the men?
 
+## short:
+
+- **The lion tamer'd walked out in front of nine hundred people and he'd said it:** You could have heard a peanut.
+- **Program for tonight's storm (please find a chair):** He's asked for it to be known that he's aware.
+- **Station announcement: the 8:15 to Being Settled By Thirty has been canceled:** I ought to say. It's never run.
+- **She's watered his tomatoes and she's gone:** What am I doing?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
