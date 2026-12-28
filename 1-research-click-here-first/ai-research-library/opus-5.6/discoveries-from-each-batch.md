@@ -7228,6 +7228,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My name's Silas and I've been measuring men for suits for fifty years and I'd like to talk about necks:** I've not got it yet. Hold still.
 - **Her boy won't talk so Annika's bought herself a sword:** Why are you a dwarf?
 
+## short:
+
+- **You can borrow a grandmother from the library now and Queenie's overdue:** It's only me. Go back to sleep.
+- **They're having the worst fight of their lives and they've got to do it in a whisper:** You're in the building.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
