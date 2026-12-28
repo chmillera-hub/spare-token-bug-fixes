@@ -5755,6 +5755,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-eight and you've got to ask the one next to you how the cat is and they've got to say that it's fine:** She'd not wanted to put a damper on things.
 
+## short:
+
+- **He'd rubbed it all over his hands to show them that it was safe and he'd been off sick with it all winter:** It's like there's nothing in it.
+- **He'd lit them up with a frying pan and the ones uptown had said "oh is that near here?":** Two minutes. I sleep.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
