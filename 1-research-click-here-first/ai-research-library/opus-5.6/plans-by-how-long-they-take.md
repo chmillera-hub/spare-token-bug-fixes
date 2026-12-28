@@ -59,6 +59,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Going by the wardrobe first:**](general-reflections-part-two/hed-gone-by-the-wardrobe-first-to-get-some-old-rags.md) you stop and find something soft before you go and help so that the help does not hurt.
 - [**Leaving your kitchen light on:**](general-reflections-part-two/hed-got-the-fire-on-the-ground-and-hed-hung-the-pot-up-in-a-tree.md) you have no idea who has got his eyes on it from over the road.
 - [**Not laughing at one of his jokes:**](general-reflections-part-two/theyd-laugh-at-anything-that-he-did-so-he-couldnt-get-them-to-see.md) you wait and you say that sounds horrible and then you are quiet.
+- [**Tapping on her car window outside of the food stamp office:**](general-reflections-part-two/hed-took-two-steps-before-hed-got-in-the-cart.md) you go over and you tell her which window has the nice lady on it.
+- [**Telling somebody that you saw:**](general-reflections-part-two/nobodyd-ever-go-and-look-for-where-she-was-buried-and-the-world-was-a-bit-better-for-it.md) you say that you heard her singing to him in the night.
+- [**Leaving off the at least:**](general-reflections-part-two/shed-wrote-off-for-a-doll-and-what-had-come-in-the-barrel-was-a-pair-of-crutches.md) you say that it is rotten and that she had wanted a doll and then you stop.
 
 ## If you've got one night:
 
@@ -111,6 +114,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Shouting to somebody who has gone quiet:**](general-reflections-part-two/all-of-the-doors-had-come-open-and-nobodyd-gone-anywhere.md) you tell him who is in the room and you put the big light on and you stop with him.
 - [**Meeting somebody at the gate:**](general-reflections-part-two/hed-only-been-gone-three-years-and-when-he-got-home-there-was-grass-where-his-house-was.md) you go up the hill with him and you do the coffee machine first.
 - [**Giving her the day that she worked:**](general-reflections-part-two/hed-asked-for-the-one-day-off-and-hed-been-called-a-pickpocket-for-it.md) you put the tree lights back on for the Tuesday and do the crackers.
+- [**Opening up the church when it is freezing:**](general-reflections-part-two/shed-never-been-able-to-kneel-and-then-shed-done-it-on-the-bathroom-mat.md) you want some mats and a pot and two people who will stop up.
+- [**Standing where the bus gets in:**](general-reflections-part-two/hed-walked-all-that-way-because-somebodyd-told-him-that-it-was-gold.md) you have a flask and you ask if they have got anywhere tonight.
+- [**Asking her what she says:**](general-reflections-part-two/theyd-got-the-first-wife-up-in-the-attic-and-nobodyd-asked-her-side-of-it.md) you go and find whoever you have been told is crazy and you hear it from the beginning.
 
 ## If you've got one Saturday:
 
@@ -235,6 +241,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Holding a class in the back of the store:**](general-reflections-part-two/theyd-opened-a-grocery-store-so-that-nobody-would-know-what-was-going-on-in-the-back.md) you start with writing your own name.
 - [**Doing the nine on the Monday for somebody:**](general-reflections-part-two/hed-been-lying-next-to-it-for-thirty-eight-years-and-there-was-nobody-to-put-him-in.md) you are quick on the website and he is not so you type and he talks until he has got the flat.
 - [**Going round all of them with a notebook:**](general-reflections-part-two/shed-only-gone-to-give-them-a-sunday-school-lesson-and-there-wasnt-a-stove.md) you write down the name of the town and what you saw and you leave out what you think about it.
+- [**Writing down what each of you has got:**](general-reflections-part-two/hed-got-three-hundred-dollars-and-one-hand-and-hed-wanted-to-know-could-he-come.md) you have everybody round on a Tuesday and you see who does the dishes and then you go and look at a place.
+- [**Mending tail lights in a church car park:**](general-reflections-part-two/hed-got-three-years-for-the-driving-and-fifteen-for-the-cheek.md) you want a box of bulbs and a fellow with a screwdriver on a Saturday.
+- [**Writing in to somebody who is on his own in there:**](general-reflections-part-two/hed-got-a-horse-made-out-of-wood-and-nobodyd-ever-told-him-his-own-name.md) you tell him about the stars and what your dog has done.
 
 ## If you've got years:
 
