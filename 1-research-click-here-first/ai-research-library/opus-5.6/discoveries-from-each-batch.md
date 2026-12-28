@@ -6237,6 +6237,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The card reader on Lane 4's been doing it on purpose:** I just get in the way.
 - **Page four'd like to know if you're all right:** He says that it was a horse as well.
 
+## short:
+
+- **What two pairs of shoes had heard by the third streetlight:** That was a very good yeah.
+- **There's a man lying on the table and they're passing the potatoes over him:** Did you go by the 9 or did you go around?
+- **Out of office: the sun:** I'm sorry about January. I do know.
+- **He'd got to the top of the ladder and there was a man up there selling ladders:** Would you like an extension?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
