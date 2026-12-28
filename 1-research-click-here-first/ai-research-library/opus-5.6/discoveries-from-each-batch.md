@@ -6253,6 +6253,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **From the first of June everybody'd got to have it on the front of their shirt:** You've got to put a zero then. It's the law.
 - **A short history of Line and how to find it:** They've just been put in the wrong order.
 
+## short:
+
+- **If it smelled of something then there'd be a van:** It's only the van love there's been a report.
+- **The sea's brought it all back and it's been through the pockets:** I think it's a present.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
