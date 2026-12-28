@@ -18,7 +18,7 @@ You've got the man first. He's named Russ and he drives for a uniform company an
 
 He can feel the whole line looking at his thumb.
 
-So he's thinking *I'm not cheap.* Russ's a man who tips. He'd carried trays himself in the summer when he was seventeen and he had tipped a barber twenty dollars once because the fellow's mother had died. And he's thinking *what's it for though? He handed me a bag.* And right on top of that he's thinking *look at that kid's shoes.* There's tape on one of them. It goes through him so fast that you couldn't get a card in between. He's mad and he's ashamed that he's mad and he's sorry and he's looking at that ant. Russ hits the middle one and it's two hours of the heater in his truck.
+So he's thinking *I'm not cheap.* Russ is a man who tips. He'd carried trays himself in the summer when he was seventeen and he had tipped a barber twenty dollars once because the fellow's mother had died. And he's thinking *what's it for though? He handed me a bag.* And right on top of that he's thinking *look at that kid's shoes.* There's tape on one of them. It goes through him so fast that you couldn't get a card in between. He's mad and he's ashamed that he's mad and he's sorry and he's looking at that ant. Russ hits the middle one and it's two hours of the heater in his truck.
 
 And then he'd took his sandwich and he said "have a good one" and there was something in it like a door.
 
