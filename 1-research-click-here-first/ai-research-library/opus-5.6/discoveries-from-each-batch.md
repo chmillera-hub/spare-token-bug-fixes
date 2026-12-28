@@ -5969,6 +5969,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-nine and you've got to say who it is that's got your key:** It wants two to clink.
 
+## short:
+
+- **The bread'd been put up and he'd told them that if it was up to him they'd not get a crumb and then he'd asked them for their votes:** I'd bring him an egg and he'd look at it.
+- **He'd been set to stir it for a year and a day and there were three drops gone on his thumb and he'd sucked it:** You could sit down here.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
