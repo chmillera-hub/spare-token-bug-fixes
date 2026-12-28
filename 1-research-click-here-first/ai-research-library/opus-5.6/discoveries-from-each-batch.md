@@ -7023,6 +7023,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He only says it when he\'s drunk so I wait up:** They\'d took the key and they left the lock.
 - **Everybody went to Wilma\'s husband\'s funeral and nobody went to my divorce:** I\'d give you all of the hams.
 
+## short:
+
+- **Ten to five in the car with all three of them asleep:** I\'m not cold.
+- **It\'s so much easier to forgive him now that he can\'t walk in for supper:** You had a door shut because there was a wind.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
