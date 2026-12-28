@@ -5994,6 +5994,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd cut six inches off her hair and said that if she'd not learned it by when it had grown back then she'd cut it off again:** What about vinegar?
 - **The cats had gone first and there were all the folks in the village saying that it was only the cats:** Give it out of the pan.
 
+## short:
+
+- **They'd built it out of boxes in the middle of the park and they'd put his name on it so that he'd have to say it:** You made my wall?
+- **He'd done the whole Bible with it and the day that it was finished they'd come around for the machine:** She got it for a pig.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
