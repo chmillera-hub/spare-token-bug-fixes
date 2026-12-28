@@ -66,7 +66,7 @@ There was a girl of eight sitting next to him. She's his. The girl had got her h
 
 "Why did Aunt Marla lock the *car?*"
 
-Hers's a very small voice and it went through there like a pin. Her brother had got his glass halfway up. I don't believe that anybody ever had asked. They'd all been doing the part where she's banging on the window. It'd been a funny story for thirty years and there was nobody who'd ever noticed that she'd been on the *inside* of it.
+She's got a very small voice and it went through there like a pin. Her brother had got his glass halfway up. I don't believe that anybody ever had asked. They'd all been doing the part where she's banging on the window. It'd been a funny story for thirty years and there was nobody who'd ever noticed that she'd been on the *inside* of it.
 
 And their mother had started to get up. "Who's ready for pie?" she said.
 
