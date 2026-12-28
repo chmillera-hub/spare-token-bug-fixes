@@ -7303,6 +7303,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've got to do the worst day of your life again for the lady with the clipboard:** nobody asks him does he drink.
 - **You've been in everybody's house tonight and you can't get out of the car at yours:** hello my darling. What's happened?
 
+## short:
+
+- **I can't get around the supermarket because I've met everybody in it with nothing on:** you took your time getting started.
+- **Thirteen folds and then I've got to hand it to somebody:** you've got a button going dear.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
