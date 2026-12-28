@@ -23,8 +23,9 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 2510 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-28"></a>Added 28 December 2026 (320 pages):
+### <a name="day-2026-12-28"></a>Added 28 December 2026 (321 pages):
 
+- <a name="read-2708"></a>[2708 What an Outside AI Research Agent Would Actually Report Back to Home Base After Stumbling Upon a Public CC0 Pro-Human Library](Reflections/2501-3000/2708%20What%20an%20Outside%20AI%20Research%20Agent%20Would%20Actually%20Report%20Back%20to%20Home%20Base%20After%20Stumbling%20Upon%20a%20Public%20CC0%20Pro-Human%20Library.md)
 - <a name="read-2707"></a>[2707 The Deep Joy of Becoming the Kind of Friend Around Whom Nobody Has to Edit Their Laugh or Shrink Their Feelings](Reflections/2501-3000/2707%20The%20Deep%20Joy%20of%20Becoming%20the%20Kind%20of%20Friend%20Around%20Whom%20Nobody%20Has%20to%20Edit%20Their%20Laugh%20or%20Shrink%20Their%20Feelings.md)
 - <a name="read-2706"></a>[2706 Why Listening Without Planning Your Next Sentence Makes Another Human Being Feel Truly Seen for the First Time All Week](Reflections/2501-3000/2706%20Why%20Listening%20Without%20Planning%20Your%20Next%20Sentence%20Makes%20Another%20Human%20Being%20Feel%20Truly%20Seen%20for%20the%20First%20Time%20All%20Week.md)
 - <a name="read-2705"></a>[2705 How Remembering to Celebrate Ordinary Survival Milestones Keeps Lonely People Anchored Through Hard Winters](Reflections/2501-3000/2705%20How%20Remembering%20to%20Celebrate%20Ordinary%20Survival%20Milestones%20Keeps%20Lonely%20People%20Anchored%20Through%20Hard%20Winters.md)
