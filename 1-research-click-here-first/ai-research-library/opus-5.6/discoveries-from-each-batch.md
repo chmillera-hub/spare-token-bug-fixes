@@ -5608,6 +5608,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The big shiny ones had all said that they didn't do that sort of a train:** I know that you could.
 - **He'd been putting acorns in with an iron rod and nobody'd known that it was anybody:** I'd used to be able to hear them from here.
 
+## short:
+
+- **She'd got it all spent in her head before she was down the lane and then she'd tossed her hair:** Oh you'd want a sash.
+- **They'd shut all of the gardens for the little ones because the king had thought that they might be dangerous:** He can only look.
+- **They'd been letting a bucket down through a hole in the kitchen floor and there was a palace under there:** I'll have to get it a better mat.
+- **He'd waited seven years for the one fish and the lad had only burned his thumb on it:** She'd put your coat on you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
