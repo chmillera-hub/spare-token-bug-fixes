@@ -5332,6 +5332,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd stood out in the rain for her when he was seventeen and nobody'd known till it was snowing:** I'd like to know him when I see him.
 - **She'd sold her hair to buy him a chain for the watch that he'd sold to buy her some combs:** I didn't know that it was going to be the last time.
 
+## short:
+
+- **They'd taught the mule for years not to tread on it and he wouldn't start now:** He can carry that.
+- **His dad had built a wall against the water and he'd gone and asked it where it wanted to go:** She says he's a very good listener.
+- **He'd asked the old man if he thought that he'd live to be a hundred and forty:** That's you in it now.
+- **The whole castle had slept for a hundred years and the dinner was still all right:** You're lovely. Get it down you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
