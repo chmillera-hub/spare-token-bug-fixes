@@ -4915,6 +4915,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was eighty and he told the king that he'd not be able to taste it:** I said that to him.
 - **Everybody'd done something and now they were all stood outside the door:** That's enough. Another forty days.
 
+## short:
+
+- **The children had been down in the river mud up to their knees and he'd asked them what they did for fun:** I said that?
+- **Somebody'd put a chalk mark on their door so she went out and did the whole street:** Give it here then.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
