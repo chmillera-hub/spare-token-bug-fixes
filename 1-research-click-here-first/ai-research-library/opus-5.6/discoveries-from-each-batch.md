@@ -5650,6 +5650,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two old monks had walked home from China with something in their sticks that they'd not said about:** I'd said that they were pretty.
 - **There was a law that they'd to do away with him if nobody paid and somebody paid it every year:** She'd not even ask what it was.
 
+## short:
+
+- **They'd come around to say that they were sorry about his horse and he'd said "well we'll see":** She came up for the horse.
+- **They'd told everybody that he'd poisoned him and what he'd done was teach his little lad the piano:** I liked it where you went wrong.
+- **He'd got the top job and there was a voice in the passage that said that's you done with sleeping:** No but you've to say it a bit lower.
+- **He'd bowed to the queen and he'd let one go and he went abroad for seven years:** I think about it every night.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
