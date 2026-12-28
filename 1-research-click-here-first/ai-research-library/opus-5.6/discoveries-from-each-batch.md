@@ -5800,6 +5800,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a mill that'd grind you flour out of nothing and she'd put it inside of a hill with nine locks on:** I'll get everybody's mom.
 - **He'd had eighty of them and a cook and there was no book so he'd done it with his hands:** Which foot is it?
 
+## short:
+
+- **He'd painted three women picking up what was left and the ones with the wheat had been frightened of it:** I look like a hill.
+- **He was eighty-eight and he'd said that if he'd only got another ten years then he might get the hang of it:** It's sat down but it's not sat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
