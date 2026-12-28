@@ -6159,6 +6159,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The scarecrow'd been told what he was for and nobody'd asked the crows:** Is that it? Is that what you do?
 - **The senator's been sick so the dummy went on without him:** I never knew who I was on about.
 
+## short:
+
+- **The mailbox on Dill Street'd like to apply for early retirement:** At Christmas I could hardly shut my mouth.
+- **They'd wanted it put into Tarrish and there was a word that Tarrish hadn't got:** And what do you say to the second one?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
