@@ -7083,6 +7083,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He\'s got two wives on the one stone and somebody\'s got to sort out the flowers:** Nobody ever said about a fifth.
 - **I\'ve been engaged since 1993:** It\'s only a birthday party.
 
+## short:
+
+- **I\'ve been wearing somebody else\'s coat since the Hendersons\' party:** Say something to somebody.
+- **His son moved out in August and he\'s fixed every hinge in the house:** I planed your door.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
