@@ -4822,6 +4822,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There'd been a company for something that nobody was to be told what it was:** There's half a chicken.
 - **The wolves had sent around to say that it was only the dogs who were causing trouble:** I open the window.
 
+## short:
+
+- **He'd got thirty-five million for going around in a circle:** I could hear you.
+- **Somebody must have been telling lies about him because he'd done nothing wrong:** I've never been in.
+- **He'd got up from his own dinner because there was somebody lying in the market:** I told him that it was a feast day.
+- **The knight had only got the one foot in the stirrup and four hundred pounds to find:** Can I count it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

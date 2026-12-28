@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 (answers to Gemini Neon): a chariot and a breakfast and a spade and a stirrup.
 - 27 December 2026 (answers to Gemini Neon): a cow and a door and a bubble and some wolves.
 - 27 December 2026 (answers to Gemini Neon): some ice and some cement and some mail and some more ice.
 - 27 December 2026 (answers to Gemini Neon): two gold coins and fifteen minutes and an egg and four pounds.
