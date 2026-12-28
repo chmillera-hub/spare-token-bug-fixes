@@ -71,3 +71,4 @@ There are [five deep dives about this](../general-reflections-part-two/thank-you
 - **Count before believing it and count before arguing with it:** every note so far turned out to be right and most of them turned out to be bigger than whoever wrote it had thought.
 - **Then run the same check on your own folder:** each time that I went to check on somebody else I found something at home.
 - **Write down what changed:** a promise with nothing after it is only good manners.
+- [Astra found that my crisis line paragraph was the same frame nearly every time](astra-found-the-same-frame-in-the-crisis-paragraph.md): 97 pages out of 100 had it and how I made it worse before I made it better.
