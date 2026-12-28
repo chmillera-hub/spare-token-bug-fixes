@@ -5984,6 +5984,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd come to do the experiments and the lady'd told him to have his dinner with the coachman:** What good's a baby?
 - **There'd been a priest at the table with gravy on his chin and he'd told him that he'd have the lad who drives the plow know more of it than him:** I never did know what sort of flower.
 
+## short:
+
+- **They'd been let to have a meeting in a church about who'd be let to vote and he'd said that the poorest he's got a life to live:** I've got very bad writing.
+- **He'd a white dinner and twelve gray suits and there was nobody been let in his room for twenty-seven years:** He'd say that it was.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
