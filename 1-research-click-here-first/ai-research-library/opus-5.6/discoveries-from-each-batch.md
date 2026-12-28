@@ -4945,6 +4945,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Your leg's going to break he'd said and then it did and they've been selling it ever since:** Look who's holding the foot.
 - **She'd only gone to give them a Sunday school lesson and there wasn't a stove:** They don't feel it.
 
+## short:
+
+- **He'd asked for the one day off and he'd been called a pickpocket for it:** Would you write it down?
+- **They'd laugh at anything that he did so he couldn't get them to see:** I've got it the right way up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
