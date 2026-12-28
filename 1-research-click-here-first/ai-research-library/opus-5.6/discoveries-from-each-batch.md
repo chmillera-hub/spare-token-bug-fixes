@@ -5760,6 +5760,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd rubbed it all over his hands to show them that it was safe and he'd been off sick with it all winter:** It's like there's nothing in it.
 - **He'd lit them up with a frying pan and the ones uptown had said "oh is that near here?":** Two minutes. I sleep.
 
+## short:
+
+- **They'd whitewashed over the horse and she'd put a curtain up with forget-me-nots on:** There's a bee on this one.
+- **There was a white bulb in the ceiling and if it came on then you'd to let go of whoever you'd got hold of:** Could she dance?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
