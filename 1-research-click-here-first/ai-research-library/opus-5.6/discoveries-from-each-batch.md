@@ -6994,6 +6994,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The last night in the house and somebody wanted to measure him:** Nobody'd ever done me.
 - **You walked in and everybody stopped talking:** Was that about me?
 
+## short:
+
+- **I needed a ride to chemo and I\'d sooner have asked for a kidney:** You had something that I could\'ve done.
+- **He said that he\'d call:** Then it's eight.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
