@@ -5711,6 +5711,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got his dad on his back and his lad by the hand and he'd told his wife to walk a bit behind:** Mom's got a stone.
 - **He'd only sing when he felt like it and the emperor had to come and sit outside in the dirt:** You used to do a tiger.
 
+## short:
+
+- **They'd marked them down as not having a skill so they'd got up and there wasn't a car had a seat in it:** Shove up then. What do we shout?
+- **They'd walked three hundred miles with a box and he'd had his tea and said that he was too busy:** Well he'll want that.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
