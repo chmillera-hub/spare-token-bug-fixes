@@ -5193,6 +5193,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd not asked him so much about what he'd done as about whether he'd cried:** I keep on having to walk around it.
 - **She'd wrote off for a doll and what had come in the barrel was a pair of crutches:** So did I.
 
+## short:
+
+- **He'd got three hundred dollars and one hand and he'd wanted to know could he come:** You know where's a place like that?
+- **There'd been no fire in her room for nine years and then somebody'd noticed:** I know who it is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
