@@ -51,7 +51,7 @@
 **"Bing bong."**
 
 - **"There's no such thing as behind.** *There'd have to be a front and I've walked the whole of it. It's a circle."*
-- **"There's a bamboo on platform three in a tub.** x *He's been there five years and there's nobody ever seen him do a thing. The cleaner waters him. I'd leave him be because I've had a look down the side of the tub with a flashlight and you'd not* believe *what's going on in there."*
+- **"There's a bamboo on platform three in a tub.** *He's been there five years and there's nobody ever seen him do a thing. The cleaner waters him. I'd leave him be because I've had a look down the side of the tub with a flashlight and you'd not* believe *what's going on in there."*
 - **"If you've lost a few years** *because you were sick or you were minding somebody or you were in a hole then those aren't lost. They're here. They've been handed in. You were busy keeping alive and it's a full-time job and it's not on the board because nobody'd thought that you'd want thanking."*
 - **"The waiting room's open all night.** *I'll have that wrote on the wall. It's got heating. There was a rule about having to have a ticket and I've got it here and I'm putting it in the stove. You can't tell a person to find his feet if he's got nowhere to put them down. There's a door behind the lockers and there's nineteen rooms up there that they've been keeping for storage."*
 - **"Somebody go and see if the lady on nine wants a hand with that shoe."** *That was because she could see her on the camera.*
