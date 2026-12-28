@@ -4706,6 +4706,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had a flower that was worth more than the ship on the side of his herring:** What's it for?
 - **He'd cut down every tree in North Dakota and he was ever so good natured about it:** Don't tell him.
 
+## short:
+
+- **She'd told her kids that she was going for a walk and it was two thousand miles:** It's marked though.
+- **I was so interested in what I was doing she said and it was thirty years that nobody'd believed her:** I've not seen that before.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
