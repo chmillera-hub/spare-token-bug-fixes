@@ -5217,6 +5217,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-six and you've got to leave a word under your chair for whoever's sat there next:** I've put 'yes' says the king.
 
+## short:
+
+- **A hand had wrote on the wall at his party and he couldn't read it:** It's what you'd get back.
+- **He'd told them that he was poorly so that somebody'd come and nobody'd wanted to go:** Did you come for the chair?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
