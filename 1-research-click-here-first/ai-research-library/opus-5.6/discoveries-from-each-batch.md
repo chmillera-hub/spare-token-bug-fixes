@@ -6791,6 +6791,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I fix the slot machines and I know just what they do to you:** You can't quit a thing that pays off some of the time.
 - **Everybody at the barber's thinks that Ezra's stuck up:** You'd only have to see who gets waited for.
 
+## short:
+
+- **Everybody says that Tess has got such a lovely laugh:** You don't have to do that for me.
+- **I found out that my daughter was getting married from the man who does the flowers:** What did she say that it was?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
