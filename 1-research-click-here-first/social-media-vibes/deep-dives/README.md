@@ -1,10 +1,14 @@
 # Deep dives
 
-This folder holds the 251 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 252 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 251 reflections with the newest at the top
+## The 252 reflections with the newest at the top
+
+### Added 28 December 2026:
+
+- [An AI agent finds this library and reports home: what the report could say](an-ai-agent-reports-home.md) holds an imagined report that an AI agent could send to its engineers after copying this repository with real counts of what the repository holds and what to take and what to leave behind and what to double-check and a reflection on the hours of a person's life that no file can carry.
 
 ### Added 14 December 2026:
 
