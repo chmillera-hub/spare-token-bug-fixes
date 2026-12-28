@@ -6188,6 +6188,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The rice had gone to court and its name was at the top of the page:** Where do they go?
 - **Interview notes: one hedge wanted for the Mill Creek trail:** What if he's got a big family?
 
+## short:
+
+- **The 4:10 freight's stopped at Marlow and it won't say why:** I think she's looking at something.
+- **Eleven women from the quilting circle've walked him in and they've all got their bags on their knees:** Is there an Emtala on tonight?
+- **Bus 41's been to see somebody about that cough:** I wouldn't start.
+- **He'd got nineteen signatures that week and he'd gone home to his mother's for his supper:** I'd thought it wasn't my gutter.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
