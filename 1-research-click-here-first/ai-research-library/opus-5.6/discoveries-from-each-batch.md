@@ -5855,6 +5855,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said that it was crabs that had told him and there'd been one laid on his back that couldn't get over:** How long've they been doing that?
 - **They'd shoved up close for the warm and they'd got each other with their prickles and so they'd all gone and stood apart:** Fetch what he's leaning on.
 
+## short:
+
+- **They'd built a whole country out of folks who weren't there and it'd lasted a hundred years behind some palm trees:** You liked goats.
+- **He'd broke it off with her and he'd wrote eleven books to tell her why and she'd nodded to him in church:** I'd have let that down.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
