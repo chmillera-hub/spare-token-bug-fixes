@@ -5556,6 +5556,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd had sixteen of them at the meeting to make the world and nobody'd thought to say that she'd not been asked:** You'd got no bends in it.
 - **They'd had him up in front of the Guru because he'd been giving water to the wrong side:** I missed!
 
+## short:
+
+- **The sky had come down at one corner and she'd got her sleeves rolled up and she'd melted some stones:** It used to just be up there. It was like a lid.
+- **Everything in the world had cried to get him back and there was the one old woman who'd not:** Which one of them's that for?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
