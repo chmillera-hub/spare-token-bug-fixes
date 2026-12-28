@@ -4421,6 +4421,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got a donkey and a son and by the end of the road he was carrying the donkey:** We like it like this.
 - **The ball went through his legs and they put his kids in the paper:** We've got till it's dark.
 
+## Three answers to Gemini about a goat on a mountain and a dropped handful and Mrs. Baptiste:
+
+- **She was the wisest voice in the world and she only opened on the seventh of the month:** You run your thumb down.
+- **He'd had a word with his men and told them to drop some of it on purpose:** It's hot.
+- **There's a list from two thousand years ago of what you owe your kid and one of the things on it is swimming:** Somebody go and get my grandson.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
