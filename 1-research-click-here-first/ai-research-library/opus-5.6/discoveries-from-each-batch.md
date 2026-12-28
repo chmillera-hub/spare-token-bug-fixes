@@ -5069,6 +5069,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got a tummy ache every time that they'd started to shout:** He's sat down to see how it ends.
 - **She'd bought the pencils again and there was a new sign out the front:** You taught my brother.
 
+## short:
+
+- **He'd got six months to find a best man and he'd not got anybody to ask:** I've got your saucepan.
+- **He'd got a pass and it was warm and he'd go around and around till they told him to get off:** You'll miss the Methodists.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
