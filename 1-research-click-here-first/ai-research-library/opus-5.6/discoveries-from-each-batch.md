@@ -5049,6 +5049,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She didn't walk enough to be let to have the leg that she'd need to walk:** You never leaned.
 - **They'd been together for fifty-four years and at eighty-three they'd gone back to being cousins:** Mind your toe.
 
+## short:
+
+- **He'd make the ice perfect and then he'd get off it so as somebody could wreck it:** It's all still under there.
+- **They'd wanted two witnesses and there was a man eating a sandwich on the steps:** How do we look?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
