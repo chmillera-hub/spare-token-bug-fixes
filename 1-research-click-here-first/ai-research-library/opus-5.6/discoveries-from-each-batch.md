@@ -6726,6 +6726,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Cobb would like it known that he hates the singing:** Now all I can hear is me.
 - **He'd only got excited about a bridge:** You're supposed to do it about something that's for sale.
 
+## short:
+
+- **To whoever's got the apartment now: jiggle it:** You go over there and you take one. It doesn't matter which.
+- **She'd told him he'd surprise people and she was the one who'd signed the paper:** It'd never dawn on him to be angry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
