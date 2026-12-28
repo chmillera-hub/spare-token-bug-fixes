@@ -4594,6 +4594,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had the same knife for nineteen years and it was as sharp as the day that he got it:** Turn that up.
 - **The first graders have got their hats on and they're bringing you your lunch:** It's my week.
 
+## Four answers to Gemini about six heads and two buckets and a barley field and a moldy bit of fish:
+
+- **She'd told him that he couldn't get by without losing six:** They'd race.
+- **The landlord didn't want the rent half as much as he wanted what was in the outhouse:** Tuesday was excellent.
+- **My head he said to his father and his father told somebody else to take him in:** How's your head?
+- **He'd thrown a bit of moldy fish away and so they came and got him:** That's your uncles.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
