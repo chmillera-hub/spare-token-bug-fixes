@@ -5721,6 +5721,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd ate the flower and they'd not wanted to go home and he'd dragged them back to the oars by their collars:** You tell him you're going to see about a gate.
 - **They'd each put in threepence out of the pound and there was a doctor for all of them so he'd said well let's have everybody then:** It was three and six for the measles.
 
+## short:
+
+- **They'd washed his mouth out for saying it and then they'd come and asked him to say it down the radio:** He says to come in by the fire.
+- **She'd told the manager that he could keep his job because it wasn't a factory that he'd got it was a zoo:** Now there is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
