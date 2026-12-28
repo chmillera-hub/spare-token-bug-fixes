@@ -6631,6 +6631,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My sister and I have got the one coat so she goes out and then I go out:** You've got to put something back.
 - **I do my shopping at three in the morning and I don't need anything:** I'm just going to keep talking so that you all know where I am.
 
+## short:
+
+- **My father drove me out to the reservoir to teach me how to yell:** I heard you and they heard you in Newark.
+- **My husband got back from the war and he's been so polite:** You've put the bowls in wrong.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
