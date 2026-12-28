@@ -5227,6 +5227,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd taught himself off of a statue made out of mud and they'd still wanted paying for it:** Is that all of them?
 - **He'd wanted to be a gentleman and it had all been paid for by the man that he was ashamed of:** I'm glad that you enjoy it.
 
+## short:
+
+- **She'd found some money in the mud and she'd give away five of the six buns:** You were always very careful.
+- **He was ever so humble and he'd wrote it all down in a little book:** And we had such a lot of betters!
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
