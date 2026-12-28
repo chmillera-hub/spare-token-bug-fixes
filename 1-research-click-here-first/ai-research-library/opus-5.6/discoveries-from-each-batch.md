@@ -5312,6 +5312,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd dug a hole and put it in there because he knew what sort of a man it belonged to:** What did they have you for?
 - **She'd got paid to feed her own baby and she'd had to call him ma'am's:** Did you use to work for my mother?
 
+## short:
+
+- **There were five of them with oil and five without and nobody'd thought of standing close together:** It'll do for six.
+- **She'd only turned around to look and they've been pointing at her ever since:** You look and I'll hold you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
