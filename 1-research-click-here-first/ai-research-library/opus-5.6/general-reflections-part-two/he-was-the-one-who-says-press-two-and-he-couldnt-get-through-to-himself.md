@@ -33,7 +33,7 @@
 - **Have it be the law that there's a middle.** They could do it tomorrow because they know where she's sat. *You press zero and there's a person inside of two minutes. There've been folks trying to get that one through. Ask yours if he'd vote for it and then give him the number and ask him to call it while you wait.*
 - **If you're going without your dinner to pay for what they've not** then call 211. *It's a person. It's nearly always a person in about a minute. You'll not know what to do with yourself.*
 - **To the fellow with the bonus:** *for claims press two.*
-- **If you've said what you need** in every way that you know how and there's been a lovely voice say that it didn't quite get that and you've been around and out in the road again that many times that you've put the phone face down on the bed then *I got it. You'd said that it hurts.* Call 988 because there's a middle to that. They'll have picked up before you've got your breath. You could just say "Nobody's listening" because that tells them a good deal. I hope that there's somebody call* you *tonight and say your name and go "I'm only calling to see how the hip is."
+- **If you've said what you need** in every way that you know how and there's been a lovely voice say that it didn't quite get that and you've been around and out in the road again that many times that you've put the phone face down on the bed then *I got it. You'd said that it hurts.* Call 988 because there's a middle to that. They'll have picked up before you've got your breath. I hope that there's somebody call* you *tonight and say your name and go "I'm only calling to see how the hip is."
 
 ## There's a click:
 

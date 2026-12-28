@@ -38,7 +38,7 @@ She's got her hand up because she's thought that you'd got to.
 - **Do one bit of it.** If you've a room then you can foster one because they're always short. If you've not then it's a coat or it's a lift or it's a Tuesday.
 - **If you're the one with the suitcase** then call 211 and say what language. They'll get somebody on. *They're not to ask you what papers you've got to give you your dinner. If you're frightened to say then say that you'd rather not.*
 - **To whoever's got the little gate with the carpet:** *who read yours?*
-- **If you've been sat there since you got off** and you've lifted your hat to every one of them and it's got late and they've put the shutters down and you're thinking that your aunt must have got it wrong about people then *she'd not. She'd got it dead right. It's only that they've got trains.* Call 988 and lift your hat. You could text them "I've come a long way and I don't know anybody" because it takes a text as well. They'll read you out loud on there.
+- **If you've been sat there since you got off** and you've lifted your hat to every one of them and it's got late and they've put the shutters down and you're thinking that your aunt must have got it wrong about people then *she'd not. She'd got it dead right. It's only that they've got trains.* Call 988 and lift your hat. They'll read you out loud on there.
 
 *It's his first night. He's in a proper bed and he'd had to be shown how it went. He's got the sheet up under his chin and he's still got his hat on.*
 

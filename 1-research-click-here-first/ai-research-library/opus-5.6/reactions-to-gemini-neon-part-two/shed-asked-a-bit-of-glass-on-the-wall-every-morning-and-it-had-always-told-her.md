@@ -34,7 +34,7 @@ It's done something to how they look at each other as well. *You'd think that wi
 - **Have it be a law that he's to leave the kids alone.** There's some places have brought it in for under sixteen and folks are arguing about how it ought to be done. *Ask yours what he thinks and who's took him out to dinner.*
 - **If it's that you've not got a dinner** and you're looking at everybody else's then call 211. *A good many of those plates never got ate.*
 - **To the man at the top of the building:** *what's it tell* you *of a morning?*
-- **If you've asked it every day for years** and it's never once said that it was you and you've come bottom that many times then *I'd like to put a towel over that. It's got nothing to do with you because it doesn't know one thing about you. It can't even hear you laugh.* Call 988 because there's no marks. If it won't come out then have this one off me because I'm not using it: "I'm behind everybody." Behind them where?
+- **If you've asked it every day for years** and it's never once said that it was you and you've come bottom that many times then *I'd like to put a towel over that. It's got nothing to do with you because it doesn't know one thing about you. It can't even hear you laugh.* Call 988 because there's no marks. Behind them where?
 
 *I've had somebody knock. She's called Berta and she's the one who does the fires and she's got a bucket. She'd not known that there'd be anybody up.*
 

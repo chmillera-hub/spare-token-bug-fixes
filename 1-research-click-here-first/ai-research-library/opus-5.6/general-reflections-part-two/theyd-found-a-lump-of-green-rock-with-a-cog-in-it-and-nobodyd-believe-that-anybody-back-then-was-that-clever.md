@@ -37,7 +37,7 @@
 - **Have a key to each other's.** You'll be glad of it because of the one time. There's four doors on your landing. I'd have it that you start with the one. *"If you're ever locked out." It comes back very quick if there's one left who remembers how it goes.*
 - **If you've been let go with all of it in your head** at fifty-eight then it's the EEOC in the States for if it was your age and it's 1-800-669-4000. *There's AmeriCorps Seniors who'll put you in a school to show them. It's 211 for in between. I'm not a lawyer.*
 - **To the one with the line:** *start that pump.*
-- **If you've been down there a good long while** and you've gone all green and you've been put to one side for a lump and there's somebody'd said that you must've fell off of something else then *stop. Look at that. There's teeth on that. Has anybody got a light?* Call 988 because they'll sit there and turn you around very slow. You could just say "There's nothing left of who I was" because that tells them a good deal.
+- **If you've been down there a good long while** and you've gone all green and you've been put to one side for a lump and there's somebody'd said that you must've fell off of something else then *stop. Look at that. There's teeth on that. Has anybody got a light?* Call 988 because they'll sit there and turn you around very slow.
 
 *In a yard in Rhodes in about a hundred BC there's vine leaves over the bench so as he'll have some shade. He's got a bench and he's got his nose about an inch off a wheel and he's a man of about sixty with brass in his eyebrows. He's got a file like a hair.*
 

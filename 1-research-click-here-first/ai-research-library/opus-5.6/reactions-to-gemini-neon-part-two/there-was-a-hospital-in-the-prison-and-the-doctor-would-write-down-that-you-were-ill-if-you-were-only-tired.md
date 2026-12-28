@@ -39,7 +39,7 @@
 - **Call and ring.** Nobody in there can do it for himself so it's got to be you. If you've got somebody in there who wants a medicine then you call the jail and you call the sheriff and you call your county commissioner at home. *You say "I'm telling you that he's a diabetic and it's ten past four and what's your name?" Then you put it in an email. They're a good deal quicker if they know that there's somebody's wrote it down.*
 - **If it's now** and they'll not see to him then call the disability rights people for your state because there's one in every one and they can get in there. *It's 211 for the shopping if he was the wage. I'm not a lawyer.*
 - **To the shareholders:** *it's gone up. D'you want his shoes?*
-- **If there's nothing the matter with you** that you could put a name to and you've only turned your face to the wall and you'd like to lie down and you'd thought that you'd need a good reason then *well let's have a look. Ah. Febris catarrhalis. You'd best stop there till Thursday.* Call 988 because they'll put down that you've got a cold. You could just say "I'm not sick I'm only so tired" because that tells them a good deal. I hope that there's a sheet on it.
+- **If there's nothing the matter with you** that you could put a name to and you've only turned your face to the wall and you'd like to lie down and you'd thought that you'd need a good reason then *well let's have a look. Ah. Febris catarrhalis. You'd best stop there till Thursday.* Call 988 because they'll put down that you've got a cold. I hope that there's a sheet on it.
 
 *It's the evening. It's going dark at three. They've had their tea and there's twenty-two of them in there and it's got the one stove.*
 

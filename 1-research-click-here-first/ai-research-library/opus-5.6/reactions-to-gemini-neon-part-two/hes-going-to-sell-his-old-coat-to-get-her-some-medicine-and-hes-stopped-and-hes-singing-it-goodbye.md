@@ -33,7 +33,7 @@
 - **Have somebody by.** It's a lot to do by yourself so have one stood there. He's got a mate with the van and the mate wants to be off because of the traffic. *Give him ten minutes. Say that you're looking for the keys.*
 - **If you're going because you've been made to** then you see if you've got to first. *It's often sixty days that they owe you or it's thirty. You take pictures of every wall and you've got the date on. You ask for it back in writing. It's 211 and there's lawhelp.org. I'm not a lawyer.*
 - **To Property Solutions:** *how d'you turn the tap off?*
-- **If it's you that's in the empty room** and it's got that noise that they get and you've not got a next one or you've got one and there's nobody in it then *I'll do the tape. You sit on that box. It's a good box is that. Where did the mug go?* Call 988 because there's somebody there that'll go around it with you. "I've nowhere that's mine" is plenty to begin on because nobody needs the whole of it at once. I hope that there's a coat tonight that's a bit too big and it's still warm off of somebody.
+- **If it's you that's in the empty room** and it's got that noise that they get and you've not got a next one or you've got one and there's nobody in it then *I'll do the tape. You sit on that box. It's a good box is that. Where did the mug go?* Call 988 because there's somebody there that'll go around it with you. You could say "I've nowhere that's mine" and go on from there. I hope that there's a coat tonight that's a bit too big and it's still warm off of somebody.
 
 *He's gone to the pawnshop has Colline. That's not in it and he's off down the stairs with it and you never see. I went after him.*
 

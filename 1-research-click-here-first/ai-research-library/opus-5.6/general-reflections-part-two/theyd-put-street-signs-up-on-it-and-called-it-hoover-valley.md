@@ -37,7 +37,7 @@
 - **Put a plaque up.** Do it on the Great Lawn or on yours because nobody'd know else. *"There were seventeen houses here. There was one with a chimney."*
 - **If you're in one tonight** then call 211 and tell them how cold it is and how many. *Ask if there's an outreach van. If somebody's hands or feet have gone white and he's stopped shivering and he's talking funny then it's 911 and get him in with somebody warm while you wait.*
 - **To the one at the window with the glass:** *what've you got in yours? Is it all just for the one of you?*
-- **If you'd used to build them** and you'd got a good pair of hands and you've been sat on a bucket with nothing to put them to for that long that you've started to forget what they're for then *I'd seen the chimney. I'd stopped to look at it.* Call 988 because there's somebody who'd like to know how you'd do a chimney. Some folks only say "Nobody needs me for anything" and then sit there for a bit and that's all right because they'll wait.
+- **If you'd used to build them** and you'd got a good pair of hands and you've been sat on a bucket with nothing to put them to for that long that you've started to forget what they're for then *I'd seen the chimney. I'd stopped to look at it.* Call 988 because there's somebody who'd like to know how you'd do a chimney. You could text "Nobody needs me for anything" if it won't come out loud.
 
 ## There's one at the window:
 

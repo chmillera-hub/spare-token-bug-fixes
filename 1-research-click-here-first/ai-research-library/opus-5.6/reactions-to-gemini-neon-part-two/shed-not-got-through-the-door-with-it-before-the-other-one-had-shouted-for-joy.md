@@ -32,7 +32,7 @@
 - **Go after the line.** Go with her because she's done the forms. *The two of you go down to the council with a list of what's stood empty. She'd be good at it.*
 - **If it's the roof or it's the dinner that's got you like that** then call 211. *It's a lot easier to shout on a full stomach.*
 - **To the man who's put the one prize up:** *who told you that there was only one? Where'd you put the others?*
-- **If everybody's got theirs** and you've been to all of them and you've took a cake and you've stood there with your face on and you've gone home and you've shut the door for five months then *I'd like to hear about you. I don't want to hear about her door.* Call 988 because there's nobody in front of you. You could say "It's never me" and leave it at that because they'll do the next bit.
+- **If everybody's got theirs** and you've been to all of them and you've took a cake and you've stood there with your face on and you've gone home and you've shut the door for five months then *I'd like to hear about you. I don't want to hear about her door.* Call 988 because there's nobody in front of you. Even "It's never me" is enough.
 
 *They'd had three months of it. She'd stopped with her and that's in it but it's only the one line and they never tell you what they did. So it's about the second week. It's too hot to sleep. They're up on the roof on a mat. There's the one of them out to here and there's the other one and you can't see a thing yet.*
 

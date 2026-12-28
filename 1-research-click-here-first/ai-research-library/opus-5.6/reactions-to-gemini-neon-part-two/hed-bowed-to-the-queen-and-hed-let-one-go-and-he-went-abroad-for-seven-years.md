@@ -35,7 +35,7 @@
 - **Never say "remember when you."** It's only funny if he's in on it so not unless he's told it first. *You can laugh when it's him who's holding it.*
 - **If they're really putting folks out** for the wrong word at a dinner and it's your job that's gone then it's 211 for the shopping while you look because it can take a while. *There's nobody ought to be hungry for a spoon.*
 - **To the one with the lavender:** *Friday.*
-- **If it's not the one thing** and it's the whole lot of them lined up along the wall every night and you've got to walk down in front of them in a ruff then *come out of there. It's only me out here. I've never heard a thing.* Call 988 because they've all of them done it as well. You could just say "I keep on going over every stupid thing that I ever did" because that tells them a good deal. I hope that there's a very old queen stood at the end of your bed tonight in her nightcap with no wig on.
+- **If it's not the one thing** and it's the whole lot of them lined up along the wall every night and you've got to walk down in front of them in a ruff then *come out of there. It's only me out here. I've never heard a thing.* Call 988 because they've all of them done it as well. "I keep on going over every stupid thing that I ever did" is a way in. I hope that there's a very old queen stood at the end of your bed tonight in her nightcap with no wig on.
 
 *It's 1582 or near it. He's come back and he's thirty-two and he's brought her some gloves that smell of roses because it's what they do in Italy. He's stood outside of the big doors and he's not been able to go in. He's been there for twenty minutes and he's got one hand on the wall.*
 

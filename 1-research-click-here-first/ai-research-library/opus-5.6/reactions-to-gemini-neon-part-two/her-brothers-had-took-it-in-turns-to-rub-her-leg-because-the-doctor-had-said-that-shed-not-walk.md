@@ -33,7 +33,7 @@
 - **Believe her mother.** There's always somebody who'll tell you what you'll not do. *He's got a coat on. And there's somebody else who's only in her slippers.*
 - **If you've had to go back too soon** and you're on the pills and you're short on the dinner then 211 for the dinner. *If it's the pills that have got hold of you then it's 1-800-662-4357 and they'll not tell you off because it's somebody else who'd left it half done.*
 - **To the fellow with the chart:** *put your arm up. Go on. Is that as far as it goes?*
-- **If they've told you that you're as good as you're going to get** and you're stuck there with it half way up and you'd thought that there was a bit more in it than that and nobody's got hold of the other end any more then *it's my turn. I've got my sleeves rolled up. Which one is it?* Call 988 because there's no twenty on that. "They've given up on me" is plenty to begin on because nobody needs the whole of it at once. You could call on the twenty-first go and the two hundredth.
+- **If they've told you that you're as good as you're going to get** and you're stuck there with it half way up and you'd thought that there was a bit more in it than that and nobody's got hold of the other end any more then *it's my turn. I've got my sleeves rolled up. Which one is it?* Call 988 because there's no twenty on that. You could call on the twenty-first go and the two hundredth.
 
 *It's the winter that she's seven. It's gone nine. They've only got the one lamp. It's Westley's turn and he's fell asleep doing it. He's got his cheek on her shin and he's still got hold.*
 

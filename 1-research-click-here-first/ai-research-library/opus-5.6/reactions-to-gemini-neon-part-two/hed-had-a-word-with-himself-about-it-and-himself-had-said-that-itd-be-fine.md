@@ -35,7 +35,7 @@
 - **Sit on the window sill.** You'll never know from the banner so you go in for a morning. *There's nothing'd do it like that. You'll have the draught on your back.*
 - **If it shuts all of a sudden** and there's yours stood there with a bag then your district's got to have them because it's the law and they can start tomorrow. *Call 211 if it's the breakfast that they'll miss. I'm not a lawyer.*
 - **To the fellow by the wall:** *we can hear you.*
-- **If you've been told ever so kindly** that there's just not enough to go around and it's always been you on the window sill and you've begun to think that it's you who's the extra then *you're on the list. I've got you here. There was a chair. I know where it's gone.* Call 988 because there's one been kept. You could text them "I always feel like there's one too many and it's me" because it takes a text as well. I'd want for you to hear somebody dragging a great big heavy armchair along a corridor just now and swearing at the corners.
+- **If you've been told ever so kindly** that there's just not enough to go around and it's always been you on the window sill and you've begun to think that it's you who's the extra then *you're on the list. I've got you here. There was a chair. I know where it's gone.* Call 988 because there's one been kept. I'd want for you to hear somebody dragging a great big heavy armchair along a corridor just now and swearing at the corners.
 
 *It's after the show. It's gone eleven. He's sat in his room with a towel around his neck and he's not Pooh-Bah and he's a fellow called Rutland Barrington and he's got a cold. He's got all of the sashes over the back of a chair.*
 

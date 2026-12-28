@@ -32,7 +32,7 @@ He tells Jane all about it. *He goes on for about eleven pages. It's how he'd be
 - **Have her in the story.** When you're telling it. *It might be you in the nice chair. "There was somebody before you and I'd not been fair to her." I'd think a good deal better of you.*
 - **If it's you who can't get out** or he's got your card or your phone then it's 1-800-799-7233 and they'll be careful about calling you back. *If it's that he's stopped your money for food then call 211 as well from somebody else's.*
 - **To the fellow in the chair:** *what would she say if I was to go up now?*
-- **If you're who they've put up there** and they've told everybody a thing about you till it's the only one that there is and you've heard it that often through the door that you've started to say it yourself then *I've come up. I've got a candle. I'd like to hear it from the beginning and I'd like to know what you were called first.* Call 988 because they've not been told anything about you. You could start wherever you like. They've heard "Everybody thinks that I'm the problem" before and it's never put one of them off because it's what they're there for.
+- **If you're who they've put up there** and they've told everybody a thing about you till it's the only one that there is and you've heard it that often through the door that you've started to say it yourself then *I've come up. I've got a candle. I'd like to hear it from the beginning and I'd like to know what you were called first.* Call 988 because they've not been told anything about you. You could start wherever you like.
 
 ## I'd have had it go another way:
 

@@ -33,7 +33,7 @@
 - **Write it on your hat.** You think that you'll remember so write it. You'll have a place that's going. You put down where the first one was. *Somebody'll want to know where to plant it.*
 - **If it's yours that they've put a fence around** and it was your way to the shop or to the water then there's a thing that says if folks have walked it for long enough then it's a road. You ask your town for the map. *If it's the garden that you want and you've not got one then call 211 and ask who does a plot. I'm not a lawyer.*
 - **To whoever's got the contract:** *lie down. No on your front. What can you see?*
-- **If you'd known where every single thing was** and somebody's been and made it all square and it's got the same name on and you've been stood in your own road not knowing which way to go home then *I've got your bit of paper here. It was in the ditch and it says there's a cowslip and then it's left.* Call 988 because they can hear you if you're lying down. You could text them "I'm in the same place and it's not there any more" because it takes a text as well.
+- **If you'd known where every single thing was** and somebody's been and made it all square and it's got the same name on and you've been stood in your own road not knowing which way to go home then *I've got your bit of paper here. It was in the ditch and it says there's a cowslip and then it's left.* Call 988 because they can hear you if you're lying down. "I'm in the same place and it's not there any more" is a way in.
 
 *It's a bit after that. It's his own lad that he's took out and she's a lass and she's called Anna and she's four. They've got as far as the board.*
 

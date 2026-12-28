@@ -31,7 +31,7 @@
 - **Pick up and say so.** If you're listening then say. *"It's only Vera." They'd sooner know because it's company.*
 - **If they've cut it off** and it's the bill then ask for "Lifeline" because it's a bit off every month if you're on the food stamps. *It's 211 if it's the food as well.*
 - **To the man in the nice shoes:** *you're in the way of the horse.*
-- **If they've told you that you're too far out** and it's not worth anybody's while to come to you and you've sat there of a night and heard nothing but the wind on the wire then *it's two long and a short. That's yours isn't it? I've been trying to get you.* Call 988 because they'll come out any distance. You could start with "There's nobody out here" because they can find the rest of it with you. You might hear some clicks.
+- **If they've told you that you're too far out** and it's not worth anybody's while to come to you and you've sat there of a night and heard nothing but the wind on the wire then *it's two long and a short. That's yours isn't it? I've been trying to get you.* Call 988 because they'll come out any distance. You might hear some clicks.
 
 *It's January. It's blown for three days. She's called Lottie and she's twenty-three and he's gone for the doctor for the horse and he's not got back. It's gone midnight. She can't see the barn. She's got the little one in a drawer by the stove.*
 

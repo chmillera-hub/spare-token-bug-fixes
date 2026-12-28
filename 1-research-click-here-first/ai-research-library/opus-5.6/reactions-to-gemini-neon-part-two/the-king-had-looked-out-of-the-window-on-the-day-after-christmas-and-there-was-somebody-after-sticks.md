@@ -27,7 +27,7 @@
 - **Work it.** There's a good few who'd sooner because it's something to have your hands in. *There's a kitchen'll be glad of you and you'll be sat down after with all of the other ones who'd sooner.*
 - **If it's that there's not a can** then it's 211 and they're there on the day. *If you're cold then ask for the warming center as well.*
 - **To the bank:** *who's sat at the end there? What's he called?*
-- **If you're there** and it's dark and you can see them all going across that window then *I know where you live. You're up against the fence by the fountain. There's a lad here who's told me and we've got our boots on.* Call 988 because they're in on Christmas Day and they'd be glad of the call. You could start with "Everybody's got somewhere" because they can find the rest of it with you. I'd want for you to hear somebody stamping their feet on your step just now and somebody littler saying "is it this one?"
+- **If you're there** and it's dark and you can see them all going across that window then *I know where you live. You're up against the fence by the fountain. There's a lad here who's told me and we've got our boots on.* Call 988 because they're in on Christmas Day and they'd be glad of the call. I'd want for you to hear somebody stamping their feet on your step just now and somebody littler saying "is it this one?"
 
 *So I've done the door. It's a rotten little door. The king's knocked. He's got a log under each arm and he's got ice in his beard and the lad's behind him with a goose down his jacket.*
 

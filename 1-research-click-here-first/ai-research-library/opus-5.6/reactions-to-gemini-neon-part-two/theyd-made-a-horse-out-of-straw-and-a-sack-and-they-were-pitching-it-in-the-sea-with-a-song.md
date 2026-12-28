@@ -41,7 +41,7 @@
 - **Never tell him that he should pay his debts.** He'd have paid it ten times over because that's what he's like. *He went without teeth.*
 - **If that's you on the phone** then you don't pay them anything and you don't say it's yours until you've got it wrote down because one little bit can wake it. *You've got thirty days to write and say "prove it." You can tell them never to call you again and they've got to stop. It's the CFPB on 1-855-411-2372 and it's legal aid. If it's a court paper then you go because old ones win if you say that it's old. I'm not a lawyer.*
 - **To the voice:** *what did you give for me? Go on. I'd like to know.*
-- **If you've done your month** and you've done it over and over again and nobody's ever once told you that it was finished then *it's finished. I'm telling you. Listen. That's them cheering. It's for you is that.* Call 988 because nobody there'll ask you to show good faith. They'll start with it. "I'll never be clear" is plenty to begin on because nobody needs the whole of it at once. I hope that there's a tune tonight that's a bit rude and it's going around and somebody's saved you the lantern to carry.
+- **If you've done your month** and you've done it over and over again and nobody's ever once told you that it was finished then *it's finished. I'm telling you. Listen. That's them cheering. It's for you is that.* Call 988 because nobody there'll ask you to show good faith. They'll start with it. I hope that there's a tune tonight that's a bit rude and it's going around and somebody's saved you the lantern to carry.
 
 *He's got the card in his hand. He's reading it out. "Four. Seven. One."*
 

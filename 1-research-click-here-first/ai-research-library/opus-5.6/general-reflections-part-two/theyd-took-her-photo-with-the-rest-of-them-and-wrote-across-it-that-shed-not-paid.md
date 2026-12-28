@@ -35,7 +35,7 @@ I've had a good look at one of those. *It's not across the corner. It's not on t
 - **Look at what's got tape on.** In your own week. *What is it that they're holding up in front of you? You might have to pay it but you could know what it is while you're paying.*
 - **If it's the thirty-six or the dinner** then have the dinner and call 211. *She'd sooner have you.*
 - **To the man who'd tried it in the corner:** *have you got kids? Where's theirs?*
-- **If there's a word across you** and somebody'd put it there when you were nine because of what your dad had got in his pocket and you've had it over your face ever since and you've got so as you'd not be in any pictures then *I can see around it. I can see the gap.* Call 988 because they can't see any word. "I've always been the one who hadn't paid" is plenty to begin on because nobody needs the whole of it at once.
+- **If there's a word across you** and somebody'd put it there when you were nine because of what your dad had got in his pocket and you've had it over your face ever since and you've got so as you'd not be in any pictures then *I can see around it. I can see the gap.* Call 988 because they can't see any word.
 
 ## He's got it on the fridge:
 

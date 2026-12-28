@@ -38,7 +38,7 @@ What Shakespeare's so good on is that it's not him who gets to say when. *He's h
 - **Say to the fellow with the course** that he can have the Saturday himself.
 - **If the reason why you'd gone to stone's that you'd not got a dinner** or there's somebody in the house then call 211 for the one and 1-800-799-7233 for the other. *You'll not thaw out in a cold room.*
 - **To the fellow with the course:** *what d'you do with the ones who come around?*
-- **If it's all coming back at once** and it's not nice and you'd got used to it as it was and there's sixteen years of it and it's three in the morning then *it's pins and needles. It's not that you're getting worse.* Call 988 and tell them that it hurts. If it won't come out then have this one off me because I'm not using it: "I can feel everything and I'd forgot what it's like." You can have the curtain half shut.
+- **If it's all coming back at once** and it's not nice and you'd got used to it as it was and there's sixteen years of it and it's three in the morning then *it's pins and needles. It's not that you're getting worse.* Call 988 and tell them that it hurts. You could text "I can feel everything and I'd forgot what it's like" if it won't come out loud. You can have the curtain half shut.
 
 *They've all gone in for their dinner. There's a great noise of plates and she's said that she'll be along and she's sat on the bottom step with her shoes off. Paulina's come back for the lamp.*
 

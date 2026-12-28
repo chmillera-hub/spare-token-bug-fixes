@@ -33,7 +33,7 @@
 - **See to his mom.** Don't be cross with her because she's worn out. She'd hit him that day. She'd had seven years of it with folks pointing. *You go around with the leaves already picked and you say "I'll sit with him. You go and lie down." You do that every Thursday.*
 - **If you've got one like him** then you call 211 and ask for the "waiver" and get him put down tonight because there's a list for that and it can be years long. *There's a parent center in every state and it's free and it's other moms who've done all of the forms.*
 - **To her next door:** *it's outside of ours now. You can come and get some if you like. Nobody'll say anything.*
-- **If you've been sat there** and they've talked across you for as long as you can remember about what you can't and there's nobody's ever thought that there'd be somebody in there then *what do* you *say? I'm down here. I've got my pants all over dust.* Call 988 because they'll be talking to you and to nobody else. You could just say "They act as if I'm not here" because that tells them a good deal. You can text it if that's easier to do.
+- **If you've been sat there** and they've talked across you for as long as you can remember about what you can't and there's nobody's ever thought that there'd be somebody in there then *what do* you *say? I'm down here. I've got my pants all over dust.* Call 988 because they'll be talking to you and to nobody else. Even "They act as if I'm not here" is enough. You can text it if that's easier to do.
 
 *It's the night of it. She's got the tree outside and it's took up all of the road. She's got more leaves than she'd use in a year and she's sat with her back against it and he's sat by her. He's sat down again because it hurts.*
 

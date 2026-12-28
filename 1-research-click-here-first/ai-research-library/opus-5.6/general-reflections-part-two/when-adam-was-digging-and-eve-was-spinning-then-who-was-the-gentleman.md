@@ -37,7 +37,7 @@ I think about that when they've come out on the steps. *It's always a nice day a
 - **Take somebody who's worn out off home** and come back and do his turn. *You can be tired. It's got to be let that you can be tired and there's somebody else stood there.*
 - **If they've put a shilling on you that you've not got** then call 211 for the dinner and there's free folks who'll look at your taxes. *There's a good many who pay it and they'd never owed it.*
 - **To the king:** *how old are you now? Have you thought about it since?*
-- **If you'd believed him** and you'd rolled it up in your coat and walked all the way back with it and told everybody that it was going to be all right and you've had to be the one who says that it isn't then *you weren't a fool. He'd looked you in the eye. It's him who's broke it.* Call 988 because you can put it down there for a bit. You could say "I can't get my hopes up again" and leave it at that because they'll do the next bit. You'd not have to. Somebody else can have them for the night.
+- **If you'd believed him** and you'd rolled it up in your coat and walked all the way back with it and told everybody that it was going to be all right and you've had to be the one who says that it isn't then *you weren't a fool. He'd looked you in the eye. It's him who's broke it.* Call 988 because you can put it down there for a bit. You'd not have to. Somebody else can have them for the night.
 
 ## I'd have it be the clerk:
 

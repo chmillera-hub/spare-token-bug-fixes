@@ -35,7 +35,7 @@
 - **Never say "she doesn't know who I am."** You don't need for her to because she knows that you're nice.
 - **If it's your mom in there** and you've got a bad feeling then you go at a funny time because they'll have it nice for the Sunday. There's somebody called an ombudsman for every one of those places and it's the law and they'll go in for you. It's 1-800-677-1116 and they'll find you yours. *It's 211 for somebody to come to the house so as she'd not have to go. I'm not a doctor or a lawyer.*
 - **To the one with the forehead:** *who's going to turn you?*
-- **If you've gone on such a long time** past everybody who'd got the same words as you and you've said a thing and they've looked at you ever so kindly and you'd thought "there's nobody left who'd know what I mean by that" then *say it to me. Go on. What is it? What's it for? Is it for the fire?* Call 988 because you can be ninety-four and they'll not hurry you. If it won't come out then have this one off me because I'm not using it: "I've been left over."
+- **If you've gone on such a long time** past everybody who'd got the same words as you and you've said a thing and they've looked at you ever so kindly and you'd thought "there's nobody left who'd know what I mean by that" then *say it to me. Go on. What is it? What's it for? Is it for the fire?* Call 988 because you can be ninety-four and they'll not hurry you.
 
 *It's Luggnagg. The doctor's had enough. He's gone back to his lodging as white as a sheet. He'd not stopped to say anything to them.*
 

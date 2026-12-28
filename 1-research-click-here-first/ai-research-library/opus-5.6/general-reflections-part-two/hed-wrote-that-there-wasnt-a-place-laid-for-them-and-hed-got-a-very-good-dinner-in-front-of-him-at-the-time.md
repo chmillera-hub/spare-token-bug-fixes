@@ -35,7 +35,7 @@
 - **Set one over.** It stops you being frightened of the door so I'd have it that you lay for one more than you've got. *There's folks do that for Elijah and there's folks who do it on Christmas Eve in Poland. It's a clean plate and it's nice to look at.*
 - **If it's you at the window** then there's a good many places where it's all laid out. Call 211 and say how many you are and don't leave anybody off. WIC's for till they're five in the States and it's 1-800-942-3678 for that. *It's 1-866-348-6479 for where there's a dinner tonight. You'll not be the one too many. They've got a big pan.*
 - **To the pink one:** *what've you got there? Is that a pie? Who made that?*
-- **If you've ever had it said to you** or you've worked it out for yourself by the fire that there was only so many places and yours wasn't one then *that was a man with a pie. He'd got the sum wrong. I've counted. It's got your name on a bit of card.* Call 988 because there's no number that they stop at. Some folks only say "There's no room for me anywhere" and then sit there for a bit and that's all right because they'll wait.
+- **If you've ever had it said to you** or you've worked it out for yourself by the fire that there was only so many places and yours wasn't one then *that was a man with a pie. He'd got the sum wrong. I've counted. It's got your name on a bit of card.* Call 988 because there's no number that they stop at. You could say "There's no room for me anywhere" and go on from there.
 
 *At a dinner at his in 1799 a dozen of them are talking about it over a goose. The lass who does the table's called Sukey and she's eighteen and she's got her apron tied up high. She's six months gone and she's been thinking how long she's got before they'd see.*
 

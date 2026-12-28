@@ -29,7 +29,7 @@
 - **Say yours.** You'll have to start because she's sixteen. Somebody's got to go first round the square. *"I was sick with nerves at your age. I used to be sick before school." She'll not say anything. You'll hear her stop breathing for a bit.*
 - **If you've no bed for tonight** then it's 211 and you ask for tonight's. *There's one that's just for young ones and it's 1-800-786-2929 and they'll pick up at any hour.*
 - **To whoever's got the shutters to:** *there's a light on in your back room. We've been around forty times. We can see it.*
-- **If you've got something** and you've not been able to say it at any table that you've ever been sat at then *come around again. I'll be on this side. I'll not look at you.* Call 988 because they can't see your face. You can text it if you'd sooner because it's the same number. "I've never told anybody this" is plenty to begin on because nobody needs the whole of it at once.
+- **If you've got something** and you've not been able to say it at any table that you've ever been sat at then *come around again. I'll be on this side. I'll not look at you.* Call 988 because they can't see your face. You can text it if you'd sooner because it's the same number.
 
 *It's gone three. They're on the south side again. There's a cat on that wall and she's got used to them.*
 

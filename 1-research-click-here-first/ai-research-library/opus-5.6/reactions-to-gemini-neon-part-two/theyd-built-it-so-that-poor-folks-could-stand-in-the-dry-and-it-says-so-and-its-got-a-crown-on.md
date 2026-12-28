@@ -33,7 +33,7 @@
 - **Have the chips.** I'd not shut it up after. *There'd be lads and there'd be somebody with a fiddle and there'd be an old fellow who's not got anywhere. It's what a roof's for.*
 - **If you're after the greens** and you're short then ask at the table with the flag on because the most of those markets'll take SNAP and they'll double it. *It's 211 for which. If you're the one with the beans and you've been washed out then call Farm Aid on 1-800-327-6243.*
 - **To the football team:** *you're not using that on a Tuesday are you?*
-- **If you've got your arms full** and it's come on to pour and you've been running and there's never been one place in the whole of the town that was put there for you then *come in under. No it is. It's for us. Mind the turnips.* Call 988 because it's got a roof and there's no walls on it. Some folks only say "I've nowhere to stand" and then sit there for a bit and that's all right because they'll wait.
+- **If you've got your arms full** and it's come on to pour and you've been running and there's never been one place in the whole of the town that was put there for you then *come in under. No it is. It's for us. Mind the turnips.* Call 988 because it's got a roof and there's no walls on it.
 
 *She's under. Joan's got her back against a pillar and it's going like a drum on the top of it. It's running off of all the eight sides like a curtain and there's about thirty of them in there. It smells of wet dog.*
 

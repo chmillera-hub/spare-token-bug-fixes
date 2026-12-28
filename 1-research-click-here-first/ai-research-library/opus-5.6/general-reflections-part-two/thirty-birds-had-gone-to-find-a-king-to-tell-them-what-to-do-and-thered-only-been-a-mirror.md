@@ -31,7 +31,7 @@
 - **Don't let anybody draw a curtain.** You're let to ask because it's your building. If you've got somebody in there who you've put in then have the door off. *"What did they say? Who'd called you? What did he want for it?"*
 - **If you've got as far as the valley where you don't care** and there's no dinner in it either then call 211 because you'll not get over the next one on nothing. *There's folks who'll bring it up the stairs.*
 - **To the doorman:** *who are* we? *Say that again.*
-- **If you're down to your last feather** and you'd thought that there'd be somebody at the end of it and you've got there and there's nobody and it's only you then *look again. There's somebody next to you. She's got no tail either.* Call 988 because it's a bird on the other end and they've been over some valleys themselves have a good many of them. You could say "I don't know who I am any more" and leave it at that because they'll do the next bit. That's only the sixth one.
+- **If you're down to your last feather** and you'd thought that there'd be somebody at the end of it and you've got there and there's nobody and it's only you then *look again. There's somebody next to you. She's got no tail either.* Call 988 because it's a bird on the other end and they've been over some valleys themselves have a good many of them. "I don't know who I am any more" is a way in. That's only the sixth one.
 
 *I've had it be that finch. She'd said that she was only little and she'd come at the back and there's nobody'd talked to her because they'd not thought that she'd do the first hill. And she's looked in that glass with the rest of them. They've all gone quiet and the hoopoe's crying. The hawk's got his head down.*
 

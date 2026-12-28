@@ -37,7 +37,7 @@
 - **Put it where it says who's been told.** They'll say that nobody knew so put it up and there's nine letters. You put those up on the wall at Harbor Reach with the days on. *It's a lot trickier to say that nobody could have known.*
 - **If you're somewhere low** then you find out tonight what zone it is and which way's up. *You put your papers in a bag with a zip and your tablets and a charger. You get the alerts on. You don't drive through it because it's deeper than it looks. It's 1-800-621-3362 for after and it's 211 for a ride if you've not got a car and you ask for that before and not on the day.*
 - **To the suit:** *what's that on your shoe? It's wet. How's that then?*
-- **If you're up there by yourself in the dark** with somebody else's wheat and you've gone around and you've asked and they're all of them asleep and it's going green then *there's somebody on the ladder. It's only me. I've got my coat on over my nightie. Where d'you want this?* Call 988 because they're not under the table. You could say "It's all on me" and leave it at that because they'll do the next bit.
+- **If you're up there by yourself in the dark** with somebody else's wheat and you've gone around and you've asked and they're all of them asleep and it's going green then *there's somebody on the ladder. It's only me. I've got my coat on over my nightie. Where d'you want this?* Call 988 because they're not under the table.
 
 *He's nearly done. It's five in the morning. And it's fetching down and he's as wet as a fish. There's just the one bit left to do and he's lying across it with his arms out because the wind's got under.*
 

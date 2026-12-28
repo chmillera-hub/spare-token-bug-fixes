@@ -35,7 +35,7 @@
 - **Give the pills that do for it to anybody who asks.** You'd do it tomorrow if it was your lad because there's two that work and they cut the dying by about the half. It's easier in some places to get the flower. *You'd have it on the corner. You'd have it with a cup of tea.*
 - **If it's you** and you'd like to not be so sick then it's 1-800-662-4357 and it's day and night and they'll find you somebody. *If you're going to be by yourself with it then there's folks who'll stop on the phone while you do and it's 1-877-696-1996. They'll not tell you off and it's 211 for a bed.*
 - **To the one with the slide:** *here. You have a lie down by the bus station.*
-- **If you've got one thing** that makes it stop and there's everybody stood over you saying to give it up and there's not one of them's said what for then *budge up. I'm not going to pull you. What was it like before it hurt? Was there a dog?* Call 988 because they'll have you with it in your mouth. You could start with "I only want it to stop hurting for a bit" because they can find the rest of it with you.
+- **If you've got one thing** that makes it stop and there's everybody stood over you saying to give it up and there's not one of them's said what for then *budge up. I'm not going to pull you. What was it like before it hurt? Was there a dog?* Call 988 because they'll have you with it in your mouth. Even "I only want it to stop hurting for a bit" is enough.
 
 *It's the beach. He's got two of them down the sand and they're kicking and there's the third one's still there and he's the youngest. He's called Perimedes or it might be the other one.*
 

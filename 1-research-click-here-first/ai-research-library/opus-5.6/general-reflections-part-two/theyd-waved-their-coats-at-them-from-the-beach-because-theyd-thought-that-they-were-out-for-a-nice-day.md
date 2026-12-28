@@ -33,7 +33,7 @@
 - **Take turns at the oars.** You'll last a good deal longer because there's four of you. They'd sworn that they'd never felt anything like that. There were four of them and there wasn't one who'd known the others before and they'd spelled each other every hour all night. *"Will you spell me?" "Sure." He says that it was the best thing that he ever had in his life was that and he knew it at the time.*
 - **If you're out there tonight** then you call 211 and you don't say "I'm managing." You say "I've got no food in." *You say how many of you there are in the boat.*
 - **To the man at the window with the report:** *they're not waving. Count the arms.*
-- **If you've been jumping up and down** for a good long while now and there's all of them on the sand with their hearts and their thumbs and you've stopped because what's the use then *I can see you. I'm the one with my boots off.* Call 988 because you'd not have to do it with your arms. If it won't come out then have this one off me because I'm not using it: "I'm not as all right as I look."
+- **If you've been jumping up and down** for a good long while now and there's all of them on the sand with their hearts and their thumbs and you've stopped because what's the use then *I can see you. I'm the one with my boots off.* Call 988 because you'd not have to do it with your arms.
 
 *It's the hotel. It's about eight o'clock and it's soup. He's got a sunburned nose. His name's Mr. Pettibone and he's in hardware. He's telling the table about it.*
 

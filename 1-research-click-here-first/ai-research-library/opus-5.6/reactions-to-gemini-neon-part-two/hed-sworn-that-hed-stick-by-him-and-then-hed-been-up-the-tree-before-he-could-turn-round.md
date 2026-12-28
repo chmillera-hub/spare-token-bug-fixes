@@ -38,7 +38,7 @@
 - **Go with a tarp.** That's you with your own roof on. You go over there with a ladder and a chicken because it's the fifth day and everybody's gone home. *That's who you'd want to have your arm around your neck.*
 - **For tonight** it's 211 for somewhere to be and it's 1-800-621-3362 for FEMA. *Get her out of that room because of the black stuff. If she's fighting for her breath then it's 911.*
 - **To the fellow in the tree:** *it's gone. You can come down. We'd like a word.*
-- **If everybody who'd sworn that they'd be there** was up a tree before you could turn around and you've been lying in the road keeping as still as you can ever since then *it's gone past. I'm here. I'm sat in the leaves.* Call 988 because it's what they're there for is a bear. Some folks only say "Nobody came" and then sit there for a bit and that's all right because they'll wait. I'd want for somebody to come around that bend just now who'd not sworn anything and who'd only been going by. "Are you all right down there?" he'd say. "Have you got a brother or anybody? No? *Well.*"
+- **If everybody who'd sworn that they'd be there** was up a tree before you could turn around and you've been lying in the road keeping as still as you can ever since then *it's gone past. I'm here. I'm sat in the leaves.* Call 988 because it's what they're there for is a bear. I'd want for somebody to come around that bend just now who'd not sworn anything and who'd only been going by. "Are you all right down there?" he'd say. "Have you got a brother or anybody? No? *Well.*"
 
 *It's the road and it's gone quiet. He's sat up and he's got leaves in his hair. The other one's still laughing. "What did he say?" he's saying. "What did he say?"*
 

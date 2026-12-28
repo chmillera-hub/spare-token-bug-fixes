@@ -35,7 +35,7 @@
 - **Never call it a courtesy.** I'd not have that word because it's hers. It's seventeen hundred dollars. *It's fourteen months of a jar.*
 - **If it's gone and there's a funeral to get to** then you call and say "bereavement" because there's a few of them still do it. *It's 211 for the shopping. There's folks called Miles for something or other and they'll use other people's points to get you to a sick kid or a hospital.*
 - **To whoever thought of "breakage":** *was it your mom? No. Well then.*
-- **If you'd worked it out to the minute** and you'd stopped for somebody because you had to and you've got there after and it's shut and you've sat there with your face like a wall then *what day have you got it down as? Have another look. I don't think that it's Sunday.* Call 988 because it's not run out. Some folks only say "I've missed it and it's all gone" and then sit there for a bit and that's all right because they'll wait.
+- **If you'd worked it out to the minute** and you'd stopped for somebody because you had to and you've got there after and it's shut and you've sat there with your face like a wall then *what day have you got it down as? Have another look. I don't think that it's Sunday.* Call 988 because it's not run out.
 
 *It's that night. It's before the servant's come in. He's sat in the dark is Fogg and he's got nothing and he's got the clothes that he's in and there's Aouda. She's who they'd got off of the fire. She's come down.*
 

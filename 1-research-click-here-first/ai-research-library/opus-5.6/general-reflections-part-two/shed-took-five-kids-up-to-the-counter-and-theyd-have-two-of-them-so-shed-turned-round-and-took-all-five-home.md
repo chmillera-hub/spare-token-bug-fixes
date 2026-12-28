@@ -41,7 +41,7 @@
 - **Go and stand by her in the yard.** You're nine. There's a new lass and there's a lad being horrible. *"D'you want to go on the swings? I'll push."*
 - **If they'll not let yours in** because you've no address then it's the law in the States that they've got to have them that same day whether you've got one or not. You say "McKinney-Vento" and you ask for the liaison. *They've got to sort a bus. It's 211 for the coat and the bag. I'm not a lawyer.*
 - **To the one with the pen:** *do me. Go on. Which door?*
-- **If you've been stood at the counter** while there's somebody looked along the row and stopped and gone "that one and that one and not that one" and you've known before they'd got to you which it was going to be then *we'll not then. Come on. All of us. Get your coats.* Call 988 because they've only the one door. They've heard "I'm the one who never gets picked" before and it's never put one of them off because it's what they're there for.
+- **If you've been stood at the counter** while there's somebody looked along the row and stopped and gone "that one and that one and not that one" and you've known before they'd got to you which it was going to be then *we'll not then. Come on. All of us. Get your coats.* Call 988 because they've only the one door.
 
 *It's the second day. Her mom had brought her right to the gate. She's stood by the wall and she's got a plait each side and her socks up. There's all this noise going on.*
 

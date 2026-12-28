@@ -35,7 +35,7 @@
 - **Go over to the island.** He's still there and it's dark. *There's a visiting order or there's a stamp. You say "it was me. I knew. I've come anyhow."*
 - **If you've got a lad who's as big as a wardrobe** and they're talking about a van then call around first because there's folks who'll come to the house. *You ask for "mobile crisis" and you ask for "wraparound" and you get both of those off of 211 or 988. If somebody's going to get hurt this minute then it's 911 and say what he's called and what he's frightened of.*
 - **To the ones who laughed:** *what was it that was so funny?*
-- **If it was you who'd got tied** and it was the one that you'd trusted who was stood there while they did it then *you'd asked for the right thing. You'd said "put your hand in." You weren't stupid.* Call 988 because the most of those calls are only talk from the one end to the other and you can have a read of how they go about it on their page before you do. If it won't come out then have this one off me because I'm not using it: "I can't trust anybody now."
+- **If it was you who'd got tied** and it was the one that you'd trusted who was stood there while they did it then *you'd asked for the right thing. You'd said "put your hand in." You weren't stupid.* Call 988 because the most of those calls are only talk from the one end to the other and you can have a read of how they go about it on their page before you do. You could say "I can't trust anybody now" and go on from there.
 
 *It's what he did I think. It doesn't say and it's a week after. It's all rocks and there's a sword in the wolf's jaw to keep it open. There's a river running out of his mouth and they've give it a name and it means* hope. *They'd thought that was clever.*
 

@@ -27,7 +27,7 @@
 - **Take the dollar a minute off.** *It's you who's late for the sake of a bus. It wants to be there and it wants to be nothing and it wants to have a bit of slack in it like a good jumper.*
 - **If you've got no slack at all** and it's the three jobs then call 211 and ask for the child care money because there's a good many who could have it and were never told. *You've not got to do it all on no sleep.*
 - **To the man who's sold the four minutes:** *what's that on your shoe? No don't wipe it. Have a look at it.*
-- **If it was you** and you'd had your pockets turned out and you'd been told that it was trash and you've not stopped at a thing since then *what was it that you'd had in there? I'd like to see. Was it blue?* Call 988 because there's no meter on it. If it won't come out then have this one off me because I'm not using it: "I can't feel anything about anything." It'd be a start if there was only the one leaf. I hope that there's a very old man in a big black hat sat on the bank tonight who'd move up without looking around because he's saved you the place.
+- **If it was you** and you'd had your pockets turned out and you'd been told that it was trash and you've not stopped at a thing since then *what was it that you'd had in there? I'd like to see. Was it blue?* Call 988 because there's no meter on it. It'd be a start if there was only the one leaf. I hope that there's a very old man in a big black hat sat on the bank tonight who'd move up without looking around because he's saved you the place.
 
 *It's the next night. They've come back by him again and he's on the bank today and they've got purple up to their elbows. The oldest one's called Marthe and she's sixty-odd and she's been picking since she was seven.*
 

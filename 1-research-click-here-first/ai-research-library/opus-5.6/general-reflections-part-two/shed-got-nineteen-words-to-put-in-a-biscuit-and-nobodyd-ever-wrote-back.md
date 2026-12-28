@@ -27,7 +27,7 @@
 - **Never put the bill on the same tray.** Let them have their minute because it takes the shine off. *You can fetch it after.*
 - **If you've opened one and there was nothing in it** and that's about how you feel and there's no dinner coming behind it then call 211. *It'll be a woman and she'll have some words that she's got to say and then she'll have some of her own.*
 - **To the firm on Tuesday:** *what did it say when it'd cut its hair?*
-- **If you've not had a word off of anybody** and you've cracked it open and you've looked in the both of the halves then *it's here. It'd dropped down the side. It says "I'd thought about you before you came in."* Call 988 because they've got more than nineteen. You could start with "Nobody's got anything to say to me" because they can find the rest of it with you.
+- **If you've not had a word off of anybody** and you've cracked it open and you've looked in the both of the halves then *it's here. It'd dropped down the side. It says "I'd thought about you before you came in."* Call 988 because they've got more than nineteen. Even "Nobody's got anything to say to me" is enough.
 
 *It's the Monday. It's gone midnight. She's got twenty-nine done and she's got her coat on the back of the chair. They're going to give her till the Friday to clear her drawer.*
 

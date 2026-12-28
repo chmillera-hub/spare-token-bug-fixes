@@ -35,7 +35,7 @@
 - **Ask the kid on the stairs.** She'll know because they always know. She'd known in about a minute that there was something had gone out of the house. *"What's up with your dad?" You'd be told.*
 - **If you've got the bit of paper** then you call somebody before you do anything with it because there's a law that'll stand by you if you've done it in the right order. *There's the Government Accountability Project and there's the FTC and you can tell them about a shop at reportfraud.ftc.gov. You don't do it on the work's phone. I'm not a lawyer.*
 - **To Cleveland:** *what did he sing? You'll not know. You had it off him.*
-- **If there's a voice that's gone out of your house** or it's you that used to do it and you've come in with your hat on and you've looked at them all looking at you and there's just nothing there then *it's me on the stairs. I'm not asking. I only want to say that I'd sooner have you than the voice.* Call 988 because it's not only for when it's the worst that it can be. Some folks only say "I've gone quiet" and then sit there for a bit and that's all right because they'll wait.
+- **If there's a voice that's gone out of your house** or it's you that used to do it and you've come in with your hat on and you've looked at them all looking at you and there's just nothing there then *it's me on the stairs. I'm not asking. I only want to say that I'd sooner have you than the voice.* Call 988 because it's not only for when it's the worst that it can be.
 
 *It's 1905. He's poorly is her dad and he's in bed and she's gone home to him. She's got the book and it's in two big ones with a red back. She's put it on the cover and it's that heavy that it's rolled him.*
 

@@ -31,7 +31,7 @@
 - **Have him down.** There were eleven folks sat down to their dinner under his feet every night because it was only the one set of stairs. *You put a chair out. He might not say a thing but "it's blowing up." He'd have done the voices by the Easter.*
 - **If you're up those stairs** and you've got nothing in but string then call 211. *They've got somebody who comes around with a dinner on a good many days and stops for ten minutes and they're called Meals on Wheels.*
 - **To the black polo neck:** *it was five dollars that he'd wanted. He'd not got enough paint. You'd have gone past him.*
-- **If you've got a whole world in there** that nobody's ever been in and you've thought that it's too late now and it can all go then *it's not too late. I've got my hand on the banister. I'd like to start at volume one.* Call 988 because they'd ask you what it's about. You could start with "Nobody knows me" because they can find the rest of it with you.
+- **If you've got a whole world in there** that nobody's ever been in and you've thought that it's too late now and it can all go then *it's not too late. I've got my hand on the banister. I'd like to start at volume one.* Call 988 because they'd ask you what it's about.
 
 *It's 1951. It's a Tuesday and there's a couple on the second floor and she's a nurse and she's called Mrs. Berglund. She's got a colander in her hand and she's stood on the stairs and she can't get by because there's an argument going on up there. There's a man and there's a lot of men and there's a girl telling them all where to get off.*
 

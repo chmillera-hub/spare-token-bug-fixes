@@ -33,7 +33,7 @@
 - **Never say "you're so grown up."** She'll take it for a compliment because she's never had the other sort. *She's twelve. She'd like a go on the swings.*
 - **If it's you who's got them all under your wings** and you're a kid then you can say it to one teacher and it's "I look after my brothers." I'd say it because they can only sort out what they've heard about. *You say what'd help. It's 211 for a lunch and somebody to sit with them. If you want to talk to somebody who's your own age then it's 1-800-852-8336 of an evening. It's called Teen Line.*
 - **To him with the candle:** *that one. Third along. Ask her what she had for her breakfast.*
-- **If you've had somebody under each arm** and one up against your chest for as long as you can think back and it's ice and there's nobody can hear you out there and you've kept on singing because it's all that they'd left you then *I can. It's gone right across. They've all come out on the hill in their blankets.* Call 988 because it can be your turn to be under somebody's. You could start with "I'm always the big one" because they can find the rest of it with you.
+- **If you've had somebody under each arm** and one up against your chest for as long as you can think back and it's ice and there's nobody can hear you out there and you've kept on singing because it's all that they'd left you then *I can. It's gone right across. They've all come out on the hill in their blankets.* Call 988 because it can be your turn to be under somebody's.
 
 *About the four hundredth winter it's blown all night and it's gone still. The four of them are on a rock. Their feet have froze to it. She'd told them not to pull.*
 

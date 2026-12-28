@@ -35,7 +35,7 @@
 - **Plant the lavender.** John'd got that right so do it. That's for after. You don't only take the bad thing off. *You say "what'd you like it to smell of?" It'll be her mom's bread. Or it'll be nothing. She'd love it to smell of nothing.*
 - **If his chest's bad** then you use the back calls and you open what'll open and you have the fan on anyhow and you don't ever have the oven on for the heat. If he can't talk for it then it's 911. *There's a good many cities'll send somebody to look for nothing if there's a kid with asthma. It's 211 for who. If the alarm's gone off then get out first and call after. I'm not a doctor.*
 - **To the friend of the King:** *stand over that. Do me an egg.*
-- **If it's got in everything** and it's in your clothes and it's in your bed and you'd thought that it was only you who was bothered by it and somebody'd said "how interesting" then *it's not you. It's come in off the river. I've a sprig of something here. Have a smell.* Call 988 because they'll sit with you till it lifts. Some folks only say "It's been like this for so long" and then sit there for a bit and that's all right because they'll wait.
+- **If it's got in everything** and it's in your clothes and it's in your bed and you'd thought that it was only you who was bothered by it and somebody'd said "how interesting" then *it's not you. It's come in off the river. I've a sprig of something here. Have a smell.* Call 988 because they'll sit with you till it lifts. Even "It's been like this for so long" is enough.
 
 *It's Sayes Court. It's his own garden and it's the June of that year. He's got a wig on and it's hot and he's got a tray of cuttings. He's got such a lot of rosemary.*
 

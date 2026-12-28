@@ -41,7 +41,7 @@ And they know. *I mean the ones who are at the top of it. They know where to par
 - **If you're him** and it's got to where you've seen what they do and you've thought "but they're the only ones who ever" then I know. *You can be grateful for the chip and still get out of the van. There's a few groups that'll help you to do it and Life After Hate's one.*
 - **If you've not had a chip or anything else** then call 211 before you call him.
 - **To the prince with the whip:** *you'd got everything. What did it cost you to say it?*
-- **If there's only ever been the one** who was good to you and he's bad for you and you know that he is and you're that tired of carrying his flag about and you can't think who you'd be if you put it down then *you were a hero when you walked in. It was before he'd said a word. I'd seen you do it.* Call 988 because they'll not ask you who your father is. If it won't come out then have this one off me because I'm not using it: "They're all I've got."
+- **If there's only ever been the one** who was good to you and he's bad for you and you know that he is and you're that tired of carrying his flag about and you can't think who you'd be if you put it down then *you were a hero when you walked in. It was before he'd said a word. I'd seen you do it.* Call 988 because they'll not ask you who your father is. Even "They're all I've got" is enough.
 
 ## I'd have his dad stop:
 

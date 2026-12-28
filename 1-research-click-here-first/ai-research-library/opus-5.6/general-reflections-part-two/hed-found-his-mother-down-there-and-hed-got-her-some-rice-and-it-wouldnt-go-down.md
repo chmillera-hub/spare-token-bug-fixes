@@ -33,7 +33,7 @@
 - **Eat your own.** You've not had a dinner since you found her. It's because you've been that busy with hers. *You'll be no good for carrying because you're as thin as she is.*
 - **If yours is out there** then there's a number for whoever's doing the loving as well. It's 1-800-662-4357 and it's for families the same as it is for them. *You call 211 for the bed. If she's gone blue around the mouth and you can't wake her then it's 911 and there's a spray for it and you can have that in your pocket off of any chemist.*
 - **To the family with the eleven billion:** *can you see all the way down? Have you had a look?*
-- **If you've been down there every night** with your bowl and it's gone to coals every time and you've thought that somebody else would have managed it then *no. He'd got the best eyes that there ever were and he couldn't.* Call 988 because it's more than one of you then. Some folks only say "I can't save her" and then sit there for a bit and that's all right because they'll wait. You've not got to be the one that's bad to call them.
+- **If you've been down there every night** with your bowl and it's gone to coals every time and you've thought that somebody else would have managed it then *no. He'd got the best eyes that there ever were and he couldn't.* Call 988 because it's more than one of you then. You've not got to be the one that's bad to call them.
 
 *It's the dinner. There's hundreds of them. They've come from all over and they've got it laid out down the middle of the road. There's Mulian and he's up at the top and he's not touched his. He's looking down.*
 

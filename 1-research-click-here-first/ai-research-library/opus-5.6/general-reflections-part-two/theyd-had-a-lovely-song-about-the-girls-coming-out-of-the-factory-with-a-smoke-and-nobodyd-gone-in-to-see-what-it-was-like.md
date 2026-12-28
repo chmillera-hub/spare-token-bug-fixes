@@ -33,7 +33,7 @@
 - **Have a cradle that's not in the dust.** He's got to be somewhere because she's got to be there. It'd be next door and there's a lass in there who's paid for it. *She'd be able to hear it if it was really going.*
 - **If it's you that's in the heat** then you drink before you're thirsty and you've got somebody watching you and you watching them because the one who's going's always the last to know. *If they've gone muddled or they've stopped sweating then it's 911 and it's wet cloths while you wait. It's OSHA on 1-800-321-6742 and you needn't say who you are. I'm not a doctor.*
 - **To the ones on the bridge:** *do your collar up. She's got a stitch and she's got to get his tea.*
-- **If they've got a tune about you** and it's lovely and everybody knows it and it's nothing to do with what it's like in there and there's nobody's ever thought to put their head around the door then *it's only me. I've got my shoes off. Is it always like this? How d'you hear yourself think?* Call 988 because they'll not want for you to be any way at all. You can be a face like a boot. You could text them "Nobody knows what it's like" because it takes a text as well.
+- **If they've got a tune about you** and it's lovely and everybody knows it and it's nothing to do with what it's like in there and there's nobody's ever thought to put their head around the door then *it's only me. I've got my shoes off. Is it always like this? How d'you hear yourself think?* Call 988 because they'll not want for you to be any way at all. You can be a face like a boot. Even "Nobody knows what it's like" is enough.
 
 *It's ten past one. They've gone. The lads've all gone off after the one with the flower.*
 

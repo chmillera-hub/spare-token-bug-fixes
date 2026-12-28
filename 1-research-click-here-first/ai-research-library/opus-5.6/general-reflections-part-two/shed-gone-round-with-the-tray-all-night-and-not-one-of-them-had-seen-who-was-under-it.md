@@ -39,7 +39,7 @@ I'd wondered why they'd have it at all when it'd be so much quicker to write out
 - **Ask the fellow with the nine hundred.** Somebody at that party knows him. *"What'd you do with the ones who were in them?"*
 - **If it's you who's carried it around and there's nothing at home** then call 211 and have some of it. *Ask the cook. She'll nearly always do you a bag. She'll say that it's for the dog.*
 - **To the man who'd said that they were heaven:** *who'd made them?*
-- **If you've been under a tray for that long** that you've started to think that there's nobody there and you'd got a name on when you'd gone in and you've gone all night and there's not a soul has used it then *Bernadette. That's Bernadette. I'd seen you when you came in through the kitchen.* Call 988 because the first thing that they'll do's ask what to call you. You could start with "Nobody sees me" because they can find the rest of it with you.
+- **If you've been under a tray for that long** that you've started to think that there's nobody there and you'd got a name on when you'd gone in and you've gone all night and there's not a soul has used it then *Bernadette. That's Bernadette. I'd seen you when you came in through the kitchen.* Call 988 because the first thing that they'll do's ask what to call you. You could text "Nobody sees me" if it won't come out loud.
 
 ## The lad's still stood by the door:
 

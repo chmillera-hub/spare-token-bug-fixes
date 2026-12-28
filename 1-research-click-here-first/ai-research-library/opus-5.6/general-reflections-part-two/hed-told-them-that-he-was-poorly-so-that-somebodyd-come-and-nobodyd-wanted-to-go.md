@@ -38,7 +38,7 @@ I love it that he'd had the furniture took out. *He'd got rid of everything so a
 - **Get rid of the number.** It'd be cheaper as well because you'd not need the tower. Have it be that everybody's in it. *If one's poorly then everybody chips in. There's a good many countries do it and they argue about it and they'd not give it up. Ask yours what he'd do with somebody who couldn't pay.*
 - **If it's that you can't get there** or you can't get to* yours *then call 211 and ask who does lifts to the hospital. *It's generally some retired fellow with a very clean car.*
 - **To the tower:** *who's poorly in there? Has anybody been up?*
-- **If it's you in the bed** and you've had it all took out of the room and it's gone very quiet and you've listened to them going by the window and you've thought "well that's shown me" then *I'm on the step. I'd not known what to say so I've come anyhow.* Call 988 because you can have a person sat by you in about a minute and they'll ask you all four. You could text them "Nobody's come" because it takes a text as well. They'd stop.
+- **If it's you in the bed** and you've had it all took out of the room and it's gone very quiet and you've listened to them going by the window and you've thought "well that's shown me" then *I'm on the step. I'd not known what to say so I've come anyhow.* Call 988 because you can have a person sat by you in about a minute and they'll ask you all four. They'd stop.
 
 ## It says that there was nowhere to sit:
 

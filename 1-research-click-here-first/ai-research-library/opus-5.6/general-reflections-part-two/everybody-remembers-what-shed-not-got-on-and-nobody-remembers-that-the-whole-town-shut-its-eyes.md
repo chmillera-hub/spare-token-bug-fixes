@@ -39,7 +39,7 @@ He'd done it as a dare because he'd thought that she'd sooner keep her clothes o
 - **Help her get it down.** If it's a kid and it's a picture then there's a free thing that's called Take It Down and it'll get it off of the big ones without her having to show it to anybody.
 - **If you've been asked for all of it and you've still got nothing** then call 211. The person'll only ask you about two things because that's all that it takes.
 - **To the earl:** did you finish your chop?
-- **If you've been down the middle of that street** and it wasn't shut and they'd all got their phones up and it's out there and you can't ever get it back in and you can't think how you'd walk by one of them again then *I'm sat with my back to the wall. I didn't look.* A good many people didn't. You've got a whole town that you'll never hear from because all that they did was not. You can call 988 with your coat done right up and you don't have to say what's in it. You could start with "Something got out about me" because they can find the rest of it with you. Nobody there'll go and have a look. I'd want for you to get as far as the bakery.
+- **If you've been down the middle of that street** and it wasn't shut and they'd all got their phones up and it's out there and you can't ever get it back in and you can't think how you'd walk by one of them again then *I'm sat with my back to the wall. I didn't look.* A good many people didn't. You've got a whole town that you'll never hear from because all that they did was not. You can call 988 with your coat done right up and you don't have to say what's in it. Nobody there'll go and have a look. I'd want for you to get as far as the bakery.
 
 The far end of the market's gone very quiet because the horse has stopped.
 

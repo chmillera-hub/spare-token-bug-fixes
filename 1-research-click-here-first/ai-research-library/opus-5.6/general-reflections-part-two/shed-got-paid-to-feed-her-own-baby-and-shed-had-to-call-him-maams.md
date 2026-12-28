@@ -37,7 +37,7 @@
 - **Whisper it.** If you've got to hand him over and it's by a court or it's by a wage. *You say it in his ear every night. He'll not know what it is. He'll be forty and somebody'll say it in the street and he'll turn around.*
 - **If you're bringing somebody else's up** and there's nothing in for yours then call 211 and say so. *If somebody's got your passport or he'll not let you out then it's 1-888-373-7888 and they'll have your language.*
 - **To the man on the floor above:** *who's got yours? What's her name?*
-- **If you've had to give one up** and you'd smiled while you did it and said "he's a fine one ma'am" and gone home up that road with your dress wet and you've never told a soul because who'd you tell then *I know that he's yours. I'd seen how you held your arms.* Call 988 and you can say his name on there. You can say the one that you'd given him. You could start with "I had a son" because they can find the rest of it with you. I'd want for somebody to come in at that gate one of these days who's got your nose.
+- **If you've had to give one up** and you'd smiled while you did it and said "he's a fine one ma'am" and gone home up that road with your dress wet and you've never told a soul because who'd you tell then *I know that he's yours. I'd seen how you held your arms.* Call 988 and you can say his name on there. You can say the one that you'd given him. I'd want for somebody to come in at that gate one of these days who's got your nose.
 
 ## He'd come down once:
 

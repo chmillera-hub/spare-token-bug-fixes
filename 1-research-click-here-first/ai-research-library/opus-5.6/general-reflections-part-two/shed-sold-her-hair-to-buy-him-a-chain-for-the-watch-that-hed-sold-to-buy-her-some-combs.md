@@ -35,7 +35,7 @@
 - **Put your presents away for a bit.** You can because they'd not needed them. *Say that you'd like for there to be nothing this year. "Let's have the chops."*
 - **If it's a dollar and eighty-seven** then call 211 and get the chops off them. *There's a good many places that do something for the week. It's gone by now but there's the New Year.*
 - **To the man with the goose:** *what did you get him? The fellow who you'd cut?*
-- **If you've sold the last nice thing about you** and it was for somebody and you've caught yourself in the glass just now and you've thought "what've I got left that anybody'd want?" then *it grows. It grows ever so fast. And it was never the hair that he'd come up the stairs for.* Call 988 because there's no having to look nice. They've heard "I've given it all and I don't know who I am" before and it's never put one of them off because it's what they're there for.
+- **If you've sold the last nice thing about you** and it was for somebody and you've caught yourself in the glass just now and you've thought "what've I got left that anybody'd want?" then *it grows. It grows ever so fast. And it was never the hair that he'd come up the stairs for.* Call 988 because there's no having to look nice.
 
 ## The woman with the shop:
 

@@ -33,7 +33,7 @@
 - **Have a kitchen.** It can be done because they've had one going at every temple since before that and it's called langar. You sit down on the floor in a row and it doesn't matter who you are and nobody asks. *There's one that does a hundred thousand dinners in a day. If there's a gurdwara near you then you can go in this minute. You cover your head and you take your shoes off and they'll give you a hanky for it at the door.*
 - **If you're the one saying the word** then it's 211 and you say "I've got nothing to drink in the house" or it's "I've got nothing in." *If it's the heat and somebody's stopped sweating and he's talking daft then it's 911 and you get him wet and in the shade.*
 - **To the one tipping it out:** *you'll want one in a minute. Look at the sun. Here.*
-- **If you're down** and you've been on the wrong side and you know it and you've thought that there's nobody'd come over here for the likes of you then *I'm working my way along. You're next. I've not got a list.* Call 988 because they don't ask whose you are. You could text them "I don't deserve it" because it takes a text as well. He'd have looked at you just the same.
+- **If you're down** and you've been on the wrong side and you know it and you've thought that there's nobody'd come over here for the likes of you then *I'm working my way along. You're next. I've not got a list.* Call 988 because they don't ask whose you are. He'd have looked at you just the same.
 
 *It's the evening. It's gone quiet and he's still going and he's done about four hundred and he's got one more in the skin. There's a lad by a ditch. He's one from the other side and he's from a long way off and he's about nineteen. He's got his hand clapped to his leg.*
 

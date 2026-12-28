@@ -35,7 +35,7 @@ I'd have that up at every charity in the land.
 - **Have it be a right.** That's the short road. *If there's a thing that everybody's to have then nobody's got to bow for it. You don't thank the man for the sidewalk.*
 - **If you've got to go and do the voice tomorrow** to get your dinner then do it. I'd not think one bit the less. *You could call 211 first and ask for one that doesn't make you. There's some where you go around it with a trolley like a shop and nobody says a word.*
 - **To the man who's buying:** *what've you got it down as? Is it so much a bow?*
-- **If you've been umble that long** that you've gone home and you're still doing it and you said sorry to the cat and you've looked for what you'd really think about something and it's all just what'd please them then *there's one on that stool with his finger in the book who's not umble at all and he's you. He's been taking it all down.* Call 988 and be as rude as you want because there's no form after. You could just say "I don't know who I am when nobody wants anything" because that tells them a good deal.
+- **If you've been umble that long** that you've gone home and you're still doing it and you said sorry to the cat and you've looked for what you'd really think about something and it's all just what'd please them then *there's one on that stool with his finger in the book who's not umble at all and he's you. He's been taking it all down.* Call 988 and be as rude as you want because there's no form after.
 
 ## I'd go back to the stool:
 

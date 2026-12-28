@@ -31,7 +31,7 @@
 - **Have her and him in the same room.** I'd like to see that. *It's her who's put the loaf back and it's him with his cap. They'd have it worked out in about ten minutes because neither of them's a liar.*
 - **If it's you who's put the loaf back** then call 211 and have one off the pantry. *If it's you with the combine and there's nothing in the house then call them as well because it's half the farmers in the county and nobody'll say.*
 - **To the four of them:** *who's got the mule?*
-- **If you've done it all just right** and it's stood there up to your waist and you've been told that it's no good to anybody and you've got to be the one who walks on it then *I know why you've stopped. You've got your ears back. You've been trying to be good.* Call 988 because there's farmers on there every night and there's some who pick up who've been one. If it won't come out then have this one off me because I'm not using it: "I did everything right and I've lost it." .
+- **If you've done it all just right** and it's stood there up to your waist and you've been told that it's no good to anybody and you've got to be the one who walks on it then *I know why you've stopped. You've got your ears back. You've been trying to be good.* Call 988 because there's farmers on there every night and there's some who pick up who've been one. .
 
 *He's not going to. He's tried pulling him and he's tried a carrot. It's gone six and he's done about nine foot and there's his boy come out with the jug. He's called Lonnie and he's about eight.*
 

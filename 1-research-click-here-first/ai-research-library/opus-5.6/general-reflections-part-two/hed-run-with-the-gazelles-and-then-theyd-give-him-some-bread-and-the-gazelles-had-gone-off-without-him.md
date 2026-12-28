@@ -35,7 +35,7 @@
 - **Never tell him that he's come a long way.** *Ask him what the water was like.*
 - **If you've gone to the city** and it's not come to anything and you'd sooner not call home and say so then call 211 for the bed and the dinner. *There's Indian centers in the most of the big towns and they'll have a pot on and they'll know somebody who knows your auntie.*
 - **To who'd sent her:** *he was letting them out of the traps. That's all that he'd done. Whose were they?*
-- **If you're not one of those and you're not one of these any more** and you've said something at both of the tables and they've both of them looked at you then *I'd like to hear you do the other voice. I'd not run.* Call 988 because you can do whichever one you want on there and there's some who'll do it in Spanish. You could just say "I don't belong anywhere" because that tells them a good deal.
+- **If you're not one of those and you're not one of these any more** and you've said something at both of the tables and they've both of them looked at you then *I'd like to hear you do the other voice. I'd not run.* Call 988 because you can do whichever one you want on there and there's some who'll do it in Spanish.
 
 *There's a bit much later on when he's poorly. He's lying there in the city and he's cursing her for it. "I wish that I'd never set eyes on you." And the sun's said to him "that's a bit much. She'd give you bread fit for a god and you'd got a friend out of it. You'd got Gilgamesh." And he's gone quiet and he's took it back. He's blessed her. He's got both of them in his mouth.*
 

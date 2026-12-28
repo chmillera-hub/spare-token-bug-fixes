@@ -37,7 +37,7 @@
 - **Mind what it's drinking.** Somebody ought to ask because nobody's said. *It's five million gallons in a day some of those and there's a farm next door with a dry tap. It can have a bath after they've had theirs.*
 - **If you've been let go because of one** then you sign on that week and you ask what there is for training because it's not to come out of your pocket. It's 1-877-872-5627. *Call 211 for the shopping before it's the bark. I'm not a financial adviser.*
 - **To the one with nine locks:** *what's it doing in there? All by itself? Can you hear it?*
-- **If you've put your best into something** and it was the tip of a feather and it was the milk and you'd given somebody the whole of that and they've shut the door on it and you're stood on the outside with your eyebrows gone then *I know who made that. It's got your stars on. Come and get warm.* Call 988 because they've got it all in the first bin. "They've had what they wanted off me" is plenty to begin on because nobody needs the whole of it at once.
+- **If you've put your best into something** and it was the tip of a feather and it was the milk and you'd given somebody the whole of that and they've shut the door on it and you're stood on the outside with your eyebrows gone then *I know who made that. It's got your stars on. Come and get warm.* Call 988 because they've got it all in the first bin.
 
 *It's that beach. It's early and it's flat calm and there's an old man on it with his pants rolled up. He's called Väinämöinen and he sings and he's been in the fight and he's got a lip on him like a plum.*
 

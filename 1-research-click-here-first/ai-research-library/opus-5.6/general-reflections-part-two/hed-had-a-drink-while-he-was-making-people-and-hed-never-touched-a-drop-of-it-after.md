@@ -27,7 +27,7 @@
 - **Wear the white.** It's what they put on so as you'd see a mark on it. *I'd like for that firm to have it. I'd have the whole board in white and have it so as they've to walk down to the river in it.*
 - **If it's you with the mouth like a carpet** then it's 1-800-662-4357 and it's all night and they'll know about the end of the bed. *If you've got a kid who wants a chair or somebody to come in then it's 211. There's money for folks who were near a pipe in some places and you'd ask a legal aid because I'm not a lawyer.*
 - **To the man with the check:** *what's that you've got behind your back?*
-- **If you've been told that you came out wrong** or you've only thought it because of how they look then *I'd never want him to have another go. You've got his thumbprint on you. It's just there where your neck goes in.* Call 988 because there's nobody there who'd want you done again. You could say "I wish that I'd been made different" and leave it at that because they'll do the next bit.
+- **If you've been told that you came out wrong** or you've only thought it because of how they look then *I'd never want him to have another go. You've got his thumbprint on you. It's just there where your neck goes in.* Call 988 because there's nobody there who'd want you done again.
 
 *It's that morning. It's the first one of all and there's about nine of them stood there and they're still wet. He's got his head in his hands.*
 

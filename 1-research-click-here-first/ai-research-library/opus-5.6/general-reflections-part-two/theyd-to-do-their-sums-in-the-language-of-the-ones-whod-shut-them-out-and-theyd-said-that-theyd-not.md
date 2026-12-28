@@ -37,7 +37,7 @@
 - **Walk on the outside.** It's harder to do it in front of you so that's you with the gray hair. If they've got to go down that road then there's to be somebody's nan down the each side of it. *You bring oranges.*
 - **If it's you and you're a kid and you can't sleep for it** then you can text HOME to 741741 and it's somebody and it's any time. *If somebody's said they'll do something at your school then you tell one grown-up or you call 1-844-572-9669 and you don't have to say who you are. It's 211 for your mom.*
 - **To the one with the hanky:** *what did you learn at school today?*
-- **If you'd had it told to you** in somebody else's voice your whole life what you were for and what there was no use in you knowing and you'd got to say it back to them so as you'd get a tick then *say it in yours. I've got a bit of cardboard here. I've got a pen that works.* Call 988 because you can be fifteen and you can be fifty and they'll not mark it. "Nobody'll listen because I'm only a kid" is plenty to begin on because nobody needs the whole of it at once.
+- **If you'd had it told to you** in somebody else's voice your whole life what you were for and what there was no use in you knowing and you'd got to say it back to them so as you'd get a tick then *say it in yours. I've got a bit of cardboard here. I've got a pen that works.* Call 988 because you can be fifteen and you can be fifty and they'll not mark it. Even "Nobody'll listen because I'm only a kid" is enough.
 
 *It's about seven that morning. It's before and it's a yard behind a shop and it's cold. You can see everybody's breath and there's four of them on the ground with a can of black shoe polish and a stick and some boxes. They've got to be done by the half past.*
 

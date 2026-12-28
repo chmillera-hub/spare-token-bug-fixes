@@ -33,7 +33,7 @@
 - **If you did point** then it was because you were frightened and there was the house. *You can go and find him. "It was me. I said you." It's forty years. Some of them did do that and some of them had the door shut and some of them got a cup of tea.*
 - **If they've took who brings the wage in** then call 211 for the dinner tonight. *There's a hotline for if it was the van and it's United We Dream and it's 1-844-363-1423. Do it before you do anything because they move them.*
 - **To the fellow on the horse:** *what's yours? No say it. Go on. You could be him as well.*
-- **If they've got it that it's all you** and you're the one who's what's wrong with that house and there's five of them sat around looking at you and not one's got up then *it was me. I'm that. I've got the same name.* Call 988 because there's a good many on there who've been called it. You could say "They all say that I'm the problem" and leave it at that because they'll do the next bit.
+- **If they've got it that it's all you** and you're the one who's what's wrong with that house and there's five of them sat around looking at you and not one's got up then *it was me. I'm that. I've got the same name.* Call 988 because there's a good many on there who've been called it.
 
 *So it's a class. It's year four. It's a wet Wednesday and it's Miss Adeyemi and she's new. Somebody's put a frog in her desk.*
 

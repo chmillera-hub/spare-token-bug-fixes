@@ -31,7 +31,7 @@
 - **Have it that it's him who's got the share.** He's been in it so it's his. *It'd be a good deal trickier to take thirty centimes off yourself.*
 - **If you've seen one with little wrists** then you can call the Labor folks on 1-866-487-9243 and they go after the firm and not the lad. *If it's somebody who's took his papers or says that he owes them then it's 1-888-373-7888 and it's in his own words and it's day or night. If you don't know then call and ask what'd happen before you say where. I'm not a lawyer.*
 - **To the fellow in Paris:** *you've something on your chin. It's chocolate and it's always chocolate.*
-- **If you've been down there that long** that you've lost what it was that used to hang up there and somebody's gone by and they'd got it on them and you've made a noise that you'd never have thought was in you then *come here. Get your nose in. It's hay is that and that bit's rain. That's off a dog.* Call 988 because you've been working in the dark and there's somebody has got a light on. If it won't come out then have this one off me because I'm not using it: "I can't remember what it was like."
+- **If you've been down there that long** that you've lost what it was that used to hang up there and somebody's gone by and they'd got it on them and you've made a noise that you'd never have thought was in you then *come here. Get your nose in. It's hay is that and that bit's rain. That's off a dog.* Call 988 because you've been working in the dark and there's somebody has got a light on.
 
 *They never got up in the book. I'm having them up.*
 

@@ -35,7 +35,7 @@
 - **Never say "we're all in it together."** It's never so because there's some of them in it up to the knee. *You say "I'm in the dry. What d'you need?"*
 - **If they've stopped yours** or they've had it out of you for the loft then you write it down and it's 1-866-487-9243 and it's nothing to ring. *If it's fields that you're in then there's Farmworker Justice and there's a legal aid that only does that and they'll not ask you for your papers. If you've been in the dust and your chest's gone then it's a clinic and it's 1-877-464-4772. I'm not a doctor or a lawyer.*
 - **To the poster:** *who does your hair? In February? With what?*
-- **If you were on the banner** and you gave them the lot and you went in when everybody else was at home behind the door and it's August and you can't stop your hands shaking and there's nobody banging a pan then *bang. That's me. I've only got a spoon. Bang. I'm going to do it till the neighbors come out.* Call 988 because it's not gone off with them that you're essential. Some folks only say "They've forgot about us" and then sit there for a bit and that's all right because they'll wait.
+- **If you were on the banner** and you gave them the lot and you went in when everybody else was at home behind the door and it's August and you can't stop your hands shaking and there's nobody banging a pan then *bang. That's me. I've only got a spoon. Bang. I'm going to do it till the neighbors come out.* Call 988 because it's not gone off with them that you're essential.
 
 *It's 2008. It's a village hall and there's bunting. There's a fellow come from the ministry with a box and he's about thirty and he's got a speech. There's four of them sat on a row of chairs and there's three of them with a frame.*
 

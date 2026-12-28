@@ -29,7 +29,7 @@
 - **Make the one that's gone out of gold.** There's a bit that you'll not get back because a fish had it. *You don't tell him that he'll be good as new. You make him something. He can't lift so he's the one who reads to them.*
 - **If he's got nowhere to be laid out** then call 211 and say everything that's wrong with him in the one go. *Say "can he have one person?" It's called a case manager and you might have to ask it three times.*
 - **To the man with the box:** *it's very well made. Who was it that you'd measured?*
-- **If you're all over the place** and there's a bit of you that you've not seen since you were six and you're thinking that you'd not know where to start then *I'm in the reeds. I've got my skirt tucked up. I've found something here with your laugh on it.* Call 988 because you can turn up there with whichever bit of you it is that's got hold of the phone. They've heard "I've gone to pieces" before and it's never put one of them off because it's what they're there for. They'll not send you to another building for the rest.
+- **If you're all over the place** and there's a bit of you that you've not seen since you were six and you're thinking that you'd not know where to start then *I'm in the reeds. I've got my skirt tucked up. I've found something here with your laugh on it.* Call 988 because you can turn up there with whichever bit of you it is that's got hold of the phone. You could say "I've gone to pieces" and go on from there. They'll not send you to another building for the rest.
 
 *It's got dark. They've got him laid out on a sheet and there's her and there's her sister and there's a fellow with a dog's head who does the bandages. He's very neat and she's got the lamp. She's going down him and she's touching each one.*
 

@@ -31,7 +31,7 @@
 - **Never send a check with nobody on the end of it.** It's no use because it can't turn a faucet. If you've got one of those big cardboard ones then say who's going to turn the water on. *Give it to her in a wage packet.*
 - **If it's the summer and there's no dinners** then text FOOD to 304304 because that'll tell you where there's some for kids and you've not got to sign for it. *It's 211 as well.*
 - **To the king:** *what was it that you'd thought they'd do? With the beans?*
-- **If you were a kid who'd got sent out in the garden by yourself** and you'd had to find something to look at then *I've got a stick here with your name on. It's never been took out and it's gone a bit green.* Call 988 because you can tell them what it was that you'd looked at. If it won't come out then have this one off me because I'm not using it: "Nobody had the time for me." I hope that there's a bit of a crack in the dirt tonight right in front of your shoe with something green in it that's having a push.
+- **If you were a kid who'd got sent out in the garden by yourself** and you'd had to find something to look at then *I've got a stick here with your name on. It's never been took out and it's gone a bit green.* Call 988 because you can tell them what it was that you'd looked at. "Nobody had the time for me" is a way in. I hope that there's a bit of a crack in the dirt tonight right in front of your shoe with something green in it that's having a push.
 
 *It's that week. They've had to shut it and there's one little lad who's come anyhow. He's five and he's called Karl and he's got his boots on the wrong feet. He's stood at the gate and there's a chain on it.*
 

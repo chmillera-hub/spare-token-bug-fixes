@@ -41,7 +41,7 @@
 - **Have the old jailer around.** You'll need him because he's got the keys. He'd not wanted to and it was his back and it was his pension. *He's got the keys. You could be nice to him. He'd let her have the bread.*
 - **If they've got yours** then it's called an "inmate locator" and it's on the computer and if it's immigration then it's the ICE one and you want his A-number and his date of birth. The line for that's 1-844-363-1423. *You call legal aid and say "habeas" because that's the word that means show me him. It's 211 for the milk. I'm not a lawyer.*
 - **To the smooth one:** *there's a trumpet. Can you hear that?*
-- **If you're right down at the bottom of it** and it's been that long and you've thought that they'd all give up looking then *she's not. She's been to every jail in Spain and she's on the stairs and she's got some bread.* Call 988 because they'll have the water ready. You could start with "Nobody knows where I've got to" because they can find the rest of it with you.
+- **If you're right down at the bottom of it** and it's been that long and you've thought that they'd all give up looking then *she's not. She's been to every jail in Spain and she's on the stairs and she's got some bread.* Call 988 because they'll have the water ready.
 
 *In the bit after they've all gone up. There's drums and there's flags and there's somebody making a speech. And there's the two of them not gone up yet. He can't do the stairs and he's sat on the third one and he's called Florestan. He's got a beard and he's got her coat on.*
 

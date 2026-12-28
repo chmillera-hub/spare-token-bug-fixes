@@ -30,7 +30,7 @@
 - **Leave a list.** You could put one in there on purpose because you know who reads them. *"Eggs. String. I hope that you're dry."*
 - **If you've got to $1.12** and there's a face on it then call 211 because there's food places that aren't in the book. *Ask the shop as well. There's some that've got a shelf at the back that they're not meant to say about.*
 - **To the Third:** *where's your cart?*
-- **If you've got something wrote down** and it's underlined till it's gone through and you've been around the whole shop with it and out again and you've not done it then *I've got your list. It was in the seat. I've not binned it.* Call 988 because you can read it out to them. "I've got to tell her and I can't" is plenty to begin on because nobody needs the whole of it at once.
+- **If you've got something wrote down** and it's underlined till it's gone through and you've been around the whole shop with it and out again and you've not done it then *I've got your list. It was in the seat. I've not binned it.* Call 988 because you can read it out to them.
 
 *It's ten to ten. It's dark and there's the one car left. It's a blue one and it's been there since about seven and he's gone around it twice with a train of carts and there's somebody in it.*
 

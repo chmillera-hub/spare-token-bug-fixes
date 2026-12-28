@@ -37,7 +37,7 @@
 - **Go off on the boat after.** They'll be at you to put some back so go and that's if it's you who's done it. You'll want thanking. *You'll not be. You'd done it because of the barley.*
 - **If you've got a fellow calling** then you can make him stop because you've only to write to him and say so and it's the law. You say "prove it's mine." There's a good few can't. *Don't pay him five dollars to be nice because in a good many places that starts the clock again. It's the CFPB on 1-855-411-2372 and it's 211 for a debt clinic. I'm not a lawyer or a financial adviser.*
 - **To the one with the tie:** *what's that in your garden? With the sheet over?*
-- **If you've got one of those on you** and you can feel it when you wake up and it's gone in that deep that you've took to saying "I'm just somebody who owes" then *that's not wrote on you. It's wrote on a post. Get your shoulder there and I'll get mine here. It's coming.* Call 988 because you'll not owe them for it. "I'll never get out from under" is plenty to begin on because nobody needs the whole of it at once.
+- **If you've got one of those on you** and you can feel it when you wake up and it's gone in that deep that you've took to saying "I'm just somebody who owes" then *that's not wrote on you. It's wrote on a post. Get your shoulder there and I'll get mine here. It's coming.* Call 988 because you'll not owe them for it.
 
 *It's the same field. It's gone six and there's just him and the farmer. He's called Philon and he's about fifty and he's got a back like a question mark. He'd watched him do it and he'd not helped. He'd not known if he was let.*
 

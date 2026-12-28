@@ -37,7 +37,7 @@
 - **Go in on the first morning.** Somebody's got to be the bell so go. That's if you're one of the lads across the road. You'd been laughing. *Your mom wants an ounce of butter. You go in and you say "morning."*
 - **If it's now** and there's nothing for forty minutes then call 211 and ask who's got a van because the food banks do a mobile one for just that. *Some'll post it. If you've got SNAP then a good few of the farm stands'll give you double for it. I'm not a doctor but if you've got sugar then ask one about the soup.*
 - **To whoever wrote the line:** *what've you got in your fridge?*
-- **If you've got the shutter up** and it's snowing and it's took you a year to get what you've got and it'd all go in a barrow and you can hear them across the road then *I'll have a candle please. And some of that butter. No I'll not want it wrapped.* Call 988 because they'll be your first one in. They've heard "I've tried so hard and it's such a little bit" before and it's never put one of them off because it's what they're there for.
+- **If you've got the shutter up** and it's snowing and it's took you a year to get what you've got and it'd all go in a barrow and you can hear them across the road then *I'll have a candle please. And some of that butter. No I'll not want it wrapped.* Call 988 because they'll be your first one in.
 
 *By six they've stopped laughing because it's cold. They've mostly gone home and there's the one left and he's about eleven. He's called Tom and he's got no hat.*
 

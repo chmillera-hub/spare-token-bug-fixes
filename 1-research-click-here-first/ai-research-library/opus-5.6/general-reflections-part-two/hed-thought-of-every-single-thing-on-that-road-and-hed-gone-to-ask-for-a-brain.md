@@ -37,7 +37,7 @@ She said that. *She'd laughed when she'd said it.*
 - **Tell her that she's in charge.** If it's you with the nice chair then use it. *"I'd like you to look at the books. I think that they're six pounds short."*
 - **If you've got a letter that you can't make out** and it's about the rent or your food money then call 211 and say "could somebody read this to me?" because they'll have a person for it and nobody'll laugh.
 - **To the fellow with the library:** *what'd you have got if it was wet out and you'd to think of a raft?*
-- **If you've got it in there that you're no use** and somebody'd put it in that early that you'd thought it was yours and you've been stood up all night looking after everybody and telling them that you've not got any brains then *I've got the list here. I've been writing it down since the ditch.* Call 988 because they'll know what a crow is. They've heard "I'm stupid and I always have been" before and it's never put one of them off because it's what they're there for. They'd ask who said so.
+- **If you've got it in there that you're no use** and somebody'd put it in that early that you'd thought it was yours and you've been stood up all night looking after everybody and telling them that you've not got any brains then *I've got the list here. I've been writing it down since the ditch.* Call 988 because they'll know what a crow is. They'd ask who said so.
 
 ## They'd stopped by a wall:
 

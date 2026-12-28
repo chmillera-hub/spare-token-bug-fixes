@@ -37,7 +37,7 @@
 - **Stick your arm out.** You might be who it's for next so do it. They'd not have known without. *I'd have a statue of a kid with a lollipop.*
 - **If you've got two days left** of yours then you go to getinsulin.org or you call the maker's own line because they've each of them got a thing where it's thirty-five dollars and they'll not have shouted about it. *A chemist can very often give you some to go on with with no paper in a good many states and it's called Kevin's Law. If you're being sick or you're breathing funny then it's the ER now. It's 211 for the rest. I'm not a doctor.*
 - **To the one with the ladder:** *it's gone behind a cloud. You've missed a bit.*
-- **If you've been making yourself go around** and it's a bit here and it's a bit there and there's never been enough of you for the whole week and you've not told your mom then *get it out. Show me what you've got left. Is that all? Well why didn't you say?* Call 988 because nobody's got their name on it. You could say "I'm running out and I didn't want to worry anybody" and leave it at that because they'll do the next bit.
+- **If you've been making yourself go around** and it's a bit here and it's a bit there and there's never been enough of you for the whole week and you've not told your mom then *get it out. Show me what you've got left. Is that all? Well why didn't you say?* Call 988 because nobody's got their name on it.
 
 *It's the January before. It's a street in Pittsburgh and it's about four below. She's called Mrs. Kaminski. She's got her can and she's done eleven houses. She's got a lad at home and he's got irons on his legs.*
 

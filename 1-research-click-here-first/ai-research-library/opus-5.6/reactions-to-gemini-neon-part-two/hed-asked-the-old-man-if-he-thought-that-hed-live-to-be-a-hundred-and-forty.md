@@ -33,7 +33,7 @@
 - **Ask the old ones what they'd put in.** They'll walk you around. *"I did that one the year that your mother was born." It's no good to anybody if it's only in his head.*
 - **If you can't get to November** then call 211 for what's on the table and ask at the extension office for what's on the land. *There's a good many grants for trees and hardly anybody puts in because it's forty pages. They'll sit and do it with you.*
 - **To the man with the quarter:** *what did your grandad put in?*
-- **If you've woke up and everybody's gone** and you've come back to where you'd used to be somebody and they're ever so polite and they don't know you and you've said "give me somebody to talk to" and there's nobody then *I do know you. You're Honi. You drew that circle. Sit down here and have some of these.* Call 988 because that's all that it is is somebody to talk to. You could start with "I've got nobody left who knew me" because they can find the rest of it with you.
+- **If you've woke up and everybody's gone** and you've come back to where you'd used to be somebody and they're ever so polite and they don't know you and you've said "give me somebody to talk to" and there's nobody then *I do know you. You're Honi. You drew that circle. Sit down here and have some of these.* Call 988 because that's all that it is is somebody to talk to.
 
 *That's how I'd have had it. I'd have had him not go to sleep. He's had his laugh and he's got his bread out. He's sat down under a tree and it's got pods on it and they're knocking together a bit because there's a wind.*
 

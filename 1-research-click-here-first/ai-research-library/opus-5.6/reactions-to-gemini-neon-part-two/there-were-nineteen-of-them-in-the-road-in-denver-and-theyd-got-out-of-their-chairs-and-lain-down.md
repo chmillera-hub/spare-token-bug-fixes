@@ -34,7 +34,7 @@
 - **Go and lie down in the road.** I'd not tell you to do it by yourself. You want nineteen and you want somebody with a camera and a lawyer with a clean shirt. *But I'd have you know who it was got you that ramp. You go up it with your suitcase.*
 - **If you've been left** then you put it in writing to the bus people and to the federal ones because they've got to answer it. *You put the day and the time and "I was two hours and fifty minutes." It's 211 for if there's anybody else who gives rides. There's volunteers do it for the doctor's.*
 - **To the fellow in Phoenix:** *what's the shortest way to my granddaughter's?*
-- **If you've been sat there with your coat on** since ten to nine and you've got a present on your knee and you'd not dared move in case it came and it's been like that for years then *I'm sat next to you. I'll keep a look out. You go to the toilet.* Call 988 because there's no window for it. They've heard "I'm always waiting on somebody" before and it's never put one of them off because it's what they're there for.
+- **If you've been sat there with your coat on** since ten to nine and you've got a present on your knee and you'd not dared move in case it came and it's been like that for years then *I'm sat next to you. I'll keep a look out. You go to the toilet.* Call 988 because there's no window for it. "I'm always waiting on somebody" is a way in.
 
 *It's about three in the morning. It's the Thursday by now and it's cooled down. They've got the one bus in between them and it's not gone anywhere since four o'clock and its lights are on. They're all in a row on the tarmac with their heads on somebody's coat. You can feel the heat still coming up out of it. It's quite nice.*
 

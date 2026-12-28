@@ -32,7 +32,7 @@
 - **Never say "it's a dirty old river."** It was handed that so it's not its idea. *It'd be lovely if you'd give it a week.*
 - **If it's the water by you** and you fish it then you call your state health and you ask what's in it and how many you can have because they've got it on a list and they'll not come and tell you. *It's 211 for the supper while you wait.*
 - **To the man with the cotton:** *what's that noise? Under your chair? That's a baby.*
-- **If you're who it all goes through** and you sit there and you take it in and you've never said and you've got so much of other folks' muck in you that you can't hardly shut then *open up a bit. I've got a cloth. I'll do around the edge.* Call 988 because you can let it go down there. You could say "I take it all in and there's nobody takes any off me" and leave it at that because they'll do the next bit. I hope that there's a lot of very clean cold sea go over you tonight and for it to be somebody else's turn.
+- **If you're who it all goes through** and you sit there and you take it in and you've never said and you've got so much of other folks' muck in you that you can't hardly shut then *open up a bit. I've got a cloth. I'll do around the edge.* Call 988 because you can let it go down there. You could say "I take it all in and there's nobody takes any off me" and go on from there. I hope that there's a lot of very clean cold sea go over you tonight and for it to be somebody else's turn.
 
 *It's gone two. They've all gone off home and he's come down with a candle. He's got a tray on his arm and it's got a cloth on it and he's a big man and he's got his good waistcoat on. He's got his son George by him with a jug.*
 

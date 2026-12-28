@@ -41,7 +41,7 @@ I've got a good deal of time for that old man. *I'd like to put him up against h
 - **Make the slippers.** If you can't say it then do it. *He'd had them on every night. It's as good as a speech and it's warmer.*
 - **If it's that you've got to call somebody and you can't** then a good many of the 211s will let you do it by text. *You put your zip code to 898211. You could write down first what it is and copy it in.*
 - **To the fellow in the glass room:** *what's it like when it stops?*
-- **If you've not said a word to anybody for that long** and you've got it all in there and it's lovely and there's nobody knows then *there's a door been open at the other end of the hall. I'd not have told you only I thought that you'd like to know that somebody's listening.* You can text 988 as well as call them because you'd not have to do a voice. You could start with "I'm not good at this" because they can find the rest of it with you. I'd want for you to find that you've gone straight over somebody's grass one of these days before you'd thought about it.
+- **If you've not said a word to anybody for that long** and you've got it all in there and it's lovely and there's nobody knows then *there's a door been open at the other end of the hall. I'd not have told you only I thought that you'd like to know that somebody's listening.* You can text 988 as well as call them because you'd not have to do a voice. I'd want for you to find that you've gone straight over somebody's grass one of these days before you'd thought about it.
 
 ## I'd like the bit before she kissed him:
 

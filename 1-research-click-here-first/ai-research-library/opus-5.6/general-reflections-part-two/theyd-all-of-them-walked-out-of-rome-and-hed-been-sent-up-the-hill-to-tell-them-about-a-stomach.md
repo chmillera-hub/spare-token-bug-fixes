@@ -29,7 +29,7 @@
 - **Tell it to your kids with the right end on.** They'll get the other one at school because somebody's paid for the book. There was a stomach and it'd got greedy. *And the hands said "you'll find the lot of us up there on the grass."*
 - **If you've walked out** and there's no dinner while you're out then call 211 and ask your union has it got a fund. *If you've not got a union then you're let to walk out all the same in a good many jobs because it's the law since 1935. You call 1-844-762-6572. I'm not a lawyer.*
 - **To the ones in the white:** *what's that you're eating? Who chewed it?*
-- **If you've been told that you're only a hand** and you've been that worn out with carrying that you've thought that it might be right and there's something in the middle that wants you to be then *come up here. It's nice. You can see all the way to the sea. There's nobody carrying anything.* Call 988 because you can put it down while you're on there. You could say "I'm worn out and it all goes to them" and leave it at that because they'll do the next bit.
+- **If you've been told that you're only a hand** and you've been that worn out with carrying that you've thought that it might be right and there's something in the middle that wants you to be then *come up here. It's nice. You can see all the way to the sea. There's nobody carrying anything.* Call 988 because you can put it down while you're on there.
 
 *It's the evening. He's done it and he's sat down on a rock with his robe pulled up and he's mopping his neck. He's got a good voice but it's gone and there's a woman come over. She's got hands like a couple of roots. She does the washing for about forty houses and she's called Licinia.*
 

@@ -29,7 +29,7 @@
 - **Have the foundation with no name on.** You'd see how keen he was because there'd be nothing in it for him. If you've done something bad with your money then you pay it back and you say how much and who to and then you get your coat. *It'd not have been ten thousand a year if they'd paid them properly in the first place.*
 - **If you're the daft sister** and you've gone off with somebody and it's not what he'd said then there's no telling-off here. *It's 1-800-799-7233 if you want to get out of there and it's 211 for a roof. You don't have to be Mrs. anybody.*
 - **To the man with the tour:** *who've you been to see that you've not put in the book?*
-- **If somebody's told you that they love you** and it's come with a list and you've got it off by heart that list and you say it to yourself in the bathroom then *I never heard a list. I'd stopped at the first bit.* Call 988 because they'll not lean on the mantelpiece. They've heard "There's always something wrong with me" before and it's never put one of them off because it's what they're there for.
+- **If somebody's told you that they love you** and it's come with a list and you've got it off by heart that list and you say it to yourself in the bathroom then *I never heard a list. I'd stopped at the first bit.* Call 988 because they'll not lean on the mantelpiece.
 
 *It's London. It's a nasty sort of a room up over a place that does tripe. It's August. He's got a clean cravat on and it's sticking to him and there's Wickham lounging on the bed and he's the bad lot. He's got his boots on the cover.*
 

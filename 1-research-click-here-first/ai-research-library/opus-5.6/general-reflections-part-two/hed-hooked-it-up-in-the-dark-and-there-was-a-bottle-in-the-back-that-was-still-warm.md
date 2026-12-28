@@ -33,7 +33,7 @@ Wendell knows what it is that he's doing. *I'd not have you think that he doesn'
 - **Have there be a bus.** It's nineteen miles. *That's the real thing that's up. You could go to the meeting. You take her with you and she's got him on her hip.*
 - **If the car's gone and there's no way to work** then call 211 and say "I'll lose my job on Monday if I can't get there." *There's sometimes a fund for that and there's sometimes a church with a van.*
 - **To the fellow in the coat:** *it's ten to four. Come and hold the torch.*
-- **If you're Wendell** and you've done eleven hundred of them and you can still tell somebody what was in the back of every one and you've sat outside of your own house with the engine off because you'd not want to bring it in with you then *I've seen what you put on that step. There'll be nobody else who knows.* Call 988 because they're up at that time and all. You could say "I don't like who I've got to be" and leave it at that because they'll do the next bit.
+- **If you're Wendell** and you've done eleven hundred of them and you can still tell somebody what was in the back of every one and you've sat outside of your own house with the engine off because you'd not want to bring it in with you then *I've seen what you put on that step. There'll be nobody else who knows.* Call 988 because they're up at that time and all.
 
 ## He's got it as far as the step:
 

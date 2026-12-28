@@ -35,7 +35,7 @@
 - **Have one between you of everything that's in a shed.** It'd get you talking because it's got to be fetched. It's a ladder and it's a drill and it's a carpet washer. *You'll use that drill for eleven minutes in your life. That's a true thing.*
 - **If you're the one lying awake** then call the Farm Aid folks on 1-800-327-6243 because they'll have somebody who'll go through it with you at the kitchen table and it's for nothing. *It's 1-877-860-4349 for the letter from the bank. It's 211 for the shopping. I'm not a lawyer or a financial adviser.*
 - **To the hero:** *give it back. They were* using *that.*
-- **If it's gone out of your hand** just as you were passing it and it's all gone dark and you can hear the rest of them feeling about and nobody knows whose go it was then *stop still. I've got hold of your sleeve. Is that you? It's rolled over here. I've got it. It's only got a bit of fluff on.* Call 988 because they'll have a look for you while you can't. If it won't come out then have this one off me because I'm not using it: "I can't see any way that this goes."
+- **If it's gone out of your hand** just as you were passing it and it's all gone dark and you can hear the rest of them feeling about and nobody knows whose go it was then *stop still. I've got hold of your sleeve. Is that you? It's rolled over here. I've got it. It's only got a bit of fluff on.* Call 988 because they'll have a look for you while you can't. You could say "I can't see any way that this goes" and go on from there.
 
 *It's the cave. He's gone and he'd left it on a stone on his way out. He wasn't all bad.*
 

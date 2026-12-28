@@ -37,7 +37,7 @@
 - **Never say "at your age."** She'll believe you because she's half thinking it. *She was seventy-eight and she'd got a saw.*
 - **If you've been let go** then you sign on that same week because they count from when you've asked. Call 1-877-872-5627 and ask them what there is for "dislocated workers" because it pays for a class. *It's 211 for the shopping. If they'd only kept the young ones then it's the EEOC on 1-800-669-4000. I'm not a lawyer.*
 - **To the fellow with the tissues:** *go on then. What's x?*
-- **If you'd thought that it was all done** and you'd had your go and your hands won't do what they did and there's no place for whoever you are now then *no there's a bit of board here. It's only off of the barn. What color's the sky where you are?* Call 988 because you can be a beginner at that as well. You could say "I'm too old to start and I can't stop here" and leave it at that because they'll do the next bit.
+- **If you'd thought that it was all done** and you'd had your go and your hands won't do what they did and there's no place for whoever you are now then *no there's a bit of board here. It's only off of the barn. What color's the sky where you are?* Call 988 because you can be a beginner at that as well.
 
 *It's five in the morning. She's in the kitchen in her nightgown and her boots and she's got the big one across two chairs and it's a good one. It's got a road going down the middle with a sleigh on. She's got the saw.*
 

@@ -35,7 +35,7 @@
 - **Say it when you've done it.** It'll rain a good deal quicker because she's not after your blood. They'd had to go on their faces and I'd say that was about right. *"We'd not asked you. It was stupid and it's cost folks. What did it want?" You don't say "we regret that you felt."*
 - **If the water's stopped** and it's you with the baby on the way or you've just had one then 1-833-852-6262 is for how you are and it's day and night. *It's 211 for what's not in the cupboard.*
 - **To the sixteen:** *who does your shirts? What's she think of the bridge?*
-- **If you've been sat by the door for years** with your comb and they've walked past you every day to go in and talk about you then *there were seventeen. I'd counted. I'd thought where's she got to?* Call 988 because there's nobody in there but you. You could text them "Nobody ever asks me" because it takes a text as well. I'd want for that door to have come open just now and for the whole table of them to be stood up.
+- **If you've been sat by the door for years** with your comb and they've walked past you every day to go in and talk about you then *there were seventeen. I'd counted. I'd thought where's she got to?* Call 988 because there's nobody in there but you. I'd want for that door to have come open just now and for the whole table of them to be stood up.
 
 *It's the day that they came. They're all of them lying down in a row in the dust in their good clothes with their foreheads on the ground. She's sat on a rock. She's got her feet in what's left of it and it's about an inch.*
 

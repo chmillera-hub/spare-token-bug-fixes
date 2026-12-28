@@ -37,7 +37,7 @@
 - **Hold somebody your own size.** They'll go stiff. *You stop there. Count to about forty. "I'm not after anything."*
 - **If you're the mom** and you've been frightened to say because they'll take her then call 1-800-662-4357 and ask for a place that has you both. *There are some. It's not for the police is that number. And 211'll know who does the nappies.*
 - **To the firm with the sandwiches:** *what was in them? Come and hold this.*
-- **If you've not been held by anybody for that long** that you've gone stiff with it and you've been going like a little engine all by yourself in the dark and you've been told that it's only you making a fuss then *you're not. It's a real thing. You'd go home a week sooner.* Call 988 because it's a voice and it's warm and they'd stop there for forty minutes. If it won't come out then have this one off me because I'm not using it: "I need somebody to hold on to me." It's not a daft thing to want.
+- **If you've not been held by anybody for that long** that you've gone stiff with it and you've been going like a little engine all by yourself in the dark and you've been told that it's only you making a fuss then *you're not. It's a real thing. You'd go home a week sooner.* Call 988 because it's a voice and it's warm and they'd stop there for forty minutes. It's not a daft thing to want.
 
 ## There's somebody at the glass:
 

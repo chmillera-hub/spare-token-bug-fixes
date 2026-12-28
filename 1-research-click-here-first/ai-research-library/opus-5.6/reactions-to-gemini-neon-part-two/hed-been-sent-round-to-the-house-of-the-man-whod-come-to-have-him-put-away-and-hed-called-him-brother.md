@@ -41,7 +41,7 @@
 - **Be Barnabas.** You go in with him because he'll not get through that door by himself. *"This is Saul. He's with me." That's five words and it took the rest of them about fourteen years.*
 - **If he's changed so as it's frightening** and he's not sleeping and there's a voice or he's been told that he can't see any of you then that's not curtains. *You call him every day and you tell his mom. If it's that you're not safe with him then you don't have to stop at the table. It's 1-800-799-7233 for that.*
 - **To the firm:** *what were you like at nineteen? I'll put it on the bus.*
-- **If you've got up out of who you were** and it's cost you everything to do it and there's nobody'll have the new one and nobody'll let go of the old one and you're sat there with your face to the wall then *those are only sandals. It's only me. Brother.* Call 988 because they've got no picture of you at all. You could just say "I don't know who I am any more" because that tells them a good deal.
+- **If you've got up out of who you were** and it's cost you everything to do it and there's nobody'll have the new one and nobody'll let go of the old one and you're sat there with your face to the wall then *those are only sandals. It's only me. Brother.* Call 988 because they've got no picture of you at all.
 
 *It's after. He's had something to eat. It was only bread and a bit of soup and there's something's come away from his eyes like the skin off of an onion and he can see. He's looking at Ananias.*
 

@@ -31,7 +31,7 @@
 - **Put your arm up.** It doesn't matter that you're no good at it because nobody is. *He was dreadful. He'd only read about it.*
 - **If it's the bailiffs on the Tuesday** then call 211 today and say "I've got a court paper." *There's free money advice and it's not the ones on the telly. It's the ones with "nonprofit" on. If it's one of those times when you'd think of calling somebody who'll lend it you by the night then don't.*
 - **To the man in the T-shirt:** *who's paying for the beach?*
-- **If it's all gone down** and you're stood there with your hat off looking at a very big heap of what was going to be your life and somebody's just told you that it's a learning experience then *it's a heap. I'm sorry. It was a lovely idea was that wire.* Call 988 because they'd not make you get up. "I've lost everything and I feel such a fool" is plenty to begin on because nobody needs the whole of it at once. I hope that there's a smell of something roasting tonight and an old fellow with a moustache on him to be holding you out a bit on the end of a fork.
+- **If it's all gone down** and you're stood there with your hat off looking at a very big heap of what was going to be your life and somebody's just told you that it's a learning experience then *it's a heap. I'm sorry. It was a lovely idea was that wire.* Call 988 because they'd not make you get up. I hope that there's a smell of something roasting tonight and an old fellow with a moustache on him to be holding you out a bit on the end of a fork.
 
 *It's gone dark. They've danced till they fell over. The boss is lying on his back on the stones. He's got sand in his ears. He's thirty-five and he's wrote four books about the Buddha.*
 

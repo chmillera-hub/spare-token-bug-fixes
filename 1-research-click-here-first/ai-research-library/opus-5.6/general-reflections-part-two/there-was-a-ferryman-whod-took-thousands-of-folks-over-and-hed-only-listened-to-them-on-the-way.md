@@ -31,7 +31,7 @@
 - **Be one of the five.** You'll get your chance because you're in the front of somebody's boat most days of your life. *It's the bus. It's the lift. "How's your river?" Look around. He's got a face.*
 - **If you've got to get over and you've nothing for the fare** then call 211 because there's rides to the doctor and there's bus passes. *Vasudeva never charged a holy man. He'd say "you can pay me the next time that you come."*
 - **To the man who'd got rid of the friction:** *how's your hip?*
-- **If you've got it all in there** and it's been that long since there was anybody whose hands were busy and who'd got the time then *I'm sat in the front with you. I'm not going to say that I know.* Call 988 because it's a good long way over on that and there's somebody at the back of it with a pole. "I don't know where to start" is plenty to begin on because nobody needs the whole of it at once. *Start where he did. "I was born in a house by a river."*
+- **If you've got it all in there** and it's been that long since there was anybody whose hands were busy and who'd got the time then *I'm sat in the front with you. I'm not going to say that I know.* Call 988 because it's a good long way over on that and there's somebody at the back of it with a pole. *Start where he did. "I was born in a house by a river."*
 
 *He's gone off now has Vasudeva. He's gone up into the trees all lit up. It says so. And it's Siddhartha who's got the pole. He's an old man himself and it's a hot night. There's a woman got in and she's got a sack and she's cross because she's been waiting.*
 

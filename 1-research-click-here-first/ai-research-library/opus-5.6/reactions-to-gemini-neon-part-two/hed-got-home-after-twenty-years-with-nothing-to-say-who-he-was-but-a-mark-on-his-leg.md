@@ -33,7 +33,7 @@
 - **Look at his leg.** I mean look at him because it's all wrote on there. "How'd you get that?" *It'll be a boar. There'll be somebody ran home to tell his mom.*
 - **If you've got none** then call 211 and say "ID help" because there's folks who do nothing else and they'll pay for it and have it sent to theirs. *You can ask a legal aid to write for your birth certificate. If you were in the service then there's a card for that. If you were ever in jail there then they'll have a file with your picture on and that'll do for some.*
 - **To the one with eleven names:** *what does your mom call you?*
-- **If you've told them who you are** and they've said that it's not enough and you've been sent around the stairs that many times that you've started to wonder if they're right then *put your foot up here. The water's just how you'd like it. I'd know that anywhere.* Call 988 because you don't have to prove it. They've heard "I'm nobody" before and it's never put one of them off because it's what they're there for. You could be nobody to them all night long.
+- **If you've told them who you are** and they've said that it's not enough and you've been sent around the stairs that many times that you've started to wonder if they're right then *put your foot up here. The water's just how you'd like it. I'd know that anywhere.* Call 988 because you don't have to prove it. You could be nobody to them all night long.
 
 *He's got his hand over her mouth because there's all of those fellows in the next room. He's whispering it.* "D'you want to get me killed?" *And she's shook her head. She's got her eyes like plates.*
 

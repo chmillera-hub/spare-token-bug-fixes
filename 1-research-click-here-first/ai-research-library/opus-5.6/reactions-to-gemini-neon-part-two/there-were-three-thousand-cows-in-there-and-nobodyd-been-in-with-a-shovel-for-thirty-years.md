@@ -37,7 +37,7 @@
 - **Ask how many are on the list with a coat on.** You'd start the pipe at that end because she's eighty-one and she can't wait on phase two. *It goes around by hers and then it goes to the mayor's.*
 - **If it's your bath** then don't drink it and you call your state health and you say "nitrates" because they've got to look and it's a bad one for babies. *You call 211 for some bottled and for LIHEAP and that's for the heating. I'm not a doctor or a lawyer.*
 - **To the king:** *thirty years? Did you never once go in there?*
-- **If it's all piled up** and it's got that high that you've quit going in and you can smell it on yourself when you're in with other folks then *it doesn't all want doing. Budge over. I've brought a shovel each. We'll do from here to that nail.* Call 988 because they'll have smelled worse and they'll not say. They've heard "I've let it get in such a state" before and it's never put one of them off because it's what they're there for. I hope that there's a door tonight open at the both ends and a good bit of wind.
+- **If it's all piled up** and it's got that high that you've quit going in and you can smell it on yourself when you're in with other folks then *it doesn't all want doing. Budge over. I've brought a shovel each. We'll do from here to that nail.* Call 988 because they'll have smelled worse and they'll not say. You could text "I've let it get in such a state" if it won't come out loud. I hope that there's a door tonight open at the both ends and a good bit of wind.
 
 *It's that night. He's sat on a wall and he's gone and he's got no money for it and it's not been counted. It's all dripping and it's as clean as a plate in there.*
 

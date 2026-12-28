@@ -41,7 +41,7 @@ And Death's looked at him. *He's never been so pleased. "There's the nice one an
 - **You can ask about after.** You don't have to stop because it's made somebody go quiet at dinner. *It's no shame to be wanting to know. Find somebody who'll not give you elephants. It might be a priest and it might be somebody who does nights on a ward.*
 - **If you're on a step now** then call 211 and say how many nights. *If there's a child with you then say that first because they've got a different list for that.*
 - **To the man with the keys:** *how long have they been here? Has anybody fed them?*
-- **If somebody said a thing to you once in a temper** and you'd took it as the truth and you've been sat out on a step with your chin on your knees ever since then *he'd not meant it. It was about some cows. I'd like you to come home.* Call 988 tonight because there's always somebody in. They've heard "I think that they'd meant it" before and it's never put one of them off because it's what they're there for. They'd bring you a cup of water in a manner of speaking and say how sorry they were that you'd been out there.
+- **If somebody said a thing to you once in a temper** and you'd took it as the truth and you've been sat out on a step with your chin on your knees ever since then *he'd not meant it. It was about some cows. I'd like you to come home.* Call 988 tonight because there's always somebody in. "I think that they'd meant it" is a way in. They'd bring you a cup of water in a manner of speaking and say how sorry they were that you'd been out there.
 
 ## It says that he went home:
 

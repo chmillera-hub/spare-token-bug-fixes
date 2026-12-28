@@ -35,7 +35,7 @@
 - **Do it badly.** You're let to because he'd got his stockings down. He couldn't spell and he'd never run a thing that worked. *You could go in on Thursday. There's a kid wants reading to and you'd not have to be anybody.*
 - **If it's yours who's biting** then you can ask the school in writing for them to look at what he needs because they've got to do it by law in the States and you say "evaluation" and you put the date. *If there's been a fire or a flood then it's 1-800-985-5990 for somebody to talk to and it's day and night. It's 211 for the shoes. I'm not a doctor or a lawyer.*
 - **To the one with the owl:** *does it do laces?*
-- **If you were one of those** and you'd bit somebody and there was a room with a mat on the wall and they'd all wrote it down and you're forty now and you've still got the one lace undone then *come here. Put it on my knee. Which foot is it?* Call 988 because they've got nobody to pass you on to. You could say "Nobody ever had hold of my hand" and leave it at that because they'll do the next bit.
+- **If you were one of those** and you'd bit somebody and there was a room with a mat on the wall and they'd all wrote it down and you're forty now and you've still got the one lace undone then *come here. Put it on my knee. Which foot is it?* Call 988 because they've got nobody to pass you on to. You could say "Nobody ever had hold of my hand" and go on from there.
 
 *It's a night in the February. It's perishing. They've got the one stove and they're all of them around it in a heap and he's in the middle somewhere. You can see a bit of wig.*
 

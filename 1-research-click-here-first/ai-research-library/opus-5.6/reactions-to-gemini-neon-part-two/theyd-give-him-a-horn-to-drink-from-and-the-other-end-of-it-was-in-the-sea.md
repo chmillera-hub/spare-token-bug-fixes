@@ -27,7 +27,7 @@
 - **Put the big light on.** *It's not you. It's never been the kettle.*
 - **If you're cold because of the bill** then call 211 and say "LIHEAP" because there's money for that every winter. *And if they've said that they'll cut you off then call and tell them if there's somebody poorly or there's a baby because there's rules. Don't ever have the oven on to keep warm and keep your heater a yard off of everything.*
 - **To the men with the box:** *it's your round.*
-- **If you've been swallowing for all you're worth** and you've took it down and had a look and it's hardly gone down and they've all of them gone "oh dear" then *the other end's in the sea. You've not been feeble. You ought to see what you've done to the shore.* Call 988 because there'd be somebody tell you that while you're still in the hall. You've not got to wait till the gate. "I'm trying and it doesn't go down" is plenty to begin on because nobody needs the whole of it at once.
+- **If you've been swallowing for all you're worth** and you've took it down and had a look and it's hardly gone down and they've all of them gone "oh dear" then *the other end's in the sea. You've not been feeble. You ought to see what you've done to the shore.* Call 988 because there'd be somebody tell you that while you're still in the hall. You've not got to wait till the gate.
 
 *I've had it be the cat's girl. They'd a cat there as well that he couldn't lift. She's about eight and she's a giant's kid so she's as tall as a door and she'd had to go out for a wee. She's come back in the wrong way and she's all wet to the knees.*
 

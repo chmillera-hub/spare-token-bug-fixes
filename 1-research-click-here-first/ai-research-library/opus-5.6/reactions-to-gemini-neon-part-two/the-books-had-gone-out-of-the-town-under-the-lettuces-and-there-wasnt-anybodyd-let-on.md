@@ -39,7 +39,7 @@
 - **Never say "nobody uses it."** He'll have said that because he's got a chair. *You've not been. If you'd been then there'd be two of you.*
 - **Ask at the desk.** You can say it quite low. "I've nowhere to go when you shut." *They'll know who's got a bed on because they get asked it every day. It's 211 as well. They'll let you use the phone.*
 - **To the one with the chair at home:** *lend us it then. Lend us the chair.*
-- **If you've been carrying it out in the dark** and there's a truck at every corner and you've had to say "it's only lettuce" to that many folks about whatever it is that you've got in there then *I'll take the other handle. You don't have to tell me what it is. It's heavy isn't it?* Call 988 because that's a door with no lock on. You could start with "I've got something and I can't show anybody" because they can find the rest of it with you.
+- **If you've been carrying it out in the dark** and there's a truck at every corner and you've had to say "it's only lettuce" to that many folks about whatever it is that you've got in there then *I'll take the other handle. You don't have to tell me what it is. It's heavy isn't it?* Call 988 because that's a door with no lock on.
 
 *He's got to the river. It's getting light and there's a boat and there's an old fellow in it and there's four more trunks in already with a mat over. The lad's called Moussa. He's nineteen. He's got the donkey's reins around his wrist because his hand's not stopped.*
 

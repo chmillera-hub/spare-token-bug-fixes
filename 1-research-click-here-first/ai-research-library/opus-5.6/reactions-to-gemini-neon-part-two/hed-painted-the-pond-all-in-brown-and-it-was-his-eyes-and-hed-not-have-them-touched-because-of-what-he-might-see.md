@@ -35,7 +35,7 @@
 - **Be there when the patch is off.** It only happens the once so be there. I'd not miss that. *He'll have a look at the wallpaper and then he'll have a look at you. He'll say "you've got old." You'll never mind.*
 - **If it's you with the net curtain** then call 211 and ask for a community health center and you ask for "EyeCare America" and it's 1-877-887-6327 because it's for if you're over sixty-five and there's a good few do it for nothing. Mission Cataract's a day in the May. *If it's gone all at once or it hurts or there's flashes then that's today. I'm not a doctor.*
 - **To the fellow with the Monet:** *what color's that? No. How d'you know?*
-- **If it's all gone brown** and it's come on that slow that you'd thought it was how things were and you've been doing it all in red and you'd sooner see badly than let anybody near then *it's still there. It's the same pond. I've just been around it. There's a blue one out by the bridge.* Call 988 because they'll tell you what color it is where they are. You could text them "It's all gone the same" because it takes a text as well.
+- **If it's all gone brown** and it's come on that slow that you'd thought it was how things were and you've been doing it all in red and you'd sooner see badly than let anybody near then *it's still there. It's the same pond. I've just been around it. There's a blue one out by the bridge.* Call 988 because they'll tell you what color it is where they are.
 
 *It's the garden. It's the September of 1925 and he's got the new glasses on. He's got a big straw hat and a cigarette and there's Blanche. She's his stepdaughter and she's his lad's widow and she's been carrying his easel for him for forty years. She'd paint as well and he never said a lot about that.*
 

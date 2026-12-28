@@ -27,7 +27,7 @@
 - **Ask what she's got at home.** She'll have kept them because you would. I'd want to know that of anybody who's got a job where they've got to look. *She'll have a drawer.*
 - **If it's yours that's sat there** and you can't get the bus fare to go then call the public defender's office and say so because they'd sooner have you in that row. *It's 211 for the fare and the dinner. If you've got somebody inside then there's an "ombudsman" in some states and I'm not a lawyer.*
 - **To the news desk:** *a bit more what?*
-- **If there's a picture of you** that everybody's had a look at and it was took on the worst day that there was and it's been drew on since then *I'd got you in the glasses. I had you for nine minutes. You'd got a crease by your ear.* Call 988 because they've not seen it and you can tell them what you look like. If it won't come out then have this one off me because I'm not using it: "That's all that anybody'll ever see."
+- **If there's a picture of you** that everybody's had a look at and it was took on the worst day that there was and it's been drew on since then *I'd got you in the glasses. I had you for nine minutes. You'd got a crease by your ear.* Call 988 because they've not seen it and you can tell them what you look like.
 
 *It's done. It's been a month of it. They've come back and it's eleven years and he's gone out by the side. They've all of them gone out and it's quiet. She's putting her browns away in the box and they've all got their own slot.*
 

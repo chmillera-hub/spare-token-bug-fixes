@@ -31,7 +31,7 @@
 - **Put a faucet at the end of the lane while they're digging.** *It'll be two years. It's a pipe and a post and there's no reason that she's got to go to a shop.*
 - **If there's no water in the house at all** or it's been cut off then call 211 because there's a fund for that in most places and there's folks with a truck. *There's one that's just for the country and it's called Rural Development and they'll do a well for an old person as a grant.*
 - **To the man at the wall:** *you're thirsty as well are you? What d'you do when you're thirsty?*
-- **If you've been going up and down that hill** and you'd thought that it was because you'd not worked it out right on the paper and everybody'd watched you go by and nobody'd said a word then *there's a spring. It's under your feet and it's not you. Somebody'd stopped it up.* Call 988 because they've no reason to keep it from you. You could just say "I can't carry it any more" because that tells them a good deal.
+- **If you've been going up and down that hill** and you'd thought that it was because you'd not worked it out right on the paper and everybody'd watched you go by and nobody'd said a word then *there's a spring. It's under your feet and it's not you. Somebody'd stopped it up.* Call 988 because they've no reason to keep it from you.
 
 *So it's him. He's the baker and he's called Pamphile because there's always one called that. He's come up with a lamp and he's knocked very soft.*
 

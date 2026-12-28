@@ -35,7 +35,7 @@
 - **Give Clive a job.** He's only doing it because he's frit. I don't think that he's bad. He was the last one picked and he found out that they'd laugh. *Have him carve.*
 - **If it's you that they're saying it about** and you've got wind of it then you don't have to go back up the stairs. *There'll have been one of them that ran the water. You could call that one. If it's drink then it's 1-800-662-4357 and it's day or night and it's nothing and nobody there's seen the video.*
 - **To the one with the wall:** *it's a lovely wall. What're you doing in there?*
-- **If it's you on the floor of the tent** and you've got the light coming in under the edge and you've just remembered some of it then *I'm not looking. I've got my back to you. There's a blanket just by your left hand. There's some water. I'm going to go on talking about the weather.* Call 988 because they can't see you. That's how it's made. You could say "I've made such a show of myself" and leave it at that because they'll do the next bit.
+- **If it's you on the floor of the tent** and you've got the light coming in under the edge and you've just remembered some of it then *I'm not looking. I've got my back to you. There's a blanket just by your left hand. There's some water. I'm going to go on talking about the weather.* Call 988 because they can't see you. That's how it's made. You could text "I've made such a show of myself" if it won't come out loud.
 
 *It's got to be morning in that tent. It's hot already. He's opened one eye.*
 

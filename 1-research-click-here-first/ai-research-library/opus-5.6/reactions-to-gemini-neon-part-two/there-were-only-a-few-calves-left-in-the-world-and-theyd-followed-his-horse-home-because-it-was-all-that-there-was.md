@@ -33,7 +33,7 @@
 - **Throw them a cabbage.** You don't have to save the lot. There were six. *It was some kids and a yard and somebody who'd got up in the night because one of them was blaring.*
 - **If you're after the food** then a good few of the nations have a program and it's called FDPIR and it's got buffalo in it now and it's for anybody Native who's short. *It's 211 for who's near. If you'd like to talk to somebody who's Native then it's 1-844-762-8483. I'm not a lawyer.*
 - **To the general:** *there's one looking at you. He's got his head through the fence.*
-- **If they've took the lot** and it was on purpose and you'd never even got told and you're stood there and there's nothing for miles that smells of anybody you know then *I'm only going down this way. I'll not go fast. There's a yard and there's some kids with a cabbage.* Call 988 because they'll walk in front. They've heard "I don't know who to follow" before and it's never put one of them off because it's what they're there for. I hope that there's a big slow warm horse tonight going somewhere.
+- **If they've took the lot** and it was on purpose and you'd never even got told and you're stood there and there's nothing for miles that smells of anybody you know then *I'm only going down this way. I'll not go fast. There's a yard and there's some kids with a cabbage.* Call 988 because they'll walk in front. I hope that there's a big slow warm horse tonight going somewhere.
 
 *It's the first winter. It's all blowing and there's a lad sleeps in with them because one of them'll not settle. He's called Latati and he's about ten. He's got them all in the lean-to and it stinks and he's in the middle.*
 

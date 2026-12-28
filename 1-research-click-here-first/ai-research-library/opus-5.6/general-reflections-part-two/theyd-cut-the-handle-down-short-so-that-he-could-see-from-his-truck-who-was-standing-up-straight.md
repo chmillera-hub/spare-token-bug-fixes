@@ -29,7 +29,7 @@
 - **Watch what you've cut short yourself.** It might be a kid with the phone tracker on because you were frightened. *"You've to text me every hour." You could let her have a bit more stick.*
 - **If your back's gone** and they've let you go for it then it's workers' comp and you put in for that even if you've not got your papers because in a good many states you can. *It's 211 for this week's dinner. I'm not a lawyer.*
 - **To the man in the pickup:** *I can see you as well. You've been sat down since five.*
-- **If you've been going along for years** with your face down because there's somebody up on that road and you've got so as you do it when he's not there then *there's nobody in the truck. I've been up and had a look. The coffee's cold.* Call 988 because you can stand up straight in there and nobody's counting. You could just say "I don't dare stop" because that tells them a good deal.
+- **If you've been going along for years** with your face down because there's somebody up on that road and you've got so as you do it when he's not there then *there's nobody in the truck. I've been up and had a look. The coffee's cold.* Call 988 because you can stand up straight in there and nobody's counting.
 
 *It's 1975. It's the first morning and there's a crate come. It's the foreman who's had to open it and he's not happy. He's got a face like a wet weekend. "Well take them then" he's said.*
 

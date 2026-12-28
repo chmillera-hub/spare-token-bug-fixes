@@ -31,7 +31,7 @@
 - **Learn who's got a net.** You'll want it in a hurry so do it now. There'll be a list somewhere for your street of who's got a ladder. *If there isn't one then you're it. It goes on the back of a door.*
 - **If it's the flood and you've been left** then in the States it's 211 for a bed and it's 1-800-621-3362 for FEMA and there's a time limit so you call this week. *There's mutual aid lots now in a good many towns. You put that and the name of your place and there'll be somebody with a van who doesn't want to know why.*
 - **To the one with the book by his bed:** *have you got to the bit about the crabs?*
-- **If you've gone over** and you've got your legs all going and you're in the corner and there's an iron bar and it's been hours and there was one who tried and you'd nearly got up and she's gone off then *she's gone for me. We're coming back. Mind your eyes. One of us is going to get in under this side.* Call 988 because that's a mate. You could just say "I can't get myself the right way up" because that tells them a good deal.
+- **If you've gone over** and you've got your legs all going and you're in the corner and there's an iron bar and it's been hours and there was one who tried and you'd nearly got up and she's gone off then *she's gone for me. We're coming back. Mind your eyes. One of us is going to get in under this side.* Call 988 because that's a mate. Even "I can't get myself the right way up" is enough.
 
 *At gone six in Brighton the keeper's called Mr. Lyle and he's got the keys. He's got his coat on and he's to shut.*
 
