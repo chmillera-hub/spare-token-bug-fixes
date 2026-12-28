@@ -5467,6 +5467,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd cut the handle down short so that he could see from his truck who was standing up straight:** Did you know that there was a hill there?
 - **He'd sell the buttons off of his own coat and sew some more on before the next station:** It is a better coat.
 
+## short:
+
+- **They'd put on their oldest shoes and took some mouldy bread so as he'd not know they lived next door:** He ate my hat.
+- **She'd said that he need never get old and he'd gone down to the beach every day and cried:** It does if you're lucky.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
