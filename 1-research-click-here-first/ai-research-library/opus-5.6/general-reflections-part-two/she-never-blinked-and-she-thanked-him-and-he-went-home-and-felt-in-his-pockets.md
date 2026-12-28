@@ -1,6 +1,6 @@
 # She never blinked and she thanked him and he went home and felt in his pockets
 
-**Emotional energy:** A retired furnace man's standing at the front of a community center on a Tuesday night with a gas valve in his hand and there's nine people on folding chairs. *The course is six weeks and it's free and it's called Keep Your Own Heat On. Eight of the nine are what you'd expect because one's asleep and two are married and one of them's only there for the coffee. The ninth's a woman in a gray coat in the front row. She's not got a notebook and she's not got a pen because she's looking at him the way that a cat looks at a hole in the wall.*
+**Emotional energy:** A retired furnace man's standing at the front of a community center on a Tuesday night with a gas valve in his hand and there's nine people on folding chairs. *The course is six weeks and it's free and it's called Keep Your Own Heat On. Eight of the nine are what you'd expect because one's asleep and two are married and one of them's only there for the coffee. The ninth's a woman in a gray coat in the front row. She's not got a notebook and she's not got a pen. She's looking at him the way that a cat looks at a hole in the wall.*
 
 He's told them about the pilot light and he's seen it go in. *It's gone in and he could have sworn that he'd felt it leave.*
 
@@ -16,7 +16,7 @@ I'd have had to laugh if it wasn't for his face.
 
 He'd say a sentence and he could feel it being taken to bits. *The first half'd go on one pile and the second half'd be turned over and sniffed and then he'd see it go in the trash.* She'd never say so. It was only that her eyes'd come off of him for about a second whenever he said something that didn't matter and he'd found out that it was a dreadful lot of what he said. "Now in my day" he'd say and her eyes'd go to the radiator. "The thing about a thermocouple" he'd say and they'd be back on him like two lamps.
 
-He'd started cutting bits out because of her because he'd be shaving on the Tuesday morning and he'd think "that's no good. She'll have that in the bin before I've finished it."
+He'd started cutting bits out because of her. He'd be shaving on the Tuesday morning and he'd think "that's no good. She'll have that in the bin before I've finished it."
 
 You've been listened to by a lot of people who were waiting for their turn. *You've very likely never been listened to by somebody who was having all of it.* It isn't a nice feeling to begin with. Your whole life you've wanted for somebody to hang on every word that you said and then one of them does it and you want to go and check that you locked the car.
 
