@@ -5511,6 +5511,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got a key as long as his leg and he's got eleven streets to turn off before his dinner:** They're six months for a nut.
 - **She draws them because there's no cameras let in and she's only got till the judge stands up:** He'd got the giggles. So had I.
 
+## short:
+
+- **She sews their names in so as they'll get their own cardigan back:** I've come to ask if you want the W or the Billy.
+- **They'd kept one man on to sweep it and he swept it for eleven months with nobody in it:** You've missed a bit.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
