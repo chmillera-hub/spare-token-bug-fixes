@@ -5999,6 +5999,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd built it out of boxes in the middle of the park and they'd put his name on it so that he'd have to say it:** You made my wall?
 - **He'd done the whole Bible with it and the day that it was finished they'd come around for the machine:** She got it for a pig.
 
+## short:
+
+- **She'd shut the wizard up in a bush and everybody'd said how wicked and there was nobody'd asked her how many times she'd told him no:** I don't think I was listening.
+- **She'd come on in a frock made of money and she'd sang it about somebody who'd gone and there wasn't one of them that'd not had it:** Who told you about Leroy?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
