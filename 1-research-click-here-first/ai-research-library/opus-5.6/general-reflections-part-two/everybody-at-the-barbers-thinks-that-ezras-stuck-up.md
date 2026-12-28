@@ -8,7 +8,7 @@
 
 *He's got it. He's got the best line that anybody's had in that shop all week.*
 
-*He shakes his head. x turns the page.*
+*He shakes his head. He turns the page.*
 
 *He's made up. I had a cousin.*
 
