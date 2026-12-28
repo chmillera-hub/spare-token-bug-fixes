@@ -5486,6 +5486,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got out of there that fast that he'd left his coat in her hand and they'd used it to put him away:** It only goes there if he's going the other way.
 - **Theo fetches the carts in and he's walked to the moon and nobody knows his last name:** We're open till eleven.
 
+## short:
+
+- **He'd give away two of the king's cities in a poem and the king had sent for him to ask what he meant:** You can put that in one.
+- **He'd told her that he loved her and he'd spent the most of it saying what was wrong with her mom:** Who's your landlord?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
