@@ -5178,6 +5178,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd asked a bit of glass on the wall every morning and it had always told her:** What's it like out?
 - **She'd been stood there for sixteen years and they'd asked for some music:** Nobody move.
 
+## short:
+
+- **He'd got three years for the driving and fifteen for the cheek:** What'd you have give him if he'd said sir?
+- **He'd took two steps before he'd got in the cart:** It's a different thing altogether is a cart with two in it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
