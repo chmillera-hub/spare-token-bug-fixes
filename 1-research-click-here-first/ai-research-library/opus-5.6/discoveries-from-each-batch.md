@@ -7053,6 +7053,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Otto wore a ten and a half:** Because then it\'s only shoes.
 - **I\'m the one who yells at your kids to get off the grass:** Take your shoes off.
 
+## short:
+
+- **They\'ve got no numbers on the houses in Penny Hollow so you\'ve got to ask:** Who\'re you looking for?
+- **I had four hundred and six kids and I\'m going to say who they were:** Sorry arm.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
