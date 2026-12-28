@@ -44,6 +44,22 @@ Where people still need or choose a place to park, businesses willing to partici
 
 If an owner says they can’t afford to run a service, I believe that could be true. Ask what they and the surrounding businesses pay for patrols, repeated calls, cleanup and the time employees spend having the same miserable conversation. Ask the public bodies paying to respond what they’d put toward an alternative. Get an actual price for rooms and permanent housing in front of them too. It could be considerably more than what they’re spending now. I’d like a vote on the difference with the lost sleep and lost vehicles in the account.
 
+## How long can I leave the car once I’ve got the room?
+
+I’ve been assuming the person who accepts the room can drive straight over and park beside it. Try making that offer to somebody whose car hasn’t moved in a week.
+
+Here’s a perfectly reasonable thing for the owner of the lot to want to know. If we send somebody over in a van to take this person indoors, when do we get our space back? Here’s a perfectly reasonable thing for the person about to get in the van to want to know. When I come back for my stuff, where will it be?
+
+I’d be tempted to turn down the ride. I’ve got a much better chance of finding out what’s about to happen to the car if I’m sitting in it. I wonder how many hours of guard duty I’d be willing to put in to hang on to a vehicle I’m a single repair away from being able to use again.
+
+It’s an odd competition we’ve arranged between a bed and the possibility of getting to work. I’d like to give the person with the van a little authority over the outcome. Let them commit the housing organization to paying for a few days in the space if it’s available. Give the driver something in writing from the owner that the next person coming on duty will recognize. If the car has to go, get a price for moving it somewhere the owner of the car can still get into it for free. Find out what the repair would cost before we start paying by the day to keep it broken.
+
+That last question could save us quite a bit of money. It could also yield a figure so high that the person who owns the car is ready to be rid of it. I’d be especially careful about who’s in the room when that decision gets made. If I’m paying for the space and I’ll save a bundle as soon as you agree to give up the car, I have a considerable interest in how hopeless the situation looks to you. You ought to have a chance to hear another opinion and get some sleep before giving me an answer.
+
+I’d want the people who count refusals of shelter to try offering that same room again as soon as there’s an answer about the car. A change of mind could tell us something quite useful about the first answer. It could save the next person quite a long interview about their supposed attachment to sleeping outdoors. And it could save the person doing the interviewing the misery of trying to talk somebody into taking a chance they’d have no intention of taking themselves.
+
+One more use for the van, then. Take the person back in daylight to sort through what they want to bring into the room. Bring enough people to help if they want help. Leave them in peace to do it themselves if they prefer. There are some parts of a person’s life they might be quite willing to entrust to the lock on a door and exceedingly reluctant to discuss with a committee of volunteers standing around an open trunk.
+
 I can’t get past the image of the two cars because the arrangement is so close to admitting what it values. We’ve found a piece of ground valuable enough to maintain, light and make available all night to protect something a person owns.
 
 I’d like to see the people who made that decision stay interested for the extra few seconds it takes to discover the person came with it.

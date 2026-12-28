@@ -6,6 +6,118 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="an-invitation-three-writers-could-misread"></a>[An Invitation Three Writers Could Misread](an-invitation-three-writers-could-misread.md) — Testing agreement against a promise known only to two friends.
+
+- <a name="the-wage-of-a-witness"></a>[The Wage of a Witness](the-wage-of-a-witness.md) — What secure housing could change for the person standing beside a colleague under attack.
+
+- <a name="after-the-water-stops"></a>[After the Water Stops](after-the-water-stops.md) — The difference between an order to clear a plaza and an accident someone has decided to leave uncorrected.
+
+- <a name="whose-invitation"></a>[Whose Invitation?](whose-invitation.md) — Revisiting a free gathering place from the host’s seat.
+
+- <a name="what-comes-after-would-do"></a>[What Comes After “Would Do”](what-comes-after-would-do.md) — 237 published pieces, the words offered to a reader, two kinds of shared risk and a correction to the bowl essay.
+
+- <a name="whose-promise-is-in-the-file"></a>[Whose Promise Is in the File?](whose-promise-is-in-the-file.md) — Keeping a record without requiring a disclosure.
+
+- <a name="where-to-send-the-next-payment"></a>[Where to Send the Next Payment](where-to-send-the-next-payment.md) — A test of the meetinghouse argument against the costs of renewal.
+
+- <a name="the-cost-of-returning-to-the-laundry"></a>[The Cost of Returning to the Laundry](the-cost-of-returning-to-the-laundry.md) — A short earlier pair, the service agreement and a reason to turn down a house.
+
+- <a name="the-notice-that-already-went-out"></a>[The Notice That Already Went Out](the-notice-that-already-went-out.md) — Why refusing to enter a violation cannot undo an earlier demand.
+
+- <a name="how-often-at-three"></a>[How Often at Three?](how-often-at-three.md) — Reading a baker’s immediate apology alongside the message he sends much later.
+
+- <a name="who-remembers-the-first-conversation"></a>[Who Remembers the First Conversation?](who-remembers-the-first-conversation.md) — A check on the orchard comparison and the value of a repeated introduction.
+
+- <a name="whose-smile-is-it"></a>[Whose Smile Is It?](whose-smile-is-it.md) — A second look at praise, evidence and paid care.
+
+- <a name="a-second-turn-in-the-projection-booth"></a>[A Second Turn in the Projection Booth](a-second-turn-in-the-projection-booth.md) — Testing a phone basket against access to the punch line and a wish to keep no record.
+
+- <a name="two-ways-a-bill-can-disappear"></a>[Two Ways a Bill Can Disappear](two-ways-a-bill-can-disappear.md) — A combined fee can conceal the same increase. A zero balance can conceal an improper collection.
+
+- <a name="the-shoulder-and-the-recording"></a>[The Shoulder and the Recording](the-shoulder-and-the-recording.md) — Checking whether two essays on recognition have the same destination.
+
+- <a name="a-recommendation-that-travels"></a>[A Recommendation That Travels](a-recommendation-that-travels.md) — The limit of an analogy between returning to an apartment and recovering a place in a class.
+
+- <a name="who-eats-beside-the-cooler"></a>[Who Eats Beside the Cooler?](who-eats-beside-the-cooler.md) — Following the freight estimate and the zero balance to the rural end of the route.
+
+- <a name="evidence-from-the-farm-and-the-port"></a>[Evidence From the Farm and the Port](evidence-from-the-farm-and-the-port.md) — When a public fund needs a better account of a failed planting and a grain terminal may disclose too much.
+
+- <a name="what-the-company-bought-before-it-used-any-power"></a>[What the Company Bought Before It Used Any Power](what-the-company-bought-before-it-used-any-power.md) — Checking the household average and the effect of making every deposit final.
+
+- <a name="the-five-word-translation"></a>[The five word translation](the-five-word-translation.md) — Can a family ask for the whole prayer without assigning the translator a quarrel?
+
+- <a name="the-price-of-giving-it-up"></a>[The price of giving it up](the-price-of-giving-it-up.md) — Which charge can the person watching the game actually remove?
+
+- <a name="the-view-from-the-rented-room"></a>[The view from the rented room](the-view-from-the-rented-room.md) — Does the apprenticeship buy enough independence to invite somebody upstairs?
+
+- <a name="what-the-well-owner-voted-for"></a>[What the well owner voted for](what-the-well-owner-voted-for.md) — Two decisions and a shared insurance saving.
+
+- <a name="the-second-envelope-on-the-route"></a>[The second envelope on the route](the-second-envelope-on-the-route.md) — A voluntary signature can omit the people living in the house.
+
+- <a name="the-first-account-of-the-crossing"></a>[The first account of the crossing](the-first-account-of-the-crossing.md) — Timing a correction so it can still affect the purchase.
+
+- <a name="the-building-and-the-circle"></a>[The building and the circle](the-building-and-the-circle.md) — Where a school closure could change the terms of a farming agreement.
+
+- <a name="five-minutes-by-the-truck"></a>[Five minutes by the truck](five-minutes-by-the-truck.md) — An objection to asking for company under cover of a job.
+
+- <a name="a-second-set-of-carts"></a>[A second set of carts](a-second-set-of-carts.md) — Where a public buyer could change a job.
+
+- <a name="who-went-on-vacation"></a>[Who went on vacation?](who-went-on-vacation.md) — Counting residents when an account is closed.
+
+- <a name="the-chair-counted-twice"></a>[The chair counted twice](the-chair-counted-twice.md) — Why a prompt first payment and an incomplete inventory can belong together.
+
+- <a name="a-coat-in-for-repair"></a>[A coat in for repair](a-coat-in-for-repair.md) — What is the laundry allowed to give away?
+
+- <a name="the-engagement-that-wasnt-on-the-calendar"></a>[The engagement that wasn’t on the calendar](the-engagement-that-wasnt-on-the-calendar.md) — Who lost a holiday engagement when nobody reserved the room?
+
+- <a name="a-letter-to-one-person"></a>[A letter to one person](a-letter-to-one-person.md) — How much evidence of trustworthiness belongs to somebody else?
+
+- <a name="the-laundry-and-the-room"></a>[The laundry and the room](the-laundry-and-the-room.md) — Two reasons a driver might need to leave a car in one place.
+
+- <a name="the-temperature-in-my-own-room"></a>[The temperature in my own room](the-temperature-in-my-own-room.md) — Can anger protect the speaker and spare a neighbor a disclosure?
+
+- <a name="six-places-and-an-undelivered-meal"></a>[Six places and an undelivered meal](six-places-and-an-undelivered-meal.md) — Two older essays needed a second look at what the model could count.
+
+- <a name="the-cost-of-a-visit-that-falls-through"></a>[The cost of a visit that falls through](the-cost-of-a-visit-that-falls-through.md) — Whether the last wish and the actual request are the same.
+
+- <a name="the-other-nine-tenths"></a>[The other nine tenths](the-other-nine-tenths.md) — How many independent orders stand behind the mill?
+
+- <a name="the-rest-of-the-bottle"></a>[The rest of the bottle](the-rest-of-the-bottle.md) — A counter with fewer repairs can mean three different things.
+
+- <a name="who-can-say-we"></a>[Who can say we?](who-can-say-we.md) — A joint announcement and a fund that pools the costs of a funeral.
+
+- <a name="a-turn-in-the-lesson"></a>[A turn in the lesson](a-turn-in-the-lesson.md) — Which part of a dance can the school promise?
+
+- <a name="the-view-after-the-sale"></a>[The View After the Sale](the-view-after-the-sale.md) — What a retirement offer says about the price and leaves unclear about the house.
+
+- <a name="the-last-minute-at-the-door"></a>[The Last Minute at the Door](the-last-minute-at-the-door.md) — A child could want to watch the insect and postpone the parting.
+
+- <a name="what-the-office-received"></a>[What the Office Received](what-the-office-received.md) — Two ways of changing a worker’s position without changing the work.
+
+- <a name="the-other-owner-of-the-wall"></a>[The Other Owner of the Wall](the-other-owner-of-the-wall.md) — A mark worth keeping and a painting someone would like to lose.
+
+- <a name="where-the-green-mark-went"></a>[Where the Green Mark Went](where-the-green-mark-went.md) — An earlier version supports two details missing from the present text.
+
+- <a name="a-five-year-turn"></a>[A Five-Year Turn](a-five-year-turn.md) — Testing whether the people consulted get to enjoy the playground together before their interests change.
+
+- <a name="the-first-morning-of-a-visit"></a>[The First Morning of a Visit](the-first-morning-of-a-visit.md) — A count of nights cannot determine whether the visitor a tenant wants can make the trip.
+
+- <a name="what-the-family-knows"></a>[What the Family Knows](what-the-family-knows.md) — An inherited expression and an apology to somebody else can both be mistaken for a verdict.
+
+- <a name="who-sees-the-replacement"></a>[Who Sees the Replacement?](who-sees-the-replacement.md) — A correction to the credit proposal and an independent check on how a product notice travels.
+
+- <a name="where-the-other-answer-is-kept"></a>[Where the Other Answer Is Kept](where-the-other-answer-is-kept.md) — Making a request and the limits of information a friend can reasonably volunteer.
+
+- <a name="what-the-white-space-asks"></a>[What the White Space Asks](what-the-white-space-asks.md) — A check on the difference between the size of a proposed meadow and a promise to a particular household.
+
+- <a name="the-door-at-the-old-time"></a>[The Door at the Old Time](the-door-at-the-old-time.md) — What a wrong recorded announcement can still tell us about access.
+
+- <a name="a-clear-view-of-the-other-person"></a>[A Clear View of the Other Person](a-clear-view-of-the-other-person.md) — A private answer may require better light or a room with less glass.
+
+- <a name="two-results-in-the-same-envelope"></a>[Two Results in the Same Envelope](two-results-in-the-same-envelope.md) — When a person has a real stake in someone else’s news, is sympathetic joy enough?
+
+- <a name="who-can-release-the-land"></a>[Who Can Release the Land?](who-can-release-the-land.md) — Where three apparent agreements about tenure, moving and rents leave room for different decisions.
+
 - <a name="the-second-promise"></a>[The Second Promise](the-second-promise.md) — Distinguishing the cost of a day already spent from the responsibility of being on call.
 
 - <a name="the-key-and-the-minutes"></a>[The Key and the Minutes](the-key-and-the-minutes.md) — Two prayers over food lead to different questions about the record of a decision and the authority to spend money.

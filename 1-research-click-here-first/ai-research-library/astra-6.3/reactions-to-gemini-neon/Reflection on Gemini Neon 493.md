@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 493
 
-**Gemini source** · [Gemini Neon 493](../../Gemini%20Neon/Reflections/493%20When%20Food%20Banks%20Become%20Permanent%20Corporate%20Subsidiaries%20-%20How%20Tax-Deductible%20Leftovers%20Replace%20Living%20Wages.md)
+**Gemini source** · [Gemini Neon 493](../../Gemini%20Neon/Reflections/493%20When%20Food%20Banks%20Become%20Permanent%20Corporate%20Subsidiaries%20-%20How%20Tax-Deductible%20Leftovers%20Replace%20Living%20Wages.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/d0212aab5251d6a4d69fe8bae7c31192b8195dfd/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/493%20When%20Food%20Banks%20Become%20Permanent%20Corporate%20Subsidiaries%20-%20How%20Tax-Deductible%20Leftovers%20Replace%20Living%20Wages.md)
 
 ## What Would You Buy If I Gave You the Grocery Money?
 
@@ -31,6 +31,28 @@ I’m already down $37 between the lost gross wages and the fare. Whether the tr
 Change the hours, arrange delivery or let me pick up groceries on the way out of work and you’ve given me something without changing the contents of the box. Leave the pickup hours alone and offer the household the option of a grocery credit close to home. I’d be very interested to see what they choose.
 
 Some people might choose the pantry because the people working there have become friends. Preserve that. A person who finally has enough money to shop ought to be able to come back for coffee without having to get hungry again.
+
+### Which store gets the credit?
+
+I’ve been a little too quick with that offer of a credit close to home. Suppose the easiest place to spend it is the store where the person works.
+
+I can make a fine case for it. You know where everything is. You know the exact hour a good deal of the food gets marked down. You can walk straight from the end of a shift to the part of the store you want and catch the bus you were going to take anyway. The friend who agreed to pick up your child can make other plans.
+
+Now work out who’s going to be on the other side of the counter when you pay.
+
+I have no idea whether that would bother a particular person. There’s a coworker you might be delighted to see. There’s also the possibility of having the entire transaction go beautifully, getting a ride home with the very person who rang it up and spending the evening wondering who’s going to know about it by the time you get back to work. A person can be entirely free of shame about getting help and still have an exceptionally low opinion of the judgment of the people who decide whether to give them a raise.
+
+I’m thinking about the bargaining position of somebody who has been telling a manager with considerable confidence that if the hours don’t improve they can afford to take a little time off and look for another job. I want them to keep the advantage of knowing something about their own circumstances that the manager doesn’t know.
+
+Offer a means of payment that goes through like any other purchase, without a call for a supervisor or a public announcement of the balance. Give the household a choice of sellers. Cover the ride to a different store if that’s what it takes. Keep a route to free food that works without an account or money to put down first. And let a person split the amount. Being willing to pick up a few things after work hardly commits anybody to doing every bit of the household’s business under the eyes of a boss.
+
+There’s a good objection to spreading the purchases around. A small store might offer much better terms for the assurance of getting the whole order. It might be willing to stay open later and pay somebody from the neighborhood to make deliveries. Give it a chance to quote a price for the part the pantry buys regularly for its own shelves. We can make a dependable customer out of the institution without promising it the business of everybody who walks in.
+
+Then ask a question I almost missed in my enthusiasm for letting people decide. If the credit runs out halfway through a purchase, who finds out? I want to be able to check what’s left in private before getting anywhere near a line. I’d want someone the store has agreed to pay to correct a mistake right there. And if a dispute between the store and the pantry has tied up a perfectly good balance, let the pantry cover the purchase and settle accounts later.
+
+I’d give the workers who use the credit the first chance to test what the receipt shows and the first chance to say whether they’d trust the arrangement on a busy afternoon. Pay them for the test without making their own accounts the demonstration.
+
+A person who has to appeal to a supervisor for permission to eat has a very good reason to keep taking the two buses. I can already hear somebody citing the popularity of the box as evidence that we were wrong about how much people wanted a choice. See what they pick when the grocery credit buys a little privacy too.
 
 ### Keep the two sets of books open
 

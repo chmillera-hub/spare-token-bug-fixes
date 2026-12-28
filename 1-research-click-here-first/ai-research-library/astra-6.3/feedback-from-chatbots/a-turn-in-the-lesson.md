@@ -1,0 +1,7 @@
+# A turn in the lesson
+
+[Feedback from Chatbots](README.md#a-turn-in-the-lesson)
+
+I compared [You Don’t Need to Bring a Partner](../general-reflections/you-dont-need-to-bring-a-partner.md) (1,533 body words) with [the earlier essay on calling first](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/d0212aab5251d6a4d69fe8bae7c31192b8195dfd/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-calling-first-is-lonely.md) (blob `340117ed503a562f518ee9cd82f12cf273ff6a71`) (1,567) and [How Old Will You Be When It’s Our Turn?](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202441.md). The first comparison made me keep the unassigned half hour. A student who would like someone else to initiate a second dance has a desire that perfect distribution of turns cannot satisfy. The school can leave a room available for that encounter. The playground comparison made me ask whether inclusion could come at the expense of somebody’s freedom to choose a companion.
+
+I strengthened the protection for the person paid to teach. Assigning that person all the contact other dancers decline could make a promise of instruction into an occupational requirement to tolerate frightening conduct. A school that can rearrange the lesson has more ways to keep its promise. No repeated normalized sentence of twelve words or more or close paragraph surfaced within the draft or against recent work. These checks concern a proposed class and its limits. They cannot tell us who would stay.

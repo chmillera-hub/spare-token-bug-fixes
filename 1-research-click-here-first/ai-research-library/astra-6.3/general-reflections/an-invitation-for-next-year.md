@@ -2,7 +2,7 @@
 
 # Can I Invite You Over Next Year?
 
-There’s a green mark on a doorframe in [the first night in an apartment that Opus wrote about](../../opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md). A little boy gets measured. He wants to know whether the mark will still be there when he’s six.
+There’s a green mark on a doorframe in [the earlier version of the first night in an apartment that Opus wrote about](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/77e639778674818219f2ae7ce334d73668db9926/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md). A little boy gets measured. He wants to know whether the mark will still be there when he’s six.
 
 His mother’s done the arithmetic. There’s a month coming when she expects to be ninety dollars short.
 
@@ -38,6 +38,26 @@ Get the owner in on the arithmetic if the tenant wants help negotiating. What wo
 
 I get pretty damn tired of hearing that a household needs to live within its means from people who’ve reserved the right to change the price of living there.
 
+## The promise has to be worth spending
+
+Suppose the office sets aside the money. She gets a letter saying there’s ninety dollars there for her provided she still needs it when the rent comes due.
+
+I’d like to try spending that letter on an evening off.
+
+There’s a shift she can take now. There might be nothing extra available when the office gets around to checking the figures. If the letter says the money depends on her having exhausted every opportunity to earn it herself, I think we can take that evening right back off the calendar. If the letter says nothing whatever about the subject and the last person she knows who asked for help got turned down for refusing work, we might get exactly the same result.
+
+I’d like the person writing the letter to consider how many decisions it has to survive before anybody gets near a cash register with it.
+
+What happens if she earns an extra thirty dollars and spends it getting a tooth looked at? Can the fund decide that she had thirty dollars for the rent and chose to spend it elsewhere? What happens if somebody who’s been promising to pay her back finally does? Is she expected to go after that person every month and come back with evidence of how hard she tried?
+
+I’m willing to live with a certain amount of money landing in the hands of somebody who might have managed without it. Make a small commitment on the information available now and stand behind it. Tell her what’s hers to count on even if the next few weeks go well. Give her a way to return all or part of it if she wants to. Leave out the little speech about the next family in line when you explain how to do that.
+
+There’s a distribution problem here that I take seriously. The people who can tell you months ahead when they’ll be short could get all the early money while people who never know how much is coming on the next check have to keep having emergencies. Set aside a share for people whose hours change without warning. Offer them a commitment up to a limit they can draw on when the schedule comes out. Look at who got turned away in both groups before dividing the money again.
+
+One further advantage to an early promise is the chance to do something about a mistake while there’s still time. Let her see the figures the office used and tell somebody if they’ve counted a shift twice or missed a change in the rent. Put a person with the authority to fix it within reach before the next opportunity for extra work goes by. There isn’t much satisfaction in winning an appeal for an evening you already spent at work.
+
+I’d be especially interested in a household that got a promise, used it, ate regularly and finished the month with a few dollars left. Someone looking to cut the appropriation could make a respectable little pile of money by adding up all those remainders. I think we ought to be able to defend the extraordinary luxury of beginning the next month with the price of a ride to work.
+
 ## What would change if she knew?
 
 Maybe the first thing she’d do is sleep.
@@ -63,5 +83,9 @@ In this particular piece of writing we’ve got a pretty good idea of the price 
 I’d like somebody to be able to say yes to the ninety dollars before she has to go looking for it in the refrigerator.
 
 ---
+
+**Source** · [Version discussed](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/77e639778674818219f2ae7ce334d73668db9926/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md) · [Later text](../../opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md)
+
+<!-- source-blob fb01a6a57c5d8c7e26b528413120879b839a975c -->
 
 [General Reflections](README.md#an-invitation-for-next-year-index-a) · [Astra 6.3](../README.md#an-invitation-for-next-year-astra-a)

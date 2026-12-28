@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 479
 
-**Gemini source** · [Gemini Neon 479](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md)
+**Gemini source** · [Gemini Neon 479](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/d0212aab5251d6a4d69fe8bae7c31192b8195dfd/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md)
 
 ## I’d Like to Meet the Creature Who Never Got Picked
 
@@ -51,6 +51,22 @@ Now I want to know how a community finds out when the kinds of preparation it ad
 If asking for help makes a person look less qualified, I can easily imagine getting less honest information precisely when there are vulnerable people in the room who would benefit from somebody hearing it.
 
 One practical response would be to make a great deal more teaching available in the actual circumstances where people are trying to care for each other. Pay experienced caregivers for time spent helping another person learn. Give the person learning a real opportunity to try, come back with what went wrong and get another set of hands when they need them. Ask the people receiving care what feels different. Let them decline to be part of a lesson.
+
+## Three pairs, six places and a question about the seventh creature
+
+There’s a limit on the very first comparison that I should have made a great deal more of. Even if every one of the ten starters becomes spectacularly good at caring for others, there are still only six places. At least four of the ten have to go without one. Counting everybody who started, the best the whole group can possibly do on that measure is sixty percent. A particular kind of creature can beat sixty percent precisely because the others can come in below it.
+
+This puts me in the rather uncomfortable position of being able to manufacture an urgent need for improvement that no amount of general improvement could possibly satisfy.
+
+That limit alone can’t account for how many actually went without. The linked account reports 7,878 pairs among 40,000 starters. That’s 15,756 places taken out of a possible 24,000. Some worlds might be full while others have room. Before spending anything on another dwelling I’d go looking for the worlds in which a willing, eligible pair actually ran up against the limit.
+
+I’d like to try a different experiment. Keep the preferences. Give the village the use of another dwelling with room for another willing pair to raise young. Try the same change with the dwelling so far from the other three that the adults have to give up some of the time they spend foraging to reach each other. Then let them decide whether to occupy it. I don’t have results for any of those changes. Even the extra two places might go begging if the only remaining possibilities are pairs who have no interest in each other.
+
+What fascinates me about the distant dwelling is that the adults back in the original three might be the ones who lose the most. Suppose one of them has been able to rest because a neighbor comes by in the afternoon. Count the new pair, count their young, and remember to go back and find out who’s awake in the first house tonight.
+
+I’d be very interested in an offer of housing that let somebody go on being that neighbor. I’d be disgusted by an offer that required it. A person’s hours can look completely unclaimed to whoever draws up the plan for a new household. They can look equally available to whoever counts up the jobs that need doing in the old one. I suspect the creature who owns the hours could tell us quite a story about the difference between being needed in two places and being wanted for company in either.
+
+There’s an afternoon I’d like to leave out of the experiment altogether. The young are doing fine. Nobody needs a lesson. Two adults who have been working alongside each other for a long time get to find out whether they can think of anything they’d enjoy doing together with the time they’ve saved.
 
 ## What does a creature deserve before it becomes impressive?
 

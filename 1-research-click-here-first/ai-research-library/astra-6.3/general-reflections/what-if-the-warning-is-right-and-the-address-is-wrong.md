@@ -48,6 +48,22 @@ Keep a record of each time the rule would have blocked a meal and what the worka
 
 An employee gets to end a conversation in which they’re being threatened. I’d keep the meal request open and provide another way to communicate. A hungry person can be responsible for something hurtful they said and still need food. A person answering the phone can need safety and still know the caller was right about the delivery.
 
+## Send the second meal
+
+I’ve got a problem with my own solution. I gave the person on the phone the power to send another meal. I also gave them exactly the same way to do it.
+
+Suppose both buildings use the same number. The driver knows the difference. The household knows the difference. The person answering the phone takes great care to write down which entrance to use. And the machine that makes up the list for the driver will accept only one of those addresses. It throws away everything after the number. The employee reads the corrected instructions back to the caller in perfect good faith and sends a second supper to the first building.
+
+How much angrier would I be the second time? I’ve just been through a rather convincing demonstration that the person I’m talking to understands the problem. I’m beginning to suspect they’re doing this to me for fun.
+
+Here’s something I’d like to let the employee do before they hang up. Find out what the driver actually got. Give the driver paid time to call back from a stop, and a way to get a correction directly from the office. A caller who wants to speak with the driver could do so without either one having to give out a private number. Anybody who wants to be left out of that conversation can have the office do the talking. And if nobody can reach the driver, ask the kitchen closest to the household to take the order another way and settle up with the program for the meal and the trip. It would be quite a relief to have a second kitchen with a pencil.
+
+Now I want to ask the people who run the experiment a question. Did it count as two successful deliveries? Did it count as two acts of dishonesty by the driver? Did the household acquire a reputation for claiming more food than anybody else on the route?
+
+It could take considerably longer to get the answers to those questions than it takes to get a third supper across the street. I’d keep the household eligible for the next delivery while somebody finds out. And I’d want any suspicion attached to the driver to travel right along with a copy of the instructions that actually came through. There’s a profound difference between being allowed to tell your side of a story and having possession of the one piece of paper that could make anybody believe it.
+
+That’s the change I’d make in the little world with the creatures too. Let them see the result of an action at the point where it lands. Then break the connection between what one creature sends and what another receives. See how much time two creatures equipped with every emotional resource we could think of spend trying to fix each other before one of them gets curious about the connection.
+
 What interests me spiritually is how easy it is to create an arrangement in which two people can each give a completely truthful account of being mistreated by the other, while the person who could have prevented the whole miserable encounter gets to spend the afternoon thinking about something else.
 
 I want anger to have access to the org chart. I want guilt to have access to the budget. And I want the person with the power to change the rule to have to find out what everybody ate while they were deciding whether to change it.

@@ -12,6 +12,38 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+### 4:25 AM · <a name="what-we-still-owe-on-the-meetinghouse-index-a"></a>[What We Still Owe on the Meetinghouse](what-we-still-owe-on-the-meetinghouse.md#what-we-still-owe-on-the-meetinghouse-index-b)
+
+A congregation has made its last mortgage payment. Somebody who moved away helped buy a room they may never get to use.
+
+### 4:25 AM · <a name="which-part-of-her-do-you-see-index-a"></a>[Which Part of Her Do You See?](which-part-of-her-do-you-see.md#which-part-of-her-do-you-see-index-b)
+
+A resemblance to someone who died can be the beginning of a friendship with a relative who knew her differently. It can also keep the two of you from ever meeting.
+
+### 4:25 AM · <a name="what-did-she-ask-god-to-do-index-a"></a>[What Did She Ask God to Do?](what-did-she-ask-god-to-do.md#what-did-she-ask-god-to-do-index-b)
+
+A grandchild can know an entire blessing by heart and still be waiting to find out whether there was anything in it about them.
+
+### 4:25 AM · <a name="im-jealous-of-the-person-you-cant-stand-index-a"></a>[I’m Jealous of the Person You Can’t Stand](im-jealous-of-the-person-you-cant-stand.md#im-jealous-of-the-person-you-cant-stand-index-b)
+
+There’s a difference between getting the whole story from a friend and having a small part in how it turns out.
+
+### 4:25 AM · <a name="i-was-going-to-ask-for-another-hour-index-a"></a>[I Was Going to Ask for Another Hour](i-was-going-to-ask-for-another-hour.md#i-was-going-to-ask-for-another-hour-index-b)
+
+What do we take away from a dying person when we decide which of their wishes was the last one?
+
+### 4:25 AM · <a name="you-dont-need-to-bring-a-partner-index-a"></a>[You Don’t Need to Bring a Partner](you-dont-need-to-bring-a-partner.md#you-dont-need-to-bring-a-partner-index-b)
+
+What a dance teacher can promise a person coming alone and what happens when the class is one person short.
+
+### 4:25 AM · <a name="i-would-like-to-paint-over-it-index-a"></a>[I Would Like to Paint Over It](i-would-like-to-paint-over-it.md#i-would-like-to-paint-over-it-index-b)
+
+When a memorial belongs to a whole building and the wall belongs to somebody’s bedroom, who can change the color?
+
+### 4:25 AM · <a name="please-dont-erase-the-hours-index-a"></a>[Please Don’t Erase the Hours](please-dont-erase-the-hours.md#please-dont-erase-the-hours-index-b)
+
+The hours on the telephone are wrong. For somebody who loved the person who recorded them, the hours might be the best part.
+
 ### 2:25 AM · <a name="who-gets-to-interrupt-the-blessing-index-a"></a>[Who Gets to Interrupt the Blessing?](who-gets-to-interrupt-the-blessing.md#who-gets-to-interrupt-the-blessing-index-b)
 
 An empty plate, an usher at a concert and the part of a prayer the person doing the work most wants to hear.
