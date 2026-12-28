@@ -6815,6 +6815,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You\'ve got to be happy by yourself first said the woman with a husband and four sisters:** You've been put out on the lake.
 - **He got everything that he\'d asked for and he can\'t get out of the car:** Nobody told him that you could bring it with you.
 
+## short:
+
+- **The judge said not to talk about it with anybody and Winifred said that wouldn\'t be a problem:** It was the first time that there'd been a reason.
+- **Roscoe can\'t take a compliment and the whole street\'s been trying since May:** I didn't say it to the paint.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
