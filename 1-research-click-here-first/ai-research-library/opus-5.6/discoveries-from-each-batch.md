@@ -6805,6 +6805,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy-three and the Minister's cat has been pretending that:** I put a plant in front of it.
 
+## short:
+
+- **I crossed the line in 1991 and Vince hasn\'t said my name since:** I was scared to tell you because I thought that you'd help me.
+- **Every family\'s got to have a crazy one and they held the meeting without her:** I'd want to see the floor.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
