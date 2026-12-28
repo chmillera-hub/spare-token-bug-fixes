@@ -6922,6 +6922,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On Thursdays the number six bus goes slow for Mrs. Abernathy:** It means slow.
 - **The detective asked me what he was like:** One of you was real.
 
+## short:
+
+- **The rent man sits on the end of my bed at ten thirty:** Who do you take it to?
+- **I'm the brother-in-law in her shower and I'd like to go home:** What happened to the turtle?
+- **My brother's got a dictionary and I'm in it under A:** I know what I meant.
+- **The sky was called in for its review:** Who's the customer?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
