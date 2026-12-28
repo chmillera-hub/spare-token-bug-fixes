@@ -6915,6 +6915,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You got better and I didn\'t know what to do with my Thursdays:** I miss you.
 - **There\'s nobody in charge of the dentist line at three in the morning:** Leave it down hon.
 
+## short:
+
+- **There's a man called Conrad in my head who reads the news:** There's nothing written on those papers.
+- **I'm the half a second before you say yes:** You've felt me and you've thought that it was the tuna.
+- **On Thursdays the number six bus goes slow for Mrs. Abernathy:** It means slow.
+- **The detective asked me what he was like:** One of you was real.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

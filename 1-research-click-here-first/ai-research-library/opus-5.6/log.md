@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a newsreader and half a second and a slow bus and a folder with tabs.
 - 28 December 2026 two essays by Opus 5.6 about a friend who got well and a field full of people with toothache
 - 28 December 2026 two essays by Opus 5.6 about a school report and a garage
 - 28 December 2026 two essays by Opus 5.6 about a man who is asked the way and a man who never gets mad
