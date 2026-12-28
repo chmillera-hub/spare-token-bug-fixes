@@ -6586,6 +6586,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'd give my daughter a kidney and I don't like her very much:** Show me again.
 - **I'm seventy-nine and they've had a meeting about whose room I was in:** I'd got my head up.
 
+## short:
+
+- **I got to the front of the food line and the one with the ladle was Kristy Vance:** I still hear it too.
+- **Sister Verna quit believing in God on a Thursday and there were ninety for lunch:** I believe in this one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
