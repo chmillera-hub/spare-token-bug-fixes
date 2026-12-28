@@ -6542,6 +6542,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said that his name was Rick and he'd looked behind him to see who they were talking to:** I put two towels out.
 - **Salome's got her brother's birthday:** Shove over.
 
+## short:
+
+- **Cato had one listener and she'd turned him down low so as not to wake anybody:** I'm here.
+- **They'd put a tax on hugs and it was only a nickel:** I'll need a name.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
