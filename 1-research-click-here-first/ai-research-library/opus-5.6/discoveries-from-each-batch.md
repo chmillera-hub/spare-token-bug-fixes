@@ -4808,6 +4808,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You could have the baby if the horse could get up the creek:** I'll have to give you some change.
 - **The lodger had died owing them four pounds and that's how it started:** I'll be one.
 
+## short:
+
+- **He was giving the ice away and some of them kissed it:** Give me your helmet.
+- **They'd gone out at night with a bag of cement:** I'll wait then.
+- **The mail had got to go to the nuns and she was sixty and she'd got a shotgun:** Well it's from her mother.
+- **He'd made ice in Florida to cool down somebody with a fever and they laughed at him:** Would it reach?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
