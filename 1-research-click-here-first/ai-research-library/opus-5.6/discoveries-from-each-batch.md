@@ -5840,6 +5840,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three hundred thousand of them had stopped having sugar in their tea and it was the kids who'd kept it up:** I have three spoons.
 - **There was a pond that a dog could drink out of and they couldn't and he'd walked down to it and had a mouthful:** She's got a nice face.
 
+## short:
+
+- **She'd got three pumpkin seeds in her pocket and she'd said that they'd hang on till the Friday:** You keep the birds off.
+- **He'd wrote that there wasn't a place laid for them and he'd got a very good dinner in front of him at the time:** If you'd just shift along sir.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
