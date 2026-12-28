@@ -6855,6 +6855,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dog on Willow Street doesn\'t belong to anybody and he\'s got eleven names:** They'd each of them have told you that they lived by themselves.
 - **My father can do four minutes on the phone and I\'m trying to get him to five:** He was pulling out a chair.
 
+## short:
+
+- **Mr. Preston Ault has rented himself a neighbor and she\'s asked for it in writing:** I can quit speaking to him.
+- **I\'m nine and I\'ve graded forty-one hugs:** Most of them are about one and a half.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
