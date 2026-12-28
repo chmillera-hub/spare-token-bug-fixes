@@ -74,7 +74,7 @@ They didn't break anything off. You'd go up to it and you'd ask. There was a doo
 
 It was getting light. The machine was sitting there with the dew on it. There was a young man in a yellow hat who had turned up early and he'd got his thermos and he'd stopped at the gate because there were sixty people on the grass all looking up.
 
-Celeste had got every one of its windows lit.
+The house had got every one of its windows lit.
 
 Celeste was last out. Celeste had pulled the door shut after her out of habit and she'd got as far as the bottom step and then she'd gone back up. It took her some time. Everybody thought that she'd forgotten something because she was looking down.
 
