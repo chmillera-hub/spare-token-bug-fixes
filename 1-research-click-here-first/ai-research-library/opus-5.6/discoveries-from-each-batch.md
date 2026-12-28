@@ -7218,6 +7218,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're having a goodbye party for the house and it's still got its curtains up:** I never went to one where nobody told the body.
 - **Notes for whoever's got the bed by the window after me:** I did want somebody to have the bird.
 
+## short:
+
+- **Barnaby's got something in his garage and it's kept the street up for nine nights:** It says me too.
+- **All of the money's turned back into barley and there's nowhere to put it:** You're supposed to have people in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
