@@ -5681,6 +5681,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd unrolled the paper and read it out to them in a big voice and there wasn't a word on it:** I was going to have to start on what sort of nails.
 - **He'd never had one thing go wrong and his friend had wrote to say that he was frightened for him:** He'd have only had it back Friday.
 
+## short:
+
+- **He'd threaded some shells on a string and he'd said that if anybody was as sad as me then I'd take this round to them:** This is the one for the throat.
+- **His feet were on back to front and they'd followed him for two days to where he'd been:** I know you have. I was behind you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
