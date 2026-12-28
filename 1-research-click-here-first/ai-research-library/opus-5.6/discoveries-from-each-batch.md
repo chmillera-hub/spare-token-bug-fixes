@@ -6611,6 +6611,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I got a letter today and I'm the one who wrote it:** I'm not going to lie down.
 - **On the ninth of June nobody could do anything with their face:** How's the boat?
 
+## short:
+
+- **The mechanic told me not to worry about it and I had to go stand behind the tire rack:** Oh thank God.
+- **The grandmothers couldn't say a word to each other and they'd got a wedding to get through:** You call that garlic?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
