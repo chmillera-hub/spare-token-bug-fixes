@@ -6900,6 +6900,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They switched chairs at the food stamp office:** So who made the box?
 - **Ask for Loretta:** He knew that it was a recording.
 
+## short:
+
+- **Nobody\'d asked me where anything was since the spring:** Well you want the trains.
+- **Your brother-in-law has never been angry in his life and he\'d like you to know it:** What kind of a bike was it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
