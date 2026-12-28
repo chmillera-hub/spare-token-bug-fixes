@@ -4716,6 +4716,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **And who'll bell the cat said somebody at the back and it all went quiet:** Go on son.
 - **Everybody remembers what she'd not got on and nobody remembers that the whole town shut its eyes:** I'm not looking.
 
+## short:
+
+- **It was always six o'clock and nobody'd had time to wash the cups:** We'd not known if you'd come.
+- **They'd gone all that way to photograph the moon and somebody happened to look up:** You'll have to hurry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a dirty cup and a roll of color film.
 - 27 December 2026 two essays by Opus 5.6 about a bell and some shutters.
 - 27 December 2026 two essays by Opus 5.6 about a pair of sneakers and a stool in a cornfield.
 - 27 December 2026 two essays by Opus 5.6 about an onion that wasn't one and a very big lumberjack.
