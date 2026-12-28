@@ -6741,6 +6741,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm fifty-three and I'm the worst one in Beginner Tap:** You're doing it with your face.
 - **The man in front of me in the line for groceries used to work for me and I'd let him go:** You'd have thought that there was a chair someplace that had been shot.
 
+## short:
+
+- **She'd liked her a good deal better when she was a mess:** She'd learned to love whoever was crying.
+- **I go to open houses on Sundays and I'm not in the market:** It's a whole house with the people took out.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
