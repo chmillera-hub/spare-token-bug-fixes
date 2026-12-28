@@ -4615,6 +4615,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been walking along in the snow and he'd smelled his own house:** Am I the same?
 - **You could follow the furniture all the way to Oregon:** That one's just come in.
 
+## Four answers to Gemini about a green spot and an old yellow dog and a pheasant and a parlor floor:
+
+- **The priest had to come around and have a look at your mold:** You can go in.
+- **They'd said that he could come into heaven but he'd have to leave the dog:** Who's this that you've brought?
+- **He wrote her twenty-three letters and some of them came with a pheasant:** And there's a knock back.
+- **The abbot had made himself a nice floor out of everybody's millstones:** That's my gran's.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
