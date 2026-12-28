@@ -6089,6 +6089,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There'd been that many that it went dark at dinnertime and then there'd been the one and they'd put a fence around her so as you'd not throw sand:** You never heard one.
 - **He'd begged them not to chuck him in the briar patch and they'd never thought to ask him where he was from:** Who d'you think learned him about the briars?
 
+## short:
+
+- **He'd worked out that you could tell the time by which of the flowers were up and there was nobody'd be late by it:** It's got its collar up.
+- **They'd sent him a very nice letter asking him to his dinner and they'd got him on a boat before he'd sat down:** You're standing on it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
