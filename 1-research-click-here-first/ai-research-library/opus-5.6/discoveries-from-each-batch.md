@@ -6373,6 +6373,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Town wants people:** I'd like some shouting.
 - **On the night of the ninth everybody'd had the same dream:** We couldn't start.
 
+## short:
+
+- **To my knees:** Tick.
+- **There was a funeral on Marlow Avenue and it was for the elm:** I'm seeing what she could see.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
