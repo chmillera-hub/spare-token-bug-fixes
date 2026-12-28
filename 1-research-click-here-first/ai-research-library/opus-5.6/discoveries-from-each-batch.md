@@ -5664,6 +5664,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got up and washed his face and had his dinner and they'd not known where to look:** I didn't want a melon.
 - **He'd called it Brother Donkey all of his life and he'd said sorry to it at the finish:** He says why did you never tell me.
 
+## short:
+
+- **He'd been sent around to the house of the man who'd come to have him put away and he'd called him brother:** There's some stuck on the bottom.
+- **All the bread was baked when they came down of a morning and then she'd wanted to see who it was:** She'd been crying on it. It was wet.
+- **She'd told him that she'd got ten and there were nine so she'd got the big one and cut it down the middle:** They'll be all right. It's downhill.
+- **A lady had put her hand out and said how d'you do and he'd had to sit down:** I'm the fire.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
