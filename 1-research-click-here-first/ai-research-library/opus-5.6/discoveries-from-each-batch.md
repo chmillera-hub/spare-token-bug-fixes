@@ -6537,6 +6537,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Little Harrow it was Nerys's week to be sad and she wasn't:** I'm November.
 - **Otis doesn't do anything:** Lives here.
 
+## short:
+
+- **He'd said that his name was Rick and he'd looked behind him to see who they were talking to:** I put two towels out.
+- **Salome's got her brother's birthday:** Shove over.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
