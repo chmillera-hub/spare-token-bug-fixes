@@ -4766,6 +4766,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody said that he looked better and one lad held his feet up:** Why wouldn't I? You're sick.
 - **The old man told him that people would sooner have bread and he'd said nothing:** Have you eaten?
 
+## short:
+
+- **The dogs had gone for him and the man who minded the pigs called them off:** Shall we go and find him?
+- **There was only the one bed left at the inn and it had a harpooner in it:** You kick.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
