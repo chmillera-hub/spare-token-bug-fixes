@@ -6358,6 +6358,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Persis Rennick against January:** I'd like it to be spoken to.
 - **The bread in the painting has been hot since 1651:** Is it me?
 
+## short:
+
+- **Radek had built the table too long for the house and he'd not go back and measure:** It's one more.
+- **Mudge has got a boy now:** Greet them.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
