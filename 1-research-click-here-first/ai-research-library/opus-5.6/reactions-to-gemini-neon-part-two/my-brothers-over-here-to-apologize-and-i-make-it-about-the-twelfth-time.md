@@ -72,7 +72,7 @@ It isn't because I'm never going to have it back and that's nine years.
 
 I've had folks tell me "well he's said it now so you've got to forgive him." I don't know that I've got to do a thing. It's a funny feeling though. I'd been standing with my back up against a door for all of that time to keep somebody from telling me that it hadn't happened. And he'd walked up and he said "it did" and I'd kind of fell over backwards into the room.
 
-We drove over there on the Saturday and I'm not saying that we talked.
+He drove me over there on the Saturday and I'm not saying that there was a lot of talk.
 
 It's in a room with a lot of plastic chairs and there's a scratch on the leg where he'd run his truck into it when he was four. And there was the old man with his nose about an inch off of the keys. He'd got Mama's bench.
 
