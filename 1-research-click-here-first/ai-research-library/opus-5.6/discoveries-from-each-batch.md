@@ -6716,6 +6716,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're not rich. They're only comfortable:** One man's a little uncomfortable and so they've got to stop talking about the ones who are cold.
 - **There's one plot in the garden that's dead and everybody walks around it with their eyes down:** He had frogs on his boots.
 
+## short:
+
+- **Randy Pickett would like to be my friend:** I was there. I don't need for him to have been.
+- **If you ask Elwood the way to the highway then you'd better have a full tank:** There's a woman in the phone who's never wrong and she doesn't know a thing about the chain.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
