@@ -5014,6 +5014,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sky had gone black in the middle of the day and it was their own field going over:** Who pulled it up?
 - **It was a very clever joke and everybody had laughed and then they'd seen her face:** Do the duke.
 
+## short:
+
+- **She'd asked to live for ever and she'd forgot to say how:** What's it smell of?
+- **They'd won the bet and nobody'd thought to say well done to her:** What's to become of her?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
