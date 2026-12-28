@@ -6562,6 +6562,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Renata and I broke up in April and the lease is up in October:** It doesn't have to mean anything.
 - **My boy calls on Sundays and I ask him about his tires:** It's just been splinters the whole time.
 
+## short:
+
+- **A man went down in aisle nine and I was holding a price gun:** You with the price gun.
+- **Everybody in town knew about the Pruitt boy by the time he was nine:** You look like you're careful.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
