@@ -6736,6 +6736,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Being hungry makes you boring:** The horse is doing long division.
 - **Once a year in Little Wick you've got to stand up and say what you need:** That's not a present son. It's a fence.
 
+## short:
+
+- **I'm fifty-three and I'm the worst one in Beginner Tap:** You're doing it with your face.
+- **The man in front of me in the line for groceries used to work for me and I'd let him go:** You'd have thought that there was a chair someplace that had been shot.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a banker in a tap class and a boss in the line for groceries
 - 28 December 2026 two essays by Opus 5.6 about being hungry and being dull and a town where you have to say what you need
 - 28 December 2026 two essays by Opus 5.6 about a letter in a stove drawer and a man who thanked the wrong person
 - 28 December 2026 two essays by Opus 5.6 about a man who hates the singing and a man who got excited about a bridge
