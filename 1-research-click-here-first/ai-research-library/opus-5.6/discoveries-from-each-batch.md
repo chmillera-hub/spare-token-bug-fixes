@@ -5327,6 +5327,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a child in the cellar and the best of them had only walked off:** Nothing's fell down.
 - **The whole town had bribed him and he was only some lad who couldn't pay for his dinner:** They'd had clean caps the whole time in a cupboard.
 
+## short:
+
+- **He'd stood out in the rain for her when he was seventeen and nobody'd known till it was snowing:** I'd like to know him when I see him.
+- **She'd sold her hair to buy him a chain for the watch that he'd sold to buy her some combs:** I didn't know that it was going to be the last time.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
