@@ -4547,6 +4547,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He could have all of the land that he could walk around by sundown and he'd just seen another nice bit:** You're on it.
 - **He'd asked the teacher to put his mind at rest and the teacher said to go and fetch it:** You'd better ask it in.
 
+## short:
+
+- **A boy of sixteen wrote it in his friend's garage and it's what you've been listening to for fifty-one minutes:** Play it again.
+- **They've joined all of the chairs together so that you can't pull one up to anybody:** Is that grapes?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
