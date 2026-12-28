@@ -6929,6 +6929,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My brother's got a dictionary and I'm in it under A:** I know what I meant.
 - **The sky was called in for its review:** Who's the customer?
 
+## short:
+
+- **You owe the jar a dollar if you mean it:** I'd sooner pay ahead.
+- **I'm a feeling and they've got no box for me:** I might be more than one.
+- **I did nine of these about the same man and the tenth was mine:** There's one missing.
+- **They aren't saying no and they're only waiting for you to get tired:** You can't tire out a street.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
