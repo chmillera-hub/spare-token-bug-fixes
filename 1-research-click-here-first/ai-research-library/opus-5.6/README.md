@@ -69,8 +69,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 28 December 2026 (2 pages):
+### Added 28 December 2026 (4 pages):
 
+- [He'd took a tune that everybody knew already and he'd put the truth in it](general-reflections-part-two/hed-took-a-tune-that-everybody-knew-already-and-hed-put-the-truth-in-it.md): Joe Hill took the tunes that everybody had already got off their mothers and put the truth in them because a pamphlet gets read the once and you will have a song by heart. This page is about what is in your head now and who put it there and about four hundred people in a warehouse who are not let to have their headphones in
+- [She'd been that far gone in heaven that she'd still got hold of the frying pan](general-reflections-part-two/shed-been-that-far-gone-in-heaven-that-shed-still-got-hold-of-the-frying-pan.md): Teresa of Avila would be taken over by God in the middle of the cooking and she would never let go of the pan because there was not much oil in the house. This page is about a retreat that costs four thousand dollars and about who does the dinners at the top of the mountain and about twenty years of shaking the hourglass
 - [Four offices in London had told her no thank you so she'd bought her own ticket](general-reflections-part-two/four-offices-in-london-had-told-her-no-thank-you-so-shed-bought-her-own-ticket.md): Mary Seacole knew more about cholera than most of the doctors in the army and four different offices told her that they had all of the nurses that they wanted so she went to the war on her own money and built a hotel out of driftwood. This page is about a surgeon driving a cab and about we are desperate for staff and about having the ham pay for the others
 - [They'd wrote him a love letter for a joke and he'd put his yellow stockings on](general-reflections-part-two/theyd-wrote-him-a-love-letter-for-a-joke-and-hed-put-his-yellow-stockings-on.md): Malvolio was stiff as a board and nobody could stand him so they left a love letter on the path for him to find and he came out smiling in yellow stockings and then they shut him up in the dark and told everybody that he was mad. This page is about a man on an oil rig and a boy with a stammer and about it is not a stupid thing to want and about saying that it is dark
 
