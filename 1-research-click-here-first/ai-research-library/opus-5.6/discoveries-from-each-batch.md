@@ -5402,6 +5402,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd not got the price of a bed between them so they'd walked around and around the square till it was light:** I've done it for you.
 - **He could read Greek when he was three and he'd got to twenty before a book had made him cry:** There's a draft from that window.
 
+## short:
+
+- **He'd say that there's nobody alive who'd not have put their hand out and he'd have been right:** How many wells are there?
+- **He'd run with the gazelles and then they'd give him some bread and the gazelles had gone off without him:** I didn't know which sort.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
