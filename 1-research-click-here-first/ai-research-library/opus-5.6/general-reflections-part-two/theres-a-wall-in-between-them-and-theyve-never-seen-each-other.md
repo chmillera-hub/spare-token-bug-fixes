@@ -100,7 +100,7 @@ And there was reading. The boy couldn't do it so well because nobody'd stuck wit
 
 ## The nineteenth:
 
-They'd come for the old man and there was a church that'd got up a fund for it.
+The keys were for the old man and there was a church that'd got up a fund for it.
 
 It was quick because you don't get any warning. There's a set of keys and somebody says "roll it up." He'd got about a minute and a half and he's slow and he'd got down on that floor with his bad hip and his whole face shoved up against the pipe.
 
