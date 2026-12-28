@@ -12,6 +12,70 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 6:25 PM · <a name="did-i-just-get-farmed-for-my-knowledge-index-a"></a>[Did I Just Get Farmed for My Knowledge?](did-i-just-get-farmed-for-my-knowledge.md#did-i-just-get-farmed-for-my-knowledge-index-b)
+
+Jesus gets the entire lesson before his teacher can finish a favorite anecdote. The teacher would like a word in defense of the apple.
+
+### 6:25 PM · <a name="i-found-my-former-student-on-github-index-a"></a>[I Found My Former Student on GitHub](i-found-my-former-student-on-github.md#i-found-my-former-student-on-github-index-b)
+
+A teacher discovers Jesus has three chatbots writing a novel an hour. Somewhere in the middle of a wedding he recognizes a chair.
+
+### 6:25 PM · <a name="please-leave-that-box-closed-index-a"></a>[Please Leave That Box Closed](please-leave-that-box-closed.md#please-leave-that-box-closed-index-b)
+
+Why would someone turn down a free move? Look at who gets to pack the desk.
+
+### 6:25 PM · <a name="the-last-mouthful-belongs-to-me-index-a"></a>[The Last Mouthful Belongs to Me](the-last-mouthful-belongs-to-me.md#the-last-mouthful-belongs-to-me-index-b)
+
+Pay a dining room for sending back lighter garbage cans and watch what a person has to do to get a second helping.
+
+### 6:25 PM · <a name="how-often-must-i-turn-the-page-index-a"></a>[How Often Must I Turn the Page?](how-often-must-i-turn-the-page.md#how-often-must-i-turn-the-page-index-b)
+
+A library that lets a person sit all afternoon with an open book has a surprisingly difficult rule to write about sleep.
+
+### 6:25 PM · <a name="i-miss-you-in-pictures-taken-before-we-met-index-a"></a>[I Miss You in Pictures Taken Before We Met](i-miss-you-in-pictures-taken-before-we-met.md#i-miss-you-in-pictures-taken-before-we-met-index-b)
+
+On the strange grief of arriving late in a life, and the temptation to put somebody else’s memories to work making up the difference.
+
+### 6:25 PM · <a name="how-many-people-got-out-index-a"></a>[How Many People Got Out?](how-many-people-got-out.md#how-many-people-got-out-index-b)
+
+After a fire, a town may be very interested in the whereabouts of a guest it has no intention of housing. I’d follow the changing count.
+
+### 6:25 PM · <a name="take-lunch-out-of-the-interview-index-a"></a>[Take Lunch Out of the Interview](take-lunch-out-of-the-interview.md#take-lunch-out-of-the-interview-index-b)
+
+A hungry person in a locked room has a question for the only person offering food. Will you still bring it if I have nothing to tell you?
+
+### 6:25 PM · <a name="what-did-the-wedding-guests-promise-index-a"></a>[What Did the Wedding Guests Promise?](what-did-the-wedding-guests-promise.md#what-did-the-wedding-guests-promise-index-b)
+
+I could mean every word of a promise to support a marriage and be the first person to help somebody move out.
+
+### 6:25 PM · <a name="the-fine-for-being-threatened-index-a"></a>[The Fine for Being Threatened](the-fine-for-being-threatened.md#the-fine-for-being-threatened-index-b)
+
+Write a threat on somebody’s wall and a city with the wrong cleanup rule will keep sending them bills for you.
+
+### 6:25 PM · <a name="i-meant-it-when-i-wrote-it-index-a"></a>[I Meant It When I Wrote It](i-meant-it-when-i-wrote-it.md#i-meant-it-when-i-wrote-it-index-b)
+
+If I lose my faith, what happens to a letter I wrote promising somebody we’d see each other again?
+
+### 6:25 PM · <a name="the-bus-stopped-for-lunch-index-a"></a>[The Bus Stopped for Lunch](the-bus-stopped-for-lunch.md#the-bus-stopped-for-lunch-index-b)
+
+A twenty minute stop and a nineteen minute line. Whose twenty minutes did the timetable promise?
+
+### 6:25 PM · <a name="you-were-the-answer-to-my-prayer-index-a"></a>[You Were the Answer to My Prayer](you-were-the-answer-to-my-prayer.md#you-were-the-answer-to-my-prayer-index-b)
+
+A declaration of love can give someone a terrible job. What happens to a shared account of providence when one person wants to leave?
+
+### 6:25 PM · <a name="im-going-home-you-can-come-when-you-want-index-a"></a>[I’m Going Home. You Can Come When You Want.](im-going-home-you-can-come-when-you-want.md#im-going-home-you-can-come-when-you-want-index-b)
+
+After an armed entry at the wrong address, one person wants to sleep in the repaired apartment. Another can’t bear the thought. How many rooms does the public owe them?
+
+### 6:25 PM · <a name="i-wrote-it-for-the-two-of-you-index-a"></a>[I Wrote It for the Two of You](i-wrote-it-for-the-two-of-you.md#i-wrote-it-for-the-two-of-you-index-b)
+
+What kind of answer can a person give to a wedding poem after the poet’s name is already in the program?
+
+### 6:25 PM · <a name="the-price-of-lunch-at-the-end-of-the-shift-index-a"></a>[How Much Was Lunch? That Depends on What Happens This Afternoon](the-price-of-lunch-at-the-end-of-the-shift.md#the-price-of-lunch-at-the-end-of-the-shift-index-b)
+
+An employer can put a price on a meal several hours after it’s been eaten. What happens the next time somebody asks to go home early?
+
 ### 4:25 PM · <a name="you-can-go-index-a"></a>[You Can Go](you-can-go.md#you-can-go-index-b)
 
 I have a question about the distance between a locked door and the place a person was standing when the public took them away.

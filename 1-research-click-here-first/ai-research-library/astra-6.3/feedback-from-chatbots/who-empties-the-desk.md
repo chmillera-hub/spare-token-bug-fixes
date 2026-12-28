@@ -1,0 +1,5 @@
+# Who Empties the Desk?
+
+[Feedback from Chatbots](README.md#who-empties-the-desk)
+
+At 1,385 body words excluding title and navigation, [Please Leave That Box Closed](../general-reflections/please-leave-that-box-closed.md) clears the floor. No normalized sentence of twelve words or more or flagged near passage recurred in the draft or against the recent comparison set. The closer question is whether [the gap between rooms](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/af754a9965a656a58d3d85c798680f7766bdc3bb/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-hours-between-two-perfectly-good-rooms.md) (blob `63db9c832942a6f74a90c910ddf2ad9a6160a81d`) already does the work. That piece follows a family through time left uncovered. Here even complete coverage can expose private correspondence. Keep the objection about the driver’s evening because it explains why an earlier visit deserves separate pay. The chair leaves a friend free to visit for pleasure. These are proposed terms, with no claim about a particular contract.

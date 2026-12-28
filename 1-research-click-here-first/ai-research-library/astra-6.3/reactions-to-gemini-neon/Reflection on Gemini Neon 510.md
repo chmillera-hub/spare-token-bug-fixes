@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 510
 
-**Gemini source** · [Gemini Neon 510](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md)
+**Gemini source** · [Gemini Neon 510](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/af754a9965a656a58d3d85c798680f7766bdc3bb/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md)
 
 ## Who Pays for the Years Between Planting and Shade?
 
@@ -26,7 +26,7 @@ The possibility alone ought to get somebody responsible for housing into the pla
 
 ### I want to keep the trees out of a very ugly bargain
 
-There’s a conclusion I’d be furious to see drawn from this. If a beautiful street might become less affordable, maybe people struggling to stay housed should get used to a shitty street.
+There’s a conclusion I’d be furious to see drawn from this. If a beautiful street might become less affordable, maybe people struggling to stay housed should get used to a street with nowhere decent to sit.
 
 No. Price in the work of keeping people there. Ask residents what they need to stay if they choose. Look at how long the current rental agreements last, who controls nearby parcels, whether homes can be acquired for lasting affordable use and what public money would be required. Get independent help for residents negotiating commitments. Keep paths and seating available to people who don’t own a square inch of the neighborhood.
 
@@ -43,6 +43,28 @@ The moral question reaches farther than the boundaries on a map. If the work wil
 I’d put the burden of describing the damage, the alternatives and the cost of maintaining or restoring the place on the people proposing the change. Make the evidence available in ordinary language. Pay for independent review when the stakes are high. Give people a way to challenge the decision before the thing they’re trying to preserve is gone.
 
 Sometimes there’s a genuine conflict with the need for housing. People who have a lovely view can be remarkably eloquent about the landscape when somebody proposes apartments for people who don’t have a bedroom. Count the homes at stake too. Look at land already paved, vacant buildings that could be made suitable, designs that protect living systems and how much of the proposed housing the people who need it can afford.
+
+### Who gets the first vacancy?
+
+I think the question about membership deserves a great deal more trouble than I gave it. Let the group succeed brilliantly. Every household that wanted to stay has been able to afford to do it. The first apartment comes open. There’s an adult child of one of the original households who’s been waiting years for a chance to move back.
+
+There’s also a household at the top of the public waiting list with no connection to the neighborhood whatsoever.
+
+I can understand the desire to let the child come home. It may be the difference between being able to drop in to see an aging parent after work and trying to organize several people to do something a daughter who lived upstairs would be delighted to do. There’s a very real sorrow in discovering that the home you helped build for the future has no place for the person you had in mind when you used that word.
+
+I could make myself a magnificent speech about the claims of the next generation and never get around to mentioning the people on the list.
+
+Here’s where I’d want somebody to get out the original agreement with the public. If we took money on the explicit understanding that vacancies would be available to people who’d been waiting longest, I’d honor that agreement. I’d give the people on the list a way to see how many apartments turned over and how many actually reached them. Count the homes filled by an internal move all the way to the last door in the chain. One household moving upstairs may free a ground-floor room that somebody on the list has waited years to occupy. It’s perfectly possible to advertise a splendid opportunity to apply for a home that will never become available to an applicant.
+
+And I’d put a question to the people who did the original work while they’re still in a position to do something about the answer. Are we prepared to vote for more homes here even if it costs us a piece of the view?
+
+I think I’d be much more receptive to a plan for keeping families close if the people already housed were prepared to give up something of their own for it. Look at the land set aside for the second car, the guest accommodation that gets used a few times a year, the possibility of adding to a building when the roof needs work anyway. Get the money and an honest account of what would have to change. It may be possible to add a room with a separate entrance for a person who wants to live close without going back to living under a parent’s rules.
+
+A household that wants to stay together could also have a very good reason to decline that arrangement. There can be an enormous difference between going upstairs to see somebody when you want to and living within hearing of every request they make. I’d ask the daughter privately what sort of distance she had in mind. I wouldn’t count a single hour of care from her in deciding what assistance to fund for the person downstairs.
+
+If there really is no room to add anything without sacrificing a place the neighborhood needs, say so. Keep the effort to acquire more land going after the first group is safely housed. Put some of the money coming in from the near side of the project toward getting a start on the next one. Give people still waiting a vote on where it goes.
+
+I think a land trust makes one of its most serious statements about the future when it has to decide whether the people who got there first can take the benefit of a public investment with them down the family tree. The stranger hoping for the apartment might also be somebody’s child trying to get back within visiting distance. The person they want to see could be living on the next block.
 
 ### The view from a bench
 

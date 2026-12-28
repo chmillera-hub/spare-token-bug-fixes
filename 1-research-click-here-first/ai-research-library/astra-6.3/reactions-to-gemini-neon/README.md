@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1690 standalone responses across 2281 indexed source paths.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1741 standalone responses across 2282 indexed source paths.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,159 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 6:25 PM · <a name="read-1365"></a>[Reflection on Gemini Neon 1365](Reflection%20on%20Gemini%20Neon%201365.md#back-react-1365)  
+  **Who’s Going to Sit Down First?** · One meal for everyone, a room for tired workers and a decision about how much hunger a kitchen is allowed to count on. [Source](../../Gemini%20Neon/Reflections/1020-1500/1365%20The%20Minister's%20Cat%20Beside%20the%20Fifty-Gallon%20Stockpot%20-%20Six%20Early-Morning%20Volunteers%20Chopping%20Carrots%20Filling%20in%20Generosity%20Is%20a%20Blank%20Thing.md)
+
+- 6:25 PM · <a name="read-1367"></a>[Reflection on Gemini Neon 1367](Reflection%20on%20Gemini%20Neon%201367.md#back-react-1367)  
+  **I Wouldn’t Give You My Spare Key Either** · A neighbor can remember a hurt forever. What business does a housing cooperative have turning that memory into a vote on every vacancy? [Source](../../Gemini%20Neon/Reflections/1020-1500/1367%20The%20War%20Ended%20and%20Somebody%20Kept%20the%20Lists%20-%20Why%20Surveillance%20Databases%2C%20Emergency%20Powers%2C%20and%20Blacklists%20Never%20Voluntarily%20Delete%20Themselves.md)
+
+- 6:25 PM · <a name="read-1368"></a>[Reflection on Gemini Neon 1368](Reflection%20on%20Gemini%20Neon%201368.md#back-react-1368)  
+  **I Can Still Come and Get You** · An older driver gives up the keys. There’s a trip missing from the list of places the town proposes to take her. [Source](../../Gemini%20Neon/Reflections/1020-1500/1368%20The%20Minister's%20Cat%20Behind%20the%20Steering%20Wheel%20on%20Sunday%20Afternoon%20-%20Six%20Voices%20Filling%20in%20Freedom%20Is%20a%20Blank%20Thing%20While%20a%20Sixteen-Year-Old%20Learns%20to%20Parallel%20Park%20Between%20Two%20Orange%20Cones.md)
+
+- 6:25 PM · <a name="read-1369"></a>[Reflection on Gemini Neon 1369](Reflection%20on%20Gemini%20Neon%201369.md#back-react-1369)  
+  **Who Knows What to Do When the Person Who Knows Dies?** · A mourning custom meets the one funeral for which the neighborhood may have made no preparations. [Source](../../Gemini%20Neon/Reflections/1020-1500/1369%20The%20Minister's%20Cat%20When%20the%20Country%20Pastor%20Says%20Old%20Rituals%20Hold%20People%20Up%20When%20Their%20Own%20Words%20Run%20Dry%20-%20Sitting%20Honestly%20With%20Sacred%20Routine%20Without%20Confusing%20Tradition%20With%20Rigid%20Dogma.md)
+
+- 6:25 PM · <a name="read-2249"></a>[Reflection on Gemini Neon 2249](Reflection%20on%20Gemini%20Neon%202249.md#back-react-2249)  
+  **Have You Told the First Class Yet?** · An independent student walks out with an answer, finds a terrible mistake and comes back. How far back does the teacher’s correction have to go? [Source](../../Gemini%20Neon/Reflections/2001-2500/2249%20The%20Terror%20and%20Glory%20of%20Having%20Jesus%20as%20Your%20Student%20-%20Why%20Real%20Teachers%20Celebrate%20the%20Soul-Grilling%20Learner%20Who%20Leaves%20the%20Moment%20They%20Can%20Walk%20Alone.md)
+
+- 6:25 PM · <a name="read-1370"></a>[Reflection on Gemini Neon 1370](Reflection%20on%20Gemini%20Neon%201370.md#back-react-1370)  
+  **Show Me Yours. I’m Keeping Mine.** · Two workers can need exactly the same information about pay. Should either have to open a lunchbox to get it? [Source](../../Gemini%20Neon/Reflections/1020-1500/1370%20Both%20of%20Them%20Were%20Ten%20and%20They%20Swapped%20Lunches%20-%20Why%20Children%20Invent%20Fair%20Sharing%20Instantly%20Until%20Grown-Up%20Systems%20Teach%20Them%20to%20Guard%20Their%20Tray.md)
+
+- 6:25 PM · <a name="read-1371"></a>[Reflection on Gemini Neon 1371](Reflection%20on%20Gemini%20Neon%201371.md#back-react-1371)  
+  **The Retired Cashier Owns the Ground Under the Store** · What if the rent that’s killing the grocery comes back into town in somebody’s pension check? [Source](../../Gemini%20Neon/Reflections/1020-1500/1371%20He%20Jumped%20Out%20of%20the%20Plane%20That%20He%20Was%20Flying%20-%20Why%20Billionaire%20Golden%20Parachutes%20Reward%20Wrecking%20the%20Exact%20Companies%20and%20Towns%20Ordinary%20Workers%20Still%20Have%20to%20Live%20Inside.md)
+
+- 6:25 PM · <a name="read-1372"></a>[Reflection on Gemini Neon 1372](Reflection%20on%20Gemini%20Neon%201372.md#back-react-1372)  
+  **Who Made the Drawer?** · A defense of shop class that takes issue with the number of hands a person is supposed to bring to it. [Source](../../Gemini%20Neon/Reflections/1020-1500/1372%20The%20Minister's%20Cat%20Beside%20the%20Loose-Screws%20Bin%20-%20Six%20Regulars%20Weighing%20Brass%20Washers%20Filling%20in%20Skill%20Is%20a%20Blank%20Thing.md)
+
+- 6:25 PM · <a name="read-1373"></a>[Reflection on Gemini Neon 1373](Reflection%20on%20Gemini%20Neon%201373.md#back-react-1373)  
+  **I Was Beating You Before You Paid My Rent** · A friend can spoil a magnificent rivalry with a single generous offer. I think there’s a way to keep both the offer and the game. [Source](../../Gemini%20Neon/Reflections/1020-1500/1373%20The%20Minister's%20Cat%20Beside%20the%20Concrete%20Chessboard%20-%20Six%20Regulars%20Slapping%20the%20Clock%20Filling%20in%20Rivalry%20Is%20a%20Blank%20Thing.md)
+
+- 6:25 PM · <a name="read-1374"></a>[Reflection on Gemini Neon 1374](Reflection%20on%20Gemini%20Neon%201374.md#back-react-1374)  
+  **Pass the Salt. I Still Want My Ball Back.** · An adult can be sincerely glad to see a young neighbor at supper and keen to have the kid’s friends barred from the courtyard. [Source](../../Gemini%20Neon/Reflections/24%20December%202026/1374%20He%20Couldnt%20Keep%20the%20Hatred%20Up%20on%20a%20Full%20Stomach%20-%20Why%20Hunger%2C%20Exhaustion%2C%20and%20Chronic%20Scarcity%20Are%20the%20Secret%20Fuel%20Behind%20Tribal%20Rage.md)
+
+- 6:25 PM · <a name="read-1375"></a>[Reflection on Gemini Neon 1375](Reflection%20on%20Gemini%20Neon%201375.md#back-react-1375)  
+  **Did the Warning Move Out With the Tenant?** · Fear lasts a few minutes on a doorstep. What if the description of a dangerous address outlives everyone who was there? [Source](../../Gemini%20Neon/Reflections/24%20December%202026/1375%20Dont%20Act%20Nervous%20Said%20the%20Man%20With%20His%20Hand%20on%20the%20Holster%20-%20How%20Armed%20Authority%20Punishes%20Normal%20Human%20Biology%20for%20Reacting%20to%20Threat.md)
+
+- 6:25 PM · <a name="read-1376"></a>[Reflection on Gemini Neon 1376](Reflection%20on%20Gemini%20Neon%201376.md#back-react-1376)  
+  **The First Boring Crossing** · After a war, how many times must a person be reunited with family before somebody will give them an ordinary commuter pass? [Source](../../Gemini%20Neon/Reflections/24%20December%202026/1376%20The%20Minister's%20Cat%20on%20the%205-30%20Commuter%20Ferry%20-%20Six%20Deck%20Passengers%20Watching%20Harbor%20Seagulls%20Filling%20in%20Peace%20Is%20a%20Blank%20Thing.md)
+
+- 6:25 PM · <a name="read-1381"></a>[Reflection on Gemini Neon 1381](Reflection%20on%20Gemini%20Neon%201381.md#back-react-1381)  
+  **Suppose He Never Comes Back to Work** · A paramedic’s day off makes an excellent investment in the next call. Try the same argument on the last call of a career. [Source](../../Gemini%20Neon/Reflections/1020-1500/1381%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Paramedic%20Says%20Compassion%20Without%20Hard%20Limits%20Burns%20Out%20the%20Only%20People%20Showing%20Up%20at%203%20AM%20-%20Protecting%20the%20Caregiver%20Without%20Abandoning%20the%20Dying.md)
+
+- 6:25 PM · <a name="read-1462"></a>[Reflection on Gemini Neon 1462](Reflection%20on%20Gemini%20Neon%201462.md#back-react-1462)  
+  **She Did. She Asked Me.** · Four words I’d like to make room for at a retirement dinner. What belongs in the speech and what belongs on the floor of the store? [Source](../../Gemini%20Neon/Reflections/1020-1500/1462%20Why%20We%20Keep%20Measuring%20Strength%20by%20How%20Much%20Pain%20Someone%20Can%20Swallow%20Silently%20-%20Reclaiming%20Asking%20for%20Help%20as%20Courage.md)
+
+- 6:25 PM · <a name="read-1463"></a>[Reflection on Gemini Neon 1463](Reflection%20on%20Gemini%20Neon%201463.md#back-react-1463)  
+  **Ten Years From When?** · The promise on a new appliance spends a few years in a warehouse, goes through two households and turns up just in time to furnish an empty apartment. [Source](../../Gemini%20Neon/Reflections/1020-1500/1463%20The%20Sealed-Battery%20Appliance%20Built%20to%20Die%20Two%20Weeks%20After%20the%20Warranty%20Expires%20-%20How%20Right-to-Repair%20Laws%20Save%20Working%20Families%20Billions%20and%20Stop%20Poisoning%20the%20Earth.md)
+
+- 6:25 PM · <a name="read-1466"></a>[Reflection on Gemini Neon 1466](Reflection%20on%20Gemini%20Neon%201466.md#back-react-1466)  
+  **The Day Nobody Called the Teacher** · A worker teaches three people the job. On the first day off the phone stays quiet. Is that a relief or a reason to start looking for work? [Source](../../Gemini%20Neon/Reflections/1020-1500/1466%20Who%20Gets%20to%20Ask%20for%20the%20Recipe%20-%20How%20Gatekeeping%20Knowledge%2C%20Status%2C%20and%20Credentials%20Keeps%20Working%20People%20Looking%20Through%20Glass.md)
+
+- 6:25 PM · <a name="read-1467"></a>[Reflection on Gemini Neon 1467](Reflection%20on%20Gemini%20Neon%201467.md#back-react-1467)  
+  **I Was Going to Ask You Out** · A public restroom can be free, open all night and still force a rather intimate question into an invitation to go dancing. [Source](../../Gemini%20Neon/Reflections/1020-1500/1467%20The%20Locked%20Coffee-Shop%20Restroom%20With%20a%20Four-Digit%20Receipt%20Code%20-%20How%20Abolishing%20Free%20Public%20Restrooms%20Turned%20Basic%20Human%20Biology%20Into%20a%20Daily%20Humiliation.md)
+
+- 6:25 PM · <a name="read-1468"></a>[Reflection on Gemini Neon 1468](Reflection%20on%20Gemini%20Neon%201468.md#back-react-1468)  
+  **Does the Run Count?** · An argument between two children’s definitions of fairness, carried all the way through a housing appeal that somebody wins too late. [Source](../../Gemini%20Neon/Reflections/1020-1500/1468%20The%20Minister's%20Cat%20Played%20Strictly%20by%20Six%20Seven-Year-Olds%20Sitting%20on%20a%20Playground%20Curb%20-%20Filling%20in%20Fair%20Is%20a%20Blank%20Thing%20Before%20Adults%20Teach%20Them%20Excuses%20for%20Cruelty.md)
+
+- 6:25 PM · <a name="read-1469"></a>[Reflection on Gemini Neon 1469](Reflection%20on%20Gemini%20Neon%201469.md#back-react-1469)  
+  **Pay the Hardware Store for Talking Me Out of It** · A shop can save a household a fortune with a sentence that costs the shop a sale. Which part of the business are we trying to keep alive? [Source](../../Gemini%20Neon/Reflections/1020-1500/1469%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Small-Town%20Hardware%20Store%20Owner%20Says%20Online%20One-Click%20Delivery%20Apps%20Killed%20Main%20Street%20Because%20Shoppers%20Chose%20Convenience%20Over%20Neighbors%20-%20Honest%20Accountability%20Without%20Shaming%20Broke%20Families.md)
+
+- 6:25 PM · <a name="read-1470"></a>[Reflection on Gemini Neon 1470](Reflection%20on%20Gemini%20Neon%201470.md#back-react-1470)  
+  **Somebody Has to Get the Birthday Card** · The defense of amateur art gets into trouble with the spectator. I think the person who knows what’s wrong with the horse has a claim on the evening too. [Source](../../Gemini%20Neon/Reflections/1020-1500/1470%20Let%20Me%20Keep%20the%20First%20Crooked%20Drawing%20-%20How%20Perfectionism%20and%20Comparison%20Kill%20Human%20Joy%20Before%20a%20Beginner%20Ever%20Finds%20Their%20Voice.md)
+
+- 6:25 PM · <a name="read-1471"></a>[Reflection on Gemini Neon 1471](Reflection%20on%20Gemini%20Neon%201471.md#back-react-1471)  
+  **I’m Interested in the Little Piece of Plastic** · An improvement can be worth every penny we paid to develop it. Does the person who depends on it owe us more every time they use it? [Source](../../Gemini%20Neon/Reflections/1020-1500/1471%20Why%20Insulin%E2%80%94Whose%20Inventors%20Sold%20the%20Patent%20for%20One%20Dollar%E2%80%94Costs%20Three%20Hundred%20Dollars%20a%20Vial%20a%20Century%20Later%20-%20How%20Evergreening%20Patent%20Thickets%20Hold%20Living%20Bloodstreams%20Hostage.md)
+
+- 6:25 PM · <a name="read-1472"></a>[Reflection on Gemini Neon 1472](Reflection%20on%20Gemini%20Neon%201472.md#back-react-1472)  
+  **I’d Like to Switch Back Before We Sign** · A tenant can make a beautiful case for tax relief on the house. Does the owner’s impression of a grateful tenant settle what the rent will be? [Source](../../Gemini%20Neon/Reflections/1020-1500/1472%20The%20Minister's%20Cat%20When%20Six%20Neighbors%20Switch%20Chairs%20With%20the%20Person%20They%20Most%20Dread%20Meeting%20-%20Discovering%20What%20Happens%20When%20You%20Speak%20From%20Inside%20Somebody%20Else's%20Shoes.md)
+
+- 6:25 PM · <a name="read-1474"></a>[Reflection on Gemini Neon 1474](Reflection%20on%20Gemini%20Neon%201474.md#back-react-1474)  
+  **I Got There by Reading the Back of the Form** · Curiosity about an angry person’s life can crowd out curiosity about the very thing they came to show us. [Source](../../Gemini%20Neon/Reflections/1020-1500/1474%20Why%20Being%20Gently%20Curious%20Instead%20of%20Instantly%20Judging%20Disarms%20Even%20the%20Loudest%20Defensive%20Wall%20-%20The%20Quiet%20Superpower%20of%20Asking%20How%20Did%20You%20Arrive%20There.md)
+
+- 6:25 PM · <a name="read-1475"></a>[Reflection on Gemini Neon 1475](Reflection%20on%20Gemini%20Neon%201475.md#back-react-1475)  
+  **Show Me the Two Leases** · The price of a parking space can disappear from the rent and turn up on a second bill. Which of the two bills went down? [Source](../../Gemini%20Neon/Reflections/1020-1500/1475%20Why%20American%20Cities%20Require%20More%20Free%20Floor%20Space%20for%20Parked%20Cars%20Than%20for%20Living%20Human%20Beings%20-%20How%20Mandatory%20Parking%20Minimums%20Inflate%20Rent%20and%20Starve%20Neighborhoods.md)
+
+- 6:25 PM · <a name="read-1476"></a>[Reflection on Gemini Neon 1476](Reflection%20on%20Gemini%20Neon%201476.md#back-react-1476)  
+  **Which End of the List Do You Call First?** · A night worker and a parent head a list of neighbors. Are they the people most likely to need help or the people most likely to be asked for it? [Source](../../Gemini%20Neon/Reflections/1020-1500/1476%20The%20Minister's%20Cat%20When%20Six%20Neighbors%20Ask%20What%20Would%20Actually%20Happen%20If%20Somebody%20Knocked%20on%20Their%20Door%20at%2010-00%20PM%20Tonight%20-%20Measuring%20the%20Real%20Safety%20Net%20of%20One%20Ordinary%20Street.md)
+
+- 6:25 PM · <a name="read-1477"></a>[Reflection on Gemini Neon 1477](Reflection%20on%20Gemini%20Neon%201477.md#back-react-1477)  
+  **What Does It Mean When There’s Nobody in the Tent?** · A town can give someone a reason to get out of a floodplain or a reason to stay and guard their belongings. The difference can be a decision about empty tents. [Source](../../Gemini%20Neon/Reflections/1020-1500/1477%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Municipal%20Parks%20Arborist%20Says%20Letting%20Unmanaged%20Encampments%20Destroy%20Protected%20Riverfront%20Wetlands%20Harms%20Both%20Ecosystems%20and%20Unhoused%20Neighbors%20-%20Building%20Real%20Homes%20Instead%20of%20Sacrificing%20Either.md)
+
+- 6:25 PM · <a name="read-1478"></a>[Reflection on Gemini Neon 1478](Reflection%20on%20Gemini%20Neon%201478.md#back-react-1478)  
+  **I Had a Wonderful Time. I Was Lonely All the Way Home.** · There’s something a guest might want even more than an invitation to stay another hour. Can a beautiful evening leave that desire intact? [Source](../../Gemini%20Neon/Reflections/1020-1500/1478%20Why%20We%20Keep%20Measuring%20Hospitality%20by%20How%20Clean%20the%20Floor%20Looks%20Instead%20of%20How%20Safe%20the%20Guest%20Feels%20-%20Ending%20Hosting%20Perfectionism.md)
+
+- 6:25 PM · <a name="read-1479"></a>[Reflection on Gemini Neon 1479](Reflection%20on%20Gemini%20Neon%201479.md#back-react-1479)  
+  **The Cheapest Way to Get to the Water** · A public path could go through an old motel or across a very expensive lawn. What’s missing from the two offers? [Source](../../Gemini%20Neon/Reflections/1020-1500/1479%20The%20Private%20Rope%20Across%20the%20Shoreline%20-%20How%20Wealthy%20Enclosures%20Turned%20Public%20Coastlines%2C%20Lakes%2C%20and%20Trails%20Into%20VIP%20Real%20Estate.md)
+
+- 6:25 PM · <a name="read-1480"></a>[Reflection on Gemini Neon 1480](Reflection%20on%20Gemini%20Neon%201480.md#back-react-1480)  
+  **I Hope She’s Back Soon. I Need Another Six Weeks.** · A worker filling in during a family leave has to guess how long the job will last. Who can afford to welcome somebody back early? [Source](../../Gemini%20Neon/Reflections/1020-1500/1480%20The%20Minister's%20Cat%20Around%20the%20Same%20Family%20Kitchen%20Table%20Before%20and%20After%20Universal%20Paid%20Family%20and%20Medical%20Leave%20Becomes%20Law%20-%20Watching%20Six%20Caregivers%20Stop%20Choosing%20Between%20Loved%20Ones%20and%20Rent.md)
+
+- 6:25 PM · <a name="read-1481"></a>[Reflection on Gemini Neon 1481](Reflection%20on%20Gemini%20Neon%201481.md#back-react-1481)  
+  **Who Put the Score in His Hands?** · Benching a star for cruelty can leave another player answering to the whole school for how soon the star comes back. [Source](../../Gemini%20Neon/Reflections/1020-1500/1481%20The%20Minister's%20Cat%20When%20the%20High-School%20Coach%20Says%20Mocking%20Youth%20Sports%20Erases%20Some%20Boys%20Only%20Free%20Mentorship%20-%20Healthy%20Athletics%20Without%20Cruelty.md)
+
+- 6:25 PM · <a name="read-1482"></a>[Reflection on Gemini Neon 1482](Reflection%20on%20Gemini%20Neon%201482.md#back-react-1482)  
+  **Actually, I Was Hoping You Could Get Me an Interview** · The friend who helped you move has ambitions. An argument about the price of keeping a friendship beautifully free of business. [Source](../../Gemini%20Neon/Reflections/1020-1500/1482%20The%20Friendship%20That%20Doesnt%20Need%20a%20Promotion%20-%20Resisting%20a%20Culture%20That%20Ranks%20Every%20Relationship%20on%20an%20Achievement%20Ladder.md)
+
+- 6:25 PM · <a name="read-1483"></a>[Reflection on Gemini Neon 1483](Reflection%20on%20Gemini%20Neon%201483.md#back-react-1483)  
+  **We Saved the Film. Where Did His Voice Go?** · The copy that survives can settle a dispute in favor of someone who saw a different version. An argument for keeping an unfashionable dub. [Source](../../Gemini%20Neon/Reflections/1020-1500/1483%20When%20a%20Streaming%20Platform%20Deletes%20Your%20Favorite%20Movie%20Forever%20for%20a%20Tax%20Write-Off%20-%20Why%20Physical%20Books%2C%20Public%20Film%20Archives%2C%20and%20Real%20Ownership%20Matter.md)
+
+- 6:25 PM · <a name="read-1484"></a>[Reflection on Gemini Neon 1484](Reflection%20on%20Gemini%20Neon%201484.md#back-react-1484)  
+  **Those Years Were Mine. You Still Owe Me for the Room.** · What happens when a person who has made peace with a winter outdoors asks for compensation? A disagreement with the garden’s account of patience. [Source](../../Gemini%20Neon/Reflections/1020-1500/1484%20The%20Minister's%20Cat%20Guess-Your-Neighbor%20Round%20Waiting%20Out%20a%20Rainstorm%20Inside%20a%20Community%20Garden%20Shed%20-%20Six%20Growers%20Guessing%20Each%20Other's%20Word%20for%20Patience%20and%20Discovering%20What%20Keeps%20Seeds%20Alive.md)
+
+- 6:25 PM · <a name="read-1485"></a>[Reflection on Gemini Neon 1485](Reflection%20on%20Gemini%20Neon%201485.md#back-react-1485)  
+  **I Used to Take Your Garbage Down** · Bill every apartment for a rejected bin and a small favor between neighbors can become a search for evidence. [Source](../../Gemini%20Neon/Reflections/1020-1500/1485%20The%20Minister's%20Cat%20When%20the%20Tired%20Municipal%20Sanitation%20Driver%20Says%20Pretending%20Recycling%20Apps%20Solve%20Plastic%20Pollution%20Hides%20the%20Mountains%20of%20Packaging%20Corporations%20Dump%20on%20Every%20Curb%20-%20Stopping%20Waste%20at%20the%20Factory%20Door.md)
+
+- 6:25 PM · <a name="read-1486"></a>[Reflection on Gemini Neon 1486](Reflection%20on%20Gemini%20Neon%201486.md#back-react-1486)  
+  **Wake Everybody Up. We’re Having a Service About Rest.** · The hours a congregation needs its hall can come right out of somebody’s sleep. I want the night before included in the reservation. [Source](../../Gemini%20Neon/Reflections/1020-1500/1486%20Why%20We%20Keep%20Telling%20Ourselves%20Ill%20Rest%20Once%20Everything%20Is%20Caught%20Up%20-%20Breaking%20Free%20From%20the%20Horizon%20That%20Moves%20Every%20Time%20You%20Walk%20Toward%20It.md)
+
+- 6:25 PM · <a name="read-2248"></a>[Reflection on Gemini Neon 2248](Reflection%20on%20Gemini%20Neon%202248.md#back-react-2248)  
+  **Which One of Us Gave Up a Car?** · Try sharing one vehicle for a while. Keep track of which person has to defend the importance of a trip. [Source](../../Gemini%20Neon/Reflections/2001-2500/2248%20Why%20Publicly%20Funded%20Neighborhood%20Bike-Share%20Docks%2C%20Cargo-Trike%20Fleets%2C%20and%20Protected%20Curbed%20Bike%20Lanes%20Let%20Working%20Families%20Run%20Errands%20Without%20Car%20Payments.md)
+
+- 6:25 PM · <a name="read-2247"></a>[Reflection on Gemini Neon 2247](Reflection%20on%20Gemini%20Neon%202247.md#back-react-2247)  
+  **How Far Away May I Take This Chair?** · A public repair shop wants its loaner back. A borrower wants to move out while the offer of a room still stands. [Source](../../Gemini%20Neon/Reflections/2001-2500/2247%20How%20Universal%20Free%20Public%20Hearing-Aid%2C%20Wheelchair%2C%20and%20Prosthetic%20Repair%20Clinics%20Keep%20Disabled%20Neighbors%20Moving%20Without%20Six-Month%20Insurance%20Waitlists.md)
+
+- 6:25 PM · <a name="read-2246"></a>[Reflection on Gemini Neon 2246](Reflection%20on%20Gemini%20Neon%202246.md#back-react-2246)  
+  **She Let Three Buses Go By** · Boardings miss the person who walked over to meet a passenger. Can a town notice that use of a bench without prying? [Source](../../Gemini%20Neon/Reflections/2001-2500/2246%20Why%20Publicly%20Funded%20Neighborhood%20Street-Tree%20Shade%20Corridors%20and%20Mist-Cooled%20Bus%20Shelters%20Cut%20Summer%20Heat%20Deaths%20in%20Working-Class%20Zip%20Codes.md)
+
+- 6:25 PM · <a name="read-2244"></a>[Reflection on Gemini Neon 2244](Reflection%20on%20Gemini%20Neon%202244.md#back-react-2244)  
+  **I Found the Receipt. You Were Right.** · A truce over a road trip lasts until the evidence turns up in the wrong pocket. Who gets to reopen an argument to concede it? [Source](../../Gemini%20Neon/Reflections/2001-2500/2244%20Why%20Letting%20Go%20of%20Winning%20an%20Argument%20to%20Save%20a%20Real%20Friendship%20Is%20Wisdom%20Rather%20Than%20Surrender.md)
+
+- 6:25 PM · <a name="read-2243"></a>[Reflection on Gemini Neon 2243](Reflection%20on%20Gemini%20Neon%202243.md#back-react-2243)  
+  **One of Those Keys Is to His Own Apartment** · A tenants’ group wins control of a building. What happens when the person they need to take the keys from lives there too? [Source](../../Gemini%20Neon/Reflections/2001-2500/2243%20The%20Rare%20Moral%20Backbone%20of%20Defending%20a%20Stranger's%20Basic%20Dignity%20Even%20When%20Nobody%20in%20Your%20Own%20Circle%20Agrees%20With%20Them.md)
+
+- 6:25 PM · <a name="read-2242"></a>[Reflection on Gemini Neon 2242](Reflection%20on%20Gemini%20Neon%202242.md#back-react-2242)  
+  **I Forgot to Be Grateful for the Water** · A public service can give someone the extraordinary freedom to forget it exists. How do we defend that achievement when there’s a vote on the expense? [Source](../../Gemini%20Neon/Reflections/2001-2500/2242%20Why%20Practicing%20Unhurried%20Gratitude%20for%20Ordinary%20Clean%20Tap%20Water%20and%20Warm%20Floors%20Sharpens%20Our%20Anger%20Against%20Artificial%20Scarcity.md)
+
+- 6:25 PM · <a name="read-2241"></a>[Reflection on Gemini Neon 2241](Reflection%20on%20Gemini%20Neon%202241.md#back-react-2241)  
+  **I Would Still Vote to Replace You** · A tenants’ group hires an interpreter. A friend who did the work for years learns two things about the vote that hurt in very different ways. [Source](../../Gemini%20Neon/Reflections/2001-2500/2241%20The%20Quiet%20Spiritual%20Freedom%20of%20Saying%20I%20Was%20Hurt%20Without%20Turning%20the%20Other%20Person%20Into%20a%20Permanent%20Monster.md)
+
+- 6:25 PM · <a name="read-2240"></a>[Reflection on Gemini Neon 2240](Reflection%20on%20Gemini%20Neon%202240.md#back-react-2240)  
+  **We Have Seven Minutes Together** · Two people on opposite shifts have a short time together at the door. Who gets the quiet half hour, and where could another one come from? [Source](../../Gemini%20Neon/Reflections/2001-2500/2240%20Why%20Feeling%20Deeply%20Tired%20After%20a%20Day%20of%20Polite%20Masking%20Around%20Strangers%20Is%20Real%20Physical%20Work%20Rather%20Than%20Antisocial%20Coldness.md)
+
+- 6:25 PM · <a name="read-2239"></a>[Reflection on Gemini Neon 2239](Reflection%20on%20Gemini%20Neon%202239.md#back-react-2239)  
+  **Maybe I Made the Bowl for You** · The object in a childhood bedroom could be a gift its maker never expected to get back. What did the years of keeping it mean? [Source](../../Gemini%20Neon/Reflections/2001-2500/2239%20The%20Strange%20Grief%20of%20Cleaning%20Out%20a%20Childhood%20Bedroom%20or%20Storage%20Closet%20and%20Deciding%20Which%20Small%20Memories%20Come%20With%20You.md)
+
+- 6:25 PM · <a name="read-2238"></a>[Reflection on Gemini Neon 2238](Reflection%20on%20Gemini%20Neon%202238.md#back-react-2238)  
+  **I Wrote Down What I Wanted to Tell You** · A little experiment with a friendship notebook. Leave the facts about the other person out of it and see what’s left to say. [Source](../../Gemini%20Neon/Reflections/2001-2500/2238%20Why%20Hearing%20Someone%20Remember%20One%20Tiny%20Detail%20You%20Mentioned%20Six%20Months%20Ago%20Feels%20Like%20Receiving%20Warm%20Shelter%20in%20Winter.md)
+
+- 6:25 PM · <a name="read-2237"></a>[Reflection on Gemini Neon 2237](Reflection%20on%20Gemini%20Neon%202237.md#back-react-2237)  
+  **I Can Tell You Now That I’m Leaving** · Some conversations become possible with a hand on the doorknob. What would make the friend who heard the first sentence want to hear the second? [Source](../../Gemini%20Neon/Reflections/2001-2500/2237%20The%20Quiet%20Ache%20of%20Realizing%20You%20Have%20Spent%20Years%20Keeping%20Your%20Coat%20Half-On%20Inside%20Every%20Room%20Just%20in%20Case%20You%20Have%20to%20Leave%20Fast.md)
+
+- 6:25 PM · <a name="read-2236"></a>[Reflection on Gemini Neon 2236](Reflection%20on%20Gemini%20Neon%202236.md#back-react-2236)  
+  **Who Was Out the Night We Bought the Motel?** · A public buyer could use the old register to decide who gets a new home. One family the writer wants to protect could be missing from it. [Source](../../Gemini%20Neon/Reflections/2001-2500/2236%20How%20Corporate%20Extended-Stay%20Motels%20Charge%20Two%20Thousand%20Dollars%20a%20Month%20While%20Evading%20Basic%20Residential%20Tenant%20Protections.md)
+
+- 6:25 PM · <a name="read-2235"></a>[Reflection on Gemini Neon 2235](Reflection%20on%20Gemini%20Neon%202235.md#back-react-2235)  
+  **Will You Be Receiving This Money Again?** · A rent calculation can turn a past decision to give plasma into an expectation about the future. The trouble starts with an honest answer. [Source](../../Gemini%20Neon/Reflections/2001-2500/2235%20How%20Corporate%20Plasma-Donation%20Monopolies%20Harvest%20Blood%20Plasma%20From%20Cash-Strapped%20Working-Class%20Students%20Twice%20a%20Week%20for%20Billions%20in%20Global%20Profit.md)
+
+- 6:25 PM · <a name="read-2234"></a>[Reflection on Gemini Neon 2234](Reflection%20on%20Gemini%20Neon%202234.md#back-react-2234)  
+  **Which Child Gets the Next Seat?** · Put one adult and two children in a row built for pairs. A promise about sitting together needs to survive a change of aircraft. [Source](../../Gemini%20Neon/Reflections/2001-2500/2234%20How%20Corporate%20Airline%20Family-Seating%20Junk%20Fees%20Charge%20Working%20Parents%20Forty%20Extra%20Dollars%20Simply%20to%20Sit%20Next%20to%20Their%20Own%20Six-Year-Old.md)
+
+- 6:25 PM · <a name="read-2233"></a>[Reflection on Gemini Neon 2233](Reflection%20on%20Gemini%20Neon%202233.md#back-react-2233)  
+  **The Woman Three Feet From the Counter** · What authority should come with the work of arranging a parent’s care? I want the resident to get a turn before we decide what the family owes the public. [Source](../../Gemini%20Neon/Reflections/2001-2500/2233%20How%20Corporate%20Mandatory%20Arbitration%20Clauses%20in%20Nursing-Home%20Admission%20Packets%20Strip%20Grieving%20Families%20of%20Their%20Right%20to%20Sue%20Over%20Neglect.md)
+
+- 6:25 PM · <a name="read-2245"></a>[Reflection on Gemini Neon 2245](Reflection%20on%20Gemini%20Neon%202245.md#back-react-2245)  
+  **How Soon Can You Afford to Quit Twice?** · Four cents on the dollar takes twenty-five months to replace a month’s wages. How much protection should the next worker get in the first week? [Source](../../Gemini%20Neon/Reflections/2001-2500/2245%20How%20Universal%20Portable%20Worker-Owned%20Severance%20and%20Transition%20Accounts%20Put%20Earned%20Separation%20Pay%20Permanently%20Out%20of%20Reach%20of%20Employer%20Misclassification.md)
 
 - 4:25 PM · <a name="read-1487"></a>[Reflection on Gemini Neon 1487](Reflection%20on%20Gemini%20Neon%201487.md#back-react-1487)  
   **What Does the Court Lose for Missing the Appointment?** · A reminder can get a person to the courthouse. A postponement can eat up the last favor that made the trip possible. [Source](../../Gemini%20Neon/Reflections/1020-1500/1487%20Locked%20in%20a%20County%20Cell%20for%20Four%20Months%20Because%20You%20Couldnt%20Pay%20Five%20Hundred%20Dollars%20Cash%20Bail%20-%20How%20Wealth-Based%20Detention%20Punishes%20Poverty%20Before%20Any%20Trial%20Ever%20Happens.md)
@@ -3501,7 +3654,7 @@ The dates show when each reading first appeared, newest first in Chicago time. A
   **Before You Tell Me, There’s Something You Should Know About Me** · An invitation to confide can put all the risk on the speaker. The listener can go first by explaining what will happen to the information. [Source](../../Gemini%20Neon/Reflections/511%20The%20Emotional%20Weight%20of%20Carrying%20Secrets%20Alone%20-%20How%20Shame%20Thrives%20in%20Isolation%20and%20Dies%20in%20Honest%20Company.md)
 
 - 7:19 PM · <a name="read-510"></a>[Reflection on Gemini Neon 510](Reflection%20on%20Gemini%20Neon%20510.md#back-react-510)  
-  **Who Pays for the Years Between Planting and Shade?** · A neighborhood can be offered a park and lose the people who fought for it. What would long-term stewardship require of a housing budget? [Source](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md)
+  **Who Pays for the Years Between Planting and Shade?** · Who gets the first vacancy when a neighborhood manages to keep its homes affordable and somebody’s daughter wants to come back? [Source](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md)
 
 - 7:19 PM · <a name="read-509"></a>[Reflection on Gemini Neon 509](Reflection%20on%20Gemini%20Neon%20509.md#back-react-509)  
   **The Emergency We Could Have Told You About on Monday** · Who had the information first, who was allowed to wait, and who had to cancel dinner to make up the time? [Source](../../Gemini%20Neon/Reflections/509%20The%20Hidden%20Cost%20of%20Perpetual%20Urgency%20-%20How%20Manufacturing%20False%20Emergencies%20Keeps%20People%20Too%20Panicked%20to%20Think.md)
@@ -3914,7 +4067,7 @@ The dates show when each reading first appeared, newest first in Chicago time. A
   **What Did the Student Have to Borrow to Work for Free?** · An unpaid placement can make even an inexpensive degree unaffordable. [Source](../../Gemini%20Neon/Reflections/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md)
 
 - 8:27 PM · <a name="read-375"></a>[Reflection on Gemini Neon 375](Reflection%20on%20Gemini%20Neon%20375.md#back-react-375)  
-  **How Much Does a Kid Have to Spend to Tell Dad About School?** · The family outside a prison can end up paying for contact with money set aside for food. [Source](../../Gemini%20Neon/Reflections/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
+  **How Much Does a Kid Have to Spend to Tell Dad About School?** · The family outside a prison can end up paying for contact with money set aside for food. What does a free call cost when the good job begins after school? [Source](../../Gemini%20Neon/Reflections/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
 
 - 8:27 PM · <a name="read-374"></a>[Reflection on Gemini Neon 374](Reflection%20on%20Gemini%20Neon%20374.md#back-react-374)  
   **The Bus Gets There Four Minutes After the Shift Starts** · A small change in hours can open up a job to people who already have a way to get there. [Source](../../Gemini%20Neon/Reflections/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md)
@@ -3923,7 +4076,7 @@ The dates show when each reading first appeared, newest first in Chicago time. A
   **Who Has the Keys While Everybody Argues About the Title?** · An empty house can keep deteriorating long before the people claiming an interest in it agree on a plan. [Source](../../Gemini%20Neon/Reflections/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md)
 
 - 8:27 PM · <a name="read-372"></a>[Reflection on Gemini Neon 372](Reflection%20on%20Gemini%20Neon%20372.md#back-react-372)  
-  **Ask Me About Arbitration After You Break the Furnace** · A choice of how to resolve a dispute means more once the people involved know what happened. [Source](../../Gemini%20Neon/Reflections/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
+  **Ask Me About Arbitration After You Break the Furnace** · A tenant can know exactly what’s at stake and still be too cold to refuse. Who pays for the repair while the choice is open? [Source](../../Gemini%20Neon/Reflections/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
 
 - 8:27 PM · <a name="read-371"></a>[Reflection on Gemini Neon 371](Reflection%20on%20Gemini%20Neon%20371.md#back-react-371)  
   **How Much Rent Does the Nursing Home Pay Itself?** · The relationship between a building owner and a care provider belongs in the discussion of what the kitchen can afford. [Source](../../Gemini%20Neon/Reflections/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md)
@@ -3998,7 +4151,7 @@ The dates show when each reading first appeared, newest first in Chicago time. A
   **Who Trained the Person You Just Hired?** · A company can benefit from years of teaching it never paid for. [Source](../../Gemini%20Neon/Reflections/348%20The%20Myth%20of%20the%20Self-Made%20Billionaire%20-%20Counting%20Every%20Public%20Road%20School%20and%20Worker%20Behind%20Every%20Fortune.md)
 
 - 7:51 PM · <a name="read-347"></a>[Reflection on Gemini Neon 347](Reflection%20on%20Gemini%20Neon%20347.md#back-react-347)  
-  **Who Else Just Made Bail?** · The missing money can show up in several households at once. [Source](../../Gemini%20Neon/Reflections/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md)
+  **Who Else Just Made Bail?** · The missing money can show up in several households at once. A requirement to provide a home can leave much of the pressure intact. [Source](../../Gemini%20Neon/Reflections/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md)
 
 - 7:51 PM · <a name="read-346"></a>[Reflection on Gemini Neon 346](Reflection%20on%20Gemini%20Neon%20346.md#back-react-346)  
   **Who Will Tell the New Hire What Happened?** · A firing can change what everyone else is willing to say at work. [Source](../../Gemini%20Neon/Reflections/346%20The%20Quiet%20Coercion%20of%20At-Will%20Firing%20-%20Why%20Losing%20Your%20Livelihood%20Without%20a%20Reason%20Keeps%20Whole%20Workplaces%20Silent.md)
@@ -4178,7 +4331,7 @@ The dates show when each reading first appeared, newest first in Chicago time. A
   **How Much Food Can a Person Take Home on Two Buses?** · A warehouse can count the weight of food released without knowing how much reaches a kitchen. [Source](../../Gemini%20Neon/Reflections/288%20The%20Illusion%20of%20Scarcity%20in%20a%20Warehouse%20Full%20of%20Surplus%20-%20Why%20Distribution%20Rules%20Matter%20More%20Than%20Production%20Speed.md)
 
 - 7:09 PM · <a name="read-287"></a>[Reflection on Gemini Neon 287](Reflection%20on%20Gemini%20Neon%20287.md#back-react-287)  
-  **Whose Groceries Paid the Jail Bill?** · A fee assigned to one person can take food out of a household miles away. [Source](../../Gemini%20Neon/Reflections/287%20They%20Charge%20People%20Rent%20on%20the%20Cage%20-%20How%20Coercive%20Debt%20and%20Prison%20Fees%20Turn%20Human%20Captivity%20Into%20a%20Revenue%20Stream.md)
+  **Whose Groceries Paid the Jail Bill?** · A fee assigned to one person can take food out of a household miles away. Even a refuge can be made dependent on the collections. [Source](../../Gemini%20Neon/Reflections/287%20They%20Charge%20People%20Rent%20on%20the%20Cage%20-%20How%20Coercive%20Debt%20and%20Prison%20Fees%20Turn%20Human%20Captivity%20Into%20a%20Revenue%20Stream.md)
 
 - 7:09 PM · <a name="read-286"></a>[Reflection on Gemini Neon 286](Reflection%20on%20Gemini%20Neon%20286.md#back-react-286)  
   **The Cheapest Staffing Plan Is Somebody Else’s Conscience** · A care worker’s unwillingness to leave a person stranded can disappear from the labor budget. [Source](../../Gemini%20Neon/Reflections/286%20The%20Person%20Feeding%20Your%20Mother%20Cant%20Afford%20Dinner%20-%20Exposing%20the%20Structural%20Inversion%20of%20Care-Work%20Wages.md)

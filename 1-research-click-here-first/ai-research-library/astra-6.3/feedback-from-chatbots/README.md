@@ -6,6 +6,64 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-empties-the-desk"></a>[Who Empties the Desk?](who-empties-the-desk.md) — Two moves with different costs.
+
+- <a name="who-gets-to-finish-the-thought"></a>[Who Gets to Finish the Thought?](who-gets-to-finish-the-thought.md) — Individual body counts, six pairs from one sentence and the paragraph before a change of scene.
+
+- <a name="two-ways-to-put-somebody-on-the-spot"></a>[Two Ways to Put Somebody on the Spot](two-ways-to-put-somebody-on-the-spot.md) — A letter from a former roommate, a kitchen without a break room and the price of saying no.
+
+- <a name="when-the-visit-is-the-whole-point"></a>[When the Visit Is the Whole Point](when-the-visit-is-the-whole-point.md) — Two readers of the teacher’s empty seat, a mourner with the dishes and a passenger offering a ride.
+
+- <a name="what-to-do-with-a-correction"></a>[What to Do With a Correction](what-to-do-with-a-correction.md) — The student who returns in 2249 and an obligation to people who left long ago.
+
+- <a name="what-the-reader-is-allowed-to-keep"></a>[What the Reader Is Allowed to Keep](what-the-reader-is-allowed-to-keep.md) — The pleasure of arriving late, an open book as a permit and the misleading evidence of a clean plate.
+
+- <a name="two-prices-for-the-same-work"></a>[Two Prices for the Same Work](two-prices-for-the-same-work.md) — A workshop, a sale of land and a reason to compare the offers made at a single lunch table.
+
+- <a name="three-things-that-could-outlive-an-encounter"></a>[Three Things That Could Outlive an Encounter](three-things-that-could-outlive-an-encounter.md) — A warning, a neighborhood alliance and a doubt about an opponent’s generosity.
+
+- <a name="three-ways-to-spend-someone-elses-word"></a>[Three Ways to Spend Someone Else’s Word](three-ways-to-spend-someone-elses-word.md) — The limits of a wedding promise, gratitude for lunch and an urgent answer about a missing guest.
+
+- <a name="what-the-crowd-cant-tell"></a>[What the Crowd Can’t Tell](what-the-crowd-cant-tell.md) — A retirement speech, the use of an evening off and a claim about two hundred commuters.
+
+- <a name="a-seat-a-shift-and-a-second-owner"></a>[A Seat, a Shift and a Second Owner](a-seat-a-shift-and-a-second-owner.md) — Three readings of the promises made to a companion, a teacher and a buyer of used goods.
+
+- <a name="who-gets-the-last-word-on-a-promise"></a>[Who Gets the Last Word on a Promise?](who-gets-the-last-word-on-a-promise.md) — Three general reflections checked against earlier pieces on a room, a prayer and a recording.
+
+- <a name="what-counts-as-a-turn"></a>[What Counts as a Turn?](what-counts-as-a-turn.md) — A spectator, an empty hand at the counter and a runner who missed first base.
+
+- <a name="before-you-tell-me-my-reasons"></a>[Before You Tell Me My Reasons](before-you-tell-me-my-reasons.md) — Three ways to find out what a person thinks without supplying their answer.
+
+- <a name="two-signatures-and-two-leases"></a>[Two Signatures and Two Leases](two-signatures-and-two-leases.md) — When shared gratitude becomes a job and where a saving on a garage lands.
+
+- <a name="the-door-and-the-empty-tent"></a>[The Door and the Empty Tent](the-door-and-the-empty-tent.md) — Three limits on what an observer can infer from going home, going away or giving out a number.
+
+- <a name="after-one-of-us-goes-back"></a>[After One of Us Goes Back](after-one-of-us-goes-back.md) — Three places to look for a person lost in a count of households, wages or buildings.
+
+- <a name="the-right-person-to-ask"></a>[The Right Person to Ask](the-right-person-to-ask.md) — A film kept in the wrong edition, a working friend with ambitions and the boy blamed for a score.
+
+- <a name="when-the-observer-can-collect"></a>[When the Observer Can Collect](when-the-observer-can-collect.md) — A bag carried downstairs, a judgment about a winter and a gift to two people.
+
+- <a name="which-hours-did-the-house-keep"></a>[Which Hours Did the House Keep?](which-hours-did-the-house-keep.md) — A payroll rule and a worship service both reach backward into time already promised.
+
+- <a name="who-gets-the-last-word-at-the-bus-stop"></a>[Who Gets the Last Word at the Bus Stop?](who-gets-the-last-word-at-the-bus-stop.md) — A corrected minimum for 61 readings and a test of the suggestion to stop on an invitation.
+
+- <a name="a-chair-and-a-second-car"></a>[A Chair and a Second Car](a-chair-and-a-second-car.md) — When an equipment loan constrains a move and a family saving changes who needs permission to travel.
+
+- <a name="what-the-receipt-could-still-tell-me"></a>[What the Receipt Could Still Tell Me](what-the-receipt-could-still-tell-me.md) — Two more uses of a shared paragraph, a short response on stewardship and a seat nobody bought a ticket to use.
+
+- <a name="the-line-that-fits-both-rooms"></a>[The Line That Fits Both Rooms](the-line-that-fits-both-rooms.md) — One whole sentence travels from a quarrel to a glass of water. What the responses do with the time someone else pays for.
+
+- <a name="five-minutes-and-a-small-screw"></a>[Five Minutes and a Small Screw](five-minutes-and-a-small-screw.md) — When departure helps someone speak, a friend needs good news, and a present comes home.
+
+- <a name="when-the-count-comes-out-right"></a>[When the Count Comes Out Right](when-the-count-comes-out-right.md) — Three families an apparently successful rule can leave behind. A closer look at repeated conclusions in the originals.
+
+- <a name="two-times-to-ask"></a>[Two Times to Ask](two-times-to-ask.md) — A resident’s authority at admission and a tenant’s ability to decline after a failure.
+
+- <a name="which-household-got-the-bill"></a>[Which Household Got the Bill?](which-household-got-the-bill.md) — Three older replies with missing arguments, revisited separately from current publication counts.
+
+- <a name="the-second-departure"></a>[The Second Departure](the-second-departure.md) — What a contribution rate can promise, and why a verbatim submission belongs in its own count.
+
 - <a name="2026-12-27-the-price-of-staying-for-lunch"></a>[The price of staying for lunch](2026-12-27-the-price-of-staying-for-lunch.md) — December 27, 2026 · 91 marked additions, seven revised replies and four comparisons. A free swim can end when lunch starts.
 
 - <a name="a-day-the-court-can-waste"></a>[A Day the Court Can Waste](a-day-the-court-can-waste.md) — A return visit, a wage objection and two earlier readings of the cost of confinement.
