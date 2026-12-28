@@ -5835,6 +5835,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd got eleven hands up and he'd said "I don't know if he did it I only think that we ought to talk about it":** Have you got kids?
 - **He'd wrote himself a note to say that he'd got to forget him and he'd stuck it up where he'd see it:** He couldn't say Hartung.
 
+## short:
+
+- **Three hundred thousand of them had stopped having sugar in their tea and it was the kids who'd kept it up:** I have three spoons.
+- **There was a pond that a dog could drink out of and they couldn't and he'd walked down to it and had a mouthful:** She's got a nice face.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
