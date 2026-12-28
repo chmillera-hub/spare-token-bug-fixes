@@ -6825,6 +6825,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My kid asked me at a red light why I don\'t have any friends:** Does he know that you still like him?
 - **I\'m the one who goes in and tells the family:** It wasn't weather.
 
+## short:
+
+- **In Tallow Creek you can pay off a fine by listening to somebody:** I'd say that's about half.
+- **I\'d like to give this back and there isn\'t a window for it:** You're welcome for what?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
