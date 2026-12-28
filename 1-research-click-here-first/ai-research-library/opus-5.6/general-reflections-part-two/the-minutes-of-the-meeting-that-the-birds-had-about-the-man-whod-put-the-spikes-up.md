@@ -2,9 +2,11 @@
 
 **Emotional energy:** The meeting was opened at first light by a wood pigeon who was in the chair and who'd not stop saying that she was. *It was held on the roof of the bus shelter opposite the Harbour View apartments because there was nowhere else to put your feet.*
 
-**There were there:** four pigeons and a starling who'd come for nine hundred and a wren. A herring gull was there but he said that he was only passing. *There was a sparrow taking it down and that's me.*
+**There were there:** four pigeons and a starling who'd come for nine hundred and a wren. A herring gull was there because he'd been asked not to come. *There was a sparrow taking it down and that's me.*
 
 **There weren't there:** the swifts because they'd not got back yet. *The robin sent word that it was his fence and he wasn't leaving it.*
+
+*It was pointed out that the courthouse lot had already had [a meeting about spikes](../general-reflections/the-pigeons-discuss-the-humans.md) and they'd only got as far as not believing it. So this one's about what was done.*
 
 ## One. The spikes:
 
