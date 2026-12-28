@@ -6643,6 +6643,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've got to call up a man called Lyle Purvis because he was right in 1994:** I remember the dress.
 - **There's a girl in this photograph and I'd like to get her a sandwich:** You ought to see what she did though.
 
+## short:
+
+- **Clyde hasn't sighed at me since about October:** So then what did you do about the dog?
+- **Marjorie's been so patient with everybody and she's got it all wrote down:** It's easy when it's small.
+- **He asked me if I'd eaten and I figured that he was leaving me:** Watch your feet honey.
+- **My father's apology has been running for nineteen years and I've had to replace the lead twice:** You can go home. You've been great.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
