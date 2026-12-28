@@ -5643,6 +5643,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd thought that he'd lost it by five minutes and he'd got a whole day that he'd not counted:** I don't know what I'd have done with a Friday.
 - **They'd give her a spider for it and then a bird for the spider and it was only a fly to start:** I'll show it where the door is.
 
+## short:
+
+- **He'd had a word with himself about it and himself had said that it'd be fine:** He gives me his egg.
+- **They'd got paid in a bit of bacon and he'd his thumb on the scale:** Whose was this?
+- **Two old monks had walked home from China with something in their sticks that they'd not said about:** I'd said that they were pretty.
+- **There was a law that they'd to do away with him if nobody paid and somebody paid it every year:** She'd not even ask what it was.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
