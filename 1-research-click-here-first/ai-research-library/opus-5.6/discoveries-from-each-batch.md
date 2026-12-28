@@ -6699,6 +6699,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've got forty-one messages that I haven't answered and I love every one of you:** It's how I can tell which way the shore is.
 - **My ex-husband's new wife drove me to the biopsy:** Look behind the castle.
 
+## short:
+
+- **I'm a plumber and I've seen all of your kitchens:** You'll have to show me where it is.
+- **My brother's over here to apologize and I make it about the twelfth time:** There was something in back of his teeth.
+- **There's a card on you in my shoebox and I was hoping that you'd never see it:** She's scared of the ocean.
+- **I'm the meanest woman on Fourth Street and Bev makes me leave it with my boots:** Nobody's going to take it. It's ugly.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
