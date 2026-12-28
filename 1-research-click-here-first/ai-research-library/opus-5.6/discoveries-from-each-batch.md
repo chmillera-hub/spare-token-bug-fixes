@@ -7268,6 +7268,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I take people's cars back for the bank and last night I drove one home:** Bunny's driving.
 - **You said that it hurts and she's pulled up a chair:** I bet that it does.
 
+## short:
+
+- **There's a book in the prison library that everybody's written their name in and it's a book about birds:** He's been showing her houses.
+- **You're eating a peach over the sink and nobody can get at you for about four minutes:** I ate it like a bear.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
