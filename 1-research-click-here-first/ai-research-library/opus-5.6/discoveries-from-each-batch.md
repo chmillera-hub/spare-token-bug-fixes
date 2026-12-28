@@ -4890,6 +4890,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The whole town had said how nice his pants were:** You'd got your mouth open.
 - **She'd got eleven shirts to do and she'd run out of time on one of the sleeves:** Do you know what I do when it's cold?
 
+## short:
+
+- **The janitor had got the throne of God in a rented garage and it was all done in tinfoil:** That's the F.
+- **He'd got a bit of glass in his eye and everything that was nice had gone small:** So you do know.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
