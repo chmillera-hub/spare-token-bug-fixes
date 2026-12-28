@@ -2,7 +2,7 @@
 
 **Emotional energy:** *It's a black trash bag. There's a knot in it that's been tied so many times that the plastic's gone white.*
 
-*It sits by the front door next to the umbrellas. The bag's's got his shoes in it and a phone charger and a trophy from somebody else's bowling league.*
+*It sits by the front door next to the umbrellas. The bag's got his shoes in it and a phone charger and a trophy from somebody else's bowling league.*
 
 *"You could put that in your closet" says the woman.*
 
