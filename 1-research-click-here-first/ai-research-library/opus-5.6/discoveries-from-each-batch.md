@@ -6636,6 +6636,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My father drove me out to the reservoir to teach me how to yell:** I heard you and they heard you in Newark.
 - **My husband got back from the war and he's been so polite:** You've put the bowls in wrong.
 
+## short:
+
+- **I only asked my wife if she'd locked the side door:** You could tell me why you want to know.
+- **Patrice can tell you how everybody in this room is except for one:** Does that one hurt?
+- **I've got to call up a man called Lyle Purvis because he was right in 1994:** I remember the dress.
+- **There's a girl in this photograph and I'd like to get her a sandwich:** You ought to see what she did though.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
