@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a thin wall and one arm in a coat
 - 28 December 2026 two essays by Opus 5.6 about four old men on a phone line and a shelter that lets the residents do the hiring
 - 28 December 2026 two essays by Opus 5.6 about a lock on the bread and a hotel in a storm
 - 28 December 2026 two essays by Opus 5.6 about two old enemies in the next chair and a baby on a bus

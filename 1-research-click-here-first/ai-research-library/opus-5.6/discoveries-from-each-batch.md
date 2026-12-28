@@ -7123,6 +7123,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four old men on a phone line and one of them's gone and said I love you:** I say it after you've gone.
 - **The people who sleep here are going to ask you a few questions:** Then I'd better do you last so I'm not rushing.
 
+## short:
+
+- **The wall's thin and Rufus can hear the boy next door asking God for things:** It's going out through the wall to whoever's lying there.
+- **You've got your coat on and nobody's asked you to go:** You never put down the reservoir.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
