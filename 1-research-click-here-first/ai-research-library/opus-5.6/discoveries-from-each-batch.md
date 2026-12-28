@@ -6149,6 +6149,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody else's dream came through his door and he was in it:** Is that your only cup?
 - **There's a wax lady in the window at Fairley's and she's had a better winter than he has:** That's 'come in.'
 
+## short:
+
+- **They'd put it all on a goat and somebody'd ought to have asked the goat how it got on:** It's not that heavy Abba.
+- **There's not one comma in this and I've been asked how I manage:** What do you do when you want to take a breath?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
