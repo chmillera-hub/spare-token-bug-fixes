@@ -4711,6 +4711,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd told her kids that she was going for a walk and it was two thousand miles:** It's marked though.
 - **I was so interested in what I was doing she said and it was thirty years that nobody'd believed her:** I've not seen that before.
 
+## short:
+
+- **And who'll bell the cat said somebody at the back and it all went quiet:** Go on son.
+- **Everybody remembers what she'd not got on and nobody remembers that the whole town shut its eyes:** I'm not looking.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
