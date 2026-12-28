@@ -6421,6 +6421,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Advice for people with a door:** All of the instructions go down.
 - **The alphabet works nights at the annex on Oak Street:** Daddy that's not what it says.
 
+## short:
+
+- **The dust was in everything by the fourth night:** Same again then.
+- **Nobody ever asked the fire truck how it did last quarter:** The nothing's the thing that you bought.
+- **They'd sent a box:** You were owed one.
+- **Postcards from four teaspoons of Hannah:** Eat something green.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
