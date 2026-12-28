@@ -7135,6 +7135,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a drum kit for sale on the lawn and the one who wants it is fifteen and he's you:** There was a shoe!
 - **There's a class reunion and somebody's printed the wrong thing on the name tags:** What sort of things?
 
+## short:
+
+- **Ambrose has got the proof in his jacket and the soup's getting cold:** Nobody'd ever got around to the strap.
+- **Somebody got Vesna the right pen and she's gone out to stand in the stairwell:** You bring in your own cake.
+- **Beatrix has written all of her own rejection letters and she's got them in a drawer:** Did I turn down a cello?
+- **Nobody knows about the boat yet so they've put on the potatoes:** I can do it until this cup's dry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
