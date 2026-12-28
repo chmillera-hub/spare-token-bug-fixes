@@ -5252,6 +5252,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He couldn't get the word out and so his arm had said it for him:** I'll come in on the chorus.
 - **The king had gone out in the field and ate grass and he'd come back better:** You were never any trouble.
 
+## short:
+
+- **He'd thought of every single thing on that road and he'd gone to ask for a brain:** I wish somebody'd let you see it.
+- **It was only a few pounds and they'd have walked through a wall for him:** There's room under ours.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
