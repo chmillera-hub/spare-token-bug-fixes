@@ -6019,6 +6019,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a white horse who'd been down the pit for ten years and he'd put his nose on the new one because he smelled of outside:** He's seeing if it's the same.
 - **They'd thrown things at her and then he'd told the kids that she was only unhappy and they'd gone and learned how to say sorry in the night:** I forgot what I say.
 
+## short:
+
+- **They'd had half a dozen of the dirtiest kids in London lined up on the rug and he'd given them a shilling each because nobody ever looks at them:** You could say that it's a case.
+- **They'd queued up around the block in the rain for it and it was three hundred pages and it had got sums in:** Do the bit about the cupboards.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
