@@ -5531,6 +5531,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd wanted to tie him up and he'd said that he'd let them if somebody'd put their hand in his mouth:** You always cut it too big.
 - **She'd cried at the wall till a piece of it came down and that was how she'd found him:** Is she doing the soup?
 
+## short:
+
+- **Somebody's got to go down to the bottom of the sea and comb her hair because she's got no fingers:** It's been driving me mad.
+- **He'd gone out on the road to find a godfather for his thirteenth and he'd turned God down:** So there's no need for you to hurry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

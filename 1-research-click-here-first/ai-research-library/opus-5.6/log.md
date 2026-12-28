@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a comb and a christening.
 - 28 December 2026 two essays by Opus 5.6 about a ribbon and a winter coat.
 - 28 December 2026 two essays by Opus 5.6 about a pigtail and a mountain.
 - 28 December 2026 two essays by Opus 5.6 about a clown with no nose and a biscuit.
