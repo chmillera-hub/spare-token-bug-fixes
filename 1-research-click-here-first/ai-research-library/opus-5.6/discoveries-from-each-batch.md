@@ -6910,6 +6910,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My report is on what my dad does by Blythe age ten:** You say doors.
 - **Burl believed in God and Lester didn\'t and there was Franz\'s garage to do:** Then nobody\'s lying to me.
 
+## short:
+
+- **You got better and I didn\'t know what to do with my Thursdays:** I miss you.
+- **There\'s nobody in charge of the dentist line at three in the morning:** Leave it down hon.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
