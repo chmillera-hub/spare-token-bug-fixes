@@ -5417,6 +5417,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd walked for ten days to stop a war and when he'd done it they'd not let him in out of the rain:** You can tell your gran to unpack it.
 - **Thirty birds had gone to find a king to tell them what to do and there'd only been a mirror:** Did you put yourself in?
 
+## short:
+
+- **She'd gone through the town with nothing on and they'd thrown things and one man had thrown his coat:** What was she called?
+- **He'd swore to God that he'd give up whatever came out of his front door first and it was his girl:** What's today?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
