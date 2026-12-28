@@ -6581,6 +6581,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The program had been built for a lady called Grace and then Marnie walked in:** You're still having supper at six Marnie.
 - **I got the apartment on a Tuesday and by Friday I'd picked a fight with the landlady:** I yelled at a priest my first week.
 
+## short:
+
+- **I'd give my daughter a kidney and I don't like her very much:** Show me again.
+- **I'm seventy-nine and they've had a meeting about whose room I was in:** I'd got my head up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
