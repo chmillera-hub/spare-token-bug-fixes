@@ -5150,6 +5150,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd had to take it in turns to stand at the hole in the wall with a box:** It's four minutes later than you think.
 - **They'd paid him to be laughed at and he'd had to go home after with his hat in his pocket:** I always wait for it.
 
+## short:
+
+- **They'd run till their hats came off and they were still sat under the same tree:** If we don't.
+- **He'd got a brass band to stand next to the chair so you'd not hear:** She said oh.
+- **They'd said as far as a man can walk and then they'd sent for some runners:** To where he was tired.
+- **They'd told him that if he'd plant his five gold coins they'd come up as a tree:** You'd have four over.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
