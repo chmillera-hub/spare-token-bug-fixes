@@ -5657,6 +5657,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got the top job and there was a voice in the passage that said that's you done with sleeping:** No but you've to say it a bit lower.
 - **He'd bowed to the queen and he'd let one go and he went abroad for seven years:** I think about it every night.
 
+## short:
+
+- **The books had gone out of the town under the lettuces and there wasn't anybody'd let on:** It's so cold tonight that I can hardly hold the pen.
+- **There was a big man in a cap had come over the wall and they couldn't have stopped him with a truck:** I thought that it was your knees.
+- **He'd got up and washed his face and had his dinner and they'd not known where to look:** I didn't want a melon.
+- **He'd called it Brother Donkey all of his life and he'd said sorry to it at the finish:** He says why did you never tell me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
