@@ -12,7 +12,7 @@ A woman of about sixty with a white stick is walking right along as if it was Ju
 
 They'd really done that and it was going on all over the city for five days.
 
-Nothing had changed for them and the curb was where it always is. A grating outside of the baker's still calls and there's a draft at the corner and the church has got an echo. She'd been getting around by that for forty years and people had been getting hold of her elbow and dragging her over streets that she'd never wanted to cross. "Mind the step love." They'd say it slowly and loudly as if she was a foreigner and they'd talk to whoever was with her. *Does she take sugar?*
+Nothing had changed for them and the curb was where it always is. A grating outside of the baker's still rings and there's a draft at the corner and the church has got an echo. She'd been getting around by that for forty years and people had been getting hold of her elbow and dragging her over streets that she'd never wanted to cross. "Mind the step love." They'd say it slowly and loudly as if she was a foreigner and they'd talk to whoever was with her. *Does she take sugar?*
 
 And now there's a whole city with its hands out in front of it. Lords and bus drivers were walking into lamp posts. There was just the one sort of person in the whole of London who knew where she was.
 
