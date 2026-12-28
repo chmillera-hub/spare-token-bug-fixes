@@ -4960,6 +4960,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His friend had died so he'd started to write to nobody and he couldn't stop for twenty years:** Because it was me.
 - **Somebody'd been leaving things for them in a hole in a tree:** I owe you two.
 
+## Round sixty-four and you've got to stand up:
+
+- **Round sixty-four and you've got to stand up if anybody's ever called you it:** So it means that you'd asked for something.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
