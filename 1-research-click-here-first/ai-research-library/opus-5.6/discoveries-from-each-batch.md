@@ -5044,6 +5044,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody'd remembered it was his birthday and he'd told them not to mind:** What color was it when it was a balloon?
 - **Does it hurt he'd asked and the old horse had told him the truth:** Has anybody ever slept with it under his arm?
 
+## short:
+
+- **She didn't walk enough to be let to have the leg that she'd need to walk:** You never leaned.
+- **They'd been together for fifty-four years and at eighty-three they'd gone back to being cousins:** Mind your toe.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
