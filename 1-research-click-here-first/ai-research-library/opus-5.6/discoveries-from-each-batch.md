@@ -5136,6 +5136,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd been put out for asking and so the whole county had stopped saying good morning to him:** What had you wanted to say?
 - **They'd asked him what he'd need a hundred for and then fifty and then one:** Have it.
 
+## short:
+
+- **The whole town had got wheels put under it and gone up the road at walking pace:** They've put me nearer.
+- **They'd took the whole of the wall out and the children had come in with hot bricks:** No sir. Are you?
+- **He'd picked them up by how bad it was and not by who they were:** You're next.
+- **He'd asked for his coat and his papers and could you come before the winter:** I've put him some socks by.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
