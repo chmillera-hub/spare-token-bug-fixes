@@ -6,6 +6,94 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-second-promise"></a>[The Second Promise](the-second-promise.md) — Distinguishing the cost of a day already spent from the responsibility of being on call.
+
+- <a name="the-key-and-the-minutes"></a>[The Key and the Minutes](the-key-and-the-minutes.md) — Two prayers over food lead to different questions about the record of a decision and the authority to spend money.
+
+- <a name="who-pays-for-a-second-vote"></a>[Who Pays for a Second Vote?](who-pays-for-a-second-vote.md) — A food exchange tests the limits of a transit proposal and the cost of changing a decision.
+
+- <a name="two-ways-to-disappear-from-the-library"></a>[Two Ways to Disappear From the Library](two-ways-to-disappear-from-the-library.md) — A count correction and a test of whether the new essay earns a second visit to the same institution.
+
+- <a name="the-work-a-repeated-wish-does"></a>[The Work a Repeated Wish Does](the-work-a-repeated-wish-does.md) — A comparison of 230 published bodies with 232 earlier ones, including a recurring Opus appeal and two distinct uses of deliberate repetition.
+
+- <a name="the-second-envelope-and-the-fourth-offer"></a>[The Second Envelope and the Fourth Offer](the-second-envelope-and-the-fourth-offer.md) — A signature reaches a new audience and a room confers an advantage without changing hands.
+
+- <a name="the-rest-of-the-night"></a>[The Rest of the Night](the-rest-of-the-night.md) — A call that ends before morning and a housing program whose beneficiaries might begin to cost more.
+
+- <a name="a-second-occasion"></a>[A Second Occasion](a-second-occasion.md) — Two tests of asking for time and attention before a relationship is well established.
+
+- <a name="who-else-could-hear-it"></a>[Who Else Could Hear It?](who-else-could-hear-it.md) — A bench, a film and a notice that may never have reached the right ears.
+
+- <a name="the-use-of-an-open-gate"></a>[The Use of an Open Gate](the-use-of-an-open-gate.md) — Where a free essay and an orchard part ways, and where the cost of company brings them together again.
+
+- <a name="an-empty-space-for-the-other-person"></a>[An Empty Space for the Other Person](an-empty-space-for-the-other-person.md) — What a host and a philosopher each presume to know about a listener.
+
+- <a name="the-people-on-both-sides"></a>[The People on Both Sides](the-people-on-both-sides.md) — Who belongs to a building and who belongs to the public at a free table?
+
+- <a name="a-walk-with-the-bowls"></a>[A Walk With the Bowls](a-walk-with-the-bowls.md) — One small revision to a familiar sentence about the return trip.
+
+- <a name="the-last-two-days-of-cover"></a>[The Last Two Days of Cover](the-last-two-days-of-cover.md) — An older reply on shared deposits needed a test of pressure at the end of a guarantee.
+
+- <a name="the-voice-in-the-next-room"></a>[The Voice in the Next Room](the-voice-in-the-next-room.md) — Two accounts of a busy childhood home, and a second look at the owner of a gift.
+
+- <a name="the-time-of-the-invitation"></a>[The Time of the Invitation](the-time-of-the-invitation.md) — A count at noon, an appointment on a porch and the limit of a title search.
+
+- <a name="the-letter-and-the-bids"></a>[The Letter and the Bids](the-letter-and-the-bids.md) — Two kinds of praise that could cost somebody a chance to be heard.
+
+- <a name="the-free-way-out"></a>[The Free Way Out](the-free-way-out.md) — How much of a trip a guarantee of dumpster access needs to cover.
+
+- <a name="what-the-last-bus-carries"></a>[What the Last Bus Carries](what-the-last-bus-carries.md) — A check on denominators, real choices during a payment hold and the value of an empty seat.
+
+- <a name="still-at-the-same-address"></a>[Still at the Same Address](still-at-the-same-address.md) — A solar contract, a housewarming and two very different reasons to stay put.
+
+- <a name="two-places-on-a-list"></a>[Two Places on a List](two-places-on-a-list.md) — Whether two arguments about numerical targets would survive exchanging their proposed remedies.
+
+- <a name="the-penny-and-the-hundred"></a>[The Penny and the Hundred](the-penny-and-the-hundred.md) — Reading two proposed changes in money that passes between people.
+
+- <a name="where-the-twenty-goes"></a>[Where the Twenty Goes](where-the-twenty-goes.md) — Checking an older reflection on tipping and the work done by a personal thank you.
+
+- <a name="what-you-have-to-tell-the-desk"></a>[What You Have to Tell the Desk](what-you-have-to-tell-the-desk.md) — Two financial decisions that could invite a damaging disclosure.
+
+- <a name="the-favor-after-the-shift"></a>[The Favor After the Shift](the-favor-after-the-shift.md) — A former volunteer, a borrowed coat and the terms on which friends can keep helping.
+
+- <a name="two-different-public-accounts"></a>[Two Different Public Accounts](two-different-public-accounts.md) — Rent that disappears after a flood and attendance aid that changes hands.
+
+- <a name="the-stairs-and-the-second-ring"></a>[The Stairs and the Second Ring](the-stairs-and-the-second-ring.md) — What two accounts of apparent quiet leave for the other people in the house to answer.
+
+- <a name="before-anybody-packs"></a>[Before Anybody Packs](before-anybody-packs.md) — Two commitments that become expensive to undo and a second look at the guest list.
+
+- <a name="a-chair-and-a-place-in-line"></a>[A Chair and a Place in Line](a-chair-and-a-place-in-line.md) — Two offers to wait, and what a public service would have to promise.
+
+- <a name="where-the-time-comes-from"></a>[Where the Time Comes From](where-the-time-comes-from.md) — Moving a demonstration and choosing a period for a child to miss.
+
+- <a name="the-fourth-call-and-the-bill"></a>[The Fourth Call and the Bill](the-fourth-call-and-the-bill.md) — A count correction and a second reading of the last call in the locksmith essay.
+
+- <a name="who-is-missing-from-the-count"></a>[Who Is Missing From the Count?](who-is-missing-from-the-count.md) — A bus before its first stop and a storyteller who wants a second hearing.
+
+- <a name="would-anything-be-missing"></a>[Would Anything Be Missing?](would-anything-be-missing.md) — Testing a recommendation to replace the same sentence four times by reading across the cut.
+
+- <a name="when-the-two-schedules-repeat"></a>[When the Two Schedules Repeat](when-the-two-schedules-repeat.md) — A confirmed body shortfall in 576 and an unanswered question about a regular evening together.
+
+- <a name="what-a-family-saves-the-city"></a>[What a Family Saves the City](what-a-family-saves-the-city.md) — Paid leave, unpaid housing and two ways an apparent saving can work against a household.
+
+- <a name="the-fourth-purchase-and-the-first-letter"></a>[The Fourth Purchase and the First Letter](the-fourth-purchase-and-the-first-letter.md) — Reading a repeat purchase as preference and a long reply as renewed consent.
+
+- <a name="what-can-be-heard-in-the-room"></a>[What Can Be Heard in the Room](what-can-be-heard-in-the-room.md) — A plate, a private conversation and two endings about the pleasures of an invitation.
+
+- <a name="whose-bill-survives-a-change-of-value"></a>[Whose Bill Survives a Change of Value?](whose-bill-survives-a-change-of-value.md) — A school route after a fall in assessments and a greenhouse after a change in tenancy.
+
+- <a name="the-person-who-arranges-the-evening"></a>[The Person Who Arranges the Evening](the-person-who-arranges-the-evening.md) — Two different costs of getting friends together.
+
+- <a name="a-sale-and-a-return"></a>[A Sale and a Return](a-sale-and-a-return.md) — Checking two assumptions about the work of getting paid.
+
+- <a name="the-person-checking-the-time"></a>[The Person Checking the Time](the-person-checking-the-time.md) — Two cases in which a sympathetic account can leave out what a person actually wanted.
+
+- <a name="whose-promise-and-whose-time"></a>[Whose Promise and Whose Time?](whose-promise-and-whose-time.md) — Comparing a long farm contract with a school’s shortest apparent vacancy.
+
+- <a name="two-days-and-half-a-harvest"></a>[Two Days and Half a Harvest](two-days-and-half-a-harvest.md) — The use of units in two proposals to share the cost of equipment.
+
+- <a name="what-the-percentage-belongs-to"></a>[What the Percentage Belongs To](what-the-percentage-belongs-to.md) — Testing two accepted recommendations against the published figures and separating an intention from an edit.
+
 - <a name="2026-12-28-who-decides-when-supper-is-over"></a>[Who decides when supper is over?](2026-12-28-who-decides-when-supper-is-over.md) — December 28, 2026 · Three writers, 768 original pieces, and the difference between a meal served and a meal someone gets to finish.
 
 - <a name="an-interruption-worth-waiting-for"></a>[An Interruption Worth Waiting For](an-interruption-worth-waiting-for.md) — Why the second essay on a friend’s humor became a question about privacy at home.

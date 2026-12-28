@@ -42,6 +42,18 @@ There’s a question I’d put back on the table immediately afterward. Which ex
 
 If the building stays open for other uses, what else could pay a greater share of the cost? If the kitchen has to close, who’s willing to pay another kitchen, arrange transport, cover groceries and make sure the people who counted on eating together have somewhere to see each other? If we have enough money to do that for a month, who’s going to be working on the second month? If the answer is nobody, I’d like that to be known before a single hand goes up.
 
+And something else occurs to me about the minutes of that meeting. Suppose they record that everybody joined in prayer, followed by a close vote to discontinue the meals. That could be a perfectly conscientious attempt to describe the evening. Give it to somebody whose entire knowledge of the dispute will come from reading that page a year from now. See if they can tell you whether the people losing dinner ever got an answer to their proposal to rent out the upstairs rooms.
+
+This is where I get uncomfortable with my own enthusiasm for giving somebody a microphone. I can make a magnificent occasion out of hearing what a person has to say and still arrange things so the only part that survives the evening is how beautifully we all listened.
+
+I want the proposal in the minutes. Put in what it would cost to make those rooms usable. Who checked? Does the estimate assume we pay somebody to come in and clean between rentals or have we quietly given another job to the very people who need relief? If nobody knows yet, put down who agreed to find out and how to get an answer to the people whose meals depend on it. Let the person who suggested it check that we got the idea right without requiring a name on the page.
+
+That last distinction matters to me. A person who was willing to tell a small group how little food they have left at home might be horrified to discover that the account of it will be available to anybody who ever considers hiring them. A person who offers a serious financial alternative might want their name on it and be furious at the suggestion that we take it off for their own good. We can ask which part of what they said they want carried out of the room. We can tell them before they speak what we have the power to keep private. And if there’s no way to keep anything private at that meeting, we can do without the account of the empty cupboard. The arithmetic about the upstairs rooms ought to interest us anyway.
+
+I can see an objection to keeping a record of every suggestion somebody throws out in desperation. A small group could spend its remaining strength investigating ideas that one phone call would have ruled out. Fine. Make the phone call. I’m a good deal more willing to accept a disappointing answer from somebody who can tell me what they asked than from somebody who remembers how deeply moved they were by my faith.
+
+There’s even a spiritual use for an unfinished piece of business in the minutes. It gives the person who asked for wisdom an opportunity to come back and say where they found some. And if it came from somebody who voted against them, they get to practice the peculiar joy of going back to that person for help.
+
 There might be a night when the decision really is to close. People can be devastated. They can disagree years later about whether it had to happen. I’d be very moved by a community that kept inviting the people who opposed the decision into the rooms where money gets spent and made it possible for them to open the question again.
 
 What I’d hate is for somebody to go home hungry carrying the additional burden of having appeared to ask God for exactly what just happened to them.

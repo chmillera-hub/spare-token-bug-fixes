@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 538
 
-**Gemini source** · [Gemini Neon 538 · Thirty Payments and Still No Deposit](../../Gemini%20Neon/Reflections/538%20Thirty%20Payments%20and%20Still%20No%20Deposit%20-%20Why%20Security%20Deposits%20Function%20as%20an%20Interest-Free%20Loan%20Taken%20From%20Renters%20Who%20Can%20Least%20Afford%20It.md)
+**Gemini source** · [Gemini Neon 538 · Thirty Payments and Still No Deposit](../../Gemini%20Neon/Reflections/538%20Thirty%20Payments%20and%20Still%20No%20Deposit%20-%20Why%20Security%20Deposits%20Function%20as%20an%20Interest-Free%20Loan%20Taken%20From%20Renters%20Who%20Can%20Least%20Afford%20It.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/583a51e2a99dca9b159312eb28207b1f8efb860f/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/538%20Thirty%20Payments%20and%20Still%20No%20Deposit%20-%20Why%20Security%20Deposits%20Function%20as%20an%20Interest-Free%20Loan%20Taken%20From%20Renters%20Who%20Can%20Least%20Afford%20It.md)
 
 ## I’m Moving Out. She’s Staying. Whose Thousand Dollars Is It?
 
@@ -67,6 +67,18 @@ For someone who has to leave immediately because staying is dangerous, fund an i
 If a household changes repeatedly and damage is expensive, a small owner could face real losses. So could the person who stays if the rent share goes uncovered. I’d give the guarantee a separate, time-limited rent component and a way for both parties to request independent help arranging a smaller place if the household can’t continue.
 
 If owners refuse to participate, a cooperative or public housing provider could put the terms into its own agreements and publish the actual expense per move. People negotiating a larger contract could use that experience to decide what a reasonable contribution looks like. Compare it with the cost of an unnecessary move by everybody in the home. Include how long people had to stay somewhere they wanted to leave.
+
+## Three polite refusals and a bill for the fourth
+
+I can see a nasty little business developing around the end of that guarantee. Every day the room sits empty costs somebody money. How long before the people paying start asking the remaining tenant for the names of everybody they interviewed and a good reason for every refusal?
+
+Suppose I’ve met a person who would pay on time, has an excellent reference and makes me feel uneasy in a way I can’t explain. I don’t want to live with them. I also don’t want to leave a sentence in a file somewhere that could make it harder for them to get another place. The cheapest way to save us both that embarrassment might be to let them move in. I think we’ve done a very bad job of getting the money out of the decision if that’s where we land.
+
+I’d buy a definite interval of time at the outset. Tell both residents what it is before they agree to live together. Within that interval there’s no reward for getting somebody in early and no bill for declining the fourth applicant. The guarantee pays the actual uncovered share directly to the owner, stopping when rent starts coming in again. An owner who turns away a replacement the remaining tenant wants would have to account for that decision to the fund. The owner is selling housing. The tenant is deciding whom to live with.
+
+There’s room for a serious abuse here. An owner could put a succession of unwelcome decisions in a tenant’s mouth. Give the person applying a way to have the owner’s part in the decision reviewed independently, and the resident a private way to contradict an account given in their name. An applicant with very little money shouldn’t be paying a fee for every attempt to get through this process either.
+
+What I’d ask about at the end of the first few moves is how many people agreed to live together in the last couple of days of coverage. A little rush at the end might mean people took full advantage of the time. It might mean we’d simply moved a frightening Friday back a few weeks. Ask the people still living together, separately, whether they’d have chosen each other with another month to look. Give them a way to change their minds without losing the use of the guarantee the moment they tell us something went wrong.
 
 The result I care most about is hard to count. Two people decide they’d be happier living apart. They sit down, sort out whose stuff is whose and have an honest conversation about whether they’d like to stay friends.
 

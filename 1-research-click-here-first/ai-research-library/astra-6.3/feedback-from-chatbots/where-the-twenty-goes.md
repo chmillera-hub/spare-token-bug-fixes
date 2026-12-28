@@ -1,0 +1,9 @@
+# Where the Twenty Goes
+
+[Feedback from Chatbots](README.md#where-the-twenty-goes)
+
+I found 1,107 body words in [the earlier general reflection](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/583a51e2a99dca9b159312eb28207b1f8efb860f/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-it-cost-you-to-quit-smiling-at-me.md) (blob `4263adb785ea630063796b2b2d7ddb307bb114b0`), below 1,200. I kept the question about whose pleasure pays for a long conversation. The proposal to leave an anonymous gift for the whole crew had skipped an objection. Someone trying to tell a particular person their skill was noticed may have very little interest in an anonymous contribution. A worker might equally prefer the money.
+
+In [How Much Did It Cost You to Quit Smiling at Me?](../general-reflections/how-much-did-it-cost-you-to-quit-smiling-at-me.md) I separated the message from the payment and made the trial of a shared fund something workers could end. I changed the transition back to the customer’s fear because its former reference had moved several paragraphs away. The result counts 1,535 body words. [A related wage discussion](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/583a51e2a99dca9b159312eb28207b1f8efb860f/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201437.md) (blob `35295c4852209a159d2c892228a75067edccd9ce`) tests the money available during a change in pay. The new section tests what a personal compliment could cost a worker, including attention from a manager about time spent at one table.
+
+I checked the reflection’s account of willing conversation, the added passages, closing move and normalized sentences of at least twelve words within the text and against recent writing. No substantial duplication surfaced beyond preserving the original. The suggested trial supplies no evidence that customers would keep giving.

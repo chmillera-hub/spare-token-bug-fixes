@@ -52,7 +52,23 @@ I’d miss getting to do something extravagant for somebody who made an ordinary
 
 I’d be happy to keep a way to make an occasional gift. I’d be leery of how fast a known big giver could get their old power back. I think I could live with a way to leave something for the whole crew without my name on it and take my chances on being welcomed back for the sheer pleasure of having me around.
 
-That last part scares me a little even as a thought.
+Here’s one objection I think might sink my anonymous gift even if we could keep my name out of it. I care about the person who’s going to get the money. If you take that away from me there’s a good chance I’ll keep it.
+
+It’s a revealing little exercise to find out how much of my generosity survives a change in who finds out about it. But I’d be a little slow about pronouncing the whole enterprise rotten if the answer turned out to be very little. I might be trying to get a very particular piece of news to one human being. You did something quite difficult tonight, you were the only one who noticed it needed doing and I saw you do it.
+
+A share of an extra twenty dollars divided up after everybody goes home is a fairly hopeless means of delivering that message.
+
+I think I’d try delivering the message. And if it concerned something I’d have liked somebody else to know, I’d be careful who I told. You could give a manager a very interesting account of an employee who took the time to come back to your table twice. They might be particularly interested in the bit about how long it took. You could make it awfully easy for a person who had a complaint about their own wait to identify who’d kept them waiting.
+
+What I’d really like to know is whether I could tell somebody what I appreciated in the time it takes to put on a coat and leave, without waiting around to enjoy the look on their face when they realize how closely I’ve been paying attention.
+
+I can picture a fairly persuasive objection coming from the other side of the counter. I’d have preferred the twenty.
+
+Fair enough. Tell me where to leave it. I’m working on the question of how to keep any of the twenty from buying me the last five minutes of your evening. When the person whose evening it is has a suggestion about how to do that I’m inclined to give it more weight than my finely worked out feelings about getting thanked.
+
+I’d settle for an experiment the workers could end. Keep the guaranteed pay. Try the common fund for a while. If it fills up only when the people contributing can be identified, we’ve learned something that ought to interest everybody trying to decide what part of their future income they’re willing to stake on my generosity.
+
+For my part, finding out how welcome I’d be on the merits of my conversation scares me a little even as a thought.
 
 If I take the money out of the decision and the conversation gets shorter, what do I do about the fact that I had something else I wanted to say? I need somewhere to take that interest. I need people with evenings free, a place we can afford to sit and some way to find each other over a shared fascination with the thing we got to talking about. I’d gladly spend some of what I was going to leave on keeping such a place open.
 

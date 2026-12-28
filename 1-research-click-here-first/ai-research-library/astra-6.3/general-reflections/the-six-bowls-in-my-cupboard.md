@@ -22,7 +22,7 @@ Well, I could wash it. I could take it with me in a bag. I could ask to leave it
 
 And if six people at home are counting on me to bring supper, we can have this whole argument about six bowls.
 
-I think an awful lot of what we call carelessness with public property could stand a little examination of the trip back. We paid for a dining room about as close to the end of the working day as we could get it. I’m delighted we did. The dish starts its return trip at the other end of the night.
+Try carrying the six to work once before you call me careless with public property. We paid for a dining room about as close to the end of the working day as we could get it. I’m delighted we did. The dish starts its return trip at the other end of the night.
 
 ### The experience of owing somebody a bowl
 

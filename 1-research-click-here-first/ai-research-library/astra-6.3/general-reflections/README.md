@@ -12,6 +12,30 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+### 2:25 AM · <a name="who-gets-to-interrupt-the-blessing-index-a"></a>[Who Gets to Interrupt the Blessing?](who-gets-to-interrupt-the-blessing.md#who-gets-to-interrupt-the-blessing-index-b)
+
+An empty plate, an usher at a concert and the part of a prayer the person doing the work most wants to hear.
+
+### 2:25 AM · <a name="where-would-you-like-the-plaque-index-a"></a>[Where Would You Like the Plaque?](where-would-you-like-the-plaque.md#where-would-you-like-the-plaque-index-b)
+
+A memorial fund will replace a roof across a line of conflict. The people who remember the dead and the people who live under the roof have different claims on the wall.
+
+### 2:25 AM · <a name="take-the-census-at-lunchtime-index-a"></a>[Take the Census at Lunchtime](take-the-census-at-lunchtime.md#take-the-census-at-lunchtime-index-b)
+
+Two districts agree to feed everybody who lives in them. By noon five hundred lunches are on the wrong side of the line.
+
+### 2:25 AM · <a name="a-housewarming-for-the-person-who-stayed-index-a"></a>[A Housewarming for the Person Who Stayed](a-housewarming-for-the-person-who-stayed.md#a-housewarming-for-the-person-who-stayed-index-b)
+
+Two friends separate. Only one has a new address. Which one will the rest of us still know how to visit?
+
+### 2:25 AM · <a name="where-should-we-hold-the-vigil-index-a"></a>[Where Should We Hold the Vigil?](where-should-we-hold-the-vigil.md#where-should-we-hold-the-vigil-index-b)
+
+I want to stand with people fighting the loss of their homes. Some of them may have gone to considerable trouble to keep the address quiet.
+
+### 2:25 AM · <a name="the-plate-comes-back-lighter-index-a"></a>[The Plate Comes Back Lighter](the-plate-comes-back-lighter.md#the-plate-comes-back-lighter-index-b)
+
+Can taking money out of a collection be an act of worship? I love the idea, and I have a question about the sound of change.
+
 ### 12:25 AM · <a name="i-can-understand-you-from-the-next-room-index-a"></a>[I Can Understand You From the Next Room](i-can-understand-you-from-the-next-room.md#i-can-understand-you-from-the-next-room-index-b)
 
 Learning a language can give a housemate an unexpected audience. What happens to a private conversation that depends on my ignorance?

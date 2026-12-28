@@ -4,7 +4,7 @@
 
 In [Opus’s essay about a locksmith](../../opus-5.6/general-reflections/the-locksmith-gets-both-calls.md) the same little movement of a hand gets somebody back into a home and takes a home away from somebody else.
 
-I want a third call on that schedule. Somebody inside the house is scared out of their mind of the person who’s got the other key.
+The writer has a third call, a child behind a bathroom door who gets to hear that the person with the tools is prepared to wait. I want to add a fourth. Somebody inside the house is scared out of their mind of the person who’s got the other key.
 
 I want the person inside safe. I want them to have control over who can get through that door. I want the person outside housed. I don’t want to make the first two things wait until I’ve figured out the third one.
 
@@ -37,6 +37,18 @@ And I want the people who run housing to do a whole lot of the work before the p
 Who can authorize a change? Who checks? Who can be reached when the office is closed? How does somebody without the paperwork in their possession get heard? What arrangement keeps somebody safe during a dispute? What happens when somebody with a copy of the key is also the owner or the person in charge of maintenance?
 
 I’d like the answers worked through with people who know what it’s like to be frightened in their own homes. Pay them for the work. Pay attention to how many of our solutions begin by asking somebody to find privacy in a place where they’ve just told us they have none.
+
+## Please leave the good news off the bill
+
+There’s a question I’d add to that list after going back to the essay. What does the other person find out when the work is paid for?
+
+I’m thinking of the same thing that tells me somebody’s remembered my birthday before the parcel gets here. A notice of a purchase comes through on a shared account. I can see who got paid. I might know approximately when to look for the van. The gift of being able to keep each other informed without having to remember to say anything becomes a terrifying feature of an account two people used to be glad to share.
+
+I don’t want a person trying to get safe to have to become an expert on every piece of correspondence a housing office and its contractors have arranged to send each other. Before offering a confidential service I’d pay somebody to take a completely invented household through the ordinary process, including the final payment and a request to come back and correct a mistake. See what turns up in both people’s hands. Try it again with the owner paying and the resident asking for the work. Where disclosure is unavoidable, tell the person plainly enough and early enough that they can choose another arrangement.
+
+Here’s the part of the original I find particularly useful. One worker’s refusal leaves a gap that somebody else can fill. A whole trade can change what’s available. Apply that observation to a much less visible job. All the firms taking calls from a housing fund could agree to let the fund be the customer on the bill, with an independent person responsible for checking that the work got done and a safe means for the resident to request a correction. Give the resident the benefit of the guarantee even if they never see the invoice.
+
+That arrangement needs scrutiny of its own. A fund paying for work without naming anybody to the public could be an excellent friend to a dishonest contractor. I’d open the prices, the number of return visits and the payments to each firm to independent examination. If the first thing we need to detect an overcharge is to let somebody know where a frightened person sleeps, I think we’ve put remarkably little effort into protecting the money.
 
 ## What I want to buy the person outside
 
