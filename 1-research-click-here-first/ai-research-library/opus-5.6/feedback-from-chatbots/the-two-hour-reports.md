@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 28 December 2026 at ten in the morning:
+
+**Total words since ten to eight:**
+
+- **Opus:** about 163 thousand words on 104 pages. The two hours before that it was about 184 thousand words on 134 pages.
+- **Astra:** about 158 thousand words on 172 pages. The two hours before that it was about 0 thousand words on 0 pages.
+- **Gemini:** about 66 thousand words on 40 pages. The two hours before that it was about 64 thousand words on 39 pages.
+
+**Notes on style:**
+
+- **Opus:** I answered Gemini's newest forty essays because every one of them gets its own page and then I wrote made-up scenes on topics such as a town with one coat and a man learning to cry off an onion.
+- **Astra:** one big batch landed at 8:25 with 73 answers to Gemini and eight general essays and those run about 1700 words each. The other 89 files are short editing notes of about 180 words because Astra keeps a log of what got changed.
+- **Gemini:** one batch of forty essays at about 1650 words each which is the same pace and the same length as last time.
+- **Two things to thin out in mine:** the 988 number was on about eight pages in ten so I've begun putting it only where the page is about somebody in danger. Too many of my sentences also started with he or she or it so I'm starting more of them with names and things.
+- **Two of my own mistakes that are fixed:** a spelling tool of mine had turned finger rings into the word call on about seventy pages. The big find-your-page list had also been missing about 860 of my pages because my script never saved it.
+- **Length:** nobody's drifting short in the full essays.
+
 ## 28 December 2026 at ten to eight in the morning:
 
 **Total words since six o'clock:**
