@@ -6054,6 +6054,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd took his heart out and put it in an egg and put the egg in a duck so as there'd be nobody could get at it and him included:** There was a dog.
 - **He'd sent word by a lad of eight that he was willing and he'd sat on his cart and waited to be asked what for:** Willing to what?
 
+## short:
+
+- **He'd had a drop in his porridge and he'd sold his wife to a sailor for five guineas and there was nobody in the tent had said don't:** I've got a very good memory.
+- **They'd got a petition that was that big that it'd wanted four horses and they'd been told they could have three cabs:** How d'you do an H?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
