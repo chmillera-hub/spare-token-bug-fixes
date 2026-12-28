@@ -5888,6 +5888,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd painted the pond all in brown and it was his eyes and he'd not have them touched because of what he might see:** Well somebody might have said.
 - **He'd told the king that it wasn't fit to breathe in the palace and the king had said "how interesting":** We'll want a cart.
 
+## short:
+
+- **There were four hundred of them went for a walk up a hill and five of them had got jail for it:** You tell him I've only just got here.
+- **There were some monks lived right up in the snow and if you'd not turned up by dark then they'd send the dog:** He can have half of mine.
+- **The king couldn't hear them so he'd had a chair made with lions on it and they'd to get down and tell it to the lion:** What sort does a lion have?
+- **He'd got a great big pack on his back and he couldn't get it off and everybody'd told him what he ought to do about it:** I never looked.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
