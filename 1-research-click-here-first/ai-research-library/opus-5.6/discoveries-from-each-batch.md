@@ -5950,6 +5950,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got the rent book in the one hand and she'd come up the stairs herself to see if the faucet was fixed:** You've come.
 - **They'd had a lovely song about the girls coming out of the factory with a smoke and nobody'd gone in to see what it was like:** Does she like onion?
 
+## short:
+
+- **The cat'd run on ahead and told them all to say that it belonged to a marquis or they'd be chopped up small:** It'd got boots on.
+- **They'd walked it to give them a letter and nobody'd come to the gate so they'd stopped there for nineteen years:** Argue with a sock.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
