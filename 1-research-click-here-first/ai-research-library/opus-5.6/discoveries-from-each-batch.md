@@ -5902,6 +5902,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd gone halves on the hunting and the lion had cut it up into four and he'd had them all:** Where's my other five and a half?
 - **It'd been nothing to get in and they'd done you a ticket on a bit of pot and there was a sheet pulled over for the sun:** I did that.
 
+## short:
+
+- **There'd been a whole valley with apples in it and he'd stood up and said there it is take it:** There it is. Pass it along.
+- **He'd put it in the paper that they were boarded and clothed and booked and there were no vacations:** There's a whole loaf. It's in the crock.
+- **He'd had a bowl brought out so that they could all see him wash his hands and it was him that'd said it:** Never mind that. Get it mucky.
+- **There'd been a giant coming to flatten him so his wife'd put him in a bonnet and got him in the cradle:** I was only in it for a minute.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
