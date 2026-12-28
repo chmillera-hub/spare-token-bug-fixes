@@ -5561,6 +5561,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sky had come down at one corner and she'd got her sleeves rolled up and she'd melted some stones:** It used to just be up there. It was like a lid.
 - **Everything in the world had cried to get him back and there was the one old woman who'd not:** Which one of them's that for?
 
+## short:
+
+- **He'd been told as a kid that he couldn't do it any more and he'd forgot that he ever could:** You're the only one who's been.
+- **He'd had a drink while he was making people and he'd never touched a drop of it after:** What do the straight ones do?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
