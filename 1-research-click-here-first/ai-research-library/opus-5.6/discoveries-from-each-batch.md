@@ -7313,6 +7313,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a card in the laundromat that said she'd pay somebody to sit there and eat:** where were you?
 - **Her son broke my son's nose and she's at my bus stop:** what did he have for his tea?
 
+## short:
+
+- **The school that threw me out has got no heat and they've sent for me:** you turn this one first.
+- **You've been gone for three years and the dog's just got it:** he's asking.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
