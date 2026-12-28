@@ -5636,6 +5636,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A lad of twelve had told the bishop that he'd come to build a bridge and they'd all fell about:** Now it's a yard and a bit.
 - **Their shoes were wore right through every morning and he'd locked the door himself:** You could hear the band not knowing what to do.
 
+## short:
+
+- **He'd put a tax on the pots that folks did a wee in and he'd held the money up to his lad's nose:** How many toes?
+- **There was a hospital in the prison and the doctor would write down that you were sick if you were only tired:** Yours has got no salt on.
+- **He'd thought that he'd lost it by five minutes and he'd got a whole day that he'd not counted:** I don't know what I'd have done with a Friday.
+- **They'd give her a spider for it and then a bird for the spider and it was only a fly to start:** I'll show it where the door is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
