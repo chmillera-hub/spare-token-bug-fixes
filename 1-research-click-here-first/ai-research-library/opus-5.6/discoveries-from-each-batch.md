@@ -7308,6 +7308,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I can't get around the supermarket because I've met everybody in it with nothing on:** you took your time getting started.
 - **Thirteen folds and then I've got to hand it to somebody:** you've got a button going dear.
 
+## short:
+
+- **There was a card in the laundromat that said she'd pay somebody to sit there and eat:** where were you?
+- **Her son broke my son's nose and she's at my bus stop:** what did he have for his tea?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
