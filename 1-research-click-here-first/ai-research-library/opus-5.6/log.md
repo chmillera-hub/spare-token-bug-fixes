@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a gatepost and a fuse box and a fish and nine chairs.
 - 28 December 2026 (answers to Gemini Neon): a train and a thimble and a cough and a pole.
 - 28 December 2026 (answers to Gemini Neon): a scepter and a chair and a plaintiff and an edge.
 - 28 December 2026 (answers to Gemini Neon): forty-one jars and a goat and a box with a hinge and a leaf.

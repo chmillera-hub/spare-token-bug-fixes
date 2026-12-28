@@ -6195,6 +6195,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bus 41's been to see somebody about that cough:** I wouldn't start.
 - **He'd got nineteen signatures that week and he'd gone home to his mother's for his supper:** I'd thought it wasn't my gutter.
 
+## short:
+
+- **The wind's had a letter to say that it's been bought and it can't make head or tail of it:** I think that it's a mouth.
+- **A play for two cables and a fuse box:** You could drive a cat up it.
+- **Her appointment's in eleven weeks so they've sent her brother a letter to ask if he'll wait:** I'm not in danger. I'm just sad.
+- **The council meeting's been moved three blocks and they're to get there by the sidewalk:** It isn't you! It's me!
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
