@@ -6388,6 +6388,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lubbock paints the yellow line down the middle of the road and one night he didn't stop at the junction:** There was the demand.
 - **The wall in Interview Two would like to say something about what it's heard:** No I haven't.
 
+## short:
+
+- **Somebody had built a lighthouse in the desert:** How much is it if it's you?
+- **There's one phone left in Harbisher with a cord on it:** Who's bothering you?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
