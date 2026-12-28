@@ -5367,6 +5367,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was the old lamp's last night and in the morning they'd decide if it was to be melted:** Look. There was a light on him.
 - **The phone company wouldn't come out that far so they'd hooked it up to the fence:** I'm not listening. I was only seeing if it was working.
 
+## short:
+
+- **He'd got in all right and it was getting out again that he'd forgot the word for:** You can't think with your hands full.
+- **He'd charged him for the smell of the soup so he'd been paid with the sound of a coin:** I'm not heating the street.
+- **There's a law in the Bible about what you're to let the ox have while he's working:** You've missed a bit.
+- **He'd asked him to write the name down for him and it was his own name:** You'd asked me to.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
