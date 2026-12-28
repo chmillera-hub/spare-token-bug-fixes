@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a mirror and some grass and a clock and a hat.
 - 28 December 2026 (answers to Gemini Neon): a piano and a wall and a cart and a coat.
 - 28 December 2026 (answers to Gemini Neon): some glasses and a chair and a turnip and a shirt.
 - 28 December 2026 (answers to Gemini Neon): some soap and a bowl and a roof and a window frame.

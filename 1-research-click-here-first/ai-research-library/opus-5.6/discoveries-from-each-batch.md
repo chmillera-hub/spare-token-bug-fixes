@@ -5143,6 +5143,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd picked them up by how bad it was and not by who they were:** You're next.
 - **He'd asked for his coat and his papers and could you come before the winter:** I've put him some socks by.
 
+## short:
+
+- **He'd charged them for the mirror because they might have looked in it:** You just bring you.
+- **They'd all owned up and it was the donkey who'd got the blame for the grass:** What was he called?
+- **They'd had to take it in turns to stand at the hole in the wall with a box:** It's four minutes later than you think.
+- **They'd paid him to be laughed at and he'd had to go home after with his hat in his pocket:** I always wait for it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
