@@ -6731,6 +6731,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To whoever's got the apartment now: jiggle it:** You go over there and you take one. It doesn't matter which.
 - **She'd told him he'd surprise people and she was the one who'd signed the paper:** It'd never dawn on him to be angry.
 
+## short:
+
+- **Being hungry makes you boring:** The horse is doing long division.
+- **Once a year in Little Wick you've got to stand up and say what you need:** That's not a present son. It's a fence.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
