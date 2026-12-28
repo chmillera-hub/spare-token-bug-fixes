@@ -6751,6 +6751,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told the table that he was sorry:** What'd it say?
 - **I gave him nineteen years between a muffin and the dentist:** They'll say that he got time and I took it.
 
+## short:
+
+- **I was the worst hospice volunteer that they ever had:** I've got to be peaceful back.
+- **Wanted: one emergency contact who picks up:** It isn't who likes you. It's who'd get out of bed.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
