@@ -6449,6 +6449,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The ones who are left in the kitchen:** Do you wash?
 - **You'd have liked her if you'd met her:** You don't go fishing in a puddle.
 
+## short:
+
+- **Benno had decided that he'd say it and it went dreadfully:** You hum.
+- **The suitcase had been by the door for nine years and it'd like to know if it could sit down:** You can't run with a fern.
+- **Mrs. Rosamund Fipps has got an opinion about your pants:** Did somebody sell you those?
+- **The spare room had been ready since about four o'clock:** I was going to do you an egg.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
