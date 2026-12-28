@@ -5805,6 +5805,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd painted three women picking up what was left and the ones with the wheat had been frightened of it:** I look like a hill.
 - **He was eighty-eight and he'd said that if he'd only got another ten years then he might get the hang of it:** It's sat down but it's not sat.
 
+## short:
+
+- **She's been taking blood for twenty-six years and she's never had one that said "oh don't bother":** Is that me?
+- **He's got a fork that he hits on his knee and he can tell which house has got nobody left in it to play:** Don't you dare.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
