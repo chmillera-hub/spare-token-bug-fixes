@@ -18,7 +18,7 @@ Tilly read it on the grass in her slippers and she turned it over because there'
 
 She'd had that number for nine years and it was from when her boy had been in the hospital. He was fine now and he was fifteen and he was eating her out of house and home. It was only that every time that she looked at him laughing there'd been a small gray voice down in the corner that would say *eleven thousand four hundred.* She'd never told him so. You'd not want for a child to know what he cost.
 
-There was somebody else out. It was the man from number nine and he'd got a piece of paper as well and he was standing in the middle of the road with it. xx wasn't doing anything. A van had to go around him because he couldn't hear it.
+There was somebody else out. It was the man from number nine and he'd got a piece of paper as well and he was standing in the middle of the road with it. The man wasn't doing anything. A van had to go around him because he couldn't hear it.
 
 "Is yours the same?" said Tilly.
 
@@ -40,7 +40,7 @@ Tilly heard somebody on the stairs.
 
 "There aren't any" she said. "I don't know what to do."
 
-He'd got a bowl down. xx's a sensible child. "Do you want some cereal?" he said.
+He'd got a bowl down. He's a sensible child. "Do you want some cereal?" he said.
 
 They had it in the dark and she'd forgotten that he hummed when he chewed and he'd done it as a baby and she'd thought that he must have stopped.
 
@@ -48,7 +48,7 @@ They had it in the dark and she'd forgotten that he hummed when he chewed and he
 
 Then a few of them got angry and it'd be about right.
 
-It was the man from number nine. xx had been so grateful on the Monday that he'd gone and written a card. On the Wednesday he was out in his drive hosing down a car that was perfectly clean and he'd got his jaw stuck out. "A *penny* on the dollar" he was saying. "You know what I did for that? I sold my dad's boat. I drove nights. I missed her whole. I've had that man call me up at my *work.* And it was a penny! They'd have let it go for a *penny!*" He'd got water going everywhere. "They never even thought that they'd get it! It was only a thing to hit us with!"
+It was the man from number nine. He'd been so grateful on the Monday that he'd gone and written a card. On the Wednesday he was out in his drive hosing down a car that was perfectly clean and he'd got his jaw stuck out. "A *penny* on the dollar" he was saying. "You know what I did for that? I sold my dad's boat. I drove nights. I missed her whole. I've had that man call me up at my *work.* And it was a penny! They'd have let it go for a *penny!*" He'd got water going everywhere. "They never even thought that they'd get it! It was only a thing to hit us with!"
 
 I'd say that he was right. You could look at it all night and you'd not find any more in it than that. They had sold it off in a bundle with ten thousand others because they knew that it wasn't worth anything. There'd be a man at a desk who'd buy it for four cents and he'd call you up at supper and call you *sir.* Nobody had needed the eleven thousand because they'd never put it down as real. The hospital had written it off the same spring and got something back for it. What they couldn't have was for you to find out that it could just be *let go of.* If that got around then you might begin to look at some of the other things that they'd told you were made out of iron.
 
@@ -70,7 +70,7 @@ And you'd see people *looking* at each other. I'd put that down as the biggest o
 
 There's a kind of a person who'll tell you that you mustn't do that sort of thing.
 
-xx will say that it isn't *fair.* He'll want to know about the ones who've paid and he'll say that folks will only go and run it all up again. He was on the radio that Friday and he'd got a voice like warm syrup and he'd been let off of forty million himself in the spring but that was a *restructuring.* xx was asking what sort of a lesson it would teach.
+A man like that will say that it isn't *fair.* He'll want to know about the ones who've paid and he'll say that folks will only go and run it all up again. He was on the radio that Friday and he'd got a voice like warm syrup and he'd been let off of forty million himself in the spring but that was a *restructuring.* He was asking what sort of a lesson it would teach.
 
 I can tell you what they'd learned because I've got it here and they'd learned what each other's names were. There was a boy who'd learned that his mother could sing. Four of them had gone back to the doctor whom they had been hiding from and one of those had something in her that was about the size of a pea and it was got out in time. That's a thing to think about and that's a woman who'd be dead of a letter.
 
@@ -80,7 +80,7 @@ The can had got a peach stone in it and a good many ones.
 
 "I've got nineteen dollars that I'd have been sending to that man" said number nine. "I'd got it all ready. I didn't know where to put it."
 
-xx had had his shoulders up around his ears ever since she'd known him and she'd thought that he hadn't got a neck.
+He'd had his shoulders up around his ears ever since she'd known him and she'd thought that he hadn't got a neck.
 
 "Oh" said Tilly. "Look at *you.*"
 
