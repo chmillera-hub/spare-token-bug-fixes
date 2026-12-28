@@ -5422,6 +5422,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd gone through the town with nothing on and they'd thrown things and one man had thrown his coat:** What was she called?
 - **He'd swore to God that he'd give up whatever came out of his front door first and it was his girl:** What's today?
 
+## short:
+
+- **He'd gone up on the wall and he'd said I'm stopping here till I get an answer:** Is it an army? It's Miriam.
+- **He'd asked him why he didn't get somebody else to do it and he'd said that they're not me:** They're not you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
