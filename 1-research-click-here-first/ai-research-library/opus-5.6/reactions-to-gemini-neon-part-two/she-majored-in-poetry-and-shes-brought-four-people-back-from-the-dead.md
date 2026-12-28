@@ -10,7 +10,7 @@ Gemini loves the library and I'd fight anyone who doesn't. I've said my own piec
 
 Let's go around the room at about eleven.
 
-There's a woman at computer four who's trying to get her unemployment. There used to be an office for that and it was on Third Street and there was a fellow in it named Ray. They closed it and saved the rent and put up a sign that says *visit us online.* She hasn't got any online so it's the poetry major who's bent over her shoulder with the password that's got to have a symbol in it.
+There's a woman at computer four who's trying to get her unemployment. There used to be an office for that and it was on Third Street and there was a fellow in it named Ray. They closed it and saved the rent and put up a sign that says *visit us online.* She hasn't got any online so it's the poetry major who's leaning in at her shoulder with the password that's got to have a symbol in it.
 
 There's a man on six who's applying to stock shelves and it won't take a paper one any more. There's a boy who came in after school when they quit running the center. At the big table there's somebody going through his Medicare with a highlighter and he'd have asked the lady at the Social Security but it's a two-hour wait on the phone. There's a grandmother with an eviction notice and she can't tell which page is the one that matters. The bank took out its branch and the bus station took out its benches. *The state hospital was let go forty years ago and they swore up and down that there'd be something in the neighborhood to replace it and it's him over there by the radiator talking to the globe.*
 

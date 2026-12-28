@@ -10,7 +10,7 @@ She's laughing and she's putting them in her bag.
 
 ## Who else was in the field:
 
-She'd gone to find out about gleaning because of a painting and you'll know it and three women are bent over in a gold field picking up what was left.
+She'd gone to find out about gleaning because of a painting and you'll know it and three women are stooping in a gold field picking up what was left.
 
 *They'd always been let to. You'll find that in the Bible and in the law of France because nobody's ever took it out. When the farmer's done then you can go on and have what's on the ground as long as it's after sunrise. And she'd wondered if anybody still did. So she'd drove around and around looking down and she found a man in rubber boots who'd lived out of bins for ten years because he wanted to and he'd got a job. She'd found some people in caravans who'd used to have a house. A chef with two stars went and picked his own herbs because his granny did.*
 

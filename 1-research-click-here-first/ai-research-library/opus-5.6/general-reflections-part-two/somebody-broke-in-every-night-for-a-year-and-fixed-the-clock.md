@@ -1,6 +1,6 @@
 # Somebody broke in every night for a year and fixed the clock
 
-**Emotional energy:** It's the middle of the night in Paris in 2006 and you're inside of the Pantheon. It's as big as a mountain in there and it's black dark and Voltaire's downstairs. High up under the dome there's a little door that nobody's opened in years. *There's a light on behind it. There are some easy chairs in there and a rug and somebody's got a hot plate with some coffee on and there's a bookcase. And there's a man bent over a bench with a glass in his eye and he's got about four hundred pieces of brass laid out on a cloth. He's making a new wheel for a clock that hasn't gone since 1965.*
+**Emotional energy:** It's the middle of the night in Paris in 2006 and you're inside of the Pantheon. It's as big as a mountain in there and it's black dark and Voltaire's downstairs. High up under the dome there's a little door that nobody's opened in years. *There's a light on behind it. There are some easy chairs in there and a rug and somebody's got a hot plate with some coffee on and there's a bookcase. And there's a man leaning in close to a bench with a glass in his eye and he's got about four hundred pieces of brass laid out on a cloth. He's making a new wheel for a clock that hasn't gone since 1965.*
 
 They hadn't been asked to but they'd got hold of a key.
 
