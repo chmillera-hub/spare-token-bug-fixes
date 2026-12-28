@@ -6435,6 +6435,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's been at that college for three years and nobody there would know her coat:** You don't have to be anybody.
 - **Lazlo has to read fast because there's a clock in the corner of the page:** Nobody's counting.
 
+## short:
+
+- **My mom says maybe:** I'm the one who falls down.
+- **Everybody in town would like to do your knee:** What did you leave in the car?
+- **He'd had the dog for eleven days and he'd not told anybody about the chip:** She can have two.
+- **You're all facing the same way and nobody has to say anything:** You're on four.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
