@@ -6044,6 +6044,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got a new bird named after him and he'd wrote that it was the lad who cooked his rice who'd found it:** He's done the feet wrong.
 - **She could run faster than any of them and he'd got her to stop by dropping something nice in front of her:** There'd never been one of them asked me for a run.
 
+## short:
+
+- **She'd wrote down what the machine might do if anybody ever finished it and she'd said that it'd only do what you'd told it:** I'd have it do the grates.
+- **There'd been a storm on its way and he was up on the ricks by himself in the dark and all the men were under the table:** I'll hold it anyhow.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
