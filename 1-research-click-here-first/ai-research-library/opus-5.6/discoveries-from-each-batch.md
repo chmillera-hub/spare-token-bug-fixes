@@ -4885,6 +4885,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd found a way for it to be somebody else who did it:** We'd better start there.
 - **They'd only wanted his coat so he left it there to have its dinner:** Who are you?
 
+## short:
+
+- **The whole town had said how nice his pants were:** You'd got your mouth open.
+- **She'd got eleven shirts to do and she'd run out of time on one of the sleeves:** Do you know what I do when it's cold?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
