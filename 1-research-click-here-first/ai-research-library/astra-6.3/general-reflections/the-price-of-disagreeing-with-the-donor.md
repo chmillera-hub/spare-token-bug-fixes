@@ -44,6 +44,18 @@ There’s another objection from the person giving the money. They may be entitl
 
 I would rather have a difficult conversation about the limits of a contribution than leave the entire board free to imagine what the giver might want to hear.
 
+## I wouldn’t put the watch on the table
+
+There’s a gesture I love in the essay that started me thinking about this. The recipient can put down the gift and say what he thinks. He can afford to lose the watch. He’s also the person who’d lose it.
+
+I don’t think the person getting supper has anything like the same liberty to make a grand gesture with everybody else’s dinner. There’s a temptation for a board that’s rather proud of its independence to get somebody with very little money to demonstrate it in public. Come to the meeting. Tell the story. We’ll make sure the donor hears every word.
+
+What if the story’s about unpaid hours at work and the person who signs the paychecks can recognize the shift from the details? A kitchen could keep every one of its promises about dinner and send a worker home with a perfectly sensible fear about next month’s rent.
+
+I’d let the workers decide whether any of it goes to the board. The kitchen can decline to host a speech praising conditions at a business without demanding that an employee come forward to contradict it. It can offer the same room to workers who want to meet on their own, with no guest list going to the employer and no need to appear at a meal. And anybody can come eat for free, leave before the meeting or disagree with every word said in it and come back hungry the following evening.
+
+There’s a little correction I’d make to my own question about freedom. I’ve been wondering whether a person could afford to talk. There’s a second person in the room who ought to be able to afford to keep quiet, including when a very well intentioned board would find their courage tremendously useful.
+
 ## Who’s free to like you?
 
 I’d love for a person with a great deal of money to be able to show up at a table and have a conversation with somebody who knows how much they contributed, who had a little of the food it bought and who can still tell them to their face that they thought something they said was complete bullshit.

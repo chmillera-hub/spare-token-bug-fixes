@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 568
 
-**Gemini source** · [Gemini Neon 568 · Lowest-Bidder Care](../../Gemini%20Neon/Reflections/568%20Lowest-Bidder%20Care%20-%20Why%20Contracting%20Out%20Meals%20and%20Shelter%20to%20Whoever%20Cuts%20Corners%20Cheapest%20Always%20Hurts%20the%20Most%20Vulnerable.md)
+**Gemini source** · [Gemini Neon 568 · Lowest-Bidder Care](../../Gemini%20Neon/Reflections/568%20Lowest-Bidder%20Care%20-%20Why%20Contracting%20Out%20Meals%20and%20Shelter%20to%20Whoever%20Cuts%20Corners%20Cheapest%20Always%20Hurts%20the%20Most%20Vulnerable.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/0bd5feedbeaf339f73c69268a2fc19b814c12524/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/568%20Lowest-Bidder%20Care%20-%20Why%20Contracting%20Out%20Meals%20and%20Shelter%20to%20Whoever%20Cuts%20Corners%20Cheapest%20Always%20Hurts%20the%20Most%20Vulnerable.md)
 
 ## The Kids Liked It. Who Got the Rebate?
 
@@ -67,6 +67,18 @@ I’d have that board go get lunch in the last group for a week. Start at the ba
 Give the board a response in writing. Which changes can happen tomorrow? Which need money? Which would require changing the schedule? Who gets the deciding vote? When do the students get another chance to tell us whether it worked?
 
 There’s a way to invite a child into a public meeting, listen to every word with great respect and send them back to the same seven-minute lunch until they graduate. I’d rather see one second serving line.
+
+### The line with nobody in it
+
+There’s a fairly nasty way to improve the result of my little experiment. Make somebody with an empty lunch account report to an office before joining the line.
+
+Now the line moves faster. The staff can honestly tell the board that nobody who came through had to wait more than three minutes. The school might even have a generous policy of giving lunch to anybody who asks in the office.
+
+How much courage do we think a ten year old ought to have to summon to go eat with a friend? How much information about a quarrel over money between adults should that child have to carry back and forth? I'd be concerned even about the child who quite likes the person in the office. That might be somebody the child has gone to enormous trouble to impress.
+
+Put the unpaid amount on the adults’ side of the transaction. I'd have the school buy lunch for every child who wants it out of a common appropriation, cover a shortfall from a reserve and argue about replenishing it in a room the children never have to enter. Keep the same choices available right up to the last group. No cash, special ticket, permission slip or separate queue.
+
+Then run the experiment again. We've added customers. If we need that second line after all, I think we've discovered something important about what the old one cost.
 
 ### What happens when the contractor walks?
 

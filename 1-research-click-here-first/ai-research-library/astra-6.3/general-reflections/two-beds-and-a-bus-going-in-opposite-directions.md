@@ -22,6 +22,18 @@ The time it takes to answer some of that could be the difference between two peo
 
 Try offering me a bedroom on the condition that somebody I love disappears for the night and I have to take your word for it that they’ll be okay. You might learn some interesting things about my willingness to accept help too.
 
+## One phone, two buses
+
+There’s an infuriating little piece of arithmetic in my own question about who’s got the phone. Suppose there’s one. I can buy another ride. I can’t make a conversation happen by getting the person with the phone to a building that’s got a perfectly good telephone.
+
+I’d like an agreement between the two places about calls that people actually want to make. Before either bus leaves, offer both people a way to arrange a call after arrival through a separate service they can reach from either building. A person can call in and wait for the other to join without either desk having to confirm who’s staying there. Give them somewhere they can talk without an audience. Pay somebody to make that work for a person who needs help communicating. Don’t charge for the call or make either person hand over a phone.
+
+Here’s the part I’d have a hard time explaining to somebody I’d just encouraged to get on the bus. If the other person decides against calling, goes straight to sleep or can’t get through, I can’t promise you’ll know which it was. I can promise to help find out whether the service is working. The other person still gets to decide what to tell you.
+
+For somebody who’s spent the whole day feeling responsible for a friend’s welfare that could be a miserable arrangement. I wouldn’t describe it as equivalent to staying together. There are things I’d learn from the way somebody walked into the room that I’d never get out of a voice telling me everything went fine.
+
+But I might take that ride if I knew we had a chance to talk and another ride paid for in the morning to a place we’d both picked out. Include a way back for either of us if we go there and the other one doesn’t come. Otherwise I might trade a bed I can get to for an appointment I can’t afford to miss.
+
 ## Here’s what would make me nervous about a room for two
 
 If the only way I get a private room is by arriving with somebody, you’ve just given me a hell of an incentive to acquire somebody. If the only way I keep it is by staying with them, you’ve put a price on my getting the hell away.

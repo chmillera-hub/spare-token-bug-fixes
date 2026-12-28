@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 540
 
-**Gemini source** · [Gemini Neon 540 · How Many Dinners Make a Household](../../Gemini%20Neon/Reflections/540%20How%20Many%20Dinners%20Make%20a%20Household%20-%20Why%20Zoning%20Laws%20That%20Ban%20Unrelated%20Adults%20From%20Living%20Together%20Criminalize%20Real%20Villages.md)
+**Gemini source** · [Gemini Neon 540 · How Many Dinners Make a Household](../../Gemini%20Neon/Reflections/540%20How%20Many%20Dinners%20Make%20a%20Household%20-%20Why%20Zoning%20Laws%20That%20Ban%20Unrelated%20Adults%20From%20Living%20Together%20Criminalize%20Real%20Villages.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/0bd5feedbeaf339f73c69268a2fc19b814c12524/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/540%20How%20Many%20Dinners%20Make%20a%20Household%20-%20Why%20Zoning%20Laws%20That%20Ban%20Unrelated%20Adults%20From%20Living%20Together%20Criminalize%20Real%20Villages.md)
 
 ## We Don’t Even Like Each Other That Much. Can We Still Live Here?
 
@@ -61,6 +61,12 @@ Living together does create obligations. I’d want an explicit agreement about 
 Separate those obligations from demands for intimacy. I can owe you my share of the water bill. I can owe you a clean kitchen after I use it. I can owe you an apology for waking you up. I don’t owe you an explanation of what happened in my childhood that makes me prefer to eat breakfast by myself.
 
 A housing cooperative could pay someone independent to help settle disputes, keep a small transition reserve and spell out how a resident can change rooms or leave without bringing the whole household down. Price that work into a transparent budget. Let people who want to cook or provide care agree separately on how the labor will be shared or paid. Give them a way to stop.
+
+The hardest expense to separate might be the discount. Suppose the grocery club gets a lower price only if everybody buys in. One person leaving can raise the bill for three people who are already having a hard time paying it. I don’t think those three are being nosy if they want advance notice. I think they’re afraid of going hungry. It ought to be possible to take that fear seriously without granting a committee of hungry roommates jurisdiction over a fourth person’s appetite.
+
+Why on earth should the buying club end at the front door? Let the cooperative offer the vacant share to somebody in another house. Better yet, bargain for the discount across all the buildings and carry the cost of a few departures in the common fund. A member leaving a purchase they’ve already agreed to cover owes a conversation about that bill. Their bed stays out of it. And if there’s no money to join in the first place, set aside part of the purchase for anybody to take without signing up or approaching a roommate about a loan.
+
+I’d pay particular attention to the first person who quits the grocery club and then shows up hungry. Can they take some food and go upstairs? If we feel a powerful urge to explain to them what a good deal they walked away from, we’ve discovered something interesting about what else we thought we were buying with the discount.
 
 If officials resist changing a relationship rule, ask them to compare two applications for the same building with the same number of people, the same vehicles, the same exits and the same arrangements for waste and noise. Change only who’s related. Ask them to identify the physical danger that entered the house when the cousins became friends. Bring people living in both arrangements into the discussion without publishing their addresses.
 

@@ -32,6 +32,20 @@ That last possibility is why I’d ask a few questions before telling anybody to
 
 Give the people taking food home a chance to answer privately. There’s a big difference between taking something because you’re delighted to see it and taking it because it’s what’s left. A perfectly empty shelf can be a very poor guide to what we should put back on it.
 
+## Who are we full for?
+
+I’ve got a question for the person who decided we had enough. What do you do with a request that comes in after you’ve closed?
+
+Suppose the entire collection is still sitting there when the last volunteer leaves. Plenty. Suppose the people most likely to be delighted with it are the people still at work when we lock the door. There’s a sense in which we might have too much to take another box and be several hundred boxes short.
+
+I’d hate to send the donor away to find an organization more grateful for the help before we’d tried spending some of the money on a different opening. Pay two people to come in late. Put out word where the late shift can hear it. Have food there that anybody can take home for free, with no need to establish that they have a job or explain why they couldn’t get there earlier. Let people ask for a delivery without having to find a neighbor willing to vouch for them.
+
+And don’t take the experiment out of the hours we already offer. Switching the time can give us two beautiful reports about two different groups of people who got plenty to eat, neither of which mentions the people who came back to a locked door.
+
+There’s an uncomfortable possibility for the people who organized the collection. We could discover that almost everything they gave us is wanted, and the kindness we’d like from them next year is to collect considerably less. Put the difference toward those wages. A much smaller pile could do a lot more good.
+
+I’d like to know how that proposal strikes the person who’s been quietly borrowing a car to bring food home to three other households. Maybe the new hours make it possible to give up the trip. Maybe that was the only ride on offer and now the pantry is counting on people to come in separately. Ask before we decide which piece of the work we’ve saved. It’s embarrassingly easy to economize on somebody else’s generosity.
+
 ## A favor a big donor could do before arriving
 
 Tell the people running the place, in writing if that helps, that next year’s check is safe if they tell you the collection needs to change. Ask for a number they can actually use. Give them a way to stop the delivery. Pay for transport elsewhere if you’ve already collected more than they want. Take the disappointment back to your own group and do the work of explaining it yourself.

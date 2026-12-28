@@ -48,6 +48,14 @@ It could be a lousy bargain for residents whose people all live close. I’d giv
 
 And there’s something employers could do that doesn’t require anybody to build a damn thing. Let people know when they can get away far enough ahead to buy the cheaper ticket. Put the cost of changing a promised week off on the people who change it. Keep enough people trained to cover the work so two people who love each other don’t have to win two independent arguments with two different bosses in the same week.
 
+I’ve got one reservation about my own enthusiasm for buying the second ticket. It’s terribly easy to buy somebody else’s consent in advance and put their name on the receipt.
+
+If I put the two trips on my card because there’s a terrific discount for buying them together, how do you tell me halfway through the first visit that you’d like to think a bit before we do this again? I’d have a perfectly legitimate reason to be distressed about the money. You’d have quite a job figuring out which part of my distress had anything to do with you. It’s possible to get the price of an honest conversation right back up to where we started.
+
+I’d want the travel fund to take that risk. Let me hold a credit good for a second visit without having to name the person I’m going to see. If the cheap ticket requires a destination, let the fund buy a block of journeys on a busy route that other people in the buildings have asked for and make the individual assignments later. A trip I give up goes back to the neighbors. On a route with one interested traveler, pay the difference for a changeable fare or keep the money available until there are two willing people again.
+
+I’m willing to spend something for the knowledge that a perfectly wonderful time together doesn’t have to culminate in a decision about our future while one of us is packing.
+
 ## I’m trying to get a particular goodbye
 
 I don’t need it to be painless. I’d be a little startled if it was.

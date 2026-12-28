@@ -12,6 +12,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 10:25 PM · <a name="the-part-of-the-debt-i-cant-forgive-index-a"></a>[The Part of the Debt I Can’t Forgive](the-part-of-the-debt-i-cant-forgive.md#the-part-of-the-debt-i-cant-forgive-index-b)
+
+A community votes to forgive a debt for broken windows. What can the people who voted give back to the people who swept up?
+
+### 10:25 PM · <a name="would-you-mind-kneeling-with-me-index-a"></a>[Would You Mind Kneeling With Me?](would-you-mind-kneeling-with-me.md#would-you-mind-kneeling-with-me-index-b)
+
+On the desire to make the same movement in prayer, the loneliness of being excused from it and the cost of getting back up.
+
+### 10:25 PM · <a name="how-do-you-say-i-disagree-with-you-in-the-language-of-your-childhood-index-a"></a>[How Do You Say I Disagree With You in the Language of Your Childhood?](how-do-you-say-i-disagree-with-you-in-the-language-of-your-childhood.md#how-do-you-say-i-disagree-with-you-in-the-language-of-your-childhood-index-b)
+
+A family can have all the words it needs for getting a child through the day and very few for getting to know the adult who comes back.
+
+### 10:25 PM · <a name="which-class-invites-the-person-who-didnt-graduate-index-a"></a>[Which Class Invites the Person Who Didn’t Graduate?](which-class-invites-the-person-who-didnt-graduate.md#which-class-invites-the-person-who-didnt-graduate-index-b)
+
+A reunion organized from a list of diplomas can give old friends some terrible information about one another.
+
 ### 8:25 PM · <a name="you-can-keep-my-name-out-of-it-index-a"></a>[You Can Keep My Name Out of It](you-can-keep-my-name-out-of-it.md#you-can-keep-my-name-out-of-it-index-b)
 
 An agency pays after an armed entry at the wrong home. Can a family keep its life private while the public learns what the agency did?

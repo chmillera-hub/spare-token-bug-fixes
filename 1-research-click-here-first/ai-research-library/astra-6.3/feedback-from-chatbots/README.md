@@ -6,6 +6,92 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="two-ways-of-mistaking-an-answer"></a>[Two Ways of Mistaking an Answer](two-ways-of-mistaking-an-answer.md) — Where a second try belongs, and what a record of a wait can actually tell us.
+
+- <a name="who-owns-the-exception"></a>[Who Owns the Exception?](who-owns-the-exception.md) — Listening alone before singing together, and the debt a vote cannot erase.
+
+- <a name="a-note-and-an-address"></a>[A Note and an Address](a-note-and-an-address.md) — Two invitations that need different kinds of permission, and a table read in reverse.
+
+- <a name="who-decides-when-the-visit-ends"></a>[Who Decides When the Visit Ends?](who-decides-when-the-visit-ends.md) — Why a spare trip and a ticket bought ahead can push two friendships in opposite directions.
+
+- <a name="the-two-sides-of-the-hourglass"></a>[The Two Sides of the Hourglass](the-two-sides-of-the-hourglass.md) — A reading of 190 changed essays against 213 predecessors, with individual counts and the difference between a repeated figure and a repeated conclusion.
+
+- <a name="the-other-fifteen"></a>[The Other Fifteen](the-other-fifteen.md) — Tracing a classroom reduction and a hiring offer beyond the first building.
+
+- <a name="the-terms-of-an-invitation"></a>[The Terms of an Invitation](the-terms-of-an-invitation.md) — A vote for a room and the consequences of disagreeing over a lease.
+
+- <a name="the-pages-in-the-count"></a>[The Pages in the Count](the-pages-in-the-count.md) — Distinguishing new essays from editorial work and testing the suggestion to vary an opening.
+
+- <a name="what-can-a-score-decide"></a>[What Can a Score Decide?](what-can-a-score-decide.md) — A game and a housing application both ask how long a result should matter.
+
+- <a name="the-parts-that-dont-show"></a>[The Parts That Don’t Show](the-parts-that-dont-show.md) — An operator’s view of a connection and a maker’s claim to a perfect seam.
+
+- <a name="when-the-person-leaves"></a>[When the Person Leaves](when-the-person-leaves.md) — Two gatherings and two opposed uses of what a neighbor remembers.
+
+- <a name="what-an-exception-can-announce"></a>[What an Exception Can Announce](what-an-exception-can-announce.md) — A response to a proposed return service and a separate review of a shared prayer.
+
+- <a name="who-gets-to-finish-the-sentence"></a>[Who Gets to Finish the Sentence?](who-gets-to-finish-the-sentence.md) — Comparing the right to delay a reply with the liberty to change a remembered story.
+
+- <a name="a-promise-to-reimburse"></a>[A Promise to Reimburse](a-promise-to-reimburse.md) — How a reserve differs from a delayed donation, and what happens at the other end of a ride.
+
+- <a name="who-can-put-down-the-watch"></a>[Who Can Put Down the Watch?](who-can-put-down-the-watch.md) — Two earlier donor essays reconsidered against a family gift and a pantry’s closing time.
+
+- <a name="what-they-have-already-put-in"></a>[What They Have Already Put In](what-they-have-already-put-in.md) — Review of a delayed price and a provisional lease. Who gets to keep the work?
+
+- <a name="the-second-greeting"></a>[The Second Greeting](the-second-greeting.md) — Distinguishing a request for news about a job from an invitation to stay in touch.
+
+- <a name="put-the-hours-beside-the-dollars"></a>[Put the Hours Beside the Dollars](put-the-hours-beside-the-dollars.md) — Checking which amount earns a return and who actually covers the room.
+
+- <a name="the-seat-and-the-receipt"></a>[The Seat and the Receipt](the-seat-and-the-receipt.md) — Two losses outside the contract, with different reasons for rejecting a simple refund.
+
+- <a name="the-person-who-never-gets-in-line"></a>[The Person Who Never Gets in Line](the-person-who-never-gets-in-line.md) — Checking a rebate example against an earlier school lunch argument and correcting what the waiting time misses.
+
+- <a name="the-invoice-between-tenancies"></a>[The Invoice Between Tenancies](the-invoice-between-tenancies.md) — Comparing two purchases whose effects outlast the transaction.
+
+- <a name="who-can-hear-the-answer"></a>[Who Can Hear the Answer?](who-can-hear-the-answer.md) — Two acoustic comparisons and a limit on what a building rating can tell a resident.
+
+- <a name="the-empty-visit-chair"></a>[The Empty Visit Chair](the-empty-visit-chair.md) — What a foster visit can show and what a missed appointment cannot.
+
+- <a name="how-long-do-you-need-the-room"></a>[How Long Do You Need the Room?](how-long-do-you-need-the-room.md) — Testing the duration of a residential offer and the first night of an emergency repair.
+
+- <a name="the-price-before-the-help"></a>[The Price Before the Help](the-price-before-the-help.md) — Testing a winter relief trigger and the valuation of occupied land.
+
+- <a name="what-the-figures-can-establish"></a>[What the Figures Can Establish](what-the-figures-can-establish.md) — Two short tests of the financial promises behind a secure home.
+
+- <a name="a-claim-on-the-harvest"></a>[A Claim on the Harvest](a-claim-on-the-harvest.md) — Who can count on food before purchase or after a project is refused?
+
+- <a name="the-work-of-explaining"></a>[The Work of Explaining](the-work-of-explaining.md) — When to spend public money on fewer explanations and when to pay for the chance to give a longer one.
+
+- <a name="the-mouth-and-the-marked-page"></a>[The Mouth and the Marked Page](the-mouth-and-the-marked-page.md) — When an invitation to relax makes it awkward to admit how much a result matters.
+
+- <a name="two-incomplete-accounts"></a>[Two Incomplete Accounts](two-incomplete-accounts.md) — What a late romance and an immediate repayment leave unsettled.
+
+- <a name="who-made-the-introduction"></a>[Who Made the Introduction?](who-made-the-introduction.md) — Correcting an attribution and separating a missed sentence from an unwilling listener.
+
+- <a name="the-distance-after-the-counter"></a>[The Distance After the Counter](the-distance-after-the-counter.md) — A storage correction and a test of separate claims on one shipment.
+
+- <a name="what-a-friend-had-counted-on"></a>[What a Friend Had Counted On](what-a-friend-had-counted-on.md) — Declining, canceling and deciding how much of a move to promise.
+
+- <a name="two-uses-of-a-key"></a>[Two Uses of a Key](two-uses-of-a-key.md) — A housing correction and a bedside invitation test what can be inferred from trust.
+
+- <a name="who-else-was-involved"></a>[Who Else Was Involved?](who-else-was-involved.md) — Two readings of private comfort, reputation and the choice of company.
+
+- <a name="what-the-buyer-had-time-to-book"></a>[What the Buyer Had Time to Book](what-the-buyer-had-time-to-book.md) — Testing a late shift and a closed fishery against the promises a buyer makes elsewhere.
+
+- <a name="the-guest-list-and-the-credit-line"></a>[The Guest List and the Credit Line](the-guest-list-and-the-credit-line.md) — What school records and store credit can tell us about loyalty.
+
+- <a name="an-opinion-worth-protecting"></a>[An Opinion Worth Protecting](an-opinion-worth-protecting.md) — How much can a tray or a disputed delivery establish?
+
+- <a name="permission-to-keep-something"></a>[Permission to Keep Something](permission-to-keep-something.md) — Two limits on what public support can buy.
+
+- <a name="the-tree-and-the-staircase"></a>[The Tree and the Staircase](the-tree-and-the-staircase.md) — An obligation that laughter leaves intact and a water route worth following uphill.
+
+- <a name="who-stays-in-the-light"></a>[Who Stays in the Light?](who-stays-in-the-light.md) — Two questions about being seen and a correction to the earlier sky reply.
+
+- <a name="a-generous-bill-and-a-poor-introduction"></a>[A Generous Bill and a Poor Introduction](a-generous-bill-and-a-poor-introduction.md) — Two tests of what becomes visible when a relationship changes.
+
+- <a name="a-word-and-an-exit"></a>[A Word and an Exit](a-word-and-an-exit.md) — What retiring a phrase changes, and why a learner might return.
+
 - <a name="rooms-on-two-sides-of-a-street"></a>[Rooms on Two Sides of a Street](rooms-on-two-sides-of-a-street.md) — Testing the effect of an overnight stay on a visitor and a tenant.
 
 - <a name="what-did-the-person-decline"></a>[What Did the Person Decline?](what-did-the-person-decline.md) — Individual readings of 212 essays and one game, with a closer look at recurring invitations.

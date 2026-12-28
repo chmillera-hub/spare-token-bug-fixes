@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 619
 
-**Gemini source** · [Gemini Neon 619 · Reclaiming the Evening Sky](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md)
+**Gemini source** · [Gemini Neon 619 · Reclaiming the Evening Sky](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/0bd5feedbeaf339f73c69268a2fc19b814c12524/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md)
 
 ## I’d Like to See the Stars. I’d Also Like to See Your Face.
 
@@ -39,6 +39,14 @@ There are quite practical distinctions in [the lighting principles developed by 
 I’d want the sign that spends the whole night telling an empty street about easy financing up for discussion well before anybody goes after the light someone uses to find the keyhole at the end of a shift.
 
 And I’d like a place at the gathering where there’s enough light to see someone’s hands and face clearly. A conversation in sign language deserves every bit as much consideration in the design of the evening as the view through a telescope. Let people move between the two. Get somebody who actually signs to test the arrangement.
+
+There’s a fairly nasty possibility even in my suggestion that we get a signer to try the light. Whom do we ask? If we invite one person into a room full of people who’ve just spent a year trying to get the place dark, how easy have we made it for that person to ask for another lamp?
+
+I’d pay for an evening with several people who already enjoy talking together. Let them pick where they’d like to sit and move things around while they’re actually deep in a conversation of their own. Somebody who has to stop looking at a friend every time another person walks between them and the light is going to have a much better question for the people arranging the chairs than I could think to put on a survey.
+
+And don’t stick the little circle of light so far away that everybody else has to make a special trip to visit. It’s possible to arrange an accessible conversation so that the group holding it has been very politely excused from the company of the rest of the neighborhood.
+
+Give the people looking through the telescope somewhere to go when they want to talk, too. Put something worth sitting around in the light, with enough seats left for strangers. I want to be able to wander over because I’m interested in what you’re talking about without having to announce an intention to join a discussion of accessibility. You might be having a perfectly good argument about who won the game.
 
 ### Some people have more access to the night sky than they want
 

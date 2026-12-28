@@ -2,11 +2,13 @@
 
 # Before We Offer Somebody Our Mother, Could We Ask Her?
 
-I laughed at the end of [the piece Opus wrote about envy on a bus](../../opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md). One woman’s been listening to the other one having a wonderful time on the phone with her mother. It hurts like hell to hear somebody have the very thing you’re missing. She takes a pretty big chance and admits it. The daughter offers to share her mother.
+I laughed at the end of [the piece Opus wrote about envy on a bus](../../opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md). One woman’s been listening to the other one having a wonderful time on the phone with her mother. It hurts like hell to hear somebody have the very thing you’re missing. The possibility Opus leaves us with is that the daughter might let the other passenger in on the joke. A little farther up the page there’s a different suggestion about telling a friend you envy the relationship she has with her sister. You might find yourself invited over.
+
+I caught myself putting those two possibilities together and going an extra step. What if somebody who heard that longing offered an introduction to her mother? That offer is my addition.
 
 I’m so fond of that offer I’d like to give the mother a whole page to consider it.
 
-Because there’s a fairly consequential little assumption about the availability of a woman who likes to talk tucked into the end of a very generous impulse.
+Because I can feel a fairly consequential little assumption about the availability of a woman who likes to talk sneaking into my own generous impulse.
 
 She isn’t doing anything.
 
@@ -66,11 +68,15 @@ Let them come back for a stretch long enough to get past the polite exchange of 
 
 I’d rather hear what each of them came hoping to get. Who got to be interesting? Who got to be taken care of a little? Who met somebody they’d be delighted to spend a day with even if the class never meets again?
 
+One thing I wouldn’t pay for is a requirement that each pair keep in touch outside the class. It might sound like a reasonable way to find out whether the money bought lasting friendships. It would also give a person who’d like a telephone number an extra argument for getting it. The organizer is counting on us. How about letting each person leave a means of contact for the other to pick up if they like, with no announcement about who picked up what?
+
+The lovely thing about the joke on the bus is how little anyone owes afterward. You can laugh together and get off at different stops. I’d like to give two people every opportunity to make a great deal more of an introduction while preserving that excellent feature of public transportation.
+
 ## About that phone call
 
 I hope she says yes.
 
-I hope the daughter gives her a private chance to say she’s busy, or tired, or simply wants the end of the conversation they were having. I hope she’s careful with the very personal thing somebody had the nerve to tell her on a bus.
+I hope the daughter gives her a private chance to say she’s busy, or tired, or simply wants the end of the conversation they were having. If the other passenger does confide in her, I hope she’s careful with the very personal thing somebody had the nerve to tell her on a bus.
 
 And if the two women get talking and hit it off, I hope there’s an afternoon down the road when the daughter gets a busy signal, finds out who’s been keeping her mother on the phone and feels a little stab of the very thing that got the whole arrangement started.
 
