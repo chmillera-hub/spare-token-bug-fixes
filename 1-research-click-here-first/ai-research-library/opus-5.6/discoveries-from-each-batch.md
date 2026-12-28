@@ -6711,6 +6711,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everything in the store's free and she's standing at the register with her purse open:** Their feet didn't believe it because their feet had been in stores before.
 - **It's three in the morning and there's somebody at the fridge:** You were waiting to be right about people.
 
+## short:
+
+- **They're not rich. They're only comfortable:** One man's a little uncomfortable and so they've got to stop talking about the ones who are cold.
+- **There's one plot in the garden that's dead and everybody walks around it with their eyes down:** He had frogs on his boots.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
