@@ -6885,6 +6885,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It\'s four in the afternoon and her face has gone home without her:** Mystery guest noted that it did not reach the eyes.
 - **In that house nobody ever got to the end of a sentence:** You can hear the peas.
 
+## short:
+
+- **My uncle Dewey lost at cards on purpose and he was terrible at it:** Is it hot or is it cold?
+- **I\'m the one who stayed and they\'ve all got such nice tans:** There's a sheet in the sink.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
