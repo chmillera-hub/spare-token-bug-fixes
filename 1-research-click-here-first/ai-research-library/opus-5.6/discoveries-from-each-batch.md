@@ -7332,6 +7332,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy-six and you've got to say what sound it is that tells you there's somebody home:** I dropped a plate once.
 
+## short:
+
+- **My dad said to stay in the truck and I'd got out:** but where's he going to sleep?
+- **The man downstairs has got his radio on and he doesn't know that it's holding me up:** it's two o'clock!
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
