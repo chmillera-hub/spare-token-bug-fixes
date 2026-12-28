@@ -5447,6 +5447,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd waved their coats at them from the beach because they'd thought that they were out for a nice day:** There's no fish there. Not in January.
 - **He'd come to the door in a dirty suit and he'd said that he'd come to tell her what she was for:** It's not a mistake! It's only late!
 
+## short:
+
+- **He'd asked two taxi drivers where the ducks went in the winter and nobody'd asked him why he was asking:** They got a guy.
+- **They'd been told that he'd surely come tomorrow and it's what they'd been told yesterday:** I know where there's a turnip.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
