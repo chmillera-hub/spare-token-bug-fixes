@@ -6298,6 +6298,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a line and she drew it with a grocery list and it's still there:** You're over love.
 - **The car's got a room of its own:** You can't park here.
 
+## short:
+
+- **They'd asked for four o'clock on a Saturday and it'd cost them everything that they'd got:** Look what's holding it up.
+- **There's a bus stop and there's never been a bus:** What number do you want?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
