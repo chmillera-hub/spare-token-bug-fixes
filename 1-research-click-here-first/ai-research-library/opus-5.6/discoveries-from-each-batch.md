@@ -6169,6 +6169,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the ninth of November all the locks in the city forgot who they were for:** I mean that I don't know what I'm for.
 - **Diary of the doorbell at number sixteen:** You can tell nearly everything from a finger.
 
+## short:
+
+- **In Lower Addle the money goes off by the Friday:** Oh you poor man. Did nobody tell you that you've got to use it?
+- **They'd asked twelve seven-year-olds to be the jury because everybody else'd had dealings with him:** Where's the more from?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
