@@ -5307,6 +5307,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd got it just right for a week and then one of them had opened his mouth:** Does it itch?
 - **Everybody tells it about how good she was and nobody reads the bit just before:** Did He ask you for it?
 
+## short:
+
+- **He'd dug a hole and put it in there because he knew what sort of a man it belonged to:** What did they have you for?
+- **She'd got paid to feed her own baby and she'd had to call him ma'am's:** Did you use to work for my mother?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
