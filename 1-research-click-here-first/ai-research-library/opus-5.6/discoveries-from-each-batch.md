@@ -6244,6 +6244,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Out of office: the sun:** I'm sorry about January. I do know.
 - **He'd got to the top of the ladder and there was a man up there selling ladders:** Would you like an extension?
 
+## Round seventy and what you said before you got here:
+
+- **Round seventy and you've got to say what was the last thing that you said before you got here:** I waited forty minutes for myself and I never picked up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
