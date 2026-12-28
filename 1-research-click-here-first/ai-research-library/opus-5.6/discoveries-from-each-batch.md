@@ -5427,6 +5427,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd gone up on the wall and he'd said I'm stopping here till I get an answer:** Is it an army? It's Miriam.
 - **He'd asked him why he didn't get somebody else to do it and he'd said that they're not me:** They're not you.
 
+## short:
+
+- **He'd been cut into fourteen bits and she'd gone up and down the river till she'd got thirteen:** There's never anybody comes in with the lot.
+- **They'd said that he was mad because he'd put her name in a song and they'd shut her up in a tent for it:** You spelled it wrong.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
