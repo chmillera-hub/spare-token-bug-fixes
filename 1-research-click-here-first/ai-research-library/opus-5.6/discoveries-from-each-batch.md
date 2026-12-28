@@ -6512,6 +6512,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Edwina's lovely to anything with four legs:** You've got to look at his shoulder.
 - **Brannock hit Oswin in the mouth at twenty past nine:** Him.
 
+## short:
+
+- **Humphrey's the funny one and he's got a stomach ache:** I can't think of one tonight.
+- **You can be told that you're loved all day long and still go to bed without it:** I can tell by the mail.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
