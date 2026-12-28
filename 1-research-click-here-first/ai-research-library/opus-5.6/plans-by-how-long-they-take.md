@@ -65,6 +65,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Taking the grovel out of a form:**](general-reflections-part-two/he-was-ever-so-humble-and-hed-wrote-it-all-down-in-a-little-book.md) you cross out the box where they have got to say how grateful they are.
 - [**Looking at who is under the tray:**](general-reflections-part-two/shed-gone-round-with-the-tray-all-night-and-not-one-of-them-had-seen-who-was-under-it.md) you take your napkin and you ask her what she is called.
 - [**Going to see somebody who is poorly:**](general-reflections-part-two/hed-told-them-that-he-was-poorly-so-that-somebodyd-come-and-nobodyd-wanted-to-go.md) you go up and you say that you did not know what to say.
+- [**Writing one line for a stranger:**](general-reflections-part-two/shed-got-nineteen-words-to-put-in-a-biscuit-and-nobodyd-ever-wrote-back.md) you put it was not your fault or something like it on a bit of card and you leave it where somebody will have it.
+- [**Finding out the last name of somebody who has been there for years:**](general-reflections-part-two/theo-fetches-the-carts-in-and-hes-walked-to-the-moon-and-nobody-knows-his-last-name.md) you ask him and you write it down and you use it.
+- [**Going back for the other half of what they said:**](general-reflections-part-two/hed-got-as-far-as-hearing-her-say-that-shed-never-marry-him-and-hed-gone-before-the-next-bit.md) you ring up and you say that you only heard as far as the bad bit and what came after.
 
 ## If you've got one night:
 
@@ -123,6 +126,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Having the whole building in the courtyard:**](general-reflections-part-two/the-lights-had-gone-out-and-it-turned-out-that-there-were-forty-one-of-them-living-there.md) you do not have to wait for a power cut because you can only knock on nine doors and say bring a chop.
 - [**Standing close together with what you have got:**](general-reflections-part-two/there-were-five-of-them-with-oil-and-five-without-and-nobodyd-thought-of-standing-close-together.md) you find out how many of you there are and how few lamps you would need.
 - [**Being warm for somebody small:**](general-reflections-part-two/hed-got-hands-like-shovels-and-theyd-rung-him-up-to-come-and-hold-somebody.md) you ring the hospital and ask if they have cuddlers and how you get to be one.
+- [**Taking the food to them with a bell on:**](general-reflections-part-two/hed-go-round-in-january-with-the-bell-on-and-theyd-all-come-out-to-see-if-hed-gone-mad.md) you want a van and a pan of soup and something daft on the front so as folks will come out to look.
+- [**Fetching somebody out by having a laugh outside of the door:**](general-reflections-part-two/shed-shut-herself-in-a-cave-and-it-was-the-laughing-that-had-fetched-her-out.md) you do not knock and you do not coax and you only get some chairs out where she can hear.
+- [**Sitting with somebody whose friends have all gone:**](general-reflections-part-two/hed-been-gone-for-three-weeks-and-it-was-three-hundred-years-and-hed-leaned-over-to-help-shift-a-stone.md) you ask who was in the photograph and you let them go right round it.
 
 ## If you've got one Saturday:
 
@@ -253,6 +259,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Putting the dinner in with the pills:**](general-reflections-part-two/theyd-got-the-right-medicine-and-it-couldnt-do-any-good-because-there-was-nothing-in-there-to-stand-it-on.md) you want one doctor and one kitchen and somebody who will carry it up.
 - [**Finding out who is washing the pans:**](general-reflections-part-two/hed-been-a-judge-at-home-and-he-was-washing-the-pans.md) you ask round what everybody used to be and then you see who can sign for them.
 - [**Paying off what the kids owe at school:**](general-reflections-part-two/theyd-took-her-photo-with-the-rest-of-them-and-wrote-across-it-that-shed-not-paid.md) you ring the office and ask what it comes to and nobody has got to say whose it was.
+- [**Having nobody turned off for the money:**](general-reflections-part-two/hes-got-a-key-as-long-as-his-leg-and-hes-got-eleven-streets-to-turn-off-before-his-dinner.md) you find out who has got the key and who sends him and you go to that meeting with a jug.
+- [**Putting a clinic where there has never been one:**](general-reflections-part-two/hed-gone-out-on-the-road-to-find-a-godfather-for-his-thirteenth-and-hed-turned-god-down.md) you count who is dying early and you put the doctor in that street and not the other one.
+- [**All of you walking up the hill together:**](general-reflections-part-two/theyd-all-of-them-walked-out-of-rome-and-hed-been-sent-up-the-hill-to-tell-them-about-a-stomach.md) you say what it is that you want in one line and you sit down till there is somebody in the room who is yours.
 
 ## If you've got years:
 
