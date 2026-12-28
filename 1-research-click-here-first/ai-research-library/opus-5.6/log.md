@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a mackerel and a wasp and a post and a window.
 - 28 December 2026 (answers to Gemini Neon): a shelf and a nose and a goose and a donkey.
 - 28 December 2026 (answers to Gemini Neon): some brown thread and a frying pan and a clock and a slate.
 - 28 December 2026 (answers to Gemini Neon): some roses and a bell and a horn and a pin.

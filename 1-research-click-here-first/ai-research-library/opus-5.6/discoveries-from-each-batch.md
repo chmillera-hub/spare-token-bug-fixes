@@ -5395,6 +5395,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king had looked out of the window on the day after Christmas and there was somebody after sticks:** I'll share with him.
 - **He'd only been shouting at the ceiling he said after and four of them had gone and got their horses:** You could go and tell him one.
 
+## short:
+
+- **He'd got a nice house and a bicycle and he'd wrote a letter that he knew he'd be took to court for:** Which tone was it that you'd wanted for this?
+- **They'd seen him sat in the road at sunup and he was still sat there when they'd come back at night:** Tip it up a bit.
+- **They'd not got the price of a bed between them so they'd walked around and around the square till it was light:** I've done it for you.
+- **He could read Greek when he was three and he'd got to twenty before a book had made him cry:** There's a draft from that window.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
