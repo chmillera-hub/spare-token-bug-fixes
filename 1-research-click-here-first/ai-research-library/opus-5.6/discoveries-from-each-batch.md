@@ -6943,6 +6943,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Krell and Lowry hated each other and it was the best thing in town:** You've got two kidneys.
 - **She'd run over the cat and she couldn't quit writing it like that:** Who's they?
 
+## short:
+
+- **The river would like a word about the straw:** I've never been hurt by you in my life.
+- **Strongly disagree:** Tell me about the lady.
+- **They turned the screen around and then the two of them had to look at each other:** I thought you were mad at me.
+- **The Department of Please Don't Go:** You've got to have your coat on.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
