@@ -7063,6 +7063,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You\'re so much fun and nobody\'s worried about you:** Who\'s been minding the spoon?
 - **The judge is seventy-six and he\'s got a list of his own and he\'s going to see them:** Where did they go?
 
+## short:
+
+- **I found out that my husband\'s been furious since 1991:** I\'ve been waiting for you.
+- **The Museum of What They Say When It\'s Not So:** It\'s got a click in it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
