@@ -5267,6 +5267,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd wrapped a dead man up in her love letter and that's how there's any of it left:** Like she'd got to a bit.
 - **They'd wanted her to prove it again and she'd said no thank you:** He never asked me.
 
+## short:
+
+- **Everybody was frightened of the old man next door and she'd gone and kissed him:** It's been wrong in that book for thirty years.
+- **They'd put street signs up on it and called it Hoover Valley:** That's a nice bit of pointing.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
