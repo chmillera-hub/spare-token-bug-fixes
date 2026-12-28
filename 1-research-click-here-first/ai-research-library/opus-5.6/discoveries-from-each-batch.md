@@ -6074,6 +6074,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been looking up at the stars and gone down a hole and it was the lass with the bucket who'd laughed:** It's to go home in.
 - **They'd all got on a coach with a sandwich and somebody'd told them at the start that they might not come home:** Say it without the 'is'.
 
+## short:
+
+- **They'd come a long way to see the wise man and he'd only been sat in the kitchen getting warm by the oven:** You're letting the warm out.
+- **They'd put her on a poster with a pitchfork and it'd not said about the rats or the four in the morning or who'd get her wages:** She's got it upside down.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
