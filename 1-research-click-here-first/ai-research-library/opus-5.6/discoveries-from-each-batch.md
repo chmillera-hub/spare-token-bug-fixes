@@ -5129,6 +5129,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd took somebody's roof off to get their friend in and I've always wondered who'd paid for it:** You never said sorry to him about the roof.
 - **She'd been going to be late for the organ so she'd not got off:** Pass me that pen would you?
 
+## short:
+
+- **Nobody'd had a good word for his glasses until they'd wanted a fire:** They've all got edges.
+- **They'd not make him one that went through a door so he'd had it done out of a kitchen chair:** I know a fellow with a saw.
+- **They'd been put out for asking and so the whole county had stopped saying good morning to him:** What had you wanted to say?
+- **They'd asked him what he'd need a hundred for and then fifty and then one:** Have it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
