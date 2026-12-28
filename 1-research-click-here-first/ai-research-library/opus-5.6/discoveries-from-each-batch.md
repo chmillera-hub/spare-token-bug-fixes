@@ -4974,6 +4974,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He lived in the elephant and he'd found two little boys who were lost:** Cut it in three.
 - **She'd sat at the back and asked them who their people were:** I think that she was about to say.
 
+## short:
+
+- **The whole beach was laughing because he'd hit her again:** I'm the one who's not laughing.
+- **Get the girl to check it he'd said because he didn't trust the machine:** Is there a law?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
