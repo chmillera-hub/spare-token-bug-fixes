@@ -6129,6 +6129,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The echo's handed its notice in and it's told them why:** I was going to ask you.
 - **Tonight on Win Your Own Rent we've got a dinner lady from Akron and she's looking very nervous:** Well that's everybody.
 
+## short:
+
+- **There's an apology been walking since 1984 and it's only just got to the end of your road:** He might have called.
+- **The houses on Pell Avenue have been shuffling closer of a night and there's nobody liked to mention it:** I didn't like to hear it stop.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
