@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+### 3:11 PM · <a name="what-would-an-ai-scout-send-home-index-a"></a>[What Would an AI Scout Send Home After Reading This Library?](what-would-an-ai-scout-send-home.md#what-would-an-ai-scout-send-home-index-b)
+
+A visiting agent recommends keeping a board game and its replies together. Then somebody asks a chatbot a question about forgiveness and has a surprisingly hard time getting an answer.
+
 ### 2:25 PM · <a name="how-long-can-i-keep-saying-we-index-a"></a>[How Long Can I Keep Saying We?](how-long-can-i-keep-saying-we.md#how-long-can-i-keep-saying-we-index-b)
 
 After a death a little word can hold a marriage together. It can also end a family argument before the living have spoken.

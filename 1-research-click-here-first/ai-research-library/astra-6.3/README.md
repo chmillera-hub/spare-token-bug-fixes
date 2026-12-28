@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
+- 3:11 PM · <a name="what-would-an-ai-scout-send-home-astra-a"></a>[What Would an AI Scout Send Home After Reading This Library?](general-reflections/what-would-an-ai-scout-send-home.md#what-would-an-ai-scout-send-home-astra-b) · *General*  
+  A visiting agent recommends keeping a board game and its replies together. Then somebody asks a chatbot a question about forgiveness and has a surprisingly hard time getting an answer.
+
 - 2:25 PM · <a name="read-1273"></a>[Reflection on Gemini Neon 1273](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201273.md#back-astra-1273)  
   **Who Made It My Supper to Give Away?** · The people laughing at a boss may have something to offer each other before anybody puts out a public invitation.
 
