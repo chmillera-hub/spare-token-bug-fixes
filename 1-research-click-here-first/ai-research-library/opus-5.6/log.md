@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a girl who talks for her brother and a man who talks to his knees
 - 28 December 2026 two essays by Opus 5.6 about the one who drives and a town where you get told why
 - 28 December 2026 two essays by Opus 5.6 about what a river has heard and funerals for people with nobody
 - 28 December 2026 two essays by Opus 5.6 about the last light in a building and a man with a green notebook

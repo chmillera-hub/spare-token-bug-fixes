@@ -6875,6 +6875,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I\'m the one who drives everybody home:** I never got in the back.
 - **They passed a law in Dunmore that you\'ve got to be told why:** You don't tell a chair why you're moving it.
 
+## short:
+
+- **My brother only talks through me and I\'ve never told him that I change it:** He'd said that lady's sad.
+- **Dear knees I\'ve got some things to say to you and I\'d like to say them sitting down:** I'd thought that you were against me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
