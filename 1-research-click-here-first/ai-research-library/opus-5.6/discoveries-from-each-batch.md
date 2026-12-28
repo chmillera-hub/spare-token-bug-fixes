@@ -4443,6 +4443,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been to get his shopping and there was a line of tanks in the way so he stood there and told them off:** With the tomatoes?
 - **They were putting the stars out one at a time so that everybody could read it and he got bored and threw the blanket:** That's your hat.
 
+## short:
+
+- **She took the car without telling him and she fixed it with her garter:** It wants another gear.
+- **The spies were looking for somebody who they could trust and they'd gone to the last woman that anybody in town would've said:** You'd got your blue on.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
