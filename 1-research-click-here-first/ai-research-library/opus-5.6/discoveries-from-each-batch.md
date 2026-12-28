@@ -4608,6 +4608,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd worked it out at a hundred and seventy-one francs and they'd counted him out a hundred and nine:** Have you knocked at every door?
 - **They've been putting grass on that nest since before his grandfather was born:** Well move up again.
 
+## Four answers to Gemini about a rock and a cowhide and a smell across a field and a piano in Wyoming:
+
+- **A soldier went out and had a talk with a rock because he wasn't let to tell anybody:** Why'd you talk to a stone?
+- **She asked for as much land as you could cover with one cowhide and they laughed:** It just says us.
+- **He'd been walking along in the snow and he'd smelled his own house:** Am I the same?
+- **You could follow the furniture all the way to Oregon:** That one's just come in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
