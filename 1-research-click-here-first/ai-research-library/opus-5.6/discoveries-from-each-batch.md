@@ -5716,6 +5716,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd marked them down as not having a skill so they'd got up and there wasn't a car had a seat in it:** Shove up then. What do we shout?
 - **They'd walked three hundred miles with a box and he'd had his tea and said that he was too busy:** Well he'll want that.
 
+## short:
+
+- **They'd ate the flower and they'd not wanted to go home and he'd dragged them back to the oars by their collars:** You tell him you're going to see about a gate.
+- **They'd each put in threepence out of the pound and there was a doctor for all of them so he'd said well let's have everybody then:** It was three and six for the measles.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
