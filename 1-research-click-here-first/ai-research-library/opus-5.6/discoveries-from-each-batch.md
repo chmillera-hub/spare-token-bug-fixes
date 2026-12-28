@@ -6756,6 +6756,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was the worst hospice volunteer that they ever had:** I've got to be peaceful back.
 - **Wanted: one emergency contact who picks up:** It isn't who likes you. It's who'd get out of bed.
 
+## short:
+
+- **Three sisters are cleaning out Dad's truck and nobody's allowed to say anything nice:** You can't cry over a pillar.
+- **I'm the night clerk and there's a second grade in Room 9:** He'd forgot to whisper.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
