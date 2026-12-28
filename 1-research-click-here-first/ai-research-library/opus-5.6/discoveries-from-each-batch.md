@@ -6865,6 +6865,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There\'s forty apartments in here and I\'m the last one with a light on:** They only took out the bulb.
 - **There\'s a man in town who writes down every kind thing he sees and he\'s never spoken to me:** Dropped his keys. Took a long time to find them.
 
+## short:
+
+- **The river would like to say something about the town:** I've only ever known you by yourselves.
+- **I do the talking for people who died without anybody and I\'ve started to go and ask:** I got it wrong.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
