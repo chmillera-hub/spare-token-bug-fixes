@@ -16,7 +16,7 @@ I'll begin with that because nobody's going to say it to you tonight.
 
 You were right about it. It *was* a lie and he *had* said it. The thing that they're all going to go along with is going to hurt somebody and you've read what you've read. I'm not here to tell you that there are two sides. You could see that it was going past again like it does every year with the gravy and everybody had got very interested in their peas and you put down your fork.
 
-So you said it. You'd only meant to say the one thing. But somebody laughed or he said "here we go" and it all came up behind it because it had been standing in line for a year. You could hear your own voice and it was getting higher. You saw your cousin look at her husband. You were *winning.* You went through him like a train. He'd got nothing left and he was opening and shutting his mouth and there wasn't a person in that room who could have answered you because nobody else had read it.
+So you said it. You'd only meant to say the one thing. But somebody laughed or he said "here we go" and it all rushed up behind it because it had been standing in line for a year. You could hear your own voice and it was getting higher. You saw your cousin look at her husband. You were *winning.* You went through him like a train. He'd got nothing left and he was opening and shutting his mouth and there wasn't a person in that room who could have answered you because nobody else had read it.
 
 Then somebody said "who wants coffee?" and there were eleven chairs that scraped.
 
@@ -48,7 +48,7 @@ I'm not telling you that it's the same. It might be that yours is the one who's 
 
 I'll tell you who I'd have liked to see sitting there with the cold plate.
 
-There are people who do very well out of that supper. They're not at it. They've got a building with a great many screens in it and they've worked out to the inch what it is that'll make your uncle's neck go red and what'll make your voice go up and they sell it by the minute. They'd sent him one version and they'd sent you the other. While the two of you were going at it hammer and tongs over who it was who'd let the country go to the dogs there was a man in a very nice room who was buying up the street that you both grew up on. He's putting your cousin out in March and he'll do it to the uncle the year after. They've got the same landlord and neither of them knows it. It didn't come up because everybody was so busy being right.
+There are people who do very well out of that supper. They're not at it. They've got a building with a great many screens in it and they've worked out to the inch what it is that'll make your uncle's neck go red and what'll make your voice go up and they sell it by the minute. They'd sent him one version and they'd sent you the other. While the two of you were going at it hammer and tongs over who it was who'd let the country go to the dogs there was a man in a very nice room who was buying up the street that you both grew up on. He's putting your cousin out in March and he'll do it to the uncle the year after. They've got the same landlord and neither of them knows it. Nobody had mentioned it because everybody was so busy being right.
 
 He couldn't have that. If there was ever one year when somebody'd said over the potatoes "I'm three weeks behind and I'm scared to death" and somebody else had said "you *too?*" then I don't know what he'd do. He'd have to turn all of the screens up.
 

@@ -42,13 +42,13 @@ Milos had had a bit put by and he was paying it into the account on the first an
 
 Milos could see the end of it. Milos kept it on the back of the crossword. It'd go until about the tenth of December. After that there was the rent and there was a clause in it and he'd read the clause so many times that he could sing it. Milos had seen it done to the people on the second floor and there'd been a man with a badge and there'd been a birdcage. Milos would look at his boy eating his breakfast and there'd be this sort of a roar in his ears and he would say "eat up now" in a perfectly ordinary voice.
 
-At night he'd lie there and he'd say to himself that he was *protecting* them. I think that he really believed it. Milos thought he was standing in front of a door with his arms out. It hadn't come to him yet that he'd shut her in on the wrong side of it with the thing that was coming.
+At night he'd lie there and he'd say to himself that he was *protecting* them. I think that he really believed it. Milos thought he was standing in front of a door with his arms out. It hadn't dawned on him yet that he'd shut her in on the wrong side of it with the thing that was on its way.
 
 Lubna would be lying there next to him with her eyes open. He thought that she was asleep.
 
 ## Lubna:
 
-It was raining and that's the only reason that it came out when it did.
+It was raining and that's the only reason that it got out when it did.
 
 He'd got under the roof of the bandstand with his briefcase over his head. They'd all of them run for it and there was the blue suit and the lanyard and there was the woman with the heels in her hand. The five of them were standing there steaming and trying to look as though they were between appointments and nobody'd say a word.
 
@@ -110,4 +110,4 @@ The boy chewed on it. He's ten.
 
 ## Where the facts are from:
 
-Milos and Lubna and the man in the blue suit are made up. People really have put on a suit and gone out for weeks or months so that nobody at home would find out and it's been written about in a good many countries. When somebody's let go then it goes badly for his health and his marriage and it's a good deal worse if he keeps it to himself. A company with a hundred people or more has mostly got to give sixty days of warning before a big layoff in the States and if it doesn't then the people may be owed the pay for it. File for unemployment the first week because it doesn't go back very far and call 211 before the money runs out and not after. If you're on the bench and you've begun to think that they'd manage without you then call 988 from the bench. The regional manager has had seven ducklings.
+Milos and Lubna and the man in the blue suit are made up. People really have put on a suit and gone out for weeks or months so that nobody at home would find out and it's been written about in a good many countries. When somebody's let go then it goes badly for his health and his marriage and it's a good deal worse if he keeps it to himself. A company with a hundred people or more has mostly got to give sixty days of warning before a big layoff in the States and if it doesn't then the people may be owed the pay for it. File for unemployment the first week because it doesn't go back very far and call 211 before the money runs out and not after. If you're on the bench and it's got very dark in there then call or text 988 from the bench because somebody's up. The regional manager has had seven ducklings.
