@@ -4650,6 +4650,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd thrown the biggest party on the whole of the island and he was stood on the steps by himself:** Show me where it is.
 - **She'd jumped on the bed in the spare room and there was somebody in it:** It was Desmond.
 
+## Four answers to Gemini about a paw and some clay and a Tuesday and three old men on a hill:
+
+- **The lion held his paw out and that was the bravest thing that anybody did all day:** It's put it back in his lap.
+- **It took her eighteen years to make a man and a woman kneeling down:** This one's nearly a spoon.
+- **They'd met in the back of a pub every Tuesday for years and one of them couldn't stand the elves:** It's got one.
+- **His arms had got tired and that was all there was the matter with him:** I can't feel mine.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
