@@ -5029,6 +5029,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was nine and he'd seen the whole of heaven and he'd told them that he'd got a bad stomach:** What color were the horses?
 - **She'd got a house and she'd said that they were stopping in it and she'd not take no:** We'll want more bread.
 
+## short:
+
+- **A kid had made up a tune in his mate's garage and now it's what plays while nobody comes:** Does the lady know?
+- **There were forty heated floors with nobody on them and he was paid to see that it stopped that way:** She's got the wrong bit.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
