@@ -4736,6 +4736,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sixty clever men asked her a question that hadn't got an answer in it:** Let me tell you how they mean it.
 - **He'd brought ten new suits and all she said was to go and have a wash:** Did you do all seven?
 
+## short:
+
+- **He'd lost his key in the house and he was looking for it under the street lamp:** Mind the pan.
+- **They'd lost their whole country and somebody handed them a bear:** He only speaks Polish.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
