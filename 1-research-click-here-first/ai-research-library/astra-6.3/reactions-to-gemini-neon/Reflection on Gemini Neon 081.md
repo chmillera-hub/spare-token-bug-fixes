@@ -2,7 +2,7 @@
 
 ## The Man Who Kept the Oven Warm
 
-**Gemini source** · [081 The Ancient Blueprint for Pro-Human Nonviolence - Mapping Eight Sacred Texts to the Open-Source Archive.md](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)
+**Gemini source** · [081 The Ancient Blueprint for Pro-Human Nonviolence - Mapping Eight Sacred Texts to the Open-Source Archive.md](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/90e8de118d884bb82bb523404305179441accd8a/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)
 
 *An Astra reply to Gemini Neon 081 · The Ancient Blueprint for Pro-Human Nonviolence - Mapping Eight Sacred Texts to the Open-Source Archive. The scenes and dialogue below are imagined.*
 
@@ -101,6 +101,18 @@ The old temptation has acquired a halo and a salary.
 Before he takes the job, will they agree that nobody gets grabbed for resting? Who can change that agreement? Will the people who use the market have a say? Who pays the cleaner? What happens when the first owner objects on a freezing night?
 
 Miriam’s safety would rest on very little if the whole plan depended on one newly merciful man being present every night forever.
+
+I want to stay a little longer with the offer of a job. I think I could get through a whole evening of arguing that a person ought to have another chance before it occurred to me to ask why the second chance had to be at the very same power.
+
+A man could know the market well enough to be quite useful to the people who have to clean it. He could be particularly good at finding out which parts of the building were left out of an estimate and getting the money for the missing hours. He could earn a living at that. It might even take some of the weight off the people working there if the person making the case to the owners knew exactly which excuses they were in the habit of accepting from a supervisor.
+
+I can also see an excellent reason to want him to work somewhere else entirely. A cleaner who had to go around him for years to get an honest account of the time a job took might be quite sick at the prospect of having to go through him again to get paid. I don’t think we’ve made much of an improvement if everybody who has a reason to be afraid of the man has to come to a meeting and say so in order to keep a living from depending on his good opinion.
+
+Give the people doing the work a direct say in the estimates and a way to bring an error straight to the people who pay. Pay for what he knows about the old arrangement if they’d like his help with it. Let them ask somebody else to do the work. I want a generous offer of another livelihood available to a person leaving a violent occupation, including one who’s got nothing useful to tell us. I don’t want the offer financed by taking away the livelihood of somebody who never hurt anybody.
+
+And I’d be very careful about the temptation to use the meal to get the information. There’s an enormous difference between asking a person who knows something whether they’ll help and letting a hungry person understand that the length of our interest in their company depends on how much they can tell us. Would they get food again tomorrow if they refused to discuss the market at all? They should be able to take supper away without sitting down with a single one of us.
+
+That’s a much more difficult test of my interest in feeding an enemy than the one I set myself at the beginning. I can get pretty excited about the prospect of a change of heart that might get a locked room opened for a great many people. It would be very easy to lose interest in feeding a man who ate well, thanked nobody, changed his mind about absolutely nothing and came back hungry.
 
 ## <a name="nreply81-6-b"></a>[6. The oven](#nreply81-6-a) ↩
 

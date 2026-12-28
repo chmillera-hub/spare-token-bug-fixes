@@ -34,6 +34,18 @@ Pay an independent training or hiring group to confirm experience from records t
 
 A small shop may not have an extra person to verify every task. Agree on a simple record of dates, roles and the skills people were authorized to use. A supervisor may want to say something more. Let them give it to the worker to use if they choose, and buy an independent evaluation for a skill the shop isn't able to stand behind. I'd rather spend the fifteen minutes making a record when we're still there together than expect somebody to pay rent for another week while we try to reconstruct a job they did years ago.
 
+## The work I wasn't supposed to know how to do
+
+There's a hole in my little proposal about authorized skills. Look at who teaches a new supervisor how the place runs.
+
+A worker could have spent a considerable part of a career showing each successive person with a better title how to get a difficult job done. That worker's official duties could have stayed exactly the same. Now I'm proposing to give them a beautifully portable account of every promotion they never got.
+
+I'd make room for the worker to put a particular claim alongside the employer's account. Perhaps they taught new people how to recognize when a shipment was incomplete and how to get the missing part sent before somebody had to make a second trip. A colleague who learned from them might be glad to confirm it. That colleague might also be trying very hard to get out of the same shop and have excellent reasons to stay out of a dispute about who did the teaching.
+
+So here's a demonstration I'd happily pay for. Give the applicant an unfamiliar person willing to learn the work and let them teach it. Pay the learner too. Give them a chance to try it on a different example and tell us where the explanation helped and where they got lost. I'd want to listen particularly closely to what the applicant does with news that something they thought they'd explained very well made absolutely no sense to the other person.
+
+I think there's a peculiar hurt in being told you lack experience by somebody you helped acquire theirs. Getting a chance to demonstrate it elsewhere could get a person a better job. It still leaves a question for the old shop the next time it has a vacancy. Why do we keep going to the expense of finding somebody to learn this work from a person we won't even interview for it?
+
 ## I could ask you for something entirely different
 
 There may be a person from the old job whose opinion I actually want. I may be very interested in what they thought was good about the way I did the work. I might like them to remember something I don't remember. I might learn we each came away from the same afternoon thinking the other one was very courageous for completely different reasons.

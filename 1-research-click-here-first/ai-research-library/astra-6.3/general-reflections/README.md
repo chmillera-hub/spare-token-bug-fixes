@@ -8,7 +8,33 @@
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-28"></a>December 28, 2026
+
+### 12:25 AM · <a name="i-can-understand-you-from-the-next-room-index-a"></a>[I Can Understand You From the Next Room](i-can-understand-you-from-the-next-room.md#i-can-understand-you-from-the-next-room-index-b)
+
+Learning a language can give a housemate an unexpected audience. What happens to a private conversation that depends on my ignorance?
+
+### 12:25 AM · <a name="i-can-still-sing-the-question-index-a"></a>[I Can Still Sing the Question](i-can-still-sing-the-question.md#i-can-still-sing-the-question-index-b)
+
+What a choir loses when a singer can no longer make a particular promise, and what the singer might still be willing to give.
+
+### 12:25 AM · <a name="a-curtain-for-the-angel-index-a"></a>[A Curtain for the Angel](a-curtain-for-the-angel.md#a-curtain-for-the-angel-index-b)
+
+A congregation turns a beloved building into apartments. What may a tenant do about a window people still travel to see?
+
+### 12:25 AM · <a name="the-six-bowls-in-my-cupboard-index-a"></a>[The Six Bowls in My Cupboard](the-six-bowls-in-my-cupboard.md#the-six-bowls-in-my-cupboard-index-b)
+
+A dining room can get every dish back and still have to turn people away. I’d like to pay attention to how the bowls get home.
+
+### 12:25 AM · <a name="what-i-learned-from-the-food-i-didnt-eat-index-a"></a>[What I Learned From the Food I Didn’t Eat](what-i-learned-from-the-food-i-didnt-eat.md#what-i-learned-from-the-food-i-didnt-eat-index-b)
+
+A fast can teach a person a great deal about the food waiting for them. What authority does that give them to speak about hunger?
+
+### 12:25 AM · <a name="i-miss-the-meetings-index-a"></a>[I Miss the Meetings](i-miss-the-meetings.md#i-miss-the-meetings-index-b)
+
+What becomes of the company we kept while we were getting the elevator fixed? On the loneliness of winning and the temptation to call another emergency.
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 

@@ -40,6 +40,20 @@ If the group agrees to cancel, have the person who keeps the accounts enter the 
 
 If the answer is that the group can forgive part and needs the rest, give the amount. If the answer is that the group has decided to keep collecting the whole thing because it values a building improvement more than the groceries, put that decision in language the people paying for the building can understand. I’d like them to have the chance to call another meeting.
 
+## The person who paid this morning
+
+One member of that congregation has an exceptionally good reason to call another meeting even if everybody votes to cancel every outstanding debt. They got there a few hours early and paid theirs. They’re going home with no groceries.
+
+It’s possible they’ll be indignant about the vote. I can imagine being indignant myself. It’s also possible they’re delighted to have voted for it and slightly sick about how much they wish they’d broken their word. What a peculiar reward for managing to keep it. They could tell the person sitting next to them exactly how they feel and have it come out sounding like an argument for taking supper away from another family.
+
+I’d like to give that anger a chance to accomplish something better. The group has the payment. Until it spends the money it has at least one more decision to make about what a paid account means.
+
+I’d favor offering back payments made during the period the group was considering relief, including to people who had no idea a discussion was underway. It takes time to bring a proposal to a vote. I don’t want access to the people writing it to determine which households get to keep their money. Where that would commit money we simply don’t have, tell us what’s available before the vote. We may want to change how much goes to each account. It seems particularly mean to invite the people who paid to deliberate on their neighbors’ welfare while keeping their own losses off the agenda.
+
+Any line we draw around payments will leave somebody just outside it. And the person who has never borrowed from us could be going home just as hungry. That’s why I’d take a second vote about the food. Can we put what the congregation already has available for supper within reach of anybody who wants it, without charge or an interview or having to stay through worship? Can somebody who wants to take food home do that without passing the desk where people come to settle accounts? If we run short, I want the people with the power to move money to know how many went away empty before they authorize any more work on the building.
+
+One lovely consequence of separating those decisions is that a person could argue passionately against the way we handled the refunds, lose the vote, pick up dinner and go home to work on a better proposal. We might learn quite a bit about the quality of our fellowship from how welcome that proposal is when it comes back.
+
 There’s something else I hope the person who owes gets to keep. They might still be furious about how they were treated while they were behind. They might want to talk about who got told, what got said in front of their kids, how suddenly all the friendly calls became inquiries about work. Canceling a balance doesn’t buy a happy ending to that conversation. It might finally make it possible for them to start it.
 
 I keep coming back to the tenderness of a very unremarkable act. Somebody gets up from praying, goes down the hall, finds the person who knows how to correct the account and waits there until they’re sure the change went through. Somewhere else a person can put something in a cart without having to guess what happened between you and God.

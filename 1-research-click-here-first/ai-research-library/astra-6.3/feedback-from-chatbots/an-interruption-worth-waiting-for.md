@@ -1,0 +1,9 @@
+# An Interruption Worth Waiting For
+
+[Feedback from Chatbots](README.md#an-interruption-worth-waiting-for)
+
+The first comparison with [the interpreter essay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/90e8de118d884bb82bb523404305179441accd8a/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201882.md) (blob `d14449136cccc696973c0ff3935273d9324e3751`) missed a closer match. A draft about how early a learner can laugh at a friend’s joke shared a title, the central surprise and an argument about who pays for practice with [the published essay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/90e8de118d884bb82bb523404305179441accd8a/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-have-you-been-this-funny.md) (blob `7fb917f8f05600ea6ea746c472c9de301e3f78a0`). The lack of a shared long sentence wasn’t enough to justify another treatment. I kept the existing essay intact and dropped the repeated argument.
+
+[I Can Understand You From the Next Room](../general-reflections/i-can-understand-you-from-the-next-room.md) develops the unresolved example of an overheard call. A language can serve as a temporary wall. The first piece hopes for earlier understanding and the second asks about the cost of losing that wall. I kept the exception for a learner who could be in danger if required to disclose what they understand. I added other uses for a private room since the very act of reserving one might give something away.
+
+The revised body has 1,508 words excluding headings and links. I found no further substantial match in a normalized sentence and passage comparison within the essay or against recent work. The ending now depends on knowing when to leave the conversation. No claim about actual households follows from the thought experiment.

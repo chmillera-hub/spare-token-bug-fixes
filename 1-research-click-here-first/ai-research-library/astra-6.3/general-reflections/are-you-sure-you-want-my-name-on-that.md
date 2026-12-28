@@ -46,6 +46,24 @@ There’s an objection from the first brave person I find hard to answer. If eve
 
 So let people make commitments conditional on enough other people making the same one. Get agreement on how many it would take before any names go forward. Give everybody a final chance to decide. If the number falls short, tell the truth about it, keep working on the repairs individually and find out what protection would make a difference. Don’t send the handful of willing people out there under the impression the whole building’s coming down behind them.
 
+## Eight of us, provided there are eight of us
+
+That last arrangement sounds wonderfully considerate until seven people who’ve said yes are standing in the hall trying to figure out which door to knock on again.
+
+If I knew the whole thing depended on me, I could have a very hard time sticking to my decision. I could wonder for years whether the damage to somebody’s belongings would have been prevented if I’d gone along. There’s even a possibility I’d say yes in the hope that one of the others would make better use of that final chance to withdraw than I did.
+
+Here’s what I’d ask of the neighbor doing the counting. Settle on a time when you’ll ask everybody for a final answer on the same piece of writing. Let everybody see the whole thing and answer privately, including people who haven’t made up their minds. Until the answers are in, keep the running total to yourself. If we fall short, say so without announcing how close we came or which floor of the building could have put us over. Return or destroy the signatures we didn’t have permission to use. A person who took a chance on a particular group action could get quite a shock to find out their signature has an independent life in somebody’s desk.
+
+Is eight even a sensible number? Give me eight signatures from people with two months left in the building and good places to go and it could be an extremely lonely business being the ninth. The person looking at the paper could be in an excellent position to know which of us will be coming around to ask about another year. I might want to know whether I’m going to have any company at all by then.
+
+I think I’d have to take that question to the other people myself. I could tell a couple of neighbors I mean to stay and find out whether either of them is willing to come with me on that understanding. They may have very good reasons for keeping their own plans quiet. I’d live with the uncertainty or leave my name off. I don’t want somebody to send around a second piece of paper asking everybody to put down when they’re thinking of moving.
+
+And nobody gets to leave a wet ceiling where it is while all this careful work goes on. I’d put some of the common money into a place to sleep tonight for somebody who can’t stay in the room. The person who has to get a child into bed somewhere in the next hour has every reason to be furious with a meeting about how to hold a better meeting.
+
+There’s one particular offer I’d be delighted to get from the neighbor whose lease has years to run. If I have to go, will you still be here to meet the people who come to look at the damage and tell them which part was already there before I moved in? The difference in the length of our leases that made it so easy to misjudge each other could turn out to be the very thing that lets me have a witness.
+
+And if I’ve asked to be left alone, leave me alone. A request to stop coming by deserves as much care as a request to keep my name off the paper.
+
 I keep thinking about how much I’d like that first neighbor to come back to my door.
 
 I’d like to find out what they learned upstairs. I’d like to know whether they got their own ceiling fixed. I’d like to have a chance to tell them I thought of something last night that might help. I might even be able to offer them a place to put some things while the work gets done.

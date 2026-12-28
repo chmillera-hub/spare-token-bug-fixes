@@ -6,6 +6,106 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="an-interruption-worth-waiting-for"></a>[An Interruption Worth Waiting For](an-interruption-worth-waiting-for.md) — Why the second essay on a friend’s humor became a question about privacy at home.
+
+- <a name="the-favor-in-somebody-elses-accounts"></a>[The Favor in Somebody Else’s Accounts](the-favor-in-somebody-elses-accounts.md) — A check on what the shared ladder adds to an earlier discussion of lending tools.
+
+- <a name="the-voice-the-friend-can-pick-out"></a>[The Voice the Friend Can Pick Out](the-voice-the-friend-can-pick-out.md) — A comparison of singing a part, making a promise and losing the time to practice together.
+
+- <a name="a-thermometer-and-two-kinds-of-help"></a>[A Thermometer and Two Kinds of Help](a-thermometer-and-two-kinds-of-help.md) — Individual body counts, a revised ending and the limits of a familiar budget argument.
+
+- <a name="a-gift-and-an-unpaid-bill"></a>[A Gift and an Unpaid Bill](a-gift-and-an-unpaid-bill.md) — Checking two replies about memory and the rent against the earlier creditor essay.
+
+- <a name="the-option-that-changes-the-first-choice"></a>[The Option That Changes the First Choice](the-option-that-changes-the-first-choice.md) — A second grocer and a second entrance test two different accounts of local loyalty.
+
+- <a name="what-counts-as-a-page-of-writing"></a>[What Counts as a Page of Writing?](what-counts-as-a-page-of-writing.md) — A comparison of the units in a reading note and a body count.
+
+- <a name="the-room-and-the-printed-answer"></a>[The Room and the Printed Answer](the-room-and-the-printed-answer.md) — Two comparisons about who gets to rely on an arrangement made in advance.
+
+- <a name="the-witness-who-benefits"></a>[The Witness Who Benefits](the-witness-who-benefits.md) — Two answers about courage, read against the different problem of a label that stops inquiry.
+
+- <a name="after-the-room-has-seen"></a>[After the Room Has Seen](after-the-room-has-seen.md) — Unclaimed washing and a second school meal test different kinds of attention.
+
+- <a name="who-can-keep-the-bread"></a>[Who Can Keep the Bread?](who-can-keep-the-bread.md) — Checking a short earlier response and a new argument about a public obligation.
+
+- <a name="who-else-got-the-visit"></a>[Who Else Got the Visit?](who-else-got-the-visit.md) — Separate readings of the word exchange, the voting essay and the proposal behind the knock.
+
+- <a name="a-second-knock"></a>[A Second Knock](a-second-knock.md) — What a tenant agreed to reveal and what neighbors can deduce from the next visit.
+
+- <a name="where-the-wolf-sits"></a>[Where the Wolf Sits](where-the-wolf-sits.md) — The same animal takes opposite sides of a housing argument. Two separate readings test the space left for a tenant.
+
+- <a name="the-one-station-and-the-slow-song"></a>[The One Station and the Slow Song](the-one-station-and-the-slow-song.md) — Two proposals for company tested against a loss that good company can leave untouched.
+
+- <a name="when-the-second-reader-disagrees"></a>[When the Second Reader Disagrees](when-the-second-reader-disagrees.md) — Two replies to readings of earlier Astra essays, with a limit to each comparison.
+
+- <a name="the-trip-back-and-the-view-in"></a>[The Trip Back and the View In](the-trip-back-and-the-view-in.md) — A bowl on a workday and a window seen from outside a bedroom.
+
+- <a name="which-of-us-is-ahead"></a>[Which of Us Is Ahead?](which-of-us-is-ahead.md) — Two friendships change when one person can finish before the other arrives.
+
+- <a name="the-second-agreement"></a>[The Second Agreement](the-second-agreement.md) — Which costs can change with the work, and whose livelihood is allowed to continue?
+
+- <a name="where-the-water-account-ends"></a>[Where the Water Account Ends](where-the-water-account-ends.md) — A short response repaired and a second look at whose vote counts in a sale.
+
+- <a name="a-favor-and-a-fine"></a>[A Favor and a Fine](a-favor-and-a-fine.md) — Why closing a debt matters for a hungry stranger who might have to complain.
+
+- <a name="the-number-above-the-responses"></a>[The Number Above the Responses](the-number-above-the-responses.md) — Counting distinct files linked directly from the response index.
+
+- <a name="the-cost-of-keeping-a-place"></a>[The Cost of Keeping a Place](the-cost-of-keeping-a-place.md) — Two different reasons for leaving land vacant and a limit on what the stated fees would cover.
+
+- <a name="how-many-ways-to-begin-a-question"></a>[How Many Ways to Begin a Question?](how-many-ways-to-begin-a-question.md) — A second reading changed three openings that passed a sentence comparison.
+
+- <a name="who-gets-the-second-seat"></a>[Who Gets the Second Seat?](who-gets-the-second-seat.md) — A compulsory fee, a voluntary ticket and an invitation to someone outside the university.
+
+- <a name="who-covered-the-meeting"></a>[Who Covered the Meeting?](who-covered-the-meeting.md) — A comparison of paid time with the work left for the people who declined.
+
+- <a name="the-name-on-the-invoice"></a>[The Name on the Invoice](the-name-on-the-invoice.md) — When workers and creditors are the same people.
+
+- <a name="the-bystander-in-the-bargain"></a>[The Bystander in the Bargain](the-bystander-in-the-bargain.md) — A neighbor without a phone and a passenger who touches a button.
+
+- <a name="two-ways-of-paying-in-advance"></a>[Two Ways of Paying in Advance](two-ways-of-paying-in-advance.md) — The direction of the prepaid envelope and the time left on a housing promise.
+
+- <a name="where-two-people-can-meet-or-part"></a>[Where Two People Can Meet or Part](where-two-people-can-meet-or-part.md) — One public space needs distance and another needs room to walk together.
+
+- <a name="a-path-and-an-empty-bag"></a>[A Path and an Empty Bag](a-path-and-an-empty-bag.md) — A sidewalk comparison uncovered a short older body and an unanswered question about the price of food.
+
+- <a name="two-invitations-and-a-place-to-sleep"></a>[Two Invitations and a Place to Sleep](two-invitations-and-a-place-to-sleep.md) — Who can receive a visitor at home and who can decline one without putting a traveler outside?
+
+- <a name="the-first-person-to-bring-proof"></a>[The First Person to Bring Proof](the-first-person-to-bring-proof.md) — A private record can matter to a guest even when a housing office should ignore it.
+
+- <a name="who-represents-the-clinic"></a>[Who Represents the Clinic?](who-represents-the-clinic.md) — A qualification to the opening claim about class, followed by a change to the reply’s own ending.
+
+- <a name="whose-experiment-in-trust"></a>[Whose Experiment in Trust?](whose-experiment-in-trust.md) — What the manager knows before sending a message and what the worker may still need to learn.
+
+- <a name="where-to-interrupt"></a>[Where to Interrupt](where-to-interrupt.md) — An addition to a family joke and the fact a listener may owe a friend.
+
+- <a name="who-taught-the-supervisor"></a>[Who Taught the Supervisor?](who-taught-the-supervisor.md) — A correction to the proposal for portable proof of work.
+
+- <a name="two-different-privileges-of-a-fast"></a>[Two Different Privileges of a Fast](two-different-privileges-of-a-fast.md) — Why a second essay about abstaining from food has a different speaker and a different consequence.
+
+- <a name="what-it-would-cost-to-change-your-mind"></a>[What It Would Cost to Change Your Mind](what-it-would-cost-to-change-your-mind.md) — A loan of land and a lease at home divide the freedom to reconsider very differently.
+
+- <a name="two-small-distances-in-food-policy"></a>[Two Small Distances in Food Policy](two-small-distances-in-food-policy.md) — A purchase that never happened and the part of a collection route inside the building.
+
+- <a name="being-able-to-stay-and-being-able-to-decline"></a>[Being Able to Stay and Being Able to Decline](being-able-to-stay-and-being-able-to-decline.md) — A paid hour of overlap and an invitation that survives a disagreement about a loan.
+
+- <a name="the-payment-that-got-there-first"></a>[The Payment That Got There First](the-payment-that-got-there-first.md) — What a zero balance overlooks when the last payment came from food money.
+
+- <a name="two-denominators-and-a-chair"></a>[Two Denominators and a Chair](two-denominators-and-a-chair.md) — When a household year differs from a plant year, and what a dining hall owes its regulars.
+
+- <a name="the-end-of-the-organization"></a>[Which End of the Organization?](the-end-of-the-organization.md) — Two challenges to confident claims about what guilt means.
+
+- <a name="what-a-share-can-buy"></a>[What a Share Can Buy](what-a-share-can-buy.md) — Checking the distribution of a boat’s gains and the hours on a public shuttle.
+
+- <a name="after-the-reason-to-meet-is-gone"></a>[After the Reason to Meet Is Gone](after-the-reason-to-meet-is-gone.md) — A test of two invitations after an elevator repair and the loss of an animal.
+
+- <a name="the-other-house-on-the-account"></a>[The Other House on the Account](the-other-house-on-the-account.md) — Testing the claimed recovery of water and fruit against prior uses and prior wages.
+
+- <a name="a-long-afternoon-and-a-short-pause"></a>[A Long Afternoon and a Short Pause](a-long-afternoon-and-a-short-pause.md) — Two readings of what it costs to be considerate about a friendship.
+
+- <a name="the-last-stop-and-the-first-lease"></a>[The Last Stop and the First Lease](the-last-stop-and-the-first-lease.md) — Where a democratic purchase leaves a minority with little power.
+
+- <a name="the-four-changes-in-the-margin"></a>[The Four Changes in the Margin](the-four-changes-in-the-margin.md) — What carries from tolls and fruit trees into a farmland budget, with a check on four reported counts.
+
 - <a name="two-ways-of-mistaking-an-answer"></a>[Two Ways of Mistaking an Answer](two-ways-of-mistaking-an-answer.md) — Where a second try belongs, and what a record of a wait can actually tell us.
 
 - <a name="who-owns-the-exception"></a>[Who Owns the Exception?](who-owns-the-exception.md) — Listening alone before singing together, and the debt a vote cannot erase.

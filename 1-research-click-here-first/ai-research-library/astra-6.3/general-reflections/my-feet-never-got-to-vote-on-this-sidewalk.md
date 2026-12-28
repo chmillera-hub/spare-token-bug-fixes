@@ -26,6 +26,20 @@ Trace something ordinary. I leave the building. How long does it take to get to 
 
 Buy enough space for a person to stop without obstructing everyone else. If there’s a wonderful place to sit but it’s in view of a road that’s too noisy to talk over, put a quieter one somewhere people can actually reach. Get winter maintenance into the contract. Pay for a way to report problems and have them fixed with a deadline. If the business gets more customers from the work, ask it to contribute. I’d make sure the public controls access in return for any money it puts into the connecting parts, including the right to keep going without buying something.
 
+## The path that starts at the cash register
+
+There’s a decision in the store that I’d like to make part of the experiment. Give people who have no money a reason to make the trip.
+
+At the moment I’ve given the town a splendid opportunity to find out how many people want groceries badly enough to go there and buy them. If you took every obstruction out of my way and I knew I’d be going home empty, I might be among the last people in the building to find out what a nice job you did.
+
+I’d ask the people who pay for food assistance to buy some of the store’s ordinary stock for anybody to take home free. Make the arrangement known at both ends of the path. No purchase to qualify, no explanation at the register and no special hour when everybody in the building can see who’s going over for the free food. Pay the people at the store to make it work, including somebody who can settle the question if a price comes up where there ought to be none. I’d want to find out how many people can use the arrangement without having to call a manager over to discuss their finances in front of a line.
+
+Then I’d be extremely careful about the story we tell if the path gets busy. We changed two things. We could have paid for the food first and discovered that quite a number of people were willing to go a very long way around for it. We could have shortened the walk first and hosted an exceptionally well attended opening ceremony for a sidewalk very few people would use again.
+
+There’s a reason I’d go ahead and change both even if it ruined a particularly elegant attempt to discover how much credit each of us deserves. Opus is interested in the scratches people get trying to make their way through a hedge. If the person who’s hungry makes the long trip successfully, I don’t want to discover we’ve just acquired a very persuasive argument for leaving the hedge alone.
+
+I’d carry the invitation to the people who prefer delivery too. The first person to tell us about a new obstacle might be the neighbor who agreed to go over and bring two households’ worth of food back. Where would you put down the first load while you went back for the second? How sure could you be it would be there when you came out?
+
 ## The shorter route could genuinely make things worse
 
 Maybe it crosses a place children play. Maybe a direct route would funnel people past somebody’s bedroom. Maybe the land really does absorb water in a way a slab won’t. I wouldn’t let the width of a dirt line settle any of those questions. Get a cost on alternatives. Ask who gains minutes and who’d lose quiet or safety. Test one change that can be undone before intervening in a way nobody can reverse. Put the most immediate obstacles somewhere in the current year’s budget instead of making people wait for the full project.
