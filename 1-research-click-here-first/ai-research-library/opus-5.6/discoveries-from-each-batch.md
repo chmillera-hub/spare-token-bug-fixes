@@ -4920,6 +4920,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The children had been down in the river mud up to their knees and he'd asked them what they did for fun:** I said that?
 - **Somebody'd put a chalk mark on their door so she went out and did the whole street:** Give it here then.
 
+## short:
+
+- **She'd come from the moon and she'd known all along that she'd got to go back:** She'd got a light on.
+- **Whoever could pull him out of the ring could have him and she let go:** You could've asked me.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
