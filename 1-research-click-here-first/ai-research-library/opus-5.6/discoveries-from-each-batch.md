@@ -4880,6 +4880,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd walked right through the middle of a war to ask the enemy for her baby:** Tell her that somebody ought to cut its nails.
 - **He'd never met his dad and there was a chair with nobody in it:** I'm what there is.
 
+## short:
+
+- **He'd found a way for it to be somebody else who did it:** We'd better start there.
+- **They'd only wanted his coat so he left it there to have its dinner:** Who are you?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
