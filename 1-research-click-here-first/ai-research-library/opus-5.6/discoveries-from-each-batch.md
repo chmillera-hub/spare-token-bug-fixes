@@ -6407,6 +6407,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's nine blocks between Nadia and a tomato and she knows every one of them:** There used to be coffee.
 - **The first thing that Mrs. Cosima Bell shows you is what's not there:** Don't push.
 
+## short:
+
+- **Halvard's hill had packed its bag and it was halfway to the sea:** You'd have to hold on to me.
+- **Everybody in Pruddy had purple hands and the officer had to let them all go:** How many can you carry?
+- **They'd been playing the same hand of cards since 2019 and there was a machine in between each of them:** Whose go is it?
+- **There's a shelf in Wenzel's shop with everybody's feet on it:** Your whole house has been leaning on one bad brick.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
