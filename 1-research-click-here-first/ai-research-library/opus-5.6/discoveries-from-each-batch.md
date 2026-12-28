@@ -4741,6 +4741,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd lost his key in the house and he was looking for it under the street lamp:** Mind the pan.
 - **They'd lost their whole country and somebody handed them a bear:** He only speaks Polish.
 
+## short:
+
+- **Somebody'd took his gold and there was something else on the hearth:** Who did my shoes up?
+- **He'd said that he'd stop there in his friend's place and the king had laughed:** Would there be room for one more?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
