@@ -5242,6 +5242,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Only the one man had ever said come and sit up here and he was the wrong one:** I'd been shouting since you came on.
 - **They'd had a shilling stopped out of their pay so that he could have a statue:** It's your turn for the feather.
 
+## short:
+
+- **He'd bet his wife on the dice and she'd sent back to ask who he'd lost first:** I think that you're nobody's.
+- **He could fix anybody in the whole world and he'd got the one that wouldn't close:** My mom just blows on it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
