@@ -4476,6 +4476,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd got the king's own dinner in front of them and four boys asked if they could just have some beans:** Who's not eating?
 - **In Wisconsin they'd put the farmers' own sons in a line with bayonets to get the milk through:** It's off of Bess.
 
+## Three answers to Gemini about an onion and a chicken and a garbage bag:
+
+- **The mayor was a veteran and he'd got a new hip and he couldn't drive nine miles for a tomato:** Do they have onions?
+- **For six hundred years after the lions there were families living in the Colosseum and somebody had a chicken in the arch:** It's for keeping the wet off.
+- **Sixty thousand people didn't pay the rent for thirteen months and they kept the checks in somebody's apartment:** I had to find my pen.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
