@@ -6746,6 +6746,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd liked her a good deal better when she was a mess:** She'd learned to love whoever was crying.
 - **I go to open houses on Sundays and I'm not in the market:** It's a whole house with the people took out.
 
+## short:
+
+- **He told the table that he was sorry:** What'd it say?
+- **I gave him nineteen years between a muffin and the dentist:** They'll say that he got time and I took it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
