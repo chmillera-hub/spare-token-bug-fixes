@@ -35,7 +35,7 @@
 - **Stand by her if you're the husband.** It'll be you as well because it's all the one shed. That was what was hard about it. He was laid off because of her. *The good ones'd come home and said "what's for tea? No you sit down. I'll do it."*
 - **If you're being paid less than him for the same** then it's against the law and in the States it's the EEOC and it's 1-800-669-4000. *You write down what he gets and who told you. Call 211 if you're out on strike and it's the shopping because there's a good few food banks'll have you. I'm not a lawyer.*
 - **To the man with the glasses:** *there's a bit of vinyl there. Mind your thumb.*
-- **If you've been marked down** by somebody who'd never seen you do it and you've gone about with that on your card all this while and it's got so as you'll say it before they do then *what've you got there? Did you do that? How did you get it to go around the* corner? Call 988 because they've no grades. "I'm not good at anything" would do. I'd want for there to be a big shed gone quiet just now and it's because of you and there's not one thing in it can go.
+- **If you've been marked down** by somebody who'd never seen you do it and you've gone about with that on your card all this while and it's got so as you'll say it before they do then *what've you got there? Did you do that? How did you get it to go around the* corner? Call 988 because they've no grades.
 
 *It's the Friday of the second week. It's coming down in sheets. They're stood at the gate. There's Eileen and there's Vera and there's Gwen and there's a new lass called Pat who'd only been in since the Easter. They've one umbrella.*
 

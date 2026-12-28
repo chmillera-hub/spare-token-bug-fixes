@@ -31,7 +31,7 @@
 - **Go and find who's got it.** I'd not feel bad about it because you're not taking it off of anybody. *There's an old woman at the end of the road or there's a fellow at work who asks. It's not cheating. He'd found it in a* book.
 - **If there's nobody and there's no dinner** then call 211. *If you'd like some folks who've had the same sort of a house then there's a thing for grown-ups who came out of one and it's called Adult Children and it's free.*
 - **To the man who's done very well out of it:** *and are* you *all right? No. How are you?*
-- **If you've been stood at that door** since you were about six and you've just this minute thought "he's not going to open it is he?" then *no love. I don't think that he can. I'm sorry. Come and sit on the stairs.* Call 988 because they'll sit on the stairs. "I want my dad and he's only in the other room" would do. I'd want for you to be let to howl for it like you ought to have been let to then and for nobody to ask you about the car.
+- **If you've been stood at that door** since you were about six and you've just this minute thought "he's not going to open it is he?" then *no love. I don't think that he can. I'm sorry. Come and sit on the stairs.* Call 988 because they'll sit on the stairs.
 
 *He's still got the book because he'd not like to lose the place. He's shut it on his finger. He's got a handkerchief and he's making a mess of it because he's not used to it.*
 

@@ -35,7 +35,7 @@ You can make money out of that because folks like to be told. *They sell folks a
 - **Take it off the form.** You can do that because you're who gives out the money. *She's come in with a certificate. That's what it's for because you don't need to see her do it.*
 - **Get help with the box.** You'll need it because it's dear is dying. *There's a good many counties have a fund and folks don't get told. Call 211 and say "burial" and ask at the funeral place what the cheapest is because they've got to give you a list. It's a federal rule that they do.*
 - **To the fellow who knows about faces:** *what's yours doing?*
-- **If everybody's looking at you to see if you'll cry** and you've had to go and stand in the kitchen because you can't find it and you've started to think that there's a bit of you that never got put in then *have a coffee. Have it with milk. I'll not tell the doorman.* Call 988 because they can't see what you look like. "She's died and I can't feel anything" would do or "I'm glad and I can't tell anybody." You could say it as flat as a list. I'd want for there to be somebody come and stand next to you by the sink and pick up a cloth and not say how are you bearing up.
+- **If everybody's looking at you to see if you'll cry** and you've had to go and stand in the kitchen because you can't find it and you've started to think that there's a bit of you that never got put in then *have a coffee. Have it with milk. I'll not tell the doorman.* Call 988 because they can't see what you look like. You could start with "She's died and I can't feel anything" or "I'm glad and I can't tell anybody." You could say it as flat as a list.
 
 ## He'd said one thing about her:
 

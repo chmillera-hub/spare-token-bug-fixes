@@ -35,7 +35,7 @@
 - **Let her be clever.** You'll be glad of it because somebody's got to be. It's not a pity. *Give her the book.*
 - **If it's gone past hair** and she can't stand to be seen or she's not all right with her dinner then you don't tell her off. *You call her doctor and you go in with her and you hold her coat. There's a helpline for the one with the dinners and it's 1-866-662-1235. It's 211 if there's no doctor.*
 - **To the four of them:** *who was it that did it to you? What was it? Was it your teeth?*
-- **If they've been at you till you can't stand the look of yourself** and there's all of them downstairs with their forks then *come come my wench. I'll take your part.* Call 988 because they can't see you and they'd not want to change a hair of you. "I can't go down there" would do. I'd want for there to be a chair scraping back in that room just now and somebody big standing up.
+- **If they've been at you till you can't stand the look of yourself** and there's all of them downstairs with their forks then *come come my wench. I'll take your part.* Call 988 because they can't see you and they'd not want to change a hair of you. I hope that there's a chair scraping back in that room tonight and somebody big standing up.
 
 *It's bedtime. She's got her face to the wall and there's a crop on her like a field after the harvest and there's a tap on the door and it's the worst one. It's her Aunt Glegg. She's got a front of false curls on that she's had since the year dot and she's never said a kind word to anybody because she'd have had to think of one.*
 

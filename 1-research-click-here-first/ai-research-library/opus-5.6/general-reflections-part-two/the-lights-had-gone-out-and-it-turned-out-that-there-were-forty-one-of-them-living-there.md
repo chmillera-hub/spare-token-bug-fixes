@@ -37,7 +37,7 @@ I'd be lying if I'd told you that it's a nice story. *I've got to say what it wa
 - **When it does come back on** then don't go in because it's the best bit. *Give it ten minutes. There's always one who's stood there with the plate.*
 - **If yours is off and it's just yours** then call 211 because there's a fund for lights. *If it's hot and somebody's stopped sweating and he's talking funny or it's cold and somebody's gone sleepy with it then it's 911. If you've got a machine that you need to breathe then tell the light people today because they've got a list and you ought to be on it.*
 - **To the fellow with the jackpot:** *what's it like in there with yours on?*
-- **If you've been sat in the dark for a good deal longer than the one night** and you've listened to feet going over and water going down and you'd thought that everybody else had got theirs on then *I've just come out on the landing. I've got a candle in a mug. Is yours off as well?* Call 988 because they'll say "oh yes. It's off all over tonight." "I'm in here on my own" would do. I'd want for you to hear a door go just now down below you and then another one.
+- **If you've been sat in the dark for a good deal longer than the one night** and you've listened to feet going over and water going down and you'd thought that everybody else had got theirs on then *I've just come out on the landing. I've got a candle in a mug. Is yours off as well?* Call 988 because they'll say "oh yes. It's off all over tonight." Some folks only say "I'm in here on my own" and then sit there for a bit and that's all right because they'll wait.
 
 ## It's come back on at ten past two:
 

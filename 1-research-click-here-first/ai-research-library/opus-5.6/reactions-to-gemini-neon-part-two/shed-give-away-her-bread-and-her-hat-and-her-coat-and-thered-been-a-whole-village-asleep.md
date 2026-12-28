@@ -27,7 +27,7 @@
 - **Leave her her frock.** I mean you. You'll have give away the bread and the hood already because that's how you are. *It's somebody else's turn. There's a miller. Go and knock him up.*
 - **If you're outside in it tonight** then call 211 and say "warming center" because they'll have the list and they'll have who does coats as well. *If somebody's stopped shivering and he's talking funny then that's 911.*
 - **To the man in the scarf:** *how many've you got on the back of your door?*
-- **If you've give it all away** and you were glad to and you've got nothing left on you and you're stood in the trees with your arms around yourself waiting on something then *here. It's still warm because I've only just took it off.* Call 988 because there's nobody there who'll ask you for your hood. "I've nothing left to give anybody" would do. I'd want for there to be a light come on in one of those houses and a very cross man in a nightshirt come out down his own path with three coats.
+- **If you've give it all away** and you were glad to and you've got nothing left on you and you're stood in the trees with your arms around yourself waiting on something then *here. It's still warm because I've only just took it off.* Call 988 because there's nobody there who'll ask you for your hood. If it won't come out then have this one off me because I'm not using it: "I've nothing left to give anybody."
 
 *I've had it be him. He's the miller and he'd got up for a glass of water. He's looked out and there's a kid at the edge of the wood with next to nothing on and she's got her face turned up.*
 

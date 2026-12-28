@@ -33,7 +33,7 @@
 - **Say it back.** She'll not know because she's never said. She'd come because he'd pulled an arrow out. She'd thought that she owed him. *You tell somebody that. "You don't owe me anything. It was only an arrow. Come away from there and sit down."*
 - **If you've got to do the third one for the rent** then call 211 before you go in. *There might be a month of it somewhere and it'd save you a wing.*
 - **To the fellow at the market:** *what d'you want it for? You've got two.*
-- **If you're behind the screen** and it's late and you've been telling them that you're fine through it and you're worn right through then *I'm not going to look if you'd sooner not. I'm only sat here with my back up against the other side. You don't have to come out with anything.* Call 988 because you don't have to have made them something. "I've got nothing left to give" would do. I'd want for you to hear somebody stop just now on the way past in the passage and for them to have not said "is it done?"
+- **If you're behind the screen** and it's late and you've been telling them that you're fine through it and you're worn right through then *I'm not going to look if you'd sooner not. I'm only sat here with my back up against the other side. You don't have to come out with anything.* Call 988 because you don't have to have made them something. You could say "I've got nothing left to give" and leave it at that because they'll do the next bit.
 
 *So he's opened it an inch. He's seen her. And I've had him do a different thing. He's not said "oh!" He's not fell over. He's a farmer and he's had lambs.*
 

@@ -35,7 +35,7 @@ And there's what it was that did it. I'd not want to go by that. *He couldn't ge
 - **Ask what's in his neck.** It's worth asking because he'd sooner have said it. If you've got a boy who hits. *It'll be a word. You'll have to go a long way back to find where it got stuck.*
 - **If you've lost your place over it** or you've come out with a record and nobody'll have you then call 211 for tonight and ask them for whoever does "reentry" for tomorrow.
 - **To the captain:** *what'd have happened if you'd had your coat off?*
-- **If it's got you by the throat** and there's a thing that you've got to say and it's been sat there for that many years that you can feel the shape of it and somebody's just asked you if you're all right and nothing's come then *I'm over here by the window. There's a boat going by. I'm not looking.* Call 988 and if it'll not come then you can text them the same number and do it with your thumbs. "I can't say it" would do. They'll have a lot of those and they'll not say "well?" I'd want for you to find that it'd come out by itself in about the third week when you were doing the dishes.
+- **If it's got you by the throat** and there's a thing that you've got to say and it's been sat there for that many years that you can feel the shape of it and somebody's just asked you if you're all right and nothing's come then *I'm over here by the window. There's a boat going by. I'm not looking.* Call 988 and if it'll not come then you can text them the same number and do it with your thumbs. You could just say "I can't say it" because that tells them a good deal. They'll have a lot of those and they'll not say "well?"
 
 ## He'd got a friend on there:
 

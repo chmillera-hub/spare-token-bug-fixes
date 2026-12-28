@@ -30,7 +30,7 @@ And I'd like to put in a word for the ox because the lord never did. *Ding'd got
 - **Slow down at the knot.** That's for anything. When you've come to the hard bit with somebody then stop and look and hardly breathe. *It's not a thing for going at.*
 - **If there's no meat in the house and there's no anything else** then call 211 because some of the food banks have got hunters and farmers who give it by the ton.
 - **To the four of them:** *how many knives is it a month?*
-- **If you've been hacking at it for years** and you've gone right through every edge that you'd got and you're stood there at the sink tonight with nothing left on you and it's not come apart and it's as big as it ever was then *put it down for a bit. You're not blunt. You've been going at the bone.* Call 988 because they'll go around it with you to see if there's a joint. "I've got nothing left" would do it. I'd want for there to be somebody by you who's in no sort of a rush and who'd wipe it and put it away for you till the morning.
+- **If you've been hacking at it for years** and you've gone right through every edge that you'd got and you're stood there at the sink tonight with nothing left on you and it's not come apart and it's as big as it ever was then *put it down for a bit. You're not blunt. You've been going at the bone.* Call 988 because they'll go around it with you to see if there's a joint. You could just say "I've got nothing left" it.
 
 *They've got the truck going. It's in a field in my head and it's up in the north of the county. It's six in the morning and there's frost. She's called Keisha and she's in her second year at it. She's got an apron on that goes down to her boots.*
 

@@ -53,7 +53,7 @@ You can't pick up a person who's got hold of forty others by the hand. It'd be t
 - **Stop the road.** If there's a plan to do your street up then get the plan and find out how many'd be able to afford to come back to it. Ask that out loud at the meeting. *"I'd like the number."* A land trust'll hold on to the ground so that it can't be sold from under you.
 - **If you've nowhere to be tonight** then call 211 and say "I need a floor." You could say it just like that and if there's a baby then say so first.
 - **To whoever's got his arms around them:** you've got to set them back on it sometime. *Aren't you tired?*
-- **If you've not felt the floor for a good long while** and it's all very quiet and nobody's hit you and you can't tell anybody what's wrong because nothing's *happened* then *I can see you reaching.* That's what's wrong. You can call 988 or text it. "I've got nothing under me" would do. I'd want for them to talk about something ordinary with you like what's on the table and what's for supper and to go on with it until you've got something that's yours to put your hand on.
+- **If you've not felt the floor for a good long while** and it's all very quiet and nobody's hit you and you can't tell anybody what's wrong because nothing's *happened* then *I can see you reaching.* That's what's wrong. You can call 988 or text it. You could start with "I've got nothing under me" because they can find the rest of it with you.
 
 There's a girl of nine's been in the fourth school since Tuesday.
 

@@ -34,7 +34,7 @@ So she'd gone back to school and she'd built one and it's out of plywood. *It'd 
 - **If you've nobody to put a hand on you** then a barber or a dance class or a dog'll all do you some good and none of it's cheating. *And tell one person. "I could do with holding on to somebody."*
 - **If it's your rent or your dinner** then 211 and they'll do it by text if you can't be doing with a voice.
 - **To the fellow who'd took the first one away:** *what do you do with yourself of a night?*
-- **If it's never gone off** and you wake up with it and you go to bed with it and it's a jet going over and you'd do anything for the one hour then *I believe you that it's that loud. I'd not come any nearer than you'd said.* Call 988 and you've got hold of the handle on there. You can text it and you can put the phone down and you can pick it up again. "It never stops" would do. Some things take it down and she'd found hers in a field. I'd want for you to have found yours and I'd want for somebody to be sat on the cushions till you'd said when.
+- **If it's never gone off** and you wake up with it and you go to bed with it and it's a jet going over and you'd do anything for the one hour then *I believe you that it's that loud. I'd not come any nearer than you'd said.* Call 988 and you've got hold of the handle on there. You can text it and you can put the phone down and you can pick it up again. Some things take it down and she'd found hers in a field.
 
 *I'd like to finish up with a different girl because I'd not want to put words in Temple's mouth. I've made this one up and she's called Josie and she'd read about it and she's built one in the shed. Her mother's had fifteen years of going to pick her up and getting an elbow in the face.*
 

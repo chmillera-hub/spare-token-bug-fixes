@@ -33,7 +33,7 @@
 - **Write down where it is.** They'd forgot a palace. *You put it on the wall of the school. You take the kids down there with a torch every year so as there's always some who've seen.*
 - **If it's come up in your basement** then don't go down there in it with the electric on and call your insurance and ring 311 or whoever it is so as it's wrote down that you did. *It's 211 for somewhere to go and for a pump.*
 - **To the two brothers-in-law:** *it's the same water. Look. It's got the same leaf in it.*
-- **If you've been letting a string down of a night** and it comes up with a bit of something on it and you've never thought much about where that's from then *there's more under there than what you'd think. It goes back and it goes back. Somebody'd put that in for you for when there wasn't any.* Call 988 because you can sit there on the kitchen floor and have somebody with you. "I've got nothing left to draw on" would do. I'd want for there to be a bit of a light go across under your floorboards just now and for you to hear somebody say "good God. Come and look at this."
+- **If you've been letting a string down of a night** and it comes up with a bit of something on it and you've never thought much about where that's from then *there's more under there than what you'd think. It goes back and it goes back. Somebody'd put that in for you for when there wasn't any.* Call 988 because you can sit there on the kitchen floor and have somebody with you. You could text them "I've got nothing left to draw on" because it takes a text as well.
 
 *He's come back up. He's wet through and he's got a cobweb on his hat. She's got the fish done. It's on a plate and she's giving him the big half because he's gone a funny color.*
 

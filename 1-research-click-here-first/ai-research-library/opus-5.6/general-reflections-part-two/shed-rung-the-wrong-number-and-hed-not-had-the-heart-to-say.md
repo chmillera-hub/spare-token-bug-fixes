@@ -37,7 +37,7 @@ I've thought a good deal about who it is that's fooling who. *I don't know that 
 - **Tell her.** You'd best do in the end because she'll have worked it out. *Do it when you've got your coat on and you're going around there.*
 - **If it's that there's nobody and there's no soup** then call 211 and say the both.
 - **To the fellow with the app:** *when did your mom last call you? What had she put in it?*
-- **If the phone's not gone since the spring** and you've made enough for nine and you've got a number that you call just to hear it say that it's not in service then *put your thumb on the wrong one. I'd pick up.* Call 988 because there's always somebody in on that and you'd not have to have a reason. "I only wanted to hear somebody" would do and you could tell them what you've got on the stove. I'd want for there to be some great lump of a lad in a towel at the other end who's got nowhere at all to be.
+- **If the phone's not gone since the spring** and you've made enough for nine and you've got a number that you call just to hear it say that it's not in service then *put your thumb on the wrong one. I'd pick up.* Call 988 because there's always somebody in on that and you'd not have to have a reason. You could start with "I only wanted to hear somebody" and you could tell them what you've got on the stove. I hope that there's some great lump of a lad in a towel at the other end who's got nowhere at all to be.
 
 ## It's the February:
 

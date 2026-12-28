@@ -37,7 +37,7 @@
 - **Have a towel by.** He's wet because of you so you could do that as well. *"Come in a minute. Stand on that. What've you got on your feet?"*
 - **If you're Hamid** then you write it down every time and what she says that she put. There's a wage theft office in a good few towns and there's the attorney general had one of those firms give back sixty million. *It's 1-866-487-9243 for the Labor folks. It's 211 for the rent. If it's coming down like that then you can stop. I'm not a lawyer.*
 - **To the lion:** *you've got a bit on your chin. That's hers.*
-- **If you'd gone in on it with them** and you'd done your bit and you'd stood in the gap and it's all been cut up ever so neat and you've looked down and there's grass then *I've got a sandwich. It's only egg. I've not cut it yet. You cut it and I'll choose.* Call 988 because it all gets to you. There's nobody takes a bit off on the way. "I give and I give and I don't know where it goes" would do. I'd want for there to be a light on just now over a door and it's hot is what's behind it and somebody's got a towel.
+- **If you'd gone in on it with them** and you'd done your bit and you'd stood in the gap and it's all been cut up ever so neat and you've looked down and there's grass then *I've got a sandwich. It's only egg. I've not cut it yet. You cut it and I'll choose.* Call 988 because it all gets to you. There's nobody takes a bit off on the way.
 
 *She's opened it. He's stood there and he's got a bag held out in front of him as if it's a baby. It's dry. It's the only thing that is.*
 

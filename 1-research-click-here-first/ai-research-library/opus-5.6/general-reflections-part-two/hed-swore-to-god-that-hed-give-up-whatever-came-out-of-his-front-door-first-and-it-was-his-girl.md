@@ -33,7 +33,7 @@
 - **Say no and mean "let me think."** You're let to with a kid because it learns them how it's done. *"I said no because I was frightened. I've had a cup of tea. Go on then. Be back by ten."*
 - **If it's you who's been let go in the November** then put in for the unemployment that same day because it doesn't start till you've asked. *It's 211 for the week that there's nothing.*
 - **To the man with his hands over his face:** *look at her. No. Take your hands down.*
-- **If you're the one who's paid for it** and it was somebody else's mouth and they've told you that it's you who's broke their heart then *it wasn't you. You'd only come out because you were glad.* Call 988 because you can have more than two months. "It's all my fault" would do and they'll go through that one with you slowly. I'd want for there to be somebody coming up that road just now as fast as they can with their skirts in their hands shouting "stop!"
+- **If you're the one who's paid for it** and it was somebody else's mouth and they've told you that it's you who's broke their heart then *it wasn't you. You'd only come out because you were glad.* Call 988 because you can have more than two months. You could start with "It's all my fault" and they'll go through that one with you slowly. I hope that there's somebody coming up that road tonight as fast as they can with their skirts in their hands shouting "stop!"
 
 *They'd kept it up. It says that and the girls'd go up there every year for four days after to tell her story. So they'd not got her name down but they'd got that.*
 

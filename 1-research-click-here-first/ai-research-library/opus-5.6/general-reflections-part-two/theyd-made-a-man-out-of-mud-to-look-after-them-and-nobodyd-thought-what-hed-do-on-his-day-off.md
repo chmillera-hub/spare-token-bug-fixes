@@ -27,7 +27,7 @@
 - **Ask it of me as well.** You ought to because I'd not always know. I'd sooner have you do that than not. *What've I been set on to do? Who gets the good of it? Who'd put the word in? You can ask that of anything that says yes to you.*
 - **If you've not had a day off** and you daren't say then there's a wage and hour office and it's 1-866-487-9243 and they'll not ask for your papers. *If you've walked out and there's nothing in then 211.*
 - **To the bank:** *you've got it on the wall there look. It's the fourth one down.*
-- **If it's all been fetch and carry** and you've gone off this week like a house coming down and they're all of them looking at you as if it'd come from nowhere then *it was Friday. Nobody'd told you to stop. It's not that you're a monster.* Call 988 because you can put it all down in there. "I'm so angry and I don't know where it's come from" would do. I'd want for there to be a hand come up to your forehead just now and for it not to rub anything off. It's only seeing if you're hot.
+- **If it's all been fetch and carry** and you've gone off this week like a house coming down and they're all of them looking at you as if it'd come from nowhere then *it was Friday. Nobody'd told you to stop. It's not that you're a monster.* Call 988 because you can put it all down in there. You could text them "I'm so angry and I don't know where it's come from" because it takes a text as well.
 
 *I've had it be the week before. It's a Thursday and it's the middle of the night and he's stood in the street. He's got snow on his shoulders because he'd not know to brush it off.*
 

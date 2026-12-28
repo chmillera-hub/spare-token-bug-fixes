@@ -37,7 +37,7 @@
 - **Laugh.** It's the one thing that he can't stand up in. *"Regulatory* cost *recovery." Say it out loud in the kitchen in a voice.*
 - **If you can't get a paper** because you've no address and you can't get an address because you've no paper then call 211 and ask who does "ID help." *There's folks who do only that and you can have your mail sent to them.*
 - **To the man with the needle:** *I can see your boots.*
-- **If there's a voice that's got you stood to attention** and it's been ordering you about for years and it's telling you what you are and what you've got to do and it sounds that sure of itself then *have a look down. It's never shown you any orders has it? It's got a bit of braid on that it's found somewhere.* Call 988 because nobody'll tell you to stand up straight. "It says that I'm no good" would do. I'd want for you to be sat down at that table tonight with your shoes off and somebody next to you saying "who's that meant to be?"
+- **If there's a voice that's got you stood to attention** and it's been ordering you about for years and it's telling you what you are and what you've got to do and it sounds that sure of itself then *have a look down. It's never shown you any orders has it? It's got a bit of braid on that it's found somewhere.* Call 988 because nobody'll tell you to stand up straight. You could just say "It says that I'm no good" because that tells them a good deal.
 
 *It's the night after. He's in his sister's. It's a kitchen about as big as a cupboard. He's got the coat over the back of the chair and he's got his feet in a bowl because they were a size too small were those boots.*
 

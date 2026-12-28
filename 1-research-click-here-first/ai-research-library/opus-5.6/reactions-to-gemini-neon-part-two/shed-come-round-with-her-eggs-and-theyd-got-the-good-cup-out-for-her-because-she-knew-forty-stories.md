@@ -33,7 +33,7 @@
 - **Never say "yes you told us that one."** She knows so let her. She's telling it because it's nice in there. *You'd not say that to a record.*
 - **If it's you that's got the can** and there's nobody been then you can call 1-800-677-1116 and ask for somebody to come around and a dinner. *It's the Eldercare one. There's kids doing it for school who want somebody that was there. You say "I've got a switchboard."*
 - **To the building full of clever lads:** *whose grandson are you? Does she know what you do?*
-- **If you've got a whole drawer of it** and you've been around with your basket and they've had the eggs off you and shut the door then *don't go. Come in out of that. I've not got a silver one but I've washed this. Start with your dad's inn.* Call 988 because you can go by the pretty way with them. They'll not be looking at the clock. "I've nobody left to tell" would do and it's a very good beginning. I'd want for there to be a chair just now being pulled out and it's made that noise on the floor.
+- **If you've got a whole drawer of it** and you've been around with your basket and they've had the eggs off you and shut the door then *don't go. Come in out of that. I've not got a silver one but I've washed this. Start with your dad's inn.* Call 988 because you can go by the pretty way with them. They'll not be looking at the clock. You could just say "I've nobody left to tell" and it's a very good beginning. I hope that there's a chair tonight being pulled out and it's made that noise on the floor.
 
 *It's got to twenty past five. He's not done any of the three and she's on the switchboard. It's nights and it's 1961 and it's snowing and there's a fellow called up from a call box and he's not got the right money.*
 

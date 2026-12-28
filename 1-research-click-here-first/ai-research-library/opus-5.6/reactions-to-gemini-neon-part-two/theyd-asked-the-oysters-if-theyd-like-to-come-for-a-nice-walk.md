@@ -35,7 +35,7 @@
 - **Say no thank you to a pleasant walk.** If you've never been asked before and he's ever so nice. *"Where to? Have you got bread in there?"*
 - **If you're down there and there's nothing in the pot** then call 211. *And don't have anything out of the water that you've not been told's safe because it hangs on to what it's cleaned.*
 - **To the Carpenter:** *and you. You never even said that you were sorry.*
-- **If it all goes in you dirty** and it's got to go out clean and you've been doing that for everybody in that house since you were little and nobody's ever thought where it is that you put it then *you've done about fifty gallons today. You can shut now. You're let to.* Call 988 because you can let some out there. "I take it all in and I can't any more" would do. I'd want for there to be something clean come over the top of you tonight that you'd not had to do yourself. It'd be cold and it'd be green and you could see right up through it.
+- **If it all goes in you dirty** and it's got to go out clean and you've been doing that for everybody in that house since you were little and nobody's ever thought where it is that you put it then *you've done about fifty gallons today. You can shut now. You're let to.* Call 988 because you can let some out there. You could text them "I take it all in and I can't any more" because it takes a text as well.
 
 *There's one been left. They'd not counted right because he'd got butter on his fingers. She's gone down behind a rock and she's very small. She's got one shoe.*
 

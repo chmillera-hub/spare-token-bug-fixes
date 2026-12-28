@@ -34,7 +34,7 @@ She's got it the other way around! *You see what she's done. She's not on that m
 - **Write it down.** I'm glad that she did because it's all that there is left. She'd had eight exercise books and she'd give them to a friend to mind. *Nobody'd have them for thirty-eight years.*
 - **If it's cold tonight and it's all locked** then call 211 and ask for a warming center and say how many of you. *A hospital's front hall doesn't shut. Nor does a police station's.*
 - **To the fellow with the jet:** *can you kneel down in that?*
-- **If your knees have gone and it wasn't for praying** and you're down there now on the bathroom floor with your cheek on the mat because it's the only door that shuts then *stop there. It's a good floor because it's holding you. She'd been on it.* I'd like you to have your phone down there with you. Call 988 and tell them where you are because they'll have had a good many call from there. "I can't get up" would do. You've not got to get up. I'd want for there to be somebody wanting to come in and for them to have thought better of it and to be sat just now on the other side of the door with their back against it.
+- **If your knees have gone and it wasn't for praying** and you're down there now on the bathroom floor with your cheek on the mat because it's the only door that shuts then *stop there. It's a good floor because it's holding you. She'd been on it.* I'd like you to have your phone down there with you. Call 988 and tell them where you are because they'll have had a good many call from there. You've not got to get up.
 
 ## There was somebody wanting to come in:
 

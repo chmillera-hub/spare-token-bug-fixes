@@ -37,7 +37,7 @@
 - **Pay the right ones.** They'd paid who did it and not who it was done to so put it right. *I'd have it back off them with the twenty-one months on.*
 - **If it's you who can't get out of it** and you're here and you've got no pay and somebody has your papers then that's still what it's called. It's 1-888-373-7888 and it's any time and any language. *You can text 233733. It's 211 for a bed.*
 - **To the one with the complex chain:** *which drawer d'you want to look in?*
-- **If you'd thought that you were that little** and it was that big and it's been going on for two hundred years and what could you do and you've sat there with your cup and it's gone cold then *well I'm having mine without. That's two of us. Shove up.* Call 988 because it's only the one of you that it needs. "Nothing that I do ever comes to anything" would do. I'd want for there to be a very small person just now with their arms folded saying "I'll not have any" and for it to be on your side.
+- **If you'd thought that you were that little** and it was that big and it's been going on for two hundred years and what could you do and you've sat there with your cup and it's gone cold then *well I'm having mine without. That's two of us. Shove up.* Call 988 because it's only the one of you that it needs. I hope that there's a very small person tonight with their arms folded saying "I'll not have any" and for it to be on your side.
 
 *They've gone home so there's cups. The lass who does the dishes's called Hetty. She's fourteen. She gets four pounds a year and her tea.*
 

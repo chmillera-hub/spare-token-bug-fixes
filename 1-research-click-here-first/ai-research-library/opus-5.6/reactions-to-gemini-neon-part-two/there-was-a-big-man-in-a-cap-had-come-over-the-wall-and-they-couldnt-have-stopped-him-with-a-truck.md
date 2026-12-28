@@ -39,7 +39,7 @@
 - **Never tell him that he'd have scored.** He'll know that you weren't looking because he was nowhere near it. *You say "I saw you do your lace up."*
 - **If you've lost it for going** then call your state labor folks or there's one called "A Better Balance" and it's 1-833-633-3222 because there's places where it's against the law. *It's 211 for the rent while you look. I'm not a lawyer.*
 - **To the one with the prize:** *where'd it go in? If you'd had to put him in? Which box?*
-- **If they've all of them finished** and you can hear them clapping for somebody and you're on the one knee with your hand over your face then *that's me. That's me coming down now. Mind out. That's mine.* Call 988 because they'll come over the wall in whatever they've got on. "I've gone and I can't get to the end of it" would do. You'd not got to do this. But if you were going to then I'd want for there to be a great big arm come around your middle.
+- **If they've all of them finished** and you can hear them clapping for somebody and you're on the one knee with your hand over your face then *that's me. That's me coming down now. Mind out. That's mine.* Call 988 because they'll come over the wall in whatever they've got on. You'd not got to do this. But if you were going to then
 
 *It's a long way up. It's row forty-something and there's a lad of about ten called Jordi and he's with his grandad. He's come to see the running and he's got an ice cream going down his arm and he's stood on the seat.*
 

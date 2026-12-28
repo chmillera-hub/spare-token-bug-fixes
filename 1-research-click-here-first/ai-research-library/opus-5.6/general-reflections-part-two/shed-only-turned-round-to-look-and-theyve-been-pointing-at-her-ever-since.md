@@ -33,7 +33,7 @@
 - **Wipe her face.** That's what it wants. *She's got it all dried on. It's a warm cloth and you go very gently around the eyes.*
 - **If you're on the road now** with a bundle and it's all gone then call 211 or go to anybody with a red cross on. *Say how many of you and say who's missing first because there's folks who do nothing else but look for them.*
 - **To the fellow with the finger:** *who did you leave?*
-- **If you've been stood in the same bit of road for years** and everybody's gone on ahead and they've stopped shouting for you to come and you can't go on and you can't go back and you've got it all down you like a crust then *I've stopped as well. I've put my bag down. Tell me who's in there.* Call 988 because they'll let you look for as long as you like. "I can't stop looking back" would do because you're not going to get told off for that. I'd want for there to be a warm hand slid in yours just now and for whoever it is to have turned around and be looking at it with you with the sun coming up.
+- **If you've been stood in the same bit of road for years** and everybody's gone on ahead and they've stopped shouting for you to come and you can't go on and you can't go back and you've got it all down you like a crust then *I've stopped as well. I've put my bag down. Tell me who's in there.* Call 988 because they'll let you look for as long as you like. You could start with "I can't stop looking back" because you're not going to get told off for that. I hope that there's a warm hand slid in yours tonight and for whoever it is to have turned around and be looking at it with you with the sun coming up.
 
 ## The girls had come back for her:
 

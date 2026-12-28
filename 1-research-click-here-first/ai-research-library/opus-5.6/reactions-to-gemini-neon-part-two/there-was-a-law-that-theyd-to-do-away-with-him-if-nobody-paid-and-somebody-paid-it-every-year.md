@@ -37,7 +37,7 @@
 - **Never say "it's only a dog."** You'd not if you'd seen the lad because of where his face was. *You say it to him. He's got his face in her neck.*
 - **If it's her food or yours** then a good few of the food banks have got a shelf for that and it's 211 who'd know which. *It's the shelters as well. They'd sooner you'd got her at home. There's folks go without so as she needn't and I'd like for you to have your dinner.*
 - **To the one who'd found "slight limp":** *what was your dog called?*
-- **If there's nobody'd say that they own you** and there's a fellow in the doorway with a book who wants to know whose you are and you've gone quiet under the table then *that one's with me. I'll do that. Put it in my name.* Call 988 because they've never yet asked anybody for a licence. "There's nobody I belong to" would do. I'd want for there to be a pie.
+- **If there's nobody'd say that they own you** and there's a fellow in the doorway with a book who wants to know whose you are and you've gone quiet under the table then *that one's with me. I'll do that. Put it in my name.* Call 988 because they've never yet asked anybody for a licence. You could just say "There's nobody I belong to" because that tells them a good deal.
 
 *It's gone nine. It's the week after. They've done it and they'd put it on three cards and his sister had sent some and the vet had lost a bit of the bill. She'd gone behind the counter and she'd come back and it was twelve hundred less. "I can't seem to find that page" she'd told them.*
 

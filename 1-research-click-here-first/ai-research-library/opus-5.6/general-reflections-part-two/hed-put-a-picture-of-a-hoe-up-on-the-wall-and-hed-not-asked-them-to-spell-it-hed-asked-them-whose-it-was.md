@@ -45,7 +45,7 @@
 - **Read things out in the street.** *It says SALE. It says NO STOPPING. It says MARIA I'M SORRY.*
 - **If you can't read this** and there's somebody reading it to you then it's 1-877-389-6874 and they'll find you somebody and it's for nothing and they've heard it all. *Call 211 and say "I've got a letter and I don't know what it says." There's somebody'll sit with you.*
 - **To the one with the list:** *whose is the pen?*
-- **If you've been told that you're empty** and somebody's been stood over you putting bits in and you've never once been asked what you'd already got then *what've you got? Say one. Any one. Say what you say when you've dropped something.* Call 988 because you don't have to have the right word for it. "I'm thick" would do and they'll not believe you. I'd want for there to be some chalk in your hand just now and it's only got to be an armadillo.
+- **If you've been told that you're empty** and somebody's been stood over you putting bits in and you've never once been asked what you'd already got then *what've you got? Say one. Any one. Say what you say when you've dropped something.* Call 988 because you don't have to have the right word for it. You could start with "I'm thick" and they'll not believe you.
 
 *It's the thirty-ninth hour. It's hot and there's moths around the lamp and there's an old woman called Dona Severina. She does washing and she's never got up and she's sat at the back with her arms folded for five weeks and she's not so much as picked up the pencil. She's about seventy.*
 

@@ -35,7 +35,7 @@
 - **Never tell her that it was her lifestyle.** She's got the two jobs and there's a depot next door. *She's had it breathed on her for forty years.*
 - **If there's thirteen** and there's nothing for the thirteenth then call 211 and ask for "WIC" because that's milk and it's for if you're carrying as well. *It's 1-833-852-6262 if you've just had him and it's all gone dark. They're up at night because are you.*
 - **To him with the pills:** *who's doing your windows? How old's his dad?*
-- **If you're at the crossroads** and you've been let down by the ones who ought to have come first and it's late then *I'm no godfather. I'd come to the shed though.* Call 988 because it's the same number at the both ends of the bus. You can tell them that you've fell out with God. "I've done nothing but work and look at us" would do. I'd want for there to be somebody come along that road just now and they've not got any gold and they've not got a halo and for them to have said "well give him here a minute. Have you had your tea?"
+- **If you're at the crossroads** and you've been let down by the ones who ought to have come first and it's late then *I'm no godfather. I'd come to the shed though.* Call 988 because it's the same number at the both ends of the bus. You can tell them that you've fell out with God.
 
 *It's the christening. They've got it in the kitchen because it's warmer and there's twelve of them in a row with their faces washed. They've been told. "He's coming and you're to be polite."*
 

@@ -47,7 +47,7 @@ Folks used to have one for everything. They'd one for hauling the rope and one f
 - **Ask who's carrying it.** Somebody paid for it because it works. When you've got something going around your head that you'd never asked for then have a look what's in the bag.
 - **If it's pie in the sky that you've been given** and you'd sooner have it now then call 211 because they'll know who's got some on a plate.
 - **To the ones who'd signed the paper:** *it's still going around.*
-- **If it's gone all quiet in there** and you used to be somebody who'd sing over the washing and you can't think when you last did and you're lying there listening to the fridge tonight then *let it go out. And then let some more in. That's the first line.* Call 988 and you'd not have to sing because you can just breathe down it for a bit because they'd know what that was. "I've gone quiet" would do. I'd want for there to be somebody in the next room by the morning who's got the faucet running and he's murdering something from when you were both nineteen.
+- **If it's gone all quiet in there** and you used to be somebody who'd sing over the washing and you can't think when you last did and you're lying there listening to the fridge tonight then *let it go out. And then let some more in. That's the first line.* Call 988 and you'd not have to sing because you can just breathe down it for a bit because they'd know what that was. I hope that there's somebody in the next room by the morning who's got the faucet running and he's murdering something from when you were both nineteen.
 
 *It's a warehouse in the small hours. I'll not say whose. Four hundred of them are on and it's timed how long you go to the toilet for and you're not to have your headphones in.*
 

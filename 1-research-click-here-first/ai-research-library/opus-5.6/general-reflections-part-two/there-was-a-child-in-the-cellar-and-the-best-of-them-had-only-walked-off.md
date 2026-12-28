@@ -35,7 +35,7 @@ It's called The Ones Who Walk Away. *It's the ones who've got their names on it.
 - **Don't tell them at twelve that it's complicated.** *She'll believe you because you're her dad. She's stood there in her frock. She's got it right. Say "I know. Get hold of the other end."*
 - **If it's you who's in there** and there's no dinner or there's a lock on it then call 211 or it's 911 if somebody's keeping you in. *If you're a kid then it's 1-800-422-4453 and they'll believe you.*
 - **To the fellow with the chain:** *go on then. Show us.*
-- **If you've heard feet** come down a good many times and stand there and go away again and you've stopped saying that you'd be good because it's never made any difference then *I'm not going. I've sat down on the bottom step. What do they call you?* Call 988 because it's a voice on the other side of a door and they stop there. "I've been forgotten" would do. You were never meant to have to be good for it. I'd want for there to be a line of light come under that door just now and for it to get wider and for it not to be a mop.
+- **If you've heard feet** come down a good many times and stand there and go away again and you've stopped saying that you'd be good because it's never made any difference then *I'm not going. I've sat down on the bottom step. What do they call you?* Call 988 because it's a voice on the other side of a door and they stop there. You were never meant to have to be good for it.
 
 ## It's her in the frock:
 

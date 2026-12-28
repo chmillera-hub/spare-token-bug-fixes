@@ -34,7 +34,7 @@ And it isn't only in there. *She's eighty-eight and she's on the third floor and
 - **Fix the lift.** It'll only be done if somebody's a nuisance so you call them up every day at nine till they've done it. *"It's me again."*
 - **If you're only just out** from wherever it was and it's all too loud then call 211 and say "I've been by myself for a long time and I need somewhere quiet and some shopping." *There's groups for folks who've come out who'll walk around the shop with you.*
 - **To the fellow with the tea:** *what've you got it down as? What's the tray?*
-- **If you've only got the one sentence left** and it's not even the one that you'd wanted and you've said it to everybody who's asked and they've looked at you funny and gone off then *I'll stop for that one. Say it. And then we'll have a go at another.* Call 988 and you could just breathe on it if there's nothing there because they'll go on talking till there is. "I've not spoke to anybody" would do and it'd be wrong as soon as you'd said it. I'd want for there to be a very small person come and sit right up against your leg with something in his fist to show you.
+- **If you've only got the one sentence left** and it's not even the one that you'd wanted and you've said it to everybody who's asked and they've looked at you funny and gone off then *I'll stop for that one. Say it. And then we'll have a go at another.* Call 988 and you could just breathe on it if there's nothing there because they'll go on talking till there is. You could just say "I've not spoke to anybody" and it'd be wrong as soon as you'd said it.
 
 ## He's called Julius:
 

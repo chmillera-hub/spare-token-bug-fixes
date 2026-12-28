@@ -36,7 +36,7 @@ You'd think that they'd want for you to get well because they're fond of you. *T
 - **It's not to be cross with yourself.** Don't be because it's not a thing that you're late with. I've known it said that you ought to be "over it." *Over what? You'd been hurt by something in the dark.*
 - **If you've not been able to work with it** and it's got into the rent and the shopping then call 211 and say what's happened. *There's some states have got a fund for if you've been hurt by somebody.*
 - **To the fellow with the line:** *whereabouts on it are you?*
-- **If it's come around again** and you'd thought that you were done with it this year and you'd told everybody and there you are sat at your desk with your hand on something that's not there and you're that tired of it then *I know that it's the sixth.* You don't have to have a reason. Call 988 because they'll not ask for your progress. "I thought I'd be better by now" would do. I'd want for somebody to be coming up your path with a wheelbarrow and not a clue what to say and coming in anyhow.
+- **If it's come around again** and you'd thought that you were done with it this year and you'd told everybody and there you are sat at your desk with your hand on something that's not there and you're that tired of it then *I know that it's the sixth.* You don't have to have a reason. Call 988 because they'll not ask for your progress. If it won't come out then have this one off me because I'm not using it: "I thought I'd be better by now."
 
 *It's the next year. It's the sixth and he's not said. He's got the door shut and he's got a bit of paper in front of him and he's wrote the one word on it since breakfast.*
 

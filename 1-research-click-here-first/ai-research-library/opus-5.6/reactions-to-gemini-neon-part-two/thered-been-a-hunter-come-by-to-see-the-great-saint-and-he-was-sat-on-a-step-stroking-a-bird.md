@@ -43,7 +43,7 @@
 - **Never say "but you've been so strong."** It's the "so strong" that did it. *She'd like for once to be a wet lettuce and somebody else drive.*
 - **If you're in the car** then you've only to do the one thing and it's the door. *You leave the bags. If there's a pain in your chest and it's going down your arm or you can't get your breath then it's 911 and never mind if it turns out to be nothing. If it's gone on for a couple of weeks then you tell the doctor's "I can't stop." You can ask work for FMLA and it's 1-866-487-9243. I'm not a doctor or a lawyer.*
 - **To the drawer:** *what's in there? Is that Sue? You've got* Sue *in there.*
-- **If you've been strung that long** that you hum when somebody walks by and you can't remember that there was ever a time when you weren't pulled like that then *put it down on the grass. I'll do the one end. There. Did you hear that? That's it gone "ahh."* Call 988 because you needn't have snapped to call them. You can do it while you're only creaking. "I can't keep this up" would do. I'd want for there to be something just now that weighs about as much as an apple and it's warm and it's settled on your knee.
+- **If you've been strung that long** that you hum when somebody walks by and you can't remember that there was ever a time when you weren't pulled like that then *put it down on the grass. I'll do the one end. There. Did you hear that? That's it gone "ahh."* Call 988 because you needn't have snapped to call them. You can do it while you're only creaking. You could text them "I can't keep this up" because it takes a text as well.
 
 *He's not gone yet has the lad. He's sat down on the step and he's not supposed to. He's meant to have something for his mother's pot by dark.*
 

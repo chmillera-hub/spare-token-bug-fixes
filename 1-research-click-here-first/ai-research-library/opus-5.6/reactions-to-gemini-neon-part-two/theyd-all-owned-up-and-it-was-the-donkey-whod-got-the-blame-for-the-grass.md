@@ -36,7 +36,7 @@ It's how nicely it's all done that gets me because there's nobody in that call w
 - **Put the formula out.** Nobody'd have it up his coat then because it's there. Have a shelf by the door that says take one.
 - **If she's got nothing for the morning** then call 211 or ask for WIC and it can be the same day. *The hospital where you had her'll give you some if you go in and ask on the ward. Don't water it down.*
 - **To the fox:** *what are you getting for it?*
-- **If you've owned up to every bit of grass that you ever ate** and you've gone over it at three in the morning for years and it was as much as your tongue and you've got yourself down for the worst one there then *have a look around that call with me. You go down the whole of the line and you're the only one who'd thought that it was a proper question.* Call 988 and tell them about the field. "I've done something and I can't stop going over it" would do. They'll not have a wolf on. I'd want for somebody to be getting up now on the other side of that call going "well I'd have had some and all."
+- **If you've owned up to every bit of grass that you ever ate** and you've gone over it at three in the morning for years and it was as much as your tongue and you've got yourself down for the worst one there then *have a look around that call with me. You go down the whole of the line and you're the only one who'd thought that it was a proper question.* Call 988 and tell them about the field. You could text them "I've done something and I can't stop going over it" because it takes a text as well. They'll not have a wolf on.
 
 *I've always wanted there to be somebody. So I've put a goat in. She's old and she's stood next to him and she's been chewing on something for the whole of it.*
 

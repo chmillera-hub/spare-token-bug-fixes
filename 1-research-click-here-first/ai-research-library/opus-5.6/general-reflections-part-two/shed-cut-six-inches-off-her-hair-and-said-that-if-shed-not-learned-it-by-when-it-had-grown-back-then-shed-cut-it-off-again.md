@@ -35,7 +35,7 @@
 - **Don't make anybody sign that they're the worst.** If you've got somebody to put that then you want looking at. *There's a lot of forms go like that. "I understand that this was my own fault."*
 - **If it's you with the gold letter** then you call the college before you say no and you ask for a "professional judgment" because they can look at it again if there's a nan. *It's the community college for the first two and that's next to nothing in about thirty states. You ask "do these count over there?" and you have them write it. There's 211 for the nan. I'm not a lawyer.*
 - **To the bishop:** *have you ever boiled one? Go on then. What's it do?*
-- **If you've been marking yourself out of ten** since you were about fourteen and it's never once been the ten then *leave that. Shut the book a minute. You're lovely as you are. You've got flour on your nose.* Call 988 because there's no test and you'll not be asked for the verbs. "I'm the worst of everybody" would do and they'll not have you sign it. I'd want for there to be a very warm kitchen just now and there's somebody says "come and look at this. *Look what it's doing.*"
+- **If you've been marking yourself out of ten** since you were about fourteen and it's never once been the ten then *leave that. Shut the book a minute. You're lovely as you are. You've got flour on your nose.* Call 988 because there's no test and you'll not be asked for the verbs. You could just say "I'm the worst of everybody" and they'll not have you sign it.
 
 *It's the three months. She's been told that she's not to and she's twenty-something. She's in the convent kitchen and there's a girl does the pots who's called Lucía and she's about eleven and she's never been let to touch a book in her life.*
 

@@ -45,7 +45,7 @@
 - **Have the hat match.** Don't go gray because you're frightened of them. *If you've got in then go in your own colors. There's a lad of six on the top deck looking at you.*
 - **If it's happened to you** then you write down the time that you called and what they said and who. In the States it's the EEOC on 1-800-669-4000 and you've got a hundred and eighty days or it's three hundred in a good many places so don't leave it. *Call 211 for while you look. I'm not a lawyer.*
 - **To the voice behind the door:** *come out here and say it. He's only eighteen. He'll shake your hand.*
-- **If they'd got one when you called** and there wasn't one by the time that they'd seen you and it's been jobs and it's been flats and it's been a chair at somebody's table and you've sat there with your folder so straight then *the vacancy's not full. I've got it here. It says Mr. Bailey. Two o'clock.* Call 988 because they can only hear you. "It's always just gone when it's me" would do. I'd want for there to be a green double-decker just now go by with nobody on it at all and for it to stop.
+- **If they'd got one when you called** and there wasn't one by the time that they'd seen you and it's been jobs and it's been flats and it's been a chair at somebody's table and you've sat there with your folder so straight then *the vacancy's not full. I've got it here. It says Mr. Bailey. Two o'clock.* Call 988 because they can only hear you. If it won't come out then have this one off me because I'm not using it: "It's always just gone when it's me."
 
 *It's about the sixth week. It's a Saturday and it's throwing it down. It's the stop at the bottom of Gloucester Road and there's a woman called Mrs. Pugh. She's got a leek sticking out. She's got bad feet.*
 

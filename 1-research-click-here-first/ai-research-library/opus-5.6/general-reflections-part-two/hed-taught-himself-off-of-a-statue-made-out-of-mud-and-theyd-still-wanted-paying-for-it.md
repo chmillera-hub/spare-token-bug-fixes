@@ -41,7 +41,7 @@ I've known folks tell that to children as a story about how to be a good pupil. 
 - **Tell him about the milk.** If you've done a thing like that because you were frightened of being poor again then I know. *You can say it to him. It'd not give him it back. You could spend the rest of your time getting other lads in.*
 - **If you've got the skill and you've got no dinner** then call 211 and ask what they've got for training and all because there's money for it and they never put it in the window.
 - **To the princes:** *who did your homework?*
-- **If they've had something off you** that you can't get back and you'd give it them with a smile on because you'd thought that it was what you did if you loved somebody and it's only now that you've looked down and seen what's gone then *it was a dreadful thing to ask of a boy. I'm not going to look at the tree. I'm looking at you.* Call 988 because they'd not want one thing for it. "I gave them everything and they used it" would do. I'd want for there to be somebody coming up that path without any flowers who's walked for days to ask *you* if you'd show him.
+- **If they've had something off you** that you can't get back and you'd give it them with a smile on because you'd thought that it was what you did if you loved somebody and it's only now that you've looked down and seen what's gone then *it was a dreadful thing to ask of a boy. I'm not going to look at the tree. I'm looking at you.* Call 988 because they'd not want one thing for it.
 
 ## It does say that he went on:
 

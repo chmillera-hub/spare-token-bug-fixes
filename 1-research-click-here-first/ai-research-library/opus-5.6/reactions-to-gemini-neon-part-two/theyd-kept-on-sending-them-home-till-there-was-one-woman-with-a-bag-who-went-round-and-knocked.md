@@ -37,7 +37,7 @@
 - **Learn the two puffs.** You could be who's there because she can't be. *It's one and hold it and breathe and it's another. Find out where they keep it. If he can't talk or his lips have gone blue then it's 911 before you've done anything.*
 - **If yours has got something and you can't get anybody to look at it** then call 211 and ask for a "community health center" because it goes by what you earn. *There's CHIP for kids and it's 1-877-543-7669 and it's for a good many more than you'd think.*
 - **To the ten-minute doctor:** *where'd you think that he'd go? When you said out?*
-- **If you'd been sent out** and you've got a card in your hand and there's nobody can read it and you've been stood on the step with it all this time then *which one are you? What've you got? Let's have a look. Oh that's only that.* Call 988 because they'll have you as you are. "I've been told that there's something wrong with me and nobody's said what to do" would do. I'd want for there to be a pair of boots coming up the last of five flights to you just now and a bit of a puff.
+- **If you'd been sent out** and you've got a card in your hand and there's nobody can read it and you've been stood on the step with it all this time then *which one are you? What've you got? Let's have a look. Oh that's only that.* Call 988 because they'll have you as you are. "I've been told that there's something wrong with me and nobody's said what to do" is plenty to begin on because nobody needs the whole of it at once.
 
 *It's the lad with the pillowcase. He's called Izzy and she's gone home with him. It's dark on the stairs and it smells of cabbage and he's gone ahead because he knows where the hole is.*
 

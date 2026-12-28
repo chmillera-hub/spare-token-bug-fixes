@@ -29,7 +29,7 @@
 - **You've not got to be tamed.** I'm saying it to her. It's all very well about the inch but it's your grass. *If he's hit you or if you've only had enough then you can get up and go home to your hole and there's nobody can say that you didn't try. It's 1-800-799-7233.*
 - **If it's the money that he'd lost** and there's nothing in for the week then call 211. *If it's the betting then it's 1-800-426-2537 and if it's the drink then it's 1-800-662-4357.*
 - **To the man with the piano:** *what time is it? Well you're late then.*
-- **If it's you that did it** and you've got your arms full of roses and she's gone back up the stairs and you're thinking that you're a rotten sort of a thing and it'd take you a hundred years then *it's not a hundred years. It's four o'clock. It's only ever got to be four o'clock.* Call 988 because they'll sit a bit off with you. "I've spoiled it" would do. I'd want for you to be down in that wet grass just now with your hands empty and to look over and to see that he's not gone. He's got one eye open.
+- **If it's you that did it** and you've got your arms full of roses and she's gone back up the stairs and you're thinking that you're a rotten sort of a thing and it'd take you a hundred years then *it's not a hundred years. It's four o'clock. It's only ever got to be four o'clock.* Call 988 because they'll sit a bit off with you. You could start with "I've spoiled it" because they can find the rest of it with you.
 
 *It's the ninth day. The lad's there. He's sat where he'd got to yesterday and he's shuffled up by about the width of his hand and he's not looking. He's looking at a beetle.*
 

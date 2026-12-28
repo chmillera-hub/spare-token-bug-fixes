@@ -37,7 +37,7 @@
 - **Go and wait with them.** It goes quicker with two so go. You might live by there. You could take a flask. *"It's always late is that one. It'll be about ten past. Is he heavy? Give us him a minute."*
 - **If you're on that curb** and you've missed it or it's never come then call 211 and say "I'm stuck at the bus" and there's somebody for that and it's called Travelers Aid in a good many towns. *A fire station'll have you in out of the cold. If you're a kid by yourself then it's 1-800-786-2929 and they'll get you home on it for nothing if home's all right.*
 - **To the fund with the countryside name:** *where'd you put the benches?*
-- **If it's been such a long way** and it's all salt and your feet have gone and you've quit looking up because there's been nothing for so long then *no there is. It's low down and it's not a star. Can you see that? It's got a gate and it's open.* Call 988 because it's got a lamp on over it all night and they'll not ask who you are. "I'm so tired and I'm nowhere" would do. I'd want for there to be somebody just now with a brush in their hand saying "come in. There's soup."
+- **If it's been such a long way** and it's all salt and your feet have gone and you've quit looking up because there's been nothing for so long then *no there is. It's low down and it's not a star. Can you see that? It's got a gate and it's open.* Call 988 because it's got a lamp on over it all night and they'll not ask who you are. You could start with "I'm so tired and I'm nowhere" because they can find the rest of it with you.
 
 *So he's in. He's got his back against a wall that's still got the day in it. And he's got a bowl and she's having her straw and she's called Golnar.*
 

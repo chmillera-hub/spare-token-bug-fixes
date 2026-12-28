@@ -33,7 +33,7 @@
 - **Turn the spot off.** If you're looking at somebody's window then go around or go to bed. *It's the curtain that's bad for you.*
 - **If you went because it wasn't safe** then that's not this and you don't owe anybody a knock. That's 1-800-799-7233. *If you've been gone so long that you've got no key to anything then call 211 and say "I've not got anybody" because there's places with a kettle on and you don't have to have been before.*
 - **To the one with the prize:** *who've you not called?*
-- **If you'd only stepped out for a minute** and it's gone and closed up behind you and you can see the lot of them in there with the lamp on and you'd have to say why then *you'll not have to say why. It's Friday isn't it? You said Friday. She never put which.* Call 988 because you can be as late as you like for that. "I've gone and left it too long with everybody" would do. I'd want for you to have your foot on the step just now and for the rain to come on a bit.
+- **If you'd only stepped out for a minute** and it's gone and closed up behind you and you can see the lot of them in there with the lamp on and you'd have to say why then *you'll not have to say why. It's Friday isn't it? You said Friday. She never put which.* Call 988 because you can be as late as you like for that. They've heard "I've gone and left it too long with everybody" before and it's never put one of them off because it's what they're there for.
 
 *It's the last night. It's twenty years and it's October again and it's come on to rain. He's out for his walk and he's stopped across the road and he always does. There's a fire going in the upstairs and it's all red on the ceiling and there's her shadow and it's got a cap on. It's a very big nose and it's jigging about.*
 

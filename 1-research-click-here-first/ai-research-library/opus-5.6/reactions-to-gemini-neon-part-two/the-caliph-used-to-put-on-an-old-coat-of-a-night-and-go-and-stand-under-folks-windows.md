@@ -35,7 +35,7 @@
 - **Knock on each other's.** It's a lot safer because he can't put out a whole stair. Thirty-one of you all thinking that it's only yours. *"Have you got a black bit?" You all call on the one day.*
 - **If it's yours** and you daren't then a tenants' union can call for you and in a good many states he's not let to put you out for it for six months or a year and there's a word for it and it's "retaliation." *You write it all down with the day. It's 211 for a heater. If the plug's brown then don't use it.*
 - **To the landlord:** *you've not had one complaint. Have you ever been around there of a night and stood in the alley?*
-- **If you've been crying very quiet** so that they'd not hear it through the wall and you've got it so that there's nobody'd know and it says "zero complaints" on the front of you then *I'd seen a light under the door.* Call 988 because it's not got your name on it. "I daren't say anything" would do. I'd want for there to be a knock just now and for it to be somebody in a dreadful old coat who's only going past because he couldn't get to sleep.
+- **If you've been crying very quiet** so that they'd not hear it through the wall and you've got it so that there's nobody'd know and it says "zero complaints" on the front of you then *I'd seen a light under the door.* Call 988 because it's not got your name on it. I hope that there's a knock tonight and for it to be somebody in a dreadful old coat who's only going past because he couldn't get to sleep.
 
 *She's opened it about an inch. She's got a baby on her and there's three fellows. There's a very big one.*
 

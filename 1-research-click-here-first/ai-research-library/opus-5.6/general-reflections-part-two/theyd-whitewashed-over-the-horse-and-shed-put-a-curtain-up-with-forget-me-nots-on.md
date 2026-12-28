@@ -31,7 +31,7 @@
 - **Break one plate.** It'd do you good because it's yours. I'd not go right through the set. *It's only so as he'd know that you're not for sale.*
 - **If somebody's come for yours** or there's a letter then there's legal folks who'll do it for nothing and you ask for "pro bono immigration" and don't you go to anybody who only wants cash. *You've not got to open the door if there's no judge's name on it. Call 211 if his was the wage. I'm not a lawyer.*
 - **To whoever told him to leave it out:** *there was one left. It was on a desk.*
-- **If you've had to pick up what you could carry** and you've been put in with a smell and there's somebody's hairs in the paint and they've told you that it was looked into then *I've turned it over. There was never anything the matter with you and it says so. They'd known the whole time.* Call 988 because they've no list. "I must have done something" would do and you'd not. I'd want for there to be a curtain just now where there was only a hole and it's got some little blue flowers on.
+- **If you've had to pick up what you could carry** and you've been put in with a smell and there's somebody's hairs in the paint and they've told you that it was looked into then *I've turned it over. There was never anything the matter with you and it says so. They'd known the whole time.* Call 988 because they've no list. You could just say "I must have done something" and you'd not. I hope that there's a curtain tonight where there was only a hole and it's got some little blue flowers on.
 
 *In the stall that same night Mrs. Okubo's got it up on a bit of string. There's a searchlight going around and it comes in over the top every so often and it goes along the wall.*
 

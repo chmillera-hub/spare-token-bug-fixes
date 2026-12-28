@@ -41,7 +41,7 @@
 - **Have it off him at the bend.** He's shaking because of what's in it. You'd be doing him a good turn. *It's got a neck on it that long. "Give that here. You sit down. Have some rice."*
 - **If your back's gone** or your neck has then you write down the day that it went and you tell them in writing because there's only so long. It's workers' comp and there's lawyers who'll only have a cut if you get some. *Call 211 for the shopping. You're not to lift that. I'm not a doctor or a lawyer.*
 - **To the one with the steel door:** *it's in there with you. You've shut it* in.
-- **If you've had to carry one** that you never picked and you were never let to say what it weighed and you've got to about the bend and there's all sorts coming up out of the top of it then *put it down. I'll sit on the lid. There. What's your house like? Has it got a paper door?* Call 988 because you're let to say it to them. "I can't carry it and I can't tell anybody" would do. I'd want for there to be a whole lot of sparrows do you a dance just now. They're not very good at it.
+- **If you've had to carry one** that you never picked and you were never let to say what it weighed and you've got to about the bend and there's all sorts coming up out of the top of it then *put it down. I'll sit on the lid. There. What's your house like? Has it got a paper door?* Call 988 because you're let to say it to them. I hope that there's a whole lot of sparrows do you a dance tonight. They're not very good at it.
 
 *It's a good while after. She's come home. The old woman I mean. She's got no hat and she's lost a shoe. She's been sat in the road for the best part of the night with her hands over her eyes.*
 

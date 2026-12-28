@@ -29,7 +29,7 @@
 - **Don't make it holy that they never got it.** They'll have it that it was more beautiful like that because you can't argue with it if they're both gone. *It'd have been a good deal more beautiful with a leaky roof and four kids.*
 - **If they've put you out for it** because of who it is then it's 211 for the bed and there's the Trevor Project if you're young and it's 1-866-488-7386. *If somebody's got you shut in or they're going to marry you to somebody then it's 1-800-799-7233 and you say "forced marriage."*
 - **To her father:** *you'd had the tune in your head hadn't you? You were humming it. She heard you.*
-- **If there's a name that you've been writing** and the wind's been coming along behind you and there's nobody that you could say it to who'd not call you cracked then *say it to me. I'd like to hear how it goes.* Call 988 because you can say it as many times as you want. "I love somebody and I'm not let to" would do. I'd want for there to be a wolf come and lie down on your feet just now with a big sigh and stop there because he can't spell either.
+- **If there's a name that you've been writing** and the wind's been coming along behind you and there's nobody that you could say it to who'd not call you cracked then *say it to me. I'd like to hear how it goes.* Call 988 because you can say it as many times as you want. "I love somebody and I'm not let to" is plenty to begin on because nobody needs the whole of it at once.
 
 *I'd like for the once for it to be her who gets out. So it's a night when the aunt's got a cold. She's had something for it and she's snoring like a camel. And Layla's gone out under the back of the tent on her stomach. She's nineteen. She's never been out by herself with no light.*
 

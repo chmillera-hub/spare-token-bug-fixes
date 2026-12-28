@@ -37,7 +37,7 @@
 - **Don't stop till he can feel it.** It's not a tick because he's still sat there. *"Can you feel that?" "No." "Well I'm not going anywhere."*
 - **If yours has got a patch on it** or it's gone a funny color or it's hot or there's a smell and you've got sugar then that's today and it's not Monday because it can go in a couple of days. You go to the ER if it's got a red line. *It's a community health center if you've no money and 211'll know which. The Lions and some churches do a foot clinic. I'm not a doctor.*
 - **To the one with the petals:** *whose have you done?*
-- **If there's a bit of you gone numb** and it was a relief when it did and you can't get around there to look and you live by yourself and you'd thought that you'd best not bother anybody then *sock off. Come on. Give it here. Put it in my lap. I've got cold hands.* Call 988 because they'll have a look at the bit that you can't see. "I don't feel anything any more" would do. I'd want for there to be somebody just now who's not stopping till you can.
+- **If there's a bit of you gone numb** and it was a relief when it did and you can't get around there to look and you live by yourself and you'd thought that you'd best not bother anybody then *sock off. Come on. Give it here. Put it in my lap. I've got cold hands.* Call 988 because they'll have a look at the bit that you can't see. Some folks only say "I don't feel anything any more" and then sit there for a bit and that's all right because they'll wait.
 
 *It's about ten past one. It's started to sleet and there's the one called Albert and he's got the other foot. He's from Rochdale and there's Fred. He's from about four streets off and they'd never met till August.*
 

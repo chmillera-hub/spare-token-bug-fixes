@@ -31,7 +31,7 @@
 - **Never say "every drop counts" to her.** She's got a bowl so she knows. *Go and say it over the wall.*
 - **If yours is getting shut off** then you call them before the day because they'll often do you a plan and there's some places can't if there's a kid or somebody poorly. *You ask for the "hardship" one. 211'll know who's got a fund. You fill the bath and the pans the night before. I'm not a lawyer.*
 - **To the club:** *have you a cup? No? What do you drink out of?*
-- **If you've been a valley** and there was somebody came around who was ever so nice and you'd signed it and it's all gone down the hill to folks who've never so much as asked where it's from then *you had apples. I know you did. I've seen a picture.* Call 988 because you can go on for as long as you like and there's no timer. "I've got nothing left in me" would do and they'll not want any off you. I'd want for there to be a noise just now that you've not heard for a while and it's only small and it's coming *this* way.
+- **If you've been a valley** and there was somebody came around who was ever so nice and you'd signed it and it's all gone down the hill to folks who've never so much as asked where it's from then *you had apples. I know you did. I've seen a picture.* Call 988 because you can go on for as long as you like and there's no timer. You could just say "I've got nothing left in me" and they'll not want any off you. I hope that there's a noise tonight that you've not heard for a while and it's only small and it's coming *this* way.
 
 *It's ten o'clock. Mrs. Ramirez's got her bowl. She's gone down the end. It's a tomato in a bucket and it's got four on. She's tipping it in and she's doing it slow so as it'll not run off.*
 

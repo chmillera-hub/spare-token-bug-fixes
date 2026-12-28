@@ -29,7 +29,7 @@
 - **Tell the kid that you saw.** He'd thought that there was nobody there. *"I was at the window. You'd put that worm back on the grass." It's a lovely thing to have been seen at because he'd not been doing it for you.*
 - **If the block's got no owner** and there's no heat on then call your council's code people because they can find him. *It's 211 for a heater. You take a picture with the date on.*
 - **To the one on the island:** *it's very quiet in here isn't it? How many of you are there?*
-- **If nobody sees you** and you've got so as you could walk through a wall and it was never you who'd turned the stone then *I'd seen a pillow that'd been turned. I'd thought there's somebody been here.* Call 988 because they'll know that you're there as soon as you've breathed. "Nobody notices what I do" would do and I'd want for them to tell you about 14. I'd want for there to be an old fellow with his eyes open in the dark just now and his cheek on the cool side and for him to be thinking about you with all of his might.
+- **If nobody sees you** and you've got so as you could walk through a wall and it was never you who'd turned the stone then *I'd seen a pillow that'd been turned. I'd thought there's somebody been here.* Call 988 because they'll know that you're there as soon as you've breathed. "Nobody notices what I do" would do and
 
 *I've had it be that there was another one. There's always a second ring on in these. It was on the other hand and he'd not looked because he was that busy running off. And there's an old shepherd come by the week after for a lost ewe and he's put his arm down.*
 

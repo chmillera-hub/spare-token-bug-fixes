@@ -37,7 +37,7 @@ I'd got something in my eye for that. *It's the cheek of her. She'd said it as i
 - **Sing it wrong.** You can because nobody knows the tune to hers. *There's folks who make one up. She'd have been made up with that.*
 - **If you've got to leave where you are quick** and you've no time to pack then take the can because you'll not get another. *Take the papers with your name on and the can. And call 211 from the road and say how many of you and how many bags.*
 - **To the king on the hill:** *who's crying?*
-- **If there's nobody going to remember you** and you've got nobody to leave the can to and you've sat there of a night with it on your knee then *I'd like to have a read of it. I've got till whenever you like.* Call 988 because there'd be one more then who's heard it. "Nobody really knows me" would do and you could tell them about the laundry. I'd want for you to find that somebody'd been keeping something of yours for years. It'd only be a shopping list because they'd liked how you'd wrote "eggs."
+- **If there's nobody going to remember you** and you've got nobody to leave the can to and you've sat there of a night with it on your knee then *I'd like to have a read of it. I've got till whenever you like.* Call 988 because there'd be one more then who's heard it. You could start with "Nobody really knows me" and you could tell them about the laundry.
 
 ## There's one at the heap:
 

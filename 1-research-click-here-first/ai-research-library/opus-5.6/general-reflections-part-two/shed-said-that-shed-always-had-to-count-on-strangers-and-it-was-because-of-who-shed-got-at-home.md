@@ -33,7 +33,7 @@
 - **Be somebody who isn't a stranger.** She only had strangers because she'd run out. *Who've you got who turns up with a trunk? Have you gone and got the camp bed out?*
 - **If it's happened to you** and it was last week or it was thirty years back and they'd not have it then it's 1-800-656-4673 and they will. *You can say as much of it as you'd like. You don't have to go to the police. If he's still in the house then it's 1-800-799-7233. It's 211 for a bed.*
 - **To Stanley:** *it's your deal.*
-- **If you've told them** and you saw it go across their face and you saw them pick then *I believe you. I've not got any lease. I don't have to work out what it'd cost me.* Call 988 because it's strangers and you know where you are with those. "My own sister didn't believe me" would do. I'd want for the hand over that mouth to come down just now out on the step and for her to have turned around with the baby on her shoulder and be walking back in.
+- **If you've told them** and you saw it go across their face and you saw them pick then *I believe you. I've not got any lease. I don't have to work out what it'd cost me.* Call 988 because it's strangers and you know where you are with those. They've heard "My own sister didn't believe me" before and it's never put one of them off because it's what they're there for.
 
 *There's a bit of it that'll always be too late. She's gone off down the street on his arm in her blue jacket. They're dealing. Stella's on the step.*
 

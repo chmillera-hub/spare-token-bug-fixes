@@ -33,7 +33,7 @@ They'll say "you're only jealous." *Figaro* was *jealous! It was his wedding nig
 - **If you're the lad** then you can stop. I mean it kindly. *You didn't ask to be born there any more than she did. You could go and knock on one. "I think that I've got your front door. Would you like it?" There's one or two have done it and they've said that they'd slept.*
 - **If he's put the rent up** and you've got a choice of that or the shopping then call 211 and get the shopping.
 - **To the count:** *what have you got on tomorrow?*
-- **If you've been a chemist and a vet and a barber** and you've been cleverer than anybody and you've still ended up on a bench in the dark and somebody who's never done a thing is about to walk off with the last nice thing that you'd got then *shout. I'd shout. I'll come and shout with you.* Call 988 and you can do the whole speech at them because it's about ten minutes long. "I've done everything and it's made no difference" would do for a start. You'd got it in you all right. You'd only been born four miles off. I'd want for there to be somebody sat along the bench in the dark there the whole while who'd been wanting to say the very same thing.
+- **If you've been a chemist and a vet and a barber** and you've been cleverer than anybody and you've still ended up on a bench in the dark and somebody who's never done a thing is about to walk off with the last nice thing that you'd got then *shout. I'd shout. I'll come and shout with you.* Call 988 and you can do the whole speech at them because it's about ten minutes long. You could start with "I've done everything and it's made no difference" for a start. You'd got it in you all right. You'd only been born four miles off.
 
 ## There was you know:
 

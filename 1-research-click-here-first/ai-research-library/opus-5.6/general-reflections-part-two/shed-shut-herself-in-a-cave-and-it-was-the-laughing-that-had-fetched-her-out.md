@@ -32,7 +32,7 @@
 - **Tie a rope behind her.** They did that and they'd put a straw rope across so as she'd not go back in. *I'd not. I'd have it that she could go in when she wanted. I'd put a chair in there and a kettle. It's hers.*
 - **If somebody's thrown a horse through your roof** then it's 1-800-799-7233 and if somebody'd died of it then there's folks who do only that and you get them from 211. *You can get paid for the time off in some states because of it.*
 - **To HR:** *it's dark because she's upset. What did you do about the horse?*
-- **If it's you in there** and you've got the rock pulled over and you can't be doing with one more person telling you who's relying on you then *I'm on the landing. I've got a biscuit. You don't have to come out. There's a woman here with a bucket on her head.* Call 988 because you can do it from in there with the light off. "I've shut the door and I can't open it" would do. I'd want for you to hear something on the other side just now that's so stupid that you've breathed out down your nose before you could help it.
+- **If it's you in there** and you've got the rock pulled over and you can't be doing with one more person telling you who's relying on you then *I'm on the landing. I've got a biscuit. You don't have to come out. There's a woman here with a bucket on her head.* Call 988 because you can do it from in there with the light off. I'd want for you to hear something on the other side just now that's so stupid that you've breathed out down your nose before you could help it.
 
 *She's got it open about a foot so it's all come out in a stripe. It's gone over eight hundred faces and they've all of them got tears down them with laughing and they've all of them stopped.*
 

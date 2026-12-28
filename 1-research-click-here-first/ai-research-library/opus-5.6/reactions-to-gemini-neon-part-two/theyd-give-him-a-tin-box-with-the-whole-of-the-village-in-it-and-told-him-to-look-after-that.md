@@ -31,7 +31,7 @@
 - **Never plough it in.** If you're the lad on the mill's tractor then you get down and you go and knock because that's somebody's corn. *They'd planted it a week last Tuesday.*
 - **If you're on the land and there's nothing in the house** then call 211 because you can have the food stamps and be a farmer. *There's a farm line as well and it's 1-800-327-6243 and it's for the bank and for how you are.*
 - **To the one with the jet:** *what's it called? That hill? It's got a name.*
-- **If they've give you the box** and it's seven hundred years of folks and you're thirty and you're only any good with horses and you've got it in your lap and you can't read it then *shift the lamp over. I'll hold the corner flat.* Call 988 because you don't have to look after all of it tonight. "It's all been put on me" would do. I'd want for there to be some old fellows sat along the wall just now who'd not gone home when they said that they would.
+- **If they've give you the box** and it's seven hundred years of folks and you're thirty and you're only any good with horses and you've got it in your lap and you can't read it then *shift the lamp over. I'll hold the corner flat.* Call 988 because you don't have to look after all of it tonight. I hope that there's some old fellows sat along the wall tonight who'd not gone home when they said that they would.
 
 *It's the eighth night. The priest's gone to bed. There's the one candle and he's got a horse outside that wants its tea.*
 

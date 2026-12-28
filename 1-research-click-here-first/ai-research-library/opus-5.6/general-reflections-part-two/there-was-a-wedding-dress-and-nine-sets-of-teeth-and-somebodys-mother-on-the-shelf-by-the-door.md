@@ -31,7 +31,7 @@
 - **Say good morning.** It costs you nothing because you're going past and there's something on a shelf near you that's nobody's. *It might be an old fellow. You don't have to have the label.*
 - **If it's you on the bus** with all of it on your knee then call 211 and say "I've been put out" and ask who's got storage. *If it's cold then ride it to the end and ask the driver where they let folks sit.*
 - **To him upstairs:** *what's it cost a foot for you?*
-- **If you're what got left** and you've been sat there with your label on for a good long time and you've thought that nobody's come because nobody's looking then *he thinks that you're gone. He's looking all over and he doesn't know that there's an office.* Call 988 because they never shut and it's nothing to do with thirty days. "Nobody ever came back for me" would do. I'd want for that little brass bell to go just now. It's got a good loud ting on it.
+- **If you're what got left** and you've been sat there with your label on for a good long time and you've thought that nobody's come because nobody's looking then *he thinks that you're gone. He's looking all over and he doesn't know that there's an office.* Call 988 because they never shut and it's nothing to do with thirty days. "Nobody ever came back for me" is plenty to begin on because nobody needs the whole of it at once.
 
 *It's a Wednesday. It's just before she shuts and it's him. She'd never seen him and she'd known him from when he was on the stairs because he'd got the card in his hand off of the library wall and it's gone soft with holding.*
 

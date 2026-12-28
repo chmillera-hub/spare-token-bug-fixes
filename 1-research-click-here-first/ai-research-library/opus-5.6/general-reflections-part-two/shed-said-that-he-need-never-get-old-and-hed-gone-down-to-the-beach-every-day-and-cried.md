@@ -31,7 +31,7 @@
 - **Get old where folks can see you.** It'd be a kindness because they've only got the telly. You go out with your knees. *There's somebody watching you to find out if it's all right.*
 - **If you can't leave** because there's somebody won't let you then it's not a cave with grapes and it's 1-800-799-7233. *It's the same for a fellow. If it's the money that's keeping you there then it's 211 for where you'd go.*
 - **To the man with the till:** *who's waiting up for you? Has she got gray hair?*
-- **If you're on that rock** and they'd all of them say "what's he got to cry about?" then *I'd sooner sit with you out here than in there. You don't have to have a reason that anybody'd clap.* Call 988 because you don't have to be badly off to. "I've got everything and I want to go home" would do. I'd want for somebody to be looking out of a window just now a long way off with a bit of wool in her hand and for her not to know why she'd got up.
+- **If you're on that rock** and they'd all of them say "what's he got to cry about?" then *I'd sooner sit with you out here than in there. You don't have to have a reason that anybody'd clap.* Call 988 because you don't have to be badly off to. You could just say "I've got everything and I want to go home" because that tells them a good deal.
 
 *It's the fourth day and he's got it on rollers. It's a raft. It's not much to look at. And she's come down with a basket. She's a goddess and she's nine foot tall and she's got a hem on her that's like the edge of the sea and she's got a jar of pickles.*
 

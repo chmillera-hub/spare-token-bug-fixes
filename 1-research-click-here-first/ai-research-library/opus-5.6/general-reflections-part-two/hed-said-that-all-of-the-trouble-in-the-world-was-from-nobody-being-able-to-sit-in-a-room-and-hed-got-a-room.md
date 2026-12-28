@@ -33,7 +33,7 @@
 - **Never say "have you tried the app?"** It's cheaper than you so don't. *You say "I'll have the lads for an hour. Go and lie down on mine."*
 - **If you can't stand the quiet** then don't stop in it. You can call 211 and say "is there anywhere I can go and be with some folks and not have to do anything?" and there's drop-ins and there's a library. *If it's that you can't get any then ask your doctor or them about respite because somebody'd mind him for you. I'm not a doctor.*
 - **To whoever did the dish towel:** *who was in the next room? Who was doing his dinner?*
-- **If you've sat in it** and it's gone on and on and it never says anything to you and you can hear your own ears then *I'll not say much. I'm only on this chair. I've brought some peas to do.* Call 988 because they're good at a long quiet. "It's that big and there's nobody in it" would do. I'd want for you to have your hand on the inside of your coat just now where it's lumpy and for you to have forgot that you'd got that.
+- **If you've sat in it** and it's gone on and on and it never says anything to you and you can hear your own ears then *I'll not say much. I'm only on this chair. I've brought some peas to do.* Call 988 because they're good at a long quiet. I'd want for you to have your hand on the inside of your coat just now where it's lumpy and for you to have forgot that you'd got that.
 
 *It's 1662. He's thirty-nine and he's not well and he's given his house up. There was a poor family that he'd took in and one of the kids had got smallpox and they'd said "you'll have to have them out." He'd said that it was a deal less trouble for him to go than for them. So he's at his sister's.*
 

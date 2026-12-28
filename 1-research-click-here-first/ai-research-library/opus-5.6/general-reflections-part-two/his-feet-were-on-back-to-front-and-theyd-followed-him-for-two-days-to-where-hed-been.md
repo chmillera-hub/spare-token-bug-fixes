@@ -31,7 +31,7 @@
 - **Never say "well they've got to eat."** It's not them who's having it because it's going on a boat. *It's a pig.*
 - **If it's your trees or your water** and there's a line gone through it then you're not by yourself. In the States there's Earthjustice and it's 1-800-584-6460 because a letter from a lawyer goes a good way and they don't charge. *If it's gone in the tap then call 211 for the bottles. I'm not a lawyer.*
 - **To the one with the map:** *you've got some mud there. No. On the heel.*
-- **If you've been going after it with your nose down** what it was that went wrong with you and you've gone and gone and it's always come back out at your own hat and you've thought "well it must be me then" then *turn around a minute. Look at those. Which way are the toes?* Call 988 because they'll have a look at the tracks with you. "I always end up back at it being my fault" would do. I'd want for you to hear somebody whistle just now and for it to be for you.
+- **If you've been going after it with your nose down** what it was that went wrong with you and you've gone and gone and it's always come back out at your own hat and you've thought "well it must be me then" then *turn around a minute. Look at those. Which way are the toes?* Call 988 because they'll have a look at the tracks with you. I'd want for you to hear somebody whistle just now and for it to be for you.
 
 *It's gone dark. He's give up and he's sat down on a root has the man with the axe and he's called Zé. He's not a bad man. He's got four kids and the fellow in the town had said that it was fifty a tree.*
 

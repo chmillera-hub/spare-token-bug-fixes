@@ -29,7 +29,7 @@
 - **Never look at what he'd got on.** *He'd got soup.*
 - **If it's that you've lost somebody on that road** then there's a families' group for it and they're called Families for Safe Streets because they'd all of them had that knock. *They'll stand there with you at the meeting. If it's money for burying them then 211.*
 - **To the man with the decimal point:** *walk home. I'll carry your bag. It's just over there.*
-- **If you've been up there on that post** for years with everybody going by underneath you and it's your last night and you think that they're going to say that you're no more use then *I've got my cap in my hand. I'd like to have you home if you'd not mind a cellar.* Call 988 because it's lit all night. "I don't know what I was for" would do. It's you who'd let that lad read his letter. I'd want for there to be a chair by a stove tonight and somebody rubbing you up with a cloth and holding you to the light to see if he'd missed a bit.
+- **If you've been up there on that post** for years with everybody going by underneath you and it's your last night and you think that they're going to say that you're no more use then *I've got my cap in my hand. I'd like to have you home if you'd not mind a cellar.* Call 988 because it's lit all night. "I don't know what I was for" is plenty to begin on because nobody needs the whole of it at once. It's you who'd let that lad read his letter.
 
 *It's the Sunday. They've had their dinner. He's reading out of a book about Africa because he likes that and she's darning. The lamp's in the chair. It's not lit. They've only got the one candle because oil's dear.*
 

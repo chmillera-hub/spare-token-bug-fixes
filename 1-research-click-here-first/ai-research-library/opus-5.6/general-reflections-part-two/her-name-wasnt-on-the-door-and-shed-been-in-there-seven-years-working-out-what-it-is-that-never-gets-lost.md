@@ -39,7 +39,7 @@
 - **Leave the bowls.** You can do that because they'll do till the next time. *It means that there's a next time.*
 - **If you're Dr. Osei** then there's a union in about the half of those places now and it's the ones that've got it that've got a wage. *You're very likely let to have food stamps and it's 211. You can sign on in the summer in a good many states when there's no classes and they'll not have told you.*
 - **To the one with the jar:** *what's it for?*
-- **If they've turned you this way and turned you that way** and they've took your name off of the door and your wage and your chair and you can't think that there's anything left of you that's the same as it was then *there is. I've done the sum. It has to come out and there's always something that's kept.* Call 988 because they'll have you whichever way up. "I don't know what I'm for any more" would do. I'd want for somebody to have saved you a bowl just now with a bit still in it.
+- **If they've turned you this way and turned you that way** and they've took your name off of the door and your wage and your chair and you can't think that there's anything left of you that's the same as it was then *there is. I've done the sum. It has to come out and there's always something that's kept.* Call 988 because they'll have you whichever way up. Some folks only say "I don't know what I'm for any more" and then sit there for a bit and that's all right because they'll wait. I'd want for somebody to have saved you a bowl just now with a bit still in it.
 
 *In the April they've stopped her coming in so they've all come to hers. There's about eleven of them on the floor. There's not enough chairs because there never was and it's rice pudding.*
 

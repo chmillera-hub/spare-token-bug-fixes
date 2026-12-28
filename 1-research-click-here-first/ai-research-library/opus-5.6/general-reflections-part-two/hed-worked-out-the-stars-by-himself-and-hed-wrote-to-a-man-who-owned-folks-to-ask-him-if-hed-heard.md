@@ -37,7 +37,7 @@
 - **Clap with your wallet.** If you think that she's so inspiring then it's four dollars an hour more because she can't eat a photo. *And it's everybody who's on that shift and not only her with the graph.*
 - **If you've got papers from somewhere else** and you're cleaning then there's a thing that's called Upwardly Global and it's to get you in at what you did. *It's 1-866-487-9243 if they're docking you and they've not got to ask you for papers. You keep a list with the days on. I'm not a lawyer.*
 - **To the top fellow:** *that's a nice letter. Turn it over. What did she* ask *you?*
-- **If you've done it all so nice** and you've been that polite that you've had to put the pen down and go and stand in the yard and they've wrote back to say how well you put it then *I read it. I got to the bit in the middle. What do you need?* Call 988 because they'll not mark it and you don't have to have it copied out. You can say it wrong. "I'm tired of being good" would do. I'd want for there to be a very big sky just now with nothing asked of you off it and somebody's brought a blanket out.
+- **If you've done it all so nice** and you've been that polite that you've had to put the pen down and go and stand in the yard and they've wrote back to say how well you put it then *I read it. I got to the bit in the middle. What do you need?* Call 988 because they'll not mark it and you don't have to have it copied out. You can say it wrong. I hope that there's a very big sky tonight with nothing asked of you off it and somebody's brought a blanket out.
 
 *It's about a month after. It's Banneker's field and it's two in the morning. It's going to be a frost and he's got his letter in the house. He's got it flat under a book.*
 

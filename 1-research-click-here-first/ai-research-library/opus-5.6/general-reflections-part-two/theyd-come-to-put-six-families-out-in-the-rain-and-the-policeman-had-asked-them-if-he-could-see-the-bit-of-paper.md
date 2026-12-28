@@ -35,7 +35,7 @@
 - **Have there be a house.** You'd not need any of the rest because that's all of it. If they've lost their work then they've not to lose the roof with it. *I'd have it that nobody owns the both.*
 - **If you've had the paper** then you go to that court on that day whatever they've told you on the phone because the most of them that get put out never turned up. You say "I'd like a lawyer" and there's a good few towns where you get one. *Call 211 and say "I've got an eviction and I've got a date." There's money for the back rent and it's got to be before. I'm not a lawyer.*
 - **To the one with the list:** *you take the high chair. Go on. In your own two hands.*
-- **If it's all out on the grass** and it's everything that you've ever had with the rain on it and folks are going by on the bus and there's your drawer open with your things in then *mind. I've got this end. I've shut the drawer. I've put my coat over it.* Call 988 because you can do it stood on the grass. "They've put me out and everybody's looking" would do. I'd want for there to be a fellow just now coming down by the track with a lot of gold teeth asking who's in charge here.
+- **If it's all out on the grass** and it's everything that you've ever had with the rain on it and folks are going by on the bus and there's your drawer open with your things in then *mind. I've got this end. I've shut the drawer. I've put my coat over it.* Call 988 because you can do it stood on the grass.
 
 *It's the morning. It's the first house and it's before any of that. He's stood in the road with the rain dripping off of his hat. They've gone on to the next one because they've got a list.*
 

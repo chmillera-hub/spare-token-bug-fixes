@@ -33,7 +33,7 @@
 - **Shove the plate across.** It's hard to do because it's seven years. That's for whoever's been sat by it for seven years and it's gone and lit on some lad. *He didn't pinch it. He'd only burned his thumb.*
 - **If it's that you'd used to live off of the river** and there's nothing in it then call 211 for the now. *There's a food program that's only for on the reservations and it's got salmon in the box in some of them. You ask for FDPIR.*
 - **To the fellow with the paper mill:** *did you never go down there in the fall and have a look? It'd have been noisy.*
-- **If you've been jumping at it** and you've been doing it that long that you've got no skin left on your nose and there's something in you that still knows where it is that you're meant to be going then *it's right is that. You're not daft. It's the wall that's in the wrong place.* Call 988 because it's a way around. "I keep on trying and I can't get past it" would do. I'd want for you to feel the water go a bit cold and a bit quick against you just now from the front.
+- **If you've been jumping at it** and you've been doing it that long that you've got no skin left on your nose and there's something in you that still knows where it is that you're meant to be going then *it's right is that. You're not daft. It's the wall that's in the wrong place.* Call 988 because it's a way around. I'd want for you to feel the water go a bit cold and a bit quick against you just now from the front.
 
 *It's a week after. They've ate it and there's only the bones. The lad's got his thumb in his mouth because if he does that then he knows things and he's fourteen and he's never known anything. He's sat there with his eyes going around.*
 

@@ -29,7 +29,7 @@
 - **Go and get lost in a wood with somebody.** It's not done with money because he'd not got any then either. You'll want one from before. He'd have run down those steps because of the sticks and not because of anything else. *Who'd you hold hands with? Where's he live now?*
 - **If you've got back in the car** and it's still four days then call 211 because it's a lot easier to say to somebody who's never met you. *You say "gas" and you say "shutoff" and you say what day.*
 - **To his wife:** *you were right. You'd gone to four doors for that rice. I'd have you on the bed as well.*
-- **If you've had it in your mouth** in every kitchen that you've been in this month and you've said that you're all well then *what's that you've got behind your back? Is it for me? Give it here. There's nothing that I like better.* Call 988 because it doesn't matter if you can only get half of it out. "I'd gone to tell her and I couldn't" would do. I'd want for there to be somebody coming down some steps to you just now with no shoes on and they've left the door open.
+- **If you've had it in your mouth** in every kitchen that you've been in this month and you've said that you're all well then *what's that you've got behind your back? Is it for me? Give it here. There's nothing that I like better.* Call 988 because it doesn't matter if you can only get half of it out. I hope that there's somebody coming down some steps to you tonight with no shoes on and they've left the door open.
 
 *It's the bit in the middle. It's about four in the morning. They're lying there on their backs like when they were lads. There's a lamp and there's all gold on the ceiling.*
 

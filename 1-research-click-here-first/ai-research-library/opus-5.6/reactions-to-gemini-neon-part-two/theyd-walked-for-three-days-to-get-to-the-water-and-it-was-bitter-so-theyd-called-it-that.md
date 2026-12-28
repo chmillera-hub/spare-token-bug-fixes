@@ -35,7 +35,7 @@ Somebody *knows*. *I can't get around that because there's a map in a drawer at 
 - **Call your extension office.** I'm telling you because every county's got one and hardly anybody knows. *They'll do your soil for about fifteen dollars and some'll do the lead. It's the state for the well.*
 - **If it's bad and you've got nothing else to drink** then call 211 for the bottles. *Don't boil it for the lead because that only makes it stronger. If the baby's had a blue look then it can be the nitrate and that's 911.*
 - **To the fellow with the drawer:** *what've you got in your garden? Did you have yours done?*
-- **If you've come all of that way** and you'd thought that there was going to be something at the end of it and you'd got your face right in it and it's bitter then *spit it out. That's all right. You weren't stupid because you were thirsty.* Call 988 because there's somebody there who'll help you to look for the tree. "I thought that this'd be it" would do. I'd want for there to be somebody come along the edge of it to you just now dragging a great big branch and saying "mind yourself."
+- **If you've come all of that way** and you'd thought that there was going to be something at the end of it and you'd got your face right in it and it's bitter then *spit it out. That's all right. You weren't stupid because you were thirsty.* Call 988 because there's somebody there who'll help you to look for the tree.
 
 *He's thrown it in. There's a splash. And there's nobody moved. They've been had once and they're all of them sat there with their arms folded looking at it going around.*
 

@@ -39,7 +39,7 @@ I'd put it to anybody who's ever told you that he's took a risk because it wants
 - **If he's hopeless at dice** and it's gone and it's gone again then there's a number for that and it's 1-800-522-4700. It's for you as well as for him. *He might not be a bad man.*
 - **If it's the rent that he put up** then call 211 in the morning. *If somebody's got hold of you by the hair or he's told you that he owns you then it's 1-800-799-7233.*
 - **To Bhishma:** *was it a nice dinner?*
-- **If somebody's put you up** without asking and you've been lost and there wasn't anybody in that whole room who'd look at you and you've been stood there ever since going over it because you'd thought there must have been something that you did then *you were in the back doing your hair. You'd got a comb in your hand.* Call 988 because they'll look at you. "Nobody stood up for me" would do. You can ask them the question and they'll not say that it's subtle. I'd want for there to be a chair go over just now in that hall because somebody'd got up so fast.
+- **If somebody's put you up** without asking and you've been lost and there wasn't anybody in that whole room who'd look at you and you've been stood there ever since going over it because you'd thought there must have been something that you did then *you were in the back doing your hair. You'd got a comb in your hand.* Call 988 because they'll look at you. You can ask them the question and they'll not say that it's subtle.
 
 ## I'd like you to have the doorman:
 

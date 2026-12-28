@@ -39,7 +39,7 @@
 - **Tell her what the flower was.** It'd help because it's what she's stood there for. You'll both of you have forgot. It was a good one. *"What was he like? What was it that you'd not have trod on?"*
 - **If you're Jean** then call 1-800-272-3900 and it's any time and it's for just that if it's his memory. It's 1-855-227-3640 for if it's anything else. Ask your area agency on aging what there is for respite and it's 1-800-677-1116 because there's a bit that's not got a list. *It's 211 as well. I'm not a doctor.*
 - **To the man who'd costed it:** *stand there. No. Just there. I'll be back.*
-- **If you've been stood there** that long that you can't think what it was for and nobody's ever come and you can't put it down because you'd been told till you're relieved then *I've got it. That's me. I'm on now. Give me that. What's the password?* Call 988 because it's shifts and there's always one on. "I can't go off and I can't go on" would do. I'd want for you to hear some boots just now coming over the grass.
+- **If you've been stood there** that long that you can't think what it was for and nobody's ever come and you can't put it down because you'd been told till you're relieved then *I've got it. That's me. I'm on now. Give me that. What's the password?* Call 988 because it's shifts and there's always one on. You could just say "I can't go off and I can't go on" because that tells them a good deal.
 
 *It's a hundred years back from that. It's the April of 1776 and it's the first night. There's a lad called Alyosha and he's nineteen and he's from a place with goats. He's been put there at six and it's coming on to freeze.*
 

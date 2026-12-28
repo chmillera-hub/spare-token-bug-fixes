@@ -33,7 +33,7 @@
 - **Go for the walk.** You've still got to go out because it's half past three. *You do it for him. You go right around. It'll be all down the one side of you where he'd used to be and it wears off by about the lime trees.*
 - **If you've been let go by a link** and it's twenty-six years then don't you sign the bit about not talking till somebody's read it. You've got twenty-one days in the States if you're over forty and it might be forty-five. *It's the EEOC on 1-800-669-4000 and it's 211 for the first month. I'm not a lawyer.*
 - **To whoever painted the wall:** *you can still see it. It's cleaner than the rest.*
-- **If it's you who's the name on the note** and you'd done something and you're ashamed of it as well and somebody's told themselves that you've got to be completely forgotten then *he's got it stuck up on his desk. He's looking at it. He's called the other one by your name since Tuesday.* Call 988 because they'll ask you what it is and they'll use it. "They've all carried on as if I was never there" would do. I'd want for there to be a stick by the door just now and an umbrella and for it to be nearly time.
+- **If it's you who's the name on the note** and you'd done something and you're ashamed of it as well and somebody's told themselves that you've got to be completely forgotten then *he's got it stuck up on his desk. He's looking at it. He's called the other one by your name since Tuesday.* Call 988 because they'll ask you what it is and they'll use it.
 
 *On a night in that March it's gone ten so he's gone to bed. He's done himself up in his blanket the way that he does. It goes over the one shoulder and under and he's like a thing in a cocoon. The new one's called Kaufmann. He's got the candle.*
 

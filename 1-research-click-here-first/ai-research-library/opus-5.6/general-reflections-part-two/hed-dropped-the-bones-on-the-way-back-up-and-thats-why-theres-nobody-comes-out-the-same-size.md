@@ -35,7 +35,7 @@
 - **Give a bit of your own.** You'd do that because it'd not have stuck without. *It's a pint and it's on a Thursday at the church hall and there's a biscuit.*
 - **If they've put you off of a thing** at your work or with the doctor because of the size that you are then you write down what he said and you ask for somebody else. *You say "I came in about my ear." There's a few places where it's against the law. It's 211 for the clothes bank and you say what size and they'll not laugh.*
 - **To the one with the tape:** *hold still a minute. Oh dear. You've come up all wrong for this shelf.*
-- **If you've always had the feeling** that there was a proper one of you and somebody'd tripped up and you're what got swept up after then *so was he. So was the lass on the till. It was all the one cloak.* Call 988 because they've had all sizes. "There's something the matter with how I got made" would do. I'd want for there to be a big daft dog come and sit on your foot just now and lean.
+- **If you've always had the feeling** that there was a proper one of you and somebody'd tripped up and you're what got swept up after then *so was he. So was the lass on the till. It was all the one cloak.* Call 988 because they've had all sizes. Some folks only say "There's something the matter with how I got made" and then sit there for a bit and that's all right because they'll wait.
 
 *It's the grindstone. The old lady's sat there with her sleeves up. It's going around. He's stood there has the feathered one with his cloak held out and he's got a graze on his chin. He's a bit ashamed.*
 

@@ -37,7 +37,7 @@ He was gone by the morning. *It doesn't say that God did it. There'd been an arm
 - **Tell him about his granddad.** Somebody'll have had it all and lost it in every family like that. *"You knew this" is about the most useful thing that you can say to anybody and you've got to be fond of them to do it.*
 - **If it's you under that wall** and it's cold then call 211 and tell them which one. *They'll have a fellow with a van who knows it. You can keep the writing.*
 - **To the thousand of them:** *who's Daniel? You've got him somewhere in that building.*
-- **If you've been weighed** by some fellow with a gold cup and he's told you that you came up light and you've believed that and you've gone about for years with your coat done up so as nobody'd see how little there was then *it's not your scales. You want to have a look who was holding them.* Call 988 because nobody'll weigh you there. "I don't amount to anything" would do and they'd want to know who'd said so first. I'd want for you to come around a corner tonight and see it wrote up on a wall by somebody with a bit of chalk and a cold nose that "*whoever's reading this is all right.*"
+- **If you've been weighed** by some fellow with a gold cup and he's told you that you came up light and you've believed that and you've gone about for years with your coat done up so as nobody'd see how little there was then *it's not your scales. You want to have a look who was holding them.* Call 988 because nobody'll weigh you there. You could just say "I don't amount to anything" and they'd want to know who'd said so first.
 
 ## She'd been there the whole time:
 

@@ -35,7 +35,7 @@
 - **Have the dog in.** He's stopped out there because of her so there's folks'll not go in tonight because there's no dogs. *There's some that have them now. They've got a bowl and they say that it's never so quiet as it is with a dog in.*
 - **If you're on the grating** then call 211 and say "I need a bed for tonight" and say if it's you and a dog because they'll know who. *If it's a kid by himself then it's 1-800-786-2929 and they'll have you tonight.*
 - **To the one who got the prize for the bench:** *have a lie down on it.*
-- **If there's been a great bang** and it's all white and they've all of them had a look at you with your mouth open and it's gone dark again and you can hear them going off up the steps then *I've not got a camera. I've only got this lamp and I can turn it down. Was that your baby?* Call 988 because they can't see you. They'd only like to know how it is. "Everybody looks and nobody comes" would do. I'd want for there to be a little black and tan dog let in at that door just now and nobody say a word.
+- **If there's been a great bang** and it's all white and they've all of them had a look at you with your mouth open and it's gone dark again and you can hear them going off up the steps then *I've not got a camera. I've only got this lamp and I can turn it down. Was that your baby?* Call 988 because they can't see you. They'd only like to know how it is. You could say "Everybody looks and nobody comes" and leave it at that because they'll do the next bit. I hope that there's a little black and tan dog let in at that door tonight and nobody say a word.
 
 *It's the night before the one with the flash. It's a different cellar and he's gone by himself. He's not took the frying pan and he'd wanted to see how you'd get in.*
 

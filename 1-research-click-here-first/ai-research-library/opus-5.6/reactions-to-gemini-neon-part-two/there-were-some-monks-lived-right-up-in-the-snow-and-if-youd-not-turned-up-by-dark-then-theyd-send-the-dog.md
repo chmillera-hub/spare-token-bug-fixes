@@ -33,7 +33,7 @@
 - **Have the crews in and have the grans in.** It'd be a miserable sort of a place else because it's not only for sad things. *There'd be a lass's graduation. There'd be some lads who fix the wires and they'd all have their breakfast around the one table like they did up there.*
 - **If you're in the chair** then ask at the hospital for the social worker because there's very often a "hospitality house" and it's about ten dollars or it's nothing and they never say. If it's a kid then it's Ronald McDonald. If it's the army then it's Fisher House. *It's 211 for tonight. Some churches have a list.*
 - **To the fellow with eleven signs:** *it's eight thousand foot up and it's snowing. How much?*
-- **If you can't see your own hand** and you've lost which way it was then *there. Come on. That's a big wet tongue is that and it stinks of cheese. Get hold of his neck.* Call 988 because they're out in it already and they'll have heard you before you've said. "I can't tell which way it is" would do. I'd want for you to hear a bell just now. It's every hour and it's that way.
+- **If you can't see your own hand** and you've lost which way it was then *there. Come on. That's a big wet tongue is that and it stinks of cheese. Get hold of his neck.* Call 988 because they're out in it already and they'll have heard you before you've said. They've heard "I can't tell which way it is" before and it's never put one of them off because it's what they're there for.
 
 *It's after. There's a big kitchen and it's all stone and there's a pot on and there's the lad from the ledge. He's got a blanket on and he's got somebody's socks and they come up to his thighs. He's not said a word to anybody.*
 

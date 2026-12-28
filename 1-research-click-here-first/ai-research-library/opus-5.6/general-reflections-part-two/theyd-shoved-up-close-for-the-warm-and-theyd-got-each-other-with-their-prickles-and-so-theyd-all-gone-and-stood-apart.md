@@ -33,7 +33,7 @@
 - **Lie the same way.** You'd not get stuck so easily because that's what they do. It's nose to tail so as they're all going one way. *You could do that. You could find out which way they go.*
 - **If it's that they do hurt you** and it's not a prickle that got away and they mean it then that's not cold and you don't have to go back in. *It's 1-800-799-7233 and it's day and night. If you're by yourself in one of those flats then call 211 and ask what there is where you'd not have to talk. There's a good few with a jigsaw.*
 - **To the miserable old devil:** *there's a lady on the stairs. She only wants to know if you're warm enough.*
-- **If you've gone in and you've been got** and you've come out and you've been froze and you've done that that many times that you've got it all stood up on end if somebody so much as says your name then *I'm not coming any nearer than you'd like. I'm here. I've got mine down. Have a look.* Call 988 because there's nobody ever got a prickle down the phone. "I want somebody and I can't have them near me" would do. I'd want for there to be a hollow tree just now with a gap in it on the left and for them to all be asleep.
+- **If you've gone in and you've been got** and you've come out and you've been froze and you've done that that many times that you've got it all stood up on end if somebody so much as says your name then *I'm not coming any nearer than you'd like. I'm here. I've got mine down. Have a look.* Call 988 because there's nobody ever got a prickle down the phone.
 
 *In Frankfurt in the winter of 1858 he's at his table at the Englischer Hof. He's seventy and he's got the two places laid. He's paid for the both and there's snow going by.*
 

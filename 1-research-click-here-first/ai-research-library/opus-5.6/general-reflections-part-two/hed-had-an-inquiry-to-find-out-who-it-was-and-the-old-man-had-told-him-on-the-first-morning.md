@@ -37,7 +37,7 @@
 - **Have a look at your own feet.** It's good practice so I'd do it with a small thing. If you've been around the house twice shouting "who's left this?" then you stop. *It's very often got your mug by it.*
 - **If you're the one who's seen it** and it's at your work then you write it down with the date and you send it to yourself. There's the whistleblower folks on 1-800-321-6742 and there's one that's only for that and it's called the Government Accountability Project. *You've generally got only thirty days in the States for if they've come at you for it. It's 211 for while you're out. I'm not a lawyer.*
 - **To the one with his lamp up:** *turn around.*
-- **If you've been going around and around** with a lamp looking for who it was that did it and why it's all gone wrong and you've come in the end to thinking that it's you then *I'd stop you there. You're not the king. You never had a town. You're the lad who was holding the old man's arm.* Call 988 because they'll go around it with you. "It's always my fault" would do. I'd want for there to be a stone just now that's had the sun on it all day and somebody shoving up.
+- **If you've been going around and around** with a lamp looking for who it was that did it and why it's all gone wrong and you've come in the end to thinking that it's you then *I'd stop you there. You're not the king. You never had a town. You're the lad who was holding the old man's arm.* Call 988 because they'll go around it with you.
 
 *It's all come out after and you can hear them from the road. The old man's not stopped for that because he's never had any use for being right.*
 

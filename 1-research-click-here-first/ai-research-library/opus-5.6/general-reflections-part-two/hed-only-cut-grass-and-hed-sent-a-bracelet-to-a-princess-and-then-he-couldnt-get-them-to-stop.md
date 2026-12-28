@@ -29,7 +29,7 @@
 - **Keep your two.** You'll be no use to anybody without because you'd fall over. He'd never give away his dinner. *I'd have you look at that because there's some of you would. You've to have your dinner and your mat and then it's what's left over.*
 - **If you've tipped it out and there's nothing in it** then call 211. *It'll be somebody else's bracelet. That's all it is. There's a good many who'd have liked to know who you were.*
 - **To the one with the other boat:** *what'd you do with that? No go on. I'd like to know. Have you got a mat?*
-- **If you've got nothing that anybody'd want** as far as you can see and you're sat there in the one room on the floor then *who's the best person that you know? Tell me about them. I'd like to send them something.* Call 988 because you don't have to have brought anything. "I've got nothing to give anybody" would do. I'd want for there to be a camel at the door just now with its knees folded up and somebody shouting over the wall that it's for you and they've not to say who.
+- **If you've got nothing that anybody'd want** as far as you can see and you're sat there in the one room on the floor then *who's the best person that you know? Tell me about them. I'd like to send them something.* Call 988 because you don't have to have brought anything.
 
 *They're coming in the morning have the prince and the princess. It's the night. He's out on the road in the dark is Wali Dad and he can't face it. They'll see. He'd thought that he'd go off and never come back and he's got as far as the end of the lane and he's sat down on a stone.*
 

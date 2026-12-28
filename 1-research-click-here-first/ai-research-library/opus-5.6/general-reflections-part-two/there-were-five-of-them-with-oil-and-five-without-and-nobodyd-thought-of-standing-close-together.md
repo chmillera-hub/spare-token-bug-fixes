@@ -35,7 +35,7 @@
 - **If you're on the door** then you do know them. *You've just heard them shouting.*
 - **If yours has gone out** and it's dark and it's the light bill or it's what you eat then call 211 because they're open. *They'll not say that you ought to have thought.*
 - **To the man with the shop:** *what's it doing in there?*
-- **If you're stood outside with your hair coming down** and you've run all that way and you can hear the music and somebody who's known you since you were born has said through the door that he doesn't know who you are then *I do. I'd had my head on your shoulder. I've come out. I've only got the one but there's plenty in it for two.* Call 988 because there's no door on it. "I'm too late for everything" would do and you're not because it's still lit. I'd want for you to look up that road just now and see that there's a bit of a glow coming and it's a good deal too wide for it to be just the one person.
+- **If you're stood outside with your hair coming down** and you've run all that way and you can hear the music and somebody who's known you since you were born has said through the door that he doesn't know who you are then *I do. I'd had my head on your shoulder. I've come out. I've only got the one but there's plenty in it for two.* Call 988 because there's no door on it. You could just say "I'm too late for everything" and you're not because it's still lit.
 
 ## The littlest one had thought of it:
 

@@ -33,7 +33,7 @@
 - **Stop with her after.** It's not over when it's out. There's a good many go wrong in the week after because everybody's looking at the baby. *You go around. You say "I've got him. Have a bath. How are* you?"
 - **If you've got a head on you that won't shift** or there's spots or your face has blown up or you're bleeding or he's stopped kicking then you go in now and you don't wait for Thursday because it can turn in an hour. You call 911 if it's too far. *It's 1-833-852-6262 day and night for if you're low with it. It's 211 for a lift and there's Medicaid'll pay for one. I'm not a doctor.*
 - **To the man with the spreadsheet:** *who had hold of you? When you came out? What did she lose on it?*
-- **If you're in the middle of it** and it hurts that much that you've thought it can't be right and it's dark and it's raining in and you've nobody by you who's ever done it before then *it is. It's supposed to. You're doing it just right. Have hold of that.* Call 988 because she'll have been up since the day before yesterday and she'll come. "I can't do this" would do. I'd want for you to hear a very old car just now in the wrong gear.
+- **If you're in the middle of it** and it hurts that much that you've thought it can't be right and it's dark and it's raining in and you've nobody by you who's ever done it before then *it is. It's supposed to. You're doing it just right. Have hold of that.* Call 988 because she'll have been up since the day before yesterday and she'll come. I'd want for you to hear a very old car just now in the wrong gear.
 
 *It's done. It's a boy and it's gone quarter to six. It's getting a bit gray. She's got him wrapped up in what there is and she's stood at the door. The rain's stopped.*
 

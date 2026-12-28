@@ -52,7 +52,7 @@ There's nothing at all in the moral about that.
 - **If you'd be on the street if you told** then see to that first and it's no shame. Call 211 and ask what there is because you can't come up the back stairs if there's nothing at the top.
 - **Shut up the man with the moral.** "What did he do?" That's all that you've to say. *Whenever somebody starts on about what she was doing down there then you say "and what did he do?"*
 - **To the one with the beard:** you do know that it comes through on the other side?
-- **If you've seen what's in there** and it was years ago and you've told nobody and you've got it in your pocket every day and you've scrubbed it and you've begun to think that it's you who's got something wrong with you then *it isn't your blood.* You can put it down on the table in front of somebody at 988 and you don't have to say whose house. "I found something out once and I can't stop seeing it" would do. I'd want for them to say "can you see anybody coming?" and for you to be able to say "yes. It's you."
+- **If you've seen what's in there** and it was years ago and you've told nobody and you've got it in your pocket every day and you've scrubbed it and you've begun to think that it's you who's got something wrong with you then *it isn't your blood.* You can put it down on the table in front of somebody at 988 and you don't have to say whose house. I'd want for them to say "can you see anybody coming?" and for you to be able to say "yes. It's you."
 
 It's the week after and the sisters have got all of the shutters open.
 

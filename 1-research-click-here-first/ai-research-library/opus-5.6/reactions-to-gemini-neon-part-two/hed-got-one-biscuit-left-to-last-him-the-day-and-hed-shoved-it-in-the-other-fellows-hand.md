@@ -33,7 +33,7 @@
 - **Have Ray not be needed.** He'll break because he's fifty-eight. I'd keep him. I'd have him for the fun of it. *But nobody's bed's to be what the whole thing's stood on.*
 - **If you're on five and a half** then you look up whether your state's got sick leave because they can't very often give you a point for it. *It's 1-866-487-9243 for the Labor folks. You can all of you talk about it together and that's the law and it's 1-844-762-6572 if they've gone for you over it. 211's got rides in some towns. I'm not a lawyer.*
 - **To the fellow with eleven:** *who's in that picture? With the hands? Which one's yours?*
-- **If you're the one that's gone quiet** and you've been walking for that long that you've stopped saying that you can't then *I'd seen. I was only waiting till they'd gone out of the tent. Here. No it's not my last. Well it is. I'd like you to have it.* Call 988 because you'll not be putting them out and it's what they've come in for. It's on their way. "I can't take one more step" would do and nobody'll want one. I'd want for there to be a lamp just now with somebody's hand around it and it's coming over to your side.
+- **If you're the one that's gone quiet** and you've been walking for that long that you've stopped saying that you can't then *I'd seen. I was only waiting till they'd gone out of the tent. Here. No it's not my last. Well it is. I'd like you to have it.* Call 988 because you'll not be putting them out and it's what they've come in for. It's on their way. You could start with "I can't take one more step" and nobody'll want one.
 
 *They got back the four of them. They'd a hundred and something days of it and they got back.*
 

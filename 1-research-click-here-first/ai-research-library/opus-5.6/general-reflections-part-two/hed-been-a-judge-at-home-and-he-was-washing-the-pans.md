@@ -37,7 +37,7 @@
 - **Never go "wow."** *It'd shut him up because he's not a trick. Say "do you miss it?"*
 - **If you're him** and there's a gap till you're paid then call 211 in your own language because they've got a line for it. *And ask at the library for "credentials." There's a group called Upwardly Global that does nothing else.*
 - **To the man with his tie loose:** *who'd you say no to?*
-- **If you'd been somebody** and it's all in a case under the bed in the wrong letters and they've got you down as a character and you've been stood at that sink with your sleeves up for that long that you couldn't swear to it yourself any more then *would the court please rise. I'm stood up. I'm on my feet in my kitchen.* Call 988 because they can get somebody on who's got your words. "Nobody here knows who I am" would do. I'd want for that lad off the grill to come around the end of that sink tonight with a dish towel. "Shift up. *What did you do before?*"
+- **If you'd been somebody** and it's all in a case under the bed in the wrong letters and they've got you down as a character and you've been stood at that sink with your sleeves up for that long that you couldn't swear to it yourself any more then *would the court please rise. I'm stood up. I'm on my feet in my kitchen.* Call 988 because they can get somebody on who's got your words.
 
 ## It's the lad who asks:
 

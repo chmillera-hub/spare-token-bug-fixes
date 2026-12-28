@@ -33,7 +33,7 @@
 - **Tell the kids that they're good.** You catch him at it because he'll not have noticed. *"I saw you go and get her when she fell over. You never even thought."*
 - **If you're the one with the baby** and it's tonight then call 211 and say "I've got a baby with me." They've to look harder for that in a good many places. *If they've nothing then the police station and the hospital have both got a warm lobby and you've done nothing wrong by sitting in it.*
 - **To the man with the ax:** *you'd have run as well. Don't you want to know what that's like?*
-- **If you've got it in your head that you're rotten** and that there's nothing in there and there never was then *I've seen that hill. Somebody'd been at it. You'd put your hand out for a stranger's baby and you know that you would because you felt it.* So put it out for you. Call 988 because it's an arm going at the other end. "I don't think that I'm a good person" would do. I'd want for somebody to be half way across a yard to you just now with their dinner on the floor and to have not even thought.
+- **If you've got it in your head that you're rotten** and that there's nothing in there and there never was then *I've seen that hill. Somebody'd been at it. You'd put your hand out for a stranger's baby and you know that you would because you felt it.* So put it out for you. Call 988 because it's an arm going at the other end. You could just say "I don't think that I'm a good person" because that tells them a good deal.
 
 *I've had it be after. He's gone off in his cart. The king's sat there and he's a bit put out. He's called for some music and he's sent it away again.*
 

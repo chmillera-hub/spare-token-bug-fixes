@@ -31,7 +31,7 @@
 - **Have somebody who knew you before you'd got a face.** You'll want them because they were never took in. You call your brother up. *"D'you remember when I'd got that spot?" He'll never let you forget it.*
 - **If you're keeping that up and there's nothing in the cupboard** then it's 211 and they'll not tell anybody. *There's plenty of folks call that with a very good profile.*
 - **To the nose:** *I'll tell your mother.*
-- **If there's a you that everybody's met** and it's got on ever so well and it wouldn't give you the time of day and you've not told one soul that it's gone off without you then *take your hanky down. I've got a flat bit as well. Mine's at the back.* Call 988 because they've never seen your picture. "Nobody'd like it if they saw" would do. I'd want for there to be somebody sat opposite you just now at a kitchen table in a terrible old jumper with their own nose on the one side by a teapot having a rest.
+- **If there's a you that everybody's met** and it's got on ever so well and it wouldn't give you the time of day and you've not told one soul that it's gone off without you then *take your hanky down. I've got a flat bit as well. Mine's at the back.* Call 988 because they've never seen your picture.
 
 *He got it back. He'd just woke up one day and it was on. It doesn't say why. But there was a day in the middle when a policeman had brought it around done up in a bit of paper and it wouldn't stick. He'd breathed on it and he'd held it there. It'd dropped on the table with a sort of a thud like a cork.*
 

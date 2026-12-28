@@ -37,7 +37,7 @@
 - **Have a night for it.** It'd have to be all of you at once because nobody'll go first. I'd have the fifth of January be off for everybody. You'd not to do one useful thing. *You go around and you look at whoever you've got.*
 - **If you can't stop because it's two jobs** and it's the rent and there's nobody even asked you about a blue then it's not you that I'm on about. Call 211 and ask what there is for the evenings because there's some who'll come in and do the bath and the tea. *You say "I've not put them to bed since August."*
 - **To Marcus:** *it's the same blue.*
-- **If you've run out in the road** and there's nobody there and there's no star and you've still got the broom in your hand and you've got a basket full of what you'd meant to give them then *it's a good basket. There's a light on at ours. Knock here. It might be this one.* Call 988 because there's always somebody up on the fifth of January and on the rest of them. "I've missed it and I can't get it back" would do. I'd want for you to look behind you just now and for there to be a very cross camel.
+- **If you've run out in the road** and there's nobody there and there's no star and you've still got the broom in your hand and you've got a basket full of what you'd meant to give them then *it's a good basket. There's a light on at ours. Knock here. It might be this one.* Call 988 because there's always somebody up on the fifth of January and on the rest of them.
 
 *It's this year. It's a flat and I'll not say where and it's got one of those lifts. She's come up by the stairs because she doesn't trust it. She's got soot on her and there's a hole in her shoe and she's about two thousand and sixty.*
 

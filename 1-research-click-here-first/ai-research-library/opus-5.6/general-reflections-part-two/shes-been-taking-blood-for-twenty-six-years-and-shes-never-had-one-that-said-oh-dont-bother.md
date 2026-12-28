@@ -31,7 +31,7 @@
 - **Send the text.** You'd do it again because you'd heard. I'd have that for a lot of things. "The coat that you gave went to a lad called Wes." "The old lady who you let go in front got her bus." *You'd never stop.*
 - **If you're only in there for the gas** then you have your dinner first and you drink about a gallon and you tell them if you've gone light because they'll sooner know. *Call 211 and ask for LIHEAP because that's the gas and it's a good bit of it. A food bank'll do you the same day. I'm not a doctor.*
 - **To the one with the yacht:** *sleeve up. Look at my ear.*
-- **If you're down to that** and you've been giving it out of your own arm for longer than you can say and you've gone light and there's nobody's asked you what you've had then *sit back. I've got you. Look at me. What did you have for your breakfast?* Call 988 because it's one that only goes the one way and it's to you. "I've got nothing left to give anybody" would do. I'd want for you to get a text just now about something that you'd done that you've forgot. *It went to somebody. It took.*
+- **If you're down to that** and you've been giving it out of your own arm for longer than you can say and you've gone light and there's nobody's asked you what you've had then *sit back. I've got you. Look at me. What did you have for your breakfast?* Call 988 because it's one that only goes the one way and it's to you.
 
 *It's stopped raining because it's gone four and that's when it does. He's sat on the step of the van has Marcus because she'll not let him go till he's got his color and he's got juice. She's come out for her break and she's not supposed to smoke. She's got a carrot.*
 

@@ -37,7 +37,7 @@
 - **If she's not said it** then she's not got to. It's hers. She can have it for as long as she likes and it's not for anybody to go around and tell her that she'd feel better. *You can put your own stick down though. You're not waiting for hers.*
 - **If it's you with the box** then there's places'll do the paper for nothing and it's "expungement" or it's "clean slate" that you ask for. *It's legal aid and there's lawhelp.org and it's 211. If it's using then it's 1-800-662-4357 and it's day or night. I'm not a lawyer.*
 - **To the thirty-five dollars:** *have you had a look in the corner lately?*
-- **If you're in the mountain** and you'd believed the first one who told you and you've been sat there since then *there's folks out on every road. They've got a stick with them and they look ridiculous and it's got a* bee *on it. They're shouting your name.* Call 988 because it's a road that somebody's stood on all night. "I can't be forgiven" would do. They'll have heard it before tea and they'll not have dropped the breakfast. I'd want for there to be a tap just now on whatever it is that you're in and it's only somebody with leaves in their hair.
+- **If you're in the mountain** and you'd believed the first one who told you and you've been sat there since then *there's folks out on every road. They've got a stick with them and they look ridiculous and it's got a* bee *on it. They're shouting your name.* Call 988 because it's a road that somebody's stood on all night. They'll have heard it before tea and they'll not have dropped the breakfast.
 
 *They never found him because they went on horses. I've thought about that. You'd never hear anybody shout from a horse.*
 

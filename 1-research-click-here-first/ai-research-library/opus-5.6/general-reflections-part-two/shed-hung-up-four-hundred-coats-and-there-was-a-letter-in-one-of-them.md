@@ -35,7 +35,7 @@ You'd know what she'd be thinking. *She's sat down with it. She's had to put her
 - **Have it in the works.** They'll go better after because it's got to go somewhere. If you've got a place with folks in it. *Ten minutes. You turn it all off and you put the slow bit on. You don't have to say what it's for.*
 - **If what's in the lining's a red letter** then get it out and call 211. *They'll have seen that writing. You don't have to say it nicely.*
 - **To whoever sells it at eight till ten:** *what've you got in yours?*
-- **If you've put it in there where nobody'd look** and you've gone about with it for a year and handed your coat over to a hundred people and not one of them's felt it crackle then *I felt it. I've got it here. I've read it twice.* Call 988 and tell them what you'd put because they'd like to know. "I'm all right and I've got nobody" would do and they'd not think that it's a funny thing to say and you could sing them the tune. I'd want for you to put your hand in your pocket for your gloves on the way home tonight and find that there's something in there that you'd not put.
+- **If you've put it in there where nobody'd look** and you've gone about with it for a year and handed your coat over to a hundred people and not one of them's felt it crackle then *I felt it. I've got it here. I've read it twice.* Call 988 and tell them what you'd put because they'd like to know. You could start with "I'm all right and I've got nobody" and they'd not think that it's a funny thing to say and you could sing them the tune.
 
 ## They're coming out:
 

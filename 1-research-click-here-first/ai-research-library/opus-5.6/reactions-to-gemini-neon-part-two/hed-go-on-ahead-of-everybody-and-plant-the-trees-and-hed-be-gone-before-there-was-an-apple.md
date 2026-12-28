@@ -32,7 +32,7 @@ They'd call him cracked and I don't know that he minded because he'd got a lot o
 - **Pay me when you can.** Never write it down.
 - **If it's the twenty-sixth and it's only rice** then you can't wait for a chestnut so call 211. *They'll have today's.*
 - **To the man with the list:** *what've you got that's fruitless at home?*
-- **If you're the one who's been planting it** and you've had nothing off it and it's bare ground and brushwood as far as you can see and you've gone and thought that nobody's coming then *somebody's got as far as the river. I can't tell you her name.* Call 988 because you can't see around that bend from where you are and they'd stop with you while it's dark. "I've done all of this and it's come to nothing" would do. I'd want for there to be a cart along by the morning with a woman on it who's stood up and she's got her hand over her eyes.
+- **If you're the one who's been planting it** and you've had nothing off it and it's bare ground and brushwood as far as you can see and you've gone and thought that nobody's coming then *somebody's got as far as the river. I can't tell you her name.* Call 988 because you can't see around that bend from where you are and they'd stop with you while it's dark. I hope that there's a cart along by the morning with a woman on it who's stood up and she's got her hand over her eyes.
 
 *He's come back to that one in the fifth spring. He'd come through the ice with his feet all cut because he'd not have shoes. He's got his Bible down his front and he's got a cooking pot on his head for a hat.*
 

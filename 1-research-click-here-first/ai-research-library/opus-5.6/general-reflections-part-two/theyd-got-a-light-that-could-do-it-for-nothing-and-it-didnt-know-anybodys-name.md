@@ -37,7 +37,7 @@ She'd done that in the November. *It was ten past eight and she'd got her hand u
 - **Get somebody in the park again.** And on the bus and at the desk. *There's towns have started to and they'd called it something grand. It's an old fellow with a spike. He'd know if you were on your own there every day.*
 - **If it's your lad who's looking at her pocket** then call 211 and tell the school. *It's nothing to be ashamed of and they'll do him a breakfast and very often a bag for the Friday. She'll not have told anybody.*
 - **To the city:** *what's the little girl with the pink bag called?*
-- **If you've gone by the light** every day for a year and it's said "wait" and it's said "walk" and it's never once said "you're late. What's up?" then *I'd have gone cold. I'd have come around there in my vest.* Call 988 because there's somebody in there who's only there to notice. "Nobody'd know if I didn't turn up" would do. They'd know. You've just told them. I'd want for there to be some old woman on your corner tomorrow with her hand up and a whole road stopped who's looking at your shoes.
+- **If you've gone by the light** every day for a year and it's said "wait" and it's said "walk" and it's never once said "you're late. What's up?" then *I'd have gone cold. I'd have come around there in my vest.* Call 988 because there's somebody in there who's only there to notice. They'd know. You've just told them.
 
 ## It's the last Friday:
 

@@ -37,7 +37,7 @@
 - **Look at the bad leg.** Do it on a good day because it wants a bit of light. You'll have one. It's what's gone wrong and has had you out of something. *You don't have to be glad of it. You could just have a look at what it didn't let you go to.*
 - **If it's not a might be** and it's the rent on the first then call 211 today because they can do the most before the date. *There's a job center near you with no charge and it's 1-877-872-5627.*
 - **To the fellow with the lanyard:** *where'd you see yours?*
-- **If somebody's wrote the end on you** or if it's you who has and it's got "that's you finished" on it in ever such firm writing then *well we'll see. It's only got as far as the gate.* Call 988 because they'll not ask you where you see yourself. "I can't see anything in front of me at all" would do. I'd want for you to hear something just now a long way off over the hill that might be anything. *It's got feet. It's got more than the four.*
+- **If somebody's wrote the end on you** or if it's you who has and it's got "that's you finished" on it in ever such firm writing then *well we'll see. It's only got as far as the gate.* Call 988 because they'll not ask you where you see yourself. Some folks only say "I can't see anything in front of me at all" and then sit there for a bit and that's all right because they'll wait. I'd want for you to hear something just now a long way off over the hill that might be anything. *It's got feet. It's got more than the four.*
 
 *It's the night after they'd come for the lads. It's gone quiet right along the valley because there's not a one of them left to make a noise. He's sat in the yard has the old man and his lad's sat with him. He's got his leg out on a bucket.*
 

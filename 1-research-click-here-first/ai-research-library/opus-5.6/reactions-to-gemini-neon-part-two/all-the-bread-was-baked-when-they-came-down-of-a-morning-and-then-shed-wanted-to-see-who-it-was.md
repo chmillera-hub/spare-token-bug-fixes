@@ -35,7 +35,7 @@
 - **Never say "I'd have done it if you'd asked."** That's another job is that because now she's got to ask. *She'd have had to put the peas down.*
 - **If it's got to be all you** and there's nobody ever comes in the night then call the Caregiver folks and it's 1-855-227-3640 because there's a thing called respite where somebody'd come and you'd go to bed. *It's 211 for the shopping.*
 - **To the one with the clean shirt:** *go and look in the airing cupboard. No I'm not coming with you.*
-- **If you've come down** and there's nobody been and it's all where you'd left it and it's a week's worth and you can't see how you'd start then *go back up. I'll do the one pan. I'll not look at the rest and I'll not say a word about it.* Call 988 because they're up while everybody's asleep and there's nobody ever sees them. "I can't face it" would do. I'd want for you to hear a bit of a rustle.
+- **If you've come down** and there's nobody been and it's all where you'd left it and it's a week's worth and you can't see how you'd start then *go back up. I'll do the one pan. I'll not look at the rest and I'll not say a word about it.* Call 988 because they're up while everybody's asleep and there's nobody ever sees them. You could say "I can't face it" and leave it at that because they'll do the next bit.
 
 *It's the same night. They're on the boat. It's a big flat one with a lamp on the end and there's about two hundred of them and they've got their arms around their knees. They've got bruises.*
 

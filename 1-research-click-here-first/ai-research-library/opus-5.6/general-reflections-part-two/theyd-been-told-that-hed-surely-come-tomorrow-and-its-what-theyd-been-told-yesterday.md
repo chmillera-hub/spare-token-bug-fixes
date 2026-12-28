@@ -31,7 +31,7 @@
 - **Have a day when you've not waited.** He'll not come today because he's just said so. You can go off down the road for a bit. *Leave a boot there. If he comes then he can have a look down that.*
 - **For tonight** it's not Godot that you want. *It's 211 and it's a woman called Denise. "Have you got anything for tonight?" You call at eight in the morning as well because it's when they come up.*
 - **To him in the back with the sheet:** *you come out and tell them. Leave the lad there. He's got a cold.*
-- **If you've been told tomorrow** that many times that you can't tell which day it is then *I've not got a message. There's nobody sent me. I only saw you by the tree.* Call 988 because they'll not say surely tomorrow. They're there now. "I'm sick of waiting" would do. I'd want for there to be somebody come up that road just now with no message on them at all and sit down and say "shove up. Who is it that you're waiting for?"
+- **If you've been told tomorrow** that many times that you can't tell which day it is then *I've not got a message. There's nobody sent me. I only saw you by the tree.* Call 988 because they'll not say surely tomorrow. They're there now. You could start with "I'm sick of waiting" because they can find the rest of it with you. I hope that there's somebody come up that road tonight with no message on them at all and sit down and say "shove up. Who is it that you're waiting for?"
 
 *It's got dark. The moon's come up in about one second because it's that sort of a play. The lad's gone to go. He's got to the edge of the light.*
 

@@ -45,7 +45,7 @@
 - **Write his name on something.** It's a help because it can't jump out at you then. Put it on the calendar for July. *"Dad's peaches." Then you'll know that it's coming up the road.*
 - **If it's never let up** and it's every day and you can't get to the shop at all then go and see somebody because there's folks who only do that. *It's 211 for a group and most of them don't cost. If it was his money that you had the rent off of then say so on the phone the same day.*
 - **To the one with the three days:** *who've you got? Go on. Who was it? What'd they do with a peach?*
-- **If it's took you behind the knees** and you'd thought that you'd done it and there's all these folks going around you with their trolleys then *I'm just here having a look at the plums. There's no rush.* Call 988 because they'll not ask you what stage. "I was all right yesterday" would do. I'd want for you to be able to smell it just now and for it to be summer and for there to be somebody's big thumb going around.
+- **If it's took you behind the knees** and you'd thought that you'd done it and there's all these folks going around you with their trolleys then *I'm just here having a look at the plums. There's no rush.* Call 988 because they'll not ask you what stage. I'd want for you to be able to smell it just now and for it to be summer and for there to be somebody's big thumb going around.
 
 *It's the room over the gate. He's on the floor again. It's got dark. They've all been up. Joab's been up. He's the general and he'd told him to pull himself together and get down there and thank the men.*
 

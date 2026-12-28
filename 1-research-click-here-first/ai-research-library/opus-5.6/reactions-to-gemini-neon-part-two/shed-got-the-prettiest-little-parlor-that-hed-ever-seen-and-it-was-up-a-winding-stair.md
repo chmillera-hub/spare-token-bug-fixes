@@ -37,7 +37,7 @@
 - **Talk to the spider.** It's her that's doing it so I'd have that be how it starts. "Now children what oughtn't you to do if somebody's tired?"
 - **If you've had one of those bills** then you don't pay it yet. You ask for it itemized and you write to your insurance and you say "No Surprises Act" and it's 1-800-985-3059. *You ask them for the charity form. There's Dollar For who'll do it with you for nothing. You call a nurse line first next time and it's on the back of your card. It's 211 as well. I'm not a doctor or a lawyer.*
 - **To the one with forty:** *that's a pretty tank. What're they? Do they ever get out?*
-- **If you were that tired** and there was a light on and somebody was nice to you and you'd known and you'd gone up anyhow because of how nice they were then *it's not you that wants telling. I'm not going to say anything about your eyes. I've got a pair of scissors. I'll do this bit and you do that.* Call 988 because it's nothing to come in and it's nothing to go out. "I was so stupid" would do and you weren't. I'd want for there to be a window just now with a bit of air at it and nobody stood by.
+- **If you were that tired** and there was a light on and somebody was nice to you and you'd known and you'd gone up anyhow because of how nice they were then *it's not you that wants telling. I'm not going to say anything about your eyes. I've got a pair of scissors. I'll do this bit and you do that.* Call 988 because it's nothing to come in and it's nothing to go out. You could start with "I was so stupid" and you weren't.
 
 *It's gone eleven. He's sat in the truck. She's gone off and she's got the sticker on her forehead. He's got the paper on his knee and he's got the light on in the roof and he's twenty-six. He does drywall.*
 

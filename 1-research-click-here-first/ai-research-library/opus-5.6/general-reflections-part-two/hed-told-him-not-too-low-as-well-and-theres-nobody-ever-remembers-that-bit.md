@@ -27,7 +27,7 @@
 - **Stop by him.** You go at whatever he goes at. *He'd been in front you see had Daedalus. He'd been looking where they were off to.*
 - **If you're an inch off the top** then call 211 today because it's a good bit easier to lift you while you're up. *You say "I'm not behind yet but I'm going to be." There's money for that and hardly anybody's told.*
 - **To the king:** *what was it that you'd thought they'd tell?*
-- **If you'd had a go at something and it's come to bits** and you'd been told and they're all stood about saying so then *I heard you laugh. I'd not swap that.* Call 988 because they'll not say that you were warned. And if you're one of the ones who's low then you call too and you don't have to wait till it's bad. "I'm just so tired" would do. I'd want for there to be a big old bird come in underneath you just now where you can't see it and for you to think "that's funny. It's got lighter."
+- **If you'd had a go at something and it's come to bits** and you'd been told and they're all stood about saying so then *I heard you laugh. I'd not swap that.* Call 988 because they'll not say that you were warned. And if you're one of the ones who's low then you call too and you don't have to wait till it's bad. They've heard "I'm just so tired" before and it's never put one of them off because it's what they're there for. I hope that there's a big old bird come in underneath you tonight where you can't see it and for you to think "that's funny. It's got lighter."
 
 *There was a fellow plowing that day and there was a shepherd and there was somebody with a fishing rod. They'd seen the two of them go over. They'd thought that they were gods.*
 

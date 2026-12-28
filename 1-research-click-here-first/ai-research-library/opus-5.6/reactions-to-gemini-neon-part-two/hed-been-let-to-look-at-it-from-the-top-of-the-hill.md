@@ -34,7 +34,7 @@ There's a sort of a being sad that you've got to do without any help because nob
 - **Tell them how it was going to be.** I mean whoever's going over because they'll want to know. *He'd give Joshua the whole of it with both hands. That's not to say that it's just as good.*
 - **If it's that you'd thought you'd have a roof** and you'd thought that you'd be all right by now and there's no dinner then call 211 tonight. *That's a thing that can be got over the river.*
 - **To the fellow in the clean shirt:** *had you ever wanted anything?*
-- **If you've been told that you'll not be going in** and everybody else has got their boots on and you don't know what a person's meant to be for after that then *come and sit down out of the wind. There's nothing that you've got to be for.* Call 988 because you'd have somebody to point it out to. "I'm grieving for something that never happened" would do and they'd know just what you meant. I'd want for there to be a noise on the path behind you. There'd be somebody very out of puff with a pie.
+- **If you've been told that you'll not be going in** and everybody else has got their boots on and you don't know what a person's meant to be for after that then *come and sit down out of the wind. There's nothing that you've got to be for.* Call 988 because you'd have somebody to point it out to. You could start with "I'm grieving for something that never happened" and they'd know just what you meant.
 
 *He's just by the top. He's got his hand on a stone and it's Joshua who's come after him and he wasn't meant to and he's stood there a bit lower down. He's got his sandal strap in his hand because it's bust.*
 

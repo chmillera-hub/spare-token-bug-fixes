@@ -33,7 +33,7 @@ They'd got to a war by the end of that chapter. *It says that there wasn't a swo
 - **Never tell him that he ought to have read the small print.** He'd got rain coming.
 - **If the harvest's gone** and there's no money till the next one then call 211 because farmers can have food help the same as anybody. *There's a line for just farmers as well and it's somebody who knows what a header is.*
 - **To the man leaning on the hammer:** *who was it that learned you?*
-- **If you're stood in that mud with your hand flat on the side of it** and it's yours and it'll not go and your dad's name's on the gate and it's all come down on you in the one night then *it's a sensor. It's not you that's broke.* Call 988 from the cab. "I'm going to lose it all" would do because they've had a good many farmers. Put the lights off and go in. I'd want for there to be six sets of headlamps coming down your lane by the time that you'd got your boots off.
+- **If you're stood in that mud with your hand flat on the side of it** and it's yours and it'll not go and your dad's name's on the gate and it's all come down on you in the one night then *it's a sensor. It's not you that's broke.* Call 988 from the cab. You could start with "I'm going to lose it all" because they've had a good many farmers. Put the lights off and go in. I hope that there's six sets of headlamps coming down your lane by the time that you'd got your boots off.
 
 *It's gone dark. He's got his iron done and he's got nothing in his purse. He's gone back up the track and he's come by the old smith's.*
 

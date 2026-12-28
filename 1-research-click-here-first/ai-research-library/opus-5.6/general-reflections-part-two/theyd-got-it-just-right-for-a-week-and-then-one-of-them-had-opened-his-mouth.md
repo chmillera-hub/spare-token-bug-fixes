@@ -33,7 +33,7 @@ And then Job's said it. *He's opened his mouth and it's all come out and it's dr
 - **Swear if you want to.** You've got it in writing that He'd sooner that you did.
 - **If it's the camels that have gone** and it's the house and there's nothing to eat then call 211 because that's not a riddle. *It's a form and a bag and a bed.*
 - **To the fellow with the plane:** *what was it that Job'd thought wrong?*
-- **If you're sat on the tip** and it's all gone and they've every one of them told you what you ought to have done and you've gone over it and over it because you'd nearly sooner that it was your fault than that it wasn't anybody's then *I've come. I've sat down. I'm not going to say a thing till about next Tuesday.* Call 988 because they've been told not to do the sermon. "I didn't deserve this" would do and you can shout it and you can call God whatever you like. I'd want for somebody to have brought you a clean sheet by the time that you've done.
+- **If you're sat on the tip** and it's all gone and they've every one of them told you what you ought to have done and you've gone over it and over it because you'd nearly sooner that it was your fault than that it wasn't anybody's then *I've come. I've sat down. I'm not going to say a thing till about next Tuesday.* Call 988 because they've been told not to do the sermon. You could just say "I didn't deserve this" and you can shout it and you can call God whatever you like. I'd want for somebody to have brought you a clean sheet by the time that you've done.
 
 ## There'd been a young one:
 

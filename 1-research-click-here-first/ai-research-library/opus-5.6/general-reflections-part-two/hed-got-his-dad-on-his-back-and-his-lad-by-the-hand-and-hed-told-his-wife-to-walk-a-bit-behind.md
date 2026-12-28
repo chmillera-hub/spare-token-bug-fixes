@@ -39,7 +39,7 @@
 - **Never say "I don't know how you do it."** It sounds nice but it's no use because it's a door shutting. *She'll think that she's got to go on. You say "that's too much that is."*
 - **If it's a lump** or it's anything that wasn't there before then you don't wait for it to be quiet. If there's no insurance then call 1-800-232-4636 and ask for where you'd get it looked at for nothing because there's a program for just that. *It's 211 for somebody to sit in. I'm not a doctor.*
 - **To the one with the marble:** *there's somebody missing off of that. No. Have a count.*
-- **If you're a bit behind** and you can see the backs of all of them going on down the road and not a one of them's turned around and you've got a stitch and you'd sooner not shout because they've enough on then *hang on. Everybody stop. Where is she? There she is. Come up here. You come up here by me.* Call 988 because they'll wait while you catch up. "I've been looking after everybody and I've got lost" would do. I'd want for there to be a hand put out behind just now and somebody feeling about in the air for yours.
+- **If you're a bit behind** and you can see the backs of all of them going on down the road and not a one of them's turned around and you've got a stitch and you'd sooner not shout because they've enough on then *hang on. Everybody stop. Where is she? There she is. Come up here. You come up here by me.* Call 988 because they'll wait while you catch up. If it won't come out then have this one off me because I'm not using it: "I've been looking after everybody and I've got lost."
 
 *It's the tree. He's just got there and he's let the old man down and his back's all wet. There's the lad.*
 

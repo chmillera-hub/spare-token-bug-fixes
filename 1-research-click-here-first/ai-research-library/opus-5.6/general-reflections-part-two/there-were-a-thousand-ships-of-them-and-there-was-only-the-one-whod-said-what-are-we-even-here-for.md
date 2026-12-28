@@ -35,7 +35,7 @@
 - **Send the ones home who want to go.** That's any war because nobody ever asks. If you'd asked them of a morning who'd sooner be at home then there'd be two fellows left on that beach with a stick each. *I'd let them have it out.*
 - **If they've had a go at you for asking** about the wages with the rest of them then that's against the law in the States and you call the Labor Relations folks and it's 1-844-762-6572. *You write down who said it and what day because they'll have forgot. Call 211 if they've put you out and it's the shopping. I'm not a lawyer.*
 - **To the one with the slide:** *nine million what?*
-- **If you were the one who said it** and it was right and you'd got it all wrong how you'd said it and there's a laugh gone around that you can still hear when you put the light out then *I heard you. I was sat over by the machine. I've been thinking about it ever since.* Call 988 because you can go red with them and you can go on too long. "I'm the one that they all roll their eyes at" would do. I'd want for there to be somebody not laughing just now. You'd only have to find the one.
+- **If you were the one who said it** and it was right and you'd got it all wrong how you'd said it and there's a laugh gone around that you can still hear when you put the light out then *I heard you. I was sat over by the machine. I've been thinking about it ever since.* Call 988 because you can go red with them and you can go on too long. I hope that there's somebody not laughing tonight. You'd only have to find the one.
 
 *It's night. They've got the fires lit. He's right down at the end by the last ship where the smell is and he's on his front because he can't lay on his back. He's got a bit of sail and he's got his chin on his arms.*
 

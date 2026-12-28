@@ -33,7 +33,7 @@
 - **Go and cut the brambles.** It's a good Saturday is that because there's somebody in your town and they've forgot that they've got him. There's a box of maps in a skip. *You get some lads and you go and look.*
 - **If you can't get at yours** because it's all boots and it's nothing but the rent then it's 211 for the rent and they'll know what's free on a Wednesday. *There's a library that'll have a table and it's got pencils. You don't have to be any good.*
 - **To the fellow in Seattle:** *you're stood in it.*
-- **If you'd nearly got something around** and it was only little and it was the one thing all day that was yours and somebody's put their great foot in the middle of that and never even looked down then *stop there. I've got a brush. I can see where it went. It went across there didn't it? And then it was going to meet.* Call 988 because they'll mind it. "I had one thing and it's gone" would do. I'd want for there to be a very big flat clean bit of sand just now with the sun on and nobody's feet but yours.
+- **If you'd nearly got something around** and it was only little and it was the one thing all day that was yours and somebody's put their great foot in the middle of that and never even looked down then *stop there. I've got a brush. I can see where it went. It went across there didn't it? And then it was going to meet.* Call 988 because they'll mind it.
 
 *I'm going to have it be the day before. It's the same yard and there's a fig tree. He's got the stick and he's been at it since it got light and he's not had his breakfast.*
 

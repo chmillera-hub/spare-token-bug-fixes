@@ -35,7 +35,7 @@ And you'd be five and you've got ice cream on your knees and everybody who you l
 - **If you're in the tent** then there's a number that's just for that. *It's 1-800-799-7233 and you can text START to 88788.* They'll not tell you to leave because they'd help you to work out a safe way of doing whatever it is that you want to. Use somebody else's phone if he looks at yours because he might.
 - **If it's a bed that you'd need** then they've got places with no address on. 211'll do it as well.
 - **To the man with the both of the voices:** *put her down.*
-- **If you've been hit that many times** or you've been told that many times that it's funny and you're lying there tonight thinking that nobody's ever noticed then *I have. I'm the one who's not laughing.* Call 988. You can say it in your own voice and there's nobody's hand up your back on there. "He's asleep and I'm not all right" would do because they'd keep it as quiet as you like. I'd want for you to be sat on some sand somewhere next summer with your own ice cream and nobody shouting at all.
+- **If you've been hit that many times** or you've been told that many times that it's funny and you're lying there tonight thinking that nobody's ever noticed then *I have. I'm the one who's not laughing.* Call 988. You can say it in your own voice and there's nobody's hand up your back on there. You could start with "He's asleep and I'm not all right" because they'd keep it as quiet as you like.
 
 *They've gone off to the donkeys. The tide's going out. The man's come around from the back of his tent with his sleeves up and he's packing the puppets in a case one on the top of the other.*
 

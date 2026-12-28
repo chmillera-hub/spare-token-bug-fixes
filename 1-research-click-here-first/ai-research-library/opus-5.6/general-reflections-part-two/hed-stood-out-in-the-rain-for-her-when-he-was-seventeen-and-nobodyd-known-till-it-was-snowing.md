@@ -37,7 +37,7 @@ It's snowing. *It says that it's snowing all over Ireland. It's coming down on t
 - **Get folks their evenings back.** *It's a thing that got fought for. It's eight hours and then you're let to go so if he's calling you at nine then he's had it back off you. Ask what your union says and if you've not got one then ask next door.*
 - **If it's cold and wet where you are tonight** and you're stood outside with a bad chest then call 211 and say so. *Go in at a hospital if you can't breathe right. Don't wait under the tree.*
 - **To the man with the screen:** *what is it that you'd hear if it went quiet?*
-- **If there's somebody who you've never told anybody about** because he'd been gone before you met any of them and there'd never been the right minute and it comes up in a shop and you've had to go and stand by the cans then *tell me what he used to sing. I've got my coat on but I'm not going anywhere.* Call 988 because they'd like to hear about him. "There was a boy" would do. You could have a good cry at it as if it was last week because it was. I'd want for whoever's next to you tonight to put their hand out in the dark and say "*you were somewhere just now. Where was it?*"
+- **If there's somebody who you've never told anybody about** because he'd been gone before you met any of them and there'd never been the right minute and it comes up in a shop and you've had to go and stand by the cans then *tell me what he used to sing. I've got my coat on but I'm not going anywhere.* Call 988 because they'd like to hear about him. They've heard "There was a boy" before and it's never put one of them off because it's what they're there for. You could have a good cry at it as if it was last week because it was.
 
 ## I'd have him wake her:
 

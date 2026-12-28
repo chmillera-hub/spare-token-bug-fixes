@@ -29,7 +29,7 @@
 - **Do it before the March.** If you've got a kitchen that you're sat in. I'd not have you wait till you feel like it because he'd not felt like it. *He'd felt like a fool. He'd gone around the first corner with his ears on fire.*
 - **If there's no bell around yours** then it's 211 and you say "is there anybody who brings it?" *You can say it for the woman with the curtain as well.*
 - **To the fellow in the anorak:** *are you cold? Have you got a cup?*
-- **If you've been sat there since the November** with the big light off and there's a chair that you don't look at then *can you hear something? It's a bit slow and it's coming around by the garage.* Call 988 because you don't have to be in need. You could only want to see what's up. "I don't like this winter" would do and they'd stop on for the rest. I'd want for you to have got your coat on over your night things just now and to be stood in the road with a vase.
+- **If you've been sat there since the November** with the big light off and there's a chair that you don't look at then *can you hear something? It's a bit slow and it's coming around by the garage.* Call 988 because you don't have to be in need. You could only want to see what's up. You could start with "I don't like this winter" and they'd stop on for the rest.
 
 *It's the last week in January. It's eleven below and he's got the one call lit. He's done the length of Potomac and he's turning by the school.*
 

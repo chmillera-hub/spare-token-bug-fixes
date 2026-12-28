@@ -45,7 +45,7 @@ I do love that. *I've got a bone to pick with it as well and I'll come to it.*
 - **Tell the good one that she was.** Go and find whoever'd been your Fezziwig. *They'll have no idea. "I had a job with you for nine months in 1996. I've been trying to do it like you ever since."*
 - **If you're on the one coal** and it's gone out then call 211 and say heating because there's a fund for that from about November to the spring. *Do it before they've cut you off if you can because it's quicker.*
 - **To whoever's got it on a slide:** *can you do the steps?*
-- **If you go in of a morning with your stomach in a knot** and it's for somebody who's never once done a thing that you could write down and you've started to think that it's you who's not strong enough for a look then *it's not small. I'd not have anybody tell you that it was small.* Call 988 because you'd not have to prove it. "I'm frightened of going to work and I can't say why" would do. I'd want for you to be walking by some lit up door tonight on your way home and for a fellow in a waistcoat to have put his head out. "You! *Yes you.* There's far too much of this pork. In you come."
+- **If you go in of a morning with your stomach in a knot** and it's for somebody who's never once done a thing that you could write down and you've started to think that it's you who's not strong enough for a look then *it's not small. I'd not have anybody tell you that it was small.* Call 988 because you'd not have to prove it. "I'm frightened of going to work and I can't say why" is plenty to begin on because nobody needs the whole of it at once.
 
 ## The boy from over the way:
 

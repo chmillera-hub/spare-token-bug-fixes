@@ -37,7 +37,7 @@
 - **Put a statue up.** The kids ought to have something to climb on because they've only got a general. I'd have it be a pair of feet. *I'd have it by the gate and have the gate be open.*
 - **If you're the one with the rags on** and it's coming down then call 211 because there's some gates that'll let you in tonight. *If you were in the service then say so because there's a different door for that as well.*
 - **To the fellow with the principles:** *you'd not do the one. What is it about there being more of them?*
-- **If you've stopped a thing** and there's nobody knows and you've held it all together and got it so as there's a whole house got up this morning and had its breakfast and they've looked straight through you and asked why there's no milk then *I saw you go by. I saw your feet.* Call 988 because you can come in there with all of your wet things on. "Nobody knows what I do" would do. I'd want for there to be somebody come out from under that gate just now with no stick and have hold of you by the elbow. "Good God" she'd say. "Look at the state of you. *Get in.*"
+- **If you've stopped a thing** and there's nobody knows and you've held it all together and got it so as there's a whole house got up this morning and had its breakfast and they've looked straight through you and asked why there's no milk then *I saw you go by. I saw your feet.* Call 988 because you can come in there with all of your wet things on. You could text them "Nobody knows what I do" because it takes a text as well.
 
 *So it's the gate. It's pitch black. He's sat down against the wall outside where there's a bit of an overhang and it's only dripping on the one leg. The gate man's gone in. He's called Fu and he's got his own stove in there.*
 

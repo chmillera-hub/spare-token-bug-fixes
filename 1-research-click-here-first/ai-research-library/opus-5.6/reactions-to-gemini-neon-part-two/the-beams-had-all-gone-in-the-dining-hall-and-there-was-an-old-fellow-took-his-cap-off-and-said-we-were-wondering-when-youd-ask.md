@@ -33,7 +33,7 @@
 - **Go and see what somebody left you.** There'll be one because there always is. You've sat under it. You never knew. *It'll have been some fellow with a cap.*
 - **If it's too hot at yours** then you call 211 and ask for the cooling center and there's help with the electric and it's LIHEAP. *There's a lot of towns'll put you a tree in for nothing if you ask and they'll come and do it. You ask the city for "street tree." If you've gone dizzy and you've stopped sweating then it's 911.*
 - **To him with the quarter:** *what's that you're sat on? Is that oak?*
-- **If you've put it in** and you've watered it and it's a stick and there's everybody's walked by and it's *still* a stick then *I've been sent. They've sent me. We're up in the hall and we've got a roof on and it's you we wanted to ask about.* Call 988 because they'll hold you up while you get your roots down. It's two posts and a bit of strap. It's only ever for the first few years. "It's not getting any better" would do. I'd want for there to be one leaf just now. It's to be about as big as a mouse's ear.
+- **If you've put it in** and you've watered it and it's a stick and there's everybody's walked by and it's *still* a stick then *I've been sent. They've sent me. We're up in the hall and we've got a roof on and it's you we wanted to ask about.* Call 988 because they'll hold you up while you get your roots down. It's two posts and a bit of strap. It's only ever for the first few years. You could say "It's not getting any better" and leave it at that because they'll do the next bit.
 
 *They've gone in. They've gone for their tea and left the bucket and there's only Mr. Alvarez there and there's a lass off the end house who's called Imani. Now she's six and she's stood under it.*
 

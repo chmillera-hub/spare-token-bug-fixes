@@ -29,7 +29,7 @@
 - **Be gentle about his dad.** He'd done what he knew. *There ought to have been somebody who'd said "that's not working is it" in about the third year because he'd have been glad.*
 - **If it's in your kitchen now** or it's on its way up then get out and don't walk or drive in it and call 911 if you're stuck. *After that it's 211 and they'll know where there's a floor and a dinner.*
 - **To the fellow in Arizona:** *can you hear frogs from there?*
-- **If you've got a wall up that's took everything that you had** and you've been stood behind it for years with your back against it because you'd seen what happened when your dad's went and tonight there's a bit of wet coming through then *it needn't all go at once. We'll dig it a little way out down the side.* Call 988 because you could let it out there by the cupful. "I can't hold it back any more" would do and they'd not want for you to. I'd want for there to be a long low bit of grass somewhere with nobody building on it and for you to be sat in that with your boots off and for it to have gone by.
+- **If you've got a wall up that's took everything that you had** and you've been stood behind it for years with your back against it because you'd seen what happened when your dad's went and tonight there's a bit of wet coming through then *it needn't all go at once. We'll dig it a little way out down the side.* Call 988 because you could let it out there by the cupful. You could just say "I can't hold it back any more" and they'd not want for you to.
 
 *It's the third time. It's the tenth year. He's coming down off the ridge with forty men behind him and he can see his own roof. There's smoke going up out of it because she's got the fire lit.*
 

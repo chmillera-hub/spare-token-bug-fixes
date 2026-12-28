@@ -30,7 +30,7 @@
 - **Go and see somebody old.** Go and have your dinner next to a face that's ninety because there's none on the telly. *You'd get your eye in. They're like a map of somewhere.*
 - **If it's that nobody'll have you on** and you're sixty-one and it's the rent then call 211. *There's a thing for over fifty-fives that's called SCSEP and it's paid.*
 - **To the man in the good suit:** *you've got a bit just there. Have you seen it? By your eye. It's where you never look at them.*
-- **If you're up** and it's ten past three and you're going around in your bare feet and you'd stop the lot of them if you could then *I'm on the bottom stair. I'd been listening to that one in the hall. It's a bit fast.* Call 988 because they're up. "I can't believe that it's gone" would do. You've not got to have anything the matter. I'd want for there to be somebody come down in an old dressing gown and not turn the light on and not tell you to come back to bed. They'd only sit.
+- **If you're up** and it's ten past three and you're going around in your bare feet and you'd stop the lot of them if you could then *I'm on the bottom stair. I'd been listening to that one in the hall. It's a bit fast.* Call 988 because they're up. You've not got to have anything the matter.
 
 *It's that night. She's done the one on the stairs and she's done the big one and she's got the little gold one that was her mother's and she's got her thumb on it. It's so quiet when they've all of them stopped. You can hear the stove.*
 

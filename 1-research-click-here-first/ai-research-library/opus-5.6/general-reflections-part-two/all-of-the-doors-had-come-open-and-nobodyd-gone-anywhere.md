@@ -41,7 +41,7 @@ You don't have to like him. I don't think that Paul did.
 - **Let him wash your back.** I'll come to it.
 - **If it's the money that's come down** then call 211 with him in the morning. Do it together with the letter out on the table.
 - **To the men who'd owned the girl:** *I see that you'd gone home.*
-- **If it's you who's stood there** and it's all come open and you've got it worked out what happens now and nobody knows and you've not said then *I'm shouting. Don't do yourself any harm. We're all here.* I know that I can't see you. You can call 988 or you can text it and there's somebody at the back there who's got up already. You'd not have to say it well. "Everything's gone and I don't know what to do" would do it. Is there anybody in the house? Go in and put the light on in the room where they are. You're not finished. You've only been stood in the dark with a sum.
+- **If it's you who's stood there** and it's all come open and you've got it worked out what happens now and nobody knows and you've not said then *I'm shouting. Don't do yourself any harm. We're all here.* I know that I can't see you. You can call 988 or you can text it and there's somebody at the back there who's got up already. You'd not have to say it well. You could just say "Everything's gone and I don't know what to do" it. Is there anybody in the house? Go in and put the light on in the room where they are. You're not finished. You've only been stood in the dark with a sum.
 
 *He's come running in with a lamp and he's down on the floor in front of the two of them and he's shaking all over. "Sirs" he says. "What've I got to do?"*
 

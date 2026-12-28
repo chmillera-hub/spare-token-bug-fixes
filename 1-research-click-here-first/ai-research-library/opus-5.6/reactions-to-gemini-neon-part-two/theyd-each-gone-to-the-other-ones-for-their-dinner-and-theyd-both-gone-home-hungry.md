@@ -29,7 +29,7 @@
 - **Say what yours is like.** "I've got peace and I've got nobody." "I've got everything and I can't sit down." *It's a fair swap.*
 - **If the cupboard's got a bean in it** then call 211. *There's a good many farm stands take the food stamp card and some of them'll double it so ask for that by its name because it's Double Up.*
 - **To the fellow on the radio:** *what've you had? Who grew that?*
-- **If you've got it all laid out in front of you** and you can't swallow for listening out for the door then *I've got a very ordinary sort of a hole in a bank. It's got a bean in it. You could come.* Call 988 because there's no dogs. "I can't settle anywhere" would do. Or if you're the other one and it's that quiet that you've started talking to the beans then you say that. I'd want for there to be a very small knock tonight and for it to be your cousin with a bundle on his back and his hat on crooked.
+- **If you've got it all laid out in front of you** and you can't swallow for listening out for the door then *I've got a very ordinary sort of a hole in a bank. It's got a bean in it. You could come.* Call 988 because there's no dogs. Some folks only say "I can't settle anywhere" and then sit there for a bit and that's all right because they'll wait. Or if you're the other one and it's that quiet that you've started talking to the beans then you say that. I hope that there's a very small knock tonight and for it to be your cousin with a bundle on his back and his hat on crooked.
 
 *It's the week after. He's got back to his field and he's sat outside of his hole in the sun. He's got a pea and it's very nice and it's peaceful.*
 

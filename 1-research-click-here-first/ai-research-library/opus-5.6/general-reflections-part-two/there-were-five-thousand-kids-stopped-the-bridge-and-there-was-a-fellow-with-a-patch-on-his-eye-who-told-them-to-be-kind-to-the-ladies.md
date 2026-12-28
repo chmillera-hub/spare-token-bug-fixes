@@ -35,7 +35,7 @@
 - **Never call it a summer job.** It sounds like ice cream so it gets let by. *It's January.*
 - **If you know of one** then call Wage and Hour on 1-866-487-9243 and they'll not ask who you are or where he's from. *If you're the lad and you're worn out then you can say to one grown-up that you like "I'm on nights." It's 211 for your mom's rent. Nobody's to be sent off anywhere for having told.*
 - **To Mr. Pulitzer:** *it's ten cents. I'll wait.*
-- **If you've been stuck with it** at the end of every day because nobody'd have it off you and you've got to sleep under it and you've never once had anybody say that you could bring it back then *you can. Bring it here. How many've you got? Put them there. That's you done for today.* Call 988 or text it because you can be fifteen and you can say it how you say it. "I'm that tired and I've got to be up" would do. I'd want for there to be a great big noise just now coming over the bridge and it's five thousand of them and they're on your side.
+- **If you've been stuck with it** at the end of every day because nobody'd have it off you and you've got to sleep under it and you've never once had anybody say that you could bring it back then *you can. Bring it here. How many've you got? Put them there. That's you done for today.* Call 988 or text it because you can be fifteen and you can say it how you say it. If it won't come out then have this one off me because I'm not using it: "I'm that tired and I've got to be up."
 
 *At four in the morning on Park Row there's a grating with some warm coming up. There's about nine of them on it like pups. Blink's on the end. He's not got his patch on and it's in his hand.*
 

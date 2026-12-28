@@ -45,7 +45,7 @@
 - **Never laugh at how little it is.** It's little because it's took him twenty years. You don't know what it weighs. *He'd carried that up and down since about 1801.*
 - **If you've said it and there's been nothing back** then it's not that it was a daft thing to say. *If it's that there's nobody in the house from one week to the next then there's a warmline and you get it off 211 and they'll just have a chat. If you're getting on then the Eldercare folks are on 1-800-677-1116 and they know who'd come around.*
 - **To the eye in the cab:** *amber? He's asking her what her cat's called. What did* you *do today?*
-- **If you've said the four words that you had** and you've been going along looking at the horse's ears ever since and there's been nobody's said "what was that?" then *what was that? I heard you. I was only chewing. Go back to the "willing."* Call 988 because they'll say "willing to what?" if that's all that you've got. You could only breathe at them for a bit and they'd wait. "I said something and nobody said anything" would do. I'd want for there to be somebody just now that's stopped the cart.
+- **If you've said the four words that you had** and you've been going along looking at the horse's ears ever since and there's been nobody's said "what was that?" then *what was that? I heard you. I was only chewing. Go back to the "willing."* Call 988 because they'll say "willing to what?" if that's all that you've got. You could only breathe at them for a bit and they'd wait. You could just say "I said something and nobody said anything" because that tells them a good deal.
 
 *It's a wet night in the November. It's before the drive. She's by the fire has Peggotty and she's got her work box with St. Paul's on the lid. David's mom's gone up.*
 

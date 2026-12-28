@@ -31,7 +31,7 @@
 - **You've not got to if he's hurt you.** This is only for the ones who've been kind. *If you're frightened of him then you creep. You creep with your shoes in your hand and there's 1-800-799-7233 will tell you how.*
 - **If it's that you'd go but there's nowhere** and that's why you've both been stopping on then call 211. *It's a rotten reason to be cross with somebody is the rent.*
 - **To the man at four hundred dollars an hour:** *what if they'd both like to keep the bear?*
-- **If it's you who got left up there** with nobody'd said it right and you're still sat there going "understand what?" then *he was trying to say that he'd loved it. He couldn't get it out. It was the best that he'd ever had and he didn't know how you'd go down from there.* Call 988 because you can say all of it to them. "They went and they never said" would do. I'd want for there to be somebody come puffing back up that hill just now because he'd got half way down and he couldn't leave it like that.
+- **If it's you who got left up there** with nobody'd said it right and you're still sat there going "understand what?" then *he was trying to say that he'd loved it. He couldn't get it out. It was the best that he'd ever had and he didn't know how you'd go down from there.* Call 988 because you can say all of it to them. "They went and they never said" is plenty to begin on because nobody needs the whole of it at once.
 
 *So he does. They've got as far as the bridge. It's getting dark. Pooh's going along by the side of him humming a bit of something. And he's stopped has Christopher Robin.*
 

@@ -37,7 +37,7 @@ They'll tell you that it's about how good a wife she was. *I'd been told it like
 - **Be her mother.** You can because you've got a chair. *You go and get her. "You're coming home with me." You don't ask her one thing in the car.*
 - **If you're out with nowhere to go** and he'd told you that it was a picnic then call 211 or it's 1-800-799-7233. *There's one for if somebody's forced you as well and it's 1-800-656-4673. You'd not have to prove it to any of them.*
 - **To the king:** *whose satisfaction was it?*
-- **If you're stood there in the middle now** and you've done it and you've done it and there's somebody that you love sat up there saying "just the once more" and you've got nothing left to show them then *you needn't. There's a chair here. It's only from the kitchen. Come and sit down on this side of it with me.* Call 988 because you'd not be on trial on there. "Nobody believes me" would do. They'd say "I do" and then they'd ask you if you'd ate. I'd want for you to be fetched home tonight in a warm car by somebody who's got the radio on and is talking about something else.
+- **If you're stood there in the middle now** and you've done it and you've done it and there's somebody that you love sat up there saying "just the once more" and you've got nothing left to show them then *you needn't. There's a chair here. It's only from the kitchen. Come and sit down on this side of it with me.* Call 988 because you'd not be on trial on there. They'd say "I do" and then they'd ask you if you'd ate.
 
 ## The boys had come with a song:
 

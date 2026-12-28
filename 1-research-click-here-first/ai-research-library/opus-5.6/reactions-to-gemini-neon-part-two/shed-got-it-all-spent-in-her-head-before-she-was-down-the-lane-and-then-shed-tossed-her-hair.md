@@ -31,7 +31,7 @@
 - **Go up there on the thirty-first.** You'd not need to say anything because what'd you say? You go and stand with him in the parlor. *Take some jars.*
 - **If you've had the letter** then there's a farm line and it's 1-800-327-6243 and they'll have somebody who knows about who else is buying. *It's 211 for the house. You've fed everybody for forty years so you've no need to be ashamed of having some of it back.*
 - **To him with the four thousand:** *what d'you call that one? No that one. With the ear.*
-- **If it was all worked out** and it was only a little thing that you'd wanted and it's all over the road and they've every one of them told you that you shouldn't have been counting then *it was a lovely green was that. You'd have looked a picture.* Call 988 because it doesn't matter if it's only milk. "I'd got it all planned and it's gone" would do. I'd want for there to be somebody get down on their knees in that lane with you just now and not say one word about chickens.
+- **If it was all worked out** and it was only a little thing that you'd wanted and it's all over the road and they've every one of them told you that you shouldn't have been counting then *it was a lovely green was that. You'd have looked a picture.* Call 988 because it doesn't matter if it's only milk. You could say "I'd got it all planned and it's gone" and leave it at that because they'll do the next bit.
 
 *It's her. She's stood there. It's gone right down the front of her and there's a dog come and it's having what it can. She's looking at that pail. It's still going around on its rim.*
 

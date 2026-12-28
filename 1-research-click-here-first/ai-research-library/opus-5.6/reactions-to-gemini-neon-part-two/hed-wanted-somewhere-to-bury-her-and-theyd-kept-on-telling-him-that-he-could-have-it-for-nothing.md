@@ -31,7 +31,7 @@
 - **Tell her about the cave.** Somebody's got to because he's on every afternoon. *Go and see your mom because she'll not call you about it. Turn the telly down. "Mom if it's a cardboard box and the back garden and our Dave on the spoons then you'll be done lovely. Buy the pills."*
 - **If you're cutting your pills in half** then you tell the chemist because there's a thing called Extra Help and there's 211. *Call them for the dinner as well.*
 - **To the nice man:** *look at me again. What did your mam have?*
-- **If you've been made to feel like a bill** and you've been sat there with a pencil then *you put that pencil down. You're who I'd come to see.* Call 988 because they're there for a natter and for the worst night and all. "I don't want to be a bother" would do and I expect that they hear it all day long and they'd still be glad that it was you. I'd want for the phone to go just now and for it to be their Karen. "Mom" she'd say. "How d'you do your gravy?"
+- **If you've been made to feel like a bill** and you've been sat there with a pencil then *you put that pencil down. You're who I'd come to see.* Call 988 because they're there for a natter and for the worst night and all. You could start with "I don't want to be a bother" and I expect that they hear it all day long and they'd still be glad that it was you.
 
 *It's done. It's the evening. He's weighed it out and they've all gone in from the gate and he's in the cave with her. There's him and there's Isaac and he's a grown man but he's his mother's boy.*
 

@@ -32,7 +32,7 @@ Folks came from all over to see him do it because he was such a great name. *It 
 - **Start with eight.** You've got a table. *It's the ones off your landing and it's a Tuesday. Don't say what it's for. "I've done too much."*
 - **If there's nothing for his breakfast at home either** then call 211. *They'll tell you which schools do the tea as well.*
 - **To whoever'd wanted to be sure:** *what's your number?*
-- **If you were the one who'd go past it** and you're forty now and you've still got your head down on the desk and you'd sooner go without than have anybody see you ask then *come in by the front. I've got the cloth on.* Call 988 because there's no window on it and there's nobody in the yard. "I don't like asking" would do for a start and they'd say "sit down." I'd want for somebody to be going around behind your chair by tomorrow dinner with a napkin on his arm and not one word about how good he was.
+- **If you were the one who'd go past it** and you're forty now and you've still got your head down on the desk and you'd sooner go without than have anybody see you ask then *come in by the front. I've got the cloth on.* Call 988 because there's no window on it and there's nobody in the yard. "I don't like asking" would do for a start and they'd say "sit down."
 
 *They've done the pudding. They're all pink. He's got the smallest one next to him. She's about four and she's not said anything and she's had a hold of the edge of the plate with her one hand the whole way through.*
 

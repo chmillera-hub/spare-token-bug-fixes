@@ -35,7 +35,7 @@ Being right's got a noise to it in a small town and it's chairs. *You'd come in 
 - **Ask to see the shares.** It's worth asking because he'll go a funny color.
 - **If you're buying your water** and it's that or the dinner then call 211. *There's some counties hand it out. Say that there's a baby.*
 - **To the firm in Virginia:** *we'll send you a jug.*
-- **If you'd told them** and it was true and they've all gone quiet when you come in and there's glass on the carpet and you're sat there in your coat wondering what you'd done it for then *I'd tell you. It was in the pipes and you'd only read it out.* Call 988 because it's a lonely thing to be right in a small place and they'd know that you weren't mad. "They've all turned on me" would do. I'd want for there to be a sea captain on your step tonight with his cap in his hand going "you'll not be able to stop here with that draft. I've got a big house and there's only me in it."
+- **If you'd told them** and it was true and they've all gone quiet when you come in and there's glass on the carpet and you're sat there in your coat wondering what you'd done it for then *I'd tell you. It was in the pipes and you'd only read it out.* Call 988 because it's a lonely thing to be right in a small place and they'd know that you weren't mad. They've heard "They've all turned on me" before and it's never put one of them off because it's what they're there for.
 
 *He's found out something else. He says so at the end. He's stood in the middle of it all with the wind blowing the curtains in and his pants torn. "The strongest man in the world's the one who stands most alone" he says. His wife's shook her head at him. "Oh Tomas" she says.*
 

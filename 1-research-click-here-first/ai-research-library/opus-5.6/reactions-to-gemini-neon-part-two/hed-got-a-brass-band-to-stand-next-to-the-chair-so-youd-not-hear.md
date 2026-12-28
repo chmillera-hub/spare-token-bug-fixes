@@ -33,7 +33,7 @@ I'd not want you to go off your own dentist because there's a good many who'd so
 - **Take the band away.** When it does hurt then say so. *"Yes. It did." Say it out loud with everybody looking.*
 - **If your face is swelled up** or it's gone to your eye or down your neck or you've got a temperature with it or you can't swallow then that's not a dentist. *It's 911 or it's the emergency room and it's now.* If it's that you can't pay to have one out then call 211 and ask for the health center that goes by what you've got coming in.
 - **To the fund in Connecticut:** *open wide.*
-- **If it's hurt for years** and they've asked you and everybody was looking and there was a tune on and you'd shook your head then *I'd like to ask you it again with the band off.* Call 988 because it's very quiet on there. "Yes it does" would do. You'd be surprised what you can say when there's nobody banging a drum. I'd want for somebody to be putting a hand flat on that skin just now. "Shush a minute lads. *What'd he say?*"
+- **If it's hurt for years** and they've asked you and everybody was looking and there was a tune on and you'd shook your head then *I'd like to ask you it again with the band off.* Call 988 because it's very quiet on there. You'd be surprised what you can say when there's nobody banging a drum.
 
 *They've got a lad who plays the cornet. He's called Walter and he's one of mine. It's the third town that week and he's stood that close that he can see right in.*
 

@@ -31,7 +31,7 @@
 - **Never kill him for it.** He'd not known what he'd got hold of because nobody'd told him. *He was somebody's brother as well. They'd lost two by the dinner time for the want of sitting down.*
 - **If you're the one in the cave** and there's nothing in there with you but a stone then call 211. *They'll come out. You don't have to like anybody.*
 - **To the ones with the black bands on:** *what was she called? You've put down "old woman."*
-- **If they're all of them crying** and you can't and you've thought that there must be a bit missing or it's you that they'd forgot to ask and you're sat there with your arms around yourself then *what good did you ever have? None? Well no. I'd not have cried either.* Call 988 because you can go in there with a dry face. "I don't feel what everybody else does" would do. I'd want for there to be somebody get down off of a horse just now and leave it by the gate and come in and sit down on the floor and not want anything off of you at all.
+- **If they're all of them crying** and you can't and you've thought that there must be a bit missing or it's you that they'd forgot to ask and you're sat there with your arms around yourself then *what good did you ever have? None? Well no. I'd not have cried either.* Call 988 because you can go in there with a dry face. You could start with "I don't feel what everybody else does" because they can find the rest of it with you.
 
 *He's stopped. He's called Hermod and he's Balder's other brother and he's got to go back and tell them. He's got his foot in the stirrup.*
 

@@ -27,7 +27,7 @@
 - **Never ask him how he got in.** He can't tell you because he's got mud in his mouth. You're not going to need that till he's out. *"I was looking at my phone." Well there you are.*
 - **If you're in it now** and it's up to your belt then call 211 before it's up to your neck. *You say "I've got nine hundred and forty and it's eight hundred for the room." Say it like that because it's a sum and they can't argue.*
 - **To the one with his thumbs in his waistcoat:** *turn around. There's somebody stood behind you with a tray. What's he called?*
-- **If you've been pulling at your own hair** for that long that you've got a headache and they've told you that it's all in how you look at it and you've not gone up an inch then *you'll not. Nobody ever did. It's not that you've not got a strong arm.* Call 988 because it's somebody who's stood on the bank with a bit of board. "I've tried everything and I'm no further on" would do. I'd want for there to be something come under the bottom of your foot just now and for it to be flat and for it to hold.
+- **If you've been pulling at your own hair** for that long that you've got a headache and they've told you that it's all in how you look at it and you've not gone up an inch then *you'll not. Nobody ever did. It's not that you've not got a strong arm.* Call 988 because it's somebody who's stood on the bank with a bit of board.
 
 *There's always one doesn't laugh. He's at the end of the table. It's the Baron's man. He's called Hans-Peter and he does the boots and he's come in with the cheese. He's got a bald patch at the front.*
 

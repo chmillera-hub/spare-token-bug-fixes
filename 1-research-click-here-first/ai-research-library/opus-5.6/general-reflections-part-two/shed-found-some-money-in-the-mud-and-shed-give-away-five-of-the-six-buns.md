@@ -45,7 +45,7 @@ It's the bun lady. *She's come to look out of her window. She's got her sleeves 
 - **You can suppose.** Do it if it helps because it's free. I'd not laugh at that. *She'd got up that road by it.*
 - **If it's you on the step** then call 211 or call the school if you've got kids because they'll very often have a cupboard with nobody's name on it. *You don't have to prove that you're the hungriest one.*
 - **To the man with the check:** *what's the blue stuff?*
-- **If you've given five of them away** every day for years because there was always somebody worse off and you've told yourself that you weren't starving and tonight you've got to the bottom of the bag and it's only crumbs then *I was at the window. I saw it in your eyes.* Call 988 because that's somewhere that you can be the one on the step. "I've nothing left to give anybody" would do. You'd not have to be good about it. I'd want for there to be a big woman come to the door with her sleeves rolled up and look at you and get cross about it and say "come in here."
+- **If you've given five of them away** every day for years because there was always somebody worse off and you've told yourself that you weren't starving and tonight you've got to the bottom of the bag and it's only crumbs then *I was at the window. I saw it in your eyes.* Call 988 because that's somewhere that you can be the one on the step. You could say "I've nothing left to give anybody" and leave it at that because they'll do the next bit. You'd not have to be good about it.
 
 ## I'd like to have the back room:
 

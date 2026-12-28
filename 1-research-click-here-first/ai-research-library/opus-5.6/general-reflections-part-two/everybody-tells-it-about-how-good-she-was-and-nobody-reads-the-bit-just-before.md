@@ -39,7 +39,7 @@ I'd believed that for years because it's how it's always done. *And then I'd tur
 - **Have the machine by the door took out.** Or have it in the other end of town as well. *Go and ask your fellow where the schools' money went and what they'd took away from the schools the year that it came.*
 - **If you've give them your dinner** then call 211 and get it back from somebody. *If it's gone on a card to a man on the telly then call the bank today and then your state's attorney general because there's a rule about that sort.*
 - **To the fellow in the garage:** *can you hear it from there? It goes tink.*
-- **If you've put in everything that you had** because you'd been told that it'd be give back to you tenfold and you've sat there in your coat waiting for that and it's never come and you've thought that you can't have had enough faith then *you'd plenty. I'd watched you do it. It's them who were short.* Call 988 because there's nothing to put in. "I've given it all away and I'm frightened" would do. I'd want for there to be a man come across that floor to you just now who's got up from by his pillar. He's got two little coins in his hand and he's holding them out. "*I think that you dropped these.*"
+- **If you've put in everything that you had** because you'd been told that it'd be give back to you tenfold and you've sat there in your coat waiting for that and it's never come and you've thought that you can't have had enough faith then *you'd plenty. I'd watched you do it. It's them who were short.* Call 988 because there's nothing to put in. You could start with "I've given it all away and I'm frightened" because they can find the rest of it with you.
 
 ## He does see her out:
 

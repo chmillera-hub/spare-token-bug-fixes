@@ -33,7 +33,7 @@ There's another thing that comes of it and it's that she'll start to not know. *
 - **Let her come home with her own face on.** If you live with her. *Don't say "what's the matter with you?" Give her the ten minutes. Run the hot tap and say nothing.*
 - **If it's Tuesday and there was nobody in** and there's no dinner for yours then call 211. *You serve food for nine hours a day. You'd be surprised how many of them that call do that.*
 - **To the very nice building:** *go on. Make me laugh.*
-- **If you've had it on for that long** that you've got home and shut the door and it won't come off and you've stood there in the hall and you can't find who it was that you'd used to be under there then *she's in there. She's only worn out with it.* Call 988 because they can't see you and you'd not need to do a face. "I'm not funny tonight" would do. You can be as flat as you like. I'd want for there to be somebody just inside that gate with a light who's never once seen the hat.
+- **If you've had it on for that long** that you've got home and shut the door and it won't come off and you've stood there in the hall and you can't find who it was that you'd used to be under there then *she's in there. She's only worn out with it.* Call 988 because they can't see you and you'd not need to do a face. You can be as flat as you like. I hope that there's somebody just inside that gate with a light who's never once seen the hat.
 
 *I'll not go on to how it ends because it's an opera and they've no sense. I'll have him stop at the gate.*
 

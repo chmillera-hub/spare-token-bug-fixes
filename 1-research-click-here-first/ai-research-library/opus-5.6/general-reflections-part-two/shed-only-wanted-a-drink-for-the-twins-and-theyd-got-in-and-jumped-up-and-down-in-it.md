@@ -31,7 +31,7 @@
 - **Leave off the frogs.** I'd not have it. It's a very good joke but there's enough shouting. *I'd have them get out and wring their socks and go and find a cup.*
 - **If it's you with one on each arm** then call 211 because they'll know where's open. *You can walk in any library and drink. You can feed him wherever you like and there's a law for that in every state. If he's floppy or he's not had a wet one all day then that's 911 or it's the nearest emergency and they've got to see to him.*
 - **To whoever'd come around and told them:** *who's going to have your well? Is it her?*
-- **If you've got to where there was going to be some** and they'd seen you coming and they've jumped in it then *that was never about you. They'd not looked at you. I've got a jug here that's been in the shade.* Call 988 because there's nobody got in it. "Everywhere that I go they shut it" would do. I'd want for there to be somebody stood in your road just now with their pants rolled up who's come back on their own and they can't look at you and they've got it cupped in their two hands and they've run and it's nearly all gone and there's about a mouthful.
+- **If you've got to where there was going to be some** and they'd seen you coming and they've jumped in it then *that was never about you. They'd not looked at you. I've got a jug here that's been in the shade.* Call 988 because there's nobody got in it. You could just say "Everywhere that I go they shut it" because that tells them a good deal.
 
 *I've had there be a young one. He's about sixteen and he's got in with the rest because they'd got in and he's jumped up and down. And he's seen the one baby's face.*
 

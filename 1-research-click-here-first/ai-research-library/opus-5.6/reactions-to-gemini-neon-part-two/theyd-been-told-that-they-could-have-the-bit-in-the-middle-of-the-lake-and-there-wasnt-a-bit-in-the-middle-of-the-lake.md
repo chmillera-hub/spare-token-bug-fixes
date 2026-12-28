@@ -35,7 +35,7 @@
 - **Don't fill it in.** You'll have somebody come over the hill. He'll say "what a waste of a good site" because he can't see what it is. *You have a band on it by then. It's a good deal harder with a band.*
 - **If it's the January** and you're short then call 211 and ask who's got fresh because a good few of the pantries do now and it goes quick so you ask what day. *If you've got SNAP then there's a thing called Double Up and it's for greens. I'm not a doctor.*
 - **To the one with eleven hundred trucks:** *what've you got in there? Is it wet?*
-- **If you've walked for such a long time** and you'd been promised that you'd know it when you saw it and it's a swamp and there's snakes and everybody's got the good bit then *give us that stick. No. Further down. There. Smell that.* Call 988 because they'll stand in it up to their knees. "Is this it? Is this all I get?" would do. I'd want for there to be a very big plain daft bird just now sat on the last thing that you'd have picked.
+- **If you've walked for such a long time** and you'd been promised that you'd know it when you saw it and it's a swamp and there's snakes and everybody's got the good bit then *give us that stick. No. Further down. There. Smell that.* Call 988 because they'll stand in it up to their knees. I hope that there's a very big plain daft bird tonight sat on the last thing that you'd have picked.
 
 *It's about forty years on. There's a lass in a flat boat. She's called Xochitl because there's always one is and she's nine and she's got a scoop on a pole that's twice as long as her. Her grandad's sat in the back. He's the one with the stick or it's his lad.*
 

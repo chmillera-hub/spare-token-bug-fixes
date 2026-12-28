@@ -33,7 +33,7 @@
 - **Never tell him that it'll make him stronger.** He's strong enough because he's been up since four. *You ask him is there anything that wants carrying.*
 - **If it's gone** and there's the note due then it's 1-800-327-6243 and they'll have somebody who's been stood in that field. *It's 211 for the kitchen.*
 - **To him in the door with his hands in his pockets:** *it's going to rain on you one day. I'd keep in with that lot.*
-- **If you'd asked for everything** and you'd been that careful and you'd thought of it all and it's come up lovely and there's nothing in it and you can't see for the life of you what it was that you'd left out then *you'd never have known. It was always just there and there's nobody thinks of wind.* Call 988 because you can shout on that. "I did it all right and it's come to nothing" would do. I'd want for there to be a bit of a breeze get up just now around the back of your neck where you're hot.
+- **If you'd asked for everything** and you'd been that careful and you'd thought of it all and it's come up lovely and there's nothing in it and you can't see for the life of you what it was that you'd left out then *you'd never have known. It was always just there and there's nobody thinks of wind.* Call 988 because you can shout on that. I hope that there's a bit of a breeze get up tonight around the back of your neck where you're hot.
 
 *He's sat down in it. It's all straw. It's going out in front of him as far as he can see and it's gold and it's as pretty as a picture and it's weighing nothing.*
 

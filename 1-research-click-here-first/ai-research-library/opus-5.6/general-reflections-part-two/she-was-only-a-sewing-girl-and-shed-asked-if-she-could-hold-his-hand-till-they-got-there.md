@@ -33,7 +33,7 @@
 - **Tell her that she's no little weak thing.** She'd held up all the rest of them in there. *It says so. She was the one who'd gone over.*
 - **If you've got to go in somewhere tomorrow** and there's nobody then call 211 and ask for an "advocate" because there's folks who do nothing else but sit next to you. *They'll do courts and they'll do hospitals and the benefits.*
 - **To the fellow with the pen:** *write yours in and see how it looks.*
-- **If you've got the towel around your head** and you'd do anything for anybody and you can't think what you're for the rest of the time then *I'd sooner have you for your tea. I'd sooner have you every Thursday till you're ninety and be fed up of you.* Call 988 tonight because it's folks with steady hands as well. "I don't think much of myself" would do and they'll stop on there while you say the rest. I'd want for somebody to have come across the room to you just now with her hands cold and to have asked if she could hold on to yours.
+- **If you've got the towel around your head** and you'd do anything for anybody and you can't think what you're for the rest of the time then *I'd sooner have you for your tea. I'd sooner have you every Thursday till you're ninety and be fed up of you.* Call 988 tonight because it's folks with steady hands as well. You could start with "I don't think much of myself" and they'll stop on there while you say the rest.
 
 *So I've had it be before all of that. It's London. It's about two in the morning in the winter and he's coming home and he's had too much. He's got his hat on the back of his head and he's sat down on a step in the cold because he can't think which house he's in.*
 

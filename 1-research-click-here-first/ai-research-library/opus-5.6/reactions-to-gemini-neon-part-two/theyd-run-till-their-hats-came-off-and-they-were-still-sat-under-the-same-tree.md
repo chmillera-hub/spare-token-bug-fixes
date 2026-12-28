@@ -35,7 +35,7 @@ You'll notice who she'd thought it was wrong with. *It was Alice who'd got the s
 - **Give him something wet.** I mean a cold bottle on the step in July and the use of your toilet. *He's asked for water and he's been give a biscuit.*
 - **If it's the Friday** and that's the rent then call 211 the same day and don't wait for the page to load. *Say "I've been cut off from my work this morning." Go in to legal aid with your pictures.*
 - **To the fellow with the coffee:** *how many have* you *done today?*
-- **If you've been going flat out for years** and you've looked up and it's the same tree and you've not got any more to go twice as fast with and it's gone red then *sit down. I mean it. You've run further than anybody I know of and it's not your legs that's wrong and it's the field.* Call 988 because there's no bar on it. "I can't keep up any more" would do. You can be four minutes and you can be forty. I'd want for there to be somebody just coming across that grass with a jug because they'd thought to ask what you'd want.
+- **If you've been going flat out for years** and you've looked up and it's the same tree and you've not got any more to go twice as fast with and it's gone red then *sit down. I mean it. You've run further than anybody I know of and it's not your legs that's wrong and it's the field.* Call 988 because there's no bar on it. You can be four minutes and you can be forty.
 
 *She'd gone after had the Red Queen. She'd just gone and you'd not have seen her go. And Alice is sat there under the tree with a dry biscuit in her lap and I've put a man in. He's sat around the other side and he's got a bag with a strap on. He's got one boot off.*
 

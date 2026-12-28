@@ -35,7 +35,7 @@
 - **Think about their mouth.** That's what she'd say. It might all be there on the list and it's got to get in. *You go and you sit by the one who's pushing it around. "What d'you have at home? What does your gran do?"*
 - **If yours has come home hungry** or it's the weekend and there's nothing till Monday then call 211 and ask who does a backpack because there's a good many schools send one home of a Friday. *It's 1-866-348-6479 as well. You can ask what's in it if he's got an allergy. I'm not a doctor.*
 - **To the fellow with the steak:** *have mine. It's got a bit of red cloth on it so as you'll know.*
-- **If you've been brought it up on a tray** and it's what's on the list and they've ticked it and they've gone and you can't get it to your mouth and there's nobody noticed that you've not got anything to do it with then *shift up. I've got a spoon. Is that too hot? I'll blow.* Call 988 because that's a spoon. "They think that I'm being looked after" would do. I'd want for you to smell some onions just now from a good way off and for them to be on for you.
+- **If you've been brought it up on a tray** and it's what's on the list and they've ticked it and they've gone and you can't get it to your mouth and there's nobody noticed that you've not got anything to do it with then *shift up. I've got a spoon. Is that too hot? I'll blow.* Call 988 because that's a spoon.
 
 *About the third week at gone midnight there's a stove going on a landing. There's one of them on it called Mrs. Roberts and she's got arms on her like a docker and there's a lad come along the passage on his crutches. He's been told that he's not to.*
 

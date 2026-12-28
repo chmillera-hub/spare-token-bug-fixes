@@ -31,7 +31,7 @@ There's a thing about it being so small a bit. *He'd never have took half becaus
 - **Take her a loaf.** She's gone without for that two hundred and thirty-four.
 - **If they've said that they'll put you out over it** or they've turned it off then call 211 and then legal aid and say "they've shut off my water and it's the landlord." *He's not allowed in nearly any state to do that himself. Call the city as well and say that there's a child.*
 - **To the baker:** *how's* your *sister?*
-- **If it keeps on coming up small** and you've been that careful and you've wrote "OFF" on everything and you've started to think that it's something about you and how you do it then *it's not your hands. I've looked. There's somebody under there.* Call 988 because they'd believe you about the bread. "I'm doing everything right and I'm still going under" would do. I'd want for there to be ten women coming around the corner now all with their sleeves rolled up and one of them's got a lamp.
+- **If it keeps on coming up small** and you've been that careful and you've wrote "OFF" on everything and you've started to think that it's something about you and how you do it then *it's not your hands. I've looked. There's somebody under there.* Call 988 because they'd believe you about the bread. You could just say "I'm doing everything right and I'm still going under" because that tells them a good deal. I hope that there's ten women coming around the corner now all with their sleeves rolled up and one of them's got a lamp.
 
 *It's the Thursday. She's got her dough on the table and she's a big voice and she's telling him about the priest. He's laughing. And she's stopped to scratch her nose and she's stood there.*
 

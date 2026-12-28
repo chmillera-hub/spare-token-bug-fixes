@@ -29,7 +29,7 @@
 - **Go in the June.** If it's only the money that's keeping you off then call Dr. Amin's and tell them that. *"I can't come if it's three hundred and forty." He'd want to know. He might not know what they're sending out.*
 - **If you're picking between that and the dinner** then call 211 for the dinner. *And if it's your chest or your face has dropped on one side then never you mind what it costs and you call 911 because they'll have to see you.*
 - **To the cook:** *smell that. It's my hand. It's a dollar.*
-- **If you've got so as you're frightened to sit down anywhere** in case there's somebody come out and say that you owe for it and you've been keeping very still and trying not to take up any air then *I've got a coin here. Listen.* Call 988 because there's nothing comes in the mail after. "I'm frightened of the next bill" would do. I'd want for there to be a door open on a cold night and for the lady to have seen you there on the step with your crust. She's gone back in. She's coming out with a spoon.
+- **If you've got so as you're frightened to sit down anywhere** in case there's somebody come out and say that you owe for it and you've been keeping very still and trying not to take up any air then *I've got a coin here. Listen.* Call 988 because there's nothing comes in the mail after. You could just say "I'm frightened of the next bill" because that tells them a good deal. I hope that there's a door open on a cold night and for the lady to have seen you there on the step with your crust. She's gone back in. She's coming out with a spoon.
 
 *I've had it be the day after. He's back on the step. It's a cold one. He's got his crust. There's no steam because the cook's shut the door.*
 

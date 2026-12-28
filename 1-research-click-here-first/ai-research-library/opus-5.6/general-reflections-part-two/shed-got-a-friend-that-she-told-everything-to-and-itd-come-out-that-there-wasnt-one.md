@@ -37,7 +37,7 @@
 - **Never laugh at who somebody talks to.** They've got that one because there wasn't another. It's her cat or it's a picture or it's a thing on a phone. *You could find out what it is that they say back. That's what's wanted.*
 - **If you're Kaylee** then you write down how many there were and how many of you and what time because it'll be you that they come to. *There's a state inspector for those places and you can call and not say who you are and it's 1-800-677-1116 for the ombudsman. If it's in the night and you're all in then there's a warmline and it's 211 that knows the number. I'm not a lawyer.*
 - **To the fellow with ninety:** *does your mom say that you're inwallable?*
-- **If you've got one that you made up** because there was nobody put in for it and somebody's gone and said "there's no such person" right in front of everybody and it's true then *I'd like to have met her. She'd very good taste and she was right about you. I'll do till she gets here.* Call 988 because there is such a person. They've got a cold and they've got a mug. "There's nobody really" would do. I'd want for there to be a real one just now and she's a bit dull and she's trod on your foot and she's stopping.
+- **If you've got one that you made up** because there was nobody put in for it and somebody's gone and said "there's no such person" right in front of everybody and it's true then *I'd like to have met her. She'd very good taste and she was right about you. I'll do till she gets here.* Call 988 because there is such a person. They've got a cold and they've got a mug.
 
 *It's gone two. The salmon's gone off. Betsey Prig's slammed the door. She'll not be back because it was a bad one.*
 

@@ -37,7 +37,7 @@
 - **Have the shilling be a wage.** They'd stuck by him because it was good money was that. They'd got a regular job off him and he'd kept his word. *It's more than they'd had off of anybody else in there. I'll say that for him.*
 - **If it's you and there's a kid with you** then you call 211 and you say that first. "I've got a nine-year-old with me tonight." *They've very often got a thing for that when they've not got it for you by yourself. The school's got to have him wherever you're stopping. There's folks'll say to be frightened that they'd take him and you can ask a legal aid what's so where you are before you say your name. I'm not a lawyer.*
 - **To Holmes:** *I perceive that you've got a very good fire going. What else do you perceive?*
-- **If you've been the one that nobody sees** and it's been handy for them and you've gone everywhere and you've heard everything and there's not been one of them so much as looked at your feet then *stand there a minute. No you're not in trouble. What size are you?* Call 988 because there's somebody there who'd notice. They'd get it off how you said hello. "You'd not know I was here" would do. I'd want for there to be a very hot potato just now in the one pocket and there's one in the other.
+- **If you've been the one that nobody sees** and it's been handy for them and you've gone everywhere and you've heard everything and there's not been one of them so much as looked at your feet then *stand there a minute. No you're not in trouble. What size are you?* Call 988 because there's somebody there who'd notice. They'd get it off how you said hello.
 
 *They've gone. He's playing his fiddle has Holmes. There's mud all up the carpet and it's little feet and you can see every toe.*
 

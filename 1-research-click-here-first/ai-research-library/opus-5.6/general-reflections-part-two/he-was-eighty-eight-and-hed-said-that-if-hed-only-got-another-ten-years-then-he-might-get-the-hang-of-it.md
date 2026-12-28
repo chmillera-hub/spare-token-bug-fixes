@@ -31,7 +31,7 @@
 - **Have it be safe to be old.** He'd have done more so I'd have a door and I'd have some heat and I'd have somebody come around because you can't be mad about drawing if you're frightened of the post. *He'd nothing for a good deal of it. He'd sold peppers in the street.*
 - **If they've put you out for how old you are** then it's the EEOC in the States on 1-800-669-4000 and you want to do it inside of the six months. *It's 1-800-677-1116 for if you want somebody to come around or a hand with the gas. It's 211 as well. I'm not a lawyer.*
 - **To the one with the cake:** *what d'you do when you're not cutting that? What're you mad about?*
-- **If you've got to that age or if it's any age** and there's somebody's told you that that's you and you've had your slice and you've looked back and there's nothing in it that you'd want to have your name on then *good. That's just how he'd felt and he'd done the wave by then. What d'you think that you'll have got the hang of by a hundred and ten?* Call 988 because you can be a beginner at saying it. "It's too late for me" would do. I'd want for you to have a brush just now and it's got a bit too much on it and it's going to drip.
+- **If you've got to that age or if it's any age** and there's somebody's told you that that's you and you've had your slice and you've looked back and there's nothing in it that you'd want to have your name on then *good. That's just how he'd felt and he'd done the wave by then. What d'you think that you'll have got the hang of by a hundred and ten?* Call 988 because you can be a beginner at saying it.
 
 *In the winter before that at about four in the morning there's a lamp on. Oi's come through for a light for her pipe and he's sat up with the quilt around him and he's crying.*
 

@@ -29,7 +29,7 @@
 - **If somebody's hit you** then it's not two sides of a thing. It's a fist. I'd have you keep that separate because there's folks who like to mix it up. *It's 1-800-799-7233 if it's him at home.*
 - **If it's got to where you've lost the field over it** or you've been put out by your own family for what you saw then it's 211 for tonight. *They'll not ask what color.*
 - **To the one who's up at six:** *which side d'you show your mom?*
-- **If you'd had the one friend** and it was over something daft and it's been four years and you're both of you right then *I'd seen it. It was white on your side. You weren't lying. And no more was he.* Call 988 because they've not got a field. "I've lost everybody over it" would do. I'd want for you to look up from your row just now and for him to be stood there on the other side of the ditch with his hat in his hands. It's only a straw one. It's the same as yours.
+- **If you'd had the one friend** and it was over something daft and it's been four years and you're both of you right then *I'd seen it. It was white on your side. You weren't lying. And no more was he.* Call 988 because they've not got a field.
 
 *It's the evening. It's been a dreadful day and the one's called Ayo and the other's called Tunde. They've both got bits of rag up their noses and the king's sent them home. They're walking along the same road because there's only the one and they've got the whole of it in between them.*
 

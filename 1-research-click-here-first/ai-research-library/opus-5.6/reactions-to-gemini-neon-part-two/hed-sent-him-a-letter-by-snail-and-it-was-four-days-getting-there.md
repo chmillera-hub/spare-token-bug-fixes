@@ -39,7 +39,7 @@ There's another thing in it that I'd missed because it's so small. *He's told hi
 - **Send one where there's never any.** There's a home up your road and there's folks in there who've had nothing but a bill. *Ask at the desk. "Who doesn't get any?" You can do it every Thursday.*
 - **If it's that there's nothing in your cupboard** as well as your mailbox then call 211 because there's a dinner that comes to your door and it's got a person on the other side of it.
 - **To whoever put the red dot on:** *who's sent you one lately?*
-- **If it's always your sad time of the day** and you've stopped looking because you're tired of waiting and you've gone back to bed and you think that nobody ever has and so nobody's going to then *budge over. I'm going to look out of the window for you.* Call 988 because you'll have somebody in about a minute and that's better than a snail. "I don't think that I cross anybody's mind" would do. You can't see who's got a pencil out. I'd want for there to be something small going past your gate at this very moment as fast as it can go.
+- **If it's always your sad time of the day** and you've stopped looking because you're tired of waiting and you've gone back to bed and you think that nobody ever has and so nobody's going to then *budge over. I'm going to look out of the window for you.* Call 988 because you'll have somebody in about a minute and that's better than a snail. You can't see who's got a pencil out.
 
 *They'd sat out there on the step the both of them. They were feeling happy together because it'd been four days and you've got to love that. They knew what was in it and they'd sat and waited for it anyhow.*
 

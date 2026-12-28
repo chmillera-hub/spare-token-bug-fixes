@@ -43,7 +43,7 @@
 - **Go and sit with whoever did the hitting.** Nobody'll think to because it's the other one with the mark. That's them who'd to be cruel to get somebody by. They'll not be right after. *There's moms who've said "you're not my son." They'd had to.*
 - **If they've took somebody** and you don't know where then you call the detainee line because you can put his name in on the computer and it'll say. There's a line that's 1-844-363-1423 and there's your legal aid. *Don't you sign anything that you can't read. It's 211 if his was the wage. I'm not a lawyer.*
 - **To the one who wrote the form:** *what've you got on you? Go on. Turn them out. How'd I know that you're you?*
-- **If you've been reading it out to them for years** and there's not one word on it and you've got your big voice on and you're that frightened that somebody'll take a step and have a look around the edge then *I saw. I saw a good while back. It's all right. You can go on.* Call 988 because you've not got to have a paper. "I'm making it up and I can't keep it up" would do. I'd want for you to be through it just now and around the bend and for somebody to have said "there you can put it down."
+- **If you've been reading it out to them for years** and there's not one word on it and you've got your big voice on and you're that frightened that somebody'll take a step and have a look around the edge then *I saw. I saw a good while back. It's all right. You can go on.* Call 988 because you've not got to have a paper. You could text them "I'm making it up and I can't keep it up" because it takes a text as well.
 
 *They're through. They're three miles on and there's a bit of a clearing and there's some snow. The rest of them have gone and stood a way off so as he can have it to himself.*
 

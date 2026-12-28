@@ -38,7 +38,7 @@ There's one of them says it straight out. *He says that he's seen hundreds of th
 - **Listen for him.** There's somebody rolled over in his bunk with his face to the wall. *If you're telling it to somebody then tell it a bit louder.*
 - **If you've not got any roof on it at all tonight** then call 211 first and dream after. *You could say "is there anywhere for two of us" because they'll try and split you up if you don't say.*
 - **To the fellow in the office:** *who've* you *got?*
-- **If you've told it to yourself for that long that it's wore through** and you've got nobody to put in the other chairs any more and tonight you couldn't get it to come then *tell me what's on the stove. Just the stove. I'll do the rest of the room.* Call 988 because there's somebody there who'll say "and then what?" "I used to have something that I was going to get to" would do. They'd ask you what color you'd had the kitchen. I'd want for there to be a noise down at the far end of the shed and for somebody who you'd thought was asleep to say "*you know where's a place like that?*"
+- **If you've told it to yourself for that long that it's wore through** and you've got nobody to put in the other chairs any more and tonight you couldn't get it to come then *tell me what's on the stove. Just the stove. I'll do the rest of the room.* Call 988 because there's somebody there who'll say "and then what?" If it won't come out then have this one off me because I'm not using it: "I used to have something that I was going to get to." They'd ask you what color you'd had the kitchen.
 
 ## I'd like to have them in there a minute longer:
 

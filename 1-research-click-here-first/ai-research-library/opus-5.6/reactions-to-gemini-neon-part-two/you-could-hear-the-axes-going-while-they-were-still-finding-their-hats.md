@@ -32,7 +32,7 @@ So it'd stopped being a farm a good while before anybody'd picked up an ax. *It'
 - **Let somebody young have it.** The old man'd like it because he'd have somebody to tell off. There's kids with the hands for it and no land. *You could have it so as he works it with the old man for five years and it's his after.*
 - **If you've been sold up** and it's the twenty-third then call 211 and say so. *You'll want to say it before you've sat down on your trunk.*
 - **To the man with the fountain:** *what's it going to be called?*
-- **If it's been sold and you're the last one out** and it was your nursery and you're going around touching the walls and you can hear it starting up out there and you can't make your feet go then *come out with me. I've got your hat.* Call 988 because they'll sit on the trunk with you. "I've lost my home and I don't know who I am if I'm not from there" would do because that's what it is. There's other folks in that carriage. I'd want for somebody to have you by the arm going down those steps and for her to have a pocket with something in it that you could put in the ground.
+- **If it's been sold and you're the last one out** and it was your nursery and you're going around touching the walls and you can hear it starting up out there and you can't make your feet go then *come out with me. I've got your hat.* Call 988 because they'll sit on the trunk with you. You could just say "I've lost my home and I don't know who I am if I'm not from there" because that's what it is. There's other folks in that carriage.
 
 *They've gone. They've all gone off to the train. You can hear the keys and it's gone quiet and then there's an ax. It's got a dull sort of a sound.*
 

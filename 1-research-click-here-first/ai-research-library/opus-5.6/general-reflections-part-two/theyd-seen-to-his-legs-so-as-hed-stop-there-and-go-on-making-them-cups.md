@@ -33,7 +33,7 @@
 - **Leave the kids out of it.** They never tied you up so leave them. He'd ought to have and it's what I'd say to him. *You can go right up over the top of all of them and never touch a hair.*
 - **If they've got your passport** or they'll not let you out or you're told that you owe them for having come then that's got a name and it's a crime and it's 1-888-373-7888 day and night. *They've got folks for two hundred languages. They'll not send you home for asking and it's 211 for a bed. I'm not a lawyer.*
 - **To the king:** *who's going to do your cups?*
-- **If there's somebody seen to it that you can't go** and you've made such lovely things for them sat there and you've got it in your head that it's you who's no good at walking then *it's not your legs. Somebody did that. What've you got under the bench? Is that a* wing? Call 988 because you don't have to get up to do it. "I can't get out of it and I've to keep on smiling" would do. I'd want for there to be a feather on the floor by you just now that's not off of anything that you know of.
+- **If there's somebody seen to it that you can't go** and you've made such lovely things for them sat there and you've got it in your head that it's you who's no good at walking then *it's not your legs. Somebody did that. What've you got under the bench? Is that a* wing? Call 988 because you don't have to get up to do it. I hope that there's a feather on the floor by you tonight that's not off of anything that you know of.
 
 *It's the forge. It's the winter and it's all blowing about outside. He's on his stool and he's got the king's cup in the fire and there's his brother come. He's called Egil and he does bows and he's the only one they let over because he brings the king a goose.*
 

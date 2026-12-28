@@ -29,7 +29,7 @@
 - **Know who does your floor.** You've walked past her because she'd got the mop out and you'd got your phone. *She's third from the left. "Morning Denise."*
 - **If it's took so much off of you** that there's no dinner on a Thursday then call 211. *A good few hospitals have got a pantry in them now for the ones who work there. You might think about that for a minute.*
 - **To the fellow in revenue:** *you've had your lunch. I can smell it. What was it?*
-- **If you've been going around and around** looking after everybody else with all of it lying there around your feet and your own mouth tied then *hold still. I've got the knot. It's a stupid sort of a knot.* Call 988 because you can have some of that yourself. You've not got to only ever hand it out. "I look after everybody" would do. I'd want for somebody to have gone by this evening on his way home and to have stopped at the wall and to have seen your eye.
+- **If you've been going around and around** looking after everybody else with all of it lying there around your feet and your own mouth tied then *hold still. I've got the knot. It's a stupid sort of a knot.* Call 988 because you can have some of that yourself. You've not got to only ever hand it out.
 
 *He's got the rope. He's a young fellow and he's only just come into it from his father. He's got his hand on the ox's nose and the ox is letting him because he's never had any harm off of that hand.*
 

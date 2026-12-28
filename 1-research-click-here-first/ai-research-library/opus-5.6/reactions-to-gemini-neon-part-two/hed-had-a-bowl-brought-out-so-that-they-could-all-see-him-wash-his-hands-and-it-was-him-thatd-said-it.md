@@ -37,7 +37,7 @@
 - **Never say "that's a matter for."** You'll know if you've done it because your hands'll be up. *It's either you or you know who and you'll walk him there.*
 - **If you've been clocked out and kept on** then write it down that night because it's worth more wrote down. *It's the day and it's the time and who said it. It's 1-866-487-9243 for the Labor folks and there's one for your state and they don't ask for papers. You can go back two years and sometimes three. There's workers' centers do it for nothing. I'm not a lawyer.*
 - **To Atlanta:** *hold them out. No the other side.*
-- **If you've gone from one to the next one** and they've every one of them been ever so sorry and they've all got lovely clean hands and you're stood there with yours then *give them here. I've got some of that orange stuff. It's got grit in it. We'll do between the fingers.* Call 988 because they'll not say that it's a matter for somebody else. "Nobody'll own up that I'm here" would do. I'd want for there to be somebody just now who's got hold of you by the hand when it's like that and they've not looked at it.
+- **If you've gone from one to the next one** and they've every one of them been ever so sorry and they've all got lovely clean hands and you're stood there with yours then *give them here. I've got some of that orange stuff. It's got grit in it. We'll do between the fingers.* Call 988 because they'll not say that it's a matter for somebody else. You could text them "Nobody'll own up that I'm here" because it takes a text as well.
 
 *It's gone twelve. Andre's done the traps. He's out the back and he's sat on a crate and he's got it up to there. It doesn't come off with the soap that they've got.*
 

@@ -33,7 +33,7 @@
 - **Let him off the door.** He'll not ask you to because he's proud of it. He's ten. *There's a time when you say to him "I've got it now. You go and play." You watch his shoulders.*
 - **If it's a fellow who you're frightened of** who's on his way home then you don't wait for the bell. *There's a thing where they've got to call you before they let him out and it's called VINE and it's 1-866-277-7477 in a good many states. It's 1-800-799-7233 to work out what you'd do. It's 211 for where.*
 - **To him who'd bought the ticket:** *did you call anybody? What's the lad called?*
-- **If you'd only been doing what you were told** and he came in through that door and you've had somebody else's head on ever since then *you were right not to shift. She'd said nobody.* Call 988 because you can tell them what it was like in the time before he came in. "My dad hurt me and I was only a kid" would do. I'd want for you to have the sort of a face just now that folks touch for luck on the way past.
+- **If you'd only been doing what you were told** and he came in through that door and you've had somebody else's head on ever since then *you were right not to shift. She'd said nobody.* Call 988 because you can tell them what it was like in the time before he came in. "My dad hurt me and I was only a kid" is plenty to begin on because nobody needs the whole of it at once. I'd want for you to have the sort of a face just now that folks touch for luck on the way past.
 
 *It's the night after. They've got him sat up. He's got a cloth around where the join is and he's not said a thing. He keeps on putting his hand up and finding that it's further out than it was.*
 
