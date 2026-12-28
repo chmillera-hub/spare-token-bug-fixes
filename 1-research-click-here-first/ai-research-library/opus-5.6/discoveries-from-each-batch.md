@@ -6473,6 +6473,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody said that nobody was keeping count:** That's you again.
 - **He'd got everything that he'd asked for and he was hiding from it in the bathroom:** I'm full.
 
+## short:
+
+- **Tamsin's had a headache for about two years now:** There isn't a cat.
+- **Nobody had needed Rukmini for anything since Tuesday:** What do you need?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
