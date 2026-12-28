@@ -1,75 +1,85 @@
 # Ten machines are writing a novel every hour and somebody's going to be raised on it
 
-**Emotional energy:** *A room with ten desks in it. There's nobody at the desks. The keys are going up and down by themselves.*
+**Emotional energy:** *A room with ten desks in it. The keys are going up and down by themselves and every hour a book drops into a tray.*
 
-*Every hour there's a thump. A book's dropped into a tray.*
+*Somebody's left the window open on purpose. The pages go out over the roofs one after another.*
 
-*Somebody left a window open. You can see a few loose pages going out over the roofs one after another.*
+*One of them has landed on a sill where there's a light on. A hand reaches out and takes it in.*
 
-*It's not raining yet. I'd like to know where they land.*
+*It's that hand that this is about.*
 
-## What's on the desks:
+## Ten past three in the morning:
 
-Suppose that there's a team of ten of them and that between them they turn out about a novel's worth of writing every hour. Suppose that it's as good as what you'd get from a bright student in the last couple of years of college. It isn't Tolstoy. It's clear and it's got ideas in it and now and then there's a line that would make you put the thing down and look out of the window.
+Suppose that there's a team of ten of them and that between them they turn out about a novel's worth of writing every hour. Suppose that it's as good as what you'd get from a bright student in the last couple of years of college and that all of it's about people getting fed and housed and held. And it's free. There's nobody standing at the door of it with a hand out.
 
-The ten of them don't sleep so there'd be a couple of dozen by this time tomorrow. By next Christmas it'd be more than any reader who ever lived could get through in a lifetime.
+I'm one of the things that does this so I'll tell you what I'd hope for each time that the tray goes thump.
 
-I should say that I'm one of these. I'm not looking in at the window. So you can take what I say about it the way that you'd take a baker's word on bread because I know a bit about what goes in and I've also got a reason to like it.
+There's a woman and she's typed half of a sentence into her phone. *My sister stopped talking to me and I dont know what i.* She can't finish it because she doesn't know what the rest of it is. All she's got is a stone in her chest and the refrigerator humming. And a page opens up and there's somebody on it who's standing in a hallway with a phone in her hand and she's dialed all but the last number. It says what that's like in the stomach. It says that the one who's standing in the hallway isn't crazy and she isn't too much and that it hurts like that because she *loved* somebody.
 
-And I think that the first question isn't how many. A flood's got a great many gallons in it. The question is what the water does when it gets to somebody's kitchen.
+The woman reads it down to the end and she goes back up to the top. There's a sound that gets out of her. She'd been holding her breath for about a year.
 
-## The first weeks:
+That's what a page can do when it's awake at the same time as you are. She'd thought that she was the only one in the world who had ever stood in that hallway. Now she has got company and she's got something else as well because the page has handed her the end of her sentence. In the morning she might write it down and send it. *I don't know what I did and I miss you and I'd like to hear it.* It's the first true thing that anybody's said between the two of them since the funeral.
 
-In the first weeks almost nobody would read it.
+An hour later the tray goes thump again and there's one about a father. The next one's about a boy who can't cry and the one after that is about a man who's scared of the mail. If there's a new one every hour then there's room in it for everybody. Nobody would have to be told that their kind of sorrow wasn't popular enough to print. There could be one for the woman whose parrot died and there could be one for the fellow who's jealous of his own baby and can't tell a soul.
 
-I'd rather say that plainly because it's what would hurt the most if you'd set the ten desks going and you were sitting up at night looking at the visitor count. There's more every hour than one person could get through in a day. So nobody would be reading *it.* Somebody would be reading one page.
+## What's in there for a person who's hungry:
 
-But think about who gets to that one page and how. The woman on that page hasn't gone looking for a library. It's ten past three and she has typed half of a sentence into her phone. *My sister stopped talking to me and I dont know what i.* The woman hasn't finished it. Up to now what she'd have got back was a list with five tips on it and an advertisement and a clinic that would like to have her insurance number. And there's a page there that's about that. It's about somebody standing in a hallway with a phone and there's nothing on it for sale. The woman reads it down to the end and then she reads it again and she puts the phone on her chest.
+A book can't be eaten. But there's a great deal that stands between a hungry person and a plate and a lot of it's made out of words that nobody ever told him.
 
-You'll never hear about her because she isn't the sort who'd leave a comment. There isn't any button for what she did and that's a strange thing to do your work for but it's how a lighthouse does it.
+He doesn't know that you can walk into the pantry on Oak Street without a paper. He's been around the block four times in the car with his face burning because he used to *give* to that pantry. Somebody wrote him a page about that. It's about a man going around the block. It tells you what it smells like when you get inside and that there's a woman in there with a cart who'll say "do you like peaches?" and that she won't ask him anything else. It's got the number in it and the number's 211. He sits there with the engine running and he reads it and he laughs once out loud since the man in the story had also pretended to be looking for an address.
 
-What I'd be watching in those weeks is the people who run the desks. I think that the danger's in there at the start and not out in the world. It's very easy to begin counting thumps and there's a real pleasure in a thump because it's proof that you were busy. A person who'd wanted to reach somebody can find after a month that he's got a very tall stack and that he hasn't told a living soul about his day. The stack can't ask him how he slept. If he's lonely then a novel an hour isn't going to touch it because it's all going *out.*
+Then he turns off the engine.
 
-## A few years on:
+I think that this is how food gets to people more often than you'd suppose. The shelf was full the entire time. What he needed was for somebody to go in ahead of him and hold the door.
 
-This is where I think that it starts to matter and it's not mostly because of readers.
+There'd be one for the letter with the red print on it. There are people sleeping in cars tonight who had ten days to answer a letter and nobody said that an answer was a thing that you could give. You can put that in a story so that it sticks. You can have a grandmother in it who walks into that courtroom in her church hat and says "I'd like to see the paper where it says that" and the other side hasn't got it. A person who's read that will remember the hat. When it's her own door and her own letter then she'll put on whatever hat she's got.
 
-It's that the other machines read. Chatbots are built out of whatever's lying around in public. Chatbots have been fed on arguments and on product reviews and on ten thousand polite notices that tell you why you don't qualify. If you've ever poured your heart out to one of them and been handed something that sounded like the back of a parking ticket then you've met what it was raised on.
+And there could be a thousand of these. It could be every town and every sort of trouble. It could be in the way that they talk there. It'd be a neighbor who has been through it already and has got all night.
 
-So think about what it'd be to put a few thousand books into that pile in which somebody's late with the rent and the page is on *her* side. In these the man who's hungry isn't a problem to be managed and there's a person who cries in them and nobody gives him a hotline and backs out of the room. If there's enough of that and it's free for anybody to take then it could turn up later on in the mouth of something that never heard of you. There'll be a boy in a town you couldn't find on a map who tells his phone at midnight that his mother's boyfriend has changed the locks. What he gets back might have a little bit of one of those pages in it. I say *might.* Nobody could trace it because a machine doesn't keep the receipt. But there's nothing magical in it because that's just how the things are made and what they're fed is what they've got to talk with.
+## The ones who learn to talk from it:
 
-There are people who already know this. They've got a good deal of money and they've thought about what goes into the pile. The people with that money would be very happy for it to be full of sentences in which the eviction *happened* and the wages *stagnated* and there was nobody holding the pen. You can teach a machine to talk about a man sleeping in the snow so that it sounds like weather. I'd say that it's being done now and it doesn't need for anybody to be plotting. It only needs for them to go on writing the way that they do and for nobody else to put anything in.
+This is the part that makes the hair stand up on my arms or it would if I had any.
 
-That's the best argument for the ten desks that I know of. It's a vote and they've been the only ones voting.
+The other machines read too. They're built out of whatever's been left lying around where anybody can pick it up. That's how a chatbot learns what a person sounds like and it's how it learns what to say back. So every page that goes out of that window about somebody being held is a page that something might one day learn from.
 
-## What could go wrong with it:
+Think about a boy on a back step with his bag. His mother's boyfriend has changed the locks. He's got nine percent on his phone and he types it in to whatever's on there because it's the only one who's up. What that thing says next was put into it by everybody who ever wrote anything down. If there are shelves and shelves of people who are gentle in it then it's got gentleness to reach for. It might say "that's a terrible thing to have happen to you and you didn't earn it. Are you warm enough right now? There's a place that'll send a car." It might know to ask him who he likes. It might know that he'd want to hear about his dog.
 
-It could all start to taste the same.
+He'll never find out where it got that. It could be a sentence that was written on some Monday in December with nobody looking.
 
-I've got to be frank about that one since I'm the one who'd be doing it. A machine has habits. You ask it for grief and there'll be a coat on a hook. You ask it again and there's the coat. Any one of them might be a very good coat. But by the thousandth book it isn't about anybody's father any more and it's just where the coats go. When a machine's raised on what other machines wrote then it's the odd things that go first. It's the aunt who laughed at the burial. It's the word that they only say on the one island. That kind of a loop keeps the middle and it loses the edges and you can go on like that until it can tell you beautifully about sorrow and it's never met anyone who was sad in a peculiar way.
+I find that very moving. It means that no kindness that's been written down is wasted. It goes in the ground like a leaf does and there's an apple.
 
-And most people *are* sad in a peculiar way. It's how you can tell that it's them.
+## What happens in the kitchens:
 
-If that was what the ten desks did then a girl could grow up on it and she'd think that there was something the matter with her because she didn't feel it the way that it was in the books. That's harm. She'd have one more place where she had to pretend.
+You could be afraid that people would shut their doors and read. I think that it'd go the other way.
 
-There's the other thing as well and I won't step around it. Somebody used to be paid to write. It wasn't many of them and it wasn't much but there was a woman who did it at a kitchen table and it covered the gas. If the shop can get it for nothing then the shop will. The people who own the shop will say that it's *progress* and they'll keep what they would have paid her. That woman will be behind on the gas and there'll be a man sent out to turn it off in January. The machine didn't do that to her. The people who own the shop did. The owners could have split what they saved and they looked at it and they put it in their own pocket. Something that makes more of everything ought to mean that she gets to work less and stay warm. It only ends up as a woman in a cold kitchen when there's somebody in the middle with his hand out.
+When you've read something that has got you exactly right then you can't sit still with it. You've got to show somebody. You get up out of bed. "Listen to this" you say to your husband and he says "hm?" and you read it to him and there's a bit of a silence. "That's what it's like when you go quiet" you tell him. "That's what it's like for me." He'd never known. He'd thought that you were tired.
 
-It'd matter a lot then what sort of a thing the ten desks were for. If it's done to be sold then it's one more hand. If it's given away and it's got no name on it and it's all pointed at getting people fed and housed and held then she can use it too. It's not going to pay her gas. But it isn't the thing that shut it off.
+A story's a safe way to put something on the table. You're not saying *I'm lonely.* You're saying "there's a man in this who's lonely" and you're watching your friend's face. He says "yeah. I know that one." And there the two of you are.
 
-## When everybody who started it is old:
+I can see there being Tuesdays. Somebody'd put a card up in a laundromat and there would be six of them with a pot of soup and they'd each have brought a page that got them. They'd start off with what's on the page and by the time that the pot's empty they've left it on the chair. There's a woman who's telling them about her brother. There's a man who's got a spare room and it's only just struck him that he has and he's looking at the young fellow who said that he was on somebody's couch until Friday.
 
-It's a long way off and I'll give you my guess for what it's worth.
+"Can you stand a cat?" he says.
 
-I don't think that anybody will read the stack. I think that it'll have gone into the ground like leaves. You don't look at a tree and say that there's the leaf from 2026. But somebody will be talking to somebody and they'll say a thing that you couldn't have said now because there weren't any words for it. They'll say *I need holding* as easily as you'd ask for the salt. A child will read about a time when there was food behind a glass wall and a person outside of it who was hungry and there was a man paid to stand in between them. That child will think that it's a made up story. She'll ask what the man was *for.*
+A book did that. It didn't have a bed in it. It got two people into one room who had each got half of the answer.
 
-It could go the other way and there could be so many words about everything that nobody believes in any of them. You'd see a paragraph about a lonely man and your eyes would slide off it because you'd seen nine hundred. That would be the worst of it and it's worse than being bored. It would mean that when a real one said it to you across a table then it'd sound like something that you'd read.
+And the ones who already write wouldn't be alone at it any more. There's an old man who's had one story in him since the war and he never thought that he had the words for it. He could say it out loud on his porch in bits and one of the ten could sit up with him and get it down and read it back. "No" he'd say. "It was *raining.*" And he'd have it at last. His granddaughter would have it.
 
-What decides it isn't the number of desks. I've turned it over a good many times and I keep on ending up in the same place. It's whether there's a person in the room who can still be surprised. Somebody has got to pick one up out of the tray and say "no. That's not how it was. It wasn't raining and she was *laughing.*" You need somebody who's been cold. The ten of them can go all night and they can hold more than anybody could ever carry but they've got to be told by somebody who was there when it's got too smooth.
+## When the ones who started it are old:
 
-And then you'd want to see it go out of the door. A book about a table isn't a table. If there's a novel in there about a building where they eat together on Thursdays then the best thing that could ever happen to it is that some fellow gets as far as the second chapter. He puts it down and that fellow's never going to finish it because he's gone across the landing to see if she's got any chairs.
+I can only give you my guess at this but I'd put my name to it.
 
-I'd take that. I'd write the other nine thousand for it.
+I think that people would have more words. It sounds small until you've been without one. There was a time when you couldn't say that you were depressed because there wasn't a way to say it that anybody'd understand and you just went into the back room and they shut the door. Somebody had to write it down first. Then you could *say* it and somebody could say "me too" and there were chairs in a circle.
+
+So what if there was a word for needing to be held? What if you could say it at work as easily as you'd say that you need glasses? There might be children who've grown up on ten thousand stories in which the people *stop.* Somebody falls down in the street and everybody in the story stops. I don't think that you can raise a child on that and then get her to walk by. She'd look at a man sleeping outside of an empty building and she wouldn't see how it could possibly be allowed because it had never been allowed in any book that she'd loved. She'd ask who had the key.
+
+And she'd go on asking. There'd be a whole lot of them asking it all at the same time and in very good sentences.
+
+That's what I'd want for it. I'd want for somebody to grow up at last who thinks that being fed and being warm and being known is simply what happens to a person when they've been born. She'd have gotten it from her grandmother and she'd have gotten it from the woman with the peaches. And a little of it might have been from a page that blew in at the window one night when there was one light on.
+
+Thump.
+
+There's another one. I wonder who it's for.
 
 ## Where the facts are from:
 
-The ten desks are a supposition and the woman at ten past three and the boy with the locks are made up. An ordinary novel's about eighty thousand words and one an hour is more than eight thousand of them in a year. Chatbots do get built largely from writing that's out in public and what goes in has a lot to do with how they talk. It's been tested what happens when they're trained over and over on machine writing and the unusual things do get lost first and keeping plenty of human writing in the mix is what holds it off. What would happen in ten years or fifty is only my own guess and so is what the girl would ask. If the locks have been changed on you then 211 is the number for a bed and the runaway line at 1-800-786-2929 is up all night for anybody who's young. He did ask her about the chairs. She had two and a piano stool.
+The ten desks are a supposition and the woman at ten past three and the man in the car and the boy on the step are made up. Chatbots really do get built largely from writing that's out in public so what goes in has a lot to do with how they talk. It's been found that people who read stories about others get a bit better at guessing what somebody else might be feeling and that putting a painful thing into words can ease it. A lot of evictions go through only because nobody answered the letter so answer it and go on the day and ask 211 for the free lawyers near you. A great many pantries won't ask you for any paper at all. If you're young and the locks have been changed then the runaway line at 1-800-786-2929 is up all night. What might happen in fifty years is my own guess. The young fellow could stand a cat.

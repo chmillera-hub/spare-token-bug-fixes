@@ -6807,92 +6807,92 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## short:
 
-- **I crossed the line in 1991 and Vince hasn\'t said my name since:** I was scared to tell you because I thought that you'd help me.
-- **Every family\'s got to have a crazy one and they held the meeting without her:** I'd want to see the floor.
+- **I crossed the line in 1991 and Vince hasn't said my name since:** I was scared to tell you because I thought that you'd help me.
+- **Every family's got to have a crazy one and they held the meeting without her:** I'd want to see the floor.
 
 ## short:
 
-- **You\'ve got to be happy by yourself first said the woman with a husband and four sisters:** You've been put out on the lake.
-- **He got everything that he\'d asked for and he can\'t get out of the car:** Nobody told him that you could bring it with you.
+- **You've got to be happy by yourself first said the woman with a husband and four sisters:** You've been put out on the lake.
+- **He got everything that he'd asked for and he can't get out of the car:** Nobody told him that you could bring it with you.
 
 ## short:
 
-- **The judge said not to talk about it with anybody and Winifred said that wouldn\'t be a problem:** It was the first time that there'd been a reason.
-- **Roscoe can\'t take a compliment and the whole street\'s been trying since May:** I didn't say it to the paint.
+- **The judge said not to talk about it with anybody and Winifred said that wouldn't be a problem:** It was the first time that there'd been a reason.
+- **Roscoe can't take a compliment and the whole street's been trying since May:** I didn't say it to the paint.
 
 ## short:
 
-- **My kid asked me at a red light why I don\'t have any friends:** Does he know that you still like him?
-- **I\'m the one who goes in and tells the family:** It wasn't weather.
+- **My kid asked me at a red light why I don't have any friends:** Does he know that you still like him?
+- **I'm the one who goes in and tells the family:** It wasn't weather.
 
 ## short:
 
 - **In Tallow Creek you can pay off a fine by listening to somebody:** I'd say that's about half.
-- **I\'d like to give this back and there isn\'t a window for it:** You're welcome for what?
+- **I'd like to give this back and there isn't a window for it:** You're welcome for what?
 
 ## short:
 
-- **There\'s a waiting list for the loneliness group and I\'m nineteenth:** I'm waiting.
-- **Nobody could stand Buford and they\'d got his barn up by dark:** You could be sick and mean and wrong about the fence.
+- **There's a waiting list for the loneliness group and I'm nineteenth:** I'm waiting.
+- **Nobody could stand Buford and they'd got his barn up by dark:** You could be sick and mean and wrong about the fence.
 
 ## short:
 
-- **I type up the prayer list and I\'ve never put myself on it:** I nearly went back.
-- **They all need you and there\'s nobody who\'d want you if they didn\'t:** I never met a baby who was useful.
+- **I type up the prayer list and I've never put myself on it:** I nearly went back.
+- **They all need you and there's nobody who'd want you if they didn't:** I never met a baby who was useful.
 
 ## short:
 
-- **My job is to decide if you\'re sick enough and they\'d like for me to say no:** Nobody ever has called me up about a no.
-- **Ramsey brought his dad for show and tell and his dad hadn\'t got anything to show:** You look at him.
+- **My job is to decide if you're sick enough and they'd like for me to say no:** Nobody ever has called me up about a no.
+- **Ramsey brought his dad for show and tell and his dad hadn't got anything to show:** You look at him.
 
 ## short:
 
-- **Dear Mr. Harrow I can\'t see you on Wednesdays anymore and here\'s why:** I'd only make you feel better.
+- **Dear Mr. Harrow I can't see you on Wednesdays anymore and here's why:** I'd only make you feel better.
 - **A lady sits in the corner and writes down how I play with my own kid:** Mommy why are you talking like the TV?
 
 ## short:
 
-- **The dog on Willow Street doesn\'t belong to anybody and he\'s got eleven names:** They'd each of them have told you that they lived by themselves.
-- **My father can do four minutes on the phone and I\'m trying to get him to five:** He was pulling out a chair.
+- **The dog on Willow Street doesn't belong to anybody and he's got eleven names:** They'd each of them have told you that they lived by themselves.
+- **My father can do four minutes on the phone and I'm trying to get him to five:** He was pulling out a chair.
 
 ## short:
 
-- **Mr. Preston Ault has rented himself a neighbor and she\'s asked for it in writing:** I can quit speaking to him.
-- **I\'m nine and I\'ve graded forty-one hugs:** Most of them are about one and a half.
+- **Mr. Preston Ault has rented himself a neighbor and she's asked for it in writing:** I can quit speaking to him.
+- **I'm nine and I've graded forty-one hugs:** Most of them are about one and a half.
 
 ## short:
 
-- **There\'s forty apartments in here and I\'m the last one with a light on:** They only took out the bulb.
-- **There\'s a man in town who writes down every kind thing he sees and he\'s never spoken to me:** Dropped his keys. Took a long time to find them.
+- **There's forty apartments in here and I'm the last one with a light on:** They only took out the bulb.
+- **There's a man in town who writes down every kind thing he sees and he's never spoken to me:** Dropped his keys. Took a long time to find them.
 
 ## short:
 
 - **The river would like to say something about the town:** I've only ever known you by yourselves.
-- **I do the talking for people who died without anybody and I\'ve started to go and ask:** I got it wrong.
+- **I do the talking for people who died without anybody and I've started to go and ask:** I got it wrong.
 
 ## short:
 
-- **I\'m the one who drives everybody home:** I never got in the back.
-- **They passed a law in Dunmore that you\'ve got to be told why:** You don't tell a chair why you're moving it.
+- **I'm the one who drives everybody home:** I never got in the back.
+- **They passed a law in Dunmore that you've got to be told why:** You don't tell a chair why you're moving it.
 
 ## short:
 
-- **My brother only talks through me and I\'ve never told him that I change it:** He'd said that lady's sad.
-- **Dear knees I\'ve got some things to say to you and I\'d like to say them sitting down:** I'd thought that you were against me.
+- **My brother only talks through me and I've never told him that I change it:** He'd said that lady's sad.
+- **Dear knees I've got some things to say to you and I'd like to say them sitting down:** I'd thought that you were against me.
 
 ## short:
 
-- **It\'s four in the afternoon and her face has gone home without her:** Mystery guest noted that it did not reach the eyes.
+- **It's four in the afternoon and her face has gone home without her:** Mystery guest noted that it did not reach the eyes.
 - **In that house nobody ever got to the end of a sentence:** You can hear the peas.
 
 ## short:
 
 - **My uncle Dewey lost at cards on purpose and he was terrible at it:** Is it hot or is it cold?
-- **I\'m the one who stayed and they\'ve all got such nice tans:** There's a sheet in the sink.
+- **I'm the one who stayed and they've all got such nice tans:** There's a sheet in the sink.
 
 ## short:
 
-- **Milo keeps a bag by the door and it\'s been nineteen months:** They gave him luggage.
+- **Milo keeps a bag by the door and it's been nineteen months:** They gave him luggage.
 - **Everybody told you so in the parking lot:** You say it in the room.
 
 ## short:
@@ -6902,18 +6902,18 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## short:
 
-- **Nobody\'d asked me where anything was since the spring:** Well you want the trains.
-- **Your brother-in-law has never been angry in his life and he\'d like you to know it:** What kind of a bike was it?
+- **Nobody'd asked me where anything was since the spring:** Well you want the trains.
+- **Your brother-in-law has never been angry in his life and he'd like you to know it:** What kind of a bike was it?
 
 ## short:
 
 - **My report is on what my dad does by Blythe age ten:** You say doors.
-- **Burl believed in God and Lester didn\'t and there was Franz\'s garage to do:** Then nobody\'s lying to me.
+- **Burl believed in God and Lester didn't and there was Franz's garage to do:** Then nobody's lying to me.
 
 ## short:
 
-- **You got better and I didn\'t know what to do with my Thursdays:** I miss you.
-- **There\'s nobody in charge of the dentist line at three in the morning:** Leave it down hon.
+- **You got better and I didn't know what to do with my Thursdays:** I miss you.
+- **There's nobody in charge of the dentist line at three in the morning:** Leave it down hon.
 
 ## short:
 
@@ -6996,23 +6996,23 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## short:
 
-- **I needed a ride to chemo and I\'d sooner have asked for a kidney:** You had something that I could\'ve done.
-- **He said that he\'d call:** Then it's eight.
+- **I needed a ride to chemo and I'd sooner have asked for a kidney:** You had something that I could've done.
+- **He said that he'd call:** Then it's eight.
 
 ## short:
 
-- **I go through my husband\'s pockets because of what he brings home:** I'd like to show you some things.
+- **I go through my husband's pockets because of what he brings home:** I'd like to show you some things.
 - **They needed four hundred people to look as if they knew each other:** Peas and carrots.
 
 ## short:
 
-- **Gail Petrie used to put gum in my hair and now she\'s giving me a bath:** I\'m going to do your face now.
-- **They\'d been married for sixty-one years and they\'d never had a fight so they asked for lessons:** You\'re looking at the rooster.
+- **Gail Petrie used to put gum in my hair and now she's giving me a bath:** I'm going to do your face now.
+- **They'd been married for sixty-one years and they'd never had a fight so they asked for lessons:** You're looking at the rooster.
 
 ## short:
 
-- **You\'d ask him about his truck:** And then don\'t go.
-- **The bench where you\'re not supposed to smoke:** Who\'ve you got?
+- **You'd ask him about his truck:** And then don't go.
+- **The bench where you're not supposed to smoke:** Who've you got?
 
 ## short:
 
@@ -7020,83 +7020,83 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## short:
 
-- **He only says it when he\'s drunk so I wait up:** They\'d took the key and they left the lock.
-- **Everybody went to Wilma\'s husband\'s funeral and nobody went to my divorce:** I\'d give you all of the hams.
+- **He only says it when he's drunk so I wait up:** They'd took the key and they left the lock.
+- **Everybody went to Wilma's husband's funeral and nobody went to my divorce:** I'd give you all of the hams.
 
 ## short:
 
-- **Ten to five in the car with all three of them asleep:** I\'m not cold.
-- **It\'s so much easier to forgive him now that he can\'t walk in for supper:** You had a door shut because there was a wind.
+- **Ten to five in the car with all three of them asleep:** I'm not cold.
+- **It's so much easier to forgive him now that he can't walk in for supper:** You had a door shut because there was a wind.
 
 ## short:
 
-- **I bring the red envelopes and I know who isn\'t opening them:** You hand it to the left.
+- **I bring the red envelopes and I know who isn't opening them:** You hand it to the left.
 - **Forty minutes early:** What time did she say?
 
 ## short:
 
 - **Everybody lowers their voice when you say the economy:** Could you tell me what her name is?
-- **Haskell\'s fifty-eight and he sleeps with the light on:** I\'m here.
+- **Haskell's fifty-eight and he sleeps with the light on:** I'm here.
 
 ## short:
 
-- **Geraldine\'s fifty-nine and it turned out that she\'d never seen the ocean:** Well there it was the whole time.
-- **There ought to be a saint for people who won\'t sit down:** I\'ll wait.
+- **Geraldine's fifty-nine and it turned out that she'd never seen the ocean:** Well there it was the whole time.
+- **There ought to be a saint for people who won't sit down:** I'll wait.
 
 ## short:
 
-- **There\'s a wall in between them and they\'ve never seen each other:** Are they soft?
-- **Russell said it on the radio by accident:** There\'s only me.
+- **There's a wall in between them and they've never seen each other:** Are they soft?
+- **Russell said it on the radio by accident:** There's only me.
 
 ## short:
 
-- **Otto wore a ten and a half:** Because then it\'s only shoes.
-- **I\'m the one who yells at your kids to get off the grass:** Take your shoes off.
+- **Otto wore a ten and a half:** Because then it's only shoes.
+- **I'm the one who yells at your kids to get off the grass:** Take your shoes off.
 
 ## short:
 
-- **They\'ve got no numbers on the houses in Penny Hollow so you\'ve got to ask:** Who\'re you looking for?
-- **I had four hundred and six kids and I\'m going to say who they were:** Sorry arm.
+- **They've got no numbers on the houses in Penny Hollow so you've got to ask:** Who're you looking for?
+- **I had four hundred and six kids and I'm going to say who they were:** Sorry arm.
 
 ## short:
 
-- **You\'re so much fun and nobody\'s worried about you:** Who\'s been minding the spoon?
-- **The judge is seventy-six and he\'s got a list of his own and he\'s going to see them:** Where did they go?
+- **You're so much fun and nobody's worried about you:** Who's been minding the spoon?
+- **The judge is seventy-six and he's got a list of his own and he's going to see them:** Where did they go?
 
 ## short:
 
-- **I found out that my husband\'s been furious since 1991:** I\'ve been waiting for you.
-- **The Museum of What They Say When It\'s Not So:** It\'s got a click in it.
+- **I found out that my husband's been furious since 1991:** I've been waiting for you.
+- **The Museum of What They Say When It's Not So:** It's got a click in it.
 
 ## short:
 
-- **In Cleta\'s class nobody touches you until you\'ve put your hand out:** I only thought that we\'d walk around it.
-- **My name\'s Ntombi and I\'ve been answering to Tammy since 1994:** That\'s not what I asked you.
+- **In Cleta's class nobody touches you until you've put your hand out:** I only thought that we'd walk around it.
+- **My name's Ntombi and I've been answering to Tammy since 1994:** That's not what I asked you.
 
 ## short:
 
-- **How to look after Josiah when I\'m not here to do it:** Go and look for the tag.
+- **How to look after Josiah when I'm not here to do it:** Go and look for the tag.
 - **Mrs. Dabney will teach you to order a sandwich:** That was a very good I.
 
 ## short:
 
-- **He\'s got two wives on the one stone and somebody\'s got to sort out the flowers:** Nobody ever said about a fifth.
-- **I\'ve been engaged since 1993:** It\'s only a birthday party.
+- **He's got two wives on the one stone and somebody's got to sort out the flowers:** Nobody ever said about a fifth.
+- **I've been engaged since 1993:** It's only a birthday party.
 
 ## short:
 
-- **I\'ve been wearing somebody else\'s coat since the Hendersons\' party:** Say something to somebody.
-- **His son moved out in August and he\'s fixed every hinge in the house:** I planed your door.
+- **I've been wearing somebody else's coat since the Hendersons' party:** Say something to somebody.
+- **His son moved out in August and he's fixed every hinge in the house:** I planed your door.
 
 ## short:
 
 - **Milos puts on his suit every morning and goes to the park:** Did you see any ducks?
-- **You were right and there\'s nobody at the table:** I thought that nobody was going to be with me.
+- **You were right and there's nobody at the table:** I thought that nobody was going to be with me.
 
 ## short:
 
-- **Ten machines are writing a novel every hour and somebody\'s going to be raised on it:** It\'s a vote and they\'ve been the only ones voting.
-- **There\'s a new novel on the step every hour and Inga\'s got the only library in town:** All you had to do was tell her who it was for.
+- **Ten machines are writing a novel every hour and somebody's going to be raised on it:** he laughs once out loud since the man in the story had also pretended to be looking for an address.
+- **There's a new novel on the step every hour and Inga's got the only library in town:** All you had to do was tell her who it was for.
 
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
