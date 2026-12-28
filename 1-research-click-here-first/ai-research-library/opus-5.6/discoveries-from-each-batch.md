@@ -6810,6 +6810,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I crossed the line in 1991 and Vince hasn\'t said my name since:** I was scared to tell you because I thought that you'd help me.
 - **Every family\'s got to have a crazy one and they held the meeting without her:** I'd want to see the floor.
 
+## short:
+
+- **You\'ve got to be happy by yourself first said the woman with a husband and four sisters:** You've been put out on the lake.
+- **He got everything that he\'d asked for and he can\'t get out of the car:** Nobody told him that you could bring it with you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
