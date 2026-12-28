@@ -10,7 +10,7 @@
 
 ## The first week's got a sort of a roof on it:
 
-Nobody'd left her by herself for a minute because they'd been frightened to and they'd had a rota because nobody'd trusted her with a kettle and somebody'd done her shoes. She'd had her sister in the bed with her and there was a man she hardly knew mowing the yard at seven in the morning because he couldn't think of what else to do. Everybody'd had jobs for her and you've to pick a hymn and find a suit and you're asked things all day long. It was the worst week of her life and she'd been carried through it on about forty pairs of hands with her feet hardly touching the floor.
+Nobody had left her by herself for a minute because they'd been frightened to and they'd had a rota because nobody'd trusted her with a kettle and somebody'd done her shoes. She'd had her sister in the bed with her and there was a man she hardly knew mowing the yard at seven in the morning because he couldn't think of what else to do. Everybody had had jobs for her and you've to pick a hymn and find a suit and you're asked things all day long. It was the worst week of her life and she'd been carried through it on about forty pairs of hands with her feet hardly touching the floor.
 
 Good news does the very same thing and you have a baby and you can't move for lasagna. You get to a new country or a new town or you get out from behind a wall after nine years and they've made you a banner. Everybody's got their hand on your back.
 
@@ -22,15 +22,15 @@ That's how it's done and it's nobody's fault because they'd all counted one anot
 
 The quiet gets very loud and you'd not think so.
 
-Marcella'd been waiting to be by herself and she'd longed for it when her aunt was hoovering. She'd thought that she'd be able to get to it then and have a good cry and see the size of it. And it was more like when you've been pushed on a swing and they've stopped pushing and you go up once more on your own and there's a bit at the top where you don't weigh anything.
+Marcella had been waiting to be by herself and she'd longed for it when her aunt was hoovering. She'd thought that she'd be able to get to it then and have a good cry and see the size of it. And it was more like when you've been pushed on a swing and they've stopped pushing and you go up once more on your own and there's a bit at the top where you don't weigh anything.
 
-Marcella'd gone to tell him that everybody'd left.
+Marcella had gone to tell him that everybody'd left.
 
 I don't know if you've had that. It's not the day that it happens and it's not the funeral either. Those have got a lot of other people in them. It's when there's something quite funny on the stairs and you've turned your head.
 
 Then she'd looked at the clock and it was ten past two and there was the whole of the rest of it.
 
-I think that a good many people go under around about there and nobody's looking because they looked last week. Marcella'd stopped picking up the phone by the Thursday. It wasn't calling but she'd stopped picking it up and she'd thought that they must be tired of it and she was tired of it. She'd got to the end of the food and she'd not gone out for any more because it was all too far away.
+I think that a good many people go under around about there and nobody's looking because they looked last week. Marcella had stopped picking up the phone by the Thursday. It wasn't calling but she'd stopped picking it up and she'd thought that they must be tired of it and she was tired of it. She'd got to the end of the food and she'd not gone out for any more because it was all too far away.
 
 ## There's a woman who does the second Tuesday:
 
@@ -56,7 +56,7 @@ You don't say "how are you?" because then she's got to go and look. You bring a 
 
 You use his name because it's what she's been wanting to hear and people go so careful with that. They say "your loss." Odile had chewed her pork chop and she'd said "what was he like at the table? Did he bolt it?" and Marcella had made a noise and it'd been the first time that anybody'd asked her something which she was *longing* to tell. He'd used to have the crossword propped on the milk and he read the clues out with his mouth full. She'd told it for forty minutes and she'd got up and she'd done the voice.
 
-And then you say when. Folks leave that part off because it's got a day in it. You don't say "I'll pop around." Odile'd done up her coat and she'd got her diary out. "I'll be here Friday at four" she'd said. "I'll do sausages. You needn't be up."
+And then you say when. Folks leave that part off because it's got a day in it. You don't say "I'll pop around." Odile had done up her coat and she'd got her diary out. "I'll be here Friday at four" she'd said. "I'll do sausages. You needn't be up."
 
 Odile does Fridays till about the spring and then it gets to be every other one. She's very matter of fact about it and there's another bad one at about three months she says because that's when people start to tell you that you're looking better. His birthday's one and then there's the first time that you go a whole morning without thinking of him and that one's the worst of the lot. Odile's got them all wrote down.
 
@@ -64,7 +64,7 @@ I asked her if she minded being sent away. Odile does get sent away because peop
 
 ## She'd taken the dishes around:
 
-It'd be about ten days after that. Odile'd made her. They'd put all eleven in a stroller that somebody had left in the hall and they'd gone up and down the road knocking on doors and asking "is this one yours?" and nobody would own up. They'd each of them stand there and go red. "I've been *meaning* to" they'd say. You could see that they'd been looking at her window and they'd thought that it was too late to ask and they'd thought that they'd only make her cry.
+It'd be about ten days after that. Odile had made her. They'd put all eleven in a stroller that somebody had left in the hall and they'd gone up and down the road knocking on doors and asking "is this one yours?" and nobody would own up. They'd each of them stand there and go red. "I've been *meaning* to" they'd say. You could see that they'd been looking at her window and they'd thought that it was too late to ask and they'd thought that they'd only make her cry.
 
 "I do cry" says Marcella. "I cry anyhow. I'd like it if it was at somebody."
 

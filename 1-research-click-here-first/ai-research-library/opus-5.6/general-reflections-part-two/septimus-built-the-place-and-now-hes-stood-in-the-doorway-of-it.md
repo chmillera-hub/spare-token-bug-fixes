@@ -12,7 +12,7 @@
 
 I'll start with that because you'll hear people roll their eyes at him and they weren't there.
 
-The place used to be a car lot. A man had died on it one winter and Septimus had driven by there twice that same evening and he'd not been able to get it out of his mind. Septimus'd sold his truck. He'd slept on that floor himself so that there'd be somebody to open up. Septimus had stood up in front of the city council in a borrowed tie and got called a name. There were eleven years when he'd not took a day and he knows which pipe knocks. A wall in there's one that he'd held up with his own back one night while they'd found a jack.
+The place used to be a car lot. A man had died on it one winter and Septimus had driven by there twice that same evening and he'd not been able to get it out of his mind. Septimus had sold his truck. He'd slept on that floor himself so that there'd be somebody to open up. Septimus had stood up in front of the city council in a borrowed tie and got called a name. There were eleven years when he'd not took a day and he knows which pipe knocks. A wall in there's one that he'd held up with his own back one night while they'd found a jack.
 
 He'd say "this place is my life" and it was the plain truth and he hadn't got another one. His wife had said it to him on the stairs. "You've got three hundred people to be kind to" she'd said "and I can't get an appointment."
 
@@ -20,21 +20,21 @@ So you'd want to go gently. If you see an old man being unbearable about soup th
 
 ## And he was unbearable:
 
-Septimus had got to sign for everything and you couldn't buy a mop. If somebody had an idea then he'd listen with his head on one side and he'd say "we tried that in the first year." The young ones didn't last. They'd turn up all lit up and they'd stop about eight months. Septimus'd say that they didn't have it in them and he'd say it quite sadly. "Nobody wants to work like that now" he'd say and he'd be there until midnight doing the job of the person who'd left.
+Septimus had got to sign for everything and you couldn't buy a mop. If somebody had an idea then he'd listen with his head on one side and he'd say "we tried that in the first year." The young ones didn't last. They'd turn up all lit up and they'd stop about eight months. Septimus would say that they didn't have it in them and he'd say it quite sadly. "Nobody wants to work like that now" he'd say and he'd be there until midnight doing the job of the person who'd left.
 
 I think that he liked it in a way and it was proof.
 
-What I'd noticed was how it got into the people who slept there. A place takes after whoever's got the keys. Folks had got to be grateful to *him* you see. It wasn't said. But there was a photo of him in the hall shaking hands and if you wanted another blanket then you asked Septimus and he'd be so glad to be asked. Septimus'd go and get it himself and he'd put it around you. You'd have to be put around. There was a woman there called Wilfreda who'd used to go without sooner than have it off of him. "It's like being hugged by a statue" she'd told me.
+What I'd noticed was how it got into the people who slept there. A place takes after whoever's got the keys. Folks had got to be grateful to *him* you see. It wasn't said. But there was a photo of him in the hall shaking hands and if you wanted another blanket then you asked Septimus and he'd be so glad to be asked. Septimus would go and get it himself and he'd put it around you. You'd have to be put around. There was a woman there called Wilfreda who'd used to go without sooner than have it off of him. "It's like being hugged by a statue" she'd told me.
 
-He'd have been cut to the bone if he'd heard it. Septimus'd truly thought that he was only being kind and he'd never noticed that there wasn't a person in that whole building who was let be kind to *him.*
+He'd have been cut to the bone if he'd heard it. Septimus had truly thought that he was only being kind and he'd never noticed that there wasn't a person in that whole building who was let be kind to *him.*
 
 ## Why nobody'd told him:
 
-The others'd had a meeting about it in the parking lot and there's always a parking lot.
+The others had had a meeting about it in the parking lot and there's always a parking lot.
 
-They'd all thought that somebody else ought to do it. "It'd kill him" they said. Folks had got it into their heads that he'd go home and die. And so they'd just gone around him and they'd moved a thing when he was at the dentist and they'd started to stop talking when they heard the keys. Septimus'd walk into a room and it'd have that sort of a shine on it which a room gets.
+They'd all thought that somebody else ought to do it. "It'd kill him" they said. Folks had got it into their heads that he'd go home and die. And so they'd just gone around him and they'd moved a thing when he was at the dentist and they'd started to stop talking when they heard the keys. Septimus would walk into a room and it'd have that sort of a shine on it which a room gets.
 
-He'd felt that because of course he had. Septimus'd lain awake on it and he'd thought that it was because they were letting standards slip and that he'd need to be there more.
+He'd felt that because of course he had. Septimus had lain awake on it and he'd thought that it was because they were letting standards slip and that he'd need to be there more.
 
 That's how it goes around. You're frightened that they don't need you and so you hold on tighter and they go around you and you're more frightened. I've seen a good place die like that and it's a terrible thing to watch. A fellow will build a lifeboat and he'll love it so much that he sits on the plug.
 

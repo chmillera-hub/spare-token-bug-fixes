@@ -60,7 +60,7 @@ I could see her wait for it to get uncomfortable. Her shoulders were ready becau
 
 It'd be about a quarter past when her shoulders went down.
 
-Nobody'd said a word. Ambrose had held the bag out to her sideways without turning his head.
+Nobody had said a word. Ambrose had held the bag out to her sideways without turning his head.
 
 She took one.
 

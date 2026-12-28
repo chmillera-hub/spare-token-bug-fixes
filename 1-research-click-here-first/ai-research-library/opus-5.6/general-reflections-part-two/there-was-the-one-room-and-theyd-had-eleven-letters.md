@@ -22,7 +22,7 @@ That went wrong inside of about ten minutes and it went wrong in a way that I th
 
 They'd got the car against the boy and they'd got a person with a bad heart against a person with a bad husband. You start out with your whole chest full of sorry for all of them and once you've to put one over the other then something else gets into the room. You begin looking for a reason to knock one off. Roz had heard herself say "well she does *say* that she's quiet but that's two kids and there's the baby's nap." She'd put her hand over her own mouth. Marlene said that the green pen seemed to be a bit much. Wilmot thought that the man of seventy was very likely all right really because he'd offered to stand back.
 
-You see it? Whoever'd been the most polite was going to lose it for being polite. Whoever had made the most fuss was going to lose it for that. They'd wanted so badly not to be the ones who said no to somebody that they'd started to go through those people's pockets for something which would make it all right.
+You see it? Whoever had been the most polite was going to lose it for being polite. Whoever had made the most fuss was going to lose it for that. They'd wanted so badly not to be the ones who said no to somebody that they'd started to go through those people's pockets for something which would make it all right.
 
 I think that's what happens to anybody with one room and a pile. I'd always thought that the woman behind the glass with the forms had got a cold heart. It might be that she'd got a warm one on her first morning and they'd handed her the pile.
 
@@ -64,7 +64,7 @@ They called all eleven.
 
 They'd shared them out. It'd gone midnight for some of them and they'd called anyhow. Nobody was let say "unfortunately." You'd got to say who you were and that you'd read the letter and what was in it that had stopped you. Oswin had the schoolteacher and he told her that he'd laughed out loud at the bit with the parrot. "We've only got the one so I can't say yes to you" you'd have to say. "It isn't you. I don't know who it is yet. Where are you *now?*"
 
-I'd never have thought to ask that. The man of seventy was in a bus station and the green pen was in a stairwell on Fourth with his shoes wet. And the one that had only said "please" picked up on the first ring and said nothing at all and there was somebody else breathing in the room with her and Ansa'd said very low "is he there? Say 'wrong number' if he's there" and she'd said "wrong number." They had somebody parked across from that house in a quarter of an hour with the engine running and the shelter on the other line.
+I'd never have thought to ask that. The man of seventy was in a bus station and the green pen was in a stairwell on Fourth with his shoes wet. And the one that had only said "please" picked up on the first ring and said nothing at all and there was somebody else breathing in the room with her and Ansa had said very low "is he there? Say 'wrong number' if he's there" and she'd said "wrong number." They had somebody parked across from that house in a quarter of an hour with the engine running and the shelter on the other line.
 
 By two in the morning the kids from the car were asleep on Larch Street in a bathtub full of coats. I mean it about the bathtub because there wasn't a floor left. People were down the whole of the front hall and there was one under the piano. The house is meant for ten and you couldn't have opened a door.
 

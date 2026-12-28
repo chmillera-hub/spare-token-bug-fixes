@@ -32,7 +32,7 @@ I'd never once thought that the one who takes up all of the room might be the lo
 
 I'd not want to leave her sat there though. I've been in circles where they'd got so good at understanding the Alasdairs that there wasn't one other person who'd got a word in since the spring. That isn't kindness because it's only being nice to whoever's nearest.
 
-The girl's twenty-six and it was her brother. It'd took her five weeks to walk down those stairs and she'd sat in the bus shelter for the first four. The girl'd got one sentence ready. It was a very small one and she'd have needed about four seconds of quiet to put it in and there weren't four.
+The girl's twenty-six and it was her brother. It'd took her five weeks to walk down those stairs and she'd sat in the bus shelter for the first four. The girl had got one sentence ready. It was a very small one and she'd have needed about four seconds of quiet to put it in and there weren't four.
 
 She'd gone up the stairs at eight with it still in her mouth. Coretta had seen her go and she'd seen how she'd held on to the rail.
 
@@ -76,7 +76,7 @@ And they've a different way of doing it and there's somebody by the boiler from 
 
 There's one other thing they do and I like it the best. At the start of the ring nobody says anything for about as long as it'd take you to drink half of a cup of coffee. It's awful. You can hear the pipes and there were some who'd wanted it stopped. But if you've only got one small sentence and you've been carrying it since the bus shelter then you'll need for there to be somewhere to put it.
 
-The girl'd turned up again in November.
+The girl had turned up again in November.
 
 It was very quiet and you could hear the pipes.
 

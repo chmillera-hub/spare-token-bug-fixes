@@ -38,7 +38,7 @@ Her name's Verity. Verity had had them for the two years and she'd sent a list a
 
 Coral had read it stood up at the counter with her coat on. It was a kind thing to have done and she'd wanted to put it down the garbage disposal and that was her own boy and she'd known about the peas. She'd known about the peas since he was *one.* And there was a good half of the rest of it that she'd not known and she'd had to be told it by a stranger with nice handwriting.
 
-Coral had hated her and she'd hated her for every scraped knee. Coral'd lain there thinking about that woman's hand on her daughter's forehead and she'd hated her for doing it well and if she'd done it badly then she'd have hated her for that.
+Coral had hated her and she'd hated her for every scraped knee. Coral had lain there thinking about that woman's hand on her daughter's forehead and she'd hated her for doing it well and if she'd done it badly then she'd have hated her for that.
 
 That's not a thing that you're let say because you've got to be grateful and you're on trial for another six months you see and there's somebody who drops in with a clipboard. If you were to say "I don't know these children" or "I think that they like her better" then she'd write it down. So you've got a house with three people in it who are every one of them on their very best behavior. They were so *polite.* You could have wept. It was like living in a hotel.
 

@@ -24,7 +24,7 @@ It was about sixty years ago and they've still got the board.
 
 A thing like that sets and you'll have seen a rag that's been left in a bucket of plaster.
 
-By the time that Nerys was born you couldn't be sad unless it was your week. It'd be *greedy.* If your dog died in March and you weren't down until August then you'd got to hold on to it. You'd see people walking about with their mouths clamped. "I'm August" they'd say if you asked them. "I'll be fine. I'm August." One man was a man who'd carried his brother around for ten months and when he'd got to his week at last and he lay down for it and they'd drew the curtains he couldn't find it. The man'd looked everywhere and he'd lain there dry as a stick with a pie on his chest.
+By the time that Nerys was born you couldn't be sad unless it was your week. It'd be *greedy.* If your dog died in March and you weren't down until August then you'd got to hold on to it. You'd see people walking about with their mouths clamped. "I'm August" they'd say if you asked them. "I'll be fine. I'm August." One man was a man who'd carried his brother around for ten months and when he'd got to his week at last and he lay down for it and they'd drew the curtains he couldn't find it. The man had looked everywhere and he'd lain there dry as a stick with a pie on his chest.
 
 And they'd got very good at telling. There'd be somebody at the pump with a red nose. "Is it your week?" they'd say. Not nastily. They'd only like to know.
 
@@ -80,7 +80,7 @@ It'd been the wrong way around and in the wrong week. Mrs. Pruett had opened her
 
 "No" says Nerys.
 
-I'd love to say that they'd burned the board. It didn't go like that and there was a dreadful row and the old fellow with his four weeks saved up was the worst of the lot of them. The old fellow'd stood there purple in the road. "I've *waited*" he kept saying. "I've waited. I did it right. I never once" and he couldn't get to the end of it. And it was only when somebody'd thought to ask him what it was that he'd been saving them up for that he'd sat down on the edge of the trough.
+I'd love to say that they'd burned the board. It didn't go like that and there was a dreadful row and the old fellow with his four weeks saved up was the worst of the lot of them. The old fellow had stood there purple in the road. "I've *waited*" he kept saying. "I've waited. I did it right. I never once" and he couldn't get to the end of it. And it was only when somebody'd thought to ask him what it was that he'd been saving them up for that he'd sat down on the edge of the trough.
 
 It was forty years' worth and they'd had to send for more pie.
 

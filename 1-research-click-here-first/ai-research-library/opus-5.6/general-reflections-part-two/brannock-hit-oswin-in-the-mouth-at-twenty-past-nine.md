@@ -40,7 +40,7 @@ There's a house on Garnet Street that they've got an arrangement with and it goe
 
 They didn't ask him to be sorry because it wouldn't tell them anything.
 
-I'd noticed that and I went back to Hanne about it and I'd thought that there'd be a circle. Somebody'd have a candle. Brannock'd have to sit there and look at his feet and say what he'd done and how he felt about it and everybody'd have a good look at him to see if he meant it.
+I'd noticed that and I went back to Hanne about it and I'd thought that there'd be a circle. Somebody'd have a candle. Brannock would have to sit there and look at his feet and say what he'd done and how he felt about it and everybody'd have a good look at him to see if he meant it.
 
 "What for?" says Hanne. "So he can learn to do a face?"
 

@@ -6,7 +6,7 @@
 
 *"He's Otis" says somebody.*
 
-*The woman'd wrote that down and she'd looked at it.*
+*The woman had wrote that down and she'd looked at it.*
 
 *They're made up. I'd like for there to be one of him everywhere.*
 
@@ -48,9 +48,9 @@ If they'd not put out Otis then they'd not put out *you.* You'd not have to be t
 
 ## Take him away and you'll see what it was:
 
-I'd seen it done because there was another place and I'll not say where and they were very well run. Those people'd a fair system where everyone put in their hours and it was all up on the wall in colors and there'd been a man there as well. He'd got a bad back and then it'd turned out that it wasn't only his back. The man'd not been making up his hours. They'd been so nice about it and they'd had a circle and they'd said that it might not be the right fit.
+I'd seen it done because there was another place and I'll not say where and they were very well run. Those people had a fair system where everyone put in their hours and it was all up on the wall in colors and there'd been a man there as well. He'd got a bad back and then it'd turned out that it wasn't only his back. The man had not been making up his hours. They'd been so nice about it and they'd had a circle and they'd said that it might not be the right fit.
 
-The rest of them'd got a good deal more done after that and you ought to have seen the beans.
+The rest of them had got a good deal more done after that and you ought to have seen the beans.
 
 And in about a month somebody had got the flu and she didn't tell anyone. She'd gone out and dug with a temperature and there was one whose mother had died and he was back on the Monday. Everybody had all started getting up a bit earlier and nobody had said to. It was only that they'd each of them gone by the empty chair.
 
