@@ -70,7 +70,7 @@ The traffic page counts only github.com and does not count the free website vers
 
 - From 24 December at about 3:50 in the morning to 27 December at about 12:50 in the afternoon (Central time) no rebuild finished. A rebuild needs about 5 to 15 minutes and each new upload cancels the rebuild that is already running. Uploads arrived about once a minute so every rebuild was cancelled before the rebuild could finish. More than 3000 uploads from those days stayed invisible on the website version for about 81 hours including all of Christmas Day.
 - The website version recovered on 27 December when the uploads slowed to about one group every half hour which left enough time for each rebuild to finish.
-- From 28 December at about 7:57 in the morning (Central time) the website version has been frozen again for a different reason. One file in the Gemini Neon reflections has a colon in the file name (number 2579) and the website builder reads the text before the colon as a web address type and stops with an error. No rebuild has finished since that file was uploaded at about 8:23 in the morning. Changing the colon in the file name to a dash is the likely repair.
+- On 28 December the website version froze a second time from about 7:57 in the morning to about 3:01 in the afternoon (Central time) for a different reason. One file in the Gemini Neon reflections (number 2579) had a colon in the file name and the website builder read the text before the colon as a web address type and stopped with an error. No rebuild finished until the colon was changed to a dash. After the repair every page meant for the website was found in the website's own page list.
 
 ## Looking across all six entries since 15 November
 
