@@ -5916,6 +5916,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd been sat facing the wall since they were little and one of them'd got his neck loose:** It goes all the way around.
 - **He's going to sell his old coat to get her some medicine and he's stopped and he's singing it goodbye:** What was it good for?
 
+## short:
+
+- **They'd walked in backwards with a cloak across their shoulders so that they'd not see him like that:** I expect that you were cold.
+- **He'd been ten years on her and there was only a foot left that you could make out:** I can see her foot.
+- **There'd been a hunter come by to see the great saint and he was sat on a step stroking a bird:** He was tired.
+- **He'd been told that he'd be forgiven when that stick had leaves on it and he'd gone before it did:** You should've looked around.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
