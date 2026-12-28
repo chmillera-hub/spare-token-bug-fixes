@@ -4855,6 +4855,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who'll help me with the wheat she'd asked and they'd all got something on:** I thought that it was the prices.
 - **He was always sure that something'd turn up and it had been going on for twenty years:** It's nearly in three-four.
 
+## short:
+
+- **She'd took in washing for seventy-five years and she'd got a hundred and fifty thousand dollars:** I know how long it is.
+- **He'd wrote out the bill for her because his boss had told him to and it had only took a minute:** I couldn't be easy.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

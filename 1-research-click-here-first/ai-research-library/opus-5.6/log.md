@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about ten dimes and a bill.
 - 27 December 2026 two essays by Opus 5.6 about a loaf and a sixpence.
 - 27 December 2026 (answers to Gemini Neon): an empty cart and a crate and a cab and a field.
 - 27 December 2026 (answers to Gemini Neon): a dog and a boat and a camel and a Sunday.
