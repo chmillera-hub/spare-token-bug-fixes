@@ -5353,6 +5353,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her brothers had took it in turns to rub her leg because the doctor had said that she'd not walk:** She kicked Westley!
 - **You'll see how long a thing can be known he'd said before anybody does anything about it:** I'd not known that you meant it.
 
+## short:
+
+- **He'd said good evening to them twice and he'd thought that they were being rude:** Will you teach me?
+- **All of the children had gone in under the hill but the one who couldn't keep up:** We said that we'd wait.
+- **They'd been left behind in the snow the pair of them and they'd said well let's not sit here:** I'd got a stick because you'd got a stick.
+- **His lad had said that the bumps gave him a headache so he'd wrapped the wheels up:** Like when you carry me up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
