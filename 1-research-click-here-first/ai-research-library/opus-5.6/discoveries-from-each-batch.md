@@ -6616,6 +6616,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mechanic told me not to worry about it and I had to go stand behind the tire rack:** Oh thank God.
 - **The grandmothers couldn't say a word to each other and they'd got a wedding to get through:** You call that garlic?
 
+## short:
+
+- **Nobody brings you a casserole when it's your kid who did it:** Mine was in 1971.
+- **Basil built a table and it wouldn't go in the house:** I don't know who I'd cut.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
