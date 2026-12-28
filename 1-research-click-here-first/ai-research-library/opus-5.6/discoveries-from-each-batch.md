@@ -6488,6 +6488,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ilse had nine dinner rolls up her sleeve and there was a whole basket on the table:** You can turn back.
 - **It'd been eleven years and he'd stood there like a plank:** There you are.
 
+## short:
+
+- **Aloysius hasn't let anybody finish a sentence since the soup:** I'm only going to have it be quiet.
+- **She'd not believed a word of it for years and she'd got down on the lino anyhow:** I don't think you're there.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
