@@ -6840,6 +6840,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I type up the prayer list and I\'ve never put myself on it:** I nearly went back.
 - **They all need you and there\'s nobody who\'d want you if they didn\'t:** I never met a baby who was useful.
 
+## short:
+
+- **My job is to decide if you\'re sick enough and they\'d like for me to say no:** Nobody ever has called me up about a no.
+- **Ramsey brought his dad for show and tell and his dad hadn\'t got anything to show:** You look at him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
