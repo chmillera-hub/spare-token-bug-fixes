@@ -6557,6 +6557,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A man whom I don't know has gone to sleep on my shoulder:** I can't feel it at all.
 - **It's Lottie's second week and nobody's brought her anything:** Did you have the scissors?
 
+## short:
+
+- **Renata and I broke up in April and the lease is up in October:** It doesn't have to mean anything.
+- **My boy calls on Sundays and I ask him about his tires:** It's just been splinters the whole time.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
