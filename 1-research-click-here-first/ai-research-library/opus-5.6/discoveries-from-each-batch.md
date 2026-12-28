@@ -7238,6 +7238,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You just said sorry to a chair:** There's a good deal of chair behind you.
 - **Fenella's the worst gossip in the county and it's all about how nice you are:** Now you didn't hear it from me.
 
+## short:
+
+- **I turn off people's water for the city and I've got very bad at it lately:** Is there anything that leaks?
+- **Somebody said take your time and they meant it and you've had to go and sit down:** You must have said anyway to about four thousand people.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
