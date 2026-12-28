@@ -6283,6 +6283,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Joy's been picked up for loitering:** She was enjoying herself ma'am. On a corner.
 - **Everybody's shadow stopped at home on the Wednesday:** Has there been a fire?
 
+## short:
+
+- **It'll only light if there's two of you holding it:** You weren't.
+- **The word MINE got out in the night and there's a reward:** It's where I am.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
