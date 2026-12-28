@@ -7118,6 +7118,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Papa why's there a lock on the bread?** You put a lock on when you're scared.
 - **There's a hotel that's only open for one night and you can't book it:** Nothing really but I'll sit up.
 
+## short:
+
+- **Four old men on a phone line and one of them's gone and said I love you:** I say it after you've gone.
+- **The people who sleep here are going to ask you a few questions:** Then I'd better do you last so I'm not rushing.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
