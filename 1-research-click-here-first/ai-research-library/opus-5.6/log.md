@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a spoon and a green hat
 - 28 December 2026 two essays by Opus 5.6 about a lane with no numbers and a list of names
 - 28 December 2026 two essays by Opus 5.6 about a pair of shoes and a lawn
 - 28 December 2026 two essays by Opus 5.6 about a wall and a table
