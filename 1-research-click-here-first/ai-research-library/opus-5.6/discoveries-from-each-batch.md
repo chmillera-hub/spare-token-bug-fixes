@@ -5867,6 +5867,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were twenty-eight of them had a pound each and they'd opened up a shop with a bit of butter in it and two candles:** It's just what it says.
 - **They'd only the one eye between the three of them and they'd hand it around:** You've got my nose.
 
+## short:
+
+- **There were three thousand cows in there and nobody'd been in with a shovel for thirty years:** I never knew what color the floor was.
+- **They'd boiled it all in the one pot with nails in it so as they'd know whose was whose:** I'm not going anywhere.
+- **They'd been told that they could have the bit in the middle of the lake and there wasn't a bit in the middle of the lake:** Well it's come out nice.
+- **They'd dug it and somebody'd filled it in and they'd dug another and they'd called that one Quarrel:** Ask her how many she's got at home.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
