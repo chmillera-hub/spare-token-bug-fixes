@@ -5083,6 +5083,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been on an island by himself for three years and all that he wanted was some cheese:** Who are you? I'm Jim.
 - **He'd dug for three years to get to the sea and he'd come up in somebody else's cell:** Have you had your bread?
 
+## short:
+
+- **He'd been going to get up since about eleven:** Sit on the end of it.
+- **She couldn't stand to be held so she'd built a machine to do it:** Say when.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
