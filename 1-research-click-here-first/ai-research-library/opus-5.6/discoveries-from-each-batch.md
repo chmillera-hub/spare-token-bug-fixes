@@ -5591,6 +5591,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd all of them walked out of Rome and he'd been sent up the hill to tell them about a stomach:** You'll have to chew.
 - **She'd only wanted a drink for the twins and they'd got in and jumped up and down in it:** You take the heavy one.
 
+## short:
+
+- **If you'd got a ring that nobody could see you with on then would you still put the bins out:** Turn your call around. What call?
+- **He'd fixed it so that she couldn't say and so she'd sat down and wove it:** She's not one to drop a row.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
