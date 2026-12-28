@@ -5955,6 +5955,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The cat'd run on ahead and told them all to say that it belonged to a marquis or they'd be chopped up small:** It'd got boots on.
 - **They'd walked it to give them a letter and nobody'd come to the gate so they'd stopped there for nineteen years:** Argue with a sock.
 
+## short:
+
+- **He'd been told that he was an ass and he was so upset that nobody'd wrote it down:** What did you lose?
+- **His dad'd come to see her and he'd been ever so polite and he'd asked her if she'd mind breaking her own heart:** Did he do the voice?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
