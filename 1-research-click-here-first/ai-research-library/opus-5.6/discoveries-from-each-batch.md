@@ -4751,6 +4751,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd plugged it in before any of those boys were born:** And when they ask you who showed you what are you going to say?
 - **They'd all come and stood around her with the coats that she'd made them on:** Who's had a go at this?
 
+## short:
+
+- **Her mother had given her a little wooden doll and she'd got it in her apron:** Does she take butter?
+- **He'd won and then he went for a walk to have a look at it:** He'd ought to have put a cup.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
