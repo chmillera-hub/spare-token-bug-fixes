@@ -5317,6 +5317,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were five of them with oil and five without and nobody'd thought of standing close together:** It'll do for six.
 - **She'd only turned around to look and they've been pointing at her ever since:** You look and I'll hold you.
 
+## short:
+
+- **They'd worked for ten years to pay for something that was never worth anything:** You'd got such a lovely mat.
+- **They'd done it every June for that long that nobody could remember what the box was for:** What're we doing?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
