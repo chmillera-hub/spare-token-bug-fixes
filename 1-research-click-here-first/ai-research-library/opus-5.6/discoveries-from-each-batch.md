@@ -6258,6 +6258,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If it smelled of something then there'd be a van:** It's only the van love there's been a report.
 - **The sea's brought it all back and it's been through the pockets:** I think it's a present.
 
+## short:
+
+- **What gets swept up at Delacourt's of a Saturday:** This isn't yours Frank.
+- **The kitchen tables have walked to the capitol and they're blocking the steps:** That's jam. That was a good day.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
