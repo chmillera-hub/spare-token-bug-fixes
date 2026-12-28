@@ -5622,6 +5622,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was something coming up out of a crack in the floor and they'd built a temple on it:** It's as plain as I've ever heard her.
 - **There was something the matter with the king of a night and they'd sent for a lad who could play:** Up a bit.
 
+## short:
+
+- **He'd got home after twenty years with nothing to say who he was but a mark on his leg:** There's another fellow does that.
+- **The caliph used to put on an old coat of a night and go and stand under folks' windows:** He'll have been told that we're all very happy.
+- **There were nineteen of them in the road in Denver and they'd got out of their chairs and lain down:** I'd just like to go around.
+- **He'd made her a machine so that she could write him a letter without her mom having to do it for her:** I don't think that I've any news.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
