@@ -7177,6 +7177,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Philomena's bought another sack of flour that she doesn't need:** I'm only admiring the wallpaper.
 - **Lena's been trying to say something for ten minutes and she's got a voice like a moth:** Don't row for her.
 
+## short:
+
+- **There are nine people in that house and they've all got the same birthday:** When the water's over the third step.
+- **I'm the garden and I'd like to say a word about who's been doing the work:** I tell the corn to keep it going.
+- **He's had the corner booth for five months and somebody's just slid in across from him:** I like it when I'm next to it.
+- **Edda left an eleven second message and she forgot to hang up:** You'd always do the bishop.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

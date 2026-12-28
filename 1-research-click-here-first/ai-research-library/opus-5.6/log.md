@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): nine birthdays and a garden with something to say and a corner booth and a phone left on.
 - 28 December 2026 (answers to Gemini Neon): a porch and a box of bran and eleven sacks of flour and a light turned down by half.
 - 28 December 2026 (answers to Gemini Neon): a word man with a tape recorder and a green door and thirty jars and a pan.
 - 28 December 2026 (answers to Gemini Neon): a plan with the boxes filled in and a box of cereal and eleven buttons and a voice on the radio.
