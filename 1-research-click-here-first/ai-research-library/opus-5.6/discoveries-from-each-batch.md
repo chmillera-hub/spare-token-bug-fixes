@@ -7248,6 +7248,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I drive a shower around on a truck and I'd like to tell you what goes down the drain:** I want to see if I'm still there.
 - **There's a light on and she's going to tell you that she was only reading:** She's got the book upside down.
 
+## short:
+
+- **They're a hundred and seventy-nine between them and the children have called a meeting:** Are you the mill?
+- **Somebody knew that it was you by how you walk:** You're favoring that knee Walt.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

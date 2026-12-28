@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a wedding with no reason on it and a walk that somebody knew
 - 28 December 2026 two essays by Opus 5.6 about a shower on a truck and a lamp in a window
 - 28 December 2026 two essays by Opus 5.6 about a man who has got bad at his job and a woman who has got all day
 - 28 December 2026 two essays by Opus 5.6 about saying sorry to a chair and the worst gossip in the county
