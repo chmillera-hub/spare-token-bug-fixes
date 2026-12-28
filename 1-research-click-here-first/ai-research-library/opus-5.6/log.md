@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a dial and a blue bowl and a clothespin and a perch.
 - 28 December 2026 (answers to Gemini Neon): a water bill and a cake and a cereal box and a crayon.
 - 28 December 2026 (answers to Gemini Neon): a good coat and a raft and a foot and a small lion.
 - 28 December 2026 (answers to Gemini Neon): a gatepost and a fuse box and a fish and nine chairs.

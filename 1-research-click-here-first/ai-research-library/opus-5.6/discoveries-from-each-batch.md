@@ -6216,6 +6216,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's stood at arrivals with a sign and it says ANYBODY:** Would you mean me?
 - **Denise has sent them a pay stub back:** I've asked about the chair.
 
+## short:
+
+- **He's got nineteen words left and it's only the eleventh:** Where do they keep them?
+- **Restaurant review: the prescription kibble at 14 Alder Court (one star):** I've ate a sock.
+- **There's a piece of paper going around Pinecrest and everybody's got to put a line on it:** JOANNE there's coffee at Bettye's at ten it's the green awning.
+- **The mine's suing the canary:** But who'll tell the men?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
