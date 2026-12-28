@@ -6353,6 +6353,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Whitlow has got to knock on all of them again and this time he's got to bring something:** Then you can move.
 - **The Oskans have got forty words for it and you've been trying to manage with one:** Which one?
 
+## short:
+
+- **Persis Rennick against January:** I'd like it to be spoken to.
+- **The bread in the painting has been hot since 1651:** Is it me?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
