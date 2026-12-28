@@ -6181,6 +6181,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put the beavers in a box and dropped them out of an airplane and one of them kept on getting back in:** He'd get back in the box by himself.
 - **The wasps'd like to make a complaint about the new cider press:** I ought to say that some of us've had a drink.
 
+## short:
+
+- **Site 14 Trench B: they've found another nine million of the little scepters:** Well what hadn't they got?
+- **A hundred pounds of ice:** You could. You'd want ice.
+- **The rice had gone to court and its name was at the top of the page:** Where do they go?
+- **Interview notes: one hedge wanted for the Mill Creek trail:** What if he's got a big family?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
