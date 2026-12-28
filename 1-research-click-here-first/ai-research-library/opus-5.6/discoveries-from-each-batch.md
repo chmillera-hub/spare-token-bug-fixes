@@ -5731,6 +5731,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd tried to march down the street in their boots and somebody's nan had come out with a chamber pot:** I'd thought that it was the moon.
 - **The milkmaids had been saying it for a hundred years and the doctors had all smiled:** I'm James. I've got your scab.
 
+## short:
+
+- **They'd come apart and he'd seen where they went and he only did the weather:** Shove up then. Before it gets any worse.
+- **Her name wasn't on the door and she'd been in there seven years working out what it is that never gets lost:** You turn it around and you see what doesn't change.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
