@@ -6164,6 +6164,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mailbox on Dill Street'd like to apply for early retirement:** At Christmas I could hardly shut my mouth.
 - **They'd wanted it put into Tarrish and there was a word that Tarrish hadn't got:** And what do you say to the second one?
 
+## short:
+
+- **On the ninth of November all the locks in the city forgot who they were for:** I mean that I don't know what I'm for.
+- **Diary of the doorbell at number sixteen:** You can tell nearly everything from a finger.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
