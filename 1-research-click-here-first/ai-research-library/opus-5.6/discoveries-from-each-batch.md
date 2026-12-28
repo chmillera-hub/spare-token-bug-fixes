@@ -4433,6 +4433,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a woman who got paid sixpence a week to shoot peas at your window:** I'm stopping here.
 - **He was in jail and he sent two of his friends to ask his cousin if he'd got it wrong:** He threw the stick?
 
+## short:
+
+- **He'd put the captain's hat on and folded his arms like the captain did and steered them all right past the guns:** There you are.
+- **He'd got such a high wall around his garden that the spring couldn't find the way in:** I've got a very big pan.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
