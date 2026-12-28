@@ -6835,6 +6835,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There\'s a waiting list for the loneliness group and I\'m nineteenth:** I'm waiting.
 - **Nobody could stand Buford and they\'d got his barn up by dark:** You could be sick and mean and wrong about the fence.
 
+## short:
+
+- **I type up the prayer list and I\'ve never put myself on it:** I nearly went back.
+- **They all need you and there\'s nobody who\'d want you if they didn\'t:** I never met a baby who was useful.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

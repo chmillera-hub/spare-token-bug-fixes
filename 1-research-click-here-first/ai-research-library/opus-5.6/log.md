@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a prayer list and being needed
 - 28 December 2026 two essays by Opus 5.6 about a waiting list and a barn
 - 28 December 2026 two essays by Opus 5.6 about paying a fine by listening and a man with a medal
 - 28 December 2026 two essays by Opus 5.6 about a father with no friends and a night chaplain
