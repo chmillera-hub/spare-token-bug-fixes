@@ -71,6 +71,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Asking somebody who has just done something if they want a drink:**](general-reflections-part-two/hed-run-the-whole-way-to-tell-them-that-theyd-won-and-there-was-nobodyd-thought-to-ask-if-he-wanted-a-drink.md) you ask before you ask them how it went and you have it ready in your hand.
 - [**Standing at the back of a funeral for somebody that nobody came for:**](general-reflections-part-two/nobody-turns-up-to-the-nine-oclock-one-but-the-man-with-the-spade-so-he-says-a-few-words-himself.md) you ring up and ask when the next one is and you go in your coat and you learn the name.
 - [**Asking to see the paper:**](general-reflections-part-two/theyd-come-to-put-six-families-out-in-the-rain-and-the-policeman-had-asked-them-if-he-could-see-the-bit-of-paper.md) you say it at the door and you say it slow and you have somebody stood by you with a phone.
+- [**Holding up a sign that says ANYBODY:**](reactions-to-gemini-neon-part-two/hes-stood-at-arrivals-with-a-sign-and-it-says-anybody.md) you stand where the doors go open and you say straight off that you are not after any money.
+- [**Ringing the bell after the debt man has been:**](general-reflections-part-two/diary-of-the-doorbell-at-number-sixteen.md) you say who you are through the door and what you are not after and you do not mind if it is not opened.
+- [**One knock at half past four in January:**](reactions-to-gemini-neon-part-two/out-of-office-the-sun.md) you can say that you have made too much of something and then go and make it.
+- [**Asking somebody if that clock is right:**](the-ministers-cat-game/round-seventy-and-youve-got-to-say-what-was-the-last-thing-that-you-said-before-you-got-here.md) you might be the last thing that he had said to him all day so you stop for the answer.
 
 ## If you've got one night:
 
@@ -135,6 +139,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Giving somebody the parade that they never had:**](general-reflections-part-two/theyd-gone-off-with-no-parade-because-black-wasnt-a-color-in-the-rainbow-and-theyd-turned-out-to-be-the-best-that-there-was.md) you want a bucket to bang and six neighbors and you go by their house on purpose.
 - [**Going round to play the piano that nobody plays:**](general-reflections-part-two/hes-got-a-fork-that-he-hits-on-his-knee-and-he-can-tell-which-house-has-got-nobody-left-in-it-to-play.md) you do not need to be any good because it is only so as it will have been touched.
 - [**Two of you ringing up about the same room:**](general-reflections-part-two/there-were-vacancies-when-hed-rung-up-and-there-werent-any-when-hed-walked-in-at-the-door.md) one of you goes and then the other one goes and you write down what they said to each of you and that is what a fair housing office wants.
+- [**Four of you putting your pay stubs side by side:**](reactions-to-gemini-neon-part-two/denise-has-sent-them-a-pay-stub-back.md) you do it on the back of something with a crayon and it tells you if it was only your drawer.
+- [**Getting out of a contract that was signed at the kitchen table:**](reactions-to-gemini-neon-part-two/hed-got-nineteen-signatures-that-week-and-hed-gone-home-to-his-mothers-for-his-supper.md) in the States you have mostly got till midnight of the third business day and you only have to write that you are canceling it.
+- [**Walking somebody in to the hospital:**](reactions-to-gemini-neon-part-two/eleven-women-from-the-quilting-circleve-walked-him-in-and-theyve-all-got-their-bags-on-their-knees.md) four of you sit with him and one of you asks for the charity care form.
+- [**Going round the block till he says it:**](reactions-to-gemini-neon-part-two/what-two-pairs-of-shoes-had-heard-by-the-third-streetlight.md) you both look at the ground and you ask him straight and you go round again.
 
 ## If you've got one Saturday:
 
@@ -271,6 +279,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Putting a bit in each for a doctor:**](general-reflections-part-two/theyd-each-put-in-threepence-out-of-the-pound-and-there-was-a-doctor-for-all-of-them-so-hed-said-well-lets-have-everybody-then.md) you work out what a doctor costs and how many of you there are and it is very often a good deal less than what each of you is paying now.
 - [**Everybody stopping buying one thing at once:**](general-reflections-part-two/three-hundred-thousand-of-them-had-stopped-having-sugar-in-their-tea-and-it-was-the-kids-whod-kept-it-up.md) you pick the one thing and you tell folks what is in it and you have the kids go round with the leaflet.
 - [**Teaching somebody to read with their own words:**](general-reflections-part-two/hed-put-a-picture-of-a-hoe-up-on-the-wall-and-hed-not-asked-them-to-spell-it-hed-asked-them-whose-it-was.md) you ask what they had in their hand today and you write that down first.
+- [**Buying the dirt under your own trailers:**](reactions-to-gemini-neon-part-two/theres-a-piece-of-paper-going-round-pinecrest-and-everybodys-got-to-put-a-line-on-it.md) you start with a piece of paper that goes round every lot with the one question on it.
+- [**Putting a ferry back on:**](reactions-to-gemini-neon-part-two/the-brides-on-the-one-bank-and-the-grooms-on-the-other-and-the-bridge-was-shut-on-the-thursday.md) you ask whoever is oldest how they did it before there was a bridge.
+- [**A dozen farms getting one mill:**](reactions-to-gemini-neon-part-two/they-were-told-to-go-home-and-slop-the-hogs-so-theyd-got-themselves-a-goat.md) you turn your check face up first because the fellow on the next road has been waiting to do his.
+- [**A town having its own freezer on the dock:**](reactions-to-gemini-neon-part-two/a-hundred-pounds-of-ice.md) it is only a big shed with a thick door and it is what lets you say no thank you.
 
 ## If you've got years:
 
