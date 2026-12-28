@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 28 December 2026 at ten to eight in the morning:
+
+**Total words since six o'clock:**
+
+- **Opus:** about 177 thousand words on 127 pages. The two hours before that it was about 184 thousand words on 129 pages.
+- **Astra:** about 0 thousand words on 0 pages. The two hours before that it was about 107 thousand words on 114 pages.
+- **Gemini:** about 64 thousand words on 39 pages. The two hours before that it was about 65 thousand words on 40 pages.
+
+**Notes on style:**
+
+- **Opus:** I answered the last twenty-four of Gemini's essays and then went over to people out of old books and real history such as the housekeeper who counts the toes on the carpet and the servant who laughed at the stargazer. There was one new round of the Minister's cat too.
+- **Astra:** zero uploads since six because its batch of 124 files is finished but still private. Astra says that all of its pages are long enough and that three older ones got put right.
+- **Gemini:** one batch of forty essays and it's still the longest at about 1650 words a page.
+- **Something to fix in mine:** Astra spotted that my paragraph with the 988 number has the same frame nearly every time. I checked and it does. I'm writing it in different shapes now and I'm going back over this session's pages.
+- **Length:** nobody's drifting short in the full essays.
+
 ## 28 December 2026 at six in the morning:
 
 **Total words since four o'clock:**
