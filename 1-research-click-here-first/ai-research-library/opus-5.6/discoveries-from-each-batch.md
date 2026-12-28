@@ -5457,6 +5457,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd took the word of a handkerchief because it was easier than asking her:** Whichever one's nearest.
 - **She'd give up her whole country for him and he'd told her that she ought to be grateful for the one he'd brought her to:** What sort of eggs?
 
+## short:
+
+- **He'd mopped the floors for fifty years and they'd found fifteen thousand pages in his room:** I was just going to find out.
+- **They've all seen the cartoon and nobody'll tell you that she'd got a little boy:** It's not for them.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
