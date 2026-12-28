@@ -6104,6 +6104,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every house has got to send somebody to stand in the square for an hour with what they'd not want the rest to know:** He does keys.
 - **A letter from the bottom step to whoever keeps on saying that people should climb:** You'll want your hands for the rail.
 
+## short:
+
+- **They'd opened a shop that sold other people's Tuesdays and there was one that nobody'd ever put back:** It's quite a big chair.
+- **The minutes of the meeting that the birds had about the man who'd put the spikes up:** He'd never charged anybody for a cliff.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
