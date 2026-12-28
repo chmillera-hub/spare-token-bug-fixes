@@ -5615,6 +5615,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd been letting a bucket down through a hole in the kitchen floor and there was a palace under there:** I'll have to get it a better mat.
 - **He'd waited seven years for the one fish and the lad had only burned his thumb on it:** She'd put your coat on you.
 
+## short:
+
+- **God had let him pick all of his own weather for the year and he'd forgot to ask for one thing:** That's Dorothy.
+- **She'd put his hand on her own throat so that he could feel where it came from:** It was in my bed.
+- **There was something coming up out of a crack in the floor and they'd built a temple on it:** It's as plain as I've ever heard her.
+- **There was something the matter with the king of a night and they'd sent for a lad who could play:** Up a bit.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
