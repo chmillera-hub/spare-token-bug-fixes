@@ -4448,6 +4448,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She took the car without telling him and she fixed it with her garter:** It wants another gear.
 - **The spies were looking for somebody who they could trust and they'd gone to the last woman that anybody in town would've said:** You'd got your blue on.
 
+## short:
+
+- **She lived over her grandmother's shed for seven years and watched her children through a hole as big as an eyelet:** I've had to fold.
+- **The last bird that they'd got left was for telling their own side to stop:** Hello dear friend.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
