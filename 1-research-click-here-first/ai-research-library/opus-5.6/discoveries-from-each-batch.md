@@ -5339,6 +5339,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd asked the old man if he thought that he'd live to be a hundred and forty:** That's you in it now.
 - **The whole castle had slept for a hundred years and the dinner was still all right:** You're lovely. Get it down you.
 
+## short:
+
+- **He'd told them that there was treasure in it and they'd dug up the whole of the hill:** We did that at Michaelmas.
+- **Who's that trip trapping over my bridge he'd said and he'd never built one plank of it:** They only talk to me because I shout.
+- **They'd asked the oysters if they'd like to come for a nice walk:** The next one'll hang on to you.
+- **The queen of love had tipped it all out in a heap and said sort that by the time I'm back:** We're only just getting going.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
