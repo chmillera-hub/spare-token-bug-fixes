@@ -4964,6 +4964,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty-four and you've got to stand up if anybody's ever called you it:** So it means that you'd asked for something.
 
+## short:
+
+- **Everybody else had told him to go away and the pickpocket had bought him a ham sandwich:** They'd fed him.
+- **There was a man going up and down the street shouting that he'd swap you a new lamp for an old one:** Why do you want ours?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
