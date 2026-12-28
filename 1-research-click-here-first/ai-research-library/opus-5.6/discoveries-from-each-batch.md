@@ -6094,6 +6094,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd worked out that you could tell the time by which of the flowers were up and there was nobody'd be late by it:** It's got its collar up.
 - **They'd sent him a very nice letter asking him to his dinner and they'd got him on a boat before he'd sat down:** You're standing on it.
 
+## short:
+
+- **She was in bed with a mirror over her and she'd painted the thing that they all said you oughtn't to look at:** You've got a wart.
+- **There's a woman in the basement of a bus station and she's got everything that anybody ever stopped feeling on a shelf:** I'd thought oh.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
