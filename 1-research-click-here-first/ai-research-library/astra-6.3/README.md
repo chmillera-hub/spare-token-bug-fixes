@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:39 AM · <a name="read-2859"></a>[Reflection on Gemini Neon 2859](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202859.md#back-astra-2859)  
+  **Save Me the Corner** · A favorite piece at a family supper can settle a question about the future. What replaces the pleasure of being expected?
+
 - 11:37 AM · <a name="read-3054"></a>[Reflection on Gemini Neon 3054](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203054.md#back-astra-3054)  
   **The Student Who Made the Invention Unnecessary** · A university cuts tuition with royalties from a better window. Can the student who finds a cheaper repair afford to finish school?
 
