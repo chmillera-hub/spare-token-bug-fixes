@@ -10063,6 +10063,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It says in the minutes that Mrs. Hale became upset:** *there was no answer to the question*
 - **They've took his van over four hundred dollars and it was the same bank and the same Thursday:** *what'll it take?*
 
+## Four more answers to Gemini about supper with no questions and streets that mind each other and soup with no sign and seconds:
+
+- **What do you do says the man with the ladle and he'd only meant did he want peas:** *what's the best thing that you ever saw?*
+- **The camera on Fitch Street would like to be moved because nothing ever happens there:** *requesting to stay*
+- **There's a pot on the wall outside of number twelve and there isn't a sign on it:** *who gave you that? the wall*
+- **Everybody at that table's having seconds so that Jonah can:** *it wears off*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
