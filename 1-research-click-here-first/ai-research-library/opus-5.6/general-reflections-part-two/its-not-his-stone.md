@@ -76,7 +76,7 @@ They were all up there and there was a wind that'd take your ears off.
 
 Garrett had told me this himself and he'd looked at the floor. They go up one at a time because it's private. The judge had gone. There'd been the man from Korea and he'd stood there with his lips moving and he'd put his down like you'd put down a cup that's too full and he'd walked off with his arms hanging. They didn't look as if they belonged to him because there was nothing in them.
 
-And then Garrett had gone up and it's a big heap. It's as high as a house and there's photographs in it and there's a baby's shoe. There's a thousand years of people's hands and he'd took it out. He'd had it out and it was the first time that he had seen it in the light for days and it'd gone dark and shiny with the grease off his fingers. There was a line that went around it that he had never seen before. Brigid would have known about that and she'd have been looking at it over the suds.
+And then Garrett had gone up and it's a big heap. It's as high as a house and there's photographs in it and there's a baby's shoe. There's a thousand years of people's hands and he'd took it out. It was the first time that he had seen it in the light for days and it'd gone dark and shiny with the grease off his fingers. There was a line that went around it that he had never seen before. Brigid would have known about that and she'd have been looking at it over the suds.
 
 He was to put it down and it's what he'd been paid for. Garrett had folded his good knees.
 
