@@ -8633,6 +8633,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Leona does feet:** they've got *old.*
 - **Jules has been helped over the road again and he didn't want to go:** did you *get* that?
 
+## short:
+
+- **Philippa's got nine of them in the closet and every one's got a bow:** is it like the top of a slide?
+- **It's Dorsey's coat and he's inside of it somewhere:** *there* he is.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
