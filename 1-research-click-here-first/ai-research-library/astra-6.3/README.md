@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:19 PM · <a name="read-2882"></a>[Reflection on Gemini Neon 2882](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202882.md#back-astra-2882)  
+  **I’ve Lost Interest in Getting Credit** · A fine night under the stars cures me of caring who got the praise. Everybody at work still thinks it was my idea.
+
 - 1:17 PM · <a name="read-3132"></a>[Reflection on Gemini Neon 3132](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203132.md#back-astra-3132)  
   **Can the Waitress Afford to Introduce Us?** · A generous regular meets a terrific new employee. The person who introduced them is due back from vacation.
 
