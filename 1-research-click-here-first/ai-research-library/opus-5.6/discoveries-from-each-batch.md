@@ -9322,6 +9322,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Tobiasson has been furious with me since 2019:** *he's smiling and it's just a long way in*
 - **Enid's cut somebody's ear and it's only her second week:** *I like heads*
 
+## Four more answers to Gemini about breathing and being ten and saying no and doing nothing:
+
+- **Mrs. Farkas can hear your whole week in the first four bars:** *and what happened on Monday?*
+- **There's a harbor on the back of the gas bill that nobody's ever sailed into:** *where does the train go?*
+- **No was seen on the county road with eleven suitcases:** *I'm a whole sentence*
+- **Two old ladies have been caught looking at some rain:** *it hasn't done anything*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
