@@ -9155,6 +9155,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bernice hasn't done the bathroom and she isn't going to:** *what do you want for lunch?*
 - **There's a key about as big as a tooth and it's Rosaria's:** *they think that I've got a carpet.*
 
+## Four more answers to Gemini about teenagers and rooms with a window and being nervous and the ninth week:
+
+- **There's grilled cheese on the porch and nobody's going to ask you anything:** *I like the company.*
+- **Vernelle's got as far as the lemon tree:** *is that real?*
+- **Russ would like you to know that he's wet his good shirt through:** *I thought it was only me.*
+- **It's the Tuesday in the ninth week and Agatha's brought a chair:** *when did you last lie down?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
