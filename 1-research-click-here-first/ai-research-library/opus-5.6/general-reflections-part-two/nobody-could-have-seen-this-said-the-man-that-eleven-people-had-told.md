@@ -46,7 +46,7 @@ She got out. Say that she did because some do. The woman from three's sitting in
 
 She'd read it twice.
 
-And you know what she'll think because you've been told it too. She'll think *was I not clear?* The poor woman will go over what she had on that day in the lobby and if she'd been too loud and whether she ought to have cried. She'll wonder if she'd really said it. A sentence like that will reach right down into a person's own head and it'll start moving the furniture. The company's got the building and now it would like her memory. A man like that wants the crack to never have been there. If nobody could have seen it then there's something the matter with somebody who did.
+And you know what she'll think because you've been told it too. She'll think *was I not clear?* The poor woman will go over what she had on that day in the lobby and if she'd been too loud and whether she ought to have cried. She'll wonder if she'd really said it. A sentence like that will reach right down into a person's own head and it'll start moving the furniture. The man in the windbreaker has got the building and now he'd like her memory too. A man like that wants the crack to never have been there. If nobody could have seen it then there's something the matter with somebody who did.
 
 That's how you'd make a whole country of people who can smell smoke and say *it's probably just me.*
 
