@@ -8608,6 +8608,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Phoebe's been away for two minutes and there's a man on the floor:** there's room down here if anybody wants it.
 - **It's nine dollars for the aquarium and Nettie's got a stomach ache:** what's a hard ship?
 
+## short:
+
+- **What was the other lady like? says Junia:** what did you *do* for eleven minutes?
+- **Bixby's sat in his car with half of it off:** now it's the both.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
