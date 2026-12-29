@@ -7979,6 +7979,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one good coat between the two of them and they've both got an interview on Thursday:** it's *clean* said Benito.
 - **They're voting tonight on whether to sell the swings:** and then she'd *be* there again.
 
+## short:
+
+- **The grandfathers have got homework and it's to say I was scared to somebody by Tuesday:** I told him that it was *hot.*
+- **I'm the elevator at 1 Regent Plaza and I'd like to be let to go down:** you're looking at her.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
