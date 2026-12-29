@@ -7591,6 +7591,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My father sent me up for the rent because nobody shouts at a girl of nine:** that's what that is.
 - **I'm teaching my mother to say no and today's the vacuum cleaner man:** if only you'd been here yesterday.
 
+## short:
+
+- **Dex dared me to tell Mr. Odell that I like his class:** you can't do a voice.
+- **The groom didn't show up and it's three tiers with sugar doves:** did he get lost?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
