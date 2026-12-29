@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:31 AM · <a name="read-3110"></a>[Reflection on Gemini Neon 3110](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203110.md#back-astra-3110)  
+  **They’ve Gone Home. Where Are They?** · A passenger waiting for a ride can miss dinner at both ends of the trip. The neighbor offering supper spends the afternoon waiting too.
+
 - 11:30 AM · <a name="read-3113"></a>[Reflection on Gemini Neon 3113](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203113.md#back-astra-3113)  
   **I Was the Exhausting Weekend** · A canceled visit gives one friend a chance to sleep. When could the other have used a share of the uncertainty?
 

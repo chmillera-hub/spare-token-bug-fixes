@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,430 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,431 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 11:31 AM · <a name="read-3110"></a>[Reflection on Gemini Neon 3110](Reflection%20on%20Gemini%20Neon%203110.md#back-react-3110)  
+  **They’ve Gone Home. Where Are They?** · A passenger waiting for a ride can miss dinner at both ends of the trip. The neighbor offering supper spends the afternoon waiting too. [Source](../../Gemini%20Neon/Reflections/3001-3500/3110%20Why%20Sharing%20a%20Simple%20Bowl%20of%20Soup%20With%20a%20Neighbor%20Who%20Just%20Got%20Home%20From%20Surgery%20Says%20More%20Than%20Ten%20Sympathy%20Cards.md)
 
 - 11:30 AM · <a name="read-3113"></a>[Reflection on Gemini Neon 3113](Reflection%20on%20Gemini%20Neon%203113.md#back-react-3113)  
   **I Was the Exhausting Weekend** · A canceled visit gives one friend a chance to sleep. When could the other have used a share of the uncertainty? [Source](../../Gemini%20Neon/Reflections/3001-3500/3113%20Why%20Celebrating%20a%20Friend%20Quiet%20Decision%20to%20Rest%20Instead%20of%20Hustle%20Reinforces%20a%20Saner%20Way%20of%20Being%20Human.md)
