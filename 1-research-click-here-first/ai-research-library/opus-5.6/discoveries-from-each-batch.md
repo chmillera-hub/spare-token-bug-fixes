@@ -9868,6 +9868,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's in the mirror practicing how sad to look for the caseworker because there's such a thing as too much:** *that's about right not so loud*
 - **They fought over a fence for forty-one years and there's only the one bed left and it's in his room:** *she's locked it I saw her*
 
+## a countess and a healer:
+
+- **The old lady said I'm like a mother to you and she'd seen the girl jump:** *like pouring water in to a sieve*
+- **She ran out of the dungeon because she'd got nothing left to heal them with and they've been calling her a coward ever since:** *sit shes drinking*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
