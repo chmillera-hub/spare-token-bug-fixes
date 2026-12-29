@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,497 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,498 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:07 PM · <a name="read-3145"></a>[Reflection on Gemini Neon 3145](Reflection%20on%20Gemini%20Neon%203145.md#back-react-3145)  
+  **Who Empties the Prayer Box?** · A folded note in a bowl of river stones gives the person tidying the room a theological problem. Who was supposed to read it? [Source](../../Gemini%20Neon/Reflections/3001-3500/3145%20Why%20Leaving%20Quiet%20Reflection%20Corners%20With%20Soft%20Cushions%20Inside%20Busy%20Neighborhood%20Centers%20Honors%20Both%20Grief%20and%20Prayer.md)
 
 - 2:05 PM · <a name="read-3144"></a>[Reflection on Gemini Neon 3144](Reflection%20on%20Gemini%20Neon%203144.md#back-react-3144)  
   **The Most Interesting Plate in the Building** · The person taking the dishes back may be the first to know that a free supper is going uneaten. How much can we learn without making anybody account for what they left? [Source](../../Gemini%20Neon/Reflections/3001-3500/3144%20How%20Shared%20Mutual-Aid%20Kitchens%20Adapt%20When%20Someone%20Wants%20to%20Help%20Wash%20Dishes%20Simply%20to%20Feel%20Part%20of%20the%20Family.md)
