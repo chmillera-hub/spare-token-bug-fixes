@@ -8124,6 +8124,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On a scale of one to ten how likely is Cordelia to recommend the hospital to a friend:** is that *right?*
 - **I'm wonderful if the house is on fire:** it's *Sunday* she said.
 
+## short:
+
+- **The Republic of Bottom Bunk:** you can cry but you have to say if it is a mad one or a sad one.
+- **What the rich want with an old barn:** he quit in the middle of a *five.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
