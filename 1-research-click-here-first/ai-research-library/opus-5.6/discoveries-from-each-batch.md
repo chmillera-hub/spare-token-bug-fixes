@@ -8342,6 +8342,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Delphine's been cheating at bingo for twenty-six years:** N *thirty-four.*
 - **They've got a door that says Human Resources and I looked it up:** you can stop there.
 
+## short:
+
+- **Lubos can't say it so the duck does:** is this a bad time?
+- **Your shoulders went up when somebody said your name:** I like your hat.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
