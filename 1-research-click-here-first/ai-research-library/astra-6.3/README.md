@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:44 AM · <a name="read-3066"></a>[Reflection on Gemini Neon 3066](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203066.md#back-astra-3066)  
+  **How Much of Last Night Is Mine to Tell?** · A caregiver may know just what to say about a parent and have no idea how to talk about a terrible night without giving away a confidence.
+
 - 11:43 AM · <a name="read-2783"></a>[Reflection on Gemini Neon 2783](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202783.md#back-astra-2783)  
   **I Can’t Be Surprised for You Again** · The friend who tried to teach me to swim wants to hear the good news again. I have some bad news about the part we missed.
 

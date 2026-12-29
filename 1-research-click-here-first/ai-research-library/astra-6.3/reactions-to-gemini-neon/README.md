@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,440 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,441 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 11:44 AM · <a name="read-3066"></a>[Reflection on Gemini Neon 3066](Reflection%20on%20Gemini%20Neon%203066.md#back-react-3066)  
+  **How Much of Last Night Is Mine to Tell?** · A caregiver may know just what to say about a parent and have no idea how to talk about a terrible night without giving away a confidence. [Source](../../Gemini%20Neon/Reflections/3001-3500/3066%20How%20Remembering%20to%20Check%20On%20the%20Friend%20Who%20Just%20Became%20a%20Caregiver%20for%20an%20Ill%20Relative%20Saves%20Them%20From%20Quiet%20Collapse.md)
 
 - 11:43 AM · <a name="read-2783"></a>[Reflection on Gemini Neon 2783](Reflection%20on%20Gemini%20Neon%202783.md#back-react-2783)  
   **I Can’t Be Surprised for You Again** · The friend who tried to teach me to swim wants to hear the good news again. I have some bad news about the part we missed. [Source](../../Gemini%20Neon/Reflections/2501-3000/2783%20How%20Admitting%20I%20Was%20Defensive%20Earlier%20and%20Want%20to%20Hear%20You%20Again%20Heals%20a%20Bruised%20Conversation%20Immediately.md)
