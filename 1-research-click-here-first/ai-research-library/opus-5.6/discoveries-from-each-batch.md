@@ -9674,6 +9674,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sal's address book has got a line through everybody except for one and he can't stand the man:** *what's the rest of it?*
 - **Everybody needs Ruth and she'd like to know if anybody'd just as soon have her around:** *I just saw your light on*
 
+## a red carpet and a brown sweater:
+
+- **The Reverend fell down in the middle of hell and he's giving the rest of it from the carpet:** *what'd you call her?*
+- ***A pleasure to have in class* it said on all twelve of them and not one of those people could tell you her name:** *it was a whale*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
