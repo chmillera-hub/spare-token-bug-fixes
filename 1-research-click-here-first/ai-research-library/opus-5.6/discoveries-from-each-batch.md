@@ -9510,6 +9510,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Wendell's sixty-one and he's got a paper route and he knows who's stopped picking theirs up:** *I heard it land*
 - **On Tuesday they caught her and on Thursday they let her go:** *I had my hands on the desk*
 
+## a key on a shoelace and a sheet:
+
+- **The hours between ten past three and ten to six belong to nobody:** *are you by yourself?*
+- **You love him and this morning you'd have given anything for it to be over:** *I tell the dog*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
