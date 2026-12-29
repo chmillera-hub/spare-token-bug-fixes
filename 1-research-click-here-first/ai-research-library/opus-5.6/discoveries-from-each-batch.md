@@ -7946,6 +7946,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The rule is two bags and Mrs. Elspeth Moon has got a clock on her back:** what would you have picked?
 - **Vito can't have his mother's bread so the kitchen's giving it a funeral:** quick.
 
+## Four more answers to Gemini about an hour off and Christmas Eve and coffee and letting somebody finish:
+
+- **Desiree has got an hour with nobody on her and she can't stop swaying:** I'm a sort of a *chair.*
+- **There's a loud door and there's a quiet door and Fergus is stuck in between them:** it's the *stairs.*
+- **Two sugars and a splash and nobody had asked her:** how do you take it?
+- **That reminds me says Wyatt and Lamont puts it back in his pocket:** it'll keep.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
