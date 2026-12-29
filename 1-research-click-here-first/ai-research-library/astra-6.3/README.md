@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:04 PM · <a name="read-3141"></a>[Reflection on Gemini Neon 3141](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203141.md#back-astra-3141)  
+  **Who Stopped Serving When the Hymn Came On?** · A record chosen by a guest can sound like an instruction to pray. Listen to what happens to the forks.
+
 - 1:02 PM · <a name="read-3130"></a>[Reflection on Gemini Neon 3130](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203130.md#back-astra-3130)  
   **Working on Arrival** · A tenant waiting for a service truck has an excellent reason to hope the heat stays off.
 
