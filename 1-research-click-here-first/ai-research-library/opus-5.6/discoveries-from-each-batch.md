@@ -8297,6 +8297,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Verity's writing it up for a man that nobody knew and she's only got what's in the kitchen:** he'd bought a second *plate.*
 - **My hands have got my father in them:** it got *stuck.*
 
+## short:
+
+- **Beatrix has got nine houses now and she's gone around to see what's in them:** I've only looked up who *bought* it.
+- **They've took the hospital bed away and now there's only the one:** so as you'd go *back.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
