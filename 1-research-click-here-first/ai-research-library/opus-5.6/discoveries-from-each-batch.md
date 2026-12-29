@@ -9134,6 +9134,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Diary of a clock that's only got nine minutes left:** *you can't add and run.*
 - **Bernard sells peanuts at Mercy General Field:** *who's it for?*
 
+## Four more answers to Gemini about flexible jobs and wiped records and cute vans and who owns a cure:
+
+- **The word was flexible and what they'd meant was her:** *you tie a string.*
+- **The judge burned it and the computer's still got it warm:** *did you go?*
+- **There's a couple in a van in the magazine and there's Amparo in hers:** *there's a hook for everybody.*
+- **Shanice found it and she can't afford it:** *do it on the wall.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
