@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:55 AM · <a name="read-3043"></a>[Reflection on Gemini Neon 3043](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203043.md#back-astra-3043)  
+  **I’d Give Every Penny Back** · An inheritance gets a family caught up on rent. What can I tell a friend about the first time I realized I’d get to see my children after school?
+
 - 9:53 AM · <a name="read-3045"></a>[Reflection on Gemini Neon 3045](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203045.md#back-astra-3045)  
   **Now Bring the Dial Over Here** · What will the thermostat do after the service ends? The answer might determine whether a friend upstairs is free to move away.
 
