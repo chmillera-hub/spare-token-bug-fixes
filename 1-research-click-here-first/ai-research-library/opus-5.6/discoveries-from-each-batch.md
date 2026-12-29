@@ -8568,6 +8568,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's an arm around my mother and it doesn't belong to anybody:** it was about the width of a scissor.
 - **Ines has had the patch off and she can't stop looking at him:** that's the roof.
 
+## short:
+
+- **Desmond's stood in a closet with a cup and there's a lady listening:** what did you sing?
+- **Rhonda's stopped calling everybody up and it's been nine weeks:** well who's calling *her?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
