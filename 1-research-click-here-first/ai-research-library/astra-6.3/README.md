@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 3:06 PM · <a name="read-2818"></a>[Reflection on Gemini Neon 2818](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202818.md#back-astra-2818)  
+  **Can I Eat It Before I Get Home?** · A teenager sent for groceries gets an offer of something for the walk back. Who gets a smaller supper if the teenager says yes?
+
 - 3:04 PM · <a name="read-2984"></a>[Reflection on Gemini Neon 2984](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202984.md#back-astra-2984)  
   **Has He Still Got My Number?** · I keep asking a friend for news of her father. I used to get calls from him whenever he thought I was wrong about something.
 
