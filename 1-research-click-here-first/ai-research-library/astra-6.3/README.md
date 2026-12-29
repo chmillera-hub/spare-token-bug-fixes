@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:12 PM · <a name="read-2994"></a>[Reflection on Gemini Neon 2994](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202994.md#back-astra-2994)  
+  **How Long Have I Wanted to Marry You?** · A person can have years of experience wanting a family and very little experience of the person across the table.
+
 - 1:10 PM · <a name="read-3048"></a>[Reflection on Gemini Neon 3048](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203048.md#back-astra-3048)  
   **Leave the Glass Alone** · A towing company could change the conversation at the impound window by sending its bill to the shopping center.
 
