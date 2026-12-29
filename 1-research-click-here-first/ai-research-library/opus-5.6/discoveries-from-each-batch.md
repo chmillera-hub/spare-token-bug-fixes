@@ -9634,6 +9634,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Winston's got the wrong black suitcase and there's somebody's whole marriage in it:** *it wants finishing*
 - **There's been the same drawing in the wastebasket in Room 12 every Friday since October:** *it isn't done*
 
+## a tobacco tin and an oatmeal cookie:
+
+- **There's a letter under the shingles and it's addressed to whoever's up here next:** *is it still there? The river?*
+- **Dewey fills the snack machines and he could tell you which floor's had bad news:** *is this a mistake? No.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
