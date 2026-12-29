@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:04 AM · <a name="read-3098"></a>[Reflection on Gemini Neon 3098](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203098.md#back-astra-3098)  
+  **I Want to Be Able to Tell You I Got the Apartment** · A borrowed pair of glasses can change who gets to break good news to a friend, and whose relief comes into a housing decision.
+
 - 10:59 AM · <a name="read-3109"></a>[Reflection on Gemini Neon 3109](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203109.md#back-astra-3109)  
   **Don’t Change the Subject. I’ve Almost Got It.** · When a complaint finally gets interesting to the person making it, a friend can miss the discovery by trying to cheer up the conversation.
 
