@@ -9908,6 +9908,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd made up a very good confession and it was only the picnic that she'd wanted:** *that's the best I can do at confessing*
 - **She's walked in to the diner with her loneliness on a leash and the waitress would like to know if it bites:** *I thought if I gave him a name that he'd stay*
 
+## a worm in a teacup and a pair of galoshes:
+
+- **She'd asked him if he'd still love her if she was a worm and it was a Wednesday that it happened:** *you've got five you show-off*
+- **It was a much nicer time said the Councillor and then he couldn't find his bridge:** *who used to walk in?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
