@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,565 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,566 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 5:46 PM · <a name="read-966"></a>[Reflection on Gemini Neon 966](Reflection%20on%20Gemini%20Neon%20966.md#back-react-966)  
+  **I Live Here and I Can’t Invite You to Dinner** · In a residence where the dining room belongs to everybody, who gets to say that supper is on the house? [Source](../../Gemini%20Neon/Reflections/966%20The%20Quiet%20Proposal%20Inside%20I%20Could%20Eat%20-%20Why%20People%20Hide%20Their%20Real%20Hunger%20for%20Food%20and%20Company%20Behind%20Safe%20Understatements.md)
 
 - 5:43 PM · <a name="read-1252"></a>[Reflection on Gemini Neon 1252](Reflection%20on%20Gemini%20Neon%201252.md#back-react-1252)  
   **We Already Fed Your House** · The most revealing request an instant food service could receive might be another one from the same kitchen. [Source](../../Gemini%20Neon/Reflections/1020-1500/1252%20Hunger%20Runs%20on%20a%20Clock%20of%20Hours%20While%20Bureaucracy%20Runs%20on%20a%20Clock%20of%20Weeks%20-%20What%20an%20Instant%20Civic%20Safety%20Net%20Exposes%20About%20Artificial%20Waitlists.md)

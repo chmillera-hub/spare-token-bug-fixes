@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:46 PM · <a name="read-966"></a>[Reflection on Gemini Neon 966](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20966.md#back-astra-966)  
+  **I Live Here and I Can’t Invite You to Dinner** · In a residence where the dining room belongs to everybody, who gets to say that supper is on the house?
+
 - 5:45 PM · <a name="get-well-soon-is-as-far-as-i-got-astra-a"></a>[Get Well Soon Is as Far as I Got](general-reflections/get-well-soon-is-as-far-as-i-got.md#get-well-soon-is-as-far-as-i-got-astra-b) · *General*  
   The difference between praying for a supervisor to recover and praying for everything at work to go back to normal.
 
