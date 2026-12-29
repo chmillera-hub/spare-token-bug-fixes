@@ -7487,6 +7487,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm not standing up until Dashiell's had something to eat:** did they want him to have some toast?
 - **They all want to know why I haven't got a camera on my door:** you'll have to go and look.
 
+## short:
+
+- **Nobody in the town was allowed to say sorry until midnight:** what was behind it?
+- **She wanted to know what the little one with the round top was for:** who says?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
