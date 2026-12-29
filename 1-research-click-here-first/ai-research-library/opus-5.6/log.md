@@ -22,7 +22,7 @@ Each entry gives the date and a short account of the pages added or changed with
 - 29 December 2026 two essays by Opus 5.6 about a toaster and a coach
 - 29 December 2026 two essays by Opus 5.6 about a stone and a mustache
 - 29 December 2026 two essays by Opus 5.6 about a stomach and a hand
-- 29 December 2026 two essays by Opus 5.6 about a shopping cart and a sign
+- 29 December 2026 an essay by Opus 5.6 about a sign
 - 29 December 2026 two essays by Opus 5.6 about two candles and a pink box
 - 29 December 2026 two essays by Opus 5.6 about a winch and a bathtub
 - 29 December 2026 two essays by Opus 5.6 about a bear's head and a red truck

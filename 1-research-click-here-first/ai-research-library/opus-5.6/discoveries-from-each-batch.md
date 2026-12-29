@@ -8875,7 +8875,6 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## short:
 
-- **Ozias has got the parking lot:** *it's nearly my busy time.*
 - **What Gladys put in:** *well sit down honey. Have you got a pencil?*
 
 ## short:
