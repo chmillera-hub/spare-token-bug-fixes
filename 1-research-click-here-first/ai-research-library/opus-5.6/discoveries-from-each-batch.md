@@ -9654,6 +9654,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a number on the inside of the closet door and he's been rubbing it out and putting up the next one:** *I'd have liked to get ready*
 - **Ofelia's going to ask for a raise on Monday and the whole of the laundromat's working on it:** *count the tiles*
 
+## a goose and a brass plaque:
+
+- **A goose has been following Mr. Hollis around since the funeral and he's told her things that he never told his wife:** *I thought that she knew*
+- **Everybody cried when they read the plaque and nobody'd ever given him a glass of water:** *you could ask me if I'm sleeping anyplace*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
