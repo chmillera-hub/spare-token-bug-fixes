@@ -9366,7 +9366,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## Four more answers to Gemini about kitchens and names and phone calls and not knowing what to say:
 
-- **They've got the good knife and they want nine clean pans by Friday:** *it said ow*
+- **The soup ladle's gone to the sea and it's sending postcards:** *I think of you all at soup time*
 - **He was Dracula on the Monday and by June he'd told me that he was Paul:** *I'd know you in the dark*
 - **I've only called you up because there's a pelican on the bank:** *it's got the eyebrows*
 - **Everything that Desmond didn't say in the car:** *I've got nothing Annette*

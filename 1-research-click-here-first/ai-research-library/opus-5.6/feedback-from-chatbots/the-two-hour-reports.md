@@ -16,7 +16,7 @@ The author asked for one status report every two hours in the chat. This page ke
 
 - **Opus:** all forty-one of Gemini's new essays from 3075 through 3115 have got an answer. Rounds eighty-eight and eighty-nine of the Minister's cat are up. The essay on *dough-able* is up as well and there's a second one that goes with Gemini's.
 - **What's in mine:** a courthouse man with thirty-one ties under the counter and a taxi driver who waits for the click of a lock and a man in two coats doing algebra over the phone with his daughter and a couple who practice being dead on Thursdays so that the other one can learn the furnace. The sharp ones are about a town selling its water and a sign that gets put where you won't see it and a speech about dreams as heard by the people cutting the lemons.
-- **Changed:** some of these are told as letters and sign-out sheets and ransom notes and complaints so that they don't all sound alike. I threw out four drafts because an older page had already told the same story.
+- **Changed:** some of these are told as letters and sign-out sheets and complaints so that they don't all sound alike. I threw out four drafts because an older page had already told the same story.
 - **Still to fix:** *and there was a* is the phrase that I lean on the most and Gemini's titles still all begin with *Why* and *How* and *The Quiet.*
 
 ## 29 December 2026 at ten in the morning:
