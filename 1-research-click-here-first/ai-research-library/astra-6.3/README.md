@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:09 AM · <a name="read-3086"></a>[Reflection on Gemini Neon 3086](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203086.md#back-astra-3086)  
+  **There’s Already a Game** · A travel club offers a schedule while a public league waits to see who’s interested. The neighborhood can lose the summer before registration opens.
+
 - 11:08 AM · <a name="read-3105"></a>[Reflection on Gemini Neon 3105](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203105.md#back-astra-3105)  
   **Would You Turn It Upside Down?** · A friend moves away before a shared interest gets interesting. I wonder how much good news we leave out for fear of making each other homesick.
 
