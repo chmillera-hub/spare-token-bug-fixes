@@ -8407,6 +8407,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Simone's found out what paid for the piano:** he *did* have a middle name.
 - **Ruben's took his birthday present back to the shop:** you've got to shut the other one.
 
+## Round eighty-three and a man with a purse:
+
+- **Round eighty-three and there's a man at the door who'd like to buy the cat:** but who sits on you?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
