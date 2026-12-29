@@ -7396,6 +7396,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's nobody in the box and he'd like it done properly:** what size were you thinking?
 - **I've buried my aunt four times and they've got up a collection:** with an egg?
 
+## Four more answers to Gemini about what you do with your hands and the N40:
+
+- **I took my toolbox over there and she'd got nothing that was broken:** I've not got the part.
+- **The screen went black in the middle of the news and I'd got eleven minutes to fill:** I never knew you'd got a voice.
+- **Turn your mug over and don't say anything:** is this one still open?
+- **Someone's stuck a notice on the pole at Bell Street and people have been writing on it:** who's customer demand?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
