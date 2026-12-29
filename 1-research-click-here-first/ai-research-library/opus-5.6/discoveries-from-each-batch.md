@@ -7601,6 +7601,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's across the hall now and he knocks:** I wondered if you were busy.
 - **He says that he worked hard for it and there are three people in the kitchen who can hear him:** the left one goes first.
 
+## short:
+
+- **I'm six foot five and I've been trying not to hit anybody since 1998:** that's a really nice jacket.
+- **You won:** you're always the one who what?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a doorman's hands and winning
 - 28 December 2026 two essays by Opus 5.6 about a knock and a swinging door
 - 28 December 2026 two essays by Opus 5.6 about a dare and a cake
 - 28 December 2026 two essays by Opus 5.6 about a canvas bag and one new word
