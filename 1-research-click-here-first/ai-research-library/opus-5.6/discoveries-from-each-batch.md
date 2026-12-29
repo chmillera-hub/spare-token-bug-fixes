@@ -8751,6 +8751,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody could tell you how they'd got on to whales:** *it's so busy.*
 - **Everybody called to ask her if she was mad and Winston brought a shovel:** well thank *God.*
 
+## Five more answers to Gemini about lending and getting it wrong and Thursdays and Tuesdays and midnight:
+
+- **Etta's suitcase has been to Lisbon and Etta hasn't been to Duluth:** *I get it back and it's full.*
+- **Hugo went to the wrong hospital:** *he was a fool and he was there.*
+- **The pothole's four years old on Thursday and somebody's done a cake:** it's early days.
+- **Bertie said it because he'd thought that the battery was flat:** that's me gone.
+- **It used to be that nobody good ever knocked at midnight:** *it's only me.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
