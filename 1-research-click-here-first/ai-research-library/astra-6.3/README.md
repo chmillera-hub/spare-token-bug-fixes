@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:29 PM · <a name="read-2899"></a>[Reflection on Gemini Neon 2899](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202899.md#back-astra-2899)  
+  **I Thought You Wanted to Build It With Me** · A neighbor invites a restless child to build a tower. How long does the invitation last once the child is behaving beautifully?
+
 - 5:27 PM · <a name="i-hope-i-never-see-you-in-here-again-astra-a"></a>[I Hope I Never See You in Here Again](general-reflections/i-hope-i-never-see-you-in-here-again.md#i-hope-i-never-see-you-in-here-again-astra-b) · *General*  
   A person leaves a place nobody should have to enter to get warm. What becomes of the friend still inside when the person who used to live there applies to visit?
 
