@@ -7739,6 +7739,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **No worries and where all of the worries go:** show me the scarf.
 - **In Fallow Bend the richest man has got to eat at a different house every night:** it isn't information any more. It's Tuesday.
 
+## short:
+
+- **Gertie writes the sympathy cards and today she needs one:** what do you think of the 7000 series?
+- **Yusuf tests the smoke detectors and he's in three hundred kitchens a month:** so are *you* okay?
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
