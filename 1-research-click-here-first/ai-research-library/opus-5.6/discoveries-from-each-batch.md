@@ -7611,6 +7611,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've been writing back on the towel cards:** what else should I know?
 - **My daughter thinks that I'm testing her:** it's just being quiet Daddy.
 
+## short:
+
+- **She talks to her shoes and I've got four weeks to do something about it:** where's your weight?
+- **I write the apologies:** but then who was it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
