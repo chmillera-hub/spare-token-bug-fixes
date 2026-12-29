@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a dog who stood up and a hall that kept quiet
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a holiday and twenty-four feet
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a paper call and a thread with two hundred and nine answers
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a rich little girl and a man with a secret
