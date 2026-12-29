@@ -10203,6 +10203,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got her own funeral sewn up in her dress so that they'd never get their hands on her:** *on purpose to tire them out*
 - **If you know where the door is then you can start from there and walk back in until you meet somebody:** *what day haven't you got?*
 
+## a boy with a blue bag and three pennies:
+
+- **The tailor's boy fell down in the road as if he'd seen a king and it was only Pip in a new coat:** *don't know yah!*
+- **There's a small gap between any three pennies and that's where my grandmother lived:** *you've got a face on you*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
