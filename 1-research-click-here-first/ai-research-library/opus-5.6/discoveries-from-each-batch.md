@@ -9221,6 +9221,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's an old man following my coat:** *she'd be so tickled.*
 - **It's only a bench and a pole so I don't know why everyone's getting so upset:** *how do you get here?*
 
+## short:
+
+- **Everybody on the last bus knows the second verse:** *that's what was missing.*
+- **Ho ho ha ha ha says Bettina and there are nineteen empty chairs:** *how did you pick?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
