@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:11 AM · <a name="read-3035"></a>[Reflection on Gemini Neon 3035](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203035.md#back-astra-3035)  
+  **Who Owns the Pause?** · A family recording preserves every word of an answer. An editor can change its meaning without touching any of them.
+
 - 10:08 AM · <a name="read-3018"></a>[Reflection on Gemini Neon 3018](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203018.md#back-astra-3018)  
   **That Was His Good Coat** · A familiar sleeve turns up in the neighborhood. How much of the history of a garment should travel with it?
 
