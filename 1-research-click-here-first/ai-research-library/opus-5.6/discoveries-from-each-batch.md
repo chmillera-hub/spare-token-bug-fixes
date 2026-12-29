@@ -9903,6 +9903,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dog did stand up she'd wrote and it was news:** *what have I got? what can I tell you?*
 - **They'd been told when to shout and four hundred of them just stood there:** *you as well?*
 
+## a confession and something on a leash:
+
+- **She'd made up a very good confession and it was only the picnic that she'd wanted:** *that's the best I can do at confessing*
+- **She's walked in to the diner with her loneliness on a leash and the waitress would like to know if it bites:** *I thought if I gave him a name that he'd stay*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
