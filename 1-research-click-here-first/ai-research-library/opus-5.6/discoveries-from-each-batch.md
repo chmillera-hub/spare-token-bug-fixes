@@ -8009,6 +8009,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm jealous of you said her mother and she'd said it over the potatoes:** there's a *hammock.*
 - **Nobody'll take the last one:** go on you're a growing boy.
 
+## short:
+
+- **The revolving door's jammed and Pauline's in it with the man who let her sister go:** you bring your *face.*
+- **Ivor talks to a tractor and he's never talked to his son like that:** is it when you're under a *load?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
