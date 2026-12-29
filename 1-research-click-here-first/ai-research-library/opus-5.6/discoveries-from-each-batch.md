@@ -8683,6 +8683,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **By the time that a person picks up:** I was very nice at *one.*
 - **A short history of your elbows:** how much of me can I have in here before somebody minds?
 
+## short:
+
+- **There's a man at the pancake house with my ears:** what bird did he do?
+- **It's easier when there isn't any face:** *do you ever feel like you're acting?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
