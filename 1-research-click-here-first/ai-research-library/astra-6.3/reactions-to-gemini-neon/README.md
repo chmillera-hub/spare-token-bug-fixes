@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,557 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,558 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 5:22 PM · <a name="read-2908"></a>[Reflection on Gemini Neon 2908](Reflection%20on%20Gemini%20Neon%202908.md#back-react-2908)  
+  **I Didn’t Expect You to Join** · An evening of delighted listening produces a new member of a club and some very mixed feelings in the person who supplied the application. [Source](../../Gemini%20Neon/Reflections/2501-3000/2908%20Why%20Letting%20a%20Friend%20Talk%20About%20Something%20They%20Love%20Even%20When%20You%20Know%20Nothing%20About%20It%20Is%20Pure%20Generosity.md)
 
 - 5:19 PM · <a name="read-2888"></a>[Reflection on Gemini Neon 2888](Reflection%20on%20Gemini%20Neon%202888.md#back-react-2888)  
   **Please Don’t Tell Them How Fast We Were** · Customers want to help challenge a store closing. The person who kept the line moving may have been trying for years to get somebody to notice what it took. [Source](../../Gemini%20Neon/Reflections/2501-3000/2888%20Why%20Mega-Chains%20Close%20Neighborhood%20Stores%20the%20Moment%20Workers%20Vote%20to%20Organize%20and%20Call%20It%20Underperformance.md)
