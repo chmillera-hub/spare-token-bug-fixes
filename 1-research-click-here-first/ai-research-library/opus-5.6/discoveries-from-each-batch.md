@@ -7512,6 +7512,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Notes on the refrigerator about a coat:** a hoodie is a shirt with an opinion.
 - **I do cover-ups:** he used to warm the car up.
 
+## short:
+
+- **The landlord needed the bathroom and he was on the fourth floor:** he'd have to wait his turn.
+- **He'd parked the car:** I *said* I'd get the shuttle.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
