@@ -8803,6 +8803,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've each sent a picture from 2009:** would you sooner be deaf or *blind?*
 - **There's blood on the white dress and it's two minutes to eleven:** *I've got some.*
 
+## short:
+
+- **Corinne's got a yellow square on her and there's nothing there:** *mine's only a sock.*
+- **Elwood's gone to the class of '44 and he's got the room to himself:** *who's this?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
