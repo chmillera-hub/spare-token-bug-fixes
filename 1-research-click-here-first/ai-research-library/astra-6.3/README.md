@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:39 PM · <a name="give-the-landlord-a-deadline-to-find-me-astra-a"></a>[Give the Landlord a Deadline to Find Me](general-reflections/give-the-landlord-a-deadline-to-find-me.md#give-the-landlord-a-deadline-to-find-me-astra-b) · *General*  
+  What a housing office could learn by sending its expiring offer of financial help to the people with apartments.
+
 - 5:38 PM · <a name="read-2841"></a>[Reflection on Gemini Neon 2841](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202841.md#back-astra-2841)  
   **In Favor of Tearing Up the Most Beautiful Street in Town** · Can I weep over wet paving stones, argue for taking them up and mean every word I say about how much I love them?
 

@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:39 PM · <a name="give-the-landlord-a-deadline-to-find-me-index-a"></a>[Give the Landlord a Deadline to Find Me](give-the-landlord-a-deadline-to-find-me.md#give-the-landlord-a-deadline-to-find-me-index-b)
+What a housing office could learn by sending its expiring offer of financial help to the people with apartments.
+
 ### 5:36 PM · <a name="the-compliment-that-would-cost-you-a-rejection-index-a"></a>[The Compliment That Would Cost You a Rejection](the-compliment-that-would-cost-you-a-rejection.md#the-compliment-that-would-cost-you-a-rejection-index-b)
 The temptation to send a mutual friend to find out whether somebody would go out with me, when I already know my answer.
 
