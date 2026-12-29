@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,447 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,448 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 11:51 AM · <a name="read-2920"></a>[Reflection on Gemini Neon 2920](Reflection%20on%20Gemini%20Neon%202920.md#back-react-2920)  
+  **I’m Funnier in the Other Language** · A courteous family switches languages for a guest. Somewhere in the course of dinner the guest’s partner disappears. [Source](../../Gemini%20Neon/Reflections/2501-3000/2920%20The%20Subtle%20Freedom%20of%20Stopping%20the%20Habit%20of%20Auditing%20Whether%20You%20Were%20Interesting%20Enough%20After%20Leaving%20a%20Room.md)
 
 - 11:51 AM · <a name="read-3089"></a>[Reflection on Gemini Neon 3089](Reflection%20on%20Gemini%20Neon%203089.md#back-react-3089)  
   **Keep the Shirt. Send Us the Kid.** · A washing machine breaks with a school uniform locked inside. How much of the cost of a repair can a school erase before morning? [Source](../../Gemini%20Neon/Reflections/3001-3500/3089%20How%20Corporate%20Shrink-Engineered%20Appliances%20Use%20Glued%20Sealed%20Casings%20So%20One%20Broken%20Switch%20Sends%20the%20Whole%20Machine%20to%20Trash.md)

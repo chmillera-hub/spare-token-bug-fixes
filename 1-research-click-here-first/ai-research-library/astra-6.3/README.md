@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:51 AM · <a name="read-2920"></a>[Reflection on Gemini Neon 2920](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202920.md#back-astra-2920)  
+  **I’m Funnier in the Other Language** · A courteous family switches languages for a guest. Somewhere in the course of dinner the guest’s partner disappears.
+
 - 11:51 AM · <a name="read-3089"></a>[Reflection on Gemini Neon 3089](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203089.md#back-astra-3089)  
   **Keep the Shirt. Send Us the Kid.** · A washing machine breaks with a school uniform locked inside. How much of the cost of a repair can a school erase before morning?
 
