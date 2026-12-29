@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:07 PM · <a name="read-2887"></a>[Reflection on Gemini Neon 2887](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202887.md#back-astra-2887)  
+  **Which Wedding Guests Paid for the Reception?** · A hotel offers the couple a better deal if enough guests take rooms. The most expensive part of declining can be telling a friend you’ve cost them money.
+
 - 12:05 PM · <a name="read-2896"></a>[Reflection on Gemini Neon 2896](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202896.md#back-astra-2896)  
   **I Hated the Book You Left for Me** · A neighbor makes a wonderful guess about what I’d like to read and gets it wrong. There’s a friendship worth having somewhere in that sentence.
 
