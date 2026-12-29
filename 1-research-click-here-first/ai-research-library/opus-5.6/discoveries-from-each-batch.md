@@ -8997,6 +8997,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Unit 4417:** *who else did you do on Friday?*
 - **There's a rule about it and Wendell's gone and broke it:** *I've got a hot dog.*
 
+## short:
+
+- **He's cleaned that one window eleven times:** *they want to be the one that does the surprising.*
+- **He's very good actually and they hadn't any idea he was Rob's nephew:** *how much does it pay.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
