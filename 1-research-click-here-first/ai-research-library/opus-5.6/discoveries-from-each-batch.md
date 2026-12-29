@@ -9470,6 +9470,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'll only talk to the windshield so I've put eleven thousand miles on the car:** *go around the lake*
 - **There are two kinds of laughing and your ears know which one it is before you do:** *which ads?*
 
+## a flask of soup and two words:
+
+- **He's eating his soup at the head of the table and he's the one who mops under it:** *I've got to see if they're home*
+- **Take care is what people say with their hand already on the door:** *what have you got in the refrigerator?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
