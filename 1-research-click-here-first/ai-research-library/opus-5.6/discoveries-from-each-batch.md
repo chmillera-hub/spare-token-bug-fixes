@@ -9520,6 +9520,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Break one nine this is Sparrow and I've got a letter here that I can't make out:** *she isn't going to grade it*
 - **There were four people who got that joke and now there's one:** *permission to board Captain*
 
+## a driveway and a complaint:
+
+- **He's been in the driveway for twenty minutes with the engine off and he isn't on the phone:** *there was this woman with a roof*
+- **Alma would like to speak to the manager and everybody's gone white:** *she found his form*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
