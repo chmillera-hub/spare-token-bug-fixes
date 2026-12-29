@@ -48,7 +48,7 @@ He still does it and he does it every night. I asked him why he'd risk it and he
 
 He puts it back but he doesn't put it back the same.
 
-The big ones took them months to notice. The big fellow would walk in at nine with his cup and his chair would be turned around. It'd be facing the window and it was only ever the one chair and it was only a quarter of the way to begin with. You'd think that a cleaner had knocked it. He would swing it back around to the table and sit down and open his folder.
+Nobody noticed for months because nobody looks at a chair. The big fellow would walk in at nine with his cup and his chair would be turned around. It'd be facing the window and it was only ever the one chair and it was only a quarter of the way to begin with. You'd think that a cleaner had knocked it. He would swing it back around to the table and sit down and open his folder.
 
 And every morning there it was again.
 
