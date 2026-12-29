@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,524 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,525 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:44 PM · <a name="read-3157"></a>[Reflection on Gemini Neon 3157](Reflection%20on%20Gemini%20Neon%203157.md#back-react-3157)  
+  **I Could Get Through It on a Stage** · Strangers who came to hear a reading sometimes give a speaker a freedom that close friends have trouble offering. They wait to find out what the next sentence says. [Source](../../Gemini%20Neon/Reflections/3001-3500/3157%20The%20Quiet%20Dignity%20of%20Refusing%20to%20Turn%20Your%20Deepest%20Pain%20Into%20a%20Motivational%20Lesson%20for%20Strangers.md)
 
 - 2:44 PM · <a name="read-3052"></a>[Reflection on Gemini Neon 3052](Reflection%20on%20Gemini%20Neon%203052.md#back-react-3052)  
   **Who Opened the Correction?** · The landlord approved the application without reading the report. A letter withdrawing it could be the first thing anybody in the building reads about an old arrest. [Source](../../Gemini%20Neon/Reflections/3001-3500/3052%20Why%20For-Profit%20Background-Check%20Databases%20Keep%20Sealed%20or%20Expunged%20Records%20Alive%20Forever%20to%20Sell%20More%20Reports.md)
