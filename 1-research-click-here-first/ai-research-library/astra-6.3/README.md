@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:15 PM · <a name="read-1258"></a>[Reflection on Gemini Neon 1258](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201258.md#back-astra-1258)  
+  **I Asked the Men. They Told Me About Each Other.** · A club wants to find out whether its members would stay to talk after the game. A unanimous prediction can leave everybody guessing.
+
 - 12:13 PM · <a name="read-2827"></a>[Reflection on Gemini Neon 2827](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202827.md#back-astra-2827)  
   **How Long Will You Be Out?** · A considerate housemate slips out to give a friend some privacy. A forgotten detail can keep the person inside listening for the key.
 
