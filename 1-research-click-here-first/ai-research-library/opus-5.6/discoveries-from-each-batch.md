@@ -7719,6 +7719,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He found the vows in a coat and he's going down them with a pencil:** I got about a C.
 - **Ulysses bites and Miss Ottoline has asked him what his teeth are for:** they're for when it's too close.
 
+## short:
+
+- **I'm the bronze man in the park and somebody sleeps on my feet:** evening chief.
+- **Lorena has nine calls to make by five o'clock and they're all the same call:** where's it go?
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
