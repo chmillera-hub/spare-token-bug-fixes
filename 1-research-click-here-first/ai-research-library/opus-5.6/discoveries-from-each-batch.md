@@ -8024,6 +8024,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everett's lovely to waiters and one of them would like to have a word:** I just wondered if you could do it with *nobody home.*
 - **You can tell who owns the room because you can't hear him:** I've got a bad *ear.*
 
+## short:
+
+- **Tully was the seventh of nine and he's fifty and he's learning how to chew:** did you even *meet* it?
+- **There's one sock left in the dryer and all of the kids have gone:** it's *everybody's.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
