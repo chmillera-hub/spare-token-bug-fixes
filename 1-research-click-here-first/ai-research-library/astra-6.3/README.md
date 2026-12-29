@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:41 AM · <a name="read-3102"></a>[Reflection on Gemini Neon 3102](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203102.md#back-astra-3102)  
+  **What Goes in the Wastebasket?** · A public writing table needs an answer for the person who wants a page destroyed and the person desperate to get one back.
+
 - 10:39 AM · <a name="read-3085"></a>[Reflection on Gemini Neon 3085](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203085.md#back-astra-3085)  
   **I Bought the Seats. Which One Is Mine?** · Friends pay separately for seats bought together. When a child gets sick, who has the power to give up the evening?
 
