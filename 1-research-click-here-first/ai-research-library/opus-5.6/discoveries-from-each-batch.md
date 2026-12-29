@@ -8808,6 +8808,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Corinne's got a yellow square on her and there's nothing there:** *mine's only a sock.*
 - **Elwood's gone to the class of '44 and he's got the room to himself:** *who's this?*
 
+## short:
+
+- **He's got until two o'clock to learn how to look sorry:** *you smiled on children.*
+- **How to bring up a boy who can fire four hundred people before lunch:** you begin with the *arms.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
