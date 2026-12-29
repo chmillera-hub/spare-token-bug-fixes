@@ -26,7 +26,7 @@ But she doesn't know that. And it isn't only a thing that she's made up and that
 
 It was never up on the hill. I've been in some houses up there that you'd want a shovel for. There'll be a dog's mess in the hall and he'll step right over it in his robe with his glass in his hand. "In here" he'll say. The man would not dream of saying sorry. It's *his.* It'd never crossed that man's mind that there was anybody who could walk into his house and look at it and take something off him.
 
-The clean ones's the ones out by the tracks and it's four kids in two rooms and you could do an operation in the sink. She's had people in before and she's had a woman with a folder who'd opened up her refrigerator and wrote something down. She'd had a man who'd run his finger along and she knows what it'll get you. It's got a name on a form and it's *conditions in the home* and there are folks who can walk out of there with your *baby* on account of it with a badge on each side of them. So there's him on the floor and she's done the high chair.
+The clean ones are out by the tracks and it's four kids in two rooms and you could do an operation in the sink. She's had people in before and she's had a woman with a folder who'd opened up her refrigerator and wrote something down. She'd had a man who'd run his finger along and she knows what it'll get you. It's got a name on a form and it's *conditions in the home* and there are folks who can walk out of there with your *baby* on account of it with a badge on each side of them. So there's him on the floor and she's done the high chair.
 
 She isn't being silly and she's thinking about two things at once and there's only the one of them that I'd seen.
 
