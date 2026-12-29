@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,396 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,397 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:23 AM · <a name="read-3046"></a>[Reflection on Gemini Neon 3046](Reflection%20on%20Gemini%20Neon%203046.md#back-react-3046)  
+  **We Raised the Money. You Can Still Say No.** · What happens to a family’s freedom to reconsider when friends have paid for an animal’s care and are waiting for good news? [Source](../../Gemini%20Neon/Reflections/3001-3500/3046%20Why%20Giant%20Private-Equity%20Veterinary%20Conglomerates%20Turn%20Beloved%20Pet%20Emergencies%20Into%20High-Pressure%20Financing%20Pitches.md)
 
 - 10:21 AM · <a name="read-3063"></a>[Reflection on Gemini Neon 3063](Reflection%20on%20Gemini%20Neon%203063.md#back-react-3063)  
   **The One That Went Into the Backpack** · How does a porch that promises to leave a teenager in peace find out whether there was enough food to eat and to share? [Source](../../Gemini%20Neon/Reflections/3001-3500/3063%20How%20a%20Community%20Mutual-Aid%20Porch%20Welcomes%20Quiet%20Teenagers%20After%20School%20With%20Warm%20Snacks%20and%20Zero%20Suspicious%20Questions.md)
