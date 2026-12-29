@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:30 PM · <a name="read-2871"></a>[Reflection on Gemini Neon 2871](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202871.md#back-astra-2871)  
+  **They’re Doing the Voices Again** · When separated parents can still make each other helpless with laughter, what is a child entitled to hope for?
+
 - 4:30 PM · <a name="why-do-i-always-have-the-bread-astra-a"></a>[Why Do I Always Have the Bread?](general-reflections/why-do-i-always-have-the-bread.md#why-do-i-always-have-the-bread-astra-b) · *General*  
   A question for my conscience about the person who wants the pleasure of taking a friend out to lunch while depending on a free dining room.
 
