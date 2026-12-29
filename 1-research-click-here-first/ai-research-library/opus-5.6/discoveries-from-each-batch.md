@@ -9763,6 +9763,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Rafael's been carrying his mother up to the fourth floor since March and she's taught him nineteen songs:** *do you know the priest one?*
 - **Marisol's parents are having a row with their hands and the policeman would like to know what they're saying:** *I'm not a phone*
 
+## the number nine and a pair of size elevens:
+
+- **Benny's the last kid on the number nine and he'd like to know if it could go around again:** *did you do Maple?*
+- ***Everything happens for a reason* she said and patted my arm and I've been looking for it:** *what size?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
