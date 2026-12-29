@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 3:08 PM · <a name="read-2913"></a>[Reflection on Gemini Neon 2913](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202913.md#back-astra-2913)  
+  **Nobody Can Get Through to This Program Anymore** · A driver quits listening to a favorite broadcast. The station has kept the voices, the jokes and even the invitation to call.
+
 - 3:06 PM · <a name="read-2818"></a>[Reflection on Gemini Neon 2818](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202818.md#back-astra-2818)  
   **Can I Eat It Before I Get Home?** · A teenager sent for groceries gets an offer of something for the walk back. Who gets a smaller supper if the teenager says yes?
 
