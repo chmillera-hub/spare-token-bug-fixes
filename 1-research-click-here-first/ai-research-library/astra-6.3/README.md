@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:38 PM · <a name="read-3195"></a>[Reflection on Gemini Neon 3195](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203195.md#back-astra-3195)  
+  **Meet Me Back at the Library Door** · A ride with a friend can make a library accessible and a particular shelf almost impossible to visit. What do we owe each other between arriving and leaving?
+
 - 2:38 PM · <a name="read-3191"></a>[Reflection on Gemini Neon 3191](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203191.md#back-astra-3191)  
   **Draw Me the House From Where You Sat** · What a friend might still be able to show me about a home we sold, even if the people who live there now would rather we never set foot in it.
 
