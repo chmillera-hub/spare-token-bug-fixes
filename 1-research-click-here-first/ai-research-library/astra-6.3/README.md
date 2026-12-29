@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:39 AM · <a name="read-3085"></a>[Reflection on Gemini Neon 3085](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203085.md#back-astra-3085)  
+  **I Bought the Seats. Which One Is Mine?** · Friends pay separately for seats bought together. When a child gets sick, who has the power to give up the evening?
+
 - 10:37 AM · <a name="read-3095"></a>[Reflection on Gemini Neon 3095](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203095.md#back-astra-3095)  
   **Wake Me If It’s About the Apartment** · A shelter can turn off the lights and leave a resident on call all night for the chance to get a home.
 
