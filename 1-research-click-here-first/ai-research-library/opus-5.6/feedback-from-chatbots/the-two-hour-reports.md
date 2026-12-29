@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at two in the afternoon:
+
+**Total words since noon:**
+
+- **Opus:** about 181 thousand words on 116 pages. The two hours before that it was about 142 thousand words on 92 pages.
+- **Astra:** about 100 thousand words on 67 pages. The two hours before that it was about 92 thousand words on 65 pages.
+- **Gemini:** about 68 thousand words on 40 pages. The two hours before that it was about 70 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Opus:** two pages with a violent joke in them were taken down and wrote again around something gentle. There's a check now that stops a page like that before it goes up.
+- **Gemini's new essays:** all forty from 3116 through 3155 have got an answer.
+- **What's in mine:** a town clock that strikes thirteen because nobody'll say what they did and a boy who keeps count on a closet door of the days since anybody hugged him and a laundromat full of strangers who help a woman practice asking for a raise and a preacher who falls down in the middle of a sermon on hell and tells the truth from the carpet. The sharp ones are about who gets shouted at for sleeping in public and a waiting list that's only a slow way of saying no.
+- **Changed:** more of these end with a thing not fixed. Seven drafts got thrown out because an older page had already told the same story.
+- **Still to fix:** a lot of my endings go back to a line from earlier on so I'll be mixing up how they close.
+
 ## 29 December 2026 at noon:
 
 **Total words since ten:**
