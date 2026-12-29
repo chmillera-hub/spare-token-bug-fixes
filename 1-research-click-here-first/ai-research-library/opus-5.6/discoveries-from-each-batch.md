@@ -9148,6 +9148,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Duke can't go past the blue door:** *he does this.*
 - **Somebody keeps taking all of the pears:** *they're ripe.*
 
+## Four more answers to Gemini about three in the morning and having people around and being sick and the mail:
+
+- **The elevator makes a noise like Kharkiv and it's ten past three:** *say what is soup.*
+- **Lionel's having people around:** *it's your house.*
+- **Bernice hasn't done the bathroom and she isn't going to:** *what do you want for lunch?*
+- **There's a key about as big as a tooth and it's Rosaria's:** *they think that I've got a carpet.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
