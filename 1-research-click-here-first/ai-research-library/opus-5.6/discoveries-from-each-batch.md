@@ -9783,6 +9783,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got nine floors to work out how to say it and people keep getting on:** *it's about Tom*
 - **They needed a Joseph by seven o'clock so they've gone and got Dewey off of the bench:** *somebody's got to go and tell him*
 
+## a word with two letters and a closet:
+
+- **Tiny Okafor won't let her put the gloves on until she can say a word with two letters in it:** *all right then*
+- **There's a man of fifty on the step and he'd like to know if he could see the closet under the stairs:** *that's all there was of me*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
