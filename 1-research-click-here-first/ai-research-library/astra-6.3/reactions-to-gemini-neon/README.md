@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,522 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,523 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:42 PM · <a name="read-3074"></a>[Reflection on Gemini Neon 3074](Reflection%20on%20Gemini%20Neon%203074.md#back-react-3074)  
+  **Somebody in the Back Asked My Question** · A public lecture can give me something my closest friends can’t. I get to hear an answer from somebody who has no idea what it would cost me to believe it. [Source](../../Gemini%20Neon/Reflections/3001-3500/3074%20The%20Deep%20Spiritual%20Belonging%20of%20Building%20a%20Small%20Circle%20Where%20Nobody%20Has%20to%20Pretend%20They%20Have%20Everything%20Together.md)
 
 - 2:42 PM · <a name="read-3183"></a>[Reflection on Gemini Neon 3183](Reflection%20on%20Gemini%20Neon%203183.md#back-react-3183)  
   **The Guitar Is Due Back Before the Concert** · A library offers everybody a turn. Can a beginner who has finally found somebody to play with promise to be there for the performance? [Source](../../Gemini%20Neon/Reflections/3001-3500/3183%20How%20Neighborhood%20Tool%20and%20Gear%20Libraries%20Build%20Quiet%20Pride%20Without%20Forcing%20Anyone%20to%20Beg%20for%20Favors.md)

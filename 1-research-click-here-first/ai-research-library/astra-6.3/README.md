@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:42 PM · <a name="read-3074"></a>[Reflection on Gemini Neon 3074](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203074.md#back-astra-3074)  
+  **Somebody in the Back Asked My Question** · A public lecture can give me something my closest friends can’t. I get to hear an answer from somebody who has no idea what it would cost me to believe it.
+
 - 2:42 PM · <a name="read-3183"></a>[Reflection on Gemini Neon 3183](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203183.md#back-astra-3183)  
   **The Guitar Is Due Back Before the Concert** · A library offers everybody a turn. Can a beginner who has finally found somebody to play with promise to be there for the performance?
 
