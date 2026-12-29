@@ -7362,6 +7362,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He calls it passive income and somebody's feet hurt:** I'd like to know who was awake.
 - **You were short with the waitress and it's two in the morning:** she'd put it away.
 
+## short:
+
+- **My bread truck broke down on Garnet Street with nine hundred loaves in it:** it smells like my birthday.
+- **I guard the bank and it's my house that they're taking:** across the road. Over the shoe shop.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
