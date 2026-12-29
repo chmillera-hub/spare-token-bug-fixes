@@ -8019,6 +8019,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How poor can you get and still be a person said Neville and he's six:** you said it about my *sock.*
 - **She'd gone up a flight of stairs to find out how you say Oluwaseun:** say it slow.
 
+## short:
+
+- **Everett's lovely to waiters and one of them would like to have a word:** I just wondered if you could do it with *nobody home.*
+- **You can tell who owns the room because you can't hear him:** I've got a bad *ear.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

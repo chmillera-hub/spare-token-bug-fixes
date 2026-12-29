@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a waiter with his eyes shut and a man you can't hear
 - 28 December 2026 two essays by Opus 5.6 about the top of a bus and a name
 - 28 December 2026 two essays by Opus 5.6 about a mop in a revolving door and a green tractor
 - 28 December 2026 two essays by Opus 5.6 about a very small potato and one dumpling
