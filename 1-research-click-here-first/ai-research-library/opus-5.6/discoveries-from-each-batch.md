@@ -9120,6 +9120,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bettina's said that she's angry and the peas are still going around:** *start with the Wednesday.*
 - **Enid had her fists ready and somebody'd left a bag of plums on her step:** *it isn't at you.*
 
+## Four more answers to Gemini about two feelings at once and nothing to prove and ink and the vet:
+
+- **The baby's walked and she's done it at the wake:** *you owe me five dollars.*
+- **Constance forgot to drive past his house:** *how what went?*
+- **The printer's sorry but it isn't allowed to do the funeral:** *there you are again.*
+- **There's a tablet on the counter and Biscuit's on the table:** *I'd like to talk about comfort.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
