@@ -8089,6 +8089,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The speaker's stuck in Denver so Ximena has put down the mop:** that's more than *nine.*
 - **If you'll step this way then you'll be using the other stairs:** did he think it was *magic?*
 
+## short:
+
+- **The Devil's got Tuesdays off and he does his washing on Fulton Street:** walk toward me said Minnie.
+- **Do my mom and dad still love each other said the boy to the babysitter:** I do *jokes.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
