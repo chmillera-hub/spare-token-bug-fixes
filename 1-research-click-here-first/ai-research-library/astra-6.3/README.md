@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:16 PM · <a name="read-3023"></a>[Reflection on Gemini Neon 3023](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203023.md#back-astra-3023)  
+  **The Anniversary Speaker Has Another Engagement** · A neighbor who fought the opening of a shared house has changed their mind. Where would that news do the most good?
+
 - 1:14 PM · <a name="read-2988"></a>[Reflection on Gemini Neon 2988](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202988.md#back-astra-2988)  
   **The Ride Back to Ask for the Job** · A friend who cheered when you quit might be the hardest person to tell you’re going back.
 
