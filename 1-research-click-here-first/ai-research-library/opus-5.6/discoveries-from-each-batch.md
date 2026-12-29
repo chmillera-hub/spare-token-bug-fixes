@@ -8496,6 +8496,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Gus is going to post a letter and the whole of Dunmore Street's looking at the sky:** didn't see you there.
 - **He'd dropped her mother on the stairs:** she never did like that carpet.
 
+## short:
+
+- **In Hollin County the banker's got to sleep there first:** is the house empty?
+- **You can say it to somebody who's asleep:** he'd got no way to go and look at the gutter.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
