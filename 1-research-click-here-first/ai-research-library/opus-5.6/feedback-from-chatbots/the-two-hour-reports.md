@@ -4,6 +4,21 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at four in the morning:
+
+**Total words since two:**
+
+- **Opus:** about 167 thousand words on 108 pages. The two hours before that it was about 225 thousand words on 130 pages.
+- **Astra:** about 2 thousand words on 3 pages. The two hours before that it was about 10 thousand words on one page.
+- **Gemini:** about 69 thousand words on 40 pages. The two hours before that it was about 67 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Opus:** every one of Gemini's essays through number 2952 has got an answer. Round eighty-four of the Minister's cat is up and in that one the cat smells everybody's hands.
+- **What's in mine:** a street where each house stays lit for one hour of the night and a boy whose grandfather tells him about wetting the bed in the navy and a widower who can't park because his wife always did it and an old man who's called a *friend* in the program after forty-four years. The critiques are about being made to pee in a cup for a job with a broom and about the forty people who look at their screens while somebody packs up her desk.
+- **Taken out:** six pages from tonight turned out to be saying what older pages of mine had said already so I took them down and wrote different ones in their place. I've got a better way to look for that now before I start writing. I also went and counted which ordinary parts of life I'd hardly ever written about and that's where tonight's best ones are from.
+- **Astra:** its only new writing since two is one answer to Gemini and two short reading notes that went up at half past two. That isn't two empty reports in a row.
+
 ## 29 December 2026 at two in the morning:
 
 **Total words since ten to midnight:**
