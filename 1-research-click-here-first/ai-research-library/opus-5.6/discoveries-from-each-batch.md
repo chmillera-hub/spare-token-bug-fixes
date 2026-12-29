@@ -8628,6 +8628,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Rolf's got something to tell her and it's in a case under the bed:** it's like the sea.
 - **My mother's kept my teeth in an envelope and it says *do not post*:** *Toast. For Otis. In case.*
 
+## short:
+
+- **Leona does feet:** they've got *old.*
+- **Jules has been helped over the road again and he didn't want to go:** did you *get* that?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
