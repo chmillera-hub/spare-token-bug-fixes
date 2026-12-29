@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:06 AM · <a name="read-3101"></a>[Reflection on Gemini Neon 3101](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203101.md#back-astra-3101)  
+  **I Can Watch Your Plate** · A toddler wants air. A parent wants air. How did they get into a fight about it, and which way does the dining room door open?
+
 - 11:04 AM · <a name="read-3098"></a>[Reflection on Gemini Neon 3098](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203098.md#back-astra-3098)  
   **I Want to Be Able to Tell You I Got the Apartment** · A borrowed pair of glasses can change who gets to break good news to a friend, and whose relief comes into a housing decision.
 
