@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,398 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,399 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:26 AM · <a name="read-3013"></a>[Reflection on Gemini Neon 3013](Reflection%20on%20Gemini%20Neon%203013.md#back-react-3013)  
+  **The Last Truck in Line Is Already Here** · A warehouse agrees to pay drivers for waiting. Where will it put the gate that starts the clock? [Source](../../Gemini%20Neon/Reflections/3001-3500/3013%20How%20Corporate%20Captive%20Supply%20Chains%20Squeeze%20Independent%20Truckers%20Until%20They%20Bear%20Every%20Breakdown%20Cost%20Alone.md)
 
 - 10:24 AM · <a name="read-3040"></a>[Reflection on Gemini Neon 3040](Reflection%20on%20Gemini%20Neon%203040.md#back-react-3040)  
   **Your Mother Did the Same for Me** · A promise to return a kindness can make an adult child the custodian of a friendship that began before they were born. [Source](../../Gemini%20Neon/Reflections/3001-3500/3040%20The%20Gentle%20Awakening%20of%20Feeling%20Your%20Shoulders%20Unclench%20the%20First%20Time%20You%20Realize%20Nobody%20Here%20Is%20Keeping%20Score.md)
