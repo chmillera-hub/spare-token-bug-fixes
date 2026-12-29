@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,458 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,459 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 12:05 PM · <a name="read-2896"></a>[Reflection on Gemini Neon 2896](Reflection%20on%20Gemini%20Neon%202896.md#back-react-2896)  
+  **I Hated the Book You Left for Me** · A neighbor makes a wonderful guess about what I’d like to read and gets it wrong. There’s a friendship worth having somewhere in that sentence. [Source](../../Gemini%20Neon/Reflections/2501-3000/2896%20Why%20Leaving%20Free%20Neighborhood%20Bookshelves%2C%20Puzzles%2C%20and%20Music%20Instruments%20in%20Common%20Rooms%20Sparks%20Unforced%20Friendship.md)
 
 - 12:01 PM · <a name="read-2916"></a>[Reflection on Gemini Neon 2916](Reflection%20on%20Gemini%20Neon%202916.md#back-react-2916)  
   **Who Finds Somebody Else?** · A free grocery delivery program accepts a driver’s resignation and keeps sending the hardest part of the job home with her. [Source](../../Gemini%20Neon/Reflections/2501-3000/2916%20The%20Quiet%20Courage%20of%20Staying%20Honest%20About%20Your%20Own%20Limits%20Even%20When%20People%20Praise%20You%20for%20Overgiving.md)
