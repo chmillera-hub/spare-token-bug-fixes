@@ -8263,6 +8263,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's something wrote on the inside of his arm and it's for me:** TAKE YOUR TIME.
 - **Kirby and Bruno are digging the hole themselves and they've only got the one shovel:** that's the *can.*
 
+## short:
+
+- **Nobody'll tell you that you're going to be bored at the bedside:** what's the pigeon doing?
+- **Gideon's just found out that he's the bad one in somebody else's story:** did somebody *lose* that?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
