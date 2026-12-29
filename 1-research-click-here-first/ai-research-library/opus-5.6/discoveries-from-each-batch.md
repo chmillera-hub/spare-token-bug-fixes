@@ -7566,6 +7566,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He screams at about ten past three and there's a sheet on my refrigerator with whose turn it is:** what kind of tomatoes?
 - **There are six of them in one room and nobody's ever seen anybody else get dressed:** if somebody's facing the wall then they aren't there.
 
+## short:
+
+- **His sister's trying to find a picture where he looks sick but not too sick:** they don't even want to see the fish.
+- **You said that it was your stomach:** I had it on Tuesday.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
