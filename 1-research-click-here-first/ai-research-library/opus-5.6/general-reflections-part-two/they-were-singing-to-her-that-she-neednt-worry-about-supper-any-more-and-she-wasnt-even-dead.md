@@ -34,7 +34,7 @@ And there's this. *Fear no more the frown o' th' great.* You've got past where t
 
 I'd got my key in the door of the car and I'd stood there.
 
-It's meant to be a *comfort.* The two boys are two good boys and they've got a dead kid in front of them and it's the kindest thing they know. They're trying to think what'd be the best news that you could give anybody. *You can rest now. You needn't be scared of the boss. You won't have to find the rent.* And it's so pretty and nobody in four hundred years has ever stuck his hand up at the back and said "hang on. Why's he got to be dead for that?"
+It's meant to be a *comfort.* Those are two good boys and they've got a dead kid in front of them and it's the kindest thing they know. They're trying to think what'd be the best news that you could give anybody. *You can rest now. You needn't be scared of the boss. You won't have to find the rent.* And it's so pretty and nobody in four hundred years has ever stuck his hand up at the back and said "hang on. Why's he got to be dead for that?"
 
 ## The wrong way around:
 
