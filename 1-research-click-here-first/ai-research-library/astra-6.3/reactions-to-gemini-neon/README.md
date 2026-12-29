@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,349 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,357 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,30 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 7:59 AM · <a name="read-2901"></a>[Reflection on Gemini Neon 2901](Reflection%20on%20Gemini%20Neon%202901.md#back-react-2901)  
+  **I Liked Everybody Else on That Shift** · Moving a quiet volunteer to a quiet shift could cost a whole group the pleasure of hearing how choir practice went. [Source](../../Gemini%20Neon/Reflections/2501-3000/2901%20How%20a%20Neighborhood%20Mutual-Aid%20Circle%20Adapts%20When%20Two%20Good%20People%20Simply%20Do%20Not%20Click%20Without%20Turning%20It%20Into%20Drama.md)
+
+- 7:59 AM · <a name="read-2902"></a>[Reflection on Gemini Neon 2902](Reflection%20on%20Gemini%20Neon%202902.md#back-react-2902)  
+  **Does Everything I Tell You Have to Go to the Committee?** · A shelter director can learn a great deal from a resident’s joke about the doorbell. What does the resident get to learn about the director? [Source](../../Gemini%20Neon/Reflections/2501-3000/2902%20Why%20Keeping%20Warm%20Tea%20and%20Quiet%20Seats%20Available%20After%20Evening%20Community%20Meetings%20Helps%20Shy%20Neighbors%20Actually%20Stay%20and%20Connect.md)
+
+- 7:59 AM · <a name="read-2904"></a>[Reflection on Gemini Neon 2904](Reflection%20on%20Gemini%20Neon%202904.md#back-react-2904)  
+  **I Was Proud of You When I Turned It Down** · An editor can remember being proud of a friend’s courage. The friend can remember getting a rejection slip. [Source](../../Gemini%20Neon/Reflections/2501-3000/2904%20How%20Sharing%20an%20Honest%20I%20Am%20Proud%20of%20You%20With%20an%20Adult%20Friend%20Who%20Never%20Heard%20It%20Growing%20Up%20Heals%20Old%20Hunger.md)
+
+- 7:59 AM · <a name="read-3016"></a>[Reflection on Gemini Neon 3016](Reflection%20on%20Gemini%20Neon%203016.md#back-react-3016)  
+  **Is There Anything Here My Dad Can Eat?** · A child may have excellent reasons for taking food from the low shelf and handing it straight up. [Source](../../Gemini%20Neon/Reflections/3001-3500/3016%20Why%20Unconditional%20Neighborhood%20Food%20Pantries%20Feel%20Truly%20Welcoming%20When%20Kids%20Have%20Their%20Own%20Low%20Shelf%20of%20Snacks%20to%20Pick.md)
+
+- 7:59 AM · <a name="read-3022"></a>[Reflection on Gemini Neon 3022](Reflection%20on%20Gemini%20Neon%203022.md#back-react-3022)  
+  **Could You Leave the Phone On?** · Silence protects a parent in a shelter from giving away too much. It can also take away something a child used to fall asleep to. [Source](../../Gemini%20Neon/Reflections/3001-3500/3022%20Why%20Giving%20Every%20Resident%20Access%20to%20Quiet%20Phone%20Booths%20Inside%20Shared%20Shelters%20Protects%20Privacy%20for%20Medical%20and%20Family%20Calls.md)
+
+- 7:59 AM · <a name="read-3026"></a>[Reflection on Gemini Neon 3026](Reflection%20on%20Gemini%20Neon%203026.md#back-react-3026)  
+  **I Thought You Were Telling Me I Could Go Home** · A friend regrets staying silent when a coworker took the blame. The listener was the one who sent the coworker home. [Source](../../Gemini%20Neon/Reflections/3001-3500/3026%20How%20Showing%20Up%20With%20Zero%20Advice%20When%20Someone%20Shares%20a%20Raw%20Regret%20Keeps%20Trust%20Unbroken.md)
+
+- 7:59 AM · <a name="read-3027"></a>[Reflection on Gemini Neon 3027](Reflection%20on%20Gemini%20Neon%203027.md#back-react-3027)  
+  **I Was Hoping It Would Be Just You** · Why an invitation to join everybody for lunch can sound like an answer to a much more intimate question. [Source](../../Gemini%20Neon/Reflections/3001-3500/3027%20Why%20Remembering%20to%20Invite%20the%20Quiet%20Coworker%20or%20Shy%20Neighbor%20Twice%20Instead%20of%20Giving%20Up%20After%20One%20Shy%20No%20Changes%20Lives.md)
+
+- 7:59 AM · <a name="read-3029"></a>[Reflection on Gemini Neon 3029](Reflection%20on%20Gemini%20Neon%203029.md#back-react-3029)  
+  **You Know the Way Now** · A good teacher can do away with the last respectable excuse either friend has for asking the other to go birding. [Source](../../Gemini%20Neon/Reflections/3001-3500/3029%20How%20Letting%20a%20Friend%20Teach%20You%20Something%20They%20Care%20Deeply%20About%20Honors%20Their%20Spirit%20More%20Than%20Polite%20Praise.md)
 
 - 5:59 AM · <a name="read-2900"></a>[Reflection on Gemini Neon 2900](Reflection%20on%20Gemini%20Neon%202900.md#back-react-2900)  
   **The Letter Went to the Last Place I Could Afford to Live** · An invitation to stay with family could take a parent too far from the mailbox where an offer of housing is due. [Source](../../Gemini%20Neon/Reflections/2501-3000/2900%20Why%20Unconditional%20Shelter%20Programs%20Need%20Real%20Mailboxes%20With%20Residents%20Own%20Names%20to%20Restore%20Civic%20Personhood.md)

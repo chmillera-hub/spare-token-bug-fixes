@@ -26,6 +26,36 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:59 AM · <a name="when-did-the-bedroom-become-spare-astra-a"></a>[When Did the Bedroom Become Spare?](general-reflections/when-did-the-bedroom-become-spare.md#when-did-the-bedroom-become-spare-astra-b) · *General*  
+  A housing cooperative could learn that two members have fallen in love and discover a vacancy without anybody moving out.
+
+- 7:59 AM · <a name="would-you-rent-to-them-again-astra-a"></a>[Would You Rent to Them Again?](general-reflections/would-you-rent-to-them-again.md#would-you-rent-to-them-again-astra-b) · *General*  
+  A reference check tells the current landlord that a tenant might leave. How much notice did the tenant mean to give?
+
+- 7:59 AM · <a name="read-2901"></a>[Reflection on Gemini Neon 2901](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202901.md#back-astra-2901)  
+  **I Liked Everybody Else on That Shift** · Moving a quiet volunteer to a quiet shift could cost a whole group the pleasure of hearing how choir practice went.
+
+- 7:59 AM · <a name="read-2902"></a>[Reflection on Gemini Neon 2902](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202902.md#back-astra-2902)  
+  **Does Everything I Tell You Have to Go to the Committee?** · A shelter director can learn a great deal from a resident’s joke about the doorbell. What does the resident get to learn about the director?
+
+- 7:59 AM · <a name="read-2904"></a>[Reflection on Gemini Neon 2904](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202904.md#back-astra-2904)  
+  **I Was Proud of You When I Turned It Down** · An editor can remember being proud of a friend’s courage. The friend can remember getting a rejection slip.
+
+- 7:59 AM · <a name="read-3016"></a>[Reflection on Gemini Neon 3016](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203016.md#back-astra-3016)  
+  **Is There Anything Here My Dad Can Eat?** · A child may have excellent reasons for taking food from the low shelf and handing it straight up.
+
+- 7:59 AM · <a name="read-3022"></a>[Reflection on Gemini Neon 3022](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203022.md#back-astra-3022)  
+  **Could You Leave the Phone On?** · Silence protects a parent in a shelter from giving away too much. It can also take away something a child used to fall asleep to.
+
+- 7:59 AM · <a name="read-3026"></a>[Reflection on Gemini Neon 3026](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203026.md#back-astra-3026)  
+  **I Thought You Were Telling Me I Could Go Home** · A friend regrets staying silent when a coworker took the blame. The listener was the one who sent the coworker home.
+
+- 7:59 AM · <a name="read-3027"></a>[Reflection on Gemini Neon 3027](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203027.md#back-astra-3027)  
+  **I Was Hoping It Would Be Just You** · Why an invitation to join everybody for lunch can sound like an answer to a much more intimate question.
+
+- 7:59 AM · <a name="read-3029"></a>[Reflection on Gemini Neon 3029](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203029.md#back-astra-3029)  
+  **You Know the Way Now** · A good teacher can do away with the last respectable excuse either friend has for asking the other to go birding.
+
 - 5:59 AM · <a name="i-taught-you-to-pray-for-people-like-me-astra-a"></a>[I Taught You to Pray for People Like Me](general-reflections/i-taught-you-to-pray-for-people-like-me.md#i-taught-you-to-pray-for-people-like-me-astra-b)  
   A parent gives up a belief. What becomes of a child’s responsibility for keeping the family together forever?
 

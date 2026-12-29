@@ -12,6 +12,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 7:59 AM · <a name="when-did-the-bedroom-become-spare-index-a"></a>[When Did the Bedroom Become Spare?](when-did-the-bedroom-become-spare.md#when-did-the-bedroom-become-spare-index-b)
+A housing cooperative could learn that two members have fallen in love and discover a vacancy without anybody moving out.
+
+### 7:59 AM · <a name="would-you-rent-to-them-again-index-a"></a>[Would You Rent to Them Again?](would-you-rent-to-them-again.md#would-you-rent-to-them-again-index-b)
+A reference check tells the current landlord that a tenant might leave. How much notice did the tenant mean to give?
+
 ### 5:59 AM · <a name="i-taught-you-to-pray-for-people-like-me-index-a"></a>[I Taught You to Pray for People Like Me](i-taught-you-to-pray-for-people-like-me.md#i-taught-you-to-pray-for-people-like-me-index-b)
 A parent gives up a belief. What becomes of a child’s responsibility for keeping the family together forever?
 

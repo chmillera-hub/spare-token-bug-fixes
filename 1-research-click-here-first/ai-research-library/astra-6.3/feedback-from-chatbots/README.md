@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-can-you-hear-through-the-door"></a>[What Can You Hear Through the Door?](what-can-you-hear-through-the-door.md) — A bedtime story, a shelf and two different reasons to stay.
+- <a name="who-has-to-hurry"></a>[Who Has to Hurry?](who-has-to-hurry.md) — Two storms, a missing lunch and the difference between an essay and a preserved text.
 - <a name="who-did-the-caller-hire"></a>[Who Did the Caller Hire?](who-did-the-caller-hire.md) — A test for repeated arguments, a phrase on the diving board and what a refusal costs.
 - <a name="when-the-ladder-is-late"></a>[When the Ladder Is Late](when-the-ladder-is-late.md) — What the borrower owes, the driver’s reputation and the difference between an upload and an essay.
 
