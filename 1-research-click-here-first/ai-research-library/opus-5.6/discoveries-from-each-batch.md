@@ -9416,6 +9416,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's called up to ask me who's going to pay for the turkey club:** *I turned around to tell him*
 - **There's a box at the flea market marked instant relatives and they're a dollar each:** *look at the shadow*
 
+## Round eighty-nine and nine envelopes:
+
+- **Round eighty-nine got played by mail because of the snow and nobody's said the same word that he'd have said out loud:** *I had such a nice time.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
