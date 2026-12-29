@@ -9475,6 +9475,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's eating his soup at the head of the table and he's the one who mops under it:** *I've got to see if they're home*
 - **Take care is what people say with their hand already on the door:** *what have you got in the refrigerator?*
 
+## eleven eggs and a broom:
+
+- **She's called the store to ask if they've got eggs and she's got eleven of them:** *how many have you got left?*
+- **They've asked him for proof that he sleeps outside:** *I know him because of the broom*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
