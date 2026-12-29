@@ -8935,6 +8935,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bottom shelf's for people under four feet tall:** *you've got to pick. That's all it costs.*
 - **There are forty-one packets of crackers under Constance:** *how's the ship?*
 
+## Four more answers to Gemini about coats and pride and cumin and ninety-three people:
+
+- **Take a coat (you needn't tell anybody):** *the zip sticks. Be patient with it.*
+- **Mr Ignacy says that he's fine:** *I know when I'm being measured.*
+- **The stairwell at Fulton Court has been told that it can smell:** *it is somebody's.*
+- **There were ninety-three and there were forty chairs:** *fill it up.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
