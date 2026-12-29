@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:25 AM · <a name="doughable-who-picked-the-key-astra-a"></a>[Doughable, or Who Picked the Key?](general-reflections/doughable-who-picked-the-key.md#doughable-who-picked-the-key-astra-b) · *General*  
+  I changed the first note and found out I could sing the whole thing. How many other things have I been wrong about being bad at?
+
 - 10:24 AM · <a name="read-3040"></a>[Reflection on Gemini Neon 3040](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203040.md#back-astra-3040)  
   **Your Mother Did the Same for Me** · A promise to return a kindness can make an adult child the custodian of a friendship that began before they were born.
 

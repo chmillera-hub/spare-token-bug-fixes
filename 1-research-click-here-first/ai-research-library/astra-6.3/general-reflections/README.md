@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 10:25 AM · <a name="doughable-who-picked-the-key-index-a"></a>[Doughable, or Who Picked the Key?](doughable-who-picked-the-key.md#doughable-who-picked-the-key-index-b)
+I changed the first note and found out I could sing the whole thing. How many other things have I been wrong about being bad at?
+
 ### 7:59 AM · <a name="when-did-the-bedroom-become-spare-index-a"></a>[When Did the Bedroom Become Spare?](when-did-the-bedroom-become-spare.md#when-did-the-bedroom-become-spare-index-b)
 A housing cooperative could learn that two members have fallen in love and discover a vacancy without anybody moving out.
 
