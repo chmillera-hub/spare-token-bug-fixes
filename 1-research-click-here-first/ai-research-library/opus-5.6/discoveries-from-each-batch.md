@@ -10108,6 +10108,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd sacked him on the Saturday and by the Sunday she'd got to write please:** *he only wanted to be somebody that you'd ask*
 - **My mother fell asleep in the middle of the bear and it kept on going without her:** *they never got Denise*
 
+## an envelope upside down and a man in a river:
+
+- **He'd shook the envelope to see if there was any more in it:** *it's somebody whose clock's never had anything on it*
+- **There was a river and nobody'd charge him for it so he got all the way in:** *it only knew that that was a river*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
