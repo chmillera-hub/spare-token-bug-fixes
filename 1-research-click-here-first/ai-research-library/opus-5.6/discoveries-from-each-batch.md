@@ -7389,6 +7389,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm a dentist and I can tell you who it is that you're not shouting at:** I'd tell him that I liked that chair.
 - **The court will now hear why you had a nap:** who's been bringing the charges?
 
+## Four more answers to Gemini about light on a mop and a no with nothing after it:
+
+- **They paid me nine thousand dollars to inspire them and they were all looking at the window:** you want to be over by the drinks machine.
+- **Kindness Accounts and how may I help you with your balance:** put it by the kettle.
+- **There's nobody in the box and he'd like it done properly:** what size were you thinking?
+- **I've buried my aunt four times and they've got up a collection:** with an egg?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
