@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,555 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,556 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 5:17 PM · <a name="read-3225"></a>[Reflection on Gemini Neon 3225](Reflection%20on%20Gemini%20Neon%203225.md#back-react-3225)  
+  **The Part of the Conversation I’d Believe Most** · A free laundry offers an hour of easy company. There’s an interesting difference between what I can learn about a friendship from a running dryer and what I can learn from a stopped one. [Source](../../Gemini%20Neon/Reflections/3001-3500/3225%20Why%20Open-Access%20Laundry%20and%20Shower%20Houses%20Heal%20Deep%20Social%20Isolation%20Faster%20Than%20Any%20Brochure.md)
 
 - 5:14 PM · <a name="read-3232"></a>[Reflection on Gemini Neon 3232](Reflection%20on%20Gemini%20Neon%203232.md#back-react-3232)  
   **How Many Children Do You Have?** · A ride to the airport is a lovely promise to keep. So is an agreement about how to introduce the person getting off the plane after a marriage has ended. [Source](../../Gemini%20Neon/Reflections/3001-3500/3232%20Why%20Small%20Everyday%20Promises%20Kept%20Quietly%20Matter%20More%20Than%20Grand%20Declarations%20Made%20Under%20Spotlight.md)
