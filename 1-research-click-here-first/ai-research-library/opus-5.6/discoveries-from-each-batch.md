@@ -9047,6 +9047,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'll have whatever you're having:** *you can just look at the pictures Daddy.*
 - **It was on the news at the end after the weather:** *I've got her ocean in here.*
 
+## short:
+
+- **There's a pink sock in with Hubert's shirts and it isn't his:** *H likes extra pepper.*
+- **Where do you live said the lady with the form:** *that's my house.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
