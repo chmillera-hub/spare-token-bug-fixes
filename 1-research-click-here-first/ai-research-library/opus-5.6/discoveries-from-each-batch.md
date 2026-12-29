@@ -9460,6 +9460,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The walls are thin at the Starlite so everybody knows what happened to the bear:** *a small red what?*
 - **Councilwoman Batts is lying on the floor and she'd like it entered in the minutes:** *you want something under your head*
 
+## row nineteen and four hearts:
+
+- **Dear whoever ate the strawberry with the bruise on it that was my thumb:** *does it do what I thought it did?*
+- **You're the one who's fine and they've stopped checking:** *you're* what?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
