@@ -8109,6 +8109,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Hildy's married to a man whose first wife is still in the cupboards:** more *salt* you fool.
 - **Truman remembers every kind thing that anybody ever did and nobody'll believe him:** that wasn't me.
 
+## short:
+
+- **Rufino has got a whole speech about the candy bars and nobody's ever let him get to the end:** I didn't get to the *part.*
+- **The rich drive four hours to hear nothing and it's Mervyn's job to keep it quiet:** how much of it have you *got?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
