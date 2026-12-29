@@ -7818,6 +7818,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Inez hums and she doesn't know that she hums and the whole house lives by it:** I don't hum.
 - **Mr. Fitz has been fined for feeding the pigeons and he'd like it to go on record what they ate:** does it say anything about a *hand?*
 
+## short:
+
+- **Okay bye. Love you. Bye. Okay. Bye bye bye:** did I tell you about the dentist?
+- **She said it first and it's been four seconds:** I was going to do it at the *lake.*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
