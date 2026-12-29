@@ -8928,6 +8928,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bank's at the door and he'd like to be let off:** *it's for everybody or else it isn't one.*
 - **Osvaldo's paycheck says that he owes them eleven dollars:** *I framed it.*
 
+## Four more answers to Gemini about the news and night workers and small hands and hidden crackers:
+
+- **Garnet has read out the wrong page:** *who's going to* pay*?*
+- **Everybody on the hall takes their shoes off for Samir:** *when's your night?*
+- **The bottom shelf's for people under four feet tall:** *you've got to pick. That's all it costs.*
+- **There are forty-one packets of crackers under Constance:** *how's the ship?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
