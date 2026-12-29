@@ -9733,6 +9733,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round ninety-one and you've got to say what the Minister's cat's doing at ten to four in the morning:** *I'm up*
 
+## two armchairs and a pair of yellow socks:
+
+- **Lowell can't hear the game and Augie can't see it so between them they've got a pretty good seat:** *what's he look like?*
+- **You're so proud of him that you could burst and you haven't got any right to say so:** *is he yours?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
