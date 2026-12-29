@@ -8893,6 +8893,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Marnie's been taught how to say no to a toaster:** *no no said Ms Colleen. You're helping.*
 - **On your left you'll see some people:** *are you lost? said Lupe.*
 
+## Four more answers to Gemini about hobbies and moods and going home and saying that it's lovely:
+
+- **Madame Zofka's joined the pottery class and she can't make a pot:** *who here is lonely?*
+- **I slammed three cupboards and nobody ran:** *you sound like you've had a rotten one.*
+- **The light switch is still on the wrong side:** *did she get somewhere?*
+- **Tilda's been saying that it's lovely to a mirror since 1994:** *I want to feel the wind on my neck.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
