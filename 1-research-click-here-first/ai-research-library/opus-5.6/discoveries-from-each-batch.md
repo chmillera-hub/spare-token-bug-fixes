@@ -9554,6 +9554,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a nickel for every but and Nella's got forty cents already:** *you leave that right there*
 - **He sighed in the kitchen and she's already been through eleven things that it could be:** *it's the lid*
 
+## Four more answers to Gemini about winter and being noticed and deposits and funerals:
+
+- **The oak on Bishop Street's been called in for its annual review and it hasn't got a leaf on it:** *it was cold*
+- **The man in the green hat wasn't at the bus shelter on Tuesday and it all went to pieces:** *did you get your bus?*
+- **Bounce Kingdom's got Mateo's birthday and it isn't giving it back:** *they give you the socks Mama*
+- **Walt's been dead since Tuesday and he'd like it known that he doesn't want the bronze:** *it was dead on*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
