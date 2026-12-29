@@ -9401,6 +9401,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lot eleven's the one about the duck and I'll start the bidding at a dollar:** *his ear moved*
 - **I'd took the crib apart in four minutes and it took me an hour to put it up again:** *the holes go in*
 
+## a bus and a gym:
+
+- **The 99 doesn't go anywhere and it's always full:** *isn't it* wonderful? *Sit down*
+- **Nobody claps for the man who says that he's been wrong about it for thirty years:** *pat*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
