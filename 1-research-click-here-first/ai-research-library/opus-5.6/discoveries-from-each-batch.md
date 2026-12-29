@@ -8942,6 +8942,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The stairwell at Fulton Court has been told that it can smell:** *it is somebody's.*
 - **There were ninety-three and there were forty chairs:** *fill it up.*
 
+## Four more answers to Gemini about phone calls and paper hats and two doors and Fridays:
+
+- **Thirty people know about Ruta's bladder:** *it's occupied.*
+- **There's a parade for the toilet:** *IT WORKS!*
+- **Lucho sits where he can see both doors:** *it was a tray.*
+- **Wilhelm asked him over the fence:** *say it here. I'll be the kids.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
