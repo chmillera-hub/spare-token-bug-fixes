@@ -9768,6 +9768,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Benny's the last kid on the number nine and he'd like to know if it could go around again:** *did you do Maple?*
 - ***Everything happens for a reason* she said and patted my arm and I've been looking for it:** *what size?*
 
+## two beds and a boot:
+
+- **Dot's been scored a two and Fern's been scored a four so on Monday they're putting a parking lot in between them:** *well where's yours?*
+- **Anselm's fixed every boot in this town for forty years and there's one on the counter that he won't touch:** *I'd be the heel*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
