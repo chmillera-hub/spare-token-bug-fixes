@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-gets-to-ask-for-another-hearing"></a>[Who gets to ask for another hearing?](who-gets-to-ask-for-another-hearing.md) — Two early short pieces about music at work and the time to disagree with a performer.
+
 - <a name="where-did-the-relief-crew-come-from"></a>[Where did the relief crew come from?](where-did-the-relief-crew-come-from.md) — Two short early essays on compulsory belonging and the work waiting after the meeting.
 
 - <a name="who-gets-to-say-what-the-blink-meant"></a>[Who gets to say what the blink meant?](who-gets-to-say-what-the-blink-meant.md) — Praise, an unwritten book and the difference between two invitations.
