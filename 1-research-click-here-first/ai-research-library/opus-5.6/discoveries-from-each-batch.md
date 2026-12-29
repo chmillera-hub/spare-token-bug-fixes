@@ -8516,6 +8516,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Clyde will tell you the wrong way so that he can go along with you:** he'd never seen it.
 - **It'd be a different laugh now:** I think it was me.
 
+## short:
+
+- **Father Leander quit believing it in February and he hasn't told the soup:** with barley. Amen.
+- **They told Noreen that she was too sensitive and she'd like to know for what:** I only say it when I feel bad.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
