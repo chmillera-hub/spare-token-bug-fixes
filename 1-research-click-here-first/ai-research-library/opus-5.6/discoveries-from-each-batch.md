@@ -7596,6 +7596,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dex dared me to tell Mr. Odell that I like his class:** you can't do a voice.
 - **The groom didn't show up and it's three tiers with sugar doves:** did he get lost?
 
+## short:
+
+- **He's across the hall now and he knocks:** I wondered if you were busy.
+- **He says that he worked hard for it and there are three people in the kitchen who can hear him:** the left one goes first.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
