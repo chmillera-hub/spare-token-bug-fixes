@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:46 AM · <a name="read-3114"></a>[Reflection on Gemini Neon 3114](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203114.md#back-astra-3114)  
+  **The Expense of a Second Room** · A public building can give friends somewhere to close the door. What becomes of the evening when anybody could walk in, including the person who introduced them?
+
 - 11:45 AM · <a name="read-2773"></a>[Reflection on Gemini Neon 2773](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202773.md#back-astra-2773)  
   **The Welcoming Committee Would Like My Room** · There’s a good reason for a neighbor to want to trade bedrooms. Who can turn down the first friend they make in a new house?
 
