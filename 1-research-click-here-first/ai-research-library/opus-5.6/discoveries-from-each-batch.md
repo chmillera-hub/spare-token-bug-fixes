@@ -9196,6 +9196,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Good m-m-m-m:** *it didn't sound like anything.*
 - **Is that you in Tulip's bed:** *she gave it to me.*
 
+## short:
+
+- **The 5:52's stopped in the tunnel and there's going to be one more on it:** *I'm a dentist.*
+- **Dear left and right I'd like to say something before you go numb:** *you can stop now.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
