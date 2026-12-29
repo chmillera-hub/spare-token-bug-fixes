@@ -7571,6 +7571,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His sister's trying to find a picture where he looks sick but not too sick:** they don't even want to see the fish.
 - **You said that it was your stomach:** I had it on Tuesday.
 
+## short:
+
+- **Pump six:** maybe you were shy.
+- **I'm the one who doesn't wave back:** can you do it with something else?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
