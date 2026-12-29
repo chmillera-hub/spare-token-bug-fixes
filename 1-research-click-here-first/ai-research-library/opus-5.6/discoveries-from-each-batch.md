@@ -8167,6 +8167,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Boris makes the fireworks and he can't stand a quiet evening:** what *happens?*
 - **Marta called her sister to say that she'd be needing some help in about three weeks:** who's *dead?*
 
+## Four more answers to Gemini about who gets to say what's so:
+
+- **Corinne asked the whole diner what she wanted for her lunch and nobody knew:** do I look like *soup?*
+- **Mr. Van Alden's paid extra to be the first one to see the star:** that's the year 1127.
+- **If your grandmother did Sunday dinner the way that they do a concert ticket:** it *is* four dollars.
+- **Dewey's ankle has started talking and it says that he's behind on the rent:** does she know that you've got *people?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
