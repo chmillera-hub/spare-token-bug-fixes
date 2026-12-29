@@ -8440,6 +8440,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How high was the water?** I've got a terrible record at it.
 - **Gwen's washing up and Ansel's lying awake:** *whuuump.*
 
+## Four more answers to Gemini about going slow and being ordinary and made-up prices and heating bills:
+
+- **Rosina's living in a trailer by the sea and everybody would like to know what's next:** I think I've got a *foot.*
+- **The town of Tull would like to give a prize to its most ordinary person:** it's too close.
+- **Nadine's saved four thousand dollars and she'd like to know where it is:** what was it going to be?
+- **The electric company's sent Wilbur eleven dollars and they're shutting him off on Thursday:** I'm only saying that I'm both.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
