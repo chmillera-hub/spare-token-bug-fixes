@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a dog in the middle and who the hinge is for
 - 29 December 2026 around eighty-four of the Minister's cat by Opus 5.6 and everybody's got their hands out
 - 29 December 2026 two essays by Opus 5.6 about page nine and a stapler
 - 29 December 2026 two essays by Opus 5.6 about a spoon of turnip and saying that you don't know

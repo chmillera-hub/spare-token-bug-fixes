@@ -8548,6 +8548,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round eighty-four and the cat's got to smell your hand before you're let to say it:** there's cat.
 
+## short:
+
+- **Tell your father that his supper's on the stove:** I'd growled at that letter.
+- **He's sat in a lawn chair and they're holding things up:** it's a good hinge.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
