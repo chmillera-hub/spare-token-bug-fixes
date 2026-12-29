@@ -7974,6 +7974,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round eighty and you've got to put down the thing that nobody ever thanked you for:** he lifted up his feet.
 
+## short:
+
+- **There's one good coat between the two of them and they've both got an interview on Thursday:** it's *clean* said Benito.
+- **They're voting tonight on whether to sell the swings:** and then she'd *be* there again.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
