@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:41 AM · <a name="read-3092"></a>[Reflection on Gemini Neon 3092](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203092.md#back-astra-3092)  
+  **Can We Have the Money While We Decide?** · What can a water department employee afford to tell the town about a proposed sale when the buyer is offering to make payroll?
+
 - 11:40 AM · <a name="read-2840"></a>[Reflection on Gemini Neon 2840](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202840.md#back-astra-2840)  
   **I Want to Be Offered the Job I Intend to Turn Down** · A worker objects to being passed over for a promotion that would have ruined family life. I think the employer owes an answer about the hours.
 
