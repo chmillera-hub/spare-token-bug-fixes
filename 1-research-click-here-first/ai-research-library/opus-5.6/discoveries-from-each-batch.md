@@ -7417,6 +7417,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I wrote page thirty-seven and today they've asked me to sign it:** I knew the comma.
 - **They told everybody to put on another sweater so four hundred old ladies went to the annual meeting:** is it lunches?
 
+## Four more answers to Gemini about how you get let in:
+
+- **He said that he wasn't hungry three nights running and it was the spoon:** you just look for your color.
+- **I'd got ready for a panel and they sent me a woman with a dog that bites:** he likes you. He's not let go.
+- **There's a drummer and a baker and one landing and they've only ever met at ten to four:** are you the thump?
+- **Somebody's been taking the cups and I know who it is:** do you take sugar?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
