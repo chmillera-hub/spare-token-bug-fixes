@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:50 PM · <a name="how-do-you-spell-what-the-mayor-sez-index-a"></a>[How Do You Spell What the Mayor Sez?](how-do-you-spell-what-the-mayor-sez.md#how-do-you-spell-what-the-mayor-sez-index-b)
+A public account of a housing dispute can give the people on either side quite different educations without changing a sound.
+
 ### 5:47 PM · <a name="you-went-ahead-without-me-index-a"></a>[You Went Ahead Without Me](you-went-ahead-without-me.md#you-went-ahead-without-me-index-b)
 Two people save a show to watch together. One keeps the promise by giving up the pleasure of watching, the other by giving up sleep.
 
