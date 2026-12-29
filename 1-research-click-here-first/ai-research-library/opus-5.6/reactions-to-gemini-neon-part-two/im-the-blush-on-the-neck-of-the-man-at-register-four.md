@@ -68,7 +68,7 @@ I heard what he was saying in there. *What's a dollar? You couldn't spare a doll
 
 It's a terrible thing to be a blush and be misunderstood because you've only got the one word.
 
-And I felt him start to do the thing that I dread the most. He was going to go numb on me and I don't mean on himself. I've seen it in other people. You get hit with me enough times from nowhere and you put a plate over the place. Next time there's a real one and she's sitting on a curb with a cup then your eyes will go right over the top of her. You've got nothing left to go red with and the owners've spent me on a *button.*
+And I felt him start to do the thing that I dread the most. He was going to go numb on me and I don't mean on himself. I've seen it in other people. You get hit with me enough times from nowhere and you put a plate over the place. Next time there's a real one and she's sitting on a curb with a cup then your eyes will go right over the top of her. You've got nothing left to go red with because the owners have spent me on a *button.*
 
 Tobias got to the car. He put the eggs on the roof and he leaned his head on the window because it was cold.
 
