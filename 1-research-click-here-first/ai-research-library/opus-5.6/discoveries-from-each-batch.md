@@ -8069,6 +8069,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tansy left and what hurt was that nobody ran after the car:** she'd stood there and thought about what you'd *shout.*
 - **How forty people decided that he was all right:** I was just *wondering* that.
 
+## short:
+
+- **What broke does to a clock:** I got as far as *Thursday.*
+- **Ondine's doing the grout with a toothbrush so you'd better find out who died:** I washed it *twice.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
