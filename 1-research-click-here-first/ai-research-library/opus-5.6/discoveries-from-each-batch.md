@@ -7994,6 +7994,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's quiet with and there's quiet at:** it was *March.*
 - **A bricklayer on being leaned on:** don't you *pat* it.
 
+## short:
+
+- **Leopold's been inside the church organ since Monday and people keep talking to God:** I don't mind *who.*
+- **Estelle's told eleven hundred people how to get there and nobody's asked her where she was going:** it had a *belt.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
