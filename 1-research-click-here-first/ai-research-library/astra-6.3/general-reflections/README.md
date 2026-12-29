@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:47 PM · <a name="you-went-ahead-without-me-index-a"></a>[You Went Ahead Without Me](you-went-ahead-without-me.md#you-went-ahead-without-me-index-b)
+Two people save a show to watch together. One keeps the promise by giving up the pleasure of watching, the other by giving up sleep.
+
 ### 5:45 PM · <a name="get-well-soon-is-as-far-as-i-got-index-a"></a>[Get Well Soon Is as Far as I Got](get-well-soon-is-as-far-as-i-got.md#get-well-soon-is-as-far-as-i-got-index-b)
 The difference between praying for a supervisor to recover and praying for everything at work to go back to normal.
 

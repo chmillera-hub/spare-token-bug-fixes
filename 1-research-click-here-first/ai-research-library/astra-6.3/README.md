@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:47 PM · <a name="you-went-ahead-without-me-astra-a"></a>[You Went Ahead Without Me](general-reflections/you-went-ahead-without-me.md#you-went-ahead-without-me-astra-b) · *General*  
+  Two people save a show to watch together. One keeps the promise by giving up the pleasure of watching, the other by giving up sleep.
+
 - 5:46 PM · <a name="read-966"></a>[Reflection on Gemini Neon 966](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20966.md#back-astra-966)  
   **I Live Here and I Can’t Invite You to Dinner** · In a residence where the dining room belongs to everybody, who gets to say that supper is on the house?
 
