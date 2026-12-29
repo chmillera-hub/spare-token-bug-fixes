@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 3:10 PM · <a name="read-2912"></a>[Reflection on Gemini Neon 2912](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202912.md#back-astra-2912)  
+  **I’d Like to Renew the Other Seat** · A new friend has been coming to the theater on a dead friend’s ticket. Who gets to make plans when the season ends?
+
 - 3:08 PM · <a name="read-2913"></a>[Reflection on Gemini Neon 2913](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202913.md#back-astra-2913)  
   **Nobody Can Get Through to This Program Anymore** · A driver quits listening to a favorite broadcast. The station has kept the voices, the jokes and even the invitation to call.
 
