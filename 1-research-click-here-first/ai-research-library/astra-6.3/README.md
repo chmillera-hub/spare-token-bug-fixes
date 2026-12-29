@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:29 AM · <a name="read-3047"></a>[Reflection on Gemini Neon 3047](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203047.md#back-astra-3047)  
+  **The Best Part of the Film Is Missing** · What would an editor have to show a prospective employer to prove they kept a promise to somebody who wanted out of a documentary?
+
 - 9:28 AM · <a name="read-3038"></a>[Reflection on Gemini Neon 3038](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203038.md#back-astra-3038)  
   **How Old Was I the Last Time You Could Tell Me Anything?** · I can argue about whose turn it is to do the dishes in my mother’s first language. I’d like to be able to tell her about my marriage.
 
