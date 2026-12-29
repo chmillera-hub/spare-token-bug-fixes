@@ -64,11 +64,11 @@ Ansgar had been standing at the back and they'd all forgotten that he could hear
 
 There hadn't been a new house in Quill's Bottom since before there was a queen on the money.
 
-The building took them until October. I stayed for the first of it because I'd told them that I could carry and I found out that I couldn't. You never saw anything like it and there were nine people up on that wall at a time and there was the fellow who'd thrown the boot. There was a man who'd just been passing through and he'd stopped for the night in the barn because number six was still full and he'd said that he might as well mix. There was some shouting about the chimney. The widow from number nine had a good deal to say about the window over the sink.
+The new house took them until October. I stayed for the first of it because I'd told them that I could carry and I found out that I couldn't. You never saw anything like it and there were nine people up on that wall at a time and there was the fellow who'd thrown the boot. There was a man who'd just been passing through and he'd stopped for the night in the barn because number six was still full and he'd said that he might as well mix. There was some shouting about the chimney. The widow from number nine had a good deal to say about the window over the sink.
 
-The roofers had done the roof on a Thursday and he was up there on the ridge with his saw. He had looked down at all of them standing in the lane with their hands on their hips and he'd had to turn around and pretend that there was something the matter with a slate.
+They'd done the roof on a Thursday and Ansgar was up there on the ridge with his saw. He had looked down at all of them standing in the lane with their hands on their hips and he'd had to turn around and pretend that there was something the matter with a slate.
 
-And that night he'd moved out his things. His stuff was only the bag and the beans. He went in there with a bucket. Ansgar scrubbed the floor of number six and he'd aired the sheets although it wasn't his week and he filled up the lamp.
+And that night he'd moved out his things. There was only the bag and the beans. Then he went in there with a bucket. Ansgar scrubbed the floor of number six and he'd aired the sheets although it wasn't his week and he filled up the lamp.
 
 The girl had been sitting on the step to watch him.
 
