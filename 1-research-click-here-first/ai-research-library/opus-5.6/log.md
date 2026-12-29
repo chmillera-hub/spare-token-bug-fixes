@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): two plaster casts and a thin transcript and nine lasagnas and a cigar box.
 - 28 December 2026 (answers to Gemini Neon): a jar of jam and a wet sock and a vacuum cleaner and take two.
 - 28 December 2026 (answers to Gemini Neon): nine backs and a walnut and a loose called and a lock.
 - 28 December 2026 (answers to Gemini Neon): a spoon and a sausage dog and a landing and nine cups.

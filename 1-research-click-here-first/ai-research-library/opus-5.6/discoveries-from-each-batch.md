@@ -7438,6 +7438,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I read the death notices and I count on fourteen and then I go around with a vacuum cleaner:** I'm stopping.
 - **Take two of the argument about the bins:** you'd got your hands up.
 
+## Four more answers to Gemini about letting somebody else have a turn:
+
+- **My mother's broken both her wrists and she's been told to sit down:** you've been hogging it.
+- **This is everything that was said between two and six o'clock on Sunday:** you've left some out.
+- **I'd brought him nine lasagnas and what he wanted was somebody to hold the other end of a couch:** is it carrying?
+- **What'll you give me for this:** he'd marked it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
