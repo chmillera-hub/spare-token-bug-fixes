@@ -9575,6 +9575,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Marguerite's smile walked out at ten past four and it's not answering its phone:** *it's gone home*
 - **Mr. Vandermeer's bought the park and he's having some trouble with the bench:** *which part?*
 
+## Four more answers to Gemini about shared houses and shelters and a pantry:
+
+- **You can't go behind that curtain without saying the word to a man of five with a spoon:** *I'm only sitting here so that nobody'll knock*
+- **Dottie's laminated the lentil card and the woman holding it was born in a lentil field:** *I'd rather have the halves*
+- **They want to know who's next of kin to Mr. Oyelaran and there are twenty-six people in the hallway:** *he knew if I'd got in*
+- **There are thirty pairs of slippers by the door and Big Roy won't take his boots off:** *I'll be here for a bit*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
