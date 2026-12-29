@@ -9719,6 +9719,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Barnaby's made eleven hundred people cry at weddings and he's never been to one:** *thank you for having me*
 - **There's a word that weighs nothing and she's been hiding behind it since the second grade:** *I've got the key*
 
+## a drawer in heaven and a hundred and four names:
+
+- **There's a room in heaven where the unanswered ones go and the new girl's just opened a drawer:** *they've sent these to the wrong place*
+- **There's a rule at the shelter that you're not to learn their names and Philippa's got a hundred and four:** *say it again for me love*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
