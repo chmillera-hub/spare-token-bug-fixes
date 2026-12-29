@@ -7542,6 +7542,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've reviewed four hundred restaurants and on Wednesday I stood in line for a box:** beans I think.
 - **There were two sets of plates and I asked why:** she'd got her plate picked up.
 
+## short:
+
+- **He'd only got the one number in his head and it was his mother's kitchen in 1987:** what color was the kitchen?
+- **He knows a guy:** you want the *green* one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
