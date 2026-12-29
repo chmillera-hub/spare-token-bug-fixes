@@ -7793,6 +7793,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy-eight and you've got to say what you've been pretending that you don't know:** linen doesn't cough.
 
+## short:
+
+- **Dolph's turning the lights off row by row and he's saying who stood there:** whose is that?
+- **In Tillery you've got to say what it's going to cost you:** I'd like to do it.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
