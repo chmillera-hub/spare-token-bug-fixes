@@ -8541,6 +8541,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king's been told no and she's two:** who doesn't care for this?
 - **Three words that hardly anybody'll sell you:** I thought it was only me.
 
+## short:
+
+- **Lemuel's dead and he's had his eggs:** I've done you a *ham!*
+- **It isn't catching and they'll look at you as if it is:** I kept on thinking that you were just about to.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
