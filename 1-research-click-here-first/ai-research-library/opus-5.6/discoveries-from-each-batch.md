@@ -8468,6 +8468,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's crying at table four and it's the peppers:** it clears you out.
 - **There are forty cots and one desk and Saul's got it from nine until ten:** she's sold the horses.
 
+## Four more answers to Gemini about getting used to people and a wall of your own and a heat wave and stopping:
+
+- **Casper's got twenty minutes in him and there's a can chicken that knows it:** she'd left it on the *train.*
+- **There's an empty frame on the second floor and it's Osbert's:** I'm behind the tree.
+- **It's a hundred and four so they're having supper in with the milk:** there's a draft!
+- **Barnaby's hung up his apron and nobody's allowed to say thank you yet:** four more days.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
