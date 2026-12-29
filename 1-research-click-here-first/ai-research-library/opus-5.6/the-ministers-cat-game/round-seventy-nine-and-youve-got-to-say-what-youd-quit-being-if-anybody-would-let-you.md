@@ -96,7 +96,7 @@ So I've been turning that over. I believe that each one of those had been a pres
 
 And who's got to be what isn't spread around evenly and I'd want to rub that in. The king had to be *right* and that's lonely but he'd got a bed. The boy's got to be *grateful* or they'll take back the coat. There's a kind of a goodness that gets asked for at the door of the soup kitchen and the visa office and the back of the ambulance. *Be nice about it. Smile. Have you got a good attitude?* A rich man can be sour from morning to night and he'll still get his supper. If you're poor then you have got to be lovely for it. They've put a price on the bread and when you can't pay it they'll take it out of your face.
 
-It was the landlord who hadn't got anything to take off. I thought about that. The landlord wasn't happy wasn't that he was happy. It's that nobody had ever needed him to be good.
+It was the landlord who hadn't got anything to take off. I thought about that. I don't think that he was happy because he was sweating. It's only that nobody had ever needed him to be good.
 
 ## The girl who's seven:
 
