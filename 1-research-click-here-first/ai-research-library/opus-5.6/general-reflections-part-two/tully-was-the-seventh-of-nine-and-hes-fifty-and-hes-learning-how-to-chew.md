@@ -22,7 +22,7 @@ Tully told me that he'd had to sit down because he was wondering what else.
 
 You'd have to have seen that table.
 
-The table was a door on two barrels because there wasn't a table that big. There'd be the one pot and it would hit the middle and it was like when you throw a crust in a duck pond. Nobody'd have called it mean and they were good kids. It's only that it was arithmetic. If you were talking then you weren't eating and if you'd looked up then there'd be somebody's hand. Tully was the seventh and you'd got the big ones with the reach and you'd got the babies who had their mother. And there in between was Tully with his elbow out. Tully had worked out by the time he was four that you don't chew and you can chew later on. It's in there and it's yours.
+The table was a door on two barrels because there wasn't a table that big. There'd be the one pot and it would hit the middle and it was like when you throw a crust in a duck pond. Nobody'd have called it mean and they were good kids. It's only that it was arithmetic. If you were talking then you weren't eating and if you'd looked up then there'd be somebody's hand. Tully was the seventh and you'd got the big ones with the reach and you'd got the babies who had their mother. And there in between was Tully with his elbow out. Tully had worked out by the time he was four that you don't chew and you can chew later on. It's yours because it's in there.
 
 Their mother didn't sit and their mother would stand by the stove with her back to them. "I ate while I was cooking" she'd say. He'd believed that until he was forty.
 
@@ -38,13 +38,13 @@ Tully does it with *everything.* He'll read the last page first because the book
 
 And he isn't greedy and I'd fight anybody who said so and he'd give you the shirt and he'd do that fast as well. It's that he's never in his life been able to believe that a thing would still be there if he put down his fork.
 
-I went home and thought about how it's most of the people I know. Half of them have has got their coats on. You'll see a woman at a school play with her keys in her hand and there's one who kisses you like she's got a cab outside. Folks will say that they're *busy.* I think that a good many had a big table or they'd a small pot and some had a father who was only sometimes nice.
+I went home and thought about how it's most of the people I know. Half of them have got their coats on because they're waiting for somebody to say so. You'll see a woman at a school play with her keys in her hand and there's one who kisses you like she's got a cab outside. Folks will say that they're *busy.* I think that a good many had a big table or they'd a small pot and some had a father who was only sometimes nice.
 
 ## Who's got the pot:
 
 I'd like to be fair to that table because it wasn't the nine of them that did it.
 
-There was one man in that valley who'd got the whole of the mountain and the owner had had his dinner in seven courses. There was a girl who only did the *forks.* The owner would be at it for three hours because he'd got a guest from the city and they'd talk about what was the matter with miners. "They bolt their food" he'd said. The letter's written down in a letter. "They've no idea how to live."
+There was one man in that valley who'd got the whole of the mountain and the owner had had his dinner in seven courses. There was a girl who only did the *forks.* The owner would be at it for three hours because he'd got a guest from the city and they'd talk about what was the matter with miners. "They bolt their food" he'd said. I've seen it because it's written down in a letter. "They've no idea how to live."
 
 You couldn't put it any plainer than that. If you've got nine to a pot then you'll eat like a dog and the man who's got the ladle will write to his friends about your table manners. They'd have the time clock on it after that. It's twelve minutes at the plant where Tully went when the mine shut. It's twelve minutes and it's four of them to walk there. So when he'd finally got a plate all of his own there was a bell.
 
