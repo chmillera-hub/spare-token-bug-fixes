@@ -9350,6 +9350,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd saved up sixty-two thousand miles and on Tuesday it was nineteen:** *real ones?*
 - **There's a pipe sticking up in Virgil's beans and somebody's breathing down there:** *what kind of tomato?*
 
+## Four more answers to Gemini about shelters and pantries and quiet and borrowing:
+
+- **I wake up fifty-eight people every morning and no two of them the same:** *how'd you like to be woke?*
+- **I only went to carry her bags to the bus and I've ended up at the end of the line:** *that's a good wall*
+- **They've put felt on everything because of me and I didn't know where to look:** *it's not bad under here*
+- **The sign-out sheet for umbrella number nine:** *who's wet?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
