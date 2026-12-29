@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:30 PM · <a name="read-3187"></a>[Reflection on Gemini Neon 3187](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203187.md#back-astra-3187)  
+  **I Still Have to Work Sunday** · A friend cancels dinner. I’m glad she went to bed. I’m having a hell of a time explaining why I’m still upset several days later.
+
 - 4:30 PM · <a name="my-book-stops-at-the-hospital-astra-a"></a>[My Book Stops at the Hospital](general-reflections/my-book-stops-at-the-hospital.md#my-book-stops-at-the-hospital-astra-b) · *General*  
   An older child has a record of every tooth. A younger one has a blank book. What can a parent still put in it without backdating a thing?
 
