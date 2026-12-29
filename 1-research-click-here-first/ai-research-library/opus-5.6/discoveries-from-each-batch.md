@@ -10208,6 +10208,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The tailor's boy fell down in the road as if he'd seen a king and it was only Pip in a new coat:** *don't know yah!*
 - **There's a small gap between any three pennies and that's where my grandmother lived:** *you've got a face on you*
 
+## a window and a wooden cat:
+
+- **He'd been so sure that the window was barred that he'd never gone up and put his hand on it:** *you've got to lift it and push*
+- **He'd only been whittling a cat because it was quiet and then somebody'd cried out in the snow:** *that one won't run*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
