@@ -8411,6 +8411,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round eighty-three and there's a man at the door who'd like to buy the cat:** but who sits on you?
 
+## short:
+
+- **What does the house do when it hears his car?** She turns it *up.*
+- **Emmett hates fishing and so does his father:** I don't think he wants to.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
