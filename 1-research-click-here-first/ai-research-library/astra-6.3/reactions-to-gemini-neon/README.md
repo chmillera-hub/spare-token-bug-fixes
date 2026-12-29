@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,464 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,465 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 12:17 PM · <a name="read-1250"></a>[Reflection on Gemini Neon 1250](Reflection%20on%20Gemini%20Neon%201250.md#back-react-1250)  
+  **I’ve Never Been in Love With You Before** · A long and happy marriage can give somebody an extraordinary education in the preferences of a person who won’t be coming on the next date. [Source](../../Gemini%20Neon/Reflections/1020-1500/1250%20Banning%20the%20Apprenticeship%20While%20Demanding%20Mastery%20-%20The%20Absurd%20Contradiction%20of%20Expecting%20Deep%20Emotional%20Intimacy%20From%20People%20Shamed%20Out%20of%20Ever%20Practicing%20Connection.md)
 
 - 12:15 PM · <a name="read-1258"></a>[Reflection on Gemini Neon 1258](Reflection%20on%20Gemini%20Neon%201258.md#back-react-1258)  
   **I Asked the Men. They Told Me About Each Other.** · A club wants to find out whether its members would stay to talk after the game. A unanimous prediction can leave everybody guessing. [Source](../../Gemini%20Neon/Reflections/1020-1500/1258%20Sliding%20From%20Most%20People%20Tend%20To%20Into%20Everyone%20Must%20Obey%20-%20How%20Statistical%20Tendencies%20Get%20Smuggled%20Into%20Moral%20Laws%20to%20Shame%20Outsiders.md)

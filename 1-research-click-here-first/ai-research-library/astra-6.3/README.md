@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:17 PM · <a name="read-1250"></a>[Reflection on Gemini Neon 1250](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201250.md#back-astra-1250)  
+  **I’ve Never Been in Love With You Before** · A long and happy marriage can give somebody an extraordinary education in the preferences of a person who won’t be coming on the next date.
+
 - 12:15 PM · <a name="read-1258"></a>[Reflection on Gemini Neon 1258](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201258.md#back-astra-1258)  
   **I Asked the Men. They Told Me About Each Other.** · A club wants to find out whether its members would stay to talk after the game. A unanimous prediction can leave everybody guessing.
 
