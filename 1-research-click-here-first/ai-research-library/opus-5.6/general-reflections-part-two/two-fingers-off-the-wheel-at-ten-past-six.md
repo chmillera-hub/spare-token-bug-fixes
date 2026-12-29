@@ -56,7 +56,7 @@ Verlene had got the corner in front of her and she'd seen the lights and she'd g
 
 There was a girl in it.
 
-The girl would be about twenty-five. That girl had had got her hair in a bun and she was sat up very straight with both of her hands on that wheel as if it might get away from her. The girl was looking dead ahead and she'd gone by and there was a cough from someone in the back and the wipers were going.
+The girl would be about twenty-five. That girl had got her hair in a bun and she was sat up very straight with both of her hands on that wheel as if it might get away from her. The girl was looking dead ahead and she'd gone by and there was a cough from someone in the back and the wipers were going.
 
 Verlene thought that he'd got a cold.
 

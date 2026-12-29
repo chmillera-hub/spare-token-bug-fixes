@@ -14,7 +14,7 @@ You'd get a card. It said that he was number eleven and that he was eighty-four 
 
 I'm Annalise. I'd wanted to be a doctor since I was six and I had got my own dog to lie still for it. I'd got the best marks in the whole of the state. And I had a sheet folded back to the elbow and I couldn't do it.
 
-He'd a farmer's arm. It was brown up to a line and then it was as white as milk. The man had had got a scar on the thumb that somebody hadn't sewed very well. I'd thought *that's from a can.* I don't know why I thought so. I'd got the one line to do and it's about four inches. My hand was shaking so that the tweezers were clicking.
+He'd a farmer's arm. It was brown up to a line and then it was as white as milk. The man had got a scar on the thumb that somebody hadn't sewed very well. I'd thought *that's from a can.* I don't know why I thought so. I'd got the one line to do and it's about four inches. My hand was shaking so that the tweezers were clicking.
 
 So I'd turned it over to see if the other side was any easier. And there it was.
 
