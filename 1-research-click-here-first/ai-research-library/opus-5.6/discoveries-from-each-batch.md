@@ -9162,6 +9162,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Russ would like you to know that he's wet his good shirt through:** *I thought it was only me.*
 - **It's the Tuesday in the ninth week and Agatha's brought a chair:** *when did you last lie down?*
 
+## Four more answers to Gemini about walking and not fixing and the first Thursday and letting them in:
+
+- **Otto only went out to put the bin in:** *just to the corner.*
+- **Bea's got a sentence in her mouth and she's not letting it out:** *that's so heavy.*
+- **It's the first Thursday so Dolly's got the table by the pie:** *the sink.*
+- **Harvey's opened the door about four inches:** *keep or go?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
