@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:54 AM · <a name="read-3050"></a>[Reflection on Gemini Neon 3050](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203050.md#back-astra-3050)  
+  **How Far Is the Name on the Stadium Good For?** · A hospital says there’s nothing left to pay. Can a patient safely give up the offer of a room at a friend’s house?
+
 - 11:53 AM · <a name="read-2932"></a>[Reflection on Gemini Neon 2932](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202932.md#back-astra-2932)  
   **What a Waste to Buy the Same Book Twice** · A child and a parent living apart have a use for matching copies. A public library could lend them a way to tell who’s turning the page.
 
