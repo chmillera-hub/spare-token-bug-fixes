@@ -64,7 +64,7 @@ If you'd still want your name on it then it wasn't for them.
 
 They do get took down now and again.
 
-It's not the board that starts it. The mothers was mothers. A crowd of them had walked in to one of those rooms on a Saturday with their coats on and they'd got hundreds of little orange bottles with labels on and they'd thrown them in the pool. And they'd laid down on the floor all around it with their eyes shut. It'd be so quiet and there'd be a guard there with his radio and he'd not known what to do and I've heard that one of them had took off his cap.
+It's not the board that starts it. It was mothers. A crowd of them had walked in to one of those rooms on a Saturday with their coats on and they'd got hundreds of little orange bottles with labels on and they'd thrown them in the pool. And they'd laid down on the floor all around it with their eyes shut. It'd be so quiet and there'd be a guard there with his radio and he'd not known what to do and I've heard that one of them had took off his cap.
 
 And they'd kept on at it and they'd gone back and back. Those mothers had not hurt a soul. They'd only laid there and been the size that they were. One morning a man had to go up a ladder with a chisel.
 
