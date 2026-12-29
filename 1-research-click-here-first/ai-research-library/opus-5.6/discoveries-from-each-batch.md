@@ -9659,6 +9659,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A goose has been following Mr. Hollis around since the funeral and he's told her things that he never told his wife:** *I thought that she knew*
 - **Everybody cried when they read the plaque and nobody'd ever given him a glass of water:** *you could ask me if I'm sleeping anyplace*
 
+## a sleeping man and an eighth day:
+
+- **People go on tiptoe past a sleeping baby and they'll kick the bench if it's a man:** *I'm loud*
+- **The town voted to be kind for a week and it's the eighth day and nobody knows how you stop:** *do you really want to know?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
