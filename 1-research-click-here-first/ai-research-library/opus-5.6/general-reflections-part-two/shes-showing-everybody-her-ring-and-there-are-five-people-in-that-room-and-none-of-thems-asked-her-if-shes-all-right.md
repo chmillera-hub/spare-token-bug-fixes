@@ -40,7 +40,7 @@ So there's four or five of them who'd each got a bit of it and every one of them
 
 And now look at who's in trouble.
 
-The family's have all been in floods for weeks. It's *she's ruined everything.* It's *what'll people think.* There's a cousin who's in the church and he writes to say that he's very sorry and she'd have been better off in her grave. There's an aunt who'd had her for a couple of weeks in London and talked at her every day while she was getting dressed. There's not a one of them who's got the red coat up against the wall. The family's have given him some money and they're a bit stiff with him at breakfast.
+The whole family's been in floods for weeks. It's *she's ruined everything.* It's *what'll people think.* There's a cousin who's in the church and he writes to say that he's very sorry and she'd have been better off in her grave. There's an aunt who'd had her for a couple of weeks in London and talked at her every day while she was getting dressed. There's not a one of them who's got the red coat up against the wall. The family's have given him some money and they're a bit stiff with him at breakfast.
 
 You'd know that and you'll have seen it on the news on a Tuesday. There's a girl and there's a man who ought to have known better and he *did* know better and they've got her picture up. What was she wearing? She'd got such a mouth on her. She'd looked older and she'd told him that she was. She'd *gone* with him hadn't she? They'll have eleven people on to say what sort of a girl she was. They'll read out her messages. And he'd had a very promising career.
 
