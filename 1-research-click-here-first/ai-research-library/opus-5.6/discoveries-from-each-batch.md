@@ -8129,6 +8129,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Republic of Bottom Bunk:** you can cry but you have to say if it is a mad one or a sad one.
 - **What the rich want with an old barn:** he quit in the middle of a *five.*
 
+## short:
+
+- **Humphrey's carried forty thousand suitcases and somebody's asked him what he wants:** I don't like *bananas.*
+- **I've been going through my old phone and it turns out that I was happy:** it's *me.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
