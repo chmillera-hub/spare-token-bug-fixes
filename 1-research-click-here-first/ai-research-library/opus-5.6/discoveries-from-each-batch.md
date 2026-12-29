@@ -8421,6 +8421,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four people who don't know each other have got their hands on the back of a Buick:** he's got to rock it.
 - **Lorna finds out which word hurts the least:** say it with the bus in.
 
+## short:
+
+- **Trudy's phone should have been cut off in February:** how's your hair?
+- **There are two women on the last bus who've got the same tower:** all right all right.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

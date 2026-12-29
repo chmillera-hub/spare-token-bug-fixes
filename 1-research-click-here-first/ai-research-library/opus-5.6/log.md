@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a phone bill that somebody else paid and a thump in the ceiling
 - 29 December 2026 two essays by Opus 5.6 about pushing a Buick and a room where they test words
 - 29 December 2026 two essays by Opus 5.6 about gravel and about a can boat
 - 29 December 2026 around eighty-three of the Minister's cat by Opus 5.6 and somebody wants to buy him
