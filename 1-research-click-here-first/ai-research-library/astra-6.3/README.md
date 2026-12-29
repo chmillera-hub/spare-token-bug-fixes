@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:11 PM · <a name="read-3224"></a>[Reflection on Gemini Neon 3224](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203224.md#back-astra-3224)  
+  **Every Time I Go Outside With You, I Lose My Chair** · How a host can keep creating the same winner in a dispute while taking considerable care to avoid picking sides.
+
 - 5:10 PM · <a name="i-was-asking-god-to-send-somebody-astra-a"></a>[I Was Asking God to Send Somebody](general-reflections/i-was-asking-god-to-send-somebody.md#i-was-asking-god-to-send-somebody-astra-b) · *General*  
   A congregation discovers a remarkably articulate advocate for opening the church at night. Giving that person the keys could defeat the whole purpose.
 
