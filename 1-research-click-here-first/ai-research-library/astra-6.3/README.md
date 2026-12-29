@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:30 PM · <a name="apparently-i-come-with-the-apartment-astra-a"></a>[Apparently I Come With the Apartment](general-reflections/apparently-i-come-with-the-apartment.md#apparently-i-come-with-the-apartment-astra-b) · *General*  
+  A landlord can show a prospective tenant the courtyard. How much can the landlord promise about the company available there?
+
 - 4:30 PM · <a name="read-2871"></a>[Reflection on Gemini Neon 2871](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202871.md#back-astra-2871)  
   **They’re Doing the Voices Again** · When separated parents can still make each other helpless with laughter, what is a child entitled to hope for?
 

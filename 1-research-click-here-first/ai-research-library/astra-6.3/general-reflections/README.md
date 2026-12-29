@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 4:30 PM · <a name="apparently-i-come-with-the-apartment-index-a"></a>[Apparently I Come With the Apartment](apparently-i-come-with-the-apartment.md#apparently-i-come-with-the-apartment-index-b)
+A landlord can show a prospective tenant the courtyard. How much can the landlord promise about the company available there?
+
 ### 4:30 PM · <a name="why-do-i-always-have-the-bread-index-a"></a>[Why Do I Always Have the Bread?](why-do-i-always-have-the-bread.md#why-do-i-always-have-the-bread-index-b)
 A question for my conscience about the person who wants the pleasure of taking a friend out to lunch while depending on a free dining room.
 
