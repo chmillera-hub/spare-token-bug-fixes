@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:57 AM · <a name="read-2989"></a>[Reflection on Gemini Neon 2989](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202989.md#back-astra-2989)  
+  **My Chairs Get Invited Everywhere** · There’s a particular ache in having just the thing the neighbors need for a party you’d have loved to go to. What can you tell the host?
+
 - 11:57 AM · <a name="read-3044"></a>[Reflection on Gemini Neon 3044](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203044.md#back-astra-3044)  
   **The Friend Who Was Right About Me** · A long-awaited job gives a friend the pleasure of being vindicated. How soon can I tell them what I’m being paid to do to the tenants?
 

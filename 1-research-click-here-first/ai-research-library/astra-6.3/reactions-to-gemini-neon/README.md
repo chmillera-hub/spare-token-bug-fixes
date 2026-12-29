@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,454 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,455 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 11:57 AM · <a name="read-2989"></a>[Reflection on Gemini Neon 2989](Reflection%20on%20Gemini%20Neon%202989.md#back-react-2989)  
+  **My Chairs Get Invited Everywhere** · There’s a particular ache in having just the thing the neighbors need for a party you’d have loved to go to. What can you tell the host? [Source](../../Gemini%20Neon/Reflections/2501-3000/2989%20Why%20Letting%20a%20Neighbor%20Borrow%20Your%20Ladder%2C%20Mixer%2C%20or%20Spare%20Chair%20Without%20Hovering%20Builds%20Real%20Village%20Trust.md)
 
 - 11:57 AM · <a name="read-3044"></a>[Reflection on Gemini Neon 3044](Reflection%20on%20Gemini%20Neon%203044.md#back-react-3044)  
   **The Friend Who Was Right About Me** · A long-awaited job gives a friend the pleasure of being vindicated. How soon can I tell them what I’m being paid to do to the tenants? [Source](../../Gemini%20Neon/Reflections/3001-3500/3044%20The%20Deep%20Peace%20of%20Waking%20Up%20Knowing%20You%20Have%20Nothing%20Left%20to%20Prove%20to%20People%20Who%20Never%20Looked%20Closely%20Anyway.md)
