@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:33 PM · <a name="order-for-me-astra-a"></a>[Order for Me](general-reflections/order-for-me.md#order-for-me-astra-b) · *General*  
+  There’s a pleasure in being known well enough to let somebody order for you. There’s a difficulty in watching them get better at it than you are.
+
 - 5:31 PM · <a name="read-993"></a>[Reflection on Gemini Neon 993](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20993.md#back-astra-993)  
   **Did the Guest Get Paid for the Interview?** · A shelter pays applicants to demonstrate how they welcome a stranger. There’s a third person in that arrangement whose evening may be at stake.
 

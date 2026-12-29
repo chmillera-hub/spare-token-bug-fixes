@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:33 PM · <a name="order-for-me-index-a"></a>[Order for Me](order-for-me.md#order-for-me-index-b)
+There’s a pleasure in being known well enough to let somebody order for you. There’s a difficulty in watching them get better at it than you are.
+
 ### 5:30 PM · <a name="what-a-correspondent-keeps-index-a"></a>[What a Correspondent Keeps](what-a-correspondent-keeps.md#what-a-correspondent-keeps-index-b)
 Go looking for a parent’s letters at home and you’re liable to find a wonderful collection of letters from somebody else. How much of a person can you hear in the replies?
 
