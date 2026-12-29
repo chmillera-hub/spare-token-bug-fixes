@@ -10148,6 +10148,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd felt for it every night and nobody'd ever once told him what they were whispering about:** *do it slow and say them*
 - **They'd split it right down the middle and it turns out that there's six ways to put that back:** *he's the other half of the house*
 
+## a head in some railings and somebody who was sorry for him:
+
+- **Everybody had got hold of him by the legs and there was only the one of them who'd thought to push:** *what were you trying to get to?*
+- **She was the one he'd bit and she was the only one who was sorry for him:** *it needn't stop you*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
