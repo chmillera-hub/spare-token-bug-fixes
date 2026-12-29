@@ -8900,6 +8900,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The light switch is still on the wrong side:** *did she get somewhere?*
 - **Tilda's been saying that it's lovely to a mirror since 1994:** *I want to feel the wind on my neck.*
 
+## Four more answers to Gemini about being of use and holding up and knocking and being slow:
+
+- **Tibbs has got nothing to do and he's doing it by the stove:** *did you think that it was for the hill?*
+- **Inspection report on a bridge called Marit:** *standing. I took my hat off.*
+- **It's Corazon's three thousandth door and there's a dog behind it:** *I'd just like to know who's there.*
+- **Leocadia's a week behind Hetty and they did it on the same ice:** *what was he like?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
