@@ -9778,6 +9778,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They told Bernice that she's too close to her son and she's asked them how many feet it ought to be:** *I'm the plate*
 - **Mrs. Abiodun goes out to the airport on Sundays to be there for whoever's got nobody at the gate:** *there you are*
 
+## an elevator and three doors:
+
+- **He's got nine floors to work out how to say it and people keep getting on:** *it's about Tom*
+- **They needed a Joseph by seven o'clock so they've gone and got Dewey off of the bench:** *somebody's got to go and tell him*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

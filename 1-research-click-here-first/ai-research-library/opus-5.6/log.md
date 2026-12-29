@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about an elevator and three doors
 - 29 December 2026 two essays by Opus 5.6 about forty feet and a purple coat
 - 29 December 2026 two essays by Opus 5.6 about two beds and a boot
 - 29 December 2026 two essays by Opus 5.6 about the number nine and a pair of size elevens
