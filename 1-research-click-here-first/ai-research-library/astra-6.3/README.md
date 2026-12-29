@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:25 PM · <a name="read-2819"></a>[Reflection on Gemini Neon 2819](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202819.md#back-astra-2819)  
+  **Well Enough to Be Seen in the Garden** · A worker calls in sick. A colleague on the way to cover the shift recognizes a familiar face on a bench. What can either of them afford to say?
+
 - 12:23 PM · <a name="read-2807"></a>[Reflection on Gemini Neon 2807](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202807.md#back-astra-2807)  
   **They Saved the Film. Which Version?** · A film can return to public view while the performance a family came to hear remains missing. I’d give the person who remembers the voice a say in the restoration.
 
