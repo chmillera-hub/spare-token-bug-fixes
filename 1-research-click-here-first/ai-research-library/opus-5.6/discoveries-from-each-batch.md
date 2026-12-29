@@ -8521,6 +8521,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Father Leander quit believing it in February and he hasn't told the soup:** with barley. Amen.
 - **They told Noreen that she was too sensitive and she'd like to know for what:** I only say it when I feel bad.
 
+## short:
+
+- **Ruthie's asked him if he's married:** he'd be about your size.
+- **The picnic's optional and they'll be taking names:** it's creek time!
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
