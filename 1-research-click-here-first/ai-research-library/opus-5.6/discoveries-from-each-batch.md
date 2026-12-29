@@ -9216,6 +9216,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Hour nine hundred and she's asleep on her feet and so is he:** *I'd never been carried.*
 - **The chairman would like to know if I could do something about the hands:** *when did you last go down?*
 
+## short:
+
+- **There's an old man following my coat:** *she'd be so tickled.*
+- **It's only a bench and a pole so I don't know why everyone's getting so upset:** *how do you get here?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
