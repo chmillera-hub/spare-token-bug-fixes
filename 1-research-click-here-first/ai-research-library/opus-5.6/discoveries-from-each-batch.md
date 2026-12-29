@@ -9669,6 +9669,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every family hands out the jobs when you're about four and nobody's ever let you put your notice in:** *I wasn't allowed*
 - **Desi's paid forty dollars to die eleven times before lunch and one of the students sat down:** *what if he was*
 
+## a red address book and a bread box:
+
+- **Sal's address book has got a line through everybody except for one and he can't stand the man:** *what's the rest of it?*
+- **Everybody needs Ruth and she'd like to know if anybody'd just as soon have her around:** *I just saw your light on*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

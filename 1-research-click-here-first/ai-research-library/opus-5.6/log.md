@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a red address book and a bread box
 - 29 December 2026 two essays by Opus 5.6 about a paper plate and a paper gown
 - 29 December 2026 two essays by Opus 5.6 about a sleeping man and an eighth day
 - 29 December 2026 two essays by Opus 5.6 about a goose and a brass plaque
