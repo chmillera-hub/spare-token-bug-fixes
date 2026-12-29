@@ -9639,6 +9639,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a letter under the shingles and it's addressed to whoever's up here next:** *is it still there? The river?*
 - **Dewey fills the snack machines and he could tell you which floor's had bad news:** *is this a mistake? No.*
 
+## a yellow clock and some gravel:
+
+- **Mrs. Farrow's brought in a clock and she'd be very upset if Aldous got it going:** *he's at the good bit*
+- **Everybody who falls down in the street looks around before they find out if they're hurt:** *now you're not the only one*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
