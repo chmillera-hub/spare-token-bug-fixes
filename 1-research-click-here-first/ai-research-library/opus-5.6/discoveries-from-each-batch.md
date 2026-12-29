@@ -9310,6 +9310,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Clive's got thirty-one ties under the counter and none of them's for sale:** *now who's that handsome devil?*
 - **There's a very nice sorry on the arm of the chair and I can't find anybody in it:** *who?*
 
+## a hospital laundry and a lobby:
+
+- **Somebody on the sixth floor's drawn me with six arms:** *she'd counted the arms wrong but she'd got the scarf right*
+- **There's pizza in the lobby because they appreciate us:** *did yours go up?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
