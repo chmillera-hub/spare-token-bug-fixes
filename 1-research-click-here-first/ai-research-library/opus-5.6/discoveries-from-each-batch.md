@@ -10113,6 +10113,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd shook the envelope to see if there was any more in it:** *it's somebody whose clock's never had anything on it*
 - **There was a river and nobody'd charge him for it so he got all the way in:** *it only knew that that was a river*
 
+## a woman in a sheet and a boy behind a wall:
+
+- **He'd told his men to stand still and let his wife go by in the sheet:** *he could have took his shoes off*
+- **It was only ignorance they said and John had stood up so fast that the horse looked around:** *who'd told him?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
