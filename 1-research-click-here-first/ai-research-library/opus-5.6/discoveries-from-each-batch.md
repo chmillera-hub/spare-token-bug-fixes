@@ -9206,6 +9206,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Verna's going out as a redhead and it's between me and her:** *well there you are.*
 - **Open the bag please ma'am:** *did you eat today?*
 
+## short:
+
+- **Are you busy on Thursday:** *one of them was a statue.*
+- **My father's given me the tape and there are nine of them:** *there's nine.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
