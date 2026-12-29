@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a duck on a phone and a bronze nun and a marker and some eggs.
 - 28 December 2026 (answers to Gemini Neon): a toolbox and an earring and thirty-one mugs and a pole.
 - 28 December 2026 (answers to Gemini Neon): a dirty window and a blank page and an empty box and an aunt.
 - 28 December 2026 (answers to Gemini Neon): a camel coat and a lamp and a hippo and a court in the shower.

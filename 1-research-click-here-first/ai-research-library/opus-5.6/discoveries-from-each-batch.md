@@ -7403,6 +7403,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Turn your mug over and don't say anything:** is this one still open?
 - **Someone's stuck a notice on the pole at Bell Street and people have been writing on it:** who's customer demand?
 
+## Four more answers to Gemini about who gets told that it's their own fault:
+
+- **I'm a phone and there's nothing the matter with me and they've told me to be slow:** it's only me.
+- **Sister Philomena got down off her pedestal and went up to Billing:** so's the piano.
+- **That's me on the poster and I'd like to get by it:** the one with the net.
+- **Two men went into the same police station on a Friday and one of them was home by nine:** what did you have for your tea?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
