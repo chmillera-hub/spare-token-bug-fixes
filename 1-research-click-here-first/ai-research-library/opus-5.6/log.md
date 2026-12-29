@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): a peach and a mule and a town that calls him Crash and a wardrobe on the stairs
 - 29 December 2026 (answers to Gemini Neon): a green chair and a yellow cake and a gray box and a hand
 - 29 December 2026 (answers to Gemini Neon): a purple hat and a sheet with boats on and a jar of cardamom and a key on a string
 - 29 December 2026 (answers to Gemini Neon): peas and a camera with a hat on and a pot on a wall and a blue dish

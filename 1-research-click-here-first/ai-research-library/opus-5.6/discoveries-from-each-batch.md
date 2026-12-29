@@ -10084,6 +10084,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in the Grissom family's in paint and Martin's found the box:** *there was a string around it*
 - **Roy shook his boy's hand at the airport and he's been sat in the car for forty minutes with the hand:** *is there any more?*
 
+## Four more answers to Gemini about one kind stranger and old stories and an old name and grief with two on it:
+
+- **A woman handed him a peach out of a train window and he's been a nuisance about doors ever since:** *it is still in*
+- **You've heard about the mule and he's just about to get to the mule:** *it was my brother's hat*
+- **Everybody in Dell's town calls him Crash and it was one night in 1994:** *I'm the horse*
+- **Two of them have got Harold's wardrobe stuck on the stairs and neither of them's said his name:** *they told me not to say*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
