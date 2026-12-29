@@ -9378,6 +9378,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's asked what they've been excited about and you could hear the ice melt:** *I got a new mop*
 - **The cards on the mantelpiece have got something to say about the soup:** *where d'you keep your bowls?*
 
+## Five more answers to Gemini about blame and quiet and rest and the better world and a word:
+
+- **How tall were you is all that she asked him about the gate:** *you couldn't have done it with a chair*
+- **They said nine words between them from Friday to Sunday and it was one too many:** *he does go on*
+- **The whole of Fenner Street's turned out because Gloria's gone to bed:** *she's having a lie down*
+- **Two men are here to build the better world and there's somebody already living on the site:** *I can't find a bit that isn't being used*
+- **It's only a mistake if you haven't got any money:** *what've you* got *there?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
