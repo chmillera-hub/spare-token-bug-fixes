@@ -8233,6 +8233,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bit that she never told anyone is that he was humming:** it's *stupid.*
 - **Ludmila knows where the whole city's going at three in the morning:** have you got shoes on?
 
+## short:
+
+- **Enid's been getting ready for a fire since 1954 and it was at somebody else's house:** what *size* are you hon?
+- **I run the big wheel and I've been leaving people at the top:** you can't slam a Ferris wheel.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
