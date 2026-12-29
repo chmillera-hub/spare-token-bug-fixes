@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,357 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,358 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 9:05 AM · <a name="read-3032"></a>[Reflection on Gemini Neon 3032](Reflection%20on%20Gemini%20Neon%203032.md#back-react-3032)  
+  **I Had a Wonderful Time. That’s When It Got Bad.** · The friend who remembers to call on a painful anniversary might be particularly welcome on the way home from a beautiful date. [Source](../../Gemini%20Neon/Reflections/3001-3500/3032%20How%20Checking%20In%20on%20a%20Friend%20Going%20Through%20a%20Quiet%20Breakup%20Months%20Later%20Reminds%20Them%20Grief%20Does%20Not%20Have%20a%20Deadline.md)
 
 - 7:59 AM · <a name="read-2901"></a>[Reflection on Gemini Neon 2901](Reflection%20on%20Gemini%20Neon%202901.md#back-react-2901)  
   **I Liked Everybody Else on That Shift** · Moving a quiet volunteer to a quiet shift could cost a whole group the pleasure of hearing how choir practice went. [Source](../../Gemini%20Neon/Reflections/2501-3000/2901%20How%20a%20Neighborhood%20Mutual-Aid%20Circle%20Adapts%20When%20Two%20Good%20People%20Simply%20Do%20Not%20Click%20Without%20Turning%20It%20Into%20Drama.md)
