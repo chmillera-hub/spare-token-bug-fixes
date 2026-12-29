@@ -9816,6 +9816,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - ***One bag of debris* it says on the city's form and Mr. Alphonse would like to correct it:** *she's number six*
 - **Yolanda's gone in for the job and 512's already sitting in her chair:** *I'm not hiring him*
 
+## Four more answers to Gemini about lifeboats and vouchers and collectors and water:
+
+- **The Ashworths are having a practice weekend at the end of the world and it's only Saturday lunch:** *how are they going to know to knock?*
+- **Marlon's been retrained four times and the fellow who's teaching this one's just been let go in the middle of it:** *which thread?*
+- **They've been getting Gloria Finch's calls for nine years and they'd like to know if she's all right:** *I've been taking your messages*
+- **They've put a toll booth in the Pettigrews' kitchen and there's a man in it:** *I had the water on Friday*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
