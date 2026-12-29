@@ -9101,6 +9101,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Do not open until 2026:** *I thought it was only me.*
 - **The captains of industry are going soft:** *who did you ever hold up?*
 
+## short:
+
+- **You can't stop a thing like that and you can lean on it:** *nothing's happening.*
+- **Somebody's written HAPPY 60TH CHIP across the whole of the sky:** *whose is it up to?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
