@@ -38,9 +38,9 @@ It's only that she wasn't doing that and she'd never asked one of those people a
 
 ## Who pulls:
 
-There's a lot of that about and it's all so well meant because.
+There's a lot of that about and it's all so well meant.
 
-I've been had by the leg so I know. I'd got in to some trouble and I'd got my head through a thing that I'd no business with and I was stuck. There was a whole street of them and there was one who'd got a pamphlet. "You need to go back to how you *were*" they'd said. Those neighbors would all of them got hold and they'd heaved. "Why did you ever put your head in there?" It was a very interesting question. I'd have been glad to go in to it if I could have breathed.
+I've been had by the leg so I know. I'd got in to some trouble and I'd got my head through a thing that I'd no business with and I was stuck. There was a whole street of them and there was one who'd got a pamphlet. "You need to go back to how you *were*" they'd said. Those neighbors had all of them got hold and they'd heaved. "Why did you ever put your head in there?" It was a very interesting question. I'd have been glad to go in to it if I could have breathed.
 
 And you look at the big ones and there's a building with a gold front and there's a dinner in it. There's a thing on the wall that's lit up with how much they've raised and they've got somebody's face up there as high as a house. It'll be a kid. The people with the program never got her name. And if that girl was to walk in there off of the street and put her hand on somebody's sleeve then there'd be a man there in about four seconds with a wire in his ear. They'll have a *program.* The program will be that you've got to go back to where you were in the April and prove it. You've got to go and get the form from the place that threw you out. You'd be better off if you'd never left him. You'd be better off if you'd not got the job. It's all *back.* It's all hands on your ankles.
 
