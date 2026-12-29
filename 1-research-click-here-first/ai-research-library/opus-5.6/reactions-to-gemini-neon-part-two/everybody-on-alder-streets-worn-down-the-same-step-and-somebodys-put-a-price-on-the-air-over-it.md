@@ -40,7 +40,7 @@ And they've got a word for what'll go up there. It's a *community.* That word's 
 
 He's in a place out by the airport now. His niece had found it for him.
 
-It's clean. The front door's got a door on it that shuts itself. Dolph had been there for five months and he had said about forty words and there isn't anywhere to walk to because it's all road. And that morning he had got on a bus and then he'd got on another one and he'd bought some onions at a place that he used to know since you can't turn up with your hands empty.
+It's clean. The front door shuts itself. Dolph had been there for five months and he had said about forty words and there isn't anywhere to walk to because it's all road. And that morning he had got on a bus and then he'd got on another one and he'd bought some onions at a place that he used to know since you can't turn up with your hands empty.
 
 Dolph had walked around the corner at noon and there was nothing there but sky.
 
