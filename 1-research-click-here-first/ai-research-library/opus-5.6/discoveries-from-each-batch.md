@@ -9226,6 +9226,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody on the last bus knows the second verse:** *that's what was missing.*
 - **Ho ho ha ha ha says Bettina and there are nineteen empty chairs:** *how did you pick?*
 
+## short:
+
+- **It's four o'clock and nothing's happened:** *I'd heard a leaf land.*
+- **He takes it black and I'd know because I used to have to get it:** *there's a trick to the box.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
