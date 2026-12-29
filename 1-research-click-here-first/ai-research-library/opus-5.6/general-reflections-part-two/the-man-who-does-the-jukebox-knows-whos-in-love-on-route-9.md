@@ -54,7 +54,7 @@ There's a thing in your pocket that'll count it and it'll have you to the second
 
 They'd found the very same place that he'd found and they'd put a meter on it.
 
-My dad had not have understood it. He'd have thought that somebody had made a mistake.
+My dad wouldn't have understood it. He'd have thought that somebody had made a mistake.
 
 ## The last Thursday:
 

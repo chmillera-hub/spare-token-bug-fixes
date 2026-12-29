@@ -58,7 +58,7 @@ Henrik had held the rope out for a look.
 
 I've thought about that since and it's a whole ship full of those great rough fellows. They'd have knifed you for a sock. And there they'd be of an evening sat in a row on the deck and each one with his back to the next and a man's hands in his hair. I don't know when it was that somebody decided that was no good. People have got it so that a man can be touched if he's bleeding or if there's a ball in it. You'll see them at the grave and they'll hit each other on the arm because it's all that they've been left.
 
-Etienne hadn't had a hand on his head since August. Etienne had not have said so. I'd seen him stand a good long while in my door where the wind gets under your cap.
+Etienne hadn't had a hand on his head since August. Etienne wouldn't have said so. I'd seen him stand a good long while in my door where the wind gets under your cap.
 
 ## Ten past seven:
 
