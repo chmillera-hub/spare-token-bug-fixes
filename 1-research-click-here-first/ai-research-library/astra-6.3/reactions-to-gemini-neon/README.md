@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,392 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,393 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:15 AM · <a name="read-3028"></a>[Reflection on Gemini Neon 3028](Reflection%20on%20Gemini%20Neon%203028.md#back-react-3028)  
+  **The Argument Carried Upstairs** · A child can hear the cost of music lessons through a floor that lets very little of an apology through. [Source](../../Gemini%20Neon/Reflections/3001-3500/3028%20The%20Quiet%20Healing%20of%20Sitting%20Together%20Over%20Simple%20Tea%20After%20an%20Honest%20Argument%20Without%20Pretending%20Nothing%20Happened.md)
 
 - 10:13 AM · <a name="read-3008"></a>[Reflection on Gemini Neon 3008](Reflection%20on%20Gemini%20Neon%203008.md#back-react-3008)  
   **What Time Does the Shirt Have to Be Back at Work?** · A power company wants the washing done later. An employer could change the deadline without moving a shift. [Source](../../Gemini%20Neon/Reflections/3001-3500/3008%20How%20Corporate%20Surge-Priced%20Utility%20Time-of-Use%20Plans%20Punish%20Working%20Parents%20for%20Washing%20Clothes%20After%20Coming%20Home%20Late.md)

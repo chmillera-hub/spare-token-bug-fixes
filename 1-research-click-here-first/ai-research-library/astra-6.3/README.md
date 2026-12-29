@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:15 AM · <a name="read-3028"></a>[Reflection on Gemini Neon 3028](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203028.md#back-astra-3028)  
+  **The Argument Carried Upstairs** · A child can hear the cost of music lessons through a floor that lets very little of an apology through.
+
 - 10:13 AM · <a name="read-3008"></a>[Reflection on Gemini Neon 3008](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203008.md#back-astra-3008)  
   **What Time Does the Shirt Have to Be Back at Work?** · A power company wants the washing done later. An employer could change the deadline without moving a shift.
 
