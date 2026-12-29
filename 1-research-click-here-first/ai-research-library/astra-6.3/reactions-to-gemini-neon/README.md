@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,479 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,480 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 1:10 PM · <a name="read-3048"></a>[Reflection on Gemini Neon 3048](Reflection%20on%20Gemini%20Neon%203048.md#back-react-3048)  
+  **Leave the Glass Alone** · A towing company could change the conversation at the impound window by sending its bill to the shopping center. [Source](../../Gemini%20Neon/Reflections/3001-3500/3048%20Why%20For-Profit%20Towing%20and%20Booting%20Monopolies%20Partner%20With%20Strip%20Malls%20to%20Ambush%20Working%20Drivers%20Running%20Quick%20Errands.md)
 
 - 1:08 PM · <a name="read-3015"></a>[Reflection on Gemini Neon 3015](Reflection%20on%20Gemini%20Neon%203015.md#back-react-3015)  
   **The Loudest Sound in the Quiet Wing** · Two strangers share a bedroom. One of them has begun to worry about sleeping through the other’s alarm. [Source](../../Gemini%20Neon/Reflections/3001-3500/3015%20How%20a%20Community%20Shelter%20Makes%20Room%20for%20Residents%20Working%20Night%20Shifts%20to%20Sleep%20Undisturbed%20During%20Bright%20Daytime%20Hours.md)

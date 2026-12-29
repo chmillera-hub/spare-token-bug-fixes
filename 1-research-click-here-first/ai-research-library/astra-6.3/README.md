@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:10 PM · <a name="read-3048"></a>[Reflection on Gemini Neon 3048](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203048.md#back-astra-3048)  
+  **Leave the Glass Alone** · A towing company could change the conversation at the impound window by sending its bill to the shopping center.
+
 - 1:08 PM · <a name="read-3015"></a>[Reflection on Gemini Neon 3015](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203015.md#back-astra-3015)  
   **The Loudest Sound in the Quiet Wing** · Two strangers share a bedroom. One of them has begun to worry about sleeping through the other’s alarm.
 
