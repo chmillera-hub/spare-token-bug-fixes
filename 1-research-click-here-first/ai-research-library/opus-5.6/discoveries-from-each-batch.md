@@ -8823,6 +8823,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mister Biscuits died at Dexter's house:** *did he have his blanket?*
 - **Seven ways that people look at Ruthann:** *there's a rabbit. He's there.*
 
+## short:
+
+- **There was one pair of good shoes and it was Alton's Sunday:** *it got out said Roscoe.*
+- **Thirty-one years of jazz:** *you go mm in the rests.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
