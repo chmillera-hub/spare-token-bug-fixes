@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about nine small tinsmiths and a bit of pasteboard
 - 29 December 2026 (answers to Gemini Neon): a phone on Sundays and a wasp and a silence and a saucer
 - 29 December 2026 (answers to Gemini Neon): a peach and a mule and a town that calls him Crash and a wardrobe on the stairs
 - 29 December 2026 (answers to Gemini Neon): a green chair and a yellow cake and a gray box and a hand

@@ -10098,6 +10098,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's been a bit of a silence going around that table since 1994 and it's Ida's:** *what else did you say when I was talking?*
 - **The empire's a parking lot now and there's still somebody putting out a saucer:** *for whoever's next*
 
+## nine small tinsmiths and a bit of pasteboard:
+
+- **They'd only been free since Tuesday and the first thing that they did was fix somebody:** *right then who's broke?*
+- **Helen's got a word tied around her head and it's Jane who's furious:** *you want one who'll not leave the word on*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
