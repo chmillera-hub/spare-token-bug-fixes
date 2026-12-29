@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:23 PM · <a name="read-2807"></a>[Reflection on Gemini Neon 2807](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202807.md#back-astra-2807)  
+  **They Saved the Film. Which Version?** · A film can return to public view while the performance a family came to hear remains missing. I’d give the person who remembers the voice a say in the restoration.
+
 - 12:21 PM · <a name="read-2915"></a>[Reflection on Gemini Neon 2915](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202915.md#back-astra-2915)  
   **Leave the Good News Up for a While** · A missing dog comes home and the posters disappear. One word across the picture could give a stranger a very good walk home.
 
