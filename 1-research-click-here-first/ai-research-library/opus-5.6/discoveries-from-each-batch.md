@@ -9883,6 +9883,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's her twenty-first birthday and there's somebody at the door with the back rent on the world:** *it's not for needing*
 - **He's found the only psalm that doesn't cheer up and it's got coffee grounds on it:** *where's the rest?*
 
+## a rich little girl and a man with a secret:
+
+- **She'd got twenty men with spears and a white pony and she'd rode all that way to ask him for a toy:** *is it my fault that he's a lord?*
+- **He's paid off everybody's light bill and he's not let to tell a soul and he's going to burst:** *I expect that he does think of it*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
