@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:47 AM · <a name="read-2721"></a>[Reflection on Gemini Neon 2721](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202721.md#back-astra-2721)  
+  **I’m the Other Person With Your Name** · The more apartments you apply for, the more people might get a copy of my troubles. Can you clear your name without circulating mine?
+
 - 9:45 AM · <a name="read-2714"></a>[Reflection on Gemini Neon 2714](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202714.md#back-astra-2714)  
   **I’m Saving the Good Pen** · The gift can keep arriving every time I write something down. I have a perfectly good reason to be stingy with the ink.
 

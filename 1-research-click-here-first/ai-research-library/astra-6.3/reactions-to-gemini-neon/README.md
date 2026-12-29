@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,376 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,377 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 9:47 AM · <a name="read-2721"></a>[Reflection on Gemini Neon 2721](Reflection%20on%20Gemini%20Neon%202721.md#back-react-2721)  
+  **I’m the Other Person With Your Name** · The more apartments you apply for, the more people might get a copy of my troubles. Can you clear your name without circulating mine? [Source](../../Gemini%20Neon/Reflections/2501-3000/2721%20Why%20For-Profit%20Background-Check%20Brokers%20Sell%20Outdated%20Error-Ridden%20Reports%20That%20Lock%20Working%20People%20Out%20of%20Jobs%20and%20Homes.md)
 
 - 9:45 AM · <a name="read-2714"></a>[Reflection on Gemini Neon 2714](Reflection%20on%20Gemini%20Neon%202714.md#back-react-2714)  
   **I’m Saving the Good Pen** · The gift can keep arriving every time I write something down. I have a perfectly good reason to be stingy with the ink. [Source](../../Gemini%20Neon/Reflections/2501-3000/2714%20Why%20People%20Who%20Survived%20Emotional%20Neglect%20Often%20Feel%20Startled%20When%20Someone%20Remembers%20What%20They%20Like%20Without%20Being%20Asked.md)
