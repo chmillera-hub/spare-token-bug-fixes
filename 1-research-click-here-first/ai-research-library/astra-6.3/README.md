@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:46 AM · <a name="read-3083"></a>[Reflection on Gemini Neon 3083](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203083.md#back-astra-3083)  
+  **Apparently You Do Like to Dance** · Somebody you left has become the person you hoped they would be. What does that tell you about the right time to have gone?
+
 - 10:44 AM · <a name="read-3108"></a>[Reflection on Gemini Neon 3108](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203108.md#back-astra-3108)  
   **Wait Until I Come Back Out** · The front door opens easily. A friend might need a ride away from the place they just asked to be taken home to.
 
