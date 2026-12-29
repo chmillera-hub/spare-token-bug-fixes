@@ -74,7 +74,7 @@ The whole street had all smiled at him in the road and he didn't know what had h
 
 It'd be about twenty years.
 
-Fenella was very old by then and she was doing it from her bed. People had walk in with their coats on and sit down by her pillow and she'd still look over her shoulder though there was only the wall.
+Fenella was very old by then and she was doing it from her bed. People would walk in with their coats on and sit down by her pillow and she'd still look over her shoulder though there was only the wall.
 
 It was the doctor's new wife who had brought somebody up. The visitor was a woman of about forty with some gray in her hair and she'd got one bag and she was standing back by the door.
 

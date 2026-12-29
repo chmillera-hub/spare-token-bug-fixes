@@ -32,7 +32,7 @@ And after that I did it all the time. He'd say "that man wants to hit somebody" 
 
 I thought that I was being good. My mom says "you're such a help Orla" and she puts her hand on the back of my neck. If I said what he really said then I didn't know what'd happen. I'd got a feeling like when you've got a glass that's too full and you're going across a rug.
 
-But he'd started looking at me funny and he'd say it and then he'd watch them and I guess that he was wondering why nobody ever did anything about it. He'd say *that lady's sad* and I'd say pancakes and she'd smile and write it down and she'd go away with her face all the same as it was. He'd see that. Rafe had turn around in his seat and watch her all the way to the kitchen.
+But he'd started looking at me funny and he'd say it and then he'd watch them and I guess that he was wondering why nobody ever did anything about it. He'd say *that lady's sad* and I'd say pancakes and she'd smile and write it down and she'd go away with her face all the same as it was. He'd see that. Rafe would turn around in his seat and watch her all the way to the kitchen.
 
 He must've thought that nobody cared.
 

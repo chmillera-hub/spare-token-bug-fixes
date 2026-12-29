@@ -50,7 +50,7 @@ I had to look at my screwdriver and I'd got a bicycle in my throat.
 
 I used to think that it was only in the building and you could go home from it.
 
-And I was at my kid's for supper and she'd got her phone by her plate. My girl had pull down on it with her thumb and it made a little wheel go around. *She pulled it down.* I'd got my fork in the air. I said "do that again." She did. It went around and it thought about it and there was nothing. She did it again and somebody'd liked her shoes.
+And I was at my kid's for supper and she'd got her phone by her plate. My girl would pull down on it with her thumb and it made a little wheel go around. *She pulled it down.* I'd got my fork in the air. I said "do that again." She did. It went around and it thought about it and there was nothing. She did it again and somebody'd liked her shoes.
 
 I know that wheel and I could tell you what page it's on. You don't need for it to go around because the thing's already in there. They've put in the wait and it's a llama.
 

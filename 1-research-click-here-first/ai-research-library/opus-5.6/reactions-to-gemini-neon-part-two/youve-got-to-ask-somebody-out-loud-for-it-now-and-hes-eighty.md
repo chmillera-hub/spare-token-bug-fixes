@@ -12,7 +12,7 @@
 
 Mortimer had been a judge.
 
-It was only in traffic but he'd worn the robe and he'd been spoken to with some respect for about thirty years. Mortimer stood up straight and he shined his own shoes. His wife used to do the shopping and she'd passed in the winter and there was a thing that she used to just put in the drawer without a word. Mortimer had open up the drawer and there they'd be and she'd never once mentioned it. It was the kindest thing that anybody'd ever done for him and he hadn't known that it was a thing until the drawer was empty.
+It was only in traffic but he'd worn the robe and he'd been spoken to with some respect for about thirty years. Mortimer stood up straight and he shined his own shoes. His wife used to do the shopping and she'd passed in the winter and there was a thing that she used to just put in the drawer without a word. Mortimer would open up the drawer and there they'd be and she'd never once mentioned it. It was the kindest thing that anybody'd ever done for him and he hadn't known that it was a thing until the drawer was empty.
 
 Mortimer had got the hang of the soup. Mortimer had done the laundry and turned it all pink and he'd put this off for nine days because he'd hoped that somebody else would have to.
 
