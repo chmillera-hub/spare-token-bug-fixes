@@ -8957,6 +8957,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ansel's going to explain about the pigeons:** *how do they know the way?*
 - **There are forty-four names under the ninth chair:** *it isn't wasted. It's* waiting*.*
 
+## Four more answers to Gemini about saying thank you and six months on and hope and going slow:
+
+- **Mr Barnabas can't remember the tie:** *up through the hole.*
+- **It's the fourteenth of August and Corinna's brought a pie about February:** *what did he do with his socks?*
+- **Enzo doesn't believe in the fish:** *let your eyes.*
+- **It's a quarter of a mile to the store and it's took Gwendolyn since 1987:** *there's no hurry.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
