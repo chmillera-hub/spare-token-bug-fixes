@@ -9081,6 +9081,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Seven letters and it begins with a hum:** *it's when the refrigerator shuts off.*
 - **A few words from this year's Landlord of the Year:** *is there anything the matter with your tap?*
 
+## short:
+
+- **There's something wrote down on the pillow in 614:** *I also have nobody.*
+- **He'd brought it back on the Tuesday with a full tank:** *it was clean.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
