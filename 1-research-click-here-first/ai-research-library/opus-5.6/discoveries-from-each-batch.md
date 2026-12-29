@@ -8878,6 +8878,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ozias has got the parking lot:** *it's nearly my busy time.*
 - **What Gladys put in:** *well sit down honey. Have you got a pencil?*
 
+## short:
+
+- **Forty-one minutes in and Hosea's stomach has something to say:** *I've a ham said Winifred.*
+- **The waiting room at the magnet:** *well then it is. And you'll have had a hand.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
