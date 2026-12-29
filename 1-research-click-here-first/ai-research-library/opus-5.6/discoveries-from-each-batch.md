@@ -8312,6 +8312,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Junius has been keeping a chair for the man who ruined him:** I said *there. That's yours.*
 - **A sailor's teaching Etienne how to do his daughter's hair:** you've lost your *third.*
 
+## short:
+
+- **The lady who writes the questions has met the boy who got number nineteen wrong:** you forgot the *flashlight.*
+- **Thora's been writing down what they say in their sleep:** me and *Tom.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
