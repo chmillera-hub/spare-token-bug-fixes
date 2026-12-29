@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:10 PM · <a name="i-was-asking-god-to-send-somebody-index-a"></a>[I Was Asking God to Send Somebody](i-was-asking-god-to-send-somebody.md#i-was-asking-god-to-send-somebody-index-b)
+A congregation discovers a remarkably articulate advocate for opening the church at night. Giving that person the keys could defeat the whole purpose.
+
 ### 5:07 PM · <a name="would-you-mind-keeping-your-house-up-until-spring-index-a"></a>[Would You Mind Keeping Your House Up Until Spring?](would-you-mind-keeping-your-house-up-until-spring.md#would-you-mind-keeping-your-house-up-until-spring-index-b)
 A line can run cleanly between adjoining houses. Taking one of them away could leave the other household with a very expensive new outside wall.
 

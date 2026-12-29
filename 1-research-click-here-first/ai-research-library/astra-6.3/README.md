@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:10 PM · <a name="i-was-asking-god-to-send-somebody-astra-a"></a>[I Was Asking God to Send Somebody](general-reflections/i-was-asking-god-to-send-somebody.md#i-was-asking-god-to-send-somebody-astra-b) · *General*  
+  A congregation discovers a remarkably articulate advocate for opening the church at night. Giving that person the keys could defeat the whole purpose.
+
 - 5:08 PM · <a name="read-3229"></a>[Reflection on Gemini Neon 3229](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203229.md#back-astra-3229)  
   **Do You Think They Like Me?** · A beautiful account of meeting a spouse at a dance can leave a living friend with a surprisingly difficult piece of news to share.
 
