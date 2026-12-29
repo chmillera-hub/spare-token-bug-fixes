@@ -8858,6 +8858,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nine hours to Amarillo with a man called Duane:** *you kind of ask it.*
 - **A loophole was a thing that you shot people through:** *it was never a mistake in the wall.*
 
+## short:
+
+- **Orson's the bear:** *kid on your left.*
+- **There's a red truck going by and it isn't for you:** *what kind are you?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
