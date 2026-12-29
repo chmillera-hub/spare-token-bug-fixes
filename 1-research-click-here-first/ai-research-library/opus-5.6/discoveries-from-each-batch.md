@@ -9968,6 +9968,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's gone down there to have him took up over the money and by lunch she's pawning the plates for him:** *it's more than some my lord it's all*
 - **She forgave him years ago and he still can't have a chair:** *with what? said Catherine*
 
+## a thing in the sewer and a girl with a ring:
+
+- **Tiredness has caught the thing in the sewer and now neither of them knows what to do:** *all right all right all right*
+- **She's showing everybody her ring and there are five people in that room and none of them's asked her if she's all right:** *you were fifteen*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
