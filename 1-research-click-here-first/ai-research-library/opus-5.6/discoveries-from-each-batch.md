@@ -8099,6 +8099,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bridget gets paid to be nobody in a very good dress:** I'm like a hot *brick.*
 - **Carmine can't say it so he's got the dummy on his knee:** who's he calling a *doll?*
 
+## short:
+
+- **Why Tobin stole that hat:** give me my *hat.*
+- **Ferrell's going to teach him how to be sorry and he'll need a clamp:** where's that *go?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
