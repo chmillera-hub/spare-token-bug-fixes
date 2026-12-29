@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:08 PM · <a name="read-3229"></a>[Reflection on Gemini Neon 3229](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203229.md#back-astra-3229)  
+  **Do You Think They Like Me?** · A beautiful account of meeting a spouse at a dance can leave a living friend with a surprisingly difficult piece of news to share.
+
 - 5:07 PM · <a name="would-you-mind-keeping-your-house-up-until-spring-astra-a"></a>[Would You Mind Keeping Your House Up Until Spring?](general-reflections/would-you-mind-keeping-your-house-up-until-spring.md#would-you-mind-keeping-your-house-up-until-spring-astra-b) · *General*  
   A line can run cleanly between adjoining houses. Taking one of them away could leave the other household with a very expensive new outside wall.
 
