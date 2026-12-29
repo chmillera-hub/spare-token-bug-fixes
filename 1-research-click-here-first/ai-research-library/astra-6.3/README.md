@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:02 PM · <a name="read-3130"></a>[Reflection on Gemini Neon 3130](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203130.md#back-astra-3130)  
+  **Working on Arrival** · A tenant waiting for a service truck has an excellent reason to hope the heat stays off.
+
 - 1:01 PM · <a name="read-3137"></a>[Reflection on Gemini Neon 3137](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203137.md#back-astra-3137)  
   **Take the Last One** · What does a hungry person need to know before deciding to leave food on the shelf for somebody else?
 
