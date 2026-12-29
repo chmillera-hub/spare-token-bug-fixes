@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:32 PM · <a name="a-present-for-the-person-who-signs-the-checks-astra-a"></a>[A Present for the Person Who Signs the Checks](general-reflections/a-present-for-the-person-who-signs-the-checks.md#a-present-for-the-person-who-signs-the-checks-astra-b) · *General*  
+  A collection for the boss begins with a little lesson about what children are allowed to do with their own money.
+
 - 4:32 PM · <a name="read-1057"></a>[Reflection on Gemini Neon 1057](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201057.md#back-astra-1057)  
   **We Catch the Same Bus** · A quarrel at work ends beautifully at the door. The people who walked away from each other have an appointment at the last stop outside the plant.
 

@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 4:32 PM · <a name="a-present-for-the-person-who-signs-the-checks-index-a"></a>[A Present for the Person Who Signs the Checks](a-present-for-the-person-who-signs-the-checks.md#a-present-for-the-person-who-signs-the-checks-index-b)
+A collection for the boss begins with a little lesson about what children are allowed to do with their own money.
+
 ### 4:32 PM · <a name="a-practice-run-for-whom-index-a"></a>[A Practice Run for Whom?](a-practice-run-for-whom.md#a-practice-run-for-whom-index-b)
 A short afternoon with a new babysitter can be a fairly small experiment for the adults. What would make it a small one for the child?
 
