@@ -10178,6 +10178,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Seven of the dirtiest children in New York had knocked to ask if he'd got any flowers for a lady:** *it's got to have something on it*
 - **She'd had three lots of twins to bring up when she was eight and nobody'd thought to ask her about it:** *why was it him?*
 
+## a song at a cave and a hill in the rain:
+
+- **They were singing to her that she needn't worry about supper any more and she wasn't even dead:** *why's he got to be dead for that?*
+- **Everybody on a hill has got to carry whatever's been let go of above him:** *I've got my hands empty until two*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
