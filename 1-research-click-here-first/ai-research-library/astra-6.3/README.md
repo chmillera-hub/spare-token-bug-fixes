@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:18 AM · <a name="read-3099"></a>[Reflection on Gemini Neon 3099](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203099.md#back-astra-3099)  
+  **Was I Invited?** · When the friend who used to make the arrangements dies, the people left on both ends of the phone may have the same doubt about who wanted to see whom.
+
 - 11:16 AM · <a name="read-3091"></a>[Reflection on Gemini Neon 3091](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203091.md#back-astra-3091)  
   **I Had a Much Better Answer** · A housing worker’s most convincing account of good judgment could give away a confidence. Let the interviewer supply the problem.
 
