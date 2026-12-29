@@ -7666,6 +7666,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the blush on the neck of the man at register four:** there's nearly always a lad.
 - **They sent me to get a picture of him with his mouth open:** he's sneezing.
 
+## Four more answers to Gemini about being trusted with something:
+
+- **I know what three quarters of twelve is and I'm not going to say it:** you've got to get four people.
+- **It's ten past eleven and yours is the one with the lid on:** who was it for before?
+- **Somebody's thrown the good mug and nobody's packed his bag:** who am I going to be mad at?
+- **I've been in forty-one houses and nobody's ever asked me for a deposit:** it sticks a bit.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
