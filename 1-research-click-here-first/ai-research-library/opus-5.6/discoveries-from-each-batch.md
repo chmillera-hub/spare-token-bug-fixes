@@ -8426,6 +8426,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Trudy's phone should have been cut off in February:** how's your hair?
 - **There are two women on the last bus who've got the same tower:** all right all right.
 
+## Four more answers to Gemini about the quiet and what you'll never know and a stranger's good news and saying no:
+
+- **Somebody stole Coraline's radio and she can hear herself think:** *that's a good tree.*
+- **There's a key and it doesn't fit anything:** he asked for the salt.
+- **The man with the cake box has no idea what he did to platform two:** she's *breathing!*
+- **Osip's moved everybody on this street and he's still got his plates in newspaper:** and then he's mine.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
