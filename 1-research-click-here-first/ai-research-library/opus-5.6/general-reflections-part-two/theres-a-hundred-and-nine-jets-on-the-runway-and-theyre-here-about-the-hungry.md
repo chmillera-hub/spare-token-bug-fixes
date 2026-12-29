@@ -40,7 +40,7 @@ The young man wasn't asked again.
 
 The panel will talk about anything else. They'll talk about *access* and they'll talk about *skills.* The panel will give a woman in a village a phone that tells her what the price of a goat is. The panel will do you a bond and a fund and a challenge with a prize on it. They'd walk a hundred miles barefoot around that word so as not to have to step on it. And there's not one in the building who doesn't know it's there. It's sat in the middle of that stage as big as a piano and they're all of them leaning around it to see each other.
 
-I don't think it's that they're stupid. I think that a person will build anything at all to keep from hearing *give it back.* That person had build a hospital. He'd build a hall in the snow with the word *Together* on it in lights.
+I don't think it's that they're stupid. I think that a person will build anything at all to keep from hearing *give it back.* That person would build a hospital. He'd build a hall in the snow with the word *Together* on it in lights.
 
 ## The supper:
 
@@ -60,7 +60,7 @@ I'll tell you what I'd thought. I hadn't thought anything about *inequality.* I'
 
 I've had a good long think about that on the bus and I'll say what I believe.
 
-That whole mountain isn't for the hungry and it never was. It's a place where they can go and be forgiven by each other. The people in there has got a thing in them that aches the same as you'd have and I do believe that. You couldn't sit on that much and not feel it moving about underneath you at night. And there's only one thing that'd make it stop and you'd have to get up off it. So instead of that they'll fly up a mountain once a year and sit in the dark with two thousand other people who've got the same ache and a man says *inequality* in a low voice and they all say it back. It's a church. The people in there has got the hush and the robes and they've got the bit where you give each other the peace.
+That whole mountain isn't for the hungry and it never was. It's a place where they can go and be forgiven by each other. The people in there have got a thing in them that aches the same as you'd have and I do believe that. You couldn't sit on that much and not feel it moving about underneath you at night. And there's only one thing that'd make it stop and you'd have to get up off it. So instead of that they'll fly up a mountain once a year and sit in the dark with two thousand other people who've got the same ache and a man says *inequality* in a low voice and they all say it back. It's a church. The people in there have got the hush and the robes and they've got the bit where you give each other the peace.
 
 They've only left out the part where you go and sell what you have.
 
