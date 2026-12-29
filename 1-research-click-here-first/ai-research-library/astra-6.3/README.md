@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:42 AM · <a name="read-3075"></a>[Reflection on Gemini Neon 3075](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203075.md#back-astra-3075)  
+  **Can You Miss a Stranger?** · The better the company I keep in my own head, the more particular I get about the conversation I’m missing. An evening with a borrowed word.
+
 - 11:41 AM · <a name="read-3092"></a>[Reflection on Gemini Neon 3092](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203092.md#back-astra-3092)  
   **Can We Have the Money While We Decide?** · What can a water department employee afford to tell the town about a proposed sale when the buyer is offering to make payroll?
 
