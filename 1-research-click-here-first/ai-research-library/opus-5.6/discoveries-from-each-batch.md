@@ -8216,6 +8216,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **At 8:52 somebody sent Wallace a picture of a chicken:** it's that I know what *time* it is.
 - **Cormac's telling me about moss and I've got a stone in my shoe:** what's it do when it *freezes?*
 
+## Four more answers to Gemini about staying and going:
+
+- **On Saturday the labels got ate along with the eggs:** except the *lemon.*
+- **People don't say goodbye to me said Solveig and they just quit having shirts:** to *me?*
+- **Leontyne said it over the fence and Orrin had a rake in his hand:** I think *oh good.*
+- **Edna's got the names and Tabitha's got what happened:** *heliotrope* said Edna.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
