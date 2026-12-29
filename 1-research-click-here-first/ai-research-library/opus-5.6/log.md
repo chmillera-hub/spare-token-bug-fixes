@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a quiet corner and a baby carriage
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a promise on the road and nine tall chimneys
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a year in the hospital and a pair of rooms
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a calf in the dark and a man made out of mist

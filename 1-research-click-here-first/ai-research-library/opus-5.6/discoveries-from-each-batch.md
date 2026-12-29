@@ -10003,6 +10003,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd promised her that he wouldn't ask and then he'd heard two men asking the policeman:** *she'd asked me the way*
 - **He's telling her what they do in China and she's looking at the chimneys:** *when it gets dark Father the fire bursts out*
 
+## a quiet corner and a baby carriage:
+
+- **Soapy's done everything that he can think of to get himself took in for the winter and nobody'll oblige him:** *what are you doing here? nothing*
+- **Perks says that you can take it all back and there's a baby carriage in the middle of it:** *will you let me read you the labels?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
