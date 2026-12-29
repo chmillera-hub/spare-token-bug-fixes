@@ -10008,6 +10008,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Soapy's done everything that he can think of to get himself took in for the winter and nobody'll oblige him:** *what are you doing here? nothing*
 - **Perks says that you can take it all back and there's a baby carriage in the middle of it:** *will you let me read you the labels?*
 
+## a wood with no names and a man with his hat down:
+
+- **They'd walked right through the wood with her arms around its neck and then one of them remembered what she was:** *it'd took the word's side*
+- **They'd told him to turn it into something and he said that he'd got to feel it first:** *he's busy she said*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
