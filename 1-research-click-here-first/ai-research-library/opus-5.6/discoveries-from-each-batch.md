@@ -9596,6 +9596,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Thirty-one people told Adaeze to let them know and so she's let them know:** *I'm the bulb*
 - **Paul's got it on a piece of paper and I've been looking at a goose with him for an hour:** *that can wait*
 
+## Four more answers to Gemini about the one who organizes and a hallway and getting it wrong and listening:
+
+- **It's Pru's birthday and she's organized it and she's the only one who's doing the balloons:** *who sent you the message?*
+- **The plate's been going back and forth across that hall for eleven years and it's never once been empty:** *I had some extra*
+- **Vernon worked it out on the Thursday while he was washing his hair:** *I got you wrong*
+- **She's told Bev about it three times now and Bev's still got the kettle on:** *start from the beginning*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
