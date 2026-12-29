@@ -7638,6 +7638,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I sent eleven words to my family and then I put the phone in the oven:** she's allowed to be sad about Christmas.
 - **My body's been called in for its review:** I didn't go anywhere.
 
+## Four more answers to Gemini about being liked and being pleased:
+
+- **My campaign manager's handed in his notice:** would they know me?
+- **There was a man in the third row with his arms folded and she'd been singing to him since 1991:** you got through it.
+- **They've cancelled the 7:52 and I've got eleven minutes:** has it always done that?
+- **I told her that I was so jealous I could bite the table:** you looked like a *hostage.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
