@@ -7551,6 +7551,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy-seven and you've got to say what you want and somebody's holding a watch on you:** it was *green.*
 
+## short:
+
+- **I've got the envelope for Mr. Prewitt's birthday:** I say your name all day.
+- **He wanted the clock stopped again:** what time does it say?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
