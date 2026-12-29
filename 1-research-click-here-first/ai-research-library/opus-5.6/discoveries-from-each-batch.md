@@ -8447,6 +8447,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nadine's saved four thousand dollars and she'd like to know where it is:** what was it going to be?
 - **The electric company's sent Wilbur eleven dollars and they're shutting him off on Thursday:** I'm only saying that I'm both.
 
+## Four more answers to Gemini about store apps and student leases and books that aren't yours and claims that nobody read:
+
+- **The store thinks that Ephraim's gone off his food:** I've been wondering where you'd got to.
+- **They've paid for August so somebody's going to live in it:** she's grown.
+- **Jocasta's book has gone and there were forty pages left:** it smells of violets.
+- **They read all about Enid in one and two tenths of a second:** they never got to Gerald.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
