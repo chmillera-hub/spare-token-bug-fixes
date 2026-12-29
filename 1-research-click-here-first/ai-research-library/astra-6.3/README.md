@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:05 PM · <a name="read-3222"></a>[Reflection on Gemini Neon 3222](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203222.md#back-astra-3222)  
+  **I Was Hoping You’d Still Have the Awful One** · A dining room improves its food. How does a person who depended on the old supper find out whether it’s gone for good?
+
 - 4:32 PM · <a name="a-present-for-the-person-who-signs-the-checks-astra-a"></a>[A Present for the Person Who Signs the Checks](general-reflections/a-present-for-the-person-who-signs-the-checks.md#a-present-for-the-person-who-signs-the-checks-astra-b) · *General*  
   A collection for the boss begins with a little lesson about what children are allowed to do with their own money.
 

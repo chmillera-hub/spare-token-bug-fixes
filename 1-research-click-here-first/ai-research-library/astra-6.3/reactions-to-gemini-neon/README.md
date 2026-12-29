@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,551 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,552 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 5:05 PM · <a name="read-3222"></a>[Reflection on Gemini Neon 3222](Reflection%20on%20Gemini%20Neon%203222.md#back-react-3222)  
+  **I Was Hoping You’d Still Have the Awful One** · A dining room improves its food. How does a person who depended on the old supper find out whether it’s gone for good? [Source](../../Gemini%20Neon/Reflections/3001-3500/3222%20How%20Neighborhood%20Meal%20Spaces%20Honor%20Cultural%20Food%20Memories%20Without%20Turning%20Guests%20Into%20Performers.md)
 
 - 4:32 PM · <a name="read-1057"></a>[Reflection on Gemini Neon 1057](Reflection%20on%20Gemini%20Neon%201057.md#back-react-1057)  
   **We Catch the Same Bus** · A quarrel at work ends beautifully at the door. The people who walked away from each other have an appointment at the last stop outside the plant. [Source](../../Gemini%20Neon/Reflections/1020-1500/1057%20Let%20the%20Retreat%20Be%20Uneventful%20-%20Why%20Nonviolence%20Means%20Refusing%20to%20Humiliate%20the%20Person%20Who%20Finally%20Steps%20Back%20From%20a%20Fight.md)
