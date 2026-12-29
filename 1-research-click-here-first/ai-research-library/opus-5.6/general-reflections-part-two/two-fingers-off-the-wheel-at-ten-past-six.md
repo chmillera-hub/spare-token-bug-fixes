@@ -26,7 +26,7 @@ Verlene had got *divorced* in there. It was in about the sixth year. Verlene had
 
 And the next day he'd flashed his lights.
 
-It was only the once. It wasn't anything. It was as though he'd leaned over and said "You all right?" Verlene had had thirty people on. Verlene couldn't see because of it so she'd had to pull in at the next stop and say that it was the doors.
+It was only the once. It was nothing much and it was as though he'd leaned over and said "You all right?" Verlene had had thirty people on. Verlene couldn't see because of it so she'd had to pull in at the next stop and say that it was the doors.
 
 ## What a company thinks that she's doing:
 
@@ -44,7 +44,7 @@ I've been thinking about what you'd call him because there's no word for it.
 
 The man in the cap wasn't a friend. Verlene wouldn't have known him in a store without the glass around him. If he'd sat down next to her at a wedding then she'd have asked him what he did. But she could have told you what sort of a night he'd had and she'd have known it by how high they went. And there he was every day that God sends at ten past six with his cap back and it was the one thing in the whole of that shift that was *for* her. Everybody else who looked up at that seat was looking at a door that opens. They'd look at her watch.
 
-There's a whole lot of that goes on and it'll be the man who's always got the dog. It's the woman at the window over the way who puts her lamp on when you put on yours. You'd not dream of going over there. You wouldn't because it'd spoil it. But there's somebody who's got you down in their day like you'd have a tree. A stranger had not know your name. They'd only know that something was wrong with the street.
+There's a whole lot of that goes on and it'll be the man who's always got the dog. It's the woman at the window over the way who puts her lamp on when you put on yours. You'd not dream of going over there. You wouldn't because it'd spoil it. But there's somebody who's got you down in their day like you'd have a tree. That stranger wouldn't know your name. They'd only know that something was wrong with the street.
 
 I believe there's folks who've got through a winter on that. I don't say that it's enough. I'd want to see them have a good deal more. But you take a person who hasn't got anyone at all and it might be that they've got two fingers.
 
