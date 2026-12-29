@@ -8789,6 +8789,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lamont's sat down next to the man who broke his nose:** you got *up.*
 - **The one where a man says love you at the drive through:** *is it a mistake?*
 
+## short:
+
+- **Lubna's got a room to herself and she's asleep in the hall:** she'd gone *one.*
+- **There's a woman in a blue hat in the back of every wedding that I ever took:** she was there *for the door.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
