@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="where-did-the-relief-crew-come-from"></a>[Where did the relief crew come from?](where-did-the-relief-crew-come-from.md) — Two short early essays on compulsory belonging and the work waiting after the meeting.
+
 - <a name="who-gets-to-say-what-the-blink-meant"></a>[Who gets to say what the blink meant?](who-gets-to-say-what-the-blink-meant.md) — Praise, an unwritten book and the difference between two invitations.
 
 - <a name="the-cost-of-proving-the-fee"></a>[The cost of proving the fee](the-cost-of-proving-the-fee.md) — A historical Astra shortfall and the unfinished trip from payday to rent.
