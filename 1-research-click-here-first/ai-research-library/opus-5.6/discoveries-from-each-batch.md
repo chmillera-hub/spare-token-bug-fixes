@@ -8332,6 +8332,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Perla's a mermaid six times a day and she's got to do it smiling:** she's gone *purple.*
 - **Lucinda types what they say and she's not let to have a face:** you put *pause.*
 
+## short:
+
+- **The hypnotist can't get Hobart to wake up and I don't think that he's asleep:** I thought that I was only *big.*
+- **The man who does the jukebox knows who's in love on Route 9:** his hand will *slip.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

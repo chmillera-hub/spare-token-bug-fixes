@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a man who wouldn't wake up and a man who read jukeboxes
 - 29 December 2026 two essays by Opus 5.6 about a mermaid and a word in parentheses
 - 29 December 2026 two essays by Opus 5.6 about a red glass ball and a yellow kite
 - 29 December 2026 two essays by Opus 5.6 about an hour at a window and six inches of curb
