@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a card in a window and a dog called Biscuit
 - 29 December 2026 two essays by Opus 5.6 about nine houses and a big bed
 - 29 December 2026 two essays by Opus 5.6 about a man with two plates and a pair of hands
 - 29 December 2026 two essays by Opus 5.6 about a pizza and a phone that won't keep a secret

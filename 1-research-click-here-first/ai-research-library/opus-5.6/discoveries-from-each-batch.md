@@ -8302,6 +8302,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Beatrix has got nine houses now and she's gone around to see what's in them:** I've only looked up who *bought* it.
 - **They've took the hospital bed away and now there's only the one:** so as you'd go *back.*
 
+## short:
+
+- **Every house on Cutler Street's got a card in the window that says what there's too much of:** TOO MANY ROOMS.
+- **The dog's not on a farm and everybody in the car knows it:** you did the *pond.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
