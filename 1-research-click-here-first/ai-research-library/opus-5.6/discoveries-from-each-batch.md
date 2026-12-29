@@ -7457,6 +7457,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I cry at funerals for forty dollars and something's gone wrong with it:** she sang to the bread.
 - **St. Brendan's and the Second Baptist hate each other and they've only got the one boiler:** I thought that it was your organ.
 
+## short:
+
+- **That's my laugh on the television and I've not used it since:** he'd got it on like a shoe.
+- **I'm the man who paints over it and I've started to answer back:** I thought you were a machine.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
