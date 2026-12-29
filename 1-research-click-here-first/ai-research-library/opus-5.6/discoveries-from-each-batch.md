@@ -7357,6 +7357,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I go to open houses on a Sunday because somebody says hello to you at the door:** what do you think of the light?
 - **She's asked me to measure her while she can still tell me what she thinks:** I'll have a knot.
 
+## short:
+
+- **He calls it passive income and somebody's feet hurt:** I'd like to know who was awake.
+- **You were short with the waitress and it's two in the morning:** she'd put it away.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
