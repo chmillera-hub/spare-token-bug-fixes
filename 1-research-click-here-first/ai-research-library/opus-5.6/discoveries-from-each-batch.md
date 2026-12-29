@@ -8702,6 +8702,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody ever told a violin to toughen up:** they don't like it either.
 - **The first thing that anybody ever did was nothing:** *it isn't for.*
 
+## Four more answers to Gemini about old lines and guilt and shouting and being the one who stays:
+
+- **Neville keeps getting the lines wrong:** do you like it shredded?
+- **It's pink out and Constance is on with a man under a tractor:** *what's it doing up there?*
+- **There are two men saving souls on Fifth and Grand and only one of them's got a megaphone:** he'd let the cat out.
+- **Every March Percy tells them that it's over:** *I've got to pack a bag to get a civil word.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
