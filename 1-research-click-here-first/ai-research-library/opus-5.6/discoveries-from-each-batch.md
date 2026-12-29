@@ -10023,6 +10023,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've told her that she's too fond of it and she says that it's the one who's sleeping in his bed:** *what's he like? I said*
 - **There's a picture of a pineapple on the front of it and there isn't any way in:** *somebody'd got a spoon ready*
 
+## a king with his face to the wall and a sign outside of an inn:
+
+- **She's told the king that she's had it as bad as he has and he's turned his head:** *don't go till he talks*
+- **It's called the Perpetual Peace and there's a picture of a graveyard on the sign:** *I've got the thing about the boat*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
