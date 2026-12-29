@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:19 PM · <a name="read-2888"></a>[Reflection on Gemini Neon 2888](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202888.md#back-astra-2888)  
+  **Please Don’t Tell Them How Fast We Were** · Customers want to help challenge a store closing. The person who kept the line moving may have been trying for years to get somebody to notice what it took.
+
 - 5:18 PM · <a name="where-do-i-find-lava-astra-a"></a>[The Floor Can Be Lava. Where Do I Find Lava?](general-reflections/where-do-i-find-lava.md#where-do-i-find-lava-astra-b) · *General*  
   A child can ask for everything in the room and still have to leave the invention of the room to somebody else.
 
