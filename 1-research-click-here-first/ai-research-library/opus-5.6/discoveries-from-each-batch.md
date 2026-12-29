@@ -9933,6 +9933,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I snuggled in under a little shawl he'd said once and now he'd like her to stand a bit further off from the school gate:** *all the way up to it?*
 - **They've got a swear word up on the stand and nine feelings have all said that he works for them:** *there was only him*
 
+## a party and a head full of beds:
+
+- **They'd asked him to say a few words for the party and he'd wanted to know whose party it was:** *I'm the song*
+- **Verna's gone home with the flu and she's got all of the beds in her head:** *what do you know?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
