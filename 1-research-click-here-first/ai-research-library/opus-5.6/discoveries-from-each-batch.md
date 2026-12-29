@@ -7837,6 +7837,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What did it do? says Posy and her grandfather can't get it to sound any better:** with the sandwich there?
 - **Remarks on accepting the lifetime award for Loneliness:** if they ever find out.
 
+## short:
+
+- **The chaplain's quit believing and nobody on the fourth floor has asked him about it:** I'm down here.
+- **A letter to a left-handed boy from the desk that he sat in:** a boy looking for somewhere to put his elbow.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
