@@ -9888,6 +9888,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got twenty men with spears and a white pony and she'd rode all that way to ask him for a toy:** *is it my fault that he's a lord?*
 - **He's paid off everybody's light bill and he's not let to tell a soul and he's going to burst:** *I expect that he does think of it*
 
+## a paper call and a thread with two hundred and nine answers:
+
+- **She's cut the paper call right down the middle and it hasn't turned into two:** *which one am I going to be on?*
+- **Two hundred and nine people answered her and fifty-four of them were marking the spelling:** *what time is it in your city*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
