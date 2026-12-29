@@ -9540,6 +9540,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are nineteen walkers in the hallway and one of them has got horns:** *what did you use to go fast on?*
 - **There's a wedding dress in the window of the pawnshop and it's been down the aisle nineteen times:** *you only went first*
 
+## Four more answers to Gemini about mirrors and an old street and saying no and sleeping on it:
+
+- **Forty thousand people have undressed in front of Pilar's mirrors and hardly any of them were nice about it:** *it didn't say anything*
+- **Curtis has gone past the house on Keller Street and he was thinking about mustard:** *that's a nice lamp*
+- **Here are the nine drafts that Maureen wrote so as not to go to a barbecue:** *I love that you ask me*
+- **You can leave your question at the desk and the night clerk'll put it in a box until morning:** *when by?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
