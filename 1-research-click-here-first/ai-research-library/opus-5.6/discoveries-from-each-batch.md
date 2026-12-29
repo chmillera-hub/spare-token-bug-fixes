@@ -10018,6 +10018,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's been promised a wheelbarrow with one side off it and he'll be dead before he's got it:** *we often spoke of you*
 - **He'd got his boss right around the world and when they were home they took the gas off of his wages:** *for the sake of regularity*
 
+## an empty shirt and a can of pineapple:
+
+- **They've told her that she's too fond of it and she says that it's the one who's sleeping in his bed:** *what's he like? I said*
+- **There's a picture of a pineapple on the front of it and there isn't any way in:** *somebody'd got a spoon ready*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
