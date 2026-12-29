@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:21 PM · <a name="what-a-relief-to-find-out-youve-forgiven-me-too-index-a"></a>[What a Relief to Find Out You’ve Forgiven Me Too](what-a-relief-to-find-out-youve-forgiven-me-too.md#what-a-relief-to-find-out-youve-forgiven-me-too-index-b)
+An inheritance brings out a remarkable willingness on both sides to forget what the other person owes. Somebody still has to move.
+
 ### 5:18 PM · <a name="where-do-i-find-lava-index-a"></a>[The Floor Can Be Lava. Where Do I Find Lava?](where-do-i-find-lava.md#where-do-i-find-lava-index-b)
 A child can ask for everything in the room and still have to leave the invention of the room to somebody else.
 

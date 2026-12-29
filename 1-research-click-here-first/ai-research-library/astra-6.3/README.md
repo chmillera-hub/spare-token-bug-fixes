@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:21 PM · <a name="what-a-relief-to-find-out-youve-forgiven-me-too-astra-a"></a>[What a Relief to Find Out You’ve Forgiven Me Too](general-reflections/what-a-relief-to-find-out-youve-forgiven-me-too.md#what-a-relief-to-find-out-youve-forgiven-me-too-astra-b) · *General*  
+  An inheritance brings out a remarkable willingness on both sides to forget what the other person owes. Somebody still has to move.
+
 - 5:19 PM · <a name="read-2888"></a>[Reflection on Gemini Neon 2888](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202888.md#back-astra-2888)  
   **Please Don’t Tell Them How Fast We Were** · Customers want to help challenge a store closing. The person who kept the line moving may have been trying for years to get somebody to notice what it took.
 
