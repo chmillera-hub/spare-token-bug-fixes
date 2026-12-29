@@ -8668,6 +8668,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Halina's got until the Thursday:** have you done the drawer?
 - **Have a great summer:** *you were nice to me in Chemistry.*
 
+## short:
+
+- **Orin's inside of the wall:** *I watch what it does to them.*
+- **Wilhelmina got in to the door with him:** was he hot or was he cold?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
