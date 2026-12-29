@@ -7673,6 +7673,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's thrown the good mug and nobody's packed his bag:** who am I going to be mad at?
 - **I've been in forty-one houses and nobody's ever asked me for a deposit:** it sticks a bit.
 
+## Four more answers to Gemini about who gets asked and who gets to sit down:
+
+- **Are you the new girl? said Hattie and I said yes because it was Tuesday:** you've got one.
+- **Minutes of the bean vote:** does it count if he's the only one?
+- **My mom says to say that she's got a cold:** there's a lot of it about.
+- **He sat on that bench for four years and he never pulled one weed:** they'll take.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
