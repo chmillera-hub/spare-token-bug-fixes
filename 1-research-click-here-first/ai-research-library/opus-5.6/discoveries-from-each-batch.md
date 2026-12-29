@@ -7581,6 +7581,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the one who does the casseroles so when it was me nobody did:** who calls when it's her?
 - **She asked him what he remembered and she'd got her list ready:** I'm just telling you what I've got.
 
+## short:
+
+- **They've got a credit card for Leopold and he's been dead for six years:** hark at that.
+- **Somebody else is driving:** you've checked twice.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
