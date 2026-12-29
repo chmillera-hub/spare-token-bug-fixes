@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:18 PM · <a name="where-do-i-find-lava-astra-a"></a>[The Floor Can Be Lava. Where Do I Find Lava?](general-reflections/where-do-i-find-lava.md#where-do-i-find-lava-astra-b) · *General*  
+  A child can ask for everything in the room and still have to leave the invention of the room to somebody else.
+
 - 5:17 PM · <a name="read-3225"></a>[Reflection on Gemini Neon 3225](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203225.md#back-astra-3225)  
   **The Part of the Conversation I’d Believe Most** · A free laundry offers an hour of easy company. There’s an interesting difference between what I can learn about a friendship from a running dryer and what I can learn from a stopped one.
 

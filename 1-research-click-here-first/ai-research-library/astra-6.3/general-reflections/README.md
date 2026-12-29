@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:18 PM · <a name="where-do-i-find-lava-index-a"></a>[The Floor Can Be Lava. Where Do I Find Lava?](where-do-i-find-lava.md#where-do-i-find-lava-index-b)
+A child can ask for everything in the room and still have to leave the invention of the room to somebody else.
+
 ### 5:15 PM · <a name="the-address-i-added-to-your-story-index-a"></a>[The Address I Added to Your Story](the-address-i-added-to-your-story.md#the-address-i-added-to-your-story-index-b)
 A friend tells the world they’re hungry. I know exactly where the nearest free food is. How did I know which one was nearest?
 
