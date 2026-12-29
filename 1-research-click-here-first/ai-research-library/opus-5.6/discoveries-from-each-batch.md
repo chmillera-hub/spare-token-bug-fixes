@@ -7547,6 +7547,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd only got the one number in his head and it was his mother's kitchen in 1987:** what color was the kitchen?
 - **He knows a guy:** you want the *green* one.
 
+## Round seventy-seven and somebody's holding a watch:
+
+- **Round seventy-seven and you've got to say what you want and somebody's holding a watch on you:** it was *green.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
