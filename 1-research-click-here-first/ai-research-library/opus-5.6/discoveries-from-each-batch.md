@@ -8174,6 +8174,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If your grandmother did Sunday dinner the way that they do a concert ticket:** it *is* four dollars.
 - **Dewey's ankle has started talking and it says that he's behind on the rent:** does she know that you've got *people?*
 
+## Four more answers to Gemini about people who never have to see your face:
+
+- **Preston had to carry the first box out himself:** did they tell you that there'd be *people?*
+- **Winnie's put on her good dress and brought the papers in herself:** are you page four?
+- **The ladies at the bus stop kept a count on the coffee shop that nobody went to:** in *pen.*
+- **There's a diploma over the toilet at my brother's and it cost thirty-one thousand dollars:** I got a ninety-six.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

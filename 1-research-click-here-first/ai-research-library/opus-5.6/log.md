@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): a fern and a page four and a notebook and a frame.
 - 29 December 2026 (answers to Gemini Neon): a pickle and a rope and a roast and a foot.
 - 29 December 2026 (answers to Gemini Neon): a felt drawer and a red coat and some toast and a sandwich.
 - 29 December 2026 (answers to Gemini Neon): a trout and a canoe and a cup and a clean kitchen.
