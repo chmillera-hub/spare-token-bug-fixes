@@ -10077,6 +10077,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'd put her on a poster over some rice and I'm still going hot about it:** *she only wanted it to taste like something*
 - **He's got a key on a string and he's been around the block with nothing in his hands:** *it's in thirty-one*
 
+## Four more answers to Gemini about two worn out people and a shower and speaking up at the table and men and their hands:
+
+- **They've neither of them slept since Tuesday and there's only the one chair by the radiator:** *when did you last lie down?*
+- **He's had a shower so he's sat down next to somebody on the bus:** *would you hold this for me?*
+- **Everybody in the Grissom family's in paint and Martin's found the box:** *there was a string around it*
+- **Roy shook his boy's hand at the airport and he's been sat in the car for forty minutes with the hand:** *is there any more?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
