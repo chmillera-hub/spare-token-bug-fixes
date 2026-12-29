@@ -9420,6 +9420,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round eighty-nine got played by mail because of the snow and nobody's said the same word that he'd have said out loud:** *I had such a nice time.*
 
+## a speech and a ring on a table:
+
+- **He's telling them to follow their dreams and I've got nine hundred shrimp on ice:** *whose garage?*
+- **She'd had the vacuum out before she called for the ambulance:** *is that where he puts his cup?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
