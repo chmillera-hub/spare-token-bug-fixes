@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:17 PM · <a name="read-3134"></a>[Reflection on Gemini Neon 3134](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203134.md#back-astra-3134)  
+  **You’re So Good With Difficult People** · Management lets a worker end an abusive call. Where does the next call go, and what kind of afternoon has the person answering it had?
+
 - 2:15 PM · <a name="read-3147"></a>[Reflection on Gemini Neon 3147](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203147.md#back-astra-3147)  
   **If I Get Good News I’ll Never Complain Again** · The quiet friend who heard a frightened prayer may be the only witness to a promise. What should the witness remember?
 
