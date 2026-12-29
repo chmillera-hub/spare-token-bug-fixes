@@ -10103,6 +10103,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd only been free since Tuesday and the first thing that they did was fix somebody:** *right then who's broke?*
 - **Helen's got a word tied around her head and it's Jane who's furious:** *you want one who'll not leave the word on*
 
+## a line at the bottom of a note and a bear called Denise:
+
+- **She'd sacked him on the Saturday and by the Sunday she'd got to write please:** *he only wanted to be somebody that you'd ask*
+- **My mother fell asleep in the middle of the bear and it kept on going without her:** *they never got Denise*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
