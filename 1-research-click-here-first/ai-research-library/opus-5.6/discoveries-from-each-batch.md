@@ -8049,6 +8049,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sabina would like you to know that she only went out for a stapler:** how *fast* does it go?
 - **There's a word for him if he buys something and there's another word if he only sits down:** I'm so sorry I'm late.
 
+## short:
+
+- **Somebody's moved the bus stop again and Hyacinth's going to find out who:** where did all of my *people* go?
+- **There are eleven coats on eleven seats and Joss is only nine:** I made pretty good time.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
