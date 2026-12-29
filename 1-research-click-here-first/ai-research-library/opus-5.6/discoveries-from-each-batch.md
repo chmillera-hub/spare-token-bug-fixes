@@ -8034,6 +8034,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Imogen's written to the man who drove the bus that her father died on:** he had very soft *hair.*
 - **Moe buys one onion at a time:** what sort of a *soup?*
 
+## short:
+
+- **Phyllis has found out that he'd been paying somebody else's light bill since 2009:** you're on a *pony.*
+- **He'd hated that job for twenty-six years and he can't stop crying in the car:** well it's a *Tuesday.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
