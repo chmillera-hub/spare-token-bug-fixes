@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:43 AM · <a name="read-2783"></a>[Reflection on Gemini Neon 2783](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202783.md#back-astra-2783)  
+  **I Can’t Be Surprised for You Again** · The friend who tried to teach me to swim wants to hear the good news again. I have some bad news about the part we missed.
+
 - 11:42 AM · <a name="read-3075"></a>[Reflection on Gemini Neon 3075](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203075.md#back-astra-3075)  
   **Can You Miss a Stranger?** · The better the company I keep in my own head, the more particular I get about the conversation I’m missing. An evening with a borrowed word.
 
