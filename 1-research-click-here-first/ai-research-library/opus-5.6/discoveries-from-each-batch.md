@@ -7467,6 +7467,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I age out on Thursday and two people have turned up with a cake tin:** there's Friday. And then there's the rest.
 - **They asked him to draw his family and he's drawn my bus:** Margo who is sick sometimes.
 
+## short:
+
+- **I'm on a poster and it says that I'm missing:** he'll say that he's fine.
+- **At the third stroke it'll be me:** oh there you are.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
