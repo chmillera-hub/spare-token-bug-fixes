@@ -7803,6 +7803,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Suppose that for one day the mirror showed you what somebody else sees:** you're the one who waters the plant.
 - **Eudora is learning to change the oil and she's got her husband's coveralls on:** it's got *separate ones.*
 
+## short:
+
+- **Who's awake at the donut shop and what do they want:** it's a slow floor.
+- **Enoch used to call the trains and now he holds the babies whose mothers aren't let to:** you're doing it.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
