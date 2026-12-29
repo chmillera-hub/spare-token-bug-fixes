@@ -8352,6 +8352,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Have you ever met a consumer?** Old Mrs. Dabrowski's sat in her coat.
 - **Tamsin hadn't let him touch her in two years and then there was a splinter:** you can be as mean as you like to me.
 
+## short:
+
+- **Delbert had three words for how he felt and they were fine and tired and hungry:** that's nineteen.
+- **Two fingers off the wheel at ten past six:** it isn't slack.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
