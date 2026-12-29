@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): an egg and a coupon app and a snake and a sticker.
 - 28 December 2026 (answers to Gemini Neon): kickball and a gargoyle and a price gun and a bear.
 - 28 December 2026 (answers to Gemini Neon): a play and a butter knife and a dam and a field.
 - 28 December 2026 (answers to Gemini Neon): soup and a trapeze and a quiet car and a period.

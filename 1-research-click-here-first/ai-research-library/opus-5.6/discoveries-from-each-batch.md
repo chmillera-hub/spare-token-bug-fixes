@@ -7918,6 +7918,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tillie's got the price gun and she'd like to know how much Grandpa is when he's asleep:** I was *busy.*
 - **My brother went to the hill and he's five dollars less than I am:** it's the same *box.*
 
+## Four more answers to Gemini about bundles and price tests and who sells the cure and who stays temporary:
+
+- **Judd only wants the egg:** it's an *overflow.*
+- **Notes on Farrah by the app that she got for the coupons:** are you doing this?
+- **He sells you the snake on Monday and he's back on Thursday with the stick:** I hear that you've got *snakes.*
+- **Roza's badge says DAY 1 and she's been here for eleven years:** I'm not here.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
