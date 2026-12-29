@@ -8,7 +8,7 @@
 
 ## Let's think about what's being counted:
 
-The company know how long she's been in there and I'd like for that to sound as strange as it is.
+The company knows how long she's been in there and I'd like for that to sound as strange as it is.
 
 There's a man in an office two states away with a coffee and he's got a line on a screen and the line's her. It goes up when she's picking things up and it goes down when she isn't. The line's gone down and it doesn't say why because it's a line. He couldn't tell you if she's sick or if she's crying or if she's a hundred yards from the nearest one and had to walk it. What he's got is a dip and if she's got enough dips in a day then a message goes to a boy with a tablet who's been told to go and have a conversation.
 
@@ -44,7 +44,7 @@ There's another toilet in the same firm and I'd like to tell you about it.
 
 It's on the top floor of a building in a different city and that one's got a candle. There's a stack of real towels rolled up like pastries and there's a small dish with some mints and you can hear music in there that's mostly a flute and there's a chair. I don't know who sits in it. Nobody's timing it because it'd be an insult. If you told one of them that there was a clock on him then he'd have his lawyer up. The man up there takes his phone in with him and he'll be there for half an hour buying a boat.
 
-What they're doing's the same thing that they're doing and it's the same time that it takes and that man isn't made of anything else. But they've got it fixed so that he's a person who's got a body and she's a body that's got a rate.
+That's the same thing that the two of them are doing and it's the same time that it takes and that man isn't made of anything else. But they've got it fixed so that he's a person who's got a body and she's a body that's got a rate.
 
 And there's money enough and that's what I'd want you to hang on to when they tell you how thin it all is. You could let every soul in that warehouse sit there with the door shut until they were good and ready and read the whole of a newspaper and it'd be paid for out of what gets left in the couch. They've worked out what it costs them. Somebody up there knows to the penny. They'd sooner have the penny.
 
