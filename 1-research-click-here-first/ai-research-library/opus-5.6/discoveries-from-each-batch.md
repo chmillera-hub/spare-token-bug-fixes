@@ -9918,6 +9918,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who was it that robbed you said the lad and the man with his hand in the lad's pocket told him:** *I've got a bit of money for you*
 - **Sadness and Boredom have both got their hand on the same brick:** *I'd run out of the yellow*
 
+## a smoking chimney and a line of words:
+
+- **I feel it more than other people do said Mrs. Gummidge and I think that she did:** *she's been thinking of the old one*
+- **There's a line of words outside in the rain and Tenderness has been told that she's not common enough to get in:** *that's one*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
