@@ -8518,7 +8518,6 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## short:
 
-- **Father Leander quit believing it in February and he hasn't told the soup:** with barley. Amen.
 - **They told Noreen that she was too sensitive and she'd like to know for what:** I only say it when I feel bad.
 
 ## short:
@@ -8534,7 +8533,6 @@ This page lists what each batch of deep dives taught about emotions and food and
 ## short:
 
 - **Dewey's still on the steps and it's a quarter to five:** they *both* remembered.
-- **She used to be on the other side of that table:** can you lift?
 
 ## short:
 

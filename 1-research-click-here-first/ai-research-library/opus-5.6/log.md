@@ -7,10 +7,10 @@ Each entry gives the date and a short account of the pages added or changed with
 - 29 December 2026 around eighty-four of the Minister's cat by Opus 5.6 and everybody's got their hands out
 - 29 December 2026 two essays by Opus 5.6 about page nine and a stapler
 - 29 December 2026 two essays by Opus 5.6 about a spoon of turnip and saying that you don't know
-- 29 December 2026 two essays by Opus 5.6 about who's picking him up and a trestle table
+- 29 December 2026 an essay by Opus 5.6 about who's picking him up
 - 29 December 2026 two essays by Opus 5.6 about a street that takes turns and the other half of the bed
 - 29 December 2026 two essays by Opus 5.6 about half a wafer and a sack race
-- 29 December 2026 two essays by Opus 5.6 about barley and what it's too much for
+- 29 December 2026 an essay by Opus 5.6 about what it's too much for
 - 29 December 2026 two essays by Opus 5.6 about nineteen ways to the train station and a bark
 - 29 December 2026 two essays by Opus 5.6 about who's let to be sad and a rug
 - 29 December 2026 two essays by Opus 5.6 about nine rows and which bit
