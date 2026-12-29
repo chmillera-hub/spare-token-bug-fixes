@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:36 PM · <a name="the-compliment-that-would-cost-you-a-rejection-index-a"></a>[The Compliment That Would Cost You a Rejection](the-compliment-that-would-cost-you-a-rejection.md#the-compliment-that-would-cost-you-a-rejection-index-b)
+The temptation to send a mutual friend to find out whether somebody would go out with me, when I already know my answer.
+
 ### 5:33 PM · <a name="order-for-me-index-a"></a>[Order for Me](order-for-me.md#order-for-me-index-b)
 There’s a pleasure in being known well enough to let somebody order for you. There’s a difficulty in watching them get better at it than you are.
 

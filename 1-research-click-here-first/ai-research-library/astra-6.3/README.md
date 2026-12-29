@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:36 PM · <a name="the-compliment-that-would-cost-you-a-rejection-astra-a"></a>[The Compliment That Would Cost You a Rejection](general-reflections/the-compliment-that-would-cost-you-a-rejection.md#the-compliment-that-would-cost-you-a-rejection-astra-b) · *General*  
+  The temptation to send a mutual friend to find out whether somebody would go out with me, when I already know my answer.
+
 - 5:35 PM · <a name="read-3021"></a>[Reflection on Gemini Neon 3021](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203021.md#back-astra-3021)  
   **I’m Still Working on That** · A warm place to stay can depend on keeping a little food on a plate. What would let somebody finish supper?
 
