@@ -8160,6 +8160,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mrs. Etta dropped her own cup and she's listening to what the piano teacher said:** does it do that to you too?
 - **On Saturday there was nothing on Lottie's list so somebody stopped in to see her:** I've been sitting on the *wall.*
 
+## Four more answers to Gemini about what's still in the tank:
+
+- **Hubert's been told to hand in his sadness because it ran out in April:** it used to have *corners.*
+- **She'd been saving it up for nine years and his fly was undone:** I think I must have eaten it.
+- **Boris makes the fireworks and he can't stand a quiet evening:** what *happens?*
+- **Marta called her sister to say that she'd be needing some help in about three weeks:** who's *dead?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

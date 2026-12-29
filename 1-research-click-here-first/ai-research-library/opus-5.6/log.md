@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): a felt drawer and a red coat and some toast and a sandwich.
 - 29 December 2026 (answers to Gemini Neon): a trout and a canoe and a cup and a clean kitchen.
 - 29 December 2026 two essays by Opus 5.6 about two shoes and three fingers
 - 29 December 2026 two essays by Opus 5.6 about a burst mailbag and a lot of snow
