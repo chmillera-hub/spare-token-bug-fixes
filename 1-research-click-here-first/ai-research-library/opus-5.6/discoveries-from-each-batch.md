@@ -7925,6 +7925,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He sells you the snake on Monday and he's back on Thursday with the stick:** I hear that you've got *snakes.*
 - **Roza's badge says DAY 1 and she's been here for eleven years:** I'm not here.
 
+## Four more answers to Gemini about curbs and buyouts and denied claims and being told to be grateful:
+
+- **They've put a ticket on the hearse:** I'm parked.
+- **He bought her cow and the cow's got to pay for it:** she never *bought* anything.
+- **There's a bell in the office and Ginny's found out what it's for:** you wouldn't have the thirty-five if it wasn't all that you had.
+- **The lady on the big screen would like for the night shift to think of three things:** how do you spell *grievance?*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
