@@ -8914,6 +8914,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Captain Merle is walking:** *what's that dog looking at?*
 - **Dot does the cotton:** *now they'll know what's in it.*
 
+## Four more answers to Gemini about daycare and data and the electric and gift cards:
+
+- **The sandbox has got a landlord:** *are they coming to* play*?*
+- **Reuben only wants the socks:** *what happened to the ear?*
+- **Eleven o'clock is when it's cheap so that's when everybody's in their nightgown:** *I thought that it was just me.*
+- **There's eleven dollars and forty cents of her left:** *do you want it wrapped?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
