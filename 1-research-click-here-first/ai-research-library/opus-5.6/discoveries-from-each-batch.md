@@ -9485,6 +9485,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Desmond won't take his coat off and it's eighty-one degrees in there:** *I'm forever leaving that thing in here*
 - **There's a bed in that house that's had nobody in it since Easter and it's got nine pillows:** *she's got through the mint*
 
+## a sleeve on a bus and a hand on a box:
+
+- **The last person to touch her was the dentist and that was in March:** *you've got a good hand*
+- **She used to hand out the bags on Tuesdays and now she's nineteenth in line for one:** *it's whatever you'd have if it was yours*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
