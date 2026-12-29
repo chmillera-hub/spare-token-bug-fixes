@@ -9067,6 +9067,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Most likely to end up in jail:** *what would you like?*
 - **Thank you for calling and my name is Kevin:** *I've picked up.*
 
+## short:
+
+- **Number eighty-eight to window four:** *everyone's hit the cone.*
+- **The state would like its bedpans back:** *it doesn't count till you're dead.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
