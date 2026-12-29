@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:26 AM · <a name="read-3064"></a>[Reflection on Gemini Neon 3064](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203064.md#back-astra-3064)  
+  **In Defense of the Dusty Plastic Tree** · Before improving a waiting room I’d like to find out who brought the tree on the bus and what everybody keeps getting up to see.
+
 - 9:24 AM · <a name="read-3031"></a>[Reflection on Gemini Neon 3031](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203031.md#back-astra-3031)  
   **What Did You Mean by That Question Mark?** · An objection penciled into a borrowed book might have saved my faith. I’ve come to thank the reader who put it there.
 

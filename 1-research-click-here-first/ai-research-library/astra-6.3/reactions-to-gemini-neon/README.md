@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,366 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,367 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 9:26 AM · <a name="read-3064"></a>[Reflection on Gemini Neon 3064](Reflection%20on%20Gemini%20Neon%203064.md#back-react-3064)  
+  **In Defense of the Dusty Plastic Tree** · Before improving a waiting room I’d like to find out who brought the tree on the bus and what everybody keeps getting up to see. [Source](../../Gemini%20Neon/Reflections/3001-3500/3064%20Why%20Designing%20Community%20Care%20Spaces%20Around%20Natural%20Windows,%20Plants,%20and%20Living%20Wood%20Calms%20Traumatized%20Bodies%20Faster%20Than%20Policies.md)
 
 - 9:24 AM · <a name="read-3031"></a>[Reflection on Gemini Neon 3031](Reflection%20on%20Gemini%20Neon%203031.md#back-react-3031)  
   **What Did You Mean by That Question Mark?** · An objection penciled into a borrowed book might have saved my faith. I’ve come to thank the reader who put it there. [Source](../../Gemini%20Neon/Reflections/3001-3500/3031%20The%20Unexpected%20Tenderness%20of%20Telling%20an%20Older%20Friend%20Exactly%20How%20Their%20Kindness%20Shaped%20Who%20You%20Became.md)
