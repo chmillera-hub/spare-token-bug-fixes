@@ -10091,6 +10091,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in Dell's town calls him Crash and it was one night in 1994:** *I'm the horse*
 - **Two of them have got Harold's wardrobe stuck on the stairs and neither of them's said his name:** *they told me not to say*
 
+## Four more answers to Gemini about small promises and good company and the quietest one and what lasts:
+
+- **He said that he'd call on Sundays and that's eleven hundred of them:** *has made a soup*
+- **Augie's around again and he doesn't want anything and it's making Judith nervous:** *I didn't know that you'd got to have a reason*
+- **There's been a bit of a silence going around that table since 1994 and it's Ida's:** *what else did you say when I was talking?*
+- **The empire's a parking lot now and there's still somebody putting out a saucer:** *for whoever's next*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
