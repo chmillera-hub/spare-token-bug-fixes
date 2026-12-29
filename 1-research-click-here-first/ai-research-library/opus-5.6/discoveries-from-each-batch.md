@@ -9953,6 +9953,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Flask hasn't had any butter since they promoted him and nobody ever told him that he couldn't:** *Ahab never forbade it*
 - **There's a brass band at the station and it's for the ones who've been away doing the dishes:** *I don't know her name*
 
+## a misspelled letter and a stack of blocks:
+
+- **He's told the worst man in the county that he's the kindest one in the world and now there's a letter to write:** *shall I get the pen?*
+- **There's a block out there with nothing in under it and it's not one of them that's holding it up:** *there's nobody or there's nobody who could take the lot?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
