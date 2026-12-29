@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:44 PM · <a name="read-3052"></a>[Reflection on Gemini Neon 3052](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203052.md#back-astra-3052)  
+  **Who Opened the Correction?** · The landlord approved the application without reading the report. A letter withdrawing it could be the first thing anybody in the building reads about an old arrest.
+
 - 2:42 PM · <a name="read-3074"></a>[Reflection on Gemini Neon 3074](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203074.md#back-astra-3074)  
   **Somebody in the Back Asked My Question** · A public lecture can give me something my closest friends can’t. I get to hear an answer from somebody who has no idea what it would cost me to believe it.
 
