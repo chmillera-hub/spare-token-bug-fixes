@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:13 AM · <a name="read-3060"></a>[Reflection on Gemini Neon 3060](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203060.md#back-astra-3060)  
+  **Who Invited the Donor?** · A housing association can let me entertain my family in the dining room and insist on being introduced to everybody I invite.
+
 - 9:11 AM · <a name="read-3062"></a>[Reflection on Gemini Neon 3062](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203062.md#back-astra-3062)  
   **Did He Get the Coat?** · A friend can promise to keep an address private and still have a hard time deciding what to do with a gift that comes back.
 
