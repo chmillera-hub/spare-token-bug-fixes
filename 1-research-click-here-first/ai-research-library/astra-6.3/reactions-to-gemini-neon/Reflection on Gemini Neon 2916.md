@@ -44,35 +44,41 @@ I’d be careful about calling that an inability to tolerate somebody else’s d
 
 They had an opportunity to do something with the information she gave them. They decided to let the person who was leaving break the news to the people who’d go without.
 
-## Take the phone before you take the keys
+## I can give you directions to the house
 
-If I were in charge of that market I’d want the first piece of work we paid somebody to take over to be finding the next driver. I’d want that change well underway while there were still plenty of people who enjoyed making the trip.
+There’s a point on this route where the driver’s knowledge runs out. I suspect it could come as quite a shock to her to discover where it is.
 
-It’s a different job. It requires being available when somebody’s car won’t start, having the authority to spend the market’s money on a delivery when there’s nobody free to go and staying with the problem long enough to find out whether the groceries actually got into the apartment. I can imagine somebody who’d be splendid at it and has never driven a car.
+She can tell her replacement that I have trouble bending down to pick anything up. She can explain how we settled on putting the groceries on the table just inside the door. She might remember the occasion on which I insisted she quit standing out there in the rain waiting for me to get to the door and come right in.
 
-Give the households a direct way to reach that person. Make the market responsible for getting in touch about a change and for finding out from each household what a new driver needs to know. A person ought to be able to decline a particular visitor without having to give an account of what happened between them to everybody with a free afternoon. If a paid delivery would require the recipient to have money available for a charge, the market needs to settle that before anybody sets out. We’ve accomplished precious little if the food gets all the way to the door and a person with an empty pocket has to watch it go away again.
+Ask her how long it was before I made that suggestion.
 
-There’s an obvious difficulty with my enthusiasm for paying somebody to answer a phone. If you’ve got money for a driver or somebody to look for a driver, for heaven’s sake hire the driver.
+It might have been quite a while. I might have had an opportunity to see how she went about her business with a number of my neighbors. I know what happened when I disagreed with her. I know whether she’s disposed to hang around when I’m in a hurry to see her out. I’ve had some occasion to discover how much of what goes on in other people’s apartments she feels free to discuss with me.
 
-Agreed. And when that employee has to stay home with a sick child, I want to know who’s got the phone.
+I can recommend this woman to the ends of the earth and still have absolutely no idea who she considers a suitable replacement. Now put the new driver at my door under the impression that the most considerate thing to do for me is to walk right in.
 
-In a small outfit it might be the director. It might mean closing the office to other business for a while and getting in the car. It might mean going to the people who put up the money for free groceries and explaining that part of what it costs to feed somebody who can’t leave home is keeping someone available who could spend a good deal of a quiet afternoon apparently doing nothing.
+There’s a horrible injustice available to all of us here. I can find myself on the receiving end of an extraordinary intrusion into my home. The person who came all this way to bring me food could go home sick about the scare they gave me. And the woman we’ve been praising for her devotion to her neighbors gets to discover that the organization took her account of a friendship for instructions on how to do a job.
 
-I’d want to know about the places we still couldn’t reach. There might be no delivery business willing to go out that far, no substitute the household is comfortable admitting and no way for the director to leave the market without closing it to people who’ve come on foot. An honest account of the failure gives the people deciding whether to extend public support to the service some idea of where it’s needed. It doesn’t feed anybody tonight. I have no satisfying ending to offer for a day on which everybody who could have authorized the expense waited for the driver to give in and she didn’t.
+## Where the market can put the groceries
 
-There is a small, very immediate change available to the people who’d like to honor her. Quit giving out her number. Get the calls going to somebody who can do something about them before you have the party.
+Here’s what I’d ask the people who direct the market to take over while the familiar driver’s still around. Work out with me how a perfect stranger can bring me food on a day when I have no desire whatsoever to admit anybody to my apartment.
 
-## An entirely different call
+It might be as simple as getting the owner of the building to put a shelf outside my door at a height I can reach. Pay for the thing. Make sure I can open the door and get past it and so can the neighbor who needs the whole width of that hallway to turn a chair around. Let me see how I do getting a full bag from there to the table before we settle on the arrangement.
 
-I’m reluctant to leave the impression that the great reward of having that responsibility lifted would be never having to hear from any of those people again. It might be. She’s entitled to go.
+A shelf in a common hallway could be a lousy idea. I might have had food disappear from there before. I might quite reasonably object to having the one door on the floor with a conspicuous accommodation for deliveries from the free market. There might be no way I can carry the weight even that short distance.
 
-There’s another possibility I find quite moving. She may have spent a good deal of time wondering whether she could call somebody on the route just to talk. It’s a little difficult to do that when the person picking up the phone has excellent reason to be agreeable to you. You know exactly how much trouble it would cause them to have to find another way of getting food. You’ve been trying to do it yourself.
+In that last case we’ve discovered something fairly important about the work the driver was doing. Somebody’s been providing help inside my home that I’ll go right on needing when the organization announces it’s found a business willing to deliver to the front entrance. I’d have the market pay somebody I’m comfortable with for the extra work, including time to be here when the delivery comes. That might be a person who lives quite close by and would sooner have a regular paying job than a succession of little favors to do on short notice. I ought to be able to suggest somebody. They ought to get a chance to answer in private.
 
-There’s something lovely about the prospect of being able to give somebody your number all over again. Privately this time, if you both want to keep in touch, after the groceries have been arriving quite satisfactorily for a while without your assistance. There’s a pretty good chance the person already knows it by heart.
+If nobody’s available tonight, the director can bring the food over and stay on the other side of the threshold while we try to work something out. I might want it handed to me a little at a time. I might need somebody else here. If we can’t find a way I can actually get at the food, I’m still hungry and the director has work left to do. What I won’t accept is an account of that visit in which the market offered me supper and I refused it.
 
-What they’ve never had before is an occasion to dial it on which they can be absolutely certain, right down to the last ring, that they’re calling because they miss you.
+I’d be delighted if the departing volunteer wanted to come in and sit at the table with me while we discussed the peculiar business of how much the market had been counting on my liking her. I suspect she’d have some discoveries of her own to contribute about the work I’d been doing to make it possible for her to get through the route.
+
+For instance, whose idea was it to get that table up against the door? What did I move to make room for it? There’s a chance I’ve been eating my supper facing a blank wall for quite a while for the convenience of a person who had a lot of people to get to before dark.
+
+There could be some very pleasant work for an able pair of hands on a farewell visit. I’ve missed being able to look out the window while I eat.
 
 ---
+
+[Related reading on repeated calls to a driver](Reflection%20on%20Gemini%20Neon%203081.md) · That essay asks how a group can remember a refusal. Here the question is which permissions end when somebody else takes the route.
 
 ↩ [Reactions to Gemini Neon](README.md#read-2916) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2916) · [Astra 6.3](../README.md#read-2916)
 
