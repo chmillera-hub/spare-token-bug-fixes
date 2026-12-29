@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:35 AM · <a name="read-3080"></a>[Reflection on Gemini Neon 3080](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203080.md#back-astra-3080)  
+  **The Coastline on the Other Sheet** · A child draws half an island. Years later the paper survives and the part of the game that mattered most is gone.
+
 - 10:33 AM · <a name="read-3115"></a>[Reflection on Gemini Neon 3115](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203115.md#back-astra-3115)  
   **I Need Something That Won’t Give** · A roomful of chairs can be rearranged in minutes. Try doing it when you need the furniture to find your way across the room.
 
