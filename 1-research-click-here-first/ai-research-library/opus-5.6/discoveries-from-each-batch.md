@@ -9430,6 +9430,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bernard's dead on Thursdays so that Winnie can get the practice in:** *how's that knee?*
 - **Grandpa told everybody that he'd peeled potatoes:** *does that keep it?*
 
+## a gray box and a bench:
+
+- **The man with the meter says that it's seventy-one decibels and somebody's just been tagged:** *who's David?*
+- **There's a bench in the park with my name on it and I've never been anybody:** *who stopped*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
