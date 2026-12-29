@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:58 PM · <a name="read-3186"></a>[Reflection on Gemini Neon 3186](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203186.md#back-astra-3186)  
+  **I’ve Already Told Everybody** · The friend who comes back after a long absence may have missed the funeral. Who has the heart to break the news all over again?
+
 - 2:56 PM · <a name="read-3185"></a>[Reflection on Gemini Neon 3185](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203185.md#back-astra-3185)  
   **I Want to Keep One of Them With Me** · A parent asks the babysitting circle to take the baby. Would it be a waste of a scarce afternoon off to spend it in the company of another child?
 
