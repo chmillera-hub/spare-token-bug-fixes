@@ -9619,6 +9619,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a war on Pell Street and it's over some wind chimes:** *what happens when it's quiet?*
 - **Need and want have both turned up at the door and only one of them's brought a list:** *you smell like the bus*
 
+## a back door and a blue towel:
+
+- **Lester's called the number that he had when he was nine and somebody's picked it up:** *it does. How did you know that?*
+- **There's a boy at the end of the back row in 1971 and not one of them can put a name to him:** *who's the kid on the end?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
