@@ -8362,6 +8362,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Rhoda's got a fever of a hundred and two and she'd like you to know that she's fine:** you didn't ring.
 - **Everybody's still up and you're nearly asleep:** not on cherry.
 
+## short:
+
+- **They've wrote to ask Dagny if her leg's grown back:** it was a good one and it could dance.
+- **They've been fixing the same bicycle since supper and it isn't broke:** I'd give it another minute.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
