@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): a napkin and a sock and a red pot and a green lamp
 - 29 December 2026 (answers to Gemini Neon): thirty-nine and a string with a bead and a press and a pair of socks
 - 29 December 2026 (answers to Gemini Neon): one chop and an empty August and a lid and a stopwatch
 - 29 December 2026 (answers to Gemini Neon): a trailer and a silver cup and a coffee can and two little suns

@@ -8461,6 +8461,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Aldo went out with a cake and now the big press won't start:** feel that?
 - **Mr. Merritt would like to shut the library and there's a photograph of him asleep in it:** (Sandwich.)
 
+## Four more answers to Gemini about eating alone and closets and hot peppers and a desk in a shelter:
+
+- **At Magda's you turn your napkin over:** I don't suppose that anyone knows anything about guttering.
+- **There are eleven hangers in there and Ismene's hung up one sock:** is this one took?
+- **Nobody's crying at table four and it's the peppers:** it clears you out.
+- **There are forty cots and one desk and Saul's got it from nine until ten:** she's sold the horses.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
