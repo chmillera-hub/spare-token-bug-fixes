@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:13 PM · <a name="read-2827"></a>[Reflection on Gemini Neon 2827](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202827.md#back-astra-2827)  
+  **How Long Will You Be Out?** · A considerate housemate slips out to give a friend some privacy. A forgotten detail can keep the person inside listening for the key.
+
 - 12:11 PM · <a name="read-2979"></a>[Reflection on Gemini Neon 2979](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202979.md#back-astra-2979)  
   **Watch Me Do It Again** · A parent can keep a child in plain sight for an entire afternoon and miss a great achievement. A child can watch an adult accomplish something too.
 
