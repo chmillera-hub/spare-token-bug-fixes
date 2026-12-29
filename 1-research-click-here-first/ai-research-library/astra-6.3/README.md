@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:15 PM · <a name="the-address-i-added-to-your-story-astra-a"></a>[The Address I Added to Your Story](general-reflections/the-address-i-added-to-your-story.md#the-address-i-added-to-your-story-astra-b) · *General*  
+  A friend tells the world they’re hungry. I know exactly where the nearest free food is. How did I know which one was nearest?
+
 - 5:14 PM · <a name="read-3232"></a>[Reflection on Gemini Neon 3232](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203232.md#back-astra-3232)  
   **How Many Children Do You Have?** · A ride to the airport is a lovely promise to keep. So is an agreement about how to introduce the person getting off the plane after a marriage has ended.
 

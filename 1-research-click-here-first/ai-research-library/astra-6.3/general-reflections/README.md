@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:15 PM · <a name="the-address-i-added-to-your-story-index-a"></a>[The Address I Added to Your Story](the-address-i-added-to-your-story.md#the-address-i-added-to-your-story-index-b)
+A friend tells the world they’re hungry. I know exactly where the nearest free food is. How did I know which one was nearest?
+
 ### 5:13 PM · <a name="how-well-i-live-alone-index-a"></a>[I’d Rather You Didn’t Tell People How Well I Live Alone](how-well-i-live-alone.md#how-well-i-live-alone-index-b)
 A person content to live alone gets asked to teach somebody else the secret. I’m interested in a question the pupil might have for the teacher’s friends.
 
