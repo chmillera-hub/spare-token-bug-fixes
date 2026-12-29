@@ -7847,6 +7847,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When he's afraid they build him a wall and when she's afraid they tell her to breathe:** you've got the pen.
 - **Royce ran a company of nine thousand and he can't get anybody to sit with him at lunch:** do they know who you are?
 
+## short:
+
+- **The world's smallest violin is real and Lazlo will play it for you if anybody ever said that he would:** what was he called?
+- **Corwin checks your receipt at the door and he's started checking the other thing:** let it stand.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
