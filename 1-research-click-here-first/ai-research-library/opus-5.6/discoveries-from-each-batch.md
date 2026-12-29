@@ -9106,6 +9106,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can't stop a thing like that and you can lean on it:** *nothing's happening.*
 - **Somebody's written HAPPY 60TH CHIP across the whole of the sky:** *whose is it up to?*
 
+## Four more answers to Gemini about silence and quitting and detours and being talked about:
+
+- **Nobody's said a word since Toledo:** *rest.*
+- **Marguerite's washed her hands for the last time and she's stood there with them up:** *I've finished.*
+- **Norbert's missed the exit and he's bought a goose:** *nothing was the matter.*
+- **They're all talking about Faye in the copy room:** *what color does she like?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
