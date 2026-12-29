@@ -7367,6 +7367,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My bread truck broke down on Garnet Street with nine hundred loaves in it:** it smells like my birthday.
 - **I guard the bank and it's my house that they're taking:** across the road. Over the shoe shop.
 
+## short:
+
+- **I took a wrong turn with Mr. Alba in the back and now he's in the parade:** it's Tino from the shoes!
+- **I gave him eleven years and I've brought a sandwich:** what sort was it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
