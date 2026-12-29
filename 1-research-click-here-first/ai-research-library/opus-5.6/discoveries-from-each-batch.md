@@ -7960,6 +7960,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the ninth of March there's a jar of pears on Wanda's step:** it's not a gift. It's a *pencil.*
 - **They've got Junius's old room just how he left it and he'd like to be let out:** he's got June-bug's shoes on.
 
+## short:
+
+- **Celestine writes the horoscopes and she's quit asking the stars:** I'm up.
+- **It was trash day on Fuller Street and the wind had got into everybody:** which one's she got?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
