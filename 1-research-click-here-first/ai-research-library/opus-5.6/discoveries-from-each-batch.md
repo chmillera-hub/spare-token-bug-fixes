@@ -8482,6 +8482,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Thora's telling me about a parking ticket and she's got as far as 1974:** a *sailor* suit.
 - **Vesna's got about a thimble:** what've you got?
 
+## Four more answers to Gemini about small loves and going first and late rides and dull days:
+
+- **Nobody at the meeting's asked Dudley about the snail:** from the *inside?*
+- **Hector's told the man at the hardware store:** what's it off of?
+- **They don't drive off until the light's gone on and off:** that's her in.
+- **It's day nineteen and the flowers are dead:** look at the *feet* on it.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
