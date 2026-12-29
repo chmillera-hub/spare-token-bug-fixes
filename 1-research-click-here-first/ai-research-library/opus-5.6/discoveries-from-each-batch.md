@@ -7645,6 +7645,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've cancelled the 7:52 and I've got eleven minutes:** has it always done that?
 - **I told her that I was so jealous I could bite the table:** you looked like a *hostage.*
 
+## Four more answers to Gemini about an old goodbye and a new price:
+
+- **He turned up on Friday with a suitcase and he's in my kitchen:** does he eat fish?
+- **I'm at a bus stop in my cousin's slacks and I've been Sister Perpetua for thirty-one years:** then you'll be wrong in slacks.
+- **I put the price up on Tuesday nights so that it can go down on Wednesdays:** when?
+- **I'm a pill and they've moved the line on me:** I like to have it in bits.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
