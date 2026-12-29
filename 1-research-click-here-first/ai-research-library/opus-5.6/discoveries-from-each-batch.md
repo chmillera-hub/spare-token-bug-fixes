@@ -9738,6 +9738,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lowell can't hear the game and Augie can't see it so between them they've got a pretty good seat:** *what's he look like?*
 - **You're so proud of him that you could burst and you haven't got any right to say so:** *is he yours?*
 
+## a white space and a white pill:
+
+- **Leonard Fenn 1974 to 1981 leaves behind one brother and he was never there:** *say hello to the both of them*
+- **She can do a third of a pill in her head and nobody's ever called that mathematics:** *how many are you supposed to have?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
