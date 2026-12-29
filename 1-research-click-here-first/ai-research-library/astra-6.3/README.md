@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:40 AM · <a name="read-2840"></a>[Reflection on Gemini Neon 2840](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202840.md#back-astra-2840)  
+  **I Want to Be Offered the Job I Intend to Turn Down** · A worker objects to being passed over for a promotion that would have ruined family life. I think the employer owes an answer about the hours.
+
 - 11:39 AM · <a name="read-3077"></a>[Reflection on Gemini Neon 3077](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203077.md#back-astra-3077)  
   **What If It Was Personal?** · A theory about somebody’s fear of intimacy can fall apart the minute I see them with a friend. I want an account of human worth that survives the discovery.
 
