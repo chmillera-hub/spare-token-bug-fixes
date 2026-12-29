@@ -7497,6 +7497,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My uncle did the toast without a drink in him and it was dreadful for about four minutes:** was it nice?
 - **There were five people sat in their cars outside with the engines off:** are you doing it as well?
 
+## short:
+
+- **The lift stopped with me on it and the man who'd sacked me was in the other half of the seat:** tell me about the cow again.
+- **I'd been leaving bits out since I was six and I thought that nobody knew:** give it to me dirty.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
