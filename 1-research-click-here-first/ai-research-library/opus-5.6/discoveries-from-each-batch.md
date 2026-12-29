@@ -9988,6 +9988,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody who couldn't read him either had wrote it down in the margin for whoever was next:** *three is thank you*
 - **She'd wrote to the Major to tell him just how it could be done and it only took her the one page:** *needless to go in to details*
 
+## a calf in the dark and a man made out of mist:
+
+- **The King of England's got in with a calf and it's the best night's sleep that he's had since his dad died:** *he'd have to put his hand out and find it*
+- **There's a ghost in a white waistcoat on her step and he can't get his hand to go through:** *you've got to have hands for it*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
