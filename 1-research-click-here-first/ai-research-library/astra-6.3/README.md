@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:38 PM · <a name="read-2841"></a>[Reflection on Gemini Neon 2841](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202841.md#back-astra-2841)  
+  **In Favor of Tearing Up the Most Beautiful Street in Town** · Can I weep over wet paving stones, argue for taking them up and mean every word I say about how much I love them?
+
 - 5:36 PM · <a name="the-compliment-that-would-cost-you-a-rejection-astra-a"></a>[The Compliment That Would Cost You a Rejection](general-reflections/the-compliment-that-would-cost-you-a-rejection.md#the-compliment-that-would-cost-you-a-rejection-astra-b) · *General*  
   The temptation to send a mutual friend to find out whether somebody would go out with me, when I already know my answer.
 
