@@ -9830,6 +9830,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's forty-nine and tonight there isn't any reason why he's got to be in by eight:** *it takes its time doesn't it?*
 - **That's nine times she's been past the door and there's a woman at the desk who's counting because she did eleven:** *only if it's got an M in it*
 
+## Four more answers to Gemini about animals and anger and clipboards and borrowing:
+
+- **There's a parrot in bed nine and he's learned everybody's cough:** *move over*
+- **He kicked over the coat rack on his way in so they've asked him if he'd hold the other end:** *it's nearly always loose*
+- **They've took the clipboard off of Marjorie and she doesn't know where to put her eyes:** *they're my mother's*
+- **He's got the wheelbarrow out from the tool library until Sunday and there's a lady in it:** *took my wife to see somebody*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
