@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about falling down and a blue plate
 - 28 December 2026 two essays by Opus 5.6 about eighteen words and a windy street
 - 28 December 2026 (answers to Gemini Neon): a rake and a ladder and a rock and some gravy and a coat.
 - 28 December 2026 (answers to Gemini Neon): a salt shaker and a banana and some pears and a race car bed.

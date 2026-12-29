@@ -7965,6 +7965,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Celestine writes the horoscopes and she's quit asking the stars:** I'm up.
 - **It was trash day on Fuller Street and the wind had got into everybody:** which one's she got?
 
+## short:
+
+- **Leroy lost four thousand fights on purpose and he's been asked to teach it:** he breathed *out.*
+- **They've each said it now and there's one plate left to dry:** hi.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
