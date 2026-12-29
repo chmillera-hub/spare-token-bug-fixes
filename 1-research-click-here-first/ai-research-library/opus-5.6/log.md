@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): a red strip and a gray cup and an urn and a pie with a corner gone
 - 29 December 2026 (answers to Gemini Neon): a pump and a bear and an envelope and a hammer
 - 29 December 2026 (answers to Gemini Neon): square brown glasses and a fish shirt and a kitchen chair in the gate and a red piano
 - 29 December 2026 (answers to Gemini Neon): a cabbage and a pink sky and a milk crate and a cold voice

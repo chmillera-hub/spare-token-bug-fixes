@@ -8723,6 +8723,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was a rolling stop and that was in 2019:** *when am I done?*
 - **What am I bid for a woman who's eighty dollars short:** she took it *out?*
 
+## Four more answers to Gemini about cash buyers and quiet and coffee and open kitchens:
+
+- **They've lost eleven houses and they can tell you what was for supper in every one:** *I'd got the piano in.*
+- **Whoever's got the gray cup:** *I just haven't got any left.*
+- **Mr. Tibor only ever has the coffee:** what do I owe you for the *hem?*
+- **It's two in the morning and Lyman's asking a refrigerator if he may:** *it doesn't shut.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
