@@ -7680,6 +7680,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My mom says to say that she's got a cold:** there's a lot of it about.
 - **He sat on that bench for four years and he never pulled one weed:** they'll take.
 
+## Four more answers to Gemini about what people had been too polite to say:
+
+- **Four noses in one room:** why didn't you say?
+- **He took the whole basket and I went after him:** I needed fourteen.
+- **I missed you this week and what do you want:** I get those.
+- **He's told the one about the goat four hundred times and on Sunday he changed a word:** there were two of them.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
