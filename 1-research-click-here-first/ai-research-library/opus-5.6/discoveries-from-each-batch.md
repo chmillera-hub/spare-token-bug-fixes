@@ -7452,6 +7452,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I said it to the hedge and the hedge said so am I:** you paint jugs.
 - **I'm on the door and there's nothing on my list:** would just sit there.
 
+## short:
+
+- **I cry at funerals for forty dollars and something's gone wrong with it:** she sang to the bread.
+- **St. Brendan's and the Second Baptist hate each other and they've only got the one boiler:** I thought that it was your organ.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
