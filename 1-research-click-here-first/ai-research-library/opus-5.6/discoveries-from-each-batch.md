@@ -8074,6 +8074,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What broke does to a clock:** I got as far as *Thursday.*
 - **Ondine's doing the grout with a toothbrush so you'd better find out who died:** I washed it *twice.*
 
+## short:
+
+- **A few words about Mr. Vaughn from the only one who turned up:** I wish you'd *knocked.*
+- **In the fourth round the referee sat down:** you can't sit *down.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
