@@ -14,7 +14,7 @@ I don't mean that I'm organised. My sister Verity's organised and she gets there
 
 You get to know what it looks like and there's a person in a parked car with the light off and they're not on the phone and they're looking at the dashboard clock. When you walk by they pretend that they've dropped something.
 
-That was my third week at the dancing. Verity's a beginner's class and it's mostly people whose somebody has died or left or else told them to get out of the house. I'd parked by the bins. It took me until then to notice that there'd been the same five cars every time.
+That was my third week at the dancing. The dancing's a beginner's class and it's mostly people whose somebody has died or left or else told them to get out of the house. I'd parked by the bins. It took me until then to notice that there'd been the same five cars every time.
 
 ## What you do in there:
 
@@ -50,7 +50,7 @@ I went and sat in her car.
 
 It smelled of dogs and oranges in there.
 
-Philomena had me hold the cup. She told me that she gets there early on account of her husband. Philomena had been late to everything. He'd been late to the church. He'd been late for all of the kids and he'd walk in with his coat on wrong and everybody'd cheer because they were so pleased to see him. "I sat in more halls next to an empty chair with my bag on it" said Philomena. "I used to be *wild.* I'd say *I'll bury you Bertrand* and I did. He was late for that and there was a thing with the hearse." She had some tea. "Now I can't stand it that there's nobody to wait for. So I get here and I wait. I sit there and I think *where's he got to.* It's twenty minutes when he's only late."
+Philomena had me hold the cup. She told me that she gets there early on account of her husband. Bertrand had been late to everything. He'd been late to the church. He'd been late for all of the kids and he'd walk in with his coat on wrong and everybody'd cheer because they were so pleased to see him. "I sat in more halls next to an empty chair with my bag on it" said Philomena. "I used to be *wild.* I'd say *I'll bury you Bertrand* and I did. He was late for that and there was a thing with the hearse." She had some tea. "Now I can't stand it that there's nobody to wait for. So I get here and I wait. I sit there and I think *where's he got to.* It's twenty minutes when he's only late."
 
 I'd never once thought that somebody could be doing it for that. I'd have looked at her through the glass and I'd have thought that she'd got the wrong night.
 
