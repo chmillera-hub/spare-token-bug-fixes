@@ -10183,6 +10183,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were singing to her that she needn't worry about supper any more and she wasn't even dead:** *why's he got to be dead for that?*
 - **Everybody on a hill has got to carry whatever's been let go of above him:** *I've got my hands empty until two*
 
+## Susan and a man with his legs in a board:
+
+- **She'd told that one before and nobody'd ever asked her about the other baby:** *what color was her hair?*
+- **They'd got him by the ankles in front of everybody and he'd said that he'd catch up on his sleep:** *I'll whistle the rest*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
