@@ -8014,6 +8014,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The revolving door's jammed and Pauline's in it with the man who let her sister go:** you bring your *face.*
 - **Ivor talks to a tractor and he's never talked to his son like that:** is it when you're under a *load?*
 
+## short:
+
+- **How poor can you get and still be a person said Neville and he's six:** you said it about my *sock.*
+- **She'd gone up a flight of stairs to find out how you say Oluwaseun:** say it slow.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
