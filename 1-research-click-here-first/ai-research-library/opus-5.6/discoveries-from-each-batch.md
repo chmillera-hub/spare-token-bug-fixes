@@ -9773,6 +9773,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dot's been scored a two and Fern's been scored a four so on Monday they're putting a parking lot in between them:** *well where's yours?*
 - **Anselm's fixed every boot in this town for forty years and there's one on the counter that he won't touch:** *I'd be the heel*
 
+## forty feet and a purple coat:
+
+- **They told Bernice that she's too close to her son and she's asked them how many feet it ought to be:** *I'm the plate*
+- **Mrs. Abiodun goes out to the airport on Sundays to be there for whoever's got nobody at the gate:** *there you are*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
