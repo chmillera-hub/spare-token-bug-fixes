@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 4:31 PM · <a name="the-house-built-on-days-off-index-a"></a>[The House Built on Days Off](the-house-built-on-days-off.md#the-house-built-on-days-off-index-b)
+A town temporarily lifts an expensive requirement to make room for modest homes. The person financing construction a paycheck at a time gets a peculiar deal.
+
 ### 4:31 PM · <a name="i-want-you-to-have-my-job-index-a"></a>[I Want You to Have My Job](i-want-you-to-have-my-job.md#i-want-you-to-have-my-job-index-b)
 A parent can take enormous pride in a trade and spend years trying to keep a child out of it. Which part of the warning will the child hear?
 
