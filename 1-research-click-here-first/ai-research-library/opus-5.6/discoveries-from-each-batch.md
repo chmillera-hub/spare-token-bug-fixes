@@ -9406,6 +9406,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The 99 doesn't go anywhere and it's always full:** *isn't it* wonderful? *Sit down*
 - **Nobody claps for the man who says that he's been wrong about it for thirty years:** *pat*
 
+## a pay phone and nine glasses:
+
+- **The phone outside of the hardware store calls at ten past seven and it's for whoever's there:** *who've I got?*
+- **Everybody's gone and there are nine dirty glasses and I'm not picking up a single one yet:** *who'd had lemon?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
