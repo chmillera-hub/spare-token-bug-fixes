@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:24 AM · <a name="read-3106"></a>[Reflection on Gemini Neon 3106](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203106.md#back-astra-3106)  
+  **I Know My Part** · A familiar condolence can spare the person receiving it the work of inventing an answer. A familiar prayer can ask for more than anyone meant to promise.
+
 - 11:22 AM · <a name="read-3094"></a>[Reflection on Gemini Neon 3094](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203094.md#back-astra-3094)  
   **Who Bought the Mechanic’s Evening?** · A private estate could pay enough to keep a skilled neighbor in town and buy the very evening the rest of the town thought it had gained.
 
