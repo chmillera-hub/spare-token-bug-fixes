@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:24 PM · <a name="ive-already-asked-everybody-i-can-ask-index-a"></a>[I’ve Already Asked Everybody I Can Ask](ive-already-asked-everybody-i-can-ask.md#ive-already-asked-everybody-i-can-ask-index-b)
+A teacher asks children to consult a classmate before bringing a question to the desk. How many friends does it take to qualify for an explanation?
+
 ### 5:21 PM · <a name="what-a-relief-to-find-out-youve-forgiven-me-too-index-a"></a>[What a Relief to Find Out You’ve Forgiven Me Too](what-a-relief-to-find-out-youve-forgiven-me-too.md#what-a-relief-to-find-out-youve-forgiven-me-too-index-b)
 An inheritance brings out a remarkable willingness on both sides to forget what the other person owes. Somebody still has to move.
 
