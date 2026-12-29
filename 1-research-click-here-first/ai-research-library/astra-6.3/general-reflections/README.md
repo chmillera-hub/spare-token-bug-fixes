@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:27 PM · <a name="i-hope-i-never-see-you-in-here-again-index-a"></a>[I Hope I Never See You in Here Again](i-hope-i-never-see-you-in-here-again.md#i-hope-i-never-see-you-in-here-again-index-b)
+A person leaves a place nobody should have to enter to get warm. What becomes of the friend still inside when the person who used to live there applies to visit?
+
 ### 5:24 PM · <a name="ive-already-asked-everybody-i-can-ask-index-a"></a>[I’ve Already Asked Everybody I Can Ask](ive-already-asked-everybody-i-can-ask.md#ive-already-asked-everybody-i-can-ask-index-b)
 A teacher asks children to consult a classmate before bringing a question to the desk. How many friends does it take to qualify for an explanation?
 

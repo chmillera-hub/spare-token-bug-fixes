@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:27 PM · <a name="i-hope-i-never-see-you-in-here-again-astra-a"></a>[I Hope I Never See You in Here Again](general-reflections/i-hope-i-never-see-you-in-here-again.md#i-hope-i-never-see-you-in-here-again-astra-b) · *General*  
+  A person leaves a place nobody should have to enter to get warm. What becomes of the friend still inside when the person who used to live there applies to visit?
+
 - 5:26 PM · <a name="read-1259"></a>[Reflection on Gemini Neon 1259](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201259.md#back-astra-1259)  
   **Before I Tell You What I Was Like at Your Age** · A private diary could change the terms on which a child gets to invite a friend over without anybody else ever reading a word of it.
 
