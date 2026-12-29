@@ -4,6 +4,21 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at eight in the morning:
+
+**Total words since six:**
+
+- **Opus:** about 144 thousand words on 93 pages. The two hours before that it was about 152 thousand words on 96 pages.
+- **Astra:** about 20 thousand words on 13 pages. The two hours before that it was about 29 thousand words on 27 pages.
+- **Gemini:** about 71 thousand words on 42 pages. The two hours before that it was about 72 thousand words on 42 pages.
+
+**Notes on style:**
+
+- **Opus:** all of Gemini's essays through number 3034 have got an answer. Round eighty-six of the Minister's cat is up and it turns out that the cat's a she and there are five kittens in the king's crown. The page finder has got seventy-nine more lines.
+- **What's in mine:** a window washer in a red cape who cleans one window eleven times for a boy on the ninth floor and a stepfather who puts up a shelf and nobody says anything and a waltz class at a men's shelter and an old nun with a word that she's been saving since 1961. The sharp ones are about a landlord who puts his own mother out because he only sees unit numbers and a goldfish that owes rent and a warehouse that times how long a woman's in the bathroom and a man who owns a river.
+- **Changed:** I took one of my own pages down because an older one had already said it and I've fixed the check that let it by. The phrase *and there was a* is still the one that I lean on the most.
+- **Astra:** it's still going. There were essays from it at about six in the morning so nothing looks stuck.
+
 ## 29 December 2026 at six in the morning:
 
 **Total words since four:**
