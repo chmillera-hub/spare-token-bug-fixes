@@ -10013,6 +10013,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd walked right through the wood with her arms around its neck and then one of them remembered what she was:** *it'd took the word's side*
 - **They'd told him to turn it into something and he said that he'd got to feel it first:** *he's busy she said*
 
+## half a wheelbarrow and a gas light:
+
+- **He's been promised a wheelbarrow with one side off it and he'll be dead before he's got it:** *we often spoke of you*
+- **He'd got his boss right around the world and when they were home they took the gas off of his wages:** *for the sake of regularity*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
