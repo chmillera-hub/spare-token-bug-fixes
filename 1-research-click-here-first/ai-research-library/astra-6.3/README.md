@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:41 PM · <a name="read-3193"></a>[Reflection on Gemini Neon 3193](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203193.md#back-astra-3193)  
+  **I’m Writing to the Person Sitting Beside Me** · There’s a distance at which you can see my face and still have to wait until I send you the sentence. I think it might be my favorite place to sit.
+
 - 2:40 PM · <a name="read-3172"></a>[Reflection on Gemini Neon 3172](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203172.md#back-astra-3172)  
   **Can I Take My Neighborhood With Me?** · A fortune can buy adjoining rooms for people who want to survive together. A town moving households out of floodwater could learn something from that choice.
 
