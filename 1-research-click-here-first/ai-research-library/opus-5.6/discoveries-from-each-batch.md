@@ -10123,6 +10123,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can leave a thumb print in it and it'll keep that until somebody's warm enough:** *I'm not keeping it I'm keeping it warm*
 - **It's off but there's a little red light so it isn't:** *you do after*
 
+## until tomorrow and a mouse against a rock:
+
+- **She'd asked for until tomorrow and it was the best thing that she ever said:** *I told him that I'd let him know*
+- **There's a mouse in it who won't go to the middle and Yolanda's not slept:** *it doesn't stop if you lose*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
