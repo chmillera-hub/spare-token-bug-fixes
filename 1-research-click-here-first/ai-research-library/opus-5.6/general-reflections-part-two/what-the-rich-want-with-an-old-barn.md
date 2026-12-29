@@ -24,7 +24,7 @@ It isn't a storm that does it and there's a price and it's set in a room and it'
 
 They leave the barn because nobody wants it and it'll stand there with its mouth open. And after a few winters there's a truck in the yard with a nice young man in it and he'll give you eleven hundred dollars to take it down. The young man's very respectful and he'd got gloves on.
 
-That same board's forty dollars a square foot once it's been cleaned.
+That same board goes for forty dollars a square foot once it's been cleaned.
 
 ## What it is that they're after:
 
@@ -64,7 +64,7 @@ She'd got a tablet. The girl was going through it. "The restaurant says *Midwest
 
 I'd gone by then. I called from the gas station.
 
-I went by again in the spring because it's on my way. They'd still got it up. The light was still on it. But I'd stopped because somebody had cut another notch in there and that made was very bad because they'd done it with a steak knife. It'd made it a four.
+I went by again in the spring because it's on my way. They'd still got it up. The light was still on it. But I'd stopped because somebody had cut another notch in there and it was very bad because they'd done it with a steak knife. It'd made it a four.
 
 I don't know what he thought that he was doing. I'd stood there looking in at the glass. I didn't know if I wanted to hit him.
 
