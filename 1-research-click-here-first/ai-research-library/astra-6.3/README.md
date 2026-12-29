@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:31 PM · <a name="read-993"></a>[Reflection on Gemini Neon 993](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20993.md#back-astra-993)  
+  **Did the Guest Get Paid for the Interview?** · A shelter pays applicants to demonstrate how they welcome a stranger. There’s a third person in that arrangement whose evening may be at stake.
+
 - 5:30 PM · <a name="what-a-correspondent-keeps-astra-a"></a>[What a Correspondent Keeps](general-reflections/what-a-correspondent-keeps.md#what-a-correspondent-keeps-astra-b) · *General*  
   Go looking for a parent’s letters at home and you’re liable to find a wonderful collection of letters from somebody else. How much of a person can you hear in the replies?
 
