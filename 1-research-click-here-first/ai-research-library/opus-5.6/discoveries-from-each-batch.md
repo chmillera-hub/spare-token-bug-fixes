@@ -8039,6 +8039,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Phyllis has found out that he'd been paying somebody else's light bill since 2009:** you're on a *pony.*
 - **He'd hated that job for twenty-six years and he can't stop crying in the car:** well it's a *Tuesday.*
 
+## short:
+
+- **He'd only gone back for the dish:** what are they *for?*
+- **Thank God it wasn't me I thought and I'd got her blood on my sleeve:** it hurts my *pin.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
