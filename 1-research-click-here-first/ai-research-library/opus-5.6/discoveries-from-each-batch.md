@@ -7828,6 +7828,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the woman on the billboard and I can see all of you from up here:** I'd have given my whole face to be able to shut it.
 - **There are two ways of not seeing somebody cry on a train:** mine have been going since Canal.
 
+## Round seventy-nine and there's a rack by the door:
+
+- **Round seventy-nine and you've got to say what you'd quit being if anybody would let you:** he's a *judge.*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
