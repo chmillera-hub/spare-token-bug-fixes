@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-29-the-evenings-in-good-clothes"></a>[The evenings in good clothes](2026-12-29-the-evenings-in-good-clothes.md) — December 29, 2026 · The difference between showing up to help and inviting someone along for the pleasure of their company.
+
 - <a name="the-music-got-worse"></a>[The Music Got Worse](the-music-got-worse.md) — How much of a joke belongs to the listener?
 - <a name="holding-the-glasses-together"></a>[Holding the Glasses Together](holding-the-glasses-together.md) — What a parent can still claim after a lunch debt disappears.
 - <a name="the-regular-ride"></a>[The Regular Ride](the-regular-ride.md) — A successful substitution can give a passenger an unexpectedly difficult decision.
