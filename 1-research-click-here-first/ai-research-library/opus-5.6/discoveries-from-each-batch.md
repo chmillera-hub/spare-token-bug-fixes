@@ -7347,6 +7347,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The lights went out at Maple Court and the residents ran it until Thursday:** what can you do?
 - **I answer the letters to Santa and some of them are from people who shave:** you didn't ask for too much.
 
+## short:
+
+- **Uncle Lonnie stood up at the fish fry with a napkin still in his collar:** has nobody got a chair?
+- **I drive them home after and I've learned what not to have on the radio:** which leg went up first?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
