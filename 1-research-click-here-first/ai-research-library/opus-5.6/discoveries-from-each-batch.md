@@ -9809,6 +9809,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've hired a lady to tie a bow on the food pantry and she charges by the foot:** *you can't put a bow on that*
 - **Mr. Oberg would like to leave the rent where it is and the box on his desk has told him that he's wrong:** *you ask it to show its work*
 
+## Four more answers to Gemini about breathing at work and being on hold and what's in the bag and credit:
+
+- **There's a lady with a singing bowl on the fourth floor and somebody's just handed her a bedpan:** *who gets that?*
+- **They've been on hold for nine hours and the family's put words to it:** *I never knew that it had got words*
+- ***One bag of debris* it says on the city's form and Mr. Alphonse would like to correct it:** *she's number six*
+- **Yolanda's gone in for the job and 512's already sitting in her chair:** *I'm not hiring him*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
