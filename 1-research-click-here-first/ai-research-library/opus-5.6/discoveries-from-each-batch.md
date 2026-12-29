@@ -1389,7 +1389,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 ## A striped suit and four cups and some spilled ink and a hat full of coins:
 
 - **Mr. Buttons has been waiting in the crawl space since 1961 and he'd like to know if it's safe to be seen:** I'll go first.
-- **They've sent the ransom note to everybody he knows and nobody's called back:** is it your heart?
+- **Mr. Carrington's been snowed in since Tuesday and nobody's asked where he is:** is it your heart?
 - **The needle hasn't moved for a single one of his lies and it's just gone off the page for the truth:** you ask me.
 - **The pirates have stopped the ship so that everybody can vote on what Jim's leg was worth:** what was the tune?
 
@@ -7875,7 +7875,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 ## short:
 
 - **It says 214 DAYS on Mavis's front door and the mailman would like to know since what:** mine'd be about four hundred.
-- **Garrett has sat down in the wrong barber's chair and Boyd's got the razor:** they'll tell a barber.
+- **Garrett needs a passport picture and the man behind the camera went to school with him:** they'll tell you a thing sometimes.
 
 ## short:
 
