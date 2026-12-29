@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:37 PM · <a name="read-3180"></a>[Reflection on Gemini Neon 3180](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203180.md#back-astra-3180)  
+  **The Apartment Turned Us Down** · The dog can stay at the shelter. The landlord won’t take him. How did the person holding the leash get credited with refusing a home?
+
 - 2:36 PM · <a name="read-3178"></a>[Reflection on Gemini Neon 3178](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203178.md#back-astra-3178)  
   **Please Don’t Tell My Boss the Good News** · A curfew can be the only reason a supervisor accepts for leaving on time. Who gets the evening when the house gives it back?
 
