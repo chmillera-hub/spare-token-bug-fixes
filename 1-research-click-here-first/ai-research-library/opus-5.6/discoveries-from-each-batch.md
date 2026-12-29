@@ -9649,6 +9649,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The clock at the town hall's been striking thirteen since January and everybody thinks that it's just them:** *why's it do thirteen?*
 - **Mr. Pockets has been let go because Daphne's turned ten:** *you did the voices*
 
+## a closet door and dryer number six:
+
+- **There's a number on the inside of the closet door and he's been rubbing it out and putting up the next one:** *I'd have liked to get ready*
+- **Ofelia's going to ask for a raise on Monday and the whole of the laundromat's working on it:** *count the tiles*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
