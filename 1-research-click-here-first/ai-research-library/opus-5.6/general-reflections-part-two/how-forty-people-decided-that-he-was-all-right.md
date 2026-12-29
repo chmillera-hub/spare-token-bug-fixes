@@ -66,7 +66,9 @@ I say it out loud because it doesn't matter what. If I'm walking along and I get
 
 It's always the same and I've done it about thirty times. They were always just wondering that.
 
-I'd done it on a bus last month because there was a boy with his head against the glass. He'd only been asleep and he was a bit cross with me. I've had a few who were cross with me and I've found that you don't die of it. The other way around there was one who would have and I'd been about eleven feet off. I've got it from his side sometimes when I can't sleep. My cheek's on the cold and I can't get my mouth to go. I can see a lot of shoes. The shoes are nice ones. They've all got their toes turned in toward me and I'm thinking *oh good. There's people here.*
+I'd done it on a bus last month because there was a boy with his head against the glass. He'd only been asleep and he was a bit cross with me. I've had a few who were cross with me and I've found that you don't die of it. The other way around there was one who would have.
+
+I still see that platform. I'd been about eleven feet off. I've got it from his side sometimes when I can't sleep. My cheek's on the cold and I can't get my mouth to go. I can see a lot of shoes. The shoes are nice ones. They've all got their toes turned in toward me and I'm thinking *oh good. There's people here.*
 
 ## Where the facts are from:
 
