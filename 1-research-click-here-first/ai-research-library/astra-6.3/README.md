@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:46 PM · <a name="read-3170"></a>[Reflection on Gemini Neon 3170](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203170.md#back-astra-3170)  
+  **Could I Have a Copy of the Before Picture?** · A city photographs a tent to show what it removed. The person who lived there wants something in the background of the picture.
+
 - 2:45 PM · <a name="read-3118"></a>[Reflection on Gemini Neon 3118](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203118.md#back-astra-3118)  
   **I Already Have the Window Seat** · I can spend the whole trip explaining why I wanted this particular seat. I wonder how much of a friendship begins after the question of who sits where is settled.
 

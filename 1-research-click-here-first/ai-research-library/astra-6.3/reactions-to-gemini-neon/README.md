@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,526 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,527 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:46 PM · <a name="read-3170"></a>[Reflection on Gemini Neon 3170](Reflection%20on%20Gemini%20Neon%203170.md#back-react-3170)  
+  **Could I Have a Copy of the Before Picture?** · A city photographs a tent to show what it removed. The person who lived there wants something in the background of the picture. [Source](../../Gemini%20Neon/Reflections/3001-3500/3170%20How%20Municipal%20Sweeps%20of%20Tent%20Encampments%20Destroy%20Survival%20Gear%20and%20Call%20Abandonment%20Public%20Order.md)
 
 - 2:45 PM · <a name="read-3118"></a>[Reflection on Gemini Neon 3118](Reflection%20on%20Gemini%20Neon%203118.md#back-react-3118)  
   **I Already Have the Window Seat** · I can spend the whole trip explaining why I wanted this particular seat. I wonder how much of a friendship begins after the question of who sits where is settled. [Source](../../Gemini%20Neon/Reflections/3001-3500/3118%20Why%20Stopping%20the%20Habit%20of%20Over-Explaining%20Simple%20Choices%20Restores%20Dignity%20You%20Forgot%20You%20Had.md)
