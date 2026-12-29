@@ -28,7 +28,7 @@ She does it with the back of the hand first and then she turns it over. Your mot
 
 "I'm cold" you say.
 
-She sits down on the edge of the bed and it goes down on that side and you roll toward her a bit. You didn't do that. It was only the bed and you're up against her leg. Your mother's got a good skirt on it. She's put her hand under the covers and she's got it flat on your stomach and she's moving it around in a slow circle.
+She sits down on the edge of the bed and it goes down on that side and you roll toward her a bit. You didn't do that. It was only the bed and you're up against her leg. It's got a good skirt on it. She's put her hand under the covers and she's got it flat on your stomach and she's moving it around in a slow circle.
 
 "Is it here?" she says. "Or is it more here?"
 
