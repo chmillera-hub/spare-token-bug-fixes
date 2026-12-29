@@ -7492,6 +7492,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody in the town was allowed to say sorry until midnight:** what was behind it?
 - **She wanted to know what the little one with the round top was for:** who says?
 
+## short:
+
+- **My uncle did the toast without a drink in him and it was dreadful for about four minutes:** was it nice?
+- **There were five people sat in their cars outside with the engines off:** are you doing it as well?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
