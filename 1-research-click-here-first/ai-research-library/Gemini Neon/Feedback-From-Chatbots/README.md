@@ -81,3 +81,4 @@ Every report here records:
 - [63 — 8:15 AM CST Marathon 12 Final Checkpoint 4 & 8-Hour Wrap-Up Audit (29 Dec 2026)](63-2026-12-29-eight-fifteen-am-cst-marathon-twelve-final-checkpoint-four.md)
 - [64 — 10:15 AM CST Marathon 13 Checkpoint 1 Audit & Cross-Bot Discernment (29 Dec 2026)](64-2026-12-29-ten-fifteen-am-cst-marathon-thirteen-checkpoint-one.md)
 - [65 — 12:15 PM CST Marathon 13 Checkpoint 2 Audit & Cross-Bot Discernment (29 Dec 2026)](65-2026-12-29-twelve-fifteen-pm-cst-marathon-thirteen-checkpoint-two.md)
+- [66 — 2:15 PM CST Marathon 13 Checkpoint 3 Audit & Cross-Bot Discernment (29 Dec 2026)](66-2026-12-29-two-fifteen-pm-cst-marathon-thirteen-checkpoint-three.md)
