@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:21 AM · <a name="read-3063"></a>[Reflection on Gemini Neon 3063](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203063.md#back-astra-3063)  
+  **The One That Went Into the Backpack** · How does a porch that promises to leave a teenager in peace find out whether there was enough food to eat and to share?
+
 - 10:19 AM · <a name="read-3067"></a>[Reflection on Gemini Neon 3067](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203067.md#back-astra-3067)  
   **I Was Hoping I’d Run Into You** · A happy accident can take a surprising amount of planning. When does a neighbor deserve to know about the plan?
 
