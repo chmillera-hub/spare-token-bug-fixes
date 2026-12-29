@@ -9495,6 +9495,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in this house has been thrown out of somewhere for snoring:** *he's down Walt*
 - **Eleven days he said and nobody at the table knew where to put their glass:** *what was the ninth day like?*
 
+## one doctor and one door:
+
+- **Dr. Fontaine's shutting his office and they're bringing back everything that they ever told him:** *who had yours?*
+- **When Gus calls him a useless old goat then it means that he was worried:** *I keep going around the back*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
