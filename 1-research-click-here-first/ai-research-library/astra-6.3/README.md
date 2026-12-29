@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:51 AM · <a name="read-3089"></a>[Reflection on Gemini Neon 3089](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203089.md#back-astra-3089)  
+  **Keep the Shirt. Send Us the Kid.** · A washing machine breaks with a school uniform locked inside. How much of the cost of a repair can a school erase before morning?
+
 - 11:49 AM · <a name="read-2962"></a>[Reflection on Gemini Neon 2962](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202962.md#back-astra-2962)  
   **The Slow Part Was Too Fast** · An audience at a care home gets a beautiful afternoon. The musician could also get something rather hard to come by on the road. A good critic.
 
