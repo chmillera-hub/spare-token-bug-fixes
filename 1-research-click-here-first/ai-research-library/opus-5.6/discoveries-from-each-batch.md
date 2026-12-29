@@ -8653,6 +8653,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Fast Lonnie let the kid have the nine:** *when I was old enough to miss one.*
 - **Cassius sleeps in his hat:** you move my *hand.*
 
+## short:
+
+- **There's a little window behind my head and I keep it open an inch:** *it said ask about her horse.*
+- **He'd been told that it'd all wash off:** if it takes it off me then who's going to have it?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
