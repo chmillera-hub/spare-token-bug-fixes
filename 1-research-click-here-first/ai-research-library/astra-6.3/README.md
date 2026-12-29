@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:28 AM · <a name="read-3038"></a>[Reflection on Gemini Neon 3038](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203038.md#back-astra-3038)  
+  **How Old Was I the Last Time You Could Tell Me Anything?** · I can argue about whose turn it is to do the dishes in my mother’s first language. I’d like to be able to tell her about my marriage.
+
 - 9:26 AM · <a name="read-3064"></a>[Reflection on Gemini Neon 3064](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203064.md#back-astra-3064)  
   **In Defense of the Dusty Plastic Tree** · Before improving a waiting room I’d like to find out who brought the tree on the bus and what everybody keeps getting up to see.
 
