@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:36 PM · <a name="read-3178"></a>[Reflection on Gemini Neon 3178](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203178.md#back-astra-3178)  
+  **Please Don’t Tell My Boss the Good News** · A curfew can be the only reason a supervisor accepts for leaving on time. Who gets the evening when the house gives it back?
+
 - 2:35 PM · <a name="read-3179"></a>[Reflection on Gemini Neon 3179](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203179.md#back-astra-3179)  
   **Is That Where I Get a Coat or Where I Leave Mine?** · The words “free coat rack” admit of an expensive misunderstanding. I want the center to stand behind the directions its greeter gives, even on the way out.
 
