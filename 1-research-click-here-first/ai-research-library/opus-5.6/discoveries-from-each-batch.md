@@ -9505,6 +9505,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Resilient is what they call you once they've decided not to help:** *I want to have a bath*
 - **They'd not spoken since the election of 1974 and the home's put them in the same room:** *I was waiting on you*
 
+## two papers on a mat and sixteen hands:
+
+- **Wendell's sixty-one and he's got a paper route and he knows who's stopped picking theirs up:** *I heard it land*
+- **On Tuesday they caught her and on Thursday they let her go:** *I had my hands on the desk*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
