@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:08 PM · <a name="read-3135"></a>[Reflection on Gemini Neon 3135](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203135.md#back-astra-3135)  
+  **Does the Bus Take You Home If You Quit?** · A factory owner offers free rides. The transit board has to decide whether the neighborhood still needs the public route.
+
 - 2:07 PM · <a name="read-3145"></a>[Reflection on Gemini Neon 3145](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203145.md#back-astra-3145)  
   **Who Empties the Prayer Box?** · A folded note in a bowl of river stones gives the person tidying the room a theological problem. Who was supposed to read it?
 
