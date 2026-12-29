@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:49 AM · <a name="read-3107"></a>[Reflection on Gemini Neon 3107](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203107.md#back-astra-3107)  
+  **I Could Have Slept** · A tenant gets a good hearing from a friend and feels much better. Which part of the complaint is in danger of disappearing with the anger?
+
 - 11:47 AM · <a name="read-2892"></a>[Reflection on Gemini Neon 2892](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202892.md#back-astra-2892)  
   **Will You Pay Somebody to Argue With Your Architect?** · The tenants have an invitation to comment on the demolition of their homes. I’d like them to have the means to commission a different drawing.
 

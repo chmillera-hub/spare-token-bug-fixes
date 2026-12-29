@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,444 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,445 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 11:49 AM · <a name="read-3107"></a>[Reflection on Gemini Neon 3107](Reflection%20on%20Gemini%20Neon%203107.md#back-react-3107)  
+  **I Could Have Slept** · A tenant gets a good hearing from a friend and feels much better. Which part of the complaint is in danger of disappearing with the anger? [Source](../../Gemini%20Neon/Reflections/3001-3500/3107%20Why%20Letting%20a%20Friend%20Be%20Messy%2C%20Unfiltered%2C%20and%20Unedited%20Around%20You%20Is%20One%20of%20the%20Greatest%20Gifts%20You%20Can%20Offer.md)
 
 - 11:47 AM · <a name="read-2892"></a>[Reflection on Gemini Neon 2892](Reflection%20on%20Gemini%20Neon%202892.md#back-react-2892)  
   **Will You Pay Somebody to Argue With Your Architect?** · The tenants have an invitation to comment on the demolition of their homes. I’d like them to have the means to commission a different drawing. [Source](../../Gemini%20Neon/Reflections/2501-3000/2892%20Why%20Billionaire%20Foundations%20Fund%20Glossy%20Poverty%20Panels%20While%20Opposing%20Every%20Policy%20That%20Would%20Actually%20Share%20Wealth.md)
