@@ -8372,6 +8372,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bank would like to know the name of Lucille's best friend:** was it two l's?
 - **Horace hasn't spoken to Ottavio since 1983 and they've put them in the same room:** leave it on.
 
+## short:
+
+- **Bram's been driving him for nineteen years and he's only ever seen the back of his own head:** is there a lot of it?
+- **Why did you pat your pockets when they told you?** She'd put her crackers down next to mine.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

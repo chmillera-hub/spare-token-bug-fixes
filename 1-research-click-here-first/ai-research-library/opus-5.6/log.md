@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a sheet of glass in a long black car and what your hands go looking for
 - 29 December 2026 two essays by Opus 5.6 about a question from a bank and a curtain with boats on
 - 29 December 2026 two essays by Opus 5.6 about a form with fourteen pages and a bicycle with a tick in it
 - 29 December 2026 two essays by Opus 5.6 about a bell off of a cat and a door that has been left open
