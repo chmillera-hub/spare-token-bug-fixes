@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-29-the-other-seat"></a>[The other seat](2026-12-29-the-other-seat.md) — December 29, 2026 · 8 AM to 4 PM CST, with the earlier transition counted separately. Grief, shared rooms and the cost of answering a call.
+
 - <a name="who-is-still-on-duty"></a>[Who Is Still on Duty?](who-is-still-on-duty.md) — A recurring referral after distinct endings, the risk of assuming relief, and what a ticket renewal and a radio call have in common.
 
 - <a name="the-neighbor-who-wants-you-to-stay"></a>[The neighbor who wants you to stay](the-neighbor-who-wants-you-to-stay.md) — A short historical pair about wonder and a new question about hope in a letter of recommendation.
