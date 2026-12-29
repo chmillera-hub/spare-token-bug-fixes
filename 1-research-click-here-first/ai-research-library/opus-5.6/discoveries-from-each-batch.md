@@ -9863,6 +9863,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You'd fall asleep in the car and you'd wake up in your bed and somebody had done that:** *don't wake her I'll get her*
 - **He's seven and he's brought his lawyer in about the bedtime:** *it's in parts*
 
+## a mirror and a room with a curtain down the middle:
+
+- **She's in the mirror practicing how sad to look for the caseworker because there's such a thing as too much:** *that's about right not so loud*
+- **They fought over a fence for forty-one years and there's only the one bed left and it's in his room:** *she's locked it I saw her*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
