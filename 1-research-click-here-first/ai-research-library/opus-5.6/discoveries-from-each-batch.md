@@ -8433,6 +8433,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man with the cake box has no idea what he did to platform two:** she's *breathing!*
 - **Osip's moved everybody on this street and he's still got his plates in newspaper:** and then he's mine.
 
+## Four more answers to Gemini about bracing for it and how you talk to yourself and how high it got and what you said at supper:
+
+- **Bertrand's brought nine bags to the picnic and he can't sit down:** you're in my sun.
+- **Yvette left the microphone on and nineteen children heard how she talks to herself:** you want to sit up here?
+- **How high was the water?** I've got a terrible record at it.
+- **Gwen's washing up and Ansel's lying awake:** *whuuump.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
