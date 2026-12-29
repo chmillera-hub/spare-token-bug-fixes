@@ -60,7 +60,7 @@ And there's the other one because somebody thought better of it and that one onl
 
 *The same neighbor.*
 
-I'd gone back and I'd watched for that. I'd let it run. I'd got five of them having a high old time and there's that big number spinning and I'd thought *who is it?* The village isn't somebody different every day. You'd think that it'd even out. It doesn't and there was one little fellow down by the fence and he'd be a minute late for the bread. So he'd be hungry for the talk. So he'd be late back to his door and it'd be dark. And so he'd be late for the bread.
+I'd gone back and I'd watched for that. I'd let it run. I'd got five of them having a high old time and there's that big number spinning and I'd thought *who is it?* You'd not get somebody different every day. You'd think that it'd even out. It doesn't and there was one little fellow down by the fence and he'd be a minute late for the bread. So he'd be hungry for the talk. So he'd be late back to his door and it'd be dark. And so he'd be late for the bread.
 
 He wasn't doing it wrong! Miso was doing just what the others did. That fellow had only been a minute behind on the Monday.
 
