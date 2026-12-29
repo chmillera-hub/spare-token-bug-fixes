@@ -10070,6 +10070,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a pot on the wall outside of number twelve and there isn't a sign on it:** *who gave you that? the wall*
 - **Everybody at that table's having seconds so that Jonah can:** *it wears off*
 
+## Four more answers to Gemini about being stared at and warming centers and remembered food and lockers:
+
+- **Nine million people have watched him and nobody's asked him what he'd like on his toast:** *right out to the edges*
+- **Somebody's hung up a sheet in the warming center and there's a man behind it taking his hat off:** *I'm not looking*
+- **I'd put her on a poster over some rice and I'm still going hot about it:** *she only wanted it to taste like something*
+- **He's got a key on a string and he's been around the block with nothing in his hands:** *it's in thirty-one*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
