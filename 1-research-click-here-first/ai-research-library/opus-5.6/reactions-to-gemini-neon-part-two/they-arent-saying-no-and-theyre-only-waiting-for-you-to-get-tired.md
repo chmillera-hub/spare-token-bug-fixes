@@ -22,13 +22,13 @@ So that's who said no to you and it was half a cup of coffee.
 
 It took me a long time to see it because I kept on thinking that they'd got it *wrong.*
 
-You think that. You think that if you could only get the right person on the phone and explain. So you get your papers in order and you call and you're nice. The girl's nice. She says "I completely understand" and she's going to have somebody look at that. And they'll say it's the wrong code. You get the code. Then it's got to be faxed. Who's got a *fax?* You find a place that has one and it's in the back of a shipping store and you stand there feeding Ray's insides into it a page at a time with a boy waiting behind you to send back some shoes. And they didn't get it and they got it but there's a page missing. The company have got it all and it's past the thirty days.
+You think that. You think that if you could only get the right person on the phone and explain. So you get your papers in order and you call and you're nice. The girl's nice. She says "I completely understand" and she's going to have somebody look at that. And they'll say it's the wrong code. You get the code. Then it's got to be faxed. Who's got a *fax?* You find a place that has one and it's in the back of a shipping store and you stand there feeding Ray's insides into it a page at a time with a boy waiting behind you to send back some shoes. And they didn't get it and they got it but there's a page missing. The company has got it all and it's past the thirty days.
 
 And you hang up and you put your head down on the table and you think that you must be stupid. *Other people can do this. I'm no good at this.*
 
 You're not stupid because you've only got it backward. You thought that it was a road with a lot of rocks on it and it's a *wall* that's been painted to look like a road.
 
-Here's what they know. If they say no to a hundred people then there'll be hardly any who'll write back. It's fewer than one. And the ones who do write back and keep at it will get it a lot of the time. The company will say "oh yes. Here you are." You see what that means? It was never no because they'd known that they owed it. The company have only found out that if you ask a scared person to walk around the building one more time then ninety-nine of them will sit down on the curb.
+Here's what they know. If they say no to a hundred people then there'll be hardly any who'll write back. It's fewer than one. And the ones who do write back and keep at it will get it a lot of the time. The company will say "oh yes. Here you are." You see what that means? It was never no because they'd known that they owed it. The company has only found out that if you ask a scared person to walk around the building one more time then ninety-nine of them will sit down on the curb.
 
 It's not a mistake because it's the thing that they *make.* Some places make shoes.
 

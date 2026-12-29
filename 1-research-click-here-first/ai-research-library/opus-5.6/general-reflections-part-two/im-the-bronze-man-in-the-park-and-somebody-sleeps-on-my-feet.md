@@ -58,7 +58,7 @@ There was a man in a long coat with a clipboard and he stood where the brides st
 
 "It's a disgrace" he was saying into his phone. "It's a *historic monument.* I've got donors walking through here in May." The man was talking about the blankets. He'd looked right at them. "No. I know. Put in the bars."
 
-I didn't know what bars were. Nestor did. They've done it on the benches and they've done it over by the library. A bar is a sort of a row of iron teeth and they bolt them down into any place where a person could lie and they'll put them right in between my feet. The city are going to put a fence around me as well and there'll be a light that shines up under my chin so that everyone can see how generous I was.
+I didn't know what bars were. Nestor did. They've done it on the benches and they've done it over by the library. A bar is a sort of a row of iron teeth and they bolt them down into any place where a person could lie and they'll put them right in between my feet. The city is going to put a fence around me as well and there'll be a light that shines up under my chin so that everyone can see how generous I was.
 
 The man in the coat has a good firm hand on his lapel and he's got somebody else's chin.
 

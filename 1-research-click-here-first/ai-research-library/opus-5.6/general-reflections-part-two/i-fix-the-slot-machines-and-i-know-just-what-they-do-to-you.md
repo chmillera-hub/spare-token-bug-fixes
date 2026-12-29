@@ -54,7 +54,7 @@ And I was at my kid's for supper and she'd got her phone by her plate. My girl w
 
 I know that wheel and I could tell you what page it's on. You don't need for it to go around because the thing's already in there. They've put in the wait and it's a llama.
 
-And there's no chair to get up from and no bus and nobody's got to be eighteen. My kid's got it under her pillow because she's fifteen and she's sitting out there on that step at three in the morning in her good shirt and what she's waiting to find out is if there's anybody who likes her. The company have got it figured for how often. If it said yes every time then she'd get bored with it and if it was never then she'd go and find a friend. So they've set it. There's some fellow in a very nice office with a bowl of fruit and he knows to the penny how lonely you've got to keep a girl so that she'll stay in the chair.
+And there's no chair to get up from and no bus and nobody's got to be eighteen. My kid's got it under her pillow because she's fifteen and she's sitting out there on that step at three in the morning in her good shirt and what she's waiting to find out is if there's anybody who likes her. The company has got it figured for how often. If it said yes every time then she'd get bored with it and if it was never then she'd go and find a friend. So they've set it. There's some fellow in a very nice office with a bowl of fruit and he knows to the penny how lonely you've got to keep a girl so that she'll stay in the chair.
 
 That fellow would say that it's for *connecting* people. I looked at her across the potatoes and she was about as connected as those four hundred.
 

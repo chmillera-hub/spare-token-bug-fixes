@@ -64,7 +64,7 @@ You've been a thing that people put gloves on for. They'll put on a pair to hand
 
 ## What I'd say to the ones with the gate:
 
-There's a company that gets paid by the bed. I looked it up. If the beds aren't full then they get paid anyway and so there's a county that's on the hook for the empties and you'd better believe that it finds some folks to lie down in them. The company have got a man there who gets eleven million a year. The company have got money for a new sign.
+There's a company that gets paid by the bed. I looked it up. If the beds aren't full then they get paid anyway and so there's a county that's on the hook for the empties and you'd better believe that it finds some folks to lie down in them. The company has got a man there who gets eleven million a year. The company has got money for a new sign.
 
 I asked them for a bench. I wrote four letters. I'd like for there to be a bench and a roof on it for the ones that I can't get to and a light. The company said that it was a liability.
 

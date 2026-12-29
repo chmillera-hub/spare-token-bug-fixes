@@ -106,7 +106,7 @@ There's a place about halfway down between a banker and a woman who cuts up meat
 
 Mr. Finch's got his jacket off because it got warm in there. He's been telling somebody a story and he has gravy on his chin. Mr. Finch had held out for two more days on principle and then somebody had passed him a plate because he was in the way.
 
-And Mr. Kemp's sitting there with his hands in his lap and there's a roll in front of him. It's just a roll and it's got some steam going up. He's been looking at it for a very long time and nobody's rushing him. Everybody have gone on talking over his head.
+And Mr. Kemp's sitting there with his hands in his lap and there's a roll in front of him. It's just a roll and it's got some steam going up. He's been looking at it for a very long time and nobody's rushing him. Everybody has gone on talking over his head.
 
 "What do I owe?" he says to Dorothea when she goes by with the pitcher.
 

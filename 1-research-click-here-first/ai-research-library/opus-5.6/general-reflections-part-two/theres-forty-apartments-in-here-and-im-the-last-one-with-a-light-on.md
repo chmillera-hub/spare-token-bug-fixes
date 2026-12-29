@@ -26,7 +26,7 @@ The company can't put her out. She's got a piece of paper that says that she can
 
 So they're being patient. The owners took out the light in the stairwell because it was a hazard. The elevator's been *awaiting a part* since a year ago August and she's on six. The heat goes off on a Friday and there's a number to call and there's a machine and it says that the office will be open on Monday. There was a man who was sent about the mice and there've been a good many more mice since then. It's never anything that you could take to a judge. The office will send up a very nice boy with an iPad and he'll say "Mrs. Bright wouldn't you be more *comfortable* someplace?" and he looks around at her ceiling as though it was something that she'd done to it.
 
-The company have offered her a hundred thousand dollars and she'd laughed.
+The company has offered her a hundred thousand dollars and she'd laughed.
 
 "What would I do with it?" she'd told him. "I've got a chair."
 
