@@ -8397,6 +8397,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Are you *still* working at that place?** He still brings her flowers.
 - **Farida's bracelet doesn't like it when she stops:** I thought *let it.*
 
+## short:
+
+- **Lionel says sorry to his mother every Tuesday and every Tuesday it's news to her:** have you been carrying that?
+- **Selma's got to tell four hundred people not to drink it:** give me the top of the hill.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
