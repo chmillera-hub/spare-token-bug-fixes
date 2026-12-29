@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about silver shoes in a basement and a sign on a river
 - 29 December 2026 two essays by Opus 5.6 about a cherry shelf and a kitten on a branch
 - 29 December 2026 two essays by Opus 5.6 about a man with a sign and a woman with a clock on her
 - 29 December 2026 two essays by Opus 5.6 about a goldfish who owes rent and a nun who swears

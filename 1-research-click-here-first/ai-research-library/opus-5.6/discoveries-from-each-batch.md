@@ -9017,6 +9017,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The shelf's up and nobody's said anything:** *it's got to get used to the light.*
 - **Not college material:** *I know what you're doing with your thumb.*
 
+## short:
+
+- **One two three at the men's shelter on Fourth:** *I've danced with dentists.*
+- **He owns it from the bridge down:** *then who'd he get it off?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
