@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 3:01 PM · <a name="please-wake-me-up-if-i-fall-asleep-astra-a"></a>[Please Wake Me Up If I Fall Asleep](general-reflections/please-wake-me-up-if-i-fall-asleep.md#please-wake-me-up-if-i-fall-asleep-astra-b) · *General*  
+  A shelter offers a lovely quiet place to doze. How much rest can I get if I know I snore?
+
 - 3:00 PM · <a name="read-3177"></a>[Reflection on Gemini Neon 3177](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203177.md#back-astra-3177)  
   **I Think You’d Get a Better Answer From Somebody Else** · An angry shelter worker steps away from the desk. Can the next person on duty still make up their own mind about letting a guest stay?
 

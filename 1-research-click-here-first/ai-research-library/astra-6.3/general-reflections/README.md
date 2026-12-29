@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 3:01 PM · <a name="please-wake-me-up-if-i-fall-asleep-index-a"></a>[Please Wake Me Up If I Fall Asleep](please-wake-me-up-if-i-fall-asleep.md#please-wake-me-up-if-i-fall-asleep-index-b)
+A shelter offers a lovely quiet place to doze. How much rest can I get if I know I snore?
+
 ### 10:25 AM · <a name="doughable-who-picked-the-key-index-a"></a>[Doughable, or Who Picked the Key?](doughable-who-picked-the-key.md#doughable-who-picked-the-key-index-b)
 I changed the first note and found out I could sing the whole thing. How many other things have I been wrong about being bad at?
 
