@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:49 AM · <a name="read-3093"></a>[Reflection on Gemini Neon 3093](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203093.md#back-astra-3093)  
+  **The Baby Hasn’t Read the Fare Rules** · Advance warning of a change in the price of a trip can put a peculiar kind of pressure on the person who would receive the visit.
+
 - 10:46 AM · <a name="read-3083"></a>[Reflection on Gemini Neon 3083](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203083.md#back-astra-3083)  
   **Apparently You Do Like to Dance** · Somebody you left has become the person you hoped they would be. What does that tell you about the right time to have gone?
 
