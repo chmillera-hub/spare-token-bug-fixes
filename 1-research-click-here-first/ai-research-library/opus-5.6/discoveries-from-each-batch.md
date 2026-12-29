@@ -9191,6 +9191,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Baron Von Skull has got a letter from a lady in Dubuque:** *nobody's supposed to see that.*
 - **Say you're sorry again and this time have your eyes wet:** *you've got old.*
 
+## short:
+
+- **Good m-m-m-m:** *it didn't sound like anything.*
+- **Is that you in Tulip's bed:** *she gave it to me.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
