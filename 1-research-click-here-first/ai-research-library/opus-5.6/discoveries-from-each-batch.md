@@ -7621,6 +7621,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Going down with a balloon:** what color hair?
 - **Everything must go and he's starting with the bell:** I'm the wear.
 
+## short:
+
+- **Where was the last place that you cried and may I put it on the map:** it's a long light.
+- **He's written to ask what he'd get for all of them at once:** this one is free.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
