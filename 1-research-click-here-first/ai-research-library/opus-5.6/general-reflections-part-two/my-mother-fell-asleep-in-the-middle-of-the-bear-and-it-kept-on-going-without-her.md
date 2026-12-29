@@ -12,7 +12,7 @@
 
 There's a dormouse in *Alice* and people always go right past him because he's asleep.
 
-The dormouse is's sat there between the two of them. They're using him for a cushion and they've got their elbows on him. And somebody says "tell us a story!" and the Hatter says to be quick about it or he'll drop off before the end. So he does and he sits up and off he goes. There were three little sisters and they lived at the bottom of a well.
+The dormouse is sat there between the two of them. They're using him for a cushion and they've got their elbows on him. And somebody says "tell us a story!" and the Hatter says to be quick about it or he'll drop off before the end. So he does and he sits up and off he goes. There were three little sisters and they lived at the bottom of a well.
 
 He's out of breath and he's getting it all from God knows where. "What did they live on?" says Alice and he's got to stop and think for a minute or two and he says "treacle." She tells him that they'd have been sick. "So they were" he says. "*Very* sick."
 

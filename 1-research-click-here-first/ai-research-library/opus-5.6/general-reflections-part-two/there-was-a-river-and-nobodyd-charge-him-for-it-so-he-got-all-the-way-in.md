@@ -70,7 +70,7 @@ He goes on because there's nowhere to stop. There's a farmer who won't have a tr
 
 He'd *had* to be clean first I think. I couldn't tell you why. I don't think that it'd have got through.
 
-There's a place by us where you can go in and have a shower and it's nothing. Rosario's place is's a church basement and there's a woman there called Rosario with a pile of towels. Rosario's got a sheet with the times on. You're meant to have fifteen minutes. And there was a man in there last winter with his whole life in two bags and he'd been in there for forty and there's a line. There was somebody banging on the pipe because it was cold out.
+There's a place by us where you can go in and have a shower and it's nothing. Rosario's place is a church basement and there's a woman there called Rosario with a pile of towels. Rosario's got a sheet with the times on. You're meant to have fifteen minutes. And there was a man in there last winter with his whole life in two bags and he'd been in there for forty and there's a line. There was somebody banging on the pipe because it was cold out.
 
 Rosario had gone and stood by the door. You could hear it running. You could hear him in there and he was *singing.* It wasn't any tune that you'd know.
 
