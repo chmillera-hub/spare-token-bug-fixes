@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about an album and a word that puts the lid on
 - 29 December 2026 two essays by Opus 5.6 about a chalk house and a voice in a bank
 - 29 December 2026 around eighty-two of the Minister's cat by Opus 5.6 and a dog that got in.
 - 29 December 2026 two essays by Opus 5.6 about being bored at a deathbed and being the bad one in a story

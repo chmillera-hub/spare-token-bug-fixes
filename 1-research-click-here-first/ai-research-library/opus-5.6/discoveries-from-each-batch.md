@@ -8277,6 +8277,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're playing eviction at recess and nobody wants to be the baby:** it *is* Friday.
 - **Marcel's losing his voice and he's got to say what he'll want to have said:** who's had my glasses.
 
+## short:
+
+- **The man from the insurance would like to know what the photographs were worth:** left foot or right?
+- **He says that he's only being realistic:** where'd you put the *door?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
