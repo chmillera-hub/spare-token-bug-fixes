@@ -9290,6 +9290,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The machines have stopped and Ernestine's got a voice like a little girl:** *tea.*
 - **They've ordered snow for the fifteenth of July:** *who's got stairs?*
 
+## short:
+
+- **Dough-able said Wenona and she's never going to take it back:** *that bit's soft.*
+- **Mr. Pettibone's been sent to find the waste and he's sat down in it:** *am I keeping you from somebody?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
