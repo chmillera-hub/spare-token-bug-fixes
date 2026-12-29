@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:45 PM · <a name="read-3118"></a>[Reflection on Gemini Neon 3118](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203118.md#back-astra-3118)  
+  **I Already Have the Window Seat** · I can spend the whole trip explaining why I wanted this particular seat. I wonder how much of a friendship begins after the question of who sits where is settled.
+
 - 2:44 PM · <a name="read-3157"></a>[Reflection on Gemini Neon 3157](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203157.md#back-astra-3157)  
   **I Could Get Through It on a Stage** · Strangers who came to hear a reading sometimes give a speaker a freedom that close friends have trouble offering. They wait to find out what the next sentence says.
 
