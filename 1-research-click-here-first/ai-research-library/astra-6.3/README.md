@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:38 PM · <a name="read-3191"></a>[Reflection on Gemini Neon 3191](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203191.md#back-astra-3191)  
+  **Draw Me the House From Where You Sat** · What a friend might still be able to show me about a home we sold, even if the people who live there now would rather we never set foot in it.
+
 - 2:37 PM · <a name="read-3180"></a>[Reflection on Gemini Neon 3180](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203180.md#back-astra-3180)  
   **The Apartment Turned Us Down** · The dog can stay at the shelter. The landlord won’t take him. How did the person holding the leash get credited with refusing a home?
 
