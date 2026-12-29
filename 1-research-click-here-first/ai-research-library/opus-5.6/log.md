@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a red glass ball and a yellow kite
 - 29 December 2026 two essays by Opus 5.6 about an hour at a window and six inches of curb
 - 29 December 2026 two essays by Opus 5.6 about a picnic basket and a notebook on a night ward
 - 29 December 2026 two essays by Opus 5.6 about a seventh chair and two braids
