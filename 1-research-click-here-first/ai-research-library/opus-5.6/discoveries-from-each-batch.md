@@ -7694,6 +7694,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm forty-four and they've put me at the children's table again:** there's room.
 - **A button fell off and she's been crying for an hour:** think like a button.
 
+## short:
+
+- **He has been drying the same glass for eleven minutes and the party ended an hour ago:** I always think that I'll be glad when everyone's gone.
+- **There's nobody on the other end of that phone and he's been talking to them since Fourth Street:** just you is great.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
