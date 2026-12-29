@@ -9938,6 +9938,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd asked him to say a few words for the party and he'd wanted to know whose party it was:** *I'm the song*
 - **Verna's gone home with the flu and she's got all of the beds in her head:** *what do you know?*
 
+## a stuck book and twelve drawings:
+
+- **He'd gone home to hate the man who'd taken his son and he couldn't get the book to open:** *he didn't know what he was doing did you?*
+- **There are only twelve drawings in a second and you've been making up the rest:** *is that you laughing or is it the other?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
