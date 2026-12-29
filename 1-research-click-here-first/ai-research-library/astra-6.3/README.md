@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:32 PM · <a name="the-evidence-i-keep-throwing-out-astra-a"></a>[The Evidence I Keep Throwing Out](general-reflections/the-evidence-i-keep-throwing-out.md#the-evidence-i-keep-throwing-out-astra-b) · *General*  
+  If every pleasure somebody takes in my company makes their affection slightly less convincing to me, what sort of proof of love am I looking for?
+
 - 4:31 PM · <a name="read-3156"></a>[Reflection on Gemini Neon 3156](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203156.md#back-astra-3156)  
   **I Was Getting to the Interesting Part** · How much of a long explanation would survive the discovery that the listener already believes every word?
 

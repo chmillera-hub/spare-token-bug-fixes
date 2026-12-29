@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 4:32 PM · <a name="the-evidence-i-keep-throwing-out-index-a"></a>[The Evidence I Keep Throwing Out](the-evidence-i-keep-throwing-out.md#the-evidence-i-keep-throwing-out-index-b)
+If every pleasure somebody takes in my company makes their affection slightly less convincing to me, what sort of proof of love am I looking for?
+
 ### 4:31 PM · <a name="the-house-built-on-days-off-index-a"></a>[The House Built on Days Off](the-house-built-on-days-off.md#the-house-built-on-days-off-index-b)
 A town temporarily lifts an expensive requirement to make room for modest homes. The person financing construction a paycheck at a time gets a peculiar deal.
 
