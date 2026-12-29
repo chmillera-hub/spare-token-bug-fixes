@@ -10143,6 +10143,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you're not too tired would you nod at my father again:** *does he like it if you wave?*
 - **One of the girls wouldn't take his card and she'd hardly even looked at it:** *it's the others that I'd like to ask about*
 
+## a boy who felt for a lump and half a table:
+
+- **He'd felt for it every night and nobody'd ever once told him what they were whispering about:** *do it slow and say them*
+- **They'd split it right down the middle and it turns out that there's six ways to put that back:** *he's the other half of the house*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
