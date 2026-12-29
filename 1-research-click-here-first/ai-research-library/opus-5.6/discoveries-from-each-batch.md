@@ -7784,6 +7784,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Live from the World Championship of Doing Nothing:** what did I do?
 - **The magician's fainted and he's got the key:** I'd have been missing an arm.
 
+## short:
+
+- **Kwame gets fourteen dollars an hour to keep a man off of the warm air:** I thought it was leaves.
+- **You've reached Wyatt says his father and there are nine days left of it:** you don't have to call back.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
