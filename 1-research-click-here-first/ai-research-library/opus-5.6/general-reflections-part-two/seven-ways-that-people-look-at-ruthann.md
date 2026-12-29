@@ -44,13 +44,13 @@ Ruthann had took his hand off her as if it was something that he'd dropped.
 
 The one with the job had been very nice about it.
 
-It was the front desk. Ruthann had had all of the experience. Ruthann had seen him look at the paper and then he'd looked at her and he'd got a small pain. The desk man man had said "I'm just thinking of the *guests.*" The desk man had wondered if she'd be happier in the back. The back's where the laundry is and there's a window but it's painted.
+It was the front desk. Ruthann had had all of the experience. Ruthann had seen him look at the paper and then he'd looked at her and he'd got a small pain. The desk man had said "I'm just thinking of the *guests.*" The desk man had wondered if she'd be happier in the back. The back's where the laundry is and there's a window but it's painted.
 
 I'd like to say a word about that fellow because he isn't at a bus stop. That fellow man's got a chair and a key and there's a woman's rent in his mouth. You can get past a man who stares. That one there'll go home at five and he'll tell them that he'd had such a lovely girl in and it was a *shame.* And she's got to go and stand in a line for a box of cereal so that some folks from Dayton don't get put off their eggs. There's a law against it in a good few places and he knew about the law and that's how he'd got to saying *happier.*
 
 Ruthann had said to him "Which guests?"
 
-The desk man had not known what to do with that. The desk man man had looked around behind him.
+The desk man had not known what to do with that. The desk man had looked around behind him.
 
 "I'd like to meet them" said Ruthann. "Have they wrote in?"
 
@@ -82,7 +82,7 @@ Ruthann had got off at her stop and she'd gone the wrong way down the street. Ru
 
 It's dark in there and he'd got his glasses off.
 
-The last one's a big slow man and he's called Winslow and he puts in elevators. The soup was because it was their first time at his place and he'd got soup. They'd ate it. The pair of them had got on to the couch and she'd done what she always did and she'd put herself on the end with the lamp behind her so the one side'd be out of it.
+The last one's a big slow man and he's called Winslow and he puts in elevators. It was their first time at his place and he'd got soup because it's the thing he can do. They'd ate it. The pair of them had got on to the couch and she'd done what she always did and she'd put herself on the end with the lamp behind her so the one side'd be out of it.
 
 Winslow had got up. Winslow had gone around and moved the lamp.
 
