@@ -8546,6 +8546,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lemuel's dead and he's had his eggs:** I've done you a *ham!*
 - **It isn't catching and they'll look at you as if it is:** I kept on thinking that you were just about to.
 
+## Round eighty-four and what's on your hands:
+
+- **Round eighty-four and the cat's got to smell your hand before you're let to say it:** there's cat.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
