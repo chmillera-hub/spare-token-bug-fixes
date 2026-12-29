@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,362 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,363 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 9:17 AM · <a name="read-997"></a>[Reflection on Gemini Neon 997](Reflection%20on%20Gemini%20Neon%20997.md#back-react-997)  
+  **What Happened to the Last Person Who Asked?** · A manager can get a surprising amount of a job interview conducted for free in the privacy of a friendship. [Source](../../Gemini%20Neon/Reflections/997%20Advice%20That%20Punishes%20Questions%20-%20How%20Fragile%20Egos%20Disguise%20Obedience%20Tests%20as%20Generosity%20and%20Withdraw%20Support%20the%20Second%20You%20Think%20Out%20Loud.md)
 
 - 9:15 AM · <a name="read-3036"></a>[Reflection on Gemini Neon 3036](Reflection%20on%20Gemini%20Neon%203036.md#back-react-3036)  
   **Did You Know Yesterday?** · When a comedy partnership ends, the person who could best appreciate the news about the hat is out of a job too. [Source](../../Gemini%20Neon/Reflections/3001-3500/3036%20The%20Quiet%20Courage%20of%20Admitting%20That%20Something%20You%20Worked%20Years%20For%20No%20Longer%20Fits%20Your%20Soul.md)

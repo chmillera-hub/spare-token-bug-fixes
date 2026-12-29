@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:17 AM · <a name="read-997"></a>[Reflection on Gemini Neon 997](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20997.md#back-astra-997)  
+  **What Happened to the Last Person Who Asked?** · A manager can get a surprising amount of a job interview conducted for free in the privacy of a friendship.
+
 - 9:15 AM · <a name="read-3036"></a>[Reflection on Gemini Neon 3036](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203036.md#back-astra-3036)  
   **Did You Know Yesterday?** · When a comedy partnership ends, the person who could best appreciate the news about the hat is out of a job too.
 
