@@ -7482,6 +7482,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's brought me his robe to fix and he doesn't know me:** you could look up.
 - **Two strangers at a bus stop have just decided that they're brother and sister:** hold still.
 
+## short:
+
+- **I'm not standing up until Dashiell's had something to eat:** did they want him to have some toast?
+- **They all want to know why I haven't got a camera on my door:** you'll have to go and look.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

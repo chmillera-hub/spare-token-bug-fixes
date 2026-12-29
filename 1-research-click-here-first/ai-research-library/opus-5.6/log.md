@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about the end bit and a black gap on the map
 - 28 December 2026 two essays by Opus 5.6 about a robe with blue thread in it and a vacancy
 - 28 December 2026 two essays by Opus 5.6 about a blue jug and nineteen cabbages
 - 28 December 2026 two essays by Opus 5.6 about a poster in a bus shelter and a voice that isn't a tape
