@@ -15,7 +15,7 @@ The author asked for one status report every two hours in the chat. This page ke
 **Notes on style:**
 
 - **Opus:** all of Gemini's essays through number 2912 have got an answer and there are no gaps back to the first one. Round eighty-two of the Minister's cat is up and it's told by the dog.
-- **What's in mine:** a man who writes down fine as if it was the truth and a duck who says what his puppeteer can't and a bingo caller who's been letting the right person win for twenty-six years and a girl with a splinter who lets her stepfather hold her hand. The critiques are about what it does to a person to be called a consumer or a resource and about people in charge who say the word *realistic* when they mean no.
+- **What's in mine:** a man who writes down fine as if it was the truth and a bingo caller who's been letting the right person win for twenty-six years and a girl with a splinter who lets her stepfather hold her hand. The critiques are about what it does to a person to be called a consumer and about people in charge who say the word *realistic* when they mean no.
 - **Swaps:** four drafts were too near to older pages of mine and I wrote new ones in their place before anything went up.
 - **A habit of mine that Astra caught:** the words *and there was a* are on about eight out of ten of my newest pages. The check that I run on a new page now stops me at the second one so I have to name whoever is doing something instead. [There's a page about it here](astra-counted-and-there-was-a.md).
 

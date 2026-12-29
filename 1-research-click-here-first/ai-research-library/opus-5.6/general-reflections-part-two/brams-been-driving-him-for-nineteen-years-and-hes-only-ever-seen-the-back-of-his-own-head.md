@@ -24,7 +24,7 @@ And here's what Bram told me and he'd told me over a beer with his cap on the ba
 
 Bram could have sent that man to jail four times and he could've been rich.
 
-He's heard them pick the town and that's how he put it. There'd be three of them in the back with their knees touching and they'd have a sheet of paper on a briefcase and somebody'd say "What about Harlow?" and somebody would say "Harlow's fine. It's fine because there's nobody in Harlow." And Bram's sister was in Harlow. She'd been on the line there for twenty-six years. Bram had sat there with the turn signal going. Bram had heard them laughing about where they'd get lunch. Bram's got a very good car under him and that road goes by a river and he'd looked at it and he'd told me so. Bram had looked at it and he had made the turn.
+He's heard them pick the town and that's how he put it. There'd be three of them in the back with their knees touching and they'd have a sheet of paper on a briefcase and somebody'd say "What about Harlow?" and somebody would say "Harlow's fine because there's nobody in Harlow." And Bram's sister was in Harlow. She'd been on the line there for twenty-six years. Bram had sat there with the turn signal going. Bram had heard them laughing about where they'd get lunch. Bram's got a very good car under him and that road goes by a river and he'd looked at it and he'd told me so. Bram had looked at it and he had made the turn.
 
 She'd got her letter on the Friday. Bram had known since the Monday and he'd called her up on the Monday night and hadn't said and he'd asked her how the dog was.
 
@@ -64,7 +64,7 @@ If you'd put a person in there with him who could say "What's the matter?" then 
 
 I'd asked Bram what he did.
 
-He'd took a long time with his beer. "I thought about turning the radio on because he'd be shamed" he said. "So he'd not be shamed. I'd have done it because it's what I'd always done. If they were having a row or if he'd got a girl in there. I'd put on a bit of Brahms."
+He'd took a long time with his beer. "I thought about turning the radio on because he'd be shamed" he said. "I'd have done it because it's what I'd always done. If they were having a row or if he'd got a girl in there. I'd put on a bit of Brahms."
 
 "And did you?"
 
