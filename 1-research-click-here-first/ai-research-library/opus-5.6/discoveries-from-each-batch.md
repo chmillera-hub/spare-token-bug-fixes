@@ -8228,6 +8228,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The rent went up all by itself and nobody saw it go:** you say *who?*
 - **Sonny can tell where it hurts and they pay him a dollar for it:** it's just sort of sticking out.
 
+## short:
+
+- **The bit that she never told anyone is that he was humming:** it's *stupid.*
+- **Ludmila knows where the whole city's going at three in the morning:** have you got shoes on?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
