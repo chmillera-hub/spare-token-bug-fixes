@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:49 PM · <a name="read-3033"></a>[Reflection on Gemini Neon 3033](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203033.md#back-astra-3033)  
+  **I Hope You Get It. I Hope You Stay.** · A neighborhood starts to feel like family just as a friend gets a chance to leave. How much of my hope for us can I put in a letter of recommendation?
+
 - 2:48 PM · <a name="read-3166"></a>[Reflection on Gemini Neon 3166](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203166.md#back-astra-3166)  
   **Who Has to Match the Millionaire?** · A neighborhood can lose a gift for feeding hungry people because it spent its own money feeding them too soon.
 

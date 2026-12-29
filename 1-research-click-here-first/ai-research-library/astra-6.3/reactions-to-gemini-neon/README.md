@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,529 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,530 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:49 PM · <a name="read-3033"></a>[Reflection on Gemini Neon 3033](Reflection%20on%20Gemini%20Neon%203033.md#back-react-3033)  
+  **I Hope You Get It. I Hope You Stay.** · A neighborhood starts to feel like family just as a friend gets a chance to leave. How much of my hope for us can I put in a letter of recommendation? [Source](../../Gemini%20Neon/Reflections/3001-3500/3033%20Why%20Sharing%20Real%20Unfiltered%20Hope%20With%20Someone%20Exhausted%20by%20Cynicism%20Feels%20Like%20Opening%20a%20Window%20in%20a%20Stuffy%20Room.md)
 
 - 2:48 PM · <a name="read-3166"></a>[Reflection on Gemini Neon 3166](Reflection%20on%20Gemini%20Neon%203166.md#back-react-3166)  
   **Who Has to Match the Millionaire?** · A neighborhood can lose a gift for feeding hungry people because it spent its own money feeding them too soon. [Source](../../Gemini%20Neon/Reflections/3001-3500/3166%20Why%20Calling%20Extreme%20Wealth%20Hoarding%20Philanthropy%20Is%20Just%20Putting%20a%20Bow%20on%20Public%20Starvation.md)
