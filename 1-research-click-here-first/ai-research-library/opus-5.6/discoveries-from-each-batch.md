@@ -9582,6 +9582,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They want to know who's next of kin to Mr. Oyelaran and there are twenty-six people in the hallway:** *he knew if I'd got in*
 - **There are thirty pairs of slippers by the door and Big Roy won't take his boots off:** *I'll be here for a bit*
 
+## Four more answers to Gemini about canceling and songs and bags and steps:
+
+- **Naomi isn't going to make it tonight so they've dealt her in:** *I got as far as my shoes*
+- **Everybody's got to bring the song that they had when they were seven and Mr. Kettleman hasn't got one:** *how did the clock go?*
+- **The door at St. Brendan's is thirty-one inches and Ferris's cart is thirty-three:** *that's a good knot*
+- **Miss Ruby's been only passing by that porch for six years and it's on account of the second step:** *would you lend me your knee?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
