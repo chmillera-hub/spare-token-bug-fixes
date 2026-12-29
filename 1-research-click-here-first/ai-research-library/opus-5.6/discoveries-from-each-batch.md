@@ -7537,6 +7537,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I called her son out and I was right:** nobody'd said anything about how he slid.
 - **I finish them:** you can see exactly where she hands it to you.
 
+## short:
+
+- **I've reviewed four hundred restaurants and on Wednesday I stood in line for a box:** beans I think.
+- **There were two sets of plates and I asked why:** she'd got her plate picked up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
