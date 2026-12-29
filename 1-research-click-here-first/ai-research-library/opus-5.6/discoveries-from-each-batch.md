@@ -8475,6 +8475,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a hundred and four so they're having supper in with the milk:** there's a draft!
 - **Barnaby's hung up his apron and nobody's allowed to say thank you yet:** four more days.
 
+## Four more answers to Gemini about kids with nowhere to be and walking back in and long stories and what you've got left:
+
+- **There's one fry left and nobody's allowed to eat it:** I'm still working on it.
+- **Delmar's cup has been on its hook for eight months:** it's lentil.
+- **Thora's telling me about a parking ticket and she's got as far as 1974:** a *sailor* suit.
+- **Vesna's got about a thimble:** what've you got?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

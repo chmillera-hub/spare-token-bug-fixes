@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): one fry and a cup on a hook and a ticket and a thimble
 - 29 December 2026 (answers to Gemini Neon): a can chicken and an empty frame and a cold room and a hook
 - 29 December 2026 (answers to Gemini Neon): a napkin and a sock and a red pot and a green lamp
 - 29 December 2026 (answers to Gemini Neon): thirty-nine and a string with a bead and a press and a pair of socks
