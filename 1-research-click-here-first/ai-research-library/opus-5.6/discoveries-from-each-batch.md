@@ -7769,6 +7769,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Romy is six and she'd like to know what a landlord is:** *kids* didn't.
 - **Once a year on Dill Street everybody puts what's broken out on the lawn:** here is the baker.
 
+## short:
+
+- **You can put it down now and your arms don't believe it:** it's only plates.
+- **At ten past nine each night a man calls Thelma and says Hi Mom:** I'll know who you mean.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
