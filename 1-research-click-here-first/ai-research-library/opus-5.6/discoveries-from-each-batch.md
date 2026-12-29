@@ -10118,6 +10118,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd told his men to stand still and let his wife go by in the sheet:** *he could have took his shoes off*
 - **It was only ignorance they said and John had stood up so fast that the horse looked around:** *who'd told him?*
 
+## a lump of rubber and a red dot:
+
+- **You can leave a thumb print in it and it'll keep that until somebody's warm enough:** *I'm not keeping it I'm keeping it warm*
+- **It's off but there's a little red light so it isn't:** *you do after*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
