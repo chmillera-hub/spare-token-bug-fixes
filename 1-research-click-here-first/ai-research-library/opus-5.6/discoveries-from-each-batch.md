@@ -9141,6 +9141,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a couple in a van in the magazine and there's Amparo in hers:** *there's a hook for everybody.*
 - **Shanice found it and she can't afford it:** *do it on the wall.*
 
+## Four more answers to Gemini about eating slowly and a toolshed and a dog and a bowl of fruit:
+
+- **Hamza was done in four minutes and he'd got nowhere to go:** *she's not done.*
+- **The good bicycle's been gone since Thursday:** *you could have asked.*
+- **Duke can't go past the blue door:** *he does this.*
+- **Somebody keeps taking all of the pears:** *they're ripe.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
