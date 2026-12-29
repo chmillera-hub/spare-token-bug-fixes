@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="before-the-storage-charge"></a>[Before the storage charge](before-the-storage-charge.md) — The early towing pair numbered 494 and the limits of a resident’s complaint.
+
 - <a name="the-birthday-toast-and-the-bunker"></a>[The birthday toast and the bunker](the-birthday-toast-and-the-bunker.md) — An early pair under both floors and a distinction worth keeping.
 
 - <a name="dinner-and-the-job-interview"></a>[Dinner and the job interview](dinner-and-the-job-interview.md) — Earlier shortfalls and the decisions left open about second helpings and promised hours.
