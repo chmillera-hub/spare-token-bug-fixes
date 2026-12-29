@@ -9186,6 +9186,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's singing up the chimney at 14 and it isn't Harold:** *go on.*
 - **Rex Mallory does all of his own stunts and one of them's called Bruno:** *you'd think there were two of them.*
 
+## short:
+
+- **Baron Von Skull has got a letter from a lady in Dubuque:** *nobody's supposed to see that.*
+- **Say you're sorry again and this time have your eyes wet:** *you've got old.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
