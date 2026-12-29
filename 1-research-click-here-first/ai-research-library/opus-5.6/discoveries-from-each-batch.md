@@ -10056,6 +10056,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The heart machine and the card machine are on the same cart:** *quit asking him for things*
 - **They'd like to know if she's still poor and she's wrote that nothing's changed:** *attach proof of no change*
 
+## Four more answers to Gemini about machines and the internet and being called upset and owing money:
+
+- **There's a machine that does his job now and it'd like to know why he's crying in the car:** *there'd be two sandwiches*
+- **She's on the library steps at ten at night because it gets out through the wall:** *take off your shoes*
+- **It says in the minutes that Mrs. Hale became upset:** *there was no answer to the question*
+- **They've took his van over four hundred dollars and it was the same bank and the same Thursday:** *what'll it take?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
