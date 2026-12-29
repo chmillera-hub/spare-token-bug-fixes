@@ -9998,6 +9998,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'll have him if he can go and be funny in a hospital for a year:** *a joke doesn't live in the mouth of the one who's telling it*
 - **They'd each of them told the other one the worst that there was and then they went to look at the rooms:** *what have you got to confess?*
 
+## a promise on the road and nine tall chimneys:
+
+- **He'd promised her that he wouldn't ask and then he'd heard two men asking the policeman:** *she'd asked me the way*
+- **He's telling her what they do in China and she's looking at the chimneys:** *when it gets dark Father the fire bursts out*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
