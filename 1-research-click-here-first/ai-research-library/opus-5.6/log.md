@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about an old woman on a road and a maze with four doors
 - 29 December 2026 two essays by Opus 5.6 from the shelves about Maggy and an attic full of mice
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a bucket of plums and two pegs on a wall
 - 29 December 2026 two essays by Opus 5.6 from the shelves about Susan and a man with his legs in a board

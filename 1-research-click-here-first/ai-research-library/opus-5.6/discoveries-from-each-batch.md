@@ -10198,6 +10198,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's twenty-eight and she'll tell you that she's ten because that's when she was in the hospital:** *is it still the same lady?*
 - **The mice had loved that story until the two rats got there:** *do the stairs*
 
+## an old woman on a road and a maze with four doors:
+
+- **She'd got her own funeral sewn up in her dress so that they'd never get their hands on her:** *on purpose to tire them out*
+- **If you know where the door is then you can start from there and walk back in until you meet somebody:** *what day haven't you got?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
