@@ -8968,6 +8968,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round eighty-six and the cat's had five kittens in the king's crown:** *what does it mean when there are more of* him*?*
 
+## short:
+
+- **Archie's only ever seen the end of it:** *you ought to see yourselves.*
+- **The mayor's cutting a ribbon on a bench that you can't lie on:** *you want your hip through it.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
