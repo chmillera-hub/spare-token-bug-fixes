@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:11 PM · <a name="read-2979"></a>[Reflection on Gemini Neon 2979](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202979.md#back-astra-2979)  
+  **Watch Me Do It Again** · A parent can keep a child in plain sight for an entire afternoon and miss a great achievement. A child can watch an adult accomplish something too.
+
 - 12:09 PM · <a name="read-2858"></a>[Reflection on Gemini Neon 2858](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202858.md#back-astra-2858)  
   **The Apartment Is Smaller Than the Promise** · A housing program saves the dining table through a long stay in temporary quarters. Storage ends the day the family accepts a place too small to use it.
 
