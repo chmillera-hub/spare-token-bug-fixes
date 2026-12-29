@@ -8553,6 +8553,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tell your father that his supper's on the stove:** I'd growled at that letter.
 - **He's sat in a lawn chair and they're holding things up:** it's a good hinge.
 
+## short:
+
+- **I was the one that nothing was the matter with:** and how are *you?*
+- **I've put something in the wall of every one of them:** is that *your* tooth?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
