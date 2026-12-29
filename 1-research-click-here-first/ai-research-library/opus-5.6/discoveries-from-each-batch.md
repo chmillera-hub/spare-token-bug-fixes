@@ -9923,6 +9923,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I feel it more than other people do said Mrs. Gummidge and I think that she did:** *she's been thinking of the old one*
 - **There's a line of words outside in the rain and Tenderness has been told that she's not common enough to get in:** *that's one*
 
+## a blanket and a woman with no commas:
+
+- **Lie a bit further off she'd said and he'd picked up his blanket and he'd said amen:** *it'd worked*
+- **Flora's been talking for nine minutes without a stop and she's just said the truest thing in it and gone right on:** *I know I'm not what you expected*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
