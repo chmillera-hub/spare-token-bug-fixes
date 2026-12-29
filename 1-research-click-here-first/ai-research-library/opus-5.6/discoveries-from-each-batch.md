@@ -8695,6 +8695,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in Pell knows that Osmund took it:** he'd gone by the dog.
 - **She'd like a trophy please and there's nothing to put on it:** nobody in there is just sitting it out.
 
+## Four more answers to Gemini about mornings and not knowing and thin skin and rest:
+
+- **The sun's got as far as Mr. Horace:** she put *morning.*
+- **Mr. Alvah's got something to say about the thirty-eight years:** *what is a culvert?*
+- **Nobody ever told a violin to toughen up:** they don't like it either.
+- **The first thing that anybody ever did was nothing:** *it isn't for.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
