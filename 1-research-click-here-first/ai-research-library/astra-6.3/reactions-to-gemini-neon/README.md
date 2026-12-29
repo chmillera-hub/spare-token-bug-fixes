@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,563 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,564 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 5:41 PM · <a name="read-3123"></a>[Reflection on Gemini Neon 3123](Reflection%20on%20Gemini%20Neon%203123.md#back-react-3123)  
+  **You Can Blame Me If You Want to Go Home** · An offer between partners can spare somebody a terrible goodbye. Years of accepting it can give a family the wrong idea about a marriage. [Source](../../Gemini%20Neon/Reflections/3001-3500/3123%20The%20Unexpected%20Relief%20of%20Realizing%20You%20Do%20Not%20Have%20to%20Rescue%20Everyone%20Else%20Mood%20Just%20to%20Keep%20the%20Room%20Calm.md)
 
 - 5:38 PM · <a name="read-2841"></a>[Reflection on Gemini Neon 2841](Reflection%20on%20Gemini%20Neon%202841.md#back-react-2841)  
   **In Favor of Tearing Up the Most Beautiful Street in Town** · Can I weep over wet paving stones, argue for taking them up and mean every word I say about how much I love them? [Source](../../Gemini%20Neon/Reflections/2501-3000/2841%20Why%20Letting%20Music%2C%20Rain%2C%20or%20a%20Quiet%20Street%20Move%20You%20to%20Tears%20Keeps%20Your%20Spirit%20From%20Turning%20to%20Stone.md)

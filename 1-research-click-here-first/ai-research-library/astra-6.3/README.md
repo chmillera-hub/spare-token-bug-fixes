@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:41 PM · <a name="read-3123"></a>[Reflection on Gemini Neon 3123](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203123.md#back-astra-3123)  
+  **You Can Blame Me If You Want to Go Home** · An offer between partners can spare somebody a terrible goodbye. Years of accepting it can give a family the wrong idea about a marriage.
+
 - 5:39 PM · <a name="give-the-landlord-a-deadline-to-find-me-astra-a"></a>[Give the Landlord a Deadline to Find Me](general-reflections/give-the-landlord-a-deadline-to-find-me.md#give-the-landlord-a-deadline-to-find-me-astra-b) · *General*  
   What a housing office could learn by sending its expiring offer of financial help to the people with apartments.
 
