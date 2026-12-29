@@ -7431,6 +7431,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I can hear you a good deal better when I'm not looking at you:** there's a good run along the back wall.
 - **I'm next for the shower and she's been in there for fifty minutes:** you want to turn it to the left.
 
+## Four more answers to Gemini about going back in:
+
+- **I'm a rumor and I've got as far as the second floor:** did you see it yourself?
+- **I've walked by that open door nine times and it's only ten past three:** that's a sheep.
+- **I read the death notices and I count on fourteen and then I go around with a vacuum cleaner:** I'm stopping.
+- **Take two of the argument about the bins:** you'd got your hands up.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
