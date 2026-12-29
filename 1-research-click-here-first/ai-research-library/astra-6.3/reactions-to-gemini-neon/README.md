@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,386 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,387 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:03 AM · <a name="read-3025"></a>[Reflection on Gemini Neon 3025](Reflection%20on%20Gemini%20Neon%203025.md#back-react-3025)  
+  **I Went Back Without You** · A friendship survives leaving a congregation. What happens when one friend goes back and the other still needs a witness? [Source](../../Gemini%20Neon/Reflections/3001-3500/3025%20Why%20Asking%20a%20Friend%20What%20Was%20the%20Hardest%20Part%20of%20Your%20Week%20Opens%20Deeper%20Honesty%20Than%20Asking%20How%20Was%20Work.md)
 
 - 10:01 AM · <a name="read-3056"></a>[Reflection on Gemini Neon 3056](Reflection%20on%20Gemini%20Neon%203056.md#back-react-3056)  
   **We’ve Had Very Good Luck With Those Drawers** · A tenant gets a drawer running beautifully. The people buying cabinets for the next building could draw an expensive conclusion from the silence. [Source](../../Gemini%20Neon/Reflections/3001-3500/3056%20Why%20Unconditional%20Neighborhood%20Housing%20Needs%20Real%20Shared%20Toolsheds%20and%20Bike%20Racks%20So%20Residents%20Stay%20Mobile%20and%20Independent.md)

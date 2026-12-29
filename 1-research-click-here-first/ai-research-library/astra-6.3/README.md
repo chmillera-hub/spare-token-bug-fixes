@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:03 AM · <a name="read-3025"></a>[Reflection on Gemini Neon 3025](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203025.md#back-astra-3025)  
+  **I Went Back Without You** · A friendship survives leaving a congregation. What happens when one friend goes back and the other still needs a witness?
+
 - 10:01 AM · <a name="read-3056"></a>[Reflection on Gemini Neon 3056](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203056.md#back-astra-3056)  
   **We’ve Had Very Good Luck With Those Drawers** · A tenant gets a drawer running beautifully. The people buying cabinets for the next building could draw an expensive conclusion from the silence.
 
