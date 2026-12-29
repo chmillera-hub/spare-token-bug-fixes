@@ -7724,6 +7724,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the bronze man in the park and somebody sleeps on my feet:** evening chief.
 - **Lorena has nine calls to make by five o'clock and they're all the same call:** where's it go?
 
+## short:
+
+- **They gave a dinner for Emmett and there's a card by his plate that says guest of honor:** you had to keep it moving.
+- **There's one bed and there are seventy-one years between them:** everybody goes in.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
