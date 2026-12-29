@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a green notebook and a letter to a major
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a penny a week and a lawn with no snow
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a secondhand story and a birdcage
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a thing in the sewer and a girl with a ring

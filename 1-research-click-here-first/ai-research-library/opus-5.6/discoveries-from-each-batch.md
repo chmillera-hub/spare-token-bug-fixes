@@ -9983,6 +9983,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's pushed the chair off a mountain and the old lady's asked him what he'd like for a present:** *for always? said Peter*
 - **There's a hat going around for the dragon at number nine and there isn't any snow on his lawn:** *why haven't you got any snow?*
 
+## a green notebook and a letter to a major:
+
+- **Somebody who couldn't read him either had wrote it down in the margin for whoever was next:** *three is thank you*
+- **She'd wrote to the Major to tell him just how it could be done and it only took her the one page:** *needless to go in to details*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
