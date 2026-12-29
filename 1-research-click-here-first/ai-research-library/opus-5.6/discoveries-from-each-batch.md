@@ -10042,6 +10042,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's ten to four and Curtis has told God that he isn't going:** *I heard you put it down*
 - **She's won the whole state and she's been sick behind a van:** *who's got the bell?*
 
+## Four more answers to Gemini about bracing and rules nobody wants and paying forever and badges next to a soup line:
+
+- **The war's been over for six years and nobody's told her shoulders:** *they'd not lie down*
+- **Everybody on Linden Court mows on a Saturday and there's nobody on Linden Court who'd like a lawn:** *it's Bill he said*
+- **The recliner's behind on its payments so it won't let her put her feet up:** *there used to be a last one*
+- **There's a man with a badge on next to the carrots and the line's gone out through the back:** *safe from who?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
