@@ -88,7 +88,7 @@ He'd thought about it and he'd got a very wheezy way of thinking.
 
 "Miss Jocasta's got money" he'd said. "She's got it in a coffee can. She showed us. The boy's for if anybody is short." He'd laid his head down. "She says you've only got to *say* it. She says that nobody ever says it."
 
-There's a line of light under the door across the landing. It's still on because she's old and she doesn't sleep. Miss Jocasta's got four hundred dollars in there from the whole of that building and it's got a bit of paper stuck to it with who and how much and there isn't one person on there who's ever not put it back. Miss Jocasta had told everybody. Miss Jocasta had told them at the mailboxes. Miss Jocasta had put up a card in pencil and she'd got no way to get in that phone. Miss Jocasta would have needed five dollars.
+There's a line of light under the door across the landing. It's still on because she's old and she doesn't sleep. Miss Jocasta's got four hundred dollars in there from the whole of that building and it's got a bit of paper stuck to it with who and how much and there isn't one person on there who's ever not put it back. That old lady had told everybody. Miss Jocasta had told them at the mailboxes. Miss Jocasta had put up a card in pencil and she'd got no way to get in that phone. Miss Jocasta would have needed five dollars.
 
 It'd gone dark on the bed. It does that after a minute if there's nobody looking.
 

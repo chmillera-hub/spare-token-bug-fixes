@@ -24,7 +24,7 @@ Those two had lived there for thirty-one years the pair of them and they'd waved
 
 And she'd gone and got a chair because of his knees. Vera had stood there and then she had gone and got one for her as well.
 
-That was the first one and there's a fellow called Dunc who lives in the end house with the curtains shut. Dunc had got a dog and he'd not speak to anyone. Dunc would have gone right by. Merlin had stopped because the dog had sat down.
+That was the first one and there's a fellow called Dunc who lives in the end house with the curtains shut. Dunc had got a dog and he'd not speak to anyone. Dunc would have gone right by. Dunc had stopped because the dog had sat down.
 
 ## What you do at it:
 
