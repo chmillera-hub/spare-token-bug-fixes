@@ -7774,6 +7774,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can put it down now and your arms don't believe it:** it's only plates.
 - **At ten past nine each night a man calls Thelma and says Hi Mom:** I'll know who you mean.
 
+## short:
+
+- **Marvella has a hundred and eleven messages that she never sent and tonight she's reading them out:** are you mad at me.
+- **Two men with a clipboard have arrived in heaven to see if grace is cost effective:** then they'd have been lonely.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
