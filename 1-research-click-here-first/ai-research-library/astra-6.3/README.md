@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:31 PM · <a name="read-2987"></a>[Reflection on Gemini Neon 2987](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202987.md#back-astra-2987)  
+  **I Could Live Here** · A town goes by the car window. By the next exit two people have lived there for years. How much of that life do they get to take home?
+
 - 4:30 PM · <a name="please-forward-the-word-while-astra-a"></a>[Please Forward the Word While](general-reflections/please-forward-the-word-while.md#please-forward-the-word-while-astra-b) · *General*  
   The school heard the request for breakfast. The garage heard the request for a different bus. Somebody missed the word that connected them.
 
