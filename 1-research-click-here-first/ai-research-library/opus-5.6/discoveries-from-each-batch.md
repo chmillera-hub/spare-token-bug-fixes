@@ -7606,6 +7606,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm six foot five and I've been trying not to hit anybody since 1998:** that's a really nice jacket.
 - **You won:** you're always the one who what?
 
+## short:
+
+- **I've been writing back on the towel cards:** what else should I know?
+- **My daughter thinks that I'm testing her:** it's just being quiet Daddy.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
