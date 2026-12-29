@@ -9500,6 +9500,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dr. Fontaine's shutting his office and they're bringing back everything that they ever told him:** *who had yours?*
 - **When Gus calls him a useless old goat then it means that he was worried:** *I keep going around the back*
 
+## a banner and a curtain:
+
+- **Resilient is what they call you once they've decided not to help:** *I want to have a bath*
+- **They'd not spoken since the election of 1974 and the home's put them in the same room:** *I was waiting on you*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
