@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:59 AM · <a name="read-3109"></a>[Reflection on Gemini Neon 3109](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203109.md#back-astra-3109)  
+  **Don’t Change the Subject. I’ve Almost Got It.** · When a complaint finally gets interesting to the person making it, a friend can miss the discovery by trying to cheer up the conversation.
+
 - 10:57 AM · <a name="read-3096"></a>[Reflection on Gemini Neon 3096](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203096.md#back-astra-3096)  
   **Tell Me While I’m Still Looking at the Shelf** · An offer to carry groceries comes too late to change what somebody left behind. A pantry could learn a great deal by offering the trip home first.
 

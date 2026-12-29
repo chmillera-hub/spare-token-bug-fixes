@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,414 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,415 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:59 AM · <a name="read-3109"></a>[Reflection on Gemini Neon 3109](Reflection%20on%20Gemini%20Neon%203109.md#back-react-3109)  
+  **Don’t Change the Subject. I’ve Almost Got It.** · When a complaint finally gets interesting to the person making it, a friend can miss the discovery by trying to cheer up the conversation. [Source](../../Gemini%20Neon/Reflections/3001-3500/3109%20How%20Asking%20What%20Have%20You%20Been%20Excited%20About%20Lately%20Rekindles%20Real%20Spark%20in%20Exhausted%20Adult%20Friendships.md)
 
 - 10:57 AM · <a name="read-3096"></a>[Reflection on Gemini Neon 3096](Reflection%20on%20Gemini%20Neon%203096.md#back-react-3096)  
   **Tell Me While I’m Still Looking at the Shelf** · An offer to carry groceries comes too late to change what somebody left behind. A pantry could learn a great deal by offering the trip home first. [Source](../../Gemini%20Neon/Reflections/3001-3500/3096%20Why%20Unconditional%20Neighborhood%20Food%20Pantries%20Feel%20Completely%20Different%20When%20Someone%20Helps%20Carry%20Heavy%20Bags%20to%20the%20Bus%20Stop.md)
