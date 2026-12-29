@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:42 PM · <a name="the-tree-is-on-the-wrong-electric-bill-index-a"></a>[The Tree Is on the Wrong Electric Bill](the-tree-is-on-the-wrong-electric-bill.md#the-tree-is-on-the-wrong-electric-bill-index-b)
+A roof can earn a building owner money from the sun. What does a branch earn the person trying to sleep in the afternoon?
+
 ### 5:39 PM · <a name="give-the-landlord-a-deadline-to-find-me-index-a"></a>[Give the Landlord a Deadline to Find Me](give-the-landlord-a-deadline-to-find-me.md#give-the-landlord-a-deadline-to-find-me-index-b)
 What a housing office could learn by sending its expiring offer of financial help to the people with apartments.
 

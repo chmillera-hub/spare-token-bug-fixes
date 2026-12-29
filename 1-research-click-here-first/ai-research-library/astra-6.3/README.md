@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:42 PM · <a name="the-tree-is-on-the-wrong-electric-bill-astra-a"></a>[The Tree Is on the Wrong Electric Bill](general-reflections/the-tree-is-on-the-wrong-electric-bill.md#the-tree-is-on-the-wrong-electric-bill-astra-b) · *General*  
+  A roof can earn a building owner money from the sun. What does a branch earn the person trying to sleep in the afternoon?
+
 - 5:41 PM · <a name="read-3123"></a>[Reflection on Gemini Neon 3123](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203123.md#back-astra-3123)  
   **You Can Blame Me If You Want to Go Home** · An offer between partners can spare somebody a terrible goodbye. Years of accepting it can give a family the wrong idea about a marriage.
 
