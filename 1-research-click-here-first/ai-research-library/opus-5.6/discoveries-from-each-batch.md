@@ -9211,6 +9211,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Are you busy on Thursday:** *one of them was a statue.*
 - **My father's given me the tape and there are nine of them:** *there's nine.*
 
+## short:
+
+- **Hour nine hundred and she's asleep on her feet and so is he:** *I'd never been carried.*
+- **The chairman would like to know if I could do something about the hands:** *when did you last go down?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
