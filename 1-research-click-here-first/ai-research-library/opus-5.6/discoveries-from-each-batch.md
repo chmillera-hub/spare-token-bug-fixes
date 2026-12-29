@@ -9530,6 +9530,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ray and Lorna are burying their marriage at two o'clock and would you please bring a dish:** *you say bring you a ham*
 - **It's the first warm night of the year and the whole street's gone soft in the head:** *it's nice out*
 
+## a broom handle and a Sunday phone call:
+
+- **Teresa listens to your engine with a stick and then she listens to you:** *let it run*
+- **Ines and Paloma have been fighting over whose turn it is to be their mother:** *who's doing you?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
