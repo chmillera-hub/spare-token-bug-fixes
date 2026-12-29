@@ -9295,6 +9295,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dough-able said Wenona and she's never going to take it back:** *that bit's soft.*
 - **Mr. Pettibone's been sent to find the waste and he's sat down in it:** *am I keeping you from somebody?*
 
+## short:
+
+- **Osvaldo's switched the stars back on because there's a kid in row G:** *which one's yours?*
+- **Forty-one vice presidents are sleeping outside tonight and somebody's got to keep the homeless off of them:** *they could have asked.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
