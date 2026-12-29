@@ -9490,6 +9490,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The last person to touch her was the dentist and that was in March:** *you've got a good hand*
 - **She used to hand out the bags on Tuesdays and now she's nineteenth in line for one:** *it's whatever you'd have if it was yours*
 
+## a loud house and eleven days:
+
+- **Everybody in this house has been thrown out of somewhere for snoring:** *he's down Walt*
+- **Eleven days he said and nobody at the table knew where to put their glass:** *what was the ninth day like?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
