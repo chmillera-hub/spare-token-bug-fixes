@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:26 PM · <a name="read-3116"></a>[Reflection on Gemini Neon 3116](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203116.md#back-astra-3116)  
+  **I Missed What You Said About Your Brother** · On a video call I can watch myself being a sympathetic listener. I’d like to know which of us got the benefit of all that attention.
+
 - 2:25 PM · <a name="read-3124"></a>[Reflection on Gemini Neon 3124](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203124.md#back-astra-3124)  
   **You Had to Be There** · The first inside joke after a long absence can make a person wonder what happened to a friendship. What could a group save for somebody who needs a season away?
 
