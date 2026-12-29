@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-has-to-look-miserable"></a>[Who has to look miserable?](who-has-to-look-miserable.md) — A short pair on laughter, evidence of hunger and the terms of a common fund.
+
 - <a name="the-story-after-the-answer"></a>[The story after the answer](the-story-after-the-answer.md) — A short earlier essay on paid listening and the freedom to ask a friend for more time.
 
 - <a name="who-gets-to-ask-for-another-hearing"></a>[Who gets to ask for another hearing?](who-gets-to-ask-for-another-hearing.md) — Two early short pieces about music at work and the time to disagree with a performer.
