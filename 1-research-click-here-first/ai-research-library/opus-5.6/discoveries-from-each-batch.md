@@ -9525,6 +9525,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's been in the driveway for twenty minutes with the engine off and he isn't on the phone:** *there was this woman with a roof*
 - **Alma would like to speak to the manager and everybody's gone white:** *she found his form*
 
+## nineteen casseroles and nine chairs:
+
+- **Ray and Lorna are burying their marriage at two o'clock and would you please bring a dish:** *you say bring you a ham*
+- **It's the first warm night of the year and the whole street's gone soft in the head:** *it's nice out*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
