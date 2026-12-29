@@ -8079,6 +8079,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A few words about Mr. Vaughn from the only one who turned up:** I wish you'd *knocked.*
 - **In the fourth round the referee sat down:** you can't sit *down.*
 
+## short:
+
+- **How to use your new grandfather by the baby:** I screamed until he took me back.
+- **The negotiator has been outside of his daughter's door since a quarter past four:** since *otters.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
