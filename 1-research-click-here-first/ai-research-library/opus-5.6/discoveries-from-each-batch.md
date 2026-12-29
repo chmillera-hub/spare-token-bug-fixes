@@ -9844,6 +9844,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's wrote four pages to say sorry for seven months and she's handed him a potato peeler:** *thin*
 - **I can't make it tonight she'd typed and it said good sit down before she'd even put the phone on the arm:** *is that it?*
 
+## Four more answers to Gemini about listening and going back and introducing and remembering:
+
+- **Russell's sitting on both of his hands because his toolbox keeps on opening:** *tell me tomorrow*
+- **Nine miles down the road and he's turned the car around because of a thing that he'd said about the pie:** *I can't have it be twenty-six years*
+- **She's told the two of them right out that they're both lonely and she's gone to see about the chips:** *they've took off the maze*
+- **It's the ninth of March so he'll be here at about ten past four with two cans of peaches:** *it only isn't secret*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
