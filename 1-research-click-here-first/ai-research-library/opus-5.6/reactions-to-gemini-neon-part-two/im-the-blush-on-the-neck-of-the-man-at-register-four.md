@@ -62,7 +62,7 @@ It was as white as a plate.
 
 I should've gone down by then and I couldn't because there was nowhere to go.
 
-I'd got nobody to be sorry *to.* That's what they've worked out. The store've found a way to set me off and then not be there. So I was stuck. I was up there in the cold air going around and around his ears and he'd got his bag in his hand and he couldn't think where he'd left his car.
+I'd got nobody to be sorry *to.* That's what they've worked out. The owners found a way to set me off and then not be there. So I was stuck. I was up there in the cold air going around and around his ears and he'd got his bag in his hand and he couldn't think where he'd left his car.
 
 I heard what he was saying in there. *What's a dollar? You couldn't spare a dollar? What sort of a person says no to that? She saw you. You with your onions.* I kept on trying to tell him about the sandwich. I can't talk because I'm only blood. All I can do is get redder. The more I tried to tell him that he was a good man the more he thought that I was telling him that he wasn't.
 

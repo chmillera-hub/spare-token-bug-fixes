@@ -42,7 +42,7 @@ It takes nineteen minutes to walk because Aunt Consuelo has the car.
 
 Yolanda was in the wagon with all of the quilts. She'd fallen asleep with a party hat on. You wouldn't believe how loud your boots are at that time of the night and there was a fox and he stopped and he looked at the cake. I said "It's not for you."
 
-The plant's a really big place. It's got steam going out of the top all lit up orange and it hums. You can feel it in your teeth and I'd only ever seen it from the bus because you're not let to go in. Everybody in there make a part that goes in a refrigerator. Dad showed me one time and it's about as big as a cracker. He does nine hundred of them and then it's lunch.
+The plant's a really big place. It's got steam going out of the top all lit up orange and it hums. You can feel it in your teeth and I'd only ever seen it from the bus because you're not let to go in. Everybody in there makes a part that goes in a refrigerator. Dad showed me one time and it's about as big as a cracker. He does nine hundred of them and then it's lunch.
 
 And there was this buzzer.
 
