@@ -7862,6 +7862,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the plant in the corner of the therapist's office and I've heard all of it:** I'm not using the chair.
 - **They've divided the whole kitchen and there's one wooden spoon:** don't you dare.
 
+## short:
+
+- **The town has voted on whether to forgive Waylon Dace and it's gone to a recount:** you just never counted it.
+- **Dickie always drives:** who waits for *him?*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
