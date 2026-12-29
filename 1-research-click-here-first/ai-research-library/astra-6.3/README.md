@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:10 PM · <a name="read-3139"></a>[Reflection on Gemini Neon 3139](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203139.md#back-astra-3139)  
+  **Can You See Me Whisper?** · A shelter allows quiet conversation after dark. What would it take to keep that promise to two people who sign to each other?
+
 - 2:08 PM · <a name="read-3135"></a>[Reflection on Gemini Neon 3135](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203135.md#back-astra-3135)  
   **Does the Bus Take You Home If You Quit?** · A factory owner offers free rides. The transit board has to decide whether the neighborhood still needs the public route.
 
