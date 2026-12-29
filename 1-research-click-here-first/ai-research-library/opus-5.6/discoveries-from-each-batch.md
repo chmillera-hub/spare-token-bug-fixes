@@ -8188,6 +8188,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lubomir would like to know how many hours he's got left and it costs him an hour to ask:** I've paid a dollar fifty for a *no.*
 - **They'd bought Beulah a pair of shoes to be poor in:** honey get in *line!*
 
+## Four more answers to Gemini about not being asked:
+
+- **Tito's been in here for nine minutes and nobody's asked him one thing:** you'd hold up the *bowl.*
+- **Marlene's never going to know what he wanted with nine cans of pumpkin:** isn't it *great?*
+- **Zofia's home with the bracelet on and they've all just happened to be on the stairs:** what *bird?*
+- **The guitar in the common room's only got five strings and it's been going since October:** *tock* said the radiator.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
