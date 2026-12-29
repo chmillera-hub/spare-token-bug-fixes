@@ -8774,6 +8774,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The first no took Noreen nineteen minutes:** *next.*
 - **You've got about eleven seconds on your mother's step:** I know what you're doing.
 
+## short:
+
+- **Miss Prudence's stopped at the light and she's got her red pencil out:** *what do you want to say?*
+- **Harvey's allergic to the cat and the cat knows it:** *I ought to have let you in the kitchen.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
