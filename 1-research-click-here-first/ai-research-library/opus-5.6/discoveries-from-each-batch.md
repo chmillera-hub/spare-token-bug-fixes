@@ -9300,6 +9300,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Osvaldo's switched the stars back on because there's a kid in row G:** *which one's yours?*
 - **Forty-one vice presidents are sleeping outside tonight and somebody's got to keep the homeless off of them:** *they could have asked.*
 
+## short:
+
+- **This call is being monitored and that's me:** *he hadn't finished.*
+- **Exhibit C is my son and he's three foot two:** *did I grow?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
