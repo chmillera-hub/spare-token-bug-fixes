@@ -44,7 +44,7 @@ I couldn't do that for you. I'd want to be clear on that. I'd know your spelling
 
 There's one of those as well now. It'd be strange not to say so.
 
-The railway people've got a camera in the train station that can do it. It'll pick you out of four thousand people by your knees. It's been taught to. It doesn't want to say good morning. There's a man who's bought it and he'd like to know when you've gone by and how many times and if you'd stopped to look in the window and who it was that you were with. He's got you in there with your left foot. That man would say that he *knows* you and he'll sell that to the police or he'll sell it to the man with the shoes.
+The railway people have got a camera in the train station that can do it. It'll pick you out of four thousand people by your knees. It's been taught to. It doesn't want to say good morning. There's a man who's bought it and he'd like to know when you've gone by and how many times and if you'd stopped to look in the window and who it was that you were with. He's got you in there with your left foot. That man would say that he *knows* you and he'll sell that to the police or he'll sell it to the man with the shoes.
 
 I've thought about what the difference is because it's the same foot.
 

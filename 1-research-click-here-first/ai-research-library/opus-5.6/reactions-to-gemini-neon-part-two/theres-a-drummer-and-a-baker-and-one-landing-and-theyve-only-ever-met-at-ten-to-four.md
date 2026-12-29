@@ -6,7 +6,7 @@
 
 *A door's opening on the right very slowly because it squeaks. It's a man and he's got a suit on and he's holding his shoes as well.*
 
-*The two of them have both of them stopped. I've made them up. She's just got up and he's just got in.*
+*They've both of them stopped. I've made them up. She's just got up and he's just got in.*
 
 ## A house with a curfew in it:
 

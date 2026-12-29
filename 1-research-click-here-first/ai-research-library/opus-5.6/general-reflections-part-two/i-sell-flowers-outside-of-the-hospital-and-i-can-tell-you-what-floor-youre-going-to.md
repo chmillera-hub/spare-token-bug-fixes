@@ -52,7 +52,7 @@ I gave her the stock. The doctor said that she couldn't take it in there. I told
 
 I've been moved on a few times and there's a shop inside.
 
-It's got a glass front on it and it's got a bear. The shop've got nine carnations in there in some cellophane for forty dollars and they were dead when they got off the plane. They'd told the hospital that I was *blocking the frontage.* They sent me a letter. And I had a look at that frontage and there's a fellow who sleeps up against the vent on the far side of it because it's warm and they'd got him in the same letter. He was a *visual matter* and so was I.
+It's got a glass front on it and it's got a bear. The shop's got nine carnations in there in some cellophane for forty dollars and they were dead when they got off the plane. They'd told the hospital that I was *blocking the frontage.* They sent me a letter. And I had a look at that frontage and there's a fellow who sleeps up against the vent on the far side of it because it's warm and they'd got him in the same letter. He was a *visual matter* and so was I.
 
 He's called Percival and he used to be a groundsman and he does my buckets. Percival had told me on the first day that I'd been cutting my stems all wrong and he was right about it. Percival's got a bench at the back of my sister's shed now that he sleeps on and there's a stove. You'd never seen such dahlias.
 

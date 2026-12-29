@@ -26,7 +26,7 @@ We'd ordered it in February. I say that so you'll have the dates right. I stood 
 
 I keep going back around to that. I'd asked him about the chicken. I'd asked if he'd been to the bank and if he'd seen the thing about the gutters. I'd got a lot of questions and there wasn't one of them that he could've got it in at. He told me that he'd tried and he'd tried it in April. He'd said "Dara can I talk to you about work?" and I'd said "can it wait until I've got this grout off."
 
-You'd have seen the island in the photo and that's what's behind us. I was holding on to it.
+You'd have seen the island in the photo and that's what's behind the four of them. I was holding on to it.
 
 ## Tilly:
 

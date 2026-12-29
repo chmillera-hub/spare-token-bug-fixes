@@ -46,7 +46,7 @@ The boy had asked me could he write it down and there's a bit of a line under ea
 
 That was twenty-two years ago and I couldn't tell you how many have been in there since.
 
-The names've run right off the lines and they're up the sides and they're in between the feathers. *R. Diggs. Crow. Yard and he looked right at me.* There's *T. Alvarez. Pigeon but a white one.* There was a man who'd been in the hole for ninety days and there's a slot in there that you couldn't get your arm through and he'd put down *Heard only. I think an owl. Eleven nights.* The owl man had got up here with his eyes all screwed up from the light and he couldn't stop shaking and he'd wanted the book before he'd even had his shower. It had to go *in.* He'd been keeping hold of it.
+The names have run right off the lines and they're up the sides and they're in between the feathers. *R. Diggs. Crow. Yard and he looked right at me.* There's *T. Alvarez. Pigeon but a white one.* There was a man who'd been in the hole for ninety days and there's a slot in there that you couldn't get your arm through and he'd put down *Heard only. I think an owl. Eleven nights.* The owl man had got up here with his eyes all screwed up from the light and he couldn't stop shaking and he'd wanted the book before he'd even had his shower. It had to go *in.* He'd been keeping hold of it.
 
 There are some very rough men in that book. I oughtn't to say so but there's one who'd done a thing that I couldn't tell you about. That man's under *Goldfinch.* He's got lovely handwriting.
 
