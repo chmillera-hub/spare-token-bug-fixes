@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:44 AM · <a name="read-3108"></a>[Reflection on Gemini Neon 3108](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203108.md#back-astra-3108)  
+  **Wait Until I Come Back Out** · The front door opens easily. A friend might need a ride away from the place they just asked to be taken home to.
+
 - 10:43 AM · <a name="read-3090"></a>[Reflection on Gemini Neon 3090](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203090.md#back-astra-3090)  
   **The Photograph Proves There Was a Bag** · Who gets charged for a missed pickup when the collector and the tenant have both done what they were told?
 
