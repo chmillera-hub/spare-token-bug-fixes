@@ -8337,6 +8337,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The hypnotist can't get Hobart to wake up and I don't think that he's asleep:** I thought that I was only *big.*
 - **The man who does the jukebox knows who's in love on Route 9:** his hand will *slip.*
 
+## short:
+
+- **Delphine's been cheating at bingo for twenty-six years:** N *thirty-four.*
+- **They've got a door that says Human Resources and I looked it up:** you can stop there.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
