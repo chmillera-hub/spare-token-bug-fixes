@@ -44,7 +44,7 @@ Neither one of them said anything because what would you say?
 
 I'm Pam's sister and I've asked her what it is and she gets cross with me.
 
-It isn't that. I'd like to say so because that's what everybody wants it to be. You can see it on people's faces when they hear and they get that soft look and they say *aw do you think that they'll get back together?* They'd sooner cut off a foot. Gordon's got Denise and she's very nice and she packs him a sandwich for it. Pam's got her choir. They've got nothing to do with each other from the one second Friday to the next and they don't call up.
+It isn't that. I'd like to say so because that's what everybody wants it to be. You can see it on people's faces when they hear and they get that soft look and they say *aw do you think that they'll get back together?* They'd sooner sleep in the lot. Gordon's got Denise and she's very nice and she packs him a sandwich for it. Pam's got her choir. They've got nothing to do with each other from the one second Friday to the next and they don't call up.
 
 But there's an hour. They've each got a memory with half of the pages gone and the other half's sat over there in a Buick. "What was that rabbit called?" one of them will say. "Which house was it with the wasps?" He told her about his heart in that lot before he'd told his wife. When Ellie lost the baby it was Pam who got the call and she had driven the nineteen miles in her slippers on a *Wednesday* and he was there already. Gordon had had the same call. They sat in his front seat with the wipers going and cried like two kids for the one that wasn't going to be anybody's. She says that she couldn't have done that with somebody she loved and she'd have had to look after him.
 

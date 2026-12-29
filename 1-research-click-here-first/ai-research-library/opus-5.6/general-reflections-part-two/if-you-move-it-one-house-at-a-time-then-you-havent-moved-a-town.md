@@ -18,7 +18,7 @@ And then in about two years there's a kind of dying that starts up. No one's put
 
 There's a town in Illinois that did something else and I've loved it since I first heard.
 
-It was under sixteen feet of water and there were about nine hundred of them and they'd met up in somebody's gym and they'd got the same letters. Then one of them had said *what if everybody goes?* She didn't mean to Tulsa and there was a cornfield up on the bluff two miles off and a farmer was willing to sell. They'd all put in and they'd sat on committees until they could've strangled one another. Somebody'd drawn the streets with a stick. They'd fought over where the church ought to go and the school and who'd be next to whom.
+It was under sixteen feet of water and there were about nine hundred of them and they'd met up in somebody's gym and they'd got the same letters. Then one of them had said *what if everybody goes?* She didn't mean to Tulsa and there was a cornfield up on the bluff two miles off and a farmer was willing to sell. They'd all put in and they'd sat on committees until they couldn't look at one another. Somebody'd drawn the streets with a stick. They'd fought over where the church ought to go and the school and who'd be next to whom.
 
 They'd lived in trailers for a couple of years. Not everyone had stuck it out and I'd never say that it was easy. *And then there was a town.* It's got the same name and the folks who used to be neighbors are neighbors and the fire whistle goes off at noon.
 

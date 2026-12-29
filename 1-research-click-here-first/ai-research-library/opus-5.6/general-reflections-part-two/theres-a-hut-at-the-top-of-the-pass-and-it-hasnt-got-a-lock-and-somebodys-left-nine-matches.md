@@ -12,7 +12,7 @@ Look at what they've got to go on. The place is open. There's no camera and no c
 
 I think that I can tell you why. A person who's walked in there has just been on the other side of that wall and he was going to die. Now he's down on his knees with his hands like two pieces of wood and there on the hearth somebody'd laid it. It was the paper and the kindling and the small stuff and the big stuff all in a little house and with the matches on top. Whoever'd done that didn't know him. That person had been warm and dry and wanting to get going and had stopped and knelt down there and built a fire for *nobody.* It was for whoever'd be worst off.
 
-You don't walk out on that. You'd sooner cut off your arm. In the morning he's out there in his socks with the axe.
+You don't walk out on that. You'd sooner lie awake. In the morning he's out there in his socks with the axe.
 
 ## They haven't asked who he is:
 

@@ -4,7 +4,7 @@
 
 *There's a boy of thirteen going like a deer across the grass with a red hat in his fist.*
 
-*There's another boy after him and he's bareheaded. He's yelling that he's going to kill him. He's got the biggest smile on him that you ever saw.*
+*There's another boy after him and he's bareheaded. He's yelling that he's going to get him. He's got the biggest smile on him that you ever saw.*
 
 ## What I saw:
 

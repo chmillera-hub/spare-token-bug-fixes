@@ -72,7 +72,7 @@ It'd been put on him when he weighed about forty pounds and he'd grown up around
 
 I'll tell you what I'd been doing for nineteen years so that nobody else has to go on doing it.
 
-I'd say "oh you were only little." I'd say "it was so long ago." I'd said "you've got to forgive yourself" and I'd thought that was rather good. And I can see it now. Every one of those has got it in there that he'd *done* it. It's like telling a man that you don't mind about the body under his floor.
+I'd say "oh you were only little." I'd say "it was so long ago." I'd said "you've got to forgive yourself" and I'd thought that was rather good. And I can see it now. Every one of those has got it in there that he'd *done* it. It's like telling a man that you don't mind about the money when he never took a cent.
 
 Ros had got chalk on her knees. She'd not put a hand on him and she'd stood up and she'd looked at him straight in the eye as if she was reading him a gauge.
 

@@ -24,7 +24,7 @@ There's a whole life goes on in there that you'd never tell anyone about.
 
 I'd learned the name of every car in that parking lot and I'd got very keen on a gutter. There was a pigeon that'd go along it as far as the pipe and turn around and I was *for* that pigeon. I'd read the back of the hand cream in both of the languages and I ate his jelly. I'd found out that if you half shut your eyes then the curtain had a man in it with a big nose. I'd got so that I'd be glad when the fellow was there about the bins.
 
-And I had wished that he'd get on with it and there. I've wrote it down. It wasn't that I'd wanted him gone. I'd have cut off my arm. It'd only gone across like when a bird goes by the window. *How long is it going to* and then I'd be up on my feet and smoothing the sheet and I was so ashamed that I couldn't look at him.
+And I had wished that he'd get on with it and there. I've wrote it down. It wasn't that I'd wanted him gone. I'd have given up anything I had. It'd only gone across like when a bird goes by the window. *How long is it going to* and then I'd be up on my feet and smoothing the sheet and I was so ashamed that I couldn't look at him.
 
 I'd asked a nurse once. That nurse was on nights and she'd got the kind of face that you could ask. "Does everybody?" I said. I hadn't said what.
 

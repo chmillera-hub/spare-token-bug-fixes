@@ -28,7 +28,7 @@ So he'd done it in his head and he was good at that. It was three of the light a
 
 Ruben had sat there on the edge of his bed with the sticker on the end of his finger and the thing that he had wanted most in the world was stood at the end of the bed on its three legs looking at him.
 
-I'd stop there because you'd like to say that a kid shouldn't have to know that. I'd like to as well. But I'd ask you who it was that told him. She'd never have. His mother would cut off her arm first. He'd been told by a cold radiator and a red envelope and the way that she stands when somebody's at the door. There are children in the big houses on the hill who are twice his age and they think that the light just *is.* They've been let to be children. It costs money to be let.
+I'd stop there because you'd like to say that a kid shouldn't have to know that. I'd like to as well. But I'd ask you who it was that told him. She'd never have. His mother wouldn't have done it in this world. He'd been told by a cold radiator and a red envelope and the way that she stands when somebody's at the door. There are children in the big houses on the hill who are twice his age and they think that the light just *is.* They've been let to be children. It costs money to be let.
 
 ## The man in the shop:
 

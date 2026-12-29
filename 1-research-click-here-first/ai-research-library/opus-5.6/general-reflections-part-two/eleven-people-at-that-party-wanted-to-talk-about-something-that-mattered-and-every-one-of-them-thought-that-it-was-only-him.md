@@ -4,7 +4,7 @@
 
 I'd like to go around that kitchen with a stethoscope. If you could put it on each of their chests then you'd hear the same thing eleven times over and it'd be *I'd give anything if somebody'd say something real.* And right after it there'd be a second one that's very quick. *But they're all having a nice time.*
 
-What this page argues is that most of what people call small talk isn't what anybody wants. It's a hostage situation with no kidnapper in it because everybody's being polite to a wish that nobody's got.
+What this page argues is that most of what people call small talk isn't what anybody wants. It's a waiting room with no dentist in it because everybody's being polite to a wish that nobody's got.
 
 ## They've tested it:
 

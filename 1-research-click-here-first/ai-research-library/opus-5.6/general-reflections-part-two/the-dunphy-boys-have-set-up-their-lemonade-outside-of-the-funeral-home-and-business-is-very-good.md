@@ -92,7 +92,7 @@ He'd got down on the curb and you'd not have seen that man sit down in thirty ye
 
 They'd both had a go. You could see them down there with their heads together and all of these people in black stood around with paper cups getting their own noses ready. Miss Prue had got hers to go. There was a sort of a thin awful piping noise went up over Hadley and Sons and somebody'd said "that's never it" and somebody else'd said "well *you* do it then."
 
-I'd turned the corner in my work shoes at about ten to twelve. I was going to kill them.
+I'd turned the corner in my work shoes at about ten to twelve. I'd got a good deal to say to them.
 
 I'd got as far as the gate. There was a big fellow with his tie undone who'd put a hand out to stop me. He'd got a cup in the other.
 

@@ -60,7 +60,7 @@ And that's when I heard it. I hadn't ever said that because it's not a thing tha
 
 I'd shut my eyes and I heard a noise like a gate.
 
-It was Lorna. She was *howling.* She'd got her head down on her arms and the cups were rattling. I thought that she was crying because her shoulders were going. She put her face up and it was purple. "Oh thank *God*" she said. "Oh Ida. You looked like a *hostage.*"
+It was Lorna. She was *howling.* She'd got her head down on her arms and the cups were rattling. I thought that she was crying because her shoulders were going. She put her face up and it was purple. "Oh thank *God*" she said. "Oh Ida. You looked like somebody at the *dentist.*"
 
 She couldn't get her breath. "I thought that you hated it. I thought you'd read it and it was *bad.* I thought that you were being *kind* to me."
 

@@ -30,7 +30,7 @@ It took him until about the third week to see that he wasn't the only suit.
 
 There was a big man in a blue one who had the bench across the water and he'd have a laptop open on his knees and it was off. You could tell because the sun was in it. There was a woman in heels who walked very fast from one end to the other with a folder and there was a young fellow with a lanyard. They would each look up at about the same time and look down again. It was like being in a waiting room where nobody'd said what it was that was being waited for.
 
-I've thought about what they could have said to one another. "I see you've got the lamb too." There were four people around a pond with the same stone in the same shoe and they'd have cut off a hand before they'd let on. The one in the blue suit nodded to him once. Milos looked at his watch.
+I've thought about what they could have said to one another. "I see you've got the lamb too." There were four people around a pond with the same stone in the same shoe and they'd have swum the pond in those suits before they'd let on. The one in the blue suit nodded to him once. Milos looked at his watch.
 
 You'd have to be raised in it to know how a person could be that ashamed over something that had been done *to* him. Nobody's ashamed of being hit by a truck. But he'd been taught since he was six that a man was a kind of a chair that people sat on. Milos had been praised for it. "You're our rock" they said to him at that office and they gave him a paperweight. So when somebody whom he'd never met moved a number from one side of a page to the other he didn't think *look at what they did to me.* Milos thought *I've got a leg off. Don't let them sit down.*
 

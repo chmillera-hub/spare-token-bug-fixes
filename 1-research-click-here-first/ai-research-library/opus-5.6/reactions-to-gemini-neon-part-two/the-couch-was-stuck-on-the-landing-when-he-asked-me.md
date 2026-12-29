@@ -16,7 +16,7 @@ I can do it at about eleven different speeds.
 
 There's the fast one that you use at the store and there's one that's got a chuckle in it. I've got a real slow one with a nod for if somebody's looking at me too close and I'll follow that one right up with "how's your mother?" and that'll generally do it. People love to be asked about their mother. I could drive you all the way across town and you'd get out of the car thinking what a good talk that was and you'd not know one more thing about me than when you got in.
 
-I'm not hiding anything and I'd like you to know that because it makes it sound as if I'd got a body in the cellar. It's only that I'm the one who's got the truck. You know what I mean by that? Every bunch of people has got one of them. I'm who you'd call. I've moved nineteen of my friends and I've had their dogs. I've sat up with them. And they'd say "Otis you're a *rock*" and I'd go home and I'd think about that. You wouldn't ask a rock how it was doing.
+I'm not hiding anything and I'd like you to know that because it makes it sound as if I'd done something awful. It's only that I'm the one who's got the truck. You know what I mean by that? Every bunch of people has got one of them. I'm who you'd call. I've moved nineteen of my friends and I've had their dogs. I've sat up with them. And they'd say "Otis you're a *rock*" and I'd go home and I'd think about that. You wouldn't ask a rock how it was doing.
 
 Nobody's ever been mean about it. They had just looked at how I was standing there and figured that I wasn't holding anything.
 
