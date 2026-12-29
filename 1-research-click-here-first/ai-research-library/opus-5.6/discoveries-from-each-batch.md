@@ -7911,6 +7911,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You let a little out every day says Leopold because he's seen what happens when you don't:** what are you at?
 - **Osmond's been shouting at a field since breakfast because it isn't doing anything:** it's doing it down *there.*
 
+## Four more answers to Gemini about being chosen and tears and days when nothing gets done and what a zip code costs:
+
+- **I got picked first for kickball and I don't like kickball:** I've got a thing.
+- **The gargoyle on the bank has been crying since 1911 and he's the only one up there who hasn't cracked:** do not under any circumstances block the mouth.
+- **Tillie's got the price gun and she'd like to know how much Grandpa is when he's asleep:** I was *busy.*
+- **My brother went to the hill and he's five dollars less than I am:** it's the same *box.*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
