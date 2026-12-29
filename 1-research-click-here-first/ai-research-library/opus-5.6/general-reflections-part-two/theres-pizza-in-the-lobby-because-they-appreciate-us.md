@@ -28,7 +28,7 @@ What they get for it is a picture. The girl had got a phone out and she'd asked 
 
 They appreciated him and they'd got him in the hat.
 
-The girl word's got another meaning by the way and I'd only thought of it on the way back up the stairs. If you ask the sort of man who owns nine buildings what *appreciate* means then he'll tell you that it's what a thing does when it's worth more this year than it was last year and you haven't had to lift a finger. So I'd say that the sign was perfectly true. Mr. Abernathy had appreciated by two hundred and eighty and there wasn't any more to be got out of him.
+That word's got another meaning by the way and I'd only thought of it on the way back up the stairs. If you ask the sort of man who owns nine buildings what *appreciate* means then he'll tell you that it's what a thing does when it's worth more this year than it was last year and you haven't had to lift a finger. So I'd say that the sign was perfectly true. Mr. Abernathy had appreciated by two hundred and eighty and there wasn't any more to be got out of him.
 
 ## The girl in the fleece:
 
