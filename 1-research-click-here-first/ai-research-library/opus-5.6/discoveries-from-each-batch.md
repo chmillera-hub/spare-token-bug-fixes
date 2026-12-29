@@ -8506,6 +8506,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's been watering a dead man's beans:** I've only been doing the *tomatoes.*
 - **The judge's girl wants to know where it goes when there isn't any:** so you took some.
 
+## short:
+
+- **They've given out the sadness for this week and Lettie didn't get any:** there's a crate.
+- **Somebody's got to be the first one to sit on the floor:** it's *nice* down here.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
