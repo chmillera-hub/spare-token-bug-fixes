@@ -9689,6 +9689,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Whitlow orders one egg and he's been listening to booth nine since the clocks went back:** *it wants a gap*
 - **Three sisters are in the bathroom doorway with one bottle of shampoo and their mother says that she can hear them:** *is that too hot?*
 
+## a pair of calipers and a fence:
+
+- **The King's ordered everybody to be happy by Friday and Osgood's got to go around and check:** *how do they seem?*
+- **Wendell got picked last every day for four years and today they've made him captain:** *I don't want there to be a last one*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
