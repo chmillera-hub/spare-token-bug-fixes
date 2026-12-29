@@ -8949,6 +8949,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lucho sits where he can see both doors:** *it was a tray.*
 - **Wilhelm asked him over the fence:** *say it here. I'll be the kids.*
 
+## Five more answers to Gemini about not giving advice and asking twice and the morning after and birds and whoever's on the step:
+
+- **Odell told it to the float:** *are you still there?* Yep.
+- **Percival said no and then he went and stood in the stairwell:** *I'm going to ask you tomorrow as well.*
+- **That was a bad one last night:** *do you want the blue cup?*
+- **Ansel's going to explain about the pigeons:** *how do they know the way?*
+- **There are forty-four names under the ninth chair:** *it isn't wasted. It's* waiting*.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
