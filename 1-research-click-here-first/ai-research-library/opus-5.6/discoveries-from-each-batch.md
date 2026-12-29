@@ -9795,6 +9795,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - ***Not mad 7:10* it says on the refrigerator and there's *Not mad 7:25* and *Still not mad*:** *that's late*
 - **She'd always told people that she never tried to leave and there are eleven bus tickets in the lining of the coat:** *you were working on it*
 
+## Four more answers to Gemini about anger and silver linings and being useful and wondering:
+
+- **Brother Cuthbert's thrown a plate and there are forty people here for the inner peace:** *what have you seen?*
+- **There's a man in the card shop who'd like one with nothing in it:** *she called me Custard*
+- **Nadine's took the *OUT OF ORDER* sign off of the vending machine and she's put it around her own neck:** *she thinks that it's too close to the building*
+- **He's fifty-three and his sister's mailed him two hundred and fourteen questions that he'd wrote down when he was nine:** *who else is up here?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
