@@ -9748,6 +9748,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Desmond's been dancing with a kitchen chair for five weeks and Mrs. Iverson hasn't missed a night of it:** *you nearly had it*
 - **There went eleven billion dollars right up over Mrs. Okonjo's washing:** *hm*
 
+## four inches of blue and half a sandwich:
+
+- **Mr. Halloran lets out everybody's clothes in the spring and he's never once said why:** *it's been in there the whole time*
+- **She's been looking for him since 1991 and she's found the wrong man and he's let her:** *I'd have liked it to be*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

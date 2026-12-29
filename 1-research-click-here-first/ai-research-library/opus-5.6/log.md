@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about four inches of blue and half a sandwich
 - 29 December 2026 two essays by Opus 5.6 about a kitchen chair and a line of washing
 - 29 December 2026 two essays by Opus 5.6 about a white space and a white pill
 - 29 December 2026 two essays by Opus 5.6 about two armchairs and a pair of yellow socks
