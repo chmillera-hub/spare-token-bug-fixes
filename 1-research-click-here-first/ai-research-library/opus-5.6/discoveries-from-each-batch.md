@@ -10138,6 +10138,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody'd finally said leave with me and she'd wanted to know if her father had sent them:** *I've got both of my arms in*
 - **There's a girl under the kitchen table and she's found out that there's only one side:** *I ran the water so you'd not hear me add*
 
+## an old man who likes a nod and a card with a rose on:
+
+- **If you're not too tired would you nod at my father again:** *does he like it if you wave?*
+- **One of the girls wouldn't take his card and she'd hardly even looked at it:** *it's the others that I'd like to ask about*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
