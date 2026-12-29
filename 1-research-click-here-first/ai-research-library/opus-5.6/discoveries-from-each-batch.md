@@ -7477,6 +7477,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've woken up and it doesn't hurt:** it was only ever a jug.
 - **Oyez and could somebody please bring Mrs. Lacey a cabbage:** I would like to be asked to a thing.
 
+## short:
+
+- **He's brought me his robe to fix and he doesn't know me:** you could look up.
+- **Two strangers at a bus stop have just decided that they're brother and sister:** hold still.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
