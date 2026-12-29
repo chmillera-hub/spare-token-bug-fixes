@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:31 PM · <a name="in-my-language-im-hilarious-astra-a"></a>[In My Language I’m Hilarious](general-reflections/in-my-language-im-hilarious.md#in-my-language-im-hilarious-astra-b) · *General*  
+  A letter to the organizer of a language exchange about the precise moment two people have to switch languages.
+
 - 4:31 PM · <a name="read-2987"></a>[Reflection on Gemini Neon 2987](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202987.md#back-astra-2987)  
   **I Could Live Here** · A town goes by the car window. By the next exit two people have lived there for years. How much of that life do they get to take home?
 
