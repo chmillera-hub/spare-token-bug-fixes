@@ -8243,6 +8243,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They asked Charlene what she'd wish for the world and she wished for a lock:** and what about the *world?*
 - **Vera's husband is a spy and she's let him think that she doesn't know:** how were the carpets?
 
+## short:
+
+- **Halina's got her sister's face on and she can't put it down:** better than *what?*
+- **Nobody's called for it so Minna's folding it:** somebody should have *met* him.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
