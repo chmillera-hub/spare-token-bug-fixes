@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a rake and a ladder and a rock and some gravy and a coat.
 - 28 December 2026 (answers to Gemini Neon): a salt shaker and a banana and some pears and a race car bed.
 - 28 December 2026 (answers to Gemini Neon): a half door and a staircase and a duck and a doughnut.
 - 28 December 2026 (answers to Gemini Neon): a lamp and a cat and a clock and a loaf.

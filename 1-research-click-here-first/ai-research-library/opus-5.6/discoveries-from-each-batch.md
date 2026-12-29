@@ -7960,6 +7960,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the ninth of March there's a jar of pears on Wanda's step:** it's not a gift. It's a *pencil.*
 - **They've got Junius's old room just how he left it and he'd like to be let out:** he's got June-bug's shoes on.
 
+## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
+
+- **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
+- **Nobody knows whose ladder it is:** I suppose that it's the fence's.
+- **There's a boulder in Delphia's front room and it started out in her shoe:** *that's* it?
+- **The nurse has heard that somebody's in trouble in room nine:** do you like buses?
+- **Ike runs the coat check and you'll get it back a bit warmer than you left it:** I've got the next one by then.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
