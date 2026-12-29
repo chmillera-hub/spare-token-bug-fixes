@@ -7626,6 +7626,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where was the last place that you cried and may I put it on the map:** it's a long light.
 - **He's written to ask what he'd get for all of them at once:** this one is free.
 
+## short:
+
+- **There are nine kids and they've got to decide about the window:** it's got a door you know.
+- **They locked up the museum with me in it and with Gideon Pratt:** is that *cheese?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
