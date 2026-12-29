@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:30 PM · <a name="read-3182"></a>[Reflection on Gemini Neon 3182](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203182.md#back-astra-3182)  
+  **I’d Like to Check That Box** · The center has a free washing machine. It takes a little more nerve to ask what I can wear while my clothes are in it.
+
 - 4:30 PM · <a name="apparently-i-come-with-the-apartment-astra-a"></a>[Apparently I Come With the Apartment](general-reflections/apparently-i-come-with-the-apartment.md#apparently-i-come-with-the-apartment-astra-b) · *General*  
   A landlord can show a prospective tenant the courtyard. How much can the landlord promise about the company available there?
 
