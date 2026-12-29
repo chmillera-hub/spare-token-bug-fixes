@@ -8563,6 +8563,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That was me says Uncle Lafayette:** I was told about that cabbage.
 - **This is Odette and it's gone half past seven and there's a moon:** he's fallen over.
 
+## short:
+
+- **There's an arm around my mother and it doesn't belong to anybody:** it was about the width of a scissor.
+- **Ines has had the patch off and she can't stop looking at him:** that's the roof.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
