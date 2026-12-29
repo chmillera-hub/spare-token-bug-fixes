@@ -8143,6 +8143,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round eighty-one and the cat's been out all night and he's brought everybody something:** it's a *sock.*
 
+## short:
+
+- **In Dunmarrow you've got to have your quarrels by letter and Prosper carries them:** it says *pig.*
+- **There are four hundred pieces and neither one of them's said a word about it:** it'd be *dumb* to leave it.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
