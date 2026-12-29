@@ -7520,7 +7520,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 ## short:
 
 - **They needed a sixth guy and I was the right height:** I'd have liked it if he'd told me I was a good plumber.
-- **There's a bell on the green and you can call it if you're lonely:** you don't know it now.
+- **There's a bell on the green and you can ring it if you're lonely:** you don't know it now.
 
 ## short:
 
