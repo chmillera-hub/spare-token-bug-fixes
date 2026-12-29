@@ -7377,6 +7377,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've got a drawer for batteries and nobody's shouted all night:** if there's anything to listen for then I'll do it.
 - **It's cut into the lid of desk nineteen and it says SORRY MIREILLE:** let's see who goes red.
 
+## short:
+
+- **This is the Christmas letter that I didn't send you and it's got what happened in it:** you'd already done the letter.
+- **They tell Father on Saturday and they've told me by the Thursday:** what color were they?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
