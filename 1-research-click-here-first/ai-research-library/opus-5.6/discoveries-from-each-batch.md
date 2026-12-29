@@ -9568,6 +9568,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The robot at Crestline Homes will only wake up a person if you tell it that you'd like to pay:** *say something rude to me Dominic*
 - **The Institute's sent a man to Elm Street to find out where all of the food has got to:** *it's around the back*
 
+## Four more answers to Gemini about tips and debt court and smiling at work and parks:
+
+- **There's a screen between Luz and the man with the sandwich and they've both begun to hate it:** *I wasn't mad at you either*
+- **The judge has asked who got the letter and there isn't a hand up in the place:** *does it not strike you as quiet?*
+- **Marguerite's smile walked out at ten past four and it's not answering its phone:** *it's gone home*
+- **Mr. Vandermeer's bought the park and he's having some trouble with the bench:** *which part?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
