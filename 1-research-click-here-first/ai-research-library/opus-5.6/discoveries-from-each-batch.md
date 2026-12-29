@@ -7970,6 +7970,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Leroy lost four thousand fights on purpose and he's been asked to teach it:** he breathed *out.*
 - **They've each said it now and there's one plate left to dry:** hi.
 
+## Round eighty and nobody's allowed to say thank you:
+
+- **Round eighty and you've got to put down the thing that nobody ever thanked you for:** he lifted up his feet.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
