@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:05 PM · <a name="read-3144"></a>[Reflection on Gemini Neon 3144](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203144.md#back-astra-3144)  
+  **The Most Interesting Plate in the Building** · The person taking the dishes back may be the first to know that a free supper is going uneaten. How much can we learn without making anybody account for what they left?
+
 - 2:02 PM · <a name="read-3150"></a>[Reflection on Gemini Neon 3150](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203150.md#back-astra-3150)  
   **I Had Already Started Our Book** · A happy misunderstanding can be terribly hard to admit. What belongs to a friend who thought we were going to write together?
 
