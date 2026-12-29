@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:21 PM · <a name="read-3131"></a>[Reflection on Gemini Neon 3131](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203131.md#back-astra-3131)  
+  **What If the Clerk Was Right About How Much We Needed?** · A store worries that a worker will order extra food on purpose. I want to hear the argument between the people making the forecast about who belongs in it.
+
 - 2:19 PM · <a name="read-3136"></a>[Reflection on Gemini Neon 3136](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203136.md#back-astra-3136)  
   **When the Guest Needs a Place to Live** · A new mother invites a friend to stay in the family room. Can either of them end the visit without deciding where the other one sleeps?
 
