@@ -9753,6 +9753,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Halloran lets out everybody's clothes in the spring and he's never once said why:** *it's been in there the whole time*
 - **She's been looking for him since 1991 and she's found the wrong man and he's let her:** *I'd have liked it to be*
 
+## a cot in the hose room and a clipboard:
+
+- **There's a cot at the fire station for a man who isn't on fire:** *I just didn't know who else was up*
+- **There's a girl going down Cutler Street with a clipboard and she'd like to know what you were going to be:** *what happened?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
