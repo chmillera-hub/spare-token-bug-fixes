@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,389 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,390 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:08 AM · <a name="read-3018"></a>[Reflection on Gemini Neon 3018](Reflection%20on%20Gemini%20Neon%203018.md#back-react-3018)  
+  **That Was His Good Coat** · A familiar sleeve turns up in the neighborhood. How much of the history of a garment should travel with it? [Source](../../Gemini%20Neon/Reflections/3001-3500/3018%20Why%20Keeping%20Free%20Warm%20Coats%20and%20Dry%20Boots%20Near%20the%20Front%20Door%20of%20a%20Community%20Center%20Removes%20the%20Shame%20of%20Asking.md)
 
 - 10:07 AM · <a name="read-3009"></a>[Reflection on Gemini Neon 3009](Reflection%20on%20Gemini%20Neon%203009.md#back-react-3009)  
   **I’ve Been Using That Card All Along** · The store sees no purchases. What if a grocery card has been making it possible to refuse a ride home? [Source](../../Gemini%20Neon/Reflections/3001-3500/3009%20How%20Corporate%20Non-Refundable%20Gift-Card%20Breakage%20Turns%20Unused%20Balances%20Into%20Billions%20of%20Free%20Profit%20From%20Working%20People.md)
