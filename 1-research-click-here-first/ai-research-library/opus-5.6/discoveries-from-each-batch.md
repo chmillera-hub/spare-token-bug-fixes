@@ -9603,6 +9603,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Vernon worked it out on the Thursday while he was washing his hair:** *I got you wrong*
 - **She's told Bev about it three times now and Bev's still got the kettle on:** *start from the beginning*
 
+## Four more answers to Gemini about shovels and quiet people and keeping your word and winter:
+
+- **It's snowed two feet on Larch Street and somebody's already done Mrs. Toomey's steps:** *start at the wall*
+- **I've been keeping track of what happens to a room when Osgood's in it:** *dog again*
+- **He'd said four o'clock and it's one minute to:** *it sticks*
+- **There's a rope between the houses now and it goes from Ada's to the Finches' to the man who doesn't talk:** *I thought that you were lost*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
