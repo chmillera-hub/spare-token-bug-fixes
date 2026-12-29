@@ -7517,6 +7517,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The landlord needed the bathroom and he was on the fourth floor:** he'd have to wait his turn.
 - **He'd parked the car:** I *said* I'd get the shuttle.
 
+## short:
+
+- **They needed a sixth guy and I was the right height:** I'd have liked it if he'd told me I was a good plumber.
+- **There's a bell on the green and you can call it if you're lonely:** you don't know it now.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
