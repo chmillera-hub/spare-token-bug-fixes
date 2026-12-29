@@ -9913,6 +9913,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd asked him if he'd still love her if she was a worm and it was a Wednesday that it happened:** *you've got five you show-off*
 - **It was a much nicer time said the Councillor and then he couldn't find his bridge:** *who used to walk in?*
 
+## a man in the road and one brick:
+
+- **Who was it that robbed you said the lad and the man with his hand in the lad's pocket told him:** *I've got a bit of money for you*
+- **Sadness and Boredom have both got their hand on the same brick:** *I'd run out of the yellow*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
