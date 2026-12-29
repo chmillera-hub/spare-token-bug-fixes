@@ -18,7 +18,7 @@ She'd thought that she'd be the one to get it out of him and she'd told me so. C
 
 ## The first night that she'd heard it:
 
-The laughing had had begun after he retired and she'd thought it was his heart.
+The laughing had begun after he retired and she'd thought it was his heart.
 
 Constance had put the lamp on and he was lying there on his back with his mouth open and tears running into his ears and he was *weak* with it. Edgar had got one hand up off of the covers and it was flapping about as if he was trying to tell somebody to stop because he couldn't take any more. She'd never seen his whole face. It was like if you'd lived across from a house for all of those years with the blinds down and then one night they'd got a party on.
 

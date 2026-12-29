@@ -26,7 +26,7 @@ The table was a small one. It was over in the corner by the coats and there was 
 
 I've ate by myself a good deal. I've been on the road. I'll tell you that it's not the being by yourself. I'm very fond of it. I've had some of the best meals of my life with a book propped up on the ketchup. It's what your *back* feels. It's that somebody has decided what it means. You're either a poor thing who's got to be rescued or else you're a stuck up so-and-so and there isn't a chair in the whole place where you could just be a man having some soup.
 
-There's places that count on it. Some places has got a sign up for parties of two. The girl at the desk will sigh at you. They'll put you next to the toilet since you're only the one cover and a person on his own doesn't have dessert.
+There's places that count on it. Some places have got a sign up for parties of two. The girl at the desk will sigh at you. They'll put you next to the toilet since you're only the one cover and a person on his own doesn't have dessert.
 
 ## The napkins:
 
@@ -62,7 +62,7 @@ Piet's been in every night since and it's been white. It's been white for eleven
 
 There's a good few of them who are. There's a woman whose husband went and she'll be white on a Sunday and blue on a Monday and she's been known to flip it over in between the soup and the pudding. There's a lad who's got it set on the edge so that you can't tell and he's nineteen.
 
-I was there on this one Thursday. It was raining. The hall had had the stew. Piet had finished and he had got his book shut and his hand was lying there on the cloth. Piet was looking at that napkin.
+I was there on this one Thursday. It was raining. They'd had the stew. Piet had finished and he had got his book shut and his hand was lying there on the cloth. Piet was looking at that napkin.
 
 Piet had got hold of the corner of it. Piet had let it go.
 
