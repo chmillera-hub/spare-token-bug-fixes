@@ -8868,6 +8868,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sister Agathe's got a winch:** *I've heard about your bumper. I'm asking you what it's bolted to.*
 - **They did it in the bathtub on the second floor:** *my hat! said Gaspard.*
 
+## short:
+
+- **Bram's learning to light the candles and there's nobody there to see if he's got it right:** *you turned it down.*
+- **Everybody on the fourth floor got a cake on their birthday:** *you'd got lemon on your fingers.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
