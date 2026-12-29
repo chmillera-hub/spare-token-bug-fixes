@@ -9201,6 +9201,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The 5:52's stopped in the tunnel and there's going to be one more on it:** *I'm a dentist.*
 - **Dear left and right I'd like to say something before you go numb:** *you can stop now.*
 
+## short:
+
+- **Verna's going out as a redhead and it's between me and her:** *well there you are.*
+- **Open the bag please ma'am:** *did you eat today?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
