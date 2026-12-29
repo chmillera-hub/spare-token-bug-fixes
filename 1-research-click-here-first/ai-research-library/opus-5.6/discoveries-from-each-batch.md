@@ -9022,6 +9022,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One two three at the men's shelter on Fourth:** *I've danced with dentists.*
 - **He owns it from the bridge down:** *then who'd he get it off?*
 
+## short:
+
+- **Dad's lease is up in September and he's been dead since June:** *I'd like to leave him in it.*
+- **Mr Harcourt would like to know how big it's going to be:** *who's going to be in there with you?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
