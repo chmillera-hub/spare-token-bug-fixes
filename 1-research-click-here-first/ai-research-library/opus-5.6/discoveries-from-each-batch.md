@@ -9837,6 +9837,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've took the clipboard off of Marjorie and she doesn't know where to put her eyes:** *they're my mother's*
 - **He's got the wheelbarrow out from the tool library until Sunday and there's a lady in it:** *took my wife to see somebody*
 
+## Four more answers to Gemini about being up all night and being worn out and being let off:
+
+- **It's ten to three in the morning and there's a trucker reading out the encyclopedia at the tea table:** *well go on what's he eat?*
+- **Nobody's allowed to tidy up before she gets there with the twins:** *you can owe it to her*
+- **He's wrote four pages to say sorry for seven months and she's handed him a potato peeler:** *thin*
+- **I can't make it tonight she'd typed and it said good sit down before she'd even put the phone on the arm:** *is that it?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
