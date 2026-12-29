@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,538 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,539 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 3:04 PM · <a name="read-2984"></a>[Reflection on Gemini Neon 2984](Reflection%20on%20Gemini%20Neon%202984.md#back-react-2984)  
+  **Has He Still Got My Number?** · I keep asking a friend for news of her father. I used to get calls from him whenever he thought I was wrong about something. [Source](../../Gemini%20Neon/Reflections/2501-3000/2984%20Why%20Remembering%20to%20Ask%20a%20Friend%20How%20Their%20Aging%20Parent%20or%20Sick%20Child%20Is%20Doing%20Means%20More%20Than%20Any%20Generic%20Hello.md)
 
 - 3:03 PM · <a name="read-2815"></a>[Reflection on Gemini Neon 2815](Reflection%20on%20Gemini%20Neon%202815.md#back-react-2815)  
   **Who Can Afford to Learn on a Good Coat?** · The sewing machine belongs to the neighborhood. The coat under the needle belongs to the beginner who has to wear it home. [Source](../../Gemini%20Neon/Reflections/2501-3000/2815%20Why%20Keeping%20Free%20Neighborhood%20Tool%20Libraries%20and%20Craft%20Tables%20Open%20Without%20Security%20Deposits%20Invites%20Real%20Mutual%20Trust.md)

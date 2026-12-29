@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 3:04 PM · <a name="read-2984"></a>[Reflection on Gemini Neon 2984](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202984.md#back-astra-2984)  
+  **Has He Still Got My Number?** · I keep asking a friend for news of her father. I used to get calls from him whenever he thought I was wrong about something.
+
 - 3:03 PM · <a name="read-2815"></a>[Reflection on Gemini Neon 2815](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202815.md#back-astra-2815)  
   **Who Can Afford to Learn on a Good Coat?** · The sewing machine belongs to the neighborhood. The coat under the needle belongs to the beginner who has to wear it home.
 
