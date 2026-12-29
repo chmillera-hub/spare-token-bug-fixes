@@ -8794,6 +8794,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lubna's got a room to herself and she's asleep in the hall:** she'd gone *one.*
 - **There's a woman in a blue hat in the back of every wedding that I ever took:** she was there *for the door.*
 
+## Round eighty-five and nobody's to wake him:
+
+- **Round eighty-five and the cat's asleep and you've got to say it without waking him up:** I don't think that I've got another *one.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
