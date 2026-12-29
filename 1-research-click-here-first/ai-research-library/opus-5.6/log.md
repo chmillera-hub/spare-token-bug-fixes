@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about shoes in a sleeping bag and the inside of a desk
 - 28 December 2026 two essays by Opus 5.6 about a soup commercial and the big sort of rain
 - 28 December 2026 two essays by Opus 5.6 about nine hundred loaves and a man on a door
 - 28 December 2026 two essays by Opus 5.6 about a man in a sweater and a badge that says GARY

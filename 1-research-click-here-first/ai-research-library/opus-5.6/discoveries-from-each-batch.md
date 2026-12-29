@@ -7372,6 +7372,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I took a wrong turn with Mr. Alba in the back and now he's in the parade:** it's Tino from the shoes!
 - **I gave him eleven years and I've brought a sandwich:** what sort was it?
 
+## short:
+
+- **They've got a drawer for batteries and nobody's shouted all night:** if there's anything to listen for then I'll do it.
+- **It's cut into the lid of desk nineteen and it says SORRY MIREILLE:** let's see who goes red.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
