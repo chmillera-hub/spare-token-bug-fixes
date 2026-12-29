@@ -9893,6 +9893,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's cut the paper call right down the middle and it hasn't turned into two:** *which one am I going to be on?*
 - **Two hundred and nine people answered her and fifty-four of them were marking the spelling:** *what time is it in your city*
 
+## a holiday and twenty-four feet:
+
+- **Pretend that it's a holiday said the old man and his son's got to be out of the country by Sunday:** *can you hold a fire in your hand by thinking about snow?*
+- **The president's had to write a letter to say that it's all right for the carpenters to live in the town that they're building:** *it's the same fellow*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
