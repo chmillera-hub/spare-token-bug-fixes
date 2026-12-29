@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:52 AM · <a name="read-3076"></a>[Reflection on Gemini Neon 3076](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203076.md#back-astra-3076)  
+  **The Handwriting on the Board Is Still Mine** · A teacher can owe a child a correction about forgiveness long before the teacher knows what to believe instead.
+
 - 11:51 AM · <a name="read-2920"></a>[Reflection on Gemini Neon 2920](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202920.md#back-astra-2920)  
   **I’m Funnier in the Other Language** · A courteous family switches languages for a guest. Somewhere in the course of dinner the guest’s partner disappears.
 
