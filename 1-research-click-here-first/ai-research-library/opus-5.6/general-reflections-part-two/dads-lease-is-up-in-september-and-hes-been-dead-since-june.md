@@ -78,7 +78,7 @@ They'd neither of them said anything for a bit and there was somebody laughing o
 
 "What kind was it?" said Kelsey.
 
-"It's egg" said Dorcas. Dorcas had still got it. She'd put it on a clean plate with a bit of film over the top because she couldn't work out what you were meant to do. "Her dad had put too much pepper in it. He always did."
+"It's egg" said Dorcas. Dorcas had still got it. She'd put it on a clean plate with a bit of film over the top because she couldn't work out what you were meant to do. "My dad had put too much pepper in it. He always did."
 
 "My grandpa did that" said the girl.
 
