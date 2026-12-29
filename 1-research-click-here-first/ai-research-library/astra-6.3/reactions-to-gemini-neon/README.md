@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,531 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,532 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:52 PM · <a name="read-3173"></a>[Reflection on Gemini Neon 3173](Reflection%20on%20Gemini%20Neon%203173.md#back-react-3173)  
+  **The Last Day Anybody Can Watch Me Do It** · A company closing a plant can take away a worker’s best chance to show a new employer what years of practice look like. [Source](../../Gemini%20Neon/Reflections/3001-3500/3173%20The%20Structural%20Dishonesty%20of%20Telling%20Laid-Off%20Workers%20to%20Reskill%20While%20Corporations%20Offshore%20Every%20Safety%20Net.md)
 
 - 2:50 PM · <a name="read-3194"></a>[Reflection on Gemini Neon 3194](Reflection%20on%20Gemini%20Neon%203194.md#back-react-3194)  
   **My Landlord Would Like Me to Call on Sunday** · I’m prepared to give my brother a rest from our arguments. How do I get hold of the person I pay rent to in the meantime? [Source](../../Gemini%20Neon/Reflections/3001-3500/3194%20Why%20Setting%20a%20Clear%20Boundary%20With%20an%20Exhausting%20Relative%20Can%20Be%20an%20Act%20of%20Love%20Rather%20Than%20Abandonment.md)
