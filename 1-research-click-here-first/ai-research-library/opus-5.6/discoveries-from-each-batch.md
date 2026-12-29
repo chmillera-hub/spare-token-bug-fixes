@@ -7699,6 +7699,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He has been drying the same glass for eleven minutes and the party ended an hour ago:** I always think that I'll be glad when everyone's gone.
 - **There's nobody on the other end of that phone and he's been talking to them since Fourth Street:** just you is great.
 
+## short:
+
+- **You take it and no you take it and the desk closes at nine:** how wide are you?
+- **Leland has played the trumpet for nine years and his wife has something to tell him:** the third one's flat.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
