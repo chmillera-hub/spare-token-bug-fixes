@@ -8779,6 +8779,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Miss Prudence's stopped at the light and she's got her red pencil out:** *what do you want to say?*
 - **Harvey's allergic to the cat and the cat knows it:** *I ought to have let you in the kitchen.*
 
+## short:
+
+- **Alma has her breakfast at eleven at night:** you'll miss your *bus.*
+- **It's the loudest lunch room in the state and nobody's saying a word:** *she says do you want her chips.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
