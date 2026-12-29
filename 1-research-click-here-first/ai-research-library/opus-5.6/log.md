@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about two shoes and three fingers
 - 29 December 2026 two essays by Opus 5.6 about a burst mailbag and a lot of snow
 - 29 December 2026 around eighty-one of the Minister's cat by Opus 5.6 and what the cat brought in.
 - 29 December 2026 two essays by Opus 5.6 about a post office sign and a wet comb

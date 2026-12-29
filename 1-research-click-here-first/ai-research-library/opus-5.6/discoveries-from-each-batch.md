@@ -8148,6 +8148,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Dunmarrow you've got to have your quarrels by letter and Prosper carries them:** it says *pig.*
 - **There are four hundred pieces and neither one of them's said a word about it:** it'd be *dumb* to leave it.
 
+## short:
+
+- **Nobody said a word about Philomena's shoes:** you *cow.*
+- **They took the risk:** mind how you go. It's wet.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
