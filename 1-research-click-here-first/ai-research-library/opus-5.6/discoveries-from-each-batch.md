@@ -8054,6 +8054,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's moved the bus stop again and Hyacinth's going to find out who:** where did all of my *people* go?
 - **There are eleven coats on eleven seats and Joss is only nine:** I made pretty good time.
 
+## short:
+
+- **Cletus writes the warnings that go on the ladders:** it'll still be a gutter *tomorrow.*
+- **This is the best soup I ever had he said and it wasn't mine to say thank you for:** mind out it's *hot.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
