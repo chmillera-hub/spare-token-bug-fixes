@@ -9480,6 +9480,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's called the store to ask if they've got eggs and she's got eleven of them:** *how many have you got left?*
 - **They've asked him for proof that he sleeps outside:** *I know him because of the broom*
 
+## a coat in May and nine pillows:
+
+- **Desmond won't take his coat off and it's eighty-one degrees in there:** *I'm forever leaving that thing in here*
+- **There's a bed in that house that's had nobody in it since Easter and it's got nine pillows:** *she's got through the mint*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
