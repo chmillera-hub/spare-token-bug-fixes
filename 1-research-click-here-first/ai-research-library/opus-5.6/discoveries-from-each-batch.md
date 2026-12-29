@@ -8573,6 +8573,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Desmond's stood in a closet with a cup and there's a lady listening:** what did you sing?
 - **Rhonda's stopped calling everybody up and it's been nine weeks:** well who's calling *her?*
 
+## short:
+
+- **Beckett's nine and he's been asked to stay the night:** on *Hiram!*
+- **It's a hundred and four in Winifred and there are nine men in there with her:** your axis is wrong.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

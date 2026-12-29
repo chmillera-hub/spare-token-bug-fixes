@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a sleeping bag with rockets on and a window that had been painted shut
 - 29 December 2026 two essays by Opus 5.6 about a cup with a line on it and who does the ringing
 - 29 December 2026 two essays by Opus 5.6 about a hand on a pier and a lemon
 - 29 December 2026 two essays by Opus 5.6 about a noise at grace and a moon on the left
