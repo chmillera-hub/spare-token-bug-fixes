@@ -8531,6 +8531,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's ten past three and that's the Moselles:** well who's generally up?
 - **There's a cold side to it:** well *you* tried.
 
+## short:
+
+- **Dewey's still on the steps and it's a quarter to five:** they *both* remembered.
+- **She used to be on the other side of that table:** can you lift?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
