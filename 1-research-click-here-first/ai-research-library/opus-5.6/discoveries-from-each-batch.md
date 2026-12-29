@@ -8317,6 +8317,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The lady who writes the questions has met the boy who got number nineteen wrong:** you forgot the *flashlight.*
 - **Thora's been writing down what they say in their sleep:** me and *Tom.*
 
+## short:
+
+- **You'd buried her twice by the time that she got in and then you shouted about the phone:** I'd got to the *hymns.*
+- **Sunniva's father walked on a wire between two buildings and she can't get off a curb:** I was going to the *dress.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
