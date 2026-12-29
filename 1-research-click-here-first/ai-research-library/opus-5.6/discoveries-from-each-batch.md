@@ -9127,6 +9127,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The printer's sorry but it isn't allowed to do the funeral:** *there you are again.*
 - **There's a tablet on the counter and Biscuit's on the table:** *I'd like to talk about comfort.*
 
+## Four more answers to Gemini about contests and tow trucks and countdown clocks and stadiums:
+
+- **That's Josephine's bird on the side of the truck:** *he's going the wrong way.*
+- **They're all sat on Trudy's car:** *I'm tired.*
+- **Diary of a clock that's only got nine minutes left:** *you can't add and run.*
+- **Bernard sells peanuts at Mercy General Field:** *who's it for?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
