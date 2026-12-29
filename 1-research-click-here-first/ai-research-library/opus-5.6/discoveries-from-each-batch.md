@@ -8618,6 +8618,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Selwyn's voice has gone and it went in the middle of *glory*:** that's you.
 - **There are nine ways to cut an onion in that house and hers isn't one of them:** it *is.*
 
+## short:
+
+- **He told me about turnips for two hundred and eleven miles:** you'll want a frost on them.
+- **How are we today they shout at her and she built the bridge:** I could *hear* you.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
