@@ -7897,6 +7897,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Juno's been trained to find one thing and she's sat down next to a man who hasn't got it:** what gate's he on?
 - **Everybody's in the same boat says the captain and there's music where he is:** they think that it floats by itself.
 
+## Four more answers to Gemini about what kindness does to a machine and shaking hands and quiet and rereading:
+
+- **They built a machine to eat every page on earth and it's gotten to the part about the soup:** I don't see what's mysterious about it.
+- **Everybody's hands shake says Halla and you hold on with the shaking ones:** Oh. *Hello.*
+- **I'm the quiet in the car and I'd like to say that I didn't do anything:** that isn't a face that's got anything to do with me.
+- **The dame walked in with two letters and a period:** you ask him.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
