@@ -8357,6 +8357,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Delbert had three words for how he felt and they were fine and tired and hungry:** that's nineteen.
 - **Two fingers off the wheel at ten past six:** it isn't slack.
 
+## short:
+
+- **Rhoda's got a fever of a hundred and two and she'd like you to know that she's fine:** you didn't ring.
+- **Everybody's still up and you're nearly asleep:** not on cherry.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
