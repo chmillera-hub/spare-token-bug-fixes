@@ -8558,6 +8558,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was the one that nothing was the matter with:** and how are *you?*
 - **I've put something in the wall of every one of them:** is that *your* tooth?
 
+## short:
+
+- **That was me says Uncle Lafayette:** I was told about that cabbage.
+- **This is Odette and it's gone half past seven and there's a moon:** he's fallen over.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
