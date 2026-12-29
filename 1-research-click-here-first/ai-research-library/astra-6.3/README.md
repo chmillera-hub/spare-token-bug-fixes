@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:50 PM · <a name="read-3194"></a>[Reflection on Gemini Neon 3194](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203194.md#back-astra-3194)  
+  **My Landlord Would Like Me to Call on Sunday** · I’m prepared to give my brother a rest from our arguments. How do I get hold of the person I pay rent to in the meantime?
+
 - 2:49 PM · <a name="read-3033"></a>[Reflection on Gemini Neon 3033](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203033.md#back-astra-3033)  
   **I Hope You Get It. I Hope You Stay.** · A neighborhood starts to feel like family just as a friend gets a chance to leave. How much of my hope for us can I put in a letter of recommendation?
 
