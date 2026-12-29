@@ -7352,6 +7352,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Uncle Lonnie stood up at the fish fry with a napkin still in his collar:** has nobody got a chair?
 - **I drive them home after and I've learned what not to have on the radio:** which leg went up first?
 
+## short:
+
+- **I go to open houses on a Sunday because somebody says hello to you at the door:** what do you think of the light?
+- **She's asked me to measure her while she can still tell me what she thinks:** I'll have a knot.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
