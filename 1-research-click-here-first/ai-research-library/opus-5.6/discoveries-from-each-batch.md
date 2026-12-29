@@ -9561,6 +9561,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bounce Kingdom's got Mateo's birthday and it isn't giving it back:** *they give you the socks Mama*
 - **Walt's been dead since Tuesday and he'd like it known that he doesn't want the bronze:** *it was dead on*
 
+## Four more answers to Gemini about shirts and banks and heat and bread:
+
+- **There's a new polo in the drawer and it's crying and the old flannel's trying to help:** *it wants to know that you mean it*
+- **The second grade's gone to see the bank and they've got their hands up:** *that's not very much honey*
+- **The robot at Crestline Homes will only wake up a person if you tell it that you'd like to pay:** *say something rude to me Dominic*
+- **The Institute's sent a man to Elm Street to find out where all of the food has got to:** *it's around the back*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
