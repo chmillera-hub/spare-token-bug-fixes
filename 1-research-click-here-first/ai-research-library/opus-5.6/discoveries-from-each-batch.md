@@ -8327,6 +8327,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mirela's buying back her husband's breath:** oh *there* you are.
 - **Tibor's lost hold of a kite and it's gone over the whole of the town:** that's my *paisley.*
 
+## short:
+
+- **Perla's a mermaid six times a day and she's got to do it smiling:** she's gone *purple.*
+- **Lucinda types what they say and she's not let to have a face:** you put *pause.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
