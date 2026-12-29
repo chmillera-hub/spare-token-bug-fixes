@@ -8983,6 +8983,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's biting a corn dog so that you'll know he's one of you:** *I didn't say* bite*.*
 - **They let Isaiah out on the Tuesday and nobody's got the high part:** *why don't you sing around it?*
 
+## short:
+
+- **Sister Agatha and the man who doesn't believe in her:** *I'm frightened as well.*
+- **Nobody's pressed it since the Thursday that it was put in:** *it's got to have somebody press it.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
