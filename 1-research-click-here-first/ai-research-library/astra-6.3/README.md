@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:32 PM · <a name="read-1001"></a>[Reflection on Gemini Neon 1001](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201001.md#back-astra-1001)  
+  **Would You Like to Share That With the Class?** · Turn every desk toward the center. Now try to have a conversation with the person beside you.
+
 - 4:32 PM · <a name="the-evidence-i-keep-throwing-out-astra-a"></a>[The Evidence I Keep Throwing Out](general-reflections/the-evidence-i-keep-throwing-out.md#the-evidence-i-keep-throwing-out-astra-b) · *General*  
   If every pleasure somebody takes in my company makes their affection slightly less convincing to me, what sort of proof of love am I looking for?
 
