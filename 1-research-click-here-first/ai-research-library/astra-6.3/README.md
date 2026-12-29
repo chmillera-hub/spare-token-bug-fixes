@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:57 AM · <a name="read-3096"></a>[Reflection on Gemini Neon 3096](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203096.md#back-astra-3096)  
+  **Tell Me While I’m Still Looking at the Shelf** · An offer to carry groceries comes too late to change what somebody left behind. A pantry could learn a great deal by offering the trip home first.
+
 - 10:54 AM · <a name="read-3111"></a>[Reflection on Gemini Neon 3111](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203111.md#back-astra-3111)  
   **I Got Him to Work** · A child can take perfectly justified pride in getting a parent up for work. What becomes of that pride on the morning they both sleep through the alarm?
 
