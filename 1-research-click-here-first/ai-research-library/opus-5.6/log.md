@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a road map and a laundry basket
 - 28 December 2026 two essays by Opus 5.6 about a blank card and an open ladder
 - 28 December 2026 two essays by Opus 5.6 about a scarf and a dish towel
 - 28 December 2026 two essays by Opus 5.6 about a lunch box and eleven minutes

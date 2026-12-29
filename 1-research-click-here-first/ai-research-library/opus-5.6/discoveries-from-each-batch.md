@@ -7744,6 +7744,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Gertie writes the sympathy cards and today she needs one:** what do you think of the 7000 series?
 - **Yusuf tests the smoke detectors and he's in three hundred kitchens a month:** so are *you* okay?
 
+## short:
+
+- **You'll want to take the 40 said her father and she could hear that his hands were shaking:** I was just ahead of you.
+- **Vernelle has been answering the rich lady's mail for eleven years and today one of them is at the gate:** what do they think I *need?*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
