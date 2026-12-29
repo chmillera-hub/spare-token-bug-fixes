@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:37 AM · <a name="read-3054"></a>[Reflection on Gemini Neon 3054](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203054.md#back-astra-3054)  
+  **The Student Who Made the Invention Unnecessary** · A university cuts tuition with royalties from a better window. Can the student who finds a cheaper repair afford to finish school?
+
 - 11:35 AM · <a name="read-3070"></a>[Reflection on Gemini Neon 3070](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203070.md#back-astra-3070)  
   **The Filing System That Can Find You** · A friend can put every paper in the apartment in exactly the right place and take a good deal of the household’s memory home.
 
