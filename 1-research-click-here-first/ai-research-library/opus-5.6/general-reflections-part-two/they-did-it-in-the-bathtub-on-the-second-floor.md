@@ -48,7 +48,7 @@ The nurse had put her thumb on the tube and she'd looked at him and he'd nodded.
 
 I was the one who'd got his head. You've got to have your hand spread out at the back like you would for a baby. I've done it a thousand times to wash their hair and they get heavy. They'll fight you at first because nobody likes to have their head let go of. You've got to wait and you can feel it in the neck. There's a string in there and it's been pulled tight since they were about six and then it goes.
 
-It'd gone and I felt it go. Gaspard would shut his eyes and the chaplain had said the words and he'd got a bit of a wobble on.
+It'd gone and I felt it go. Gaspard had shut his eyes and the chaplain had said the words and he'd got a bit of a wobble on.
 
 And I'd let him under.
 
