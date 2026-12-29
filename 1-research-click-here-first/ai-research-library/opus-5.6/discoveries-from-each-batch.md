@@ -7561,6 +7561,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four chairs and a dryer and everybody in there can count:** you can't rush a perm.
 - **It's ten past two and that's her key:** you're doing sleeping as well as you can.
 
+## short:
+
+- **He screams at about ten past three and there's a sheet on my refrigerator with whose turn it is:** what kind of tomatoes?
+- **There are six of them in one room and nobody's ever seen anybody else get dressed:** if somebody's facing the wall then they aren't there.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
