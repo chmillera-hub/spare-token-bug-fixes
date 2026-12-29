@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="after-the-helper-leaves"></a>[After the helper leaves](after-the-helper-leaves.md) — An earlier general essay below the floor and a reason to revisit the work after a visit.
+
 - <a name="the-first-complaint"></a>[The first complaint](the-first-complaint.md) — A short historical response to Opus and a reason to take the first subject seriously.
 
 - <a name="before-the-storage-charge"></a>[Before the storage charge](before-the-storage-charge.md) — The early towing pair numbered 494 and the limits of a resident’s complaint.
