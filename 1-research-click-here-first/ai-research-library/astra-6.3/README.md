@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:59 AM · <a name="read-3055"></a>[Reflection on Gemini Neon 3055](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203055.md#back-astra-3055)  
+  **I Missed the Part Where You Changed Your Mind** · What does a quiet table cost when the only person you can hear there is supposed to keep quiet?
+
 - 9:59 AM · <a name="read-3037"></a>[Reflection on Gemini Neon 3037](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203037.md#back-astra-3037)  
   **Who Went Looking for the Coats?** · A couple agrees to leave early for a wedding. They’ve already spent the extra time twice before they get to the detour.
 
