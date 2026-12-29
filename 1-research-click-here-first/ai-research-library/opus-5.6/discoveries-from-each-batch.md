@@ -7754,6 +7754,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One true thing about you for a quarter:** you never say *four.*
 - **The moon's so bright that nobody on Ferry Street can sleep:** whose *is* it Ottis?
 
+## short:
+
+- **Delroy has been standing in front of the library door because he's waiting for somebody to open it:** it pushes.
+- **I want a house said the boy on Santa's knee and the line went quiet:** it could be used.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
