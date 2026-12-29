@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:56 PM · <a name="i-went-along-so-the-van-would-go-astra-a"></a>[I Went Along So the Van Would Go](general-reflections/i-went-along-so-the-van-would-go.md#i-went-along-so-the-van-would-go-astra-b) · *General*  
+  A minimum number of reservations can make staying in bed an expensive decision for somebody else. A case for letting a trip survive a cancellation.
+
 - 5:53 PM · <a name="read-3213"></a>[Reflection on Gemini Neon 3213](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203213.md#back-astra-3213)  
   **There Are Several of Us at This End** · Give a building an excellent connection to a public hearing. How many people does the chair recognize when the tenants bring a single computer?
 

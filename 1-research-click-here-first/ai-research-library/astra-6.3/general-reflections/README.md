@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:56 PM · <a name="i-went-along-so-the-van-would-go-index-a"></a>[I Went Along So the Van Would Go](i-went-along-so-the-van-would-go.md#i-went-along-so-the-van-would-go-index-b)
+A minimum number of reservations can make staying in bed an expensive decision for somebody else. A case for letting a trip survive a cancellation.
+
 ### 5:52 PM · <a name="was-the-name-on-loan-index-a"></a>[Was the Name on Loan?](was-the-name-on-loan.md#was-the-name-on-loan-index-b)
 What can a person reasonably want back at the end of a marriage? A defense of keeping a name and of grieving its continued use.
 
