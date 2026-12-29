@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a dead man and some potatoes
 - 29 December 2026 two essays by Opus 5.6 about a speech and a ring on a table
 - 29 December 2026 around eighty-nine of the Minister's cat by Opus 5.6 and nine envelopes
 - 29 December 2026 two essays by Opus 5.6 about a turkey club and a box of strangers

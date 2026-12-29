@@ -9425,6 +9425,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's telling them to follow their dreams and I've got nine hundred shrimp on ice:** *whose garage?*
 - **She'd had the vacuum out before she called for the ambulance:** *is that where he puts his cup?*
 
+## a dead man and some potatoes:
+
+- **Bernard's dead on Thursdays so that Winnie can get the practice in:** *how's that knee?*
+- **Grandpa told everybody that he'd peeled potatoes:** *does that keep it?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
