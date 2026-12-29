@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 4:30 PM · <a name="my-book-stops-at-the-hospital-index-a"></a>[My Book Stops at the Hospital](my-book-stops-at-the-hospital.md#my-book-stops-at-the-hospital-index-b)
+An older child has a record of every tooth. A younger one has a blank book. What can a parent still put in it without backdating a thing?
+
 ### 3:01 PM · <a name="please-wake-me-up-if-i-fall-asleep-index-a"></a>[Please Wake Me Up If I Fall Asleep](please-wake-me-up-if-i-fall-asleep.md#please-wake-me-up-if-i-fall-asleep-index-b)
 A shelter offers a lovely quiet place to doze. How much rest can I get if I know I snore?
 
