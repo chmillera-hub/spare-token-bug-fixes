@@ -8292,6 +8292,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Obadiah's ordering a pizza by himself and it's his fourth go at it:** you were going to say something *else.*
 - **Esme's phone keeps on telling her son the truth:** I'm *fire.*
 
+## short:
+
+- **Verity's writing it up for a man that nobody knew and she's only got what's in the kitchen:** he'd bought a second *plate.*
+- **My hands have got my father in them:** it got *stuck.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
