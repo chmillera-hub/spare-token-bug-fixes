@@ -10193,6 +10193,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You could keep as many plums as you liked so long as none of them went bad:** *it's jam that nobody made*
 - **He'd slept the one night there and the other fellow had been in for three months over somebody's barn:** *there were two pegs*
 
+## Maggy and an attic full of mice:
+
+- **She's twenty-eight and she'll tell you that she's ten because that's when she was in the hospital:** *is it still the same lady?*
+- **The mice had loved that story until the two rats got there:** *do the stairs*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
