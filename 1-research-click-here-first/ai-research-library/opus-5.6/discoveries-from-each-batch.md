@@ -9386,6 +9386,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two men are here to build the better world and there's somebody already living on the site:** *I can't find a bit that isn't being used*
 - **It's only a mistake if you haven't got any money:** *what've you* got *there?*
 
+## six words and a wall:
+
+- **It is what it is said the man who'd made it what it was:** *what was it yesterday?*
+- **There's one television and Ambrose has got the remote and Hutch has got the window:** *I'm not looking*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
