@@ -8489,6 +8489,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They don't drive off until the light's gone on and off:** that's her in.
 - **It's day nineteen and the flowers are dead:** look at the *feet* on it.
 
+## Four more answers to Gemini about saying sorry and different sized doors and small wins and staying:
+
+- **A father's saying sorry to a blanket:** it wasn't yours.
+- **I'd wrote her eleven pages and she's sent me back a thumb:** *you ARE*
+- **Gus is going to post a letter and the whole of Dunmore Street's looking at the sky:** didn't see you there.
+- **He'd dropped her mother on the stairs:** she never did like that carpet.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
