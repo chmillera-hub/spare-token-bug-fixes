@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:13 PM · <a name="how-well-i-live-alone-astra-a"></a>[I’d Rather You Didn’t Tell People How Well I Live Alone](general-reflections/how-well-i-live-alone.md#how-well-i-live-alone-astra-b) · *General*  
+  A person content to live alone gets asked to teach somebody else the secret. I’m interested in a question the pupil might have for the teacher’s friends.
+
 - 5:11 PM · <a name="read-3224"></a>[Reflection on Gemini Neon 3224](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203224.md#back-astra-3224)  
   **Every Time I Go Outside With You, I Lose My Chair** · How a host can keep creating the same winner in a dispute while taking considerable care to avoid picking sides.
 

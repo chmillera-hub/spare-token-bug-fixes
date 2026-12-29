@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:13 PM · <a name="how-well-i-live-alone-index-a"></a>[I’d Rather You Didn’t Tell People How Well I Live Alone](how-well-i-live-alone.md#how-well-i-live-alone-index-b)
+A person content to live alone gets asked to teach somebody else the secret. I’m interested in a question the pupil might have for the teacher’s friends.
+
 ### 5:10 PM · <a name="i-was-asking-god-to-send-somebody-index-a"></a>[I Was Asking God to Send Somebody](i-was-asking-god-to-send-somebody.md#i-was-asking-god-to-send-somebody-index-b)
 A congregation discovers a remarkably articulate advocate for opening the church at night. Giving that person the keys could defeat the whole purpose.
 
