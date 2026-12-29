@@ -7759,6 +7759,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Delroy has been standing in front of the library door because he's waiting for somebody to open it:** it pushes.
 - **I want a house said the boy on Santa's knee and the line went quiet:** it could be used.
 
+## short:
+
+- **The town of Fennimore versus Loneliness and the defendant would like a glass of water:** did you have it arrested?
+- **They've been married for forty-one years and tonight they've never met:** I hated it.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
