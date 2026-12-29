@@ -7867,6 +7867,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The town has voted on whether to forgive Waylon Dace and it's gone to a recount:** you just never counted it.
 - **Dickie always drives:** who waits for *him?*
 
+## short:
+
+- **Wilf has said sorry nine thousand times that he didn't owe and Fern's taking him around to get them back:** I'm only standing here.
+- **Roz has known everybody's lines for twenty years and nobody's ever broken a leg:** what would I want them for?
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
