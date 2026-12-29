@@ -148,7 +148,7 @@ It'd got to be nearly six and somebody was at the door in a wet coat with a badg
 
 "Has she been good?" said her mother because that's what they generally call about.
 
-There was nobody who'd say anything and everybody all of them looked as though they had been moving furniture.
+There was nobody who'd say anything and every one of them looked as though they had been moving furniture.
 
 "She hasn't had her go" said the Minister. The Minister had got down so that he was the same height as the dictionary. "Posy. What sort of a cat's the Minister's cat?"
 
