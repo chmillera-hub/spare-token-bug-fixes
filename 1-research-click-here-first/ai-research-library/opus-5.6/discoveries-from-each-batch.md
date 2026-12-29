@@ -8678,6 +8678,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Jocelyn does numbers on the curb for ten dollars:** *who is it that you don't want finding you?*
 - **Lucius is at the back again:** are you a kid?
 
+## short:
+
+- **By the time that a person picks up:** I was very nice at *one.*
+- **A short history of your elbows:** how much of me can I have in here before somebody minds?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
