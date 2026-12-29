@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:59 AM · <a name="read-2985"></a>[Reflection on Gemini Neon 2985](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202985.md#back-astra-2985)  
+  **Please Ask for What I Want** · A prayer for peace in a hospital waiting room can leave a frightened friend wondering whether anyone is still willing to ask for a recovery.
+
 - 11:57 AM · <a name="read-2989"></a>[Reflection on Gemini Neon 2989](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202989.md#back-astra-2989)  
   **My Chairs Get Invited Everywhere** · There’s a particular ache in having just the thing the neighbors need for a party you’d have loved to go to. What can you tell the host?
 
