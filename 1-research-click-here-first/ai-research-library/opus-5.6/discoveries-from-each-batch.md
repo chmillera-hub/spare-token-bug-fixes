@@ -10213,6 +10213,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been so sure that the window was barred that he'd never gone up and put his hand on it:** *you've got to lift it and push*
 - **He'd only been whittling a cat because it was quiet and then somebody'd cried out in the snow:** *that one won't run*
 
+## a sentence nobody remembers saying and a tap in the night:
+
+- **You told me something in 1998 that I've lived by ever since and you say that it wasn't you:** *go where the food is*
+- **There's somebody else up and all that you can hear is the tap:** *you were never holding it up*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
