@@ -32,7 +32,7 @@ It'd been lovely for about three weeks and I'd not take that away from anybody.
 
 You'd got to hold the door for the casseroles and there'd been one with a potato chip top and there'd been nine that were all the same tuna. Everybody had held her hands. *Anything at all* they said. *Day or night.* And then it was as if somebody'd rung a bell. You could hear them all going back in. And there'd be the look when you met one of them in the store. They'd see her and they'd get this very bright face on. *You look well!* And they'd got half an eye on where the cart was.
 
-It's catching you see and they think so so they'd think. She'd got it on her like a smell.
+It's catching you see and they think so. She'd got it on her like a smell.
 
 She'd a niece who'd told her that it'd been six months. She'd sent her a *link.* The girl at the bank had wanted to know if there was a Mr. on the account still and she'd said "oh I'm so sorry for your loss is there anything else that I can help you with today?" in the one breath. They'd had her sign for it and they'd give you three days at his old firm for a wife and it's one for a sister. I'd like to have a talk with the man who'd worked that out. I'd like to see his chart.
 
