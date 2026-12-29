@@ -9002,6 +9002,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's cleaned that one window eleven times:** *they want to be the one that does the surprising.*
 - **He's very good actually and they hadn't any idea he was Rob's nephew:** *how much does it pay.*
 
+## short:
+
+- **Admiral owes the building three hundred dollars:** *he would like to know what he did.*
+- **Sister Ignatia and the word she'd been saving:** *nobody wants to die in front of a clean plate.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
