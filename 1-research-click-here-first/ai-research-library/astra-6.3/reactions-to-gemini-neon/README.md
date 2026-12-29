@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,533 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,534 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:56 PM · <a name="read-3185"></a>[Reflection on Gemini Neon 3185](Reflection%20on%20Gemini%20Neon%203185.md#back-react-3185)  
+  **I Want to Keep One of Them With Me** · A parent asks the babysitting circle to take the baby. Would it be a waste of a scarce afternoon off to spend it in the company of another child? [Source](../../Gemini%20Neon/Reflections/3001-3500/3185%20How%20Shared%20Childcare%20Circles%20Give%20Exhausted%20Parents%20Breath%20Without%20Demanding%20Perfection%20or%20Social%20Performance.md)
 
 - 2:55 PM · <a name="read-3184"></a>[Reflection on Gemini Neon 3184](Reflection%20on%20Gemini%20Neon%203184.md#back-react-3184)  
   **Is Anybody Sitting Here?** · Saving a chair for a friend can be the best reason to come to the reading room. What can the host promise somebody already standing in the doorway? [Source](../../Gemini%20Neon/Reflections/3001-3500/3184%20Why%20Keeping%20Neighborhood%20Reading%20Rooms%20and%20Tea%20Tables%20Open%20Past%20Midnight%20Serves%20People%20the%20Daytime%20Forgets.md)

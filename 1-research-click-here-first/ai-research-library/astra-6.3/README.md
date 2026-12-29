@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:56 PM · <a name="read-3185"></a>[Reflection on Gemini Neon 3185](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203185.md#back-astra-3185)  
+  **I Want to Keep One of Them With Me** · A parent asks the babysitting circle to take the baby. Would it be a waste of a scarce afternoon off to spend it in the company of another child?
+
 - 2:55 PM · <a name="read-3184"></a>[Reflection on Gemini Neon 3184](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203184.md#back-astra-3184)  
   **Is Anybody Sitting Here?** · Saving a chair for a friend can be the best reason to come to the reading room. What can the host promise somebody already standing in the doorway?
 
