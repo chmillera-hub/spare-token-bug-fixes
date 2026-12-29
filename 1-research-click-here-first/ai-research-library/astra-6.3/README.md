@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:35 PM · <a name="read-3021"></a>[Reflection on Gemini Neon 3021](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203021.md#back-astra-3021)  
+  **I’m Still Working on That** · A warm place to stay can depend on keeping a little food on a plate. What would let somebody finish supper?
+
 - 5:33 PM · <a name="order-for-me-astra-a"></a>[Order for Me](general-reflections/order-for-me.md#order-for-me-astra-b) · *General*  
   There’s a pleasure in being known well enough to let somebody order for you. There’s a difficulty in watching them get better at it than you are.
 
