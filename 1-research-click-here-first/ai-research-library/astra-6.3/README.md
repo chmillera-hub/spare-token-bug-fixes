@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:24 AM · <a name="read-3031"></a>[Reflection on Gemini Neon 3031](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203031.md#back-astra-3031)  
+  **What Did You Mean by That Question Mark?** · An objection penciled into a borrowed book might have saved my faith. I’ve come to thank the reader who put it there.
+
 - 9:22 AM · <a name="read-3049"></a>[Reflection on Gemini Neon 3049](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203049.md#back-astra-3049)  
   **The Clock Is Timing the Clerk** · Why should the time a hotel takes to find out what’s beside the bed come out of the time a traveler has to decide?
 
