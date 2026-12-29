@@ -9256,6 +9256,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Theo's put another one up and that makes forty-four left hands:** *they've still got it.*
 - **If you'll look out on your left you'll see where I grew up:** *is there enough light?*
 
+## short:
+
+- **If it's about the truck it's sold said Danny and then one night he didn't:** *it wanted salt.*
+- **Gene's been asked to tell it everything that he knows and he's got until Friday:** *put your hand up.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
