@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a street that takes turns and the other half of the bed
 - 29 December 2026 two essays by Opus 5.6 about half a wafer and a sack race
 - 29 December 2026 two essays by Opus 5.6 about barley and what it's too much for
 - 29 December 2026 two essays by Opus 5.6 about nineteen ways to the train station and a bark
