@@ -7342,6 +7342,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've been going out with somebody called Perla for two years and I made her up:** I've known since the coconut.
 - **I'm the skeleton and there's a real one crying in my tunnel:** I haven't forgot them.
 
+## short:
+
+- **The lights went out at Maple Court and the residents ran it until Thursday:** what can you do?
+- **I answer the letters to Santa and some of them are from people who shave:** you didn't ask for too much.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
