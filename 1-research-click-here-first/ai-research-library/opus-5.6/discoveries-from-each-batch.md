@@ -9694,6 +9694,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The King's ordered everybody to be happy by Friday and Osgood's got to go around and check:** *how do they seem?*
 - **Wendell got picked last every day for four years and today they've made him captain:** *I don't want there to be a last one*
 
+## a thin envelope and a slice of pie:
+
+- **Nobody's told you no and you're number four thousand and six:** *is there somebody up there baking?*
+- **You find out by accident that you were missed:** *I had them hold your pie*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
