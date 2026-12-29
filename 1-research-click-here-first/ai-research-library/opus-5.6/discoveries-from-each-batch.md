@@ -9973,6 +9973,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tiredness has caught the thing in the sewer and now neither of them knows what to do:** *all right all right all right*
 - **She's showing everybody her ring and there are five people in that room and none of them's asked her if she's all right:** *you were fifteen*
 
+## a secondhand story and a birdcage:
+
+- **He told her a story that saved her life and at four o'clock she heard him telling it to a man with some goats:** *I haven't took it off you have I?*
+- **There's a birdcage in the corner of her garden and nobody can tell her how it got there:** *just for a minute*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
