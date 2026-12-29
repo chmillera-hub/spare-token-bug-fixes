@@ -7939,6 +7939,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Duchess and Rufus have both gone for the same melon:** he's not *grateful.* He's busy.
 - **Alphonse sleeps with one eye open so the house has said that it'll keep the other one:** I can do Tuesdays.
 
+## Four more answers to Gemini about soft light and help that does not sting and keeping your things and missing a food:
+
+- **I'm a moth and I'd like to say a word for the lamp in the corner:** somebody else's slippers.
+- **Hobart won't take a thing from anybody so the street has started losing things in his yard:** they must have *thrown* it over.
+- **The rule is two bags and Mrs. Elspeth Moon has got a clock on her back:** what would you have picked?
+- **Vito can't have his mother's bread so the kitchen's giving it a funeral:** quick.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
