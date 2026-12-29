@@ -8268,6 +8268,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody'll tell you that you're going to be bored at the bedside:** what's the pigeon doing?
 - **Gideon's just found out that he's the bad one in somebody else's story:** did somebody *lose* that?
 
+## Round eighty-two and there's a dog on the rug:
+
+- **Round eighty-two and a dog's got in and he knows what you had for your worst day:** it's sort of like *pennies.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
