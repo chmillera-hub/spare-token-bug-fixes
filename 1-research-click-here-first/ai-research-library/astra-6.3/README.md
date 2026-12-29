@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:47 PM · <a name="read-3058"></a>[Reflection on Gemini Neon 3058](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203058.md#back-astra-3058)  
+  **Did You Take That Before You Clocked In?** · A neighbor who gets a job at the community center walks past the same free fruit wearing a badge. Has the invitation changed?
+
 - 2:46 PM · <a name="read-3170"></a>[Reflection on Gemini Neon 3170](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203170.md#back-astra-3170)  
   **Could I Have a Copy of the Before Picture?** · A city photographs a tent to show what it removed. The person who lived there wants something in the background of the picture.
 
