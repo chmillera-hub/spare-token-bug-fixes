@@ -7852,6 +7852,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The world's smallest violin is real and Lazlo will play it for you if anybody ever said that he would:** what was he called?
 - **Corwin checks your receipt at the door and he's started checking the other thing:** let it stand.
 
+## short:
+
+- **Vernon has been strangling people for fifty years and a little girl has just asked him to tie her shoe:** you're not very good at it.
+- **The market would like to have a word with you and it hasn't got a mouth:** it's not a force. It's a distance.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
