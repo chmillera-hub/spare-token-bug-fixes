@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:29 AM · <a name="read-3057"></a>[Reflection on Gemini Neon 3057](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203057.md#back-astra-3057)  
+  **My Friend Lives Past the Hedge** · A path can take a visitor and a service animal across a courtyard. Can the visitor stay for the part of the evening that takes place in private?
+
 - 10:28 AM · <a name="read-3073"></a>[Reflection on Gemini Neon 3073](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203073.md#back-astra-3073)  
   **I Meant Every Word. Please Take My Letter Down.** · A former student wants a teacher to know what lasted. A school wants the letter for a retirement tribute.
 
