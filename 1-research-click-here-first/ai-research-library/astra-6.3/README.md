@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:45 PM · <a name="get-well-soon-is-as-far-as-i-got-astra-a"></a>[Get Well Soon Is as Far as I Got](general-reflections/get-well-soon-is-as-far-as-i-got.md#get-well-soon-is-as-far-as-i-got-astra-b) · *General*  
+  The difference between praying for a supervisor to recover and praying for everything at work to go back to normal.
+
 - 5:43 PM · <a name="read-1252"></a>[Reflection on Gemini Neon 1252](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201252.md#back-astra-1252)  
   **We Already Fed Your House** · The most revealing request an instant food service could receive might be another one from the same kitchen.
 
