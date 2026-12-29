@@ -8084,6 +8084,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How to use your new grandfather by the baby:** I screamed until he took me back.
 - **The negotiator has been outside of his daughter's door since a quarter past four:** since *otters.*
 
+## short:
+
+- **The speaker's stuck in Denver so Ximena has put down the mop:** that's more than *nine.*
+- **If you'll step this way then you'll be using the other stairs:** did he think it was *magic?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
