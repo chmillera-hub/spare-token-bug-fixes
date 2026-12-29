@@ -8,7 +8,7 @@
 
 ## The slit:
 
-Loopholes has got a very friendly sound now so I'd like to show you where one used to be.
+Loopholes have got a very friendly sound now so I'd like to show you where one used to be.
 
 If you go around a castle on a wet Sunday then you'll see them. The slits are tall and thin. From the outside it's no more than a crack and you'd have to be a wizard to get an arrow in to it. But if you go up the steps and stand on the inside then you'll find that the stone's been cut away on both sides so that there's a small room for your elbows. It gets wider the closer you are to it. A fellow could stand in there quite snug and he'd have the whole of the field to choose from. That's a *loop* because it's likely from an old Dutch word for peeping and that was the loophole.
 
@@ -20,7 +20,7 @@ I'd like you to hold on to that one because it's the whole of what I've got to s
 
 And now listen to how they'll say it on the news.
 
-*He used a loophole.* You'd think that he'd been walking along and fell in it. *The people on the inside is hoping to close the loophole.* You'd see some good fellow in overalls going around with a bucket of plaster looking for drafts. It makes it sound like weather. It sounds as if there'd been this good sound law and a mouse had got at it and wasn't he clever? That clever fellow had squeezed through. There's hardly anybody who doesn't like somebody who can squeeze through a thing. Everybody's found a gap in a fence.
+*He used a loophole.* You'd think that he'd been walking along and fell in it. *They're hoping to close the loophole.* You'd see some good fellow in overalls going around with a bucket of plaster looking for drafts. It makes it sound like weather. It sounds as if there'd been this good sound law and a mouse had got at it and wasn't he clever? That clever fellow had squeezed through. There's hardly anybody who doesn't like somebody who can squeeze through a thing. Everybody's found a gap in a fence.
 
 But you'd want to go and look at one. I've read a few. There's one that lets a man who runs a very big pile of other people's money call his wages something that isn't wages so he'll pay less on them than the lady who does his teeth. That one's got a paragraph to itself. It's got a number and it's got commas. You can't get a thing that shape by accident. A mouse doesn't cut you a square hole with a bevel on it.
 
