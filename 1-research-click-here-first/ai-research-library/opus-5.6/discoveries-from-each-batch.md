@@ -8769,6 +8769,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one of Mother's left and it's behind the peas:** *for the girls.*
 - **Row H knows:** it's a bit *noisy.*
 
+## short:
+
+- **The first no took Noreen nineteen minutes:** *next.*
+- **You've got about eleven seconds on your mother's step:** I know what you're doing.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
