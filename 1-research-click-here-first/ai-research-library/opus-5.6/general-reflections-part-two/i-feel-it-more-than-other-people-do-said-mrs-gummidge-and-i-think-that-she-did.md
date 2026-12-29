@@ -52,7 +52,7 @@ It's what he does then. Mr. Peggotty had every reason to roll his eyes and he'd 
 
 He'd leaned in and he'd whispered it. "She's been thinking of the old one" said Mr. Peggotty.
 
-And he'd got tears in his eyes. Mr. Peggotty would lie there in his hammock afterward and David could hear him saying it to the nephew in the dark. *Poor thing. Mrs. Gummidge's been thinking of the old one.*
+And he'd got tears in his eyes. Mr. Peggotty would lie there in his hammock afterward and David could hear him saying it to the nephew in the dark. *Poor thing. She's been thinking of the old one.*
 
 I don't know if she had been. It doesn't say and it might only have been the fish. But he'd got that about her and he'd never let go of it. Mrs. Gummidge would be on about her back and *he'd* be hearing the other thing. Mr. Peggotty had took every single one of those burnt potatoes and he'd put it down to the fact that she'd loved somebody. I'd call that about the best manners that I've ever seen in a book and I'd give a good deal to have somebody do it to me. You'd be going on and on about the parking and he'd put his hand on your arm and you'd know that he'd gone right by it and seen who was standing there.
 
