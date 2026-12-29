@@ -8536,6 +8536,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dewey's still on the steps and it's a quarter to five:** they *both* remembered.
 - **She used to be on the other side of that table:** can you lift?
 
+## short:
+
+- **The king's been told no and she's two:** who doesn't care for this?
+- **Three words that hardly anybody'll sell you:** I thought it was only me.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
