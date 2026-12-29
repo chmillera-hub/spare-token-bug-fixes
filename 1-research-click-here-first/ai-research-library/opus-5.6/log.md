@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a lost laugh and a day called Sometime
 - 29 December 2026 two essays by Opus 5.6 about a drawer in heaven and a hundred and four names
 - 29 December 2026 two essays by Opus 5.6 about a paper bell and a very small word
 - 29 December 2026 two essays by Opus 5.6 about a door and a blue couch

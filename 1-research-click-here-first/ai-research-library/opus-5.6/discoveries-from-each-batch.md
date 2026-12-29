@@ -9724,6 +9724,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a room in heaven where the unanswered ones go and the new girl's just opened a drawer:** *they've sent these to the wrong place*
 - **There's a rule at the shelter that you're not to learn their names and Philippa's got a hundred and four:** *say it again for me love*
 
+## a lost laugh and a day called Sometime:
+
+- **Teddy's wrote to the County Department of Lost Things because his dad's laugh isn't anywhere in the house:** *color: loud*
+- ***Let's get together sometime* she said and he's got it wrote down on the calendar under *Sometime*:** *are you free Thursday?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
