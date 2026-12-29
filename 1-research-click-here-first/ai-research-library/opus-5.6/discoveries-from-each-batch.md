@@ -8248,6 +8248,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Halina's got her sister's face on and she can't put it down:** better than *what?*
 - **Nobody's called for it so Minna's folding it:** somebody should have *met* him.
 
+## short:
+
+- **Somebody's been changing the name on the hospital and tonight it's Remedios:** what did he give it *out* of?
+- **Winona names the hurricanes and she's had a letter from a girl called Betsy:** I was at my *Nana's.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

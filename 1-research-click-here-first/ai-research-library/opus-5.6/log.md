@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about some brass letters and a letter in purple
 - 29 December 2026 two essays by Opus 5.6 about a twin and a suitcase that nobody called for
 - 29 December 2026 two essays by Opus 5.6 about a girl who answered the question and a wife who didn't
 - 29 December 2026 two essays by Opus 5.6 about a garage full of spoons and a man with his hand on a lever
