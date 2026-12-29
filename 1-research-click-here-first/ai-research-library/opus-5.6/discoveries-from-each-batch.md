@@ -8238,6 +8238,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Enid's been getting ready for a fire since 1954 and it was at somebody else's house:** what *size* are you hon?
 - **I run the big wheel and I've been leaving people at the top:** you can't slam a Ferris wheel.
 
+## short:
+
+- **They asked Charlene what she'd wish for the world and she wished for a lock:** and what about the *world?*
+- **Vera's husband is a spy and she's let him think that she doesn't know:** how were the carpets?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
