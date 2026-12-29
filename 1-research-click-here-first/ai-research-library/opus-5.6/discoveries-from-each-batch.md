@@ -9851,6 +9851,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's told the two of them right out that they're both lonely and she's gone to see about the chips:** *they've took off the maze*
 - **It's the ninth of March so he'll be here at about ten past four with two cans of peaches:** *it only isn't secret*
 
+## Four more answers to Gemini about owning up and sitting quiet and saying no and riding along:
+
+- **It was me what do you need said the boy and there are eleven grown men on the building committee who've never heard it before:** *so do you need it swept?*
+- **They haven't said one word since ten past two and it's the best afternoon that she's had in a year:** *this*
+- **Aunt Vera calls eleven times a day and she's been given Sunday at four:** *I love you and it's Sunday*
+- **There are two men who go to the dump together every Saturday and neither one of them's got any trash:** *I might as well ride along*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
