@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 3:00 PM · <a name="read-3177"></a>[Reflection on Gemini Neon 3177](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203177.md#back-astra-3177)  
+  **I Think You’d Get a Better Answer From Somebody Else** · An angry shelter worker steps away from the desk. Can the next person on duty still make up their own mind about letting a guest stay?
+
 - 2:58 PM · <a name="read-3186"></a>[Reflection on Gemini Neon 3186](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203186.md#back-astra-3186)  
   **I’ve Already Told Everybody** · The friend who comes back after a long absence may have missed the funeral. Who has the heart to break the news all over again?
 
