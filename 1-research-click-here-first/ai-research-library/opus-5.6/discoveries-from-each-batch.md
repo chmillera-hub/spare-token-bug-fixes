@@ -9963,6 +9963,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a door out at the back of the mall and everybody's had their picture took with it:** *it's about nine feet*
 - **He's wrote a letter to a mountain and he's told it to watch itself:** *you've got to wait and see if there's an answer*
 
+## a dish of prawns and a man with a very good beard:
+
+- **She's gone down there to have him took up over the money and by lunch she's pawning the plates for him:** *it's more than some my lord it's all*
+- **She forgave him years ago and he still can't have a chair:** *with what? said Catherine*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
