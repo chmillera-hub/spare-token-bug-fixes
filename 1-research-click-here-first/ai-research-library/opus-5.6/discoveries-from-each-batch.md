@@ -7462,6 +7462,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That's my laugh on the television and I've not used it since:** he'd got it on like a shoe.
 - **I'm the man who paints over it and I've started to answer back:** I thought you were a machine.
 
+## short:
+
+- **I age out on Thursday and two people have turned up with a cake tin:** there's Friday. And then there's the rest.
+- **They asked him to draw his family and he's drawn my bus:** Margo who is sick sometimes.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
