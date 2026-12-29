@@ -8598,6 +8598,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Milton's never parked it in his life:** what'd she hum?
 - **Nadine's giving out potatoes:** you can have it till it's cold.
 
+## short:
+
+- **Somebody's took Mr. Quentin's gnome and it's having a lovely time:** it is a very big hole.
+- **Cosima's thirty today and so was Ivo:** which end's his?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
