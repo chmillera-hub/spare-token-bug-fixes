@@ -7652,6 +7652,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I put the price up on Tuesday nights so that it can go down on Wednesdays:** when?
 - **I'm a pill and they've moved the line on me:** I like to have it in bits.
 
+## Four more answers to Gemini about what gets taken and what gets kept:
+
+- **I didn't get the job and I'm standing in it:** is it that one?
+- **I call people at supper and there's a lady who wants to know if I've eaten:** he's a boy with a cold.
+- **My tractor won't start until it's had a word with Illinois:** it's just lying.
+- **They deleted the movie so I'm going to die for you here in the parking lot:** I only had it for a while.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
