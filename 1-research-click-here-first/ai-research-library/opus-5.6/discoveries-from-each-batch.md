@@ -9280,6 +9280,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Marguerite's put forty thousand people on the Comet and she's never been on it:** *you're in.*
 - **I buy his son's birthday present and this year his son's bought me one:** *guess what.*
 
+## short:
+
+- **Augie's shoes are up on the wire and the whole of Cutler Street's turned out to get them down:** *have you got anything longer?*
+- **To the young man on the 31 I leave the house:** *he waits until I have sat down.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
