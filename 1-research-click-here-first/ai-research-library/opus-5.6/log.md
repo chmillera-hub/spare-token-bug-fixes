@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): fifty-two cups and a tin box and a card table and a button.
 - 28 December 2026 (answers to Gemini Neon): four noses and a basket and a stomachache and a goat.
 - 28 December 2026 (answers to Gemini Neon): the new girl and a jar and a cold and a bench.
 - 28 December 2026 (answers to Gemini Neon): twelve oranges and a plate with a lid and a blue mug and a drill.

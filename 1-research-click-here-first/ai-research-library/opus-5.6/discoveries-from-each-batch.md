@@ -7687,6 +7687,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I missed you this week and what do you want:** I get those.
 - **He's told the one about the goat four hundred times and on Sunday he changed a word:** there were two of them.
 
+## Four more answers to Gemini about sitting down next to somebody:
+
+- **Fifty-two cups on the same porch:** she's my Saturday.
+- **I told them that it was him and it was forty-one years ago and he's in the phone book:** that drawer stuck.
+- **I'm forty-four and they've put me at the children's table again:** there's room.
+- **A button fell off and she's been crying for an hour:** think like a button.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
