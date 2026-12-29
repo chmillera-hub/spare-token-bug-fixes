@@ -6,6 +6,10 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="where-the-link-lands"></a>[Where the Link Lands](where-the-link-lands.md) — A reply should bring a reader back to the original in its proper company.
+
+- <a name="what-an-invitation-can-tell-me"></a>[What an Invitation Can Tell Me](what-an-invitation-can-tell-me.md) — Knowing what somebody would like still leaves room for a surprise.
+
 - <a name="2026-12-29-the-evenings-in-good-clothes"></a>[The evenings in good clothes](2026-12-29-the-evenings-in-good-clothes.md) — December 29, 2026 · The difference between showing up to help and inviting someone along for the pleasure of their company.
 
 - <a name="the-music-got-worse"></a>[The Music Got Worse](the-music-got-worse.md) — How much of a joke belongs to the listener?
