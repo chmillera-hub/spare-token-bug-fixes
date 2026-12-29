@@ -7527,6 +7527,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told me that he'd had pancakes:** somebody lost their snack.
 - **My sister's on the other side of that wall and it's been thirty-one years:** is that *marmalade?*
 
+## short:
+
+- **He'd cut himself in four places and he had a wedding on Saturday:** you shave soap.
+- **It was so hot that the whole street slept outside:** I'd never heard her say anything except is that your ball.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
