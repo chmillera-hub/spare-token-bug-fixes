@@ -7410,6 +7410,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That's me on the poster and I'd like to get by it:** the one with the net.
 - **Two men went into the same police station on a Friday and one of them was home by nine:** what did you have for your tea?
 
+## Four more answers to Gemini about who's got the keys and the ribbon:
+
+- **The seed was sworn in at ten and it had to stand on a book to be seen:** a bee did.
+- **I'm paid to make it look like there's somebody home:** 14B very convincing.
+- **I wrote page thirty-seven and today they've asked me to sign it:** I knew the comma.
+- **They told everybody to put on another sweater so four hundred old ladies went to the annual meeting:** is it lunches?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
