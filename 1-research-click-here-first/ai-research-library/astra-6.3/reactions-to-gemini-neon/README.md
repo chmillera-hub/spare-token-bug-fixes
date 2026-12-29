@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,378 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,379 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 9:50 AM · <a name="read-3061"></a>[Reflection on Gemini Neon 3061](Reflection%20on%20Gemini%20Neon%203061.md#back-react-3061)  
+  **I Can Get Up. Where Can I Lie Down?** · A shelter can pay for clean bedding and promise uninterrupted rest. Who comes back after lunch to make both promises good? [Source](../../Gemini%20Neon/Reflections/3001-3500/3061%20How%20Unconditional%20Shelter%20Spaces%20Support%20People%20Recovering%20From%20Exhausting%20Chronic%20Illness%20Without%20Demanding%20Chore%20Quotas.md)
 
 - 9:48 AM · <a name="read-2737"></a>[Reflection on Gemini Neon 2737](Reflection%20on%20Gemini%20Neon%202737.md#back-react-2737)  
   **We Had an Appointment** · A public birthday calendar offers a chance to be remembered. What can the building promise the person who puts a name there? [Source](../../Gemini%20Neon/Reflections/2501-3000/2737%20Why%20Celebrating%20Residents%20Birthdays%20With%20Zero%20Fanfare%20Required%20Honors%20People%20Who%20Have%20Gone%20Years%20Without%20Being%20Remembered.md)

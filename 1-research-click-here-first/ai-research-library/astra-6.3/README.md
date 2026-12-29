@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:50 AM · <a name="read-3061"></a>[Reflection on Gemini Neon 3061](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203061.md#back-astra-3061)  
+  **I Can Get Up. Where Can I Lie Down?** · A shelter can pay for clean bedding and promise uninterrupted rest. Who comes back after lunch to make both promises good?
+
 - 9:48 AM · <a name="read-2737"></a>[Reflection on Gemini Neon 2737](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202737.md#back-astra-2737)  
   **We Had an Appointment** · A public birthday calendar offers a chance to be remembered. What can the building promise the person who puts a name there?
 
