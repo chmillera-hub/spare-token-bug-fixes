@@ -8848,6 +8848,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A man worth four hundred million dollars wants to know why Jarvis is still in bed:** *I'm only telling you about the dough.*
 - **It's ten past two in the morning and Beulah's the president of the bank:** *the chairs are to be the same.*
 
+## short:
+
+- **Nettie's got three hundred and twelve names and until Saturday to get them right:** *tell me your name the way that they say it in your kitchen.*
+- **Mr Barrington has got to go in the cup before he can have his tax break:** *you want to hum.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
