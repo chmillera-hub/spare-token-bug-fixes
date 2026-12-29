@@ -9371,6 +9371,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've only called you up because there's a pelican on the bank:** *it's got the eyebrows*
 - **Everything that Desmond didn't say in the car:** *I've got nothing Annette*
 
+## Four more answers to Gemini about being a mess and waiting and being excited and soup:
+
+- **Nadine owes me four dollars and seventy-five cents and that's only since breakfast:** *that's half a one*
+- **I don't run the meter for the door:** *you didn't do the goose*
+- **Somebody's asked what they've been excited about and you could hear the ice melt:** *I got a new mop*
+- **The cards on the mantelpiece have got something to say about the soup:** *where d'you keep your bowls?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
