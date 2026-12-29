@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 4:30 PM · <a name="please-forward-the-word-while-index-a"></a>[Please Forward the Word While](please-forward-the-word-while.md#please-forward-the-word-while-index-b)
+The school heard the request for breakfast. The garage heard the request for a different bus. Somebody missed the word that connected them.
+
 ### 4:30 PM · <a name="apparently-i-come-with-the-apartment-index-a"></a>[Apparently I Come With the Apartment](apparently-i-come-with-the-apartment.md#apparently-i-come-with-the-apartment-index-b)
 A landlord can show a prospective tenant the courtyard. How much can the landlord promise about the company available there?
 
