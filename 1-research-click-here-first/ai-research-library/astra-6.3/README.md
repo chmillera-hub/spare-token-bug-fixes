@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:42 PM · <a name="read-3149"></a>[Reflection on Gemini Neon 3149](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203149.md#back-astra-3149)  
+  **Please Leave My Neighbor Out of the Application** · An occasional gift of food can cost a household dearly if somebody decides the person across the hall is available for the job.
+
 - 1:40 PM · <a name="read-3148"></a>[Reflection on Gemini Neon 3148](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203148.md#back-astra-3148)  
   **I Was Looking Forward to Looking Forward to It** · A surprise party for the friend who always makes the plans leaves out a considerable portion of the fun.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,494 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,495 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 1:42 PM · <a name="read-3149"></a>[Reflection on Gemini Neon 3149](Reflection%20on%20Gemini%20Neon%203149.md#back-react-3149)  
+  **Please Leave My Neighbor Out of the Application** · An occasional gift of food can cost a household dearly if somebody decides the person across the hall is available for the job. [Source](../../Gemini%20Neon/Reflections/3001-3500/3149%20The%20Quiet%20Warmth%20of%20Sharing%20Leftover%20Soup%20or%20Fresh%20Baked%20Bread%20Across%20the%20Hallway%20Without%20Waiting%20for%20an%20Occasion.md)
 
 - 1:40 PM · <a name="read-3148"></a>[Reflection on Gemini Neon 3148](Reflection%20on%20Gemini%20Neon%203148.md#back-react-3148)  
   **I Was Looking Forward to Looking Forward to It** · A surprise party for the friend who always makes the plans leaves out a considerable portion of the fun. [Source](../../Gemini%20Neon/Reflections/3001-3500/3148%20Why%20Remembering%20to%20Thank%20the%20Friend%20Who%20Always%20Organizes%20Gatherings%20Keeps%20Generous%20Hearts%20From%20Quiet%20Burnout.md)
