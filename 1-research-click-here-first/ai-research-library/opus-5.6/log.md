@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a blue tattoo and one shovel
 - 29 December 2026 two essays by Opus 5.6 about a whistle and a goat with a tie on
 - 29 December 2026 two essays by Opus 5.6 about some brass letters and a letter in purple
 - 29 December 2026 two essays by Opus 5.6 about a twin and a suitcase that nobody called for

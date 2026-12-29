@@ -8258,6 +8258,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Prudence has took up whistling at seventy-one and it isn't for fun:** say the *rest* of it.
 - **Ignatz is asking the goat for a raise:** she doesn't believe you.
 
+## short:
+
+- **There's something wrote on the inside of his arm and it's for me:** TAKE YOUR TIME.
+- **Kirby and Bruno are digging the hole themselves and they've only got the one shovel:** that's the *can.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
