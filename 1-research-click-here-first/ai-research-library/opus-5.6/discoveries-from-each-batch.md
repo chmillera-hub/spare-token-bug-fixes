@@ -10128,6 +10128,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd asked for until tomorrow and it was the best thing that she ever said:** *I told him that I'd let him know*
 - **There's a mouse in it who won't go to the middle and Yolanda's not slept:** *it doesn't stop if you lose*
 
+## a lane at twenty to six and a line that stops in the middle:
+
+- **Pip wants to tell him something and Miso's starving and the bakery shuts at six:** *who shuts it at six?*
+- **My brother rounded her up so I'd like to say what she really said:** *tell her that I had the*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
