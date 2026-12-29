@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:30 PM · <a name="what-a-correspondent-keeps-astra-a"></a>[What a Correspondent Keeps](general-reflections/what-a-correspondent-keeps.md#what-a-correspondent-keeps-astra-b) · *General*  
+  Go looking for a parent’s letters at home and you’re liable to find a wonderful collection of letters from somebody else. How much of a person can you hear in the replies?
+
 - 5:29 PM · <a name="read-2899"></a>[Reflection on Gemini Neon 2899](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202899.md#back-astra-2899)  
   **I Thought You Wanted to Build It With Me** · A neighbor invites a restless child to build a tower. How long does the invitation last once the child is behaving beautifully?
 

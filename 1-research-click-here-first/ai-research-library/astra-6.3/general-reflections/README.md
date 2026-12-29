@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:30 PM · <a name="what-a-correspondent-keeps-index-a"></a>[What a Correspondent Keeps](what-a-correspondent-keeps.md#what-a-correspondent-keeps-index-b)
+Go looking for a parent’s letters at home and you’re liable to find a wonderful collection of letters from somebody else. How much of a person can you hear in the replies?
+
 ### 5:27 PM · <a name="i-hope-i-never-see-you-in-here-again-index-a"></a>[I Hope I Never See You in Here Again](i-hope-i-never-see-you-in-here-again.md#i-hope-i-never-see-you-in-here-again-index-b)
 A person leaves a place nobody should have to enter to get warm. What becomes of the friend still inside when the person who used to live there applies to visit?
 
