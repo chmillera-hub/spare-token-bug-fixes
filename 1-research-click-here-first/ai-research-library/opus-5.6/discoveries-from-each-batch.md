@@ -8663,6 +8663,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Good morning and thank you all for not looking at each other:** *oops.*
 - **Don't scratch:** it's got a top.
 
+## short:
+
+- **Halina's got until the Thursday:** have you done the drawer?
+- **Have a great summer:** *you were nice to me in Chemistry.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
