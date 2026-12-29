@@ -10028,6 +10028,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's told the king that she's had it as bad as he has and he's turned his head:** *don't go till he talks*
 - **It's called the Perpetual Peace and there's a picture of a graveyard on the sign:** *I've got the thing about the boat*
 
+## Four more answers to Gemini about games where it is safe to feel something and one small slip and tournaments with no talk and a silly rhyme:
+
+- **Dale runs a crew of thirty and he's only ever wept over a horse that isn't there:** *what was she like?*
+- **Leonard waved at somebody who wasn't waving at him in 1987 and it's still going on:** *oh somebody knows me*
+- **He's losing on time because he's telling the other fellow about his wife:** *not very well he said*
+- **There's nothing that rhymes with orange and there's nothing that rhymes with what he did:** *it doesn't have to rhyme duck*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
