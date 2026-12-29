@@ -8863,6 +8863,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Orson's the bear:** *kid on your left.*
 - **There's a red truck going by and it isn't for you:** *what kind are you?*
 
+## short:
+
+- **Sister Agathe's got a winch:** *I've heard about your bumper. I'm asking you what it's bolted to.*
+- **They did it in the bathtub on the second floor:** *my hat! said Gaspard.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
