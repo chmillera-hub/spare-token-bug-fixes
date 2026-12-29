@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:13 AM · <a name="read-3008"></a>[Reflection on Gemini Neon 3008](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203008.md#back-astra-3008)  
+  **What Time Does the Shirt Have to Be Back at Work?** · A power company wants the washing done later. An employer could change the deadline without moving a shift.
+
 - 10:11 AM · <a name="read-3035"></a>[Reflection on Gemini Neon 3035](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203035.md#back-astra-3035)  
   **Who Owns the Pause?** · A family recording preserves every word of an answer. An editor can change its meaning without touching any of them.
 
