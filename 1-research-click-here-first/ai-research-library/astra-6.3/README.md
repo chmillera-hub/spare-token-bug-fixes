@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:19 PM · <a name="read-3136"></a>[Reflection on Gemini Neon 3136](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203136.md#back-astra-3136)  
+  **When the Guest Needs a Place to Live** · A new mother invites a friend to stay in the family room. Can either of them end the visit without deciding where the other one sleeps?
+
 - 2:17 PM · <a name="read-3134"></a>[Reflection on Gemini Neon 3134](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203134.md#back-astra-3134)  
   **You’re So Good With Difficult People** · Management lets a worker end an abusive call. Where does the next call go, and what kind of afternoon has the person answering it had?
 
