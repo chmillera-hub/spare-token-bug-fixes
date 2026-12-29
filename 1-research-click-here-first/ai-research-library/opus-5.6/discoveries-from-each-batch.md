@@ -9624,6 +9624,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lester's called the number that he had when he was nine and somebody's picked it up:** *it does. How did you know that?*
 - **There's a boy at the end of the back row in 1971 and not one of them can put a name to him:** *who's the kid on the end?*
 
+## a toothbrush and some orange cones:
+
+- **The bathtub's never been so clean and she still hasn't said it:** *that's enough now*
+- **Mr. Albrecht's handing in his license today and the girl at window four has asked if he'd take her around the lot:** *how do you get home?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
