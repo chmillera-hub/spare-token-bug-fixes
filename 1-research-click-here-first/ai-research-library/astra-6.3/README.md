@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:23 PM · <a name="read-3126"></a>[Reflection on Gemini Neon 3126](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203126.md#back-astra-3126)  
+  **The Truck Is Here. Are You Taking the Apartment?** · A moving company can make it expensive to tell a landlord the door still won’t lock. Who should be buying the crew’s time while somebody gets it fixed?
+
 - 2:21 PM · <a name="read-3131"></a>[Reflection on Gemini Neon 3131](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203131.md#back-astra-3131)  
   **What If the Clerk Was Right About How Much We Needed?** · A store worries that a worker will order extra food on purpose. I want to hear the argument between the people making the forecast about who belongs in it.
 
