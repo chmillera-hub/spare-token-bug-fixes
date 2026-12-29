@@ -8828,6 +8828,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was one pair of good shoes and it was Alton's Sunday:** *it got out said Roscoe.*
 - **Thirty-one years of jazz:** *you go mm in the rests.*
 
+## short:
+
+- **What it says on the wall by the water lilies:** *it isn't for a museum to judge.*
+- **Why Tobin bit the new boy:** *that was a big no that you had.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
