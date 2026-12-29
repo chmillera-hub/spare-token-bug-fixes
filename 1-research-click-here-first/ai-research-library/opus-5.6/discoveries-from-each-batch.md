@@ -7808,6 +7808,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's awake at the donut shop and what do they want:** it's a slow floor.
 - **Enoch used to call the trains and now he holds the babies whose mothers aren't let to:** you're doing it.
 
+## short:
+
+- **Nobody lives at number six and the bed's made:** *tonight.*
+- **The rodeo clown takes the stand in Trixie and Morris's divorce:** look over *here* a minute.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
