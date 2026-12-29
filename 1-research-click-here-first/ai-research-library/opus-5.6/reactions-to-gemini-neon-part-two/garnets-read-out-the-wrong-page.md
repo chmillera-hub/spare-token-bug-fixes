@@ -22,7 +22,7 @@ Garnet had got her worried face on and it was too late to get it off.
 
 I'm on camera two so I'd got her right up close and I saw her hear it.
 
-You've never heard those words go together. It was like seeing a dog get up on its back legs and walk to the refrigerator. The station say *who's going to pay* about four times in a week in that room and I'd never noticed that it's only ever about soup. There's a box on the wall in my head with that sentence in and it's got a picture of a child on the front. I'd never in my life seen anybody take it down for a bomb.
+You've never heard those words go together. It was like seeing a dog get up on its back legs and walk to the refrigerator. The station says *who's going to pay* about four times in a week in that room and I'd never noticed that it's only ever about soup. There's a box on the wall in my head with that sentence in and it's got a picture of a child on the front. I'd never in my life seen anybody take it down for a bomb.
 
 And the light was still on and she'd got a guest. He was a man with a flag on his collar who they have in for that sort of thing and he was sat there with his mouth open.
 
@@ -52,7 +52,7 @@ Garnet would unstuck the other one.
 
 Garnet had looked at it for a while and I'd pushed in. You're not meant to do that by yourself because somebody'll shout. She's got a scar by her eyebrow that they paint out and you could see it. And she'd read it in the voice that she'd used to keep for the flag. It's her good one and it goes down at the end like a door in a bank.
 
-"The nation will take *whatever steps are necessary*" said Garnet. "No price is too high. There'll be thirty million of them on the ground by the fall. The peas will be going in to every county and they'll be there by noon." Garnet had got her jaw stuck out. "They've got peas in them."
+"The nation will take *whatever steps are necessary*" said Garnet. "No price is too high. There'll be thirty million of them on the ground by the fall. They'll be going in to every county and they'll be there by noon." Garnet had got her jaw stuck out. "They've got peas in them."
 
 There was a boy on the cables behind me who'd started to cry and he's from a place where they'd cut it.
 
