@@ -9758,6 +9758,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a cot at the fire station for a man who isn't on fire:** *I just didn't know who else was up*
 - **There's a girl going down Cutler Street with a clipboard and she'd like to know what you were going to be:** *what happened?*
 
+## sixty-four stairs and a girl in between:
+
+- **Rafael's been carrying his mother up to the fourth floor since March and she's taught him nineteen songs:** *do you know the priest one?*
+- **Marisol's parents are having a row with their hands and the policeman would like to know what they're saying:** *I'm not a phone*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
