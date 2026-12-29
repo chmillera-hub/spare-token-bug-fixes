@@ -7832,6 +7832,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round seventy-nine and you've got to say what you'd quit being if anybody would let you:** he's a *judge.*
 
+## short:
+
+- **What did it do? says Posy and her grandfather can't get it to sound any better:** with the sandwich there?
+- **Remarks on accepting the lifetime award for Loneliness:** if they ever find out.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
