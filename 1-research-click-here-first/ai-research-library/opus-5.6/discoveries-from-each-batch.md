@@ -8029,6 +8029,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tully was the seventh of nine and he's fifty and he's learning how to chew:** did you even *meet* it?
 - **There's one sock left in the dryer and all of the kids have gone:** it's *everybody's.*
 
+## short:
+
+- **Imogen's written to the man who drove the bus that her father died on:** he had very soft *hair.*
+- **Moe buys one onion at a time:** what sort of a *soup?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
