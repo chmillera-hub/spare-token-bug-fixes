@@ -9037,6 +9037,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Benedikt told his granddaughter that she's a horse:** *you can't do it with your face shut.*
 - **Please make sure that you're on mute:** *I'd got my hand up.*
 
+## short:
+
+- **She'd said that she'd be the one in the green scarf:** *I had a name for you.*
+- **They found four hundred beds in nine days:** *they'd kept it warm for the pipes.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
