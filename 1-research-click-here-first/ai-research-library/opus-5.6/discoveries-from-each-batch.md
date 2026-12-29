@@ -9629,6 +9629,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bathtub's never been so clean and she still hasn't said it:** *that's enough now*
 - **Mr. Albrecht's handing in his license today and the girl at window four has asked if he'd take her around the lot:** *how do you get home?*
 
+## a suitcase and a brown crayon:
+
+- **Winston's got the wrong black suitcase and there's somebody's whole marriage in it:** *it wants finishing*
+- **There's been the same drawing in the wastebasket in Room 12 every Friday since October:** *it isn't done*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
