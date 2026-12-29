@@ -7337,6 +7337,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My dad said to stay in the truck and I'd got out:** but where's he going to sleep?
 - **The man downstairs has got his radio on and he doesn't know that it's holding me up:** it's two o'clock!
 
+## short:
+
+- **I've been going out with somebody called Perla for two years and I made her up:** I've known since the coconut.
+- **I'm the skeleton and there's a real one crying in my tunnel:** I haven't forgot them.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
