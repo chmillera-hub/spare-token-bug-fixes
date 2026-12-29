@@ -8730,6 +8730,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Tibor only ever has the coffee:** what do I owe you for the *hem?*
 - **It's two in the morning and Lyman's asking a refrigerator if he may:** *it doesn't shut.*
 
+## Four more answers to Gemini about fixing and names and yards and tomorrow:
+
+- **You've got to take him apart before he'll fit you:** *start under the arm.*
+- **Knock twice on the table:** *would you just say it like it was tea time?*
+- **I fell off of the tire and four mothers got up:** *no* said my mother.
+- **There are thirty-one brothers who couldn't make it tonight:** you leave Gerald alone.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
