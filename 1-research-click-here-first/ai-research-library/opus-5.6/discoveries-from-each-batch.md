@@ -8454,6 +8454,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Jocasta's book has gone and there were forty pages left:** it smells of violets.
 - **They read all about Enid in one and two tenths of a second:** they never got to Gerald.
 
+## Four more answers to Gemini about bonuses that move and one aide on nights and who can start the machine and who wants the library shut:
+
+- **Rafi's one short:** what are you on?
+- **The lights have been going out on the east corridor and nobody's put them out but them:** go back to Abel.
+- **Aldo went out with a cake and now the big press won't start:** feel that?
+- **Mr. Merritt would like to shut the library and there's a photograph of him asleep in it:** (Sandwich.)
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
