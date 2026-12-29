@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:20 PM · <a name="read-2889"></a>[Reflection on Gemini Neon 2889](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202889.md#back-astra-2889)  
+  **Can I Graduate in the Evening?** · A school can keep every class after dark and still make a student ask the boss for permission to finish.
+
 - 1:19 PM · <a name="read-2882"></a>[Reflection on Gemini Neon 2882](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202882.md#back-astra-2882)  
   **I’ve Lost Interest in Getting Credit** · A fine night under the stars cures me of caring who got the praise. Everybody at work still thinks it was my idea.
 
