@@ -10158,6 +10158,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd thought about her every day of his life and she'd kissed him like a queen kisses an ambassador:** *you've been very alone*
 - **It'd got as far as hug myson and there's no deleting:** *some other line's got to carry it*
 
+## a string of mules and a flowerpot:
+
+- **He'd walked out on him in the night and in the morning there were all his things with a nice note:** *it must have been an awful winter for you too*
+- **He'd found her flowerpot in a shop window and he didn't dare let the man see his face:** *I've been keeping that back*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
