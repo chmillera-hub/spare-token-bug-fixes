@@ -9610,6 +9610,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said four o'clock and it's one minute to:** *it sticks*
 - **There's a rope between the houses now and it goes from Ada's to the Finches' to the man who doesn't talk:** *I thought that you were lost*
 
+## Round ninety and a girl of four:
+
+- **Round ninety and there's a girl of four at the table who's let to ask why as many times as she likes:** *because there she is*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
