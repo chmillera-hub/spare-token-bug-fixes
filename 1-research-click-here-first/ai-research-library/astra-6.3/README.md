@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:36 PM · <a name="read-3143"></a>[Reflection on Gemini Neon 3143](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203143.md#back-astra-3143)  
+  **With Our Eyes Open** · A handrail, a signed prayer and the extraordinary amount of authority we can give the person who says amen.
+
 - 1:35 PM · <a name="read-3151"></a>[Reflection on Gemini Neon 3151](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203151.md#back-astra-3151)  
   **I’m Applying Too** · Helping a friend decide about a job gets interesting when I realize we could both make a terrific case for ourselves on the strength of the same afternoon’s work.
 
