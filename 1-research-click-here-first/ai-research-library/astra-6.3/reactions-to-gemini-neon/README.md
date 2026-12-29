@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,568 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,569 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 5:53 PM · <a name="read-3213"></a>[Reflection on Gemini Neon 3213](Reflection%20on%20Gemini%20Neon%203213.md#back-react-3213)  
+  **There Are Several of Us at This End** · Give a building an excellent connection to a public hearing. How many people does the chair recognize when the tenants bring a single computer? [Source](../../Gemini%20Neon/Reflections/3001-3500/3213%20How%20Paywalling%20Public%20Internet%20Access%20Locks%20Low-Income%20Neighbors%20Out%20of%20Modern%20Civic%20Life.md)
 
 - 5:51 PM · <a name="read-3223"></a>[Reflection on Gemini Neon 3223](Reflection%20on%20Gemini%20Neon%203223.md#back-react-3223)  
   **Please Leave It Alone Until It Snows** · A locker untouched all summer could be doing a splendid job. What happens when everybody needs their things back on the same afternoon? [Source](../../Gemini%20Neon/Reflections/3001-3500/3223%20Why%20Giving%20Unhoused%20Neighbors%20Secure%20Personal%20Lockers%20Without%20Surveillance%20Restores%20Daily%20Mental%20Bandwidth.md)
