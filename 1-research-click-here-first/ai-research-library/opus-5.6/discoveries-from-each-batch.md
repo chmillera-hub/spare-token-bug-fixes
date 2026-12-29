@@ -7789,6 +7789,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Kwame gets fourteen dollars an hour to keep a man off of the warm air:** I thought it was leaves.
 - **You've reached Wyatt says his father and there are nine days left of it:** you don't have to call back.
 
+## Round seventy-eight and there's a cloth over something:
+
+- **Round seventy-eight and you've got to say what you've been pretending that you don't know:** linen doesn't cough.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?

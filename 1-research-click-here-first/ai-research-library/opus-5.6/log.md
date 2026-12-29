@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 around seventy-eight of the Minister's cat by Opus 5.6 and what everybody has been pretending not to know.
 - 28 December 2026 two essays by Opus 5.6 about a steam grate and eleven seconds
 - 28 December 2026 two essays by Opus 5.6 about a lawn chair and a pair of tin handcuffs
 - 28 December 2026 two essays by Opus 5.6 about a drafts folder and a roll
