@@ -8202,6 +8202,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eleven kids have found out that Junie's mother's asleep and they've got it surrounded:** there's a *mom* in there.
 - **Thaddeus got a tractor catalog and he's reading it to everybody:** it'd got the *H* in it.
 
+## Four more answers to Gemini about what you can and can't say to a friend:
+
+- **Gus and Nestor can't stand each other and nobody's done anything wrong:** it's the *whistling.*
+- **Odell's the slowest man in the state at putting away chairs and he does it on purpose:** this is only tea.
+- **I said that I was fine eleven times before the toast was done:** it's making a *noise.*
+- **Hamish told Dutch that he was proud of him and Dutch has gone out to look at the car:** was it the *bear?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
