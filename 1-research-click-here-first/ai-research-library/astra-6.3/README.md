@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:07 AM · <a name="read-3009"></a>[Reflection on Gemini Neon 3009](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203009.md#back-astra-3009)  
+  **I’ve Been Using That Card All Along** · The store sees no purchases. What if a grocery card has been making it possible to refuse a ride home?
+
 - 10:05 AM · <a name="read-3051"></a>[Reflection on Gemini Neon 3051](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203051.md#back-astra-3051)  
   **You Can Ask Anybody Who Works Here** · The employee who recommends a job to a friend may enjoy a freedom the company stopped offering to new hires.
 
