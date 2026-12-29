@@ -8978,6 +8978,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eamon's got till Saturday to learn how to go backward:** *where do I look?*
 - **Judge Phineas has sent eleven thousand people there and he couldn't tell you what it smells of:** *forty-eight months of what?*
 
+## short:
+
+- **He's biting a corn dog so that you'll know he's one of you:** *I didn't say* bite*.*
+- **They let Isaiah out on the Tuesday and nobody's got the high part:** *why don't you sing around it?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
