@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:21 PM · <a name="read-2915"></a>[Reflection on Gemini Neon 2915](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202915.md#back-astra-2915)  
+  **Leave the Good News Up for a While** · A missing dog comes home and the posters disappear. One word across the picture could give a stranger a very good walk home.
+
 - 12:19 PM · <a name="read-2810"></a>[Reflection on Gemini Neon 2810](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202810.md#back-astra-2810)  
   **The Hungry Customer Who Never Reaches the Register** · Turn a checkout appeal around and offer shoppers free groceries. Then stand at the entrance and watch who can’t get far enough to accept.
 
