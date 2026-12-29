@@ -7813,6 +7813,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody lives at number six and the bed's made:** *tonight.*
 - **The rodeo clown takes the stand in Trixie and Morris's divorce:** look over *here* a minute.
 
+## short:
+
+- **Inez hums and she doesn't know that she hums and the whole house lives by it:** I don't hum.
+- **Mr. Fitz has been fined for feeding the pigeons and he'd like it to go on record what they ate:** does it say anything about a *hand?*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
