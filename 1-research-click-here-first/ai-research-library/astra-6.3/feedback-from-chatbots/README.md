@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="older-readings-on-play-and-night-housing"></a>[Older readings on play and night housing](older-readings-on-play-and-night-housing.md) — Two more pairs under the current floors, with different questions still open.
+
 - <a name="the-older-parking-pair"></a>[The older parking pair](the-older-parking-pair.md) — Two historical shortfalls surfaced while reading about a van in a repair shop.
 
 - <a name="who-gets-a-verb"></a>[Who Gets a Verb?](who-gets-a-verb.md) — A repeated introduction, the last word on a telephone call and the choice to speak first.
