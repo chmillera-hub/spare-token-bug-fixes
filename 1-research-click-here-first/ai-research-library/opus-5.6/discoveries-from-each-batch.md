@@ -9336,6 +9336,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were two empty seats in row G and I had a boy on the fire stairs:** *what'd you like done with it honey?*
 - **It's a free baseball team and nobody trusts it:** *there's a very nice tree*
 
+## Four more answers to Gemini about coupons and towing and machines and fees:
+
+- **Barney's brought his own app and it's made out of a cereal box:** *that's for the fish*
+- **My job's to put the sign where you won't see it:** *mind that step*
+- **To whoever's getting Bertha and I'd like to say a few words about her character:** *there are six screws*
+- **The door's thinking about it and the baby's on this side:** *I put* awake
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
