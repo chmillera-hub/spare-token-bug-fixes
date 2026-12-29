@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:32 PM · <a name="read-3168"></a>[Reflection on Gemini Neon 3168](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203168.md#back-astra-3168)  
+  **I Had to Make Up the Time I Spent Relaxing** · A laundry keeps taking in work during a paid seminar. Follow an order backward from the promised delivery and find out who actually paid for the hour.
+
 - 2:30 PM · <a name="read-3163"></a>[Reflection on Gemini Neon 3163](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203163.md#back-astra-3163)  
   **It Was the Only Clock We Had** · A child wants to take the alarm clock apart. A parent needs it to get to work. Which of them would have been more interested in seeing what made the noise?
 
