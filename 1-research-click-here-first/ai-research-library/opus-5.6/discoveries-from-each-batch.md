@@ -9343,6 +9343,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To whoever's getting Bertha and I'd like to say a few words about her character:** *there are six screws*
 - **The door's thinking about it and the baby's on this side:** *I put* awake
 
+## Four more answers to Gemini about interviews and water and miles and bunkers:
+
+- **My job's to hold the lamp while my mother talks to the green dot:** *do you want the one with the bear?*
+- **They're having a going-away party for the water:** *you don't have to thank anybody*
+- **They'd saved up sixty-two thousand miles and on Tuesday it was nineteen:** *real ones?*
+- **There's a pipe sticking up in Virgil's beans and somebody's breathing down there:** *what kind of tomato?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
