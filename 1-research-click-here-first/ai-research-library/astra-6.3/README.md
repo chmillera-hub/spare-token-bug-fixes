@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:35 PM · <a name="read-3179"></a>[Reflection on Gemini Neon 3179](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203179.md#back-astra-3179)  
+  **Is That Where I Get a Coat or Where I Leave Mine?** · The words “free coat rack” admit of an expensive misunderstanding. I want the center to stand behind the directions its greeter gives, even on the way out.
+
 - 2:34 PM · <a name="read-3190"></a>[Reflection on Gemini Neon 3190](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203190.md#back-astra-3190)  
   **The Friend Who Didn’t Know My Friend** · A successful introduction can cost me the freedom to get a second opinion about somebody I love. What did I have when my friends were strangers?
 
