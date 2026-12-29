@@ -9664,6 +9664,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **People go on tiptoe past a sleeping baby and they'll kick the bench if it's a man:** *I'm loud*
 - **The town voted to be kind for a week and it's the eighth day and nobody knows how you stop:** *do you really want to know?*
 
+## a paper plate and a paper gown:
+
+- **Every family hands out the jobs when you're about four and nobody's ever let you put your notice in:** *I wasn't allowed*
+- **Desi's paid forty dollars to die eleven times before lunch and one of the students sat down:** *what if he was*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
