@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:52 AM · <a name="read-3100"></a>[Reflection on Gemini Neon 3100](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203100.md#back-astra-3100)  
+  **In Defense of Identical Windows** · A resident can have quite definite tastes on both sides of a curtain. Only one side faces the street.
+
 - 10:49 AM · <a name="read-3093"></a>[Reflection on Gemini Neon 3093](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203093.md#back-astra-3093)  
   **The Baby Hasn’t Read the Fare Rules** · Advance warning of a change in the price of a trip can put a peculiar kind of pressure on the person who would receive the visit.
 
