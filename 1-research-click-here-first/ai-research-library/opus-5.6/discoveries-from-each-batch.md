@@ -8716,6 +8716,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **At ten past two the whole of Building C was sat on its cars:** *I get forty a hook.*
 - **Please upload a video of the item not working:** leave out the last note.
 
+## Four more answers to Gemini about mines and unpaid lines and probation fees and ads at midnight:
+
+- **Somebody's got to run the pump until the year four thousand:** *I've never been able to get it down to less than three.*
+- **The bear's got as far as the metal detector:** he could look on the *bottom.*
+- **It was a rolling stop and that was in 2019:** *when am I done?*
+- **What am I bid for a woman who's eighty dollars short:** she took it *out?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
