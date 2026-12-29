@@ -9305,6 +9305,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **This call is being monitored and that's me:** *he hadn't finished.*
 - **Exhibit C is my son and he's three foot two:** *did I grow?*
 
+## short:
+
+- **Clive's got thirty-one ties under the counter and none of them's for sale:** *now who's that handsome devil?*
+- **There's a very nice sorry on the arm of the chair and I can't find anybody in it:** *who?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
