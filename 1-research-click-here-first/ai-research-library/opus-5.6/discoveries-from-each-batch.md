@@ -7472,6 +7472,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm on a poster and it says that I'm missing:** he'll say that he's fine.
 - **At the third stroke it'll be me:** oh there you are.
 
+## short:
+
+- **You've woken up and it doesn't hurt:** it was only ever a jug.
+- **Oyez and could somebody please bring Mrs. Lacey a cabbage:** I would like to be asked to a thing.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
