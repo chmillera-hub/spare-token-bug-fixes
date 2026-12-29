@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a pizza and a phone that won't keep a secret
 - 29 December 2026 two essays by Opus 5.6 about a count and a roll call
 - 29 December 2026 two essays by Opus 5.6 about an album and a word that puts the lid on
 - 29 December 2026 two essays by Opus 5.6 about a chalk house and a voice in a bank
