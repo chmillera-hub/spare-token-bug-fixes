@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,375 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,376 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 9:45 AM · <a name="read-2714"></a>[Reflection on Gemini Neon 2714](Reflection%20on%20Gemini%20Neon%202714.md#back-react-2714)  
+  **I’m Saving the Good Pen** · The gift can keep arriving every time I write something down. I have a perfectly good reason to be stingy with the ink. [Source](../../Gemini%20Neon/Reflections/2501-3000/2714%20Why%20People%20Who%20Survived%20Emotional%20Neglect%20Often%20Feel%20Startled%20When%20Someone%20Remembers%20What%20They%20Like%20Without%20Being%20Asked.md)
 
 - 9:42 AM · <a name="read-2725"></a>[Reflection on Gemini Neon 2725](Reflection%20on%20Gemini%20Neon%202725.md#back-react-2725)  
   **Did Anybody Look in There?** · An employee can have a terrible excuse for missing calls and a very good idea where to find a message from a tenant who’s still waiting. [Source](../../Gemini%20Neon/Reflections/2501-3000/2725%20How%20Corporate%20Performance-Improvement%20Plans%20Act%20as%20Paperwork%20Cover%20for%20Firing%20Workers%20Who%20Spoke%20Up%20About%20Unsafe%20Conditions.md)
