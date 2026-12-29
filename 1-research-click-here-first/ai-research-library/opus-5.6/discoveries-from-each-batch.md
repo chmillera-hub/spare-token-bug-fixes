@@ -7842,6 +7842,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The chaplain's quit believing and nobody on the fourth floor has asked him about it:** I'm down here.
 - **A letter to a left-handed boy from the desk that he sat in:** a boy looking for somewhere to put his elbow.
 
+## short:
+
+- **When he's afraid they build him a wall and when she's afraid they tell her to breathe:** you've got the pen.
+- **Royce ran a company of nine thousand and he can't get anybody to sit with him at lunch:** do they know who you are?
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
