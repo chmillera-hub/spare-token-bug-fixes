@@ -7984,6 +7984,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The grandfathers have got homework and it's to say I was scared to somebody by Tuesday:** I told him that it was *hot.*
 - **I'm the elevator at 1 Regent Plaza and I'd like to be let to go down:** you're looking at her.
 
+## short:
+
+- **Milt and Trudy only ever see each other when somebody's dead:** who's *next?*
+- **Nobody could have seen this said the man that eleven people had told:** it was a *Tuesday.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
