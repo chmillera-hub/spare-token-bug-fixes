@@ -8838,6 +8838,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Good morning it's half past five and somebody knows that you're in there:** *are they both down?*
 - **Selwyn's got her blouses up on the line again:** *she'd do the backs.*
 
+## short:
+
+- **Cosmo's got one note and it's at twenty to ten:** *one eighty-three said Prosper.*
+- **There are a hundred and nine jets on the runway and they're here about the hungry:** *whose is all this?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
