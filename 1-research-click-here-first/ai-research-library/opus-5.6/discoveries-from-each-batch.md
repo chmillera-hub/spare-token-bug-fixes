@@ -9329,6 +9329,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **No was seen on the county road with eleven suitcases:** *I'm a whole sentence*
 - **Two old ladies have been caught looking at some rain:** *it hasn't done anything*
 
+## Four more answers to Gemini about staying too long and being strong and tickets and baseball:
+
+- **There were eleven gold stars that year and she's counted them twice:** *whose are these?*
+- **Augustin's been holding up the restaurant since 1991 and his soup's getting cold:** *I've got it. Have your lunch.*
+- **There were two empty seats in row G and I had a boy on the fire stairs:** *what'd you like done with it honey?*
+- **It's a free baseball team and nobody trusts it:** *there's a very nice tree*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
