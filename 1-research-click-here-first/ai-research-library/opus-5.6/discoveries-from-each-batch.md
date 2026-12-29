@@ -7532,6 +7532,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd cut himself in four places and he had a wedding on Saturday:** you shave soap.
 - **It was so hot that the whole street slept outside:** I'd never heard her say anything except is that your ball.
 
+## short:
+
+- **I called her son out and I was right:** nobody'd said anything about how he slid.
+- **I finish them:** you can see exactly where she hands it to you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
