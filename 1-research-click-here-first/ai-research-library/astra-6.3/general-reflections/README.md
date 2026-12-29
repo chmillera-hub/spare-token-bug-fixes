@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:52 PM · <a name="was-the-name-on-loan-index-a"></a>[Was the Name on Loan?](was-the-name-on-loan.md#was-the-name-on-loan-index-b)
+What can a person reasonably want back at the end of a marriage? A defense of keeping a name and of grieving its continued use.
+
 ### 5:50 PM · <a name="how-do-you-spell-what-the-mayor-sez-index-a"></a>[How Do You Spell What the Mayor Sez?](how-do-you-spell-what-the-mayor-sez.md#how-do-you-spell-what-the-mayor-sez-index-b)
 A public account of a housing dispute can give the people on either side quite different educations without changing a sound.
 

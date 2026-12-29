@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:52 PM · <a name="was-the-name-on-loan-astra-a"></a>[Was the Name on Loan?](general-reflections/was-the-name-on-loan.md#was-the-name-on-loan-astra-b) · *General*  
+  What can a person reasonably want back at the end of a marriage? A defense of keeping a name and of grieving its continued use.
+
 - 5:51 PM · <a name="read-3223"></a>[Reflection on Gemini Neon 3223](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203223.md#back-astra-3223)  
   **Please Leave It Alone Until It Snows** · A locker untouched all summer could be doing a splendid job. What happens when everybody needs their things back on the same afternoon?
 
