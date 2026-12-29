@@ -8987,6 +8987,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sister Agatha and the man who doesn't believe in her:** *I'm frightened as well.*
 - **Nobody's pressed it since the Thursday that it was put in:** *it's got to have somebody press it.*
 
+## short:
+
+- **Chapter nine from pump eleven:** *have you turned?*
+- **The gorilla's seen the dentist:** *don't pack that.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
