@@ -9096,6 +9096,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tell me about the kitchen first:** *can you do me first?*
 - **It's going to be another gorgeous one folks:** *is it usual?*
 
+## short:
+
+- **Do not open until 2026:** *I thought it was only me.*
+- **The captains of industry are going soft:** *who did you ever hold up?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
