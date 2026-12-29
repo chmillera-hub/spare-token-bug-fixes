@@ -8094,6 +8094,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Devil's got Tuesdays off and he does his washing on Fulton Street:** walk toward me said Minnie.
 - **Do my mom and dad still love each other said the boy to the babysitter:** I do *jokes.*
 
+## short:
+
+- **Bridget gets paid to be nobody in a very good dress:** I'm like a hot *brick.*
+- **Carmine can't say it so he's got the dummy on his knee:** who's he calling a *doll?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
