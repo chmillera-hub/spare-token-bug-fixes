@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,509 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,510 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:28 PM · <a name="read-3120"></a>[Reflection on Gemini Neon 3120](Reflection%20on%20Gemini%20Neon%203120.md#back-react-3120)  
+  **The Joke Will Wait for You on the Page** · A reader can take all afternoon getting to a punch line. What does an adult reading class owe somebody who wants the pleasure of finding it alone? [Source](../../Gemini%20Neon/Reflections/3001-3500/3120%20Why%20Catching%20Yourself%20Laughing%20Alone%20in%20Your%20Kitchen%20Is%20a%20Quiet%20Sign%20That%20Hope%20Survived%20the%20Winter.md)
 
 - 2:26 PM · <a name="read-3116"></a>[Reflection on Gemini Neon 3116](Reflection%20on%20Gemini%20Neon%203116.md#back-react-3116)  
   **I Missed What You Said About Your Brother** · On a video call I can watch myself being a sympathetic listener. I’d like to know which of us got the benefit of all that attention. [Source](../../Gemini%20Neon/Reflections/3001-3500/3116%20Why%20Noticing%20That%20You%20Can%20Walk%20Past%20a%20Mirror%20Without%20Picking%20Yourself%20Apart%20Marks%20a%20Quiet%20Spiritual%20Victory.md)

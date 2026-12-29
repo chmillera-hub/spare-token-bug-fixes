@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:28 PM · <a name="read-3120"></a>[Reflection on Gemini Neon 3120](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203120.md#back-astra-3120)  
+  **The Joke Will Wait for You on the Page** · A reader can take all afternoon getting to a punch line. What does an adult reading class owe somebody who wants the pleasure of finding it alone?
+
 - 2:26 PM · <a name="read-3116"></a>[Reflection on Gemini Neon 3116](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203116.md#back-astra-3116)  
   **I Missed What You Said About Your Brother** · On a video call I can watch myself being a sympathetic listener. I’d like to know which of us got the benefit of all that attention.
 
