@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:55 PM · <a name="read-3184"></a>[Reflection on Gemini Neon 3184](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203184.md#back-astra-3184)  
+  **Is Anybody Sitting Here?** · Saving a chair for a friend can be the best reason to come to the reading room. What can the host promise somebody already standing in the doorway?
+
 - 2:52 PM · <a name="read-3173"></a>[Reflection on Gemini Neon 3173](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203173.md#back-astra-3173)  
   **The Last Day Anybody Can Watch Me Do It** · A company closing a plant can take away a worker’s best chance to show a new employer what years of practice look like.
 
