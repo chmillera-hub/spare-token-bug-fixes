@@ -9928,6 +9928,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lie a bit further off she'd said and he'd picked up his blanket and he'd said amen:** *it'd worked*
 - **Flora's been talking for nine minutes without a stop and she's just said the truest thing in it and gone right on:** *I know I'm not what you expected*
 
+## a shawl and a swear word:
+
+- **I snuggled in under a little shawl he'd said once and now he'd like her to stand a bit further off from the school gate:** *all the way up to it?*
+- **They've got a swear word up on the stand and nine feelings have all said that he works for them:** *there was only him*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

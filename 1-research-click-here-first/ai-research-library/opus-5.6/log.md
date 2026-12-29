@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a shawl and a swear word
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a blanket and a woman with no commas
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a smoking chimney and a line of words
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a man in the road and one brick
