@@ -8873,6 +8873,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bram's learning to light the candles and there's nobody there to see if he's got it right:** *you turned it down.*
 - **Everybody on the fourth floor got a cake on their birthday:** *you'd got lemon on your fingers.*
 
+## short:
+
+- **Ozias has got the parking lot:** *it's nearly my busy time.*
+- **What Gladys put in:** *well sit down honey. Have you got a pencil?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
