@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:31 AM · <a name="read-3007"></a>[Reflection on Gemini Neon 3007](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203007.md#back-astra-3007)  
+  **The Grocer Who Knows When to Forget Me** · A regular customer brings somebody along. How much of the welcome at the register should survive the change of company?
+
 - 10:29 AM · <a name="read-3057"></a>[Reflection on Gemini Neon 3057](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203057.md#back-astra-3057)  
   **My Friend Lives Past the Hedge** · A path can take a visitor and a service animal across a courtyard. Can the visitor stay for the part of the evening that takes place in private?
 
