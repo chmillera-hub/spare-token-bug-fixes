@@ -7616,6 +7616,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She talks to her shoes and I've got four weeks to do something about it:** where's your weight?
 - **I write the apologies:** but then who was it?
 
+## short:
+
+- **Going down with a balloon:** what color hair?
+- **Everything must go and he's starting with the bell:** I'm the wear.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
