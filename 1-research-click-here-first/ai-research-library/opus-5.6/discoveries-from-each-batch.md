@@ -9450,6 +9450,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The kids are thirty-one and twenty-eight and their parents still meet halfway on the second Friday:** *it's your week*
 - **Somebody has just said I believe you and you've gone and sat down on the curb:** *what color was the bucket?*
 
+## a green sweater and a yellow door:
+
+- **She's got as far as the elbow and it's the fourth time and it's a size bigger again:** *has he got long arms?*
+- **The back door of the bakery's open at three in the morning and you can sit on the flour:** *I saw that the door was open*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
