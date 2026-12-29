@@ -54,7 +54,7 @@ The valley folks used to have the one day. It was Decoration Day in May and you'
 
 Somebody'd cut the grass. It surprised me because it wasn't me.
 
-I'd still sooner that they had it in the house. I'd like that set down. I'd have Ardith's husband in his own bed with his shirt off and the stove lit. The company'd would no business making a sick man go and sit on the Hollisters so that somebody else can have a jacket.
+I'd still sooner that they had it in the house. I'd like that set down. I'd have Ardith's husband in his own bed with his shirt off and the stove lit. The company had no business making a sick man go and sit on the Hollisters so that somebody else can have a jacket.
 
 ## Half past eight:
 
