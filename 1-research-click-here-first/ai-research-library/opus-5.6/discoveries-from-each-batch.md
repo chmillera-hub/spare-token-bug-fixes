@@ -9704,6 +9704,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dog's got nobody to work for since Tuesday and he's started on the people at the wake:** *you're Sunday*
 - **It said *vibrant community* in the ad so Ottoline's gone downstairs with a flashlight to look for it:** *I only wanted to know what floor it was on*
 
+## a purple ribbon and a yellow sheet:
+
+- **Orla's eighty-one and she's put herself down for the county fair in between the squash and the quilts:** *some weather damage*
+- **When he does it then it's *private* and when she does it they send somebody around:** *they're watching the wrong window*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
