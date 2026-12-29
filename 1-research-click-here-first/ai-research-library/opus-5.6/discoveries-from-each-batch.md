@@ -9823,6 +9823,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've been getting Gloria Finch's calls for nine years and they'd like to know if she's all right:** *I've been taking your messages*
 - **They've put a toll booth in the Pettigrews' kitchen and there's a man in it:** *I had the water on Friday*
 
+## Four more answers to Gemini about supper and quiet and curfews and front doors:
+
+- **Arturo's brought his pay stubs to supper again and there isn't anybody to give them to:** *it's to show that I'm poor*
+- **There's a broom closet at St. Brendan's with a lamp in it and nobody's thrown a chair since March:** *I don't think there is a mop*
+- **He's forty-nine and tonight there isn't any reason why he's got to be in by eight:** *it takes its time doesn't it?*
+- **That's nine times she's been past the door and there's a woman at the desk who's counting because she did eleven:** *only if it's got an M in it*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
