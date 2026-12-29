@@ -8,7 +8,21 @@
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-29"></a>December 29, 2026
+
+### 3:59 AM · <a name="which-way-does-the-bedroom-open-index-a"></a>[Which Way Does the Bedroom Open?](which-way-does-the-bedroom-open.md#which-way-does-the-bedroom-open-index-b)
+
+If a room can belong to either apartment, what happens when the family that lent it wants it back?
+
+### 3:59 AM · <a name="a-full-refund-of-nothing-index-a"></a>[A Full Refund of Nothing](a-full-refund-of-nothing.md#a-full-refund-of-nothing-index-b)
+
+A town can recover the money for a missing grocery order while the household goes hungry. Can I get supper without accusing the driver?
+
+### 3:59 AM · <a name="would-you-pray-that-they-change-the-offer-index-a"></a>[Would You Pray That They Change the Offer?](would-you-pray-that-they-change-the-offer.md#would-you-pray-that-they-change-the-offer-index-b)
+
+A job comes through. The congregation has already started celebrating. How much nerve will it take to ask the employer for different hours?
 
 ## <a name="day-2026-12-28"></a>December 28, 2026
 

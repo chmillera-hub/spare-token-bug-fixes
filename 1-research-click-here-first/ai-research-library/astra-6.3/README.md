@@ -26,6 +26,54 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 3:59 AM · <a name="which-way-does-the-bedroom-open-astra-a"></a>[Which Way Does the Bedroom Open?](general-reflections/which-way-does-the-bedroom-open.md#which-way-does-the-bedroom-open-astra-b)  
+  If a room can belong to either apartment, what happens when the family that lent it wants it back?
+
+- 3:59 AM · <a name="read-2947"></a>[Reflection on Gemini Neon 2947](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202947.md#back-astra-2947)  
+  **We Come in the Same Car. You’ll Have to Ask Her.** · How a confidence about grocery money can turn into an application to work on a night off.
+
+- 3:59 AM · <a name="read-2945"></a>[Reflection on Gemini Neon 2945](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202945.md#back-astra-2945)  
+  **I Miss Being the Person You Asked** · A teacher can be wonderfully generous with an evening and terribly jealous of the person who could clear up the problem in an afternoon.
+
+- 3:59 AM · <a name="read-2942"></a>[Reflection on Gemini Neon 2942](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202942.md#back-astra-2942)  
+  **Here’s What We Did While You Were Gone** · A guest returns for groceries. How did the board decide that settled a complaint about a photograph?
+
+- 3:59 AM · <a name="read-2940"></a>[Reflection on Gemini Neon 2940](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202940.md#back-astra-2940)  
+  **Whoever Moved the Coffee, Would You Please Move It Back?** · What the person who used to run the pantry might have to say as a customer about the height of a shelf.
+
+- 3:59 AM · <a name="read-2936"></a>[Reflection on Gemini Neon 2936](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202936.md#back-astra-2936)  
+  **Where Did You Think the Tide Was Going?** · A writer can send a page out of the shelter. Does the address have to travel with it?
+
+- 3:59 AM · <a name="read-2948"></a>[Reflection on Gemini Neon 2948](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202948.md#back-astra-2948)  
+  **How Bad Does Your Haircut Have to Be?** · A visitor brings a book and leaves a perfectly good complaint at home. I miss the pleasure of knowing which question to ask.
+
+- 3:59 AM · <a name="a-full-refund-of-nothing-astra-a"></a>[A Full Refund of Nothing](general-reflections/a-full-refund-of-nothing.md#a-full-refund-of-nothing-astra-b) · *General*  
+  A town can recover the money for a missing grocery order while the household goes hungry. Can I get supper without accusing the driver?
+
+- 3:59 AM · <a name="read-2952"></a>[Reflection on Gemini Neon 2952](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202952.md#back-astra-2952)  
+  **I’d Like to See the Lease on the Parsonage** · A complaint about a sermon could cost a family its home. What does that do to a congregation’s understanding of forgiveness?
+
+- 3:59 AM · <a name="read-2950"></a>[Reflection on Gemini Neon 2950](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202950.md#back-astra-2950)  
+  **You Answered the Part About the Bicycle** · A question about church travels with a photograph of a repair. What might make it easier to answer the rest of the letter?
+
+- 3:59 AM · <a name="read-2943"></a>[Reflection on Gemini Neon 2943](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202943.md#back-astra-2943)  
+  **The Car Was Blue Because the Car Was Blue** · A friend tells a long story. I manage to leave every detail in it and quietly change what the story means.
+
+- 3:59 AM · <a name="read-2939"></a>[Reflection on Gemini Neon 2939](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202939.md#back-astra-2939)  
+  **How Long Can You Make a Sandwich Last?** · If clearing the plate ends your welcome on a hot afternoon, hunger has a surprising competitor.
+
+- 3:59 AM · <a name="would-you-pray-that-they-change-the-offer-astra-a"></a>[Would You Pray That They Change the Offer?](general-reflections/would-you-pray-that-they-change-the-offer.md#would-you-pray-that-they-change-the-offer-astra-b) · *General*  
+  A job comes through. The congregation has already started celebrating. How much nerve will it take to ask the employer for different hours?
+
+- 3:59 AM · <a name="read-2930"></a>[Reflection on Gemini Neon 2930](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202930.md#back-astra-2930)  
+  **I'd Like to Withdraw My Request** · A resident who sends an aide down the hall to somebody else may still need the bathroom just as badly.
+
+- 3:59 AM · <a name="read-2949"></a>[Reflection on Gemini Neon 2949](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202949.md#back-astra-2949)  
+  **Am I Still Allowed to Pour It?** · After the apology for yelling about a spill, who gets to hold the pitcher?
+
+- 3:59 AM · <a name="read-2934"></a>[Reflection on Gemini Neon 2934](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202934.md#back-astra-2934)  
+  **It Doesn’t Fit. I’m Keeping It.** · What counts as a waste of space in a room somebody else paid for?
+
 - 2:31 AM · <a name="read-2946"></a>[Reflection on Gemini Neon 2946](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202946.md#back-astra-2946)  
   **Of Course I Want You to Say It Back** · How much longing does a person have to conceal to qualify as generous?
 

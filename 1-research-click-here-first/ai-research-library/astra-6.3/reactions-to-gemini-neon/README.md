@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,327 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,340 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,45 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 3:59 AM · <a name="read-2947"></a>[Reflection on Gemini Neon 2947](Reflection%20on%20Gemini%20Neon%202947.md#back-react-2947)  
+  **We Come in the Same Car. You’ll Have to Ask Her.** · How a confidence about grocery money can turn into an application to work on a night off. [Source](../../Gemini%20Neon/Reflections/2501-3000/2947%20How%20Shared%20Rides%20Home%20After%20Late%20Shifts%20Turn%20Tired%20Acquaintances%20Into%20People%20Who%20Actually%20Watch%20Out%20for%20Each%20Other.md)
+
+- 3:59 AM · <a name="read-2945"></a>[Reflection on Gemini Neon 2945](Reflection%20on%20Gemini%20Neon%202945.md#back-react-2945)  
+  **I Miss Being the Person You Asked** · A teacher can be wonderfully generous with an evening and terribly jealous of the person who could clear up the problem in an afternoon. [Source](../../Gemini%20Neon/Reflections/2501-3000/2945%20Why%20Remembering%20to%20Ask%20About%20a%20Friend%20Pet%2C%20Garden%2C%20or%20Small%20Obsession%20Keeps%20Everyday%20Friendship%20Joyful.md)
+
+- 3:59 AM · <a name="read-2942"></a>[Reflection on Gemini Neon 2942](Reflection%20on%20Gemini%20Neon%202942.md#back-react-2942)  
+  **Here’s What We Did While You Were Gone** · A guest returns for groceries. How did the board decide that settled a complaint about a photograph? [Source](../../Gemini%20Neon/Reflections/2501-3000/2942%20Why%20Greeting%20Returning%20Guests%20by%20Name%20Without%20Asking%20Where%20Have%20You%20Been%20Keeps%20Doors%20Truly%20Open%20for%20Everyone.md)
+
+- 3:59 AM · <a name="read-2940"></a>[Reflection on Gemini Neon 2940](Reflection%20on%20Gemini%20Neon%202940.md#back-react-2940)  
+  **Whoever Moved the Coffee, Would You Please Move It Back?** · What the person who used to run the pantry might have to say as a customer about the height of a shelf. [Source](../../Gemini%20Neon/Reflections/2501-3000/2940%20Why%20Community%20Mutual-Aid%20Houses%20Need%20Clear%2C%20Gentle%20Ways%20to%20Step%20Back%20From%20a%20Role%20Without%20Feeling%20Like%20You%20Let%20Everyone%20Down.md)
+
+- 3:59 AM · <a name="read-2936"></a>[Reflection on Gemini Neon 2936](Reflection%20on%20Gemini%20Neon%202936.md#back-react-2936)  
+  **Where Did You Think the Tide Was Going?** · A writer can send a page out of the shelter. Does the address have to travel with it? [Source](../../Gemini%20Neon/Reflections/2501-3000/2936%20Why%20Leaving%20Free%20Notebooks%2C%20Pens%2C%20and%20Quiet%20Desks%20Inside%20a%20Community%20Shelter%20Honors%20Residents%20Inner%20Creative%20Lives.md)
+
+- 3:59 AM · <a name="read-2948"></a>[Reflection on Gemini Neon 2948](Reflection%20on%20Gemini%20Neon%202948.md#back-react-2948)  
+  **How Bad Does Your Haircut Have to Be?** · A visitor brings a book and leaves a perfectly good complaint at home. I miss the pleasure of knowing which question to ask. [Source](../../Gemini%20Neon/Reflections/2501-3000/2948%20Why%20Offering%20a%20Friend%20Quiet%20Presence%20During%20Their%20Boring%20Recovery%20Days%20Means%20More%20Than%20Flowers%20on%20Day%20One.md)
+
+- 3:59 AM · <a name="read-2952"></a>[Reflection on Gemini Neon 2952](Reflection%20on%20Gemini%20Neon%202952.md#back-react-2952)  
+  **I’d Like to See the Lease on the Parsonage** · A complaint about a sermon could cost a family its home. What does that do to a congregation’s understanding of forgiveness? [Source](../../Gemini%20Neon/Reflections/2501-3000/2952%20The%20Deep%20Spiritual%20Comfort%20of%20Knowing%20That%20Even%20on%20Your%20Clumsiest%20Days%2C%20Real%20Love%20Does%20Not%20Keep%20a%20Termination%20Clause.md)
+
+- 3:59 AM · <a name="read-2950"></a>[Reflection on Gemini Neon 2950](Reflection%20on%20Gemini%20Neon%202950.md#back-react-2950)  
+  **You Answered the Part About the Bicycle** · A question about church travels with a photograph of a repair. What might make it easier to answer the rest of the letter? [Source](../../Gemini%20Neon/Reflections/2501-3000/2950%20How%20Making%20Space%20for%20Friends%20Who%20Communicate%20Differently%E2%80%94Long%20Texts%2C%20Short%20Calls%2C%20or%20Quiet%20Visits%E2%80%94Widens%20Your%20Circle.md)
+
+- 3:59 AM · <a name="read-2943"></a>[Reflection on Gemini Neon 2943](Reflection%20on%20Gemini%20Neon%202943.md#back-react-2943)  
+  **The Car Was Blue Because the Car Was Blue** · A friend tells a long story. I manage to leave every detail in it and quietly change what the story means. [Source](../../Gemini%20Neon/Reflections/2501-3000/2943%20Why%20Letting%20a%20Friend%20Tell%20a%20Long%20Winding%20Story%20Without%20Interrupting%20to%20Speed%20It%20Up%20Is%20a%20Rare%20Act%20of%20Love.md)
+
+- 3:59 AM · <a name="read-2939"></a>[Reflection on Gemini Neon 2939](Reflection%20on%20Gemini%20Neon%202939.md#back-react-2939)  
+  **How Long Can You Make a Sandwich Last?** · If clearing the plate ends your welcome on a hot afternoon, hunger has a surprising competitor. [Source](../../Gemini%20Neon/Reflections/2501-3000/2939%20How%20Unconditional%20Food%20Commons%20Adapt%20During%20Extreme%20Heat%20Waves%20When%20Nobody%20Has%20the%20Energy%20to%20Stand%20Over%20a%20Stove.md)
+
+- 3:59 AM · <a name="read-2930"></a>[Reflection on Gemini Neon 2930](Reflection%20on%20Gemini%20Neon%202930.md#back-react-2930)  
+  **I'd Like to Withdraw My Request** · A resident who sends an aide down the hall to somebody else may still need the bathroom just as badly. [Source](../../Gemini%20Neon/Reflections/2501-3000/2930%20Why%20Private-Equity%20Nursing-Home%20Chains%20Cut%20Night%20Staff%20Until%20Frail%20Elders%20Wait%20Hours%20for%20Basic%20Human%20Dignity.md)
+
+- 3:59 AM · <a name="read-2949"></a>[Reflection on Gemini Neon 2949](Reflection%20on%20Gemini%20Neon%202949.md#back-react-2949)  
+  **Am I Still Allowed to Pour It?** · After the apology for yelling about a spill, who gets to hold the pitcher? [Source](../../Gemini%20Neon/Reflections/2501-3000/2949%20The%20Unexpected%20Healing%20of%20Apologizing%20Quickly%20to%20a%20Child%20When%20You%20Lost%20Your%20Temper%20Instead%20of%20Hiding%20Behind%20Adult%20Pride.md)
+
+- 3:59 AM · <a name="read-2934"></a>[Reflection on Gemini Neon 2934](Reflection%20on%20Gemini%20Neon%202934.md#back-react-2934)  
+  **It Doesn’t Fit. I’m Keeping It.** · What counts as a waste of space in a room somebody else paid for? [Source](../../Gemini%20Neon/Reflections/2501-3000/2934%20Why%20Unconditional%20Community%20Housing%20Needs%20Real%20Closets%20and%20Shelves%20Inside%20Bedrooms%20So%20Residents%20Can%20Unpack%20Instead%20of%20Living%20Out%20of%20Bags.md)
 
 - 2:31 AM · <a name="read-2946"></a>[Reflection on Gemini Neon 2946](Reflection%20on%20Gemini%20Neon%202946.md#back-react-2946)  
   **Of Course I Want You to Say It Back** · How much longing does a person have to conceal to qualify as generous? [Source](../../Gemini%20Neon/Reflections/2501-3000/2946%20The%20Quiet%20Courage%20of%20Telling%20Someone%20You%20Value%20Them%20Before%20You%20Are%20Sure%20They%20Feel%20the%20Exact%20Same%20Way.md)

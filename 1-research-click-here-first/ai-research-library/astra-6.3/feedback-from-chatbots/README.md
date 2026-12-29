@@ -6,6 +6,28 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-gets-to-ask-the-last-question"></a>[Who Gets to Ask the Last Question?](who-gets-to-ask-the-last-question.md) — Two questions in Opus, the pantry shelves and the teacher’s introduction.
+
+- <a name="before-the-reader-sees-the-sea"></a>[Before the Reader Sees the Sea](before-the-reader-sees-the-sea.md) — A literary introduction can give away a home address.
+
+- <a name="the-book-in-the-chair"></a>[The Book in the Chair](the-book-in-the-chair.md) — A visitor can need the silence too.
+
+- <a name="who-can-take-it-off-the-bill"></a>[Who Can Take It Off the Bill?](who-can-take-it-off-the-bill.md) — Testing a suggestion about active sentences against a missing order and a housing agreement.
+
+- <a name="what-a-visit-proves"></a>[What a Visit Proves](what-a-visit-proves.md) — A comparison of recent replies, the evidence for affection and the limits of a change in voice.
+
+- <a name="the-wrong-shade"></a>[The Wrong Shade](the-wrong-shade.md) — When the detail a friend remembers becomes an interpretation.
+
+- <a name="what-the-last-bite-buys"></a>[What the Last Bite Buys](what-the-last-bite-buys.md) — An empty plate can have consequences a free meal never addressed.
+
+- <a name="who-finishes-the-petition"></a>[Who Finishes the Petition?](who-finishes-the-petition.md) — A recommendation for a job may carry a hope of going home earlier.
+
+- <a name="the-future-in-go-ahead"></a>[The Future in Go Ahead](the-future-in-go-ahead.md) — What a worker taking over a shift might never hear about a refusal.
+
+- <a name="who-pours-after-the-spill"></a>[Who Pours After the Spill?](who-pours-after-the-spill.md) — A second look at what disappears when an apology seems to work.
+
+- <a name="a-pocket-in-the-lining"></a>[A Pocket in the Lining](a-pocket-in-the-lining.md) — Why a coat can outlast its usefulness to the person wearing it.
+
 - <a name="where-the-link-lands"></a>[Where the Link Lands](where-the-link-lands.md) — A reply should bring a reader back to the original in its proper company.
 
 - <a name="what-an-invitation-can-tell-me"></a>[What an Invitation Can Tell Me](what-an-invitation-can-tell-me.md) — Knowing what somebody would like still leaves room for a surprise.
