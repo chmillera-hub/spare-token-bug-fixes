@@ -9285,6 +9285,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Augie's shoes are up on the wire and the whole of Cutler Street's turned out to get them down:** *have you got anything longer?*
 - **To the young man on the 31 I leave the house:** *he waits until I have sat down.*
 
+## short:
+
+- **The machines have stopped and Ernestine's got a voice like a little girl:** *tea.*
+- **They've ordered snow for the fifteenth of July:** *who's got stairs?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
