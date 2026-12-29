@@ -8139,6 +8139,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Coldwater passed on Tuesday after a long illness:** the dog is fine and would like a *walk.*
 - **Let me get that for you said everybody and she hated it:** I can do my own *egg.*
 
+## Round eighty-one and there's something on your chair:
+
+- **Round eighty-one and the cat's been out all night and he's brought everybody something:** it's a *sock.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
