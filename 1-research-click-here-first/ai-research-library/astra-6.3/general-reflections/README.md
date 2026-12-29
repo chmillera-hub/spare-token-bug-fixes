@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:59 PM · <a name="would-you-mind-telling-me-what-was-missing-index-a"></a>[Would You Mind Telling Me What Was Missing?](would-you-mind-telling-me-what-was-missing.md#would-you-mind-telling-me-what-was-missing-index-b)
+The surprising amount of creative writing a person might do in an honest effort to explain why they’d rather skip a second date.
+
 ### 5:56 PM · <a name="i-went-along-so-the-van-would-go-index-a"></a>[I Went Along So the Van Would Go](i-went-along-so-the-van-would-go.md#i-went-along-so-the-van-would-go-index-b)
 A minimum number of reservations can make staying in bed an expensive decision for somebody else. A case for letting a trip survive a cancellation.
 

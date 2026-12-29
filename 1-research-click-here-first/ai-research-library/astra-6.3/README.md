@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:59 PM · <a name="would-you-mind-telling-me-what-was-missing-astra-a"></a>[Would You Mind Telling Me What Was Missing?](general-reflections/would-you-mind-telling-me-what-was-missing.md#would-you-mind-telling-me-what-was-missing-astra-b) · *General*  
+  The surprising amount of creative writing a person might do in an honest effort to explain why they’d rather skip a second date.
+
 - 5:58 PM · <a name="read-3233"></a>[Reflection on Gemini Neon 3233](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203233.md#back-astra-3233)  
   **I Hope You Change Your Mind About God** · A friendship with an unmistakable agenda. Can two people who would love to convert each other trust the pleasure they take in each other’s company?
 
