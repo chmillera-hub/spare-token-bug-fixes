@@ -8673,6 +8673,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Orin's inside of the wall:** *I watch what it does to them.*
 - **Wilhelmina got in to the door with him:** was he hot or was he cold?
 
+## short:
+
+- **Jocelyn does numbers on the curb for ten dollars:** *who is it that you don't want finding you?*
+- **Lucius is at the back again:** are you a kid?
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
