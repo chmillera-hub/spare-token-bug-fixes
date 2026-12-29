@@ -10168,6 +10168,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said that he'd rather sit still and he'd have given anything to dance:** *I can't swim*
 - **Everybody was getting off of that train and she'd bought a ticket to go the other way:** *you'd put your hat on*
 
+## an elbow in the dark and a road with no end:
+
+- **You'd have to be asleep to catch yourself at it so somebody else has got to be there:** *well nobody's ever said*
+- **He's ten miles in front of her and the road doesn't ever end so I'd like to know what for:** *it's only bad news if you're in front*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
