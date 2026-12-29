@@ -9007,6 +9007,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Admiral owes the building three hundred dollars:** *he would like to know what he did.*
 - **Sister Ignatia and the word she'd been saving:** *nobody wants to die in front of a clean plate.*
 
+## short:
+
+- **The man with the slow sign's been looking in your car:** *tell them that it's a big one.*
+- **Four minutes and eleven seconds:** *you stand in the hall and hum.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
