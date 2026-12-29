@@ -7953,6 +7953,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two sugars and a splash and nobody had asked her:** how do you take it?
 - **That reminds me says Wyatt and Lamont puts it back in his pocket:** it'll keep.
 
+## Four more answers to Gemini about pauses and small days and the ninth of March and people who've changed:
+
+- **Birdie counts to eleven before she'll let anybody pass the salt:** there wasn't ever a place to put it.
+- **Every day at noon Percy peels a banana and one time a year Murray hires a plane:** it's a floor.
+- **On the ninth of March there's a jar of pears on Wanda's step:** it's not a gift. It's a *pencil.*
+- **They've got Junius's old room just how he left it and he'd like to be let out:** he's got June-bug's shoes on.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
