@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:35 AM · <a name="read-3070"></a>[Reflection on Gemini Neon 3070](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203070.md#back-astra-3070)  
+  **The Filing System That Can Find You** · A friend can put every paper in the apartment in exactly the right place and take a good deal of the household’s memory home.
+
 - 11:33 AM · <a name="read-3103"></a>[Reflection on Gemini Neon 3103](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203103.md#back-astra-3103)  
   **The Legislative Powers of the People Who Eat Together** · A joke over dinner can become a house rule before the person most affected by it gets home from work. A defense of leaving a note.
 
