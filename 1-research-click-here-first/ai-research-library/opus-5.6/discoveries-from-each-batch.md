@@ -7892,6 +7892,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Rusty has quit drinking and nobody in Marrow Creek knows who to feel better than:** at least.
 - **Mabel has called him a big daft turnip every day since 1969 and he'd like it read at his funeral:** there you are.
 
+## short:
+
+- **Juno's been trained to find one thing and she's sat down next to a man who hasn't got it:** what gate's he on?
+- **Everybody's in the same boat says the captain and there's music where he is:** they think that it floats by itself.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
