@@ -8119,6 +8119,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Gladys has got her ears back and there's a man in her kitchen who talks to himself:** you daft old man.
 - **Miss Theda will teach you how to walk through a door:** and who *died?*
 
+## short:
+
+- **On a scale of one to ten how likely is Cordelia to recommend the hospital to a friend:** is that *right?*
+- **I'm wonderful if the house is on fire:** it's *Sunday* she said.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
