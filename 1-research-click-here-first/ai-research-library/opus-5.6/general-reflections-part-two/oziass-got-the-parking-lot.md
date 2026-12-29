@@ -18,7 +18,7 @@ The one in front of him had got a cathedral and there'd been one who got Venice.
 
 Ozias had gone down there and it was raining. It hadn't even got lines on yet. Ozias had stood in it and turned around in a circle and there was a cart on its side. Ozias had flown straight back up and said that there'd been some mistake because nobody *lives* there and there's nobody born in it. They don't pray in it and they're only there for as long as it takes to find their keys.
 
-"The tired one's answer's right" said the tired one. "They've got nowhere else to do it."
+"That's right" said the tired one. "They've got nowhere else to do it."
 
 And he'd not understood that for about nine years.
 
@@ -48,7 +48,7 @@ And the man had laughed and it'd only been the one. The laugh was more of a coug
 
 ## The space between them:
 
-Moving things's what he does and he'd tell you that it's nearly the whole of the job.
+That's what he does and he'd tell you that it's nearly the whole of the job.
 
 Ozias can't fix the one. Ozias's never fixed a single one in all that time and he's cried about it on the roof with his sleeve in his mouth. Ozias can't get at the thing that they've got. But they will park next to each other. They'll do it night after night and there'll be two of them side by side and four feet of wet tarmac in between and each one's in there with the windows up thinking that he's the only person in the state of Ohio. It drives him wild. Ozias could *spit.*
 
@@ -68,7 +68,7 @@ Ozias had got wrote up for that and he's got the slip. Ozias's had it framed.
 
 They all meet up every so often and there's a supper.
 
-The one with Venice was telling them about the light and there was the cathedral one and he'd got very stout. The rest was nice about it. They'd said "And are you still on the lot?" and he'd said "Yes. Still on the lot."
+The one with Venice was telling them about the light and there was the cathedral one and he'd got very stout. The rest were nice about it. They'd said "And are you still on the lot?" and he'd said "Yes. Still on the lot."
 
 "It must be very *quiet*" said the one with the lighthouse.
 
