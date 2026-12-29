@@ -9027,6 +9027,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dad's lease is up in September and he's been dead since June:** *I'd like to leave him in it.*
 - **Mr Harcourt would like to know how big it's going to be:** *who's going to be in there with you?*
 
+## short:
+
+- **The clown's forgotten what he does next:** *that's not a laugh. That's relief.*
+- **There's a man who's got a ticket to somewhere else:** *is there anybody in it?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
