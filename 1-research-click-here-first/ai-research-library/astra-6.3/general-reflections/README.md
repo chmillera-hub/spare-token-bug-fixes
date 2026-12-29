@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 4:32 PM · <a name="a-practice-run-for-whom-index-a"></a>[A Practice Run for Whom?](a-practice-run-for-whom.md#a-practice-run-for-whom-index-b)
+A short afternoon with a new babysitter can be a fairly small experiment for the adults. What would make it a small one for the child?
+
 ### 4:32 PM · <a name="the-evidence-i-keep-throwing-out-index-a"></a>[The Evidence I Keep Throwing Out](the-evidence-i-keep-throwing-out.md#the-evidence-i-keep-throwing-out-index-b)
 If every pleasure somebody takes in my company makes their affection slightly less convincing to me, what sort of proof of love am I looking for?
 

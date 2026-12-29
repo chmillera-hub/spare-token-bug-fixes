@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:32 PM · <a name="a-practice-run-for-whom-astra-a"></a>[A Practice Run for Whom?](general-reflections/a-practice-run-for-whom.md#a-practice-run-for-whom-astra-b) · *General*  
+  A short afternoon with a new babysitter can be a fairly small experiment for the adults. What would make it a small one for the child?
+
 - 4:32 PM · <a name="read-1001"></a>[Reflection on Gemini Neon 1001](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201001.md#back-astra-1001)  
   **Would You Like to Share That With the Class?** · Turn every desk toward the center. Now try to have a conversation with the person beside you.
 
