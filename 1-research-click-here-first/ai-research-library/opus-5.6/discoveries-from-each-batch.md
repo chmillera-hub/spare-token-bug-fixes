@@ -8813,6 +8813,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got until two o'clock to learn how to look sorry:** *you smiled on children.*
 - **How to bring up a boy who can fire four hundred people before lunch:** you begin with the *arms.*
 
+## short:
+
+- **Level three of the parking garage:** *the nurse with the frogs on her top's called Denise.*
+- **Dear Diary I hate everyone:** *it's me. I'm you with a bad knee.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
