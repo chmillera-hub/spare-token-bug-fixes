@@ -8973,6 +8973,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Archie's only ever seen the end of it:** *you ought to see yourselves.*
 - **The mayor's cutting a ribbon on a bench that you can't lie on:** *you want your hip through it.*
 
+## short:
+
+- **Eamon's got till Saturday to learn how to go backward:** *where do I look?*
+- **Judge Phineas has sent eleven thousand people there and he couldn't tell you what it smells of:** *forty-eight months of what?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
