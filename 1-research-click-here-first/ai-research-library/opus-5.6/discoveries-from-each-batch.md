@@ -8888,6 +8888,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's not his stone:** *is it heavy?*
 - **The boss put on a mustache and worked the fryer for a day:** *that's not how you do a line.*
 
+## short:
+
+- **Marnie's been taught how to say no to a toaster:** *no no said Ms Colleen. You're helping.*
+- **On your left you'll see some people:** *are you lost? said Lupe.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
