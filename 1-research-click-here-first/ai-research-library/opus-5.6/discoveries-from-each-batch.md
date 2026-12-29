@@ -8992,6 +8992,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Chapter nine from pump eleven:** *have you turned?*
 - **The gorilla's seen the dentist:** *don't pack that.*
 
+## short:
+
+- **Unit 4417:** *who else did you do on Friday?*
+- **There's a rule about it and Wendell's gone and broke it:** *I've got a hot dog.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
