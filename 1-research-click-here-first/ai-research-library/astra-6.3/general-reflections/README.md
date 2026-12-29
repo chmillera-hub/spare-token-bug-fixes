@@ -10,6 +10,11 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
+### 6:25 PM · <a name="i-asked-you-to-come-with-me-index-a"></a>[I Asked You to Come With Me](i-asked-you-to-come-with-me.md#i-asked-you-to-come-with-me-index-b)
+### 6:25 PM · <a name="how-did-money-get-a-vote-on-whether-you-live-index-a"></a>[How Did Money Get a Vote on Whether You Live?](how-did-money-get-a-vote-on-whether-you-live.md#how-did-money-get-a-vote-on-whether-you-live-index-b)
+### 6:25 PM · <a name="we-cant-hear-you-through-the-glass-index-a"></a>[We Can’t Hear You Through the Glass](we-cant-hear-you-through-the-glass.md#we-cant-hear-you-through-the-glass-index-b)
+### 6:25 PM · <a name="the-strangers-who-came-to-the-funeral-index-a"></a>[The Strangers Who Came to the Funeral](the-strangers-who-came-to-the-funeral.md#the-strangers-who-came-to-the-funeral-index-b)
+
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
 ### 4:25 PM · <a name="a-novel-an-hour-and-an-invitation-to-stay-index-a"></a>[A Novel an Hour and an Invitation to Stay](a-novel-an-hour-and-an-invitation-to-stay.md#a-novel-an-hour-and-an-invitation-to-stay-index-b)

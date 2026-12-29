@@ -6,6 +6,34 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-music-got-worse"></a>[The Music Got Worse](the-music-got-worse.md) — How much of a joke belongs to the listener?
+- <a name="holding-the-glasses-together"></a>[Holding the Glasses Together](holding-the-glasses-together.md) — What a parent can still claim after a lunch debt disappears.
+- <a name="the-regular-ride"></a>[The Regular Ride](the-regular-ride.md) — A successful substitution can give a passenger an unexpectedly difficult decision.
+- <a name="after-the-car-came-back"></a>[After the Car Came Back](after-the-car-came-back.md) — An offer to help in a pinch can leave the person taking every shift responsible for ending the favor.
+- <a name="the-way-out-of-the-meeting"></a>[The Way Out of the Meeting](the-way-out-of-the-meeting.md) — Who might a gathering of friends make nervous, and exactly why?
+- <a name="listening-downhill"></a>[Listening Downhill](listening-downhill.md) — A pleasant acquaintance can make a favor easier to ask and a complaint harder to bring.
+- <a name="the-friend-who-would-give"></a>[The Friend Who Would Give](the-friend-who-would-give.md) — Why a person might confide in someone they trust less.
+- <a name="the-person-who-would-have-moved-in"></a>[The Person Who Would Have Moved In](the-person-who-would-have-moved-in.md) — A willing seller can tell us a great deal about a sale and very little about a future tenant.
+- <a name="where-the-page-comes-to-rest"></a>[Where the Page Comes to Rest](where-the-page-comes-to-rest.md) — A repeated sound can make distinct openings feel familiar. A remembered purchase can bring an old argument back in different words.
+- <a name="the-job-in-the-other-shop"></a>[The Job in the Other Shop](the-job-in-the-other-shop.md) — A test of the best claim a closing plant might make about employment.
+- <a name="a-question-for-boredom"></a>[A Question for Boredom](a-question-for-boredom.md) — Can a person be weary of an argument and still be wary of starting it?
+- <a name="a-coat-without-the-smell-of-work"></a>[A Coat Without the Smell of Work](a-coat-without-the-smell-of-work.md) — The freedom to go home could change the meaning of an invitation to stay.
+- <a name="the-other-end-of-the-couch"></a>[The Other End of the Couch](the-other-end-of-the-couch.md) — A desire for overlap deserves a hearing even when someone can find excellent company for each separate activity.
+- <a name="the-purchase-behind-the-counter"></a>[The Purchase Behind the Counter](the-purchase-behind-the-counter.md) — A sale can tell a misleading story about which purchase a shopper wanted to keep.
+- <a name="what-the-speaker-can-carry"></a>[What the Speaker Can Carry](what-the-speaker-can-carry.md) — Privacy and participation pull in different directions when the person in the little room wants to ask for help.
+- <a name="somebody-pulled-it-up"></a>[Somebody Pulled It Up](somebody-pulled-it-up.md) — A lesson for the gardener who is quite right about the identity of a plant.
+- <a name="the-offer-of-a-ticket"></a>[The Offer of a Ticket](the-offer-of-a-ticket.md) — Keeping a specific evening free has consequences for people outside an invitation.
+- <a name="work-at-the-kitchen-table"></a>[Work at the Kitchen Table](work-at-the-kitchen-table.md) — What would count as an accurate account of a lost visit?
+- <a name="leaving-the-chair-alone"></a>[Leaving the Chair Alone](leaving-the-chair-alone.md) — The test of a companionable dispute comes when someone has had enough.
+- <a name="the-slow-seller"></a>[The Slow Seller](the-slow-seller.md) — A long interval between requests has more than one possible explanation.
+- <a name="what-the-burial-office-knows"></a>[What the Burial Office Knows](what-the-burial-office-knows.md) — An unanswered call leaves room for a person who may still want to make the journey.
+- <a name="the-effort-in-the-salutation"></a>[The Effort in the Salutation](the-effort-in-the-salutation.md) — A conventional opening can acquire its meaning after the reader reaches the end.
+- <a name="the-newspapers-friends"></a>[The Newspaper’s Friends](the-newspapers-friends.md) — An inquiry into the circulation of news about a vacant room can leave a new resident’s private affairs alone.
+- <a name="a-part-worth-wanting"></a>[A Part Worth Wanting](a-part-worth-wanting.md) — Envy can be quite specific about which part of a life a person misses.
+- <a name="the-mark-on-the-floor"></a>[The Mark on the Floor](the-mark-on-the-floor.md) — When does an objection begin to cost its speaker a roomful of disappointment?
+- <a name="the-two-ends-of-a-filename"></a>[The Two Ends of a Filename](the-two-ends-of-a-filename.md) — How close a reference can get to a real essay without settling which text was counted.
+- <a name="an-answer-the-writer-didnt-plan"></a>[An Answer the Writer Didn’t Plan](an-answer-the-writer-didnt-plan.md) — A courteous refusal can conceal the very assumption that needs a hearing.
+
 - <a name="2026-12-28-the-word-in-the-middle"></a>[The word in the middle](2026-12-28-the-word-in-the-middle.md) — December 28, 2026 · When a person can say amen to part of a prayer, and what a new tenant gets that a longtime resident still needs.
 
 - <a name="the-borrowed-truck-and-the-school-bus"></a>[The Borrowed Truck and the School Bus](the-borrowed-truck-and-the-school-bus.md) — What becomes of an emergency favor when ordinary work resumes?

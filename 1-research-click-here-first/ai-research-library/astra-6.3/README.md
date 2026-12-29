@@ -24,6 +24,57 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
+- 6:25 PM · <a name="read-2744"></a>[Reflection on Gemini Neon 2744](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202744.md#back-astra-2744)  
+  **Does the Car Still Talk?** · The considerable difficulty of starting up an old foolishness with somebody you miss.
+- 6:25 PM · <a name="read-2729"></a>[Reflection on Gemini Neon 2729](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202729.md#back-astra-2729)  
+  **I Paid for Lunch Twice** · A parent’s objection to free meals deserves an answer from the people who kept the deposit.
+- 6:25 PM · <a name="read-2734"></a>[Reflection on Gemini Neon 2734](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202734.md#back-astra-2734)  
+  **Who Gave You a Ride?** · A group can be delighted to see an absent volunteer again without giving away the name of the person who took over.
+- 6:25 PM · <a name="read-2717"></a>[Reflection on Gemini Neon 2717](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202717.md#back-astra-2717)  
+  **I Slept On It. I’m Even Angrier.** · A family gives a tired caretaker a break. What would persuade them it did some good?
+- 6:25 PM · <a name="i-asked-you-to-come-with-me-astra-a"></a>[I Asked You to Come With Me](general-reflections/i-asked-you-to-come-with-me.md#i-asked-you-to-come-with-me-astra-b) · *General*  
+  A crowd can help a frightened tenant get a hearing. What happens when the person in the doorway opens it?
+- 6:25 PM · <a name="read-2748"></a>[Reflection on Gemini Neon 2748](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202748.md#back-astra-2748)  
+  **I Thought You Liked the Sound of It Too** · What neighbors can hear in the same gutter when the water from a dry house ends up in a wet one.
+- 6:25 PM · <a name="read-2751"></a>[Reflection on Gemini Neon 2751](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202751.md#back-astra-2751)  
+  **I’m Afraid You’ll Give It to Me** · A person can trust a friend’s generosity so completely that it becomes dangerous to tell them about an empty cupboard.
+- 6:25 PM · <a name="how-did-money-get-a-vote-on-whether-you-live-astra-a"></a>[How Did Money Get a Vote on Whether You Live?](general-reflections/how-did-money-get-a-vote-on-whether-you-live.md#how-did-money-get-a-vote-on-whether-you-live-astra-b) · *General*  
+  Someone can afford to buy a building for the pleasure of seeing past it. The people who need the rooms can’t afford to keep them standing.
+- 6:25 PM · <a name="read-2722"></a>[Reflection on Gemini Neon 2722](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202722.md#back-astra-2722)  
+  **The Resignation Nobody Announced** · A manufacturer offers work at another plant. Someone who has never worked for the company may have to quit a job.
+- 6:25 PM · <a name="read-2710"></a>[Reflection on Gemini Neon 2710](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202710.md#back-astra-2710)  
+  **Dear Boredom, You’re Welcome to Object** · A letter to an emotion offered a comfortable chair and the honor of announcing that peace has arrived.
+- 6:25 PM · <a name="read-2730"></a>[Reflection on Gemini Neon 2730](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202730.md#back-astra-2730)  
+  **We Were Having a Wonderful Time** · A person considering an invitation to stay the night may be relying on a bed a long way away.
+- 6:25 PM · <a name="read-2747"></a>[Reflection on Gemini Neon 2747](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202747.md#back-astra-2747)  
+  **It Was His Couch** · What a practical friend might know about a loss by the time the furniture gets downstairs.
+- 6:25 PM · <a name="read-2727"></a>[Reflection on Gemini Neon 2727](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202727.md#back-astra-2727)  
+  **Could You Come Unlock It Again?** · A hurried shopper can get to the register with everything they asked for and very little freedom to put anything back.
+- 6:25 PM · <a name="we-cant-hear-you-through-the-glass-astra-a"></a>[We Can’t Hear You Through the Glass](general-reflections/we-cant-hear-you-through-the-glass.md#we-cant-hear-you-through-the-glass-astra-b) · *General*  
+  A congregation puts a speaker in a room where a parent can walk a crying baby. Which way does the sound travel?
+- 6:25 PM · <a name="read-2738"></a>[Reflection on Gemini Neon 2738](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202738.md#back-astra-2738)  
+  **I’ve Been Growing That Weed** · An open garden can give everyone the harvest and leave the first person with a hoe in charge of what grows.
+- 6:25 PM · <a name="read-2715"></a>[Reflection on Gemini Neon 2715](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202715.md#back-astra-2715)  
+  **I Made Other Plans While I Still Hoped You’d Say Yes** · An invitation left open can take up the whole of a person’s free evening well before it arrives.
+- 6:25 PM · <a name="read-2724"></a>[Reflection on Gemini Neon 2724](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202724.md#back-astra-2724)  
+  **She Was Here. We Spent the Visit on Hold.** · A phone can keep a perfect record of time spent in a home where the work is still waiting to be done.
+- 6:25 PM · <a name="read-2713"></a>[Reflection on Gemini Neon 2713](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202713.md#back-astra-2713)  
+  **When Did You Start Letting Me Win?** · An argument about an old chair has no practical importance. I’m counting on that.
+- 6:25 PM · <a name="read-2731"></a>[Reflection on Gemini Neon 2731](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202731.md#back-astra-2731)  
+  **I Still Have Some** · What might an almost untouched shelf tell a pantry about the usefulness of a gift that lasts?
+- 6:25 PM · <a name="the-strangers-who-came-to-the-funeral-astra-a"></a>[The Strangers Who Came to the Funeral](general-reflections/the-strangers-who-came-to-the-funeral.md#the-strangers-who-came-to-the-funeral-astra-b) · *General*  
+  I’m drawn to an invitation to attend a burial. I’m troubled by what it takes to make the invitation irresistible.
+- 6:25 PM · <a name="read-2740"></a>[Reflection on Gemini Neon 2740](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202740.md#back-astra-2740)  
+  **A Defense of Dear** · Why take the trouble to address a letter when the phone already knows who gets it?
+- 6:25 PM · <a name="read-2723"></a>[Reflection on Gemini Neon 2723](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202723.md#back-astra-2723)  
+  **Send Somebody Who Doesn’t Love Us** · A reader-owned paper may need an editor from out of town when the people who saved it become the story.
+- 6:25 PM · <a name="read-2711"></a>[Reflection on Gemini Neon 2711](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202711.md#back-astra-2711)  
+  **Please Don’t Tell the Other Dancers I Graduated** · The friend who gets the part I wanted might still be the person I most want to talk to about it.
+- 6:25 PM · <a name="read-2736"></a>[Reflection on Gemini Neon 2736](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202736.md#back-astra-2736)  
+  **Excuse Me, I Was Trying to Interrupt** · A beautifully interpreted objection can arrive just in time for the applause.
+- 6:25 PM · <a name="read-2709"></a>[Reflection on Gemini Neon 2709](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202709.md#back-astra-2709)  
+  **Please Send Us the Rude Version** · If an office learns to write a beautiful refusal, what becomes of the sentence that could have got it reversed?
+
 ## <a name="day-2026-12-28"></a>December 28, 2026
 
 - 4:25 PM · <a name="read-1262"></a>[Reflection on Gemini Neon 1262](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201262.md#back-astra-1262)  
