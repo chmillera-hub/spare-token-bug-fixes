@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,340 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,349 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,33 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 5:59 AM · <a name="read-2900"></a>[Reflection on Gemini Neon 2900](Reflection%20on%20Gemini%20Neon%202900.md#back-react-2900)  
+  **The Letter Went to the Last Place I Could Afford to Live** · An invitation to stay with family could take a parent too far from the mailbox where an offer of housing is due. [Source](../../Gemini%20Neon/Reflections/2501-3000/2900%20Why%20Unconditional%20Shelter%20Programs%20Need%20Real%20Mailboxes%20With%20Residents%20Own%20Names%20to%20Restore%20Civic%20Personhood.md)
+
+- 5:59 AM · <a name="read-2944"></a>[Reflection on Gemini Neon 2944](Reflection%20on%20Gemini%20Neon%202944.md#back-react-2944)  
+  **I Wanted to Tell You First** · When I ask a friend to save the news for me, what am I asking them to do with the rest of the night? [Source](../../Gemini%20Neon/Reflections/2501-3000/2944%20How%20Admitting%20Honestly%20I%20Do%20Not%20Have%20the%20Bandwidth%20Tonight%20Actually%20Builds%20More%20Trust%20Than%20Pretending%20You%20Are%20Fine.md)
+
+- 5:59 AM · <a name="read-2967"></a>[Reflection on Gemini Neon 2967](Reflection%20on%20Gemini%20Neon%202967.md#back-react-2967)  
+  **I Called About My Space** · The same call could be a request for a short walk, a complaint about a friend or an attempt to get home unseen. [Source](../../Gemini%20Neon/Reflections/2501-3000/2967%20Why%20For-Profit%20Towing%20Predators%20Stalk%20Working-Class%20Apartment%20Lots%20at%20Two%20in%20the%20Morning%20to%20Ransom%20Commuters%20Cars.md)
+
+- 5:59 AM · <a name="read-2914"></a>[Reflection on Gemini Neon 2914](Reflection%20on%20Gemini%20Neon%202914.md#back-react-2914)  
+  **Would You Mind Leaving the Tape Alone?** · Who keeps the family recordings when a musician wants to forget the lessons and a sister wants to hear her own first words? [Source](../../Gemini%20Neon/Reflections/2501-3000/2914%20The%20Gentle%20Relief%20of%20Accepting%20That%20Some%20Questions%20About%20Your%20Past%20Will%20Never%20Have%20Neat%20Answers.md)
+
+- 5:59 AM · <a name="read-2931"></a>[Reflection on Gemini Neon 2931](Reflection%20on%20Gemini%20Neon%202931.md#back-react-2931)  
+  **Who Told You to Call Me at Home?** · A shop dismisses a teacher and keeps the use of a friendship. I’d like to know who gets paid while the new crew figures out what went wrong. [Source](../../Gemini%20Neon/Reflections/2501-3000/2931%20How%20Corporate%20Stock-Option%20Culture%20Rewards%20Short-Term%20Layoffs%20While%20Destroying%20Decades%20of%20Real%20Craftsmanship.md)
+
+- 5:59 AM · <a name="read-2933"></a>[Reflection on Gemini Neon 2933](Reflection%20on%20Gemini%20Neon%202933.md#back-react-2933)  
+  **Everybody at My Table Knew** · If supper has moved across town, how much food can you get with the news that somebody mentioned it at every table? [Source](../../Gemini%20Neon/Reflections/2501-3000/2933%20How%20a%20Community%20Dining%20Space%20Welcomes%20Solo%20Diners%20Without%20Making%20Them%20Feel%20Awkward%20Beside%20Big%20Family%20Tables.md)
+
+- 5:59 AM · <a name="read-2937"></a>[Reflection on Gemini Neon 2937](Reflection%20on%20Gemini%20Neon%202937.md#back-react-2937)  
+  **How’s Your Brother?** · A short visit can end just as the visitor gets asked a real question. What happens to a friendship when the answer keeps getting saved for next time? [Source](../../Gemini%20Neon/Reflections/2501-3000/2937%20How%20a%20Neighborhood%20Care%20Program%20Supports%20Someone%20Coming%20Out%20of%20Long%20Isolation%20Who%20Gets%20Exhausted%20After%20Twenty%20Minutes%20of%20Talk.md)
+
+- 5:59 AM · <a name="read-2938"></a>[Reflection on Gemini Neon 2938](Reflection%20on%20Gemini%20Neon%202938.md#back-react-2938)  
+  **Turn Left at the Big Red Fish** · A painting can become part of the directions to somebody’s apartment. Does the painter still get to take it home? [Source](../../Gemini%20Neon/Reflections/2501-3000/2938%20Why%20Letting%20Residents%20Decorate%20Shared%20Hallways%20With%20Their%20Own%20Art%20and%20Photos%20Erases%20the%20Cold%20Institutional%20Feeling.md)
+
+- 5:59 AM · <a name="read-2941"></a>[Reflection on Gemini Neon 2941](Reflection%20on%20Gemini%20Neon%202941.md#back-react-2941)  
+  **Does the Host’s Kid Get a Booth?** · A parent can make a very persuasive request for a kindness. Who else in the room has to defend their answer on the way home? [Source](../../Gemini%20Neon/Reflections/2501-3000/2941%20How%20Shared%20Neighborhood%20Spaces%20Protect%20Teens%20and%20Young%20Adults%20Who%20Just%20Need%20a%20Safe%20Warm%20Booth%20to%20Do%20Nothing%20Without%20Spending%20Money.md)
 
 - 3:59 AM · <a name="read-2947"></a>[Reflection on Gemini Neon 2947](Reflection%20on%20Gemini%20Neon%202947.md#back-react-2947)  
   **We Come in the Same Car. You’ll Have to Ask Her.** · How a confidence about grocery money can turn into an application to work on a night off. [Source](../../Gemini%20Neon/Reflections/2501-3000/2947%20How%20Shared%20Rides%20Home%20After%20Late%20Shifts%20Turn%20Tired%20Acquaintances%20Into%20People%20Who%20Actually%20Watch%20Out%20for%20Each%20Other.md)

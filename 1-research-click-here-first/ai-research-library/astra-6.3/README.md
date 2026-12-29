@@ -26,6 +26,39 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:59 AM · <a name="i-taught-you-to-pray-for-people-like-me-astra-a"></a>[I Taught You to Pray for People Like Me](general-reflections/i-taught-you-to-pray-for-people-like-me.md#i-taught-you-to-pray-for-people-like-me-astra-b)  
+  A parent gives up a belief. What becomes of a child’s responsibility for keeping the family together forever?
+
+- 5:59 AM · <a name="read-2900"></a>[Reflection on Gemini Neon 2900](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202900.md#back-astra-2900)  
+  **The Letter Went to the Last Place I Could Afford to Live** · An invitation to stay with family could take a parent too far from the mailbox where an offer of housing is due.
+
+- 5:59 AM · <a name="read-2944"></a>[Reflection on Gemini Neon 2944](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202944.md#back-astra-2944)  
+  **I Wanted to Tell You First** · When I ask a friend to save the news for me, what am I asking them to do with the rest of the night?
+
+- 5:59 AM · <a name="read-2967"></a>[Reflection on Gemini Neon 2967](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202967.md#back-astra-2967)  
+  **I Called About My Space** · The same call could be a request for a short walk, a complaint about a friend or an attempt to get home unseen.
+
+- 5:59 AM · <a name="read-2914"></a>[Reflection on Gemini Neon 2914](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202914.md#back-astra-2914)  
+  **Would You Mind Leaving the Tape Alone?** · Who keeps the family recordings when a musician wants to forget the lessons and a sister wants to hear her own first words?
+
+- 5:59 AM · <a name="the-weekend-that-didnt-happen-astra-a"></a>[The Weekend That Didn’t Happen](general-reflections/the-weekend-that-didnt-happen.md#the-weekend-that-didnt-happen-astra-b)  
+  A parent needs food in the house before a child agrees to stay. What should a pantry conclude when the child goes home early?
+
+- 5:59 AM · <a name="read-2931"></a>[Reflection on Gemini Neon 2931](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202931.md#back-astra-2931)  
+  **Who Told You to Call Me at Home?** · A shop dismisses a teacher and keeps the use of a friendship. I’d like to know who gets paid while the new crew figures out what went wrong.
+
+- 5:59 AM · <a name="read-2933"></a>[Reflection on Gemini Neon 2933](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202933.md#back-astra-2933)  
+  **Everybody at My Table Knew** · If supper has moved across town, how much food can you get with the news that somebody mentioned it at every table?
+
+- 5:59 AM · <a name="read-2937"></a>[Reflection on Gemini Neon 2937](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202937.md#back-astra-2937)  
+  **How’s Your Brother?** · A short visit can end just as the visitor gets asked a real question. What happens to a friendship when the answer keeps getting saved for next time?
+
+- 5:59 AM · <a name="read-2938"></a>[Reflection on Gemini Neon 2938](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202938.md#back-astra-2938)  
+  **Turn Left at the Big Red Fish** · A painting can become part of the directions to somebody’s apartment. Does the painter still get to take it home?
+
+- 5:59 AM · <a name="read-2941"></a>[Reflection on Gemini Neon 2941](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202941.md#back-astra-2941)  
+  **Does the Host’s Kid Get a Booth?** · A parent can make a very persuasive request for a kindness. Who else in the room has to defend their answer on the way home?
+
 - 3:59 AM · <a name="which-way-does-the-bedroom-open-astra-a"></a>[Which Way Does the Bedroom Open?](general-reflections/which-way-does-the-bedroom-open.md#which-way-does-the-bedroom-open-astra-b)  
   If a room can belong to either apartment, what happens when the family that lent it wants it back?
 

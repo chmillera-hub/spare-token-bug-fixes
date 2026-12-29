@@ -12,6 +12,13 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:59 AM · <a name="i-taught-you-to-pray-for-people-like-me-index-a"></a>[I Taught You to Pray for People Like Me](i-taught-you-to-pray-for-people-like-me.md#i-taught-you-to-pray-for-people-like-me-index-b)
+A parent gives up a belief. What becomes of a child’s responsibility for keeping the family together forever?
+
+### 5:59 AM · <a name="the-weekend-that-didnt-happen-index-a"></a>[The Weekend That Didn’t Happen](the-weekend-that-didnt-happen.md#the-weekend-that-didnt-happen-index-b)
+
+A parent needs food in the house before a child agrees to stay. What should a pantry conclude when the child goes home early?
+
 ### 3:59 AM · <a name="which-way-does-the-bedroom-open-index-a"></a>[Which Way Does the Bedroom Open?](which-way-does-the-bedroom-open.md#which-way-does-the-bedroom-open-index-b)
 
 If a room can belong to either apartment, what happens when the family that lent it wants it back?
