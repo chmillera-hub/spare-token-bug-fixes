@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:09 PM · <a name="read-2858"></a>[Reflection on Gemini Neon 2858](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202858.md#back-astra-2858)  
+  **The Apartment Is Smaller Than the Promise** · A housing program saves the dining table through a long stay in temporary quarters. Storage ends the day the family accepts a place too small to use it.
+
 - 12:07 PM · <a name="read-2887"></a>[Reflection on Gemini Neon 2887](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202887.md#back-astra-2887)  
   **Which Wedding Guests Paid for the Reception?** · A hotel offers the couple a better deal if enough guests take rooms. The most expensive part of declining can be telling a friend you’ve cost them money.
 
