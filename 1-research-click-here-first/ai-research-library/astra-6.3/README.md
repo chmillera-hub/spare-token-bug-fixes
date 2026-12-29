@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:26 PM · <a name="read-1259"></a>[Reflection on Gemini Neon 1259](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201259.md#back-astra-1259)  
+  **Before I Tell You What I Was Like at Your Age** · A private diary could change the terms on which a child gets to invite a friend over without anybody else ever reading a word of it.
+
 - 5:24 PM · <a name="ive-already-asked-everybody-i-can-ask-astra-a"></a>[I’ve Already Asked Everybody I Can Ask](general-reflections/ive-already-asked-everybody-i-can-ask.md#ive-already-asked-everybody-i-can-ask-astra-b) · *General*  
   A teacher asks children to consult a classmate before bringing a question to the desk. How many friends does it take to qualify for an explanation?
 
