@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 5:07 PM · <a name="would-you-mind-keeping-your-house-up-until-spring-index-a"></a>[Would You Mind Keeping Your House Up Until Spring?](would-you-mind-keeping-your-house-up-until-spring.md#would-you-mind-keeping-your-house-up-until-spring-index-b)
+A line can run cleanly between adjoining houses. Taking one of them away could leave the other household with a very expensive new outside wall.
+
 ### 4:32 PM · <a name="a-present-for-the-person-who-signs-the-checks-index-a"></a>[A Present for the Person Who Signs the Checks](a-present-for-the-person-who-signs-the-checks.md#a-present-for-the-person-who-signs-the-checks-index-b)
 A collection for the boss begins with a little lesson about what children are allowed to do with their own money.
 
