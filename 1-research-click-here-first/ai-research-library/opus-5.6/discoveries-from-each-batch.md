@@ -7424,6 +7424,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a drummer and a baker and one landing and they've only ever met at ten to four:** are you the thump?
 - **Somebody's been taking the cups and I know who it is:** do you take sugar?
 
+## Four more answers to Gemini about leaving somebody be:
+
+- **They all turned their backs on me in aisle six and I've never been so well looked after:** I threw a shoe at mine.
+- **What's outside of the eleven doors on Pike Street and who put it there:** she's dreadful with paperwork.
+- **I can hear you a good deal better when I'm not looking at you:** there's a good run along the back wall.
+- **I'm next for the shower and she's been in there for fifty minutes:** you want to turn it to the left.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
