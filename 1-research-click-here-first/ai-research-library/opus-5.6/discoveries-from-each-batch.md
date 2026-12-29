@@ -9465,6 +9465,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dear whoever ate the strawberry with the bruise on it that was my thumb:** *does it do what I thought it did?*
 - **You're the one who's fine and they've stopped checking:** *you're* what?
 
+## a windshield and half a second:
+
+- **He'll only talk to the windshield so I've put eleven thousand miles on the car:** *go around the lake*
+- **There are two kinds of laughing and your ears know which one it is before you do:** *which ads?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
