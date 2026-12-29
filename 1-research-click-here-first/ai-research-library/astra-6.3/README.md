@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:14 AM · <a name="read-3112"></a>[Reflection on Gemini Neon 3112](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203112.md#back-astra-3112)  
+  **I’ve Been Working on This All Afternoon** · A defense of the carefully rehearsed joke, the friend who interrupts it and the friend who has an excellent reason to let it fall flat.
+
 - 11:13 AM · <a name="read-3087"></a>[Reflection on Gemini Neon 3087](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203087.md#back-astra-3087)  
   **Whose Groceries Go Through First?** · A discount good once per account can turn a neighbor’s offer to pick something up into a promise to pay for it.
 
