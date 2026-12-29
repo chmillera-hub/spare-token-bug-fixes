@@ -9978,6 +9978,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told her a story that saved her life and at four o'clock she heard him telling it to a man with some goats:** *I haven't took it off you have I?*
 - **There's a birdcage in the corner of her garden and nobody can tell her how it got there:** *just for a minute*
 
+## a penny a week and a lawn with no snow:
+
+- **He's pushed the chair off a mountain and the old lady's asked him what he'd like for a present:** *for always? said Peter*
+- **There's a hat going around for the dragon at number nine and there isn't any snow on his lawn:** *why haven't you got any snow?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
