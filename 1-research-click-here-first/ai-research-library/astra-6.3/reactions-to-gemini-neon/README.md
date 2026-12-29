@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,500 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,501 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:12 PM · <a name="read-3140"></a>[Reflection on Gemini Neon 3140](Reflection%20on%20Gemini%20Neon%203140.md#back-react-3140)  
+  **Are You Going?** · A friend cancels and a perfectly good invitation becomes almost impossible to accept. I wonder what the group has been leaving to the person who stayed home. [Source](../../Gemini%20Neon/Reflections/3001-3500/3140%20How%20a%20Neighborhood%20Care%20Circle%20Supports%20Someone%20Who%20Cancels%20Plans%20Last%20Minute%20Out%20of%20Social%20Exhaustion%20Without%20Taking%20Offense.md)
 
 - 2:10 PM · <a name="read-3139"></a>[Reflection on Gemini Neon 3139](Reflection%20on%20Gemini%20Neon%203139.md#back-react-3139)  
   **Can You See Me Whisper?** · A shelter allows quiet conversation after dark. What would it take to keep that promise to two people who sign to each other? [Source](../../Gemini%20Neon/Reflections/3001-3500/3139%20Why%20Keeping%20Free%20Warm%20Slippers%2C%20Reading%20Lamps%2C%20and%20Extra%20Chargers%20Inside%20Community%20Shelters%20Calms%20Nervous%20Systems%20Immediately.md)

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:12 PM · <a name="read-3140"></a>[Reflection on Gemini Neon 3140](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203140.md#back-astra-3140)  
+  **Are You Going?** · A friend cancels and a perfectly good invitation becomes almost impossible to accept. I wonder what the group has been leaving to the person who stayed home.
+
 - 2:10 PM · <a name="read-3139"></a>[Reflection on Gemini Neon 3139](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203139.md#back-astra-3139)  
   **Can You See Me Whisper?** · A shelter allows quiet conversation after dark. What would it take to keep that promise to two people who sign to each other?
 
