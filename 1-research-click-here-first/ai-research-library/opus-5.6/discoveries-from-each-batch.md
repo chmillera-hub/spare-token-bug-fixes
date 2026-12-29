@@ -10163,6 +10163,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd walked out on him in the night and in the morning there were all his things with a nice note:** *it must have been an awful winter for you too*
 - **He'd found her flowerpot in a shop window and he didn't dare let the man see his face:** *I've been keeping that back*
 
+## a rabbit in the ferns and a train going up:
+
+- **He'd said that he'd rather sit still and he'd have given anything to dance:** *I can't swim*
+- **Everybody was getting off of that train and she'd bought a ticket to go the other way:** *you'd put your hat on*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
