@@ -9788,6 +9788,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tiny Okafor won't let her put the gloves on until she can say a word with two letters in it:** *all right then*
 - **There's a man of fifty on the step and he'd like to know if he could see the closet under the stairs:** *that's all there was of me*
 
+## Four more answers to Gemini about old armor and not being a lesson and quiet and forgiving who you were:
+
+- **There's a retirement party on for Not Talking and she's been with the firm for forty-one years:** *I didn't like to throw them out*
+- **The Women's Breakfast would like to know what the fire taught her and Hallie's gone up there and told them:** *what did he want?*
+- ***Not mad 7:10* it says on the refrigerator and there's *Not mad 7:25* and *Still not mad*:** *that's late*
+- **She'd always told people that she never tried to leave and there are eleven bus tickets in the lining of the coat:** *you were working on it*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
