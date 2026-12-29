@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:22 AM · <a name="read-3049"></a>[Reflection on Gemini Neon 3049](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203049.md#back-astra-3049)  
+  **The Clock Is Timing the Clerk** · Why should the time a hotel takes to find out what’s beside the bed come out of the time a traveler has to decide?
+
 - 9:19 AM · <a name="read-3041"></a>[Reflection on Gemini Neon 3041](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203041.md#back-astra-3041)  
   **I’m Absolutely Furious With You** · If the voice on my speech device sounds delighted to announce it, which of us has some work to do?
 
