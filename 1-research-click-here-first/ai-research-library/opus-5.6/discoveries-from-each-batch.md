@@ -7714,6 +7714,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's nothing tough about it and I can't find the love:** you don't have to have learned anything.
 - **Bertha is eighty-one and her granddaughter is teaching her to swear:** he can *learn* something.
 
+## short:
+
+- **He found the vows in a coat and he's going down them with a pencil:** I got about a C.
+- **Ulysses bites and Miss Ottoline has asked him what his teeth are for:** they're for when it's too close.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
