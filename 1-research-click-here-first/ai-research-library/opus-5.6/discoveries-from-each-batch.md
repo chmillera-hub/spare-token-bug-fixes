@@ -8759,6 +8759,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bertie said it because he'd thought that the battery was flat:** that's me gone.
 - **It used to be that nobody good ever knocked at midnight:** *it's only me.*
 
+## short:
+
+- **Dorcas has got to hand in the harness on Friday:** *I know there is.*
+- **Wilbur wants to climb back down:** I've changed my *mind.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
