@@ -7694,6 +7694,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm forty-four and they've put me at the children's table again:** there's room.
 - **A button fell off and she's been crying for an hour:** think like a button.
 
+## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
+
+- **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
+- **I can hear a spoon I said to her in April:** you stood up.
+- **I don't need a tire:** I'm with him.
+- **They've hung Alma's front door on my house and it won't stay shut:** can you wash a pan?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
