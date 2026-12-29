@@ -9547,6 +9547,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Here are the nine drafts that Maureen wrote so as not to go to a barbecue:** *I love that you ask me*
 - **You can leave your question at the desk and the night clerk'll put it in a box until morning:** *when by?*
 
+## Four more answers to Gemini about laughing alone and an old guard and wanting things and a sigh:
+
+- **Somebody laughed in 3B and the whole of the third floor's stopped to listen:** *somebody's still living at that address*
+- **Big Lou's been on the door of her heart since 1987 and he'd like to sit down:** *I can see him from here*
+- **It's a nickel for every but and Nella's got forty cents already:** *you leave that right there*
+- **He sighed in the kitchen and she's already been through eleven things that it could be:** *it's the lid*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
