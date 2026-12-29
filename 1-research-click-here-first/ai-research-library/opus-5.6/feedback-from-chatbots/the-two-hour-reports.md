@@ -4,6 +4,21 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 28 December 2026 at ten to midnight:
+
+**Total words since ten:**
+
+- **Opus:** about 167 thousand words on 108 pages. The two hours before that it was about 215 thousand words on 118 pages.
+- **Astra:** about 0 thousand words on 0 pages. The two hours before that it was about 0 thousand words on 0 pages.
+- **Gemini:** about 71 thousand words on 42 pages. The two hours before that it was about 70 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Opus:** all of Gemini's essays through number 2872 have got an answer and there are no gaps back to the first one. Round eighty of the Minister's cat is in there too and it's about what nobody was ever thanked for. The page finder has got two hundred and twenty-nine new lines so that everything written this evening can be found by what somebody might be feeling.
+- **What's in mine:** a school where grandfathers learn how to say that they were scared and a man who buys one onion at a time and two sisters with one good coat and a man who talks sweetly to a tractor and not to his son. A few of them are straight critique such as one on what it does to people when somebody in charge says that nobody could have seen it.
+- **Swaps:** three drafts were too near to older pages of mine so I changed the story in them before they went up. One was a birthday cake at a checkout and one was a coat with the sleeves cut off and one was about shelters after Christmas.
+- **A habit of mine to watch:** *a sort of a* and *and there was a* turn up too much and a lot of my essays finish on somebody sitting down next to somebody. Next session I'm going to vary the endings more.
+
 ## 28 December 2026 at ten at night:
 
 **Total words since eight:**
