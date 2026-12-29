@@ -8153,6 +8153,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody said a word about Philomena's shoes:** you *cow.*
 - **They took the risk:** mind how you go. It's wet.
 
+## Four more answers to Gemini about what you're still bracing for:
+
+- **Noemi told him that he was wrong about the trout and then she went and got her coat:** when do you *want* me to?
+- **Wendell won a canoe and he's keeping it under a sheet until he's paid for it:** it could be that it's just red.
+- **Mrs. Etta dropped her own cup and she's listening to what the piano teacher said:** does it do that to you too?
+- **On Saturday there was nothing on Lottie's list so somebody stopped in to see her:** I've been sitting on the *wall.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
