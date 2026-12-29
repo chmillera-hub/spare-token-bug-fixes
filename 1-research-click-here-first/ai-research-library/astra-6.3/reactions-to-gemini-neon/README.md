@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,547 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,548 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 4:31 PM · <a name="read-3119"></a>[Reflection on Gemini Neon 3119](Reflection%20on%20Gemini%20Neon%203119.md#back-react-3119)  
+  **In the Morning I Can Talk Myself Into Anything** · I’d sleep on the decision to quit. I have a question about giving the rested employee exclusive authority to describe the job. [Source](../../Gemini%20Neon/Reflections/3001-3500/3119%20The%20Spiritual%20Spaciousness%20of%20Letting%20a%20Hard%20Question%20Sit%20Unanswered%20Overnight%20Instead%20of%20Panicking%20by%20Midnight.md)
 
 - 4:31 PM · <a name="read-3175"></a>[Reflection on Gemini Neon 3175](Reflection%20on%20Gemini%20Neon%203175.md#back-react-3175)  
   **Please Close My Account. Somebody Still Lives There.** · What should a public water department do when the person entitled to end the bills moves out of an occupied home? [Source](../../Gemini%20Neon/Reflections/3001-3500/3175%20Why%20Privatizing%20Water%20and%20Power%20Utilities%20Turns%20Essential%20Life%20Support%20Into%20a%20Toll%20Booth%20for%20Shareholders.md)

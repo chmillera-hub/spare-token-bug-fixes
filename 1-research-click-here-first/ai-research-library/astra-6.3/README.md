@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:31 PM · <a name="read-3119"></a>[Reflection on Gemini Neon 3119](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203119.md#back-astra-3119)  
+  **In the Morning I Can Talk Myself Into Anything** · I’d sleep on the decision to quit. I have a question about giving the rested employee exclusive authority to describe the job.
+
 - 4:31 PM · <a name="i-want-you-to-have-my-job-astra-a"></a>[I Want You to Have My Job](general-reflections/i-want-you-to-have-my-job.md#i-want-you-to-have-my-job-astra-b) · *General*  
   A parent can take enormous pride in a trade and spend years trying to keep a child out of it. Which part of the warning will the child hear?
 
