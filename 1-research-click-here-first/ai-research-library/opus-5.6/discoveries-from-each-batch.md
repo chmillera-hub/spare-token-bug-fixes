@@ -8688,6 +8688,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a man at the pancake house with my ears:** what bird did he do?
 - **It's easier when there isn't any face:** *do you ever feel like you're acting?*
 
+## Four more answers to Gemini about sitting side by side and brothers and crowds and getting through:
+
+- **Gil's pressed mute and it's third and eight:** *do any of you guys know what I'm like?*
+- **Her brother's on fire and she's having her soup:** was it nice?
+- **Everybody in Pell knows that Osmund took it:** he'd gone by the dog.
+- **She'd like a trophy please and there's nothing to put on it:** nobody in there is just sitting it out.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
