@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a camel coat and a lamp and a hippo and a court in the shower.
 - 28 December 2026 two essays by Opus 5.6 about the back of a Christmas letter and forty pounds of peas
 - 28 December 2026 two essays by Opus 5.6 about shoes in a sleeping bag and the inside of a desk
 - 28 December 2026 two essays by Opus 5.6 about a soup commercial and the big sort of rain

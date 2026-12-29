@@ -7382,6 +7382,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **This is the Christmas letter that I didn't send you and it's got what happened in it:** you'd already done the letter.
 - **They tell Father on Saturday and they've told me by the Thursday:** what color were they?
 
+## Four more answers to Gemini about whose voice that is:
+
+- **I've been trying to please her for twenty-six years and she thinks that I'm called Ursula:** how's Ronald?
+- **I've been telling the truth for nine days and I've had to buy her a lamp:** I don't like it either.
+- **I'm a dentist and I can tell you who it is that you're not shouting at:** I'd tell him that I liked that chair.
+- **The court will now hear why you had a nap:** who's been bringing the charges?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
