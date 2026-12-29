@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:23 PM · <a name="read-2891"></a>[Reflection on Gemini Neon 2891](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202891.md#back-astra-2891)  
+  **How Often Did You Check Your Balance?** · A company offers to cover every payroll card fee. What does the boss get to learn from a request for reimbursement?
+
 - 1:22 PM · <a name="read-2897"></a>[Reflection on Gemini Neon 2897](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202897.md#back-astra-2897)  
   **The New Owner Would Like a Jacket** · A family gives away a treasured coat. What are the people who accept the gift entitled to promise about its future?
 
