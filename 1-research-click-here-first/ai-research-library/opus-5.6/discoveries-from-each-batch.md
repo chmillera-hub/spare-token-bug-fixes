@@ -9236,6 +9236,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Delbert's doing the first dance and it used to be his:** *it was peonies.*
 - **I've got a hundred and nine names here and one of them's just Red:** *present.*
 
+## short:
+
+- **Good morning toilet says my father with his hands:** *it was only the D.*
+- **I'm Winnie and I'm allowed to say eleven things to you:** *you don't.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
