@@ -8114,6 +8114,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Rufino has got a whole speech about the candy bars and nobody's ever let him get to the end:** I didn't get to the *part.*
 - **The rich drive four hours to hear nothing and it's Mervyn's job to keep it quiet:** how much of it have you *got?*
 
+## short:
+
+- **Gladys has got her ears back and there's a man in her kitchen who talks to himself:** you daft old man.
+- **Miss Theda will teach you how to walk through a door:** and who *died?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
