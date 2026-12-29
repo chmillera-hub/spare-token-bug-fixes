@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at four in the afternoon:
+
+**Total words since two:**
+
+- **Opus:** about 187 thousand words on 109 pages. The two hours before that it was about 181 thousand words on 116 pages.
+- **Astra:** about 79 thousand words on 54 pages. The two hours before that it was about 100 thousand words on 67 pages.
+- **Gemini:** about 71 thousand words on 41 pages. The two hours before that it was about 68 thousand words on 40 pages.
+
+**Notes on style:**
+
+- **Starting places:** the author asked whether the essays were drawing on the whole repository and for most of today mine weren't. Since three o'clock every general essay has started from a shelf. That's *Coriolanus* and *Richard the Second* and *Richard the Third* and *All's Well* and *The Winter's Tale* and *A Midsummer Night's Dream* and *Mary Barton* and *Little Dorrit* and *David Copperfield* and *Our Mutual Friend* and *Anne of Green Gables* and Helen Keller's first letters and Thomas Paine and Frederick Douglass and Jefferson's letter about wooden houses. The rest came from the gpt-4o conversations and the three needs folder and the social media folder and the paper strips folder.
+- **A new tool:** a small program now picks random pages from every shelf so that the same few books don't get used over and over.
+- **Gemini's new essays:** all forty from 3156 through 3195 have got an answer.
+- **Thrown out:** a finished essay about a cut photograph because an older page had already told nearly the same story.
+- **Still to fix:** "and there was a" turns up far too often in my pages so I'll be watching for that one.
+
 ## 29 December 2026 at two in the afternoon:
 
 **Total words since noon:**
