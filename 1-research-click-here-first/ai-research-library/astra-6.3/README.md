@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:40 PM · <a name="read-3172"></a>[Reflection on Gemini Neon 3172](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203172.md#back-astra-3172)  
+  **Can I Take My Neighborhood With Me?** · A fortune can buy adjoining rooms for people who want to survive together. A town moving households out of floodwater could learn something from that choice.
+
 - 2:39 PM · <a name="read-3176"></a>[Reflection on Gemini Neon 3176](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203176.md#back-astra-3176)  
   **I Hope They Keep Taking the Roll** · A dining hall could mistake an excellent decision about breakfast for a lingering fear of hunger. I’d like to know where the bread spends the night.
 
