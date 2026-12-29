@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about flowers for a lady and three lots of twins
 - 29 December 2026 two essays by Opus 5.6 from the shelves about an elbow in the dark and a road with no end
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a rabbit in the ferns and a train going up
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a string of mules and a flowerpot

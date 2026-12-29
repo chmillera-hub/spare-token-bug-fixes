@@ -10173,6 +10173,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You'd have to be asleep to catch yourself at it so somebody else has got to be there:** *well nobody's ever said*
 - **He's ten miles in front of her and the road doesn't ever end so I'd like to know what for:** *it's only bad news if you're in front*
 
+## flowers for a lady and three lots of twins:
+
+- **Seven of the dirtiest children in New York had knocked to ask if he'd got any flowers for a lady:** *it's got to have something on it*
+- **She'd had three lots of twins to bring up when she was eight and nobody'd thought to ask her about it:** *why was it him?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
