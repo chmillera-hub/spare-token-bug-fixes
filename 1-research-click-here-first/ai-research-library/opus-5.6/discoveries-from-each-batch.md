@@ -7798,6 +7798,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dolph's turning the lights off row by row and he's saying who stood there:** whose is that?
 - **In Tillery you've got to say what it's going to cost you:** I'd like to do it.
 
+## short:
+
+- **Suppose that for one day the mirror showed you what somebody else sees:** you're the one who waters the plant.
+- **Eudora is learning to change the oil and she's got her husband's coveralls on:** it's got *separate ones.*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?

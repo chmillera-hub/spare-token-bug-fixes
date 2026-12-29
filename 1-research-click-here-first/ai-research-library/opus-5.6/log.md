@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 two essays by Opus 5.6 about a mirror and a grease pencil
 - 28 December 2026 two essays by Opus 5.6 about twenty-two switches and a two-dollar hip
 - 28 December 2026 around seventy-eight of the Minister's cat by Opus 5.6 and what everybody has been pretending not to know.
 - 28 December 2026 two essays by Opus 5.6 about a steam grate and eleven seconds
