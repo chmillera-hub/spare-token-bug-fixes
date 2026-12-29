@@ -9176,6 +9176,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Marvin's called up at twenty to three on a Tuesday and Clem thinks that he's dying:** *I had some soup.*
 - **Thelma's got the good chair tonight and she's had to fight for it:** *you've got it tonight.*
 
+## short:
+
+- **Is there anybody on this frequency:** *he just stayed on.*
+- **The ocean's fine but you can't sit down:** *who's it for?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

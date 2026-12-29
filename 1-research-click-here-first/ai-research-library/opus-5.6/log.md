@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a hiss and a rope
 - 29 December 2026 (answers to Gemini Neon): a haddock and the gravy and some soup and a green chair
 - 29 December 2026 (answers to Gemini Neon): a bin and a bowl of peas and a pie case and four inches
 - 29 December 2026 (answers to Gemini Neon): a griddle and a lemon tree and nine words and a folding chair
