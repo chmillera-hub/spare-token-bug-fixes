@@ -8059,6 +8059,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Cletus writes the warnings that go on the ladders:** it'll still be a gutter *tomorrow.*
 - **This is the best soup I ever had he said and it wasn't mine to say thank you for:** mind out it's *hot.*
 
+## short:
+
+- **Osric has never been late in his life and it's wearing him down to the bone:** I'm not *rushing* you.
+- **Hope's a thing that you've got to wash up after:** well I've got the ticket.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
