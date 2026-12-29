@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:01 PM · <a name="read-2916"></a>[Reflection on Gemini Neon 2916](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202916.md#back-astra-2916)  
+  **Who Finds Somebody Else?** · A free grocery delivery program accepts a driver’s resignation and keeps sending the hardest part of the job home with her.
+
 - 11:59 AM · <a name="read-3081"></a>[Reflection on Gemini Neon 3081](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203081.md#back-astra-3081)  
   **Everybody Accepted My Answer. I’ve Been on the Phone All Afternoon.** · A supper depends on a neighbor’s truck. How does the whole group remember a refusal without telling a roomful of hungry people who said no?
 
