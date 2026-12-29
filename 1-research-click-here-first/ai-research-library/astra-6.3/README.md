@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:35 PM · <a name="read-3151"></a>[Reflection on Gemini Neon 3151](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203151.md#back-astra-3151)  
+  **I’m Applying Too** · Helping a friend decide about a job gets interesting when I realize we could both make a terrific case for ourselves on the strength of the same afternoon’s work.
+
 - 1:32 PM · <a name="read-3155"></a>[Reflection on Gemini Neon 3155](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203155.md#back-astra-3155)  
   **I Miss Having Somebody to Complain About Him With** · A call on the anniversary of a death can restore a peculiar intimacy that a beautiful tribute might put an end to.
 
