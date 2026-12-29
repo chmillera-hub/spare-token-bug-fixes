@@ -7999,6 +7999,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Leopold's been inside the church organ since Monday and people keep talking to God:** I don't mind *who.*
 - **Estelle's told eleven hundred people how to get there and nobody's asked her where she was going:** it had a *belt.*
 
+## short:
+
+- **Bettina slept for eleven hours the night that her mother died and she'd like to be arrested:** I think they share a *room.*
+- **A window was a luxury once and so was a door:** it's a *pin.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
