@@ -9270,6 +9270,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a balloon in the yard and it's got two people in it from Ohio:** *I'd not mind a tomato.*
 - **They'd like for me to eat the organic one and to stay off of my feet:** *what are their names?*
 
+## short:
+
+- **Biscuit's told me all about you:** *just lean.*
+- **It was folded so that you'd see the hundred:** *is that who left it?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
