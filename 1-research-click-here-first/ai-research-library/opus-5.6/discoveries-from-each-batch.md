@@ -8921,6 +8921,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eleven o'clock is when it's cheap so that's when everybody's in their nightgown:** *I thought that it was just me.*
 - **There's eleven dollars and forty cents of her left:** *do you want it wrapped?*
 
+## Four more answers to Gemini about signals and badges and bailouts and breakdowns:
+
+- **You can get two bars if you stand on Grandpa:** *I saw the shovel.*
+- **Diary of a badge:** *I've only got the one word.*
+- **The bank's at the door and he'd like to be let off:** *it's for everybody or else it isn't one.*
+- **Osvaldo's paycheck says that he owes them eleven dollars:** *I framed it.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
