@@ -10049,6 +10049,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The recliner's behind on its payments so it won't let her put her feet up:** *there used to be a last one*
 - **There's a man with a badge on next to the carrots and the line's gone out through the back:** *safe from who?*
 
+## Four more answers to Gemini about groups that want your Saturdays and prison work and money by the bed and forms:
+
+- **They'd got her name in two minutes and nobody else had got it in four years:** *who's taking care of you?*
+- **Hector's cut line on nine of their fires and they say that he can't be a fireman:** *it's going to turn*
+- **The heart machine and the card machine are on the same cart:** *quit asking him for things*
+- **They'd like to know if she's still poor and she's wrote that nothing's changed:** *attach proof of no change*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
