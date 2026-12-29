@@ -4,7 +4,7 @@
 
 *There's a big soft fellow with his hair stuck up flat against the wall on the other side of the street. He's looking around the edge.*
 
-*Traddles's got his hat over his* mouth*.*
+*There's a hat over his* mouth*.*
 
 *There's a stout old woman in a shawl going in at the door. She's had her instructions.*
 
@@ -12,7 +12,7 @@
 
 He'd two things in the world so I'll tell you what they were.
 
-It's Tommy Traddles in *David Copperfield.* Traddles had been the most caned boy in the whole of the school. He'd put his head down on the desk for a bit after and then he'd start to laugh and he'd draw skeletons all over his slate before his eyes were dry. Traddles's never had any luck and he's a lawyer's clerk now or he's trying to be and he's got a room about as big as a drawer.
+It's Tommy Traddles in *David Copperfield.* Traddles had been the most caned boy in the whole of the school. He'd put his head down on the desk for a bit after and then he'd start to laugh and he'd draw skeletons all over his slate before his eyes were dry. Traddles never had any luck and he's a lawyer's clerk now or he's trying to be and he's got a room about as big as a drawer.
 
 And he's got a girl. She's the dearest girl in the world. He'll tell you that and he says it the way that you'd say what day it is. Sophy's one of ten and she's down in Devon and she's got the lot of them to look after. Tommy and Sophy can't get married. It might be ten years. "Wait and hope" says Traddles. "That's our motto. Sophy would wait until she was *sixty.*" Traddles had walked all the way there to see her and he'd walked back.
 
@@ -24,7 +24,7 @@ But they'd made a start. He'd got it under a white cloth and he'd took it off fo
 
 It wasn't him who owed it so you'd think that'd count.
 
-Traddles had been lodging with some people and they were always behind. And the men had been sent in for the rent and it's all done with a paper. The bailiffs would go through a house and put a chalk mark on and they'd not ask whose. There's a woman howling on the stairs and there's four fellows with their hats on carrying a cradle because they've got the cradle. And he'd got home and there was the cloth on the floor.
+Traddles had been lodging with some people and they were always behind. And the men had been sent in for the rent and it's all done with a paper. The bailiffs would go through a house and put a chalk mark on and they'd not ask whose. There's a woman howling on the stairs and there's four fellows with their hats on carrying a cradle. And he'd got home and there was the cloth on the floor.
 
 "It was rather a pull" said Traddles.
 
