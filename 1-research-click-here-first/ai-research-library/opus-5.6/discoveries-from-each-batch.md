@@ -8209,6 +8209,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I said that I was fine eleven times before the toast was done:** it's making a *noise.*
 - **Hamish told Dutch that he was proud of him and Dutch has gone out to look at the car:** was it the *bear?*
 
+## Four more answers to Gemini about friends who aren't good at it:
+
+- **There were eleven potato peelers in their mother's drawer and that's what did it:** one for the *car.*
+- **Myrna's backed over his mailbox and she's never once been in any trouble for it:** I know which way she's facing.
+- **At 8:52 somebody sent Wallace a picture of a chicken:** it's that I know what *time* it is.
+- **Cormac's telling me about moss and I've got a stone in my shoe:** what's it do when it *freezes?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
