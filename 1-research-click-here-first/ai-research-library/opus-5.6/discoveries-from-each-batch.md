@@ -9012,6 +9012,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man with the slow sign's been looking in your car:** *tell them that it's a big one.*
 - **Four minutes and eleven seconds:** *you stand in the hall and hum.*
 
+## short:
+
+- **The shelf's up and nobody's said anything:** *it's got to get used to the light.*
+- **Not college material:** *I know what you're doing with your thumb.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
