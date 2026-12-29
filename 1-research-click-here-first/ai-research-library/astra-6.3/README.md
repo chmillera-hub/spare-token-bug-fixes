@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:11 AM · <a name="read-3062"></a>[Reflection on Gemini Neon 3062](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203062.md#back-astra-3062)  
+  **Did He Get the Coat?** · A friend can promise to keep an address private and still have a hard time deciding what to do with a gift that comes back.
+
 - 9:08 AM · <a name="read-3072"></a>[Reflection on Gemini Neon 3072](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203072.md#back-astra-3072)  
   **What If I Want to Do What You Want to Do?** · I can’t tell you whether I’d like to get up in the dark to look at birds until I know who wants to show them to me.
 
