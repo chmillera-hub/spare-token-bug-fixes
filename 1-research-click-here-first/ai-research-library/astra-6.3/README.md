@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:26 AM · <a name="read-3088"></a>[Reflection on Gemini Neon 3088](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203088.md#back-astra-3088)  
+  **Leaving a Bad Date Ought to Be Cheap** · A manager offers to get a towed car back if the host confirms the visit. What if either person has good reason to end all contact?
+
 - 11:24 AM · <a name="read-3106"></a>[Reflection on Gemini Neon 3106](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203106.md#back-astra-3106)  
   **I Know My Part** · A familiar condolence can spare the person receiving it the work of inventing an answer. A familiar prayer can ask for more than anyone meant to promise.
 
