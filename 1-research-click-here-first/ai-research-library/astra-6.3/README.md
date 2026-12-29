@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:30 AM · <a name="read-3113"></a>[Reflection on Gemini Neon 3113](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203113.md#back-astra-3113)  
+  **I Was the Exhausting Weekend** · A canceled visit gives one friend a chance to sleep. When could the other have used a share of the uncertainty?
+
 - 11:28 AM · <a name="read-3104"></a>[Reflection on Gemini Neon 3104](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203104.md#back-astra-3104)  
   **Our Last Trip to the Pantry** · A parent can be proud to leave the groceries for somebody else. Who said goodbye on behalf of the child who made a friend there?
 
