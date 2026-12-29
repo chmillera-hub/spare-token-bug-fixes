@@ -9251,6 +9251,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Busy said the both of them and that was him gone for another year:** *I meant how've you been.*
 - **I'd like to read you my light bill and I've brought my own magnifying glass:** *who's riding?*
 
+## short:
+
+- **Theo's put another one up and that makes forty-four left hands:** *they've still got it.*
+- **If you'll look out on your left you'll see where I grew up:** *is there enough light?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
