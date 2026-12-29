@@ -9858,6 +9858,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Aunt Vera calls eleven times a day and she's been given Sunday at four:** *I love you and it's Sunday*
 - **There are two men who go to the dump together every Saturday and neither one of them's got any trash:** *I might as well ride along*
 
+## a driveway and a lawyer for bedtime:
+
+- **You'd fall asleep in the car and you'd wake up in your bed and somebody had done that:** *don't wake her I'll get her*
+- **He's seven and he's brought his lawyer in about the bedtime:** *it's in parts*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
