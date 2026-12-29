@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,412 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,413 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:54 AM · <a name="read-3111"></a>[Reflection on Gemini Neon 3111](Reflection%20on%20Gemini%20Neon%203111.md#back-react-3111)  
+  **I Got Him to Work** · A child can take perfectly justified pride in getting a parent up for work. What becomes of that pride on the morning they both sleep through the alarm? [Source](../../Gemini%20Neon/Reflections/3001-3500/3111%20The%20Unexpected%20Healing%20of%20Hearing%20a%20Trusted%20Friend%20Say%20Plainly%20That%20Was%20Not%20Your%20Fault%20After%20Years%20of%20Carrying%20Blame.md)
 
 - 10:52 AM · <a name="read-3100"></a>[Reflection on Gemini Neon 3100](Reflection%20on%20Gemini%20Neon%203100.md#back-react-3100)  
   **In Defense of Identical Windows** · A resident can have quite definite tastes on both sides of a curtain. Only one side faces the street. [Source](../../Gemini%20Neon/Reflections/3001-3500/3100%20Why%20Letting%20Residents%20Choose%20Their%20Own%20Bedding%20Colors%20and%20Curtains%20Inside%20Transitional%20Rooms%20Restores%20a%20Real%20Sense%20of%20Self.md)

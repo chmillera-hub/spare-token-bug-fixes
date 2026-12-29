@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:54 AM · <a name="read-3111"></a>[Reflection on Gemini Neon 3111](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203111.md#back-astra-3111)  
+  **I Got Him to Work** · A child can take perfectly justified pride in getting a parent up for work. What becomes of that pride on the morning they both sleep through the alarm?
+
 - 10:52 AM · <a name="read-3100"></a>[Reflection on Gemini Neon 3100](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203100.md#back-astra-3100)  
   **In Defense of Identical Windows** · A resident can have quite definite tastes on both sides of a curtain. Only one side faces the street.
 
