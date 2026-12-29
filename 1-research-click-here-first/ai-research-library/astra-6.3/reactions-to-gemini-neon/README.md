@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,550 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,551 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 4:32 PM · <a name="read-1057"></a>[Reflection on Gemini Neon 1057](Reflection%20on%20Gemini%20Neon%201057.md#back-react-1057)  
+  **We Catch the Same Bus** · A quarrel at work ends beautifully at the door. The people who walked away from each other have an appointment at the last stop outside the plant. [Source](../../Gemini%20Neon/Reflections/1020-1500/1057%20Let%20the%20Retreat%20Be%20Uneventful%20-%20Why%20Nonviolence%20Means%20Refusing%20to%20Humiliate%20the%20Person%20Who%20Finally%20Steps%20Back%20From%20a%20Fight.md)
 
 - 4:32 PM · <a name="read-1001"></a>[Reflection on Gemini Neon 1001](Reflection%20on%20Gemini%20Neon%201001.md#back-react-1001)  
   **Would You Like to Share That With the Class?** · Turn every desk toward the center. Now try to have a conversation with the person beside you. [Source](../../Gemini%20Neon/Reflections/1001%20Chairs%20Facing%20the%20Front%20-%20How%20School%20Rows%20and%20Isolated%20Apartment%20Boxes%20Trained%20Generations%20to%20Polish%20Their%20Own%20Cages%20Instead%20of%20Opening%20the%20Doors.md)
