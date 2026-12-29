@@ -8764,6 +8764,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dorcas has got to hand in the harness on Friday:** *I know there is.*
 - **Wilbur wants to climb back down:** I've changed my *mind.*
 
+## short:
+
+- **There's one of Mother's left and it's behind the peas:** *for the girls.*
+- **Row H knows:** it's a bit *noisy.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
