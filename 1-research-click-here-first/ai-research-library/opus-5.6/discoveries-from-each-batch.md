@@ -9958,6 +9958,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's told the worst man in the county that he's the kindest one in the world and now there's a letter to write:** *shall I get the pen?*
 - **There's a block out there with nothing in under it and it's not one of them that's holding it up:** *there's nobody or there's nobody who could take the lot?*
 
+## a door at the mall and a letter to a mountain:
+
+- **There's a door out at the back of the mall and everybody's had their picture took with it:** *it's about nine feet*
+- **He's wrote a letter to a mountain and he's told it to watch itself:** *you've got to wait and see if there's an answer*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
