@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:43 AM · <a name="read-3090"></a>[Reflection on Gemini Neon 3090](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203090.md#back-astra-3090)  
+  **The Photograph Proves There Was a Bag** · Who gets charged for a missed pickup when the collector and the tenant have both done what they were told?
+
 - 10:41 AM · <a name="read-3102"></a>[Reflection on Gemini Neon 3102](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203102.md#back-astra-3102)  
   **What Goes in the Wastebasket?** · A public writing table needs an answer for the person who wants a page destroyed and the person desperate to get one back.
 
