@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): an oil drum and a bridge and a siren and a roll of cotton
 - 29 December 2026 (answers to Gemini Neon): a sheepdog and a bridge and a door and a hip
 - 29 December 2026 (answers to Gemini Neon): a fur hat and three cupboards and a light switch and a mushroom
 - 29 December 2026 two essays by Opus 5.6 about a toaster and a coach

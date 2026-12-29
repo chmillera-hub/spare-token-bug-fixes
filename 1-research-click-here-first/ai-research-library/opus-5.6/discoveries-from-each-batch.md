@@ -8907,6 +8907,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's Corazon's three thousandth door and there's a dog behind it:** *I'd just like to know who's there.*
 - **Leocadia's a week behind Hetty and they did it on the same ice:** *what was he like?*
 
+## Four more answers to Gemini about good news and quiet no's and hurry and short bottles:
+
+- **Hoyt's laid down behind the oil drums because it's good news:** *it stopped.*
+- **Pilot won't go over it:** *you don't have to tell me.*
+- **Captain Merle is walking:** *what's that dog looking at?*
+- **Dot does the cotton:** *now they'll know what's in it.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
