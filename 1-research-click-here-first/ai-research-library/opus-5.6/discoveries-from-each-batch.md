@@ -8709,6 +8709,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are two men saving souls on Fifth and Grand and only one of them's got a megaphone:** he'd let the cat out.
 - **Every March Percy tells them that it's over:** *I've got to pack a bag to get a civil word.*
 
+## Four more answers to Gemini about glasses and wages and tow trucks and returns:
+
+- **Magda's been wearing his glasses since the funeral:** *it's about where you'd be if you were going to kiss somebody.*
+- **Nobody had told Benita that she was wanted:** there are drawers.
+- **At ten past two the whole of Building C was sat on its cars:** *I get forty a hook.*
+- **Please upload a video of the item not working:** leave out the last note.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
