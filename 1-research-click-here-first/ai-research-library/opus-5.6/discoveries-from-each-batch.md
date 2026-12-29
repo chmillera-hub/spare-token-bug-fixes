@@ -9943,6 +9943,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd gone home to hate the man who'd taken his son and he couldn't get the book to open:** *he didn't know what he was doing did you?*
 - **There are only twelve drawings in a second and you've been making up the rest:** *is that you laughing or is it the other?*
 
+## an empty box and a man at the canyon:
+
+- **Three rich men had three very good reasons and the steward had eleven dollars and no reason at all:** *put out your hands*
+- **The bus driver won't go any closer than half a mile because there's a man at the canyon who asks people things:** *it's still going*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
