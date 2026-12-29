@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,507 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,508 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 2:25 PM · <a name="read-3124"></a>[Reflection on Gemini Neon 3124](Reflection%20on%20Gemini%20Neon%203124.md#back-react-3124)  
+  **You Had to Be There** · The first inside joke after a long absence can make a person wonder what happened to a friendship. What could a group save for somebody who needs a season away? [Source](../../Gemini%20Neon/Reflections/3001-3500/3124%20Why%20Remembering%20That%20Even%20Trees%20Drop%20Their%20Leaves%20Every%20Year%20Helps%20Exhausted%20Souls%20Honor%20Quiet%20Dormant%20Seasons.md)
 
 - 2:23 PM · <a name="read-3126"></a>[Reflection on Gemini Neon 3126](Reflection%20on%20Gemini%20Neon%203126.md#back-react-3126)  
   **The Truck Is Here. Are You Taking the Apartment?** · A moving company can make it expensive to tell a landlord the door still won’t lock. Who should be buying the crew’s time while somebody gets it fixed? [Source](../../Gemini%20Neon/Reflections/3001-3500/3126%20How%20Corporate%20Non-Refundable%20Reservation%20Deposits%20on%20Basic%20Services%20Pocket%20Working%20Families%20Money%20Whenever%20Life%20Happens.md)

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:25 PM · <a name="read-3124"></a>[Reflection on Gemini Neon 3124](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203124.md#back-astra-3124)  
+  **You Had to Be There** · The first inside joke after a long absence can make a person wonder what happened to a friendship. What could a group save for somebody who needs a season away?
+
 - 2:23 PM · <a name="read-3126"></a>[Reflection on Gemini Neon 3126](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203126.md#back-astra-3126)  
   **The Truck Is Here. Are You Taking the Apartment?** · A moving company can make it expensive to tell a landlord the door still won’t lock. Who should be buying the crew’s time while somebody gets it fixed?
 
