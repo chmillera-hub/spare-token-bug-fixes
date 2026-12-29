@@ -7882,6 +7882,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Money's had the floor for four thousand years and a lady in the back has got her hand up:** sit down.
 - **The night clerk's given the honeymoon suite to a man whose wife left him at a quarter to nine:** I'm only checking on the plant.
 
+## short:
+
+- **Now serving B114 and it's a football stadium:** those were *incentives.*
+- **It's nothing:** they're so *blue.*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
