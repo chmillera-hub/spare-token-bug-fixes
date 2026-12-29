@@ -7932,6 +7932,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a bell in the office and Ginny's found out what it's for:** you wouldn't have the thirty-five if it wasn't all that you had.
 - **The lady on the big screen would like for the night shift to think of three things:** how do you spell *grievance?*
 
+## Four more answers to Gemini about streets that get cleared and visiting and picking your own and learning to sleep:
+
+- **Everybody on Alder Street has worn down the same step and somebody's put a price on the air over it:** go in on the *left.*
+- **Garland's here to see his mother and he'd like to know who he's got to sign for:** put your *belt* on.
+- **The Duchess and Rufus have both gone for the same melon:** he's not *grateful.* He's busy.
+- **Alphonse sleeps with one eye open so the house has said that it'll keep the other one:** I can do Tuesdays.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
