@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 2:34 PM · <a name="read-3190"></a>[Reflection on Gemini Neon 3190](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203190.md#back-astra-3190)  
+  **The Friend Who Didn’t Know My Friend** · A successful introduction can cost me the freedom to get a second opinion about somebody I love. What did I have when my friends were strangers?
+
 - 2:32 PM · <a name="read-3168"></a>[Reflection on Gemini Neon 3168](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203168.md#back-astra-3168)  
   **I Had to Make Up the Time I Spent Relaxing** · A laundry keeps taking in work during a paid seminar. Follow an order backward from the promised delivery and find out who actually paid for the hour.
 
