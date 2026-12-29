@@ -9948,6 +9948,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three rich men had three very good reasons and the steward had eleven dollars and no reason at all:** *put out your hands*
 - **The bus driver won't go any closer than half a mile because there's a man at the canyon who asks people things:** *it's still going*
 
+## a dish of butter and a brass band:
+
+- **Flask hasn't had any butter since they promoted him and nobody ever told him that he couldn't:** *Ahab never forbade it*
+- **There's a brass band at the station and it's for the ones who've been away doing the dishes:** *I don't know her name*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

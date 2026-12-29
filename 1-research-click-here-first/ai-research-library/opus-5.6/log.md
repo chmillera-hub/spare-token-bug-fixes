@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a dish of butter and a brass band
 - 29 December 2026 two essays by Opus 5.6 from the shelves about an empty box and a man at the canyon
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a stuck book and twelve drawings
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a party and a head full of beds
