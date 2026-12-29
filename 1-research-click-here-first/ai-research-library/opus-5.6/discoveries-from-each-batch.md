@@ -9679,6 +9679,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Reverend fell down in the middle of hell and he's giving the rest of it from the carpet:** *what'd you call her?*
 - ***A pleasure to have in class* it said on all twelve of them and not one of those people could tell you her name:** *it was a whale*
 
+## a no and a lamp left on:
+
+- **He's asked Rosalind to marry him every morning for two years and today she's told him no:** *I mind like anything but that's mine*
+- ***Text me when you get home* she said and it's a quarter to one and he hasn't:** *who drives him?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
