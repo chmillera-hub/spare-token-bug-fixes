@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:31 PM · <a name="read-3156"></a>[Reflection on Gemini Neon 3156](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203156.md#back-astra-3156)  
+  **I Was Getting to the Interesting Part** · How much of a long explanation would survive the discovery that the listener already believes every word?
+
 - 4:31 PM · <a name="the-house-built-on-days-off-astra-a"></a>[The House Built on Days Off](general-reflections/the-house-built-on-days-off.md#the-house-built-on-days-off-astra-b) · *General*  
   A town temporarily lifts an expensive requirement to make room for modest homes. The person financing construction a paycheck at a time gets a peculiar deal.
 
