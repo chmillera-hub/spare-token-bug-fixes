@@ -9391,6 +9391,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It is what it is said the man who'd made it what it was:** *what was it yesterday?*
 - **There's one television and Ambrose has got the remote and Hutch has got the window:** *I'm not looking*
 
+## an envelope and a fish:
+
+- **He's counted up everybody who touched him in October and he's got as far as six:** *I'm short a left*
+- **I've got my sandwich and he's got the tank and between him and me nobody owns this bank:** *he'd got another mouthful*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
