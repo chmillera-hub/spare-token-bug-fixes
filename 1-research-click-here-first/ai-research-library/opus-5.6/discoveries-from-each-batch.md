@@ -10133,6 +10133,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Pip wants to tell him something and Miso's starving and the bakery shuts at six:** *who shuts it at six?*
 - **My brother rounded her up so I'd like to say what she really said:** *tell her that I had the*
 
+## the top of some stairs and a strip of paper:
+
+- **Somebody'd finally said leave with me and she'd wanted to know if her father had sent them:** *I've got both of my arms in*
+- **There's a girl under the kitchen table and she's found out that there's only one side:** *I ran the water so you'd not hear me add*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
