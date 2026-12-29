@@ -9743,6 +9743,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Leonard Fenn 1974 to 1981 leaves behind one brother and he was never there:** *say hello to the both of them*
 - **She can do a third of a pill in her head and nobody's ever called that mathematics:** *how many are you supposed to have?*
 
+## a kitchen chair and a line of washing:
+
+- **Desmond's been dancing with a kitchen chair for five weeks and Mrs. Iverson hasn't missed a night of it:** *you nearly had it*
+- **There went eleven billion dollars right up over Mrs. Okonjo's washing:** *hm*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
