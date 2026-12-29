@@ -8223,6 +8223,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Leontyne said it over the fence and Orrin had a rake in his hand:** I think *oh good.*
 - **Edna's got the names and Tabitha's got what happened:** *heliotrope* said Edna.
 
+## short:
+
+- **The rent went up all by itself and nobody saw it go:** you say *who?*
+- **Sonny can tell where it hurts and they pay him a dollar for it:** it's just sort of sticking out.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
