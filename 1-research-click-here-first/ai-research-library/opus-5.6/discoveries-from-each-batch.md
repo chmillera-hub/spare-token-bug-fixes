@@ -8737,6 +8737,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I fell off of the tire and four mothers got up:** *no* said my mother.
 - **There are thirty-one brothers who couldn't make it tonight:** you leave Gerald alone.
 
+## Four more answers to Gemini about quiet and guests and soap and being asked:
+
+- **There are nine people in the coat closet and nobody's looking for a coat:** *it's like being in a sheep.*
+- **Auntie Bisi's come for three days and it's March:** no goats.
+- **He's had it nine days and he hasn't opened the soap:** *it's a whole one.*
+- ***Did she eat?* says the man in the parking booth:** what did she *like?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
