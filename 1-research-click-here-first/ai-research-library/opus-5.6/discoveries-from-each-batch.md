@@ -9873,6 +9873,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The old lady said I'm like a mother to you and she'd seen the girl jump:** *like pouring water in to a sieve*
 - **She ran out of the dungeon because she'd got nothing left to heal them with and they've been calling her a coward ever since:** *sit shes drinking*
 
+## a boy on his knees and a villain in a basement:
+
+- **The boy's been told to kneel to his father and he's looking at his grandmother's knees on the stones:** *he's not going to walk on me*
+- **BEHOLD he'd said and neither one of them had looked up:** *but he'd put it back in the right place*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
