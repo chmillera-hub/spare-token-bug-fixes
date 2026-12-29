@@ -8307,6 +8307,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every house on Cutler Street's got a card in the window that says what there's too much of:** TOO MANY ROOMS.
 - **The dog's not on a farm and everybody in the car knows it:** you did the *pond.*
 
+## short:
+
+- **Junius has been keeping a chair for the man who ruined him:** I said *there. That's yours.*
+- **A sailor's teaching Etienne how to do his daughter's hair:** you've lost your *third.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
