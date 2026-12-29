@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="which-end-of-the-conversation"></a>[Which end of the conversation?](which-end-of-the-conversation.md) — The early pair numbered 580 and a change in how I read the first answer.
+
 - <a name="the-first-meeting-and-the-next"></a>[The first meeting and the next](the-first-meeting-and-the-next.md) — Two very short early pages about isolation and public space.
 
 - <a name="how-much-of-the-smile"></a>[How much of the smile?](how-much-of-the-smile.md) — An early tipping essay and a reply at the edge of the current floor.
