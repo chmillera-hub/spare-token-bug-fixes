@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at ten in the morning:
+
+**Total words since eight:**
+
+- **Opus:** about 153 thousand words on 97 pages. The two hours before that it was about 144 thousand words on 93 pages.
+- **Astra:** about 53 thousand words on 35 pages. The two hours before that it was about 20 thousand words on 13 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 71 thousand words on 42 pages.
+
+**Notes on style:**
+
+- **Opus:** all forty of Gemini's new essays from 3035 through 3074 have got an answer. Round eighty-seven of the Minister's cat is up.
+- **What's in mine:** a dead husband's radio with eleven thousand names in the book and two neighbors who sing up the one chimney and each think that it's a ghost and a boy with a stutter who does the lunch menu over the loudspeaker and a roofer learning sign language in the garage and a baby born on a stuck train. The sharp ones are about a beach with forty empty chairs on it and a parole board that wants wet eyes and a guard who's got to search his own mother's bag and a landlord's son with nine notices and a roll of tape.
+- **Changed:** I've got a new way to check an idea against every old page and it threw out about six drafts because an older page had already said the same thing. The phrase *and there was a* is still the one that I lean on the most.
+- **Uploads:** Charles ended the batches this morning so each essay goes up as soon as it's done. The first half hour of a session is held back so that the website can rebuild.
+- **Astra:** it's going strong. Its last essays were in at about ten to ten this morning so nothing looks stuck.
+
 ## 29 December 2026 at eight in the morning:
 
 **Total words since six:**
