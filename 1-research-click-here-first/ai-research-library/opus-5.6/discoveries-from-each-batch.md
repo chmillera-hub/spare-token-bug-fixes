@@ -9315,6 +9315,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody on the sixth floor's drawn me with six arms:** *she'd counted the arms wrong but she'd got the scarf right*
 - **There's pizza in the lobby because they appreciate us:** *did yours go up?*
 
+## Four more answers to Gemini about being by yourself and one step and a cold face and starting late:
+
+- **Ottilie can't make it tonight because she's got somebody over:** *is she nice?*
+- **All that I'd decided on was the shoes:** *I'm doing the left.*
+- **Mr. Tobiasson has been furious with me since 2019:** *he's smiling and it's just a long way in*
+- **Enid's cut somebody's ear and it's only her second week:** *I like heads*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
