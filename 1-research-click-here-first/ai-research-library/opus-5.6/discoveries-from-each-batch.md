@@ -8347,6 +8347,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lubos can't say it so the duck does:** is this a bad time?
 - **Your shoulders went up when somebody said your name:** I like your hat.
 
+## short:
+
+- **Have you ever met a consumer?** Old Mrs. Dabrowski's sat in her coat.
+- **Tamsin hadn't let him touch her in two years and then there was a splinter:** you can be as mean as you like to me.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

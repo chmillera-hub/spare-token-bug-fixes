@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a word on the radio and an inch of wood
 - 29 December 2026 two essays by Opus 5.6 about a man with a duck on his hand and what your shoulders do
 - 29 December 2026 two essays by Opus 5.6 about a bingo caller and two words on a door
 - 29 December 2026 two essays by Opus 5.6 about a man who wouldn't wake up and a man who read jukeboxes
