@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:31 PM · <a name="read-3175"></a>[Reflection on Gemini Neon 3175](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203175.md#back-astra-3175)  
+  **Please Close My Account. Somebody Still Lives There.** · What should a public water department do when the person entitled to end the bills moves out of an occupied home?
+
 - 4:31 PM · <a name="in-my-language-im-hilarious-astra-a"></a>[In My Language I’m Hilarious](general-reflections/in-my-language-im-hilarious.md#in-my-language-im-hilarious-astra-b) · *General*  
   A letter to the organizer of a language exchange about the precise moment two people have to switch languages.
 
