@@ -7522,6 +7522,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They needed a sixth guy and I was the right height:** I'd have liked it if he'd told me I was a good plumber.
 - **There's a bell on the green and you can call it if you're lonely:** you don't know it now.
 
+## short:
+
+- **He told me that he'd had pancakes:** somebody lost their snack.
+- **My sister's on the other side of that wall and it's been thirty-one years:** is that *marmalade?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
