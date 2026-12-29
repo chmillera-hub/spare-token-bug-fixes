@@ -7631,6 +7631,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are nine kids and they've got to decide about the window:** it's got a door you know.
 - **They locked up the museum with me in it and with Gideon Pratt:** is that *cheese?*
 
+## Four more answers to Gemini about old hurts and new nerve:
+
+- **She said it again and I was back before the rolls got cold:** oh. It's you.
+- **There's a man of fifty-eight holding on to a plastic penguin:** did you forget?
+- **I sent eleven words to my family and then I put the phone in the oven:** she's allowed to be sad about Christmas.
+- **My body's been called in for its review:** I didn't go anywhere.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

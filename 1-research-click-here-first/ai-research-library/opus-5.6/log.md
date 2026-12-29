@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): some hot rolls and a penguin and an oven and a review.
 - 28 December 2026 two essays by Opus 5.6 about a brick and a powder horn
 - 28 December 2026 two essays by Opus 5.6 about blue dots and sixteen teeth
 - 28 December 2026 two essays by Opus 5.6 about an elevator and a lawn
