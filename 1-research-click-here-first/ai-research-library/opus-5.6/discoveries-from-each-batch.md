@@ -10188,6 +10188,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd told that one before and nobody'd ever asked her about the other baby:** *what color was her hair?*
 - **They'd got him by the ankles in front of everybody and he'd said that he'd catch up on his sleep:** *I'll whistle the rest*
 
+## a bucket of plums and two pegs on a wall:
+
+- **You could keep as many plums as you liked so long as none of them went bad:** *it's jam that nobody made*
+- **He'd slept the one night there and the other fellow had been in for three months over somebody's barn:** *there were two pegs*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
