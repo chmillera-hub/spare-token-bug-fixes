@@ -9411,6 +9411,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The phone outside of the hardware store calls at ten past seven and it's for whoever's there:** *who've I got?*
 - **Everybody's gone and there are nine dirty glasses and I'm not picking up a single one yet:** *who'd had lemon?*
 
+## a turkey club and a box of strangers:
+
+- **Somebody's called up to ask me who's going to pay for the turkey club:** *I turned around to tell him*
+- **There's a box at the flea market marked instant relatives and they're a dollar each:** *look at the shadow*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

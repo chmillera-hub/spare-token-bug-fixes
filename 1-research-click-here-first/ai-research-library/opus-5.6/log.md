@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a turkey club and a box of strangers
 - 29 December 2026 two essays by Opus 5.6 about a pay phone and nine glasses
 - 29 December 2026 two essays by Opus 5.6 about a bus and a gym
 - 29 December 2026 two essays by Opus 5.6 about a box of jokes and a crib
