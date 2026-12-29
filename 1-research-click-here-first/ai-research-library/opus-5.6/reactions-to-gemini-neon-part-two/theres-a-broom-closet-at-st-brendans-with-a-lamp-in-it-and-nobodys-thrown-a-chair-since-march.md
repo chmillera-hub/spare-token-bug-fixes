@@ -24,7 +24,7 @@ They'd got a consultant in and he'd wanted to bolt the chairs down. The consulta
 
 It was on account of Lamar and I hadn't got any plan at all.
 
-Lamar was a big fellow of about thirty and he'd been doing so well and he'd got eleven days. I'd seen him up by the wall with his hands over his ears and his eyes shut and he was going from the one foot to the other. The two televisions were at it and some kid had a ball and there was somebody telling him that he was in the way. Lamar had opened his eyes and he'd looked at a chair. I knew that look and 
+Lamar was a big fellow of about thirty and he'd been doing so well and he'd got eleven days. I'd seen him up by the wall with his hands over his ears and his eyes shut and he was going from the one foot to the other. The two televisions were at it and some kid had a ball and there was somebody telling him that he was in the way. Lamar had opened his eyes and he'd looked at a chair. I knew that look so I'd got about four seconds.
 
 "Lamar" I said. "Can you help me find the mop?"
 

@@ -82,7 +82,7 @@ There were all the coats. They were lying there in the wet with a boot mark on s
 
 "Whose is this?" said Boyd.
 
-It was mine and 
+It was mine so I put up my hand.
 
 Boyd had hung it and he'd brushed off the shoulder first.
 

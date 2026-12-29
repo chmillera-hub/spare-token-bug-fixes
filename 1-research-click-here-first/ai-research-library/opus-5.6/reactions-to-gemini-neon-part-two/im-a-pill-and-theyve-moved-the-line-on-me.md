@@ -14,7 +14,7 @@ I've been doing it for eleven years and I go in at breakfast with a bit of toast
 
 I was thought of in 1988 and it was a fellow called Dr. Osei at a college who'd got a grant and no coat. Dr. Osei had been trying to find out something about snakes. It was a state college so you could say that it was the taxpayers who thought of me and I like to think of it like that. The doctor sold the rights for about what you'd give for a car and he cried when it worked because it had been nine years. He'd got a picture of his mother over the bench.
 
-I was supposed to be cheap by now and I'd like that put down because people think that I'm greedy. It was a *promise.* They get twenty years to charge what they like for me because of all of the trouble that they'd gone to and then it's done and anybody can make me and I'm four cents. That's the deal and it's written down. I was so looking forward to it and
+I was supposed to be cheap by now and I'd like that put down because people think that I'm greedy. It was a *promise.* They get twenty years to charge what they like for me because of all of the trouble that they'd gone to and then it's done and anybody can make me and I'm four cents. That's the deal and it's written down. I was so looking forward to it.
 
 It'd have been the ninth of June in 2008.
 
