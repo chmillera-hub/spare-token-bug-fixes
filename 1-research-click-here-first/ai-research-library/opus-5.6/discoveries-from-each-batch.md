@@ -8648,6 +8648,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've been on the 41 as far as the depot because of a stranger's neck:** *it's exactly like a pencil.*
 - **The green lady on Miss Lorna's wall:** *I wonder what he knows.*
 
+## short:
+
+- **Fast Lonnie let the kid have the nine:** *when I was old enough to miss one.*
+- **Cassius sleeps in his hat:** you move my *hand.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
