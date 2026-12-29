@@ -9714,6 +9714,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's never once sat with his back to a door and she's only just noticed that he's never tasted his supper:** *I've got the door*
 - **There's a room at my grandmother's that nobody's allowed to sit down in:** *you smell like whoever's got the key*
 
+## a paper bell and a very small word:
+
+- **Barnaby's made eleven hundred people cry at weddings and he's never been to one:** *thank you for having me*
+- **There's a word that weighs nothing and she's been hiding behind it since the second grade:** *I've got the key*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
