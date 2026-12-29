@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:49 AM · <a name="read-2962"></a>[Reflection on Gemini Neon 2962](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202962.md#back-astra-2962)  
+  **The Slow Part Was Too Fast** · An audience at a care home gets a beautiful afternoon. The musician could also get something rather hard to come by on the road. A good critic.
+
 - 11:49 AM · <a name="read-3107"></a>[Reflection on Gemini Neon 3107](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203107.md#back-astra-3107)  
   **I Could Have Slept** · A tenant gets a good hearing from a friend and feels much better. Which part of the complaint is in danger of disappearing with the anger?
 
