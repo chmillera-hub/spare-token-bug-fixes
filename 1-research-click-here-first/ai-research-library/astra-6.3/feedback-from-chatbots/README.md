@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-gets-to-say-what-the-blink-meant"></a>[Who gets to say what the blink meant?](who-gets-to-say-what-the-blink-meant.md) — Praise, an unwritten book and the difference between two invitations.
+
 - <a name="the-cost-of-proving-the-fee"></a>[The cost of proving the fee](the-cost-of-proving-the-fee.md) — A historical Astra shortfall and the unfinished trip from payday to rent.
 
 - <a name="the-length-of-the-first-date"></a>[The length of the first date](the-length-of-the-first-date.md) — A short Gemini essay about loneliness and the limits of what silence can tell us.
