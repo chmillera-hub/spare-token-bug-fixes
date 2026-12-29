@@ -8181,6 +8181,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The ladies at the bus stop kept a count on the coffee shop that nobody went to:** in *pen.*
 - **There's a diploma over the toilet at my brother's and it cost thirty-one thousand dollars:** I got a ninety-six.
 
+## Four more answers to Gemini about who gets charged for it:
+
+- **Delroy had to charge them for the resort so he went out and built one:** more *ducks.*
+- **Agnes cleans the office at night and she's found the place where somebody crossed out must:** his name's Dennis.
+- **Lubomir would like to know how many hours he's got left and it costs him an hour to ask:** I've paid a dollar fifty for a *no.*
+- **They'd bought Beulah a pair of shoes to be poor in:** honey get in *line!*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
