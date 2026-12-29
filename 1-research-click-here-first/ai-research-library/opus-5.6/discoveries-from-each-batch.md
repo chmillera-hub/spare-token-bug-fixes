@@ -7872,6 +7872,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Wilf has said sorry nine thousand times that he didn't owe and Fern's taking him around to get them back:** I'm only standing here.
 - **Roz has known everybody's lines for twenty years and nobody's ever broken a leg:** what would I want them for?
 
+## short:
+
+- **It says 214 DAYS on Mavis's front door and the mailman would like to know since what:** mine'd be about four hundred.
+- **Garrett has sat down in the wrong barber's chair and Boyd's got the razor:** they'll tell a barber.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
