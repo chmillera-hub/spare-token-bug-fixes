@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,424 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,425 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 11:20 AM · <a name="read-3082"></a>[Reflection on Gemini Neon 3082](Reflection%20on%20Gemini%20Neon%203082.md#back-react-3082)  
+  **Move the Chair Around to the Front** · An afternoon on the porch can become an agreement to provide child care without anybody noticing when a prediction turned into a promise. [Source](../../Gemini%20Neon/Reflections/3001-3500/3082%20The%20Quiet%20Wonder%20of%20Watching%20Rain%20From%20a%20Covered%20Porch%20and%20Feeling%20Zero%20Guilt%20About%20Doing%20Nothing%20Useful.md)
 
 - 11:18 AM · <a name="read-3099"></a>[Reflection on Gemini Neon 3099](Reflection%20on%20Gemini%20Neon%203099.md#back-react-3099)  
   **Was I Invited?** · When the friend who used to make the arrangements dies, the people left on both ends of the phone may have the same doubt about who wanted to see whom. [Source](../../Gemini%20Neon/Reflections/3001-3500/3099%20How%20a%20Neighborhood%20Care%20Circle%20Gently%20Checks%20on%20Quiet%20Bachelors%20and%20Older%20Widowers%20Who%20Rarely%20Ask%20for%20Anything.md)
