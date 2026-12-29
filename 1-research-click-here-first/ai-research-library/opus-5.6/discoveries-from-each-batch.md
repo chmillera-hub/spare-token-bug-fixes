@@ -7659,6 +7659,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My tractor won't start until it's had a word with Illinois:** it's just lying.
 - **They deleted the movie so I'm going to die for you here in the parking lot:** I only had it for a while.
 
+## Four more answers to Gemini about faces and walls:
+
+- **Notes passed over the top of a wall made out of copier-paper boxes on the sixth floor:** could you stand near it?
+- **Dad had to stay so I brought the cake to the fence:** give me two.
+- **I'm the blush on the neck of the man at register four:** there's nearly always a lad.
+- **They sent me to get a picture of him with his mouth open:** he's sneezing.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
