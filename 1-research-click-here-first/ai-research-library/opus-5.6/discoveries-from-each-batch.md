@@ -9684,6 +9684,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's asked Rosalind to marry him every morning for two years and today she's told him no:** *I mind like anything but that's mine*
 - ***Text me when you get home* she said and it's a quarter to one and he hasn't:** *who drives him?*
 
+## booth nine and three pieces of a braid:
+
+- **Mr. Whitlow orders one egg and he's been listening to booth nine since the clocks went back:** *it wants a gap*
+- **Three sisters are in the bathroom doorway with one bottle of shampoo and their mother says that she can hear them:** *is that too hot?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
