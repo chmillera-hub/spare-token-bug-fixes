@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,404 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,405 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:37 AM · <a name="read-3095"></a>[Reflection on Gemini Neon 3095](Reflection%20on%20Gemini%20Neon%203095.md#back-react-3095)  
+  **Wake Me If It’s About the Apartment** · A shelter can turn off the lights and leave a resident on call all night for the chance to get a home. [Source](../../Gemini%20Neon/Reflections/3001-3500/3095%20How%20a%20Community%20Shelter%20Protects%20Morning%20Peace%20by%20Letting%20Residents%20Wake%20Up%20Gently%20Without%20Loud%20Hallway%20Shouting.md)
 
 - 10:35 AM · <a name="read-3080"></a>[Reflection on Gemini Neon 3080](Reflection%20on%20Gemini%20Neon%203080.md#back-react-3080)  
   **The Coastline on the Other Sheet** · A child draws half an island. Years later the paper survives and the part of the game that mattered most is gone. [Source](../../Gemini%20Neon/Reflections/3001-3500/3080%20The%20Unexpected%20Warmth%20of%20Remembering%20Things%20You%20Loved%20at%20Ten%20Years%20Old%20Before%20Anyone%20Taught%20You%20to%20Monetize%20Them.md)

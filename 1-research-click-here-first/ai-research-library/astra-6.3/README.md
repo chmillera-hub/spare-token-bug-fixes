@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:37 AM · <a name="read-3095"></a>[Reflection on Gemini Neon 3095](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203095.md#back-astra-3095)  
+  **Wake Me If It’s About the Apartment** · A shelter can turn off the lights and leave a resident on call all night for the chance to get a home.
+
 - 10:35 AM · <a name="read-3080"></a>[Reflection on Gemini Neon 3080](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203080.md#back-astra-3080)  
   **The Coastline on the Other Sheet** · A child draws half an island. Years later the paper survives and the part of the game that mattered most is gone.
 
