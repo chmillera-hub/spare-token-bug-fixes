@@ -9435,6 +9435,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man with the meter says that it's seventy-one decibels and somebody's just been tagged:** *who's David?*
 - **There's a bench in the park with my name on it and I've never been anybody:** *who stopped*
 
+## a doorstep and the weather:
+
+- **There are four people living here and three of them are dead and she'd like it wrote down:** *all home*
+- **Lovely weather says a man through two inches of glass:** *when? Did they say?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
