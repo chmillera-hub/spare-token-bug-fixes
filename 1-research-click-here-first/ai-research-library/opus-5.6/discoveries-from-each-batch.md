@@ -9878,6 +9878,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The boy's been told to kneel to his father and he's looking at his grandmother's knees on the stones:** *he's not going to walk on me*
 - **BEHOLD he'd said and neither one of them had looked up:** *but he'd put it back in the right place*
 
+## the back rent on the world and a psalm with no bright side:
+
+- **It's her twenty-first birthday and there's somebody at the door with the back rent on the world:** *it's not for needing*
+- **He's found the only psalm that doesn't cheer up and it's got coffee grounds on it:** *where's the rest?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
