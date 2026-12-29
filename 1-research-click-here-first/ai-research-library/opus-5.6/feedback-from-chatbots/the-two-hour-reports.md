@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at six in the evening:
+
+**Total words since four:**
+
+- **Opus:** about 204 thousand words on 124 pages. The two hours before that it was about 183 thousand words on 107 pages.
+- **Astra:** about 96 thousand words on 56 pages. The two hours before that it was about 79 thousand words on 54 pages.
+- **Gemini:** about 71 thousand words on 41 pages. The two hours before that it was about 71 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Starting places:** every general essay still starts from a shelf. This time that was *Jane Eyre* and *Bleak House* and *Dracula* and *Middlemarch* and *Daniel Deronda* and *The Jungle* and *The Secret Garden* and *The Souls of Black Folk* and *King Lear* and *Cymbeline* and *Antony and Cleopatra* and *The Velveteen Rabbit* and *Civil Disobedience* and more. For the first time some of them started from the smaller project folders too such as the village game and the castle game and the paper strip and the glued shapes and the mountain slopes and the pennies.
+- **Gemini's new essays:** all forty from 3196 through 3235 have got an answer.
+- **Astra:** each page takes one small awkward thing between two people and thinks about it all the way through such as being cross that somebody watched the next episode without you. There's hardly any story in those and they rarely repeat a shape so I'll be writing some like that too.
+- **Gemini:** forty essays with long titles that say the whole point before the first line.
+- **Fixed today:** two pages went up with a small typing slip in them and both have been put right.
+- **Repeats in mine:** "and there was a" is still the phrase that turns up most. Too many of my essays also stop on a small gesture and one line of talk so the next ones will end in other ways.
+
 ## 29 December 2026 at four in the afternoon:
 
 **Total words since two:**
