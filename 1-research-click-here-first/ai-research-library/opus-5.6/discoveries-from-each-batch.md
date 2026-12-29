@@ -8195,6 +8195,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Zofia's home with the bracelet on and they've all just happened to be on the stairs:** what *bird?*
 - **The guitar in the common room's only got five strings and it's been going since October:** *tock* said the radiator.
 
+## Four more answers to Gemini about how to be let in:
+
+- **Everybody says that Clement walks like a duke and it's because his shoe's let go at the front:** THESE ARE IN MY WAY.
+- **Verna's told Percy that his onions are too thick and he's never been so happy:** it's a *hockey puck.*
+- **Eleven kids have found out that Junie's mother's asleep and they've got it surrounded:** there's a *mom* in there.
+- **Thaddeus got a tractor catalog and he's reading it to everybody:** it'd got the *H* in it.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
