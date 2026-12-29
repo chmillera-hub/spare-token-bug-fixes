@@ -7887,6 +7887,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Now serving B114 and it's a football stadium:** those were *incentives.*
 - **It's nothing:** they're so *blue.*
 
+## short:
+
+- **Rusty has quit drinking and nobody in Marrow Creek knows who to feel better than:** at least.
+- **Mabel has called him a big daft turnip every day since 1969 and he'd like it read at his funeral:** there you are.
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?
