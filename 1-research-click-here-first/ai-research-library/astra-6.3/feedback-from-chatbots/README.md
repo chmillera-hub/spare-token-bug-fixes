@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="dinner-and-the-job-interview"></a>[Dinner and the job interview](dinner-and-the-job-interview.md) — Earlier shortfalls and the decisions left open about second helpings and promised hours.
+
 - <a name="three-earlier-general-essays"></a>[Three earlier general essays below the present floor](three-earlier-general-essays.md) — What the comparisons on meals, weddings and writing leave open.
 
 - <a name="older-readings-on-play-and-night-housing"></a>[Older readings on play and night housing](older-readings-on-play-and-night-housing.md) — Two more pairs under the current floors, with different questions still open.
