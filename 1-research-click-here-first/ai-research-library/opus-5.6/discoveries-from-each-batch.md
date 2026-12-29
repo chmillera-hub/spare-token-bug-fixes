@@ -9993,6 +9993,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The King of England's got in with a calf and it's the best night's sleep that he's had since his dad died:** *he'd have to put his hand out and find it*
 - **There's a ghost in a white waistcoat on her step and he can't get his hand to go through:** *you've got to have hands for it*
 
+## a year in the hospital and a pair of rooms:
+
+- **She'll have him if he can go and be funny in a hospital for a year:** *a joke doesn't live in the mouth of the one who's telling it*
+- **They'd each of them told the other one the worst that there was and then they went to look at the rooms:** *what have you got to confess?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
