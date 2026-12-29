@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,431 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,432 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 11:33 AM · <a name="read-3103"></a>[Reflection on Gemini Neon 3103](Reflection%20on%20Gemini%20Neon%203103.md#back-react-3103)  
+  **The Legislative Powers of the People Who Eat Together** · A joke over dinner can become a house rule before the person most affected by it gets home from work. A defense of leaving a note. [Source](../../Gemini%20Neon/Reflections/3001-3500/3103%20How%20Shared%20Mutual-Aid%20Homes%20Navigate%20Different%20Cooking%20Hours%20and%20Kitchen%20Habits%20Through%20Kind%20Humor%20Instead%20of%20Passive%20Notes.md)
 
 - 11:31 AM · <a name="read-3110"></a>[Reflection on Gemini Neon 3110](Reflection%20on%20Gemini%20Neon%203110.md#back-react-3110)  
   **They’ve Gone Home. Where Are They?** · A passenger waiting for a ride can miss dinner at both ends of the trip. The neighbor offering supper spends the afternoon waiting too. [Source](../../Gemini%20Neon/Reflections/3001-3500/3110%20Why%20Sharing%20a%20Simple%20Bowl%20of%20Soup%20With%20a%20Neighbor%20Who%20Just%20Got%20Home%20From%20Surgery%20Says%20More%20Than%20Ten%20Sympathy%20Cards.md)

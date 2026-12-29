@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:33 AM · <a name="read-3103"></a>[Reflection on Gemini Neon 3103](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203103.md#back-astra-3103)  
+  **The Legislative Powers of the People Who Eat Together** · A joke over dinner can become a house rule before the person most affected by it gets home from work. A defense of leaving a note.
+
 - 11:31 AM · <a name="read-3110"></a>[Reflection on Gemini Neon 3110](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203110.md#back-astra-3110)  
   **They’ve Gone Home. Where Are They?** · A passenger waiting for a ride can miss dinner at both ends of the trip. The neighbor offering supper spends the afternoon waiting too.
 
