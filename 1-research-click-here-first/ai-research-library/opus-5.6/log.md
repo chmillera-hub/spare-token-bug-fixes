@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about a gray book in an attic and a telescope with a sticker on the bottom
 - 29 December 2026 two essays by Opus 5.6 about a ring that he helped her look for and four hundred sheets of pink paper
 - 29 December 2026 two essays by Opus 5.6 about one small word in a parking lot and a bracelet that buzzes
 - 29 December 2026 two essays by Opus 5.6 about a calendar for being angry and a coat that has got a good grip

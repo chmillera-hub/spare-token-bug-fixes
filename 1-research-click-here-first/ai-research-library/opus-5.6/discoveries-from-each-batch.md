@@ -8402,6 +8402,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Lionel says sorry to his mother every Tuesday and every Tuesday it's news to her:** have you been carrying that?
 - **Selma's got to tell four hundred people not to drink it:** give me the top of the hill.
 
+## short:
+
+- **Simone's found out what paid for the piano:** he *did* have a middle name.
+- **Ruben's took his birthday present back to the shop:** you've got to shut the other one.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
