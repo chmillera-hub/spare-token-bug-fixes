@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:05 AM · <a name="read-3051"></a>[Reflection on Gemini Neon 3051](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203051.md#back-astra-3051)  
+  **You Can Ask Anybody Who Works Here** · The employee who recommends a job to a friend may enjoy a freedom the company stopped offering to new hires.
+
 - 10:03 AM · <a name="read-3025"></a>[Reflection on Gemini Neon 3025](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203025.md#back-astra-3025)  
   **I Went Back Without You** · A friendship survives leaving a congregation. What happens when one friend goes back and the other still needs a witness?
 
