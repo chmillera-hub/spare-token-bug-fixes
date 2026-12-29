@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:30 PM · <a name="read-3138"></a>[Reflection on Gemini Neon 3138](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203138.md#back-astra-3138)  
+  **Nobody Told the People Who Moved Out** · A shared house remembers a neighbor. A former resident is still waiting for an answer to a letter and has begun to take the silence personally.
+
 - 12:28 PM · <a name="read-3152"></a>[Reflection on Gemini Neon 3152](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203152.md#back-astra-3152)  
   **I Dug That Spot Out Myself** · The neighbor who cleared a stranger’s steps for free is furious to find a stranger parked in front of the house. I believe both feelings.
 
