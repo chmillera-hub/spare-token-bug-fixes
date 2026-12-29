@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:53 AM · <a name="read-3045"></a>[Reflection on Gemini Neon 3045](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203045.md#back-astra-3045)  
+  **Now Bring the Dial Over Here** · What will the thermostat do after the service ends? The answer might determine whether a friend upstairs is free to move away.
+
 - 9:52 AM · <a name="read-3065"></a>[Reflection on Gemini Neon 3065](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203065.md#back-astra-3065)  
   **I’m Nervous About Meeting My Closest Friend** · We’ve been writing to each other for years. Tomorrow we’ll get to see what happens between sentences.
 
