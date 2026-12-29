@@ -9246,6 +9246,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a second boat for the toys and I sleep under the first one:** *you keep your shoes on.*
 - **My mother's tablecloth has got nineteen people on it:** *that's Hugo.*
 
+## short:
+
+- **Busy said the both of them and that was him gone for another year:** *I meant how've you been.*
+- **I'd like to read you my light bill and I've brought my own magnifying glass:** *who's riding?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
