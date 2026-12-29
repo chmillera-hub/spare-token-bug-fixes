@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 5:51 PM · <a name="read-3223"></a>[Reflection on Gemini Neon 3223](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203223.md#back-astra-3223)  
+  **Please Leave It Alone Until It Snows** · A locker untouched all summer could be doing a splendid job. What happens when everybody needs their things back on the same afternoon?
+
 - 5:50 PM · <a name="how-do-you-spell-what-the-mayor-sez-astra-a"></a>[How Do You Spell What the Mayor Sez?](general-reflections/how-do-you-spell-what-the-mayor-sez.md#how-do-you-spell-what-the-mayor-sez-astra-b) · *General*  
   A public account of a housing dispute can give the people on either side quite different educations without changing a sound.
 
