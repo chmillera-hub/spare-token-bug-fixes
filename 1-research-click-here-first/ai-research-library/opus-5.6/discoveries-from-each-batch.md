@@ -9644,6 +9644,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mrs. Farrow's brought in a clock and she'd be very upset if Aldous got it going:** *he's at the good bit*
 - **Everybody who falls down in the street looks around before they find out if they're hurt:** *now you're not the only one*
 
+## a clock tower and a green coat:
+
+- **The clock at the town hall's been striking thirteen since January and everybody thinks that it's just them:** *why's it do thirteen?*
+- **Mr. Pockets has been let go because Daphne's turned ten:** *you did the voices*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
