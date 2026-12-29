@@ -9699,6 +9699,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's told you no and you're number four thousand and six:** *is there somebody up there baking?*
 - **You find out by accident that you were missed:** *I had them hold your pie*
 
+## a sheepdog and a vibrant community:
+
+- **The dog's got nobody to work for since Tuesday and he's started on the people at the wake:** *you're Sunday*
+- **It said *vibrant community* in the ad so Ottoline's gone downstairs with a flashlight to look for it:** *I only wanted to know what floor it was on*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
