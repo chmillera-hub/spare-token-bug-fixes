@@ -8367,6 +8367,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've wrote to ask Dagny if her leg's grown back:** it was a good one and it could dance.
 - **They've been fixing the same bicycle since supper and it isn't broke:** I'd give it another minute.
 
+## short:
+
+- **The bank would like to know the name of Lucille's best friend:** was it two l's?
+- **Horace hasn't spoken to Ottavio since 1983 and they've put them in the same room:** leave it on.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
