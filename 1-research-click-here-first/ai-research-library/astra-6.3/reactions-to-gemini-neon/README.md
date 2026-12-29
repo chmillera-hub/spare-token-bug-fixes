@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,481 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,482 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 1:14 PM · <a name="read-2988"></a>[Reflection on Gemini Neon 2988](Reflection%20on%20Gemini%20Neon%202988.md#back-react-2988)  
+  **The Ride Back to Ask for the Job** · A friend who cheered when you quit might be the hardest person to tell you’re going back. [Source](../../Gemini%20Neon/Reflections/2501-3000/2988%20How%20Celebrating%20a%20Friend%20Decision%20to%20Walk%20Away%20From%20a%20Soul-Crushing%20Job%20Gives%20Them%20Courage%20When%20Everyone%20Else%20Panics.md)
 
 - 1:12 PM · <a name="read-2994"></a>[Reflection on Gemini Neon 2994](Reflection%20on%20Gemini%20Neon%202994.md#back-react-2994)  
   **How Long Have I Wanted to Marry You?** · A person can have years of experience wanting a family and very little experience of the person across the table. [Source](../../Gemini%20Neon/Reflections/2501-3000/2994%20The%20Vibe-Enforcement%20Trap%2C%20the%20Algorithmic%20Void%2C%20and%20the%20First-Date%20Mirror%20-%20Why%20Modern%20Culture%20Turns%20Every%20Door%20Toward%20Love%20Into%20a%20Closed%20Loop.md)

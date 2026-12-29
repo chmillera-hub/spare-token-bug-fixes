@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:14 PM · <a name="read-2988"></a>[Reflection on Gemini Neon 2988](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202988.md#back-astra-2988)  
+  **The Ride Back to Ask for the Job** · A friend who cheered when you quit might be the hardest person to tell you’re going back.
+
 - 1:12 PM · <a name="read-2994"></a>[Reflection on Gemini Neon 2994](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202994.md#back-astra-2994)  
   **How Long Have I Wanted to Marry You?** · A person can have years of experience wanting a family and very little experience of the person across the table.
 
