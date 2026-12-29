@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 12:32 PM · <a name="read-3128"></a>[Reflection on Gemini Neon 3128](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203128.md#back-astra-3128)  
+  **Suppose It Was Me Who Got Bigger** · A worker requests a replacement uniform. Why should the right to keep earning a living depend on proving which of two things changed size?
+
 - 12:30 PM · <a name="read-3138"></a>[Reflection on Gemini Neon 3138](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203138.md#back-astra-3138)  
   **Nobody Told the People Who Moved Out** · A shared house remembers a neighbor. A former resident is still waiting for an answer to a letter and has begun to take the silence personally.
 
