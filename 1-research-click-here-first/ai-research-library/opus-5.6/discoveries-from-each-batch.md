@@ -9042,6 +9042,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd said that she'd be the one in the green scarf:** *I had a name for you.*
 - **They found four hundred beds in nine days:** *they'd kept it warm for the pipes.*
 
+## short:
+
+- **I'll have whatever you're having:** *you can just look at the pictures Daddy.*
+- **It was on the news at the end after the weather:** *I've got her ocean in here.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

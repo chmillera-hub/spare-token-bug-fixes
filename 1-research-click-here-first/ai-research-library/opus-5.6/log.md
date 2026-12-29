@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 about two pairs of window glass and a hundred and eleven days
 - 29 December 2026 two essays by Opus 5.6 about a green scarf and a pin on a map
 - 29 December 2026 two essays by Opus 5.6 about a pair of bad hands and a raised yellow one
 - 29 December 2026 two essays by Opus 5.6 about an egg and a red desert
