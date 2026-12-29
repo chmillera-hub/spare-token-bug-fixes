@@ -8377,6 +8377,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bram's been driving him for nineteen years and he's only ever seen the back of his own head:** is there a lot of it?
 - **Why did you pat your pockets when they told you?** She'd put her crackers down next to mine.
 
+## short:
+
+- **Hester's got Marisol's and Marisol's got hers:** I got her in the mail.
+- **Edgar laughs in his sleep and he won't tell her what's so funny:** do the *priest* one.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
