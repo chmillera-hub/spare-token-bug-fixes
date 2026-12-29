@@ -8104,6 +8104,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Why Tobin stole that hat:** give me my *hat.*
 - **Ferrell's going to teach him how to be sorry and he'll need a clamp:** where's that *go?*
 
+## short:
+
+- **Hildy's married to a man whose first wife is still in the cupboards:** more *salt* you fool.
+- **Truman remembers every kind thing that anybody ever did and nobody'll believe him:** that wasn't me.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
