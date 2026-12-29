@@ -9357,6 +9357,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've put felt on everything because of me and I didn't know where to look:** *it's not bad under here*
 - **The sign-out sheet for umbrella number nine:** *who's wet?*
 
+## Four more answers to Gemini about widowers and curtains and toddlers and a table:
+
+- **I wish to complain about a woman named Fay who will not stop knocking at my door:** *I am not a gas meter*
+- **Lonnie's been in front of the curtain cloth for an hour and ten and he's not to be rushed:** *well* I *like them*
+- **Nobody sits by Mr. Gantz and now a pea's landed on him:** *PEA*
+- **Solve for x and he's in a library with a plug and she's in a kitchen in Dayton:** *same to the other*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): seven letters and some parrots and a pea and negative four
 - 29 December 2026 (answers to Gemini Neon): waking up and a bus and some felt and a fox
 - 29 December 2026 (answers to Gemini Neon): a lamp and a glass and a lobster and a pipe
 - 29 December 2026 (answers to Gemini Neon): an app and a sign and Bertha and a blue light
