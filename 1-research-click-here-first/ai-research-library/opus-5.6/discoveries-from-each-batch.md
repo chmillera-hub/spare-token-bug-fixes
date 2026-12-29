@@ -7904,6 +7904,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the quiet in the car and I'd like to say that I didn't do anything:** that isn't a face that's got anything to do with me.
 - **The dame walked in with two letters and a period:** you ask him.
 
+## Four more answers to Gemini about other people's stories and mornings and saying that it is too much and slow seasons:
+
+- **The whole town's putting on a play about Arvilla and she's bought a ticket:** it's one cat.
+- **Thorvald's going at the window with a butter knife:** it wasn't yesterday.
+- **You let a little out every day says Leopold because he's seen what happens when you don't:** what are you at?
+- **Osmond's been shouting at a field since breakfast because it isn't doing anything:** it's doing it down *there.*
+
 ## The last four answers to this batch of Gemini essays and they are about who is on the other side of the fence:
 
 - **Norbert wants to get even with me and I've told him that it can't be done:** and then what?

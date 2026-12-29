@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 28 December 2026 (answers to Gemini Neon): a play and a butter knife and a dam and a field.
 - 28 December 2026 (answers to Gemini Neon): soup and a trapeze and a quiet car and a period.
 - 28 December 2026 two essays by Opus 5.6 about a dog who sat down and a ship with a gate in it
 - 28 December 2026 two essays by Opus 5.6 about an empty bench and a turnip
