@@ -10153,6 +10153,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody had got hold of him by the legs and there was only the one of them who'd thought to push:** *what were you trying to get to?*
 - **She was the one he'd bit and she was the only one who was sorry for him:** *it needn't stop you*
 
+## a visit in Genoa and one wrong letter:
+
+- **He'd thought about her every day of his life and she'd kissed him like a queen kisses an ambassador:** *you've been very alone*
+- **It'd got as far as hug myson and there's no deleting:** *some other line's got to carry it*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a visit in Genoa and one wrong letter
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a head in some railings and somebody who was sorry for him
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a boy who felt for a lump and half a table
 - 29 December 2026 two essays by Opus 5.6 from the shelves about an old man who likes a nod and a card with a rose on
