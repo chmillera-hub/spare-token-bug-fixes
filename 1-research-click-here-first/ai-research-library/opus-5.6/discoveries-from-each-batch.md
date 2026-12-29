@@ -9455,6 +9455,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's got as far as the elbow and it's the fourth time and it's a size bigger again:** *has he got long arms?*
 - **The back door of the bakery's open at three in the morning and you can sit on the flour:** *I saw that the door was open*
 
+## a bear and a pair of shoes:
+
+- **The walls are thin at the Starlite so everybody knows what happened to the bear:** *a small red what?*
+- **Councilwoman Batts is lying on the floor and she'd like it entered in the minutes:** *you want something under your head*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
