@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,417 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,418 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 11:08 AM · <a name="read-3105"></a>[Reflection on Gemini Neon 3105](Reflection%20on%20Gemini%20Neon%203105.md#back-react-3105)  
+  **Would You Turn It Upside Down?** · A friend moves away before a shared interest gets interesting. I wonder how much good news we leave out for fear of making each other homesick. [Source](../../Gemini%20Neon/Reflections/3001-3500/3105%20Why%20Calling%20a%20Friend%20Just%20to%20Say%20I%20Saw%20Something%20That%20Made%20Me%20Think%20of%20You%20Keeps%20Love%20Warm%20Across%20Long%20Distances.md)
 
 - 11:06 AM · <a name="read-3101"></a>[Reflection on Gemini Neon 3101](Reflection%20on%20Gemini%20Neon%203101.md#back-react-3101)  
   **I Can Watch Your Plate** · A toddler wants air. A parent wants air. How did they get into a fight about it, and which way does the dining room door open? [Source](../../Gemini%20Neon/Reflections/3001-3500/3101%20How%20Unconditional%20Community%20Dining%20Rooms%20Welcome%20Families%20With%20Noisy%20Toddlers%20Without%20Stares%20or%20Tight%20Shoulders.md)

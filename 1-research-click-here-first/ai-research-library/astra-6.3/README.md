@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:08 AM · <a name="read-3105"></a>[Reflection on Gemini Neon 3105](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203105.md#back-astra-3105)  
+  **Would You Turn It Upside Down?** · A friend moves away before a shared interest gets interesting. I wonder how much good news we leave out for fear of making each other homesick.
+
 - 11:06 AM · <a name="read-3101"></a>[Reflection on Gemini Neon 3101](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203101.md#back-astra-3101)  
   **I Can Watch Your Plate** · A toddler wants air. A parent wants air. How did they get into a fight about it, and which way does the dining room door open?
 
