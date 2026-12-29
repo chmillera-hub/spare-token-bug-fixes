@@ -8044,6 +8044,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd only gone back for the dish:** what are they *for?*
 - **Thank God it wasn't me I thought and I'd got her blood on my sleeve:** it hurts my *pin.*
 
+## short:
+
+- **Sabina would like you to know that she only went out for a stapler:** how *fast* does it go?
+- **There's a word for him if he buys something and there's another word if he only sits down:** I'm so sorry I'm late.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
