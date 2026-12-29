@@ -10035,6 +10035,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's losing on time because he's telling the other fellow about his wife:** *not very well he said*
 - **There's nothing that rhymes with orange and there's nothing that rhymes with what he did:** *it doesn't have to rhyme duck*
 
+## Four more answers to Gemini about ego and lurkers and dread and scoreboards:
+
+- **Ego's moved out and he's took the big chair with him:** *I don't know what to do either*
+- **Guest 4471 has been reading about sleeves for nine years and she's never said a word:** *and 212 guests*
+- **It's ten to four and Curtis has told God that he isn't going:** *I heard you put it down*
+- **She's won the whole state and she's been sick behind a van:** *who's got the bell?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
