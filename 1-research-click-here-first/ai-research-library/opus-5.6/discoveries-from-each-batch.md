@@ -9113,6 +9113,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Norbert's missed the exit and he's bought a goose:** *nothing was the matter.*
 - **They're all talking about Faye in the copy room:** *what color does she like?*
 
+## Four more answers to Gemini about spirals and scores and being angry and staying soft:
+
+- **Hester's at the same window again and she's eleven steps up:** *was that there?*
+- **Nobody knows who's winning:** *it gets dark.*
+- **Bettina's said that she's angry and the peas are still going around:** *start with the Wednesday.*
+- **Enid had her fists ready and somebody'd left a bag of plums on her step:** *it isn't at you.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

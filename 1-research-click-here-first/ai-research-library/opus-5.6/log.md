@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): a tower and a horseshoe and some peas and some plums
 - 29 December 2026 (answers to Gemini Neon): Toledo and a sink and a goose and a copy room
 - 29 December 2026 two essays by Opus 5.6 about a small red boat and the whole of the sky
 - 29 December 2026 two essays by Opus 5.6 about a steel box and twenty-two rich men
