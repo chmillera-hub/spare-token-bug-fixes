@@ -9802,6 +9802,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nadine's took the *OUT OF ORDER* sign off of the vending machine and she's put it around her own neck:** *she thinks that it's too close to the building*
 - **He's fifty-three and his sister's mailed him two hundred and fourteen questions that he'd wrote down when he was nine:** *who else is up here?*
 
+## Four more answers to Gemini about crying and slow days and charity and the rent:
+
+- **He's sat down in the chair for his license picture and it's started and there's a box on the form for *why*:** *you don't have to find it*
+- **Enid's down to the one click and she'd like to know if she ought to go home:** *you're holding up my head*
+- **They've hired a lady to tie a bow on the food pantry and she charges by the foot:** *you can't put a bow on that*
+- **Mr. Oberg would like to leave the rent where it is and the box on his desk has told him that he's wrong:** *you ask it to show its work*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
