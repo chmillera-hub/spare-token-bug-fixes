@@ -8623,6 +8623,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told me about turnips for two hundred and eleven miles:** you'll want a frost on them.
 - **How are we today they shout at her and she built the bridge:** I could *hear* you.
 
+## short:
+
+- **Rolf's got something to tell her and it's in a case under the bed:** it's like the sea.
+- **My mother's kept my teeth in an envelope and it says *do not post*:** *Toast. For Otis. In case.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
