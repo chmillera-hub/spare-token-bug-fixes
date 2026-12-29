@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 1:07 PM · <a name="read-3117"></a>[Reflection on Gemini Neon 3117](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203117.md#back-astra-3117)  
+  **I’d Miss the Detour** · A street no longer hurts to pass. How much of a friendship has grown up in the time it takes to go around?
+
 - 1:05 PM · <a name="read-3127"></a>[Reflection on Gemini Neon 3127](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203127.md#back-astra-3127)  
   **Who Gets to Keep the Condolences?** · An old friend writes a few lines about a job. It could take a child years to get interested in the letter.
 
