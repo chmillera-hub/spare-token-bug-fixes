@@ -58,7 +58,7 @@ Oliver had got something in back of him. He'd gone pink up to the hat. The box h
 
 I'd sat down on the grass in my work skirt and I'd got it open.
 
-My notes was yellow. They'd been flattened out and there were some that he'd got to stick together with tape where they had been through the machine and you could see how he'd had to look for which bit went with which. He'd had a job to do it. Oliver had got the woman who does the office at night to save him the bag. He'd been on at it since the spring.
+My notes were yellow. They'd been flattened out and there were some that he'd got to stick together with tape where they had been through the machine and you could see how he'd had to look for which bit went with which. He'd had a job to do it. Oliver had got the woman who does the office at night to save him the bag. He'd been on at it since the spring.
 
 *O. saw a worm.* That was the one on the top. *O. lost the race and doesn't mind. O. thinks it's like before you were born.*
 

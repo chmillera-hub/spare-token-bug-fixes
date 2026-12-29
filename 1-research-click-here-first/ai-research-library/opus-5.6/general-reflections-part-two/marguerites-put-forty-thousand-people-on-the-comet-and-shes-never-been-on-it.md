@@ -46,7 +46,7 @@ You could hear the bulbs and there's about four thousand of them and they'll hum
 
 "Whose?" said Odell.
 
-All nine had all looked around. It's a queer thing to look for who it is that you've been minding and find that he's gone home and there was only the sign and there was a nail in it.
+All nine had looked around. It's a queer thing to look for who it is that you've been minding and find that he's gone home and there was only the sign and there was a nail in it.
 
 And they'd all looked at the front car then and that car's red and it's got a comet down the side with a face on it. Hector had did the face and nobody had got a foot in it because you'd have thought that it was somebody's bedroom. They'd got their hands in their pockets and they were laughing a bit and I'd seen that they were *shy.* You'd get so used to being the one who's stood on the platform. It gets in to how you think that you're made because nobody's told you otherwise.
 
@@ -56,7 +56,7 @@ And they'd all looked at the front car then and that car's red and it's got a co
 
 It was Wyn who had took her by the elbow and walked her down there and put her in.
 
-Marguerite had sat right on the edge like you'd sit in a doctor's. She'd got her purse on her knee. The rest would all of them got in after that with a lot of squeaking and *you go* and *no you go* and there was Hector with his knees up around his ears. I'd got in the second one. And there everybody sat. It'd gone very quiet and I'd wondered what it was that they were all waiting for and then I'd seen that there wasn't anybody to do the bars.
+Marguerite had sat right on the edge like you'd sit in a doctor's. She'd got her purse on her knee. The rest had all of them got in after that with a lot of squeaking and *you go* and *no you go* and there was Hector with his knees up around his ears. I'd got in the second one. And there everybody sat. It'd gone very quiet and I'd wondered what it was that they were all waiting for and then I'd seen that there wasn't anybody to do the bars.
 
 She'd started to get up.
 
