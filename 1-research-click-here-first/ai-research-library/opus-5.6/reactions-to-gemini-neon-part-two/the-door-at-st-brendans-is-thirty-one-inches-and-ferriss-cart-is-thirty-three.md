@@ -84,7 +84,7 @@ Ferris looked down and the cart was still there with the tarp steaming right bes
 
 "It's about *twice* as long as he is" said Ferris and he'd left his hand up there on the table next to the bread.
 
-Nobody's ever has never put it back on. It turned out that it was a good deal easier for the wheelchairs and for the lady with the twins. There's a big heavy curtain there now that somebody had sewed and there's a line on the frame in pencil and a date.
+Nobody's ever put that door back on. It turned out that it was a good deal easier for the wheelchairs and for the lady with the twins. There's a big heavy curtain there now that somebody had sewed and there's a line on the frame in pencil and a date.
 
 *33* it says. *Ferris.*
 
