@@ -9535,6 +9535,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Teresa listens to your engine with a stick and then she listens to you:** *let it run*
 - **Ines and Paloma have been fighting over whose turn it is to be their mother:** *who's doing you?*
 
+## a car horn and a white thread:
+
+- **There are nineteen walkers in the hallway and one of them has got horns:** *what did you use to go fast on?*
+- **There's a wedding dress in the window of the pawnshop and it's been down the aisle nineteen times:** *you only went first*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
