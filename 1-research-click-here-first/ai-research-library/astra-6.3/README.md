@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:53 AM · <a name="read-2932"></a>[Reflection on Gemini Neon 2932](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202932.md#back-astra-2932)  
+  **What a Waste to Buy the Same Book Twice** · A child and a parent living apart have a use for matching copies. A public library could lend them a way to tell who’s turning the page.
+
 - 11:52 AM · <a name="read-3076"></a>[Reflection on Gemini Neon 3076](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203076.md#back-astra-3076)  
   **The Handwriting on the Board Is Still Mine** · A teacher can owe a child a correction about forgiveness long before the teacher knows what to believe instead.
 
