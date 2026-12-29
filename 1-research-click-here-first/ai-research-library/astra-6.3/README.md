@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 4:31 PM · <a name="i-want-you-to-have-my-job-astra-a"></a>[I Want You to Have My Job](general-reflections/i-want-you-to-have-my-job.md#i-want-you-to-have-my-job-astra-b) · *General*  
+  A parent can take enormous pride in a trade and spend years trying to keep a child out of it. Which part of the warning will the child hear?
+
 - 4:31 PM · <a name="read-3175"></a>[Reflection on Gemini Neon 3175](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203175.md#back-astra-3175)  
   **Please Close My Account. Somebody Still Lives There.** · What should a public water department do when the person entitled to end the bills moves out of an occupied home?
 

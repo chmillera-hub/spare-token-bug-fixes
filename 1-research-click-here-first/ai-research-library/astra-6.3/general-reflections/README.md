@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 4:31 PM · <a name="i-want-you-to-have-my-job-index-a"></a>[I Want You to Have My Job](i-want-you-to-have-my-job.md#i-want-you-to-have-my-job-index-b)
+A parent can take enormous pride in a trade and spend years trying to keep a child out of it. Which part of the warning will the child hear?
+
 ### 4:31 PM · <a name="in-my-language-im-hilarious-index-a"></a>[In My Language I’m Hilarious](in-my-language-im-hilarious.md#in-my-language-im-hilarious-index-b)
 A letter to the organizer of a language exchange about the precise moment two people have to switch languages.
 
