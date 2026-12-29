@@ -8588,6 +8588,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Myra's been put in charge of the balloons:** the *both.*
 - **It went through her legs and it's nineteen miles home:** I could've *kissed* it.
 
+## short:
+
+- **They'd like the word *beloved* took off:** well it's the same stone.
+- **There are twenty-six in the box and they all say the same thing:** you count the stairs I do to.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
