@@ -8387,6 +8387,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's Wednesday so it's Leonie's turn to be dead:** eat your chop.
 - **He took the door off of eleven hundred houses and they've hired one of them to cry:** who'll let you in now?
 
+## short:
+
+- **Viola's mad at him on even days and Cass has got the odd ones:** you're up.
+- **Rollo's shaking hands with his coat:** mind the stitching. It's a good jacket.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
