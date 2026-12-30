@@ -11883,6 +11883,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What was his name:** *I'd got two names.*
 - **Dave wanted his place in the line:** *I'd be the wheel then.*
 
+## short:
+
+- **The part that they leave off:** *has everybody eaten?*
+- **He wrote it down so that you'd know:** *I've got nine.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
