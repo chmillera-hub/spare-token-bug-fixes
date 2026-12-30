@@ -44,7 +44,7 @@ So that's what she'd been doing in there and she was in there every day of the w
 
 There was a child sent over with the jelly one time. She was new and she'd got freckles and she talked a blue streak.
 
-"Oh I thought it was *chicken* you wanted when it's jelly" said the girl. She wasn't being smart and she'd been told and she was only trying to get it straight because she'd been told.
+"Oh I thought it was *chicken* you wanted when it's jelly" said the girl. She wasn't being smart. She was only trying to get it straight because that's how she'd been told it.
 
 And Mrs. Snow sat up. She hadn't sat up by herself in a year and she was furious and she'd got spots on her cheeks and it must have been wonderful.
 
