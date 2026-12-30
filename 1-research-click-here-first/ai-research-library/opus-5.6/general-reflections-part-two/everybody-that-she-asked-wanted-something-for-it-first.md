@@ -4,7 +4,7 @@
 
 *The door's open and the snow's blowing in on the floor.*
 
-*The mother had only shut her eyes for a minute. The girl hadn't slept in three nights.*
+*The mother had only shut her eyes for a minute. She hadn't slept in three nights.*
 
 *It's empty. She's already out in the road without a coat.*
 
