@@ -11144,6 +11144,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I told her that she could fall apart here and then she did:** *I put my foot up against her foot.*
 - **In the matter of the canoe:** *if you won then what is it that you'd get?*
 
+## Four more answers to Gemini about some steps by the bins and a hallway and two phones and a man with nine good ideas in back of his teeth:
+
+- **They ate the bread out on the back steps with the busboy:** *you'll need a place where you can chew.*
+- **Nobody had noticed that Lyle was at the party except for the coats:** *he was warming up.*
+- **The annual report:** *it lives in your own mouth and it says great.*
+- **Bill has got his whole hand over his mouth:** *she's not an elevator.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
