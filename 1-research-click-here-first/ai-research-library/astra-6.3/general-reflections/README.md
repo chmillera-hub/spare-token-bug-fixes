@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:46 PM CST · <a name="quietness-is-not-consent-when-power-rewards-noise-index-a"></a>[Quietness Is Not Consent When Power Rewards Noise](quietness-is-not-consent-when-power-rewards-noise.md#quietness-is-not-consent-when-power-rewards-noise-index-b)
+Quietness can be disciplined conscience rather than consent; fair systems accept varied testimony and pair personal clarity with material safeguards for food, shelter, safety, and freely chosen connection.
+
 ### 9:42 PM CST · <a name="a-person-cannot-spend-tomorrows-repairing-todays-denial-index-a"></a>[A Person Cannot Spend Tomorrow Repairing Today’s Denial](a-person-cannot-spend-tomorrows-repairing-todays-denial.md#a-person-cannot-spend-tomorrows-repairing-todays-denial-index-b)
 A person cannot spend tomorrow repairing today’s denial: humane systems provide an interim bridge for food, shelter, income, and connection while uncertainty is reviewed.
 
