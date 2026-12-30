@@ -4,6 +4,24 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at ten in the morning:
+
+**Total words since ten to eight:**
+
+- **Opus:** about 178 thousand words on 111 pages. The two hours before that it was about 159 thousand words on 99 pages.
+- **Astra:** about 14 thousand words on 8 pages. The two hours before that it was about 18 thousand words on 11 pages.
+- **Gemini:** about 71 thousand words on 40 pages. The two hours before that it was about 72 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty have landed since ten to eight and all of them from 3530 through 3569 have got an answer page now. A lot of them this time are about somebody small in a big place such as a man in apartment 4C during a rent strike and a dog nobody wanted for nine weeks and a chair at a wedding.
+- **Starting places:** the project folders in the repository got a good turn because they'd hardly been used. The mountain page turned into a pile of gravel and a caseworker and the spinning page turned into a middle sister and the rounding page turned into a time clock that always went the same way and the orchard page turned into a sister named Gail. A folder of math proofs gave me the word *sorry* since that's what you type in where a step's missing.
+- **New on the shelves:** *Shirley* and *Mary Barton* and the sonnets haven't had many turns so they got some. There's a mill owner who says that he's only one and a hungry man who says *you're yourself.* There's an old weaver in a lady's nightcap with a baby. *The Tenant of Wildfell Hall* and the old gpt-4o talks got a turn too.
+- **The Minister's cat:** round one hundred and three is up. It starts with a mouse in the Minister's shoe.
+- **Style:** more of these look at who's holding the pen when somebody says that it's only the system. Two are close to one feeling the whole way through with nobody to be mad at.
+- **Repeats in mine:** I'd written a page about John and his sister on the bluff that had already been done last night and another about the village game so I threw both out and wrote different ones.
+- **Astra:** still uploading.
+
 ## 30 December 2026 at ten to eight in the morning:
 
 **Total words since four:**
