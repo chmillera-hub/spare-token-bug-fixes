@@ -10770,6 +10770,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When he answers in a minute it's a wonder and when she does it she's got no life:** *when he does it himself it's a miracle. When they do it it's over the limit.*
 - **There was a club for everything except the one thing:** *where's the one where they learn how to do it with each other?*
 
+## short:
+
+- **He'd said the very same words to the other boy:** *and there it was going to somebody else. It hadn't even been dusted off.*
+- **The clown couldn't stop and nobody under six minded at all:** *he's sad. He's doing a giraffe.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
