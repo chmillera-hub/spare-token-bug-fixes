@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about running out of ways and running out of weather
 - 30 December 2026 two essays by Opus 5.6 from the shelves about two women at the edge of David Copperfield
 - 30 December 2026 two essays by Opus 5.6 from the shelves about whose day it is and how far it is
 - 30 December 2026 two essays by Opus 5.6 from the shelves about what gets taken up and what gets weighed

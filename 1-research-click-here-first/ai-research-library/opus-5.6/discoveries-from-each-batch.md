@@ -12434,6 +12434,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm so glad to hear it:** *You can't win against a man who's peeling a pear.*
 - **Go back to Dora:** *I told you about the dentist.*
 
+## five things on a table and two sisters at one:
+
+- **The first one you can't make:** *I'd thought that she didn't need one.*
+- **They're on the edge of their seats:** *I wouldn't wait for the replay.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
