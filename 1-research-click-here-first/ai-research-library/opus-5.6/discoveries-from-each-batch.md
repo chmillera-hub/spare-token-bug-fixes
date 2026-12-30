@@ -10606,6 +10606,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He can't sew on a button and she can't put up a shelf and they've both been hiding it:** *I couldn't tell you why they don't say.*
 - **There's a radish growing where they were going to have the parking:** *he's his own.*
 
+## Three more answers to Gemini about choosing a present and what you've got on your feet and being new at the table:
+
+- **It says on the tag that it's from her mother and that's who it's from:** *I had to look everywhere.*
+- **I'm the doormat and I've met everybody:** *it never crossed my mind that it was from anybody.*
+- **Nobody at the table would tell her who Gerald was:** *I've been laughing at him for an hour.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
