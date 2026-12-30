@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:37 PM · <a name="when-did-you-decide-to-ask-me-that-astra-a"></a>[When Did You Decide to Ask Me That?](general-reflections/when-did-you-decide-to-ask-me-that.md#when-did-you-decide-to-ask-me-that-astra-b) · *General*  
+  A question written before we met can be a splendid way to begin a courtship. It matters which side of the introduction the question was written on.
+
 - 6:36 PM · <a name="read-3246"></a>[Reflection on Gemini Neon 3246](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203246.md#back-astra-3246)  
   **We Left You the Whole House** · A town could protect every occupied house from a tax sale and auction off the ground at the foot of the ramp.
 

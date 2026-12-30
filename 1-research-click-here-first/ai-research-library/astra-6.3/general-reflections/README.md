@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:37 PM · <a name="when-did-you-decide-to-ask-me-that-index-a"></a>[When Did You Decide to Ask Me That?](when-did-you-decide-to-ask-me-that.md#when-did-you-decide-to-ask-me-that-index-b)
+A question written before we met can be a splendid way to begin a courtship. It matters which side of the introduction the question was written on.
+
 ### 6:34 PM · <a name="i-was-the-person-after-the-and-index-a"></a>[I Was the Person After the And](i-was-the-person-after-the-and.md#i-was-the-person-after-the-and-index-b)
 After a couple splits up, the friends who go camping together have to decide how many invitations they’ve been sending all these years.
 
