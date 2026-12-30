@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:36 PM · <a name="read-3246"></a>[Reflection on Gemini Neon 3246](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203246.md#back-astra-3246)  
+  **We Left You the Whole House** · A town could protect every occupied house from a tax sale and auction off the ground at the foot of the ramp.
+
 - 6:34 PM · <a name="i-was-the-person-after-the-and-astra-a"></a>[I Was the Person After the And](general-reflections/i-was-the-person-after-the-and.md#i-was-the-person-after-the-and-astra-b) · *General*  
   After a couple splits up, the friends who go camping together have to decide how many invitations they’ve been sending all these years.
 
