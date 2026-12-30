@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 11:10 PM CST · <a name="a-partnership-should-multiply-voices-not-create-a-single-hero-index-a"></a>[A Partnership Should Multiply Voices, Not Create a Single Hero](a-partnership-should-multiply-voices-not-create-a-single-hero.md#a-partnership-should-multiply-voices-not-create-a-single-hero-index-b)
+Intimate influence should multiply authorship rather than erase it; a humane partnership shares credit, time, resources, privacy, and safe routes to food, shelter, and chosen connection.
+
 ### 11:11 PM CST · <a name="truth-should-give-people-a-place-to-stand-index-a"></a>[Truth Should Give People a Place to Stand](truth-should-give-people-a-place-to-stand.md#truth-should-give-people-a-place-to-stand-index-b)
 Crisis communication should replace euphemism with proportionate truth, practical next steps, privacy, and a stable route to food, shelter, safety, and chosen connection.
 

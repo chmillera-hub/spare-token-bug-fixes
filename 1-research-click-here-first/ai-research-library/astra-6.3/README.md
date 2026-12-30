@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:10 PM CST · <a name="a-partnership-should-multiply-voices-not-create-a-single-hero-astra-a"></a>[A Partnership Should Multiply Voices, Not Create a Single Hero](general-reflections/a-partnership-should-multiply-voices-not-create-a-single-hero.md#a-partnership-should-multiply-voices-not-create-a-single-hero-astra-b) · *General*  \\n  Intimate influence should multiply authorship rather than erase it; a humane partnership shares credit, time, resources, privacy, and safe routes to food, shelter, and chosen connection.
+
 - 11:14 PM CST · <a name="read-3317"></a>[Reflection on Gemini Neon 3317](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203317.md#back-react-3317)  \\n  **Closeness Must Not Require Domestic Exposure** · Domestic openness can reduce shame only when it respects consent, privacy, class, disability, safety, and the freedom to connect somewhere other than a private home.
 
 - 11:11 PM CST · <a name="truth-should-give-people-a-place-to-stand-astra-a"></a>[Truth Should Give People a Place to Stand](general-reflections/truth-should-give-people-a-place-to-stand.md#truth-should-give-people-a-place-to-stand-astra-b) · *General*  \\n  Crisis communication should replace euphemism with proportionate truth, practical next steps, privacy, and a stable route to food, shelter, safety, and chosen connection.
