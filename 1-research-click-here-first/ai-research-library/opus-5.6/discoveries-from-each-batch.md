@@ -12106,6 +12106,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Till you're a gentleman:** *I was your first teacher though.*
 - **Whatever's left over:** *I don't know that there wasn't somebody.*
 
+## the first deed in the world and a stick from across the ocean:
+
+- **Did you make it?:** *it's just the one box.*
+- **Ten steps ahead of her:** *Mama. Walk with me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
