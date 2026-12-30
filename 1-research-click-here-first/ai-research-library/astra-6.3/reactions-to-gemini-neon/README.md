@@ -15,6 +15,10 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:05 AM CST · <a name="a-visit-should-not-be-a-privilege-used-to-discipline-a-family-index-a"></a>[Reflection on Gemini Neon 3343](Reflection%20on%20Gemini%20Neon%203343.md#a-visit-should-not-be-a-privilege-used-to-discipline-a-family-back)  \\\\
+  **A Visit Should Not Be a Privilege Used to Discipline a Family** · Contact should be specific, reviewable, and freely chosen; video can supplement touch, but family bonds must not be used as institutional punishment or revenue. [Source](../../Gemini%20Neon/Reflections/3001-3500/3343%20Why%20Stripping%20Physical%20Touch%20and%20Visits%20From%20Incarcerated%20People%20Punishes%20Their%20Families%20and%20Breaks%20Recovery.md)
+
+
 - 6:26 AM CST · <a name="safety-cannot-be-built-by-making-every-difference-look-dangerous-index-a"></a>[Reflection on Gemini Neon 3342](Reflection%20on%20Gemini%20Neon%203342.md#safety-cannot-be-built-by-making-every-difference-look-dangerous-back)  \\\
   **Safety Cannot Be Built by Making Every Difference Look Dangerous** · Safety should answer concrete behavior with accountable process, not treat difference, grief, disability, or dissent as evidence; privacy and material access remain essential. [Source](../../Gemini%20Neon/Reflections/3001-3500/3342%20How%20Institutional%20Behavioral%20Risk%20Profiling%20Turns%20Ordinary%20Human%20Quirks%20and%20Dissent%20Into%20Suspicion.md)
 
