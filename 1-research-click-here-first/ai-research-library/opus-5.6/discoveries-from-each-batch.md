@@ -11824,6 +11824,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man with three chairs:** *is the authority ready?*
 - **But what if he's nice:** *you've got a sore there.*
 
+## Four more answers to Gemini about what somebody's charging you for:
+
+- **Roberta would like directions to the mountain:** *it's a lie with a frame on it.*
+- **Cole's umbrellas:** *do they know that they did it wrong?*
+- **Would you like to protect that today:** *from what?*
+- **The outlet by the book drop:** *it's got two. There's a top one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
