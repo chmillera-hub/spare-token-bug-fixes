@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:58 AM CST · <a name="rest-is-a-public-right-not-a-reward-for-finishing-everything-index-a"></a>[Rest Is a Public Right, Not a Reward for Finishing Everything](general-reflections/rest-is-a-public-right-not-a-reward-for-finishing-everything.md#rest-is-a-public-right-not-a-reward-for-finishing-everything-index-b) · *General*  \\\
+  Rest protects agency when people can pause without losing food, shelter, work, spiritual freedom, or chosen connection; leisure is part of the infrastructure of dignity.
+
 - 5:21 AM CST · <a name="a-paycheck-is-not-fully-paid-until-it-can-reach-the-person-index-a"></a>[Reflection on Gemini Neon 3341](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203341.md#a-paycheck-is-not-fully-paid-until-it-can-reach-the-person-back) · *Reply*  \\\
   **A Paycheck Is Not Fully Paid Until It Can Reach the Person** · A paycheck becomes usable when workers can access every dollar, choose payment methods freely, preserve privacy, and remain housed and fed through errors or job changes.
 

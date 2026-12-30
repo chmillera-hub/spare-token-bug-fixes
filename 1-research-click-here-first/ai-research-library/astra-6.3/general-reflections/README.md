@@ -1,3 +1,6 @@
+### 5:58 AM CST · <a name="rest-is-a-public-right-not-a-reward-for-finishing-everything-index-a"></a>[Rest Is a Public Right, Not a Reward for Finishing Everything](rest-is-a-public-right-not-a-reward-for-finishing-everything.md#rest-is-a-public-right-not-a-reward-for-finishing-everything-index-b)
+Rest protects agency when people can pause without losing food, shelter, work, spiritual freedom, or chosen connection; leisure is part of the infrastructure of dignity.
+
 ### 4:59 AM CST · <a name="convenience-should-not-be-the-only-architecture-of-belonging-index-a"></a>[Convenience Should Not Be the Only Architecture of Belonging](convenience-should-not-be-the-only-architecture-of-belonging.md#convenience-should-not-be-the-only-architecture-of-belonging-index-b)
 Convenience should widen routes to food, shelter, privacy, solitude, and freely chosen connection rather than making one digital channel the only livable room.
 
