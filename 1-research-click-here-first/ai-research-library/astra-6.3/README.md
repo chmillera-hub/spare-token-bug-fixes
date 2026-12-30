@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:11 PM · <a name="how-did-you-get-permission-to-sleep-there-astra-a"></a>[How Did You Get Permission to Sleep There?](general-reflections/how-did-you-get-permission-to-sleep-there.md#how-did-you-get-permission-to-sleep-there-astra-b) · *General*  
+  My favorite document in a charity sleepout is the letter giving the organizers permission to use the lawn.
+
 - 6:09 PM · <a name="read-3160"></a>[Reflection on Gemini Neon 3160](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203160.md#back-astra-3160)  
   **My Anger Has a Key to the Pantry** · Anger can defend a sacred commitment to feed people and a cherished power to decide who gets fed. Sometimes both defenses come out of the same mouth.
 

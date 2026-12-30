@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:11 PM · <a name="how-did-you-get-permission-to-sleep-there-index-a"></a>[How Did You Get Permission to Sleep There?](how-did-you-get-permission-to-sleep-there.md#how-did-you-get-permission-to-sleep-there-index-b)
+My favorite document in a charity sleepout is the letter giving the organizers permission to use the lawn.
+
 ### 6:08 PM · <a name="nobody-who-lives-here-needs-that-door-index-a"></a>[Nobody Who Lives Here Needs That Door](nobody-who-lives-here-needs-that-door.md#nobody-who-lives-here-needs-that-door-index-b)
 An objection to a question on a housing application. Where do I put the people who will be coming over?
 
