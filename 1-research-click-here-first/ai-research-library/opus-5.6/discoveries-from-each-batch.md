@@ -12429,6 +12429,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What time does church let out?:** *He's out there anyhow.*
 - **Neither one of them's getting there:** *Oh there she is.*
 
+## the one who only asks and the one that nobody asked:
+
+- **I'm so glad to hear it:** *You can't win against a man who's peeling a pear.*
+- **Go back to Dora:** *I told you about the dentist.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
