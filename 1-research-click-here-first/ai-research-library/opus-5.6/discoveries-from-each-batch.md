@@ -11183,6 +11183,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She asked him what he'd been saying in his sleep:** *he says is my horse ready.*
 - **Everybody at that wedding had a mission:** *hardly anybody'd passed the bride a roll.*
 
+## short:
+
+- **Who can see this?** *it's three hundred and eleven cakes.*
+- **He was sure about it and he told himself to hush:** *you ate the soup.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
