@@ -10471,6 +10471,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Come up close so that I can see some friendly faces said Muff Potter:** *they'd help him more if they could.*
 - **She'd known it for four months and she'd passed everybody the potatoes:** *sit down.*
 
+## a mock turtle and a white pony:
+
+- **It's all his fancy he hasn't got any sorrow said the Gryphon:** *have you got a minute?*
+- **She'd got a white pony and twenty soldiers and what she wanted was something to look after:** *there's somebody in there.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
