@@ -11714,6 +11714,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd made the cat before he knew who it was for:** *nobody's expected.*
 - **They'd crossed out the king:** *they'd left the He.*
 
+## short:
+
+- **There was somebody walking on his ceiling:** *it turns out that a nail hole will do.*
+- **He'd never once raised his voice:** *you've been doing it for so long that you think it's your lungs.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

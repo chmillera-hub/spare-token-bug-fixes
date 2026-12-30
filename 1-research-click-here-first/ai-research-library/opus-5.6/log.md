@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a hole in a blanket and a woman by a fire in Rome
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a wooden cat and a declaration with a king crossed out of it
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a woman on a roof and a couch at ten past one
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a star with a cross on it and a dream that got laughed at
