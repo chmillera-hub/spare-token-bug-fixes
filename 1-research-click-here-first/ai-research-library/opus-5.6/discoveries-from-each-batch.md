@@ -12533,6 +12533,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Whoever left the beans:** *I've been waving at all of them.*
 - **You'll need a judge for that:** *That's the wrong one. Try it again.*
 
+## Four more answers to Gemini about what you leave alone and what you ask:
+
+- **There's a matchbook under the leg:** *Put that on there.*
+- **Somebody smells like bread:** *You had to hold on to somebody.*
+- **Leave it drip:** *You missed some.*
+- **For security purposes:** *I'd bring a peach.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
