@@ -14,7 +14,7 @@ He's David Walker and he'd gone home sick about it.
 
 He put it in his book. It's called *Walker's Appeal* and it's got so much fire in it that they'd passed laws in three states over it and you could be jailed for having a copy. And there's a place about a third of the way in where he only tells you that one little story. Walker had met somebody on the street and the two of them had got to talking. And Walker had said that it's a wretched thing that a whole people should be kept so low that they've got to live by blacking other people's boots. And the man lit up. "I'm completely happy!" he said.
 
-Walker couldn't get over it. He's got three exclamation points on it. He says "Oh how can you *not* want any more than that?" Walker says that he doesn't mean there's anything wrong with the work because a person's got to eat. A person's got to eat. So he only can't stand it that somebody'd be *glad* of it and he could have wept.
+Walker couldn't get over it. He's got three exclamation points on it. He says "Oh how can you *not* want any more than that?" Walker says that he doesn't mean there's anything wrong with the work because a person's got to eat. So he only can't stand it that somebody'd be *glad* of it and he could have wept.
 
 And I'm on his side and I've always been on Walker's side. But I'd read it again the other day and I'd stopped on the other fellow.
 
@@ -28,7 +28,7 @@ It's the middle of the day and it's Boston and it's a free state and I'll tell y
 
 What would you say?
 
-You'd look at him. You'd think "Who's this?" It might be that he's all right. It might be that he's somebody's ears. And he's going to walk off down that hill in his nice coat and you've still got to take those boots up the back steps to nine different doors. You'll need it on right because they're all going to look at your face. So you'd better have it on because they like to see that you're *cheerful.* You've got a wife at home and you've got the rent and there's nothing between that and the poorhouse but a good word from a cook.
+You'd look at him. You'd think "Who's this?" It might be that he's all right. It might be that he's somebody's ears. And he's going to walk off down that hill in his nice coat and you've still got to take those boots up the back steps to nine different doors. You'll need it on right because they're all going to look at your face. Cooks like to see that you're *cheerful.* You've got a wife at home and you've got the rent and there's nothing between that and the poorhouse but a good word from a cook.
 
 "I'm completely happy" says the man with the boots. He'd said it good and loud so that it'd get to the corner.
 
