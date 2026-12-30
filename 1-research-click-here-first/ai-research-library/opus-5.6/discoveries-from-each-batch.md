@@ -11312,6 +11312,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It really is very heavy he said:** *he'd started with the bucket.*
 - **What are we going to talk about when we're as old as you?** *we haven't seen anything.*
 
+## short:
+
+- **He'd only been hired because he had nice handwriting:** *it's got Thursday on it.*
+- **There are two ways to get somebody out of your shed:** *he'd had a radio taken and now he hasn't got a street.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
