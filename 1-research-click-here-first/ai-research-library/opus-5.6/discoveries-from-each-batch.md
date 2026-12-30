@@ -11664,6 +11664,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where'll I leave my key?** *I don't think that they had got the whole list.*
 - **Everybody in the building had the same headache:** *if it's nineteen doors then it isn't nineteen aunts.*
 
+## Four more answers to Gemini about what it takes two for:
+
+- **She'd cut up his chicken:** *nobody's done that since I had my tonsils.*
+- **It'll fall out by itself if you give it someplace to hang:** *they'd never asked her where she'd been kept.*
+- **The long ladder only goes out to two:** *who's your other one?*
+- **They'd got into time:** *it'd got both of them in it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
