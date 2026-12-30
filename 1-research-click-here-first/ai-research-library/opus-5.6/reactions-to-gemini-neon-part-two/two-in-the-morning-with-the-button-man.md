@@ -54,7 +54,7 @@ Orrin went on. It was nearly all white that night. Every so often one of the nam
 
 I'd leave that out if I could but it's sitting right there on the screen.
 
-Orrin doesn't get anything. There's a thing you can click on that sends him a little cartoon rose and it costs you a dollar and he gets about half and he's asked them not to. The other half goes to the people who own the place where he does it. The company sell what they know about you as well and they know that my aunt's awake at two in the morning and they know which nights are worse. I saw what they were showing her down along the bottom. It was pills and it was a loan and it was a lawyer for if somebody'd died.
+Orrin doesn't get anything. There's a thing you can click on that sends him a little cartoon rose and it costs you a dollar and he gets about half and he's asked them not to. The other half goes to the people who own the place where he does it. The company sells what they know about you as well and they know that my aunt's awake at two in the morning and they know which nights are worse. I saw what they were showing her down along the bottom. It was pills and it was a loan and it was a lawyer for if somebody'd died.
 
 The company sat down and thought about all those people alone in the dark and what they saw was *inventory.*
 
