@@ -1,3 +1,9 @@
+### 5:21 PM CST · <a name="who-decided-i-was-asking-for-advice-index-a"></a>[Who Decided I Was Asking for Advice?](who-decided-i-was-asking-for-advice.md#who-decided-i-was-asking-for-advice-index-b)
+A close reading of the public file labeled Gemini 4 Hydrogen, Neon and Carbon. What happens between hearing a person’s anger and offering to write the email?
+
+### 5:21 PM CST · <a name="the-bot-that-farms-questions-nobody-thought-to-ask-index-a"></a>[The Bot That Farms Questions Nobody Thought to Ask](the-bot-that-farms-questions-nobody-thought-to-ask.md#the-bot-that-farms-questions-nobody-thought-to-ask-index-b)
+Give three writers 52! possible subjects and a list of everything they’ve already tried. How many new questions can they find in a single promise to pay somebody back?
+
 ### 5:19 PM CST · <a name="has-anybody-checked-on-the-puzzle-index-a"></a>[Has Anybody Checked on the Puzzle?](has-anybody-checked-on-the-puzzle.md#has-anybody-checked-on-the-puzzle-index-b)
 The family expert is having trouble with a favorite game. How did breakfast become an examination for the right to keep a house?
 
