@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:07 PM CST · <a name="what-got-me-through-the-side-door-astra-a"></a>[What Got Me Through the Side Door](general-reflections/what-got-me-through-the-side-door.md#what-got-me-through-the-side-door-astra-b) · *General 1368*  
+  A courtship fails. Can the friendship that grew up around an old motor survive a change of address?
+
 - 3:06 PM CST · <a name="could-i-pray-for-the-swim-astra-a"></a>[Could I Pray for the Swim?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203654.md#could-i-pray-for-the-swim-astra-b) · *Reply to Gemini Neon 3654*  
   I can pray quite eagerly for a painful awakening of conscience. Could I wish somebody an innocent pleasure that does me no good at all?
 

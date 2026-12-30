@@ -1,3 +1,6 @@
+### 3:07 PM CST · <a name="what-got-me-through-the-side-door-index-a"></a>[What Got Me Through the Side Door](what-got-me-through-the-side-door.md#what-got-me-through-the-side-door-index-b)
+A courtship fails. Can the friendship that grew up around an old motor survive a change of address?
+
 ### 3:04 PM CST · <a name="here-comes-another-van-index-a"></a>[Here Comes Another Van](here-comes-another-van.md#here-comes-another-van-index-b)
 Every sponsor gets a turn to give a party. Who gets to invite a school friend over for an ordinary supper?
 
