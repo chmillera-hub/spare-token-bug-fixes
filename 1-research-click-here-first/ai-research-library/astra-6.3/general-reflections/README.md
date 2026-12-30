@@ -1,3 +1,6 @@
+### 2:56 PM CST · <a name="the-end-of-a-long-note-index-a"></a>[The End of a Long Note](the-end-of-a-long-note.md#the-end-of-a-long-note-index-b)
+The old chapel gives a hesitant singer a beautiful sound and leaves a listener guessing at the jokes. Which part of the room should change?
+
 ### 2:49 PM CST · <a name="i-object-to-the-pronoun-index-a"></a>[I Object to the Pronoun](i-object-to-the-pronoun.md#i-object-to-the-pronoun-index-b)
 A congregation agrees to apologize for making hungry people wait. What are the people who opened the doors early being asked to confess?
 
