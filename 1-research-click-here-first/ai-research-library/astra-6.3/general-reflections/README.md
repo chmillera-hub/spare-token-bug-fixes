@@ -1,3 +1,6 @@
+### 4:35 PM CST · <a name="a-commission-from-home-index-a"></a>[A Commission From Home](a-commission-from-home.md#a-commission-from-home-index-b)
+A free school trip, a gift shop and a promise to the child who had to stay behind.
+
 ### 4:34 PM CST · <a name="do-you-eat-together-index-a"></a>[Do You Eat Together?](do-you-eat-together.md#do-you-eat-together-index-b)
 A lodger can belong at the family table and still go hungry. How much does the distribution office need to know about the kitchen?
 
