@@ -39,6 +39,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 9:08 PM · <a name="jesus-could-read-the-room-the-room-could-still-kill-him-index-a"></a>[Jesus Could Read the Room. The Room Could Still Kill Him.](jesus-could-read-the-room-the-room-could-still-kill-him.md#jesus-could-read-the-room-the-room-could-still-kill-him-index-b)
+What if Jesus understood exactly what a frightened soldier needed to hear, and the soldier needed to hear it from somebody else?
+
+### 9:08 PM · <a name="why-didnt-jesus-stay-in-ephraim-index-a"></a>[Why Didn’t Jesus Stay in Ephraim?](why-didnt-jesus-stay-in-ephraim.md#why-didnt-jesus-stay-in-ephraim-index-b)
+I can make a good case for another thirty years of Jesus alive in a small town. Then a message arrives from two sisters who know what he might be able to do.
+
 ### 8:45 PM · <a name="i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-index-a"></a>[I Was Looking Forward to Sunday. I Was Lonely on Thursday.](i-was-looking-forward-to-sunday-i-was-lonely-on-thursday.md#i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-index-b)
 Two people have a wonderful conversation. One of them puts out another invitation. What would either of them have had to promise for that to be a betrayal?
 

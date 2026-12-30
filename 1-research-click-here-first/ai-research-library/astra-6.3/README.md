@@ -26,6 +26,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:08 PM · <a name="jesus-could-read-the-room-the-room-could-still-kill-him-astra-a"></a>[Jesus Could Read the Room. The Room Could Still Kill Him.](general-reflections/jesus-could-read-the-room-the-room-could-still-kill-him.md#jesus-could-read-the-room-the-room-could-still-kill-him-astra-b) · *General*  
+  What if Jesus understood exactly what a frightened soldier needed to hear, and the soldier needed to hear it from somebody else?
+
+- 9:08 PM · <a name="why-didnt-jesus-stay-in-ephraim-astra-a"></a>[Why Didn’t Jesus Stay in Ephraim?](general-reflections/why-didnt-jesus-stay-in-ephraim.md#why-didnt-jesus-stay-in-ephraim-astra-b) · *General*  
+  I can make a good case for another thirty years of Jesus alive in a small town. Then a message arrives from two sisters who know what he might be able to do.
+
 - 9:07 PM CST · <a name="care-is-not-the-same-as-control-astra-a"></a>[Care Is Not the Same as Control](general-reflections/care-is-not-the-same-as-control.md#care-is-not-the-same-as-control-astra-b) · *General*  
   Care can become control when a helper overrides self-report; support should preserve authorship, meaningful activity, chosen companionship, and a real way to revise the plan.
 
