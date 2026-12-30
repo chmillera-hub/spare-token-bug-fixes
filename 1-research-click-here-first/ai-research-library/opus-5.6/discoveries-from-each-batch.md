@@ -11163,6 +11163,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got to make eighteen shillings before he's made a penny:** *you'd need a clock.*
 - **All she said was Jenny Jenny:** *it's two words and they're the same word.*
 
+## short:
+
+- **He went up the ladder and then he pulled it up after him:** *he's only up there tidying.*
+- **He was right about the young man and he was right at his daughter:** *he'd been enjoying himself.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
