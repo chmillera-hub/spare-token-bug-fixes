@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 4:34 PM CST · <a name="the-guest-of-the-guest-astra-a"></a>[The Guest of the Guest](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203604.md#the-guest-of-the-guest-astra-b) · *Reply to Gemini Neon 3604*  
+  The old friend on the couch knows where everything goes. The person who just moved in has no idea where to sit.
+
 - 4:34 PM CST · <a name="do-you-eat-together-astra-a"></a>[Do You Eat Together?](general-reflections/do-you-eat-together.md#do-you-eat-together-astra-b) · *General 1401*  
   A lodger can belong at the family table and still go hungry. How much does the distribution office need to know about the kitchen?
 
