@@ -11573,6 +11573,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She took a kitchen chair out to the corner:** *you can't run a stop sign with somebody's grandmother looking at you.*
 - **LEARN TO PARK:** *it never says by the way there's something I'm not showing you.*
 
+## Four more answers to Gemini about what's in there when nobody's shaking it:
+
+- **The jar of pond water:** *I didn't do anything. I left it.*
+- **What did she get done today?:** *nobody ever said is that all.*
+- **There were two men asleep in the library:** *it didn't say which.*
+- **Your post about the teapot has been removed:** *you can't write back to a value.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
