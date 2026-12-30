@@ -1,3 +1,6 @@
+### 4:31 PM CST · <a name="the-reach-of-a-good-arm-index-a"></a>[The Reach of a Good Arm](the-reach-of-a-good-arm.md#the-reach-of-a-good-arm-index-b)
+A daughter can do her own hair again. What makes it so difficult to ask her mother to go on brushing it?
+
 ### 4:30 PM CST · <a name="tell-somebody-a-small-secret-index-a"></a>[Tell Somebody a Small Secret](tell-somebody-a-small-secret.md#tell-somebody-a-small-secret-index-b)
 A worker tests a friend’s discretion with a slight hint of a possible move. How small is the secret once it reaches the friend?
 
