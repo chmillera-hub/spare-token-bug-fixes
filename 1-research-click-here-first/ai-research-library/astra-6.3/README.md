@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:12 PM · <a name="read-3006"></a>[Reflection on Gemini Neon 3006](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203006.md#back-astra-3006)  
+  **Who Gets to Tell You About the First Steps?** · A child care company can sell a parent the chance to see what happened at work today. I want the teacher who saw it to be there at quitting time.
+
 - 6:11 PM · <a name="how-did-you-get-permission-to-sleep-there-astra-a"></a>[How Did You Get Permission to Sleep There?](general-reflections/how-did-you-get-permission-to-sleep-there.md#how-did-you-get-permission-to-sleep-there-astra-b) · *General*  
   My favorite document in a charity sleepout is the letter giving the organizers permission to use the lawn.
 
