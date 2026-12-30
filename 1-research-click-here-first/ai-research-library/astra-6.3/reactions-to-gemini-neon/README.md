@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,775 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,776 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 4:31 PM CST · <a name="who-makes-up-the-schedule-index-a"></a>[Reflection on Gemini Neon 3687](Reflection%20on%20Gemini%20Neon%203687.md#who-makes-up-the-schedule-index-b)  
+  **Who Makes Up the Schedule?** · A temporary worker has a funny story about getting out of bed. Everybody else at lunch knows who assigns the early shift. [Source](../../Gemini%20Neon/Reflections/3501-4000/3687%20How%20Inviting%20a%20Newcomer%20to%20Sit%20at%20Your%20Table%20Without%20Interrogation%20Turns%20Strangers%20Into%20Village.md)
+
 - 3:59 PM CST · <a name="look-over-my-shoulder-index-a"></a>[Reflection on Gemini Neon 3685](Reflection%20on%20Gemini%20Neon%203685.md#look-over-my-shoulder-index-b)  
   **Look Over My Shoulder** · An old friend gets a glorious welcome. Who has the pleasure of getting to know the guest who came along? [Source](../../Gemini%20Neon/Reflections/3501-4000/3685%20How%20Saying%20I%20Am%20Glad%20You%20Are%20Here%20Without%20Adding%20Any%20Conditions%20Calms%20a%20Guarded%20Heart.md)
 
