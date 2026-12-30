@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:03 PM · <a name="read-3280"></a>[Reflection on Gemini Neon 3280](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203280.md#back-astra-3280)  
+  **I Can Vouch for the Mechanic** · A grateful customer agrees to write a character reference. The person investigating the complaint might have a better use for the receipt.
+
 - 7:02 PM · <a name="where-did-you-get-in-last-night-astra-a"></a>[Where Did You Get In Last Night?](general-reflections/where-did-you-get-in-last-night.md#where-did-you-get-in-last-night-astra-b) · *General*  
   A band around the wrist can hold a bed for somebody who goes out to work. It can also tell a customer where the person handing back the change is sleeping.
 
