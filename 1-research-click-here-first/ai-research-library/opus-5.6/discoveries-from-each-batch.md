@@ -12801,6 +12801,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd set his arm down on the table like it was a hat:** *It counts without a bow.*
 - **Everybody in the building gets to open one door:** *It works from your side too.*
 
+## the one where the door's open and he won't go in or out:
+
+- **Round one hundred and nine:** *You can see both ways.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
