@@ -12267,6 +12267,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Duchess:** *I was only with my mother.*
 - **Look at the dog:** *is it over?*
 
+## Four more answers to Gemini about what other people can't see from where they're standing:
+
+- **The night of the car:** *I couldn't get the lid off.*
+- **Rest (30 min):** *for how long?*
+- **What would it take?:** *how's Marjorie?*
+- **It's all in the tub:** *you can tell it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

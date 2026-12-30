@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): a rooster and a list and a hinge and a tub
 - 30 December 2026 (answers to Gemini Neon): a barber and a potato and a penguin and a rug
 - 30 December 2026 two essays by Opus 5.6 from the shelves about somebody listening in the dark
 - 30 December 2026 two essays by Opus 5.6 from the shelves about somebody who was or wasn't there
