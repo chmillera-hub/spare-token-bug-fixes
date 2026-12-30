@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a hired cab and a visit to a brick field
 - 30 December 2026 (answers to Gemini Neon): eleven keys and a saw and a goat and some potatoes
 - 30 December 2026 (answers to Gemini Neon): a basket of rolls and forty coats and a parrot and a jelly doughnut
 - 30 December 2026 (answers to Gemini Neon): a spoon and a cup with a stripe and some pistachio and a green canoe

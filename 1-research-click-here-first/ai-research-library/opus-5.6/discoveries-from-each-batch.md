@@ -11158,6 +11158,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The goat's dead. Hope you're well:** *there were two men at the two ends of the country being ashamed at each other.*
 - **Nobody in the Pulaski family's said a nice thing since 1988:** *if you like the potatoes then say so.*
 
+## short:
+
+- **He's got to make eighteen shillings before he's made a penny:** *you'd need a clock.*
+- **All she said was Jenny Jenny:** *it's two words and they're the same word.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
