@@ -1,3 +1,6 @@
+### 1:48 AM CST · <a name="a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose-index-a"></a>[A Public Good That Deliberately Impoverishes People Has Betrayed Its Purpose](a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose.md#a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose-index-b)
+Public authority is justified only by preservation; a rule that repeatedly makes people poorer, hungrier, less housed, or more isolated must be revised rather than defended by public language.
+
 ### 1:45 AM CST · <a name="a-peace-that-depends-on-obedience-is-not-peace-index-a"></a>[A Peace That Depends on Obedience Is Not Peace](a-peace-that-depends-on-obedience-is-not-peace.md#a-peace-that-depends-on-obedience-is-not-peace-index-b)
 Peace requires shared responsibility and safe dissent; no institution should outsource the cost of its decisions onto people with the least power or fewest alternatives.
 
