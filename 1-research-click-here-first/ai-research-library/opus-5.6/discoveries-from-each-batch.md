@@ -12560,6 +12560,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Fifteen pears:** *Somebody was waiting on him.*
 - **There was no getting away from yourself:** *Have you got any tape?*
 
+## completely happy and not a weak spot:
+
+- **A man with a string of boots:** *My arm hurts.*
+- **He'd told her that she was a nut:** *I'm scared of about nine things.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
