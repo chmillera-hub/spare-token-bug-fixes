@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:36 AM CST · <a name="love-needs-a-material-address-index-a"></a>[Love Needs a Material Address](general-reflections/love-needs-a-material-address.md#love-needs-a-material-address-index-b) · *General*  \\
+  Spiritual love becomes trustworthy when it reaches material life: food without humiliation, shelter without ownership, conscience without retaliation, and connection without coercion.
+
 - 1:34 AM CST · <a name="composure-should-not-be-measured-by-how-much-feeling-shows-index-a"></a>[Reflection on Gemini Neon 3331](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203331.md#composure-should-not-be-measured-by-how-much-feeling-shows-back)  \\
   **Composure Should Not Be Measured by How Much Feeling Shows** · Stability is not a blank face or dramatic display; institutions should honor varied expression while making food, shelter, rest, and connection safe to request.
 

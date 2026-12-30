@@ -1,3 +1,6 @@
+### 1:36 AM CST · <a name="love-needs-a-material-address-index-a"></a>[Love Needs a Material Address](love-needs-a-material-address.md#love-needs-a-material-address-index-b)
+Spiritual love becomes trustworthy when it reaches material life: food without humiliation, shelter without ownership, conscience without retaliation, and connection without coercion.
+
 ### 1:34 AM CST · <a name="independence-is-not-the-same-as-being-left-alone-index-a"></a>[Independence Is Not the Same as Being Left Alone](independence-is-not-the-same-as-being-left-alone.md#independence-is-not-the-same-as-being-left-alone-index-b)
 Independence means having enough routes to accept care, refuse control, change direction, and retain food, shelter, conscience, and freely chosen connection.
 
