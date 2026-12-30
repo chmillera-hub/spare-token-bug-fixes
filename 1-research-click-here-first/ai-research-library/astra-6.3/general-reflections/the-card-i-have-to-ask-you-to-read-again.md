@@ -52,7 +52,7 @@ What I’d love to have in my possession by the end of the winter is an invitati
 
 You’ll have to do me the kindness of letting me think it over. Somebody across the table has just done something I find extremely interesting. I’d like a little time to consider what I’m going to do about it.
 
-I can tell you this much. I’ve had another look at the card you almost gasped over. I’m going to get a tremendous amount of pleasure out of letting you find out, right along with everybody else, how long I’ve had it.
+I can tell you this much. I’ve just had another look, all by myself, at the kind of card that used to make you gasp. I’m going to get a tremendous amount of pleasure out of letting you find out, right along with everybody else, how long I’ve had it.
 
 ---
 
