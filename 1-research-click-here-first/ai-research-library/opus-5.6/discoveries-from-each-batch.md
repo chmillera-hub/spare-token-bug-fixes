@@ -12526,6 +12526,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a bell at the bottom of the lane:** *Now you're four minutes from the house.*
 - **Those are Harold's:** *They've all got edges.*
 
+## Four more answers to Gemini about what people pass along:
+
+- **Somebody turned off the store:** *He was humming the top.*
+- **Eleven names on the handle:** *Shut your eyes.*
+- **Whoever left the beans:** *I've been waving at all of them.*
+- **You'll need a judge for that:** *That's the wrong one. Try it again.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
