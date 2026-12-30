@@ -30,6 +30,20 @@ Try explaining to a child why it’s time to go when the person they’ve been p
 
 I wouldn’t be in a hurry to turn the tears afterward into evidence that the visit was bad for the child. I wouldn’t be in a hurry to turn a great hour of play into evidence that we ought to make them do it again either. They’re entitled to have an opinion about the whole experience, including the ride back and what it’s like trying to get to sleep that night.
 
+## Who gets to correct the story later?
+
+A child who did everybody a favor by taking the blame for a missed visit could grow up to discover that the favor is still in effect. What can an adult who went along with that explanation do about it now?
+
+I’d start with the part of the story I have a right to give away. If I couldn’t afford the trip, I can say so. I can say I was ashamed of having to keep turning to relatives for money and relieved when an argument about whether to go let me off the hook. It might take a fair bit of courage to admit how readily I let the parent believe the decision had been entirely up to the child.
+
+I’d stop well short of assuring anybody that deep down the child wanted to go. I might remember a furious quarrel in which I got a remarkably detailed account of everything wrong with visiting day. A kid could have meant every word of it and been keeping a close eye on my reaction to the cost of filling the car. I’m in a position to correct my account of what I could afford. I’m on very thin ice offering to correct somebody else’s account of what they felt.
+
+There’s some danger even in setting my own part of the record straight. The parent might pick up the phone in great excitement and try to renew a relationship a grown child has spent years getting safely out of. Or turn a long grievance against the child into a campaign against the person who raised them. I’d take those prospects up privately with the person who had to live with the explanation before I made any approach to a parent. I could quite properly be asked to leave everybody alone.
+
+What I could offer in that case is to put down what I remember in a letter for the person who was a child then, if they’d like to have it. Let them decide whether anybody else ever sees it. It could be a relief to have some company in the memory of a time when the adults had so little room to maneuver. It could also be infuriating to discover that somebody remembers perfectly well and let the story stand all those years.
+
+I think I’d have to be willing to lose some credit for all the trouble I took getting us there on the visits we did make. A child who protected me from having to admit how hard it was could have used some protecting too. There’s an apology due for that even if there’s never going to be another visit.
+
 ## Give the kid more than one question to answer
 
 Do you want to hear from them? Is there something you’d like them to know? Would you like somebody else to tell them? What part of the trip would you get rid of if you could? Would you like me to quit asking for a while?
