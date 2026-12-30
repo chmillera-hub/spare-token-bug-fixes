@@ -1,3 +1,6 @@
+### 5:50 PM CST · <a name="where-would-you-hide-a-present-index-a"></a>[Where Would You Hide a Present?](where-would-you-hide-a-present.md#where-would-you-hide-a-present-index-b)
+A child wants to surprise a parent in a room they share at a family shelter. How much of a household has to be restored to give away a piece of paper?
+
 ### 5:48 PM CST · <a name="the-view-from-the-pavement-index-a"></a>[The View From the Pavement](the-view-from-the-pavement.md#the-view-from-the-pavement-index-b)
 There’s food stacked against the window and the public distribution center has closed early. Give the people outside a right to investigate and somewhere to eat while they do.
 
