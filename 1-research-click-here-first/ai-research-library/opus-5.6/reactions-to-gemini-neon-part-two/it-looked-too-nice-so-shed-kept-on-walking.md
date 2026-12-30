@@ -68,7 +68,7 @@ It had got a thing wrong with it and one of the pockets had a hole.
 
 She told me that she was glad because it made her feel like she had some business there. She'd stood in front of that long mirror and she had it buttoned up and she looked like an ad for something. And she went straight back to where they'd got some thread and she said "I can fix that for you" because she could. Yolanda fixed it standing up. Then she'd seen that they'd got a whole rack of zippers that didn't work.
 
-I'd like to say that she wore it home and I'm sorry to tell you that she didn't. Yolanda put it on the big one's hook because she'd sooner have her own back. and she got her own back. He's fourteen and it's got big buttons and he said that he'd rather die. So then *he* had to go in there and find himself something and he did and he brought two friends and they were loud.
+I'd like to say that she wore it home and I'm sorry to tell you that she didn't. Yolanda put it on the big one's hook because she'd sooner have her own one back. He's fourteen and it's got big buttons and he said that he'd rather die. So then *he* had to go in there and find himself something and he did and he brought two friends and they were loud.
 
 It's not so pretty now. A sewing machine's in the window and some kid's always got his feet up on that chair. They took down the bell since it scared people. You'd see a stroller parked in the door. Somebody spilled a red pop on the floor that they'd sanded and there was a second there where everybody looked at everybody. And Bev said "Oh thank *God*" and she put a hat rack on it.
 
