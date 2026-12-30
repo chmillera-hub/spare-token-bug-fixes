@@ -11083,6 +11083,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody could stand him and five of them were crying because his eyelid moved:** *what I'd like to know is where it goes.*
 - **It's everybody's first time:** *how would you? Have you ever done it before?*
 
+## short:
+
+- **He could tell you who was suffering but he couldn't make out whose fault it was:** *it wasn't being put right by the ones whose business it was to put it right.*
+- **Where am I said the man and he meant his leg:** *I'd have a pretty good list.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
