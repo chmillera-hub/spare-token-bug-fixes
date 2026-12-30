@@ -1,3 +1,6 @@
+### 3:24 PM CST · <a name="would-you-still-like-me-to-come-if-im-friendly-index-a"></a>[Would You Still Like Me to Come If I’m Friendly?](would-you-still-like-me-to-come-if-im-friendly.md#would-you-still-like-me-to-come-if-im-friendly-index-b)
+A friend asks for company on a last trip to an old apartment. Does the favor depend on a stranger misunderstanding the person who agreed to help?
+
 ### 3:22 PM CST · <a name="turn-the-letter-over-index-a"></a>[Turn the Letter Over](turn-the-letter-over.md#turn-the-letter-over-index-b)
 A resident dies waiting for a transfer. The institution closes. What could a witness still do by reading the back of the page?
 
