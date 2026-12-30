@@ -10383,6 +10383,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every block's leaning out as far as it can and there isn't room for a feather:** *it was only a sore throat*
 - **It hasn't got any known relatives:** *there's nobody that you'd have heard of*
 
+## a missing letter and a right to rest:
+
+- **Somebody's taken the E off every typewriter in the building:** *I can't do please*
+- **It says so in Article Twenty-Four and Harriet's got it on her phone:** *when does it start?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

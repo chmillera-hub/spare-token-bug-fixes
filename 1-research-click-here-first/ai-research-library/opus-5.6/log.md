@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a missing letter and a right to rest
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a tower of blocks and a number with no known ties
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a queen on her knees and two cousins at a window
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a wrong bus and a locked picture
