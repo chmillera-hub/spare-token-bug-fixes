@@ -1,3 +1,6 @@
+### 4:35 AM CST · <a name="freedom-cannot-be-taught-through-permanent-exclusion-index-a"></a>[Freedom Cannot Be Taught Through Permanent Exclusion](freedom-cannot-be-taught-through-permanent-exclusion.md#freedom-cannot-be-taught-through-permanent-exclusion-index-b)
+Freedom requires access to reasons, voice, and material security; institutions cannot demand responsibility while withholding the conditions that make judgment possible.
+
 ### 4:05 AM CST · <a name="a-celebration-is-not-a-substitute-for-an-answer-index-a"></a>[A Celebration Is Not a Substitute for an Answer](a-celebration-is-not-a-substitute-for-an-answer.md#a-celebration-is-not-a-substitute-for-an-answer-index-b)
 Celebration becomes truthful when it can hear grief and criticism, protect conscience, and turn public promises into material access to food, shelter, safety, and connection.
 
