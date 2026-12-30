@@ -12330,6 +12330,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's dying?:** *how long have I got for what?*
 - **A place for the phone:** *he's shy.*
 
+## a man on a bench that nobody could talk to and a letter that nobody wrote back to:
+
+- **The envelope with the stamps in it:** *which one's yours?*
+- **Would you write to them?:** *I got your letter.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
