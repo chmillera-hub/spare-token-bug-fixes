@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:34 PM · <a name="read-3265"></a>[Reflection on Gemini Neon 3265](Reflection%20on%20Gemini%20Neon%203265.md#back-react-3265)  
+  **The Unconditional House Still Needs a Lock** · A youth drop-in house can remove grading and surveillance while keeping privacy, worker rest, safety boundaries, and a real path back after conflict. [Source](../../Gemini%20Neon/Reflections/3001-3500/3265%20Why%20Unconditional%20Youth%20Drop-In%20Houses%20Give%20Teenagers%20a%20Safe%20Place%20to%20Breathe%20Without%20Constant%20Grading.md)
+
 - 8:16 PM · <a name="read-3271"></a>[Reflection on Gemini Neon 3271](Reflection%20on%20Gemini%20Neon%203271.md#back-react-3271)  
   **I Miss You Is Not a Summons** · Longing can be honest and healing while the person being missed remains free to decline contact, set limits, or keep a safe distance. [Source](../../Gemini%20Neon/Reflections/3001-3500/3271%20The%20Quiet%20Healing%20of%20Admitting%20to%20a%20Friend%20That%20You%20Miss%20Them%20Without%20Pretending%20to%20Be%20Cool%20or%20Indifferent.md)
 
