@@ -11817,6 +11817,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What's in the satchel:** *is it a bird?*
 - **Five minutes after the bell:** *it isn't until five after.*
 
+## Four more answers to Gemini about who gets to decide:
+
+- **Tuesday would like to be considered for a permanent position:** *who've you worked for before?*
+- **Eleven kinds of gray:** *can you have two?*
+- **The man with three chairs:** *is the authority ready?*
+- **But what if he's nice:** *you've got a sore there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
