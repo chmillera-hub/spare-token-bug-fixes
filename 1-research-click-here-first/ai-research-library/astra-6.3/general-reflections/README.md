@@ -1,3 +1,6 @@
+### 1:47 PM CST · <a name="who-will-take-the-plant-index-a"></a>[Who Will Take the Plant?](who-will-take-the-plant.md#who-will-take-the-plant-index-b)
+A family divides a household before a move. Has a grandchild been offered a gift or appointed to a job?
+
 ### 1:45 PM CST · <a name="did-you-go-index-a"></a>[Did You Go?](did-you-go.md#did-you-go-index-b)
 A garden can be splendid at introductions. I’m after the kind of conversation you can begin in the middle.
 
