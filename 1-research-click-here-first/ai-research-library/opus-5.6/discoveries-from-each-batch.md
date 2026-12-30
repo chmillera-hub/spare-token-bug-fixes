@@ -10572,6 +10572,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They wanted to know if the healer was any good so they went and looked at people's shoes:** *I go and put my hand on a sheep.*
 - **They'd gone to have their marriage fixed and they both fell asleep on the sofa:** *when did you last sleep?*
 
+## Three more answers to Gemini about asking out loud and losing your groceries and one-way loyalty:
+
+- **She'd only pointed at the vase and they all looked at her as though she'd dropped it:** *I've been waiting for someone to notice.*
+- **They keep the ladder on the roof and you can have it once you're up there:** *there's no steps.*
+- **He walked them both out on the same Friday and he carried the box for one of them:** *move over.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
