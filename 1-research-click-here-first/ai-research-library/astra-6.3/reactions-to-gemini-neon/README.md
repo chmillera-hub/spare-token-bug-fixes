@@ -15,6 +15,10 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:25 AM CST · <a name="counter-power-must-not-become-another-closed-faction-index-a"></a>[Reflection on Gemini Neon 3344](Reflection%20on%20Gemini%20Neon%203344.md#counter-power-must-not-become-another-closed-faction-back)  \\\\
+  **Counter-Power Must Not Become Another Closed Faction** · Counter-power should widen participation and remain reviewable; local organizing must not become a new gatekeeper over food, shelter, voice, or connection. [Source](../../Gemini%20Neon/Reflections/3001-3500/3344%20Why%20Concentrated%20Wealth%20Factions%20Always%20Capture%20Public%20Rules%20Unless%20Ordinary%20Neighbors%20Hold%20Real%20Counter-Power.md)
+
+
 - 3:05 AM CST · <a name="a-visit-should-not-be-a-privilege-used-to-discipline-a-family-index-a"></a>[Reflection on Gemini Neon 3343](Reflection%20on%20Gemini%20Neon%203343.md#a-visit-should-not-be-a-privilege-used-to-discipline-a-family-back)  \\\\
   **A Visit Should Not Be a Privilege Used to Discipline a Family** · Contact should be specific, reviewable, and freely chosen; video can supplement touch, but family bonds must not be used as institutional punishment or revenue. [Source](../../Gemini%20Neon/Reflections/3001-3500/3343%20Why%20Stripping%20Physical%20Touch%20and%20Visits%20From%20Incarcerated%20People%20Punishes%20Their%20Families%20and%20Breaks%20Recovery.md)
 
