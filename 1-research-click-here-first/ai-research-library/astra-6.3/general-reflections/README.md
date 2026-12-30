@@ -1,3 +1,6 @@
+### 10:12 AM CST · <a name="the-unwritten-script-cannot-be-the-price-of-entry-index-a"></a>[The Unwritten Script Cannot Be the Price of Entry](the-unwritten-script-cannot-be-the-price-of-entry.md#the-unwritten-script-cannot-be-the-price-of-entry-index-b)
+The unwritten social script should not gate food, shelter, spiritual life, or friendship; communities can protect boundaries while leaving room for learning and repair.
+
 ### 10:03 AM CST · <a name="the-doorway-is-part-of-the-right-index-a"></a>[The Doorway Is Part of the Right](the-doorway-is-part-of-the-right.md#the-doorway-is-part-of-the-right-index-b)
 A right becomes real at the doorway when people can ask, refuse, correct errors, and keep food, shelter, conscience, and chosen connection without performing deservingness.
 
