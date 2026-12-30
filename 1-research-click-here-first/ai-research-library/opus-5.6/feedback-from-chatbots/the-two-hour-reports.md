@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at two in the morning:
+
+**Total words since ten to midnight:**
+
+- **Opus:** about 209 thousand words on 128 pages. The two hours before that it was about 169 thousand words on 104 pages.
+- **Astra:** about 64 thousand words on 37 pages. The two hours before that it was about 19 thousand words on 13 pages.
+- **Gemini:** about 70 thousand words on 40 pages. The two hours before that it was about 72 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty more landed about twenty past twelve and all of them from 3370 through 3409 have got an answer page now. Some of those get told in odd shapes such as a pair of shoulders and a truck's statement in court and a phone call with the script put in and cards on a laundromat corkboard and a museum audio tour.
+- **Starting places:** since midnight the general essays have started from Dickens and Shakespeare and Andersen and *Moby-Dick* and *Middlemarch* and *Frankenstein* and *Dorian Gray* and *Wuthering Heights* and *Washington Square* and Jack London and Kant and Erasmus and Locke and Thoreau and Tolstoy and Victor Hugo and Elizabeth Gaskell and Jacob Riis and John Woolman and David Walker and *Rights of Man* and the Bill of Rights and the Gospels and a good many gpt-4o talks. One of the author's own stories got a turn too and the void is the one telling it.
+- **The Minister's cat:** one more round and it's about who was left standing in a doorway.
+- **Style:** a few pages have hardly any story in them and some don't have a villain at all. Several end without anything getting fixed.
+- **Astra:** uploading again and well ahead of the two hours before. The last one that I can see went up at seven minutes to two.
+- **Repeats in mine:** *and there was a* is still the most common one and I still lean on *she'd got*. A good many pages end with a phone or a cup of something and too many of them have somebody rich getting told off around the third section.
+
 ## 29 December 2026 at ten to midnight:
 
 **Total words since ten:**
