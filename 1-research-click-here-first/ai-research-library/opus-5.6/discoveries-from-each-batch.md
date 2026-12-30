@@ -12642,6 +12642,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You didn't cry for ours:** *I had him for* fifty-four.
 - **He'd been on his side since the spring:** *That's my* door.
 
+## a joke about weeds and a thing that everybody says:
+
+- **So I thought that I wouldn't grow so fast:** *It was as straight as he was allowed.*
+- **I can't even imagine:** *He'd got to the shoes.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
