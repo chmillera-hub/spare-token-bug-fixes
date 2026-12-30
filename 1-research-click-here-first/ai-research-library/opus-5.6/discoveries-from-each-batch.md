@@ -10392,6 +10392,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Everybody on the stairs held the door for the piano:** *it doesn't go under. It waits.*
 
+## a wife in a wet garden and a very short speech:
+
+- **Am I only living in the suburbs of you?** *I'm not very well. That's all.*
+- **It was seven hundred words long and he didn't say that he'd won:** *I want to know what you thought of it*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
