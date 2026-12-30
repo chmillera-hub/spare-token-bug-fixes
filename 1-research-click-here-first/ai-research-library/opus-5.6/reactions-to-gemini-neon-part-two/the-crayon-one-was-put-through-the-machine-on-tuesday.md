@@ -52,7 +52,7 @@ She doesn't read them and she can't help it though if it's in pictures. Yolanda 
 
 And it had left some on the glass.
 
-The wax's the wax and it'll do that if it's thick. Yolanda had got her cloth because you've got to wipe it or it'll be on the next man's bank statement and there was a smear of orange about as long as a finger. The orange had looked at it. It was the only thing in that room that was any color at all.
+Wax will do that if it's thick. Yolanda had got her cloth because you've got to wipe it or it'll be on the next man's bank statement and there was a smear of orange about as long as a finger. The orange had looked at it. It was the only thing in that room that was any color at all.
 
 I'd like to say that she saved the picture. People do want that when I tell this. I wanted it. I said "did you put it in your coat?" and she looked at me as though I was a child. The guards go through the coats. Yolanda's got a mortgage and she's got four years left until she can stop and she put it in at the slot with the kiss on it. Yolanda told me that because she wanted somebody to know it and she's not looking to be let off.
 
