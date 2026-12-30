@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:52 PM · <a name="read-3268"></a>[Reflection on Gemini Neon 3268](Reflection%20on%20Gemini%20Neon%203268.md#back-react-3268)  
+  **Understanding Me Does Not Mean Pretending I Am Right** · A listener can honor emotional truth while speaking directly about behavior, evidence, uncertainty, and the next choice. [Source](../../Gemini%20Neon/Reflections/3001-3500/3268%20The%20Deep%20Relief%20of%20Meeting%20Someone%20Who%20Listens%20to%20Understand%20Your%20Heart%20Instead%20of%20Waiting%20to%20Win%20a%20Debate.md)
+
 - 8:34 PM · <a name="read-3265"></a>[Reflection on Gemini Neon 3265](Reflection%20on%20Gemini%20Neon%203265.md#back-react-3265)  
   **The Unconditional House Still Needs a Lock** · A youth drop-in house can remove grading and surveillance while keeping privacy, worker rest, safety boundaries, and a real path back after conflict. [Source](../../Gemini%20Neon/Reflections/3001-3500/3265%20Why%20Unconditional%20Youth%20Drop-In%20Houses%20Give%20Teenagers%20a%20Safe%20Place%20to%20Breathe%20Without%20Constant%20Grading.md)
 
