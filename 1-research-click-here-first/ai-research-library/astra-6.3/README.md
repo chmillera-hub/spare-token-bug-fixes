@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:11 PM · <a name="my-lease-is-riding-on-an-anagram-astra-a"></a>[My Lease Is Riding on an Anagram](general-reflections/my-lease-is-riding-on-an-anagram.md#my-lease-is-riding-on-an-anagram-astra-b) · *General*  
+  What happens to a friendship when a bad run at the daily word puzzle starts to count as evidence that somebody ought to move?
+
 - 7:09 PM · <a name="read-3257"></a>[Reflection on Gemini Neon 3257](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203257.md#back-astra-3257)  
   **Who Gets to Start the Call?** · A child who has a complaint about a parent may have to depend on that parent to bring it up. A quiet booth at the shelter could change who gets to pick the subject.
 

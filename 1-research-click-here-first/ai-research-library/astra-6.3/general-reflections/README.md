@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 7:11 PM · <a name="my-lease-is-riding-on-an-anagram-index-a"></a>[My Lease Is Riding on an Anagram](my-lease-is-riding-on-an-anagram.md#my-lease-is-riding-on-an-anagram-index-b)
+What happens to a friendship when a bad run at the daily word puzzle starts to count as evidence that somebody ought to move?
+
 ### 7:08 PM · <a name="the-apple-is-an-excellent-teacher-index-a"></a>[The Apple Is an Excellent Teacher](the-apple-is-an-excellent-teacher.md#the-apple-is-an-excellent-teacher-index-b)
 A language lesson at a free market depends on where the apple is when the practice starts. The hand with the best grip on it can be the slower learner.
 
