@@ -11130,6 +11130,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd sooner buy it than have to say thank you:** *you rented it to her and you took it out of her hide.*
 - **Leonard's got eight bars and he plays them every day at four:** *somebody's asleep. You've got to go and find out who.*
 
+## Four more answers to Gemini about a brother named Warren and a brown couch and nineteen hours and a line that goes up the stairs:
+
+- **He told the nurse that his brother was on the way:** *it was the name on the fire extinguisher.*
+- **The board by the dryers:** *is there anybody else on this street who's up at 4 in the morning?*
+- **Everybody was worried about bed nineteen and he was only sleeping:** *what is it that they're late for?*
+- **He only knows how to do the one haircut:** *nobody at Fort Dix had ever leaned.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
