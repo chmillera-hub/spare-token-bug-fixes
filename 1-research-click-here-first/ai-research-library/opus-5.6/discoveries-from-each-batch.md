@@ -10909,6 +10909,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody went to say it to him so he worked out what they ought to have said:** *there are words because that's what's in the bag.*
 - **He took it for cigarette ends because they never missed a step:** *then I did notice.*
 
+## short:
+
+- **The king and queen had a fight and it rained on a man with an ox:** *all of that and there isn't a word in the last act about the corn.*
+- **He only sang so that they'd hear that he wasn't afraid:** *you don't get to know who's in the flowers because your own eyes are shut.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
