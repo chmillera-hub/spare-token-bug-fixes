@@ -11088,6 +11088,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He could tell you who was suffering but he couldn't make out whose fault it was:** *it wasn't being put right by the ones whose business it was to put it right.*
 - **Where am I said the man and he meant his leg:** *I'd have a pretty good list.*
 
+## Four more answers to Gemini about a man who says mm-hm and a retirement party in a kitchen and the minutes of a meeting in somebody's throat and a tugboat:
+
+- **She told him that the dog was on fire and he said mm-hm:** *I heard every one of them.*
+- **There was cake at two because The Strong One was retiring:** *I just thought that rocks walked like that.*
+- **Minutes of the committee that meets in Lorna's throat:** *he was asked to wipe his feet.*
+- **Row F sat all the way through the credits:** *there's a spill. It's about a year.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
