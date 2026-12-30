@@ -12225,6 +12225,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Miles of flowers:** *who is this in pain?*
 - **Elinor drank it:** *and she's gone off without her cherries!*
 
+## an old man at a breakfast and a girl with a pad of paper:
+
+- **William I felt obliged to say it:** *to the winds with the family credit!*
+- **Twenty-seven takes the long way:** *what's the next one?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
