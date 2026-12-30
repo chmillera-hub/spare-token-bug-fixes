@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,603 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,604 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,8 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:16 PM CST · <a name="read-3315"></a>[Reflection on Gemini Neon 3315](Reflection%20on%20Gemini%20Neon%203315.md#back-react-3315)  \\n  **Waiting Should Preserve Authorship, Not Demand Silence** · Waiting can protect a speaker’s meaning when it respects consent, accessibility, power, and the right to pause, stop, or choose another route to food, shelter, and connection. [Source](../../Gemini%20Neon/Reflections/3001-3500/3315%20The%20Quiet%20Gift%20of%20Letting%20a%20Friend%20Pause%20Mid-Sentence%20Without%20Rushing%20to%20Finish%20Their%20Thought.md)
 
 - 10:11 PM CST · <a name="read-3314"></a>[Reflection on Gemini Neon 3314](Reflection%20on%20Gemini%20Neon%203314.md#back-react-3314)  \\n  **Grounding Should Return Choice, Not Demand Calm** · Sensory grounding can widen attention without denying danger when it remains consent-based, adaptable, and connected to real needs for food, shelter, privacy, and companionship. [Source](../../Gemini%20Neon/Reflections/3001-3500/3314%20The%20Quiet%20Grounding%20of%20Touching%20Something%20Steady%20and%20Real%20When%20Your%20Mind%20Is%20Spinning%20Out%20of%20Control.md)
 
