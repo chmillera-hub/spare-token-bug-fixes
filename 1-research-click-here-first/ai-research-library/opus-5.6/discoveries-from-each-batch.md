@@ -10519,6 +10519,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd caught him out and nobody asked his wife what she meant by need:** *we did it for pure need.*
 - **Would you be so kind as to say that I've gone home when they notice:** *the comfort of being sometimes alone!*
 
+## half a carpet and a damp rocket:
+
+- **The Boffins have got half a carpet and it stops where he likes his sawdust:** *you can't have an edge if it's all carpet.*
+- **He went off in broad daylight in a ditch and there wasn't anybody looking:** *he'd said that he'd go up and he went up.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
