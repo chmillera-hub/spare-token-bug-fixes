@@ -11252,6 +11252,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Now am I old enough to go to the crags?** *the only thing that he'd left off of it was the why.*
 - **She'd built a staircase in her head and she was waiting for somebody to get to the bottom of it:** *they only took out the rail.*
 
+## short:
+
+- **He'd missed his train so that he could ask him if it was so:** *not one had ever said Vern did you take it?*
+- **Make me one with everything:** *he's you with a different shirt on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
