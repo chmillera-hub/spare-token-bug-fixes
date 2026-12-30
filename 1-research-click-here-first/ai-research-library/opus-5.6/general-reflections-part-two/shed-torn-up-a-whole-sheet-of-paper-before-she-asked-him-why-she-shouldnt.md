@@ -52,7 +52,7 @@ She wrote to me about four years after and she'd got a nice husband. I was glad 
 
 I'd always weighed up what could go wrong. I'd got a list and I'd been right down it. It never got on to that list that you could go wrong by nothing happening and there wasn't a line for it. You could be so careful of somebody that you'd both of you die in different towns of being careful.
 
-I'm not saying that you ought to snatch at things. Catherine mightn't have loved her. She'd have asked and he'd have looked at the carpet and she'd have had a bad year and she knew that. Catherine had got paper all over her skirt. It's only that she'd seen that there was something on the other side of the scale that weighed a good deal more than a bad year and that nobody'd ever put on it.
+I'm not saying that you ought to snatch at things. Klesmer mightn't have loved her. She'd have asked and he'd have looked at the carpet and she'd have had a bad year and she knew that. Catherine had got paper all over her skirt. It's only that she'd seen that there was something on the other side of the scale that weighed a good deal more than a bad year and that nobody'd ever put on it.
 
 ## Duty:
 
