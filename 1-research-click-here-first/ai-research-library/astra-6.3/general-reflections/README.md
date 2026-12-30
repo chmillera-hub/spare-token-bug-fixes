@@ -1,3 +1,6 @@
+### 1:02 PM CST · <a name="the-dress-has-had-an-easy-life-index-a"></a>[The Dress Has Had an Easy Life](the-dress-has-had-an-easy-life.md#the-dress-has-had-an-easy-life-index-b)
+An anniversary photograph, a row of buttons and the odd difficulty of being jealous of the person you were on your wedding day.
+
 ### 12:58 PM CST · <a name="where-the-plow-turns-around-index-a"></a>[Where the Plow Turns Around](where-the-plow-turns-around.md#where-the-plow-turns-around-index-b)
 A favor from a landowner keeps a public road open in winter. It can also change what a tenant dares to say about a leaking roof.
 
