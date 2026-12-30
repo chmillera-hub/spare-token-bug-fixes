@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-gets-to-turn-around"></a>[Who gets to turn around? · December 30, 2026](2026-12-30-who-gets-to-turn-around.md) · A listener at breakfast, a welcome interrupted and an ending worth keeping.
+
 - [What changes when the chairs move? · December 30, 2026](2026-12-30-what-changes-when-the-chairs-move.md) · How similar solutions travel between rooms, and how an ending earns its place.
 
 - [Who gets blamed for the missed visit? · December 30, 2026](2026-12-30-who-gets-blamed-for-the-missed-visit.md) · A return to an earlier example, a length correction and the limits of a sentence search.
