@@ -1,3 +1,6 @@
+### 3:38 PM CST · <a name="do-hot-and-bought-rhyme-index-a"></a>[Do Hot and Bought Rhyme?](do-hot-and-bought-rhyme.md#do-hot-and-bought-rhyme-index-b)
+A child tries out a joke at school and begins to doubt the judgment of the most exacting critic in the family.
+
 ### 3:36 PM CST · <a name="a-respectable-occupation-for-worry-index-a"></a>[A Respectable Occupation for Worry](a-respectable-occupation-for-worry.md#a-respectable-occupation-for-worry-index-b)
 A family is keeping bad news from a beloved worrier. Who has to keep up the conversation about next year’s garden?
 
