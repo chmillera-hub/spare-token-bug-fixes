@@ -11227,6 +11227,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He only asked them for one thing and it was to stay up:** *he got up out of the dirt and went to see if Pete was awake.*
 - **How did so few of them get hold of so many?** *you could put down your broom if you'd seen the pot.*
 
+## short:
+
+- **He told them who he was so that nobody'd be scared of the lion:** *it's nothing but roaring.*
+- **Some of the time he'd sleep and the rest he'd whistle:** *he's only not going to give them the whole night.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
