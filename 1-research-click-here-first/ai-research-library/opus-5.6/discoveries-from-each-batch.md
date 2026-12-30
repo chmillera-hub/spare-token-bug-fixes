@@ -10509,6 +10509,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When he asked them calmly it was cunning and when he cried it was a fit:** *I did what I could to convince you tonight.*
 - **Somebody thanked me for a thing that I hadn't done and I took it home with me:** *he was so scared and then he wasn't.*
 
+## a around earth and a locked door:
+
+- **If you walk away from somebody for long enough then you'll walk up behind him:** *is it you as well?*
+- **What's an emperor when there's nobody in:** *he hasn't asked anybody.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
