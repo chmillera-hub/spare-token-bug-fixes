@@ -10658,6 +10658,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His mother walked all that way because she'd heard that he wasn't eating:** *she was looking at his wrists.*
 - **I can't tell you that she read it but I've been thinking about it as though she did:** *you'd only be letting him know that one of those forty-one was a person.*
 
+## short:
+
+- **The lock's gone on her glasses and there's a red apple on the table:** *what they'd had taken off them wasn't only the bad news.*
+- **He'd got so much to say to her that he told her about the parking meters:** *she was listening to it with her eyes.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
