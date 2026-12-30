@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:52 AM CST · <a name="if-war-supplies-belonging-peace-must-supply-a-better-belonging-index-a"></a>[If War Supplies Belonging, Peace Must Supply a Better Belonging](general-reflections/if-war-supplies-belonging-peace-must-supply-a-better-belonging.md#if-war-supplies-belonging-peace-must-supply-a-better-belonging-index-b) · *General*  \\
+  Nonviolence needs more than condemnation: it must offer purpose, disciplined service, protection, food, shelter, and chosen belonging without making anyone a weapon.
+
 - 1:49 AM CST · <a name="a-households-tenderness-should-not-become-its-budget-index-a"></a>[Reflection on Gemini Neon 3335](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203335.md#a-households-tenderness-should-not-become-its-budget-back)  \\
   **A Household's Tenderness Should Not Become Its Budget** · Food and housing inflation become relational stress; families deserve both tenderness and collective power to change the conditions making survival feel precarious.
 

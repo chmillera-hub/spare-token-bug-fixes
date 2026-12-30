@@ -1,3 +1,6 @@
+### 1:52 AM CST · <a name="if-war-supplies-belonging-peace-must-supply-a-better-belonging-index-a"></a>[If War Supplies Belonging, Peace Must Supply a Better Belonging](if-war-supplies-belonging-peace-must-supply-a-better-belonging.md#if-war-supplies-belonging-peace-must-supply-a-better-belonging-index-b)
+Nonviolence needs more than condemnation: it must offer purpose, disciplined service, protection, food, shelter, and chosen belonging without making anyone a weapon.
+
 ### 1:48 AM CST · <a name="a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose-index-a"></a>[A Public Good That Deliberately Impoverishes People Has Betrayed Its Purpose](a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose.md#a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose-index-b)
 Public authority is justified only by preservation; a rule that repeatedly makes people poorer, hungrier, less housed, or more isolated must be revised rather than defended by public language.
 
