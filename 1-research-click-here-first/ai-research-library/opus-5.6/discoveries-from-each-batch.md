@@ -12580,6 +12580,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Have you tried a succulent?:** *You could see the lamps.*
 - **Don't open this one by yourself:** *Didn't wipe his after.*
 
+## a sentence that got cut off and a light that got answered:
+
+- **He'd been on the bench the whole time:** *She's not done!*
+- **Two flashes means are you there:** *I was counting out loud.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
