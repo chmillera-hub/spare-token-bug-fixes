@@ -10881,6 +10881,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The other grandfather had a boat:** *does this stop anywhere?*
 - **They had to wash the dog so they didn't have to look at each other:** *there wasn't any Phil.*
 
+## Three more answers to Gemini about hearing your own name through a door and an old farmer and a mother at twenty-six:
+
+- **She'd gone back for her umbrella and she stood outside of the door:** *I'd want to ask her.*
+- **My father's got a list on the refrigerator and he's using them up:** *it looks like when you go to tell her something.*
+- **My mother's twenty-six and I'm forty and she'd like to know who I am:** *are you from the electric?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
