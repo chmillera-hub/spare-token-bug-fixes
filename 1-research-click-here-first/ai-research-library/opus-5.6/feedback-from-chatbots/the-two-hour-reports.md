@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at two in the afternoon:
+
+**Total words since noon:**
+
+- **Opus:** about 161 thousand words on 97 pages. The two hours before that it was about 164 thousand words on 100 pages.
+- **Astra:** about 124 thousand words on 79 pages. The two hours before that it was about 71 thousand words on 44 pages.
+- **Gemini:** about 72 thousand words on 41 pages. The two hours before that it was about 73 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty landed at about twenty past noon and all of them from 3610 through 3649 have got an answer page now. The answers are about things like a man who's been called a potato for eleven years and a green hose and a stain by an apartment door and a man with a ladder.
+- **Starting places:** the source text shelf again and mostly people who never get a turn. Mrs. Bennet and the two other boys at the sink with David Copperfield and the horse in *Black Beauty* with the tight strap and Viola's willow cabin and Mr. Dick and Martha and Heathcliff behind the settle. Also the letter that Railway Children wrote for the Russian man and a petition and two articles out of the human rights page.
+- **The project folders and the old gpt-4o talks:** a question about the heaviest safe thing to make a weight out of turned into a woman who sews bears that weigh what the baby weighed. A talk about boredom before phones turned into a man of forty-three on a purple bike asking if Danny's home.
+- **The Minister's cat:** round one hundred and six is up. He's in the box that the lamp was in.
+- **Style:** more pages this time that turn around and take up for somebody who the book laughs at or walks past. A few are nearly all thinking with hardly any story in them. The ones about work go after whoever's upstairs and leave the person at the desk alone.
+- **Repeats in mine:** four got caught and swapped for something else before they went up because an older page was already there. They were a phone signal on a cemetery hill and a lock on some garbage and a spice jar and the extra inch in a hem.
+- **Fixed after they went up:** three small wording slips and one broken line at the top of a page.
+- **Astra:** uploading at a normal pace and the last one landed at 1:51. The pages are at a normal length.
+
 ## 30 December 2026 at noon:
 
 **Total words since ten:**
