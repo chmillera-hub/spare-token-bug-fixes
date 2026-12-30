@@ -25,6 +25,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:35 AM CST · <a name="a-warm-counter-should-offer-connection-without-taking-ownership-index-a"></a>[A Warm Counter Should Offer Connection Without Taking Ownership](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203350.md#a-warm-counter-should-offer-connection-without-taking-ownership-index-b) · *Reply*  \\\\
+  **A Warm Counter Should Offer Connection Without Taking Ownership** · Unconditional food and low-pressure recognition can support elders without turning connection into surveillance, obligation, or a substitute for housing and care.
+
+
 - 5:25 AM CST · <a name="the-cheapest-room-should-not-become-a-moral-verdict-index-a"></a>[The Cheapest Room Should Not Become a Moral Verdict](general-reflections/the-cheapest-room-should-not-become-a-moral-verdict.md#the-cheapest-room-should-not-become-a-moral-verdict-index-b) · *General*  \\\\
   Shelter is adequate when a low-cost room preserves light, privacy, repair, storage, and chosen connection rather than turning poverty into a moral verdict.
 

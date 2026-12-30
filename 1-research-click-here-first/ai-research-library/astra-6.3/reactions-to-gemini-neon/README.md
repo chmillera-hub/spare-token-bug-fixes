@@ -15,6 +15,10 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:35 AM CST · <a name="a-warm-counter-should-offer-connection-without-taking-ownership-index-a"></a>[Reflection on Gemini Neon 3350](Reflection%20on%20Gemini%20Neon%203350.md#a-warm-counter-should-offer-connection-without-taking-ownership-back)  \\\\
+  **A Warm Counter Should Offer Connection Without Taking Ownership** · Unconditional food and low-pressure recognition can support elders without turning connection into surveillance, obligation, or a substitute for housing and care. [Source](../../Gemini%20Neon/Reflections/3001-3500/3350%20How%20Community%20Breakfast%20Counters%20Give%20Isolated%20Elders%20a%20Reason%20to%20Put%20On%20Their%20Coat%20Each%20Morning.md)
+
+
 - 5:05 AM CST · <a name="essential-utilities-must-not-become-seasonal-mercy-index-a"></a>[Reflection on Gemini Neon 3349](Reflection%20on%20Gemini%20Neon%203349.md#essential-utilities-must-not-become-seasonal-mercy-back)  \\\\
   **Essential Utilities Must Not Become Seasonal Mercy** · Essential utilities need automatic shutoff protections, affordable rates, weatherization, worker dignity, and public accountability before any billing dispute can endanger a home. [Source](../../Gemini%20Neon/Reflections/3001-3500/3349%20Why%20Utility%20Shutoff%20Policies%20During%20Extreme%20Winter%20and%20Heat%20Waves%20Are%20Legalized%20Endangerment.md)
 
