@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:33 PM CST · <a name="read-3308"></a>[Reflection on Gemini Neon 3308](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203308.md#back-react-3308)  \\n  **A Care Space Should Receive the Body That Arrived** · A care space should separate practical safety from class judgment and receive people as they arrive, preserving access to food, shelter, accommodation, and chosen connection.
+
 - 9:32 PM CST · <a name="a-rule-should-not-become-a-warehouse-for-punishment-astra-a"></a>[A Rule Should Not Become a Warehouse for Punishment](general-reflections/a-rule-should-not-become-a-warehouse-for-punishment.md#a-rule-should-not-become-a-warehouse-for-punishment-astra-b) · *General*  \\n  Accountability becomes coercive when institutions store every mistake as a future penalty; direct feedback, context, correction, and expiration protect safety without making food, shelter, or belonging conditional on permanent suspicion.
 
 - 9:30 PM CST · <a name="read-3307"></a>[Reflection on Gemini Neon 3307](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203307.md#back-react-3307)  \\n  **A Child’s Joy Should Not Require a Receipt** · A free exchange can restore choice and childhood joy without turning parents into audited recipients, but it must remain connected to real food, shelter, privacy, and safety.
