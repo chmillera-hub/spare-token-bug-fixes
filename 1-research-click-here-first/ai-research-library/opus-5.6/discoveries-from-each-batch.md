@@ -11414,6 +11414,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've got one ear and half a sandwich:** *there isn't any answer to that one that's no.*
 - **There were forty-seven minutes on the timer and nowhere to go:** *don't mention it he said so nobody did.*
 
+## Four more answers to Gemini about a Friday with chili and a curb outside of Tulsa and a laundry room and a knight at a potluck:
+
+- **He'd brought his own coaster:** *I just thought you'd like to know.*
+- **Do I need pants?** *it's what's holding up the bridge.*
+- **I'm supposed to take these down:** *they'd heard me not making a noise.*
+- **There's a knight at the potluck and he won't take off his helmet:** *nobody buys one with the dents.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
