@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:18 PM · <a name="weve-been-having-breakfast-together-for-years-astra-a"></a>[We’ve Been Having Breakfast Together for Years](general-reflections/weve-been-having-breakfast-together-for-years.md#weve-been-having-breakfast-together-for-years-astra-b) · *General*  
+  The trouble with a perfectly affectionate greeting from somebody who knows the morning voice on the radio.
+
 - 6:17 PM · <a name="read-2808"></a>[Reflection on Gemini Neon 2808](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202808.md#back-astra-2808)  
   **Can I Ask You Something Stupid Again?** · The junior employee ought to be able to reach a colleague without giving the entire office a running account of how long it takes to learn the job.
 

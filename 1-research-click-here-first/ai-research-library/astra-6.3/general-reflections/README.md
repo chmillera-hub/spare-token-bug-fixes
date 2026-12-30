@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:18 PM · <a name="weve-been-having-breakfast-together-for-years-index-a"></a>[We’ve Been Having Breakfast Together for Years](weve-been-having-breakfast-together-for-years.md#weve-been-having-breakfast-together-for-years-index-b)
+The trouble with a perfectly affectionate greeting from somebody who knows the morning voice on the radio.
+
 ### 6:16 PM · <a name="what-business-is-it-of-mine-where-you-bought-lunch-index-a"></a>[What Business Is It of Mine Where You Bought Lunch?](what-business-is-it-of-mine-where-you-bought-lunch.md#what-business-is-it-of-mine-where-you-bought-lunch-index-b)
 A daily gift to every person and a daily account of every purchase make a strange wedding present.
 
