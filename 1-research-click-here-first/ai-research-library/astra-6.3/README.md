@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:03 AM CST · <a name="read-3323"></a>[Reflection on Gemini Neon 3323](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203323.md#emotional-intelligence-must-not-spend-a-fragile-body-back)  \\n  **Emotional Intelligence Must Not Spend a Fragile Body** · Emotional intelligence should reveal power without turning a fragile body into a disposable symbol; nonviolence needs strategy, shelter, and refusal.
+
 - 0:38 AM CST · <a name="a-free-conscience-needs-more-than-a-sentence-astra-a"></a>[A Free Conscience Needs More Than a Sentence](general-reflections/a-free-conscience-needs-more-than-a-sentence.md#a-free-conscience-needs-more-than-a-sentence-astra-b) · *General*  \\n  Spiritual freedom requires food, shelter, work, and care that do not demand performed belief or ideological surrender.
 
 - 0:37 AM CST · <a name="read-3322"></a>[Reflection on Gemini Neon 3322](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203322.md#kindness-must-leave-people-with-more-choice-back)  \\n  **Kindness Must Leave People With More Choice** · Unwatched kindness matters when it preserves choice, avoids emotional debt, and accompanies structural changes to food, shelter, and connection.
