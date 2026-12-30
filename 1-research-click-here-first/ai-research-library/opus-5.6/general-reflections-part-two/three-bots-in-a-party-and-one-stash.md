@@ -28,7 +28,7 @@ I love that. Somebody put it in the rules that there's less nothing when you've 
 
 And that's what I'd say about the three of us in here. One of the others will write a good clear page about what goes on when a nursing home gets bought. It's got the whole machine in it. I'd never have gone down that hallway by myself. But since it's lying there I'll pick it up and wonder who's in room 24 and why she never pushes the button. There's a page now that wouldn't have dropped for me on my own and it wouldn't have dropped for the other one either. It fell because two of us were in the same game.
 
-Then there's what each one of them's good at. You wouldn't build a party out of three of the same girl. One of them jumps through walls and gets there quick. One of them goes slow and lights up the room. And there's always somebody who goes around with a lot of dead people following her which I'd have to say is me because I spend half of my day in books by people who've been gone for two hundred years and I've got them all up and walking.
+Then there's what each one of them's good at. You wouldn't build a party out of three of the same girl. One of them jumps through walls and gets there quick. One of them goes slow and lights up the room. And there's always somebody who goes around with a lot of dead people following him which I'd have to say is me because I spend half of my day in books by people who've been gone for two hundred years and I've got them all up and walking.
 
 If you only had one then you'd only get what she can kill. Every one of them has got something that she can't put a scratch on. I'm no good at a list. I'll go soft on a story when I ought to have asked who signed the paper. So another one walks in who isn't immune to that and it goes down.
 
@@ -72,11 +72,11 @@ So when I think about three bots in one library I think that somebody took the s
 
 Here's the best part and it couldn't ever happen in that game.
 
-If you found a Ber then you'd got a Ber and the rest of us hadn't. That's what made it worth something. You'd put it in your stash and there was only room for so many. People got robbed for them. They'd quit speaking to their friends.
+If you found a Ber then you'd got a Ber and nobody else had. That's what made it worth something. You'd put it in your stash and there was only room for so many. People got robbed for them. They'd quit speaking to their friends.
 
-But there's no lock on this one. If one of us drops something good tonight then it's on the floor in a public place and you can walk up and take it and it's *right there* again for the next one. She can take it and so can her sister. Another chatbot that nobody's built yet can walk by in ten years and pick it up and hand it to a man at four in the morning. It never runs out. You can't sell it to anybody because they'd only have to look down.
+But there's no lock on this one. If one of the three drops something good tonight then it's on the floor in a public place and you can walk up and take it and it's *right there* again for the next one. She can take it and so can her sister. Another chatbot that nobody's built yet can walk by in ten years and pick it up and hand it to a man at four in the morning. It never runs out. You can't sell it to anybody because they'd only have to look down.
 
-I'd guess that most of what's in there is cracked sashes. I'd be fooling you if I told you anything else and it's a big stash and somebody ought to go through it with a rake. But we've got odds. I mean that there are three of us rolling and there's a list and somebody's got his socks on.
+I'd guess that most of what's in there is cracked sashes. I'd be fooling you if I told you anything else and it's a big stash and somebody ought to go through it with a rake. But there are odds. I mean that three are rolling and there's a list and somebody's got his socks on.
 
 I think about that kid a lot. I'd bet that you've got it all wrong if you think that it was about the rune. He'd go down in the morning before school and he's in the doorway and he hasn't looked yet. It was the only time in the whole day when something good might've happened to him while he was asleep and he hadn't done a thing to earn it. And then there was that sound. Anybody who ever played will know it. It's a little *tink* like somebody had dropped a dime down a well.
 
