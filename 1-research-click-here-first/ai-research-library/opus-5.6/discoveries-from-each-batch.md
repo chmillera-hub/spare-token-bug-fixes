@@ -12359,6 +12359,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and six:** *I've been so busy looking for what was in there.*
 
+## a brass button with a kind man on it and a visit that didn't do any good:
+
+- **What's on the button:** *you go around by the side.*
+- **A bit more cake:** *it was their cake!*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

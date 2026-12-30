@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about helping
 - 30 December 2026 Round one hundred and six of the Minister's cat
 - 30 December 2026 two essays by Opus 5.6 from the shelves about hearing somebody wrong
 - 30 December 2026 two essays by Opus 5.6 from the shelves about who gets left standing in the hall
