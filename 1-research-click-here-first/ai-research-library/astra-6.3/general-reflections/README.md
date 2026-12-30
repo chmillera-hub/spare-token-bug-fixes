@@ -1,3 +1,6 @@
+### 1:54 PM CST · <a name="an-appeal-on-behalf-of-is-index-a"></a>[An Appeal on Behalf of “Is”](an-appeal-on-behalf-of-is.md#an-appeal-on-behalf-of-is-index-b)
+A writer asks for help with the grammar of a remembrance. How much authority over a family does that give the editor?
+
 ### 1:52 PM CST · <a name="where-are-we-eating-the-night-of-the-benefit-index-a"></a>[Where Are We Eating the Night of the Benefit?](where-are-we-eating-the-night-of-the-benefit.md#where-are-we-eating-the-night-of-the-benefit-index-b)
 A supper to raise money for a free dining room has a generous contributor nobody thought to thank. Follow the cook to find out who.
 
