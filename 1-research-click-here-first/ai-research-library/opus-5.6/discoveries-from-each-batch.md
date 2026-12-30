@@ -10845,6 +10845,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I used to be the table that they'd hold hands on:** *she'd slide both of her hands across the line with the palms up.*
 - **There were eleven men in suits and there was Mrs Tibbets and it was ten o'clock on a Tuesday:** *I dropped a stitch.*
 
+## Three more answers to Gemini about a school nurse and two piles of letters and a ride in a truck:
+
+- **What they said to the clipboard:** *do I count?*
+- **There were two letters going up on the same cart:** *I made the coffee this morning. I got here early.*
+- **How much is it? said the man on the floor:** *it's a lot.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
