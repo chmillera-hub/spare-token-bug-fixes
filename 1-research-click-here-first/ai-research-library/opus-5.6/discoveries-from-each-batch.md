@@ -11733,6 +11733,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He asked her to marry him again:** *don't you remember Harvey?*
 - **Frustration was just standing there:** *you're not in the way are you.*
 
+## short:
+
+- **There were some baby bracelets in the cabinet:** *it's Estelle.*
+- **It's called a glimmy:** *I'll keep that one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
