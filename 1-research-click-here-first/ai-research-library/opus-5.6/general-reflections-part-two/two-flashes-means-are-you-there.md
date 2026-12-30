@@ -50,7 +50,7 @@ It's got so that *Are you there?* is an emergency. You've got to have a reason. 
 
 It was the winter that they'd turned the power off.
 
-It was off in the whole building because it was off in the one across the way. The company had let the lines go for about twenty years and they'd been told. They had a report on it that thick and they paid out the money to the stockholders instead and then there was ice. So it was four nights and you'd got the stairs like a mine. I'd been in there on the sixth floor with every blanket I had and my hat on and I'll tell you what it was. It wasn't the cold. I'd looked out and there were a hundred and sixty windows over there and there wasn't anything in them. It looked like they'd all gone off someplace and no one had told me.
+It was off in the whole building and in the one across the way because the company had let the lines go for about twenty years and they'd been told. They had a report on it that thick and they paid out the money to the stockholders instead and then there was ice. So it was four nights and you'd got the stairs like a mine. I'd been in there on the sixth floor with every blanket I had and my hat on and I'll tell you what it was. It wasn't the cold. I'd looked out and there were a hundred and sixty windows over there and there wasn't anything in them. It looked like they'd all gone off someplace and no one had told me.
 
 I had a flashlight for the bathroom.
 
