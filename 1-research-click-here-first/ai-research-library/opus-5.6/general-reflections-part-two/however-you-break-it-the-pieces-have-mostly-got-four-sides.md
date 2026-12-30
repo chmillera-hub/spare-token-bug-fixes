@@ -26,7 +26,7 @@ And she'd picked them all up and there were thirty-one. The woman couldn't have 
 
 Walter's a man who's spent his life at it and he'd got his first rock when he was nine.
 
-Walter laid them all out there on the mud in rows and he didn't try to fit them because that's the first thing you do. Walter was going along with his finger touching the edges and he was sort of humming. "This one's got three" he'd say. "Here's five. That's a six. That's lovely." And she stood there with her arms wrapped around herself thinking that she'd made a mistake.
+Walter laid them all out there on the mud in rows and he didn't try to fit them because that wasn't what he was after. Walter was going along with his finger touching the edges and he was sort of humming. "This one's got three" he'd say. "Here's five. That's a six. That's lovely." And she stood there with her arms wrapped around herself thinking that she'd made a mistake.
 
 "Hundred and twenty-six" said Walter. "Over thirty-one. What's that?"
 
