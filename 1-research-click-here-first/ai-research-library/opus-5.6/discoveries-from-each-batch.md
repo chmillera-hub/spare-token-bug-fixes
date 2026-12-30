@@ -10899,6 +10899,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They told him that they'd like to see him run for it first:** *he had to use up the last thing that he had to prove that he had nothing left.*
 - **You did it to me first so I know what it's like and I'm sorry:** *there's going to be one second when you wake up.*
 
+## short:
+
+- **The whole court laughed and he didn't know what at so he laughed as well:** *you only have to ask.*
+- **I'm so sorry for interrupting she said and that was the ninth one:** *she jumps in with her shoes on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
