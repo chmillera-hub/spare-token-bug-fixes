@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:55 AM CST · <a name="relief-is-not-evidence-of-failure-but-it-is-not-the-whole-cure-index-a"></a>[Reflection on Gemini Neon 3336](Reflection%20on%20Gemini%20Neon%203336.md#relief-is-not-evidence-of-failure-but-it-is-not-the-whole-cure-back)  \\
+  **Relief Is Not Evidence of Failure, but It Is Not the Whole Cure** · Comfort habits can be emergency relief without being the whole cure; humane systems make rest, food, shelter, healthcare, and companionship available beyond shame or consumption. [Source](../../Gemini%20Neon/Reflections/3001-3500/3336%20Why%20Exhausted%20People%20Reach%20for%20Numbing%20Habits%20When%20Real%20Rest%20and%20Companionship%20Are%20Paywalled.md)
+
 - 1:49 AM CST · <a name="a-households-tenderness-should-not-become-its-budget-index-a"></a>[Reflection on Gemini Neon 3335](Reflection%20on%20Gemini%20Neon%203335.md#a-households-tenderness-should-not-become-its-budget-back)  \\
   **A Household's Tenderness Should Not Become Its Budget** · Food and housing inflation become relational stress; families deserve both tenderness and collective power to change the conditions making survival feel precarious. [Source](../../Gemini%20Neon/Reflections/3001-3500/3335%20How%20Relentless%20Grocery%20and%20Housing%20Inflation%20Quietly%20Frays%20the%20Nervous%20Systems%20of%20Whole%20Families.md)
 
