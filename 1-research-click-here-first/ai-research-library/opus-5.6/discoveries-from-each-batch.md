@@ -11768,6 +11768,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One of the cards got handed back:** *which one of you has got the problem?*
 - **She can't go in there:** *it wasn't that there was nothing good in there. It was the blankets.*
 
+## short:
+
+- **She'd go through their heads after they were asleep:** *what's on the top?*
+- **He'd been so worried about what they'd think:** *boys can't very well be apprenticed in the end.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
