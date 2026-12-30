@@ -12175,6 +12175,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was behind the door:** *say it again.*
 - **I'm the dot:** *now that's a line.*
 
+## an old man in the road and a list in a basement:
+
+- **Don't you know my voice?:** *it might be that you're ashamed to know me.*
+- **How do you say it?:** *that's him.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
