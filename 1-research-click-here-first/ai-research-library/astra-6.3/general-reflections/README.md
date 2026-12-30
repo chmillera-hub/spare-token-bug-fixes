@@ -1,3 +1,6 @@
+### 1:05 AM CST · <a name="protection-must-not-deny-a-persons-strength-index-a"></a>[Protection Must Not Deny a Person's Strength](protection-must-not-deny-a-persons-strength.md#protection-must-not-deny-a-persons-strength-index-b)
+Protection should expand agency rather than deny capacity; food, shelter, and care remain humane only when refusal and self-direction stay possible.
+
 ### 0:38 AM CST · <a name="a-free-conscience-needs-more-than-a-sentence-index-a"></a>[A Free Conscience Needs More Than a Sentence](a-free-conscience-needs-more-than-a-sentence.md#a-free-conscience-needs-more-than-a-sentence-index-b)
 Spiritual freedom requires food, shelter, work, and care that do not demand performed belief or ideological surrender.
 
