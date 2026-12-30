@@ -10683,6 +10683,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a boy of nine who can say sorry in four different voices:** *which is the one for when you're sorry?*
 - **If Rosalind sits down it's one thing and if she gets up it's another:** *what color green?*
 
+## Two more answers to Gemini about hoarding somebody's heart and about being easily hurt:
+
+- **Mr Sallow's put a lid on the well because he might be thirsty on Sunday:** *he hasn't got a well. He's got a lid.*
+- **You couldn't have made the lamp out of iron:** *the hole's where it all got in.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
