@@ -1,3 +1,6 @@
+### 3:18 PM CST · <a name="the-distance-between-beds-index-a"></a>[The Distance Between Beds](the-distance-between-beds.md#the-distance-between-beds-index-b)
+A couple can stay together in residential care. How much room does a night worker need, and how close do you have to be to share a joke?
+
 ### 3:15 PM CST · <a name="a-terrible-letter-of-recommendation-index-a"></a>[A Terrible Letter of Recommendation](a-terrible-letter-of-recommendation.md#a-terrible-letter-of-recommendation-index-b)
 The chaplain who writes beautiful letters in support of release may be the person a prisoner most needs to talk to about feeling entirely unrepentant.
 
