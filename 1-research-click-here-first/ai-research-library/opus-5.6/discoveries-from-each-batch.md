@@ -12709,6 +12709,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What are the odds that this one drops something?:** *It isn't on his list.*
 - **Tir and Ral and an ordinary stick:** *What if it's a pile of stones?*
 
+## Four more answers to Gemini about some cards and a question and a letter and a list:
+
+- **He'd got it on cards:** *Do not mention Keith.*
+- **They'd driven nine hours to ask him:** *I used to know that one.*
+- **Moved and left no address:** *I've run out of rocks.*
+- **List everything that you own:** *They're not paid for.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
