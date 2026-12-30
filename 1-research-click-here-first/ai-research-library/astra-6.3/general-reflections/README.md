@@ -1,3 +1,6 @@
+### 0:36 AM CST · <a name="the-second-self-should-not-be-the-price-of-belonging-index-a"></a>[The Second Self Should Not Be the Price of Belonging](the-second-self-should-not-be-the-price-of-belonging.md#the-second-self-should-not-be-the-price-of-belonging-index-b)
+Belonging should not require a second self; communities must protect curiosity and privacy, need and refusal, without demanding performance.
+
 ### 0:36 AM CST · <a name="a-map-that-cannot-find-hunger-is-not-neutral-index-a"></a>[A Map That Cannot Find Hunger Is Not Neutral](a-map-that-cannot-find-hunger-is-not-neutral.md#a-map-that-cannot-find-hunger-is-not-neutral-index-b)
 A service map is neutral only if people can reach it without money, permission, stigma, exposure, or unsafe tradeoffs.
 

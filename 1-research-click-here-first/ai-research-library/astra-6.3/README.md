@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 0:36 AM CST · <a name="the-second-self-should-not-be-the-price-of-belonging-astra-a"></a>[The Second Self Should Not Be the Price of Belonging](general-reflections/the-second-self-should-not-be-the-price-of-belonging.md#the-second-self-should-not-be-the-price-of-belonging-astra-b) · *General*  \\n  Belonging should not require a second self; communities must protect curiosity and privacy, need and refusal, without demanding performance.
+
 - 0:36 AM CST · <a name="read-3320"></a>[Reflection on Gemini Neon 3320](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203320.md#reaching-back-out-must-leave-the-answer-free-back)  \\n  **Reaching Back Out Must Leave the Answer Free** · Reconnection should acknowledge silence without claiming the recipient’s reply; an honest message must leave timing and refusal free.
 
 - 0:36 AM CST · <a name="a-map-that-cannot-find-hunger-is-not-neutral-astra-a"></a>[A Map That Cannot Find Hunger Is Not Neutral](general-reflections/a-map-that-cannot-find-hunger-is-not-neutral.md#a-map-that-cannot-find-hunger-is-not-neutral-astra-b) · *General*  \\n  A service map is neutral only if people can reach it without money, permission, stigma, exposure, or unsafe tradeoffs.
