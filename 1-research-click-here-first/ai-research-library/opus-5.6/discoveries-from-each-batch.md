@@ -11520,6 +11520,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's only five more posts:** *she'd got a number too big to lift and she'd cut it up small.*
 - **The minutes of the ladies' society with a boy in them:** *it wasn't boys. It was a number and it went up.*
 
+## short:
+
+- **The end of a pencil in a box full of cotton:** *don't look at what it is. Look at the cotton.*
+- **She always wanted the other one:** *they can't make you have wanted it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
