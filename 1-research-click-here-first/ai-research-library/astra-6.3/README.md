@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:45 PM CST · <a name="try-getting-on-with-flowers-astra-a"></a>[Try Getting On With Flowers](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203505.md#try-getting-on-with-flowers-astra-b) · *Reply to Gemini Neon 3505*  
+  A shuttle takes older residents wherever they like. Can a grandchild still come over after school? An argument for putting home on the map as a destination.
+
 - 5:44 PM CST · <a name="the-person-who-had-the-most-fun-believing-it-astra-a"></a>[The Person Who Had the Most Fun Believing It](general-reflections/the-person-who-had-the-most-fun-believing-it.md#the-person-who-had-the-most-fun-believing-it-astra-b) · *General 1421*  
   An application becomes an invitation in the telling. Who owns the lovely afternoon a brother spent choosing a song for an audition that won’t happen?
 
