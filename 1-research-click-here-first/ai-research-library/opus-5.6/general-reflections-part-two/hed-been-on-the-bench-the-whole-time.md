@@ -8,27 +8,21 @@
 
 *He's just getting up off of it.*
 
-## What he heard:
+## Who's sitting up:
 
-It's the most famous thing in *Wuthering Heights* and it's about four seconds long.
+You'll know this one. It's *Wuthering Heights* and it's Cathy down on that floor. She's telling how it'd bring her down to marry Heathcliff and he's up and gone out the door before she gets to the good half. There are two pages here already about what he missed. I've said all that I know about him.
 
-Cathy's told Nelly that she's going to marry the rich one. Then she says why it couldn't be Heathcliff. "It'd *degrade* me to marry him now" she says. Her brother's kept him out in the stable and he's worked him like a mule and he hasn't let him have a book. So he's got dirt on his neck and nobody'd have her in the house.
+This one's about the housekeeper because she's the only other person who was in the room and nobody ever asks after her.
 
-That's what he heard. Heathcliff had been lying there in the dark and he got up without a sound and he went out.
+Her name's Ellen Dean and they call her Nelly. She's telling you the whole book. Did you know that? Every word of it's hers. There's a gentleman from the city who's rented a house up there and he's laid up with a cold and he's bored. So he has her sit down while he eats. He's hoping that she'll be a real gossip because he'd like to be waked up or put to sleep and he doesn't much mind which.
 
-And do you know what she said next? It's the *same breath.* It's only got a colon in it.
+He asks how long she's been there and she tells him eighteen years. Then she's quiet for a bit with a fist on each knee. And he's lying there and do you know what he's thinking? He's afraid that she'll talk about *herself.* He thinks to himself that it could hardly interest him. So he'll turn her around quick to the pretty people.
 
-She said "So he'll never know how I love him. He's more myself than I am. Whatever souls are made out of then his and mine are the same."
-
-Heathcliff was in the yard by then and he was about eleven steps off.
-
-Then he stayed gone for three years. When he got back he'd turned into a man who wanted to hurt everybody that was left and he did it and that's about four hundred pages. I've thought a good deal about those eleven steps because you could drop the whole book down in there and not hear it land.
+She'll give him four hundred pages. She's so good at it. She does all the voices. And there's one place in the middle where he tells her that she's got awful nice manners for a servant and she laughs. She says there isn't a book in that library that she hasn't looked into and got something out of. He'd have had no idea. She'd have read them standing up with a dust rag because she couldn't be caught sitting. Then she says "But I'd better go on with my story." It's the only line she gets. She'd put her head out the door and nobody was there so she shut it again.
 
 ## Who saw:
 
-Everybody'll tell you about him and they'll tell you about her. I'd like to talk about Nelly.
-
-Nelly saw him. She's the one who's telling it so she can't get around that and she'd turned her head and there he was. And she'd seen his face and she'd known that boy since he was about seven years old because she'd nursed him when he had the measles.
+So it's that night in the kitchen and she turned her head and there he was. Nelly saw his face. She'd known that boy since he was about seven years old because she'd nursed him when he had the measles.
 
 She'd started. "Hush!" she said to Cathy.
 
@@ -40,7 +34,7 @@ It was the other servant. She'd heard his cart out on the road and it was handy 
 
 Nelly was sure because she'd just watched him go.
 
-And then Cathy talked for ten more minutes! She said every bit of it. Cathy said that he's like the rocks underneath and she said that if everything else was gone and he was left then she'd still be here. "I *am* Heathcliff" she said. It's on coffee mugs. And the whole time that she's saying it there's a woman sitting there with a baby on her knee who knows that he's not on the bench. Heathcliff's out in the rain with half of a sentence. Nelly could've gone to the door. She could have hollered "Get back in here! She's not *done!*"
+And then Cathy went right on for ten more minutes with the best of it. And the whole time there's a woman sitting there with a baby on her knee who knows that there's nobody on the bench. Nelly could've gone to the door. She could have hollered "Get back in here! She's not *done!*"
 
 What she said was that she was out of patience with her folly.
 
@@ -48,9 +42,9 @@ Then she got the supper on.
 
 ## I don't think that she's wicked:
 
-I'd have liked to for about twenty years.
+I'd have liked to for about twenty years because it's handy to have somebody to blame.
 
-But look who she is. She's the *help.* Nelly had been raised up right alongside of those kids and she played with them and then along in there somebody had handed her an apron. She's sat up with them when they were sick and she's carried every one of their secrets and nobody's ever thought to ask if she'd got one. She'll say it herself. "Don't tell me any more because I won't promise to keep it." She was tired. She was tired because she'd got the baby and the supper and a drunk upstairs who might throw the plate. And she'd got a girl on the floor with her head in her lap who's going on about what souls are made out of and she's going to be a lady by spring with a silk dress. She'd want Nelly to iron it.
+But look who she is. She's the *help.* Nelly had been raised up right alongside of those kids and she played with them and then along in there somebody had handed her an apron. She's sat up with them when they were sick and she's carried every one of their secrets and nobody's ever thought to ask if she'd got one. She'll say it herself. "Don't tell me any more because I won't promise to keep it." She was tired because she'd got the baby and the supper and a drunk upstairs who might throw the plate. And she'd got a girl on the floor with her head in her lap who's going on about what souls are made out of and she's going to be a lady by spring with a silk dress. She'd want Nelly to iron it.
 
 So she'd let it go by. Nelly did say it later on because it'd got to bothering her. She whispered it. "I think that he heard you." And Cathy had run right out in the wet with nothing on her head and she'd stood by the road and called for him until she took sick with it.
 
