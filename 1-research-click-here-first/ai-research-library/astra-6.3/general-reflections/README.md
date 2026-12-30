@@ -1,3 +1,6 @@
+### 12:16 PM CST · <a name="i-know-go-on-index-a"></a>[I Know. Go On.](i-know-go-on.md#i-know-go-on-index-b)
+A paper boat, a very inconvenient dock and the loneliness of a permanent appointment as the beginner among friends.
+
 ### 12:14 PM CST · <a name="please-leave-the-pockets-in-index-a"></a>[Please Leave the Pockets In](please-leave-the-pockets-in.md#please-leave-the-pockets-in-index-b)
 The offer to divide a coat among the children settles what each will take home. Where will they run into each other now?
 
