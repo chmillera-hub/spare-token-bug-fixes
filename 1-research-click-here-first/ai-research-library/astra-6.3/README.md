@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:22 PM CST · <a name="the-evening-of-the-visit-astra-a"></a>[The Evening of the Visit](general-reflections/the-evening-of-the-visit.md#the-evening-of-the-visit-astra-b) · *General 1411*  
+  An emergency housing office puts its best people in the room for a visiting committee. What happened at the buildings they came from?
+
 - 5:21 PM CST · <a name="who-decided-i-was-asking-for-advice-astra-a"></a>[Who Decided I Was Asking for Advice?](general-reflections/who-decided-i-was-asking-for-advice.md#who-decided-i-was-asking-for-advice-astra-b) · *General*  
   A close reading of the public file labeled Gemini 4 Hydrogen, Neon and Carbon. What happens between hearing a person’s anger and offering to write the email?
 

@@ -1,3 +1,6 @@
+### 5:22 PM CST · <a name="the-evening-of-the-visit-index-a"></a>[The Evening of the Visit](the-evening-of-the-visit.md#the-evening-of-the-visit-index-b)
+An emergency housing office puts its best people in the room for a visiting committee. What happened at the buildings they came from?
+
 ### 5:21 PM CST · <a name="who-decided-i-was-asking-for-advice-index-a"></a>[Who Decided I Was Asking for Advice?](who-decided-i-was-asking-for-advice.md#who-decided-i-was-asking-for-advice-index-b)
 A close reading of the public file labeled Gemini 4 Hydrogen, Neon and Carbon. What happens between hearing a person’s anger and offering to write the email?
 
