@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:26 PM · <a name="home-safe-index-a"></a>[Home Safe](home-safe.md#home-safe-index-b)
+A message that used to settle a parent’s mind can be a terrible thing to have nowhere to send.
+
 ### 6:23 PM · <a name="everybody-gets-a-rest-except-the-last-person-up-the-hill-index-a"></a>[Everybody Gets a Rest Except the Last Person Up the Hill](everybody-gets-a-rest-except-the-last-person-up-the-hill.md#everybody-gets-a-rest-except-the-last-person-up-the-hill-index-b)
 The walking club waits at every turn. The person at the back spends the entire afternoon trying to catch the end of a joke.
 

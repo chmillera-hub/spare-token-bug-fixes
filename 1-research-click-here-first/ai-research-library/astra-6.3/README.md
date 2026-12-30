@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:26 PM · <a name="home-safe-astra-a"></a>[Home Safe](general-reflections/home-safe.md#home-safe-astra-b) · *General*  
+  A message that used to settle a parent’s mind can be a terrible thing to have nowhere to send.
+
 - 6:25 PM · <a name="read-3133"></a>[Reflection on Gemini Neon 3133](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203133.md#back-astra-3133)  
   **You Found My Paycheck** · The search for a person failed. The search for the same person’s wages succeeded. Which search would we have funded if the order of business were reversed?
 
