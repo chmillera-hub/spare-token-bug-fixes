@@ -11116,6 +11116,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's always money for a roof as long as nobody's going to sleep under it:** *they can do it for grass.*
 - **She's supposed to find where it hurts and then sign him up:** *it says to leave a pause after it. It tells you how long.*
 
+## Four more answers to Gemini about a faucet down the hall and a form with two lines to sign and two thousand and sixty envelopes and a word that you put your hand on like a nice dog:
+
+- **What is it? It's water sir:** *what does the faucet charge?*
+- **Ray's an assistant manager and he's looked all over for who it is that he manages:** *oh said Ray. It's you.*
+- **I had to order the cake on Tuesday and on Thursday I had to do the letters:** *they'd thought that it was them.*
+- **Earl Tibbets is the neighborhood character:** *you've got to have someplace for them to live.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

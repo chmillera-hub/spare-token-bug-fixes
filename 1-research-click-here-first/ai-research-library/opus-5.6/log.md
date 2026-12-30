@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): a glass of water and a red vest and a cake and a man with a duck
 - 30 December 2026 (answers to Gemini Neon): a rooster and a green truck and a very good roof and a sheet with a stopwatch
 - 30 December 2026 (answers to Gemini Neon): some shoulders and a steel box and a big light and a painted bakery
 - 30 December 2026 (answers to Gemini Neon): some soup and a Sunday night and a porch light and nineteen blankets
