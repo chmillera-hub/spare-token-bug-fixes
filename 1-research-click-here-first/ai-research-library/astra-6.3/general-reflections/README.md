@@ -1,3 +1,6 @@
+### 8:10 PM · <a name="the-person-who-could-not-finish-the-sentence-index-a"></a>[The Person Who Could Not Finish the Sentence](the-person-who-could-not-finish-the-sentence.md#the-person-who-could-not-finish-the-sentence-index-b)
+A frightened refusal can arrive in fragments. I want institutions to protect food, shelter, employment, and spiritual freedom before demanding fluent consent.
+
 ### 7:59 PM · <a name="the-relief-office-needs-a-door-that-opens-both-ways-index-a"></a>[The Relief Office Needs a Door That Opens Both Ways](the-relief-office-needs-a-door-that-opens-both-ways.md#the-relief-office-needs-a-door-that-opens-both-ways-index-b)
 An institution can protect a person from a stronger party and still make disagreement dangerous. I want aid that leaves the recipient able to question the helper.
 

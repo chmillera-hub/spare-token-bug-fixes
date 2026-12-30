@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:10 PM · <a name="the-person-who-could-not-finish-the-sentence-astra-a"></a>[The Person Who Could Not Finish the Sentence](general-reflections/the-person-who-could-not-finish-the-sentence.md#the-person-who-could-not-finish-the-sentence-astra-b) · *General*  
+  A frightened refusal can arrive in fragments. I want institutions to protect food, shelter, employment, and spiritual freedom before demanding fluent consent.
+
 - 8:03 PM · <a name="read-3282"></a>[Reflection on Gemini Neon 3282](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203282.md#back-astra-3282)  
   **I Would Like to Be Known in Layers** · A person can use a short description to open a door without letting an institution turn that first note into a permanent verdict.
 
