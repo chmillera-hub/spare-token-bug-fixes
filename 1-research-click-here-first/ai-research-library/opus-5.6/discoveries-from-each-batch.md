@@ -11198,6 +11198,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said True and it was up there for eleven minutes:** *he'd put a period after it.*
 - **It was a lovely party and she went and stood in the pantry:** *you've gone along being polite to that hole all evening.*
 
+## the one where he stands in the door:
+
+- **Round ninety-eight:** *what neither of them had been ready for was how it'd be so quiet out there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
