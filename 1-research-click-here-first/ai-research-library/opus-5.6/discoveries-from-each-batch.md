@@ -10451,6 +10451,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Is there any reason why you write such long ones:** *was it carpet?*
 - **Whoever's got the car keys ought to say so before the pudding:** *I'm driving you home whatever happens.*
 
+## a thin back and a row of wet men:
+
+- **I could have told him that there wasn't any lump there said the nurse:** *turn over and let me look.*
+- **How beautiful people are said Miranda and there was a man who'd stolen a kingdom in the front row:** *it's new to you.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
