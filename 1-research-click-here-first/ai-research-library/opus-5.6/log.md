@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about an oak tree and a little old man at the door
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a nightcap and a mill yard
 - 30 December 2026 two essays by Opus 5.6 from the folders and the shelves about a word with a yellow line under it and ten after three in the morning
 - 30 December 2026 two essays by Opus 5.6 from the folders in this library about a town meeting and a very long list

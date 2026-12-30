@@ -11987,6 +11987,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two jiggits and a shake:** *I can do that baby myself.*
 - **You're yourself:** *I didn't ask the property. I asked you.*
 
+## short:
+
+- **Which one was the oak:** *would you say that about a girl?*
+- **He only wanted to sit down:** *I'm only the one who'll knock.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
