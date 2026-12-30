@@ -10,7 +10,7 @@
 
 ## What gets said:
 
-It's the greatest country in the history of the world and somebody's going to say it before the first pitch. The corset man will say it with his chin up. You're not supposed to ask him how he worked it out because it isn't that kind of a sentence.
+It's the greatest country in the history of the world and somebody's going to say it before the first pitch. He'll say it with his chin up. You're not supposed to ask him how he worked it out because it isn't that kind of a sentence.
 
 But I'd like to know and I'd ask it nicely. What did he count?
 
@@ -56,7 +56,7 @@ The fellow will say it in the one breath and you can watch him do it. It's the g
 
 I've thought about what it is that you get for it and I mean the bragging.
 
-It's cheap and I think that's the whole of it. You take a man who's been on his feet for ten hours and he owes for the truck and he's got a tooth that he can't get seen to. You can't give him a dentist. It'd run you something. But you can give him six jets. You tell him that he's *it.* He's the best that there ever was just by standing there. And he'll cry and I've seen him. The fellow will go home and he'll fight anybody who says a word against it and his jaw will be killing him.
+It's cheap and I think that's the whole of it. You take a man who's been on his feet for ten hours and he owes for the truck and he's got a tooth that he can't get seen to. You can't give him a dentist. It'd run you something. But you can give him six jets. You tell him that he's *it.* He's the best that there ever was just by standing there. And he'll cry and I've seen him. He'll go home and he'll fight anybody who says a word against it and his jaw will be killing him.
 
 And up in the glass box there are some people who aren't standing. They've got shrimp and they own the field and the city paid to build it. It's them that it's all been so great for. You'd be proud too since it's working for you.
 
