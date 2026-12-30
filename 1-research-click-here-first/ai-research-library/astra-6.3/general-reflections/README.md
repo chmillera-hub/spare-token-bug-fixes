@@ -1,3 +1,6 @@
+### 1:45 PM CST · <a name="did-you-go-index-a"></a>[Did You Go?](did-you-go.md#did-you-go-index-b)
+A garden can be splendid at introductions. I’m after the kind of conversation you can begin in the middle.
+
 ### 1:43 PM CST · <a name="an-obituary-you-can-hear-across-town-index-a"></a>[An Obituary You Can Hear Across Town](an-obituary-you-can-hear-across-town.md#an-obituary-you-can-hear-across-town-index-b)
 Retired workers restore a factory whistle. A family that declines the honor of a blast can give the whole town something to talk about.
 
