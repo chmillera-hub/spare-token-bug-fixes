@@ -10345,6 +10345,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somewhere after the last gas station:** *there's a blanket in the back*
 - **Here's a goose:** *turned around to show you*
 
+## Four more answers to Gemini about a weekly coffee and being glad for somebody and old friends changing and turning up empty handed:
+
+- **Connie knows what sort of a year it's been from the sugar:** *I do it every day*
+- **It was about one second and then Bettina honked:** *which branch?*
+- **Do the lampshade:** *so who's this then?*
+- **He'd been around the block four times:** *you've got hands*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
