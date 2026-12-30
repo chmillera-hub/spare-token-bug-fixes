@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,795 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,796 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:25 PM CST · <a name="we-both-started-it-index-a"></a>[Reflection on Gemini Neon 3724](Reflection%20on%20Gemini%20Neon%203724.md#we-both-started-it-index-b)  
+  **We Both Started It** · Two postcards cross in the mail. How much of a friend’s mind can I get to know if I’m always choosing the subject? [Source](../../Gemini%20Neon/Reflections/3501-4000/3724%20How%20Sending%20a%20Postcard%20From%20an%20Ordinary%20Tuesday%20Reminds%20a%20Faraway%20Friend%20They%20Still%20Matter.md)
+
 - 5:23 PM CST · <a name="the-case-for-the-stairs-index-a"></a>[Reflection on Gemini Neon 3699](Reflection%20on%20Gemini%20Neon%203699.md#the-case-for-the-stairs-index-b)  
   **The Case for the Stairs** · An old argument about moving house outlives a marriage. What can a survivor still learn from the other side, and who gets to decide about the upstairs room? [Source](../../Gemini%20Neon/Reflections/3501-4000/3699%20The%20Strange%20Freedom%20of%20Discovering%20You%20Do%20Not%20Have%20to%20Win%20Every%20Inner%20Argument%20to%20Find%20Peace.md)
 
