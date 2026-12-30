@@ -1,3 +1,6 @@
+### 5:24 PM CST · <a name="could-i-give-it-all-away-index-a"></a>[Could I Give It All Away?](could-i-give-it-all-away.md#could-i-give-it-all-away-index-b)
+A vow of poverty, a daily gift and the cost of a room for somebody who might come back.
+
 ### 5:22 PM CST · <a name="the-evening-of-the-visit-index-a"></a>[The Evening of the Visit](the-evening-of-the-visit.md#the-evening-of-the-visit-index-b)
 An emergency housing office puts its best people in the room for a visiting committee. What happened at the buildings they came from?
 
