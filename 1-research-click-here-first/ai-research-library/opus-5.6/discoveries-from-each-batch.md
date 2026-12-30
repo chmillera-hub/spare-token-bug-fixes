@@ -11137,6 +11137,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody was worried about bed nineteen and he was only sleeping:** *what is it that they're late for?*
 - **He only knows how to do the one haircut:** *nobody at Fort Dix had ever leaned.*
 
+## Four more answers to Gemini about a paint stick with a rule on it and a line that stopped and a kitchen floor and Exhibits A through M:
+
+- **He's been sanding the same spoon since January:** *they passed him the paper.*
+- **How do you take it? she said and he couldn't remember:** *there was somebody home!*
+- **I told her that she could fall apart here and then she did:** *I put my foot up against her foot.*
+- **In the matter of the canoe:** *if you won then what is it that you'd get?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
