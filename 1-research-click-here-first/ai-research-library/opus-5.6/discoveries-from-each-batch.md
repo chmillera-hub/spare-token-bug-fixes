@@ -12394,6 +12394,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was your two cents really:** *I'll take the hand.*
 - **Nod at him:** *I'll tell you later.*
 
+## a chain on a door and the littlest one on the ice:
+
+- **Whose name is on it:** *she was the system.*
+- **The one on the end:** *I'm sitting down.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
