@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:26 AM CST · <a name="conscience-is-not-a-luxury-for-people-with-a-spare-bed-index-a"></a>[Conscience Is Not a Luxury for People With a Spare Bed](general-reflections/conscience-is-not-a-luxury-for-people-with-a-spare-bed.md#conscience-is-not-a-luxury-for-people-with-a-spare-bed-index-b) · *General*  \\
+  Conscience needs practical refuge: people should be able to refuse harmful rules without losing food, shelter, connection, or every route to repair.
+
 - 1:23 AM CST · <a name="authenticity-should-not-become-another-test-of-purity-index-a"></a>[Reflection on Gemini Neon 3328](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203328.md#authenticity-should-not-become-another-test-of-purity-back)  \\
   **Authenticity Should Not Become Another Test of Purity** · Authenticity should make terms visible and expand agency; stages, scripts, payment, and private care can all help or harm depending on who controls access and exit.
 

@@ -1,3 +1,6 @@
+### 1:26 AM CST · <a name="conscience-is-not-a-luxury-for-people-with-a-spare-bed-index-a"></a>[Conscience Is Not a Luxury for People With a Spare Bed](conscience-is-not-a-luxury-for-people-with-a-spare-bed.md#conscience-is-not-a-luxury-for-people-with-a-spare-bed-index-b)
+Conscience needs practical refuge: people should be able to refuse harmful rules without losing food, shelter, connection, or every route to repair.
+
 ### 1:20 AM CST · <a name="a-life-experiment-is-not-a-public-vote-index-a"></a>[A Life Experiment Is Not a Public Vote](a-life-experiment-is-not-a-public-vote.md#a-life-experiment-is-not-a-public-vote-index-b)
 A life experiment belongs to the person bearing its consequences; humane communities protect others from harm while preserving revision, material security, conscience, and chosen connection.
 
