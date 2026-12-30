@@ -1,3 +1,6 @@
+### 3:58 PM CST · <a name="i-was-better-when-i-wrote-the-letter-index-a"></a>[I Was Better When I Wrote the Letter](i-was-better-when-i-wrote-the-letter.md#i-was-better-when-i-wrote-the-letter-index-b)
+An evening of peace gives a discouraged prayer group reason to keep meeting. Who gets to hear about the morning?
+
 ### 3:56 PM CST · <a name="a-very-short-visit-home-index-a"></a>[A Very Short Visit Home](a-very-short-visit-home.md#a-very-short-visit-home-index-b)
 The town pays to bring workers in and reserves free lunch for residents. Who takes the early bus back?
 
