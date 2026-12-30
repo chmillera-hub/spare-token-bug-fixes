@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A high wall with a very large egg sitting on top of it with his legs crossed.*
 
-*The kid with the carts's got a necktie on or it might be a belt.*
+*He's got a necktie on or it might be a belt.*
 
 *There's a girl down below with a pencil and she's doing a sum for him.*
 
@@ -60,7 +60,7 @@ Humpty Dumpty isn't all right. Alice can see it. She asks him why he sits out he
 
 You see what he's got there. Humpty Dumpty's got it in writing for the *day.* He's been told that if he should smash then there'll be a parade. And nobody's said to him "how about a ladder?" Nobody's offered to widen the wall. I expect that it's because a ladder isn't much to look at from a parade.
 
-And she walks off. Alice's got a queen to be and she says goodbye and he gives her one finger to shake. And there's a crash that you could hear from one end of the wood to the other.
+And she walks off. Alice has got a queen to be and she says goodbye and he gives her one finger to shake. And there's a crash that you could hear from one end of the wood to the other.
 
 Then they all show up.
 
@@ -74,7 +74,7 @@ I got the idea from him. There isn't anything in there that's worth more than ab
 
 And on some days I'll be going by the drawer.
 
-There's a kid who does the carts at the supermarket and I don't know his name because he's got it on backward. The kid with the carts's got a neck like a stalk and he's always by himself out there in the wind with that long line of them. It was a Thursday and it was so much a Thursday that you couldn't have told it from any of the others.
+There's a kid who does the carts at the supermarket and I don't know his name because he's got it on backward. He's got a neck like a stalk and he's always by himself out there in the wind with that long line of them. It was a Thursday and it was so much a Thursday that you couldn't have told it from any of the others.
 
 "Here" I said.
 
@@ -88,7 +88,7 @@ He looked at it and it was a tie and I'd found it in the thrift store and it had
 
 "I know that" I said. "I looked."
 
-The kid put it on over his orange vest because he couldn't wait and he had to do it in the side of a cart. The kid with the carts got it crooked and then he got it worse and he stood up straight and he let go of the handle and you never saw such a chin.
+The kid put it on over his orange vest because he couldn't wait and he had to do it in the side of a cart. He got it crooked and then he got it worse and he stood up straight and he let go of the handle and you never saw such a chin.
 
 "There's *glory* for you" I said.
 
