@@ -82,7 +82,7 @@ The scholar tried to say so and I'd like for that to be put down.
 
 It got to where he was told that he could live in the palace and have ten thousand a year. All that he had to do was to let everyone call him Shadow and never say that he'd been a person. And there'd be one day out of the year when the two of them would be out on the balcony in the sun and he'd have to lie down at his feet.
 
-And he says *no.* The scholar would finally said it! He says I won't. I'm going to tell. I'm the man and you're only dressed up.
+And he says *no.* He'd finally said it! He says I won't. I'm going to tell. I'm the man and you're only dressed up.
 
 "Who'd believe it?" says the shadow. He can say so because he's got the coat.
 
