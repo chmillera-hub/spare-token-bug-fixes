@@ -26,7 +26,7 @@ I read that on a train and I had to turn my face to the window.
 
 It's one of the funniest things you ever saw because neither one of them's got any idea. He's in there giving out his heart's blood a line at a time. It costs him since he hasn't got the breath for it.
 
-And Jacob's emptying his pockets out. Mordecai's saying it all right and he's saying it perfectly. Jacob's pulling down the skin under his eyes to make himself look awful. Jacob takes hold of his own nose and then he takes hold of Mordecai's and he's sort of weighing them. Mordecai goes right on. He'll put up with all of that so long as the mouth's still moving.
+And Jacob's emptying his pockets out. The boy's saying it all right and he's saying it perfectly. Jacob's pulling down the skin under his eyes to make himself look awful. Jacob takes hold of his own nose and then he takes hold of Mordecai's and he's sort of weighing them. Mordecai goes right on. He'll put up with all of that so long as the mouth's still moving.
 
 And then the boy's off. Jacob will go all around the room hopping and shouting out whichever bit he liked the sound of and he finds out that it'll make the baby crow. If you do it in a low voice then it'll put the cat under the dresser. He's saving it up to scare a boy that he knows.
 
