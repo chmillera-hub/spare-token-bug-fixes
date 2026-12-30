@@ -10795,6 +10795,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Thank God I'm not married he said and there wasn't anybody there to hear it:** *I'd not thought of it as something that I'd kept from her.*
 - **She'd asked him once more at bedtime because she was too little to know better:** *I just thought I'd ask.*
 
+## short:
+
+- **A judge got up on a bench and asked everybody to please not tell the neighbors:** *it took a neighbor.*
+- **She'd got four places to put every penny and she'd bought a skipping rope:** *is it for the little girl with nobody?*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
