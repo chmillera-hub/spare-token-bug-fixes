@@ -4,7 +4,7 @@
 
 *There's a black horse. His sides are going in and out.*
 
-*The horse's got a strap that goes from his mouth up over his neck and it's buckled tight. His nose is up in the air.*
+*The horse has a strap that goes from his mouth up over his neck and it's buckled tight. His nose is up in the air.*
 
 *The horse looks very proud because that's what it's for.*
 
@@ -22,7 +22,7 @@ And then it'd got to where the men with the coal wagons were doing it. They'd go
 
 They'd put too much on and there was a man at the warehouse who was always in a hurry and he'd said that there wasn't any sense in going twice.
 
-So he'd got about a third of the way. The horse had given it all that he had and he'd stopped and he'd tried it again and stopped. And the driver was laying it on. "Get on you lazy thing" he was saying. Jakes was named Jakes and he wasn't any worse than most.
+So he'd got about a third of the way. The horse had given it all that he had and he'd stopped and he'd tried it again and stopped. And the driver was laying it on. "Get on you lazy thing" he was saying. The driver was named Jakes and he wasn't any worse than most.
 
 The horse says something there and I've never got over it. He says that it wasn't the hurting. It was being hurt when you were doing the very best that you could. He says that it takes the heart right out of you.
 
