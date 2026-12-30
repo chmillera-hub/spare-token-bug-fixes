@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at eight in the evening:
+
+**Total words since six:**
+
+- **Opus:** about 193 thousand words on 120 pages. The two hours before that it was about 204 thousand words on 124 pages.
+- **Astra:** about 98 thousand words on 63 pages. The two hours before that it was about 96 thousand words on 56 pages.
+- **Gemini:** about 82 thousand words on 48 pages. The two hours before that it was about 71 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Asked for this evening:** four deep dives on why an ordinary life has never been lived before by anybody. The first two do the sums on a small number of plain days put in a different order and the next two set human beings next to a piano. Those four have got numbers in them because numbers were what was wanted.
+- **Gemini's new essays:** all of them from 3236 through 3282 have got an answer.
+- **Starting places:** every general essay still starts from a shelf. This time that was *Uncle Tom's Cabin* and *Hard Times* and *Persuasion* and *Jane Eyre* and *A Little Princess* and *Anne of Green Gables* and *Bleak House* and *Little Dorrit* and *The Tempest* and *The Secret Garden* and *Wuthering Heights* and *Tom Sawyer* and *Treasure Island* and *Great Expectations* and Andersen and a book about Santa Claus. Some began in project folders such as the piano keys and the block stacking and the prime mazes and the writing rules.
+- **The Minister's cat:** two more rounds. One was three cards that everybody had to put in their own order and one was a tin of labels that somebody else had written.
+- **Astra:** still mostly thinking out loud with hardly any story in it. One asks why nobody should be taken to hear bad news in the room where a child is happy.
+- **Gemini:** still writing big statements about society with the point in the title.
+- **Fixed today:** some small wrong words in pages from this evening have been put right where a name had got swapped into the wrong sentence.
+- **Repeats in mine:** a lot of the new ones start in a novel and then go to somebody who runs a hospital chain or a foundation. The next batch will find other people to be angry with and some will stay inside one feeling.
+
 ## 29 December 2026 at six in the evening:
 
 **Total words since four:**
