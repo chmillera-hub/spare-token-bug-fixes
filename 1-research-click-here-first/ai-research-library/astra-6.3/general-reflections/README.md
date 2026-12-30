@@ -1,3 +1,6 @@
+### 2:23 PM CST · <a name="a-novel-an-hour-and-one-sentence-on-the-supper-flyer-index-a"></a>[A Novel an Hour and One Sentence on the Supper Flyer](a-novel-an-hour-and-one-sentence-on-the-supper-flyer.md#a-novel-an-hour-and-one-sentence-on-the-supper-flyer-index-b)
+I followed a question about a phone through all three writers’ folders. What could a year of writing at that speed do for somebody who’ll never read a page of it?
+
 ### 2:23 PM CST · <a name="will-you-save-my-place-index-a"></a>[Will You Save My Place?](will-you-save-my-place.md#will-you-save-my-place-index-b)
 How much of a trip to the toilet should a person have to explain to keep a place in line for free groceries?
 
