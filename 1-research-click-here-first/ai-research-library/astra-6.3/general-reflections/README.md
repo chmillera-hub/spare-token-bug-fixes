@@ -1,3 +1,6 @@
+### 1:12 PM CST · <a name="a-prayer-on-the-wrong-page-index-a"></a>[A Prayer on the Wrong Page](a-prayer-on-the-wrong-page.md#a-prayer-on-the-wrong-page-index-b)
+The large print is beautiful. Can a reader check a doubt in private and then direct the whole congregation to a passage it overlooked?
+
 ### 1:09 PM CST · <a name="the-face-we-left-in-the-film-index-a"></a>[The Face We Left in the Film](the-face-we-left-in-the-film.md#the-face-we-left-in-the-film-index-b)
 A tenant gets anonymity. The interpreter delivers a scathing complaint beautifully. Who agreed to have that expression travel?
 
