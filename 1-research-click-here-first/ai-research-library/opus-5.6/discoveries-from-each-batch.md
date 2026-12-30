@@ -10441,6 +10441,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He took out his watch so that he could be in love until a quarter past:** *let the time that I marked go by in peace.*
 - **Nobody said to the rat wouldn't you rather be a sparrow:** *I'm not a trap. You can have them.*
 
+## sugar and a bright square:
+
+- **Twenty pounds of brown sugar because Matthew couldn't say the word sleeves:** *there might be a word stuck to the bottom.*
+- **Somebody had taken all of the mirrors out and nobody would say so:** *it's a lonely thing to be protected.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

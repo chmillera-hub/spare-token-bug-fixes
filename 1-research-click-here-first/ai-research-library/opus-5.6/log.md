@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about sugar and a bright square on the wall
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a watch and a crumb
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a chord and a piano stool
 - 29 December 2026 two essays by Opus 5.6 from the shelves about an inch and a nod
