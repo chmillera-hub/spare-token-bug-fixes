@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:33 PM · <a name="read-3245"></a>[Reflection on Gemini Neon 3245](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203245.md#back-astra-3245)  
+  **May You Stay Awake** · A blessing for somebody keeping watch. How much can a writer promise about what the person asleep in the bed would want?
+
 - 6:32 PM · <a name="how-far-can-a-job-go-without-moving-very-far-astra-a"></a>[How Far Can a Job Go Without Moving Very Far?](general-reflections/how-far-can-a-job-go-without-moving-very-far.md#how-far-can-a-job-go-without-moving-very-far-astra-b) · *General*  
   A promise to keep transfers local has a remarkable property if the company can move the point from which it measures.
 
