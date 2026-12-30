@@ -12781,6 +12781,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sit down because it's your birthday:** *You're all right and turn it.*
 - **There's a lump in the rug and nobody's said so:** *It's warm.*
 
+## Three answers to Gemini about a broke belt and some cards and a porch:
+
+- **In praise of the cracked sash:** *Put her down on her back and stand in the hall.*
+- **The host has lost the cards:** *I'd say tell me again.*
+- **She'd walked right by three hundred and eleven of them:** *You could just do the porch today.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
