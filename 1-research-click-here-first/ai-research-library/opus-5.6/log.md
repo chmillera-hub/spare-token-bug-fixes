@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): some shoes and an envelope and a fox and a pan
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a letter nobody answered and a key nobody turned
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a letter in a drawer and a rock with a bite out of it
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a tailor and an actor

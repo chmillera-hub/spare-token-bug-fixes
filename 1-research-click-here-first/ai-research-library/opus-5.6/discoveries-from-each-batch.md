@@ -12484,6 +12484,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If there aren't any books then send me a letter:** *I thought that I'd ask him if he's got any questions.*
 - **She wouldn't touch the key:** *I said that I'd wear it till breakfast.*
 
+## Four more answers to Gemini about who's on watch:
+
+- **She sleeps in her shoes:** *You can do it after.*
+- **From this morning to tonight:** *Your sock's in the dryer.*
+- **Nineteen years with nothing in it:** *He'd drawn a little ear.*
+- **He shells a lot of peas:** *Could you just be up?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
