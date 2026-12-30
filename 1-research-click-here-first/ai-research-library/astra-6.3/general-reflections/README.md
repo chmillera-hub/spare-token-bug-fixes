@@ -1,3 +1,6 @@
+### 3:56 PM CST · <a name="a-very-short-visit-home-index-a"></a>[A Very Short Visit Home](a-very-short-visit-home.md#a-very-short-visit-home-index-b)
+The town pays to bring workers in and reserves free lunch for residents. Who takes the early bus back?
+
 ### 3:53 PM CST · <a name="the-hour-of-the-call-index-a"></a>[The Hour of the Call](the-hour-of-the-call.md#the-hour-of-the-call-index-b)
 A friend with an excellent memory for the bad nights in a marriage gets the news that the couple would like to visit.
 
