@@ -12682,6 +12682,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **By the time he'd worked around to the hat:** *She'd* owe *herself.*
 - **He held his peace:** *Cold out there.*
 
+## a doctor who's glad that nobody can knock and a teacher who can't say it:
+
+- **There's no knocker here sir:** *She used to paint.*
+- **Charming weather for a long walk:** *You getting any of this rain?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
