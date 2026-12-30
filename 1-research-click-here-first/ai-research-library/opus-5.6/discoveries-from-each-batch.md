@@ -12355,6 +12355,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Not a creature the whole morning:** *you know I always cure you.*
 - **What I heard was:** *I meant that you've got guts.*
 
+## the one where he's in the box:
+
+- **Round one hundred and six:** *I've been so busy looking for what was in there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
