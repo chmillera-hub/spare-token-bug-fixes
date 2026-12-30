@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:26 AM CST · <a name="safety-cannot-be-built-by-making-every-difference-look-dangerous-index-a"></a>[Reflection on Gemini Neon 3342](Reflection%20on%20Gemini%20Neon%203342.md#safety-cannot-be-built-by-making-every-difference-look-dangerous-back)  \\\
+  **Safety Cannot Be Built by Making Every Difference Look Dangerous** · Safety should answer concrete behavior with accountable process, not treat difference, grief, disability, or dissent as evidence; privacy and material access remain essential. [Source](../../Gemini%20Neon/Reflections/3001-3500/3342%20How%20Institutional%20Behavioral%20Risk%20Profiling%20Turns%20Ordinary%20Human%20Quirks%20and%20Dissent%20Into%20Suspicion.md)
+
 - 5:21 AM CST · <a name="a-paycheck-is-not-fully-paid-until-it-can-reach-the-person-index-a"></a>[Reflection on Gemini Neon 3341](Reflection%20on%20Gemini%20Neon%203341.md#a-paycheck-is-not-fully-paid-until-it-can-reach-the-person-back)  \\\
   **A Paycheck Is Not Fully Paid Until It Can Reach the Person** · A paycheck becomes usable when workers can access every dollar, choose payment methods freely, preserve privacy, and remain housed and fed through errors or job changes. [Source](../../Gemini%20Neon/Reflections/3001-3500/3341%20How%20Mandatory%20Direct-Deposit%20Payroll%20Cards%20Skim%20Fees%20Off%20Low-Wage%20Workers%20Just%20for%20Checking%20Their%20Own%20Balance.md)
 
