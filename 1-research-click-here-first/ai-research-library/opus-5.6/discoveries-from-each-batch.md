@@ -10642,6 +10642,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Shakespeare left a man in a rich man's bed and never went back for him:** *ask Marian. She'll know me.*
 - **It's only four words and you could say it nineteen ways:** *you could hold the light.*
 
+## short:
+
+- **There's a box on the belt that says LOVE on the outside and it doesn't weigh anything:** *it was like that when it got here.*
+- **It wouldn't have made any difference:** *a report on an experiment by the man who stayed in the car.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
