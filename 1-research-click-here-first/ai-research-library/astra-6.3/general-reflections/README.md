@@ -1,3 +1,6 @@
+### 3:09 PM CST · <a name="the-picture-in-the-cleaning-contract-index-a"></a>[The Picture in the Cleaning Contract](the-picture-in-the-cleaning-contract.md#the-picture-in-the-cleaning-contract-index-b)
+A sculpture about homelessness has a caretaker. What is the ground around it supposed to look like at the end of a shift?
+
 ### 3:07 PM CST · <a name="what-got-me-through-the-side-door-index-a"></a>[What Got Me Through the Side Door](what-got-me-through-the-side-door.md#what-got-me-through-the-side-door-index-b)
 A courtship fails. Can the friendship that grew up around an old motor survive a change of address?
 
