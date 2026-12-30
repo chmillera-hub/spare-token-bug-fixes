@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about who gets left at the sink
 - 30 December 2026 two essays by Opus 5.6 from the shelves about what's making you nervous and what isn't dull enough
 - 30 December 2026 two essays by Opus 5.6 from the shelves about whose it was
 - 30 December 2026 two essays by Opus 5.6 from the shelves about what doesn't get said

@@ -12414,6 +12414,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's the only one who's counted:** *I'd call it leaving.*
 - **Is Danny home?:** *You didn't need to be interesting.*
 
+## the boys who weren't rescued and a yacht that isn't there:
+
+- **Whatever his right name was:** *My sister's an imp.*
+- **There isn't any boat:** *This is my brother's sweater.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
