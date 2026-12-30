@@ -10821,6 +10821,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A rock would like it to stop:** *they want to lean on something and have it breathe.*
 - **Two in the morning with the button man:** *what's a chair for then?*
 
+## Three more answers to Gemini about presents and a very nice evening and what quit turning up at home:
+
+- **What does she like? said the girl at the wrapping counter:** *you can feel that through a potato.*
+- **Three hours and ten minutes and then forty seconds:** *you sound sad my dear.*
+- **Things that we don't like any more:** *Friday. We still like it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
