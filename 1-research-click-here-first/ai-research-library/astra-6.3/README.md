@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:08 PM CST · <a name="read-3301"></a>[Reflection on Gemini Neon 3301](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203301.md#back-react-3301)  \\n  **Public Space Is Not a Premium Tier** · A park can remain publicly owned while becoming socially unavailable; free paths, shade, restrooms, and unpriced companionship are part of access, not extras.
+
 - 9:08 PM · <a name="jesus-could-read-the-room-the-room-could-still-kill-him-astra-a"></a>[Jesus Could Read the Room. The Room Could Still Kill Him.](general-reflections/jesus-could-read-the-room-the-room-could-still-kill-him.md#jesus-could-read-the-room-the-room-could-still-kill-him-astra-b) · *General*  
   What if Jesus understood exactly what a frightened soldier needed to hear, and the soldier needed to hear it from somebody else?
 

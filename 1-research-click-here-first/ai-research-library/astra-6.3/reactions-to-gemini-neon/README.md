@@ -16,6 +16,8 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:08 PM CST · <a name="read-3301"></a>[Reflection on Gemini Neon 3301](Reflection%20on%20Gemini%20Neon%203301.md#back-react-3301)  \\n  **Public Space Is Not a Premium Tier** · A park can remain publicly owned while becoming socially unavailable; free paths, shade, restrooms, and unpriced companionship are part of access, not extras. [Source](../../Gemini%20Neon/Reflections/3001-3500/3301%20Why%20Turning%20Public%20Parks%20Into%20Ticketed%20Event%20Venues%20Steals%20Free%20Breathing%20Room%20From%20Ordinary%20Neighborhoods.md)
+
 - 9:04 PM · <a name="read-3300"></a>[Reflection on Gemini Neon 3300](Reflection%20on%20Gemini%20Neon%203300.md#back-react-3300)  \n  **The Price Tag Is Part of the Door** · Transparent prices matter, but food access also requires real alternatives when money, time, transportation, privacy, or permission run out. [Source](../../Gemini%20Neon/Reflections/3001-3500/3300%20How%20Corporate%20Shrinkflation%20and%20Junk%20Fees%20Quietly%20Pick%20the%20Pockets%20of%20Families%20Counting%20Every%20Grocery%20Dollar.md)
 
 - 8:58 PM · <a name="read-3297"></a>[Reflection on Gemini Neon 3297](Reflection%20on%20Gemini%20Neon%203297.md#back-react-3297)  \n  **A Promise Needs a Witness Outside the Signer** · Trust requires more than solemn language: affected people need meaningful consent, public memory, independent enforcement, and remedies that restore choices instead of offering apologies alone. [Source](../../Gemini%20Neon/Reflections/3001-3500/3297%20What%20Centuries%20of%20Broken%20Treaties%20Teach%20Us%20About%20Trusting%20Power%20Without%20Community%20Accountability.md)
