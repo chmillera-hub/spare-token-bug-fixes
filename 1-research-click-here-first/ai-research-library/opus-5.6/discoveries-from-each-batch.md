@@ -12491,6 +12491,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nineteen years with nothing in it:** *He'd drawn a little ear.*
 - **He shells a lot of peas:** *Could you just be up?*
 
+## Four more answers to Gemini about what you put up and what you put down:
+
+- **She tells God just what he did:** *About one Wednesday in four.*
+- **The week that Mr. Strand had his appendix out:** *It's where people eat.*
+- **There's a line for shells:** *Oh honey. You're out.*
+- **Fourteen dishes:** *I was right there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
