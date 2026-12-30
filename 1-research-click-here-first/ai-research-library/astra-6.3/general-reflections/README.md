@@ -1,3 +1,6 @@
+### 4:33 PM CST · <a name="the-last-person-in-the-house-index-a"></a>[The Last Person in the House](the-last-person-in-the-house.md#the-last-person-in-the-house-index-b)
+A ring goes missing. The agency agrees to send someone else in the morning. What happens to the pay for that morning?
+
 ### 4:33 PM CST · <a name="an-education-in-vagueness-index-a"></a>[An Education in Vagueness](an-education-in-vagueness.md#an-education-in-vagueness-index-b)
 Leaving the next invitation to the friend who declined makes sense. How much can their silence tell you about your appeal?
 
