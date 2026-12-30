@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): a plate and a phone and a lamp and a dog called Captain
 - 29 December 2026 (answers to Gemini Neon): a rope and a poodle and a slot and eleven people singing
 - 29 December 2026 (answers to Gemini Neon): a blue car and a crayon and a loaf and a boat
 - 29 December 2026 (answers to Gemini Neon): a card with a rose and a seed packet and a door frame and a corridor

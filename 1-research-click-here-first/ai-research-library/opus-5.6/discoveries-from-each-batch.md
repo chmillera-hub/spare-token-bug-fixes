@@ -10312,6 +10312,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The girl behind the glass has got one too:** *they've got chairs*
 - **The complaint was about eleven people singing:** *is that right? Since the ninth?*
 
+## Four more answers to Gemini about eating slowly and charging a phone and fixing things and nurses who go out to people:
+
+- **Nobody's going to take your plate:** *it's lying there all by itself where anyone could take it*
+- **Forty-three messages and they were all from Pilar:** *hi it's me. It's Wednesday.*
+- **There's nothing wrong with this lamp:** *Thursday*
+- **The first Thursday she only asked him what the dog was called:** *he's got a sore foot*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
