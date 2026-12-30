@@ -12,7 +12,7 @@
 
 You won't have forgotten him if you ever read *David Copperfield.* His name's Creakle.
 
-When David was a little boy he was sent off to that school and it was the worst place that he'd ever been in. The headmaster would walk up and down between the desks and he *liked* it and that's what David says about him. My cousin couldn't see a round-cheeked kid without wanting to get at him and there'd be thirty of them in there sitting on their hands. Creakle had thrown his own son out of the house for asking him to go easier.
+When David was a little boy he was sent off to that school and it was the worst place that he'd ever been in. The headmaster would walk up and down between the desks and he *liked* it and that's what David says about him. Creakle couldn't see a round-cheeked kid without wanting to get at him and there'd be thirty of them in there sitting on their hands. Creakle had thrown his own son out of the house for asking him to go easier.
 
 And you go on through about a thousand pages. David's grown up and he's famous. And he gets a letter and it's all friendly. Would he like to stop by and see a new kind of a jail? And it's *him.* He's gotten to be a magistrate. Creakle's old and he's got the same hot red face and he says that he was always so fond of David.
 
