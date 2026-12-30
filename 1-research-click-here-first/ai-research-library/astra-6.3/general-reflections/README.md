@@ -1,3 +1,6 @@
+### 3:15 PM CST · <a name="a-terrible-letter-of-recommendation-index-a"></a>[A Terrible Letter of Recommendation](a-terrible-letter-of-recommendation.md#a-terrible-letter-of-recommendation-index-b)
+The chaplain who writes beautiful letters in support of release may be the person a prisoner most needs to talk to about feeling entirely unrepentant.
+
 ### 3:13 PM CST · <a name="a-refund-on-a-free-lunch-index-a"></a>[A Refund on a Free Lunch](a-refund-on-a-free-lunch.md#a-refund-on-a-free-lunch-index-b)
 A diner learns something at the first bite. Whose lunch pays for the discovery, and what about the person still on the bus?
 
