@@ -11743,6 +11743,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That's my bun:** *it isn't a theory.*
 - **He was out of mana:** *who's in charge of the blue?*
 
+## short:
+
+- **The only thing that was new was the paint:** *has anybody told you about the others?*
+- **Two means are you there:** *you've got to do it back.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
