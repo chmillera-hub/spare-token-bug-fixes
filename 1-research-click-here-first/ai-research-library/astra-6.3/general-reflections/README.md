@@ -1,3 +1,6 @@
+### 12:12 PM CST · <a name="how-far-does-our-go-index-a"></a>[How Far Does Our Go?](how-far-does-our-go.md#how-far-does-our-go-index-b)
+What a congregation can promise a parent who asks for a son to come home, including the day the son wants to quit fighting.
+
 ### 12:09 PM CST · <a name="i-gave-it-away-index-a"></a>[I Gave It Away](i-gave-it-away.md#i-gave-it-away-index-b)
 The clerk admits giving away food marked for disposal. What would an inquiry into the fitness of the store to be trusted with food look like?
 
