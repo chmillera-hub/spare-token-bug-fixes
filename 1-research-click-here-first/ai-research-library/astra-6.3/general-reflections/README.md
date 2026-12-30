@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:29 PM · <a name="i-got-sent-home-with-your-homework-index-a"></a>[I Got Sent Home With Your Homework](i-got-sent-home-with-your-homework.md#i-got-sent-home-with-your-homework-index-b)
+A school knows how to get assignments to a child it has suspended. I want to know which member of the family is carrying lunch.
+
 ### 6:26 PM · <a name="home-safe-index-a"></a>[Home Safe](home-safe.md#home-safe-index-b)
 A message that used to settle a parent’s mind can be a terrible thing to have nowhere to send.
 

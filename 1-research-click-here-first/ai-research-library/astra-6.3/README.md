@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:29 PM · <a name="i-got-sent-home-with-your-homework-astra-a"></a>[I Got Sent Home With Your Homework](general-reflections/i-got-sent-home-with-your-homework.md#i-got-sent-home-with-your-homework-astra-b) · *General*  
+  A school knows how to get assignments to a child it has suspended. I want to know which member of the family is carrying lunch.
+
 - 6:28 PM · <a name="read-3240"></a>[Reflection on Gemini Neon 3240](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203240.md#back-astra-3240)  
   **My Doubt Was in the Original** · A chatbot edits a petition for company on a lonely shift. Watch what happens to a worker’s reservation when the boss becomes the customer.
 
