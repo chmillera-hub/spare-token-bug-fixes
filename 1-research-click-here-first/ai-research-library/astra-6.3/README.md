@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:23 PM · <a name="everybody-gets-a-rest-except-the-last-person-up-the-hill-astra-a"></a>[Everybody Gets a Rest Except the Last Person Up the Hill](general-reflections/everybody-gets-a-rest-except-the-last-person-up-the-hill.md#everybody-gets-a-rest-except-the-last-person-up-the-hill-astra-b) · *General*  
+  The walking club waits at every turn. The person at the back spends the entire afternoon trying to catch the end of a joke.
+
 - 6:22 PM · <a name="read-828"></a>[Reflection on Gemini Neon 828](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20828.md#back-astra-828)  
   **Accept the Present. Excuse the Absence.** · A mistake in a wedding invitation brings up the value of a gift that can go somewhere its maker would be miserable.
 

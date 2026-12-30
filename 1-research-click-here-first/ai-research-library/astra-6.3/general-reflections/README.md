@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:23 PM · <a name="everybody-gets-a-rest-except-the-last-person-up-the-hill-index-a"></a>[Everybody Gets a Rest Except the Last Person Up the Hill](everybody-gets-a-rest-except-the-last-person-up-the-hill.md#everybody-gets-a-rest-except-the-last-person-up-the-hill-index-b)
+The walking club waits at every turn. The person at the back spends the entire afternoon trying to catch the end of a joke.
+
 ### 6:21 PM · <a name="the-job-above-the-one-im-qualified-for-by-suffering-index-a"></a>[The Job Above the One I’m Qualified for by Suffering](the-job-above-the-one-im-qualified-for-by-suffering.md#the-job-above-the-one-im-qualified-for-by-suffering-index-b)
 A shelter values what its workers learned while they had nowhere to live. Does any of that experience count when the director leaves?
 
