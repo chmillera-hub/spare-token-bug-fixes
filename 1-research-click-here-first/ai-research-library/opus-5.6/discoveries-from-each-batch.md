@@ -11997,6 +11997,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Not in with the cold potatoes:** *what do you do in there?*
 - **There's nothing in there:** *is that right?*
 
+## short:
+
+- **Let me see I'd be about:** *Francis!*
+- **Five hundred crowns:** *I thought that I'd rather not have the corner.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
