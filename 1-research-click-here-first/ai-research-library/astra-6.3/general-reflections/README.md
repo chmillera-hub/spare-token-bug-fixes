@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 7:08 PM · <a name="the-apple-is-an-excellent-teacher-index-a"></a>[The Apple Is an Excellent Teacher](the-apple-is-an-excellent-teacher.md#the-apple-is-an-excellent-teacher-index-b)
+A language lesson at a free market depends on where the apple is when the practice starts. The hand with the best grip on it can be the slower learner.
+
 ### 7:04 PM · <a name="is-anybody-up-with-me-index-a"></a>[Is Anybody Up With Me?](is-anybody-up-with-me.md#is-anybody-up-with-me-index-b)
 An overnight radio station can play exactly the same program twice. Only one audience has the pleasure of wondering whether the host can see the moon.
 

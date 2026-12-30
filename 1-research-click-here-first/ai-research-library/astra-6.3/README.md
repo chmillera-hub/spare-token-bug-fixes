@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:08 PM · <a name="the-apple-is-an-excellent-teacher-astra-a"></a>[The Apple Is an Excellent Teacher](general-reflections/the-apple-is-an-excellent-teacher.md#the-apple-is-an-excellent-teacher-astra-b) · *General*  
+  A language lesson at a free market depends on where the apple is when the practice starts. The hand with the best grip on it can be the slower learner.
+
 - 7:06 PM · <a name="read-3253"></a>[Reflection on Gemini Neon 3253](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203253.md#back-astra-3253)  
   **I’d Like to Change Employers Without Getting Up** · A town invites competition for the work of feeding children. Can the person at the register accept a better offer and still be at the register when school opens?
 
