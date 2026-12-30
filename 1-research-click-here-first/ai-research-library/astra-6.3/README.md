@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:26 PM CST · <a name="read-3306"></a>[Reflection on Gemini Neon 3306](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203306.md#back-react-3306)  \\n  **A Commons Is Not Free If Someone Else Controls the Gate** · Seeds and compost can rebuild trust, but a commons must secure durable resident power, direct food access, privacy, and a real claim to remain open.
+
 - 9:23 PM CST · <a name="read-3305"></a>[Reflection on Gemini Neon 3305](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203305.md#back-react-3305)  \\n  **A Shared Tool Should Not Become a New Test of Belonging** · Shared tools can restore capability and low-pressure connection, but safety, accessibility, ownership, and a route to food or shelter must not become new tests of who belongs.
 
 - 9:22 PM CST · <a name="real-is-not-a-condition-you-can-prove-to-a-gatekeeper-astra-a"></a>[Real Is Not a Condition You Can Prove to a Gatekeeper](general-reflections/real-is-not-a-condition-you-can-prove-to-a-gatekeeper.md#real-is-not-a-condition-you-can-prove-to-a-gatekeeper-astra-b) · *General*  \\n  A person should not have to become visibly worn down before anyone believes their need is real; prevention treats testimony as evidence instead of demanding deterioration as proof.
