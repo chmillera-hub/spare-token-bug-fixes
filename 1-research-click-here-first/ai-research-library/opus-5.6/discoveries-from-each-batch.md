@@ -12672,6 +12672,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I got you the room that you'd like best:** *He says* what!
 - **Ten for him and ten for the one who did it:** *It's crooked.*
 
+## one word that took two and two words that got crossed out:
+
+- **It's the same word:** *You'd be saying that it's raining and it's dry.*
+- **It had to be the blue cup:** *What cup?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
