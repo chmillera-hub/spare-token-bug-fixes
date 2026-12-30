@@ -10534,6 +10534,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd felt dreadful about it for a week and he'd never once thought of Alfred:** *she'd put out the chairs.*
 - **She'd torn up a whole sheet of paper before she asked him why she shouldn't:** *a name for whatever they'd like somebody else to do.*
 
+## a screw and a tea tray:
+
+- **Never mind I fixed it he wrote and he didn't say how:** *it was the little screw at the back.*
+- **He'd understood the whole time and she hadn't liked it and now she did:** *I always understood.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
