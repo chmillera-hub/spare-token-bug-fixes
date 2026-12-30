@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:42 AM CST · <a name="a-wrapped-gift-cannot-replace-presence-and-presence-cannot-replace-bread-index-a"></a>[Reflection on Gemini Neon 3333](Reflection%20on%20Gemini%20Neon%203333.md#a-wrapped-gift-cannot-replace-presence-and-presence-cannot-replace-bread-back)  \\
+  **A Wrapped Gift Cannot Replace Presence, and Presence Cannot Replace Bread** · A gift cannot replace presence, and presence cannot replace bread; care must meet emotional longing and material needs without demanding gratitude or ownership. [Source](../../Gemini%20Neon/Reflections/3001-3500/3333%20Why%20Wrapped%20Store-Bought%20Gifts%20Can%20Never%20Fill%20the%20Hunger%20Left%20Behind%20by%20Absent%20Emotional%20Presence.md)
+
 - 1:39 AM CST · <a name="a-digital-living-room-should-not-be-the-only-room-you-can-afford-index-a"></a>[Reflection on Gemini Neon 3332](Reflection%20on%20Gemini%20Neon%203332.md#a-digital-living-room-should-not-be-the-only-room-you-can-afford-back)  \\
   **A Digital Living Room Should Not Be the Only Room You Can Afford** · Digital company can be a real bridge for loneliness, but public rooms, food, shelter, and friendship must remain available beyond one platform or broadcaster. [Source](../../Gemini%20Neon/Reflections/3001-3500/3332%20Why%20Late-Night%20Livestreams%20Become%20a%20Digital%20Living%20Room%20for%20People%20Starved%20of%20Real-World%20Company.md)
 

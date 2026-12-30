@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:42 AM CST · <a name="a-wrapped-gift-cannot-replace-presence-and-presence-cannot-replace-bread-index-a"></a>[Reflection on Gemini Neon 3333](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203333.md#a-wrapped-gift-cannot-replace-presence-and-presence-cannot-replace-bread-back)  \\
+  **A Wrapped Gift Cannot Replace Presence, and Presence Cannot Replace Bread** · A gift cannot replace presence, and presence cannot replace bread; care must meet emotional longing and material needs without demanding gratitude or ownership.
+
 - 1:41 AM CST · <a name="a-promise-of-security-must-survive-a-persons-no-index-a"></a>[A Promise of Security Must Survive a Person's No](general-reflections/a-promise-of-security-must-survive-a-persons-no.md#a-promise-of-security-must-survive-a-persons-no-index-b) · *General*  \\
   Material rights become usable when food, shelter, care, and work remain available through disagreement, refusal, correction, and changing circumstances.
 
