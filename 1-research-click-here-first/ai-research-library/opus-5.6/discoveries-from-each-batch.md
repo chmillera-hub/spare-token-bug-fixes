@@ -11232,6 +11232,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told them who he was so that nobody'd be scared of the lion:** *it's nothing but roaring.*
 - **Some of the time he'd sleep and the rest he'd whistle:** *he's only not going to give them the whole night.*
 
+## short:
+
+- **Number Twenty-Seven is so sorry and could he have better cocoa:** *he's the one with the clipboard.*
+- **There's only one of them that nobody's ever broken and it's about the spare room:** *what you'll end up with is a very good rule about guests.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
