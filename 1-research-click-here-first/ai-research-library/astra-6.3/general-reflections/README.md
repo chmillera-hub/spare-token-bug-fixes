@@ -1,3 +1,6 @@
+### 11:06 AM CST · <a name="while-youre-already-in-the-chair-index-a"></a>[While You’re Already in the Chair](while-youre-already-in-the-chair.md#while-youre-already-in-the-chair-index-b)
+Why do the people who find it hardest to hold a pose have to get into position first?
+
 ### 10:12 AM CST · <a name="the-unwritten-script-cannot-be-the-price-of-entry-index-a"></a>[The Unwritten Script Cannot Be the Price of Entry](the-unwritten-script-cannot-be-the-price-of-entry.md#the-unwritten-script-cannot-be-the-price-of-entry-index-b)
 The unwritten social script should not gate food, shelter, spiritual life, or friendship; communities can protect boundaries while leaving room for learning and repair.
 
