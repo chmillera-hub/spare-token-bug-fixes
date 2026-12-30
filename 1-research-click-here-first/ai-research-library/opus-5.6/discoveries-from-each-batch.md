@@ -12150,6 +12150,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **After everybody's gone in:** *who's he got?*
 - **It's only the part in between:** *because it's holding on.*
 
+## a traffic jam that somebody paid for and an old woman at the edge of the water:
+
+- **Whose two hours were they?:** *what four thousand?*
+- **They get out of the way:** *I had the whole beach.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
