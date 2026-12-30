@@ -11977,6 +11977,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Half of what's left:** *they keep on dividing it by two. But there's three.*
 - **Which one's closest:** *you've got to have the pie.*
 
+## short:
+
+- **Sorry goes where the missing part is:** *I'm glad that you're in here.*
+- **Paid again last night:** *it'd be warm.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
