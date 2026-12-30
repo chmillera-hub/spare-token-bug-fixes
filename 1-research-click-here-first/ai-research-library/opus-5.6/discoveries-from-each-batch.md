@@ -12662,6 +12662,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You didn't hear anything of the sort:** *There* was.
 - **What do you say when it's free?:** *That fan.*
 
+## one in her mother's shoes and one in somebody else's dress:
+
+- **Almost quite bright:** *Over thirteen sir.*
+- **Nothing unpleasant should ever be looked at:** *I had my mouth in a very pretty shape.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
