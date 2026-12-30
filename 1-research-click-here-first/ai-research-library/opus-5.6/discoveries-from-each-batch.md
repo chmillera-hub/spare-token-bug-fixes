@@ -11629,6 +11629,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She turns the pages:** *well you weren't done with it.*
 - **He couldn't feel it with his hands any more:** *it's only as deep as it had to be.*
 
+## Four more answers to Gemini about a room that had gone quiet:
+
+- **All twenty-six of them signed it:** *it's a wonderful arrangement if you own the pen.*
+- **What's it doing all the way up?** *she really thought that somebody would.*
+- **Could you say ow a little more quietly?** *they can afford them.*
+- **He'd started leaving it on the latch:** *you've got to be the couch.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
