@@ -10584,6 +10584,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It took ninety seconds in the courtroom and four hours by the coffee machine:** *has either of you got a dime?*
 - **The grass is still growing she puts on the card and she sends it every May:** *put that it's fine over here!*
 
+## Three more answers to Gemini about private judges and fines and shrinking boxes:
+
+- **If the hens have got a complaint about the fox then they've agreed to take it to the fox:** *it doesn't say that you're not to be sad in here.*
+- **They'd taken his license until he'd paid them and it was eleven miles to where the money was:** *you've got to talk to me.*
+- **A boy of seven wrote to the cereal company to thank them for the air:** *it's not her.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
