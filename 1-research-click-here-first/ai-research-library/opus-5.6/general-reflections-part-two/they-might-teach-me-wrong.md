@@ -10,7 +10,7 @@
 
 ## One at a time:
 
-His name's Krook and he's in *Bleak House* and you aren't supposed to like him and the man's got a cat that'd eat your bird.
+His name's Krook and he's in *Bleak House* and you aren't supposed to like him because he's got a cat that'd eat your bird.
 
 "It's a J" says Esther.
 
@@ -22,15 +22,15 @@ He laughs. He'd never known! It's a name that he'd seen on ten thousand papers g
 
 "I can't read nor write" says Mr. Krook.
 
-Krook's got a whole house full of paper and he buys it by the sack. It's down in a hole in the floor and it's up to the rafters. And he can't read one word of it and there he is sitting on it.
+Krook's got a whole house full of paper and he buys it by the sack. It's down in a hole in the floor and up to the rafters. And he can't read one word of it and there he is sitting on it.
 
-You'd laugh too and I did. And then I felt bad because I'd seen why he looked at the door.
+You'd laugh too. I did. And then I felt bad because I'd seen why he looked at the door.
 
 ## The alphabet on the barrel:
 
 They go back there another time and he shows them around and in the very back's a barrel with a pot of ink on it. And he's got big letters pasted up on the wall like they have for little kids.
 
-"What are you doing here?" says Mr. Jarndyce and the man's a kind man.
+"What are you doing here?" says Mr. Jarndyce who's a kind man.
 
 "I'm trying to teach myself to read."
 
@@ -52,17 +52,17 @@ I must've read that ten times and I had my hand on my throat.
 
 My father always forgot his glasses.
 
-I was thirty-four years old before I got it. You'd hand him a menu and he'd pat his pockets. "What're you having?" he'd say. "That sounds good. I'll have that." There was a letter from my school one time and he'd held it out there and frowned at it for just about long enough. "Well we'll see about that" he said. He'd got a newspaper and he'd open it up every night and he turned the pages and the man was *so* good at it.
+I was thirty-four years old before I got it. You'd hand him a menu and he'd pat his pockets. "What're you having?" he'd say. "That sounds good. I'll have that." There was a letter from my school one time and he'd held it out there and frowned at it for just about long enough. "Well we'll see about that" he said. He'd got a newspaper and he'd open it up every night and turn the pages. He was *so* good at it.
 
 He'd got it so that nobody ever had to know and it must've taken him more brains than reading would.
 
-And I'd thought that he was mean about it and I'd be doing my spelling on the floor. I'd say "Daddy how do you spell *because?*" and he'd say "Ask your mother" so short that I'd jump.
+And I'd thought that he was mean about it because I'd be doing my spelling on the floor. I'd say "Daddy how do you spell *because?*" and he'd say "Ask your mother" so short that I'd jump.
 
-I only found out from a pharmacist and she'd called me. My father had been taking the wrong one twice a day for a month because they'd both been white.
+I only found out because a pharmacist called me. My father had been taking the wrong one twice a day for a month because they'd both been white.
 
 I drove over there and I'd got it all ready. I was going to be so nice. "Dad there's a class" I said. "They have it at the library. It's free. It's a lady and she's got about six people."
 
-He didn't look up and he was fixing a clock.
+He didn't look up because he was fixing a clock.
 
 "I don't need anybody laughing at me" he said.
 
@@ -76,15 +76,15 @@ He'd got a little screw between his fingers and he turned it over.
 
 I hadn't been. That's so.
 
-He'd had one winter of school and he went in when the beets were done and he was eleven and he was big. They'd put him in with the six year olds and he'd got his knees up around his ears. And the man had got him up in front with a paper to read off of. My father said that he'd looked at it and it was just ants and the man stood there. And the man said "Take your time. They've only got until June." And everybody'd howled.
+He'd had one winter of school and he went in when the beets were done and he was eleven and he was big. They'd put him in with the six year olds and he'd got his knees up around his ears. And the man had got him up in front with a paper to read off of. My father said that he'd looked at it and it was just ants. He stood there. And the man said "Take your time. They've only got until June." And everybody'd howled.
 
 He went and got his coat.
 
 So what's he supposed to think? Somebody *had* taught him. He'd learned it in one day and he'd learned it good. He learned that if you let anybody see where it is that you don't know something then they'll use it on you. It was the only lesson that he ever got and he never missed a word of it for fifty years.
 
-And it isn't as if he was wrong! That's what I'd like for you to see about Mr. Krook and you think that he's just a suspicious old coot. But everybody he'd ever met who could read had used it to *take* something and that's what it was for down there and it was lawyers. They'd got a whole street full of people who'd write a thing up so that you couldn't make it out and then they'd have you put your *x.* He'd watched it go by his window for thirty years. They'd smile at you just like Mr. Jarndyce.
+And it isn't as if he was wrong! That's what I'd like for you to see about Mr. Krook because you think that he's just a suspicious old coot. But everybody he'd ever met who could read had used it to *take* something. That's what it was for down there because it was all lawyers. They'd got a whole street full of people who'd write a thing up so that you couldn't make it out and then they'd have you put your *x.* He'd watched it go by his window for thirty years. They'd smile at you just like Mr. Jarndyce.
 
-They've still got it like that and I've got a master's degree and I can't read my own phone bill. There's some man who's paid to make it so I can't and you sign for a car and there's forty pages. They like it when you say "Oh I'll just sign." They'd be so sorry if everybody in this country sat down there one afternoon with a finger under every word.
+They've still got it like that. I've got a master's degree and I can't read my own phone bill. I can't because some man gets paid to make it so I can't. You sign for a car and there's forty pages. They like it when you say "Oh I'll just sign." They'd be so sorry if everybody in this country sat down there one afternoon with a finger under every word.
 
 So they'll have a week for it. "Reading is fun!" And they'll shut the library on Fridays.
 
@@ -92,7 +92,7 @@ So they'll have a week for it. "Reading is fun!" And they'll shut the library on
 
 I went back over there on the Sunday and I didn't say one thing about a class.
 
-I'd brought a piece of chalk and he's got a slab floor in the garage and I got down on it in my good pants.
+I'd brought a piece of chalk because he's got a slab floor in the garage. I got down on it in my good pants.
 
 I drew him a *J.* That's his because he's James and I started at the bottom since I'd thought that he might like to see somebody do it wrong.
 
@@ -102,19 +102,19 @@ He was at the bench and he looked over the top of the clock.
 
 "Is it?"
 
-"You go from the *top.*" He'd stopped and I heard him stop and he'd gone and told me something about it.
+"You go from the *top.*" And I heard him stop because he'd gone and told me something about it.
 
 I rubbed it out with my sleeve and I looked at the door. "There's nobody" I said.
 
 He got down there and it took him a while because of his knees. He held out his hand for the chalk and I gave it to him and it was shaking so that it left some dots.
 
-He knew that one and he knew about nine of them and he'd had them in there the whole time and he'd never told a soul.
+He knew that one. He knew about nine of them. He'd had them in there the whole time and he'd never told a soul.
 
 I'd do one and he'd do one. He and I'd get one of them right and rub it out. And it got to be about four o'clock. And I'd put up a *b* and he asked me what it was.
 
 "That's the front of *because*" I said.
 
-He looked at it and he put his thumb down next to it on the floor and he was seventy-one.
+He looked at it and he put his thumb down next to it on the floor. He was seventy-one.
 
 "Well leave that one up" said my father.
 
