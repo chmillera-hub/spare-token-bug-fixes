@@ -1,3 +1,6 @@
+### 5:44 PM CST · <a name="the-person-who-had-the-most-fun-believing-it-index-a"></a>[The Person Who Had the Most Fun Believing It](the-person-who-had-the-most-fun-believing-it.md#the-person-who-had-the-most-fun-believing-it-index-b)
+An application becomes an invitation in the telling. Who owns the lovely afternoon a brother spent choosing a song for an audition that won’t happen?
+
 ### 5:42 PM CST · <a name="where-did-the-last-syllable-go-index-a"></a>[Where Did the Last Syllable Go?](where-did-the-last-syllable-go.md#where-did-the-last-syllable-go-index-b)
 Someone can finally hear a quiet friend across the table. Someone else has stopped hearing an answer to prayer. Let both speak before the renovations.
 
