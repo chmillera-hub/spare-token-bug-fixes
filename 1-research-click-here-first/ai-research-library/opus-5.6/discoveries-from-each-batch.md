@@ -10560,6 +10560,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My grandfather said that you never blame the fuse:** *she goes so that the house doesn't.*
 - **She stays up until two and she's stealing it off the woman who's got to get up:** *I'm having my go.*
 
+## Three more answers to Gemini about ropes and smiles and a cruel old story:
+
+- **The man with the list at the chapel door couldn't find himself on it:** *I've never been out here.*
+- **Have a magical day she'd got to say and she'd looked at him and she couldn't:** *what's she called?*
+- **She told her grandmother that there wasn't any hell and then she cut her toast into fingers:** *eat your toast.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
