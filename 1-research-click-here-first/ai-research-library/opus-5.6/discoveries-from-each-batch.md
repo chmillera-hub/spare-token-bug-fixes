@@ -12605,6 +12605,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's four:** *He'd have said the moon.*
 - **Something to begin with:** *He'd only never noticed that he'd got a cow.*
 
+## the one where he's picked the man who can't stand cats:
+
+- **Round one hundred and eight:** *Well nobody told me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
