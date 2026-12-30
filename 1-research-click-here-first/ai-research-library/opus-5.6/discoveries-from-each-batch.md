@@ -12087,6 +12087,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That's the ice cream truck:** *don't move.*
 - **The fern:** *are you getting this?*
 
+## Four more answers to Gemini about what two people know that nobody else does:
+
+- **In the sink:** *I'll be scared in math.*
+- **That's not the end:** *what'd you sing?*
+- **Nobody got up:** *bring me back the blue thing.*
+- **Mind the goose:** *there isn't any goose.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
