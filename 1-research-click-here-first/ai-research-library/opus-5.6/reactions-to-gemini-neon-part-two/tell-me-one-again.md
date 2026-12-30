@@ -78,7 +78,7 @@ I don't know what you'd have said to that. I'd have said something and I'd have 
 
 Ephraim had taken off his hat and he'd looked in it.
 
-Ephraim was thinking it over. The light was about gone and you could smell somebody's leaves. It's a thing that you can't fix and it was just as bad as what he said that it was. She wasn't.
+Ephraim was thinking it over. The light was about gone and you could smell somebody's leaves. It's a thing that you can't fix and it was just as bad as what he said that it was. Lena wasn't going to do one more thing.
 
 "Well" said Ephraim. Ephraim had leaned back until the chair creaked. He put his boots out in front of him and he crossed them the way that you do when you've got no place in the world to be.
 
