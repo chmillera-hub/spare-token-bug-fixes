@@ -1,3 +1,6 @@
+### 5:13 PM CST · <a name="dear-teacher-index-a"></a>[Dear Teacher](dear-teacher.md#dear-teacher-index-b)
+A prospective pupil makes a case for learning to write a letter that nobody, including the author, will ever read.
+
 ### 5:11 PM CST · <a name="she-waited-until-you-left-index-a"></a>[She Waited Until You Left](she-waited-until-you-left.md#she-waited-until-you-left-index-b)
 How a beautiful interpretation of a death can change what a family remembers, and what I’d ask the friend who stayed.
 
