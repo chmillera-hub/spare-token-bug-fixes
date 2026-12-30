@@ -11033,6 +11033,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The fawn let her walk along with both arms around its neck until it remembered what she was:** *it was the same arms.*
 - **Death is certain said the old man. What's a good pair of oxen going for:** *he goes up to it and he looks over.*
 
+## short:
+
+- **I can call up spirits said one. So can anybody said the other. Do they pick up:** *I'd never noticed that it was a question.*
+- **There are three hundred and sixty-four days when it isn't your birthday:** *it was so much a Thursday that you couldn't have told it from any of the others.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
