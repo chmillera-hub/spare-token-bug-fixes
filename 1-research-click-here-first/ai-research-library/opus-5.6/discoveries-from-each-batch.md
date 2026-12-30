@@ -12190,6 +12190,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The girl from next door but one:** *stand here.*
 - **The thirtieth:** *you're in the sock with me.*
 
+## a radio in 1941 and nine houses in the snow:
+
+- **There were four of them:** *when's it start?*
+- **They didn't dig out to the road:** *is that for me?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
