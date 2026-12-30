@@ -62,7 +62,7 @@ I think that he knew about the wax paper. She'd cut it on the slant and you don'
 
 And he let her and you could say that he was only being polite. But I believe that it's about as big a thing as anybody does and he'd let somebody see it and he'd let her know that he knew that she knew. The two of them had a boy that they were raising. He was made out of nothing and he had a mustache and he couldn't stand tuna and he was the only way that they could've sat down at that table and looked at each other.
 
-The boy's a lie and I know that he is. But he's the kind that's got more truth in it than what's on the poster.
+The boy's a lie and I know that he is. But he's the kind that's got more truth in him than what's on the poster.
 
 And I'd noticed something else because I like to watch hands. Around about February he'd started getting there before her in the mornings and she's got a bad shoulder. Some big drum's got to be lifted up on that machine of hers and it's about fifty pounds and she'd been doing it for eleven years with her teeth shut. Then she got in one day and somebody had put it up there already.
 
