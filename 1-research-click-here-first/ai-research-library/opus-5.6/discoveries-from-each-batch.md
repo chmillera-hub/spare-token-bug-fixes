@@ -12230,6 +12230,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **William I felt obliged to say it:** *to the winds with the family credit!*
 - **Twenty-seven takes the long way:** *what's the next one?*
 
+## a girl looking at a fire and a very thin folder:
+
+- **The hollow down by the flare:** *show me a picture Lizzie.*
+- **No known relation:** *how did you know Len?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
