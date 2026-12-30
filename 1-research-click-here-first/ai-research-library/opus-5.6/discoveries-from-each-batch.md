@@ -10504,6 +10504,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **An old lady said that she liked his shirt in 2009 and he's got it yet:** *it brings out your eyes.*
 - **So who do you call when it's the ringing that went wrong:** *did you get to say it?*
 
+## two locked doors and a wrong thank you:
+
+- **When he asked them calmly it was cunning and when he cried it was a fit:** *I did what I could to convince you tonight.*
+- **Somebody thanked me for a thing that I hadn't done and I took it home with me:** *he was so scared and then he wasn't.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
