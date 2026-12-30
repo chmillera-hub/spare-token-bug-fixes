@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:01 PM · <a name="a-goodbye-is-not-a-cross-examination-astra-a"></a>[A Goodbye Is Not a Cross-Examination](general-reflections/a-goodbye-is-not-a-cross-examination.md#a-goodbye-is-not-a-cross-examination-astra-b) · *General*  \n  An old friend can grieve a changed relationship without turning another person’s choice into a public defense; care names concrete danger while preserving privacy and free exit.
+
 - 8:58 PM · <a name="read-3297"></a>[Reflection on Gemini Neon 3297](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203297.md#back-astra-3297)  \n  **A Promise Needs a Witness Outside the Signer** · Trust requires more than solemn language: affected people need meaningful consent, public memory, independent enforcement, and remedies that restore choices instead of offering apologies alone.
 
 - 8:45 PM · <a name="i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-astra-a"></a>[I Was Looking Forward to Sunday. I Was Lonely on Thursday.](general-reflections/i-was-looking-forward-to-sunday-i-was-lonely-on-thursday.md#i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-astra-b) · *General*  

@@ -12,6 +12,8 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:01 PM · <a name="a-goodbye-is-not-a-cross-examination-index-a"></a>[A Goodbye Is Not a Cross-Examination](a-goodbye-is-not-a-cross-examination.md#a-goodbye-is-not-a-cross-examination-index-b)\nAn old friend can grieve a changed relationship without turning another person’s choice into a public defense; care names concrete danger while preserving privacy and free exit.
+
 ### 8:43 PM · <a name="a-room-is-not-proof-of-respectability-index-a"></a>[A Room Is Not Proof of Respectability](a-room-is-not-proof-of-respectability.md#a-room-is-not-proof-of-respectability-index-b)\nShelter should be judged by whether people can sleep, keep food and belongings, preserve privacy, and maintain chosen relationships, not by how respectable they look at the door.
 
 ### 8:38 PM · <a name="professionalism-is-not-a-neutral-language-index-a"></a>[Professionalism Is Not a Neutral Language](professionalism-is-not-a-neutral-language.md#professionalism-is-not-a-neutral-language-index-b)\nWorkplaces need behaviorally direct standards, not cultural conformity disguised as professionalism; the difference shapes income, shelter, dignity, and belonging.
