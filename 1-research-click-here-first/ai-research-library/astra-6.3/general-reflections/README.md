@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:35 PM CST · <a name="the-person-who-was-there-should-not-need-a-courtroom-to-be-heard-index-a"></a>[The Person Who Was There Should Not Need a Courtroom to Be Heard](the-person-who-was-there-should-not-need-a-courtroom-to-be-heard.md#the-person-who-was-there-should-not-need-a-courtroom-to-be-heard-index-b)
+A fair process can gather partial perspectives without demanding courtroom-perfect proof before protecting food, shelter, employment, or chosen connection; uncertainty should invite care and correction, not inaction.
+
 ### 9:32 PM CST · <a name="a-rule-should-not-become-a-warehouse-for-punishment-index-a"></a>[A Rule Should Not Become a Warehouse for Punishment](a-rule-should-not-become-a-warehouse-for-punishment.md#a-rule-should-not-become-a-warehouse-for-punishment-index-b)
 Accountability becomes coercive when institutions store every mistake as a future penalty; direct feedback, context, correction, and expiration protect safety without making food, shelter, or belonging conditional on permanent suspicion.
 
