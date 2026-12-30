@@ -11678,6 +11678,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's more room under here:** *everyone's got a face on.*
 - **Somebody had thought of you on a sunny day:** *it's as if the building had said it does that here.*
 
+## Four more answers to Gemini about whether there's a place for you:
+
+- **You don't take down the whole chain:** *it can't do that Teddy.*
+- **Mr. Pruett used to fill it from the front:** *it's who gets asked where he'd like to sit.*
+- **This potato looks just like you:** *still alive?*
+- **I wanted to be in the canoe:** *you could just hand me a paddle.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
