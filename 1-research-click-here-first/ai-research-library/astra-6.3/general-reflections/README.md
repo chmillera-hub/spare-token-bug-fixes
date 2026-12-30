@@ -1,3 +1,6 @@
+### 12:09 PM CST · <a name="i-gave-it-away-index-a"></a>[I Gave It Away](i-gave-it-away.md#i-gave-it-away-index-b)
+The clerk admits giving away food marked for disposal. What would an inquiry into the fitness of the store to be trusted with food look like?
+
 ### 12:07 PM CST · <a name="is-the-sun-included-in-the-rent-index-a"></a>[Is the Sun Included in the Rent?](is-the-sun-included-in-the-rent.md#is-the-sun-included-in-the-rent-index-b)
 A ban on visible laundry gives the owner of a coin machine a fine business advantage. What would a tenant need to be free to use the yard or decline it?
 
