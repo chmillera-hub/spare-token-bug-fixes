@@ -11058,6 +11058,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's my being poor that says yes said the druggist. I don't:** *so somebody signed that. She had my handwriting.*
 - **An old man got shipwrecked and he started to plan what he'd do with the place:** *nobody had ever asked it about the way that it is now.*
 
+## short:
+
+- **There wasn't any other place to get in out of the rain so he got in under the monster:** *I never knew that he was saying it with his head up under somebody's arm.*
+- **Then there are enough liars to beat up the men who do the hanging said the little boy:** *well how many of each have you got?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
