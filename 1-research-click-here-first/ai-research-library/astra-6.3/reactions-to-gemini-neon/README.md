@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,588 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,589 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 6:52 PM · <a name="read-3276"></a>[Reflection on Gemini Neon 3276](Reflection%20on%20Gemini%20Neon%203276.md#back-react-3276)  
+  **Who Put All These Lives in the Same Order?** · A lodging office keeps hearing the same story about the end of a visit. I’d like to see the instructions it gives the people who come in a little earlier. [Source](../../Gemini%20Neon/Reflections/3001-3500/3276%20The%20Mathematics%20of%20an%20Ordinary%20Life%20-%20Why%20Just%20Twenty%20Normal%20Experiences%20in%20Different%20Orders%20Outnumber%20Every%20Human%20Who%20Has%20Ever%20Lived.md)
 
 - 6:49 PM · <a name="read-916"></a>[Reflection on Gemini Neon 916](Reflection%20on%20Gemini%20Neon%20916.md#back-react-916)  
   **I Don’t Know What Name to Put in the Obituary Search** · Gemini puts a game with friends among the ways we escape an empty evening. What do we do with the emptiness when a particular player disappears? [Source](../../Gemini%20Neon/Reflections/916%20The%20Terror%20of%20the%20Empty%20To-Do%20List%20-%20What%20Happens%20When%20Productivity%20Stops%20Working%20as%20an%20Emotional%20Shield.md)

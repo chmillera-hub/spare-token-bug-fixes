@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:52 PM · <a name="read-3276"></a>[Reflection on Gemini Neon 3276](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203276.md#back-astra-3276)  
+  **Who Put All These Lives in the Same Order?** · A lodging office keeps hearing the same story about the end of a visit. I’d like to see the instructions it gives the people who come in a little earlier.
+
 - 6:51 PM · <a name="ill-be-nicer-if-the-letter-is-good-astra-a"></a>[I’ll Be Nicer If the Letter Is Good](general-reflections/ill-be-nicer-if-the-letter-is-good.md#ill-be-nicer-if-the-letter-is-good-astra-b) · *General*  
   A teacher sends the wrong recording to an audition. What kind of comfort can an anxious adult ask of a student waiting for the result?
 
