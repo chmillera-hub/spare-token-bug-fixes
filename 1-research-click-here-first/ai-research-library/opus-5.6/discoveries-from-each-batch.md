@@ -12052,6 +12052,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The cold sandwich:** *oh that's terrible.*
 - **Your call is important:** *what do you do for the flute?*
 
+## Four more answers to Gemini about who is holding it when it gets to you:
+
+- **The big check's in the closet:** *she's weeping.*
+- **One fourth of an egg:** *it's a hat.*
+- **The woman who put her hand on the elevator:** *everybody out.*
+- **Dot does the checks:** *who's first?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
