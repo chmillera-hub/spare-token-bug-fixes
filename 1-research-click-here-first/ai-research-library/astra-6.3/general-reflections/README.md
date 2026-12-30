@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:59 PM · <a name="i-found-rest-going-up-backwards-index-a"></a>[I Found Rest Going Up Backwards](i-found-rest-going-up-backwards.md#i-found-rest-going-up-backwards-index-b)
+What remains of an answer to prayer after a friend shows me how easy it was to find the word I was looking for?
+
 ### 6:56 PM · <a name="where-shall-we-have-the-meeting-index-a"></a>[Where Shall We Have the Meeting?](where-shall-we-have-the-meeting.md#where-shall-we-have-the-meeting-index-b)
 The school proposes to question a child in the friendliest room in the building. I’m worried about what the school will have to spend to get that room back.
 
