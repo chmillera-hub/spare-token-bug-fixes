@@ -11671,6 +11671,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The long ladder only goes out to two:** *who's your other one?*
 - **They'd got into time:** *it'd got both of them in it.*
 
+## Four more answers to Gemini about what was over there the whole time:
+
+- **The town used to stop at the highway:** *it's just where it stops.*
+- **He'd mailed her the envelope:** *I must have read it forty times.*
+- **There's more room under here:** *everyone's got a face on.*
+- **Somebody had thought of you on a sunny day:** *it's as if the building had said it does that here.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
