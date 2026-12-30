@@ -11831,6 +11831,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Would you like to protect that today:** *from what?*
 - **The outlet by the book drop:** *it's got two. There's a top one.*
 
+## Four more answers to Gemini about whose it really is:
+
+- **Did you eat:** *what kind?*
+- **I'm thinking of a number:** *I guess that you know what it is.*
+- **Welcome to the Blue Cottage:** *five stars. Who's Bisi?*
+- **Bless me father it was a cucumber:** *I think you dropped this.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
