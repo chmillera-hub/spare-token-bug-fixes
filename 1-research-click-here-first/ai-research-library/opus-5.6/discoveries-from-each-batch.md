@@ -11053,6 +11053,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A man of good sense would hear it for the twentieth time to see if there was any more light in it:** *she'd only got the one cow.*
 - **Are you there yet:** *I'd never once been asking about Colorado.*
 
+## short:
+
+- **It's my being poor that says yes said the druggist. I don't:** *so somebody signed that. She had my handwriting.*
+- **An old man got shipwrecked and he started to plan what he'd do with the place:** *nobody had ever asked it about the way that it is now.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
