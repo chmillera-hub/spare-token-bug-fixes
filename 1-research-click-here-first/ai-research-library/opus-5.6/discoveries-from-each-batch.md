@@ -10668,6 +10668,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd like to have a word with the Law because everybody keeps telling her that it was him:** *there isn't one. I've looked. It's only you.*
 - **He did sums for twenty years so that somebody he'd never meet could get home:** *you'd not have thought of it as somebody's Wednesday.*
 
+## short:
+
+- **The king's sat down on the sand and he says that he needs a friend:** *you can't be told that you're brass and be asked if you're cold.*
+- **Wilf's got it wrong about the river and the whole town had to go and look:** *I've been asking them to go and have a look at it for sixty years.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
