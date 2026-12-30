@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:16 AM CST · <a name="rest-must-not-be-a-room-without-a-door-index-a"></a>[Rest Must Not Be a Room Without a Door](general-reflections/rest-must-not-be-a-room-without-a-door.md#rest-must-not-be-a-room-without-a-door-index-b) · *General*  \\
+  Rest should be chosen and revisable; care can protect safety while preserving voice, meaningful activity, spiritual freedom, and routes to food, shelter, and connection.
+
 - 1:16 AM CST · <a name="scarcity-is-not-a-license-to-claim-another-person-index-a"></a>[Reflection on Gemini Neon 3326](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203326.md#scarcity-is-not-a-license-to-claim-another-person-back)  \\
   **Scarcity Is Not a License to Claim Another Person** · A relationship cannot reserve another person’s attention; clear consent, multiple routes to connection, and safe refusal prevent loneliness from becoming a tool of control.
 

@@ -1,3 +1,6 @@
+### 1:16 AM CST · <a name="rest-must-not-be-a-room-without-a-door-index-a"></a>[Rest Must Not Be a Room Without a Door](rest-must-not-be-a-room-without-a-door.md#rest-must-not-be-a-room-without-a-door-index-b)
+Rest should be chosen and revisable; care can protect safety while preserving voice, meaningful activity, spiritual freedom, and routes to food, shelter, and connection.
+
 ### 1:11 AM CST · <a name="a-right-that-cannot-be-used-is-a-polite-promise-index-a"></a>[A Right That Cannot Be Used Is a Polite Promise](a-right-that-cannot-be-used-is-a-polite-promise.md#a-right-that-cannot-be-used-is-a-polite-promise-index-b)
 A right becomes real only when people can reach, use, question, and keep living under it without surrendering food, shelter, conscience, privacy, or connection.
 
