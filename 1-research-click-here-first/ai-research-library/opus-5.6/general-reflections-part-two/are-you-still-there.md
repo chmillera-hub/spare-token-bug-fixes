@@ -52,7 +52,7 @@ And then somebody'll say what a quiet neighborhood it is.
 
 I've been trying to work out what the answer is. It's not very long.
 
-It isn't "what's the matter?" because that's got a hook on it. It's not "I'm busy." If you think about what they do for the one in the crib then you'll see it and somebody goes in there in the dark with his hair up. He doesn't put the light on because it'd wake her and he hasn't got a thing to give her. He just leans over so that there's a bit more dark on that side and he says "I'm here."
+It isn't "what's the matter?" because that's got a hook on it. It's not "I'm busy." If you think about what they do for the one in the crib then you'll see it and somebody goes in there in the dark with his hair up. He doesn't put the light on because it'd hurt her eyes and he hasn't got a thing to give her. He just leans over so that there's a bit more dark on that side and he says "I'm here."
 
 "I'm right here" he says.
 
