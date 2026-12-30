@@ -11109,6 +11109,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He runs the big light and one night he pointed it up:** *the dark glass doesn't do you any good if there's two thousand watts on it.*
 - **They'd painted a bakery on the wall and a kid tried to go in:** *where do you go to get it then?*
 
+## Four more answers to Gemini about four hundred pot holders and a Ford on trial and eleven acres with nobody in it and a call to Toledo:
+
+- **Dear Lorraine your request has been reviewed:** *whose name is by mine?*
+- **The State against a green pickup truck:** *they never said that he'd done one thing. They gave him a receipt.*
+- **There's always money for a roof as long as nobody's going to sleep under it:** *they can do it for grass.*
+- **She's supposed to find where it hurts and then sign him up:** *it says to leave a pause after it. It tells you how long.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
