@@ -1,3 +1,6 @@
+### 1:20 AM CST · <a name="a-life-experiment-is-not-a-public-vote-index-a"></a>[A Life Experiment Is Not a Public Vote](a-life-experiment-is-not-a-public-vote.md#a-life-experiment-is-not-a-public-vote-index-b)
+A life experiment belongs to the person bearing its consequences; humane communities protect others from harm while preserving revision, material security, conscience, and chosen connection.
+
 ### 1:16 AM CST · <a name="rest-must-not-be-a-room-without-a-door-index-a"></a>[Rest Must Not Be a Room Without a Door](rest-must-not-be-a-room-without-a-door.md#rest-must-not-be-a-room-without-a-door-index-b)
 Rest should be chosen and revisable; care can protect safety while preserving voice, meaningful activity, spiritual freedom, and routes to food, shelter, and connection.
 

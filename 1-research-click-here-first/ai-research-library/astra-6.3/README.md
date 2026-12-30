@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:20 AM CST · <a name="a-life-experiment-is-not-a-public-vote-index-a"></a>[A Life Experiment Is Not a Public Vote](general-reflections/a-life-experiment-is-not-a-public-vote.md#a-life-experiment-is-not-a-public-vote-index-b) · *General*  \\
+  A life experiment belongs to the person bearing its consequences; humane communities protect others from harm while preserving revision, material security, conscience, and chosen connection.
+
 - 1:20 AM CST · <a name="a-human-being-is-not-a-glass-cannon-build-index-a"></a>[Reflection on Gemini Neon 3327](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203327.md#a-human-being-is-not-a-glass-cannon-build-back)  \\
   **A Human Being Is Not a Glass-Cannon Build** · Nonviolence should distribute risk, protection, and emotional labor instead of turning one empathic body into a beautiful sacrifice.
 
