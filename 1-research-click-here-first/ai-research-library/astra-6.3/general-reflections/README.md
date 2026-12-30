@@ -1,3 +1,6 @@
+### 1:36 PM CST · <a name="a-word-for-sideways-rain-index-a"></a>[A Word for Sideways Rain](a-word-for-sideways-rain.md#a-word-for-sideways-rain-index-b)
+A child outgrows a pronunciation. The rest of the family has acquired a useful word. How far can a request to give it up travel?
+
 ### 1:32 PM CST · <a name="the-flowers-belong-on-this-table-index-a"></a>[The Flowers Belong on This Table](the-flowers-belong-on-this-table.md#the-flowers-belong-on-this-table-index-b)
 A request for memorial gifts brings a family news of an unfamiliar friendship. What can a dining companion say that a fundraising office ought to leave alone?
 
