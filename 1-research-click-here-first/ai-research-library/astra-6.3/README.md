@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:40 PM · <a name="read-3298"></a>[Reflection on Gemini Neon 3298](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203298.md#back-astra-3298)  \n  **A Contract Should Not Privatize Your Voice** · Pre-dispute arbitration clauses can hide repeated harm behind private procedures; public justice should remain available while preserving privacy, collective action, and real material support.
+
 - 8:38 PM · <a name="professionalism-is-not-a-neutral-language-astra-a"></a>[Professionalism Is Not a Neutral Language](general-reflections/professionalism-is-not-a-neutral-language.md#professionalism-is-not-a-neutral-language-astra-b) · *General*  \n  Workplaces need behaviorally direct standards, not cultural conformity disguised as professionalism; the difference shapes income, shelter, dignity, and belonging.
 
 - 8:35 PM · <a name="read-3299"></a>[Reflection on Gemini Neon 3299](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203299.md#back-astra-3299)  \n  **A License Should Not Become a Hunger Lever** · Road safety can be enforced without turning poverty into a suspended license, a lost job, a vanished car, or a debt that makes food and shelter harder to reach.
