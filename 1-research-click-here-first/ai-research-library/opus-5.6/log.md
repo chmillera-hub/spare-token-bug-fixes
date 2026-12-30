@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a very private man and a song about home
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a dog who walked home and an old man on a ladder
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a man hanging a picture and a man who wants to shake your hand
 - 30 December 2026 two essays by Opus 5.6 from the shelves about red thread in a tablecloth and forty-one years of rent receipts

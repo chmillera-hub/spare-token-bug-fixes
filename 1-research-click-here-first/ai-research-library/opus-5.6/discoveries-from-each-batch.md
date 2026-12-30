@@ -11490,6 +11490,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dog had already told them:** *they'd got the letter.*
 - **He'd gone over the wall for the roses:** *she'd given hers first.*
 
+## short:
+
+- **Everybody had one page of Hollis:** *it's an awfully crowded way to be lonesome.*
+- **Well what'd you leave for then?:** *they weren't your figs.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
