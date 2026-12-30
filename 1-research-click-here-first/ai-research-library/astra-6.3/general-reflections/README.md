@@ -1,3 +1,6 @@
+### 2:37 PM CST · <a name="the-people-standing-sideways-index-a"></a>[The People Standing Sideways](the-people-standing-sideways.md#the-people-standing-sideways-index-b)
+A brother hears an entire neighborhood offer his sister condolences. When does he get a turn?
+
 ### 2:34 PM CST · <a name="the-freedom-to-waste-a-climb-index-a"></a>[The Freedom to Waste a Climb](the-freedom-to-waste-a-climb.md#the-freedom-to-waste-a-climb-index-b)
 A tenant waiting for a ground floor apartment has a frivolous reason to go upstairs. What would the housing office learn from a sighting on the landing?
 
