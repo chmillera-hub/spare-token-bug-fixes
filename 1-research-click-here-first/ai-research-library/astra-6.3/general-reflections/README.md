@@ -1,3 +1,6 @@
+### 5:17 PM CST · <a name="tell-me-everything-index-a"></a>[Tell Me Everything](tell-me-everything.md#tell-me-everything-index-b)
+A friend wants the full story of a promising evening. If things go as well as I hope, the people on either end of that confidence will meet.
+
 ### 5:15 PM CST · <a name="the-excellent-night-index-a"></a>[The Excellent Night](the-excellent-night.md#the-excellent-night-index-b)
 What if a shelter trustee takes up the invitation to sleep there and comes back well rested? I have another night in mind to ask about.
 
