@@ -10223,6 +10223,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For about an hour after the tooth stops people will give you anything:** *that's how he is with the tooth*
 - **She'd been asked what she wanted for her supper and she looked at my face to find out:** *nobody's telling you*
 
+## Round ninety-two and what you thought on the first night:
+
+- **Round ninety-two and you've got to say what you thought of the one across from you on the first night:** *I took the biscuit home*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
