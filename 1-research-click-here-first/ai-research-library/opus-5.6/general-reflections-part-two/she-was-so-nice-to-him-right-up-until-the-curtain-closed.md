@@ -4,7 +4,7 @@
 
 *A man in white has just been let in and he's got his whole household with him.*
 
-*He's a prince. The prince's from Morocco.*
+*He's a prince. The prince is from Morocco.*
 
 *The first thing that he says to her is please don't dislike me for it.*
 
@@ -44,7 +44,7 @@ I don't know who else in there had to do that. The one who wins it walks in with
 
 The prince takes the gold one and he thinks that nobody'd ever put a woman like that in lead. It's the nicest reason that anyone gives. And there's a nasty little poem in there about people who go by the outside of things.
 
-The prince's too sad to say good-bye properly and he tells her so and he bows. He goes off with all of his people and he'd sworn an oath that if he got it wrong he'd never ask any woman to marry him for as long as he lived. That was in the rules and he'd done that for a chance at her.
+The prince is too sad to say good-bye properly and he tells her so and he bows. He goes off with all of his people and he'd sworn an oath that if he got it wrong he'd never ask any woman to marry him for as long as he lived. That was in the rules and he'd done that for a chance at her.
 
 And she says well *that's* a nice way to get rid of him. Shut the curtains. *Let all of his complexion choose me so.*
 
@@ -56,7 +56,7 @@ I used to think that the worst of it was the line. It's not and it's that she'd 
 
 They'll put that play on and she's the one who you're supposed to love and she does a famous speech later on about mercy. It drops on you like rain she says and it's for whoever's under it and I've heard a judge read that at a dinner and he'd had tears standing in his eyes. And you could go and get his papers and lay them out in two stacks by what color the fellow was and see who'd stood out there and gotten wet and who hadn't. He'd be shocked and he'd say that he never looks at that and he'd be so *nice* about it.
 
-I'd like to go down that hall and that's what I thought of and I'd leave the rest of them in there with their boxes. The prince would be walking along with his back straight and his people are being very quiet and he's got a boat to get on. The prince's forty or so and it was a long way to go to be a joke.
+I'd like to go down that hall and that's what I thought of and I'd leave the rest of them in there with their boxes. The prince would be walking along with his back straight and his people are being very quiet and he's got a boat to get on. The prince is forty or so and it was a long way to go to be a joke.
 
 And I think that there's somebody next to him and there'd have to be. It'd be some old fellow who's carried his things since he was a boy. The old man would have been standing in the back and he'd had his eye on the maid and he saw the look go by.
 
