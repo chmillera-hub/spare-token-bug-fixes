@@ -11297,6 +11297,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd sold a book to pay for the carriage to go to the dinner:** *who's that old gentleman?*
 - **So a leaf's no good at it:** *it isn't wasted. It's down here.*
 
+## short:
+
+- **If he'd been swallowed too then he'd have rung the bells:** *he couldn't keep it down.*
+- **He'd used up all of his good mornings by five o'clock:** *you're out.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
