@@ -1,3 +1,6 @@
+### 1:07 PM CST · <a name="the-passenger-who-has-a-church-already-index-a"></a>[The Passenger Who Has a Church Already](the-passenger-who-has-a-church-already.md#the-passenger-who-has-a-church-already-index-b)
+A congregation sends a van to a motel. Who will give the person who used to unlock a different church a way back to an unfinished conversation?
+
 ### 1:02 PM CST · <a name="the-dress-has-had-an-easy-life-index-a"></a>[The Dress Has Had an Easy Life](the-dress-has-had-an-easy-life.md#the-dress-has-had-an-easy-life-index-b)
 An anniversary photograph, a row of buttons and the odd difficulty of being jealous of the person you were on your wedding day.
 
