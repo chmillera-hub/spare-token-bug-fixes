@@ -11838,6 +11838,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Welcome to the Blue Cottage:** *five stars. Who's Bisi?*
 - **Bless me father it was a cucumber:** *I think you dropped this.*
 
+## Four more answers to Gemini about who gets to say when:
+
+- **Supper 5 to 7:** *you're the seven guy.*
+- **Forty lamps:** *whenever you're done.*
+- **One wheel:** *it's the loud one.*
+- **Lane nineteen:** *that's my dent.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
