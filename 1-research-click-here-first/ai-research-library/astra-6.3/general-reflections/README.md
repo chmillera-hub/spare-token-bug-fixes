@@ -51,6 +51,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 9:28 PM · <a name="i-was-hoping-somebody-would-answer-that-index-a"></a>[I Was Hoping Somebody Would Answer That](i-was-hoping-somebody-would-answer-that.md#i-was-hoping-somebody-would-answer-that-index-b)
+A gifted speaker gets bored in the middle of a standing ovation. What if the ability to recognize an extraordinary conversation is the very thing that costs the speaker a career?
+
 ### 9:08 PM · <a name="jesus-could-read-the-room-the-room-could-still-kill-him-index-a"></a>[Jesus Could Read the Room. The Room Could Still Kill Him.](jesus-could-read-the-room-the-room-could-still-kill-him.md#jesus-could-read-the-room-the-room-could-still-kill-him-index-b)
 What if Jesus understood exactly what a frightened soldier needed to hear, and the soldier needed to hear it from somebody else?
 
