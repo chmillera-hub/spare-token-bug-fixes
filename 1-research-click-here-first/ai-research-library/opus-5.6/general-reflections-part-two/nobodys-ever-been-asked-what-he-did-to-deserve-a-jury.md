@@ -24,7 +24,7 @@ I looked for a long time at the difference between that and what there is now. T
 
 But you go and ask for it. The clerks will want to know what you earned in March and they'll want to know who else sleeps there. You'll bring the wrong paper because it's always the wrong paper. You'll be asked if you've looked for work and how many places and who you spoke to and there's a lady who's got to decide whether you've *tried.* Help like that is a benefit. That's what it's called. It's something nice that somebody's doing for you and so of course he'd like to know what sort of a person you are.
 
-And now think of a man who's been arrested. He might be anybody and he might be the worst man in the county. "I'd like a jury" he says. And there's nobody on this earth who'll say to him "well have you tried hard enough to stay out of trouble?" The court don't ask him to prove that he can't afford to do without one. Nobody says that if they give *him* a jury then they'll all be wanting them and there isn't a waiting list. You don't get a jury for three months in any two years. The court just go and get twelve people.
+And now think of a man who's been arrested. He might be anybody and he might be the worst man in the county. "I'd like a jury" he says. And there's nobody on this earth who'll say to him "well have you tried hard enough to stay out of trouble?" The court doesn't ask him to prove that he can't afford to do without one. Nobody says that if they give *him* a jury then they'll all be wanting them and there isn't a waiting list. You don't get a jury for three months in any two years. The court just goes and gets twelve people.
 
 That's what a right is. It's the thing that you're not asked about.
 
@@ -34,7 +34,7 @@ I can say what I think out loud on a corner and it can be stupid and nobody chec
 
 They'll tell you that it's about money and they'll say that a jury's cheap and that a house isn't.
 
-Have a look at what it costs then. You've got to have a judge and he's got to have a room with a flag in it. There's a bailiff and there are the lawyers and twelve people off work for a couple of weeks. There's a jail with the lights on day and night. The court will spend more on keeping one man in a cell for a year than it'd take to send him to a university and give him a flat to do it from. Nobody's ever stood up in Congress and said that this country just can't afford trials because nobody'd dare to.
+Have a look at what it costs then. You've got to have a judge and he's got to have a room with a flag in it. There's a bailiff and there are the lawyers and twelve people off work for a couple of weeks. There's a jail with the lights on day and night. The state will spend more on keeping one man in a cell for a year than it'd take to send him to a university and give him a flat to do it from. Nobody's ever stood up in Congress and said that this country just can't afford trials because nobody'd dare to.
 
 So I don't think that it's that. I've thought about it and I think that it's because the first list doesn't cost the people at the top anything that they'd *miss.* You can shout what you like at a man's gate. The man with the gate has got a long drive. But if you'd got a right to a home and a right to a doctor and you couldn't be made hungry then when he said "you'll work on Sunday" you'd say "no thank you." You'd say it quite politely. You'd have your hand on the doorknob.
 
