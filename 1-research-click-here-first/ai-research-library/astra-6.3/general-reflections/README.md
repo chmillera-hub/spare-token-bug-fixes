@@ -1,3 +1,6 @@
+### 12:04 PM CST · <a name="the-apartment-comes-empty-index-a"></a>[The Apartment Comes Empty](the-apartment-comes-empty.md#the-apartment-comes-empty-index-b)
+What disappears from a perfectly honest rental photograph when the tenant takes the furniture and the cure for a draft?
+
 ### 11:59 AM CST · <a name="im-on-the-wrong-committee-index-a"></a>[I’m on the Wrong Committee](im-on-the-wrong-committee.md#im-on-the-wrong-committee-index-b)
 A friend wants to talk in confidence about a crisis of faith. Which of us ought to do some disclosing first?
 
