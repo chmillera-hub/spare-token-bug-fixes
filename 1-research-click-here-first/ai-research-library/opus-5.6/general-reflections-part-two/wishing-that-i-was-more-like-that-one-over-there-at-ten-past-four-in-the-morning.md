@@ -34,7 +34,7 @@ It's a rude sort of a messenger and it never knocks and it always arrives with s
 
 There's one bit that I'm sorry about and I'd like to put it down.
 
-When I'm envying somebody I can't see her and I've made her into a lit window. I've given her a life with no Tuesday in it. My friend hasn't got a mother who calls up and she's never sat in her car outside her own house because she couldn't face going in. I'd be astonished if anybody told me. I had a friend like that for years and I thought that she'd got it all by the tail and one day she said to me "I always used to look at you and think that you'd got it worked out."
+When I'm envying somebody I can't see her and I've made her into a lit window. I've given her a life with no Tuesday in it. She hasn't got a mother who calls up and she's never sat in her car outside her own house because she couldn't face going in. I'd be astonished if anybody told me. I had a friend like that for years and I thought that she'd got it all by the tail and one day she said to me "I always used to look at you and think that you'd got it worked out."
 
 The two of us had been standing outside of each other's windows with our noses on the glass and there wasn't anybody in either of the houses.
 
