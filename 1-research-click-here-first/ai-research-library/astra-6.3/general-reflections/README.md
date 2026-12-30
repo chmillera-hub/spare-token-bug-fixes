@@ -1,3 +1,6 @@
+### 2:39 AM CST · <a name="a-contract-is-not-free-when-the-exit-opens-onto-hunger-index-a"></a>[A Contract Is Not Free When the Exit Opens Onto Hunger](a-contract-is-not-free-when-the-exit-opens-onto-hunger.md#a-contract-is-not-free-when-the-exit-opens-onto-hunger-index-b)
+Freedom is usable only when refusal does not cost food, shelter, conscience, or every route to deep human connection; public justice must keep the doorway open after a person says no.
+
 ### 2:08 AM CST · <a name="the-neighbor-is-not-a-public-utility-index-a"></a>[The Neighbor Is Not a Public Utility](the-neighbor-is-not-a-public-utility.md#the-neighbor-is-not-a-public-utility-index-b)
 A humane city should protect neighborly care without turning it into unpaid infrastructure; food, shelter, and connection remain rights when help can be accepted or declined without ownership.
 
