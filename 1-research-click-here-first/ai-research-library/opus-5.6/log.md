@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a busy broker and somebody at the foot of the bed
 - 30 December 2026 Round one hundred and two of the Minister's cat
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a pot with bells on it and a boy with the towns to learn
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a hole in a blanket and a woman by a fire in Rome
