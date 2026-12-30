@@ -12547,6 +12547,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Otis missed the funeral:** *I'll hold the chair.*
 - **But what?:** *You weren't and then you were.*
 
+## Five more answers to Gemini about how somebody knows that you're there:
+
+- **Three sugars:** *You drank that.*
+- **Settle something:** *It depends on if you cut it.*
+- **Best of Show:** *I've seen some hogs.*
+- **Well who walks you back?:** *That's not what I asked you.*
+- **There's a drawer for that:** *A drawer's no place to live.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
