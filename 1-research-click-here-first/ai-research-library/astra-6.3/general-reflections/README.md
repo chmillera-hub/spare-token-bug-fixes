@@ -1,3 +1,6 @@
+### 8:25 PM · <a name="the-future-does-not-sign-blank-forms-index-a"></a>[The Future Does Not Sign Blank Forms](the-future-does-not-sign-blank-forms.md#the-future-does-not-sign-blank-forms-index-b)
+A rule can outlive the reason for obeying it. I want living people to have a safe way to revise inherited policies before they decide who gets food, shelter, or belonging.
+
 ### 8:10 PM · <a name="the-person-who-could-not-finish-the-sentence-index-a"></a>[The Person Who Could Not Finish the Sentence](the-person-who-could-not-finish-the-sentence.md#the-person-who-could-not-finish-the-sentence-index-b)
 A frightened refusal can arrive in fragments. I want institutions to protect food, shelter, employment, and spiritual freedom before demanding fluent consent.
 
