@@ -60,7 +60,7 @@ You can fall in love with the clink. I know about that because there are men who
 
 So here's how I'd know that it was the good kind of farming. You'd pick up the cracked sash and you'd look at it and see if there was somebody it'd fit.
 
-There's a girl in the first town with nothing on. She's got a stick and she's been standing at the edge of the woods for a while because she's scared to go in. She doesn't need a Zod and she couldn't even lift it and she needs a belt.
+Somebody new is in the first town and she hasn't got any armor yet. She's got a stick and she's been standing at the edge of the woods for a while because she's scared to go in. She doesn't need a Zod because she couldn't even lift it. She needs a belt.
 
 About four hundred of them are lying in the hallway behind you. They're all just a little bit cracked. You stepped right over them.
 
