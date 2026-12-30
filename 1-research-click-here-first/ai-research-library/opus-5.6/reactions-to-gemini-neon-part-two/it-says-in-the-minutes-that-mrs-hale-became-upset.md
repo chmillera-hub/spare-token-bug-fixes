@@ -36,7 +36,7 @@ And she was reading this off of the paper in a good clear voice like somebody do
 
 Nobody had said anything.
 
-"I'm his mother and I *said.* I said it as nice as I know how. I said please. I'd got my best coat on that night as well so that you'd listen." And it had gone. It'd got out and it wasn't a scream. Doreen's heard people say that it was a scream . It was more like when a big dog's been left. "He asked me if I was sure that they knew what they were doing and I said *yes.* I said *yes darling.* What do I do with that? Can one of you tell me what I do with that? You're all doctors!"
+"I'm his mother and I *said.* I said it as nice as I know how. I said please. I'd got my best coat on that night as well so that you'd listen." And it had gone. It'd got out and it wasn't a scream. Doreen's heard people say that it was a scream. It was more like when a big dog's been left. "He asked me if I was sure that they knew what they were doing and I said *yes.* I said *yes darling.* What do I do with that? Can one of you tell me what I do with that? You're all doctors!"
 
 And there'd been this shifting and you'd know it. It's like cows and there was one looking at his phone in under the table. And Dr. Marsh had put his pen down. He's got such a kind voice and he'd leaned in to the microphone.
 

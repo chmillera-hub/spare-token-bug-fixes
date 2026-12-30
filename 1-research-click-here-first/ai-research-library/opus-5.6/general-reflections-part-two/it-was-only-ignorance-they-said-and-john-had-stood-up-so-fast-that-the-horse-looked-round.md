@@ -16,7 +16,7 @@ It's in *Black Beauty.* The mistress had been taken bad and the horse had gallop
 
 Joe was so gentle and he'd rubbed his legs and he'd rubbed his chest. He'd thought *he's boiling hot so he'll not want his blanket.* And he'd thought *he'll be thirsty* so he'd fetched him a whole bucket of water that was as cold as a stone. The horse drank all of it. And he'd given him some corn and he'd patted him. Joe had thought that he'd done well and he'd gone home to his bed.
 
-It's every single one of those that you mustn't do .
+It's every single one of those that you mustn't do.
 
 It'd gone to his lungs by the morning.
 
@@ -68,7 +68,7 @@ I know where there's a room on Fulton Street that's warm until nine and they don
 
 John had wiped his face with his sleeve. He said that he'd try to give the boy a good word in the morning and that's if the horse was better.
 
-And the lantern was going down and they'd gone quiet .
+And the lantern was going down and they'd gone quiet.
 
 John would be about two when he'd got up to stretch his back and he'd opened the top half of the door for some air and he'd very nearly trod on him.
 
@@ -76,7 +76,7 @@ John would be about two when he'd got up to stretch his back and he'd opened the
 
 The boy hadn't got a voice because he'd been out there since ten and he'd got up and he'd put his hands behind him like you would if you'd got something in them. I'd like to be able to tell you that John had put an arm around him. It'd be a better night if he had and it doesn't say that. John had looked at him for a good while and he was still so angry that his jaw was jumping.
 
-"Get in here" he said . "Give me your hand. No. Flat. You feel along there. That's hot isn't it? You feel that? *Now.* When he's like that."
+"Get in here" he said. "Give me your hand. No. Flat. You feel along there. That's hot isn't it? You feel that? *Now.* When he's like that."
 
 ## Where the facts are from:
 

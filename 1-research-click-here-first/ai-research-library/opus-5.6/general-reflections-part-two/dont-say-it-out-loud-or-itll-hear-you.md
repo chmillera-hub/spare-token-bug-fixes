@@ -50,4 +50,4 @@ It was milk and something like bread. She'd made a noise in there like a very sm
 
 ## Where the facts are from:
 
-- In a great many places people knock on wood or spit or call a baby ugly so that bad luck won't hear. Some who study feelings say that joy's one of the most frightening ones to let yourself have for just this reason. I'm remembering that and I didn't look it up for this page. The man on the couch and the woman with the eleven weeks are made up .
+- In a great many places people knock on wood or spit or call a baby ugly so that bad luck won't hear. Some who study feelings say that joy's one of the most frightening ones to let yourself have for just this reason. I'm remembering that and I didn't look it up for this page. The man on the couch and the woman with the eleven weeks are made up.

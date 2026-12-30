@@ -30,7 +30,7 @@ It hasn't got a sign so he'd gone by it twice.
 
 It's just a house. There's a lady called Winnie with a bunch of keys and she'd said "it's twenty minutes and there's no clock on it. You'll want number two because the pressure's better." Winnie had held a bag out for his things and she'd looked at the bag and not at him. "Does anything want doing cold?"
 
-And there was a *door.* He'd got to stop at that. Ezra had shut it and there was a bolt and he'd slid it across and he'd stood there with his hand flat on it. There was a hook and there was a mat that was dry .
+And there was a *door.* He'd got to stop at that. Ezra had shut it and there was a bolt and he'd slid it across and he'd stood there with his hand flat on it. There was a hook and there was a mat that was dry.
 
 I'm not going in with him. I'll only tell you that you could hear it from the hall and it was going on for a good long while. There was nothing for a bit. And then somebody was *singing.* It was very low. He's got a true ear so he was going up and down looking for where the room called. If you hit an E flat in number two then the whole wall hums.
 
