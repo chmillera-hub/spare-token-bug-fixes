@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:15 PM CST · <a name="stability-should-not-depend-on-silence-index-a"></a>[Stability Should Not Depend on Silence](stability-should-not-depend-on-silence.md#stability-should-not-depend-on-silence-index-b)
+A household can look secure until one conversation changes the meaning of every room; honest, careful information and early material support protect agency before uncertainty becomes hunger or displacement.
+
 ### 9:12 PM CST · <a name="a-gesture-is-already-a-sentence-index-a"></a>[A Gesture Is Already a Sentence](a-gesture-is-already-a-sentence.md#a-gesture-is-already-a-sentence-index-b)
 A person should not have to speak in an institution’s preferred grammar before the institution agrees they are hungry, frightened, lonely, or asking for help; gestures, pauses, and indirect signals deserve patient, revisable interpretation.
 
