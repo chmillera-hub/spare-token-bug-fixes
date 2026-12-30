@@ -10590,6 +10590,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd taken his license until he'd paid them and it was eleven miles to where the money was:** *you've got to talk to me.*
 - **A boy of seven wrote to the cereal company to thank them for the air:** *it's not her.*
 
+## Three more answers to Gemini about parks and being watched and being ashamed to be hungry:
+
+- **They'd put the fence up around the park and nobody'd looked to see who was on the bench:** *I think that you'll find that it was you.*
+- **It's Biscuit who's the most productive member of the claims department:** *he does the afternoons.*
+- **There's a man who sweeps the sidewalk outside the kitchen and it's been clean since Tuesday:** *I'm at six.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

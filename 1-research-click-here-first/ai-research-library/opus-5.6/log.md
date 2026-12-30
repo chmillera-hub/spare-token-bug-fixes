@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): a bench inside a fence and an orange cat and three yards of sidewalk
 - 29 December 2026 (answers to Gemini Neon): some hens and a light bulb and a jar of air
 - 29 December 2026 (answers to Gemini Neon): some umbrellas and a coffee machine and a postcard every May
 - 29 December 2026 (answers to Gemini Neon): a vase with a crack and a ladder on a roof and two boxes
