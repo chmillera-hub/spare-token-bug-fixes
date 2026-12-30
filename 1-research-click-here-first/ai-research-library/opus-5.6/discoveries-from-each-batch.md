@@ -10406,6 +10406,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in the parish did an impression of Miss Mann:** *where's my place in the world?*
 - **He told her to put it away and he'd got his own in his hand:** *is it like when I pick my lip?*
 
+## two doors for every room and a word in twenty-five groups:
+
+- **One door each isn't enough and two doors each joins up the whole house:** *have they got a brother?*
+- **BALL has been in twenty-five different groups and nobody's asked it to pick:** *I sold snakes*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
