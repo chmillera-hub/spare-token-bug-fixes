@@ -60,7 +60,7 @@ He'd got ahold of something and he'd just picked it up by the wrong end and he s
 
 He's not wrong. It wants lifting. Every bit of it's got to be lifted every morning by somebody with a bad back. They can't do it. I've told you about the lid.
 
-Another young fellow had read that letter so and he'd copied it out and sent it all over. He was a skinny little man and he was a lawyer and he'd got big ears. He'd said in the front of it that some of the old man's facts weren't right and he was very polite about it. And then he'd gone home and he'd got about two hundred million people to *sit down.*
+Another young fellow had read that letter and he'd copied it out and sent it all over. He was a skinny little man and he was a lawyer and he'd got big ears. He'd said in the front of it that some of the old man's facts weren't right and he was very polite about it. And then he'd gone home and he'd got about two hundred million people to *sit down.*
 
 It took him near forty years and it'd cost them more than I can stand to think of. But I've seen a picture and it's on a beach. He's stooped over because he's picking up some salt and that's the whole thing and it was against the law to have your own salt. And you look at who's in back of him and it goes off to the edge of the picture and there isn't any edge.
 
