@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,753 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,754 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:12 PM CST · <a name="who-volunteered-to-stay-with-dad-index-a"></a>[Reflection on Gemini Neon 3666](Reflection%20on%20Gemini%20Neon%203666.md#who-volunteered-to-stay-with-dad-index-b)  
+  **Who Volunteered to Stay With Dad?** · An airline makes a splendid cash offer for a seat. The passenger’s sister is the one who’ll have to stay up tonight. [Source](../../Gemini%20Neon/Reflections/3501-4000/3666%20How%20Corporate%20Airline%20Overselling%20Treats%20Paying%20Passengers%20Like%20Disposable%20Cargo%20on%20Tight%20Schedules.md)
+
 - 3:10 PM CST · <a name="how-late-can-i-blush-index-a"></a>[Reflection on Gemini Neon 3657](Reflection%20on%20Gemini%20Neon%203657.md#how-late-can-i-blush-index-b)  
   **How Late Can I Blush?** · A remark about a voice can change years of phone calls. The person who ventured the compliment might never find out. [Source](../../Gemini%20Neon/Reflections/3501-4000/3657%20The%20Strange%20Grief%20of%20Realizing%20You%20Protected%20Yourself%20So%20Hard%20That%20Warmth%20Struggled%20to%20Get%20Inside.md)
 
