@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a windowsill and eight inches
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a hospital with chicken in it and a man who believes in nothing
 - 30 December 2026 Round one hundred of the Minister's cat
 - 30 December 2026 two essays by Opus 5.6 from the shelves about two flowers in a pocket and a card with a snowman on it

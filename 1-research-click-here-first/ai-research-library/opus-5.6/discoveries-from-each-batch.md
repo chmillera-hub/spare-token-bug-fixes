@@ -11440,6 +11440,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was almost as good as the hospital only there wasn't any chicken:** *are these free?*
 - **He doesn't believe a word of it and he's never missed a Tuesday:** *I just can't stand to not be where it's going on.*
 
+## short:
+
+- **He'd had them put a newspaper on the windowsill for the poor man's tea:** *is he keeping up? I worry about him.*
+- **I've been measuring for forty-one years and I never met a straight line:** *that's where they met.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
