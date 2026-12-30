@@ -10624,6 +10624,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd given all nine hundred of them a stone:** *it isn't your stone's fault.*
 - **He'd stopped in the middle of a sentence in June and he finished it in September:** *I looked for a moth.*
 
+## Three more answers to Gemini about laughing in a bad week and a messy house and being remembered:
+
+- **They'd taken everything except for the accordion:** *they brought it back.*
+- **Don't go in the bathtub:** *I've got mine in the oven.*
+- **Paula's been remembering his wife for fourteen years:** *have you got a pen?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
