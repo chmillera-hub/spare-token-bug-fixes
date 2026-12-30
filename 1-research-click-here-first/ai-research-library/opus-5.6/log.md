@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a lady who cried on a dog and a meeting under a tree
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a man who copied out a lie and an open shed
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a bucket and a low door
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a hat at a wedding and a wife at a parade

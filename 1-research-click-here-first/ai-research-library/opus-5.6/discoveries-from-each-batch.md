@@ -11317,6 +11317,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd only been hired because he had nice handwriting:** *it's got Thursday on it.*
 - **There are two ways to get somebody out of your shed:** *he'd had a radio taken and now he hasn't got a street.*
 
+## short:
+
+- **Why don't you pull then said the lady with her arms around his neck:** *they'll give you anything in the world except for what's on the sled.*
+- **They'd held it under the tree because there wasn't anyplace else:** *it'd be that everybody would think less of you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
