@@ -68,7 +68,7 @@ You can't cure it like that. You can only move it down the street.
 
 The soldier went off of the drawers one day and he fell through a crack in the floor. The old man looked for him and he never found him.
 
-I'd thought about it for a long time. The boy isn't that the kid was bad. The boy was seven and he'd done more than the whole street put together and he'd just thought that lonely was a thing that *old* people had. So when it was his own soldier sitting there with the tears running down he'd looked right at it and he didn't know what it was.
+I'd thought about it for a long time. It isn't that the kid was bad. The boy was seven and he'd done more than the whole street put together and he'd just thought that lonely was a thing that *old* people had. So when it was his own soldier sitting there with the tears running down he'd looked right at it and he didn't know what it was.
 
 And it wouldn't have taken much. The boy had the other one at home and that's what gets me. He had *two.* The boy could've gone back over there the next Sunday with his pocket sticking out. He could've set them up there next to each other. "I brought your friend" he could have said.
 
