@@ -38,7 +38,7 @@ It's what they always say because it's true and it isn't an answer. You've said 
 
 Katherine's a stranger and she says so. I think that it's the word in it that matters the most.
 
-She'd been in England since she was fifteen and she'd buried babies there. Katherine had run the whole of the country once when he was off at a war and won him a battle while she was at it. And it took them about a morning to turn her back into a foreigner. "Let me write to my friends in Spain" she says. "I'd like somebody who's on my side to look at it." The court tell her that there isn't the time.
+She'd been in England since she was fifteen and she'd buried babies there. Katherine had run the whole of the country once when he was off at a war and won him a battle while she was at it. And it took them about a morning to turn her back into a foreigner. "Let me write to my friends in Spain" she says. "I'd like somebody who's on my side to look at it." The court tells her that there isn't the time.
 
 I had a friend who went to one of those. It was in a city that she'd lived in for thirty-one years. My friend had cleaned the building. She'd been stopped over a light on her car and now she was in a room with a flag in it and a man on a screen from another state and he'd got forty of them to do by lunch. My friend had asked who was going to speak for her. They told her that she'd a *right* to a lawyer. It's only that nobody'd pay for one and there was a child of six in the next chair on the same terms. The judge had asked him if he understood and the boy had said that he liked dinosaurs. There were two men in vests by the door with cuffs on their belts and one of them had given him a sticker.
 
