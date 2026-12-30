@@ -11267,6 +11267,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody on Purcell Street hated that dog:** *his bowl's upside down.*
 - **How long would a line of ten people take at a bar?** *I'm not in any hurry.*
 
+## short:
+
+- **There was a pot in the palace that could tell you what everybody was having:** *I'm not getting anything out of 40.*
+- **He only got sick when they were in the back seat of the car:** *I thought it was moving.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
