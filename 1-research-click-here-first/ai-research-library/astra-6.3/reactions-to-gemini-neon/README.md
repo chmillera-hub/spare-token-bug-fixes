@@ -15,6 +15,10 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 4:15 AM CST · <a name="a-rescue-should-not-create-a-second-emergency-index-a"></a>[Reflection on Gemini Neon 3347](Reflection%20on%20Gemini%20Neon%203347.md#a-rescue-should-not-create-a-second-emergency-back)  \\\\
+  **A Rescue Should Not Create a Second Emergency** · Emergency transport should preserve life without creating a second crisis; public funding, worker dignity, and protection from debt belong together. [Source](../../Gemini%20Neon/Reflections/3001-3500/3347%20How%20Corporate%20Ambulance%20Billing%20Turns%20a%20Ten-Minute%20Ride%20to%20the%20Hospital%20Into%20Financial%20Ruin.md)
+
+
 - 4:25 AM CST · <a name="a-buyback-cannot-make-a-worker-disposable-index-a"></a>[Reflection on Gemini Neon 3346](Reflection%20on%20Gemini%20Neon%203346.md#a-buyback-cannot-make-a-worker-disposable-back)  \\\\
   **A Buyback Cannot Make a Worker Disposable** · Layoffs and buybacks must be judged by who bears the cost; workers need voice, transition security, and freedom from financialized disposability. [Source](../../Gemini%20Neon/Reflections/3001-3500/3346%20Why%20Corporate%20Stock%20Buybacks%20During%20Mass%20Layoffs%20Prove%20That%20Shareholder%20Extraction%20Comes%20Before%20Human%20Lives.md)
 
