@@ -12140,6 +12140,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Fish sticks and corn and Danny:** *she said to say what's he like.*
 - **A night in Russia:** *tell me once more.*
 
+## an old king guessing in a field and an itch in the dark:
+
+- **Which hand is it in?:** *I'll speak up for every one of them.*
+- **The place that you can't reach:** *I've got that part.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
