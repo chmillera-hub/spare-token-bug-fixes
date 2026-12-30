@@ -10539,6 +10539,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Never mind I fixed it he wrote and he didn't say how:** *it was the little screw at the back.*
 - **He'd understood the whole time and she hadn't liked it and now she did:** *I always understood.*
 
+## a towel and a sheet of brown paper:
+
+- **The good room's got its pinafore on and nobody's let sit in it:** *she never did visit you know.*
+- **There's a board by the library door that asks you what you need that you're not getting:** *I thought I'd know if I got here.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
