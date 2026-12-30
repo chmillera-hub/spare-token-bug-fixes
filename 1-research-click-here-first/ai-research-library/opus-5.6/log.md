@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about Mrs Bennet's nerves and the price of sheep
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a man used as a table and two lawn chairs
 - 29 December 2026 (answers to Gemini Neon): some messages on a machine
 - 29 December 2026 two essays by Opus 5.6 about a coin in a cave from the shelves and a mother in four envelopes

@@ -10711,6 +10711,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr Twemlow's been a table for nine hundred pages and tonight he's got something to say:** *what would you call her if her husband was in the room?*
 - **There are two lawn chairs at the bottom of the mountain and nobody's in the other one yet:** *you want to see something with no top to it?*
 
+## short:
+
+- **Everybody in that house thinks that it's her nerves:** *but she's right.*
+- **Old Double's dead and how much are they getting for sheep:** *he keeps hold of the other end of the rope.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
