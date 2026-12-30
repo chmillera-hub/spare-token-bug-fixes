@@ -1,3 +1,6 @@
+### 1:19 PM CST · <a name="the-sentence-that-took-away-the-bench-index-a"></a>[The Sentence That Took Away the Bench](the-sentence-that-took-away-the-bench.md#the-sentence-that-took-away-the-bench-index-b)
+A writer puts disgust to work on behalf of people sleeping outside. How easily can the town satisfy the writer by changing the view?
+
 ### 1:17 PM CST · <a name="save-this-one-for-us-index-a"></a>[Save This One for Us](save-this-one-for-us.md#save-this-one-for-us-index-b)
 The dancers have traded places. If they go back to the familiar steps whenever the music gets good, who learns to lead?
 
