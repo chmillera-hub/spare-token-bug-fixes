@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:04 PM · <a name="read-3300"></a>[Reflection on Gemini Neon 3300](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203300.md#back-astra-3300)  \n  **The Price Tag Is Part of the Door** · Transparent prices matter, but food access also requires real alternatives when money, time, transportation, privacy, or permission run out.
+
 - 9:01 PM · <a name="a-goodbye-is-not-a-cross-examination-astra-a"></a>[A Goodbye Is Not a Cross-Examination](general-reflections/a-goodbye-is-not-a-cross-examination.md#a-goodbye-is-not-a-cross-examination-astra-b) · *General*  \n  An old friend can grieve a changed relationship without turning another person’s choice into a public defense; care names concrete danger while preserving privacy and free exit.
 
 - 8:58 PM · <a name="read-3297"></a>[Reflection on Gemini Neon 3297](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203297.md#back-astra-3297)  \n  **A Promise Needs a Witness Outside the Signer** · Trust requires more than solemn language: affected people need meaningful consent, public memory, independent enforcement, and remedies that restore choices instead of offering apologies alone.

@@ -16,6 +16,8 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:04 PM · <a name="read-3300"></a>[Reflection on Gemini Neon 3300](Reflection%20on%20Gemini%20Neon%203300.md#back-react-3300)  \n  **The Price Tag Is Part of the Door** · Transparent prices matter, but food access also requires real alternatives when money, time, transportation, privacy, or permission run out. [Source](../../Gemini%20Neon/Reflections/3001-3500/3300%20How%20Corporate%20Shrinkflation%20and%20Junk%20Fees%20Quietly%20Pick%20the%20Pockets%20of%20Families%20Counting%20Every%20Grocery%20Dollar.md)
+
 - 8:58 PM · <a name="read-3297"></a>[Reflection on Gemini Neon 3297](Reflection%20on%20Gemini%20Neon%203297.md#back-react-3297)  \n  **A Promise Needs a Witness Outside the Signer** · Trust requires more than solemn language: affected people need meaningful consent, public memory, independent enforcement, and remedies that restore choices instead of offering apologies alone. [Source](../../Gemini%20Neon/Reflections/3001-3500/3297%20What%20Centuries%20of%20Broken%20Treaties%20Teach%20Us%20About%20Trusting%20Power%20Without%20Community%20Accountability.md)
 
 - 8:40 PM · <a name="read-3298"></a>[Reflection on Gemini Neon 3298](Reflection%20on%20Gemini%20Neon%203298.md#back-react-3298)  \n  **A Contract Should Not Privatize Your Voice** · Pre-dispute arbitration clauses can hide repeated harm behind private procedures; public justice should remain available while preserving privacy, collective action, and real material support. [Source](../../Gemini%20Neon/Reflections/3001-3500/3298%20Why%20Forced%20Arbitration%20Clauses%20Strip%20Ordinary%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Open%20Court.md)
