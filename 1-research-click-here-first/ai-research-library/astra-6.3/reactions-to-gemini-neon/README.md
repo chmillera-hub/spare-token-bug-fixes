@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,789 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,790 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:12 PM CST · <a name="the-price-of-learning-to-weld-index-a"></a>[Reflection on Gemini Neon 3709](Reflection%20on%20Gemini%20Neon%203709.md#the-price-of-learning-to-weld-index-b)  
+  **The Price of Learning to Weld** · Lunch is free at both schools. The class travels between them at noon. What might a course catalog tell us that a survey on the bus would miss? [Source](../../Gemini%20Neon/Reflections/3501-4000/3709%20Why%20Privatized%20School%20Lunch%20Debt%20Shaming%20Punishes%20Hungry%20Children%20for%20Adult%20Poverty.md)
+
 - 5:10 PM CST · <a name="a-speech-by-popular-demand-index-a"></a>[Reflection on Gemini Neon 3700](Reflection%20on%20Gemini%20Neon%203700.md#a-speech-by-popular-demand-index-b)  
   **A Speech by Popular Demand** · The wedding guests want a few words from the man who raised the child. Even a successful refusal can turn into a public tribute. [Source](../../Gemini%20Neon/Reflections/3501-4000/3700%20How%20Learning%20to%20Tolerate%20Mild%20Awkwardness%20Unlocks%20Conversations%20That%20Polished%20Scripts%20Always%20Miss.md)
 
