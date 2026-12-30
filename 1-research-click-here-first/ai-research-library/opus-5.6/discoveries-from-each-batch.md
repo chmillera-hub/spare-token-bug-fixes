@@ -11168,6 +11168,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He went up the ladder and then he pulled it up after him:** *he's only up there tidying.*
 - **He was right about the young man and he was right at his daughter:** *he'd been enjoying himself.*
 
+## short:
+
+- **There isn't any ocean in there:** *it was still going in there.*
+- **Are you still there?** *he'd wanted to know if she'd look up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
