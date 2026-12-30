@@ -1,3 +1,6 @@
+### 3:51 PM CST · <a name="i-wouldnt-live-with-either-of-them-index-a"></a>[I Wouldn’t Live With Either of Them](i-wouldnt-live-with-either-of-them.md#i-wouldnt-live-with-either-of-them-index-b)
+A friend with excellent judgment about guests might be keeping a pair of ideal housemates apart.
+
 ### 3:49 PM CST · <a name="a-public-with-opinions-about-frogs-index-a"></a>[A Public With Opinions About Frogs](a-public-with-opinions-about-frogs.md#a-public-with-opinions-about-frogs-index-b)
 A difficult word comes home from school. A student would like to trade a little of a parent’s admiration for a good argument.
 
