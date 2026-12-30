@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 Round one hundred and seven of the Minister's cat
 - 30 December 2026 two essays by Opus 5.6 from the shelves about who isn't on the wall and who isn't in the room
 - 30 December 2026 two essays by Opus 5.6 from the shelves about two rooms in Jack London's London
 - 30 December 2026 two essays by Opus 5.6 from the shelves about what you can read off of a page or a house

@@ -12459,6 +12459,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **At the head of the table:** *They've each got the phone in their hand.*
 - **The flea:** *I had some of the pineapple.*
 
+## the one where he's gone up the tree:
+
+- **Round one hundred and seven:** *It's only so you'll know where it is.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
