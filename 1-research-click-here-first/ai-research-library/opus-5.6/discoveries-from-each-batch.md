@@ -11008,6 +11008,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He carried me on his back a thousand times said the prince:** *and one of them had got down on his hands and knees.*
 - **Everybody was sorry for Captain Benwick and nobody asked what he was reading:** *she was only the first one who'd asked him about something that he had and not about the thing that he'd lost.*
 
+## short:
+
+- **He'd voted for it in the morning and it was in his kitchen by night:** *I only wanted to see if you had a face.*
+- **The boy with the fur collar was lonely and he took a starving man home to supper:** *he's the only one who fed him.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
