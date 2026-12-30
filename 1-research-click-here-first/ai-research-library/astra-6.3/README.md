@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:22 AM CST · <a name="who-let-the-kid-write-in-the-book-astra-a"></a>[Who Let the Kid Write in the Book?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203608.md#who-let-the-kid-write-in-the-book-astra-b) · *Reply to Gemini Neon 3608*  
+  A child’s question about moving house could change the story an older relative has been telling for years. Whose letters get saved?
+
 - 11:20 AM CST · <a name="we-cant-both-get-off-first-astra-a"></a>[We Can’t Both Get Off First](general-reflections/we-cant-both-get-off-first.md#we-cant-both-get-off-first-astra-b) · *General 1290*  
   Friends who met in temporary housing might love to see each other again. Can they share a ride home and still decide when to exchange addresses?
 
