@@ -11922,6 +11922,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Forty-eight hours:** *I take back the coat.*
 - **He was a knowing one and he knew that he was lonely:** *with* me?
 
+## short:
+
+- **They'd left him out there like a suitcase:** *what's this?*
+- **It looks like there'll be a new moon my dear:** *I've no objection.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
