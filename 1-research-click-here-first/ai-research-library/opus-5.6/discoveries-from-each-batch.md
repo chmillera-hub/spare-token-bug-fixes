@@ -12200,6 +12200,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **As sick as them that've got nothing:** *they've both got them. One of them's lying down.*
 - **There's a hand on her shoulder:** *that's nobody.*
 
+## a red gate and a pay phone:
+
+- **Where are you from?:** *which side was the tree?*
+- **It was ringing when I got there:** *now put your finger on the river.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
