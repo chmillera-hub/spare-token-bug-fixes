@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,772 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,773 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:54 PM CST · <a name="my-evening-to-dispose-of-index-a"></a>[Reflection on Gemini Neon 3655](Reflection%20on%20Gemini%20Neon%203655.md#my-evening-to-dispose-of-index-b)  
+  **My Evening to Dispose Of** · A congregation can end a teaching appointment. Can it put a weekly card game to work extracting a change of heart? [Source](../../Gemini%20Neon/Reflections/3501-4000/3655%20How%20Choosing%20Peace%20Without%20Coercion%20Exposes%20the%20Hollowness%20of%20Force-Based%20Control.md)
+
 - 3:52 PM CST · <a name="what-happens-to-the-word-i-index-a"></a>[Reflection on Gemini Neon 3691](Reflection%20on%20Gemini%20Neon%203691.md#what-happens-to-the-word-i-index-b)  
   **What Happens to the Word I?** · An actor, a pair of work boots and the difference between lending somebody an argument and inventing a witness. [Source](../../Gemini%20Neon/Reflections/3501-4000/3691%20Publishing%20One%20Novel%20Every%20Hour%20on%20Public%20GitHub%20Versus%20Posting%20Daily%20Videos%20on%20YouTube.md)
 
