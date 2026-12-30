@@ -40,7 +40,7 @@ That's what she can't put to the magazine. Yolanda isn't bad at sleeping. She's 
 
 I'd only like for her not to have to pick.
 
-There used to be a bit in the middle for it. My grandparents had one. My grandparents was poor and they worked like horses and they'd still sit out on the step after supper for an hour and a half because there wasn't anything else to be done to anybody until it was morning. It was *hers.* She'd got her hands in her lap. And somebody looked at that step one day from a very high window. He saw all of those hands. I think that he thought "that's going to waste." So first they moved the supper and then they sent the work home after you in a bag and now it's in your pocket and it lights up. It wasn't stolen all in one go and it went five minutes at a time and there was always a good reason.
+There used to be a bit in the middle for it. My grandparents had one. My grandparents were poor and they worked like horses and they'd still sit out on the step after supper for an hour and a half because there wasn't anything else to be done to anybody until it was morning. It was *hers.* She'd got her hands in her lap. And somebody looked at that step one day from a very high window. He saw all of those hands. I think that he thought "that's going to waste." So first they moved the supper and then they sent the work home after you in a bag and now it's in your pocket and it lights up. It wasn't stolen all in one go and it went five minutes at a time and there was always a good reason.
 
 ## What would do it:
 
