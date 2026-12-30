@@ -10673,6 +10673,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king's sat down on the sand and he says that he needs a friend:** *you can't be told that you're brass and be asked if you're cold.*
 - **Wilf's got it wrong about the river and the whole town had to go and look:** *I've been asking them to go and have a look at it for sixty years.*
 
+## short:
+
+- **She'd been to the door three times and nobody'd told him:** *could you just tell him that there was somebody?*
+- **It wanted to know on a scale from one to five:** *I was looking for a six.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
