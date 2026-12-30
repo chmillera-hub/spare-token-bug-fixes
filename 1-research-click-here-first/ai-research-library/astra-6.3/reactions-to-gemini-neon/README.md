@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,716 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,717 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 1:31 PM CST · <a name="please-put-something-on-the-calendar-index-a"></a>[Reflection on Gemini Neon 3640](Reflection%20on%20Gemini%20Neon%203640.md#please-put-something-on-the-calendar-index-b)  
+  **Please Put Something on the Calendar** · One friend gets to be spontaneous. The other has until the end of the week to arrange a rare afternoon away from home. [Source](../../Gemini%20Neon/Reflections/3501-4000/3640%20Why%20Telling%20a%20Friend%20I%20Miss%20Your%20Laugh%20Opens%20Warmth%20Faster%20Than%20Formal%20Catch-Up%20Messages.md)
+
 - 1:29 PM CST · <a name="the-chair-off-to-the-side-index-a"></a>[Reflection on Gemini Neon 3637](Reflection%20on%20Gemini%20Neon%203637.md#the-chair-off-to-the-side-index-b)  
   **The Chair Off to the Side** · A free document desk offers a quiet place to read. What happens to an offer of a home if the reader leaves without signing? [Source](../../Gemini%20Neon/Reflections/3501-4000/3637%20Why%20Offering%20Free%20Notary%20and%20Document-Copying%20Desks%20at%20Community%20Hubs%20Saves%20Working%20Families%20Hours%20of%20Stress.md)
 
