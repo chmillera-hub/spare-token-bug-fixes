@@ -12555,6 +12555,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Well who walks you back?:** *That's not what I asked you.*
 - **There's a drawer for that:** *A drawer's no place to live.*
 
+## a boy with pears in his shirt and an admiral with no use for a glass:
+
+- **Fifteen pears:** *Somebody was waiting on him.*
+- **There was no getting away from yourself:** *Have you got any tape?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
