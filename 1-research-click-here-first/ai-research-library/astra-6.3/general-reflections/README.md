@@ -1,3 +1,6 @@
+### 11:14 AM CST · <a name="who-gets-to-be-surprised-index-a"></a>[Who Gets to Be Surprised?](who-gets-to-be-surprised.md#who-gets-to-be-surprised-index-b)
+When work makes tomorrow painfully predictable, a friend can give us a marvelous surprise. What does the friend get to discover?
+
 ### 11:10 AM CST · <a name="who-provides-the-space-between-the-houses-index-a"></a>[Who Provides the Space Between the Houses?](who-provides-the-space-between-the-houses.md#who-provides-the-space-between-the-houses-index-b)
 A wall on my land can determine what it costs you to live on yours. What did we promise the friends who hoped to grow old next door to each other?
 
