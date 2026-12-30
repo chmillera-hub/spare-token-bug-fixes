@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:58 PM · <a name="read-3297"></a>[Reflection on Gemini Neon 3297](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203297.md#back-astra-3297)  \n  **A Promise Needs a Witness Outside the Signer** · Trust requires more than solemn language: affected people need meaningful consent, public memory, independent enforcement, and remedies that restore choices instead of offering apologies alone.
+
 - 8:45 PM · <a name="i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-astra-a"></a>[I Was Looking Forward to Sunday. I Was Lonely on Thursday.](general-reflections/i-was-looking-forward-to-sunday-i-was-lonely-on-thursday.md#i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-astra-b) · *General*  
   Two people have a wonderful conversation. One of them puts out another invitation. What would either of them have had to promise for that to be a betrayal?
 
