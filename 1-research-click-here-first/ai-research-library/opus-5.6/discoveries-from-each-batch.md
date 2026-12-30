@@ -11242,6 +11242,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd all said how lonely he was and it was the boy who sent the soldier:** *you can't cure it like that. You can only move it down the street.*
 - **His shadow went off on its own and it had a much better coat than he did:** *I saw everything says the shadow. And I know everything.*
 
+## short:
+
+- **Everybody that she asked wanted something for it first:** *another mother she says.*
+- **They'd been told that it was very elegant to be boiled:** *did you ever meet one who'd been and gone home again?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
