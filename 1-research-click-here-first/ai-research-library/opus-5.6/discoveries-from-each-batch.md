@@ -11421,6 +11421,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm supposed to take these down:** *they'd heard me not making a noise.*
 - **There's a knight at the potluck and he won't take off his helmet:** *nobody buys one with the dents.*
 
+## short:
+
+- **They'd only put up half of the sentence:** *he was talking about the fellow who'd hung up the picture.*
+- **What if you'd heard it from in back of a hedge?** *he got it out of dinner.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
