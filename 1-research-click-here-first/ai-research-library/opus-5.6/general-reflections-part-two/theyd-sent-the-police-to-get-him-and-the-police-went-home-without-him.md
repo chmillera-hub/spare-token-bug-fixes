@@ -24,7 +24,7 @@ I love them for it. There was a good excuse all ready if they'd wanted one becau
 
 So I'd say that it does work. I'd like to start there because people will tell you that being good with people's hearts is all very nice but that it's no use against a man in a helmet.
 
-It's a good deal of use. There was a Roman officer who'd got a hundred men under him and he walked up to Jesus in the street and asked for help. The officer wasn't for himself and it was for somebody at home who was in bed and couldn't move. Think of what that'd take. The officer's the army and he's the one whom everybody crosses the road from. There'd have been people standing there whose uncle had been marched off. And Jesus didn't see the army. He saw a man who couldn't sleep because there was somebody sick in his house and he said "I'll go around there now."
+It's a good deal of use. There was a Roman officer who'd got a hundred men under him and he walked up to Jesus in the street and asked for help. The help wasn't for himself because it was for somebody at home who was in bed and couldn't move. Think of what that'd take. The officer's the army and he's the one whom everybody crosses the road from. There'd have been people standing there whose uncle had been marched off. And Jesus didn't see the army. He saw a man who couldn't sleep because there was somebody sick in his house and he said "I'll go around there now."
 
 That's what he'd got you see. Jesus could find the person who was in there. It's as if everybody else was looking at a helmet and he'd be looking at whoever was standing up inside of it with his feet hurting. And if you've been a helmet for eleven years and somebody talks to *you* then I don't think that you ever quite get over it.
 
