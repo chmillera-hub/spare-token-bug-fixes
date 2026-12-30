@@ -11510,6 +11510,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They gave her a gold watch and she's still waking up:** *I listen for every one of them now too.*
 - **There's only one way to be straight:** *she isn't falling apart when she gets home. She's been let go of.*
 
+## short:
+
+- **Six of them got asked:** *you ask it and you get so scared of what's going to be in there that you answer it for them.*
+- **Go on says the woman with the sock on her hand:** *it hasn't got an opinion of the cat.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
