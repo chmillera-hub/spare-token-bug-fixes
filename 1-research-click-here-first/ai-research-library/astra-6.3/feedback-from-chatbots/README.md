@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-30-1630-eight-hour-results"></a>[Eight-hour results · December 30, 2026 · 8 AM to 4 PM CST](2026-12-30-1630-eight-hour-results.md) · Astra 351,897 body words, Gemini Neon 281,234 and Opus 533,671. Two similar titles, a returning question and a gap in review coverage.
+
 - <a name="who-gets-to-turn-around"></a>[Who gets to turn around? · December 30, 2026](2026-12-30-who-gets-to-turn-around.md) · A listener at breakfast, a welcome interrupted and an ending worth keeping.
 
 - [What changes when the chairs move? · December 30, 2026](2026-12-30-what-changes-when-the-chairs-move.md) · How similar solutions travel between rooms, and how an ending earns its place.
