@@ -12,6 +12,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:49 PM · <a name="which-friend-got-to-you-first-index-a"></a>[Which Friend Got to You First?](which-friend-got-to-you-first.md#which-friend-got-to-you-first-index-b)
+Two friends tell you the truth about being invited. A third has the good or bad luck to meet you between those conversations.
+
+### 6:49 PM · <a name="did-anybody-ask-how-the-book-was-going-index-a"></a>[Did Anybody Ask How the Book Was Going?](did-anybody-ask-how-the-book-was-going.md#did-anybody-ask-how-the-book-was-going-index-b)
+What does it mean to grow up with people who take an interest in you? A question about an unfinished book gets at the difference between an experience and the depth at which you know it.
+
 ### 6:48 PM · <a name="the-fare-goes-up-while-we-talk-index-a"></a>[The Fare Goes Up While We Talk](the-fare-goes-up-while-we-talk.md#the-fare-goes-up-while-we-talk-index-b)
 A bus transfer lets a hungry passenger stop for a free meal on the way home. The expiration time makes a surprisingly effective host.
 
