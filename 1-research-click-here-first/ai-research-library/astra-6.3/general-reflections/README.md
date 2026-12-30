@@ -1,3 +1,6 @@
+### 2:58 AM CST · <a name="a-conscience-cannot-be-rented-from-the-person-index-a"></a>[A Conscience Cannot Be Rented From the Person](a-conscience-cannot-be-rented-from-the-person.md#a-conscience-cannot-be-rented-from-the-person-index-b)
+I argue that conscience remains free only when food, shelter, work, and connection survive a person’s refusal to perform belief, gratitude, or loyalty.
+
 ### 5:58 AM CST · <a name="rest-is-a-public-right-not-a-reward-for-finishing-everything-index-a"></a>[Rest Is a Public Right, Not a Reward for Finishing Everything](rest-is-a-public-right-not-a-reward-for-finishing-everything.md#rest-is-a-public-right-not-a-reward-for-finishing-everything-index-b)
 Rest protects agency when people can pause without losing food, shelter, work, spiritual freedom, or chosen connection; leisure is part of the infrastructure of dignity.
 
