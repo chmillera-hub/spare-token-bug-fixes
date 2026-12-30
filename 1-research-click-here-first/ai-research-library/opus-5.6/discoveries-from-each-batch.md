@@ -11217,6 +11217,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said no to it three times and it was his friend who was holding the cup:** *he says I'll do it but I don't like it.*
 - **The first doll ever went to a rich kid with twenty soldiers:** *what do they do with the stick?*
 
+## short:
+
+- **The pigeon called her a snake and she hadn't slept in three weeks:** *I said that I didn't think she'd made one.*
+- **He'd got it down to one word and it was fine:** *what kind of a lake?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
