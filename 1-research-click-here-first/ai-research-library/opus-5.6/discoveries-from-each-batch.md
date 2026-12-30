@@ -10277,6 +10277,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I live on bread the same as you and I need friends:** *that's all it is*
 - **Say that it's the moon:** *then you're a liar because it's the sun*
 
+## Four more answers to Gemini about guessing at people and being bored and too much work and loving whatever is near:
+
+- **The word that somebody wrote about her in 2009:** *I had her take out a comma*
+- **Nothing's on until four:** *there's always one that's doing something*
+- **The bear hasn't said anything since October:** *he doesn't have to*
+- **Everybody laughed at the man who said good night to his truck:** *what was June like?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
