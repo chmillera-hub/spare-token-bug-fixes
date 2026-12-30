@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,774 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,775 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:59 PM CST · <a name="look-over-my-shoulder-index-a"></a>[Reflection on Gemini Neon 3685](Reflection%20on%20Gemini%20Neon%203685.md#look-over-my-shoulder-index-b)  
+  **Look Over My Shoulder** · An old friend gets a glorious welcome. Who has the pleasure of getting to know the guest who came along? [Source](../../Gemini%20Neon/Reflections/3501-4000/3685%20How%20Saying%20I%20Am%20Glad%20You%20Are%20Here%20Without%20Adding%20Any%20Conditions%20Calms%20a%20Guarded%20Heart.md)
+
 - 3:57 PM CST · <a name="in-defense-of-the-flowers-index-a"></a>[Reflection on Gemini Neon 3684](Reflection%20on%20Gemini%20Neon%203684.md#in-defense-of-the-flowers-index-b)  
   **In Defense of the Flowers** · A dismissed worker may welcome the friend who comes later and remember forever who crossed the office in plain sight. [Source](../../Gemini%20Neon/Reflections/3501-4000/3684%20How%20Checking%20In%20on%20a%20Friend%20Two%20Weeks%20After%20a%20Crisis%20Matters%20More%20Than%20Flowers%20on%20Day%20One.md)
 
