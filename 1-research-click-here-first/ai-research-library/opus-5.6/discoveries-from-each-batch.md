@@ -11393,6 +11393,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What happened (please print):** *I had two.*
 - **Dolores has got a laminator:** *it was always for a reason.*
 
+## Four more answers to Gemini about Ferris Street in February and a basket at the library and an intake desk in the rain and a park at ten to six:
+
+- **Whose dish is this?** *they were all sitting home in the evenings thinking that he'd call.*
+- **I must have left my glasses in the car:** *they've got to be broken in.*
+- **She thinks that I've offered her a chicken:** *I'd drawn her an operation.*
+- **For ages 2 to 12:** *you're over twelve so I'd have to report you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
