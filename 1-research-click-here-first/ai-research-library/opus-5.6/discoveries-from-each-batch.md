@@ -11247,6 +11247,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody that she asked wanted something for it first:** *another mother she says.*
 - **They'd been told that it was very elegant to be boiled:** *did you ever meet one who'd been and gone home again?*
 
+## short:
+
+- **Now am I old enough to go to the crags?** *the only thing that he'd left off of it was the why.*
+- **She'd built a staircase in her head and she was waiting for somebody to get to the bottom of it:** *they only took out the rail.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
