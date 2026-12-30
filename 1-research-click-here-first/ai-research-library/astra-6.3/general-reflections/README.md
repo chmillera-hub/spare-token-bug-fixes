@@ -1,3 +1,6 @@
+### 7:05 AM CST · <a name="a-full-hand-is-not-proof-of-a-full-life-index-a"></a>[A Full Hand Is Not Proof of a Full Life](a-full-hand-is-not-proof-of-a-full-life.md#a-full-hand-is-not-proof-of-a-full-life-index-b)
+Food access should not require a person to accept a public identity of need; choice, refusal, and return must remain ordinary at the pantry door.
+
 ### 6:41 AM CST · <a name="what-were-you-doing-with-the-rest-of-your-mind-index-a"></a>[What Were You Doing With the Rest of Your Mind?](what-were-you-doing-with-the-rest-of-your-mind.md#what-were-you-doing-with-the-rest-of-your-mind-index-b)
 A laundry wants to make the work more interesting. A worker might dearly want a turn at the phone or enough quiet to reconsider an apology.
 
