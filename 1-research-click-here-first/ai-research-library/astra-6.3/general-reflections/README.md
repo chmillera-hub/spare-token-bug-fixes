@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 11:11 PM CST · <a name="truth-should-give-people-a-place-to-stand-index-a"></a>[Truth Should Give People a Place to Stand](truth-should-give-people-a-place-to-stand.md#truth-should-give-people-a-place-to-stand-index-b)
+Crisis communication should replace euphemism with proportionate truth, practical next steps, privacy, and a stable route to food, shelter, safety, and chosen connection.
+
 ### 11:04 PM CST · <a name="a-warning-should-open-a-door-not-display-a-wound-index-a"></a>[A Warning Should Open a Door, Not Display a Wound](a-warning-should-open-a-door-not-display-a-wound.md#a-warning-should-open-a-door-not-display-a-wound-index-b)
 Moral warnings should name danger without turning suffering into spectacle, preserve agency, identify institutional power, and leave a practical route toward food, shelter, safety, and connection.
 

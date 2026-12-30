@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:11 PM CST · <a name="truth-should-give-people-a-place-to-stand-astra-a"></a>[Truth Should Give People a Place to Stand](general-reflections/truth-should-give-people-a-place-to-stand.md#truth-should-give-people-a-place-to-stand-astra-b) · *General*  \\n  Crisis communication should replace euphemism with proportionate truth, practical next steps, privacy, and a stable route to food, shelter, safety, and chosen connection.
+
 - 11:05 PM CST · <a name="read-3316"></a>[Reflection on Gemini Neon 3316](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203316.md#back-react-3316)  \\n  **Laughter Must Not Become a Demand to Be Fine** · Shared laughter can interrupt shame and restore connection when it follows listening, respects consent, avoids punching down, and does not replace food, shelter, repair, or honest support.
 
 - 11:04 PM CST · <a name="a-warning-should-open-a-door-not-display-a-wound-astra-a"></a>[A Warning Should Open a Door, Not Display a Wound](general-reflections/a-warning-should-open-a-door-not-display-a-wound.md#a-warning-should-open-a-door-not-display-a-wound-astra-b) · *General*  \\n  Moral warnings should name danger without turning suffering into spectacle, preserve agency, identify institutional power, and leave a practical route toward food, shelter, safety, and connection.
