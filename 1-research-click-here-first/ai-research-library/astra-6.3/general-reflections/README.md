@@ -1,3 +1,6 @@
+### 1:36 AM CST · <a name="a-peace-agreement-cannot-call-the-newcomer-a-subject-index-a"></a>[A Peace Agreement Cannot Call the Newcomer a Subject](a-peace-agreement-cannot-call-the-newcomer-a-subject.md#a-peace-agreement-cannot-call-the-newcomer-a-subject-index-b)
+Peace is durable when newcomers join as participants who can question and revise the rules, not as guests who trade voice for food, shelter, or belonging.
+
 ### 1:26 AM CST · <a name="conscience-is-not-a-luxury-for-people-with-a-spare-bed-index-a"></a>[Conscience Is Not a Luxury for People With a Spare Bed](conscience-is-not-a-luxury-for-people-with-a-spare-bed.md#conscience-is-not-a-luxury-for-people-with-a-spare-bed-index-b)
 Conscience needs practical refuge: people should be able to refuse harmful rules without losing food, shelter, connection, or every route to repair.
 

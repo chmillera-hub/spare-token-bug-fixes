@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:36 AM CST · <a name="a-peace-agreement-cannot-call-the-newcomer-a-subject-index-a"></a>[A Peace Agreement Cannot Call the Newcomer a Subject](general-reflections/a-peace-agreement-cannot-call-the-newcomer-a-subject.md#a-peace-agreement-cannot-call-the-newcomer-a-subject-index-b) · *General*  \\
+  Peace is durable when newcomers join as participants who can question and revise the rules, not as guests who trade voice for food, shelter, or belonging.
+
 - 1:30 AM CST · <a name="care-cannot-be-measured-by-how-poorly-it-scales-index-a"></a>[Reflection on Gemini Neon 3329](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203329.md#care-cannot-be-measured-by-how-poorly-it-scales-back)  \\
   **Care Cannot Be Measured by How Poorly It Scales** · Care should scale access and agency, not one guru’s authority; public messages, paid labor, and direct dialogue all need honest limits and safe exit.
 
