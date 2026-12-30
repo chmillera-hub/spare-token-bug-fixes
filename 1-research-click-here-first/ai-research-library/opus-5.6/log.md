@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a pewter soldier and a shadow in good boots
 - 30 December 2026 two essays by Opus 5.6 from the shelves about some cocoa and a spare room
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a lion and a long night in the yard
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a garden at night and a sum on a napkin

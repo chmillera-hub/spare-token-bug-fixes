@@ -11237,6 +11237,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Number Twenty-Seven is so sorry and could he have better cocoa:** *he's the one with the clipboard.*
 - **There's only one of them that nobody's ever broken and it's about the spare room:** *what you'll end up with is a very good rule about guests.*
 
+## short:
+
+- **They'd all said how lonely he was and it was the boy who sent the soldier:** *you can't cure it like that. You can only move it down the street.*
+- **His shadow went off on its own and it had a much better coat than he did:** *I saw everything says the shadow. And I know everything.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
