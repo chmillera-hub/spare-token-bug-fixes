@@ -12741,6 +12741,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She put a lamp in the window of nobody's house:** *He was only asleep.*
 - **There was a duck singing in the back seat:** *He looks at every house.*
 
+## Four more answers to Gemini about a spoon and a jar and a red coat and a phone:
+
+- **Tell me if it wants salt:** *I don't know. I'm just really hungry.*
+- **Somebody took all of it on a Wednesday:** *You can still have bus fare.*
+- **It looked too nice so she'd kept on walking:** *Cold.*
+- **Who calls Wilma:** *You can't fall off.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
