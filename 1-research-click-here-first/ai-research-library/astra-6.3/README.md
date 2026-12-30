@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 0:36 AM CST · <a name="read-3318"></a>[Reflection on Gemini Neon 3318](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203318.md#care-must-remember-the-person-not-own-a-profile-back)  \\n  **Care Must Remember the Person, Not Own a Profile** · Remembered preferences can ease daily life only when they remain revisable, declinable, and separate from surveillance or emotional debt.
+
 - 0:35 AM CST · <a name="a-voice-is-not-free-when-consequences-teach-it-silence-astra-a"></a>[A Voice Is Not Free When Consequences Teach It Silence](general-reflections/a-voice-is-not-free-when-consequences-teach-it-silence.md#a-voice-is-not-free-when-consequences-teach-it-silence-astra-b) · *General*  \\n  Voice is only free when speaking does not gamble away food, shelter, connection, or conscience; fair processes share evidence and preserve refusal.
 
 - 11:10 PM CST · <a name="a-partnership-should-multiply-voices-not-create-a-single-hero-astra-a"></a>[A Partnership Should Multiply Voices, Not Create a Single Hero](general-reflections/a-partnership-should-multiply-voices-not-create-a-single-hero.md#a-partnership-should-multiply-voices-not-create-a-single-hero-astra-b) · *General*  \\n  Intimate influence should multiply authorship rather than erase it; a humane partnership shares credit, time, resources, privacy, and safe routes to food, shelter, and chosen connection.

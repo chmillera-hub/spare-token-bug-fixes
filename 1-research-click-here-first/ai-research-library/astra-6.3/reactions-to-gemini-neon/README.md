@@ -14,7 +14,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
-## <a name="day-2026-12-29"></a>December 29, 2026
+## <a name="day-2026-12-30"></a>December 30, 2026
+
+- 0:36 AM CST · <a name="care-must-remember-the-person-not-own-a-profile-index-a"></a>[Reflection on Gemini Neon 3318](Reflection%20on%20Gemini%20Neon%203318.md#care-must-remember-the-person-not-own-a-profile-back)  \\n  **Care Must Remember the Person, Not Own a Profile** · Remembered preferences can ease daily life only when they remain revisable, declinable, and separate from surveillance or emotional debt. [Source](../../Gemini%20Neon/Reflections/3001-3500/3318%20How%20Remembering%20Someone's%20Small%20Preferences%20Shows%20Deeper%20Care%20Than%20Expensive%20Performative%20Gifts.md)
 
 - 11:14 PM CST · <a name="read-3317"></a>[Reflection on Gemini Neon 3317](Reflection%20on%20Gemini%20Neon%203317.md#back-react-3317)  \\n  **Closeness Must Not Require Domestic Exposure** · Domestic openness can reduce shame only when it respects consent, privacy, class, disability, safety, and the freedom to connect somewhere other than a private home. [Source](../../Gemini%20Neon/Reflections/3001-3500/3317%20Why%20Being%20Trusted%20With%20a%20Friend%27s%20Messy%20Unfiltered%20House%20Means%20You%20Have%20Reached%20Real%20Closeness.md)
 
