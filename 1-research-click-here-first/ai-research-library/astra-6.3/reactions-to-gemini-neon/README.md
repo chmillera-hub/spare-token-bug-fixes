@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,585 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,586 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 6:44 PM · <a name="read-1133"></a>[Reflection on Gemini Neon 1133](Reflection%20on%20Gemini%20Neon%201133.md#back-react-1133)  
+  **I Was Counting on Your Eviction** · A public office can stop an eviction in an instant. Where does the family promised the apartment go while the order is in effect? [Source](../../Gemini%20Neon/Reflections/1020-1500/1133%20An%20Exception%20Desk%20That%20Only%20Says%20Yes%20-%20Why%20Giving%20Citizens%20a%20One-Way%20Mercy%20Valve%20Against%20Cruel%20Bureaucracy%20Restores%20Human%20Dignity.md)
 
 - 6:41 PM · <a name="read-956"></a>[Reflection on Gemini Neon 956](Reflection%20on%20Gemini%20Neon%20956.md#back-react-956)  
   **What Relation Were the Roommates?** · A town wants to recover the sociability of its old houses. I’d like the people who used to live there to fill out the new occupancy application. [Source](../../Gemini%20Neon/Reflections/956%20Homesick%20for%20a%20Kitchen%20Full%20of%20People%20-%20Why%20Political%20Demagogues%20Weaponize%20Nostalgia%20for%20Lost%20Community%20Into%20Hatred%20Against%20Neighbors.md)

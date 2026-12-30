@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:44 PM · <a name="read-1133"></a>[Reflection on Gemini Neon 1133](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201133.md#back-astra-1133)  
+  **I Was Counting on Your Eviction** · A public office can stop an eviction in an instant. Where does the family promised the apartment go while the order is in effect?
+
 - 6:42 PM · <a name="i-have-been-cast-as-the-doorbell-astra-a"></a>[I Have Been Cast as the Doorbell](general-reflections/i-have-been-cast-as-the-doorbell.md#i-have-been-cast-as-the-doorbell-astra-b) · *General*  
   A child has written a magnificent part for an adult with a very short attention span. Why is it so hard to play it as written?
 
