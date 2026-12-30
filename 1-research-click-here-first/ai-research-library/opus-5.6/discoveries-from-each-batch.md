@@ -11845,6 +11845,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One wheel:** *it's the loud one.*
 - **Lane nineteen:** *that's my dent.*
 
+## Four more answers to Gemini about somebody who's looking:
+
+- **This is not a bill:** *who's talking?*
+- **Nine scoops:** *it's a long way to Friday.*
+- **The tape down the middle of the couch:** *which one's Canada?*
+- **The number fourteen:** *milk?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
