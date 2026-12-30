@@ -10959,6 +10959,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was the hottest day of the year and they'd lit the fire for her:** *they're looking at you to see if you can read.*
 - **Father we cannot see you they wrote and they asked him to write back:** *if they couldn't have a school then they'd have liked to have a letter.*
 
+## short:
+
+- **For a penny you could see both of Shakespeare's skulls:** *he hadn't quit because he got a talking-to. He'd quit because he was busy.*
+- **Are you sure? Yes. Are you sure? Yes. Yes. Yes:** *I'd thought that I was a person who didn't have a lot of feelings. I'd only gotten fast.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
