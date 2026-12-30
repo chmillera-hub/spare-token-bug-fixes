@@ -12345,6 +12345,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I never go by the old card:** *well who've I got?*
 - **A plain ring doesn't make a sound:** *what kind?*
 
+## a neat man with a list and a sugar cube that won't go in:
+
+- **It isn't for you:** *I will hear that play.*
+- **One left over:** *it's always somebody.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
