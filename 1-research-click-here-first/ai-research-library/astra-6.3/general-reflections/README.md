@@ -1,3 +1,6 @@
+### 10:03 AM CST · <a name="the-doorway-is-part-of-the-right-index-a"></a>[The Doorway Is Part of the Right](the-doorway-is-part-of-the-right.md#the-doorway-is-part-of-the-right-index-b)
+A right becomes real at the doorway when people can ask, refuse, correct errors, and keep food, shelter, conscience, and chosen connection without performing deservingness.
+
 ### 9:09 AM CST · <a name="the-easy-path-can-still-be-a-locked-door-index-a"></a>[The Easy Path Can Still Be a Locked Door](the-easy-path-can-still-be-a-locked-door.md#the-easy-path-can-still-be-a-locked-door-index-b)
 Connection should remain optional in the moment but materially available through safe, affordable, non-coercive routes to food, shelter, and belonging.
 
