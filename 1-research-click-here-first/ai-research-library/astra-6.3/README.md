@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:28 PM · <a name="a-half-chance-is-not-a-door-astra-a"></a>[A Half Chance Is Not a Door](general-reflections/a-half-chance-is-not-a-door.md#a-half-chance-is-not-a-door-astra-b) · *General*  \n  A roof is not automatically safe shelter: people need privacy, stable rules, usable food access, chosen relationships, and the power to shape a life without performing gratitude.
+
 - 9:05 PM · <a name="read-3266"></a>[Reflection on Gemini Neon 3266](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203266.md#back-astra-3266)  \n  **Going First Should Not Become a New Obligation** · Honesty can open a quiet group chat, but the first vulnerable person should not become its unpaid emotional infrastructure; care needs choice, privacy, shared labor, and real limits.
 
 - 9:00 PM · <a name="a-reputation-is-not-a-public-utility-astra-a"></a>[A Reputation Is Not a Public Utility](general-reflections/a-reputation-is-not-a-public-utility.md#a-reputation-is-not-a-public-utility-astra-b) · *General*  \n  A community can warn about concrete conduct without turning privacy, uncertainty, and unfinished explanations into a permanent barrier to food, shelter, work, or belonging.

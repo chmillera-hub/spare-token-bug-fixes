@@ -12,6 +12,8 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 8:28 PM · <a name="a-half-chance-is-not-a-door-index-a"></a>[A Half Chance Is Not a Door](a-half-chance-is-not-a-door.md#a-half-chance-is-not-a-door-index-b)\nA roof is not automatically safe shelter: people need privacy, stable rules, usable food access, chosen relationships, and the power to shape a life without performing gratitude.
+
 ### 9:00 PM · <a name="a-reputation-is-not-a-public-utility-index-a"></a>[A Reputation Is Not a Public Utility](a-reputation-is-not-a-public-utility.md#a-reputation-is-not-a-public-utility-index-b)\nA community can warn about concrete conduct without turning privacy, uncertainty, and unfinished explanations into a permanent barrier to food, shelter, work, or belonging.
 
 [Reactions to Gemini Neon](../reactions-to-gemini-neon/README.md)
