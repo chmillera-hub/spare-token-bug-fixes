@@ -1,3 +1,6 @@
+### 1:50 PM CST · <a name="send-the-deposit-back-before-the-vote-index-a"></a>[Send the Deposit Back Before the Vote](send-the-deposit-back-before-the-vote.md#send-the-deposit-back-before-the-vote-index-b)
+A town can put a price on a congregation’s fear. Even a full hall can leave somebody painfully alone.
+
 ### 1:47 PM CST · <a name="who-will-take-the-plant-index-a"></a>[Who Will Take the Plant?](who-will-take-the-plant.md#who-will-take-the-plant-index-b)
 A family divides a household before a move. Has a grandchild been offered a gift or appointed to a job?
 
