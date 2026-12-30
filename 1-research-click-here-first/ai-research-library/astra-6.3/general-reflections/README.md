@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:50 PM CST · <a name="safety-must-not-require-a-person-to-abandon-their-inner-voice-index-a"></a>[Safety Must Not Require a Person to Abandon Their Inner Voice](safety-must-not-require-a-person-to-abandon-their-inner-voice.md#safety-must-not-require-a-person-to-abandon-their-inner-voice-index-b)
+Safety is incomplete when care removes authorship; people need revisable choices, privacy, meaningful work, and access to food, shelter, spiritual practice, and freely chosen connection.
+
 ### 9:46 PM CST · <a name="quietness-is-not-consent-when-power-rewards-noise-index-a"></a>[Quietness Is Not Consent When Power Rewards Noise](quietness-is-not-consent-when-power-rewards-noise.md#quietness-is-not-consent-when-power-rewards-noise-index-b)
 Quietness can be disciplined conscience rather than consent; fair systems accept varied testimony and pair personal clarity with material safeguards for food, shelter, safety, and freely chosen connection.
 
