@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,699 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,700 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 12:34 PM CST · <a name="when-does-the-blanket-become-mine-index-a"></a>[Reflection on Gemini Neon 3639](Reflection%20on%20Gemini%20Neon%203639.md#when-does-the-blanket-become-mine-index-b)  
+  **When Does the Blanket Become Mine?** · A housing program gives bedding to people leaving for permanent homes. What may a person leaving on bad terms take along? [Source](../../Gemini%20Neon/Reflections/3501-4000/3639%20Why%20Letting%20Transitional%20Housing%20Guests%20Choose%20Their%20Own%20Bedding%20Colors%20Restores%20Personal%20Taste%20and%20Warmth.md)
+
 - 12:30 PM CST · <a name="let-the-man-sign-it-index-a"></a>[Reflection on Gemini Neon 3579](Reflection%20on%20Gemini%20Neon%203579.md#let-the-man-sign-it-index-b)  
   **Let the Man Sign It** · A written apology can get a worker back on the job. What will the neighbors who defended him require before they come over with groceries? [Source](../../Gemini%20Neon/Reflections/3501-4000/3579%20The%20Deep%20Spiritual%20Courage%20of%20Refusing%20to%20Accept%20Captivity%20or%20Humiliation%20as%20Normal%20Order.md)
 
