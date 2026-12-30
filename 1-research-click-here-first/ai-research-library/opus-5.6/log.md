@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about helping somebody and how you'd go about it
 - 30 December 2026 two essays by Opus 5.6 about who sees it and who's on the page
 - 30 December 2026 two essays by Opus 5.6 about an uncle who finally looked up and a number that went a long way out
 - 30 December 2026 two essays by Opus 5.6 from the shelves about asking and not getting asked

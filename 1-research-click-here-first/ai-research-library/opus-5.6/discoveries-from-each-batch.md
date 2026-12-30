@@ -12235,6 +12235,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The hollow down by the flare:** *show me a picture Lizzie.*
 - **No known relation:** *how did you know Len?*
 
+## a woman with a lot of lace on and a mole with a pencil:
+
+- **Offices for the sale of it:** *I'll stay where I am and as I am.*
+- **The Mole didn't understand one word of it:** *even if it's only the rhymes.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
