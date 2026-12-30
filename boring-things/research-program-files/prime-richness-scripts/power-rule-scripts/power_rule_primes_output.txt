@@ -1,0 +1,35 @@
+E1 reading B: primes among p*b^(p-1) for b=2..12 and p<=300: 0
+E1 reading A: primes among n*p^(n-1) for p<=50 and n<=60: 0
+E2 p*b^(p-1) mod p^2 equals p: tested 16461 exceptions 0
+E3 base 2: p with p*b^(p-1)-1 prime: [2, 3, 5, 17, 257]
+E3 base 2: p with p*b^(p-1)+1 prime: [2, 3, 7, 67]
+E3 base 2: total 9 vs naive random expectation 5.7
+E3 base 3: p with p*b^(p-1)-1 prime: [2]
+E3 base 3: p with p*b^(p-1)+1 prime: [2]
+E3 base 3: total 2 vs naive random expectation 4.1
+E3 base 10: p with p*b^(p-1)-1 prime: [2, 5, 29]
+E3 base 10: p with p*b^(p-1)+1 prime: [19]
+E3 base 10: total 4 vs naive random expectation 2.2
+E4 base e: first values ['p=2:5.436563657->5*', 'p=3:22.1671683->22', 'p=5:272.9907502->273', 'p=7:2824.001554->2824', 'p=11:242291.1237->242291', 'p=13:2115812.288->2115812']
+E4 base e: p<=1000 where round(p*B^(p-1)) is prime: [2, 29]  count 2 vs random expectation 2.2
+E4 base pi: first values ['p=2:6.283185307->6', 'p=3:29.6088132->30', 'p=5:487.0454552->487*', 'p=7:6729.724355->6730', 'p=11:1030128.522->1030129', 'p=13:12015499.36->12015499']
+E4 base pi: p<=1000 where round(p*B^(p-1)) is prime: [5]  count 1 vs random expectation 2.0
+E4 base golden: first values ['p=2:3.236067977->3*', 'p=3:7.854101966->8', 'p=5:34.27050983->34', 'p=7:125.6099034->126', 'p=11:1352.910563->1353', 'p=13:4185.959627->4186']
+E4 base golden: p<=1000 where round(p*B^(p-1)) is prime: [2]  count 1 vs random expectation 3.7
+E4 base sqrt2: first values ['p=2:2.828427125->3*', 'p=3:6.0->6', 'p=5:20.0->20', 'p=7:56.0->56', 'p=11:352.0->352', 'p=13:832.0->832']
+E4 base sqrt2: p<=1000 where round(p*B^(p-1)) is prime: [2]  count 1 vs random expectation 4.5
+E5 base 3: partial sums sum_(q<=p) q*3^(q-1) that are prime, listed by last p: []
+E5 base 5: partial sums sum_(q<=p) q*5^(q-1) that are prime, listed by last p: []
+E5 base 7: partial sums sum_(q<=p) q*7^(q-1) that are prime, listed by last p: []
+E5 base 2 and base 10: every term is even (base 2) or ends in 0 (base 10) so partial sums are never prime
+E5b base e: last prime p where round(sum over primes q<=p of q*e^(q-1)) is prime: [2]
+E5b base pi: last prime p where round(sum over primes q<=p of q*pi^(q-1)) is prime: [5, 7]
+E6 prime base 2: N<=600 where sum_(n<=N) n*2^(n-1) is prime: [2, 3, 7, 27, 51, 55, 81]
+E6 prime base 3: N<=600 where sum_(n<=N) n*3^(n-1) is prime: [2, 5, 9, 134, 185, 541]
+E6 prime base 5: N<=600 where sum_(n<=N) n*5^(n-1) is prime: [2, 9, 10, 37]
+E6 prime base 7: N<=600 where sum_(n<=N) n*7^(n-1) is prime: []
+E7 sum of p*10^-(p-1) first 120 digits after the units digit: 2.30507001113001719002300002931000037004143004700005300005961000067007173000079008300008900000097010203010809011300000000
+E7 first decimal places where two primes' digits overlap: [100, 106, 136, 148, 178] [[(101, '1'), (103, '1')], [(107, '7'), (109, '1')]]
+65537 case divisible by 16267: True
+golden: rounding equals p times sequence term for all p except [2, 3, 5]
+sequence start [2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123, 199]

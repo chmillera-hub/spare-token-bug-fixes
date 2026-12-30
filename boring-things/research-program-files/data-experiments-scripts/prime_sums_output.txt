@@ -1,0 +1,25 @@
+first n where sum of primes of n+1 is one more: 2 3 4 9 20 24 98 170 1104 1274 2079 2255 3438 4233 4345 4716 5368 7105 7625 10620 13350 13775 14905 20220 21385
+count +1 up to 1e6: 149  equal sums: 149
+3^1: 3 -> 4 (change 1)
+3^2: 6 -> 7 (change 1)
+3^3: 9 -> 11 (change 2)
+3^4: 12 -> 43 (change 31)
+3^5: 15 -> 65 (change 50)
+3^6: 18 -> 80 (change 62)
+3^7: 21 -> 551 (change 530)
+3^8: 24 -> 212 (change 188)
+3^9: 27 -> 67 (change 40)
+3^10: 30 -> 1193 (change 1163)
+--- with N = 10000001
+first n where sum of primes of n+1 is one more: 2 3 4 9 20 24 98 170 1104 1274 2079 2255 3438 4233 4345 4716 5368 7105 7625 10620 13350 13775 14905 20220 21385
+count +1 up to 1e6: 497  equal sums: 523
+3^1: 3 -> 4 (change 1)
+3^2: 6 -> 7 (change 1)
+3^3: 9 -> 11 (change 2)
+3^4: 12 -> 43 (change 31)
+3^5: 15 -> 65 (change 50)
+3^6: 18 -> 80 (change 62)
+3^7: 21 -> 551 (change 530)
+3^8: 24 -> 212 (change 188)
+3^9: 27 -> 67 (change 40)
+3^10: 30 -> 1193 (change 1163)

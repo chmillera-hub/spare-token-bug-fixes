@@ -1,0 +1,6 @@
+all n<=4000 with n*2^(n-1)-1 prime: [2, 3, 4, 5, 6, 10, 15, 16, 17, 28, 46, 123, 126, 214, 243, 257, 264, 291, 856, 1060, 2274, 3946, 4000]
+which hits are prime n: [2, 3, 5, 17, 257]
+which hits have form 2^m+1: [2, 3, 5, 17, 257]
+n of form 2^m+1 up to 4000 and result: [(2, True), (3, True), (5, True), (9, False), (17, True), (33, False), (65, False), (129, False), (257, True), (513, False), (1025, False), (2049, False)]
+form 2^m+1 survives small factors: [(3, False), (5, False), (9, False), (17, True), (33, True), (65, True), (129, True), (257, True), (513, False), (1025, False), (2049, False)]
+odd n overall share surviving factors below 1000: 0.146

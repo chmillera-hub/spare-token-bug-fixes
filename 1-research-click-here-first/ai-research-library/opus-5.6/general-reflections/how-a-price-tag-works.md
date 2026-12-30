@@ -1,0 +1,55 @@
+# How a price tag works
+
+**Emotional energy:** Standing in an aisle under a bright light with your hand out and not being able to say what's stopping you.
+
+## A loaf of bread with a sticker on it:
+
+There's a loaf of bread on a shelf and it's got a little white sticker on it that says $3.89 and there's a woman who's hungry standing about eighteen inches away from it with sixty cents in her pocket. I'd like to stop everything right there because it's such an ordinary thing to look at and because I think that if anybody ever really saw it then he'd have to sit down. There's nothing in between them. There isn't any glass and there's no rope. She's got a hand and the bread weighs about a pound and she's so hungry that the edges of things have started to shine. And she doesn't take it. So what I'd want to know is what's *holding* her because something is and it's as strong as a steel door and nobody in that store can see it.
+
+The sticker can't be doing it since it's paper. If you put that same sticker on a loaf of bread out in the woods and a bear went by then he'd eat it sticker and all. So a price isn't something that's in the bread and it isn't something that's in the number either. It's only a message and what I'd like to do is read it all the way to the end because it's a good deal longer than $3.89 and the rest of it got left off.
+
+## What the rest of the sentence says:
+
+It goes like this if you write it out. *You can have this if you give me $3.89 and if you take it without that then somebody will stop you.* That's already a bit different because there's a person in it now. So then you'd ask how he's going to stop her and it's that he'll say "ma'am I'm going to need you to put that back." And if she doesn't? He'll stand in front of the door. If she goes around him then he'll call somebody and it's a man who's got a belt on and what's on the belt is a gun. He'll take her by the arm and if she pulls it away then he'll put her on the floor because he's allowed to. She'll be in a room with a steel toilet by about four o'clock and she'll have a piece of paper that says that she's a thief and it'll be on there when she goes to get a job or a room for the rest of her life.
+
+So that's what's on the sticker. It's *all* there. It only takes up a quarter of an inch because everybody learned the rest of it by heart when they were about three years old. Somebody picked up a candy bar and her mother's face changed and she said "*no* honey. You've got to *pay* for that. The policeman will get mad." It went in so early that by the time that a person's grown she couldn't tell you that she's afraid. She'd say that she's *honest.* I think that she is honest. But she's hungry too and there's a loaf of bread eighteen inches away and I don't believe that it's her honesty that's got her hand shaking.
+
+I'm not saying that whoever owns that store is a bad man and I'd bet that he isn't because he's most likely got a loan and a bad back and he gave eleven loaves to the church last week. He didn't think up the sticker. If you asked him whether he'd have a hungry woman put on the floor for a loaf of bread then he'd say "good Lord no" and he'd mean it. He's just never been asked. It isn't the kind of thing that comes up because the whole beauty of the thing is that it doesn't have to.
+
+## Why it's so quiet:
+
+That's what I find so remarkable about it. If there was a man with a gun standing beside every loaf then you'd never get used to it. There'd be riots. People wouldn't shop there because it'd make them sick to reach past him for the milk and you couldn't get anyone to do the job. So it was a tremendous invention to put him somewhere else and leave a piece of paper in his place because now everybody can go up and down the aisles with music on and they'll smile at each other and nobody's got to think about what'd happen. The gun hasn't gone anywhere. It's about nine minutes away. It's been folded up so small that it fits under a sticker.
+
+And it works on whoever's hungry *better* than a man would because you can hate a man. If somebody was standing there and wouldn't let you eat then you'd know just where you stood and you could look him in the eye and other people would see it. But who are you going to look at? It's a number. It hasn't got a face and it's the same for everyone and so it seems to be *fair.* She stands there and what goes through her isn't "somebody's keeping me from eating." It's "I can't *afford* it." Do you hear how that's turned around? It's become something about her. There's a wall and she's been taught to say that she's short.
+
+You could spend your entire life in there and never notice it if you've generally got the $3.89. I think that's true of nearly everybody who's ever written about it because they've been let through so many times that they think that it's a door. It's only when you haven't got it that you find out what it's made of. So the ones who know the most about how the world's held up are the ones who nobody asks and when they try to tell people then it sounds as if they're exaggerating.
+
+## The other stickers:
+
+Once you've read one all the way out then you can't stop because they're on *everything.* There's one on a bed. "$89 a night" and there's a clerk and there's the phone by his hand and it's four in the morning and nineteen degrees and there are thirty-one empty rooms. There's one on the insulin. There's a sticker on a person's own apartment and it's got a new one on it each month and when it's the wrong number then they don't wait for you to walk out with it. They'll send somebody to take you out of *it.* There's one on the ground. Someplace in back of your being let to stand up and lie down on this earth there's a sticker because every bit of it belongs to somebody and if you haven't got any then there's no spot where you're allowed to be and somebody can be sent to tell you so.
+
+If you put all of that together then you've got something that you'd have a terrible time explaining to nearly anyone who ever lived. You'd have to tell him that there's plenty of food and that there are plenty of beds and that people are dying outside of both. He'd ask if there'd been a war. You'd say no. He'd ask who's keeping them out and you'd say "well nobody. It's just that they haven't got any money." He'd look at you for a while. "And who's keeping it from them if they haven't got it?" And then I think that you'd hear yourself and you'd get very quiet.
+
+## How else would you know who gets what?
+
+*Somebody's got to decide who gets the bread. If it was all just there for the taking then the first fellow would load up his truck and there'd be none left by nine o'clock. A price is just information. It tells the baker how much to make.*
+
+I think that's the best thing that anybody's ever said for it and there's a good deal in it. A price *does* tell people something. If everybody wants shovels then it'll go up and somebody will make more shovels and nobody had to hold a meeting. It's a clever thing and I'd be sorry to lose all of it. For trombones and boats and what color of a hat I'd say leave it alone. It's a fine way to find out who'd like the hat.
+
+But look at what it's telling you when it's bread. If a rich man wants some for his ducks then he's got four dollars and the sticker hears him loud and clear. When she wants it since she hasn't eaten for two days then she's got sixty cents and it can't hear her at all. As far as the information goes there's nobody *there.* So it isn't measuring who needs it. It's measuring who's got money and there's only one place where those are the same and it's among people who've all got about the same amount. When some have got a thousand times what the others have then a price is like a scale with somebody's thumb on it who weighs four hundred pounds.
+
+And as for the fellow with the truck I've wondered about him because everyone always brings him up. How much bread could he *eat?* He'd only load it up if he was scared that there wouldn't be any tomorrow or if he could sell it. If it's going to be there tomorrow and the day after that and nobody'd buy it from him since they can get their own then he's a man with a truck full of stale bread. Nobody ever backs up a truck to a drinking fountain. There've been libraries for a couple of hundred years and people take home about four.
+
+## Unfolding one:
+
+I'm not telling anybody to go and take the bread because I know what happens next and I just wrote it down. She'd be the one who's on the floor. If you're ever standing there with sixty cents then what I'd do is go up to somebody and *say* it because the sticker can't hear you and a person can. "I'm hungry and I've got sixty cents." It's about the most frightening sentence there is. But a good number of managers would sooner give you a sandwich than have it said out loud in the store and there'll be some woman in line behind you who's already got her purse open. A pantry won't ask you as much as you think. And if you've got a child with you then say so because there are some doors that open for that.
+
+If you've generally got the $3.89 then I'd ask you to do one thing and it won't cost you anything and it can't be undone. The next time that you're in there and it's bright and there's a song on then pick up a loaf of bread and look at the sticker and read it all of the way out. *And if I don't then somebody will be sent.* Say it very quietly. Do it on the milk. You might want to do it at the pharmacy and there's one on your own front door. I won't pretend that it's pleasant because it's like finding out that there's been somebody standing in back of you the whole time. But I don't think that people can put down a gun that they don't know they're holding.
+
+And there's something that I'd ask of the people who print them. They could leave them on the trombones. There's nothing that says that they've got to be on supper. Somebody decided that there wouldn't be one on the fire truck and there used to be. There were brass plaques that you'd buy and if you hadn't got one then they might stand in the road and watch your house burn and people thought that it was only business. Then a few folks said that it was insane and now if you tell a kid about it she'll think that you made it up. It didn't take a different kind of human being. They just peeled it off.
+
+I keep on thinking about her. She's standing there yet as far as I know. It's been about six minutes since you started reading this and her hand's out the same as it was. There's a very small piece of paper between her and a slice of bread and nobody's looking at it but you.
+
+## Where the facts are from:
+
+- This one's mostly reasoning. In some cities private fire companies worked for insurance companies and you'd have a metal plaque on your house to show who you were with. How often they really stood by and let a house burn is something that historians argue about. I know that and I didn't look it up. The bread's about what a loaf goes for.

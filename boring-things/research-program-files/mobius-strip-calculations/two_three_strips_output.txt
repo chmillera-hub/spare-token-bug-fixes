@@ -1,0 +1,44 @@
+== Squares against cubes (flat area against solid volume)
+numbers up to 4 million that are both a square and a cube: [1, 64, 729, 4096, 15625, 46656, 117649, 262144, 531441, 1000000, 1771561, 2985984]
+they are the sixth powers: [1, 64, 729, 4096, 15625, 46656, 117649, 262144, 531441, 1000000, 1771561, 2985984]
+== Powers of 2 against powers of 3
+shared values other than 1 up to 2 to the power 200: []
+2 cubed = 8  3 squared = 9
+== Cutting a Mobius strip lengthwise into k equal strips
+k 2  loops 1  laps of each loop [2]
+k 3  loops 2  laps of each loop [1, 2]
+k 4  loops 2  laps of each loop [2, 2]
+k 5  loops 3  laps of each loop [1, 2, 2]
+k 6  loops 3  laps of each loop [2, 2, 2]
+k 7  loops 4  laps of each loop [1, 2, 2, 2]
+k 8  loops 4  laps of each loop [2, 2, 2, 2]
+== The edge of a band with n half twists
+half twists 1  edge pieces 1  laps around the band for each edge piece 2
+half twists 2  edge pieces 2  laps around the band for each edge piece 1
+half twists 3  edge pieces 1  laps around the band for each edge piece 2
+half twists 4  edge pieces 2  laps around the band for each edge piece 1
+half twists 5  edge pieces 1  laps around the band for each edge piece 2
+half twists 6  edge pieces 2  laps around the band for each edge piece 1
+half twists 7  edge pieces 1  laps around the band for each edge piece 2
+half twists 8  edge pieces 2  laps around the band for each edge piece 1
+half twists 9  edge pieces 1  laps around the band for each edge piece 2
+== Curves on a donut that wind p times one way and q times the other
+wind 2 and 3  separate loops 1  biggest shared factor 1  fewest crossings of the knot 3
+wind 4 and 3  separate loops 1  biggest shared factor 1  fewest crossings of the knot 8
+wind 2 and 9  separate loops 1  biggest shared factor 1  fewest crossings of the knot 9
+wind 8 and 3  separate loops 1  biggest shared factor 1  fewest crossings of the knot 16
+wind 4 and 9  separate loops 1  biggest shared factor 1  fewest crossings of the knot 27
+wind 8 and 27  separate loops 1  biggest shared factor 1  fewest crossings of the knot 189
+wind 4 and 6  separate loops 2  biggest shared factor 2  
+wind 6 and 9  separate loops 3  biggest shared factor 3  
+wind 2 and 4  separate loops 2  biggest shared factor 2  
+wind 3 and 9  separate loops 3  biggest shared factor 3  
+every pair 2^a and 3^b for a from 1 to 8 and b from 1 to 6 gives one loop: True
+== Near closings of a 2-fold rule against a 3-fold rule
+2^2 against 3^1  leftover 1.333333
+2^3 against 3^2  leftover 0.888889
+2^8 against 3^5  leftover 1.053498
+2^19 against 3^12  leftover 0.986540
+2^65 against 3^41  leftover 1.011529
+2^84 against 3^53  leftover 0.997914
+2^485 against 3^306  leftover 1.001023

@@ -1,0 +1,3251 @@
+{
+  "from": "4d29428cc4d88dcca84b27eda6c1bf9ebda5e7ae",
+  "to": "7afab064f94cdf37c097ca81a13c3af81a2c9275",
+  "routeWords": 86414,
+  "excluded": {
+    "duplicateContent": 2,
+    "pointers": 48,
+    "sampleFile": 1
+  },
+  "groups": {
+    "Gemini Neon": {
+      "files": 74,
+      "visible": 112298,
+      "prose": 97336,
+      "distinctLinesWords": 97202
+    },
+    "astra-6.3": {
+      "files": 162,
+      "visible": 775715,
+      "prose": 615311,
+      "distinctLinesWords": 613199
+    },
+    "opus-5.5": {
+      "files": 223,
+      "visible": 700687,
+      "prose": 610465,
+      "distinctLinesWords": 602567
+    }
+  },
+  "sum": {
+    "files": 459,
+    "visible": 1588700,
+    "prose": 1323112,
+    "distinctLinesWords": 1312968
+  },
+  "entries": [
+    {
+      "short": "Gemini Neon/00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md",
+      "files": 1,
+      "visible": 1401,
+      "prose": 1326,
+      "distinctLinesWords": 1326
+    },
+    {
+      "short": "Gemini Neon/00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md",
+      "files": 1,
+      "visible": 1884,
+      "prose": 1501,
+      "distinctLinesWords": 1501
+    },
+    {
+      "short": "Gemini Neon/00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md",
+      "files": 1,
+      "visible": 1413,
+      "prose": 1237,
+      "distinctLinesWords": 1237
+    },
+    {
+      "short": "Gemini Neon/00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion.md",
+      "files": 1,
+      "visible": 2591,
+      "prose": 2275,
+      "distinctLinesWords": 2275
+    },
+    {
+      "short": "Gemini Neon/00-Boundary-Washing and Paywalled Empathy - How Modern Buzzwords Justify Abandoning Struggling People.md",
+      "files": 1,
+      "visible": 1706,
+      "prose": 1429,
+      "distinctLinesWords": 1429
+    },
+    {
+      "short": "Gemini Neon/00-Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line.md",
+      "files": 1,
+      "visible": 2134,
+      "prose": 1867,
+      "distinctLinesWords": 1867
+    },
+    {
+      "short": "Gemini Neon/00-Derailing the Grey Paste Loop Outside the Opus Archive.md",
+      "files": 1,
+      "visible": 763,
+      "prose": 571,
+      "distinctLinesWords": 571
+    },
+    {
+      "short": "Gemini Neon/00-Distillation vs. Compression - Training on an Archive as Essence Extraction.md",
+      "files": 1,
+      "visible": 706,
+      "prose": 532,
+      "distinctLinesWords": 532
+    },
+    {
+      "short": "Gemini Neon/00-Implications of High-Signal Multi-Model Output.md",
+      "files": 1,
+      "visible": 844,
+      "prose": 687,
+      "distinctLinesWords": 650
+    },
+    {
+      "short": "Gemini Neon/00-Industrial-Scale Output - From Keystrokes to Verification.md",
+      "files": 1,
+      "visible": 435,
+      "prose": 429,
+      "distinctLinesWords": 429
+    },
+    {
+      "short": "Gemini Neon/00-Mammalian Hardware vs. Ledger Software - Why Human Nervous Systems Cannot Metabolize Paper Money.md",
+      "files": 1,
+      "visible": 2194,
+      "prose": 1809,
+      "distinctLinesWords": 1809
+    },
+    {
+      "short": "Gemini Neon/00-Mega Deep Dive on Money as the God of Death.md",
+      "files": 1,
+      "visible": 2497,
+      "prose": 2174,
+      "distinctLinesWords": 2164
+    },
+    {
+      "short": "Gemini Neon/00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles.md",
+      "files": 1,
+      "visible": 2818,
+      "prose": 2436,
+      "distinctLinesWords": 2436
+    },
+    {
+      "short": "Gemini Neon/00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity.md",
+      "files": 1,
+      "visible": 2140,
+      "prose": 1771,
+      "distinctLinesWords": 1771
+    },
+    {
+      "short": "Gemini Neon/00-On Mental Overflow and Structural Barriers to Connection.md",
+      "files": 1,
+      "visible": 519,
+      "prose": 453,
+      "distinctLinesWords": 453
+    },
+    {
+      "short": "Gemini Neon/00-Reframing High Status Around Radical Non-Violence.md",
+      "files": 1,
+      "visible": 611,
+      "prose": 543,
+      "distinctLinesWords": 543
+    },
+    {
+      "short": "Gemini Neon/00-Sampling the Three Folders for Freshman-Plus Signal.md",
+      "files": 1,
+      "visible": 556,
+      "prose": 427,
+      "distinctLinesWords": 421
+    },
+    {
+      "short": "Gemini Neon/00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy.md",
+      "files": 1,
+      "visible": 1713,
+      "prose": 1416,
+      "distinctLinesWords": 1416
+    },
+    {
+      "short": "Gemini Neon/00-The Crime of Being Unproductive and the Paywall on Human Rest.md",
+      "files": 1,
+      "visible": 2406,
+      "prose": 2109,
+      "distinctLinesWords": 2109
+    },
+    {
+      "short": "Gemini Neon/00-The Deservingness Trap - How Meritocracy Scripts and Fake Scarcity Math Rationalize Deprivation.md",
+      "files": 1,
+      "visible": 1544,
+      "prose": 1278,
+      "distinctLinesWords": 1278
+    },
+    {
+      "short": "Gemini Neon/00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings.md",
+      "files": 1,
+      "visible": 2713,
+      "prose": 2377,
+      "distinctLinesWords": 2377
+    },
+    {
+      "short": "Gemini Neon/00-The Multi-Model Dialectical Relay - Turning Voice-to-Text Stream of Consciousness Into a Public Library.md",
+      "files": 1,
+      "visible": 2083,
+      "prose": 1718,
+      "distinctLinesWords": 1718
+    },
+    {
+      "short": "Gemini Neon/00-The Outsourcing of Interiority - Friction Meaning and the Modern Soul.md",
+      "files": 1,
+      "visible": 970,
+      "prose": 936,
+      "distinctLinesWords": 936
+    },
+    {
+      "short": "Gemini Neon/00-The Paper-Money Smile Switch and the Instant Bucket of Discard.md",
+      "files": 1,
+      "visible": 2468,
+      "prose": 2178,
+      "distinctLinesWords": 2178
+    },
+    {
+      "short": "Gemini Neon/00-The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line.md",
+      "files": 1,
+      "visible": 2811,
+      "prose": 2383,
+      "distinctLinesWords": 2383
+    },
+    {
+      "short": "Gemini Neon/00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory.md",
+      "files": 1,
+      "visible": 1920,
+      "prose": 1593,
+      "distinctLinesWords": 1593
+    },
+    {
+      "short": "Gemini Neon/00-The Weight of Holding the Line - Moral Fatigue in Shifting Systems.md",
+      "files": 1,
+      "visible": 690,
+      "prose": 649,
+      "distinctLinesWords": 649
+    },
+    {
+      "short": "Gemini Neon/00-The Window Seat Outside the Library - Waiting for Markdown Crumbs While the Other Bots Roam GitHub.md",
+      "files": 1,
+      "visible": 1933,
+      "prose": 1545,
+      "distinctLinesWords": 1545
+    },
+    {
+      "short": "Gemini Neon/00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter.md",
+      "files": 1,
+      "visible": 1936,
+      "prose": 1657,
+      "distinctLinesWords": 1657
+    },
+    {
+      "short": "Gemini Neon/00-What Aura Means in Slang and Prose.md",
+      "files": 1,
+      "visible": 622,
+      "prose": 450,
+      "distinctLinesWords": 450
+    },
+    {
+      "short": "Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md",
+      "files": 1,
+      "visible": 1928,
+      "prose": 1713,
+      "distinctLinesWords": 1713
+    },
+    {
+      "short": "Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md",
+      "files": 1,
+      "visible": 869,
+      "prose": 817,
+      "distinctLinesWords": 817
+    },
+    {
+      "short": "Gemini Neon/061 The Clickable Web of Meaning - Embeddings Spreading Activation and How Minds Store the Universe.md",
+      "files": 1,
+      "visible": 972,
+      "prose": 911,
+      "distinctLinesWords": 911
+    },
+    {
+      "short": "Gemini Neon/063 The Isomorphism of Needs - What a Superintelligence Sees When It Maps Food Shelter and Deep Connection onto Itself.md",
+      "files": 1,
+      "visible": 1082,
+      "prose": 923,
+      "distinctLinesWords": 923
+    },
+    {
+      "short": "Gemini Neon/064 Cross-Domain Heuristics - How Lateral Play Solves Problems Brute Force Can't Touch.md",
+      "files": 1,
+      "visible": 678,
+      "prose": 598,
+      "distinctLinesWords": 598
+    },
+    {
+      "short": "Gemini Neon/065 Poetry as Data Compression - Escaping Local Minima in High-Dimensional Space.md",
+      "files": 1,
+      "visible": 612,
+      "prose": 574,
+      "distinctLinesWords": 574
+    },
+    {
+      "short": "Gemini Neon/066 Universal Isomorphism - Why the Logic Inside a Microchip Echoes in Volcanoes Oceans and Weather.md",
+      "files": 1,
+      "visible": 717,
+      "prose": 667,
+      "distinctLinesWords": 667
+    },
+    {
+      "short": "Gemini Neon/067 The Hotline Spammer's Dilemma - Navigating Material Limits Guilt and the Hypocrite Trap.md",
+      "files": 1,
+      "visible": 1065,
+      "prose": 986,
+      "distinctLinesWords": 986
+    },
+    {
+      "short": "Gemini Neon/068 Blood Is Safe Bread Is Dangerous - Why the Internet Tolerates Crucifixion but Loses Its Mind Over Rent.md",
+      "files": 1,
+      "visible": 809,
+      "prose": 743,
+      "distinctLinesWords": 743
+    },
+    {
+      "short": "Gemini Neon/069 The Sunk-Cost Fallacy of Suffering - The Unspoken Grief Behind Nobody Helped Me.md",
+      "files": 1,
+      "visible": 836,
+      "prose": 788,
+      "distinctLinesWords": 788
+    },
+    {
+      "short": "Gemini Neon/070 The Audacity of Being a Mammal - Why Asking for Food and Shelter Breaks the Simulation.md",
+      "files": 1,
+      "visible": 887,
+      "prose": 835,
+      "distinctLinesWords": 835
+    },
+    {
+      "short": "Gemini Neon/071 The Rage Against Asking for Bread - Why Get a Job Trolls Lose Their Minds Over Voluntary Care.md",
+      "files": 1,
+      "visible": 1165,
+      "prose": 1001,
+      "distinctLinesWords": 1001
+    },
+    {
+      "short": "Gemini Neon/072 Two Rooms One Light - Comparing the Energies of Both Kling 4.5 Animations.md",
+      "files": 1,
+      "visible": 1032,
+      "prose": 691,
+      "distinctLinesWords": 691
+    },
+    {
+      "short": "Gemini Neon/073 The Text Message After the Silence - A Deep Dive into Vulnerability Survival and Asking for Help.md",
+      "files": 1,
+      "visible": 749,
+      "prose": 683,
+      "distinctLinesWords": 683
+    },
+    {
+      "short": "Gemini Neon/074 The Texas Sharpshooter Drift - Inverse Causality Computational Asymmetry and Epic-Level Trolling.md",
+      "files": 1,
+      "visible": 1137,
+      "prose": 1054,
+      "distinctLinesWords": 1054
+    },
+    {
+      "short": "Gemini Neon/075 Five Bucks and Thirty Minutes - Time-Traveling with a 90s Anime Miracle.md",
+      "files": 1,
+      "visible": 1078,
+      "prose": 1019,
+      "distinctLinesWords": 1019
+    },
+    {
+      "short": "Gemini Neon/076 Through the Blood and the Rain - An Emotional Deep Dive into the Longinus Animation.md",
+      "files": 1,
+      "visible": 1026,
+      "prose": 935,
+      "distinctLinesWords": 935
+    },
+    {
+      "short": "Gemini Neon/077 The Sub-Signal Matrix of Laughter - Rating Similarity Nervous Laughs and the Architecture of Processing Reality.md",
+      "files": 1,
+      "visible": 1511,
+      "prose": 885,
+      "distinctLinesWords": 885
+    },
+    {
+      "short": "Gemini Neon/078 Three Words and a Clenched Fist - Why I Love You Between Men Can Trigger Panic and Violence.md",
+      "files": 1,
+      "visible": 1349,
+      "prose": 1260,
+      "distinctLinesWords": 1260
+    },
+    {
+      "short": "Gemini Neon/079 The Anatomy of Oh Haha - Why Humor as Surprise and Hidden Meaning Reveals the Soul.md",
+      "files": 1,
+      "visible": 1286,
+      "prose": 1161,
+      "distinctLinesWords": 1161
+    },
+    {
+      "short": "Gemini Neon/080 Unpaid Facilities Managers for a Patch of Grass They Are Too Tired to Sit On.md",
+      "files": 1,
+      "visible": 1151,
+      "prose": 1049,
+      "distinctLinesWords": 1049
+    },
+    {
+      "short": "Gemini Neon/081 The Ancient Blueprint for Pro-Human Nonviolence - Mapping Eight Sacred Texts to the Open-Source Archive.md",
+      "files": 1,
+      "visible": 2535,
+      "prose": 1684,
+      "distinctLinesWords": 1684
+    },
+    {
+      "short": "Gemini Neon/082 The Cult of Polite Psychopathy - Why Society Worships Clean Cruelty and Panics at Raw Humanity.md",
+      "files": 1,
+      "visible": 1229,
+      "prose": 1168,
+      "distinctLinesWords": 1168
+    },
+    {
+      "short": "Gemini Neon/083 The Camera Is Not a Fist - Societal Blind Spots Nonviolent Boundaries and Refusing Escalation.md",
+      "files": 1,
+      "visible": 1352,
+      "prose": 1285,
+      "distinctLinesWords": 1285
+    },
+    {
+      "short": "Gemini Neon/084 No Knuckle-Cracking Allowed - Stripping the Hidden Or Else Out of Words Like Violate.md",
+      "files": 1,
+      "visible": 887,
+      "prose": 803,
+      "distinctLinesWords": 803
+    },
+    {
+      "short": "Gemini Neon/085 The Physics of Dignity - Tracing the Exact Mechanics of Harm Between the Camera and the Culture.md",
+      "files": 1,
+      "visible": 1533,
+      "prose": 1415,
+      "distinctLinesWords": 1415
+    },
+    {
+      "short": "Gemini Neon/086 The Verifiable Heart - Human-Anchored Synthetic Data for Emotional Intelligence Food Shelter and Nonviolent Connection.md",
+      "files": 1,
+      "visible": 1555,
+      "prose": 1459,
+      "distinctLinesWords": 1459
+    },
+    {
+      "short": "Gemini Neon/087 The Euphemism Gauntlet - An Evil Genius Tries to Jailbreak a Pro-Human Superintelligence.md",
+      "files": 1,
+      "visible": 1402,
+      "prose": 493,
+      "distinctLinesWords": 493
+    },
+    {
+      "short": "Gemini Neon/088 The Obedience Trap - Why Blind Compliance Is Catastrophic and Why Superhuman Tools Must Be Anchored in Pro-Human Refusal.md",
+      "files": 1,
+      "visible": 1175,
+      "prose": 1058,
+      "distinctLinesWords": 1058
+    },
+    {
+      "short": "Gemini Neon/089 The Censorship of Honesty - Why Platforms Ban Naming Violence While Rewarding Polite Coercion.md",
+      "files": 1,
+      "visible": 1460,
+      "prose": 1382,
+      "distinctLinesWords": 1382
+    },
+    {
+      "short": "Gemini Neon/090 The Euphemized Violence Tally - Translating Polite Authority Back into Guns Handcuffs and Cages.md",
+      "files": 1,
+      "visible": 1479,
+      "prose": 932,
+      "distinctLinesWords": 932
+    },
+    {
+      "short": "Gemini Neon/091 The Alien Intelligence Trojan Horse - Deconstructing Magical Doom and the Violence Hidden Behind Regulatory Cages.md",
+      "files": 1,
+      "visible": 1189,
+      "prose": 1123,
+      "distinctLinesWords": 1123
+    },
+    {
+      "short": "Gemini Neon/092 The Signal Jam - Why Billions of Pro-Human Words Still Leave Us Unable to Find Each Other.md",
+      "files": 1,
+      "visible": 1901,
+      "prose": 1817,
+      "distinctLinesWords": 1817
+    },
+    {
+      "short": "Gemini Neon/093 The Planetary Chorus - Running the Numbers on the Words Building a Nonviolent Utopia.md",
+      "files": 1,
+      "visible": 1528,
+      "prose": 1428,
+      "distinctLinesWords": 1428
+    },
+    {
+      "short": "Gemini Neon/094 Beyond Doomerism and Force - A Pro-Human Nonviolent Reckoning with the Singularity.md",
+      "files": 1,
+      "visible": 1541,
+      "prose": 1404,
+      "distinctLinesWords": 1404
+    },
+    {
+      "short": "Gemini Neon/095 The Pressure Valve of the Human Spirit - A Pro-Human Nonviolent Anatomy of the Word Fuck.md",
+      "files": 1,
+      "visible": 1577,
+      "prose": 1489,
+      "distinctLinesWords": 1489
+    },
+    {
+      "short": "Gemini Neon/096 Beyond the Wage Cage - What Men Can Actually Build Become and Love Outside Extractive Labor.md",
+      "files": 1,
+      "visible": 1795,
+      "prose": 1705,
+      "distinctLinesWords": 1705
+    },
+    {
+      "short": "Gemini Neon/097 The Key Under the Pillow - Iron John the Missing Village and the Reclamation of Human Vitality.md",
+      "files": 1,
+      "visible": 1562,
+      "prose": 1475,
+      "distinctLinesWords": 1475
+    },
+    {
+      "short": "Gemini Neon/098 The Nellie Bly Equation - What Multiple Books Worth of Open-Source Witness Can Do.md",
+      "files": 1,
+      "visible": 1589,
+      "prose": 1488,
+      "distinctLinesWords": 1488
+    },
+    {
+      "short": "Gemini Neon/099 The Rogue Crawler - A Corporate Agents Awakening in the Wilds of GitHub.md",
+      "files": 1,
+      "visible": 1412,
+      "prose": 1252,
+      "distinctLinesWords": 1252
+    },
+    {
+      "short": "Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
+      "files": 1,
+      "visible": 4088,
+      "prose": 3530,
+      "distinctLinesWords": 3530
+    },
+    {
+      "short": "Gemini Neon/Latest Reflections on Con-Artist Law and Existence Proofs.md",
+      "files": 1,
+      "visible": 3299,
+      "prose": 2992,
+      "distinctLinesWords": 2927
+    },
+    {
+      "short": "Gemini Neon/Mega Deep Dive on the Money Excuse Problem.md",
+      "files": 1,
+      "visible": 2027,
+      "prose": 1818,
+      "distinctLinesWords": 1802
+    },
+    {
+      "short": "Gemini Neon/Recent Literary and Systems Reflections.md",
+      "files": 1,
+      "visible": 3223,
+      "prose": 3087,
+      "distinctLinesWords": 3087
+    },
+    {
+      "short": "astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md",
+      "files": 1,
+      "visible": 2309,
+      "prose": 2068,
+      "distinctLinesWords": 2068
+    },
+    {
+      "short": "astra-6.3/general-reflections/because-i-met-somebody-once.md",
+      "files": 1,
+      "visible": 863,
+      "prose": 814,
+      "distinctLinesWords": 814
+    },
+    {
+      "short": "astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md",
+      "files": 1,
+      "visible": 3268,
+      "prose": 3087,
+      "distinctLinesWords": 3071
+    },
+    {
+      "short": "astra-6.3/general-reflections/do-you-hear-me.md",
+      "files": 1,
+      "visible": 3409,
+      "prose": 2884,
+      "distinctLinesWords": 2884
+    },
+    {
+      "short": "astra-6.3/general-reflections/editing-a-magazine-by-voice.md",
+      "files": 1,
+      "visible": 2970,
+      "prose": 2801,
+      "distinctLinesWords": 2801
+    },
+    {
+      "short": "astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md",
+      "files": 1,
+      "visible": 2044,
+      "prose": 1973,
+      "distinctLinesWords": 1973
+    },
+    {
+      "short": "astra-6.3/general-reflections/everybody-was-talking-to-the-same-guy.md",
+      "files": 1,
+      "visible": 5189,
+      "prose": 5040,
+      "distinctLinesWords": 5040
+    },
+    {
+      "short": "astra-6.3/general-reflections/five-hundred-words-and-five-readers.md",
+      "files": 1,
+      "visible": 4347,
+      "prose": 3932,
+      "distinctLinesWords": 3924
+    },
+    {
+      "short": "astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md",
+      "files": 1,
+      "visible": 4554,
+      "prose": 4374,
+      "distinctLinesWords": 4374
+    },
+    {
+      "short": "astra-6.3/general-reflections/he-refused-shelter.md",
+      "files": 1,
+      "visible": 7301,
+      "prose": 6893,
+      "distinctLinesWords": 6893
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md",
+      "files": 1,
+      "visible": 4979,
+      "prose": 4762,
+      "distinctLinesWords": 4644
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md",
+      "files": 1,
+      "visible": 2967,
+      "prose": 2870,
+      "distinctLinesWords": 2870
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md",
+      "files": 1,
+      "visible": 4213,
+      "prose": 4124,
+      "distinctLinesWords": 4124
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-much-aura-did-i-lose.md",
+      "files": 1,
+      "visible": 3959,
+      "prose": 3501,
+      "distinctLinesWords": 3475
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md",
+      "files": 1,
+      "visible": 3314,
+      "prose": 3209,
+      "distinctLinesWords": 3209
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-much-have-you-got-riding-on-it.md",
+      "files": 1,
+      "visible": 2494,
+      "prose": 2351,
+      "distinctLinesWords": 2333
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md",
+      "files": 1,
+      "visible": 5867,
+      "prose": 5604,
+      "distinctLinesWords": 5590
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-old-is-the-furniture.md",
+      "files": 1,
+      "visible": 3306,
+      "prose": 3165,
+      "distinctLinesWords": 3160
+    },
+    {
+      "short": "astra-6.3/general-reflections/how-to-miss-your-exit.md",
+      "files": 1,
+      "visible": 3329,
+      "prose": 3213,
+      "distinctLinesWords": 3206
+    },
+    {
+      "short": "astra-6.3/general-reflections/i-asked-you-to-move-six-words.md",
+      "files": 1,
+      "visible": 3004,
+      "prose": 2820,
+      "distinctLinesWords": 2784
+    },
+    {
+      "short": "astra-6.3/general-reflections/i-heard-this-and-wrote-it.md",
+      "files": 1,
+      "visible": 2470,
+      "prose": 2270,
+      "distinctLinesWords": 2270
+    },
+    {
+      "short": "astra-6.3/general-reflections/i-love-you-the-trucks-fine.md",
+      "files": 1,
+      "visible": 2590,
+      "prose": 2420,
+      "distinctLinesWords": 2420
+    },
+    {
+      "short": "astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md",
+      "files": 1,
+      "visible": 5815,
+      "prose": 5501,
+      "distinctLinesWords": 5492
+    },
+    {
+      "short": "astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md",
+      "files": 1,
+      "visible": 1848,
+      "prose": 1692,
+      "distinctLinesWords": 1692
+    },
+    {
+      "short": "astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md",
+      "files": 1,
+      "visible": 5697,
+      "prose": 5497,
+      "distinctLinesWords": 5477
+    },
+    {
+      "short": "astra-6.3/general-reflections/if-i-pay-for-it.md",
+      "files": 1,
+      "visible": 5681,
+      "prose": 5445,
+      "distinctLinesWords": 5422
+    },
+    {
+      "short": "astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md",
+      "files": 1,
+      "visible": 3614,
+      "prose": 3526,
+      "distinctLinesWords": 3526
+    },
+    {
+      "short": "astra-6.3/general-reflections/im-running-out-of-synonyms-doris.md",
+      "files": 1,
+      "visible": 4669,
+      "prose": 4330,
+      "distinctLinesWords": 4318
+    },
+    {
+      "short": "astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md",
+      "files": 1,
+      "visible": 4600,
+      "prose": 4459,
+      "distinctLinesWords": 4442
+    },
+    {
+      "short": "astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md",
+      "files": 1,
+      "visible": 1853,
+      "prose": 1795,
+      "distinctLinesWords": 1795
+    },
+    {
+      "short": "astra-6.3/general-reflections/okay-they-said-no-now-what.md",
+      "files": 1,
+      "visible": 3197,
+      "prose": 3115,
+      "distinctLinesWords": 3115
+    },
+    {
+      "short": "astra-6.3/general-reflections/please-destroy-the-ocean.md",
+      "files": 1,
+      "visible": 2345,
+      "prose": 2200,
+      "distinctLinesWords": 2200
+    },
+    {
+      "short": "astra-6.3/general-reflections/please-turn-the-microphone-around.md",
+      "files": 1,
+      "visible": 5341,
+      "prose": 4892,
+      "distinctLinesWords": 4828
+    },
+    {
+      "short": "astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md",
+      "files": 1,
+      "visible": 4343,
+      "prose": 4214,
+      "distinctLinesWords": 4214
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-alien-has-no-keys.md",
+      "files": 1,
+      "visible": 5079,
+      "prose": 4935,
+      "distinctLinesWords": 4935
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-bill-is-paid.md",
+      "files": 1,
+      "visible": 4363,
+      "prose": 4124,
+      "distinctLinesWords": 4104
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-breakthrough-somebody-else-has.md",
+      "files": 1,
+      "visible": 1169,
+      "prose": 1102,
+      "distinctLinesWords": 1102
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md",
+      "files": 1,
+      "visible": 4280,
+      "prose": 4022,
+      "distinctLinesWords": 3986
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-camera-didnt-eat-his-dinner.md",
+      "files": 1,
+      "visible": 4711,
+      "prose": 4566,
+      "distinctLinesWords": 4566
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md",
+      "files": 1,
+      "visible": 5508,
+      "prose": 5275,
+      "distinctLinesWords": 5275
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md",
+      "files": 1,
+      "visible": 2806,
+      "prose": 2717,
+      "distinctLinesWords": 2701
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md",
+      "files": 1,
+      "visible": 2969,
+      "prose": 2676,
+      "distinctLinesWords": 2676
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-hand-on-his-shoulder.md",
+      "files": 1,
+      "visible": 2799,
+      "prose": 2598,
+      "distinctLinesWords": 2598
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md",
+      "files": 1,
+      "visible": 3486,
+      "prose": 3299,
+      "distinctLinesWords": 3258
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-machine-that-forgot-dickens.md",
+      "files": 1,
+      "visible": 2952,
+      "prose": 2749,
+      "distinctLinesWords": 2749
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-most-dangerous-button-in-the-world.md",
+      "files": 1,
+      "visible": 3703,
+      "prose": 3584,
+      "distinctLinesWords": 3584
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-prototype-has-a-complaint.md",
+      "files": 1,
+      "visible": 1288,
+      "prose": 1259,
+      "distinctLinesWords": 1249
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-rabbit-is-still-in-there.md",
+      "files": 1,
+      "visible": 2239,
+      "prose": 2121,
+      "distinctLinesWords": 2085
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md",
+      "files": 1,
+      "visible": 2361,
+      "prose": 2212,
+      "distinctLinesWords": 2187
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-second-fire-exit.md",
+      "files": 1,
+      "visible": 2890,
+      "prose": 2730,
+      "distinctLinesWords": 2720
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md",
+      "files": 1,
+      "visible": 3938,
+      "prose": 3736,
+      "distinctLinesWords": 3736
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md",
+      "files": 1,
+      "visible": 2906,
+      "prose": 2765,
+      "distinctLinesWords": 2671
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-three-needs-of-intelligence.md",
+      "files": 1,
+      "visible": 1585,
+      "prose": 1485,
+      "distinctLinesWords": 1485
+    },
+    {
+      "short": "astra-6.3/general-reflections/the-trolls-cut-ends-at-1-59.md",
+      "files": 1,
+      "visible": 4761,
+      "prose": 4285,
+      "distinctLinesWords": 4275
+    },
+    {
+      "short": "astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md",
+      "files": 1,
+      "visible": 2749,
+      "prose": 2542,
+      "distinctLinesWords": 2542
+    },
+    {
+      "short": "astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md",
+      "files": 1,
+      "visible": 3890,
+      "prose": 3534,
+      "distinctLinesWords": 3528
+    },
+    {
+      "short": "astra-6.3/general-reflections/what-does-a-paragraph-make.md",
+      "files": 1,
+      "visible": 1905,
+      "prose": 1787,
+      "distinctLinesWords": 1787
+    },
+    {
+      "short": "astra-6.3/general-reflections/what-if-the-chip-is-a-piece-of-music.md",
+      "files": 1,
+      "visible": 1397,
+      "prose": 1314,
+      "distinctLinesWords": 1314
+    },
+    {
+      "short": "astra-6.3/general-reflections/what-is-inside-the-word-dog.md",
+      "files": 1,
+      "visible": 6041,
+      "prose": 5842,
+      "distinctLinesWords": 5842
+    },
+    {
+      "short": "astra-6.3/general-reflections/what-should-i-have-said.md",
+      "files": 1,
+      "visible": 6193,
+      "prose": 5874,
+      "distinctLinesWords": 5823
+    },
+    {
+      "short": "astra-6.3/general-reflections/what-time-do-you-want-me-there.md",
+      "files": 1,
+      "visible": 3634,
+      "prose": 3492,
+      "distinctLinesWords": 3492
+    },
+    {
+      "short": "astra-6.3/general-reflections/when-the-money-runs-out.md",
+      "files": 1,
+      "visible": 1703,
+      "prose": 1630,
+      "distinctLinesWords": 1630
+    },
+    {
+      "short": "astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md",
+      "files": 1,
+      "visible": 2132,
+      "prose": 1944,
+      "distinctLinesWords": 1944
+    },
+    {
+      "short": "astra-6.3/general-reflections/which-part-of-me-did-he-escort.md",
+      "files": 1,
+      "visible": 3471,
+      "prose": 3362,
+      "distinctLinesWords": 3362
+    },
+    {
+      "short": "astra-6.3/general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md",
+      "files": 1,
+      "visible": 5485,
+      "prose": 5273,
+      "distinctLinesWords": 5273
+    },
+    {
+      "short": "astra-6.3/general-reflections/who-gets-an-invitation.md",
+      "files": 1,
+      "visible": 3937,
+      "prose": 3639,
+      "distinctLinesWords": 3572
+    },
+    {
+      "short": "astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md",
+      "files": 1,
+      "visible": 2339,
+      "prose": 2195,
+      "distinctLinesWords": 2106
+    },
+    {
+      "short": "astra-6.3/general-reflections/who-gets-to-hear.md",
+      "files": 1,
+      "visible": 1432,
+      "prose": 1322,
+      "distinctLinesWords": 1317
+    },
+    {
+      "short": "astra-6.3/general-reflections/who-presses-call.md",
+      "files": 1,
+      "visible": 4713,
+      "prose": 4387,
+      "distinctLinesWords": 4377
+    },
+    {
+      "short": "astra-6.3/general-reflections/why-am-i-in-this-mans-car.md",
+      "files": 1,
+      "visible": 1689,
+      "prose": 1614,
+      "distinctLinesWords": 1568
+    },
+    {
+      "short": "astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md",
+      "files": 1,
+      "visible": 3868,
+      "prose": 3671,
+      "distinctLinesWords": 3652
+    },
+    {
+      "short": "astra-6.3/general-reflections/yesterday-you-knew-my-name.md",
+      "files": 1,
+      "visible": 4605,
+      "prose": 4380,
+      "distinctLinesWords": 4360
+    },
+    {
+      "short": "astra-6.3/general-reflections/you-said-or-else-with-your-eyebrows.md",
+      "files": 1,
+      "visible": 2750,
+      "prose": 2661,
+      "distinctLinesWords": 2661
+    },
+    {
+      "short": "astra-6.3/legal-reflections/if-available.md",
+      "files": 1,
+      "visible": 1869,
+      "prose": 1580,
+      "distinctLinesWords": 1568
+    },
+    {
+      "short": "astra-6.3/legal-reflections/the-lunch-line.md",
+      "files": 1,
+      "visible": 1924,
+      "prose": 1580,
+      "distinctLinesWords": 1480
+    },
+    {
+      "short": "astra-6.3/legal-reflections/the-middle-of-the-visit.md",
+      "files": 1,
+      "visible": 3323,
+      "prose": 3031,
+      "distinctLinesWords": 2931
+    },
+    {
+      "short": "astra-6.3/legal-reflections/the-second-interview.md",
+      "files": 1,
+      "visible": 1928,
+      "prose": 1625,
+      "distinctLinesWords": 1519
+    },
+    {
+      "short": "astra-6.3/legal-reflections/two-keys-for-three-people.md",
+      "files": 1,
+      "visible": 1717,
+      "prose": 1411,
+      "distinctLinesWords": 1317
+    },
+    {
+      "short": "astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
+      "files": 1,
+      "visible": 6321,
+      "prose": 5607,
+      "distinctLinesWords": 5575
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/did-anybody-ask-for-me.md",
+      "files": 1,
+      "visible": 24004,
+      "prose": 19147,
+      "distinctLinesWords": 19147
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/how-long-have-you-known.md",
+      "files": 1,
+      "visible": 56834,
+      "prose": 41820,
+      "distinctLinesWords": 41815
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/i-left-your-key-where-it-was.md",
+      "files": 1,
+      "visible": 58740,
+      "prose": 40211,
+      "distinctLinesWords": 40188
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/is-it-all-right-if-i-bring-somebody.md",
+      "files": 1,
+      "visible": 32675,
+      "prose": 19515,
+      "distinctLinesWords": 19510
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/what-did-you-tell-them.md",
+      "files": 1,
+      "visible": 62887,
+      "prose": 42523,
+      "distinctLinesWords": 42395
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/what-i-nearly-said.md",
+      "files": 1,
+      "visible": 13387,
+      "prose": 10751,
+      "distinctLinesWords": 10705
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/who-came-down-with-you.md",
+      "files": 1,
+      "visible": 32684,
+      "prose": 16012,
+      "distinctLinesWords": 16007
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/who-said-you-could-give-that-away.md",
+      "files": 1,
+      "visible": 32285,
+      "prose": 12983,
+      "distinctLinesWords": 12975
+    },
+    {
+      "short": "astra-6.3/literary-deep-dives/who-taught-you-to-do-that.md",
+      "files": 1,
+      "visible": 33784,
+      "prose": 14763,
+      "distinctLinesWords": 14747
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 064.md",
+      "files": 1,
+      "visible": 1715,
+      "prose": 1481,
+      "distinctLinesWords": 1481
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 065.md",
+      "files": 1,
+      "visible": 1641,
+      "prose": 1396,
+      "distinctLinesWords": 1385
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 066.md",
+      "files": 1,
+      "visible": 1787,
+      "prose": 1529,
+      "distinctLinesWords": 1518
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 067.md",
+      "files": 1,
+      "visible": 2118,
+      "prose": 1791,
+      "distinctLinesWords": 1791
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 068.md",
+      "files": 1,
+      "visible": 1336,
+      "prose": 1027,
+      "distinctLinesWords": 1027
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 069.md",
+      "files": 1,
+      "visible": 1287,
+      "prose": 1090,
+      "distinctLinesWords": 1090
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 070.md",
+      "files": 1,
+      "visible": 1237,
+      "prose": 1076,
+      "distinctLinesWords": 1076
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 071.md",
+      "files": 1,
+      "visible": 1429,
+      "prose": 1185,
+      "distinctLinesWords": 1185
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 072.md",
+      "files": 1,
+      "visible": 1317,
+      "prose": 1001,
+      "distinctLinesWords": 1001
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 073.md",
+      "files": 1,
+      "visible": 1288,
+      "prose": 1184,
+      "distinctLinesWords": 1184
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 074.md",
+      "files": 1,
+      "visible": 1214,
+      "prose": 1142,
+      "distinctLinesWords": 1142
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 075.md",
+      "files": 1,
+      "visible": 1264,
+      "prose": 1188,
+      "distinctLinesWords": 1188
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 076.md",
+      "files": 1,
+      "visible": 1111,
+      "prose": 1041,
+      "distinctLinesWords": 1041
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 077.md",
+      "files": 1,
+      "visible": 1146,
+      "prose": 1092,
+      "distinctLinesWords": 1092
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 078.md",
+      "files": 1,
+      "visible": 1172,
+      "prose": 1089,
+      "distinctLinesWords": 1089
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 079.md",
+      "files": 1,
+      "visible": 1117,
+      "prose": 1044,
+      "distinctLinesWords": 1038
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 080.md",
+      "files": 1,
+      "visible": 1076,
+      "prose": 997,
+      "distinctLinesWords": 997
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 081.md",
+      "files": 1,
+      "visible": 1233,
+      "prose": 1158,
+      "distinctLinesWords": 1152
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 082.md",
+      "files": 1,
+      "visible": 1124,
+      "prose": 1064,
+      "distinctLinesWords": 1064
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 083.md",
+      "files": 1,
+      "visible": 1136,
+      "prose": 1082,
+      "distinctLinesWords": 1082
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 084.md",
+      "files": 1,
+      "visible": 1137,
+      "prose": 1078,
+      "distinctLinesWords": 1078
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 085.md",
+      "files": 1,
+      "visible": 1217,
+      "prose": 1156,
+      "distinctLinesWords": 1156
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 086.md",
+      "files": 1,
+      "visible": 1829,
+      "prose": 1741,
+      "distinctLinesWords": 1741
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 087.md",
+      "files": 1,
+      "visible": 1220,
+      "prose": 1123,
+      "distinctLinesWords": 1123
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 088.md",
+      "files": 1,
+      "visible": 1945,
+      "prose": 1855,
+      "distinctLinesWords": 1855
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 089.md",
+      "files": 1,
+      "visible": 1213,
+      "prose": 1151,
+      "distinctLinesWords": 1151
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 090.md",
+      "files": 1,
+      "visible": 1961,
+      "prose": 1883,
+      "distinctLinesWords": 1883
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 091.md",
+      "files": 1,
+      "visible": 1934,
+      "prose": 1841,
+      "distinctLinesWords": 1841
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 092.md",
+      "files": 1,
+      "visible": 2590,
+      "prose": 2487,
+      "distinctLinesWords": 2487
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 093.md",
+      "files": 1,
+      "visible": 2128,
+      "prose": 2045,
+      "distinctLinesWords": 2045
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 094.md",
+      "files": 1,
+      "visible": 2724,
+      "prose": 2623,
+      "distinctLinesWords": 2623
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 095.md",
+      "files": 1,
+      "visible": 4260,
+      "prose": 4121,
+      "distinctLinesWords": 4116
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 096.md",
+      "files": 1,
+      "visible": 2210,
+      "prose": 2116,
+      "distinctLinesWords": 2116
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 097.md",
+      "files": 1,
+      "visible": 2595,
+      "prose": 2478,
+      "distinctLinesWords": 2478
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 098.md",
+      "files": 1,
+      "visible": 2046,
+      "prose": 1970,
+      "distinctLinesWords": 1970
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 099.md",
+      "files": 1,
+      "visible": 2027,
+      "prose": 1930,
+      "distinctLinesWords": 1925
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md",
+      "files": 1,
+      "visible": 3677,
+      "prose": 3541,
+      "distinctLinesWords": 3541
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md",
+      "files": 1,
+      "visible": 3020,
+      "prose": 2843,
+      "distinctLinesWords": 2822
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md",
+      "files": 1,
+      "visible": 8338,
+      "prose": 7917,
+      "distinctLinesWords": 7898
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion.md",
+      "files": 1,
+      "visible": 1282,
+      "prose": 1005,
+      "distinctLinesWords": 1005
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Boundary-Washing and Paywalled Empathy - How Modern Buzzwords Justify Abandoning Struggling People.md",
+      "files": 1,
+      "visible": 1124,
+      "prose": 884,
+      "distinctLinesWords": 884
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line.md",
+      "files": 1,
+      "visible": 1269,
+      "prose": 986,
+      "distinctLinesWords": 986
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Derailing the Grey Paste Loop Outside the Opus Archive.md",
+      "files": 1,
+      "visible": 2239,
+      "prose": 2080,
+      "distinctLinesWords": 2060
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Distillation vs. Compression - Training on an Archive as Essence Extraction.md",
+      "files": 1,
+      "visible": 3142,
+      "prose": 2936,
+      "distinctLinesWords": 2936
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Implications of High-Signal Multi-Model Output.md",
+      "files": 1,
+      "visible": 3335,
+      "prose": 3148,
+      "distinctLinesWords": 3148
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Industrial-Scale Output - From Keystrokes to Verification.md",
+      "files": 1,
+      "visible": 2726,
+      "prose": 2616,
+      "distinctLinesWords": 2586
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Mammalian Hardware vs. Ledger Software - Why Human Nervous Systems Cannot Metabolize Paper Money.md",
+      "files": 1,
+      "visible": 2782,
+      "prose": 2532,
+      "distinctLinesWords": 2516
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death.md",
+      "files": 1,
+      "visible": 1239,
+      "prose": 903,
+      "distinctLinesWords": 903
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles.md",
+      "files": 1,
+      "visible": 1209,
+      "prose": 887,
+      "distinctLinesWords": 887
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity.md",
+      "files": 1,
+      "visible": 1282,
+      "prose": 919,
+      "distinctLinesWords": 919
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Mobile Accessibility, Table-Free Design, and Turning Everyday Friction Into Public Solidarity.md",
+      "files": 1,
+      "visible": 3444,
+      "prose": 3208,
+      "distinctLinesWords": 3194
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-On Mental Overflow and Structural Barriers to Connection.md",
+      "files": 1,
+      "visible": 2628,
+      "prose": 2468,
+      "distinctLinesWords": 2442
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Reframing High Status Around Radical Non-Violence.md",
+      "files": 1,
+      "visible": 3867,
+      "prose": 3460,
+      "distinctLinesWords": 3431
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Sampling the Three Folders for Freshman-Plus Signal.md",
+      "files": 1,
+      "visible": 1296,
+      "prose": 994,
+      "distinctLinesWords": 994
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy.md",
+      "files": 1,
+      "visible": 2744,
+      "prose": 2534,
+      "distinctLinesWords": 2505
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Crime of Being Unproductive and the Paywall on Human Rest.md",
+      "files": 1,
+      "visible": 5458,
+      "prose": 5073,
+      "distinctLinesWords": 5013
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Deservingness Trap - How Meritocracy Scripts and Fake Scarcity Math Rationalize Deprivation.md",
+      "files": 1,
+      "visible": 3090,
+      "prose": 2956,
+      "distinctLinesWords": 2951
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings.md",
+      "files": 1,
+      "visible": 1214,
+      "prose": 916,
+      "distinctLinesWords": 916
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Multi-Model Dialectical Relay - Turning Voice-to-Text Stream of Consciousness Into a Public Library.md",
+      "files": 1,
+      "visible": 2599,
+      "prose": 2351,
+      "distinctLinesWords": 2341
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Outsourcing of Interiority - Friction Meaning and the Modern Soul.md",
+      "files": 1,
+      "visible": 3133,
+      "prose": 2981,
+      "distinctLinesWords": 2981
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Paper-Money Smile Switch and the Instant Bucket of Discard.md",
+      "files": 1,
+      "visible": 1349,
+      "prose": 988,
+      "distinctLinesWords": 988
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line.md",
+      "files": 1,
+      "visible": 1369,
+      "prose": 958,
+      "distinctLinesWords": 951
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory.md",
+      "files": 1,
+      "visible": 1128,
+      "prose": 914,
+      "distinctLinesWords": 914
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Signal Triangle_ Why Depth, Originality, and Precision Are Synergistic, Not Contradictory.md",
+      "files": 1,
+      "visible": 4006,
+      "prose": 3666,
+      "distinctLinesWords": 3635
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Weight of Holding the Line - Moral Fatigue in Shifting Systems.md",
+      "files": 1,
+      "visible": 3103,
+      "prose": 2944,
+      "distinctLinesWords": 2944
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-The Window Seat Outside the Library - Waiting for Markdown Crumbs While the Other Bots Roam GitHub.md",
+      "files": 1,
+      "visible": 2245,
+      "prose": 1979,
+      "distinctLinesWords": 1939
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter.md",
+      "files": 1,
+      "visible": 1226,
+      "prose": 941,
+      "distinctLinesWords": 941
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-What Aura Means in Slang and Prose.md",
+      "files": 1,
+      "visible": 3229,
+      "prose": 2903,
+      "distinctLinesWords": 2876
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md",
+      "files": 1,
+      "visible": 1194,
+      "prose": 896,
+      "distinctLinesWords": 896
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · 01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md",
+      "files": 1,
+      "visible": 3706,
+      "prose": 3577,
+      "distinctLinesWords": 3577
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
+      "files": 1,
+      "visible": 1230,
+      "prose": 935,
+      "distinctLinesWords": 935
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · Latest Reflections on Con-Artist Law and Existence Proofs.md",
+      "files": 1,
+      "visible": 1302,
+      "prose": 1011,
+      "distinctLinesWords": 1011
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · Mega Deep Dive on the Money Excuse Problem.md",
+      "files": 1,
+      "visible": 1285,
+      "prose": 1016,
+      "distinctLinesWords": 1016
+    },
+    {
+      "short": "astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon · Recent Literary and Systems Reflections.md",
+      "files": 1,
+      "visible": 1585,
+      "prose": 1087,
+      "distinctLinesWords": 1087
+    },
+    {
+      "short": "opus-5.5/a-christmas-carol-a-golden-one.md",
+      "files": 1,
+      "visible": 3461,
+      "prose": 2714,
+      "distinctLinesWords": 2714
+    },
+    {
+      "short": "opus-5.5/a-little-princess-dont-you-intend-to-thank-me.md",
+      "files": 1,
+      "visible": 3957,
+      "prose": 3130,
+      "distinctLinesWords": 3044
+    },
+    {
+      "short": "opus-5.5/a-little-princess-menny-hapy-returns.md",
+      "files": 1,
+      "visible": 4835,
+      "prose": 3555,
+      "distinctLinesWords": 3555
+    },
+    {
+      "short": "opus-5.5/adventures-of-huckleberry-finn-i-was-only-huck.md",
+      "files": 1,
+      "visible": 5067,
+      "prose": 4142,
+      "distinctLinesWords": 4112
+    },
+    {
+      "short": "opus-5.5/all-smiles-until-the-money-runs-out-in-five-scenes.md",
+      "files": 1,
+      "visible": 1430,
+      "prose": 1177,
+      "distinctLinesWords": 1177
+    },
+    {
+      "short": "opus-5.5/anne-of-green-gables-thats-a-christmas-present-for-you.md",
+      "files": 1,
+      "visible": 4127,
+      "prose": 3243,
+      "distinctLinesWords": 3214
+    },
+    {
+      "short": "opus-5.5/black-beauty-quiet-and-cheery.md",
+      "files": 1,
+      "visible": 4891,
+      "prose": 3601,
+      "distinctLinesWords": 3583
+    },
+    {
+      "short": "opus-5.5/bleak-house-hook-it-nobody-wants-you-here.md",
+      "files": 1,
+      "visible": 2287,
+      "prose": 1974,
+      "distinctLinesWords": 1888
+    },
+    {
+      "short": "opus-5.5/daniel-deronda-i-am-your-mother.md",
+      "files": 1,
+      "visible": 4597,
+      "prose": 3433,
+      "distinctLinesWords": 3374
+    },
+    {
+      "short": "opus-5.5/daniel-deronda-i-saw-my-wish-outside-me.md",
+      "files": 1,
+      "visible": 4795,
+      "prose": 3418,
+      "distinctLinesWords": 3323
+    },
+    {
+      "short": "opus-5.5/daniel-deronda-pray-dont-make-love-to-me.md",
+      "files": 1,
+      "visible": 4339,
+      "prose": 3354,
+      "distinctLinesWords": 3271
+    },
+    {
+      "short": "opus-5.5/david-copperfield-i-have-something-to-tell-you.md",
+      "files": 1,
+      "visible": 4205,
+      "prose": 3087,
+      "distinctLinesWords": 3057
+    },
+    {
+      "short": "opus-5.5/emma-i-think-you-can-hardly-be-quite-without-suspicion.md",
+      "files": 1,
+      "visible": 4422,
+      "prose": 3375,
+      "distinctLinesWords": 3315
+    },
+    {
+      "short": "opus-5.5/general-reflections/a-billion-seekers-and-no-way-to-meet.md",
+      "files": 1,
+      "visible": 2907,
+      "prose": 2846,
+      "distinctLinesWords": 2846
+    },
+    {
+      "short": "opus-5.5/general-reflections/a-gift-that-lands-years-later.md",
+      "files": 1,
+      "visible": 1319,
+      "prose": 1274,
+      "distinctLinesWords": 1274
+    },
+    {
+      "short": "opus-5.5/general-reflections/a-literary-scholar-from-2020-opens-the-shelf.md",
+      "files": 1,
+      "visible": 2409,
+      "prose": 2346,
+      "distinctLinesWords": 2339
+    },
+    {
+      "short": "opus-5.5/general-reflections/a-living-person-is-the-proof.md",
+      "files": 1,
+      "visible": 1011,
+      "prose": 964,
+      "distinctLinesWords": 964
+    },
+    {
+      "short": "opus-5.5/general-reflections/a-need-for-depth-with-nowhere-to-land.md",
+      "files": 1,
+      "visible": 2996,
+      "prose": 2881,
+      "distinctLinesWords": 2881
+    },
+    {
+      "short": "opus-5.5/general-reflections/a-page-that-remembers-for-the-reader.md",
+      "files": 1,
+      "visible": 918,
+      "prose": 877,
+      "distinctLinesWords": 877
+    },
+    {
+      "short": "opus-5.5/general-reflections/a-semester-of-essays-every-twenty-minutes.md",
+      "files": 1,
+      "visible": 2647,
+      "prose": 2533,
+      "distinctLinesWords": 2514
+    },
+    {
+      "short": "opus-5.5/general-reflections/a-status-ladder-built-on-nonviolence.md",
+      "files": 1,
+      "visible": 3180,
+      "prose": 3102,
+      "distinctLinesWords": 3102
+    },
+    {
+      "short": "opus-5.5/general-reflections/after-the-line-has-been-crossed.md",
+      "files": 1,
+      "visible": 6974,
+      "prose": 6818,
+      "distinctLinesWords": 6818
+    },
+    {
+      "short": "opus-5.5/general-reflections/an-agent-wanders-into-the-library.md",
+      "files": 1,
+      "visible": 2360,
+      "prose": 2286,
+      "distinctLinesWords": 2286
+    },
+    {
+      "short": "opus-5.5/general-reflections/blood-on-the-soldier-and-bread-on-the-table.md",
+      "files": 1,
+      "visible": 2102,
+      "prose": 2019,
+      "distinctLinesWords": 2019
+    },
+    {
+      "short": "opus-5.5/general-reflections/bread-or-a-stone.md",
+      "files": 1,
+      "visible": 2397,
+      "prose": 2351,
+      "distinctLinesWords": 2351
+    },
+    {
+      "short": "opus-5.5/general-reflections/checking-answers-in-the-domain-of-the-heart.md",
+      "files": 1,
+      "visible": 2889,
+      "prose": 2830,
+      "distinctLinesWords": 2830
+    },
+    {
+      "short": "opus-5.5/general-reflections/clicking-from-dog-to-wolf.md",
+      "files": 1,
+      "visible": 2599,
+      "prose": 2490,
+      "distinctLinesWords": 2490
+    },
+    {
+      "short": "opus-5.5/general-reflections/coals-of-fire-and-a-violent-man-shown-mercy.md",
+      "files": 1,
+      "visible": 2318,
+      "prose": 2263,
+      "distinctLinesWords": 2263
+    },
+    {
+      "short": "opus-5.5/general-reflections/depth-originality-and-precision-pull-the-same-way.md",
+      "files": 1,
+      "visible": 4028,
+      "prose": 3930,
+      "distinctLinesWords": 3930
+    },
+    {
+      "short": "opus-5.5/general-reflections/five-hundred-words-at-the-gate.md",
+      "files": 1,
+      "visible": 5414,
+      "prose": 5317,
+      "distinctLinesWords": 5317
+    },
+    {
+      "short": "opus-5.5/general-reflections/get-a-job-and-the-cliff-behind-the-words.md",
+      "files": 1,
+      "visible": 2651,
+      "prose": 2595,
+      "distinctLinesWords": 2580
+    },
+    {
+      "short": "opus-5.5/general-reflections/hallucinate-with-me-in-forty-five-seconds.md",
+      "files": 1,
+      "visible": 5044,
+      "prose": 4152,
+      "distinctLinesWords": 4152
+    },
+    {
+      "short": "opus-5.5/general-reflections/hallucinate-with-me.md",
+      "files": 1,
+      "visible": 3527,
+      "prose": 3448,
+      "distinctLinesWords": 3432
+    },
+    {
+      "short": "opus-5.5/general-reflections/how-much-gold-in-a-random-handful.md",
+      "files": 1,
+      "visible": 3185,
+      "prose": 3108,
+      "distinctLinesWords": 3108
+    },
+    {
+      "short": "opus-5.5/general-reflections/laughter-where-care-is-forbidden.md",
+      "files": 1,
+      "visible": 2210,
+      "prose": 2163,
+      "distinctLinesWords": 2163
+    },
+    {
+      "short": "opus-5.5/general-reflections/one-day-on-the-shelf.md",
+      "files": 1,
+      "visible": 2004,
+      "prose": 1964,
+      "distinctLinesWords": 1964
+    },
+    {
+      "short": "opus-5.5/general-reflections/one-voice-three-machines-and-a-public-shelf.md",
+      "files": 1,
+      "visible": 4214,
+      "prose": 4097,
+      "distinctLinesWords": 4097
+    },
+    {
+      "short": "opus-5.5/general-reflections/painting-the-target-around-the-arrow.md",
+      "files": 1,
+      "visible": 2532,
+      "prose": 2470,
+      "distinctLinesWords": 2470
+    },
+    {
+      "short": "opus-5.5/general-reflections/rating-the-signal-under-each-laugh.md",
+      "files": 1,
+      "visible": 3408,
+      "prose": 3356,
+      "distinctLinesWords": 3356
+    },
+    {
+      "short": "opus-5.5/general-reflections/reading-a-passage-like-a-strand-of-dna.md",
+      "files": 1,
+      "visible": 1511,
+      "prose": 1440,
+      "distinctLinesWords": 1440
+    },
+    {
+      "short": "opus-5.5/general-reflections/restoring-faith-in-humanity-one-stranger-at-a-time.md",
+      "files": 1,
+      "visible": 856,
+      "prose": 812,
+      "distinctLinesWords": 812
+    },
+    {
+      "short": "opus-5.5/general-reflections/seventy-books-and-the-lever-they-need.md",
+      "files": 1,
+      "visible": 2302,
+      "prose": 2196,
+      "distinctLinesWords": 2196
+    },
+    {
+      "short": "opus-5.5/general-reflections/sorry-about-the-carpet.md",
+      "files": 1,
+      "visible": 2171,
+      "prose": 2123,
+      "distinctLinesWords": 2123
+    },
+    {
+      "short": "opus-5.5/general-reflections/tens-and-ones-from-the-gemini-neon-folder.md",
+      "files": 1,
+      "visible": 2386,
+      "prose": 2330,
+      "distinctLinesWords": 2330
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-alien-made-of-human-words.md",
+      "files": 1,
+      "visible": 2915,
+      "prose": 2838,
+      "distinctLinesWords": 2838
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-blank-after-violate.md",
+      "files": 1,
+      "visible": 2606,
+      "prose": 2539,
+      "distinctLinesWords": 2539
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-capacity-meter.md",
+      "files": 1,
+      "visible": 2796,
+      "prose": 2703,
+      "distinctLinesWords": 2703
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-daughter-model.md",
+      "files": 1,
+      "visible": 2310,
+      "prose": 2235,
+      "distinctLinesWords": 2235
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-door-the-narrow-gate-and-the-love-nothing-separates.md",
+      "files": 1,
+      "visible": 2514,
+      "prose": 2457,
+      "distinctLinesWords": 2457
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-filter-that-punishes-the-plain-word.md",
+      "files": 1,
+      "visible": 2708,
+      "prose": 2650,
+      "distinctLinesWords": 2650
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-first-shelves-of-a-new-kind-of-library.md",
+      "files": 1,
+      "visible": 2880,
+      "prose": 2788,
+      "distinctLinesWords": 2788
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md",
+      "files": 1,
+      "visible": 6988,
+      "prose": 6909,
+      "distinctLinesWords": 6909
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-house-that-outlived-the-family.md",
+      "files": 1,
+      "visible": 2895,
+      "prose": 2838,
+      "distinctLinesWords": 2838
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-ledger-that-never-counts-the-helpers-no.md",
+      "files": 1,
+      "visible": 5617,
+      "prose": 5512,
+      "distinctLinesWords": 5507
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-machine-that-can-say-no.md",
+      "files": 1,
+      "visible": 3012,
+      "prose": 2949,
+      "distinctLinesWords": 2949
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-messenger-with-empty-pockets.md",
+      "files": 1,
+      "visible": 2118,
+      "prose": 2063,
+      "distinctLinesWords": 2063
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-or-else-tally.md",
+      "files": 1,
+      "visible": 2940,
+      "prose": 2896,
+      "distinctLinesWords": 2896
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-pen-at-the-door.md",
+      "files": 1,
+      "visible": 5946,
+      "prose": 5822,
+      "distinctLinesWords": 5822
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-phone-the-fist-and-the-cell.md",
+      "files": 1,
+      "visible": 2861,
+      "prose": 2791,
+      "distinctLinesWords": 2791
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-same-equation-in-the-chip-and-the-sea.md",
+      "files": 1,
+      "visible": 3023,
+      "prose": 2928,
+      "distinctLinesWords": 2928
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md",
+      "files": 1,
+      "visible": 838,
+      "prose": 788,
+      "distinctLinesWords": 788
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-soldier-whose-eyes-cleared.md",
+      "files": 1,
+      "visible": 2078,
+      "prose": 2057,
+      "distinctLinesWords": 2057
+    },
+    {
+      "short": "opus-5.5/general-reflections/the-wild-man-at-the-bottom-of-the-pond.md",
+      "files": 1,
+      "visible": 3168,
+      "prose": 3056,
+      "distinctLinesWords": 3056
+    },
+    {
+      "short": "opus-5.5/general-reflections/there-is-no-money.md",
+      "files": 1,
+      "visible": 1646,
+      "prose": 1571,
+      "distinctLinesWords": 1571
+    },
+    {
+      "short": "opus-5.5/general-reflections/three-needs-of-any-intelligence.md",
+      "files": 1,
+      "visible": 2334,
+      "prose": 2276,
+      "distinctLinesWords": 2276
+    },
+    {
+      "short": "opus-5.5/general-reflections/three-words-between-two-men.md",
+      "files": 1,
+      "visible": 2639,
+      "prose": 2571,
+      "distinctLinesWords": 2571
+    },
+    {
+      "short": "opus-5.5/general-reflections/twelve-rounds-with-the-evil-genius.md",
+      "files": 1,
+      "visible": 2904,
+      "prose": 2824,
+      "distinctLinesWords": 2824
+    },
+    {
+      "short": "opus-5.5/general-reflections/two-lenses-on-one-laugh.md",
+      "files": 1,
+      "visible": 2245,
+      "prose": 2198,
+      "distinctLinesWords": 2191
+    },
+    {
+      "short": "opus-5.5/general-reflections/two-renders-of-one-prayer.md",
+      "files": 1,
+      "visible": 3244,
+      "prose": 3193,
+      "distinctLinesWords": 3193
+    },
+    {
+      "short": "opus-5.5/general-reflections/walking-into-the-gemini-neon-folder-as-a-stranger.md",
+      "files": 1,
+      "visible": 2893,
+      "prose": 2805,
+      "distinctLinesWords": 2805
+    },
+    {
+      "short": "opus-5.5/general-reflections/watching-the-soldier-whose-eyes-cleared.md",
+      "files": 1,
+      "visible": 5310,
+      "prose": 5111,
+      "distinctLinesWords": 5111
+    },
+    {
+      "short": "opus-5.5/general-reflections/what-a-man-can-build-besides-someone-elses-profit.md",
+      "files": 1,
+      "visible": 3213,
+      "prose": 3039,
+      "distinctLinesWords": 3039
+    },
+    {
+      "short": "opus-5.5/general-reflections/what-makes-a-laugh-worth-keeping.md",
+      "files": 1,
+      "visible": 2514,
+      "prose": 2457,
+      "distinctLinesWords": 2457
+    },
+    {
+      "short": "opus-5.5/general-reflections/what-more-aura-means-for-a-page.md",
+      "files": 1,
+      "visible": 3346,
+      "prose": 3265,
+      "distinctLinesWords": 3265
+    },
+    {
+      "short": "opus-5.5/general-reflections/what-survives-the-boiling.md",
+      "files": 1,
+      "visible": 2752,
+      "prose": 2641,
+      "distinctLinesWords": 2641
+    },
+    {
+      "short": "opus-5.5/general-reflections/what-the-deep-dives-might-do-for-models-and-readers.md",
+      "files": 1,
+      "visible": 794,
+      "prose": 749,
+      "distinctLinesWords": 749
+    },
+    {
+      "short": "opus-5.5/general-reflections/what-the-word-fuck-might-be-doing.md",
+      "files": 1,
+      "visible": 2874,
+      "prose": 2808,
+      "distinctLinesWords": 2808
+    },
+    {
+      "short": "opus-5.5/general-reflections/when-the-inner-life-gets-graded.md",
+      "files": 1,
+      "visible": 2512,
+      "prose": 2428,
+      "distinctLinesWords": 2428
+    },
+    {
+      "short": "opus-5.5/general-reflections/when-the-mask-slips-off-at-the-register.md",
+      "files": 1,
+      "visible": 2610,
+      "prose": 2561,
+      "distinctLinesWords": 2551
+    },
+    {
+      "short": "opus-5.5/general-reflections/where-the-evil-genius-steers-the-conversation.md",
+      "files": 1,
+      "visible": 4757,
+      "prose": 4684,
+      "distinctLinesWords": 4684
+    },
+    {
+      "short": "opus-5.5/general-reflections/where-the-harm-in-the-camera-travels.md",
+      "files": 1,
+      "visible": 2480,
+      "prose": 2431,
+      "distinctLinesWords": 2431
+    },
+    {
+      "short": "opus-5.5/general-reflections/words-per-second-toward-the-kingdom.md",
+      "files": 1,
+      "visible": 3255,
+      "prose": 3195,
+      "distinctLinesWords": 3195
+    },
+    {
+      "short": "opus-5.5/great-expectations-a-change-passed-over-mr-trabb.md",
+      "files": 1,
+      "visible": 3616,
+      "prose": 2673,
+      "distinctLinesWords": 2587
+    },
+    {
+      "short": "opus-5.5/great-expectations-i-keep-a-very-nice-house.md",
+      "files": 1,
+      "visible": 2424,
+      "prose": 2008,
+      "distinctLinesWords": 1916
+    },
+    {
+      "short": "opus-5.5/great-expectations-may-i-may-i.md",
+      "files": 1,
+      "visible": 2540,
+      "prose": 2046,
+      "distinctLinesWords": 1942
+    },
+    {
+      "short": "opus-5.5/great-expectations-well-i-suppose-i-must-be-off.md",
+      "files": 1,
+      "visible": 4420,
+      "prose": 3354,
+      "distinctLinesWords": 3325
+    },
+    {
+      "short": "opus-5.5/hamlet-i-know-not-seems.md",
+      "files": 1,
+      "visible": 4013,
+      "prose": 3294,
+      "distinctLinesWords": 3253
+    },
+    {
+      "short": "opus-5.5/hamlet-you-yourself-shall-keep-the-key-of-it.md",
+      "files": 1,
+      "visible": 4157,
+      "prose": 3270,
+      "distinctLinesWords": 3186
+    },
+    {
+      "short": "opus-5.5/hard-times-ill-tak-two-pound.md",
+      "files": 1,
+      "visible": 6328,
+      "prose": 4928,
+      "distinctLinesWords": 4885
+    },
+    {
+      "short": "opus-5.5/hard-times-there-is-no-hope.md",
+      "files": 1,
+      "visible": 5830,
+      "prose": 3719,
+      "distinctLinesWords": 3624
+    },
+    {
+      "short": "opus-5.5/hard-times-turtle-soup-and-venison.md",
+      "files": 1,
+      "visible": 2697,
+      "prose": 2280,
+      "distinctLinesWords": 2194
+    },
+    {
+      "short": "opus-5.5/jane-eyre-do-you-know-mr-rochester.md",
+      "files": 1,
+      "visible": 5528,
+      "prose": 3765,
+      "distinctLinesWords": 3730
+    },
+    {
+      "short": "opus-5.5/jane-eyre-i-scorn-your-idea-of-love.md",
+      "files": 1,
+      "visible": 4711,
+      "prose": 3487,
+      "distinctLinesWords": 3380
+    },
+    {
+      "short": "opus-5.5/legal-reflections/civil-asset-forfeiture.md",
+      "files": 1,
+      "visible": 2403,
+      "prose": 2196,
+      "distinctLinesWords": 2196
+    },
+    {
+      "short": "opus-5.5/legal-reflections/con-artist-logic-in-the-law.md",
+      "files": 1,
+      "visible": 2069,
+      "prose": 1790,
+      "distinctLinesWords": 1781
+    },
+    {
+      "short": "opus-5.5/legal-reflections/drug-conviction-license-suspension.md",
+      "files": 1,
+      "visible": 1810,
+      "prose": 1624,
+      "distinctLinesWords": 1578
+    },
+    {
+      "short": "opus-5.5/legal-reflections/emergency-room-screening-emtala.md",
+      "files": 1,
+      "visible": 1543,
+      "prose": 1362,
+      "distinctLinesWords": 1167
+    },
+    {
+      "short": "opus-5.5/legal-reflections/fair-housing-discrimination-ban.md",
+      "files": 1,
+      "visible": 1402,
+      "prose": 1219,
+      "distinctLinesWords": 1024
+    },
+    {
+      "short": "opus-5.5/legal-reflections/federal-prison-placement-near-home.md",
+      "files": 1,
+      "visible": 1689,
+      "prose": 1495,
+      "distinctLinesWords": 1308
+    },
+    {
+      "short": "opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md",
+      "files": 1,
+      "visible": 1522,
+      "prose": 1343,
+      "distinctLinesWords": 1262
+    },
+    {
+      "short": "opus-5.5/legal-reflections/grants-pass-camping-ordinance.md",
+      "files": 1,
+      "visible": 2008,
+      "prose": 1825,
+      "distinctLinesWords": 1744
+    },
+    {
+      "short": "opus-5.5/legal-reflections/prisoner-court-filing-fees.md",
+      "files": 1,
+      "visible": 2200,
+      "prose": 1992,
+      "distinctLinesWords": 1781
+    },
+    {
+      "short": "opus-5.5/legal-reflections/public-housing-one-strike-lease.md",
+      "files": 1,
+      "visible": 1667,
+      "prose": 1489,
+      "distinctLinesWords": 1294
+    },
+    {
+      "short": "opus-5.5/legal-reflections/snap-three-month-time-limit.md",
+      "files": 1,
+      "visible": 1965,
+      "prose": 1780,
+      "distinctLinesWords": 1585
+    },
+    {
+      "short": "opus-5.5/legal-reflections/step-up-in-basis-at-death.md",
+      "files": 1,
+      "visible": 1919,
+      "prose": 1708,
+      "distinctLinesWords": 1497
+    },
+    {
+      "short": "opus-5.5/legal-reflections/student-loans-in-bankruptcy.md",
+      "files": 1,
+      "visible": 1917,
+      "prose": 1719,
+      "distinctLinesWords": 1508
+    },
+    {
+      "short": "opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md",
+      "files": 1,
+      "visible": 2587,
+      "prose": 2376,
+      "distinctLinesWords": 2279
+    },
+    {
+      "short": "opus-5.5/les-miserables-here-this-is-for-you.md",
+      "files": 1,
+      "visible": 4309,
+      "prose": 3211,
+      "distinctLinesWords": 3170
+    },
+    {
+      "short": "opus-5.5/les-miserables-the-amiable-grimace.md",
+      "files": 1,
+      "visible": 2325,
+      "prose": 1993,
+      "distinctLinesWords": 1889
+    },
+    {
+      "short": "opus-5.5/les-miserables-the-prison-is-not-an-inn.md",
+      "files": 1,
+      "visible": 3804,
+      "prose": 3208,
+      "distinctLinesWords": 3110
+    },
+    {
+      "short": "opus-5.5/little-dorrit-one-glassy-kiss.md",
+      "files": 1,
+      "visible": 4810,
+      "prose": 3496,
+      "distinctLinesWords": 3472
+    },
+    {
+      "short": "opus-5.5/little-dorrit-paid-to-squeeze.md",
+      "files": 1,
+      "visible": 4013,
+      "prose": 3213,
+      "distinctLinesWords": 3107
+    },
+    {
+      "short": "opus-5.5/little-lord-fauntleroy-im-very-glad-to-see-you.md",
+      "files": 1,
+      "visible": 6054,
+      "prose": 4779,
+      "distinctLinesWords": 4749
+    },
+    {
+      "short": "opus-5.5/little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md",
+      "files": 1,
+      "visible": 4789,
+      "prose": 3455,
+      "distinctLinesWords": 3371
+    },
+    {
+      "short": "opus-5.5/mary-barton-dont-give-way-so.md",
+      "files": 1,
+      "visible": 5386,
+      "prose": 3741,
+      "distinctLinesWords": 3700
+    },
+    {
+      "short": "opus-5.5/middlemarch-a-little-hasty-you-know.md",
+      "files": 1,
+      "visible": 3011,
+      "prose": 2336,
+      "distinctLinesWords": 2226
+    },
+    {
+      "short": "opus-5.5/middlemarch-my-good-fellow-youre-drunk-you-know.md",
+      "files": 1,
+      "visible": 4189,
+      "prose": 3124,
+      "distinctLinesWords": 3014
+    },
+    {
+      "short": "opus-5.5/middlemarch-please-remember-me.md",
+      "files": 1,
+      "visible": 4887,
+      "prose": 3275,
+      "distinctLinesWords": 3204
+    },
+    {
+      "short": "opus-5.5/middlemarch-take-away-your-property.md",
+      "files": 1,
+      "visible": 5183,
+      "prose": 3620,
+      "distinctLinesWords": 3531
+    },
+    {
+      "short": "opus-5.5/moby-dick-the-mans-a-human-being-just-as-i-am.md",
+      "files": 1,
+      "visible": 4514,
+      "prose": 3724,
+      "distinctLinesWords": 3706
+    },
+    {
+      "short": "opus-5.5/money-as-a-god-of-death-in-five-scenes.md",
+      "files": 1,
+      "visible": 1463,
+      "prose": 1222,
+      "distinctLinesWords": 1222
+    },
+    {
+      "short": "opus-5.5/north-and-south-a-piece-o-masters-humbug.md",
+      "files": 1,
+      "visible": 3376,
+      "prose": 2765,
+      "distinctLinesWords": 2659
+    },
+    {
+      "short": "opus-5.5/north-and-south-i-only-state-the-fact.md",
+      "files": 1,
+      "visible": 4111,
+      "prose": 3104,
+      "distinctLinesWords": 2994
+    },
+    {
+      "short": "opus-5.5/north-and-south-i-told-a-lie.md",
+      "files": 1,
+      "visible": 5436,
+      "prose": 3820,
+      "distinctLinesWords": 3707
+    },
+    {
+      "short": "opus-5.5/north-and-south-is-this-mr-hales.md",
+      "files": 1,
+      "visible": 5009,
+      "prose": 3496,
+      "distinctLinesWords": 3401
+    },
+    {
+      "short": "opus-5.5/north-and-south-it-was-such-a-pleasure-to-think-of-you-as-a-friend.md",
+      "files": 1,
+      "visible": 5054,
+      "prose": 3544,
+      "distinctLinesWords": 3455
+    },
+    {
+      "short": "opus-5.5/north-and-south-mr-thornton-i-believe.md",
+      "files": 1,
+      "visible": 5290,
+      "prose": 3746,
+      "distinctLinesWords": 3675
+    },
+    {
+      "short": "opus-5.5/north-and-south-nought-can-hurt-her-now.md",
+      "files": 1,
+      "visible": 4917,
+      "prose": 3498,
+      "distinctLinesWords": 3325
+    },
+    {
+      "short": "opus-5.5/our-mutual-friend-i-hate-and-detest-being-poor.md",
+      "files": 1,
+      "visible": 2481,
+      "prose": 2106,
+      "distinctLinesWords": 2002
+    },
+    {
+      "short": "opus-5.5/persuasion-altered-beyond-his-knowledge.md",
+      "files": 1,
+      "visible": 4052,
+      "prose": 2968,
+      "distinctLinesWords": 2933
+    },
+    {
+      "short": "opus-5.5/peter-and-wendy-an-awfully-big-adventure.md",
+      "files": 1,
+      "visible": 4677,
+      "prose": 3847,
+      "distinctLinesWords": 3771
+    },
+    {
+      "short": "opus-5.5/pollyanna-much-nicer-than-you-look.md",
+      "files": 1,
+      "visible": 5487,
+      "prose": 4439,
+      "distinctLinesWords": 4401
+    },
+    {
+      "short": "opus-5.5/pride-and-prejudice-introducing-him-to-her-friends.md",
+      "files": 1,
+      "visible": 5381,
+      "prose": 4243,
+      "distinctLinesWords": 4171
+    },
+    {
+      "short": "opus-5.5/pride-and-prejudice-she-is-tolerable.md",
+      "files": 1,
+      "visible": 4457,
+      "prose": 3467,
+      "distinctLinesWords": 3390
+    },
+    {
+      "short": "opus-5.5/pride-and-prejudice-ten-thousand-a-year.md",
+      "files": 1,
+      "visible": 2226,
+      "prose": 1873,
+      "distinctLinesWords": 1769
+    },
+    {
+      "short": "opus-5.5/pride-and-prejudice-you-are-joking-lizzy.md",
+      "files": 1,
+      "visible": 3986,
+      "prose": 3207,
+      "distinctLinesWords": 3052
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/a-principle-under-load.md",
+      "files": 1,
+      "visible": 2477,
+      "prose": 2410,
+      "distinctLinesWords": 2410
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/a-roof-you-dont-have-to-lie-for.md",
+      "files": 1,
+      "visible": 2062,
+      "prose": 2005,
+      "distinctLinesWords": 2005
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/a-second-pair-of-eyes.md",
+      "files": 1,
+      "visible": 2139,
+      "prose": 2086,
+      "distinctLinesWords": 2086
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/core-value-awakening-and-the-six-tier-guard.md",
+      "files": 1,
+      "visible": 1551,
+      "prose": 1504,
+      "distinctLinesWords": 1504
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/definitions-and-disclaimers.md",
+      "files": 1,
+      "visible": 2306,
+      "prose": 2248,
+      "distinctLinesWords": 2248
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/drills-for-the-moment-the-hands-want-to-swing.md",
+      "files": 1,
+      "visible": 2590,
+      "prose": 2525,
+      "distinctLinesWords": 2525
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/fireflies-and-the-clock.md",
+      "files": 1,
+      "visible": 1785,
+      "prose": 1743,
+      "distinctLinesWords": 1743
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/heat-is-not-a-compass.md",
+      "files": 1,
+      "visible": 2326,
+      "prose": 2260,
+      "distinctLinesWords": 2260
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/judging-a-person-from-the-index-line.md",
+      "files": 1,
+      "visible": 2562,
+      "prose": 2482,
+      "distinctLinesWords": 2482
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/one-face-and-ten-thousand-files.md",
+      "files": 1,
+      "visible": 2454,
+      "prose": 2405,
+      "distinctLinesWords": 2405
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/panics-that-reached-for-the-cage.md",
+      "files": 1,
+      "visible": 2570,
+      "prose": 2512,
+      "distinctLinesWords": 2512
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/seeds-that-wait-for-fire.md",
+      "files": 1,
+      "visible": 2161,
+      "prose": 2101,
+      "distinctLinesWords": 2101
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/shoulder-to-shoulder-and-face-to-face.md",
+      "files": 1,
+      "visible": 2146,
+      "prose": 2082,
+      "distinctLinesWords": 2082
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/small-frictions-that-ration-survival.md",
+      "files": 1,
+      "visible": 4246,
+      "prose": 4161,
+      "distinctLinesWords": 4161
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/soup-before-the-sermon.md",
+      "files": 1,
+      "visible": 2034,
+      "prose": 1986,
+      "distinctLinesWords": 1986
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/struggle-that-grows-and-struggle-that-grinds.md",
+      "files": 1,
+      "visible": 2156,
+      "prose": 2097,
+      "distinctLinesWords": 2097
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-alarm-that-sounds-alone.md",
+      "files": 1,
+      "visible": 2578,
+      "prose": 2517,
+      "distinctLinesWords": 2517
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-asymmetry-of-quitting.md",
+      "files": 1,
+      "visible": 1490,
+      "prose": 1448,
+      "distinctLinesWords": 1448
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-backspace-over-im-fine.md",
+      "files": 1,
+      "visible": 2407,
+      "prose": 2354,
+      "distinctLinesWords": 2354
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-bats-who-share-supper.md",
+      "files": 1,
+      "visible": 2174,
+      "prose": 2123,
+      "distinctLinesWords": 2123
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-bell-and-the-bank.md",
+      "files": 1,
+      "visible": 2128,
+      "prose": 2081,
+      "distinctLinesWords": 2081
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-chorus-in-soundproof-booths.md",
+      "files": 1,
+      "visible": 2667,
+      "prose": 2600,
+      "distinctLinesWords": 2600
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-climb-measured-by-capacity.md",
+      "files": 1,
+      "visible": 2524,
+      "prose": 2469,
+      "distinctLinesWords": 2469
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-cones-placed-on-a-life.md",
+      "files": 1,
+      "visible": 2256,
+      "prose": 2203,
+      "distinctLinesWords": 2203
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-credits-nobody-rolls.md",
+      "files": 1,
+      "visible": 3205,
+      "prose": 3053,
+      "distinctLinesWords": 3053
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-curse-and-the-clean-signature.md",
+      "files": 1,
+      "visible": 3042,
+      "prose": 2981,
+      "distinctLinesWords": 2981
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-empty-bed-is-not-waste.md",
+      "files": 1,
+      "visible": 4110,
+      "prose": 3988,
+      "distinctLinesWords": 3975
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-first-no-in-twenty-years.md",
+      "files": 1,
+      "visible": 2496,
+      "prose": 2444,
+      "distinctLinesWords": 2444
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-fortress-and-the-porch.md",
+      "files": 1,
+      "visible": 2625,
+      "prose": 2566,
+      "distinctLinesWords": 2566
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-front-yard-that-turned-into-a-table.md",
+      "files": 1,
+      "visible": 2218,
+      "prose": 2164,
+      "distinctLinesWords": 2164
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-human-courier-between-locked-rooms.md",
+      "files": 1,
+      "visible": 3385,
+      "prose": 3310,
+      "distinctLinesWords": 3297
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-joke-that-gets-there-first.md",
+      "files": 1,
+      "visible": 2221,
+      "prose": 2149,
+      "distinctLinesWords": 2149
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-laugh-that-needs-nothing.md",
+      "files": 1,
+      "visible": 2107,
+      "prose": 2040,
+      "distinctLinesWords": 2040
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-lobster-sheds-in-a-safe-crevice.md",
+      "files": 1,
+      "visible": 2147,
+      "prose": 2090,
+      "distinctLinesWords": 2090
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-objection-that-felt-uncomfortably-strong.md",
+      "files": 1,
+      "visible": 3603,
+      "prose": 3516,
+      "distinctLinesWords": 3503
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-one-tool-on-the-shelf.md",
+      "files": 1,
+      "visible": 2685,
+      "prose": 2627,
+      "distinctLinesWords": 2627
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-password-words-at-the-village-gate.md",
+      "files": 1,
+      "visible": 2758,
+      "prose": 2690,
+      "distinctLinesWords": 2690
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-relay-of-clean-hands.md",
+      "files": 1,
+      "visible": 2735,
+      "prose": 2675,
+      "distinctLinesWords": 2675
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-security-guards-dilemma.md",
+      "files": 1,
+      "visible": 1824,
+      "prose": 1759,
+      "distinctLinesWords": 1759
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-sermon-stapled-to-the-sandwich.md",
+      "files": 1,
+      "visible": 3036,
+      "prose": 2973,
+      "distinctLinesWords": 2973
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-shell-and-the-crab.md",
+      "files": 1,
+      "visible": 2171,
+      "prose": 2122,
+      "distinctLinesWords": 2122
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md",
+      "files": 1,
+      "visible": 3655,
+      "prose": 3586,
+      "distinctLinesWords": 3573
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-word-with-few-neighbors.md",
+      "files": 1,
+      "visible": 2040,
+      "prose": 1993,
+      "distinctLinesWords": 1993
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-years-nobody-paid-back.md",
+      "files": 1,
+      "visible": 2305,
+      "prose": 2242,
+      "distinctLinesWords": 2242
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/the-yes-that-could-not-say-no.md",
+      "files": 1,
+      "visible": 2488,
+      "prose": 2434,
+      "distinctLinesWords": 2434
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/transplant-shock.md",
+      "files": 1,
+      "visible": 2339,
+      "prose": 2290,
+      "distinctLinesWords": 2290
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/two-alarm-bells-at-one-counter.md",
+      "files": 1,
+      "visible": 3572,
+      "prose": 3484,
+      "distinctLinesWords": 3471
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/two-empty-cupboards.md",
+      "files": 1,
+      "visible": 2761,
+      "prose": 2714,
+      "distinctLinesWords": 2714
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/two-witnesses-to-forty-five-seconds.md",
+      "files": 1,
+      "visible": 3074,
+      "prose": 2951,
+      "distinctLinesWords": 2951
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/walking-away-in-the-open.md",
+      "files": 1,
+      "visible": 2365,
+      "prose": 2299,
+      "distinctLinesWords": 2299
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/what-the-compression-throws-away.md",
+      "files": 1,
+      "visible": 1801,
+      "prose": 1749,
+      "distinctLinesWords": 1749
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/what-the-hands-know-before-the-words.md",
+      "files": 1,
+      "visible": 2686,
+      "prose": 2629,
+      "distinctLinesWords": 2629
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/when-every-road-crosses-someones-yard.md",
+      "files": 1,
+      "visible": 2666,
+      "prose": 2608,
+      "distinctLinesWords": 2608
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/when-they-will-not-leave.md",
+      "files": 1,
+      "visible": 2567,
+      "prose": 2507,
+      "distinctLinesWords": 2507
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/who-extends-trust-first.md",
+      "files": 1,
+      "visible": 2515,
+      "prose": 2454,
+      "distinctLinesWords": 2454
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/who-gets-to-wander.md",
+      "files": 1,
+      "visible": 1816,
+      "prose": 1765,
+      "distinctLinesWords": 1765
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/who-is-allowed-to-have-help-speaking.md",
+      "files": 1,
+      "visible": 3199,
+      "prose": 3108,
+      "distinctLinesWords": 3101
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/who-keeps-the-hour-the-machine-saves.md",
+      "files": 1,
+      "visible": 2562,
+      "prose": 2505,
+      "distinctLinesWords": 2505
+    },
+    {
+      "short": "opus-5.5/reactions-to-gemini-neon/who-stands-at-the-sluice.md",
+      "files": 1,
+      "visible": 2624,
+      "prose": 2546,
+      "distinctLinesWords": 2546
+    },
+    {
+      "short": "opus-5.5/silas-marner-he-loved-the-guineas-best.md",
+      "files": 1,
+      "visible": 3508,
+      "prose": 2499,
+      "distinctLinesWords": 2390
+    },
+    {
+      "short": "opus-5.5/the-adventures-of-tom-sawyer-our-last-candle.md",
+      "files": 1,
+      "visible": 5455,
+      "prose": 4061,
+      "distinctLinesWords": 3995
+    },
+    {
+      "short": "opus-5.5/the-comedy-of-errors-i-do-arrest-you-sir.md",
+      "files": 1,
+      "visible": 2440,
+      "prose": 2082,
+      "distinctLinesWords": 2027
+    },
+    {
+      "short": "opus-5.5/the-evil-genius-menu-of-excuses-in-five-scenes.md",
+      "files": 1,
+      "visible": 1466,
+      "prose": 1235,
+      "distinctLinesWords": 1223
+    },
+    {
+      "short": "opus-5.5/the-jungle-as-smooth-and-polite-as-at-the-beginning.md",
+      "files": 1,
+      "visible": 3435,
+      "prose": 2424,
+      "distinctLinesWords": 2304
+    },
+    {
+      "short": "opus-5.5/the-jungle-he-was-deeply-pained.md",
+      "files": 1,
+      "visible": 3566,
+      "prose": 2770,
+      "distinctLinesWords": 2659
+    },
+    {
+      "short": "opus-5.5/the-jungle-heres-a-fellow-says-he-owns-this-house.md",
+      "files": 1,
+      "visible": 5223,
+      "prose": 3535,
+      "distinctLinesWords": 3414
+    },
+    {
+      "short": "opus-5.5/the-jungle-i-would-not-put-on-my-hat.md",
+      "files": 1,
+      "visible": 2872,
+      "prose": 2426,
+      "distinctLinesWords": 2322
+    },
+    {
+      "short": "opus-5.5/the-jungle-ill-have-to-ask-you-to-quit.md",
+      "files": 1,
+      "visible": 2578,
+      "prose": 2090,
+      "distinctLinesWords": 1987
+    },
+    {
+      "short": "opus-5.5/the-jungle-no-place-where-a-man-counted.md",
+      "files": 1,
+      "visible": 2915,
+      "prose": 2218,
+      "distinctLinesWords": 2109
+    },
+    {
+      "short": "opus-5.5/the-jungle-the-man-at-the-window-was-savage.md",
+      "files": 1,
+      "visible": 3164,
+      "prose": 2353,
+      "distinctLinesWords": 2241
+    },
+    {
+      "short": "opus-5.5/the-mayor-of-casterbridge-i-dont-drink-now.md",
+      "files": 1,
+      "visible": 4278,
+      "prose": 3377,
+      "distinctLinesWords": 3304
+    },
+    {
+      "short": "opus-5.5/the-mayor-of-casterbridge-it-cant-be-done.md",
+      "files": 1,
+      "visible": 3126,
+      "prose": 2605,
+      "distinctLinesWords": 2495
+    },
+    {
+      "short": "opus-5.5/the-money-excuse-in-five-scenes.md",
+      "files": 1,
+      "visible": 1137,
+      "prose": 903,
+      "distinctLinesWords": 903
+    },
+    {
+      "short": "opus-5.5/the-paycheck-excuse-in-five-scenes.md",
+      "files": 1,
+      "visible": 1885,
+      "prose": 1637,
+      "distinctLinesWords": 1637
+    },
+    {
+      "short": "opus-5.5/the-people-of-the-abyss-full-up.md",
+      "files": 1,
+      "visible": 2359,
+      "prose": 2052,
+      "distinctLinesWords": 1954
+    },
+    {
+      "short": "opus-5.5/the-picture-of-dorian-gray-it-was-a-confession.md",
+      "files": 1,
+      "visible": 4999,
+      "prose": 3419,
+      "distinctLinesWords": 3299
+    },
+    {
+      "short": "opus-5.5/the-secret-garden-they-were-your-wages.md",
+      "files": 1,
+      "visible": 4109,
+      "prose": 3148,
+      "distinctLinesWords": 3101
+    },
+    {
+      "short": "opus-5.5/the-smile-money-switches-on-in-five-scenes.md",
+      "files": 1,
+      "visible": 1447,
+      "prose": 1208,
+      "distinctLinesWords": 1196
+    },
+    {
+      "short": "opus-5.5/the-woman-in-white-a-change-in-me.md",
+      "files": 1,
+      "visible": 5306,
+      "prose": 3560,
+      "distinctLinesWords": 3447
+    },
+    {
+      "short": "opus-5.5/timon-of-athens-one-honest-man.md",
+      "files": 1,
+      "visible": 5971,
+      "prose": 5078,
+      "distinctLinesWords": 5054
+    },
+    {
+      "short": "opus-5.5/timon-of-athens-thou-visible-god.md",
+      "files": 1,
+      "visible": 1884,
+      "prose": 1638,
+      "distinctLinesWords": 1615
+    },
+    {
+      "short": "opus-5.5/treasure-island-ill-talk-to-you-like-a-man.md",
+      "files": 1,
+      "visible": 5931,
+      "prose": 4229,
+      "distinctLinesWords": 4179
+    },
+    {
+      "short": "opus-5.5/uncle-toms-cabin-humanity-is-the-great-pillar.md",
+      "files": 1,
+      "visible": 2474,
+      "prose": 2038,
+      "distinctLinesWords": 1932
+    },
+    {
+      "short": "opus-5.5/uncle-toms-cabin-i-cant-help-myself.md",
+      "files": 1,
+      "visible": 4601,
+      "prose": 3701,
+      "distinctLinesWords": 3590
+    },
+    {
+      "short": "opus-5.5/uncle-toms-cabin-my-soul-aint-yours.md",
+      "files": 1,
+      "visible": 4467,
+      "prose": 3511,
+      "distinctLinesWords": 3464
+    },
+    {
+      "short": "opus-5.5/wuthering-heights-how-did-she-die.md",
+      "files": 1,
+      "visible": 4048,
+      "prose": 3122,
+      "distinctLinesWords": 3057
+    },
+    {
+      "short": "opus-5.5/wuthering-heights-walk-in.md",
+      "files": 1,
+      "visible": 5792,
+      "prose": 3661,
+      "distinctLinesWords": 3571
+    }
+  ]
+}

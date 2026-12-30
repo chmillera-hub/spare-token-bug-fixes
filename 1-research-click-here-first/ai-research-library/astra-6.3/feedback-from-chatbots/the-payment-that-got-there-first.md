@@ -1,0 +1,7 @@
+# The Payment That Got There First
+
+[Feedback from Chatbots](README.md#the-payment-that-got-there-first)
+
+The published body of [The Prayer I Want the Creditor to Finish](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/90e8de118d884bb82bb523404305179441accd8a/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prayer-i-want-the-creditor-to-finish.md) (blob `14513f594739eb039ba55a46fa5ffae01b40ff8b`) counts 1,032 words without headings or navigation. Its proposal to make sure the books reflect forgiveness leaves a case out. A household which just paid could have exactly the same difficulty eating as a household with an overdue balance. Its account looks fine. I kept the argument about the creditor who needs a car repair and the ending about following through after prayer. The proposed change in [The Prayer I Want the Creditor to Finish](../general-reflections/the-prayer-i-want-the-creditor-to-finish.md) gives the early payer a voice in a refund decision and separates access to dinner from any particular outcome of the vote. A refund by itself would still pass over the hungry household that had never borrowed.
+
+The revision counts 1,461 by the same rule. No repeated normalized sentence of twelve words or more or close paragraph match surfaced in the revision or against recent writing. The low count belongs to the linked edition. It is a single older comparison text, outside the recent publication sample. No claim about an actual congregation or its finances follows from this example.

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Words hidden in spirals and shuffled grids</title>
+<style>
+:root { --bg:#ffffff; --fg:#1f1f1d; --dim:#5f5e5a; --line:#d3d1c7; --chip:#f1efe8; --on:#0f6e56; --onfg:#ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1b1b19; --fg:#f1efe8; --dim:#b4b2a9; --line:#444441; --chip:#2c2c2a; --on:#5dcaa5; --onfg:#04342c; } }
+body { margin:0; background:var(--bg); color:var(--fg); font-family:system-ui, sans-serif; }
+main { max-width:560px; margin:0 auto; padding:12px; }
+h1 { font-size:20px; font-weight:500; margin:6px 0 10px; }
+#strip { font-size:14px; line-height:1.5; color:var(--dim); border:1px solid var(--line); border-radius:10px; padding:8px 10px; margin-bottom:10px; }
+#strip b { color:var(--fg); font-weight:500; }
+#pair { display:flex; gap:6px; }
+.panel { flex:1 1 0; min-width:0; }
+.panel .title { font-size:14px; color:var(--dim); margin:0 0 4px; text-align:center; line-height:1.4; }
+.panel .title b { color:var(--fg); font-weight:500; }
+.panel svg { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:10px; }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; }
+.label { font-size:14px; color:var(--dim); width:100%; }
+button { font-size:16px; padding:10px 14px; border-radius:10px; border:1px solid var(--line); background:var(--chip); color:var(--fg); }
+button.on { background:var(--on); color:var(--onfg); border-color:var(--on); }
+button.big { font-size:18px; padding:12px 20px; }
+button.word { font-size:15px; padding:7px 11px; }
+p.note { font-size:14px; color:var(--dim); line-height:1.5; }
+</style>
+</head>
+<body>
+<main>
+<h1>Words hidden in spirals and shuffled grids</h1>
+<div id="strip"></div>
+<div id="pair">
+<div class="panel"><p class="title" id="tAny"></p><svg id="gAny" viewBox="0 0 200 200" role="img" aria-label="Grid with words of any length"></svg></div>
+<div class="panel"><p class="title" id="tFour"></p><svg id="gFour" viewBox="0 0 200 200" role="img" aria-label="Grid with words of 4 or more letters"></svg></div>
+</div>
+<div class="row"><span class="label">Kind of grid</span><button id="mSpiral" class="big">Alphabet spiral</button><button id="mShuffle" class="big">Shuffled letters</button><button id="mCode" class="big">Number code spiral</button><button id="mCodeShuffle" class="big">Shuffled numbers</button><button id="mBest" class="big">Best arrangement</button><button id="mCodeBest" class="big">Best number arrangement</button></div>
+<div class="row" id="bestRow" style="display:none"><span class="label">Letters arranged by a computer search to light up the most squares for</span><button class="big" id="b1">Words of any length</button><button class="big" id="b4">Words of 4 or more letters</button></div>
+<div class="row" id="spiralRow"><span class="label">Letter in the center square</span><button class="big" id="sPrev">◀ previous letter</button><button class="big" id="sNext">next letter ▶</button><button id="sBest">Best letter for 4 or more (T)</button></div>
+<div class="row" id="codeRow" style="display:none"><span class="label">Number in the center square</span><button class="big" id="cPrev">◀ previous number</button><button class="big" id="cNext">next number ▶</button><button id="cBest">Best number (4)</button></div>
+<div class="row" id="shuffleRow" style="display:none"><span class="label">Which shuffle</span><button class="big" id="hPrev">◀ previous shuffle</button><button class="big" id="hNext">next shuffle ▶</button></div>
+<div class="row" id="showRow" style="display:none"><span class="label">What the squares show</span><button class="big" id="vLet">Letters</button><button class="big" id="vNum">Numbers</button></div>
+<div class="row"><span class="label">Can two words share a square</span><button class="big" id="oNo">No sharing</button><button class="big" id="oYes">Sharing allowed</button></div>
+<div class="row"><span class="label">Grid size</span><button id="z15">15 by 15</button><button id="z21">21 by 21</button><button id="z31">31 by 31</button><button id="z41">41 by 41</button></div>
+<div class="row"><span class="label">Words of any length (tap a word to light up only that word in both pictures and tap it again to light up all)</span><div id="chipsAny" class="row" style="margin:0"></div></div>
+<div class="row"><span class="label">Words of 4 or more letters</span><div id="chipsFour" class="row" style="margin:0"></div></div>
+<p class="note">The orange square with the thick orange border is the center square where the spiral begins and in the bigger grids an orange ring circles it so the center stays easy to find. In the two spiral kinds a faint orange line runs behind the squares from the center outward in the order the spiral was filled and the squares switch between a plain background and a gray background each time the spiral starts over (at every A in the alphabet spiral and at every 0 in the number code spiral) so each full run from A to Z or from 0 to 9 shows up as one band of the same shade. Both pictures show the same grid. The left picture counts words of any length and the right picture counts only words of 4 or more letters. Each word gets its own colored outline (the same color as its word button) and is lit up only one time per grid even when the word appears many times. With "No sharing" no square can belong to two words so every outline stands apart: the program picks the longest words first (because long words are the rarest) and among words of the same length it picks the copy closest to the center square and a word whose closest copy runs into a square already taken moves to its next closest copy that is still free. With "Sharing allowed" every word lights up at the copy closest to the center square even when the outlines pile on top of each other. The alphabet spiral puts the chosen letter in the center square and runs the alphabet outward in a square spiral (right then up then left then down with longer and longer runs) and starts over at A after Z. A shuffled grid uses exactly the same letters as the spiral that starts at A and mixes them into random squares so every letter keeps the same count. Words are read in straight lines in all 8 directions. A word counts when it sits among the 10000 most common English words with crude words left out and with three-letter words checked against a dictionary so short forms such as abc and omg are left out and with only these short words allowed at one or two letters: a and i and am and an and as and at and be and by and do and go and he and hi and if and in and is and it and me and my and no and of and oh and on and or and ox and so and to and up and us and we (8483 words in all and 8139 with 4 or more letters). Names of people and places and brands and abbreviations (such as asap and nasa and aka) and words written without their apostrophe (such as dont) and sexual words and the names of specific medications and numbing substances are left out so the list works like a Scrabble dictionary limited to common words. In the bigger grids the letters are left out of the drawing because the squares get too small to read and the lit squares still show where the words sit.</p>
+<p class="note" id="bestNote">A best arrangement uses exactly the same letters as the shuffled grids (every letter from A to Z appears the same number of times give or take one because the grid squares do not split evenly by 26) and a computer search moved those letters around to light up as many squares as it could under the "No sharing" rule. The search swapped two squares at a time and kept a swap whenever the count of lit squares went up (and sometimes kept a swap that lowered the count so the search could climb out of dead ends) and the grid shown is the best one the search reached in its time limit. A longer search could beat these records so each one is the best found so far and not a proven maximum. The records are scored with "No sharing" so switching to "Sharing allowed" shows a higher count from the same letters. A best number arrangement does the same thing with the numbers 0 through 9 (each number appears the same number of times give or take one just like in the shuffled number grids) so the words are spelled with the number code letters only.</p>
+<p class="note">The number code uses the shapes of the numbers: 0 is O and 1 is I or L and 2 is N and 3 is M and 4 is A or R and 5 is S and 6 is G and 7 is T and 8 is B and 9 is P. The number code spiral puts the chosen number in the center square and runs 0 through 9 outward in the same square spiral and starts over at 0 after 9. A square holding 1 can read as I or L and a square holding 4 can read as A or R so each word picks whichever letter it needs. When one run of numbers spells more than one word the word button shows every word that fits (such as print and paint) and the picture uses the most common one. Shuffled numbers use exactly the same numbers as the number code spiral that starts at 0. 634 of the common words can be written with these 12 letters and 540 of them have 4 or more letters. The number grids open with "Letters" so every square shows the letter form of its number and the program decides the letter for each 1 and each 4 only after the words are found: a square inside a word shows the letter that word needs (I or L for 1 and A or R for 4) while a square outside every word shows the first choice (I for 1 and A for 4). With "Numbers" the squares keep their numbers so you can work out the word from the lit squares.</p>
+<p class="note">One AI model (Claude) made this page for the author of this repository. No other person has reviewed it yet.</p>
+</main>
+<script>
+const WORDS='__WORDS__'.split(' ');
+const RANK=new Map();WORDS.forEach((w,i)=>RANK.set(w,i+1));
+const MAXLEN=Math.max(...WORDS.map(w=>w.length));
+const A='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+let mode='spiral',start=19,digitStart=4,shuffle=1,size=15,focus=null,view='let',share=false,bestFor=1;
+const BEST=__BEST__;const CBEST=__CBEST__;
+const CODE={O:'0',I:'1',L:'1',N:'2',M:'3',A:'4',R:'4',S:'5',G:'6',T:'7',B:'8',P:'9'};const BASE='OINMASGTBP';
+const PAT=new Map();WORDS.forEach(w=>{if([...w].every(ch=>CODE[ch])){const p=[...w].map(ch=>CODE[ch]).join('');if(!PAT.has(p))PAT.set(p,[]);PAT.get(p).push(w)}});
+const PATMAX=Math.max(...[...PAT.keys()].map(p=>p.length));
+const isCode=()=>mode==='code'||mode==='codeShuffle'||mode==='codeBest';
+function spiralCoords(S){let x=0,y=0;const c=[[0,0]];let step=1,d=0;const dirs=[[1,0],[0,1],[-1,0],[0,-1]];
+ while(c.length<S*S){for(let t=0;t<2&&c.length<S*S;t++){const[dx,dy]=dirs[d%4];for(let k=0;k<step&&c.length<S*S;k++){x+=dx;y+=dy;c.push([x,y])}d++}step++}return c}
+function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return((t^(t>>>14))>>>0)/4294967296}}
+function build(){const S=size,c=spiralCoords(S);let letters;
+ if(mode==='spiral')letters=c.map((_,n)=>A[(start+n)%26]);
+ else if(mode==='code')letters=c.map((_,n)=>String((digitStart+n)%10));
+ else if(mode==='codeBest'){const s=CBEST[bestFor][S],h=(S-1)/2;letters=c.map(([x,y])=>s[(y+h)*S+(x+h)])}
+ else if(mode==='best'){const s=BEST[bestFor][S],h=(S-1)/2;letters=c.map(([x,y])=>s[(y+h)*S+(x+h)])}
+ else{letters=c.map((_,n)=>mode==='shuffle'?A[n%26]:String(n%10));const r=rng(shuffle*7919+S+(mode==='codeShuffle'?100003:0));for(let i=letters.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[letters[i],letters[j]]=[letters[j],letters[i]]}}
+ const grid=new Map();c.forEach(([x,y],n)=>grid.set(x+','+y,letters[n]));return{c,grid}}
+function find(grid,S,minLen){const h=(S-1)/2;const copies=[];const dirs=[[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,-1],[1,-1],[-1,1]];
+ for(let x0=-h;x0<=h;x0++)for(let y0=-h;y0<=h;y0++){const dist=x0*x0+y0*y0;for(const[dx,dy]of dirs){let s='';const cells=[];
+  for(let k=0;k<MAXLEN;k++){const key=(x0+dx*k)+','+(y0+dy*k);const ch=grid.get(key);if(!ch)break;s+=ch;cells.push(key);
+   if(isCode()){if(s.length>=minLen&&PAT.has(s)){const ws=PAT.get(s);copies.push({w:ws[0],dist,cells:cells.slice(),all:ws})}if(s.length>=PATMAX)break}
+   else if(s.length>=minLen&&RANK.has(s))copies.push({w:s,dist,cells:cells.slice()})}}}
+ const best=new Map();
+ if(share){for(const o of copies){const old=best.get(o.w);if(!old||o.dist<old.dist)best.set(o.w,o)}return best}
+ copies.sort((a,b)=>(b.cells.length-a.cells.length)||(a.dist-b.dist)||(RANK.get(a.w)-RANK.get(b.w)));
+ const used=new Set();
+ for(const o of copies){if(best.has(o.w)||o.cells.some(k=>used.has(k)))continue;best.set(o.w,o);o.cells.forEach(k=>used.add(k))}
+ return best}
+const PALETTE=['#1D9E75','#D85A30','#7F77DD','#BA7517','#378ADD','#D4537E','#639922','#E24B4A','#0F6E56','#993C1D','#534AB7','#185FA5'];
+let COLOR=new Map();
+function capsule(p0,p1,r,col,strong){const dx=p1[0]-p0[0],dy=p1[1]-p0[1],L=Math.hypot(dx,dy);
+ if(L<0.01)return `<circle cx="${p0[0].toFixed(2)}" cy="${p0[1].toFixed(2)}" r="${r.toFixed(2)}" fill="${col}" fill-opacity="${strong?0.35:0.2}" stroke="${col}" stroke-width="${strong?1.6:1.1}"/>`;
+ const ux=dx/L,uy=dy/L,vx=-uy*r,vy=ux*r;const f=v=>v.toFixed(2);
+ const d=`M${f(p0[0]+vx)} ${f(p0[1]+vy)}L${f(p1[0]+vx)} ${f(p1[1]+vy)}A${f(r)} ${f(r)} 0 0 0 ${f(p1[0]-vx)} ${f(p1[1]-vy)}L${f(p0[0]-vx)} ${f(p0[1]-vy)}A${f(r)} ${f(r)} 0 0 0 ${f(p0[0]+vx)} ${f(p0[1]+vy)}Z`;
+ return `<path d="${d}" fill="${col}" fill-opacity="${strong?0.35:0.2}" stroke="${col}" stroke-width="${strong?1.6:1.1}"/>`}
+function picture(id,c,grid,S,found){const shown=new Map();for(const[w,v]of found)if(!focus||w===focus)v.cells.forEach((k,i)=>{if(!shown.has(k))shown.set(k,w[i])});
+ const label=key=>{const ch=grid.get(key);if(!isCode()||view==='num')return ch;return shown.get(key)||BASE[+ch]};
+ const h=(S-1)/2,cs=190/S,off=5;let out='';const showLetters=cs>=8;const fs=Math.min(12,cs*0.62);
+ const ctr=key=>{const[x,y]=key.split(',').map(Number);return[off+(x+h)*cs+cs/2,off+(h-y)*cs+cs/2]};
+ if(mode==='spiral'||mode==='code'){let d='';c.forEach(([x,y],i)=>{d+=(i?'L':'M')+(off+(x+h)*cs+cs/2).toFixed(2)+' '+(off+(h-y)*cs+cs/2).toFixed(2)});
+  out+=`<path d="${d}" fill="none" stroke="#D85A30" stroke-opacity="0.22" stroke-width="${Math.max(0.6,cs*0.12).toFixed(2)}" stroke-linejoin="round"/>`}
+ const spiralKind=(mode==='spiral'||mode==='code'),cyc=mode==='spiral'?26:10,first=mode==='spiral'?start:digitStart;
+ c.forEach(([x,y],n)=>{const px=off+(x+h)*cs,py=off+(h-y)*cs,center=(x===0&&y===0);const band=spiralKind&&(Math.floor((first+n)/cyc)%2===1);
+  out+=`<rect x="${(px+0.3).toFixed(2)}" y="${(py+0.3).toFixed(2)}" width="${(cs-0.6).toFixed(2)}" height="${(cs-0.6).toFixed(2)}" rx="${Math.min(2,cs/6).toFixed(1)}" fill="${center?'#D85A30':band?'#888780':'none'}" fill-opacity="${center?0.35:band?0.3:0}" stroke="#888780" stroke-width="0.2"/>`});
+ const list=[...found.keys()].filter(w=>!focus||w===focus).sort((a,b)=>b.length-a.length);
+ for(const w of list){const v=found.get(w);out+=capsule(ctr(v.cells[0]),ctr(v.cells[v.cells.length-1]),cs*0.42,COLOR.get(w)||'#1D9E75',!!focus)}
+ if(showLetters)for(const[x,y]of c){const key=x+','+y,px=off+(x+h)*cs,py=off+(h-y)*cs,on=shown.has(key);
+  out+=`<text x="${(px+cs/2).toFixed(2)}" y="${(py+cs/2+fs*0.36).toFixed(2)}" text-anchor="middle" font-size="${fs.toFixed(1)}" font-family="system-ui, sans-serif" font-weight="${on?600:400}" fill="currentColor" opacity="${on?1:0.6}">${label(key)}</text>`}
+ const cx=off+h*cs,cy=off+h*cs,sw=Math.max(1.2,Math.min(3,cs*0.16));
+ out+=`<rect x="${(cx-sw/2+0.3).toFixed(2)}" y="${(cy-sw/2+0.3).toFixed(2)}" width="${(cs+sw-0.6).toFixed(2)}" height="${(cs+sw-0.6).toFixed(2)}" rx="${Math.min(3,cs/5).toFixed(1)}" fill="none" stroke="#D85A30" stroke-width="${sw.toFixed(2)}"/>`;
+ if(cs<8)out+=`<circle cx="${(cx+cs/2).toFixed(2)}" cy="${(cy+cs/2).toFixed(2)}" r="${(cs*2.4).toFixed(2)}" fill="none" stroke="#D85A30" stroke-width="1.4"/>`;
+ document.getElementById(id).innerHTML=out}
+function chips(id,found,other){const box=document.getElementById(id);box.innerHTML='';const words=[...found.keys()].sort((a,b)=>RANK.get(a)-RANK.get(b));
+ words.forEach(w=>{const b=document.createElement('button');b.className='word'+(w===focus?' on':'');const col=COLOR.get(w)||'#1D9E75';b.style.borderColor=col;b.style.borderWidth='2px';b.innerHTML='<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:'+col+';margin-right:6px;vertical-align:0"></span>'+(found.get(w).all?found.get(w).all.join(' / '):w).toLowerCase();b.onclick=()=>{focus=(focus===w)?null:w;draw()};box.appendChild(b)});
+ if(!words.length){const s=document.createElement('span');s.className='label';s.textContent='No words found';box.appendChild(s)}return words.length}
+function draw(){const S=size,{c,grid}=build();const any=find(grid,S,1),four=find(grid,S,4);
+ if(focus&&!any.has(focus))focus=null;
+ COLOR=new Map();[...any.keys()].sort((a,b)=>RANK.get(a)-RANK.get(b)).forEach((w,i)=>COLOR.set(w,PALETTE[i%PALETTE.length]));
+ picture('gAny',c,grid,S,any);picture('gFour',c,grid,S,four);
+ const nAny=chips('chipsAny',any),nFour=chips('chipsFour',four);
+ let letters=0;for(const v of any.values())letters+=v.cells.length;
+ const lit=f=>{const s=new Set();for(const v of f.values())v.cells.forEach(k=>s.add(k));return s.size};const lA=lit(any),lF=lit(four),pc=n=>Math.round(1000*n/(S*S))/10;
+ document.getElementById('tAny').innerHTML='Any length<br><b>'+nAny+'</b> words<br><b>'+lA+'</b> squares lit ('+pc(lA)+'%)';
+ document.getElementById('tFour').innerHTML='4 or more letters<br><b>'+nFour+'</b> words<br><b>'+lF+'</b> squares lit ('+pc(lF)+'%)';
+ const what=mode==='spiral'?('Alphabet spiral with <b>'+A[start]+'</b> in the center square'):mode==='shuffle'?('Shuffled letters <b>number '+shuffle+'</b> (same letters as the spiral that starts at A)'):mode==='code'?('Number code spiral with <b>'+digitStart+'</b> in the center square'):mode==='codeBest'?('Best number arrangement found for <b>'+(bestFor===1?'words of any length':'words of 4 or more letters')+'</b> (same numbers as the shuffled number grids)'):mode==='best'?('Best arrangement found for <b>'+(bestFor===1?'words of any length':'words of 4 or more letters')+'</b> (same letters as the shuffled grids)'):('Shuffled numbers <b>number '+shuffle+'</b> (same numbers as the number code spiral that starts at 0)');
+ document.getElementById('strip').innerHTML=what+' · Grid <b>'+S+' by '+S+'</b> · '+(share?'Words may share squares':'<b>No sharing</b> of squares')+' · Words of any length: <b>'+nAny+'</b> · Words of 4 or more letters: <b>'+nFour+'</b>'+(focus?' · Lit up: <b>'+focus.toLowerCase()+'</b>':'');
+ [['mSpiral','spiral'],['mShuffle','shuffle'],['mCode','code'],['mCodeShuffle','codeShuffle'],['mBest','best'],['mCodeBest','codeBest']].forEach(([id,m])=>document.getElementById(id).classList.toggle('on',mode===m));
+ document.getElementById('spiralRow').style.display=mode==='spiral'?'flex':'none';document.getElementById('codeRow').style.display=mode==='code'?'flex':'none';
+ document.getElementById('shuffleRow').style.display=(mode==='shuffle'||mode==='codeShuffle')?'flex':'none';document.getElementById('showRow').style.display=isCode()?'flex':'none';document.getElementById('bestRow').style.display=(mode==='best'||mode==='codeBest')?'flex':'none';document.getElementById('b1').classList.toggle('on',bestFor===1);document.getElementById('b4').classList.toggle('on',bestFor===4);
+ document.getElementById('oNo').classList.toggle('on',!share);document.getElementById('oYes').classList.toggle('on',share);document.getElementById('vNum').classList.toggle('on',view==='num');document.getElementById('vLet').classList.toggle('on',view==='let');
+ [15,21,31,41].forEach(z=>document.getElementById('z'+z).classList.toggle('on',z===S));
+ document.getElementById('hPrev').disabled=(shuffle<=1)}
+document.getElementById('mSpiral').onclick=()=>{mode='spiral';focus=null;draw()};
+document.getElementById('mShuffle').onclick=()=>{mode='shuffle';focus=null;draw()};
+document.getElementById('sPrev').onclick=()=>{start=(start+25)%26;focus=null;draw()};
+document.getElementById('sNext').onclick=()=>{start=(start+1)%26;focus=null;draw()};
+document.getElementById('sBest').onclick=()=>{start=19;focus=null;draw()};
+document.getElementById('mCodeBest').onclick=()=>{mode='codeBest';focus=null;draw()};
+document.getElementById('mBest').onclick=()=>{mode='best';focus=null;draw()};
+document.getElementById('b1').onclick=()=>{bestFor=1;focus=null;draw()};
+document.getElementById('b4').onclick=()=>{bestFor=4;focus=null;draw()};
+document.getElementById('mCode').onclick=()=>{mode='code';focus=null;draw()};
+document.getElementById('mCodeShuffle').onclick=()=>{mode='codeShuffle';focus=null;draw()};
+document.getElementById('cPrev').onclick=()=>{digitStart=(digitStart+9)%10;focus=null;draw()};
+document.getElementById('cNext').onclick=()=>{digitStart=(digitStart+1)%10;focus=null;draw()};
+document.getElementById('cBest').onclick=()=>{digitStart=4;focus=null;draw()};
+document.getElementById('oNo').onclick=()=>{share=false;focus=null;draw()};
+document.getElementById('oYes').onclick=()=>{share=true;focus=null;draw()};
+document.getElementById('vNum').onclick=()=>{view='num';draw()};
+document.getElementById('vLet').onclick=()=>{view='let';draw()};
+document.getElementById('hPrev').onclick=()=>{if(shuffle>1)shuffle--;focus=null;draw()};
+document.getElementById('hNext').onclick=()=>{shuffle++;focus=null;draw()};
+[15,21,31,41].forEach(z=>document.getElementById('z'+z).onclick=()=>{size=z;focus=null;draw()});
+draw();
+</script>
+</body>
+</html>

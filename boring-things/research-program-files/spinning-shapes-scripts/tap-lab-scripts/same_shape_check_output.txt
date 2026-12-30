@@ -1,0 +1,5 @@
+largest gap between the spinning strip and the rolling strip over 2 full turns: 1.5e-15 of a unit (the loop is 2.1 units wide)
+roll speed 0.5 of the spin speed: farthest mismatch 0.005
+roll speed 0.4 of the spin speed: farthest mismatch 0.091
+roll speed 1.0 of the spin speed: farthest mismatch 0.386
+a spot on the edge moves from 0.59 to 1.51 away from the middle of the loop so a short piece of edge stretches 2.56 times

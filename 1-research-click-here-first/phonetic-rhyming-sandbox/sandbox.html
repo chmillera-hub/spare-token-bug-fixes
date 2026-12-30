@@ -1,0 +1,1627 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found]){display:none!important}</style></head><body>
+<title>Phonetic Rhyming Sandbox</title>
+<style>
+:root {
+  --ink: #24292e;
+  --paper: #f7f5f0;
+  --panel: #ffffff;
+  --border: #d7d2c7;
+  --accent: #3a6ea5;
+
+  --plosive-voiced: #ef5350;
+  --plosive-voiced-bg: #fdecea;
+  --plosive-airy: #ef5350;
+  --plosive-airy-bg: #ffffff;
+
+  --fricative-voiced: #ffa000;
+  --fricative-voiced-bg: #fff3d6;
+  --fricative-airy: #ffa000;
+  --fricative-airy-bg: #ffffff;
+
+  --nasal-voiced: #43a047;
+  --nasal-voiced-bg: #e6f4e8;
+
+  --vowel-open: #8e5fd0;
+  --vowel-open-bg: #f1e9fb;
+  --vowel-medium: #00897b;
+  --vowel-medium-bg: #e2f5f3;
+  --vowel-small: #1e88e5;
+  --vowel-small-bg: #e6f1fc;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "header header"
+    "main   aside";
+  min-height: 100vh;
+}
+
+header {
+  grid-area: header;
+  padding: 1.25rem 1.5rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel);
+}
+header h1 { margin: 0 0 0.35rem; font-size: 1.5rem; }
+.instructions { margin: 0; color: #555; max-width: 68ch; font-size: 0.95rem; }
+
+/* min-width: 0 overrides the grid item default of min-width: auto —
+   without it, main can't shrink narrower than its widest unbroken content
+   (a row of slot-cards), and the whole page scrolls sideways on a phone
+   instead of just the card row scrolling within its own row. */
+main { grid-area: main; padding: 1.5rem; min-width: 0; }
+aside { grid-area: aside; padding: 1.5rem; border-left: 1px solid var(--border); background: var(--panel); min-width: 0; }
+
+h2 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+h3 { font-size: 0.95rem; margin: 1rem 0 0.4rem; }
+
+/* ---------- Word rows ---------- */
+
+.row-block {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.row-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.word-name { font-size: 0.9rem; color: #444; display: flex; align-items: center; gap: 0.35rem; }
+.word-name input {
+  font-size: 0.95rem;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  min-width: 10rem;
+}
+
+#preset-select {
+  margin-left: auto;
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.slots {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding: 0.5rem 0.25rem 0.75rem;
+}
+
+.row-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.row-controls button, #save-pair, .log-controls button {
+  font-size: 0.85rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+.row-controls button:hover, #save-pair:hover, .log-controls button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.phonetic-readout {
+  font-family: "Consolas", "Menlo", monospace;
+  font-size: 1rem;
+  color: #333;
+  background: #f0eee6;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  min-height: 1.6em;
+}
+
+.row-arrow {
+  text-align: center;
+  margin: 0.75rem 0;
+}
+.row-arrow button {
+  font-size: 0.9rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+.row-arrow button:hover { opacity: 0.9; }
+
+#save-pair {
+  margin-top: 0.75rem;
+  background: var(--nasal-voiced-bg);
+  border-color: var(--nasal-voiced);
+  color: #1b5e20;
+  font-weight: 600;
+}
+
+/* ---------- Draw Your Hand (the randomizer) ---------- */
+
+#draft-section { margin-bottom: 1.5rem; }
+#draft-section .row-head { margin-bottom: 0.35rem; }
+#draft-section h3 { margin-top: 1rem; }
+
+#new-hand {
+  margin-left: auto;
+  font-size: 0.9rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+#new-hand:hover { opacity: 0.9; }
+
+.hand-tray {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border: 2px dashed var(--border);
+  border-radius: 10px;
+  min-height: 92px;
+  background: #fdfcf9;
+}
+
+.hand-card, .build-slot .mini-card {
+  width: 64px;
+  height: 64px;
+  border-radius: 6px;
+  border: 2px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1rem;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  flex-shrink: 0;
+}
+.hand-card:active, .build-slot .mini-card:active { cursor: grabbing; }
+.hand-card .symbol, .build-slot .mini-card .symbol { font-weight: 700; font-size: 0.95rem; line-height: 1; }
+.hand-card .example, .build-slot .mini-card .example { font-size: 0.6rem; font-style: italic; opacity: 0.75; line-height: 1; }
+
+.build-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.5rem 0.25rem;
+  min-height: 84px;
+}
+
+.build-slot {
+  width: 70px;
+  height: 70px;
+  border: 2px dashed #c9c3b4;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b7b0a0;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+  background: #fff;
+  transition: background 0.1s, border-color 0.1s;
+}
+.build-slot.filled { border-style: solid; padding: 0; cursor: grab; }
+.build-slot.drag-over { background: #eaf2fb; border-color: var(--accent); }
+
+.lock-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+#lock-in {
+  font-size: 0.9rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--nasal-voiced);
+  background: var(--nasal-voiced-bg);
+  color: #1b5e20;
+  font-weight: 600;
+  cursor: pointer;
+}
+#lock-in:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.lock-message {
+  margin: 0.6rem 0 0;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  background: var(--nasal-voiced-bg);
+  border: 1px solid var(--nasal-voiced);
+  color: #1b5e20;
+  font-size: 0.88rem;
+}
+
+/* ---------- Slot cards (the core new component) ----------
+   Each slot shows an ENTIRE sound family as a vertical table, so the
+   user can scan every alternative sound at that position at a glance,
+   the way the original paper reference cards read. ------------------- */
+
+.slot-card {
+  flex: 0 0 auto;
+  /* Sized so exactly 3 cards always fill one row's width without
+     scrolling — the most common word length — while a 4th+ card still
+     overflows into the row's own horizontal scroll. 100% here resolves
+     against .slots' actual content width, so this adapts to any screen
+     rather than assuming one phone's viewport; it caps at 176px so
+     desktop, where 3 already fit easily, keeps its current card size. */
+  width: clamp(92px, calc((100% - 1.5rem) / 3), 176px);
+  border: 2px solid #333;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+  transition: box-shadow 0.1s;
+}
+.slot-card.drop-target {
+  box-shadow: inset 0 0 0 3px var(--accent);
+}
+/* Tap-to-reorder selection (the touch-friendly alternative to dragging) —
+   a distinct amber ring so it never reads as the same state as a live
+   drag's blue drop-target ring above. */
+.slot-card.reorder-selected {
+  box-shadow: inset 0 0 0 3px #d68a00;
+}
+.slot-card.reorder-selected .slot-card-head {
+  background: #5a4200;
+}
+
+.slot-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2f2f2f;
+  color: #fff;
+  padding: 0.3rem 0.4rem;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.slot-card-head:active { cursor: grabbing; }
+.slot-card-head .pile-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+  flex: 1;
+  line-height: 1.15;
+}
+.slot-card-head button {
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 1.05rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.slot-card-head button:hover { background: rgba(255,255,255,0.2); }
+
+.slot-card-rows { display: flex; flex-direction: column; }
+
+.sound-row {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.5rem;
+  border-bottom: 1px solid #eee2;
+  border-left: 4px solid transparent;
+  cursor: pointer;
+  background: #fff;
+  color: #888;
+}
+.sound-row:last-child { border-bottom: none; }
+.sound-row:hover { background: #f5f4ef; }
+.sound-row .symbol {
+  font-weight: 700;
+  font-size: 0.95rem;
+  border-right: 1px solid #ddd;
+  padding-right: 0.4rem;
+}
+.sound-row .example {
+  font-size: 0.78rem;
+  font-style: italic;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sound-row.active {
+  color: inherit;
+  font-weight: 600;
+}
+.sound-row.active .symbol { color: inherit; }
+
+/* Base category coloring — used by hand cards, build-row cards, and the
+   legend swatches (anywhere a chip needs its category color outside the
+   sound-row list above, which handles its own active/inactive state). */
+.cat-plosive-voiced   { background: var(--plosive-voiced-bg);   border-color: var(--plosive-voiced);   color: #8c1d18; }
+.cat-plosive-airy      { background: var(--plosive-airy-bg);     border-color: var(--plosive-airy);     color: #8c1d18; }
+.cat-fricative-voiced { background: var(--fricative-voiced-bg); border-color: var(--fricative-voiced); color: #7a4b00; }
+.cat-fricative-airy    { background: var(--fricative-airy-bg);   border-color: var(--fricative-airy);   color: #7a4b00; }
+.cat-nasal-voiced     { background: var(--nasal-voiced-bg);     border-color: var(--nasal-voiced);     color: #1b5e20; }
+.cat-vowel-open        { background: var(--vowel-open-bg);       border-color: var(--vowel-open);       color: #4a2b7a; }
+.cat-vowel-medium      { background: var(--vowel-medium-bg);     border-color: var(--vowel-medium);     color: #00443c; }
+.cat-vowel-small       { background: var(--vowel-small-bg);      border-color: var(--vowel-small);      color: #0d3d70; }
+
+/* Active-row coloring per category, matching the legend. */
+.sound-row.active.cat-plosive-voiced   { background: var(--plosive-voiced-bg);   border-left-color: var(--plosive-voiced); }
+.sound-row.active.cat-plosive-airy      { background: var(--plosive-airy-bg);     border-left-color: var(--plosive-airy); }
+.sound-row.active.cat-fricative-voiced { background: var(--fricative-voiced-bg); border-left-color: var(--fricative-voiced); }
+.sound-row.active.cat-fricative-airy    { background: var(--fricative-airy-bg);   border-left-color: var(--fricative-airy); }
+.sound-row.active.cat-nasal-voiced     { background: var(--nasal-voiced-bg);     border-left-color: var(--nasal-voiced); }
+.sound-row.active.cat-vowel-open        { background: var(--vowel-open-bg);       border-left-color: var(--vowel-open); }
+.sound-row.active.cat-vowel-medium      { background: var(--vowel-medium-bg);     border-left-color: var(--vowel-medium); }
+.sound-row.active.cat-vowel-small       { background: var(--vowel-small-bg);      border-left-color: var(--vowel-small); }
+
+/* ---------- Reference aside ---------- */
+
+.pile-index { margin: 0; padding-left: 1.2rem; font-size: 0.85rem; color: #444; }
+.pile-index li { margin-bottom: 0.3rem; }
+
+.legend { border-top: 1px solid var(--border); padding-top: 0.5rem; margin-top: 0.75rem; }
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  margin-bottom: 0.25rem;
+  color: #444;
+}
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 2px solid;
+  display: inline-block;
+}
+
+/* ---------- Log ---------- */
+
+#log-section {
+  margin-top: 1.5rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+}
+.log-head { display: flex; justify-content: space-between; align-items: center; }
+.log-empty { color: #888; font-size: 0.9rem; }
+#rhyme-log { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+#rhyme-log li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+  font-family: "Consolas", "Menlo", monospace;
+}
+#rhyme-log li button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  color: #a33;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 900px) {
+  body { grid-template-columns: 1fr; grid-template-areas: "header" "main" "aside"; }
+  aside { border-left: none; border-top: 1px solid var(--border); }
+}
+
+</style>
+<header>
+  <h1>Phonetic Rhyming Sandbox</h1>
+  <p class="instructions">
+    Deal a hand, drag cards down to spell a real word, lock it in, then swap sounds in the
+    sandbox row below to find rhymes. To reorder the sounds in a word: drag a card's dark
+    header, or on a touchscreen tap it once and tap where you want it to land.
+  </p>
+</header>
+
+<main>
+  <section id="draft-section" class="row-block">
+    <div class="row-head">
+      <h2>Draw Your Hand</h2>
+      <button type="button" id="new-hand">&#127922; New hand</button>
+    </div>
+    <p class="instructions">
+      10 cards, 3&ndash;5 of them vowels. Drag a card down into the build row (or click it to
+      drop it in the next open slot), in the order you want it read. A real word is always
+      hiding in there somewhere &mdash; find it, type what you spelled, and lock it in.
+    </p>
+    <div class="hand-tray" id="hand-cards"></div>
+
+    <h3>Your Build</h3>
+    <div class="build-row" id="build-slots"></div>
+    <div class="row-foot">
+      <div class="row-controls">
+        <button type="button" id="add-build-slot">+ slot</button>
+        <button type="button" id="remove-build-slot">&minus; slot</button>
+        <button type="button" id="clear-build">Clear build</button>
+      </div>
+      <div class="phonetic-readout" id="readout-build"></div>
+    </div>
+    <div class="lock-row">
+      <label class="word-name">Word:
+        <input type="text" id="drafted-word-name" placeholder="what did you spell?">
+      </label>
+      <button type="button" id="lock-in">&#128274; Lock it in</button>
+    </div>
+    <p id="lock-message" class="lock-message" hidden></p>
+  </section>
+
+  <section id="word-rows">
+
+    <div class="row-block" id="original-block">
+      <div class="row-head">
+        <h2>Original Word</h2>
+        <label class="word-name">Word:
+          <input type="text" id="original-word-name" placeholder="e.g. boat">
+        </label>
+        <select id="preset-select">
+          <option value="">Load example&hellip;</option>
+        </select>
+      </div>
+      <div class="slots" id="row-original"></div>
+      <div class="row-foot">
+        <div class="row-controls">
+          <button type="button" class="add-slot" data-row="original">+ sound</button>
+          <button type="button" class="remove-slot" data-row="original">&minus; sound</button>
+          <button type="button" class="clear-row" data-row="original">Reset row</button>
+        </div>
+        <div class="phonetic-readout" id="readout-original"></div>
+      </div>
+    </div>
+
+    <div class="row-arrow">
+      <button type="button" id="copy-down">&#8595; Copy down to Sandbox</button>
+    </div>
+
+    <div class="row-block" id="sandbox-block">
+      <div class="row-head">
+        <h2>Rhyme Sandbox</h2>
+        <label class="word-name">Your word:
+          <input type="text" id="sandbox-word-name" placeholder="what does this spell?">
+        </label>
+      </div>
+      <div class="slots" id="row-sandbox"></div>
+      <div class="row-foot">
+        <div class="row-controls">
+          <button type="button" class="add-slot" data-row="sandbox">+ sound</button>
+          <button type="button" class="remove-slot" data-row="sandbox">&minus; sound</button>
+          <button type="button" class="clear-row" data-row="sandbox">Reset row</button>
+        </div>
+        <div class="phonetic-readout" id="readout-sandbox"></div>
+      </div>
+      <button type="button" id="save-pair">Save this rhyme</button>
+    </div>
+  </section>
+
+  <section id="log-section">
+    <div class="log-head">
+      <h2>Discovered Rhymes</h2>
+      <div class="log-controls">
+        <button type="button" id="copy-log">Copy list</button>
+        <button type="button" id="clear-log">Clear list</button>
+      </div>
+    </div>
+    <p id="log-empty" class="log-empty">Nothing saved yet &mdash; build a rhyme above and click &ldquo;Save this rhyme&rdquo;.</p>
+    <ul id="rhyme-log"></ul>
+  </section>
+</main>
+
+<aside id="reference">
+  <h2>Sound Families</h2>
+  <ol class="pile-index" id="pile-index"></ol>
+
+  <div class="legend">
+    <h3>Legend</h3>
+    <div class="legend-row"><span class="swatch cat-plosive-voiced"></span> Plosive &ndash; voiced</div>
+    <div class="legend-row"><span class="swatch cat-plosive-airy"></span> Plosive &ndash; airy</div>
+    <div class="legend-row"><span class="swatch cat-fricative-voiced"></span> Fricative &ndash; voiced</div>
+    <div class="legend-row"><span class="swatch cat-fricative-airy"></span> Fricative &ndash; airy</div>
+    <div class="legend-row"><span class="swatch cat-nasal-voiced"></span> Nasal &ndash; voiced</div>
+    <div class="legend-row"><span class="swatch cat-vowel-open"></span> Vowel &ndash; open</div>
+    <div class="legend-row"><span class="swatch cat-vowel-medium"></span> Vowel &ndash; medium</div>
+    <div class="legend-row"><span class="swatch cat-vowel-small"></span> Vowel &ndash; small</div>
+  </div>
+</aside>
+<script>
+"use strict";
+
+/* ---------------------------------------------------------------------
+ * Sound data — transcribed from the phonetic spelling reference cards.
+ * Each pile corresponds to one manner/voicing (or vowel) group and is
+ * labeled the way the reference cards are (Consonants 1-5, Vowels 1-3).
+ * ------------------------------------------------------------------- */
+const PILES = [
+  {
+    id: "consonants-1",
+    label: "Consonants 1",
+    category: "Plosive – voiced",
+    cls: "cat-plosive-voiced",
+    type: "consonant",
+    cards: [
+      { symbol: "b", example: "bore" },
+      { symbol: "d", example: "duel" },
+      { symbol: "g", example: "gown" },
+      { symbol: "w", example: "water" },
+      { symbol: "qu", example: "quarter" },
+    ],
+  },
+  {
+    id: "consonants-2",
+    label: "Consonants 2",
+    category: "Fricative – voiced",
+    cls: "cat-fricative-voiced",
+    type: "consonant",
+    cards: [
+      { symbol: "j", example: "justice" },
+      { symbol: "v", example: "vowel" },
+      { symbol: "z", example: "zap" },
+      { symbol: "zh", example: "garage" },
+      { symbol: "TH", example: "this" },
+      { symbol: "l", example: "lard" },
+      { symbol: "r", example: "rarity" },
+      { symbol: "yh", example: "yarn" },
+    ],
+  },
+  {
+    id: "consonants-3",
+    label: "Consonants 3",
+    category: "Nasal – voiced",
+    cls: "cat-nasal-voiced",
+    type: "consonant",
+    cards: [
+      { symbol: "m", example: "may" },
+      { symbol: "n", example: "knot" },
+      { symbol: "ng", example: "pang" },
+    ],
+  },
+  {
+    id: "consonants-4",
+    label: "Consonants 4",
+    category: "Plosive – airy",
+    cls: "cat-plosive-airy",
+    type: "consonant",
+    cards: [
+      { symbol: "p", example: "pen" },
+      { symbol: "t", example: "tin" },
+      { symbol: "k", example: "cost" },
+      { symbol: "h", example: "hire" },
+    ],
+  },
+  {
+    id: "consonants-5",
+    label: "Consonants 5",
+    category: "Fricative – airy",
+    cls: "cat-fricative-airy",
+    type: "consonant",
+    cards: [
+      { symbol: "f", example: "fence" },
+      { symbol: "th", example: "think" },
+      { symbol: "s", example: "safe" },
+      { symbol: "sh", example: "shire" },
+      { symbol: "ch", example: "chess" },
+    ],
+  },
+  {
+    id: "vowels-1",
+    label: "Vowels 1",
+    category: "Open – voiced",
+    cls: "cat-vowel-open",
+    type: "vowel",
+    cards: [
+      { symbol: "ah", example: "plot" },
+      { symbol: "uh", example: "pup" },
+      { symbol: "aw", example: "palm" },
+      { symbol: "ay", example: "play" },
+      { symbol: "a", example: "path" },
+    ],
+  },
+  {
+    id: "vowels-2",
+    label: "Vowels 2",
+    category: "Medium – voiced",
+    cls: "cat-vowel-medium",
+    type: "vowel",
+    cards: [
+      { symbol: "eh", example: "pen" },
+      { symbol: "ih", example: "pinch" },
+      { symbol: "ee", example: "peace" },
+      { symbol: "eye", example: "pyre" },
+      { symbol: "air", example: "parrot" },
+    ],
+  },
+  {
+    id: "vowels-3",
+    label: "Vowels 3",
+    category: "Small – voiced",
+    cls: "cat-vowel-small",
+    type: "vowel",
+    cards: [
+      { symbol: "oh", example: "poor" },
+      { symbol: "oo", example: "pool" },
+      { symbol: "yew", example: "pewter" },
+      { symbol: "ur", example: "purse" },
+      { symbol: "ar", example: "partner" },
+      { symbol: "ow", example: "power" },
+    ],
+  },
+];
+
+const PILE_BY_ID = {};
+PILES.forEach((pile) => (PILE_BY_ID[pile.id] = pile));
+
+// Short source codes (c1-c5, v1-v3) matching the "Consonants 1" / "Vowels 1"
+// numbering, so a readout can show which family each sound came from —
+// e.g. comparing "boat" (b(c1) -oh(v3) -t(c4)) to "vote" (v(c2) -oh(v3) -t(c4))
+// makes it obvious the swap moved from Consonants 1 to Consonants 2.
+const PILE_CODE = {};
+(() => {
+  let consonantCount = 0;
+  let vowelCount = 0;
+  PILES.forEach((pile) => {
+    if (pile.type === "consonant") {
+      consonantCount += 1;
+      PILE_CODE[pile.id] = `c${consonantCount}`;
+    } else {
+      vowelCount += 1;
+      PILE_CODE[pile.id] = `v${vowelCount}`;
+    }
+  });
+})();
+
+// Joins a token list the way the reference cards read: "b -oh -t" — no
+// leading dash on the first sound, every sound after it prefixed with "-".
+function joinTokens(tokens) {
+  return tokens.map((t, i) => (i === 0 ? t : `-${t}`)).join(" ");
+}
+
+// Plain readout, no source labels — used wherever there's no counterpart
+// word to compare against (e.g. the hand-drafting build row).
+function formatPlain(cards) {
+  return joinTokens(cards.map((c) => (c ? c.symbol : "_")));
+}
+
+// Diff-aware readout for a pair of words: a sound is tagged with its
+// source pile code, e.g. "r(c2)", only when that pile family doesn't
+// appear ANYWHERE in the other word — regardless of position or word
+// length. If a family shows up somewhere in both words, every sound from
+// it renders plain on both sides, even if it landed at a different index.
+// This avoids the cascade you get from comparing position-by-position,
+// where one word being longer/shorter shifts everything after it out of
+// alignment and mislabels sounds that never actually changed family.
+// e.g. "burp" (b -ur -p) -> "wart" (w -oh -r(c2) -t): only "r" is new,
+// since c1, v3 and c4 are each present somewhere in "burp" too.
+function formatCompared(cardsA, cardsB) {
+  const familiesIn = (cards) => new Set(cards.filter(Boolean).map((c) => c.pileId));
+  const familiesA = familiesIn(cardsA);
+  const familiesB = familiesIn(cardsB);
+
+  const tag = (cards, otherFamilies) =>
+    cards.map((c) => {
+      if (!c) return "_";
+      return otherFamilies.has(c.pileId) ? c.symbol : `${c.symbol}(${PILE_CODE[c.pileId]})`;
+    });
+
+  return {
+    a: joinTokens(tag(cardsA, familiesB)),
+    b: joinTokens(tag(cardsB, familiesA)),
+  };
+}
+
+// Keeps the Original Word and Rhyme Sandbox readouts diffed against each
+// other live, so editing one immediately shows which sounds still match.
+function renderReadouts() {
+  const { a, b } = formatCompared(state.original, state.sandbox);
+  document.getElementById("readout-original").textContent = a || "(no sounds yet)";
+  document.getElementById("readout-sandbox").textContent = b || "(no sounds yet)";
+}
+
+// Look up which pile a symbol belongs to, so presets can be defined by
+// symbol alone (e.g. "b") instead of repeating the pile id every time.
+const SYMBOL_INDEX = {};
+PILES.forEach((pile) => pile.cards.forEach((c) => (SYMBOL_INDEX[c.symbol] = { pileId: pile.id, ...c })));
+
+function slotFromSymbol(symbol) {
+  const found = SYMBOL_INDEX[symbol];
+  if (!found) throw new Error(`Unknown sound symbol: ${symbol}`);
+  return { pileId: found.pileId, symbol: found.symbol, example: found.example };
+}
+
+function defaultSlot() {
+  const pile = PILES[0];
+  return { pileId: pile.id, symbol: pile.cards[0].symbol, example: pile.cards[0].example };
+}
+
+const PRESETS = [
+  { word: "boat", symbols: ["b", "oh", "t"] },
+  { word: "cake", symbols: ["k", "ay", "k"] },
+  { word: "time", symbols: ["t", "eye", "m"] },
+  { word: "sheep", symbols: ["sh", "ee", "p"] },
+];
+
+/* ---------------------------------------------------------------------
+ * Word bank for the hand randomizer — every entry uses only symbols
+ * that exist in PILES above, so a hand built from one of these is
+ * always solvable by construction (see generateHand()).
+ * ------------------------------------------------------------------- */
+const WORD_BANK = [
+  { word: "boat", symbols: ["b", "oh", "t"] },
+  { word: "coat", symbols: ["k", "oh", "t"] },
+  { word: "goat", symbols: ["g", "oh", "t"] },
+  { word: "moat", symbols: ["m", "oh", "t"] },
+  { word: "note", symbols: ["n", "oh", "t"] },
+  { word: "vote", symbols: ["v", "oh", "t"] },
+  { word: "rope", symbols: ["r", "oh", "p"] },
+  { word: "hope", symbols: ["h", "oh", "p"] },
+  { word: "cake", symbols: ["k", "ay", "k"] },
+  { word: "lake", symbols: ["l", "ay", "k"] },
+  { word: "rake", symbols: ["r", "ay", "k"] },
+  { word: "wake", symbols: ["w", "ay", "k"] },
+  { word: "bake", symbols: ["b", "ay", "k"] },
+  { word: "game", symbols: ["g", "ay", "m"] },
+  { word: "name", symbols: ["n", "ay", "m"] },
+  { word: "same", symbols: ["s", "ay", "m"] },
+  { word: "fame", symbols: ["f", "ay", "m"] },
+  { word: "time", symbols: ["t", "eye", "m"] },
+  { word: "dime", symbols: ["d", "eye", "m"] },
+  { word: "lime", symbols: ["l", "eye", "m"] },
+  { word: "bike", symbols: ["b", "eye", "k"] },
+  { word: "hike", symbols: ["h", "eye", "k"] },
+  { word: "like", symbols: ["l", "eye", "k"] },
+  { word: "pike", symbols: ["p", "eye", "k"] },
+  { word: "side", symbols: ["s", "eye", "d"] },
+  { word: "ride", symbols: ["r", "eye", "d"] },
+  { word: "hide", symbols: ["h", "eye", "d"] },
+  { word: "wide", symbols: ["w", "eye", "d"] },
+  { word: "tide", symbols: ["t", "eye", "d"] },
+  { word: "five", symbols: ["f", "eye", "v"] },
+  { word: "hive", symbols: ["h", "eye", "v"] },
+  { word: "dive", symbols: ["d", "eye", "v"] },
+  { word: "wave", symbols: ["w", "ay", "v"] },
+  { word: "cave", symbols: ["k", "ay", "v"] },
+  { word: "save", symbols: ["s", "ay", "v"] },
+  { word: "gave", symbols: ["g", "ay", "v"] },
+  { word: "sheep", symbols: ["sh", "ee", "p"] },
+  { word: "jeep", symbols: ["j", "ee", "p"] },
+  { word: "deep", symbols: ["d", "ee", "p"] },
+  { word: "keep", symbols: ["k", "ee", "p"] },
+  { word: "queen", symbols: ["qu", "ee", "n"] },
+  { word: "teen", symbols: ["t", "ee", "n"] },
+  { word: "seen", symbols: ["s", "ee", "n"] },
+  { word: "bean", symbols: ["b", "ee", "n"] },
+  { word: "lean", symbols: ["l", "ee", "n"] },
+  { word: "moon", symbols: ["m", "oo", "n"] },
+  { word: "soon", symbols: ["s", "oo", "n"] },
+  { word: "noon", symbols: ["n", "oo", "n"] },
+  { word: "june", symbols: ["j", "oo", "n"] },
+  { word: "tune", symbols: ["t", "yew", "n"] },
+  { word: "cute", symbols: ["k", "yew", "t"] },
+  { word: "mute", symbols: ["m", "yew", "t"] },
+  { word: "cube", symbols: ["k", "yew", "b"] },
+  { word: "purse", symbols: ["p", "ur", "s"] },
+  { word: "curse", symbols: ["k", "ur", "s"] },
+  { word: "nurse", symbols: ["n", "ur", "s"] },
+  { word: "verse", symbols: ["v", "ur", "s"] },
+  { word: "park", symbols: ["p", "ar", "k"] },
+  { word: "dark", symbols: ["d", "ar", "k"] },
+  { word: "bark", symbols: ["b", "ar", "k"] },
+  { word: "shark", symbols: ["sh", "ar", "k"] },
+  { word: "shout", symbols: ["sh", "ow", "t"] },
+  { word: "south", symbols: ["s", "ow", "th"] },
+  { word: "mouth", symbols: ["m", "ow", "th"] },
+  { word: "couch", symbols: ["k", "ow", "ch"] },
+  { word: "pouch", symbols: ["p", "ow", "ch"] },
+  { word: "paint", symbols: ["p", "ay", "n", "t"] },
+  { word: "faint", symbols: ["f", "ay", "n", "t"] },
+  { word: "count", symbols: ["k", "ow", "n", "t"] },
+  { word: "mount", symbols: ["m", "ow", "n", "t"] },
+  { word: "toe", symbols: ["t", "oh"] },
+  { word: "go", symbols: ["g", "oh"] },
+  { word: "no", symbols: ["n", "oh"] },
+  { word: "so", symbols: ["s", "oh"] },
+  { word: "may", symbols: ["m", "ay"] },
+  { word: "day", symbols: ["d", "ay"] },
+  { word: "way", symbols: ["w", "ay"] },
+  { word: "say", symbols: ["s", "ay"] },
+  { word: "pay", symbols: ["p", "ay"] },
+  { word: "new", symbols: ["n", "yew"] },
+  { word: "few", symbols: ["f", "yew"] },
+  { word: "high", symbols: ["h", "eye"] },
+  { word: "my", symbols: ["m", "eye"] },
+  { word: "boo", symbols: ["b", "oo"] },
+  { word: "shoe", symbols: ["sh", "oo"] },
+  { word: "pat", symbols: ["p", "a", "t"] },
+  { word: "cat", symbols: ["k", "a", "t"] },
+  { word: "hat", symbols: ["h", "a", "t"] },
+  { word: "mat", symbols: ["m", "a", "t"] },
+  { word: "sat", symbols: ["s", "a", "t"] },
+  { word: "van", symbols: ["v", "a", "n"] },
+  { word: "fan", symbols: ["f", "a", "n"] },
+  { word: "man", symbols: ["m", "a", "n"] },
+  { word: "pan", symbols: ["p", "a", "n"] },
+  { word: "ran", symbols: ["r", "a", "n"] },
+  { word: "pot", symbols: ["p", "ah", "t"] },
+  { word: "hot", symbols: ["h", "ah", "t"] },
+  { word: "dot", symbols: ["d", "ah", "t"] },
+  { word: "got", symbols: ["g", "ah", "t"] },
+  { word: "not", symbols: ["n", "ah", "t"] },
+  { word: "cup", symbols: ["k", "uh", "p"] },
+  { word: "pup", symbols: ["p", "uh", "p"] },
+  { word: "sun", symbols: ["s", "uh", "n"] },
+  { word: "run", symbols: ["r", "uh", "n"] },
+  { word: "fun", symbols: ["f", "uh", "n"] },
+  { word: "gun", symbols: ["g", "uh", "n"] },
+  { word: "pen", symbols: ["p", "eh", "n"] },
+  { word: "ten", symbols: ["t", "eh", "n"] },
+  { word: "hen", symbols: ["h", "eh", "n"] },
+  { word: "den", symbols: ["d", "eh", "n"] },
+  { word: "pin", symbols: ["p", "ih", "n"] },
+  { word: "win", symbols: ["w", "ih", "n"] },
+  { word: "fin", symbols: ["f", "ih", "n"] },
+  { word: "pig", symbols: ["p", "ih", "g"] },
+  { word: "big", symbols: ["b", "ih", "g"] },
+  { word: "wig", symbols: ["w", "ih", "g"] },
+  { word: "zap", symbols: ["z", "a", "p"] },
+  { word: "gang", symbols: ["g", "a", "ng"] },
+  { word: "bang", symbols: ["b", "a", "ng"] },
+  { word: "sang", symbols: ["s", "a", "ng"] },
+  { word: "rang", symbols: ["r", "a", "ng"] },
+  { word: "yarn", symbols: ["yh", "ar", "n"] },
+  { word: "yard", symbols: ["yh", "ar", "d"] },
+  { word: "this", symbols: ["TH", "ih", "s"] },
+  { word: "that", symbols: ["TH", "a", "t"] },
+  { word: "them", symbols: ["TH", "eh", "m"] },
+  { word: "then", symbols: ["TH", "eh", "n"] },
+  { word: "think", symbols: ["th", "ih", "ng"] },
+  { word: "thin", symbols: ["th", "ih", "n"] },
+  { word: "vet", symbols: ["v", "eh", "t"] },
+  { word: "job", symbols: ["j", "ah", "b"] },
+  { word: "jog", symbols: ["j", "ah", "g"] },
+  { word: "log", symbols: ["l", "ah", "g"] },
+  { word: "dog", symbols: ["d", "ah", "g"] },
+  { word: "fog", symbols: ["f", "ah", "g"] },
+  { word: "hog", symbols: ["h", "ah", "g"] },
+  { word: "leg", symbols: ["l", "eh", "g"] },
+  { word: "beg", symbols: ["b", "eh", "g"] },
+  { word: "keg", symbols: ["k", "eh", "g"] },
+  { word: "hall", symbols: ["h", "aw", "l"] },
+  { word: "ball", symbols: ["b", "aw", "l"] },
+  { word: "call", symbols: ["k", "aw", "l"] },
+  { word: "wall", symbols: ["w", "aw", "l"] },
+  { word: "tall", symbols: ["t", "aw", "l"] },
+  { word: "chair", symbols: ["ch", "air"] },
+  { word: "hair", symbols: ["h", "air"] },
+  { word: "pair", symbols: ["p", "air"] },
+];
+
+const ALL_VOWEL_CARDS = [];
+const ALL_CONSONANT_CARDS = [];
+PILES.forEach((pile) =>
+  pile.cards.forEach((c) => {
+    const entry = { pileId: pile.id, symbol: c.symbol, example: c.example };
+    (pile.type === "vowel" ? ALL_VOWEL_CARDS : ALL_CONSONANT_CARDS).push(entry);
+  })
+);
+
+/* ---------------------------------------------------------------------
+ * State — every slot always holds a full { pileId, symbol, example }.
+ * ------------------------------------------------------------------- */
+const state = {
+  original: PRESETS[0].symbols.map(slotFromSymbol),
+  sandbox: PRESETS[0].symbols.map(slotFromSymbol),
+  hand: [], // { pileId, symbol, example, uid, used }
+  build: [], // slot -> { pileId, symbol, example, uid } | null
+  secretTarget: null,
+};
+
+const MIN_SLOTS = 1;
+const MAX_SLOTS = 6;
+
+const HAND_SIZE = 10;
+const MIN_VOWELS = 3;
+const MAX_VOWELS = 5;
+const BUILD_MIN = 2;
+const BUILD_MAX = 6;
+
+let uidCounter = 0;
+function nextUid() {
+  uidCounter += 1;
+  return uidCounter;
+}
+
+function randInt(min, max) {
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+function pickRandom(arr) {
+  return arr[randInt(0, arr.length - 1)];
+}
+
+function shuffle(arr) {
+  const copy = arr.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = randInt(0, i);
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+/**
+ * Build a 10-card hand that is guaranteed solvable: the exact cards
+ * needed to spell a secretly-chosen word from WORD_BANK are always
+ * present (each as its own card instance, so a repeated sound like
+ * "cake"'s two k's gets two physical cards). The rest of the hand is
+ * random padding, constrained so the hand always has 3-5 vowel cards
+ * out of 10 total.
+ */
+function generateHand() {
+  const target = pickRandom(WORD_BANK);
+  const requiredCards = target.symbols.map((sym) => ({ ...slotFromSymbol(sym), uid: nextUid() }));
+  const requiredVowelCount = requiredCards.filter((c) => PILE_BY_ID[c.pileId].type === "vowel").length;
+  const requiredConsonantCount = requiredCards.length - requiredVowelCount;
+
+  let totalVowels;
+  do {
+    totalVowels = randInt(MIN_VOWELS, MAX_VOWELS);
+  } while (totalVowels < requiredVowelCount || HAND_SIZE - totalVowels < requiredConsonantCount);
+
+  const extraVowelsNeeded = totalVowels - requiredVowelCount;
+  const extraConsonantsNeeded = HAND_SIZE - totalVowels - requiredConsonantCount;
+
+  const extraVowelCards = Array.from({ length: extraVowelsNeeded }, () => ({
+    ...pickRandom(ALL_VOWEL_CARDS),
+    uid: nextUid(),
+  }));
+  const extraConsonantCards = Array.from({ length: extraConsonantsNeeded }, () => ({
+    ...pickRandom(ALL_CONSONANT_CARDS),
+    uid: nextUid(),
+  }));
+
+  const hand = shuffle([...requiredCards, ...extraVowelCards, ...extraConsonantCards]).map((c) => ({
+    ...c,
+    used: false,
+  }));
+
+  return { hand, target };
+}
+
+/* ---------------------------------------------------------------------
+ * Rendering
+ * ------------------------------------------------------------------- */
+function makeSlotCardEl(rowKey, index) {
+  const slotState = state[rowKey][index];
+  const pile = PILE_BY_ID[slotState.pileId];
+
+  const card = document.createElement("div");
+  card.className = "slot-card";
+  if (reorderSelect && reorderSelect.row === rowKey && reorderSelect.index === index) {
+    card.classList.add("reorder-selected");
+  }
+
+  const head = document.createElement("div");
+  head.className = "slot-card-head";
+
+  const prevBtn = document.createElement("button");
+  prevBtn.type = "button";
+  prevBtn.textContent = "‹"; // ‹
+  prevBtn.title = "Previous sound family";
+  prevBtn.addEventListener("click", () => cyclePile(rowKey, index, -1));
+  head.appendChild(prevBtn);
+
+  const label = document.createElement("span");
+  label.className = "pile-label";
+  // Short form ("c1 · Plosive – voiced") instead of the full "Consonants 1
+  // — Plosive – voiced" — ties into the same pile codes the readouts use,
+  // and leaves the header room to stay legible on a narrow phone screen.
+  label.textContent = `${PILE_CODE[pile.id]} · ${pile.category}`;
+  head.appendChild(label);
+
+  const nextBtn = document.createElement("button");
+  nextBtn.type = "button";
+  nextBtn.textContent = "›"; // ›
+  nextBtn.title = "Next sound family";
+  nextBtn.addEventListener("click", () => cyclePile(rowKey, index, 1));
+  head.appendChild(nextBtn);
+
+  // The header is the drag handle for reordering this slot within its
+  // row — hold and drag it left/right to drop it in a new position.
+  // Guard dragstart so a click on the </> buttons themselves never
+  // gets hijacked into a drag. Native drag doesn't fire from a touch
+  // gesture on phones, so the header is also tap-to-select: tap once to
+  // pick it up, tap another card in the row to drop it there — the same
+  // moveSlot() the drag path uses.
+  head.draggable = true;
+  head.title = "Drag to reorder — or tap, then tap another sound, to swap it in";
+  head.addEventListener("dragstart", (e) => {
+    if (e.target.closest("button")) {
+      e.preventDefault();
+      return;
+    }
+    reorderDrag = { row: rowKey, index };
+    e.dataTransfer.effectAllowed = "move";
+    e.dataTransfer.setData("text/plain", JSON.stringify({ type: "reorder-slot", row: rowKey, index }));
+  });
+  head.addEventListener("dragend", () => {
+    reorderDrag = null;
+    clearDropIndicators();
+  });
+  head.addEventListener("click", (e) => {
+    if (e.target.closest("button")) return;
+    handleHeaderTap(rowKey, index);
+  });
+
+  card.appendChild(head);
+
+  card.addEventListener("dragover", (e) => {
+    if (!reorderDrag || reorderDrag.row !== rowKey) return;
+    e.preventDefault();
+    e.stopPropagation();
+    e.dataTransfer.dropEffect = "move";
+    clearDropIndicators();
+    card.classList.add("drop-target");
+  });
+  card.addEventListener("dragleave", () => card.classList.remove("drop-target"));
+  card.addEventListener("drop", (e) => {
+    if (!reorderDrag || reorderDrag.row !== rowKey) return;
+    e.preventDefault();
+    e.stopPropagation();
+    clearDropIndicators();
+    moveSlot(rowKey, reorderDrag.index, index);
+    reorderDrag = null;
+  });
+
+  const rows = document.createElement("div");
+  rows.className = "slot-card-rows";
+  pile.cards.forEach((c) => {
+    const rowEl = document.createElement("div");
+    const isActive = c.symbol === slotState.symbol;
+    rowEl.className = "sound-row" + (isActive ? ` active ${pile.cls}` : "");
+    rowEl.addEventListener("click", () => selectSound(rowKey, index, c.symbol));
+
+    const symbolEl = document.createElement("span");
+    symbolEl.className = "symbol";
+    symbolEl.textContent = c.symbol;
+    rowEl.appendChild(symbolEl);
+
+    const exampleEl = document.createElement("span");
+    exampleEl.className = "example";
+    exampleEl.textContent = c.example;
+    rowEl.appendChild(exampleEl);
+
+    rowEl.title = `${c.symbol} — as in "${c.example}"`;
+    rows.appendChild(rowEl);
+  });
+  card.appendChild(rows);
+
+  return card;
+}
+
+function renderRow(rowKey) {
+  const container = document.getElementById(`row-${rowKey}`);
+  container.innerHTML = "";
+  state[rowKey].forEach((_, index) => container.appendChild(makeSlotCardEl(rowKey, index)));
+  renderReadouts();
+}
+
+function renderPileIndex() {
+  const list = document.getElementById("pile-index");
+  if (list.childElementCount) return;
+  PILES.forEach((pile) => {
+    const li = document.createElement("li");
+    li.textContent = `${pile.label} — ${pile.category} (${pile.cards.length})`;
+    list.appendChild(li);
+  });
+}
+
+function renderPresets() {
+  const select = document.getElementById("preset-select");
+  if (select.childElementCount > 1) return;
+  PRESETS.forEach((preset, i) => {
+    const opt = document.createElement("option");
+    opt.value = String(i);
+    opt.textContent = `${preset.word} (${preset.symbols.join("-")})`;
+    select.appendChild(opt);
+  });
+}
+
+function renderAll() {
+  renderRow("original");
+  renderRow("sandbox");
+}
+
+/* ---------------------------------------------------------------------
+ * Interaction
+ * ------------------------------------------------------------------- */
+function selectSound(row, index, symbol) {
+  state[row][index] = slotFromSymbol(symbol);
+  renderRow(row);
+}
+
+function cyclePile(row, index, direction) {
+  const currentPileId = state[row][index].pileId;
+  const currentPos = PILES.findIndex((p) => p.id === currentPileId);
+  const nextPos = (currentPos + direction + PILES.length) % PILES.length;
+  const nextPile = PILES[nextPos];
+  state[row][index] = { pileId: nextPile.id, symbol: nextPile.cards[0].symbol, example: nextPile.cards[0].example };
+  renderRow(row);
+}
+
+/* ---------------------------------------------------------------------
+ * Drag-to-reorder for slot cards within a row — hold the card's header
+ * and drop it on another card (inserts before it) or on empty space
+ * past the last card (moves it to the end of the row).
+ * ------------------------------------------------------------------- */
+let reorderDrag = null; // { row, index } of the slot currently being dragged
+let reorderSelect = null; // { row, index } of the slot tap-selected for reordering (touch path)
+
+function clearDropIndicators() {
+  document.querySelectorAll(".slot-card.drop-target").forEach((el) => el.classList.remove("drop-target"));
+}
+
+// Moves the slot at fromIndex so it lands immediately before whatever is
+// currently at targetIndex (targetIndex === row.length moves it to the
+// very end). Dropping a card on itself is a no-op.
+function moveSlot(row, fromIndex, targetIndex) {
+  if (fromIndex === targetIndex || fromIndex + 1 === targetIndex) return;
+  const arr = state[row];
+  let insertAt = targetIndex;
+  if (fromIndex < insertAt) insertAt -= 1;
+  const [item] = arr.splice(fromIndex, 1);
+  arr.splice(insertAt, 0, item);
+  renderRow(row);
+}
+
+// Touch-friendly alternative to dragging a header: tap a card's header to
+// select it, then tap another card's header in the same row to drop the
+// selected one in immediately before it (tapping the same header again,
+// or a card in a different row, just changes/clears the selection).
+function handleHeaderTap(rowKey, index) {
+  if (reorderSelect && reorderSelect.row === rowKey) {
+    const fromIndex = reorderSelect.index;
+    reorderSelect = null;
+    if (fromIndex !== index) moveSlot(rowKey, fromIndex, index);
+    renderRow(rowKey); // guarantees the selected highlight clears even on a no-op move
+    return;
+  }
+  reorderSelect = { row: rowKey, index };
+  renderRow(rowKey);
+}
+
+function setupRowReorderZones() {
+  ["original", "sandbox"].forEach((rowKey) => {
+    const container = document.getElementById(`row-${rowKey}`);
+    container.addEventListener("dragover", (e) => {
+      if (!reorderDrag || reorderDrag.row !== rowKey) return;
+      e.preventDefault();
+      e.dataTransfer.dropEffect = "move";
+    });
+    container.addEventListener("drop", (e) => {
+      if (!reorderDrag || reorderDrag.row !== rowKey) return;
+      e.preventDefault();
+      clearDropIndicators();
+      moveSlot(rowKey, reorderDrag.index, state[rowKey].length);
+      reorderDrag = null;
+    });
+  });
+}
+
+// A structural change to a row (length changes, a full reset, or the
+// whole array being replaced) can leave a stale drag/tap-select pointing
+// at an index that no longer means the same thing — clear both so the
+// next interaction starts fresh.
+function clearReorderState() {
+  reorderDrag = null;
+  reorderSelect = null;
+  clearDropIndicators();
+}
+
+function addSlot(row) {
+  if (state[row].length >= MAX_SLOTS) return;
+  clearReorderState();
+  state[row].push(defaultSlot());
+  renderRow(row);
+}
+
+function removeSlot(row) {
+  if (state[row].length <= MIN_SLOTS) return;
+  clearReorderState();
+  state[row].pop();
+  renderRow(row);
+}
+
+function clearRow(row) {
+  clearReorderState();
+  state[row] = state[row].map(defaultSlot);
+  renderRow(row);
+}
+
+function copyDown() {
+  clearReorderState();
+  state.sandbox = state.original.map((c) => ({ ...c }));
+  document.getElementById("sandbox-word-name").value = "";
+  renderRow("sandbox");
+}
+
+/* ---------------------------------------------------------------------
+ * Hand randomizer: deal 10 cards, drag/click them into a build row to
+ * spell a word, then lock it in as the Original Word above.
+ * ------------------------------------------------------------------- */
+function makeMiniCardEl(cardData, { draggable }) {
+  const el = document.createElement("div");
+  el.className = `mini-card ${CARD_CLASS[cardData.symbol] || ""}`;
+  el.draggable = draggable;
+
+  const symbolEl = document.createElement("div");
+  symbolEl.className = "symbol";
+  symbolEl.textContent = cardData.symbol;
+  el.appendChild(symbolEl);
+
+  const exampleEl = document.createElement("div");
+  exampleEl.className = "example";
+  exampleEl.textContent = cardData.example;
+  el.appendChild(exampleEl);
+
+  el.title = `${cardData.symbol} — as in "${cardData.example}"`;
+  return el;
+}
+
+// Reuse the same category-class lookup the family cards use.
+const CARD_CLASS = {};
+PILES.forEach((pile) => pile.cards.forEach((c) => (CARD_CLASS[c.symbol] = pile.cls)));
+
+function renderHand() {
+  const tray = document.getElementById("hand-cards");
+  tray.innerHTML = "";
+  state.hand
+    .filter((c) => !c.used)
+    .forEach((cardData) => {
+      const el = makeMiniCardEl(cardData, { draggable: true });
+      el.classList.add("hand-card");
+      el.addEventListener("click", () => placeInFirstEmptySlot(cardData.uid));
+      el.addEventListener("dragstart", (e) => {
+        e.dataTransfer.effectAllowed = "move";
+        e.dataTransfer.setData("text/plain", JSON.stringify({ source: "hand", uid: cardData.uid }));
+      });
+      tray.appendChild(el);
+    });
+}
+
+function renderBuildRow() {
+  const container = document.getElementById("build-slots");
+  container.innerHTML = "";
+
+  state.build.forEach((cardData, index) => {
+    const slot = document.createElement("div");
+    slot.className = "build-slot" + (cardData ? " filled" : "");
+    slot.dataset.index = String(index);
+
+    if (cardData) {
+      const cardEl = makeMiniCardEl(cardData, { draggable: true });
+      cardEl.addEventListener("click", (e) => {
+        e.stopPropagation();
+        returnSlotToHand(index);
+      });
+      cardEl.addEventListener("dragstart", (e) => {
+        e.dataTransfer.effectAllowed = "move";
+        e.dataTransfer.setData("text/plain", JSON.stringify({ source: "build", index }));
+      });
+      slot.appendChild(cardEl);
+    } else {
+      slot.textContent = "+";
+    }
+
+    slot.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      slot.classList.add("drag-over");
+    });
+    slot.addEventListener("dragleave", () => slot.classList.remove("drag-over"));
+    slot.addEventListener("drop", (e) => {
+      e.preventDefault();
+      slot.classList.remove("drag-over");
+      let payload;
+      try {
+        payload = JSON.parse(e.dataTransfer.getData("text/plain"));
+      } catch (err) {
+        return;
+      }
+      if (!payload) return;
+      if (payload.source === "hand") placeCardInSlot(payload.uid, index);
+      else if (payload.source === "build" && payload.index !== index) swapBuildSlots(payload.index, index);
+    });
+
+    container.appendChild(slot);
+  });
+
+  document.getElementById("readout-build").textContent = state.build.length
+    ? formatPlain(state.build)
+    : "(no slots)";
+
+  const lockBtn = document.getElementById("lock-in");
+  lockBtn.disabled = state.build.some((c) => !c);
+}
+
+function placeCardInSlot(uid, slotIndex) {
+  const handCard = state.hand.find((c) => c.uid === uid);
+  if (!handCard || handCard.used) return;
+
+  const occupant = state.build[slotIndex];
+  if (occupant) {
+    const occupantInHand = state.hand.find((c) => c.uid === occupant.uid);
+    if (occupantInHand) occupantInHand.used = false;
+  }
+
+  handCard.used = true;
+  state.build[slotIndex] = { pileId: handCard.pileId, symbol: handCard.symbol, example: handCard.example, uid: handCard.uid };
+  renderHand();
+  renderBuildRow();
+}
+
+function placeInFirstEmptySlot(uid) {
+  const emptyIndex = state.build.findIndex((c) => !c);
+  if (emptyIndex === -1) return;
+  placeCardInSlot(uid, emptyIndex);
+}
+
+function returnSlotToHand(slotIndex) {
+  const card = state.build[slotIndex];
+  if (!card) return;
+  const handCard = state.hand.find((c) => c.uid === card.uid);
+  if (handCard) handCard.used = false;
+  state.build[slotIndex] = null;
+  renderHand();
+  renderBuildRow();
+}
+
+function swapBuildSlots(i, j) {
+  const tmp = state.build[i];
+  state.build[i] = state.build[j];
+  state.build[j] = tmp;
+  renderBuildRow();
+}
+
+function setupHandReturnZone() {
+  const tray = document.getElementById("hand-cards");
+  tray.addEventListener("dragover", (e) => e.preventDefault());
+  tray.addEventListener("drop", (e) => {
+    e.preventDefault();
+    let payload;
+    try {
+      payload = JSON.parse(e.dataTransfer.getData("text/plain"));
+    } catch (err) {
+      return;
+    }
+    if (payload && payload.source === "build") returnSlotToHand(payload.index);
+  });
+}
+
+function addBuildSlot() {
+  if (state.build.length >= BUILD_MAX) return;
+  state.build.push(null);
+  renderBuildRow();
+}
+
+function removeBuildSlot() {
+  if (state.build.length <= BUILD_MIN) return;
+  const last = state.build.length - 1;
+  if (state.build[last]) returnSlotToHand(last);
+  state.build.pop();
+  renderBuildRow();
+}
+
+function clearBuild() {
+  state.build.forEach((_, i) => {
+    if (state.build[i]) returnSlotToHand(i);
+  });
+}
+
+function showLockMessage(text) {
+  const el = document.getElementById("lock-message");
+  el.textContent = text;
+  el.hidden = false;
+}
+
+function lockInWord() {
+  if (state.build.some((c) => !c)) return;
+  const nameInput = document.getElementById("drafted-word-name");
+  const wordName = nameInput.value.trim();
+  if (!wordName) {
+    showLockMessage("Type the word you spelled before locking it in.");
+    return;
+  }
+
+  state.original = state.build.map((c) => ({ pileId: c.pileId, symbol: c.symbol, example: c.example }));
+  document.getElementById("original-word-name").value = wordName;
+  copyDown();
+  renderRow("original");
+
+  showLockMessage(
+    `Locked in "${wordName}" (${formatPlain(state.build)}) — now rift on it in the Rhyme Sandbox below.`
+  );
+
+  document.getElementById("original-block").scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function newHand() {
+  const { hand, target } = generateHand();
+  state.hand = hand;
+  state.secretTarget = target;
+  state.build = Array(target.symbols.length).fill(null);
+  document.getElementById("drafted-word-name").value = "";
+  document.getElementById("lock-message").hidden = true;
+  renderHand();
+  renderBuildRow();
+}
+
+/* ---------------------------------------------------------------------
+ * Rhyme log (saved to localStorage so it survives a page reload)
+ * ------------------------------------------------------------------- */
+const LOG_KEY = "phonetic-rhyme-log";
+
+function loadLog() {
+  try {
+    return JSON.parse(localStorage.getItem(LOG_KEY) || "[]");
+  } catch (err) {
+    return [];
+  }
+}
+
+function saveLog(entries) {
+  try {
+    localStorage.setItem(LOG_KEY, JSON.stringify(entries));
+  } catch (err) {
+    // Storage unavailable (private browsing, quota, etc.) — the log just
+    // won't persist across a reload; nothing else in the page depends on it.
+  }
+}
+
+function renderLog() {
+  const entries = loadLog();
+  const list = document.getElementById("rhyme-log");
+  const empty = document.getElementById("log-empty");
+  list.innerHTML = "";
+  empty.style.display = entries.length ? "none" : "block";
+
+  entries.forEach((entry, i) => {
+    const li = document.createElement("li");
+    const text = document.createElement("span");
+    text.textContent = `${entry.originalWord || "?"} (${entry.originalSounds})  →  ${entry.newWord || "?"} (${entry.newSounds})`;
+    li.appendChild(text);
+
+    const del = document.createElement("button");
+    del.type = "button";
+    del.textContent = "remove";
+    del.addEventListener("click", () => {
+      const updated = loadLog();
+      updated.splice(i, 1);
+      saveLog(updated);
+      renderLog();
+    });
+    li.appendChild(del);
+
+    list.appendChild(li);
+  });
+}
+
+function savePair() {
+  const entries = loadLog();
+  const { a: originalSounds, b: newSounds } = formatCompared(state.original, state.sandbox);
+  entries.push({
+    originalWord: document.getElementById("original-word-name").value.trim(),
+    originalSounds,
+    newWord: document.getElementById("sandbox-word-name").value.trim(),
+    newSounds,
+  });
+  saveLog(entries);
+  renderLog();
+}
+
+async function copyLogToClipboard() {
+  const entries = loadLog();
+  const text = entries
+    .map((e) => `${e.originalWord || "?"} (${e.originalSounds}) -> ${e.newWord || "?"} (${e.newSounds})`)
+    .join("\n");
+  const btn = document.getElementById("copy-log");
+  try {
+    await navigator.clipboard.writeText(text);
+    const original = btn.textContent;
+    btn.textContent = "Copied!";
+    setTimeout(() => (btn.textContent = original), 1200);
+  } catch (err) {
+    // Clipboard API unavailable (e.g. insecure context) — fail silently.
+  }
+}
+
+/* ---------------------------------------------------------------------
+ * Wire everything up
+ * ------------------------------------------------------------------- */
+function loadPreset(index) {
+  const preset = PRESETS[index];
+  if (!preset) return;
+  state.original = preset.symbols.map(slotFromSymbol);
+  document.getElementById("original-word-name").value = preset.word;
+  copyDown();
+  renderRow("original");
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  renderPileIndex();
+  renderPresets();
+  renderAll();
+  renderLog();
+  setupHandReturnZone();
+  setupRowReorderZones();
+  newHand();
+
+  document.getElementById("original-word-name").value = PRESETS[0].word;
+
+  document.getElementById("new-hand").addEventListener("click", newHand);
+  document.getElementById("add-build-slot").addEventListener("click", addBuildSlot);
+  document.getElementById("remove-build-slot").addEventListener("click", removeBuildSlot);
+  document.getElementById("clear-build").addEventListener("click", clearBuild);
+  document.getElementById("lock-in").addEventListener("click", lockInWord);
+
+  document.querySelectorAll(".add-slot").forEach((btn) =>
+    btn.addEventListener("click", () => addSlot(btn.dataset.row))
+  );
+  document.querySelectorAll(".remove-slot").forEach((btn) =>
+    btn.addEventListener("click", () => removeSlot(btn.dataset.row))
+  );
+  document.querySelectorAll(".clear-row").forEach((btn) =>
+    btn.addEventListener("click", () => clearRow(btn.dataset.row))
+  );
+
+  document.getElementById("copy-down").addEventListener("click", copyDown);
+  document.getElementById("save-pair").addEventListener("click", savePair);
+  document.getElementById("copy-log").addEventListener("click", copyLogToClipboard);
+  document.getElementById("clear-log").addEventListener("click", () => {
+    saveLog([]);
+    renderLog();
+  });
+  document.getElementById("preset-select").addEventListener("change", (e) => {
+    if (e.target.value !== "") loadPreset(Number(e.target.value));
+    e.target.value = "";
+  });
+});
+
+</script>
+
+</body></html>

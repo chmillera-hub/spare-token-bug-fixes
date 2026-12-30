@@ -1,0 +1,16 @@
+# Settings for the free website copy of this repository.
+# The two plugins below make a sitemap for search engines and add a title and description to every page.
+description: Bug fixes from Fable 5.2 plus free public pages about emotions and nonviolence and meeting human needs for food and shelter and deep human connection plus free bug fixes. Written with an AI chatbot (Claude). Free to read and download.
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+# The file below is one very large Markdown file made for uploading to a chatbot and the website skips the file so that building the website stays fast.
+exclude:
+  - boring-things/download-everything/everything-in-one.md
+  - boring-things/download-everything/everything-in-one-part-*.md
+# The gpt-4o conversation files are about 150 MB of Markdown so the website skips the separate files and the one-file copy and readers open the reader program or the GitHub folder instead.
+  - 1-research-click-here-first/gpt-4o-conversations/conversations
+  - 1-research-click-here-first/gpt-4o-conversations/one-file/gpt-4o-all-in-one.md
+# This plugin compared every link with every page and the build took most of an hour once there were thousands of pages. The page template in the _layouts folder turns the links into website links in a moment instead.
+relative_links:
+  enabled: false

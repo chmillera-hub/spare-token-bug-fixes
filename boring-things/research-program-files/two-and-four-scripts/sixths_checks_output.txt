@@ -1,0 +1,128 @@
+== The shrinking squares and the square cut in six
+squares with sides 1 1/2 1/3 ... total area 1.644933   pi^2/6 = 1.644934   pi^2 = 9.8696
+== Primes
+chance a prime does not divide both of two random numbers: 2 -> 0.75  3 -> 0.8889  product over every prime = 6/pi^2 = 0.60793
+orchard of 2000 by 2000 trees: share visible from the corner 0.60829
+share of numbers up to one million with no repeated prime factor 0.607926
+== The 6 from the sine wave
+(sin(pi x)/(pi x) - 1)/x^2 at x = 0.0001: -1.644934   -pi^2/6 = -1.644934
+radius of a circle with area pi^2/6 0.7236   radius of a circle with area pi^2 1.7725
+== The zeta function at 3/2 and 1/2 and the mirror pairs
+zeta(3/2) = 2.6123753   zeta(1/2) = -1.4603545   zeta(-1/2) = -0.20788622   -zeta(3/2)/(4 pi) = -0.20788622
+zeta(-1) = -0.083333333   -zeta(2)/(2 pi^2) = -0.083333333
+first two prime factors at the power 2: 4/3 x 9/8 = 1.5
+prime product at the power 3/2 after the primes up to {2: 1.5469, 3: 1.9156, 5: 2.1037, 997: 2.5933, 999983: 2.612}
+sums of 1/square root of n after 10 and 100 and 10000 terms [5.021, 18.59, 198.545]
+factorial of one half 0.88622693   square root of pi / 2 0.88622693
+== Terms needed to fill each sixth of the piece pi^2/6
+sixth 1 filled after term 1   running total 1.0   needed 0.2742
+sixth 2 filled after term 1   running total 1.0   needed 0.5483
+sixth 3 filled after term 1   running total 1.0   needed 0.8225
+sixth 4 filled after term 2   running total 1.25   needed 1.0966
+sixth 5 filled after term 4   running total 1.4236   needed 1.3708
+share 0.9 of the piece reached after 6 terms
+share 0.99 of the piece reached after 61 terms
+share 0.999 of the piece reached after 608 terms
+== Squares six times bigger fill all six pieces of the pi^2 square
+piece 1 filled after term 1
+piece 2 filled after term 1
+piece 3 filled after term 1
+piece 4 filled after term 2
+piece 5 filled after term 4
+after 4 terms the sixth piece is 19.27 percent full   empty part 1.3279   6/n = 1.5
+after 10 terms the sixth piece is 65.29 percent full   empty part 0.571   6/n = 0.6
+after 100 terms the sixth piece is 96.37 percent full   empty part 0.0597   6/n = 0.06
+after 1000 terms the sixth piece is 99.64 percent full   empty part 0.006   6/n = 0.006
+first square covers 3.65 pieces
+squares with sides 2 divided by each odd number used twice: 9.8696   pi^2 = 9.8696
+== pi^2/6 written as pi^2/8 x 4/3
+odd squares 1.2337  pi^2/8 1.233701   even squares 0.411233  pi^2/24 0.411234   even share 0.25
+layers of halving [1.2337, 0.3084, 0.0771, 0.0193]   odd x 4/3 = 1.644934
+right triangle with both short sides pi/2 has area 1.233701
+zigzag rebuilt from 100000 odd waves at 0.0 : 3.2e-06
+zigzag rebuilt from 100000 odd waves at 1.0 : 1.0
+squares with no factor 2 or 3 1.09662  pi^2/9 1.09662   no factor 2 or 3 or 5 1.05276  pi^2/9 x 24/25 1.05276
+== The factorials in the sine wave and the even sums
+sine of 1 built term by term [1.0, 0.833333, 0.841667, 0.841468, 0.841471, 0.841471]   sine of 1 = 0.841471
+sum of 1/n^2 = 1.6449331   pi^2/6 = 1.6449341
+sum of 1/n^4 = 1.0823232   pi^4/90 = 1.0823232
+sum of 1/n^6 = 1.0173431   pi^6/945 = 1.0173431
+sum of 1/n^8 = 1.0040774   pi^8/9450 = 1.0040774
+sum of 1/n^10 = 1.0009946   pi^10/93555 = 1.0009946
+pairs identity (pi^2/6)^2 - 2 pi^4/120 = 1.0823232   1/36 - 1/60 = 1/90
+power-sum fractions ['1/6', '-1/30', '1/42', '-1/30', '5/66']
+size x (2 pi)^2 / (2 x 2!) = 1.6449341
+size x (2 pi)^4 / (2 x 4!) = 1.0823232
+size x (2 pi)^6 / (2 x 6!) = 1.0173431
+-1/12 = -(1/6)/2 = -0.08333333333333333
+== Later question: how are the zeta function at -3 and at 3 related?
+s = 2  zeta(s) = 1.644934067   wave factor -1   mirror gives zeta(1 - s) = -0.08333333333   direct zeta(1 - s) = -0.08333333333
+s = 3  zeta(s) = 1.202056903   wave factor 0   mirror gives zeta(1 - s) = 0   direct zeta(1 - s) = 0.0
+s = 4  zeta(s) = 1.082323234   wave factor 1   mirror gives zeta(1 - s) = 0.008333333333   direct zeta(1 - s) = 0.008333333333
+s = 5  zeta(s) = 1.036927755   wave factor 0   mirror gives zeta(1 - s) = 0   direct zeta(1 - s) = 0.0
+s = 6  zeta(s) = 1.017343062   wave factor -1   mirror gives zeta(1 - s) = -0.003968253968   direct zeta(1 - s) = -0.003968253968
+1/zeta(3) = 0.83190737  (share of trees seen from a tree spot in a cube-shaped grid)   zeta(3)/pi^3 = 0.0387681796
+== Later question: do the odd zeta steps follow the cycle of i?
+i to the power 1 = 1j   wave factor (part with no i) = 0
+i to the power 2 = (-1+0j)   wave factor (part with no i) = -1
+i to the power 3 = (-0-1j)   wave factor (part with no i) = 0
+i to the power 4 = (1+0j)   wave factor (part with no i) = 1
+i to the power 5 = 1j   wave factor (part with no i) = 0
+i to the power 6 = (-1+0j)   wave factor (part with no i) = -1
+i to the power 7 = (-0-1j)   wave factor (part with no i) = 0
+i to the power 8 = (1+0j)   wave factor (part with no i) = 1
+square grid within 300 steps: sum of 1/(tree position)^3 = -0j
+square grid within 300 steps: sum of 1/(tree position)^4 = (3.1512083+0j)
+square grid within 300 steps: sum of 1/(tree position)^5 = -0j
+square grid within 300 steps: sum of 1/(tree position)^6 = (-0-0j)
+square grid within 300 steps: sum of 1/(tree position)^8 = (4.255773+0j)
+square grid within 300 steps: sum of 1/(tree position)^10 = -0j
+square grid within 300 steps: sum of 1/(tree position)^12 = (3.938849+0j)
+triangle grid within 300 steps: sum of 1/(tree position)^4 = (-2e-06-4e-06j)
+triangle grid within 300 steps: sum of 1/(tree position)^6 = (5.863032+0j)
+triangle grid within 300 steps: sum of 1/(tree position)^12 = (6.00964+0j)
+== Later question: can the zeros be pulled apart into something minus something?
+6th powers: east and west wedges (2.000800496+0j)   north and south wedges (-2.000800496-0j)   diagonals 0j
+nearest four trees: [(1+0j), (1+0j), (-1-0j), (-1-0j)]   diagonal four: [(-0+0.125j), -0.125j, -0.125j, (-0+0.125j)]
+east and west wedges without the two nearest trees: positive pieces 0.034952   negative pieces -0.034152
+east and west wedges within 50 steps: 2.0008005
+east and west wedges within 1000 steps: 2.000800496
+power 1  damping 0.99   odd pile 4950.125   even pile 4949.875   odd minus even 0.249994
+power 1  damping 0.999   odd pile 499500.125   even pile 499499.875   odd minus even 0.25
+   settled odd minus even divided by -3 gives zeta(-1) = -0.08333333333
+power 2  damping 0.99   odd pile 985050.0006   even pile 985049.9994   odd minus even 0.001256
+power 2  damping 0.999   odd pile 998500500.0001   even pile 998500499.9999   odd minus even 0.000125
+   settled odd minus even divided by -7 gives zeta(-2) = 0.0
+power 3  damping 0.99   odd pile 294034949.9375   even pile 294034950.0625   odd minus even -0.124987
+power 3  damping 0.999   odd pile 2994003499499.927   even pile 2994003499500.052   odd minus even -0.125
+   settled odd minus even divided by -15 gives zeta(-3) = 0.008333333333
+squares: exact odd minus even with damping x is x(1 - x)/(1 + x)^3 which is about (1 - x)/8 near x = 1: [0.00125625, 0.00012506, 1.25e-05]
+== Later question: how does the pull of the circle build the 1 x 2 x 3?
+x = 0.25   sine 0.2474   gap below the line x 0.0026   x^3/6 0.0026   x^3/6 - x^5/120 0.0026
+x = 0.5   sine 0.47943   gap below the line x 0.02057   x^3/6 0.02083   x^3/6 - x^5/120 0.02057
+x = 1.0   sine 0.84147   gap below the line x 0.15853   x^3/6 0.16667   x^3/6 - x^5/120 0.15833
+x = 1.5   sine 0.99749   gap below the line x 0.50251   x^3/6 0.5625   x^3/6 - x^5/120 0.49922
+line x/1 then triangle x^2/2 (half a square) then corner pyramid x^3/6 (base triangle x^2/2 times height x divided by 3)
+volume of the corner pyramid with three edges of length 1 by sampling: 0.1667   1/6 = 0.1667
+== Later question: where does pi/6 inside pi x pi/6 come from?
+pi/6 = 0.5235987755982988 radians = 30.0 degrees  sine 0.5   angle whose sine is 1/2 0.5235987755982989
+  terms 1  middle number of Pascal triangle 2   weighted sum 0.5   3 x weighted sum 1.5   plain sum 1.0
+  terms 2  middle number of Pascal triangle 6   weighted sum 0.541667   3 x weighted sum 1.625   plain sum 1.25
+  terms 3  middle number of Pascal triangle 20   weighted sum 0.547222   3 x weighted sum 1.641667   plain sum 1.361111
+  terms 4  middle number of Pascal triangle 70   weighted sum 0.548115   3 x weighted sum 1.644345   plain sum 1.423611
+  terms 5  middle number of Pascal triangle 252   weighted sum 0.548274   3 x weighted sum 1.644821   plain sum 1.463611
+  terms 6  middle number of Pascal triangle 924   weighted sum 0.548304   3 x weighted sum 1.644912   plain sum 1.491389
+  terms 7  middle number of Pascal triangle 3432   weighted sum 0.54831   3 x weighted sum 1.644929   plain sum 1.511797
+  terms 8  middle number of Pascal triangle 12870   weighted sum 0.548311   3 x weighted sum 1.644933   plain sum 1.527422
+2 x (pi/6)^2 = 0.5483113556160754   pi^2/18 = 0.5483113556160755   6 x (pi/6)^2 = 1.6449340668482262
+ball that just fits in a cube fills 0.5235987755982988 = pi/6
+lamp row: spot a sixth of the way between two lamps gets pi^2 / sin^2(pi/6) = 39.47841760435744 = 4 pi^2 = 39.47841760435743
+== Later question: is there a spectrum from pi^2/6 to pi^2?
+lamp spot looking one way 1.644934  pi^2/6 1.644934   both ways 3.289867  pi^2/3 3.289868   halfway spot both ways 9.869603  pi^2 9.869604
+grid spot at a fraction with bottom number 1 : all lamps / lamps in view = pi^2 / 6.0
+grid spot at a fraction with bottom number 2 : all lamps / lamps in view = pi^2 / 8.0
+grid spot at a fraction with bottom number 3 : all lamps / lamps in view = pi^2 / 8.4375
+grid spot at a fraction with bottom number 4 : all lamps / lamps in view = pi^2 / 8.8889
+grid spot at a fraction with bottom number 6 : all lamps / lamps in view = pi^2 / 9.36
+grid spot at a fraction with bottom number 12 : all lamps / lamps in view = pi^2 / 9.6181
+grid spot at a fraction with bottom number 30 : all lamps / lamps in view = pi^2 / 9.7866

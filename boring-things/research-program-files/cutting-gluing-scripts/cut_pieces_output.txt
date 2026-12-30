@@ -1,0 +1,73 @@
+One random straight cut across a regular polygon
+
+3 sides (total sides of the two pieces is always 7)  lines used 1653715
+   pieces with 3 and 4 sides: exact 100.000%   simulated 100.000%
+   sum of exact chances 1.000000000000   smaller piece holds 17.59% of the area on average   nearly even split (smaller piece above 40%) 12.17%
+
+4 sides (total sides of the two pieces is always 8)  lines used 1800546
+   pieces with 3 and 5 sides: exact 58.579%   simulated 58.532%
+   pieces with 4 and 4 sides: exact 41.421%   simulated 41.468%
+   sum of exact chances 1.000000000000   smaller piece holds 19.14% of the area on average   nearly even split (smaller piece above 40%) 14.24%
+
+5 sides (total sides of the two pieces is always 9)  lines used 1871305
+   pieces with 3 and 6 sides: exact 38.197%   simulated 38.200%
+   pieces with 4 and 5 sides: exact 61.803%   simulated 61.800%
+   sum of exact chances 1.000000000000   smaller piece holds 19.86% of the area on average   nearly even split (smaller piece above 40%) 14.68%
+
+6 sides (total sides of the two pieces is always 10)  lines used 1910333
+   pieces with 3 and 7 sides: exact 26.795%   simulated 26.786%
+   pieces with 4 and 6 sides: exact 46.410%   simulated 46.400%
+   pieces with 5 and 5 sides: exact 26.795%   simulated 26.814%
+   sum of exact chances 1.000000000000   smaller piece holds 20.27% of the area on average   nearly even split (smaller piece above 40%) 15.03%
+
+7 sides (total sides of the two pieces is always 11)  lines used 1933951
+   pieces with 3 and 8 sides: exact 19.806%   simulated 19.820%
+   pieces with 4 and 7 sides: exact 35.690%   simulated 35.659%
+   pieces with 5 and 6 sides: exact 44.504%   simulated 44.521%
+   sum of exact chances 1.000000000000   smaller piece holds 20.53% of the area on average   nearly even split (smaller piece above 40%) 15.24%
+
+8 sides (total sides of the two pieces is always 12)  lines used 1948834
+   pieces with 3 and 9 sides: exact 15.224%   simulated 15.195%
+   pieces with 4 and 8 sides: exact 28.130%   simulated 28.090%
+   pieces with 5 and 7 sides: exact 36.754%   simulated 36.780%
+   pieces with 6 and 6 sides: exact 19.891%   simulated 19.935%
+   sum of exact chances 1.000000000000   smaller piece holds 20.70% of the area on average   nearly even split (smaller piece above 40%) 15.40%
+
+9 sides (total sides of the two pieces is always 13)  lines used 1959686
+   pieces with 3 and 10 sides: exact 12.061%   simulated 12.070%
+   pieces with 4 and 9 sides: exact 22.668%   simulated 22.681%
+   pieces with 5 and 8 sides: exact 30.541%   simulated 30.535%
+   pieces with 6 and 7 sides: exact 34.730%   simulated 34.715%
+   sum of exact chances 1.000000000000   smaller piece holds 20.78% of the area on average   nearly even split (smaller piece above 40%) 15.44%
+
+10 sides (total sides of the two pieces is always 14)  lines used 1967531
+   pieces with 3 and 11 sides: exact 9.789%   simulated 9.798%
+   pieces with 4 and 10 sides: exact 18.619%   simulated 18.626%
+   pieces with 5 and 9 sides: exact 25.627%   simulated 25.586%
+   pieces with 6 and 8 sides: exact 30.127%   simulated 30.124%
+   pieces with 7 and 7 sides: exact 15.838%   simulated 15.867%
+   sum of exact chances 1.000000000000   smaller piece holds 20.87% of the area on average   nearly even split (smaller piece above 40%) 15.50%
+
+11 sides (total sides of the two pieces is always 15)  lines used 1972966
+   pieces with 3 and 12 sides: exact 8.101%   simulated 8.123%
+   pieces with 4 and 11 sides: exact 15.546%   simulated 15.581%
+   pieces with 5 and 10 sides: exact 21.732%   simulated 21.706%
+   pieces with 6 and 9 sides: exact 26.157%   simulated 26.120%
+   pieces with 7 and 8 sides: exact 28.463%   simulated 28.470%
+   sum of exact chances 1.000000000000   smaller piece holds 20.93% of the area on average   nearly even split (smaller piece above 40%) 15.57%
+
+12 sides (total sides of the two pieces is always 16)  lines used 1977483
+   pieces with 3 and 13 sides: exact 6.815%   simulated 6.815%
+   pieces with 4 and 12 sides: exact 13.165%   simulated 13.166%
+   pieces with 5 and 11 sides: exact 18.618%   simulated 18.572%
+   pieces with 6 and 10 sides: exact 22.803%   simulated 22.836%
+   pieces with 7 and 9 sides: exact 25.433%   simulated 25.448%
+   pieces with 8 and 8 sides: exact 13.165%   simulated 13.163%
+   sum of exact chances 1.000000000000   smaller piece holds 20.99% of the area on average   nearly even split (smaller piece above 40%) 15.63%
+
+Circle: smaller piece holds 21.22% of the area on average   nearly even split 15.81%
+
+The same question with a different way of picking a random cut (two random spots on the edge of the square)
+   triangle with a 5 sided piece 66.64%   two 4 sided pieces 33.36%
+
+square: 2 - sqrt2 = 0.5857864376269049   pentagon: 2 - golden = 0.3819660112501051  golden - 1 = 0.6180339887498949   hexagon: 2 - sqrt3 = 0.2679491924311228  2 sqrt3 - 3 = 0.4641016151377544

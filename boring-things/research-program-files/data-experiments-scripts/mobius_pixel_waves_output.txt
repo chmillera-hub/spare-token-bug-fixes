@@ -1,0 +1,4 @@
+plain ring energies [-0.      0.5858  0.5858  2.      2.      3.4142  3.4142  4.    ]
+Mobius ring energies [0.1522 0.1522 1.2346 1.2346 2.7654 2.7654 3.8478 3.8478]
+plain stretched sum 1 + 2 + 3 + ... -0.0833333333333333
+Mobius stretched sum 1/2 + 3/2 + 5/2 + ... 0.0416666666666667

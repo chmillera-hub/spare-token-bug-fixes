@@ -1,0 +1,41 @@
+ceiling base e^(1/e) = 1.444667861
+--- base n/(n-1) with height n
+2 4.0
+3 2.106203352
+4 1.550839881
+5 1.351369882
+6 1.257698182
+10 1.125954534
+20 1.055640039
+100 1.010204611
+1000 1.001002005
+10000 1.00010002
+--- base n/(n-1) + 0.444668 with height n: level where the tower first passes 50
+5 value 35.920569
+6 passes 50 at level 6
+8 passes 50 at level 7
+10 passes 50 at level 9
+100 passes 50 at level 31
+1000 passes 50 at level 101
+10000 passes 50 at level 322
+100000 passes 50 at level 1022
+--- base exactly e^(1/e): gap to e times height
+100 0.0521008 5.21008
+1000 0.00540896 5.40896
+10000 0.000543338 5.43338
+100000 5.4362e-5 5.4362
+--- base e^(1/e) - 1/(n-1) and base 1 + 0.444668 (n-1)/n
+10 1.5722543 1.8813282
+100 2.2622787 2.400836
+1000 2.5595607 2.6107502
+100000 2.7016913 2.7072
+--- logarithm recipes with 10000th roots
+2 one sided 0.693171203766 averaged 0.693147181115 true 0.69314718056
+10 one sided 2.30285020825 averaged 2.30258511334 true 2.30258509299
+--- circle of radius 1: inner and outer polygon area misses
+3 ratio 0.896812 plain average miss 0.106 one inner plus two outer miss 0.7555
+4 ratio 1.3299 plain average miss -0.1416 one inner plus two outer miss 0.1917
+6 ratio 1.68528 plain average miss -0.1105 one inner plus two outer miss 0.03383
+8 ratio 1.8195 plain average miss -0.07052 one inner plus two outer miss 0.01036
+96 ratio 1.99872 plain average miss -0.0005603 one inner plus two outer miss 4.805e-7
+1000 ratio 1.99999 plain average miss -5.168e-6 one inner plus two outer miss 4.08e-11

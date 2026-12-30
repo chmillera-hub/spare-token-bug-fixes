@@ -1,0 +1,6 @@
+triangle with 1 straight cuts: 720 drawn line sets fall into 2 different networks (running count after each round [2, 2, 2, 2, 2, 2, 2, 2]) and the list count is 2
+triangle with 2 straight cuts: 32040 drawn line sets fall into 12 different networks (running count after each round [12, 12, 12, 12, 12, 12, 12, 12]) and the list count is 12
+triangle with 3 straight cuts: 1162994 drawn line sets fall into 116 different networks (running count after each round [116, 116, 116, 116, 116, 116, 116, 116]) and the list count is 116
+square with 1 straight cuts: 1536 drawn line sets fall into 4 different networks (running count after each round [4, 4, 4, 4, 4, 4, 4, 4]) and the list count is 4
+square with 2 straight cuts: 146688 drawn line sets fall into 41 different networks (running count after each round [41, 41, 41, 41, 41, 41, 41, 41]) and the list count is 41
+square with 3 straight cuts: 10666916 drawn line sets fall into 596 different networks (running count after each round [596, 596, 596, 596, 596, 596, 596, 596]) and the list count is 596

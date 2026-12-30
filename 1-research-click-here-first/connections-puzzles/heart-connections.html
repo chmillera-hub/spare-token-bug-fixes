@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heart Connections</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday word game with a tender subject
+   IDEA the daily word grid where every group is a human need or a heart reading instead of a spelling trick
+   PICTURE the live four by four board with colored group bars that open into reasons
+   COLOUR white ground and warm ink with the four puzzle colors yellow green blue purple
+   TYPE Figtree 800 for tiles and titles and Figtree 500 for text
+   LAYOUT one column up to 560px: title then grid picker then board then controls then notes */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141312);--ink:light-dark(#1d1b16,#f1eee6);--muted:light-dark(#5e5a50,#b9b4a8);--tile:light-dark(#ebe8de,#2c2a25);--sel:light-dark(#5a584d,#e2ddd0);--selink:light-dark(#ffffff,#141312);--line:light-dark(#d6d2c6,#3b3832);--y:#f6d86a;--g:#a6c95f;--b:#b3c6f0;--p:#c08ccb;--onc:#1d1b16}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:500 16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+button{font-family:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:560px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+h1{font-weight:800;font-size:clamp(32px,8.5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance}
+.lede{color:var(--muted);margin:0 0 16px}
+.picker{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.pick{font-weight:700;font-size:15px;line-height:1.2;padding:10px 14px;min-height:44px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.pick[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pick:focus-visible,.tile:focus-visible,.btn:focus-visible,.barbtn:focus-visible{outline:3px solid #3a6fd8;outline-offset:2px}
+</style>
+<main class="wrap">
+<h1>Heart Connections</h1>
+<p class="lede">Five grids built from the themes in the writing of the author of this repository so every group asks what a word does for a person's mind and body and heart instead of how the word is spelled.</p>
+<nav class="picker" id="picker" aria-label="Choose a grid"></nav>
+
+<style>
+.ptitle{font-weight:800;font-size:22px;line-height:1.2;margin:0 0 12px}
+.solved{display:grid;gap:8px;margin-bottom:8px}
+.bar{border-radius:10px;color:var(--onc);animation:pop .45s ease-out}
+.bar.y{background:var(--y)}.bar.g{background:var(--g)}.bar.b{background:var(--b)}.bar.p{background:var(--p)}
+.barbtn{all:unset;display:block;width:100%;box-sizing:border-box;padding:12px 14px;text-align:center;cursor:pointer;min-height:64px;border-radius:10px}
+.barbtn b{display:block;font-weight:800;font-size:15px;line-height:1.25;letter-spacing:.01em}
+.barbtn span{display:block;font-size:15px;margin-top:2px}
+.barbtn i{display:block;font-style:normal;font-size:13px;margin-top:4px;opacity:.75}
+.why{margin:0;padding:0 16px 14px;font-size:15px;line-height:1.5;text-align:left}
+@keyframes pop{from{transform:scale(.96);opacity:.3}to{transform:none;opacity:1}}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tile{aspect-ratio:1/.82;border:0;border-radius:10px;background:var(--tile);color:var(--ink);font-weight:800;font-size:clamp(13px,3.7vw,17px);line-height:1.1;letter-spacing:-.01em;padding:4px;cursor:pointer;overflow-wrap:anywhere;hyphens:auto;transition:transform .12s,background .12s}
+.tile.long{font-size:clamp(13px,3.1vw,15px)}
+.tile[aria-pressed=true]{background:var(--sel);color:var(--selink)}
+.tile:active{transform:scale(.96)}
+.msg{min-height:3.1em;margin:12px 0 4px;text-align:center;font-weight:700;font-size:15px}
+.mist{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--muted);font-size:15px;margin-bottom:14px}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--ink);display:inline-block;margin:0 3px;transition:opacity .3s}
+.dot.gone{opacity:.15}
+.ctrls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:8px}
+.ctrls.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.btn{min-height:48px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-weight:700;font-size:15px;cursor:pointer;padding:6px 10px}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn.soft{border-color:var(--line)}
+</style>
+<section class="game" aria-label="Game board">
+<h2 class="ptitle" id="ptitle"></h2>
+<div class="solved" id="solved"></div>
+<div class="grid" id="grid" role="group" aria-label="Word tiles"></div>
+<p class="msg" id="msg" aria-live="polite"></p>
+<div class="mist">Mistakes remaining: <span id="dots"></span></div>
+<div class="ctrls">
+<button class="btn" id="shuffle" type="button">Shuffle</button>
+<button class="btn" id="clear" type="button">Deselect all</button>
+<button class="btn primary" id="submit" type="button">Submit</button>
+</div>
+<div class="ctrls two">
+<button class="btn soft" id="hint" type="button">Show a hint</button>
+<button class="btn soft" id="reset" type="button">Start this grid over</button>
+</div>
+</section>
+
+<style>
+.after{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
+.after h3,.how h3{font-size:17px;font-weight:800;margin:0 0 6px}
+.after p,.how p{margin:0 0 14px}
+.how{margin-top:22px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted)}
+.how h3{color:var(--ink)}
+</style>
+<section class="after" id="after" hidden>
+<h3>Decoys in this grid:</h3>
+<p id="decoys"></p>
+<h3>One way to keep playing:</h3>
+<p>Pick any tile and tell another person what the word means to your heart and then ask the other person to say your meaning back until you can say yes that is what I meant so the grid turns into a conversation instead of a test.</p>
+</section>
+<section class="how">
+<h3>How to play:</h3>
+<p>Pick four tiles that share one theme and press Submit so a correct set turns into a colored bar. Tap any colored bar to read why the four words belong together because every group has a reason rooted in care for a mind and body. Four wrong sets end the grid and open every group so nothing stays hidden. Yellow groups are the gentlest and purple groups ask for the deepest reading.</p>
+</section>
+</main>
+
+<script>
+{
+const PUZ=[
+{title:"Needs of a mind and body",groups:[
+{name:"THINGS THAT END HUNGER",words:["BREAD","SOUP","HARVEST","LUNCH"],why:"Each of these four puts food into a person so the gnawing ache in the stomach can quiet down and the mind can think about something besides the next meal."},
+{name:"THINGS THAT KEEP A PERSON WARM",words:["ROOF","BLANKET","COAT","FIRE"],why:"Each of these four holds heat around a person so cold air and rain cannot pull the warmth out of a mind and body through a long night."},
+{name:"THINGS THAT KEEP SICKNESS AWAY",words:["WASH","SWEEP","BOIL","TRASH"],why:"Each of these four clears germs or rot away from a person because washing and sweeping and boiling water and taking out rotting trash leave bacteria and insects less to grow on."},
+{name:"WAYS TO ANSWER A PERSON CALLING OUT FROM A PIT",words:["LISTEN","STAY","HUG","REPLY"],why:"Each of these four tells a person who is crying out that the cry reached another heart so the silence around the pit finally breaks."}],
+decoys:"FIRE also cooks soup and BOIL also cooks food so both tiles tug toward the hunger group. HUG also warms a person and STAY can sound like a place to sleep so both tiles tug toward the warmth group."},
+{title:"What an emotion is asking for",groups:[
+{name:"WHAT TIREDNESS ASKS FOR",words:["SLEEP","NAP","PILLOW","REST"],why:"Each of these four lets a worn out mind and body power down so heavy eyelids and slow thoughts finally get the break they keep begging for."},
+{name:"WHAT LONELINESS ASKS FOR",words:["COMPANY","CONVERSATION","BELONGING","EMBRACE"],why:"Each of these four brings another heart close enough to know your heart so the ache of going unseen can ease."},
+{name:"WHAT FEAR ASKS FOR",words:["SAFETY","LOCK","PLAN","DISTANCE"],why:"Each of these four puts something solid between a person and danger so a racing heart can slow down and breathing can deepen again."},
+{name:"WHAT ANGER ASKS FOR",words:["VOICE","BOUNDARY","RESPECT","DIGNITY"],why:"Each of these four answers a voice that was ignored or a line that was crossed so the person who is angry finally gets heard and the heat in the chest can settle."}],
+decoys:"DISTANCE looks like a BOUNDARY because both put space between a person and harm. COMPANY can also calm fear because standing beside another person feels safer than standing alone. REST can sound like a break from anger since stepping back can cool a heated chest."},
+{title:"Words with two lives",groups:[
+{name:"DOG COMMANDS",words:["SIT","STAY","HEEL","SPEAK"],why:"Each of these four is a word a person calls out so a dog sits or stays put or walks at the person's heel or barks on cue."},
+{name:"WORDS FOR DOING WHAT YOU ARE TOLD",words:["OBEY","HEED","MIND","COMPLY"],why:"Each of these four means carrying out what someone else said so the solver gets to wonder whether the obedience grows from love and trust or from pressure and threat."},
+{name:"THINGS A SHEPHERD DOES",words:["GUIDE","GATHER","CARRY","SEARCH"],why:"Each of these four is a way a shepherd cares for sheep such as leading the flock to water and gathering the scattered ones and carrying the hurt one and searching for the one that wandered off."},
+{name:"WORDS FOR STAYING PUT",words:["ABIDE","REMAIN","DWELL","TARRY"],why:"Each of these four means staying in one place and ABIDE is the word older Bible English uses when Jesus asks his friends to remain in him like a branch on a vine."}],
+decoys:"STAY looks like a fifth word for staying put but STAY belongs with the dog commands so a solver who reads STAY for its sacred meaning spends a guess. HEEL can pull a reader toward the friend at supper who lifted a heel against Jesus and MIND can pull a reader toward the thinking mind so both tiles hide their plainer meanings."},
+{title:"The pit and the light",groups:[
+{name:"SOURCES OF LIGHT",words:["CANDLE","LAMP","DAWN","STAR"],why:"Each of these four pushes back darkness so a person can see the room or the road or the sky again."},
+{name:"PLACES DOWN LOW",words:["PIT","CAVE","VALLEY","HOLLOW"],why:"Each of these four sits below the ground around it so a person inside has to look up to see the rest of the world."},
+{name:"SOUNDS OF SUFFERING",words:["SIGH","SOB","GROAN","WAIL"],why:"Each of these four is a sound the chest makes when pain is too big to hold in silence so a listener who hears one knows a person needs company right now."},
+{name:"WORDS FOR A PERSON LEFT ALONE",words:["FORSAKEN","UNSEEN","STRANDED","ABANDONED"],why:"Each of these four describes a person whose cry got no answer so the words carry the same weight as the psalm of the man in the pit who heard silence back."}],
+decoys:"HOLLOW sits in the low places group but HOLLOW also names the empty ache of going unheard so the tile pulls toward the left alone group. DAWN can feel like an answer to suffering since morning light often arrives after a night of groaning."},
+{title:"A village table",groups:[
+{name:"PASSED AROUND A SHARED MEAL",words:["BREAD","SALT","BOWL","PITCHER"],why:"Each of these four moves from hand to hand during a shared meal so every person at the table gets fed by the people sitting beside them."},
+{name:"PARTS OF A SHARED HOME",words:["HEARTH","PORCH","KITCHEN","GARDEN"],why:"Each of these four is a place where people in a shared home gather so daily life happens side by side instead of behind locked doors."},
+{name:"THINGS A NEIGHBOR MIGHT LEND",words:["LADDER","HAMMER","SUGAR","SHOVEL"],why:"Each of these four is something one household can spare for a day so the next household gets the job done without buying a second one."},
+{name:"WAYS TO TAKE IN ANOTHER PERSON'S HEART",words:["ATTUNE","WITNESS","REFLECT","RECEIVE"],why:"Each of these four means taking in what another person feels and showing the feeling landed so the person speaking knows their heart and mind were received."}],
+decoys:"SUGAR can look like something passed around a table and BOWL can look like something a neighbor lends so the meal group and the lending group trade tiles in a solver's mind. HEARTH can also sound like warmth for the heart because the two words share most of their letters."}
+];
+const COL=["y","g","b","p"];
+const KEY="heart-connections-v1";
+const $=id=>document.getElementById(id);
+let sel=[];
+const shuffleArr=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const fresh=i=>({order:shuffleArr(PUZ[i].groups.flatMap(g=>g.words)),solved:[],mist:0,over:false,guesses:[],open:[],msg:""});
+let S=null;
+function load(){
+  let d=window.claude&&window.claude.hot&&window.claude.hot.data;
+  if(!d||!d.g){try{d=JSON.parse(localStorage.getItem(KEY)||"null");}catch(e){d=null;}}
+  S=(d&&d.g&&typeof d.p==="number")?d:{p:0,g:{}};
+  if(S.p<0||S.p>=PUZ.length)S.p=0;
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function game(){if(!S.g[S.p])S.g[S.p]=fresh(S.p);return S.g[S.p];}
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+
+function renderPicker(){
+  const nav=$("picker");nav.replaceChildren();
+  PUZ.forEach((pz,i)=>{
+    const g=S.g[i];const b=el("button","pick",pz.title);
+    b.type="button";b.setAttribute("aria-pressed",String(i===S.p));
+    if(g&&g.over){b.appendChild(el("span","done",g.solved.filter(x=>!x.f).length===4?"✓":"·"));}
+    b.addEventListener("click",()=>{S.p=i;sel=[];save();render();});
+    nav.appendChild(b);
+  });
+}
+function renderSolved(g){
+  const box=$("solved");box.replaceChildren();
+  g.solved.forEach(s=>{
+    const grp=PUZ[S.p].groups[s.i];
+    const bar=el("div","bar "+COL[s.i]);
+    const bt=el("button","barbtn");bt.type="button";
+    const isOpen=g.open.includes(s.i);
+    bt.setAttribute("aria-expanded",String(isOpen));
+    bt.appendChild(el("b",null,grp.name));
+    bt.appendChild(el("span",null,grp.words.join(" · ")));
+    bt.appendChild(el("i",null,isOpen?"Tap to close the reason":"Tap to read why these four belong together"));
+    const why=el("p","why",grp.why);why.hidden=!isOpen;
+    bt.addEventListener("click",()=>{const k=g.open.indexOf(s.i);if(k<0)g.open.push(s.i);else g.open.splice(k,1);save();renderSolved(g);});
+    bar.appendChild(bt);bar.appendChild(why);box.appendChild(bar);
+  });
+}
+function renderGrid(g){
+  const grid=$("grid");grid.replaceChildren();
+  g.order.forEach(w=>{
+    const t=el("button","tile"+(w.length>8?" long":""),w);t.type="button";
+    t.setAttribute("aria-pressed",String(sel.includes(w)));
+    t.addEventListener("click",()=>{
+      if(g.over)return;
+      const k=sel.indexOf(w);
+      if(k>=0)sel.splice(k,1);else if(sel.length<4)sel.push(w);
+      renderGrid(g);renderButtons(g);
+    });
+    grid.appendChild(t);
+  });
+}
+function renderButtons(g){
+  $("submit").disabled=g.over||sel.length!==4;
+  $("clear").disabled=g.over||sel.length===0;
+  $("shuffle").disabled=g.over||g.order.length<2;
+  $("hint").disabled=g.over;
+  const dots=$("dots");dots.replaceChildren();
+  for(let i=0;i<4;i++)dots.appendChild(el("span","dot"+(i<g.mist?" gone":"")));
+}
+function render(){
+  const g=game();
+  $("ptitle").textContent=PUZ[S.p].title+":";
+  renderPicker();renderSolved(g);renderGrid(g);renderButtons(g);
+  $("msg").textContent=g.msg||"";
+  $("after").hidden=!g.over;
+  $("decoys").textContent=PUZ[S.p].decoys;
+}
+function say(g,t){g.msg=t;$("msg").textContent=t;}
+function solve(g,i,failed){
+  const words=PUZ[S.p].groups[i].words;
+  g.order=g.order.filter(w=>!words.includes(w));
+  g.solved.push({i:i,f:!!failed});
+}
+function finish(g,won){
+  g.over=true;sel=[];
+  if(!won){PUZ[S.p].groups.forEach((gr,i)=>{if(!g.solved.some(s=>s.i===i))solve(g,i,true);});}
+  say(g,won?"Solved: every group is open so tap any colored bar to read why the four words belong together.":"Out of mistakes: every group is open now so tap any colored bar to read why the four words belong together.");
+}
+$("submit").addEventListener("click",()=>{
+  const g=game();if(g.over||sel.length!==4)return;
+  const key=sel.slice().sort().join("|");
+  if(g.guesses.includes(key)){say(g,"Already tried: that exact set was guessed before so no mistake was counted.");return;}
+  g.guesses.push(key);
+  const groups=PUZ[S.p].groups;
+  const hit=groups.findIndex(gr=>sel.every(w=>gr.words.includes(w)));
+  if(hit>=0){
+    solve(g,hit,false);sel=[];
+    if(g.solved.length===4)finish(g,true);
+    else say(g,"Nice: "+groups[hit].name+" is open so tap the bar any time to read the reason.");
+  }else{
+    const best=Math.max(...groups.map(gr=>sel.filter(w=>gr.words.includes(w)).length));
+    g.mist++;
+    if(g.mist>=4)finish(g,false);
+    else say(g,best===3?"One away: three of those four belong together so swap one tile and try again.":"Not a group: those four do not share one theme so one mistake was used.");
+  }
+  save();render();
+});
+$("clear").addEventListener("click",()=>{sel=[];render();});
+$("shuffle").addEventListener("click",()=>{const g=game();shuffleArr(g.order);save();renderGrid(g);});
+$("hint").addEventListener("click",()=>{
+  const g=game();if(g.over)return;
+  const i=PUZ[S.p].groups.findIndex((gr,k)=>!g.solved.some(s=>s.i===k));
+  if(i<0)return;
+  say(g,"Hint: one group is called "+PUZ[S.p].groups[i].name+" so look for four tiles that fit that name.");save();
+});
+$("reset").addEventListener("click",()=>{S.g[S.p]=fresh(S.p);sel=[];save();render();});
+function start(){load();render();}
+if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>S);
+if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+== overhang ==
+h 20 3.5977
+h 1000 7.4855
+h 1000000 14.3927
+sq 20 1.5962
+sq 1000 1.6439
+sq 1000 1.6439
+half 20 2.0
+half 1000 2.0
+half 1000 2.0
+pi squared over 6 1.6449
+== most weight on the top block by spot (front and back measured from the middle of the top block) ==
+sq 20 -1 (0.0, inf)
+sq 20 -0.75 (0.0, inf)
+sq 20 -0.5 (0.0, 136.92289318136363)
+sq 20 -0.25 (0.0, 10.499999999999996)
+sq 20 0 (0.0, 2.0)
+sq 20 0.25 (0.0, 0.0)
+sq 20 1 (0.0, 0.0)
+sq 1000 -1 (0.0, inf)
+sq 1000 -0.75 (0.0, inf)
+sq 1000 -0.5 (0.0, 136.9228931813639)
+sq 1000 -0.25 (0.0, 10.500000000000009)
+sq 1000 0 (0.0, 2.000000000000001)
+sq 1000 0.25 (0.0, 0.0)
+sq 1000 1 (0.0, 0.0)
+h 20 -1 (0.0, 0.0)
+h 20 -0.75 (0.0, 0.0)
+h 20 -0.5 (0.0, 0.0)
+h 20 -0.25 (0.0, 0.0)
+h 20 0 (0.0, 0.0)
+h 20 0.25 (0.0, 0.0)
+h 20 1 (0.0, 0.0)
+h 1000 -1 (0.0, -5.3601704977961305e-14)
+h 1000 -0.75 (0.0, -5.061847011548553e-14)
+h 1000 -0.5 (0.0, -4.79497956385041e-14)
+h 1000 -0.25 (0.0, -4.554842103351088e-14)
+h 1000 0 (0.0, -4.337610168048576e-14)
+h 1000 0.25 (0.0, -4.1401556768230163e-14)
+h 1000 1 (0.0, -3.6426931797564293e-14)
+== square root rule with a counterweight on the back end of the top block ==
+2 overhang 1.707 window (1.4142135623730947, inf)
+3 overhang 2.284 window None
+4 overhang 2.784 window None
+6 overhang 3.64 window None
+== a resting block whose front edge sits on the middle line of the top block ==
+sq 20 length 1 first part 12 blocks at 136.92 whole stack 170.6
+sq 1000 length 1 first part 12 blocks at 136.92 whole stack 6895.6
+sq 20 length 0.5 first part 3 blocks at 10.5 whole stack 47.4
+h 20 length 1 first part 13 blocks at 0.0 whole stack 0.0
+== weight needed by distance past the table edge (1 over n squared) ==
+blocks 20 middle of the top block sits 0.596 past the table edge
+   0.05 first part top 18 at 324.3 whole stack 328.0
+   0.1 first part top 11 at 129.0 whole stack 164.0
+   0.15 first part top 8 at 65.0 whole stack 109.3
+   0.2 first part top 6 at 37.3 whole stack 82.0
+   0.3 first part top 4 at 15.0 whole stack 54.7
+   0.4 first part top 3 at 7.1 whole stack 41.0
+   0.5 first part top 2 at 3.3 whole stack 32.8
+   0.6 first part top 1 at 0.0 whole stack 27.3
+  whole stack needs about 16.4 divided by the distance and the stack balance point sits 0.82 behind the edge
+blocks 25 middle of the top block sits 0.606 past the table edge
+   0.05 first part top 20 at 405.6 whole stack 423.7
+   0.1 first part top 12 at 150.1 whole stack 211.8
+   0.15 first part top 9 at 73.4 whole stack 141.2
+   0.2 first part top 6 at 41.4 whole stack 105.9
+   0.3 first part top 4 at 16.3 whole stack 70.6
+   0.4 first part top 3 at 7.5 whole stack 53.0
+   0.5 first part top 2 at 3.5 whole stack 42.4
+   0.6 first part top 2 at 2.0 whole stack 35.3
+  whole stack needs about 21.18 divided by the distance and the stack balance point sits 0.847 behind the edge
+blocks 30 middle of the top block sits 0.612 past the table edge
+   0.05 first part top 22 at 477.5 whole stack 520.1
+   0.1 first part top 13 at 167.2 whole stack 260.1
+   0.15 first part top 9 at 79.5 whole stack 173.4
+   0.2 first part top 7 at 44.2 whole stack 130.0
+   0.3 first part top 4 at 17.2 whole stack 86.7
+   0.4 first part top 3 at 7.8 whole stack 65.0
+   0.5 first part top 2 at 3.6 whole stack 52.0
+   0.6 first part top 2 at 2.1 whole stack 43.3
+  whole stack needs about 26.01 divided by the distance and the stack balance point sits 0.867 behind the edge
+blocks 1000 middle of the top block sits 0.644 past the table edge
+   0.05 first part top 37 at 1347.8 whole stack 19850.3
+   0.1 first part top 18 at 308.9 whole stack 9925.1
+   0.15 first part top 11 at 124.5 whole stack 6616.8
+   0.2 first part top 8 at 63.3 whole stack 4962.6
+   0.3 first part top 5 at 22.7 whole stack 3308.4
+   0.4 first part top 3 at 10.0 whole stack 2481.3
+   0.5 first part top 2 at 4.7 whole stack 1985.0
+   0.6 first part top 2 at 2.4 whole stack 1654.2
+  whole stack needs about 992.51 divided by the distance and the stack balance point sits 0.993 behind the edge
+== the same table counted from the middle of the top block with 25 blocks ==
+0 0.61 first part top 2 at 2.0 whole 35.0
+-0.1 0.51 first part top 2 at 3.3 whole 41.9
+-0.2 0.41 first part top 3 at 7.2 whole 52.2
+-0.3 0.31 first part top 4 at 15.5 whole 69.3
+-0.4 0.21 first part top 6 at 38.8 whole 103.0
+-0.5 0.11 first part top 12 at 136.9 whole 200.4
+-0.6 0.01 first part top 25 at 3701.3 whole 3701.3
+== a block 5 units long weighing 1 on the 20 block squares stack ==
+middle 0 in front of the middle line (0.0, 2.0)
+middle 0.5 in front of the middle line (0.0, 0.0)
+middle 0.7 in front of the middle line (0.0, 0.0)
+middle 0.8 in front of the middle line (0.0, 0.0)

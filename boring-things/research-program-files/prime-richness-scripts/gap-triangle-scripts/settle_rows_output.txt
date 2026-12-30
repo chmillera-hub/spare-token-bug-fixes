@@ -1,0 +1,4 @@
+first 1000 primes: settles at row 35
+first 10000 primes: settles at row 65
+first 50000 primes: settles at row 95
+first 200000 primes: settles at row 113

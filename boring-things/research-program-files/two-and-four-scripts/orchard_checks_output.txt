@@ -1,0 +1,210 @@
+== Rows seen from a corner: share of the first n trees in row n that are visible
+row 2  visible 1 of 2  share 0.5
+row 3  visible 2 of 3  share 0.667
+row 5  visible 4 of 5  share 0.8
+row 6  visible 2 of 6  share 0.333
+row 7  visible 6 of 7  share 0.857
+row 11  visible 10 of 11  share 0.909
+row 12  visible 4 of 12  share 0.333
+row 30  visible 8 of 30  share 0.267
+row 210  visible 48 of 210  share 0.229
+row 2310  visible 480 of 2310  share 0.208
+tree 12 across and 18 up is blocked by (2, 3)  trees in front of it 5
+== Visible share in two and three and four dimensions from a tree spot (counted up to 200000 with a sieve)
+2 dimensions: share 0.60793
+3 dimensions: share 0.83191
+4 dimensions: share 0.92394
+6/pi^2 0.60793  1/(1 + 1/8 + 1/27 + ...) 0.83191  90/pi^4 0.92394
+visible trees inside a circle of radius 1000 1909776   6 R^2 / pi = 1909859
+== Visible share from different standing spots (trees within 400 steps)
+on a tree spot  measured 0.6081  rule 0.6079
+middle of a square  measured 0.8106  rule 0.8106
+middle of an edge  measured 0.8106  rule 0.8106
+a third in  measured 0.8549  rule 0.8549
+a quarter in  measured 0.9006  rule 0.9006
+fifths  measured 0.9015  rule 0.9015
+a sixth in  measured 0.9484  rule 0.9484
+sevenths  measured 0.9256  rule 0.9255
+tenths  measured 0.9659  rule 0.9658
+twelfths  measured 0.9745  rule 0.9745
+thirtieths  measured 0.9916  rule 0.9916
+big prime bottoms  measured 1.0  rule near 1
+== Lamps: total brightness (1 unit = one lamp seen from 1 step away)
+reach 10  lamp spot 17.079 (minus 2 pi ln reach 2.6114 )  middle of a square 21.427 (minus 6.9591 )  blocked lamp spot 12.538 (minus 12/pi ln reach 3.743 )
+reach 100  lamp spot 31.52 (minus 2 pi ln reach 2.5851 )  middle of a square 35.877 (minus 6.9414 )  blocked lamp spot 21.338 (minus 12/pi ln reach 3.7475 )
+reach 1000  lamp spot 45.988 (minus 2 pi ln reach 2.5849 )  middle of a square 50.343 (minus 6.9402 )  blocked lamp spot 30.134 (minus 12/pi ln reach 3.7485 )
+reach 3000  lamp spot 52.89 (minus 2 pi ln reach 2.585 )  middle of a square 57.246 (minus 6.9402 )  blocked lamp spot 34.331 (minus 12/pi ln reach 3.7486 )
+each doubling adds 2 pi ln 2 = 4.3552   blocked doubling adds 2.6476
+0.1 steps from a lamp 146.049   a quarter in on both 54.698
+== Square grids of lamps with the viewer at the middle
+2 by 2  unblocked 8.0  blocked 8.0  minus 2 pi ln side 3.6448
+3 by 3  unblocked 6.0  blocked 6.0  minus 2 pi ln side -0.9028
+4 by 4  unblocked 12.09  blocked 11.2  minus 2 pi ln side 3.3785
+5 by 5  unblocked 9.1  blocked 7.6  minus 2 pi ln side -1.0124
+6 by 6  unblocked 14.58  blocked 13.37  minus 2 pi ln side 3.3229
+7 by 7  unblocked 11.18  blocked 9.02  minus 2 pi ln side -1.0445
+8 by 8  unblocked 16.37  blocked 15.0  minus 2 pi ln side 3.3027
+9 by 9  unblocked 12.75  blocked 9.81  minus 2 pi ln side -1.0579
+10 by 10  unblocked 17.76  blocked 15.93  minus 2 pi ln side 3.2933
+11 by 11  unblocked 14.0  blocked 10.82  minus 2 pi ln side -1.0648
+20 by 20  unblocked 22.1  blocked 19.71  minus 2 pi ln side 3.2806
+21 by 21  unblocked 18.05  blocked 13.05  minus 2 pi ln side -1.075
+40 by 40  unblocked 26.46  blocked 23.11  minus 2 pi ln side 3.2774
+41 by 41  unblocked 22.26  blocked 15.71  minus 2 pi ln side -1.0779
+100 by 100  unblocked 32.21  blocked 27.81  minus 2 pi ln side 3.2765
+101 by 101  unblocked 27.92  blocked 19.15  minus 2 pi ln side -1.0787
+200 by 200  unblocked 36.57  blocked 31.38  minus 2 pi ln side 3.2763
+201 by 201  unblocked 32.24  blocked 21.76  minus 2 pi ln side -1.0788
+1000 by 1000  unblocked 46.68  blocked 39.56  minus 2 pi ln side 3.2763
+1001 by 1001  unblocked 42.33  blocked 27.91  minus 2 pi ln side -1.0789
+2000 by 2000  unblocked 51.03  blocked 43.09  minus 2 pi ln side 3.2763
+2001 by 2001  unblocked 46.68  blocked 30.56  minus 2 pi ln side -1.0789
+== 1 + 1/2 + 1/3 + ... as lamps at distances square root of n
+1 + 1/2 + ... + 1/1000000 = 14.3927   ln(1000000) + 0.5772 = 14.3927
+square-root spiral: 16 triangles turn 351.2 degrees and reach 4.1231
+grid total with reach 100 31.5202   sum of ways(n)/n 31.5202   average ways 3.1416   pi x (1 + 1/2 + ... + 1/10000) 30.7487
+ways for 1 to 10 [(1, 4), (2, 4), (3, 0), (4, 4), (5, 8), (6, 0), (7, 0), (8, 4), (9, 4), (10, 8)]
+constant pi x (2 x 0.5772 + 2 ln 2 + 3 ln pi - 4 ln gamma(1/4)) = 2.584982   gamma(1/4) = 3.6256
+== Visible dots for square grids with the viewer in the middle
+2 by 2  visible 4 of 4   prediction 3   miss 1   miss share 18.943 percent
+3 by 3  visible 8 of 8   prediction 5   miss 3   miss share 39.207 percent
+4 by 4  visible 12 of 16   prediction 13   miss -1   miss share -6.057 percent
+5 by 5  visible 16 of 24   prediction 15   miss 1   miss share 5.874 percent
+6 by 6  visible 28 of 36   prediction 29   miss -1   miss share -3.279 percent
+7 by 7  visible 32 of 48   prediction 29   miss 3   miss share 5.874 percent
+8 by 8  visible 52 of 64   prediction 52   miss 0   miss share 0.193 percent
+9 by 9  visible 48 of 80   prediction 49   miss -1   miss share -0.793 percent
+10 by 10  visible 76 of 100   prediction 81   miss -5   miss share -5.057 percent
+11 by 11  visible 80 of 120   prediction 73   miss 7   miss share 5.874 percent
+20 by 20  visible 332 of 400   prediction 324   miss 8   miss share 1.943 percent
+21 by 21  visible 256 of 440   prediction 267   miss -11   miss share -2.611 percent
+40 by 40  visible 1268 of 1600   prediction 1297   miss -29   miss share -1.807 percent
+41 by 41  visible 1024 of 1680   prediction 1021   miss 3   miss share 0.16 percent
+100 by 100  visible 8028 of 10000   prediction 8106   miss -78   miss share -0.777 percent
+101 by 101  visible 6192 of 10200   prediction 6201   miss -9   miss share -0.087 percent
+200 by 200  visible 32604 of 40000   prediction 32423   miss 181   miss share 0.453 percent
+201 by 201  visible 24352 of 40400   prediction 24560   miss -208   miss share -0.515 percent
+1000 by 1000  visible 810644 of 1000000   prediction 810569   miss 75   miss share 0.007 percent
+1001 by 1001  visible 608928 of 1002000   prediction 609143   miss -215   miss share -0.021 percent
+2000 by 2000  visible 3243460 of 4000000   prediction 3242278   miss 1182   miss share 0.03 percent
+2001 by 2001  visible 2433536 of 4004000   prediction 2434140   miss -604   miss share -0.015 percent
+4000 by 4000  visible 12965164 of 16000000   prediction 12969112   miss -3948   miss share -0.025 percent
+4001 by 4001  visible 9732704 of 16008000   prediction 9731697   miss 1007   miss share 0.006 percent
+== Best tree spot to stand on in a square grid (the tree at that spot removed) for every size from 2 to 61
+2 by 2  best tree spot 3 of 3   middle between four trees 4 of 4  worst 3  best spots 4  wall distances [(0, 1)]  all 1 or prime: False
+3 by 3  best tree spot 8 of 8   center tree spot 8 of 8  worst 5  best spots 1  wall distances [(1, 1)]  all 1 or prime: False
+4 by 4  best tree spot 12 of 15   middle between four trees 12 of 16  worst 9  best spots 4  wall distances [(1, 2)]  all 1 or prime: True
+5 by 5  best tree spot 18 of 24   center tree spot 16 of 24  worst 13  best spots 8  wall distances [(1, 3), (2, 2)]  all 1 or prime: True
+6 by 6  best tree spot 24 of 35   middle between four trees 28 of 36  worst 21  best spots 16  wall distances [(1, 4), (2, 3)]  all 1 or prime: False
+7 by 7  best tree spot 34 of 48   center tree spot 32 of 48  worst 25  best spots 8  wall distances [(1, 5), (3, 3)]  all 1 or prime: True
+8 by 8  best tree spot 42 of 63   middle between four trees 52 of 64  worst 37  best spots 12  wall distances [(2, 5), (3, 4)]  all 1 or prime: False
+9 by 9  best tree spot 54 of 80   center tree spot 48 of 80  worst 45  best spots 16  wall distances [(1, 7), (3, 5)]  all 1 or prime: True
+10 by 10  best tree spot 64 of 99   middle between four trees 76 of 100  worst 57  best spots 36  wall distances [(1, 8), (2, 7), (4, 5)]  all 1 or prime: False
+11 by 11  best tree spot 80 of 120   center tree spot 80 of 120  worst 65  best spots 9  wall distances [(1, 9), (3, 7), (5, 5)]  all 1 or prime: False
+12 by 12  best tree spot 90 of 143   middle between four trees 116 of 144  worst 85  best spots 60  wall distances [(2, 9), (3, 8), (4, 7), (5, 6)]  all 1 or prime: False
+13 by 13  best tree spot 110 of 168   center tree spot 96 of 168  worst 93  best spots 16  wall distances [(1, 11), (5, 7)]  all 1 or prime: True
+14 by 14  best tree spot 124 of 195   middle between four trees 164 of 196  worst 117  best spots 16  wall distances [(2, 11), (5, 8)]  all 1 or prime: False
+15 by 15  best tree spot 146 of 224   center tree spot 144 of 224  worst 129  best spots 8  wall distances [(1, 13), (7, 7)]  all 1 or prime: True
+16 by 16  best tree spot 162 of 255   middle between four trees 196 of 256  worst 145  best spots 12  wall distances [(2, 13), (7, 8)]  all 1 or prime: False
+17 by 17  best tree spot 186 of 288   center tree spot 176 of 288  worst 161  best spots 12  wall distances [(3, 13), (5, 11)]  all 1 or prime: True
+18 by 18  best tree spot 202 of 323   middle between four trees 260 of 324  worst 193  best spots 12  wall distances [(4, 13), (8, 9)]  all 1 or prime: False
+19 by 19  best tree spot 232 of 360   center tree spot 224 of 360  worst 205  best spots 12  wall distances [(5, 13), (7, 11)]  all 1 or prime: True
+20 by 20  best tree spot 250 of 399   middle between four trees 332 of 400  worst 240  best spots 36  wall distances [(2, 17), (5, 14), (8, 11)]  all 1 or prime: False
+21 by 21  best tree spot 282 of 440   center tree spot 256 of 440  worst 256  best spots 16  wall distances [(1, 19), (7, 13)]  all 1 or prime: True
+22 by 22  best tree spot 304 of 483   middle between four trees 380 of 484  worst 281  best spots 16  wall distances [(2, 19), (8, 13)]  all 1 or prime: False
+23 by 23  best tree spot 336 of 528   center tree spot 336 of 528  worst 301  best spots 25  wall distances [(3, 19), (5, 17), (9, 13), (11, 11)]  all 1 or prime: False
+24 by 24  best tree spot 358 of 575   middle between four trees 468 of 576  worst 345  best spots 4  wall distances [(4, 19)]  all 1 or prime: False
+25 by 25  best tree spot 398 of 624   center tree spot 368 of 624  worst 361  best spots 16  wall distances [(5, 19), (11, 13)]  all 1 or prime: True
+26 by 26  best tree spot 421 of 675   middle between four trees 548 of 676  worst 400  best spots 8  wall distances [(5, 20), (11, 14)]  all 1 or prime: False
+27 by 27  best tree spot 464 of 728   center tree spot 464 of 728  worst 425  best spots 5  wall distances [(7, 19), (13, 13)]  all 1 or prime: True
+28 by 28  best tree spot 490 of 783   middle between four trees 620 of 784  worst 461  best spots 12  wall distances [(8, 19), (13, 14)]  all 1 or prime: False
+29 by 29  best tree spot 530 of 840   center tree spot 512 of 840  worst 485  best spots 24  wall distances [(5, 23), (9, 19), (11, 17)]  all 1 or prime: False
+30 by 30  best tree spot 552 of 899   middle between four trees 732 of 900  worst 541  best spots 64  wall distances [(9, 20), (10, 19), (11, 18), (12, 17), (13, 16)]  all 1 or prime: False
+31 by 31  best tree spot 608 of 960   center tree spot 576 of 960  worst 557  best spots 12  wall distances [(11, 19), (13, 17)]  all 1 or prime: True
+32 by 32  best tree spot 635 of 1023   middle between four trees 852 of 1024  worst 608  best spots 8  wall distances [(11, 20), (14, 17)]  all 1 or prime: False
+33 by 33  best tree spot 690 of 1088   center tree spot 640 of 1088  worst 640  best spots 4  wall distances [(13, 19)]  all 1 or prime: True
+34 by 34  best tree spot 720 of 1155   middle between four trees 932 of 1156  worst 689  best spots 4  wall distances [(14, 19)]  all 1 or prime: False
+35 by 35  best tree spot 768 of 1224   center tree spot 768 of 1224  worst 721  best spots 25  wall distances [(5, 29), (11, 23), (17, 17)]  all 1 or prime: True
+36 by 36  best tree spot 798 of 1295   middle between four trees 1028 of 1296  worst 769  best spots 16  wall distances [(3, 32), (4, 31)]  all 1 or prime: False
+37 by 37  best tree spot 862 of 1368   center tree spot 816 of 1368  worst 793  best spots 4  wall distances [(17, 19)]  all 1 or prime: True
+38 by 38  best tree spot 895 of 1443   middle between four trees 1172 of 1444  worst 860  best spots 8  wall distances [(5, 32), (14, 23)]  all 1 or prime: False
+39 by 39  best tree spot 960 of 1520   center tree spot 960 of 1520  worst 898  best spots 1  wall distances [(19, 19)]  all 1 or prime: True
+40 by 40  best tree spot 992 of 1599   middle between four trees 1268 of 1600  worst 949  best spots 20  wall distances [(7, 32), (8, 31), (19, 20)]  all 1 or prime: False
+41 by 41  best tree spot 1050 of 1680   center tree spot 1024 of 1680  worst 981  best spots 16  wall distances [(11, 29), (17, 23)]  all 1 or prime: True
+42 by 42  best tree spot 1084 of 1763   middle between four trees 1428 of 1764  worst 1061  best spots 4  wall distances [(9, 32)]  all 1 or prime: False
+43 by 43  best tree spot 1158 of 1848   center tree spot 1120 of 1848  worst 1085  best spots 20  wall distances [(11, 31), (13, 29), (19, 23)]  all 1 or prime: True
+44 by 44  best tree spot 1198 of 1935   middle between four trees 1596 of 1936  worst 1156  best spots 12  wall distances [(11, 32), (20, 23)]  all 1 or prime: False
+45 by 45  best tree spot 1266 of 2024   center tree spot 1200 of 2024  worst 1200  best spots 4  wall distances [(13, 31)]  all 1 or prime: True
+46 by 46  best tree spot 1312 of 2115   middle between four trees 1692 of 2116  worst 1257  best spots 4  wall distances [(13, 32)]  all 1 or prime: False
+47 by 47  best tree spot 1376 of 2208   center tree spot 1376 of 2208  worst 1301  best spots 9  wall distances [(17, 29), (23, 23)]  all 1 or prime: True
+48 by 48  best tree spot 1415 of 2303   middle between four trees 1876 of 2304  worst 1392  best spots 8  wall distances [(4, 43), (13, 34)]  all 1 or prime: False
+49 by 49  best tree spot 1500 of 2400   center tree spot 1440 of 2400  worst 1424  best spots 4  wall distances [(19, 29)]  all 1 or prime: True
+50 by 50  best tree spot 1546 of 2499   middle between four trees 2044 of 2500  worst 1500  best spots 4  wall distances [(17, 32)]  all 1 or prime: False
+51 by 51  best tree spot 1626 of 2600   center tree spot 1600 of 2600  worst 1545  best spots 4  wall distances [(19, 31)]  all 1 or prime: True
+52 by 52  best tree spot 1678 of 2703   middle between four trees 2172 of 2704  worst 1612  best spots 4  wall distances [(19, 32)]  all 1 or prime: False
+53 by 53  best tree spot 1746 of 2808   center tree spot 1696 of 2808  worst 1661  best spots 12  wall distances [(5, 47), (23, 29)]  all 1 or prime: True
+54 by 54  best tree spot 1792 of 2915   middle between four trees 2380 of 2916  worst 1764  best spots 4  wall distances [(19, 34)]  all 1 or prime: False
+55 by 55  best tree spot 1882 of 3024   center tree spot 1840 of 3024  worst 1800  best spots 4  wall distances [(23, 31)]  all 1 or prime: True
+56 by 56  best tree spot 1938 of 3135   middle between four trees 2540 of 3136  worst 1876  best spots 4  wall distances [(23, 32)]  all 1 or prime: False
+57 by 57  best tree spot 2020 of 3248   center tree spot 1936 of 3248  worst 1929  best spots 4  wall distances [(13, 43)]  all 1 or prime: True
+58 by 58  best tree spot 2072 of 3363   middle between four trees 2684 of 3364  worst 2001  best spots 12  wall distances [(13, 44), (19, 38)]  all 1 or prime: False
+59 by 59  best tree spot 2160 of 3480   center tree spot 2160 of 3480  worst 2057  best spots 9  wall distances [(5, 53), (11, 47), (29, 29)]  all 1 or prime: True
+60 by 60  best tree spot 2202 of 3599   middle between four trees 2916 of 3600  worst 2173  best spots 4  wall distances [(27, 32)]  all 1 or prime: False
+61 by 61  best tree spot 2311 of 3720   center tree spot 2224 of 3720  worst 2205  best spots 8  wall distances [(13, 47), (19, 41)]  all 1 or prime: True
+== Shares for large grids: the best tree spot and the center both settle toward 6/pi^2 and the middle of an even grid settles toward 8/pi^2
+6/pi^2 = 0.60793  8/pi^2 = 0.81057  2/pi^2 = 0.20264
+odd 21  best share 0.64091  center share 0.58182  gap in trees 26  gap share 0.05909
+odd 41  best share 0.625  center share 0.60952  gap in trees 26  gap share 0.01548
+odd 61  best share 0.62124  center share 0.59785  gap in trees 87  gap share 0.02339
+odd 101  best share 0.61667  center share 0.60706  gap in trees 98  gap share 0.00961
+odd 201  best share 0.61267  center share 0.60277  gap in trees 400  gap share 0.0099
+odd 401  best share 0.61052  center share 0.60856  gap in trees 316  gap share 0.00197
+odd 801  best share 0.60923  center share 0.60696  gap in trees 1456  gap share 0.00227
+odd 1001  best share 0.60906  center share 0.60771  gap in trees 1346  gap share 0.00134
+odd 1601  best share 0.6087  center share 0.60783  gap in trees 2216  gap share 0.00086
+odd 2001  best share 0.60844  center share 0.60778  gap in trees 2642  gap share 0.00066
+even 20  best tree spot share 0.62657  middle share 0.83  gap share 0.20343
+even 40  best tree spot share 0.62039  middle share 0.7925  gap share 0.17211
+even 60  best tree spot share 0.61184  middle share 0.81  gap share 0.19816
+even 100  best tree spot share 0.61256  middle share 0.8028  gap share 0.19024
+even 200  best tree spot share 0.61092  middle share 0.8151  gap share 0.20418
+even 400  best tree spot share 0.60962  middle share 0.80912  gap share 0.19951
+even 800  best tree spot share 0.60871  middle share 0.81099  gap share 0.20228
+even 1000  best tree spot share 0.60855  middle share 0.81064  gap share 0.2021
+even 1600  best tree spot share 0.60839  middle share 0.81014  gap share 0.20175
+even 2000  best tree spot share 0.60837  middle share 0.81086  gap share 0.20249
+== Later question: where does pi squared hide in the lamp light?
+reach 10: all lamps 18.0543  lamps in view 13.0517  shortfall (pi^2/6 x in view - all) 3.4148
+reach 20: all lamps 22.2552  lamps in view 15.7105  shortfall (pi^2/6 x in view - all) 3.5875  growth ratio 1.5800  x 6 = 9.4798
+reach 40: all lamps 26.5325  lamps in view 18.2724  shortfall (pi^2/6 x in view - all) 3.5243  growth ratio 1.6696  x 6 = 10.0177
+reach 80: all lamps 30.8486  lamps in view 20.9270  shortfall (pi^2/6 x in view - all) 3.5750  growth ratio 1.6259  x 6 = 9.7552
+reach 160: all lamps 35.1842  lamps in view 23.5605  shortfall (pi^2/6 x in view - all) 3.5713  growth ratio 1.6463  x 6 = 9.8779
+reach 320: all lamps 39.5295  lamps in view 26.2088  shortfall (pi^2/6 x in view - all) 3.5821  growth ratio 1.6408  x 6 = 9.8450
+reach 640: all lamps 43.8798  lamps in view 28.8503  shortfall (pi^2/6 x in view - all) 3.5771  growth ratio 1.6468  x 6 = 9.8811
+reach 1280: all lamps 48.2325  lamps in view 31.4987  shortfall (pi^2/6 x in view - all) 3.5808  growth ratio 1.6435  x 6 = 9.8611
+reach 2560: all lamps 52.5865  lamps in view 34.1455  shortfall (pi^2/6 x in view - all) 3.5807  growth ratio 1.6450  x 6 = 9.8700
+reach 5120: all lamps 56.9410  lamps in view 36.7931  shortfall (pi^2/6 x in view - all) 3.5812  growth ratio 1.6447  x 6 = 9.8684
+middle of a square in a 20 by 20 grid: all lamps 22.1033  lamps in view 19.7087
+middle of a square in a 40 by 40 grid: all lamps 26.4553  lamps in view 23.1083  8 x growth ratio = 10.2409
+middle of a square in a 80 by 80 grid: all lamps 30.8096  lamps in view 26.7118  8 x growth ratio = 9.6671
+middle of a square in a 160 by 160 grid: all lamps 35.1646  lamps in view 30.2240  8 x growth ratio = 9.9196
+middle of a square in a 320 by 320 grid: all lamps 39.5197  lamps in view 33.7654  8 x growth ratio = 9.8380
+middle of a square in a 640 by 640 grid: all lamps 43.8749  lamps in view 37.2856  8 x growth ratio = 9.8976
+middle of a square in a 1280 by 1280 grid: all lamps 48.2301  lamps in view 40.8209  8 x growth ratio = 9.8553
+middle of a square in a 2560 by 2560 grid: all lamps 52.5852  lamps in view 44.3499  8 x growth ratio = 9.8730
+== Later question: which tree spot in a 21 by 21 grid gets the most light?
+brightest with all lamps 18.05 at (10, 10)   brightest with lamps in view 13.18 at (9, 11)   center 18.05 and 13.05
+== Later question: could gravity equal to pi squared show up in the lamps?
+endless row of lamps one step apart  spot a fraction 0.5000 of the way between two lamps: light 9.8696  pi^2 / sin^2(pi x fraction) = 9.8696
+endless row of lamps one step apart  spot a fraction 0.3333 of the way between two lamps: light 13.1595  pi^2 / sin^2(pi x fraction) = 13.1595
+endless row of lamps one step apart  spot a fraction 0.2500 of the way between two lamps: light 19.7392  pi^2 / sin^2(pi x fraction) = 19.7392
+endless row of lamps one step apart  spot a fraction 0.1000 of the way between two lamps: light 103.3558  pi^2 / sin^2(pi x fraction) = 103.3558
+  halfway spot with lamps within 10 steps each way: 9.66977
+  halfway spot with lamps within 100 steps each way: 9.849605
+  halfway spot with lamps within 1000 steps each way: 9.867604
+in view growth ÷ all lamps growth (12/pi) ÷ (2 pi) = 0.6079271018540267   6/pi^2 = 0.6079271018540267
+pendulum taking 1 second per swing turns half a circle per second: (pi per second)^2 x 1 length = 9.869604401089358   length in meters of today 0.9936213855661317
+== Later question: how do the lamps match sand patterns on a vibrating drum skin?
+pattern 2 across 4 up equals the 1 across 2 up pattern tiled 2 by 2 up to sign flips: largest difference in size 0.0
+lamps at distance squared 5: [(1, 2), (2, 1)]   distance squared 50: [(1, 7), (5, 5), (7, 1)]   distance squared 65: [(1, 8), (4, 7), (7, 4), (8, 1)]
+string plucked at its middle: odd overtones 1/k^2 add to 1.233699   pi^2/8 = 1.233701   so 8/pi^2 x the sum = 0.999999

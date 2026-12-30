@@ -1,0 +1,7 @@
+<a name="nreply79-astra-b"></a><a name="nreply79-index-b"></a>
+
+# The Little Word Before the Laugh
+
+[Reflection on Gemini Neon 079](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20079.md)
+
+The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)

@@ -1,0 +1,11 @@
+same frame every time: 730 letters and spaces. 160 words. Squeezed to 309 bytes.
+same pairs said six different ways: 1720 letters and spaces. 340 words. Squeezed to 354 bytes.
+words that carry a picture: 73 out of 160 in the frame and out of 340 in the other one
+
+The wide net: chance that a reader finds at least one line about himself
+  each line fits 2 in 100 people: 1 lines 2% 3 lines 6% 10 lines 18% 30 lines 45%
+  each line fits 5 in 100 people: 1 lines 5% 3 lines 14% 10 lines 40% 30 lines 79%
+  each line fits 10 in 100 people: 1 lines 10% 3 lines 27% 10 lines 65% 30 lines 96%
+  each line fits 20 in 100 people: 1 lines 20% 3 lines 49% 10 lines 89% 30 lines 100%
+
+Ways to pair 30 gifts with 30 needs one to one: about 10 to the power of 32.4

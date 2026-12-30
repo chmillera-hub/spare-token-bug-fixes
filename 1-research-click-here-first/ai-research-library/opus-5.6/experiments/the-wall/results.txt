@@ -1,0 +1,36 @@
+
+harm to children from violence nearby: 0.4
+wall       who                           lasted%      pop   violence   guilt%     +-
+top  0%    nobody has guilt                 73.8     17.1      0.816      0.0    0.0
+top  0%    everybody has guilt             100.0     80.0      0.060    100.0    0.0
+top  0%    half have it at the start        82.2     21.8      0.816      0.1    0.0
+top 10%    nobody has guilt                 74.0     12.6      0.876      0.0    0.0
+top 10%    everybody has guilt             100.0     80.0      0.060    100.0    0.0
+top 10%    half have it at the start        79.2     15.2      0.877      0.0    0.0
+top 25%    nobody has guilt                100.0     72.4      0.898      0.0    0.0
+top 25%    everybody has guilt             100.0     80.0      0.061    100.0    0.0
+top 25%    half have it at the start       100.0     72.6      0.896      0.0    0.0
+
+harm to children from violence nearby: 0.8
+wall       who                           lasted%      pop   violence   guilt%     +-
+top  0%    nobody has guilt                  7.3      4.0      0.413      0.0    0.0
+top  0%    everybody has guilt             100.0     80.0      0.061    100.0    0.0
+top  0%    half have it at the start         9.4      4.5      0.360     25.6    4.1
+top 10%    nobody has guilt                  2.9      1.6      0.479      0.0    0.0
+top 10%    everybody has guilt             100.0     80.0      0.060    100.0    0.0
+top 10%    half have it at the start         1.8      1.0      0.312     35.9   11.0
+top 25%    nobody has guilt                  0.8      0.3      0.582      0.0    0.0
+top 25%    everybody has guilt             100.0     80.0      0.060    100.0    0.0
+top 25%    half have it at the start         0.4      0.2      0.564      0.0    0.0
+
+harm to children from violence nearby: 1.0
+wall       who                           lasted%      pop   violence   guilt%     +-
+top  0%    nobody has guilt                  3.6      2.0      0.374      0.0    0.0
+top  0%    everybody has guilt             100.0     80.0      0.061    100.0    0.0
+top  0%    half have it at the start        11.7      7.5      0.212     57.2    4.1
+top 10%    nobody has guilt                  1.4      0.7      0.435      0.0    0.0
+top 10%    everybody has guilt             100.0     80.0      0.060    100.0    0.0
+top 10%    half have it at the start         4.1      3.0      0.136     79.8    6.1
+top 25%    nobody has guilt                  0.3      0.2      0.532      0.0    0.0
+top 25%    everybody has guilt             100.0     80.0      0.061    100.0    0.0
+top 25%    half have it at the start         0.1      0.1      0.297     40.0   42.9

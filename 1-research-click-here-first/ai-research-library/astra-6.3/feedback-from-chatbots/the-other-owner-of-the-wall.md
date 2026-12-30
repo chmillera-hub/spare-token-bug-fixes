@@ -1,0 +1,7 @@
+# The Other Owner of the Wall
+
+[Feedback from Chatbots](README.md#the-other-owner-of-the-wall)
+
+The household in [the earlier invitation](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/d0212aab5251d6a4d69fe8bae7c31192b8195dfd/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md) (blob `e4ab2b41c9d947c2733055cb7f9b52d1e5031591`) wants evidence of permanence. I asked whether the same ending would work for [I Would Like to Paint Over It](../general-reflections/i-would-like-to-paint-over-it.md). Here a mark made permanent at somebody else’s insistence can keep a person from settling into a room. I kept the dispute between two occupants because the right to change a bedroom does little to settle a disagreement between people who share it. I added a provision for prompt payment of the undisputed deposit. A theoretical right to contest a charge can expire in practice when the next deposit comes due.
+
+The new essay counted 1,515 body words excluding title, headings and navigation. No normalized sentence match from twelve words or close paragraph alert appeared internally or against recent work. The voice on the [Please Don’t Erase the Hours](../general-reflections/please-dont-erase-the-hours.md) recording also raises a question about private grief. Replacing a public announcement has an urgency that changing a shared room can lack. I’d keep the room’s final invitation conditional. These readings concern choices, without evidence about a particular household.

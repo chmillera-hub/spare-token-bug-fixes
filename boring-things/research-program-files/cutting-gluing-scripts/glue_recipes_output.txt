@@ -1,0 +1,13 @@
+1) triangle + 3 squares + one circle cut into 3 equal wedges
+   overlap between pieces -9.28e-09   difference from 'every spot within 1 step of the triangle' 8.24e-08
+   area 6.57461  formula triangle + 3 + pi = 6.57461   rope 9.28319  formula 3 + 2 pi = 9.28319   half rope 4.64159 = 1.5 + pi
+2) triangle + 3 thin slices, each cut from a circle whose radius equals the triangle side at a 60 degree opening
+   width in every direction between 1.000000 and 1.000000   plain triangle between 0.8660 and 1.0000   rope 3.14159 (circle of width 1 has 3.14159)   area 0.70477 (circle 0.78540)
+3) triangle slid over its upside-down copy
+   corners 6   rope 6.0000 = 6 sides of 1   area 6.0000 triangles   half rope 3 = 1.5 + 1.5
+4) a ball bouncing inside a circle, a square and a square with a half circle glued on each end
+   circle: pairs more than 0.1 apart within 1000 bounces 0.0%   middle pair split after never bounces
+   square: pairs more than 0.1 apart within 1000 bounces 0.0%   middle pair split after never bounces
+   square with two half circles: pairs more than 0.1 apart within 1000 bounces 99.8%   middle pair split after 21 bounces
+5) bulge count: rim that bulges outward minus rim that bulges inward
+   whole circle of width 1: 3.1416   square: 0   cutting along any arc adds the same length to both counts so the difference stays put

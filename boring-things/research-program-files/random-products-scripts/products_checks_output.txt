@@ -1,0 +1,26 @@
+== Two random numbers with a fair coin deciding which one goes on top (100 steps)
+average natural log of the product 0.049   spread 14.08   square root of 2n 14.14
+share of runs ending within a factor 10 of 1 0.1306
+share of runs ending below 1 0.4965
+== Smaller number on top: the ratio of two random numbers is itself a plain random number
+average ratio 0.5006   share in each tenth [0.1, 0.099, 0.1, 0.101, 0.1, 0.099, 0.101, 0.101, 0.1, 0.1]
+== Smaller number on top for 100 steps
+average natural log -100.08   spread 9.99   median -99.743   -(n - 1/3) = -99.667
+typical product e to the power -100 = 3.720075976020836e-44   against 1 over n squared = 0.0001
+== Bigger number on top for 100 steps
+average natural log 100.04   so the product is typically about e to the power 100 = 2.69 times 10 to the power 43
+== Whole numbers from 1 to 100 with the smaller on top: decimal digits lost per step
+average digits lost per step 0.4148   for plain random numbers 0.4343
+== Steps until a 64-bit computer number underflows to exactly 0 (smaller on top)
+median steps 747   fewest 651   most 846
+== Products that settle and products that never settle
+N 10   (1 + 1/k) product 11.0   (1 + 1/k^2) product 3.342847
+N 100   (1 + 1/k) product 101.0   (1 + 1/k^2) product 3.639682
+N 1000   (1 + 1/k) product 1001.0   (1 + 1/k^2) product 3.672406
+N 10000   (1 + 1/k) product 10001.0   (1 + 1/k^2) product 3.67571
+N 100000   (1 + 1/k) product 100001.0   (1 + 1/k^2) product 3.676041
+limit of the (1 + 1/k^2) product: sinh(pi)/pi = 3.676078
+== Random signs: product of (1 + s/k) for k = 2 upward with s = +1 or -1 by a fair coin
+run 1 values at k = 1000 10000 100000 1000000: [0.7464, 0.7223, 0.7174, 0.7186]
+run 2 values at k = 1000 10000 100000 1000000: [0.4513, 0.4699, 0.4689, 0.4687]
+run 3 values at k = 1000 10000 100000 1000000: [0.5187, 0.5061, 0.512, 0.5085]

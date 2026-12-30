@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web of famous constants</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:560px;margin:0 auto;padding:16px;color:#1f1f1f;background:#fff}
+h1{font-size:20px;font-weight:500}
+p.note{font-size:14px;color:#555;line-height:1.6}
+.r{border-top:1px solid #e5e5e5;padding:12px 0}
+.h{display:flex;justify-content:space-between;align-items:baseline}
+.n{font-size:17px;font-weight:500}
+.v{font-size:13px;color:#666;font-family:monospace}
+.t{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.c{font-size:12px;padding:2px 8px;border-radius:8px;background:#E6F1FB;color:#0C447C}
+.x{font-size:12px;padding:2px 8px;border-radius:8px;background:#FCEBEB;color:#791F1F}
+.e{font-size:13px;color:#555;line-height:1.6;margin:4px 0 0}
+svg text{font-family:system-ui,-apple-system,sans-serif}
+</style>
+</head>
+<body>
+<h1>Web of famous constants</h1>
+<p class="note">One AI model (Claude) made this drawing on 12 December 2026 for the author of this repository and no other person has reviewed the drawing. Lines mark known equations and the small number under each blue circle counts that circle's lines. The page constant-web.md in this folder explains every tie.</p>
+<svg viewBox="0 0 380 510" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto">
+<g stroke="#878787" stroke-width="1" opacity="0.7">
+<line x1="90" y1="180" x2="290" y2="180"/><line x1="90" y1="180" x2="190" y2="70"/><line x1="90" y1="180" x2="40" y2="270"/><line x1="90" y1="180" x2="110" y2="310"/><line x1="90" y1="180" x2="50" y2="70"/><line x1="90" y1="180" x2="330" y2="70"/><line x1="90" y1="180" x2="190" y2="290"/><line x1="90" y1="180" x2="190" y2="200"/>
+<line x1="290" y1="180" x2="190" y2="70"/><line x1="290" y1="180" x2="50" y2="70"/><line x1="290" y1="180" x2="330" y2="70"/><line x1="290" y1="180" x2="330" y2="290"/><line x1="290" y1="180" x2="190" y2="290"/><line x1="290" y1="180" x2="190" y2="200"/>
+<line x1="190" y1="70" x2="330" y2="70"/><line x1="190" y1="70" x2="50" y2="70"/><line x1="190" y1="70" x2="190" y2="200"/><line x1="190" y1="200" x2="190" y2="290"/>
+<path d="M190 70 Q 240 180 190 290" fill="none"/>
+</g>
+<path d="M110 310 Q 70 390 60 430" fill="none" stroke="#BA7517" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="18" y="380" font-size="12" fill="#666">shared curve</text><text x="18" y="394" font-size="12" fill="#666">not an equation</text>
+<g fill="#E6F1FB" stroke="#185FA5" stroke-width="0.8">
+<circle cx="90" cy="180" r="24"/><circle cx="290" cy="180" r="24"/><circle cx="190" cy="70" r="24"/><circle cx="190" cy="200" r="24"/><circle cx="190" cy="290" r="24"/><circle cx="50" cy="70" r="24"/><circle cx="330" cy="70" r="24"/><circle cx="40" cy="270" r="24"/><circle cx="110" cy="310" r="24"/><circle cx="330" cy="290" r="24"/>
+</g>
+<g fill="#0C447C" font-size="14" font-weight="500" text-anchor="middle">
+<text x="90" y="185">e</text><text x="290" y="185">π</text><text x="190" y="75">i</text><text x="190" y="205">e^π</text><text x="190" y="295">i^i</text><text x="50" y="75">phi</text><text x="330" y="75">√2</text><text x="40" y="275">ln 2</text>
+</g>
+<g fill="#0C447C" font-size="12" text-anchor="middle"><text x="110" y="314">omega</text><text x="330" y="294">zeta(2)</text></g>
+<g fill="#666" font-size="12" text-anchor="middle">
+<text x="90" y="220">8</text><text x="290" y="220">7</text><text x="190" y="38">6</text><text x="214" y="238">4</text><text x="190" y="330">4</text><text x="50" y="110">3</text><text x="330" y="110">3</text><text x="40" y="310">1</text><text x="132" y="348">1</text><text x="330" y="330">1</text>
+</g>
+<rect x="8" y="410" width="364" height="92" rx="8" fill="none" stroke="#E24B4A" stroke-width="0.6" stroke-dasharray="4 4"/>
+<text x="372" y="404" font-size="12" fill="#666" text-anchor="end">no relation known yet</text>
+<g fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.8"><circle cx="60" cy="456" r="24"/><circle cx="125" cy="456" r="24"/><circle cx="190" cy="456" r="24"/><circle cx="255" cy="456" r="24"/><circle cx="320" cy="456" r="24"/></g>
+<g fill="#791F1F" font-size="12" text-anchor="middle"><text x="60" y="460">gamma</text><text x="125" y="460">zeta(3)</text><text x="190" y="460">Catalan</text><text x="255" y="460">chaos</text><text x="320" y="456">cont.</text><text x="320" y="469">fraction</text></g>
+</svg>
+<div style="display:flex;gap:12px;margin:16px 0 4px"><span class="c">known equation</span><span class="x">no relation known yet</span></div>
+<div id="list"></div>
+<script>
+const K=[["e","2.718282","e^(iπ) = −1 · e^(ln 2) = 2 · omega × e^omega = 1 · phi = e^(iπ/5) + e^(−iπ/5) · √2 = e^(iπ/4) + e^(−iπ/4)"],
+["π","3.141593","e^(iπ) = −1 · phi = 2cos(π/5) · √2 = 2cos(π/4) · zeta(2) = π²/6 · i^i = e^(−π/2)"],
+["i","√(−1)","i² = −1 · e^(iπ) = −1 · i^i = e^(−π/2) · (1 + i)² = 2i so |1 + i| = √2"],
+["phi","1.618034","phi = (1 + √5)/2 · phi² = phi + 1 · phi = 2cos(π/5)"],
+["√2","1.414214","√2 = 2cos(π/4) · |1 + i| = √2 · endless tower of √2 = 2"],
+["ln 2","0.693147","e^(ln 2) = 2 · ln 2 = 1 − 1/2 + 1/3 − …"],
+["omega","0.567143","omega × e^omega = 1 · endless tower of 1/e = omega"],
+["i^i","0.207880","i^i = e^(−π/2) · e^π = (i^i)^(−2)"],
+["e^π","23.140693","e^π = (−1)^(−i) · e^π = (i^i)^(−2)"],
+["zeta(2)","1.644934","1 + 1/4 + 1/9 + … = π²/6"],
+["gamma","0.577216","only endless forms such as (1 + 1/2 + … + 1/n) − ln n · not proven irrational"],
+["zeta(3)","1.202057","1 + 1/8 + 1/27 + … · proven irrational · no formula with π found"],
+["Catalan","0.915966","1 − 1/9 + 1/25 − 1/49 + … · not proven irrational"],
+["chaos","4.669202","speed-up of doubling patterns before chaos"],
+["cont. fraction","2.685452","typical average step size in a random continued fraction"]];
+const pairs=[["e","π"],["e","i"],["e","ln 2"],["e","omega"],["e","phi"],["e","√2"],["e","i^i"],["e","e^π"],["π","i"],["π","phi"],["π","√2"],["π","zeta(2)"],["π","i^i"],["π","e^π"],["i","√2"],["i","phi"],["i","i^i"],["i","e^π"],["i^i","e^π"]];
+const ex={"phi":["√5"]};
+const L=document.getElementById("list");
+K.forEach(([n,v,eq])=>{
+const tied=K.map(k=>k[0]).filter(m=>m!==n&&pairs.some(p=>(p[0]===n&&p[1]===m)||(p[1]===n&&p[0]===m)));
+const none=K.map(k=>k[0]).filter(m=>m!==n&&!tied.includes(m));
+const all=tied.concat(ex[n]||[]);
+const d=document.createElement("div");d.className="r";
+d.innerHTML='<div class="h"><span class="n"></span><span class="v"></span></div>'+(all.length?'<div class="t">'+all.map(m=>'<span class="c">'+m+'</span>').join("")+'</div>':'')+'<div class="t">'+none.map(m=>'<span class="x">'+m+'</span>').join("")+'</div><p class="e"></p>';
+d.querySelector(".n").textContent=n;d.querySelector(".v").textContent=v;d.querySelector(".e").textContent=eq;
+L.appendChild(d);});
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+SPIN AGAINST ROLL (same picture at every moment)
+ electric push or ordinary gravity at 200 outside points: largest difference 2.3e-16 of the full strength
+ speed of the bare surface toward or away from its own face: largest difference 2.8e-16
+ check: formula speed equals stiff rotation speed to 4.4e-16
+ angular momentum: spin 1.1379  roll 5.2e-17
+ motion energy: spin 0.5689  roll 0.00882  ratio 65
+ bar magnet strength: spin 0.5690  roll 2.6e-17
+ ring shaped (toroidal) strength along the spin line: spin 9.2e-21  roll 0.0093
+ typical magnetic field outside: spin 0.0114  roll 0.00026  ratio 44
+
+ONE PICTURE AND MANY MOTIONS (the picture turns once per unit time in every row)
+ hidden spin -1.0  inside-out roll +1.00  angular momentum -1.138  magnet -0.569  motion energy 0.604
+ hidden spin +0.0  inside-out roll +0.50  angular momentum +0.000  magnet +0.000  motion energy 0.009
+ hidden spin +0.5  inside-out roll +0.25  angular momentum +0.569  magnet +0.284  motion energy 0.144
+ hidden spin +1.0  inside-out roll +0.00  angular momentum +1.138  magnet +0.569  motion energy 0.569
+ hidden spin +2.0  inside-out roll -0.50  angular momentum +2.276  magnet +1.138  motion energy 2.284
+ hidden spin +3.0  inside-out roll -1.00  angular momentum +3.413  magnet +1.707  motion energy 5.155
+
+THE FROZEN LOOKING STRIP (the picture never moves)
+ hidden slide +0  picture speed 0.0e+00  angular momentum +0.000  magnet +0.000  motion energy 0.000
+ hidden slide +1  picture speed 2.4e-16  angular momentum +1.138  magnet +0.569  motion energy 0.578
+ hidden slide -1  picture speed 2.4e-16  angular momentum -1.138  magnet -0.569  motion energy 0.578
+ change in the charge pattern (quadrupole) over one turn: turning picture 0.0353  frozen picture 0.0000 because nothing in the pattern moves
+ a changing charge pattern gives off light and a steady pattern with a steady current gives off none
+ painted spot near the edge after 1 lap(s): 0.800 away from its starting place
+ painted spot near the edge after 2 lap(s): 0.000 away from its starting place
+
+MAGNET TO SPIN RATIO: a strip whose charge and mass travel together gives g = 1.000 and electrons give g = 2.00232
+ share of the mass that would have to travel with the charge to reach the electron value: 0.4994

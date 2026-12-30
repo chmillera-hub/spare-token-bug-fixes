@@ -1,0 +1,30 @@
+1. Sliding a band once around along itself
+   Mobius strip: a spot 0.4 from the center line lands 0.800 from its start and 0.000 from the mirror spot across the center line
+   Mobius strip: a spot 0.2 from the center line lands 0.400 from its start and 0.000 from the mirror spot across the center line
+   plain ring: a spot 0.4 from the center line lands 0.000 from its start and 0.800 from the mirror spot across the center line
+   plain ring: a spot 0.2 from the center line lands 0.000 from its start and 0.400 from the mirror spot across the center line
+   so one lap of sliding flips a Mobius strip across its center line and leaves a plain ring unchanged
+2. The edges of a band with k half twists read as a braid of two strands
+   1 half twists: 1 edge which goes around 2 times and winds 1 times around the center line
+   2 half twists: 2 edges linked 1 times
+   3 half twists: 1 edge which goes around 2 times and winds 3 times around the center line
+   4 half twists: 2 edges linked 2 times
+   5 half twists: 1 edge which goes around 2 times and winds 5 times around the center line
+   6 half twists: 2 edges linked 3 times
+3. Stirring a torus with the map (x,y) -> (2x+y, x+y)
+   curve [1, 0]: round 1: 5.1524 deg | round 3: 0.1100 deg | round 6: 0.0003 deg | round 12: 0.0000 deg
+   curve [0, 1]: round 1: 13.2825 deg | round 3: 0.2879 deg | round 6: 0.0009 deg | round 12: 0.0000 deg
+   curve [3, -7]: round 1: 44.2463 deg | round 3: 1.1878 deg | round 6: 0.0037 deg | round 12: 0.0000 deg
+   curve [-5, 2]: round 1: 11.1614 deg | round 3: 0.2406 deg | round 6: 0.0007 deg | round 12: 0.0000 deg
+   curve [1, -1]: round 1: 31.7175 deg | round 3: 0.7537 deg | round 6: 0.0023 deg | round 12: 0.0000 deg
+   each round shrinks the angle by about 0.382 which is 1 divided by the golden ratio squared
+4. Two coupled dials of sizes 3 and 5 and a curve on a torus
+   after 10 clicks the dials point at a1 and b0
+   after 6 clicks the dials point at a0 and b1
+   after 15 clicks the dials point at a0 and b0
+   a curve winding 2 times one way and 3 times the other forms 1 separate strand(s)
+   a curve winding 4 times one way and 9 times the other forms 1 separate strand(s)
+   a curve winding 8 times one way and 27 times the other forms 1 separate strand(s)
+   a curve winding 3 times one way and 5 times the other forms 1 separate strand(s)
+   a curve winding 4 times one way and 6 times the other forms 2 separate strand(s)
+   a curve winding 6 times one way and 9 times the other forms 3 separate strand(s)

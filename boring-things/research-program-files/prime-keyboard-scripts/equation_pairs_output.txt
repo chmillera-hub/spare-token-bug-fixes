@@ -1,0 +1,21 @@
+the author pair 2x and 4x-2 all keys 50
+the author trio all keys 53
+the author trio white 67
+the author trio penta 80
+2x and 6x all 100
+x and 13x all 100
+best partners of x all keys [(100, 9, 12), (100, 9, 8), (100, 9, 4), (100, 9, 0), (100, 9, -4), (100, 9, -8), (100, 9, -12), (100, 7, 9), (100, 7, 3), (100, 7, -3), (100, 7, -9), (100, 5, 12)]
+rising chords white 86
+circle of chords white 83
+falling majors all 86
+mirror white 71
+penta rain 67
+whole tone 2x 4x-2 50
+---
+29 [(5, 0, 9, 0), (5, 0, 9, 4), (5, 0, 9, 8), (5, 0, 13, 0), (5, 0, 13, 4), (5, 0, 13, 8), (5, 4, 9, 0), (5, 4, 9, 4), (5, 4, 9, 8), (5, 4, 13, 0), (5, 4, 13, 4), (5, 4, 13, 8), (5, 8, 9, 0), (5, 8, 9, 4), (5, 8, 9, 8), (5, 8, 13, 0), (5, 8, 13, 4), (5, 8, 13, 8), (7, 3, 13, 0), (7, 9, 13, 0), (9, 0, 13, 0), (9, 0, 13, 4), (9, 0, 13, 8), (9, 4, 13, 0), (9, 4, 13, 4), (9, 4, 13, 8), (9, 8, 13, 0), (9, 8, 13, 4), (9, 8, 13, 8)]
+mirror2 71
+rising5 95
+falling7 100
+sweet pair 100
+circle no melody 95
+penta rain2 67

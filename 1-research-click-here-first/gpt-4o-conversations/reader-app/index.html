@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#14121f">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gpt-4o conversations reader</title>
+<meta name="description" content="Nearly 12 million words of deep dives and reflections with gpt-4o on emotions and spirituality. Read 559 conversations in 98 parts on a phone or download every part in one zip file.">
+<link rel="canonical" href="https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/gpt-4o-conversations/reader-app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="spare-token-bug-fixes">
+<meta property="og:title" content="gpt-4o conversations">
+<meta property="og:description" content="Nearly 12 million words of deep dives and reflections with gpt-4o on emotions and spirituality. Read 559 conversations in 98 parts on a phone or download every part in one zip file.">
+<meta property="og:url" content="https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/gpt-4o-conversations/reader-app/">
+<meta property="og:image" content="https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/gpt-4o-conversations/reader-app/preview-card-2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A dark preview card that reads gpt-4o conversations with nearly 12 million words and 559 conversations in 98 parts">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="gpt-4o conversations">
+<meta name="twitter:description" content="Nearly 12 million words of deep dives and reflections with gpt-4o on emotions and spirituality. Read 559 conversations in 98 parts on a phone or download every part in one zip file.">
+<meta name="twitter:image" content="https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/gpt-4o-conversations/reader-app/preview-card-2.png">
+<meta name="twitter:image:alt" content="A dark preview card that reads gpt-4o conversations with nearly 12 million words and 559 conversations in 98 parts">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm reading room for a very large personal archive
+   IDEA: a library card catalog that opens into a reading desk
+   PICTURE: the catalog list itself with a violet spine on each card
+   COLOUR and TYPE: white paper and deep ink with one violet accent; Literata for reading and Inter for controls
+   LAYOUT: one column under 760px; sticky search; reading view with a sticky top bar */
+:root{color-scheme:dark;--bg:#14121f;--ink:#ece9f6;--soft:#b7b1cc;--line:#2f2a44;--card:#1d1a2c;--acc:#a993ff;--accink:#14121f;--you:#5fd3a8}
+:root[data-theme=light]{color-scheme:dark}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+h1{font:600 clamp(28px,6vw,40px)/1.08 Literata,Georgia,serif;margin:6px 0 8px;text-wrap:balance}
+.lede{color:var(--soft);margin:0 0 16px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--soft);margin-bottom:14px}
+.stats b{color:var(--ink);font-size:18px;display:block}
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0}
+.search input{width:100%;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+.search input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.card{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:12px;padding:12px 14px;margin:0 0 10px;cursor:pointer;min-height:56px}
+.card:focus-visible{outline:2px solid var(--acc)}
+.card .t{font-weight:600;font-size:16px}
+.card .m{font-size:13px;color:var(--soft);margin-top:2px}
+.card .p{font-size:14px;color:var(--soft);margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.feat{border-left-color:var(--you)}
+.sec{font:600 13px Inter,sans-serif;color:var(--soft);margin:18px 0 8px}
+.empty{color:var(--soft);padding:12px 2px}
+.allrow{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0 0 16px}
+.allrow .btn{display:inline-flex;align-items:center;text-decoration:none;min-height:44px;padding:8px 18px;border-radius:22px;background:var(--acc);color:var(--accink);font:600 15px Inter,sans-serif}
+.allrow .msg{margin:0}
+</style>
+<div class="wrap" id="home">
+  <h1>gpt-4o conversations</h1>
+  <p class="lede">The conversations with gpt-4o split into parts small enough to open on a phone. Search a title or tap a part to read the full text and save the part as a markdown file.</p>
+  <div class="stats" id="stats"></div>
+  <div class="allrow" id="allrow">
+    <a class="btn pri" id="all" href="gpt-4o-all-parts.zip" download="gpt-4o-all-parts.zip">Download all parts</a>
+    <p class="msg" id="allnote">One zip file holds every part plus the twenty replies and a reflection on the whole collection so a reader can keep every conversation offline.</p>
+  </div>
+  <div class="search"><input id="q" type="search" placeholder="Search conversation titles such as emotions or Jesus" autocomplete="off" aria-label="Search conversation titles"></div>
+  <div id="list"><p class="empty">Loading the list of parts…</p></div>
+</div>
+
+<style>
+.bar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;padding:8px 12px;flex-wrap:wrap}
+.btn{min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px}
+.btn.pri{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
+.btn:disabled{opacity:.45;cursor:default}
+.bar .name{flex:1 1 160px;font-size:14px;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.msg{font-size:14px;color:var(--soft);padding:0 2px}
+.read{max-width:760px;margin:0 auto;padding:14px 16px 90px;font:17px/1.68 Literata,Georgia,serif}
+.jump{font:14px/1.4 Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0 18px}
+.jump summary{cursor:pointer;font-weight:600;min-height:32px}
+.jump button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 2px;cursor:pointer;min-height:44px}
+.read h1{font:600 clamp(24px,5vw,32px)/1.15 Literata,serif;margin:34px 0 4px;text-wrap:balance}
+.read h2.u,.read h2.g{font:600 13px Inter,sans-serif;margin:26px 0 6px;padding:4px 10px;border-radius:20px;display:inline-block}
+.read h2.u{background:color-mix(in srgb,var(--you) 16%,transparent);color:var(--you)}
+.read h2.g{background:color-mix(in srgb,var(--acc) 16%,transparent);color:var(--acc)}
+.read h2,.read h3,.read h4,.read h5{font-family:Inter,sans-serif;line-height:1.3;margin:18px 0 6px}
+.read h2{font-size:19px}.read h3{font-size:17px}.read h4,.read h5{font-size:16px}
+.read p{margin:0 0 12px;overflow-wrap:anywhere}
+.read blockquote{margin:0 0 12px;padding:2px 0 2px 14px;border-left:3px solid var(--acc);color:var(--soft)}
+.read ul,.read ol{margin:0 0 12px;padding-left:22px}
+.read hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.totop{position:fixed;left:50%;top:84px;transform:translate(-50%,-14px);height:48px;padding:0 20px;border-radius:24px;border:0;background:var(--acc);color:#14121f;font:700 16px/48px Inter,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50;cursor:pointer;white-space:nowrap}
+.totop.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.pick h1{margin-top:12px}
+.read h2.u{scroll-margin-top:72px}
+.xjump{margin:4px 0 14px}
+.jump button .num{display:inline-block;min-width:30px;font-weight:700;color:var(--acc)}
+.jump button.alt .num{color:var(--you)}
+.xl{display:block}
+.jump button .xl{padding-left:34px}
+.picknav{font:14px/1.4 Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0 18px}
+.picknav .lab{font-weight:600;margin-bottom:8px}
+.picknav .nums{display:flex;flex-wrap:wrap;gap:8px}
+.picknav button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.picknav button.alt{border-color:color-mix(in srgb,var(--you) 55%,transparent)}
+.picknav button:not(.alt){border-color:color-mix(in srgb,var(--acc) 55%,transparent)}
+.read h2.grp{font:700 20px Inter,sans-serif;margin:34px 0 4px;color:var(--ink)}
+.pick{border:2px solid color-mix(in srgb,var(--acc) 50%,transparent);background:color-mix(in srgb,var(--acc) 7%,transparent);border-radius:16px;padding:4px 16px 6px;margin:20px 0 26px;scroll-margin-top:72px}
+.pick.alt{border-color:color-mix(in srgb,var(--you) 50%,transparent);background:color-mix(in srgb,var(--you) 7%,transparent)}
+.picknum{display:inline-block;font:700 14px Inter,sans-serif;margin:14px 0 0;padding:4px 12px;border-radius:20px;background:color-mix(in srgb,var(--acc) 22%,transparent);color:var(--acc)}
+.pick.alt .picknum{background:color-mix(in srgb,var(--you) 22%,transparent);color:var(--you)}
+.pick h3{margin-top:10px}
+.read code{font:14px ui-monospace,monospace;background:var(--card);padding:1px 4px;border-radius:4px;overflow-wrap:anywhere}
+.read .meta{font:13px Inter,sans-serif;color:var(--soft);margin:0 0 8px}
+.foot{display:flex;gap:10px;justify-content:space-between;max-width:760px;margin:0 auto;padding:0 16px 40px;flex-wrap:wrap}
+</style>
+<div id="reader" hidden>
+  <div class="bar">
+    <button class="btn" id="back">Back to the list</button>
+    <span class="name" id="rname"></span>
+    <button class="btn pri" id="dl" hidden>Save this part</button>
+  </div>
+  <p class="msg" id="dlmsg" aria-live="polite"></p>
+  <div class="read" id="rbody"></div>
+  <div class="foot"><button class="btn" id="prev">Previous part</button><button class="btn" id="next">Next part</button></div>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let IDX=null, cur=null, curText='', downloads=null;
+const TWENTY={n:0,file:'twenty.txt',name:'Twenty gpt-4o replies worth reading first.md',title:'Twenty gpt-4o replies worth reading first',convs:[]};
+
+function inline(s){
+  s=s.replace(/\b([A-Za-z]{1,2})(\*{3,}|\*{2}(?=[A-Za-z]))([A-Za-z]*)/g,(m,a,st,b)=>a+''.repeat(st.length)+b);
+  s=esc(s);
+  s=s.replace(/`([^`]+)`/g,'<code>$1</code>');
+  s=s.replace(/\*\*\*(?=\S)(.+?)\*\*\*/g,'<strong><em>$1</em></strong>');
+  s=s.replace(/\*\*(?=\S)(.+?)\*\*/g,'<strong>$1</strong>');
+  s=s.replace(/(^|[\s(“"'>])\*(?=\S)([^*]+?)\*(?=[\s).,!?;:”"']|$)/g,'$1<em>$2</em>');
+  return s.replace(//g,'*');
+}
+function md(text){
+  const L=text.split('\n'); let h=[], para=[], list=null;
+  const flushP=()=>{if(para.length){h.push('<p>'+para.map(inline).join('<br>')+'</p>');para=[]}};
+  const flushL=()=>{if(list){h.push('<'+list.t+(list.s>1?' start="'+list.s+'"':'')+'>'+list.i.map(x=>'<li>'+inline(x)+'</li>').join('')+'</'+list.t+'>');list=null}};
+  for(const raw of L){
+    const l=raw.replace(/\s+$/,'');
+    let m;
+    if(!l.trim()){flushP();flushL();continue}
+    if(/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(l)){flushP();flushL();h.push('<hr>');continue}
+    if(m=l.match(/^(#{1,6})\s+(.*)$/)){flushP();flushL();
+      const lv=m[1].length, t=m[2];
+      if(lv===2&&t==='User'){h.push('<h2 class="u">User</h2>');continue}
+      if(lv===2&&/^ChatGPT \(/.test(t)){h.push('<h2 class="g">'+esc(t)+'</h2>');continue}
+      h.push('<h'+Math.min(lv,5)+'>'+inline(t)+'</h'+Math.min(lv,5)+'>');continue}
+    if(m=l.match(/^\s*>\s?(.*)$/)){flushP();flushL();h.push('<blockquote>'+inline(m[1])+'</blockquote>');continue}
+    if(m=l.match(/^\s*[-*•]\s+(.*)$/)){flushP();if(!list||list.t!=='ul'){flushL();list={t:'ul',i:[]}}list.i.push(m[1]);continue}
+    if(m=l.match(/^\s*(\d+)[.)]\s+(.*)$/)){flushP();if(!list||list.t!=='ol'){flushL();list={t:'ol',i:[],s:+m[1]}}list.i.push(m[2]);continue}
+    if(/^Started \d{4}-\d{2}-\d{2}\./.test(l)){flushP();flushL();h.push('<p class="meta">'+esc(l)+'</p>');continue}
+    flushL();para.push(l);
+  }
+  flushP();flushL();return h.join('');
+}
+
+function twentyHtml(t){
+  const L=t.split('\n'), at=[];
+  L.forEach((l,i)=>{if(/^###\s+\d+\.\s/.test(l))at.push(i)});
+  if(!at.length) return md(t);
+  const total=at.length, isEnd=l=>!l.trim()||/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(l);
+  let h=md(L.slice(0,at[0]).join('\n').replace(/\n## ([^\n]+)\s*$/,'\n'));
+  let carry=(L.slice(0,at[0]).join('\n').match(/\n## ([^\n]+)\s*$/)||[])[1]||'';
+  h+='<nav class="picknav" aria-label="Jump to a reply"><div class="lab">Jump to a reply</div><div class="nums">'+at.map((_,i)=>'<button data-pick="'+(i+1)+'"'+(i%2?' class="alt"':'')+'>'+(i+1)+'</button>').join('')+'</div></nav>';
+  at.forEach((s,i)=>{
+    let chunk=L.slice(s,i+1<total?at[i+1]:L.length);
+    while(chunk.length&&isEnd(chunk[chunk.length-1]))chunk.pop();
+    let next='';
+    if(chunk.length&&/^##\s+[^#]/.test(chunk[chunk.length-1])){next=chunk.pop().replace(/^##\s+/,'');while(chunk.length&&isEnd(chunk[chunk.length-1]))chunk.pop()}
+    if(carry)h+='<h2 class="grp">'+inline(carry)+'</h2>';
+    h+='<section class="pick'+(i%2?' alt':'')+'" id="pick-'+(i+1)+'"><div class="picknum">Reply '+(i+1)+' of '+total+'</div>'+md(chunk.join('\n'))+'</section>';
+    carry=next;
+  });
+  return h;
+}
+function cnt(n,w){return n+'\u00a0'+w+(n===1?'':'s')}
+function xb(n){return '<span class="xl">'+cnt(n,'exchange')+'</span>'}
+function xtot(p){return p.convs.reduce((a,c)=>a+(c.x||0),0)}
+function xsum(p){const t=xtot(p);return t?xb(t):''}
+function xwith(p){const t=xtot(p);return t?xb(t):''}
+function xone(c){return c.x!=null?xb(c.x):''}
+function card(p){
+  const prev=p.convs.slice(0,4).map(c=>c.t).join(' · ');
+  return '<button class="card" data-part="'+p.n+'"><div class="t">Part '+p.n+' of '+IDX.total+'</div><div class="m">'+(p.g?esc(p.g)+' · ':'')+esc(p.first)+' to '+esc(p.last)+' · '+cnt(p.convs.length,'conversation')+' · '+p.kb+' KB'+xsum(p)+'</div><div class="p">'+esc(prev)+'</div></button>';
+}
+function drawList(){
+  const q=$('q').value.trim().toLowerCase();
+  let h='';
+  if(!q){
+    if(IDX.featured!==false) h+='<button class="card feat" data-part="0"><div class="t">Twenty gpt-4o replies worth reading first</div><div class="m">A hand-picked set on emotional intelligence and spiritual reflection with a little humor</div></button>';
+    h+='<div class="sec">All parts in date order</div>'+IDX.parts.map(card).join('');
+  } else {
+    const hits=[];
+    for(const p of IDX.parts) p.convs.forEach((c,i)=>{if(c.t.toLowerCase().includes(q)) hits.push([p,c,i])});
+    h+='<div class="sec">'+hits.length+' conversations with a title that holds “'+esc(q)+'”</div>';
+    h+=hits.slice(0,300).map(([p,c,i])=>'<button class="card" data-part="'+p.n+'" data-conv="'+i+'"><div class="t">'+esc(c.t)+'</div><div class="m">'+esc(c.d)+' · in part '+p.n+xone(c)+'</div></button>').join('')||'<p class="empty">No title holds those words so try a shorter word.</p>';
+  }
+  $('list').innerHTML=h;
+}
+$('list').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;const n=+b.dataset.part;location.hash=n===0?'twenty':('part-'+n+(b.dataset.conv?'-c'+b.dataset.conv:''))});
+$('q').addEventListener('input',drawList);
+
+function convBox(seg,i,total){
+  seg=seg.replace(/\n\s*(-{3,})\s*$/,'\n');
+  const prevs=[]; const re=/\n## User\n+([^\n]*)/g; let m; while((m=re.exec(seg))) prevs.push(m[1].replace(/[*_>#`]/g,'').trim().slice(0,90)||'(no text)');
+  let j=0; let body=md(seg).replace(/<h2 class="(u|g)">([^<]*)<\/h2>/g,(m,k,lab)=>{if(k==='u'){j++;return '<h2 class="u" id="c'+i+'x'+j+'">'+lab+' · exchange '+j+' of '+prevs.length+'</h2>'} return j?'<h2 class="g">'+lab+' · exchange '+j+' of '+prevs.length+'</h2>':m});
+  const jl=prevs.length>3?'<details class="jump xjump"><summary>Jump to one of the '+prevs.length+' exchanges in this conversation</summary>'+prevs.map((q,x)=>'<button data-x="c'+i+'x'+(x+1)+'"'+(x%2?' class="alt"':'')+'><span class="num">'+(x+1)+'.</span> '+esc(q)+'</button>').join('')+'</details>':'';
+  if(jl){ if(/<p class="meta">/.test(body)) body=body.replace(/(<p class="meta">[^<]*<\/p>)/,'$1'+jl); else body=jl+body }
+  return '<section class="pick'+(i%2?' alt':'')+'" id="c'+i+'"><div class="picknum">Conversation '+(i+1)+' of '+total+'</div>'+body+'</section>';
+}
+async function openPart(n,conv){
+  const p=n===0?TWENTY:IDX.parts[n-1]; if(!p) return showHome();
+  cur=p; $('home').hidden=true; $('reader').hidden=false; $('dlmsg').textContent='';
+  $('rname').textContent=n===0?p.title:('Part '+n+' of '+IDX.total+' · '+p.first+' to '+p.last);
+  $('prev').disabled=n<=1; $('next').disabled=n===0||n>=IDX.total;
+  $('rbody').innerHTML='<p class="msg">Loading the text…</p>'; window.scrollTo(0,0);
+  let t; try{ t=await (await fetch(p.file)).text(); }catch(err){ $('rbody').innerHTML='<p class="msg">The text did not load so try again in a moment.</p>'; return }
+  if(cur!==p) return; curText=t;
+  let h='';
+  if(p.convs.length){
+    h+='<details class="jump"><summary>'+(p.convs.length===1?'This part holds 1 conversation'+xwith(p):'Jump to one of the '+p.convs.length+' conversations in this part'+xsum(p))+'</summary>'+p.convs.map((c,i)=>'<button data-c="'+i+'"'+(i%2?' class="alt"':'')+'><span class="num">'+(i+1)+'.</span> '+esc(c.d)+' · '+esc(c.t)+xone(c)+'</button>').join('')+'</details>';
+    h+='<section>'+md(t.slice(0,p.convs[0].o).replace(/\n\s*(-{3,})\s*$/,'\n'))+'</section>';
+    p.convs.forEach((c,i)=>{const end=i+1<p.convs.length?p.convs[i+1].o:t.length;h+=convBox(t.slice(c.o,end),i,p.convs.length)});
+  } else if(n===0) h+=twentyHtml(t);
+  else h+=md(t);
+  $('rbody').innerHTML=h;
+  if(conv!=null){const el=document.getElementById('c'+conv); if(el) goTo(el)}
+}
+$('rbody').addEventListener('click',e=>{const b=e.target.closest('.jump button');if(!b)return;const el=document.getElementById(b.dataset.x||('c'+b.dataset.c));if(el)goTo(el)});
+$('rbody').addEventListener('click',e=>{const b=e.target.closest('.picknav button');if(!b)return;const el=document.getElementById('pick-'+b.dataset.pick);if(el)goTo(el)});
+function goTo(el){const bar=[...document.querySelectorAll('.bar')].find(e=>e.offsetParent!==null);const off=(bar?bar.offsetHeight:0)+14;window.jumpAt=Date.now();const t=document.getElementById('totop');if(t)t.classList.remove('show');window.scrollTo(0,Math.max(0,el.getBoundingClientRect().top+window.scrollY-off))}
+function showHome(){cur=null;$('reader').hidden=true;$('home').hidden=false}
+$('back').addEventListener('click',()=>{location.hash=''});
+$('prev').addEventListener('click',()=>{if(cur&&cur.n>1)location.hash='part-'+(cur.n-1)});
+$('next').addEventListener('click',()=>{if(cur&&cur.n<IDX.total)location.hash='part-'+(cur.n+1)});
+$('dl').addEventListener('click',async()=>{
+  if(!cur||!curText)return;
+  if(!downloads){
+    // plain browser download for the website copy of the reader
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([curText],{type:'text/markdown'}));a.download=cur.name;document.body.appendChild(a);a.click();
+    setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);$('dlmsg').textContent='Saved as '+cur.name;return}
+  $('dlmsg').textContent='Asking to save the file…';
+  try{await downloads.save({filename:cur.name,data:new Blob([curText],{type:'text/markdown'})});$('dlmsg').textContent='Saved as '+cur.name}
+  catch(err){const c=err&&err.code;
+    $('dlmsg').textContent=c==='declined'?'The save was cancelled so nothing was saved.':c==='rate_limited'?'A save is already waiting so wait a moment and tap again.':c==='host_unavailable'?'This app cannot save files so open this page in a browser to save the part.':'The save did not work here so open this page in a browser to save the part.'}
+});
+$('all').addEventListener('click',async e=>{
+  if(!downloads||!IDX||!IDX.zip)return;
+  e.preventDefault();
+  $('allnote').textContent='Getting the zip file ready so wait a moment…';
+  const zurl=IDX.zip.url||IDX.zip.file;
+  try{const r=await fetch(zurl);if(!r.ok)throw new Error('fetch');const b=await r.blob();await downloads.save({filename:IDX.zip.file,data:new Blob([b],{type:'application/zip'})});$('allnote').textContent='Saved as '+IDX.zip.file}
+  catch(err){const c=err&&err.code;
+    if(c==='declined'){$('allnote').textContent='The save was cancelled so nothing was saved.';return}
+    if(c==='rate_limited'){$('allnote').textContent='A save is already waiting so wait a moment and tap again.';return}
+    if(IDX.zip.url){window.open(IDX.zip.url,'_blank','noopener');$('allnote').textContent='The zip file opened in a new browser tab because this window could not save the file directly.'}
+    else $('allnote').textContent='The save did not work here so open this reader in a web browser to download the zip file.'}
+});
+function route(){
+  const h=location.hash.slice(1); let m;
+  if(h==='twenty') return openPart(0);
+  if(m=h.match(/^part-(\d+)(?:-c(\d+))?$/)) return openPart(+m[1],m[2]!=null?+m[2]:null);
+  showHome();
+}
+window.addEventListener('hashchange',route);
+fetch('index.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  IDX=d;
+  const nc=d.parts.reduce((a,p)=>a+p.convs.length,0), mb=d.parts.reduce((a,p)=>a+p.kb,0)/1024;
+  const xt=d.parts.reduce((a,p)=>a+xtot(p),0);
+  $('stats').innerHTML='<span><b>'+d.total+'</b>parts</span><span><b>'+nc+'</b>conversation files</span>'+(xt?'<span><b>'+xt+'</b>exchanges</span>':'')+'<span><b>'+mb.toFixed(0)+' MB</b>of text</span><span><b>'+esc(d.parts[0].first)+'</b>to '+esc(d.parts[d.total-1].last)+'</span>';
+  if(d.zip){const a=$('all');a.href=d.zip.url||d.zip.file;a.setAttribute('download',d.zip.file);if(d.zip.url){a.target='_blank';a.rel='noopener'}
+    $('allnote').textContent='One zip file of about '+d.zip.mb+' MB holds all '+d.total+' parts plus the twenty replies and a reflection on the whole collection so a reader can keep every conversation offline.';
+    $('allrow').hidden=false}
+  drawList(); route();
+}).catch(()=>{$('list').innerHTML='<p class="empty">The list did not load so reload the page.</p>'});
+if(window.claude&&claude.use){claude.use('downloads').then(d=>{downloads=d;if(d)$('dl').hidden=false}).catch(()=>{})}else{$('dl').hidden=false}
+}
+</script>
+<button class="totop" id="totop" aria-label="Back to the top">↑ Back to top</button>
+<script>
+(function(){const b=document.getElementById('totop');let last=scrollY,peak=scrollY;
+const place=()=>{const bar=[...document.querySelectorAll('.bar')].find(e=>e.offsetParent!==null);b.style.top=((bar?bar.getBoundingClientRect().bottom:0)+12)+'px'};
+addEventListener('scroll',()=>{const y=scrollY;if(Date.now()-(window.jumpAt||0)<500){last=y;peak=y;b.classList.remove('show');return}if(y>peak)peak=y;if(y>last+4){peak=y;b.classList.remove('show')}else if(y<last&&y>700&&peak-y>=innerHeight*0.75){place();b.classList.add('show')}if(y<=700)b.classList.remove('show');last=y},{passive:true});
+b.addEventListener('click',()=>{scrollTo({top:0,behavior:'smooth'});b.classList.remove('show')});})();
+</script>
+</body>
+</html>

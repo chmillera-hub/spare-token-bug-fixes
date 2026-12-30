@@ -1,0 +1,46 @@
+
+Triangle with side 1: 2268 single cuts and 2570778 pairs of cuts tried
+   triangle with 3 equal sides                          one cut yes  two cuts yes
+   right triangle with 2 equal sides                    one cut no   two cuts yes
+   right triangle with 3 different sides                one cut yes  two cuts yes
+   triangle with 2 equal sides and no right angle       one cut no   two cuts yes
+   triangle with 3 different sides and no right angle   one cut yes  two cuts yes
+   square                                               one cut no   two cuts no
+   rectangle                                            one cut no   two cuts no
+   rhombus (4 equal sides and no right angle)           one cut no   two cuts yes
+   parallelogram                                        one cut no   two cuts yes
+   kite                                                 one cut no   two cuts yes
+   trapezoid with 2 equal slanted sides                 one cut yes  two cuts yes
+   trapezoid with right angles                          one cut no   two cuts yes
+   other trapezoid                                      one cut no   two cuts yes
+   other 4 sided piece                                  one cut yes  two cuts yes
+   5 sided piece with a mirror line                     one cut no   two cuts yes
+   other 5 sided piece                                  one cut no   two cuts yes
+   6 sided piece with a mirror line                     one cut no   two cuts no
+   6 sided piece with half-turn symmetry only           one cut no   two cuts no
+   other 6 sided piece                                  one cut no   two cuts no
+   regular 5 sided                                      one cut no   two cuts no
+   regular 6 sided                                      one cut no   two cuts no
+
+Square with side 1: 4592 single cuts and 10540936 pairs of cuts tried
+   triangle with 3 equal sides                          one cut no   two cuts yes
+   right triangle with 2 equal sides                    one cut yes  two cuts yes
+   right triangle with 3 different sides                one cut yes  two cuts yes
+   triangle with 2 equal sides and no right angle       one cut no   two cuts yes
+   triangle with 3 different sides and no right angle   one cut no   two cuts yes
+   square                                               one cut no   two cuts yes
+   rectangle                                            one cut yes  two cuts yes
+   rhombus (4 equal sides and no right angle)           one cut no   two cuts no
+   parallelogram                                        one cut no   two cuts yes
+   kite                                                 one cut no   two cuts yes
+   trapezoid with 2 equal slanted sides                 one cut no   two cuts yes
+   trapezoid with right angles                          one cut yes  two cuts yes
+   other trapezoid                                      one cut no   two cuts yes
+   other 4 sided piece                                  one cut no   two cuts yes
+   5 sided piece with a mirror line                     one cut yes  two cuts yes
+   other 5 sided piece                                  one cut yes  two cuts yes
+   6 sided piece with a mirror line                     one cut no   two cuts yes
+   6 sided piece with half-turn symmetry only           one cut no   two cuts yes
+   other 6 sided piece                                  one cut no   two cuts yes
+   regular 5 sided                                      one cut no   two cuts no
+   regular 6 sided                                      one cut no   two cuts no

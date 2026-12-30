@@ -1,0 +1,3 @@
+   circling ball alone: copies 28.6% of the main pulse energy
+   leaning ring alone: copies 48.9% of the main pulse energy
+   both together: copies 77.5% of the main pulse energy

@@ -1,0 +1,30 @@
+== n^(ln n) against 2^n compared through logarithms ==
+smallest gap for n from 1 to 1000 in steps of 0.01: (0.6931471805599453, 1.0)
+1 digits of 2^n 0.301 digits of n^ln n 0.0 ratio digits 0.3
+2 digits of 2^n 0.602 digits of n^ln n 0.209 ratio digits 0.39
+3 digits of 2^n 0.903 digits of n^ln n 0.524 ratio digits 0.38
+4 digits of 2^n 1.204 digits of n^ln n 0.835 ratio digits 0.37
+5 digits of 2^n 1.505 digits of n^ln n 1.125 ratio digits 0.38
+10 digits of 2^n 3.01 digits of n^ln n 2.303 ratio digits 0.71
+20 digits of 2^n 6.021 digits of n^ln n 3.898 ratio digits 2.12
+50 digits of 2^n 15.051 digits of n^ln n 6.646 ratio digits 8.41
+100 digits of 2^n 30.103 digits of n^ln n 9.21 ratio digits 20.89
+1000 digits of 2^n 301.03 digits of n^ln n 20.723 ratio digits 280.31
+n^(ln n) passes n^2 at n = 7.4
+n^(ln n) passes n^3 at n = 20.1
+n^(ln n) passes n^10 at n = 22026.5
+== ln(n!) and n ln n and n^(ln n) ==
+1 ln n! 0.0 n ln n 0.0 gap 0.0 n - half ln(2 pi n) 0.081 n^ln n 1.0 shortcut n ln n - n -1.0
+2 ln n! 0.693 n ln n 1.386 gap 0.693 n - half ln(2 pi n) 0.734 n^ln n 1.617 shortcut n ln n - n -0.61
+3 ln n! 1.792 n ln n 3.296 gap 1.504 n - half ln(2 pi n) 1.532 n^ln n 3.343 shortcut n ln n - n 0.3
+4 ln n! 3.178 n ln n 5.545 gap 2.367 n - half ln(2 pi n) 2.388 n^ln n 6.833 shortcut n ln n - n 1.55
+5 ln n! 4.787 n ln n 8.047 gap 3.26 n - half ln(2 pi n) 3.276 n^ln n 13.334 shortcut n ln n - n 3.05
+10 ln n! 15.104 n ln n 23.026 gap 7.921 n - half ln(2 pi n) 7.93 n^ln n 200.717 shortcut n ln n - n 13.03
+20 ln n! 42.336 n ln n 59.915 gap 17.579 n - half ln(2 pi n) 17.583 n^ln n 7898.371 shortcut n ln n - n 39.91
+100 ln n! 363.739 n ln n 460.517 gap 96.778 n - half ln(2 pi n) 96.778 n^ln n 1623081665.628 shortcut n ln n - n 360.52
+1000 ln n! 5912.128 n ln n 6907.755 gap 995.627 n - half ln(2 pi n) 995.627 n^ln n big shortcut n ln n - n 5907.76
+ln(n!) below n^(ln n) for n = 1 to 199: True
+smallest value of t t - t - ln t: (0.0, 1.0)
+n! passes 2^n at 4
+share of fillings of 10 slots that use every item once: 1 in 2756
+round trips through 10 cities 181440 and through 20 cities 60822550204416000

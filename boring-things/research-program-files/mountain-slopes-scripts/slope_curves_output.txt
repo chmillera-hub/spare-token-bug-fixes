@@ -1,0 +1,10 @@
+x=  0.5  numeric sum 0.058033397697  formula 0.058033397697  plain parabola a x^2/2 0.0625  slope 0.2172
+x=    1  numeric sum 0.200573024284  formula 0.200573024284  plain parabola a x^2/2 0.2500  slope 0.3397
+x=    2  numeric sum 0.602497259391  formula 0.602497259391  plain parabola a x^2/2 1.0000  slope 0.4464
+x=    4  numeric sum 1.579620077115  formula 1.579620077115  plain parabola a x^2/2 4.0000  slope 0.5167
+x=    8  numeric sum 3.743543122914  formula 3.743543122914  plain parabola a x^2/2 16.0000  slope 0.5567
+x=   16  numeric sum 8.300754611122  formula 8.300754611122  plain parabola a x^2/2 64.0000  slope 0.5779
+far from the top the slope settles at S = 0.6 which is about 31.0 degrees
+chart heights 4 - x^2/4: [0.0, 0.94, 1.75, 2.44, 3.0, 3.44, 3.75, 3.94, 4.0, 3.94, 3.75, 3.44, 3.0, 2.44, 1.75, 0.94, 0.0]
+chart heights bending curve: [2.42, 2.68, 2.93, 3.17, 3.4, 3.61, 3.8, 3.94, 4.0, 3.94, 3.8, 3.61, 3.4, 3.17, 2.93, 2.68, 2.42]
+chart heights volcano 4 e^(-0.15|x|): [2.2, 2.37, 2.55, 2.75, 2.96, 3.19, 3.44, 3.71, 4.0, 3.71, 3.44, 3.19, 2.96, 2.75, 2.55, 2.37, 2.2]

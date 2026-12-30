@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Möbius strips joining into one</title>
+<style>
+:root { --bg:#ffffff; --fg:#1f1f1d; --dim:#5f5e5a; --line:#d3d1c7; --chip:#f1efe8; --on:#0f6e56; --onfg:#ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1b1b19; --fg:#f1efe8; --dim:#b4b2a9; --line:#444441; --chip:#2c2c2a; --on:#5dcaa5; --onfg:#04342c; } }
+html, body { overflow-anchor:none; }
+body { margin:0; background:var(--bg); color:var(--fg); font-family:system-ui, sans-serif; }
+main { max-width:620px; margin:0 auto; padding:12px; }
+h1 { font-size:20px; font-weight:500; margin:6px 0 10px; }
+#strip { font-size:15px; line-height:1.5; border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin:10px 0; min-height:230px; box-sizing:border-box; }
+#strip .t { font-weight:600; }
+#strip .c { color:var(--dim); margin-top:4px; }
+#strip .k { margin-top:6px; }
+canvas { width:100%; display:block; border:1px solid var(--line); border-radius:10px; touch-action:none; cursor:grab; }
+.hint { font-size:13px; color:var(--dim); margin:4px 2px 0; }
+.row { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+.label { width:100%; font-size:14px; color:var(--dim); }
+button { font-size:18px; padding:12px 18px; border-radius:10px; border:1px solid var(--line); background:var(--chip); color:var(--fg); }
+button.sp { font-size:17px; padding:10px 14px; }
+button.plus { font-size:20px; padding:14px 20px; background:var(--on); color:var(--onfg); border-color:var(--on); }
+button.on { background:var(--on); color:var(--onfg); border-color:var(--on); }
+button:disabled { opacity:0.45; }
+p.note { font-size:14px; color:var(--dim); line-height:1.55; }
+</style>
+</head>
+<body>
+<main>
+<h1>Two Möbius strips joining into one</h1>
+<canvas id="cv"></canvas>
+<div class="hint">Hold a finger on the picture and drag to turn the view.</div>
+<div class="row">
+ <button id="prev">◀ previous step</button>
+ <button id="next">next step ▶</button>
+</div>
+<div id="strip"></div>
+<div class="row" id="pairRow"><span class="label">Which half twists the two rings get</span></div>
+<div class="row" id="spreadRow"><span class="label">How much of each strip the half twist is spread over</span></div>
+<div class="row">
+ <button id="play">▶ play every step slowly</button>
+ <button id="again">↻ replay this step</button>
+ <button id="reset">start over</button>
+ <button id="view">reset the view</button>
+</div>
+<p class="note">The rainbow paint shows the sides of each strip. A plain ring has two sides: the rainbow covers one face and the other face stays gray. A Möbius strip has only one side: the rainbow runs around the strip twice (once on each face) without ever stopping because traveling along the strip carries you from one face onto the other. The thin cross lines show which way the strip faces at each spot. A right-handed half twist turns the way a regular screw turns as you travel along the strip and a left-handed half twist turns the other way. Half twists add up when strips join (right-handed counted as +1 and left-handed as −1) so two Möbius strips always join into a ring with an even number of half twists and an even number always gives two sides: two same-handed half twists make one full twist and a right-handed and a left-handed half twist cancel.</p>
+<p class="note">One AI model (Claude) made this page for the author of this repository. No other person has reviewed it yet.</p>
+</main>
+<script>
+const PI=Math.PI,TAU=2*PI,W_BAND=0.2;
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+let CW=600,CH=360,DPR=1,camW=4.6,yaw=0,pitch=58*PI/180;
+function resize(){CW=cv.clientWidth;CH=Math.round(CW*0.62);DPR=window.devicePixelRatio||1;cv.width=Math.round(CW*DPR);cv.height=Math.round(CH*DPR);cv.style.height=CH+'px'}
+const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const mix=(c1,c2,t)=>[lerp(c1[0],c2[0],t),lerp(c1[1],c2[1],t),lerp(c1[2],c2[2],t)];
+function hsl(h,s,l){h=((h%360)+360)%360;const c=(1-Math.abs(2*l-1))*s,x=c*(1-Math.abs((h/60)%2-1)),m=l-c/2;let r=0,g=0,b=0;
+ if(h<60){r=c;g=x}else if(h<120){r=x;g=c}else if(h<180){g=c;b=x}else if(h<240){g=x;b=c}else if(h<300){r=x;b=c}else{r=c;b=x}
+ return [(r+m)*255,(g+m)*255,(b+m)*255]}
+const GRAYC=[150,150,146],NEUTRAL=[170,168,160];
+const rain=h=>hsl(h,0.62,0.56);
+// paint: a two-sided ring gets the rainbow on one face and gray on the other face and a Möbius strip gets half the rainbow on each face so the paint runs on without a break
+function paint(scheme,faceA,s){const hm=90-90*Math.cos(PI*s);const hp=90-90*Math.cos(TAU*s);
+ const mob=faceA?rain(hm):rain(180+hm);const plain=faceA?rain(hp):GRAYC;
+ if(scheme==='mob')return mob;if(scheme==='plain')return plain;return mix(plain,mob,scheme)}
+// view: turn the scene by yaw around the vertical then tilt by pitch
+function view(p){const c=Math.cos(yaw),s=Math.sin(yaw);return [p[0]*c-p[1]*s,p[0]*s+p[1]*c,p[2]]}
+function proj0(p){const v=view(p);return [v[0],-(v[2]*Math.cos(pitch)+v[1]*Math.sin(pitch))]}
+// fit: scale and shift so the whole scene stays inside the picture however the view is turned
+let FIT={sc:100,ox:0,oy:0};
+function proj(p){const q=proj0(p);return [FIT.ox+q[0]*FIT.sc,FIT.oy+q[1]*FIT.sc]}
+function depth(p){const v=view(p);return v[1]*Math.cos(pitch)-v[2]*Math.sin(pitch)}
+function toCam(){const cp=Math.cos(pitch);return [-cp*Math.sin(yaw),-cp*Math.cos(yaw),Math.sin(pitch)]}
+const LIGHT=(()=>{const v=[-0.35,-0.55,0.76];const n=Math.hypot(...v);return v.map(x=>x/n)})();
+function render(shapes,labels){
+ const dark=matchMedia('(prefers-color-scheme: dark)').matches;
+ ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,CW,CH);
+ const cam=toCam();const quads=[];
+ shapes.forEach((S,si)=>{const N=S.N;const C=[],D=[],O=[];
+  for(let i=0;i<N;i++){const s=i/N;const p=S.pt(s);const pa=S.pt(s+0.0015),pb=S.pt(s-0.0015);let tx=pa[0]-pb[0],ty=pa[1]-pb[1];const tl=Math.hypot(tx,ty)||1;tx/=tl;ty/=tl;
+   const nx=ty,ny=-tx;const th=S.th(s);let d=[Math.sin(th)*nx,Math.sin(th)*ny,Math.cos(th)];
+   if(i>0){const q=D[i-1];if(q[0]*d[0]+q[1]*d[1]+q[2]*d[2]<0)d=d.map(v=>-v)}
+   C.push([p[0],p[1],0]);D.push(d);O.push([nx,ny,0])}
+  const NQ=S.open?N-1:N;const QN=[];
+  for(let i=0;i<NQ;i++){const j=(i+1)%N;let dj=D[j];if(j===0){const q=D[i];if(q[0]*dj[0]+q[1]*dj[1]+q[2]*dj[2]<0)dj=dj.map(v=>-v)}
+   const A1=[C[i][0]+W_BAND*D[i][0],C[i][1]+W_BAND*D[i][1],W_BAND*D[i][2]],A2=[C[j][0]+W_BAND*dj[0],C[j][1]+W_BAND*dj[1],W_BAND*dj[2]];
+   const B1=[C[i][0]-W_BAND*D[i][0],C[i][1]-W_BAND*D[i][1],-W_BAND*D[i][2]],B2=[C[j][0]-W_BAND*dj[0],C[j][1]-W_BAND*dj[1],-W_BAND*dj[2]];
+   const u=[A2[0]-A1[0],A2[1]-A1[1],A2[2]-A1[2]],v=[B1[0]-A1[0],B1[1]-A1[1],B1[2]-A1[2]];
+   let n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];const nl=Math.hypot(...n)||1;n=n.map(x=>x/nl);
+   QN.push({A1,A2,B1,B2,n,i})}
+  // face A is the face that points outward at the strip's reference spot so the paint stays put from step to step
+  const r=Math.min(QN.length-1,Math.round((S.refS||0)*N));const R=QN[r];const flip=(R.n[0]*O[R.i][0]+R.n[1]*O[R.i][1])<0;
+  for(const Q of QN){const n=Q.n;const faceA=((n[0]*cam[0]+n[1]*cam[1]+n[2]*cam[2])>0)!==flip;
+   let col=paint(S.scheme,faceA,(Q.i+0.5)/N);if(S.fade)col=mix(col,NEUTRAL,S.fade);
+   const br=0.62+0.38*Math.abs(n[0]*LIGHT[0]+n[1]*LIGHT[1]+n[2]*LIGHT[2]);
+   quads.push({z:(depth(Q.A1)+depth(Q.A2)+depth(Q.B1)+depth(Q.B2))/4,w:[Q.A1,Q.A2,Q.B2,Q.B1],col:col.map(c=>Math.round(c*br)),edge:col.map(c=>Math.round(c*0.4)),rung:Q.i%9===0,cut:S.open&&(Q.i===0||Q.i===NQ-1),si})}});
+ let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const Q of quads){Q.q=Q.w.map(proj0);for(const a of Q.q){if(a[0]<x0)x0=a[0];if(a[0]>x1)x1=a[0];if(a[1]<y0)y0=a[1];if(a[1]>y1)y1=a[1]}}
+ const room=(labels&&Math.cos(yaw)>0.94)?0.74:0.9;const sc=Math.min(CW/camW,CW*0.94/Math.max(0.01,x1-x0),CH*room/Math.max(0.01,y1-y0));
+ FIT={sc,ox:CW/2-(x0+x1)/2*sc,oy:CH*(labels?0.06:0.05)+(CH*room-(y1-y0)*sc)/2-y0*sc};
+ const BB=shapes.map(()=>({x0:1e9,x1:-1e9,y1:-1e9}));
+ for(const Q of quads){Q.pts=Q.q.map(a=>[FIT.ox+a[0]*sc,FIT.oy+a[1]*sc]);const b=BB[Q.si];for(const a of Q.pts){b.x0=Math.min(b.x0,a[0]);b.x1=Math.max(b.x1,a[0]);b.y1=Math.max(b.y1,a[1])}}
+ quads.sort((p,q)=>q.z-p.z);
+ for(const Q of quads){ctx.beginPath();ctx.moveTo(Q.pts[0][0],Q.pts[0][1]);for(let k=1;k<4;k++)ctx.lineTo(Q.pts[k][0],Q.pts[k][1]);ctx.closePath();
+  const c=`rgb(${Q.col[0]},${Q.col[1]},${Q.col[2]})`;ctx.fillStyle=c;ctx.strokeStyle=c;ctx.lineWidth=0.6;ctx.fill();ctx.stroke();
+  ctx.strokeStyle=`rgb(${Q.edge[0]},${Q.edge[1]},${Q.edge[2]})`;ctx.lineWidth=1.4;
+  ctx.beginPath();ctx.moveTo(Q.pts[0][0],Q.pts[0][1]);ctx.lineTo(Q.pts[1][0],Q.pts[1][1]);ctx.moveTo(Q.pts[2][0],Q.pts[2][1]);ctx.lineTo(Q.pts[3][0],Q.pts[3][1]);ctx.stroke();
+  if(Q.rung||Q.cut){ctx.lineWidth=Q.cut?2.2:0.9;ctx.beginPath();ctx.moveTo(Q.pts[0][0],Q.pts[0][1]);ctx.lineTo(Q.pts[3][0],Q.pts[3][1]);if(Q.cut){ctx.moveTo(Q.pts[1][0],Q.pts[1][1]);ctx.lineTo(Q.pts[2][0],Q.pts[2][1])}ctx.stroke()}}
+ // labels sit under their own strip and hide while the view is turned far from the starting view
+ const facing=Math.cos(yaw)>0.94;
+ if(labels&&facing){ctx.textAlign='center';ctx.fillStyle=dark?'#f1efe8':'#1f1f1d';const fs=Math.max(11,Math.min(15,CW/34));
+  labels.forEach((L,k)=>{const b=BB[Math.min(k,BB.length-1)];const x=(b.x0+b.x1)/2;ctx.font=`600 ${fs}px system-ui, sans-serif`;ctx.fillText(L.t1,x,b.y1+fs*1.4);ctx.font=`${fs*0.9}px system-ui, sans-serif`;ctx.fillText(L.t2,x,b.y1+fs*2.6)})}}
+// shapes of the loops
+function ovalPoint(L,u){const x0=L.a*Math.cos(u);const y0=L.b*Math.sin(u)*(1-L.pinch*Math.exp(-Math.pow(x0/(0.3*L.a),2)));return [L.cx+x0,L.cy+y0]}
+const J={cx:0,cy:0,a:1.75,b:0.5,pinch:0};
+const KL={cx:-1.22,cy:0,a:0.805,b:0.45,pinch:0},KR={cx:1.22,cy:0,a:0.805,b:0.45,pinch:0};
+// twist windows measured along the joined loop from the back waist (u = pi/2) to the same spot one lap later (u = 5pi/2)
+const W=(u,c,w)=>PI*clamp((u-(c-w/2))/w,0,1);
+let pair='RR',spread=50,STEPS;
+function signs(){return [pair==='LL'?-1:1,pair==='RR'?1:-1]}
+function F(u,win){let v=0;for(const o of win)v+=o.s*W(u,o.c,o.w);return v}
+function baseWin(k){const [sA,sB]=signs();const w=TAU*spread/100/2;return [{c:PI,w,s:sA*(k===undefined?1:k)},{c:TAU,w,s:sB*(k===undefined?1:k)}]}
+// the two strips: r = 1 apart and r = 0 touching as the two halves of the pinched joined loop
+function twoStrips(r,win,fade,twistK){const e=smooth(r);const pin=Object.assign({},J,{pinch:1});
+ const open=twistK!==undefined&&twistK<0.999;
+ const sch=twistK===undefined?'mob':twistK;
+ const left={N:150,refS:0,open,scheme:sch,fade,pt:s=>{const h=ovalPoint(pin,PI/2+PI*s),o=ovalPoint(KL,TAU*s);return [lerp(h[0],o[0],e),lerp(h[1],o[1],e)]},th:s=>F(PI/2+PI*s,win)};
+ const right={N:150,refS:0,open,scheme:sch,fade,pt:s=>{const h=ovalPoint(pin,3*PI/2+PI*s),o=ovalPoint(KR,PI+TAU*s);return [lerp(h[0],o[0],e),lerp(h[1],o[1],e)]},th:s=>twistK===undefined?F(3*PI/2+PI*s,win):F(3*PI/2+PI*s,win)-F(3*PI/2,win)};
+ return [left,right]}
+// the joined loop
+function joined(L,win,fade){const total=win.reduce((a,o)=>a+o.s*PI,0);
+ return {N:200,refS:0.75,scheme:'plain',fade,pt:s=>ovalPoint(L,TAU*s),th:s=>{const u=TAU*s;return u>=PI/2?F(u,win):F(u+TAU,win)-total}}}
+const handName=s=>s>0?'right-handed':'left-handed';
+function build(){const [sA,sB]=signs();const same=pair!=='RL';const w=TAU*spread/100/2;
+ const round=e=>Object.assign({},J,{a:lerp(1.75,1.2,e),b:lerp(0.5,0.64,e)});
+ const endWin=e=>same?[{c:PI,w:lerp(w,PI,e),s:sA},{c:TAU,w:lerp(w,PI,e),s:sB}]:[{c:lerp(PI,3*PI/2,e),w,s:sA},{c:lerp(TAU,3*PI/2,e),w,s:sB}];
+ const ringLab=[{x:KL.cx,y:-KL.b,t1:'0 half twists',t2:'two sides'},{x:KR.cx,y:-KR.b,t1:'0 half twists',t2:'two sides'}];
+ const mobLab=[{x:KL.cx,y:-KL.b,t1:'1 '+handName(sA)+' half twist',t2:'one side'},{x:KR.cx,y:-KR.b,t1:'1 '+handName(sB)+' half twist',t2:'one side'}];
+ const spreadWords=spread>=100?'spread evenly over the whole strip':'spread over '+spread+'% of the strip';
+ const finalLab=[{x:0,y:-0.64,t1:same?('2 '+handName(sA)+' half twists (one full twist)'):'0 half twists',t2:'two sides and two edges'}];
+ STEPS=[
+ {t:'Two plain rings',c:'Each ring has two sides: the rainbow paint covers the outside face and the inside face stays gray. Tap the plus button to add a half twist to each ring.',dur:0,cam:[4.6,4.6],
+  draw:(p)=>render(twoStrips(1,baseWin(0),0,0),ringLab)},
+ {t:'Adding the half twists',c:'Each ring is cut at the end that faces the other ring (the dark lines mark the cut) and one cut end turns half a turn ('+(sA===sB?('both '+handName(sA)):'right-handed on the left ring and left-handed on the right ring')+') with the twist '+spreadWords+'. Then the cut ends join again. Once the ends join the rainbow runs from the outside face straight onto the inside face so the gray is gone: each strip now has only one side which is what makes a Möbius strip.',dur:8000,cam:[4.6,4.6],
+  draw:(p)=>{const k=smooth(p);render(twoStrips(1,baseWin(k),0,k),k>0.999?mobLab:null)}},
+ {t:'Two Möbius strips',c:'Hold a finger on the picture and drag to turn the view and look at each twist from every angle. Follow the rainbow on one strip: red turns to green on one face and the same paint keeps going through blue and purple on the other face until the paint returns to red. A ring with two sides could never do that because each face would keep its own paint.',dur:0,cam:[4.6,4.6],
+  draw:(p)=>render(twoStrips(1,baseWin(),0),mobLab)},
+ {t:'Drifting together',c:'The two strips drift toward each other and the ends that face each other stretch out to meet. Those ends stand straight up because each half twist sits in the far half of its strip.',dur:6000,cam:[4.6,4.4],
+  draw:(p)=>render(twoStrips(lerp(1,0.4,smooth(p)),baseWin(),0))},
+ {t:'The flat faces touch',c:'The facing ends press together until their flat faces touch along a short stretch. Nothing has joined yet: two separate strips are lying face to face.',dur:6000,cam:[4.4,4.4],
+  draw:(p)=>render(twoStrips(lerp(0.4,0,smooth(p)),baseWin(),smooth((p-0.55)/0.45)))},
+ {t:'Joining into one',c:'At the touching spot the strips reconnect so the front stretch of the left strip runs on into the front stretch of the right strip and the back stretches join the same way. Two loops have become one long loop with a narrow waist and the waist slowly opens. The new loop has two sides so the rainbow ends up on one face and the gray on the other face.',dur:6500,cam:[4.4,4.4],
+  draw:(p)=>render([joined(Object.assign({},J,{pinch:1-smooth(p)}),baseWin(),1-smooth(p))])},
+ {t:'Settling into a ring',c:'The long loop relaxes into a rounder ring that holds both half twists (one from each Möbius strip).',dur:5000,cam:[4.4,3.4],
+  draw:(p)=>render([joined(round(smooth(p)),baseWin(),0)])},
+ {t:same?'The two half twists spread out':'The two half twists meet and cancel',c:same?('The two '+handName(sA)+' half twists turn the same way so they cannot cancel each other. They spread out around the whole ring and add up to one full twist.'):'The right-handed half twist and the left-handed half twist turn opposite ways. They slide toward each other along the front of the ring and where they overlap each one undoes the other until no twist is left anywhere.',dur:7000,cam:[3.4,3.4],
+  draw:(p)=>render([joined(round(1),endWin(smooth(p)),0)])},
+ {t:'Counting the half twists',c:same?('The joined ring holds 2 '+handName(sA)+' half twists which make one full twist. An even number of half twists means two sides and two edges so joining two one-sided Möbius strips made a two-sided ring (rainbow on one face and gray on the other face). The full twist cannot leave the ring without cutting the strip but the ring could trade the full twist for one loop of coiling in space.'):'The joined ring holds 0 half twists because the right-handed and left-handed half twists cancelled. The ring is a plain ring with two sides and two edges (rainbow on one face and gray on the other face) so joining two one-sided Möbius strips made a two-sided ring.',dur:0,cam:[3.4,3.4],
+  draw:(p)=>render([joined(round(1),endWin(1),0)],finalLab)}]}
+let step=0,start=performance.now(),playing=false;
+function strip(){const S=STEPS[step];const tot=pair==='RR'?'+2':pair==='LL'?'−2':'0';const shown=step===0?'0':step===1?'adding':tot;
+ document.getElementById('strip').innerHTML=`<div class="t">Step ${step+1} of ${STEPS.length}: ${S.t}</div><div class="c">${S.c}</div><div class="k">Half twists added together with right-handed counted as +1 and left-handed as −1: <b>${step===0?'0':tot}</b> · twist spread over <b>${spread}%</b> of each strip</div>`;
+ document.getElementById('prev').disabled=step===0;document.getElementById('next').disabled=step===STEPS.length-1;
+ const nx=document.getElementById('next');nx.textContent=step===0?'+ add half twists':'next step ▶';nx.classList.toggle('plus',step===0);
+ document.getElementById('play').classList.toggle('on',playing);document.getElementById('play').textContent=playing?'■ stop playing':'▶ play every step slowly';
+ ['RR','LL','RL'].forEach(v=>document.getElementById('h'+v).classList.toggle('on',v===pair));
+ [25,50,100].forEach(v=>document.getElementById('s'+v).classList.toggle('on',v===spread))}
+function frame(now){const S=STEPS[step];const el=now-start;const p=S.dur?Math.min(1,el/S.dur):1;
+ camW=S.dur?lerp(S.cam[0],S.cam[1],smooth(p)):S.cam[1];S.draw(p);
+ if(playing){const hold=S.dur?1600:4500;if(el>(S.dur||0)+hold){if(step<STEPS.length-1){step++;start=now;strip()}else{playing=false;strip()}}}
+ requestAnimationFrame(frame)}
+function go(k){step=Math.max(0,Math.min(STEPS.length-1,k));start=performance.now();strip()}
+[['RR','two right-handed'],['LL','two left-handed'],['RL','one right and one left']].forEach(([v,txt])=>{const b=document.createElement('button');b.className='sp';b.id='h'+v;b.textContent=txt;b.onclick=()=>{pair=v;build();go(0)};document.getElementById('pairRow').appendChild(b)});
+[25,50,100].forEach(v=>{const b=document.createElement('button');b.className='sp';b.id='s'+v;b.textContent=v===100?'100% (even)':v+'%';b.onclick=()=>{spread=v;build();go(0)};document.getElementById('spreadRow').appendChild(b)});
+document.getElementById('prev').onclick=()=>{playing=false;go(step-1)};
+document.getElementById('next').onclick=()=>{playing=false;go(step+1)};
+document.getElementById('again').onclick=()=>go(step);
+document.getElementById('reset').onclick=()=>{playing=false;go(0)};
+document.getElementById('view').onclick=()=>{yaw=0;pitch=58*PI/180};
+document.getElementById('play').onclick=()=>{if(playing){playing=false;strip();return}playing=true;go(step===STEPS.length-1?0:step)};
+let drag=null;
+cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,yaw,pitch};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
+cv.addEventListener('pointermove',e=>{if(!drag)return;yaw=drag.yaw+(e.clientX-drag.x)*0.012;pitch=clamp(drag.pitch+(e.clientY-drag.y)*0.008,0.12,PI/2)});
+const endDrag=()=>{drag=null;cv.style.cursor='grab'};cv.addEventListener('pointerup',endDrag);cv.addEventListener('pointercancel',endDrag);
+window.addEventListener('resize',resize);resize();build();strip();requestAnimationFrame(frame);
+</script>
+</body>
+</html>

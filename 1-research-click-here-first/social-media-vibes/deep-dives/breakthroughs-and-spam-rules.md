@@ -1,0 +1,35 @@
+# A breakthrough posted twice: two reflections on how rules against spam can bury new ideas
+
+> **About this page:** This page holds two reflections on an idea the author of this repository proposed: forum rules that ban people for posting the same thing more than once or twice could stop a person who just made a real discovery from spreading the discovery. An AI chatbot (Claude) wrote both reflections on 30 November 2026 and no other person has rechecked those reflections. The reflections are reasoning about behavior and are not findings from a study.
+
+## First reflection: why a person with a breakthrough looks like a spammer
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A rule against spam carries a hidden cost because the outward behavior of a person who just found a breakthrough looks almost identical to the outward behavior of a person running a scam. A person who discovers something important often posts the idea in many places in one day and repeats the idea several times and uses urgent words and includes links and posts from a new account with no history. Every one of those behaviors sits on the checklist that forum moderators wrote to catch crypto scams and product placement. So the moderators who meant to stop sellers also built a checklist that stops the person running down the street shouting about the discovery.
+
+The rule also hits the two groups unevenly because a person running a scam has money and a business reason to get past the filter. A scam operator can buy old accounts and rotate dozens of bot accounts and pay writers to make ads sound like casual chat. A person with a breakthrough usually has one account and one burst of excitement and no budget. So the filter catches the sincere person much more reliably than the funded scammer. Here is a possibility: the filter ends up teaching scammers to sound more human while teaching sincere people to go quiet.
+
+Rarity hides the cost from the moderators because a moderator might remove a thousand junk posts for every one post that held something important. The moderator sees the thousand removals and feels the forum getting cleaner. A deleted breakthrough leaves no trace and no complaint that anyone counts which means the rule looks perfect from the moderation chair even when the rule has buried the most valuable post of the year.
+
+The harm can reach people's minds and bodies when the buried idea concerns basic needs. If the deleted post described a cheaper way to grow food or a cheaper way to build shelter or a new way for lonely people to find another person who wants deep conversation then the cost could land on a family that stays hungry or a person who sleeps outside through another winter or a person who stays lonely because the idea that could have reached them vanished after its second post.
+
+Moderators have options that stop selling without stopping excitement because the defining feature of a scam is money flowing to the poster and not repetition. A moderator could flag posts that hold wallet addresses or affiliate codes or purchase pages and leave repeated posts with no money links alone. A moderator could replace an instant ban with a slow lane where a flagged post waits for a person to read the post before any ban. The slow lane costs moderators time so trusted longtime members could share the reading load. A forum could also keep one open thread for new ideas where repeated posting is allowed so excitement has a place to land.
+
+A person holding a breakthrough can protect the idea in a few ways. Putting the full idea on a page the discoverer controls such as a personal website or a public code repository means a ban on one forum cannot erase the idea. Posting one long explanation with the full reasoning reads much less like an ad than ten short shouts. Telling the moderators upfront what the post is and that nothing is for sale gives the moderators the information the checklist cannot see. The person might still get banned and the risk shrinks because the idea now lives on the discoverer's own page where anyone can find the idea later.
+
+The rule against spam exists to protect people's attention from people trying to sell something so the fair measure of the rule is whether the rule stops selling and not whether the rule stops a person who is overflowing with something new to share.
+
+## Second reflection: one lecture per year
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A rule that limits a new idea to one or two posts would sound absurd if a university applied the same rule to lectures. Picture a physicist who has just reworked the whole picture of gravity being told by the university board that the physicist gets exactly one lecture per year on the new theory and that a second lecture means removal from campus for spamming. Nobody would accept that rule at a university because everyone understands that a deep idea needs many tellings before the idea takes root in other minds.
+
+A new idea needs repetition because each listener needs a different angle before the idea clicks. One listener understands through an equation and another through a picture and another through a story about a falling elevator. The first lecture reaches a few people and the tenth lecture reaches many more because the speaker has learned which explanation works for which listener. So repetition is how the speaker learns to teach the idea and not a sign that the speaker is trying to flood a room.
+
+Repetition also improves the idea itself because a discoverer often gets parts of the idea wrong in the first telling. The physicist who reworked gravity published several flawed drafts of the central equations over about two years before landing on the version that held up. Each telling invited questions and objections that exposed a weak spot. A one-post limit would have frozen the idea in its earliest and most flawed form which means critics could dismiss the whole idea based on mistakes the discoverer would have fixed by the fifth telling.
+
+The comparison also exposes an odd double standard about money. A university pays a professor a salary to give the same lecture to new students every single semester which means the professor's repetition puts food on the table and keeps a roof over the professor's head. A person posting a new idea online for free gets banned for repeating the idea twice. So repetition counts as a job when money flows through an institution and counts as spam when an unpaid person does the same thing out of excitement.
+
+A fairer rule would judge a repeated post by whether the post is selling something and by whether each new post adds something such as a clearer explanation or an answer to an objection or a corrected detail. A discoverer who posts a refined version of an idea in response to questions is doing the same work a lecturer does in a classroom and deserves the same patience that a lecture hall gives a speaker who returns the next week with a better explanation.

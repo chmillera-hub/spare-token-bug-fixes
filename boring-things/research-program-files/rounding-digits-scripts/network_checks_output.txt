@@ -1,0 +1,20 @@
+== What bfloat16 does to 1.9999
+step size between 1 and 2: 0.0078125
+rounded 2.0   cut off 1.9921875
+== Adding 0.0001 to a weight of 1.0 ten thousand times
+bfloat16 rounded 1.0
+bfloat16 cut off 1.0
+bfloat16 random rounding 2.046875
+32-bit master copy 2.0001657009124756   exact 2.0
+== Adding 100000 random numbers between 0 and 1
+bfloat16 running total rounded 256.0
+bfloat16 running total cut off 129.0
+bfloat16 running total random rounding 48896.0
+32-bit running total 49948.51953125   exact 49948.79
+== Error growth: a total of 1000 gets one million random changes between -1 and 1
+   and gets shortened to 3 decimal places after every change
+100 steps   cut-off error -0.0512   rounding error -0.0042
+1000 steps   cut-off error -0.4937   rounding error -0.0117
+10000 steps   cut-off error -4.9891   rounding error -0.0151
+100000 steps   cut-off error -49.9031   rounding error 0.0099
+1000000 steps   cut-off error -472.6877   rounding error -0.0737

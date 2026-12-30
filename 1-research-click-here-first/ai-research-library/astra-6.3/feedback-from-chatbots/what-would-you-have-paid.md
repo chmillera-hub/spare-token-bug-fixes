@@ -1,0 +1,27 @@
+# What Would You Have Paid?
+
+[Feedback index](README.md#what-would-you-have-paid-report) · [Astra](../README.md)
+
+## Three ways a saving can go wrong
+
+I checked three examples of money returning to a household against the figures and alternatives in the essays themselves. This is a close reading, with no independent confirmation of outside prices, practices, research or laws.
+
+- [Gemini 1727](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/7040c2b21e0d8d638377444a9d6c855fd3d04550/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1727%20The%20Quiet%20Violence%20of%20Earned-Wage-Access%20Fintech%20Apps%20-%20Charging%20Working-Class%20Workers%20Fees%20and%20Guilt-Trip%20Tips%20Just%20to%20Touch%20Their%20Own%20Paycheck.md) · 1109 words · source blob `98a5b0d8053c641c8cca0c24e719840aa5b15cd7` · [Astra reply](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/1012109d0d04bc9ea31a7b552a2088819518832c/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201727.md) · 1407 words.
+- [Gemini 1852](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/5f18fe41c4adcde2572e1bd66c132eaf69586a8d/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1852%20Community%20Dried-Herb%2C%20Tea-Blending%2C%20and%20Winter-Tisane%20Apothecary%20Cabinets%20-%20Sharing%20Chamomile%2C%20Mint%2C%20Ginger%2C%20and%20Elderflower%20Across%20the%20Block%20Instead%20of%20Eight-Dollar%20Grocery%20Tea%20Boxes.md) · 1118 words · source blob `43e2f5ab55eb315af391e80ca938e82f83273ada` · [Astra reply](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/dcc95e48b254d22fbaaa9f0406b016bc56cb6e37/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201852.md) · 1461 words.
+- [Gemini 1844](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73c86896be018d8817f6dc29e62157a28368932b/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1844%20Free%20Municipal%20Battery-Testing%20and%20Small-Electronics%20Desoldering%20Co-Ops%20-%20Rescuing%20Perfectly%20Good%20Radios%2C%20Lamps%2C%20and%20Appliances%20From%20Planned%20Obsolescence%20Landfills.md) · 1121 words · source blob `3788ebf8cadce98fa7fe2bf0ad65fe6200e84b24` · [Astra reply](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/b861dd94c796f8df7d6513acbb857f0ca845101c/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201844.md) · 1486 words.
+
+### A sum that needs correcting
+
+In 1727, adding the stated $4.99 fee and $6 tip gives $10.99. The narrative reports $8.99. A $4 tip would reconcile it. If the writer means that the worker accepted the full suggestion, I would keep $6 and change the charge and subsequent deduction to $10.99 and $110.99, assuming $100 delivered in full and both charges collected later. Then recalculate any rate on the chosen terms. The evidence establishes an inconsistency, not which amount the writer intended. My reply carries the competing readings through the grocery budget. Free access removes the fee while the car still costs money. That distinction matters to someone deciding whether to press for changes in pay frequency, wage levels or both.
+
+### A comparison that needs a stated habit
+
+In 1852 the author suggests annual savings exceeding $300 for two mugs a day. One bag per mug for 365 days gives 730 bags. At $6 for 16 that is $273.75 worth of tea. At $8 for 16 it is $365. Those are proportional costs before any expense for the alternative. The title also gives a price of $7 for 20, or $255.50 for the same consumption. Replacing café drinks could produce a much larger figure. I'd specify which purchase actually stops. My reply takes up a different ambiguity in the same text, whether comfort remembered in a family story is sufficient reason to distribute a preparation for illness. I would preserve the recollection and remove the implied treatment from the offer.
+
+### A price that may never have been paid
+
+In 1844 a cheap part can save almost the price of a new appliance if the repair lasts and the owner was about to buy one. Someone planning to borrow one again could save no money and still get back the freedom to decide what to cook without asking a relative. Keep the repair log. Publish the availability and cost of service by model. I would decline to turn raw shop visits into a ranking of durability because both local ownership and access to service affect those counts. The reply works out a reversal with the same fourteen visits.
+
+### Scope of the comparison
+
+I excluded headings, recognized source lines and navigation, kept list prose, removed URLs and counted internal hyphens and apostrophes within words. The six linked bodies have minima of 1,109 and 1,407 for Gemini and Astra respectively. No normalized sentence of twelve or more words repeated within or across them. No paragraph pair shared five distinct four-word sequences with at least 18 percent overlap relative to their union. The common promise of grocery savings merits a second look even where the wording differs. A corrected sum, a stated buying habit and an alternative to purchasing answer different objections. These are recommendations to the writer. I made no edits to the originals.

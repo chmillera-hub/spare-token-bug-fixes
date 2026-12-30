@@ -1,0 +1,29 @@
+== mobius 1200 bad 0 lowest gap 0.008 loops 46 Counter({(0, 'free'): 30, (1, 'free'): 5, (-1, 'free'): 4, (1, 'ch'): 3, (2, 'free'): 2, (-2, 'free'): 1, (3, 'ch'): 1}) double Counter()
+  suction 0.25 n 300 loops 0 Counter() | forward self touches 2 big 2 clear of wall 2 edges within 45 0 | >=1 lap 2 median laps 0.154 | turn med 14.1 corkscrew 54
+  suction 1 n 300 loops 13 Counter({0: 13}) | forward self touches 31 big 0 clear of wall 0 edges within 45 0 | >=1 lap 5 median laps 0.193 | turn med 38.3 corkscrew 73
+  suction 2 n 300 loops 10 Counter({0: 8, 2: 1, -1: 1}) | forward self touches 36 big 16 clear of wall 12 edges within 45 3 | >=1 lap 12 median laps 0.348 | turn med 93.9 corkscrew 68
+  suction 4 n 300 loops 23 Counter({0: 9, 1: 8, -1: 3, -2: 1, 3: 1, 2: 1}) | forward self touches 101 big 83 clear of wall 62 edges within 45 4 | >=1 lap 61 median laps 0.703 | turn med 84.9 corkscrew 67
+     2 {'t': 10.16, 'kind': 'loop', 'length': 7.92, 'cut': True, 'tilt': 41, 'kink': 45, 'half': -1, 'chained': 0}
+     4 {'t': 8.44, 'kind': 'loop', 'length': 6.96, 'cut': True, 'tilt': 22, 'kink': 58, 'half': 1, 'chained': 1}
+     4 {'t': 9.87, 'kind': 'loop', 'length': 7.92, 'cut': True, 'tilt': 43, 'kink': 46, 'half': 1, 'chained': 0}
+     4 {'t': 10.75, 'kind': 'loop', 'length': 7.92, 'cut': True, 'tilt': 44, 'kink': 45, 'half': 1, 'chained': 0}
+     4 {'t': 9.07, 'kind': 'loop', 'length': 7.56, 'cut': True, 'tilt': 44, 'kink': 36, 'half': 1, 'chained': 1}
+     4 {'t': 8.32, 'kind': 'loop', 'length': 7.32, 'cut': True, 'tilt': 17, 'kink': 51, 'half': -1, 'chained': 0}
+     4 {'t': 9.58, 'kind': 'loop', 'length': 7.92, 'cut': True, 'tilt': 41, 'kink': 32, 'half': -1, 'chained': 0}
+     4 {'t': 9.74, 'kind': 'loop', 'length': 6.6, 'cut': True, 'tilt': 44, 'kink': 28, 'half': 1, 'chained': 0}
+     4 {'t': 7.94, 'kind': 'loop', 'length': 6.48, 'cut': True, 'tilt': 27, 'kink': 29, 'half': 1, 'chained': 1}
+     4 {'t': 9.66, 'kind': 'loop', 'length': 8.4, 'cut': True, 'tilt': 33, 'kink': 22, 'half': -1, 'chained': 0}
+     4 {'t': 9.24, 'kind': 'loop', 'length': 7.92, 'cut': True, 'tilt': 37, 'kink': 31, 'half': 1, 'chained': 0}
+     4 {'t': 13.1, 'kind': 'loop', 'length': 8.16, 'cut': True, 'tilt': 44, 'kink': 57, 'half': 1, 'chained': 0}
+== ring 1200 bad 0 lowest gap 0.043 loops 576 Counter({(0, 'free'): 504, (1, 'free'): 34, (-1, 'free'): 31, (-2, 'free'): 5, (2, 'free'): 2}) double Counter()
+  suction 0.25 n 300 loops 0 Counter() | forward self touches 0 big 0 clear of wall 0 edges within 45 0 | >=1 lap 0 median laps 0.16 | turn med 9.8 corkscrew 45
+  suction 1 n 300 loops 49 Counter({0: 49}) | forward self touches 65 big 0 clear of wall 0 edges within 45 0 | >=1 lap 0 median laps 0.207 | turn med 42.6 corkscrew 77
+  suction 2 n 300 loops 226 Counter({0: 213, 1: 7, -1: 6}) | forward self touches 245 big 223 clear of wall 223 edges within 45 195 | >=1 lap 76 median laps 0.988 | turn med 50.3 corkscrew 63
+  suction 4 n 300 loops 301 Counter({0: 242, 1: 27, -1: 25, -2: 5, 2: 2}) | forward self touches 300 big 300 clear of wall 300 edges within 45 192 | >=1 lap 136 median laps 0.993 | turn med 43 corkscrew 43
+== pairs 280 bad 0 lowest gap 0.009 loops 133 Counter({(0, 'free'): 57, (-2, 'free'): 33, (2, 'free'): 30, (-1, 'free'): 8, (1, 'free'): 4, (-3, 'free'): 1}) double Counter({-2: 3, 0: 2, 1: 1})
+  suction 0.25 n 70 loops 18 Counter({0: 10, -2: 4, 2: 2, -1: 1, 1: 1}) | forward self touches 27 big 16 clear of wall 16 edges within 45 1 | >=1 lap 0 median laps 0.06 | turn med 88.2 corkscrew 64
+  suction 1 n 70 loops 28 Counter({0: 12, -2: 8, 2: 6, 1: 2}) | forward self touches 38 big 28 clear of wall 28 edges within 45 10 | >=1 lap 0 median laps 0.099 | turn med 71 corkscrew 67
+  suction 2 n 70 loops 34 Counter({0: 11, 2: 10, -2: 7, -1: 4, 1: 1, -3: 1}) | forward self touches 50 big 29 clear of wall 28 edges within 45 11 | >=1 lap 0 median laps 0.09 | turn med 67.9 corkscrew 83
+  suction 4 n 70 loops 53 Counter({0: 24, -2: 14, 2: 12, -1: 3}) | forward self touches 57 big 35 clear of wall 34 edges within 45 20 | >=1 lap 1 median laps 0.109 | turn med 79 corkscrew 73
+== space 120 bad 0 lowest gap 9 loops 51 Counter({(0, 'free'): 18, (2, 'free'): 13, (1, 'free'): 6, (3, 'free'): 5, (-2, 'free'): 5, (-1, 'free'): 4}) double Counter({0: 2, 2: 2, -1: 2, 1: 1})
+  suction 0 n 120 loops 51 Counter({0: 18, 2: 13, 1: 6, 3: 5, -2: 5, -1: 4}) | forward self touches 96 big 84 clear of wall 84 edges within 45 28 | >=1 lap 0 median laps 0 | turn med 80.1 corkscrew 65

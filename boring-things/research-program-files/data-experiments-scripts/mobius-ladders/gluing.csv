@@ -1,0 +1,9 @@
+input,first_crossed,second_crossed,first_success,both_success,second_given_first
+Bell pairs,0,0,0.0625,0.0625,1.0
+classical mixture,0,0,0.0625,0.015625,0.25
+Bell pairs,0,1,0.0625,0.015625,0.25
+classical mixture,0,1,0.0625,0.0078125,0.125
+Bell pairs,1,0,0.0625,0.015625,0.25
+classical mixture,1,0,0.0625,0.0078125,0.125
+Bell pairs,1,1,0.0625,0.0625,1.0
+classical mixture,1,1,0.0625,0.015625,0.25

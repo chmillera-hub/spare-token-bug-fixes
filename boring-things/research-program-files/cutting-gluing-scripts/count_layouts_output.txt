@@ -1,0 +1,10 @@
+triangle 1 cuts: 2 layouts
+triangle 2 cuts: 12 layouts
+triangle 3 cuts: 116 layouts
+square 1 cuts: 4 layouts
+square 2 cuts: 41 layouts
+square 3 cuts: 596 layouts
+circle 1 cuts: 1 layouts
+circle 2 cuts: 3 layouts
+circle 3 cuts: 15 layouts
+triangle, counting only where the ends of the cuts sit: [2, 12, 99, 1178]

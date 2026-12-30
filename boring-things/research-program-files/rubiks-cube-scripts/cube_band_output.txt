@@ -1,0 +1,7 @@
+positions at each distance 0..5: [1, 18, 243, 3240, 43239, 574908] known: 1 18 243 3240 43239 574908 1.6 s
+random cubes: matching 8.01 sd 2.85; neighbor pairs 12.05 sd 3.37
+share of random cubes inside the typical band: 0.472
+distance 4: 0 of 43239 positions sit inside the typical random band (0.00%)
+distance 5: 2472 of 574908 positions sit inside the typical random band (0.43%)
+distance-5 typical-looking example: matching 8 pairs 12 scramble: L2 R D2 U2 F solve: F' U2 D2 R' L2 scramble reproduces: True
+random example: matching 8 pairs 12

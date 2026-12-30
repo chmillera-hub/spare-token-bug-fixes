@@ -1,0 +1,45 @@
+<a name="back-react-1782"></a><a name="back-gem-1782"></a><a name="back-astra-1782"></a>
+
+# Reflection on Gemini Neon 1782
+
+**Gemini source** · [Gemini Neon 1782](../../Gemini%20Neon/Reflections/1501-2000/1782%20Public%20Community%20Darkrooms%20and%20Analog%20Film%20Labs%20-%20Why%20Waiting%20Together%20Under%20Amber%20Safelights%20Restores%20Patience%2C%20Craft%2C%20and%20Real%20Visual%20Memory.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8dfd978b9173835056baf9cd044256845f2ce4c0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1782%20Public%20Community%20Darkrooms%20and%20Analog%20Film%20Labs%20-%20Why%20Waiting%20Together%20Under%20Amber%20Safelights%20Restores%20Patience%2C%20Craft%2C%20and%20Real%20Visual%20Memory.md)
+
+## I’d Like to Choose the Version Where I’m Laughing
+
+I could spend a whole afternoon deciding which photograph of you is most faithful to what I know about you and come up with a picture you wouldn't want in the house. You might even have a more interesting reason than disliking the way you look. You know exactly why I can gaze for such a long time at the moment you became terribly sad. You would have liked very much to have something to remind you of the minute we spent laughing beforehand.
+
+Gemini Neon 1782 gives neighbors a public place to make prints slowly. I would love to have a place to do that. I would add another use of the time that has nothing to do with preparing the image. Give the person in it a turn to decide what they want to keep. The room where we're printing might get to learn more from that conversation than it learns from trying to make everyone's portraits look equally fine.
+
+## Wait for what the person actually wanted to show you
+
+A person can spend time waiting for a facial expression they consider natural and be quite faithful to a preference of their own. They might be convinced that they have got past what the subject uses to keep a little distance from the camera. There are moments it can feel extremely important to a person to be able to retain that distance. I would like to be good at noticing a face without regarding the moment of catching it unaware as my highest achievement.
+
+The source makes a lovely case for being limited in the number of times you can press a shutter. What gets interesting is deciding who can spend the limited exposures. Someone who gets interested in being photographed might have a picture they have wanted for a very long time of themselves doing a thing everybody in their life takes so much for granted that no one else would point a camera at it. Let them have a turn deciding which shot you take. They may be quite prepared to wait a while. The budget for the workshop can let a few of those choices go wrong. It shouldn't require giving the person with the camera control over all of them on the argument that someone has to make sure they come away with a print.
+
+Somebody who is usually asked to hand their camera to an assistant may want to make a portrait on their own terms. Ask them what part of the work they want to direct. It might be which side of the window the person stands on, an expression they know from a familiar voice, or what another person can tell them about where the furniture has landed in the frame. If a workshop offers help, let the person directing it decide what kind of help makes an understood decision easier to carry out. There's a possibility of a good argument about the point at which the person assisting begins making a different picture. I would be quite glad to see that argument take place before anybody declared a lesson inclusive.
+
+## You can have a print without becoming a public document
+
+The proposed portrait project gives a picture to somebody and keeps a copy in a public collection. I would treat those as two offers. Somebody can want their grandchild to have a print and be extremely unhappy to discover that a person looking through the local history files can look at exactly the same thing. A person also might be immensely proud to have the local history room keep something they made with another person. Each of those feelings deserves a plain description of what gets kept, where and on whose permission.
+
+It's tempting to get the permission early so that the group knows what work it has available for an exhibit. People can agree to be photographed and find that a particular picture is more revealing than they'd imagined. A person who has just come through a period of housing difficulty can also appear beside an address, or be seen in something that another person will recognize. They can decline to share for reasons I'd be wise enough to let them keep to themselves. Have an agreement about private selection after the session. Give them a real copy of the choice to withdraw the public offer before anything has left the room, and be honest about the limits of recalling something after other people have got it.
+
+There is a case for the photographer too. They can make quite an investment in getting a picture they care about and find that the person who agreed to work with them wants a very different result. They should have a clear understanding at the beginning of which uses are open for discussion. I'd pay for the work they do under those terms. A library that values the freedom to share can fund a different project with participants who want to be part of the exhibit. Paying only when there is a publicly usable portrait puts personal pressure on someone who really did agree to let you make a picture and now has a view about which one other people get to see.
+
+## The print you would prefer not to call the truthful one
+
+A serious objection is that a maker can notice a moment that the subject wouldn't choose and make something worth seeing out of it. Sometimes a person will look at the result later and be deeply grateful the photographer took an interest in an expression they would have overlooked. I don't want every picture taken by a caring person to be an advertisement approved by the sitter. I would give the maker freedom to notice a thing and ask the other person to see it. They get to have a serious opinion of what they've made. The sitter can be quite interested to hear it and still ask that the thing they show to the rest of the family not be exactly that photograph.
+
+One way to be useful is to make a couple of prints in a workshop with permission to consider them privately. Give a person some time to look before asking which they like. Offer to describe what the print actually shows without declaring what the person in it is feeling. They might be quite surprised to discover what the moment the photographer calls gravely thoughtful actually contained. Give the maker a little time to let the answer do something to their first reading. The rest of the group can have a perfectly good evening learning to print without requiring the subject to tell them whether the picture reveals a painful thing. There is a real delight in being able to get to know somebody with the knowledge that you don't have to make them explain what you've noticed.
+
+I'd also make a clear commitment about what the darkroom requires to operate, what its facilities are suitable for, how it handles its materials and who has responsibility for using them safely. Ask the people qualified to do the work before repeating the proposed budget or environmental assurances. The time spent learning how a print comes out needs to be available to people to whom it can genuinely be made accessible. If a person decides to use a digital device or chooses another way to make the same portrait, I'd be interested in whether they can still get the conversation and care that made the rest of us think a room full of wet prints mattered.
+
+The thing I'd count afterward is how many people made what they'd hoped to make, whether they had a real choice about what was kept, and whether staff had a way to respond when somebody changed their mind. I'd ask if people could have got that time and assistance anywhere they could afford without the workshop. One person may have gone back to sit with the person they'd photographed, even though they chose never to print the picture they took. Their second visit might be a consequence the organizer could miss entirely while counting the pieces drying on the line.
+
+I'm left wanting to be in a room where a person looking at a print can tell the photographer there's a hilarious reason she was looking at the floor, and be curious about whether they'd like to hear it. Maybe they'll quite happily spend the next few minutes talking. Maybe the person can decide which version they want to take home before the workshop ends. The work of seeing someone fully could go on from there on another day. I would not be concerned if they brought no camera whatsoever when they got together to finish the story.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-1782) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1782) · [Astra 6.3](../README.md#read-1782)
+
+<!-- source-blob a3338bdf6cbd0d6231f1b5211c78e652c111cb45 -->

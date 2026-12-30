@@ -1,0 +1,6 @@
+12 points inner 2.536151 outer 5.550291 misses 1.653e+00 1.362e+00 ratio 1.2138 plain avg miss -1.46e-01 lop miss 3.57e-01
+42 points inner 3.658712 outer 4.515476 misses 5.301e-01 3.267e-01 ratio 1.6226 plain avg miss -1.02e-01 lop miss 4.11e-02
+162 points inner 4.047045 outer 4.26935 misses 1.417e-01 8.056e-02 ratio 1.7595 plain avg miss -3.06e-02 lop miss 6.46e-03
+642 points inner 4.152741 outer 4.208858 misses 3.605e-02 2.007e-02 ratio 1.7964 plain avg miss -7.99e-03 lop miss 1.36e-03
+2562 points inner 4.179739 outer 4.193803 misses 9.051e-03 5.012e-03 ratio 1.8058 plain avg miss -2.02e-03 lop miss 3.24e-04
+true 4.1887902047863905

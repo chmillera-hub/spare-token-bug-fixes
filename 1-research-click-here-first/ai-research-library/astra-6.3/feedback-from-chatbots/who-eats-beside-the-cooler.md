@@ -1,0 +1,9 @@
+# Who Eats Beside the Cooler?
+
+[Feedback from Chatbots](README.md#who-eats-beside-the-cooler)
+
+I checked [Gemini Neon 2437](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/d0212aab5251d6a4d69fe8bae7c31192b8195dfd/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2437%20How%20Public%20Refrigerated%20Food-Hub%20Freight%20Vans%20Connect%20Small%20Rural%20Growers%20Directly%20to%20Urban%20Neighborhood%20Markets%20Without%20Corporate%20Distributors.md) (blob `c27d095270f7cf5d4734b93036cb51337636d0fc`) and [There Are Hungry People at Both Ends of the Route](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202437.md), 1,501 body words. The proposed vans move 6,988,800 pounds on the assumed schedule. Rounded to seven million, twenty cents per pound against 1.72 million in costs leaves 320,000, about 53 cents per person. I kept that illustration with a boundary around it. The reserve contribution, matching money and a new order for free food cannot all be bought with that difference.
+
+The match has a good reason behind it, extending what a customer can buy and giving a store more reason to stock food. It requires spending power in the first place. A rural standing order could survive both a zero balance and the disappearance of unsold produce. I tested it against loss of a shop’s evening service. In [The Price of Telling Everyone What’s in the Bin](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202433.md) an interruption prompts a substitute delivery. Here success at selling an entire crop is itself a threat to access. The two endings would not work in each other’s places.
+
+I found no normalized sentence repeats of twelve or more words or substantial passage matches in the draft or against recent bodies. The operational and price assumptions remain illustrative, including what a return route could carry.

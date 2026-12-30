@@ -1,0 +1,16 @@
+triangle one outcomes 2  kinds of piece by sides [3, 4] 
+     3-3 | 3-4
+triangle two_full outcomes 8  kinds of piece by sides [3, 4, 5] 
+     3-3-3 | 3-3-4 | 3-3-5 | 3-4-4 | 3-3-3-4 | 3-3-4-4 | 3-3-4-5 | 3-4-4-4
+triangle two_piece outcomes 4  kinds of piece by sides [3, 4, 5] 
+     3-3-3 | 3-3-4 | 3-3-5 | 3-4-4
+   extra outcomes only from cutting one piece: []  all together 8
+square one outcomes 4  kinds of piece by sides [3, 4, 5] 
+     3-3 | 3-4 | 3-5 | 4-4
+square two_full outcomes 17  kinds of piece by sides [3, 4, 5, 6] 
+     3-3-3 | 3-3-4 | 3-3-5 | 3-3-6 | 3-4-4 | 3-4-5 | 4-4-4 | 3-3-3-3 | 3-3-3-4 | 3-3-3-5 | 3-3-4-4 | 3-3-4-5 | 3-3-4-6 | 3-3-5-5 | 3-4-4-4 | 3-4-4-5 | 4-4-4-4
+square two_piece outcomes 7  kinds of piece by sides [3, 4, 5, 6] 
+     3-3-3 | 3-3-4 | 3-3-5 | 3-3-6 | 3-4-4 | 3-4-5 | 4-4-4
+   extra outcomes only from cutting one piece: []  all together 17
+circle one cut: outcomes 1 (two slices with 1 straight and 1 curved side)
+circle two full cuts: 3 outcomes: cuts apart = slice + band + slice | cuts meet at the rim = slice + wedge + slice | cuts cross = 4 wedges

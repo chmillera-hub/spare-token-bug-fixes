@@ -1,0 +1,23 @@
+== n*n + n + 41
+prime for n = 0 to 39   first failure at n = 40 value 1681 = 41 x 41
+== 2 to the power (2 to the power k) plus 1
+k 0 value 3 prime
+k 1 value 5 prime
+k 2 value 17 prime
+k 3 value 257 prime
+k 4 value 65537 prime
+k 5 value 4294967297 = 641 x 6700417   remainder 0   second piece prime True
+== Prime race: primes leaving remainder 1 against remainder 3 when divided by 4
+remainder 1 primes first take the lead at (26861, 1473, 1472)
+== Coefficients of the prime pieces of x^n - 1
+first n with a coefficient other than 0 or 1 or -1: 105   coefficients there include [-2, -1, 0, 1]
+== Fifth powers and fourth powers
+27^5 + 84^5 + 110^5 + 133^5 = 61917364224   144^5 = 61917364224
+95800^4 + 217519^4 + 414560^4 = 31858749840007945920321   422481^4 = 31858749840007945920321
+== Common factor of n^17 + 9 and (n + 1)^17 + 9
+at n = 8424432925592889329288197322308900672459420460792433 the common factor is 8936582237915716659950962253358945635793453256935559
+number of digits of n: 52
+common factor is 1 for every n from 1 to 20000: True
+== 1 + 1141 y^2 as a square
+smallest y: 30693385322765657197397208   1 + 1141 y^2 = x^2 with x = 1036782394157223963237125215
+check True

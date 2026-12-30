@@ -1,0 +1,141 @@
+== primes that are a sum of two squares (primes below 100) ==
+2 2 [(1, 1)]
+3 3 []
+5 1 [(1, 2)]
+7 3 []
+11 3 []
+13 1 [(2, 3)]
+17 1 [(1, 4)]
+19 3 []
+23 3 []
+29 1 [(2, 5)]
+31 3 []
+37 1 [(1, 6)]
+41 1 [(4, 5)]
+43 3 []
+47 3 []
+53 1 [(2, 7)]
+59 3 []
+61 1 [(5, 6)]
+67 3 []
+71 3 []
+73 1 [(3, 8)]
+79 3 []
+83 3 []
+89 1 [(5, 8)]
+97 1 [(4, 9)]
+== running totals of the primes that are prime ==
+100 prime totals 10 prediction 14.3 total 24133
+1000 prime totals 76 prediction 81.5 total 3682913
+10000 prime totals 593 prediction 571.9 total 496165411
+100000 prime totals 4444 prediction 4446.3 total 62260698721
+1000000 prime totals 36303 prediction 36540.3 total 7472966967499
+first prime totals [(1, 2), (2, 5), (4, 17), (6, 41), (12, 197), (14, 281), (60, 7699), (64, 8893)]
+== primes that are a divisor sum (sources are prime powers) up to 10**12 ==
+prime divisor sums found 4730 with two or more sources [(31, [(2, 16), (5, 25)])]
+prime divisor sums below 1000 [3, 7, 13, 31, 127, 307]
+== how many numbers have each count of sources up to 20 million ==
+record 1 sources 1
+record 12 sources 2
+record 24 sources 3
+record 72 sources 5
+record 168 sources 6
+record 240 sources 7
+record 336 sources 8
+record 360 sources 9
+record 504 sources 10
+record 576 sources 11
+record 720 sources 15
+record 1440 sources 21
+record 2880 sources 29
+record 4320 sources 35
+record 5760 sources 37
+record 8640 sources 49
+record 10080 sources 58
+record 15120 sources 59
+record 17280 sources 68
+record 20160 sources 79
+record 30240 sources 98
+record 40320 sources 111
+record 60480 sources 160
+record 120960 sources 224
+record 181440 sources 256
+record 241920 sources 317
+record 362880 sources 382
+record 483840 sources 426
+record 604800 sources 431
+record 725760 sources 563
+record 1088640 sources 576
+record 1209600 sources 624
+record 1451520 sources 774
+record 2177280 sources 865
+record 2419200 sources 883
+record 2903040 sources 1050
+record 3628800 sources 1195
+record 4354560 sources 1265
+record 5806080 sources 1371
+record 6894720 sources 1376
+record 7257600 sources 1742
+record 10160640 sources 1755
+record 10886400 sources 1935
+record 13789440 sources 2095
+record 14515200 sources 2437
+share with no source 0.8328
+sources of 72 [30, 46, 51, 55, 71] sources of 168 [60, 78, 92, 123, 143, 167]
+== the 6 in the sum of squares and the denominators of the power sums ==
+True
+B 2 1/6
+B 4 -1/30
+B 6 1/42
+B 8 -1/30
+B 10 5/66
+B 12 -691/2730
+minus one half of B2 -1/12
+== pairs of primes crossing out numbers alone and in order ==
+2 3 2/3 66.67 counted 66.67 new 66.67 left 33.33
+5 7 11/35 31.43 counted 31.43 new 10.48 left 22.86
+11 13 23/143 16.08 counted 16.08 new 3.68 left 19.18
+17 19 35/323 10.84 counted 10.84 new 2.08 left 17.1
+23 29 51/667 7.65 counted 7.65 new 1.31 left 15.79
+31 37 67/1147 5.84 counted 5.84 new 0.92 left 14.87
+41 43 83/1763 4.71 counted 4.71 new 0.7 left 14.17
+47 53 99/2491 3.97 counted 3.97 new 0.56 left 13.61
+59 61 119/3599 3.31 counted 3.31 new 0.45 left 13.16
+67 71 137/4757 2.88 counted 2.88 new 0.38 left 12.78
+== share of each prime's multiples already crossed out by smaller primes ==
+2 already 0.0 new share of all numbers 50.0
+3 already 50.0 new share of all numbers 16.667
+5 already 66.67 new share of all numbers 6.667
+7 already 73.33 new share of all numbers 3.81
+11 already 77.14 new share of all numbers 2.078
+13 already 79.22 new share of all numbers 1.598
+17 already 80.82 new share of all numbers 1.128
+19 already 81.95 new share of all numbers 0.95
+23 already 82.9 new share of all numbers 0.744
+29 already 83.64 new share of all numbers 0.564
+31 already 84.21 new share of all numbers 0.51
+37 already 84.71 new share of all numbers 0.413
+41 already 85.13 new share of all numbers 0.363
+43 already 85.49 new share of all numbers 0.337
+47 already 85.83 new share of all numbers 0.302
+53 already 86.13 new share of all numbers 0.262
+59 already 86.39 new share of all numbers 0.231
+61 already 86.62 new share of all numbers 0.219
+67 already 86.84 new share of all numbers 0.196
+71 already 87.04 new share of all numbers 0.183
+73 already 87.22 new share of all numbers 0.175
+79 already 87.4 new share of all numbers 0.16
+83 already 87.55 new share of all numbers 0.15
+89 already 87.7 new share of all numbers 0.138
+97 already 87.84 new share of all numbers 0.125
+== marks made by the primes up to 1000 on the numbers up to one million ==
+marks 2197839 numbers crossed 921501 share wasted 58.1 average marks 2.39 most marks 7 first 510510
+== overlap of two crossers against chance ==
+2 3 166666 166666.7 ratio 1.0 shared factor 1
+5 7 28571 28571.4 ratio 1.0 shared factor 1
+3 97 3436 3436.4 ratio 1.0 shared factor 1
+89 97 115 115.8 ratio 0.993 shared factor 1
+4 6 83333 41666.7 ratio 2.0 shared factor 2
+6 10 33333 16666.7 ratio 2.0 shared factor 2
+9 15 22222 7407.4 ratio 3.0 shared factor 3
+4 9 27777 27777.8 ratio 1.0 shared factor 1

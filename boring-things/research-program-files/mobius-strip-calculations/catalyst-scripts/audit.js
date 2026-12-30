@@ -1,0 +1,11 @@
+/* replays every launch that made a loop and asks: do the ends line up, does the strip ever pass through the original, does the loop really go around the original, does the ending survive half the time step? */
+const fs=require('fs'),{V,Mold,World,ringData}=require('./world.js'),[,,mode,part,parts]=process.argv,m=mode==='ring'?new Mold(ringData(),.35,false):new Mold(require('./template.json'));
+/* the line each loop would circle: the direction the original loop faces */
+let ax=[0,0,0];for(let i=0;i<96;i++)ax=V.add(ax,V.cross(m.C(i*8),m.C(i*8+8)));ax=V.unit(ax);const e1=V.unit(V.cross(ax,[.3,.5,.8])),e2=V.cross(ax,e1);
+const wind=P=>{let s=0;for(let i=0;i<P.length;i++){const f=p=>Math.atan2(V.dot(p,e2),V.dot(p,e1));let d=f(P[(i+1)%P.length])-f(P[i]);d-=2*Math.PI*Math.round(d/2/Math.PI);s+=d}return Math.round(s/2/Math.PI)};
+function play(r,f,opt={}){const w=new World(m,{suction:r.suction,push:1});Object.assign(w,opt);w.dt/=f;w.add({length:r.length||12,where:r.where,side:r.side,pitch:r.pitch,yaw:r.yaw,roll:r.roll||0});w.build();let lo=9,k=0,T=(r.log?r.log[0].t:8)+4;while(w.t<T&&!w.loops.length){w.step();if(++k%(12*f)===0){w.watch();
+   if(k%(36*f)===0)for(let i=0;i<w.n;i++){const p=w.mid(i),a=w.wide(i);for(const e of[-.18,-.09,0,.09,.18]){const q=V.add(p,V.mul(a,e));lo=Math.min(lo,m.near(...q));if(w.next[i]>=0)lo=Math.min(lo,m.near(...V.mul(V.add(q,V.add(w.mid(w.next[i]),V.mul(w.wide(w.next[i]),V.dot(a,w.wide(w.next[i]))<0?-e:e))),.5)))}}}}
+ const l=w.loops[0];if(!l)return{none:1,lo:+lo.toFixed(3),first:w.touches[0]};return{half:l.half,length:l.length,tilt:l.tilt,kink:l.kink,chained:l.chained,around:Math.abs(wind(l.slices.map(i=>w.mid(i)))),lo:+lo.toFixed(3),low:+w.low.toFixed(3),first:w.touches[0],t:l.t}}
+module.exports={play,wind};
+if(require.main===module){const R=fs.readdirSync('.').filter(f=>f.startsWith('mc_'+mode+'_')).flatMap(f=>fs.readFileSync(f,'utf8').trim().split('\n').map(JSON.parse)).filter(r=>r.log.some(e=>e.kind==='loop')),out=[];
+ R.forEach((r,k)=>{if(k%parts!=part)return;if(mode==='ring'&&Math.abs(r.log.find(e=>e.kind==='loop').half)!==1&&k%4)return;const a=play(r,1),b=Math.abs(a.half)===1?play(r,2):null;out.push({suction:r.suction,a,b})});fs.writeFileSync(`audit_${mode}_${part}.json`,JSON.stringify(out))}

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prime keyboard circle</title>
+<meta name="claude:search" content="An interactive circle of sixty piano keys that spans five octaves where equations turn a counting beat into notes and drum hits. Pick ready-made songs such as the pop four chords or drum and bass or house or trap with a prime number riff and watch a beat grid show which equation fires on which beat. Check several equations to hear them play together and build your own with big buttons. Works like a music box or a clock face shaped keyboard and step sequencer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a music box and drum machine you can watch while it plays
+   IDEA: a round keyboard of 60 keys that equations walk around together
+   PICTURE: ring of ivory and ebony keys with colored dots per lap and a beat grid beneath
+   COLOUR and TYPE: warm paper ground with one color per equation in DM Sans
+   LAYOUT: settings strip then circle then readout then buttons then beat grid then songs then checkboxes */
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ec,#15131b);--ink:light-dark(#1b1822,#efeaf6);--mut:light-dark(#5d5868,#aaa3b9);--card:light-dark(#fffdf8,#201d29);--line:light-dark(#d9d3c8,#3a3447)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:20px max(4vw,14px) 40px}
+.mut{color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<style>
+h1{font-size:clamp(28px,6vw,40px);line-height:1.05;margin:0 0 8px;text-wrap:balance;font-weight:700}
+.sub{margin:0 0 14px;color:var(--mut)}
+.strip{display:flex;flex-wrap:wrap;gap:4px 14px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px}
+.strip b{font-weight:700}
+</style>
+<h1>Prime keyboard circle</h1>
+<p class="sub">Sixty piano keys sit around one circle which makes five octaves. Each checked equation turns its counting number x into a key by taking the remainder after dividing by the lap size and the small number on each key shows that remainder. Several checked equations play at the same time so their notes stack into chords while drum equations keep the beat.</p>
+<div class="strip" id="strip"></div>
+
+<style>
+.fig{position:relative;width:min(100%,560px);aspect-ratio:1;margin:14px auto 4px}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.now{text-align:center}
+.big{font-size:clamp(30px,8vw,46px);font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.chips{display:grid;justify-content:center;align-content:start;grid-auto-rows:34px;gap:6px;margin:8px 0 4px;overflow:hidden}
+.crow{display:flex;align-items:center;gap:10px;text-align:left;font-size:15px;white-space:nowrap;min-width:0;max-width:100%}
+.crow>span:last-child{overflow:hidden;text-overflow:ellipsis}
+.chips>.mut{align-self:center}
+#nInfo{display:flex;align-items:flex-start;justify-content:center}
+.pills{display:flex;gap:4px;flex:none}
+.chip{padding:3px 9px;border-radius:999px;color:#fff;font-weight:700;font-size:15px;text-align:center}
+.crow .eqn{font-weight:700}
+.ctl{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin:16px 0 10px}
+.tempo{display:grid;grid-template-columns:72px 1fr 72px;gap:10px;align-items:center;margin-bottom:6px}
+.tempo button{font-size:28px;min-height:60px}
+.tempo div{text-align:center;line-height:1.2}
+.tempo span{display:block;font-size:26px;font-weight:700}
+.tempo small{color:var(--mut);font-size:14px}
+button{font:inherit;font-weight:700;min-height:56px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #9b3dbf;outline-offset:2px}
+button.pri{background:#d93a7c;border-color:#d93a7c;color:#fff;font-size:20px}
+</style>
+<div class="fig" id="fig"><canvas id="cv" aria-label="Circle of sixty piano keys with colored dots for each note played"></canvas></div>
+<div class="now">
+<div class="big" id="nBeat">Beat –</div>
+<div class="chips" id="chips"></div>
+<div id="nInfo" class="mut">Tap Play to start the sound</div>
+</div>
+<div class="ctl"><button id="play" class="pri">Play</button><button id="step">Step</button><button id="reset">Restart</button></div>
+<div class="tempo"><button id="tM" aria-label="Slow down">−</button><div><span id="tV">1×</span><small id="tS">normal speed</small></div><button id="tP" aria-label="Speed up">+</button></div>
+
+<style>
+h2{font-size:15px;margin:22px 0 8px;color:var(--mut);font-weight:700}
+.gt{font-size:14px;color:var(--mut);margin:0 0 6px}
+.gl{font-size:13px;font-weight:700;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gr,.gh{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:2px}
+.gh span{font-size:11px;text-align:center;color:var(--mut)}
+.gr span{height:22px;border-radius:4px;background:var(--line);opacity:.45;font-size:11px;font-weight:700;color:#fff;display:flex;align-items:center;justify-content:center}
+.gr span.on{opacity:1}
+.gr span.cur,.gh span.cur{outline:2px solid var(--ink);outline-offset:-1px;opacity:1}
+.gh span.cur{color:var(--ink);font-weight:700;border-radius:4px}
+</style>
+<h2>Beat grid</h2>
+<div id="grid"></div>
+
+<style>
+.pre{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.pre button{text-align:left;display:flex;flex-direction:column;gap:2px}
+.pre button small{font-weight:400;font-size:14px;color:var(--mut);line-height:1.35}
+.pre button.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.voices{display:grid;gap:8px}
+.vrow{display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 12px;border:2px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer}
+.vrow input{width:26px;height:26px;flex:none;margin:0;cursor:pointer}
+.vrow .sw{width:14px;height:14px;border-radius:50%;flex:none}
+.vrow .eq{font-weight:700;font-size:17px}
+.vrow .ev{color:var(--mut);font-size:13px;margin-left:auto;text-align:right}
+.vrow button{min-height:44px;font-size:14px;padding:4px 10px}
+</style>
+<h2>Songs and grooves</h2>
+<div class="pre" id="pre1"></div>
+<h2>Chord patterns</h2>
+<div class="pre" id="pre2"></div>
+<h2>Primes with offsets at one prime each second</h2>
+<div class="pre" id="pre3"></div>
+<h2>Equations to play together</h2>
+<div class="voices" id="voices"></div>
+
+<style>
+.build{border:2px dashed var(--line);border-radius:14px;padding:12px;margin-top:10px}
+.prev{font-size:20px;font-weight:700;margin:0 0 8px}
+.num{display:grid;grid-template-columns:56px 1fr 56px;gap:8px;align-items:center;margin:6px 0}
+.num span{text-align:center;font-weight:700;font-size:20px}
+.lab{font-size:14px;color:var(--mut);margin-top:10px}
+.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin-top:4px}
+.seg button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<div class="build">
+<p class="prev" id="bPrev"></p>
+<div class="lab">Sound</div><div class="seg" id="bS"></div>
+<div class="lab">Which number x is</div><div class="seg" id="bW"></div>
+<div class="lab">Number in front of x</div>
+<div class="num"><button id="aM" aria-label="Lower the number in front of x">−</button><span id="aV"></span><button id="aP" aria-label="Raise the number in front of x">+</button></div>
+<div class="lab">Divide by (rounded down)</div>
+<div class="num"><button id="dM" aria-label="Lower the number to divide by">−</button><span id="dV"></span><button id="dP" aria-label="Raise the number to divide by">+</button></div>
+<div class="lab">Number added at the end</div>
+<div class="num"><button id="bM" aria-label="Lower the added number">−</button><span id="bV"></span><button id="bP" aria-label="Raise the added number">+</button></div>
+<div class="lab">Plays once every</div><div class="seg" id="bE"></div>
+<div class="lab">Starts on beat</div>
+<div class="num"><button id="sM" aria-label="Start one beat earlier">−</button><span id="sV"></span><button id="sP" aria-label="Start one beat later">+</button></div>
+<div class="lab">x loops back to 1 after</div><div class="seg" id="bL"></div>
+<div class="lab">Plays</div><div class="seg" id="bC"></div>
+<button id="bAdd" style="width:100%;margin-top:12px">Add this equation</button>
+</div>
+<div id="opts"></div>
+
+<style>
+.row{margin-bottom:10px}.rl{font-size:13px;color:var(--mut);margin-bottom:4px}
+.cells{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px}
+.cell{position:relative;height:66px;border-radius:5px;background:#fbf8f1;color:#1b1822;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:3px 0;overflow:hidden;font-size:13px}
+.cell.blk{background:#26222e;color:#efeaf6}
+.cell.off{opacity:.3}
+.cell i{position:absolute;left:0;right:0;bottom:0;background:#9b3dbf;opacity:.35;height:0}
+.cell span{position:relative;z-index:1}
+.ct{font-variant-numeric:tabular-nums}
+.kn{font-size:11px;opacity:.75;font-variant-numeric:tabular-nums}
+#recent{font-variant-numeric:tabular-nums;margin:0;display:grid;gap:4px}
+.rb{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline}
+.rb .eqs{font-weight:400;font-size:14px}
+footer{margin-top:28px;font-size:14px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}
+</style>
+<h2>Keys played so far</h2>
+<p id="hitSum" style="margin:0 0 10px"></p>
+<div id="kb"></div>
+<h2>Last beats</h2>
+<div id="recent"></div>
+<footer><b>About this program:</b> Claude wrote this program and no other person reviewed it. The letter x counts the notes of each equation so an equation that plays every 16 beats counts 1 then 2 then 3 on its own slower clock. An equation that loops back after 2 counts 1 then 2 then 1 then 2 so two looping equations that take turns can spell out a four-chord song. A chord equation plays its own note plus the notes two and four scale steps above which is how ordinary three-note chords are built on the white keys. A prime-beat equation plays only when the beat number is prime and a loop of 32 makes the prime rhythm 2 3 5 7 11 13 17 19 23 29 31 repeat as a riff. Dividing x rounds down to a whole number so x ÷ 2 turns 13 into 6. The minus and plus tempo buttons switch between quarter speed and half speed and normal speed and double speed. In the one prime each second pace the dial sweeps from one prime to the next in exactly one second at normal speed and every checked equation uses that prime as x. The sound starts after a tap on Play or Step because phones only allow sound after a tap. A phone with the ringer switched to silent may mute the sound so turning the ringer on lets the notes through.</footer>
+</main>
+
+<script>
+{
+const MAX=2000000;
+const isP=new Uint8Array(MAX+1).fill(1);isP[0]=0;isP[1]=0;
+for(let i=2;i*i<=MAX;i++)if(isP[i])for(let j=i*i;j<=MAX;j+=i)isP[j]=0;
+const PR=[];for(let i=2;i<=MAX;i++)if(isP[i])PR.push(i);
+const pIdx=p=>{let lo=0,hi=PR.length-1;while(lo<hi){const m=(lo+hi)>>1;if(PR[m]<p)lo=m+1;else hi=m;}return lo;};
+const NAMES=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+const OCT=['#5b3cc4','#9b3dbf','#d93a7c','#ef6b3a','#e8961c'];
+const COL=['#d93a7c','#5b3cc4','#e08a12','#13917e','#2f74d0','#b5452a','#6f8a12','#8a5cc2','#c2185b','#00838f'];
+const MODES={all:{offs:[0,1,2,3,4,5,6,7,8,9,10,11],w:60},white:{offs:[0,2,3,5,7,8,10],w:35},penta:{offs:[0,3,5,7,10],w:25}};
+const OPT={
+ pace:[['steady','Steady count'],['prime','One prime each second']],
+ mode:[['all','All 60 keys'],['white','White keys only (35 keys)'],['penta','Five-note scale (25 keys)']],
+ spd:[['400','Slow'],['250','Medium'],['150','Fast'],['80','Very fast']],
+ low:[['21','A0 lowest piano key'],['33','A1'],['45','A2']],
+ laps:[['1','1 lap'],['4','4 laps'],['16','16 laps'],['0','Keep going']]};
+const LAB={pace:'Pace',mode:'Keys used',spd:'Speed',low:'Lowest key',laps:'Play length'};
+const V=o=>Object.assign({k:'lin',a:1,b:0,d:1,e:1,s:0,m:0,ch:0,j:1,snd:'piano',on:true},o);
+const Q=(a,b,e,s,m,ch)=>V({a,b,e,s,m,ch});
+const Dr=(snd,e,s)=>V({k:'drum',snd,e,s});
+const PB=(d,b,m)=>V({k:'prime',a:1,d,b,m});
+const ROCK=[Dr('kick',4,0),Dr('snare',4,2),Dr('hat',1,0)];
+const PRESETS=[
+ {g:1,id:'pop',name:'Pop four chords',d:'Two looping equations take turns so the chords spell C then G then A minor then F over a rock beat with a bass line and a climbing arpeggio.',mode:'white',spd:'250',v:[Q(5,11,16,0,2,1),Q(-1,21,16,8,2,1),Q(5,4,16,0,2,0),Q(-1,14,16,8,2,0),Q(2,21,2,1,4,0),...ROCK]},
+ {g:1,id:'riff',name:'Prime riff over sad pop',d:'A minor then F then C then G with a melody that only plays on the prime beats 2 3 5 7 11 13 17 19 23 29 31 and repeats every 32 beats.',mode:'white',spd:'250',v:[Q(-5,26,16,0,2,1),Q(1,18,16,8,2,1),Q(-5,19,16,0,2,0),Q(1,11,16,8,2,0),PB(2,18,32),Dr('kick',8,0),Dr('snare',8,4),Dr('hat',2,0)]},
+ {g:1,id:'dnb',name:'Drum and bass',d:'A fast two-step break with kicks on steps 1 and 11 and snares on 5 and 13 under A minor then F then C then G pads with a sub bass and a shimmering arpeggio.',mode:'white',spd:'80',v:[Dr('kick',16,0),Dr('kick',16,10),Dr('snare',8,4),Dr('hat',2,0),Q(2,12,32,0,2,1),Q(1,11,32,16,2,1),Q(2,5,32,0,2,0),Q(1,4,32,16,2,0),Q(2,21,2,0,4,0)]},
+ {g:1,id:'house',name:'House groove',d:'Four kicks on the floor with claps on 2 and 4 and offbeat hats under A minor seven then D minor seven with an offbeat bass.',mode:'white',spd:'250',v:[Dr('kick',2,0),Dr('snare',4,2),Dr('hat',2,1),Q(3,11,16,0,2,1),Q(3,17,16,0,2,0),Q(0,7,2,1,0,0)]},
+ {g:1,id:'trap',name:'Trap with a prime riff',d:'Rolling hats and a half-time snare under A minor then F with a deep bass and a riff that rises through the halved primes.',mode:'white',spd:'150',v:[Dr('hat',1,0),Dr('kick',16,0),Dr('kick',16,10),Dr('snare',16,8),Q(-2,16,32,0,2,1),Q(-2,9,32,0,2,0),PB(2,14,32)]},
+ {g:1,id:'boom',name:'Boom bap',d:'A laid-back hip hop beat with two kick equations under D minor seven then E minor seven then F major seven then E minor seven.',mode:'white',spd:'400',v:[Dr('kick',8,0),Dr('kick',8,5),Dr('snare',4,2),Dr('hat',1,0),Q(2,15,16,0,2,1),Q(0,18,16,8,0,1),Q(2,21,16,0,2,0),Q(0,24,16,8,0,0),Q(2,8,16,0,2,0),Q(0,11,16,8,0,0)]},
+ {g:1,id:'pach',name:'Pachelbel staircase',d:'Two equations that each fall by two white keys take turns so the chords walk down C then G then A minor then E minor then F then C then D minor then A minor.',mode:'white',spd:'250',v:[Q(-2,18,16,0,4,1),Q(-2,15,16,8,4,1),Q(-2,25,16,4,4,0),Q(-2,22,16,12,4,0)]},
+ {g:1,id:'doo',name:'Fifties doo-wop',d:'C then A minor then F then G with a bass and a gentle backbeat and an arpeggio.',mode:'white',spd:'250',v:[Q(3,13,16,0,2,1),Q(-1,22,16,8,2,1),Q(3,6,16,0,2,0),Q(-1,15,16,8,2,0),Q(2,21,2,1,4,0),Dr('kick',8,0),Dr('snare',8,4),Dr('hat',2,0)]},
+ {g:1,id:'anda',name:'Spanish descent',d:'One equation falls one white key per bar so the chords step down A minor then G then F then E minor with a high line and a beat.',mode:'white',spd:'250',v:[Q(-1,15,8,0,4,1),Q(-1,8,8,0,4,0),Q(-1,24,8,4,4,0),Dr('kick',8,0),Dr('snare',8,4),Dr('hat',2,0)]},
+ {g:1,id:'jazz',name:'Jazz two five one',d:'One equation climbs three white keys per bar so the chords go D minor seven then G seven then C major seven with a bass and soft offbeat hats.',mode:'white',spd:'250',v:[Q(3,14,8,0,3,1),Q(3,20,8,0,3,0),Q(3,7,8,0,3,0),Dr('hat',2,1),Dr('kick',8,0)]},
+ {g:2,id:'rise',name:'Rising chords',d:'Three-note chords climb the white keys with a bass note one octave down.',mode:'white',spd:'250',v:[Q(1,-7,2,0,0,0),Q(1,0,2,0,0,0),Q(1,2,2,0,0,0),Q(1,4,2,0,0,0)]},
+ {g:2,id:'circle',name:'Circle of chords',d:'Each chord moves up four letters so every chord leads into the next while a melody climbs.',mode:'white',spd:'250',v:[Q(3,7,4,0,0,0),Q(3,14,4,0,0,0),Q(3,16,4,0,0,0),Q(3,18,4,0,0,0),Q(1,21,1,0,0,0)]},
+ {g:2,id:'fifths',name:'Falling fifths',d:'Major chords fall seven keys at a time so each chord settles into the next.',mode:'all',spd:'400',v:[Q(-7,-12,2,0,0,0),Q(-7,0,2,0,0,0),Q(-7,4,2,0,0,0),Q(-7,7,2,0,0,0)]},
+ {g:2,id:'rain',name:'Five-note rain',d:'Four equations at different speeds on the five-note scale so the rhythms overlap.',mode:'penta',spd:'150',v:[Q(2,0,1,0,0,0),Q(3,5,2,0,0,0),Q(1,10,1,0,0,0),Q(5,-3,3,0,0,0)]},
+ {g:3,id:'minor',name:'Minor chords on halved primes',d:'Each halved prime gets a full minor chord built on top so every pair of notes is sweet.',mode:'all',pace:'prime',v:[V({d:2,b:24}),V({d:2,b:27}),V({d:2,b:31})]},
+ {g:3,id:'pchords',name:'Bright prime chords',d:'Each whole prime gets a major chord built on top so the four prime notes turn into four bright chords.',mode:'all',pace:'prime',v:[V({b:24}),V({b:28}),V({b:31})]},
+ {g:3,id:'open',name:'Open chords on halved primes',d:'A low note and a third and the octave and the third an octave up all move together along the white keys.',mode:'white',pace:'prime',v:[V({d:2,b:14}),V({d:2,b:16}),V({d:2,b:21}),V({d:2,b:23})]},
+ {g:3,id:'am7',name:'Five-note bells',d:'Halved primes on the five-note scale only play A and C and E and G so four stacked voices never clash.',mode:'penta',pace:'prime',v:[V({d:2,b:5}),V({d:2,b:10}),V({d:2,b:12}),V({d:2,b:15})]},
+ {g:3,id:'canon',name:'Echo canon',d:'Each prime plays together with the two primes before it so the melody overlaps itself like a round.',mode:'penta',pace:'prime',v:[V({d:2,b:10}),V({k:'lag',j:1,d:2,b:10}),V({k:'lag',j:2,d:2,b:10})]}
+];
+const S={pace:'steady',mode:'white',spd:'250',low:'21',laps:'0',preset:'pop',mult:'1'};
+const MULTS=['0.25','0.5','1','2'],MN={'0.25':'¼×','0.5':'½×','1':'1×','2':'2×'},MS={'0.25':'quarter speed','0.5':'half speed','1':'normal speed','2':'double speed'},SEC={'0.25':'four seconds','0.5':'two seconds','1':'one second','2':'half a second'};
+const beatMs=()=>+S.spd/+S.mult;
+let voices=[];
+const $=id=>document.getElementById(id);
+const setVoices=list=>{voices=list.map((v,i)=>Object.assign({},v,{c:i%COL.length}));};
+try{const s=JSON.parse(localStorage.getItem('pkc3')||'null');if(s){for(const k in S)if(s.S&&s.S[k]!=null)S[k]=s.S[k];if(Array.isArray(s.v))voices=s.v.filter(v=>v&&['lin','prime','lag','drum'].includes(v.k)).map(v=>V({k:v.k,a:+v.a||0,b:+v.b||0,d:Math.min(6,Math.max(1,+v.d||1)),e:Math.max(1,Math.min(32,+v.e||1)),s:Math.max(0,+v.s||0),m:+v.m||0,ch:v.ch?1:0,j:v.j===2?2:1,snd:['kick','snare','hat'].includes(v.snd)?v.snd:'piano',on:!!v.on,c:(+v.c||0)%COL.length,u:!!v.u}));}}catch(e){}
+if(!voices.length)setVoices(PRESETS[0].v);
+for(const k in OPT)if(!OPT[k].some(o=>o[0]===S[k]))S[k]=OPT[k][0][0];
+if(!MULTS.includes(S.mult))S.mult='1';
+const save=()=>{try{localStorage.setItem('pkc3',JSON.stringify({S,v:voices}));}catch(e){}};
+const M=()=>MODES[S.mode];
+const vk=v=>{const m=M(),n=m.offs.length,p=((v%m.w)+m.w)%m.w;return 12*Math.floor(p/n)+m.offs[p%n];};
+const inScale=k=>M().offs.includes(k%12);
+const posOf=k=>{const o=M().offs,i=o.indexOf(k%12);return i<0?null:Math.floor(k/12)*o.length+i;};
+const nm=k=>{const m=+S.low+k;return NAMES[m%12]+(Math.floor(m/12)-1);};
+const isBlack=k=>[1,3,6,8,10].includes((+S.low+k)%12);
+const maxL=()=>+S.laps;
+const DRN={kick:'Kick drum',snare:'Snare drum',hat:'Hi-hat'};
+const addB=(t,b)=>b>0?t+' + '+b:b<0?t+' − '+(-b):t;
+const fmt=(a,b,d)=>{let s=a===0?'':a===1?'x':a===-1?'−x':(a<0?'−'+(-a):a)+'x';if(s&&d>1)s+=' ÷ '+d;if(!s)return String(b);return addB(s,b);};
+const vLabel=v=>v.k==='drum'?DRN[v.snd]:v.k==='lag'?addB((v.j===2?'Two primes back':'The prime before')+(v.d>1?' ÷ '+v.d:''),v.b):v.k==='prime'?fmt(v.a,v.b,v.d)+' on prime beats':fmt(v.a,v.b,v.d);
+const vEvery=v=>{
+ if(S.pace==='prime')return 'on each prime'+(v.ch?' · chord':'');
+ if(v.k==='lag')return 'when the beat is prime';
+ if(v.k==='prime')return v.m?`prime beats repeat every ${v.m} beats`:'when the beat is prime';
+ const p=[v.e===1&&v.s===0?'every beat':v.e===1?`every beat from beat ${v.s+1}`:`every ${v.e} beats from beat ${v.s+1}`];
+ if(v.m)p.push(`x loops 1 to ${v.m}`);if(v.ch)p.push('chord');return p.join(' · ');
+};
+const fireX=(v,b)=>{
+ if(v.k==='lag')return b<=MAX&&isP[b]?b:null;
+ if(v.k==='prime'){const bl=v.m?((b-1)%v.m)+1:b;return bl<=MAX&&isP[bl]?bl:null;}
+ if(b-1<v.s||(b-1-v.s)%v.e)return null;
+ const n=(b-1-v.s)/v.e+1;return v.m?((n-1)%v.m)+1:n;
+};
+const valueOf=(v,x,b)=>{
+ if(v.k==='lag'){const i=pIdx(b)-v.j;return i>=0?Math.floor(PR[i]/v.d)+v.b:null;}
+ return Math.floor(v.a*x/v.d)+v.b;
+};
+const chordKeys=(val,ch)=>(ch?(S.mode==='all'?[val,val+4,val+7]:[val,val+2,val+4]):[val]).map(vk);
+
+let beat=0,playing=false,timer=null,fin=false,counts=new Array(60).fill(0),dots=[],recent=[],lit=[],hitsNow=[],total=0;
+
+function syncStrip(){
+ const lbl=k=>k==='spd'&&S.pace==='prime'?'set by the one-second pace':OPT[k].find(o=>o[0]===S[k])[1];
+ const p=PRESETS.find(p=>p.id===S.preset);
+ $('strip').innerHTML=`<span><b>Pattern:</b> ${p?p.name:'Your own mix'}</span>`+Object.keys(OPT).map(k=>`<span><b>${LAB[k]}:</b> ${lbl(k)}</span>`).join('')+`<span><b>Tempo:</b> ${MN[S.mult]}</span><span><b>Equations on:</b> ${voices.filter(v=>v.on).length}</span>`;
+ $('tV').textContent=MN[S.mult];$('tS').textContent=MS[S.mult];$('tM').disabled=S.mult===MULTS[0];$('tP').disabled=S.mult===MULTS[MULTS.length-1];
+ document.querySelectorAll('#opts .seg button').forEach(b=>b.classList.toggle('on',S[b.dataset.k]===b.dataset.v));
+ document.querySelectorAll('.pre button').forEach(b=>b.classList.toggle('on',b.dataset.p===S.preset));
+}
+const pBtn=p=>`<button data-p="${p.id}">${p.name}<small>${p.d}</small></button>`;
+[1,2,3].forEach(g=>{$('pre'+g).innerHTML=PRESETS.filter(p=>p.g===g).map(pBtn).join('');$('pre'+g).addEventListener('click',pick);});
+function pick(e){const b=e.target.closest('button');if(!b)return;const p=PRESETS.find(p=>p.id===b.dataset.p);S.preset=p.id;S.mode=p.mode;if(p.spd)S.spd=p.spd;S.pace=p.pace||'steady';setVoices(p.v);save();buildVoices();buildKb();syncStrip();syncB();reset();}
+function buildVoices(){
+ $('voices').innerHTML=voices.map((v,i)=>`<label class="vrow"><input type="checkbox" data-i="${i}" ${v.on?'checked':''} style="accent-color:${COL[v.c]}"><span class="sw" style="background:${COL[v.c]}"></span><span class="eq">${vLabel(v)}</span><span class="ev">${vEvery(v)}</span>${v.u?`<button data-r="${i}" aria-label="Remove ${vLabel(v)}">Remove</button>`:''}</label>`).join('');
+}
+$('voices').addEventListener('change',e=>{const i=e.target.dataset.i;if(i==null)return;voices[+i].on=e.target.checked;S.preset='';save();syncStrip();buildGrid();});
+$('voices').addEventListener('click',e=>{const b=e.target.closest('button[data-r]');if(!b)return;e.preventDefault();voices.splice(+b.dataset.r,1);S.preset='';save();buildVoices();syncStrip();buildGrid();});
+
+const B={snd:'piano',w:'x',a:1,d:1,b:0,e:1,s:0,m:0,ch:0};
+const bVoice=()=>B.snd!=='piano'?V({k:'drum',snd:B.snd,e:B.e,s:B.s}):B.w==='p'?V({k:'prime',a:B.a,d:B.d,b:B.b,m:B.m}):B.w==='l1'||B.w==='l2'?V({k:'lag',j:B.w==='l2'?2:1,d:B.d,b:B.b}):V({a:B.a,d:B.d,b:B.b,e:B.e,s:B.s,m:B.m,ch:B.ch});
+const segs={bS:['snd',[['piano','Piano'],['kick','Kick'],['snare','Snare'],['hat','Hi-hat']]],bW:['w',[['x','x itself'],['p','Prime beats only'],['l1','The prime before'],['l2','Two primes back']]],bE:['e',[[1,'Every beat'],[2,'2 beats'],[4,'4 beats'],[8,'8 beats'],[16,'16 beats'],[32,'32 beats']]],bL:['m',[[0,'No loop'],[2,'2'],[3,'3'],[4,'4'],[8,'8'],[32,'32']]],bC:['ch',[[0,'One note'],[1,'Three-note chord']]]};
+for(const id in segs){const [key,opts]=segs[id];$(id).innerHTML=opts.map(o=>`<button data-v="${o[0]}">${o[1]}</button>`).join('');$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;B[key]=isNaN(+v)?v:+v;if(B.s>=B.e)B.s=B.e-1;syncB();});}
+function syncB(){
+ for(const id in segs){const key=segs[id][0];document.querySelectorAll('#'+id+' button').forEach(b=>b.classList.toggle('on',String(B[key])===b.dataset.v));}
+ $('aV').textContent=B.a;$('dV').textContent=B.d;$('bV').textContent=B.b;$('sV').textContent=B.s+1;
+ const v=bVoice();$('bPrev').textContent=vLabel(v)+' · '+vEvery(v);
+}
+const step=(id,key,dlt,lo,hi)=>{$(id).onclick=()=>{B[key]=Math.max(lo(),Math.min(hi(),B[key]+dlt));syncB();};};
+step('aM','a',-1,()=>-24,()=>24);step('aP','a',1,()=>-24,()=>24);
+step('dM','d',-1,()=>1,()=>6);step('dP','d',1,()=>1,()=>6);
+step('bM','b',-1,()=>-60,()=>60);step('bP','b',1,()=>-60,()=>60);
+step('sM','s',-1,()=>0,()=>B.e-1);step('sP','s',1,()=>0,()=>B.e-1);
+$('bAdd').onclick=()=>{const used=voices.map(v=>v.c);let c=0;while(used.includes(c)&&c<COL.length-1)c++;voices.push(Object.assign(bVoice(),{c,u:true}));S.preset='';save();buildVoices();syncStrip();buildGrid();};
+
+$('opts').innerHTML=Object.keys(OPT).map(k=>`<h2>${LAB[k]}</h2><div class="seg">${OPT[k].map(o=>`<button data-k="${k}" data-v="${o[0]}">${o[1]}</button>`).join('')}</div>`).join('');
+$('opts').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;S[k]=b.dataset.v;save();syncStrip();
+ if(k==='mode'||k==='laps'||k==='pace'){buildKb();buildVoices();syncB();reset();}else if(k==='low'){buildKb();setLit(lit);draw();showNow();updRecent();}
+});
+
+function buildKb(){
+ let h='';
+ for(let o=4;o>=0;o--){
+  h+=`<div class="row"><div class="rl">Octave ${o+1} · ${nm(o*12)} to ${nm(o*12+11)}</div><div class="cells">`;
+  for(let i=0;i<12;i++){const k=o*12+i;h+=`<div class="cell${isBlack(k)?' blk':''}${inScale(k)?'':' off'}" id="c${k}"><span class="kn">${posOf(k)??''}</span><span>${nm(k).replace(/\d+$/,'')}</span><span class="ct" id="t${k}"></span><i id="b${k}"></i></div>`;}
+  h+='</div></div>';
+ }
+ $('kb').innerHTML=h;updBars();
+}
+function updBars(){
+ const mx=Math.max(1,...counts);
+ for(let k=0;k<60;k++){$('b'+k).style.height=(counts[k]/mx*100)+'%';$('t'+k).textContent=counts[k]||'';}
+ $('hitSum').textContent=`${counts.filter(x=>x>0).length} of 60 keys played by ${total} notes`;
+}
+function setLit(list){
+ document.querySelectorAll('.cell.lit').forEach(c=>{c.classList.remove('lit');c.style.background='';c.style.color='';});
+ lit=list;list.forEach(([k,c])=>{const el=$('c'+k);if(!el)return;el.classList.add('lit');el.style.background=COL[c];el.style.color='#fff';});
+}
+function hitHtml(h,big){
+ if(h.drum)return big?`<div class="crow"><span class="pills"><span class="chip" style="background:${COL[h.c]}">${DRN[h.drum]}</span></span><span class="mut">${h.rule}</span></div>`:`<span style="color:${COL[h.c]};font-weight:700">${DRN[h.drum]}</span>`;
+ const notes=h.keys.map(k=>nm(k));
+ if(!big)return `<span style="color:${COL[h.c]};font-weight:700">${notes.join(' ')} <span class="eqs">from ${h.label}</span></span>`;
+ return `<div class="crow"><span class="pills">${notes.map(n=>`<span class="chip" style="background:${COL[h.c]}">${n}</span>`).join('')}</span><span><span class="eqn" style="color:${COL[h.c]}">${h.label}</span> = ${h.val} → key ${h.keys.map(posOf).join(' ')}</span></div>`;
+}
+function updRecent(){
+ $('recent').innerHTML=recent.length?recent.map(r=>`<div class="rb"><b>${r[0]} →</b>${r[1].map(h=>hitHtml(h,false)).join('')}</div>`).join(''):'<span class="mut">No notes yet</span>';
+}
+function showNow(){
+ const nOn=rowsNeeded();$('chips').style.height=(nOn*34+(nOn-1)*6)+'px';$('nInfo').style.minHeight=S.pace==='prime'?'4.7em':'1.6em';
+ if(beat===0){$('nBeat').textContent='Beat –';$('chips').innerHTML='';$('nInfo').textContent='Tap Play to start the sound';buildGrid();return;}
+ $('nBeat').textContent=(S.pace==='prime'?'Prime ':'Beat ')+beat;
+ $('chips').innerHTML=hitsNow.length?hitsNow.map(h=>hitHtml(h,true)).join(''):'<span class="mut">silent beat</span>';
+ const lap=Math.floor((beat-1)/M().w)+1;
+ $('nInfo').textContent=(S.pace==='prime'?`Gap from the last prime: ${gap} so the dial swept ${gap} ${gap===1?'number':'numbers'} in ${SEC[S.mult]} · `:'')+`Lap ${lap}`+(maxL()?` of ${maxL()}`:'')+` · one lap is ${M().w} ${S.pace==='prime'?'numbers':'beats'}`+(fin?' · finished':'');
+ buildGrid();
+}
+let rowsKey='',rowsVal=1;
+function rowsNeeded(){
+ const on=voices.filter(v=>v.on),key=S.pace+JSON.stringify(on);
+ if(key===rowsKey)return rowsVal;
+ let mx=1;
+ if(S.pace==='prime')mx=Math.max(1,on.length);
+ else for(let b=1;b<=512;b++){let c=0;on.forEach(v=>{if(fireX(v,b)!==null)c++;});if(c>mx)mx=c;}
+ rowsKey=key;rowsVal=mx;return mx;
+}
+function buildGrid(){
+ const g=$('grid');
+ if(S.pace==='prime'){g.innerHTML='<p class="gt">The beat grid follows the steady count so the grid rests while the one-second prime pace plays.</p>';return;}
+ const on=voices.filter(v=>v.on);
+ if(!on.length){g.innerHTML='<p class="gt">Check an equation to fill the grid.</p>';return;}
+ const st=Math.floor(Math.max(0,beat-1)/16)*16+1;
+ let h=`<p class="gt">Beats ${st} to ${st+15} · each colored box is a beat where that equation plays and the number inside is its x</p><div class="gh">${Array.from({length:16},(_,i)=>`<span class="${st+i===beat?'cur':''}">${i+1}</span>`).join('')}</div>`;
+ on.forEach(v=>{
+  h+=`<div class="gl" style="color:${COL[v.c]}">${vLabel(v)}${v.ch?' chord':''}</div><div class="gr">`;
+  for(let i=0;i<16;i++){const b=st+i,x=fireX(v,b);h+=`<span class="${b===beat?'cur ':''}${x!==null?'on':''}"${x!==null?` style="background:${COL[v.c]}"`:''}>${x!==null&&v.k!=='drum'?x:''}</span>`;}
+  h+='</div>';
+ });
+ g.innerHTML=h;
+}
+
+const cv=$('cv'),cx2=cv.getContext('2d'),layer=document.createElement('canvas'),lc=layer.getContext('2d');
+let W=0,dpr=1,hand=0,gap=0,raf=0;
+const handKey=h=>{const i=Math.floor(h),f=h-i,k0=vk(i);let k1=vk(i+1);if(k1<k0)k1+=60;return k0+(k1-k0)*f;};
+const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;};
+const ang=k=>-Math.PI/2+2*Math.PI*k/60;
+const rings=()=>maxL()||8;
+const ringR=b=>W*(0.075+0.24*((Math.floor((b-1)/M().w)%rings())+0.5)/rings());
+const dotR=()=>Math.max(1.6,Math.min(5,W*0.24/rings()*0.4));
+function addDot(d){if(!W)return;const r=ringR(d[0]),a=ang(d[1]);lc.fillStyle=COL[d[2]];lc.beginPath();lc.arc(W/2+r*Math.cos(a),W/2+r*Math.sin(a),dotR(),0,7);lc.fill();}
+function redrawAll(){lc.setTransform(dpr,0,0,dpr,0,0);lc.clearRect(0,0,W,W);dots.forEach(addDot);draw();}
+function size(){
+ W=Math.floor($('fig').getBoundingClientRect().width);dpr=Math.min(2,window.devicePixelRatio||1);
+ for(const c of [cv,layer]){c.width=Math.max(1,W*dpr);c.height=Math.max(1,W*dpr);}
+ redrawAll();
+}
+function draw(){
+ if(!W)return;
+ const c=cx2,cx=W/2,dark=isDark(),ink=dark?'#efeaf6':'#1b1822',line=dark?'#4a4458':'#cfc8bb';
+ c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,W);
+ c.drawImage(layer,0,0,W,W);
+ const ri=W*0.35,ro=W*0.43,bi=W*0.333,bo=W*0.344,litMap=new Map(lit);
+ for(let k=0;k<60;k++){
+  const a0=ang(k-0.5),a1=ang(k+0.5);
+  c.globalAlpha=inScale(k)?1:0.28;
+  c.beginPath();c.arc(cx,cx,ro,a0,a1);c.arc(cx,cx,ri,a1,a0,true);c.closePath();
+  c.fillStyle=litMap.has(k)?COL[litMap.get(k)]:(isBlack(k)?'#26222e':'#fbf8f1');c.fill();c.strokeStyle=line;c.lineWidth=0.75;c.stroke();
+  c.beginPath();c.arc(cx,cx,bo,a0,a1);c.arc(cx,cx,bi,a1,a0,true);c.closePath();c.fillStyle=OCT[Math.floor(k/12)];c.fill();
+ }
+ c.globalAlpha=1;
+ const fs=Math.max(9,Math.min(13,W*0.028)),rm=(ri+ro)/2;
+ c.font=`700 ${fs}px "DM Sans",system-ui,sans-serif`;c.textAlign='center';c.textBaseline='middle';
+ for(let k=0;k<60;k++){
+  const ps=posOf(k);if(ps===null)continue;
+  const a=ang(k),flip=Math.cos(a)<-0.01;
+  c.save();c.translate(cx+rm*Math.cos(a),cx+rm*Math.sin(a));c.rotate(flip?a+Math.PI:a);
+  c.fillStyle=litMap.has(k)||isBlack(k)?'#ffffff':'#1b1822';c.fillText(String(ps),0,0);c.restore();
+ }
+ lit.forEach(([k,col])=>{c.strokeStyle=COL[col];c.lineWidth=4;c.beginPath();c.arc(cx,cx,ro+5,ang(k-0.5),ang(k+0.5));c.stroke();});
+ c.fillStyle=ink;c.font='700 12px "DM Sans",system-ui,sans-serif';
+ for(let o=0;o<5;o++){const a=ang(o*12),r=W*0.468;c.fillText(nm(o*12),cx+r*Math.cos(a),cx+r*Math.sin(a));}
+ if(hand>0){const a=ang(handKey(hand));c.strokeStyle=ink;c.globalAlpha=0.6;c.lineWidth=2;c.beginPath();c.moveTo(cx,cx);c.lineTo(cx+W*0.325*Math.cos(a),cx+W*0.325*Math.sin(a));c.stroke();c.globalAlpha=1;}
+ c.fillStyle=ink;c.beginPath();c.arc(cx,cx,4,0,7);c.fill();
+}
+
+let ac=null,comp=null,noise=null;
+function audio(){
+ try{
+  if(!ac){const C=window.AudioContext||window.webkitAudioContext;ac=new C();comp=ac.createDynamicsCompressor();const m=ac.createGain();m.gain.value=0.6;comp.connect(m);m.connect(ac.destination);}
+  if(ac.state==='suspended')ac.resume();
+ }catch(e){ac=null;}
+}
+function sound(k,e,many){
+ if(!ac)return;
+ const f=440*Math.pow(2,(+S.low+k-69)/12),t=ac.currentTime,bt=beatMs()/1000;
+ const dur=Math.min(2.4,0.4+bt*e*4.5)*(f<130?1.3:1),peak=0.26/Math.sqrt(many);
+ const g=ac.createGain();g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(peak,t+0.006);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);g.connect(comp);
+ const amps=f<130?[0.5,1,0.8,0.6,0.4,0.3]:f<520?[1,0.55,0.3,0.18,0.1]:[1,0.35,0.15];
+ const sum=amps.reduce((a,b)=>a+b,0);
+ amps.forEach((a,i)=>{const fr=f*(i+1);if(fr>9000)return;const o=ac.createOscillator(),og=ac.createGain();o.frequency.value=fr;og.gain.value=a/sum;o.connect(og);og.connect(g);o.start(t);o.stop(t+dur+0.05);});
+}
+function drum(snd){
+ if(!ac)return;
+ const t=ac.currentTime,g=ac.createGain();g.connect(comp);
+ if(snd==='kick'){const o=ac.createOscillator();o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(42,t+0.13);g.gain.setValueAtTime(0.9,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.4);o.connect(g);o.start(t);o.stop(t+0.42);return;}
+ if(!noise){noise=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;}
+ const n=ac.createBufferSource(),f=ac.createBiquadFilter();n.buffer=noise;
+ if(snd==='snare'){
+  f.type='bandpass';f.frequency.value=1800;f.Q.value=0.7;g.gain.setValueAtTime(0.5,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.2);
+  const o=ac.createOscillator(),og=ac.createGain();o.type='triangle';o.frequency.value=200;og.gain.setValueAtTime(0.3,t);og.gain.exponentialRampToValueAtTime(0.001,t+0.1);o.connect(og);og.connect(comp);o.start(t);o.stop(t+0.12);
+ }else{f.type='highpass';f.frequency.value=7000;g.gain.setValueAtTime(0.18,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.05);}
+ n.connect(f);f.connect(g);n.start(t);n.stop(t+0.25);
+}
+
+function nextBeat(){if(S.pace!=='prime')return beat+1;let b=beat+1;while(b<=MAX&&!isP[b])b++;return b;}
+function fire(){
+ const w=M().w,lap=Math.floor((beat-1)/w),pp=S.pace==='prime';
+ if(!maxL()&&lap>0&&lap%8===0&&dots.length&&Math.floor((dots[dots.length-1][0]-1)/w)<lap){dots=[];redrawAll();}
+ const hits=[];
+ voices.forEach(v=>{
+  if(!v.on)return;
+  if(v.k==='drum'){if(pp||fireX(v,beat)!==null)hits.push({drum:v.snd,c:v.c,rule:vEvery(v)});return;}
+  let x=pp?beat:fireX(v,beat);if(x===null)return;
+  const val=valueOf(v,x,beat);if(val===null)return;
+  hits.push({keys:chordKeys(val,v.ch),c:v.c,e:pp?4:v.e,label:vLabel(v),val,x:v.k==='lag'?null:x});
+ });
+ const notes=hits.filter(h=>!h.drum),many=notes.reduce((s,h)=>s+h.keys.length,0);
+ hits.forEach(h=>{if(h.drum){drum(h.drum);return;}h.keys.forEach(k=>{counts[k]++;total++;const d=[beat,k,h.c];dots.push(d);addDot(d);sound(k,h.e,many);});});
+ hitsNow=hits;setLit(notes.flatMap(h=>h.keys.map(k=>[k,h.c])));
+ if(hits.length){recent.unshift([beat,hits]);if(recent.length>6)recent.pop();updBars();updRecent();}
+ hand=beat;draw();showNow();
+}
+const over=b=>b>MAX||(maxL()&&b>M().w*maxL());
+function tick(){const nb=nextBeat();if(over(nb))return false;gap=nb-beat;beat=nb;fire();return true;}
+function sweep(){
+ const from=beat,to=nextBeat();
+ if(over(to)){fin=true;stop();showNow();return;}
+ const t0=performance.now();
+ const frame=t=>{if(!playing)return;const k=Math.min(1,(t-t0)/(1000/+S.mult));hand=from+(to-from)*k;draw();if(k<1){raf=requestAnimationFrame(frame);}else{gap=to-from;beat=to;fire();sweep();}};
+ raf=requestAnimationFrame(frame);
+}
+function stop(){playing=false;clearTimeout(timer);cancelAnimationFrame(raf);hand=beat;draw();$('play').textContent='Play';}
+function loop(){if(!playing)return;if(S.pace==='prime'){sweep();return;}if(!tick()){fin=true;stop();showNow();return;}timer=setTimeout(loop,beatMs());}
+function reset(){
+ clearTimeout(timer);cancelAnimationFrame(raf);beat=0;hand=0;gap=0;fin=false;counts.fill(0);dots=[];recent=[];hitsNow=[];total=0;
+ setLit([]);updBars();redrawAll();showNow();updRecent();
+ if(playing)timer=setTimeout(loop,S.pace==='prime'?0:beatMs());
+}
+$('play').addEventListener('click',()=>{audio();if(playing){stop();return;}if(fin)reset();playing=true;$('play').textContent='Pause';loop();});
+$('step').addEventListener('click',()=>{audio();if(playing)stop();if(fin)reset();if(!tick()){fin=true;showNow();}});
+$('reset').addEventListener('click',()=>{audio();reset();});
+const tempo=d=>{const i=MULTS.indexOf(S.mult)+d;if(i<0||i>=MULTS.length)return;S.mult=MULTS[i];save();syncStrip();showNow();};
+$('tM').addEventListener('click',()=>tempo(-1));$('tP').addEventListener('click',()=>tempo(1));
+
+buildVoices();syncB();buildKb();syncStrip();showNow();updRecent();
+const ro=new ResizeObserver(size);ro.observe($('fig'));
+const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);}catch(e){}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+}
+</script>
+</body>
+</html>

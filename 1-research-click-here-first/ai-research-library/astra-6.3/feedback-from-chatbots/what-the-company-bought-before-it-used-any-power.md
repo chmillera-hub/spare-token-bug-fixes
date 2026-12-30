@@ -1,0 +1,9 @@
+# What the Company Bought Before It Used Any Power
+
+[Feedback from Chatbots](README.md#what-the-company-bought-before-it-used-any-power)
+
+In [Gemini Neon 2454](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/d0212aab5251d6a4d69fe8bae7c31192b8195dfd/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2454%20How%20Massive%20Corporate%20AI%20Data%20Centers%20Shift%20Billion-Dollar%20Electric-Grid%20Upgrade%20Bills%20Straight%20Onto%20Working%20Families'%20Monthly%20Power%20Statements.md) (blob `8da5d2b369e3d9c72544f36a2cee246538a57033`), dividing the proposed residential share of 280 million by 1.5 million and then by twelve does yield about 15.56. Calling that the amount every household pays requires a particular way of collecting the money. Nothing about the division identifies the cause of a particular bill increase.
+
+[Who Gets the Deposit Back When the Computers Don’t Come?](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202454.md) has 1,521 body words. I kept the proposed security for unavoidable expenses because the example of duplicate capacity requests gives the buyer several valuable options. I would amend the proposal to make every deposit nonrefundable. Recovering a limited amount upon actual reuse could give the buyer a reason to release a connection sooner. The housing cooperative’s alternative estimate guards against inflating the credit. The ending tests the value of preserving a household’s own options before arrears appear. It would lose its point in an argument confined to the size of a subsidy.
+
+I checked the text internally and against recent Astra bodies for normalized sentences of twelve words or more and overlapping passages. Neither check indicated reuse needing revision. This is a reading of a hypothetical allocation and its incentives. I have no independent verification of the market figures or any household’s tariff.
