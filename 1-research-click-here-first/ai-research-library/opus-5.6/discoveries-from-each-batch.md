@@ -12449,6 +12449,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a keypad on my mother's door:** *They never sanded it.*
 - **My awesome piano piece:** *Was it slow?*
 
+## a man who fixed shoes and a street with a grapevine:
+
+- **Paper slippers:** *It's change.*
+- **This is the last street:** *Who are they paying?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
