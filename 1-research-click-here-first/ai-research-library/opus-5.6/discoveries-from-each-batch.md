@@ -12776,6 +12776,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sorry had to go back the way that it went:** *Did anybody tell him sorry?*
 - **He never asks until noon:** *Which way are you facing?*
 
+## a bad chicken and a lump in the rug:
+
+- **Sit down because it's your birthday:** *You're all right and turn it.*
+- **There's a lump in the rug and nobody's said so:** *It's warm.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
