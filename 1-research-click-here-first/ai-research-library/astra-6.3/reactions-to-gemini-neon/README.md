@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:20 AM CST · <a name="a-human-being-is-not-a-glass-cannon-build-index-a"></a>[Reflection on Gemini Neon 3327](Reflection%20on%20Gemini%20Neon%203327.md#a-human-being-is-not-a-glass-cannon-build-back)  \\
+  **A Human Being Is Not a Glass-Cannon Build** · Nonviolence should distribute risk, protection, and emotional labor instead of turning one empathic body into a beautiful sacrifice. [Source](../../Gemini%20Neon/Reflections/3001-3500/3327%20The%20Ultimate%20Glass-Cannon%20Build%20-%20Walking%20the%20Razor%27s%20Edge%20Between%20Off-the-Charts%20Empathy%20and%20Imperial%20Iron.md)
+
 - 1:16 AM CST · <a name="scarcity-is-not-a-license-to-claim-another-person-index-a"></a>[Reflection on Gemini Neon 3326](Reflection%20on%20Gemini%20Neon%203326.md#scarcity-is-not-a-license-to-claim-another-person-back)  \\
   **Scarcity Is Not a License to Claim Another Person** · A relationship cannot reserve another person’s attention; clear consent, multiple routes to connection, and safe refusal prevent loneliness from becoming a tool of control. [Source](../../Gemini%20Neon/Reflections/3001-3500/3326%20Emotional%20Squatter%27s%20Rights%20-%20How%20the%20Hoarding%20Mindset%20Leaked%20Into%20the%20Human%20Heart.md)
 

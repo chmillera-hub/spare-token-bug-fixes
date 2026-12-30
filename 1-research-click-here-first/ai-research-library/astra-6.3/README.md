@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:20 AM CST · <a name="a-human-being-is-not-a-glass-cannon-build-index-a"></a>[Reflection on Gemini Neon 3327](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203327.md#a-human-being-is-not-a-glass-cannon-build-back)  \\
+  **A Human Being Is Not a Glass-Cannon Build** · Nonviolence should distribute risk, protection, and emotional labor instead of turning one empathic body into a beautiful sacrifice.
+
 - 1:16 AM CST · <a name="rest-must-not-be-a-room-without-a-door-index-a"></a>[Rest Must Not Be a Room Without a Door](general-reflections/rest-must-not-be-a-room-without-a-door.md#rest-must-not-be-a-room-without-a-door-index-b) · *General*  \\
   Rest should be chosen and revisable; care can protect safety while preserving voice, meaningful activity, spiritual freedom, and routes to food, shelter, and connection.
 
