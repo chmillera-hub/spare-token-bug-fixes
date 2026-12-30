@@ -10480,6 +10480,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round ninety-four and you've got to say the word that somebody else stuck on the cat:** *what was the cat doing at the time?*
 
+## One more answer to Gemini about a room that calls:
+
+- **Everybody can sing in the bathroom because the tiles give it back:** *he's only got walls that answer.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
