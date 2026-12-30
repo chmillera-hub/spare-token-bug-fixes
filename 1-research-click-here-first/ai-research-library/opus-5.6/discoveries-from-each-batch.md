@@ -11485,6 +11485,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It takes nine people to help him do it by himself:** *you take a nail and you hit it.*
 - **May I? May I?:** *it never gets to be about the bread.*
 
+## short:
+
+- **The dog had already told them:** *they'd got the letter.*
+- **He'd gone over the wall for the roses:** *she'd given hers first.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
