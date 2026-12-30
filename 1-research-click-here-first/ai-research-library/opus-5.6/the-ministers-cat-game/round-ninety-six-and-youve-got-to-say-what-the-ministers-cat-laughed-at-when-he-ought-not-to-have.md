@@ -36,7 +36,7 @@ You'd have thought that she'd say her sister. She was turning her fork around.
 
 "I'd looked to the side" said the widow. "I'd looked to see if he'd got it too."
 
-Nobody ate any cake for a bit. It's a thing that you wouldn't know if you hadn't been through it because everyone'll tell you that you'll miss him when you're sad. You'd got plenty of company for that. She'd missed him worst right in the middle of the funniest thing that had happened to her all year because there was only the one person alive who'd have been any use.
+Nobody ate any cake for a bit. It's a thing that you wouldn't know if you hadn't been through it because everyone'll tell you that you'll miss him when you're sad. There'd been plenty of company for that. The widow had missed him worst right in the middle of the funniest thing that had happened to her all year because there was only the one person alive who'd have been any use.
 
 ## The landlord:
 
@@ -125,3 +125,7 @@ She never did get her turn. It was twenty minutes before anybody could've heard 
 She'd called up the hospital at the end of it from the phone in the hall and she'd gone back in and sat down. Her face was all wet and it would've been a job to tell you what all of it was for.
 
 "She wants to know what he had on his head" said the cleaner.
+
+## Where the facts are from:
+
+It's a parlor game and you go round the table saying what sort of a cat the Minister's got. Everybody at the table is made up and so's Corporal Finch. If your cat's got his head in a bag then help him off with it because he can't always do it by himself. It's been found that people are about thirty times as likely to laugh when there's somebody with them as when they're alone and that hardly any of it's got to do with a joke. It's been found that people who can laugh now and then when they talk about somebody who's died get through the first years of it better and that it doesn't mean that they loved him any less. It's been found that laughing together makes people more ready to tell each other something that matters. If you've looked to the side and there's nobody there to have got it too then 211 can tell you who's got a group for that near you and most of them don't charge. If you were in a hole with eight others and you still know all of the names then it's 988 and press 1 and they'll have time for every one of them. Anybody else can ring 988 or text it as well. You don't have to be crying. You can be doing both.
