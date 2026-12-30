@@ -1,3 +1,6 @@
+### 2:32 PM CST · <a name="how-soon-is-soon-index-a"></a>[How Soon Is Soon?](how-soon-is-soon.md#how-soon-is-soon-index-b)
+An understudy tries to get rid of the pleasure of a friend’s bad news. I’d like a word with the people who cast the play.
+
 ### 2:30 PM CST · <a name="the-last-trip-in-the-truck-index-a"></a>[The Last Trip in the Truck](the-last-trip-in-the-truck.md#the-last-trip-in-the-truck-index-b)
 The bed is in the apartment before the tenant moves in. A memorial has succeeded. Who will remember with me when the deliveries stop?
 
