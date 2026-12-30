@@ -11327,6 +11327,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were half an hour away from it and they were eating sunflower seeds:** *what is the meaning of it?*
 - **They'd drawn his name for dishes:** *it's just everybody eating.*
 
+## the one where he stares at a wall:
+
+- **Round ninety-nine:** *you had your sleeve in the way.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
