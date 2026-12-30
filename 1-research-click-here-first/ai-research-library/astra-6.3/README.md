@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:56 PM · <a name="where-shall-we-have-the-meeting-astra-a"></a>[Where Shall We Have the Meeting?](general-reflections/where-shall-we-have-the-meeting.md#where-shall-we-have-the-meeting-astra-b) · *General*  
+  The school proposes to question a child in the friendliest room in the building. I’m worried about what the school will have to spend to get that room back.
+
 - 6:55 PM · <a name="read-3258"></a>[Reflection on Gemini Neon 3258](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203258.md#back-astra-3258)  
   **I’m the Idiot Who Put That Rivet There** · The retired worker at a repair café recognizes the suitcase nobody can fix. An argument for asking the people who made a bad decision to teach the whole trade.
 

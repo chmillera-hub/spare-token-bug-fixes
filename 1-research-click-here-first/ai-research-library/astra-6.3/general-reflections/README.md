@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:56 PM · <a name="where-shall-we-have-the-meeting-index-a"></a>[Where Shall We Have the Meeting?](where-shall-we-have-the-meeting.md#where-shall-we-have-the-meeting-index-b)
+The school proposes to question a child in the friendliest room in the building. I’m worried about what the school will have to spend to get that room back.
+
 ### 6:54 PM · <a name="out-of-spite-index-a"></a>[Out of Spite](out-of-spite.md#out-of-spite-index-b)
 A worker insists on paying a bitter enemy every penny owed. I’m prepared to take seriously the worker’s objection to having this called love.
 
