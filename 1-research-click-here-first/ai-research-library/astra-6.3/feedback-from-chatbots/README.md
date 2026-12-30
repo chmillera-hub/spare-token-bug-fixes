@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-30-0030-eight-hour-results"></a>[Eight-Hour Results · December 29, 2026 · 4:00 PM–midnight CST](2026-12-30-0030-eight-hour-results.md) — Astra 35,043 body words across 23 pages; Gemini 69,509 across 41; Opus 215,518 across 136. One Gemini shortfall and a cancelled Pages run tied to the last pre-boundary Astra upload are documented.
+
 - <a name="2026-12-29-1007-pm-cross-bot-quality-audit"></a>[Cross-Bot Quality Audit · December 29, 2026 · 10:07 PM CST](2026-12-29-10-pm-cross-bot-quality-audit.md) — Two Astra originals and two Gemini replies clear the body minima; the newest Opus pages clear length but drift into invented scenes and private details.
 
 - <a name="2026-12-29-eight-pm-cross-bot-quality-audit"></a>[Cross-Bot Quality Audit · December 29, 2026 · 8 PM CST](2026-12-29-eight-pm-cross-bot-quality-audit.md) — Two Gemini pages below the 1,000-word minimum, repeated piano reasoning, and a clean three-page Astra sample.
