@@ -1,3 +1,6 @@
+### 2:39 PM CST · <a name="i-believe-you-found-it-index-a"></a>[I Believe You Found It](i-believe-you-found-it.md#i-believe-you-found-it-index-b)
+A word discovered backward on a page, a prayer about going home and a friend who owes a less evasive answer.
+
 ### 2:37 PM CST · <a name="the-people-standing-sideways-index-a"></a>[The People Standing Sideways](the-people-standing-sideways.md#the-people-standing-sideways-index-b)
 A brother hears an entire neighborhood offer his sister condolences. When does he get a turn?
 
