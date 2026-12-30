@@ -10514,6 +10514,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you walk away from somebody for long enough then you'll walk up behind him:** *is it you as well?*
 - **What's an emperor when there's nobody in:** *he hasn't asked anybody.*
 
+## a chair in the road and a hall:
+
+- **They'd caught him out and nobody asked his wife what she meant by need:** *we did it for pure need.*
+- **Would you be so kind as to say that I've gone home when they notice:** *the comfort of being sometimes alone!*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
