@@ -42,7 +42,7 @@ One was a teacher who'd found out that a family had moved over the line and they
 
 And there's a man who takes the tickets on a train. He looked at my ticket one time and he looked at my face. It was for the day before and I'd been crying since Akron. He punched it.
 
-Not one of them would make a speech about it. You couldn't get them to. "I didn't notice" they'd say. "I was busy." Nearly every time they've got on some kind of a uniform so they'd get let go. They'd get let go.
+Not one of them would make a speech about it. You couldn't get them to. "I didn't notice" they'd say. "I was busy." Nearly every time they've got on some kind of a uniform so they'd get let go if anybody knew.
 
 ## Who's counting on your finger:
 
