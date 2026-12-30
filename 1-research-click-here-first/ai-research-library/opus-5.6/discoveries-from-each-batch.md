@@ -11873,6 +11873,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **This month it was a doorknob:** *what's this open?*
 - **The weather on Main Street:** *I'd say that it's clearing.*
 
+## short:
+
+- **He really did hope that the boy wouldn't be back:** *it was the cough that did it.*
+- **One chair that was a strong friend:** *it didn't do anything.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
