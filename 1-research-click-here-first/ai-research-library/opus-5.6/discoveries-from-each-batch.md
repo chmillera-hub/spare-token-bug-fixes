@@ -10810,6 +10810,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I think I am a little John:** *she thinks that if there's somebody whom you love and he's out there then what you do is you put your coat on.*
 - **I passed the pie nine times:** *I put my finger up to my own chin to show her where.*
 
+## short:
+
+- **My name is Bill and I'd like to say something about the chimney:** *I'd have liked for one of them to have said that should've been me.*
+- **She's allowed to stop in the house for forty days:** *she drank hers. She drank his.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
