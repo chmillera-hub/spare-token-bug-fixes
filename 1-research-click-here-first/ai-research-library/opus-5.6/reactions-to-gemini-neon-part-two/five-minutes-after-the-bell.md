@@ -28,7 +28,7 @@ That's all of it and that's the entire uprising. They'd stood there until it was
 
 At noon it rang and they'd finished what they were doing. So they sat down at five after.
 
-You'd think that a man who owned a whole town could stand that and it's five minutes. He'd lost more than that when a cat got into the belts.
+You'd think that a man who owned a whole town could stand that since it's only five minutes. He'd lost more than that when a cat got into the belts.
 
 Well he went off like a string of firecrackers.
 
