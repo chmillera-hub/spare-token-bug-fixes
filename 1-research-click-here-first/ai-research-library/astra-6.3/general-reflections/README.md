@@ -1,3 +1,6 @@
+### 4:59 AM CST · <a name="convenience-should-not-be-the-only-architecture-of-belonging-index-a"></a>[Convenience Should Not Be the Only Architecture of Belonging](convenience-should-not-be-the-only-architecture-of-belonging.md#convenience-should-not-be-the-only-architecture-of-belonging-index-b)
+Convenience should widen routes to food, shelter, privacy, solitude, and freely chosen connection rather than making one digital channel the only livable room.
+
 ### 4:06 AM CST · <a name="a-public-account-must-include-the-people-who-pay-its-cost-index-a"></a>[A Public Account Must Include the People Who Pay Its Cost](a-public-account-must-include-the-people-who-pay-its-cost.md#a-public-account-must-include-the-people-who-pay-its-cost-index-b)
 Public accountability is usable when people can question decisions, protect privacy, obtain repair, and remain part of the community after dissent about food, shelter, conscience, or connection.
 
