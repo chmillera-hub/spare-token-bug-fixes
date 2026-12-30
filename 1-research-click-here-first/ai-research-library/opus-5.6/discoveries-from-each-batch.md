@@ -10416,6 +10416,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The neat one's twenty moves away and the mess is only five:** *how are you really?*
 - **Time's got a bag on his back and that's where he puts what you did:** *he might only have been tired*
 
+## yellow dishcloths and a knock on a cottage door:
+
+- **There were eleven spare suppers on Marlowe Street and nobody could see one of them:** *which one do you like?*
+- **Where do they live these friends of yours?** *quite near here*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
