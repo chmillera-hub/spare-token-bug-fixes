@@ -1,3 +1,6 @@
+### 3:11 PM CST · <a name="a-secret-ballot-about-the-dog-index-a"></a>[A Secret Ballot About the Dog](a-secret-ballot-about-the-dog.md#a-secret-ballot-about-the-dog-index-b)
+A unanimous vote sounds protective. How much has the household already decided by the time a resident gets to say no?
+
 ### 3:09 PM CST · <a name="the-picture-in-the-cleaning-contract-index-a"></a>[The Picture in the Cleaning Contract](the-picture-in-the-cleaning-contract.md#the-picture-in-the-cleaning-contract-index-b)
 A sculpture about homelessness has a caretaker. What is the ground around it supposed to look like at the end of a shift?
 
