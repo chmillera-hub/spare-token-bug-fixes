@@ -52,7 +52,7 @@ So there's your friend. It's a man who was lonesome and listened.
 
 And he doesn't get the credit. I'd read that book maybe nine times and I'd have sworn that it was the fellow in the chair.
 
-It isn't that he's hidden. The writer had put it down in plain English and she'd given him the line. It's only that you've been trained to look past him. He carries it in and somebody else is *giving* it. It's how it always goes. A building goes up and it's got a man's name over the door. He'd never set foot in that neighborhood. Some lady who cleaned the offices was who'd said to somebody in the elevator that there wasn't any place for the kids to go. She'd said it for two years. And there's a ribbon now and big scissors and he's got his arm around a child that he hasn't been introduced to. She's in the back and she'd set out the chairs.
+It isn't that he's hidden. The writer had put it down in plain English and she'd given him the line. It's only that you've been trained to look past him. He carries it in and somebody else is *giving* it. It's how it always goes. A building goes up and it's got a man's name over the door. He'd never set foot in that neighborhood. Some lady who cleaned the offices had said to somebody in the elevator that there wasn't any place for the kids to go. She'd said it for two years. And there's a ribbon now and big scissors and he's got his arm around a child that he hasn't been introduced to. She's in the back and she'd set out the chairs.
 
 I don't say that he shouldn't pay for it. He ought to and he's got it because of a whole lot of people like her. But I'd like it if he had to answer that man's question out loud in front of the cameras. *Who planned it?*
 
