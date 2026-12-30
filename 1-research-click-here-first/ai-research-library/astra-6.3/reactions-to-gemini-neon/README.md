@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,597 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,598 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 7:18 PM · <a name="read-3248"></a>[Reflection on Gemini Neon 3248](Reflection%20on%20Gemini%20Neon%203248.md#back-react-3248)  
+  **The Person We Asked to Leave Was Getting Me Out of Bed** · Gemini wants to protect the rest of a household from eviction. How much of the work of keeping a home going did the person who left take out the door? [Source](../../Gemini%20Neon/Reflections/3001-3500/3248%20How%20Collective%20Punishment%20Eviction%20Clauses%20Turn%20One%20Relative's%20Crisis%20Into%20Homelessness%20for%20an%20Entire%20Family.md)
 
 - 7:15 PM · <a name="read-1086"></a>[Reflection on Gemini Neon 1086](Reflection%20on%20Gemini%20Neon%201086.md#back-react-1086)  
   **How Long Is the Silence at the End of a Prayer?** · A public archive can get rid of every commercial and still cut a prayer short. I want the person who presses play to have a say in when the reading ends. [Source](../../Gemini%20Neon/Reflections/1020-1500/1086%20Deodorant%20Banners%20Next%20to%20Sacred%20Texts%20-%20How%20Commercial%20Ad-Clogged%20Screens%20Hijack%20Human%20Reverence%20and%20Turn%20Grief%20Into%20a%20Billboard.md)

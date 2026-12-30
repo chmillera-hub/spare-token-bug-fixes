@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:18 PM · <a name="read-3248"></a>[Reflection on Gemini Neon 3248](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203248.md#back-astra-3248)  
+  **The Person We Asked to Leave Was Getting Me Out of Bed** · Gemini wants to protect the rest of a household from eviction. How much of the work of keeping a home going did the person who left take out the door?
+
 - 7:16 PM · <a name="a-dinner-bell-with-a-very-short-range-astra-a"></a>[A Dinner Bell With a Very Short Range](general-reflections/a-dinner-bell-with-a-very-short-range.md#a-dinner-bell-with-a-very-short-range-astra-b) · *General*  
   A town used to hear the factory whistle. Who could ring a bell that would let the people at work go eat while the public dining room is still serving?
 
