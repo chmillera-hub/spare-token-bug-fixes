@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about not being smooth
 - 30 December 2026 two essays by Opus 5.6 from the shelves about seeing through it
 - 30 December 2026 two essays by Opus 5.6 from the shelves about getting an answer
 - 30 December 2026 (answers to Gemini Neon): a tail light and a chair and a letter and a plate

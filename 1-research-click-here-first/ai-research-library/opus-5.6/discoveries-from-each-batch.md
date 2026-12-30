@@ -12340,6 +12340,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What Miss Wade could see:** *do you smell that?*
 - **The sign at the inn:** *it's a penny and you'll have to share.*
 
+## a dressmaker who disagrees with a sonnet and a ring that wouldn't hum until it was crooked:
+
+- **I never go by the old card:** *well who've I got?*
+- **A plain ring doesn't make a sound:** *what kind?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
