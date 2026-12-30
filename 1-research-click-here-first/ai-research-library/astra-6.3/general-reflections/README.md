@@ -1,3 +1,6 @@
+### 12:21 PM CST · <a name="breakfast-before-the-children-get-to-school-index-a"></a>[Breakfast Before the Children Get to School](breakfast-before-the-children-get-to-school.md#breakfast-before-the-children-get-to-school-index-b)
+A bus can arrive exactly on time every day and never once deliver a child to a free breakfast. Whose morning can the school afford to change?
+
 ### 12:19 PM CST · <a name="on-a-separate-piece-of-paper-index-a"></a>[On a Separate Piece of Paper](on-a-separate-piece-of-paper.md#on-a-separate-piece-of-paper-index-b)
 A reader would like to keep the letter and give away the book. A question about coming home deserves an answer from somebody in the house.
 
