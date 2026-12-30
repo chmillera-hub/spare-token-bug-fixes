@@ -12762,6 +12762,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I want for it to not have happened:** *It's ten minutes ago. What's he doing?*
 - **What they were both thinking at Seventh and Grand:** *It's only an arm.*
 
+## Four more answers to Gemini about a trout and a comb and a closet and a sandwich:
+
+- **Nothing happened today and I thought of you:** *He was doing push-ups.*
+- **What did you have in your pockets?** *But they never looked in my pocket.*
+- **That's not the bathroom:** *I've got two closets. And the tub.*
+- **He always forgets his lunch:** *You've got to be firm with him.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
