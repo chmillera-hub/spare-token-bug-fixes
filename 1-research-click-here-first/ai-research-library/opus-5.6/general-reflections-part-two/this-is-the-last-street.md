@@ -54,7 +54,7 @@ She'd put it on the refrigerator because she thought that it was *nice.*
 
 They're going to do it to her with that letter and they'll get her roses. It'll be nine to a house. And whoever's nine it is then Fern will be in some place with a buzzer telling a girl that those people drove her out.
 
-## the landlord's a good one:
+## The landlord's a good one:
 
 There's a bit further on that I didn't get to sleep over.
 
