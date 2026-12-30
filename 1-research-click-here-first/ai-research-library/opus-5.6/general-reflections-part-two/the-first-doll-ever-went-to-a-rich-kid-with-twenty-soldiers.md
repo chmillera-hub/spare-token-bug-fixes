@@ -22,7 +22,7 @@ And it's his daughter. Her name's Bessie Blithesome and she's got a white pony w
 
 ## What he told her:
 
-Claus has stuck and you can see him scratch his head.
+Claus is stuck and you can see him scratch his head.
 
 Claus says but you've got all of that and you've got a pony. You've got people to wait on you. The poor ones haven't got anything else. And she asks him whether poor kids like to play more than rich ones do. He's got to say no he doesn't suppose so. And she says *is it my fault that my father's a lord?*
 
