@@ -10466,6 +10466,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The fir tree told it to some mice and found out that he'd been happy:** *you've had no mice.*
 - **He'd been learning to read in secret and she did an impression of it:** *it's the same joke and there are two people in it now.*
 
+## some matches and a plate:
+
+- **Come up close so that I can see some friendly faces said Muff Potter:** *they'd help him more if they could.*
+- **She'd known it for four months and she'd passed everybody the potatoes:** *sit down.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
