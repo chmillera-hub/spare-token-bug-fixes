@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a line and a little pink spoon
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a pub sign and a fist
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a can hat and one good speech
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a senator and a silk hat

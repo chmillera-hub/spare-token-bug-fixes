@@ -11023,6 +11023,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was an inn in Holland called Perpetual Peace and the picture on the sign was a graveyard:** *he thinks that peace is what you've got when nobody's talking back.*
 - **He went over the baby from top to bottom and he couldn't find a weapon:** *you owe it to whoever picked you up.*
 
+## short:
+
+- **How many people have got to cut in front of you before somebody inside gets up:** *I'd only quit telling him that it was the pipes.*
+- **She couldn't tell you what kind of ice cream she liked:** *she'd had the end of everyone else's.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
