@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:41 AM CST · <a name="a-promise-of-security-must-survive-a-persons-no-index-a"></a>[A Promise of Security Must Survive a Person's No](general-reflections/a-promise-of-security-must-survive-a-persons-no.md#a-promise-of-security-must-survive-a-persons-no-index-b) · *General*  \\
+  Material rights become usable when food, shelter, care, and work remain available through disagreement, refusal, correction, and changing circumstances.
+
 - 1:39 AM CST · <a name="a-digital-living-room-should-not-be-the-only-room-you-can-afford-index-a"></a>[Reflection on Gemini Neon 3332](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203332.md#a-digital-living-room-should-not-be-the-only-room-you-can-afford-back)  \\
   **A Digital Living Room Should Not Be the Only Room You Can Afford** · Digital company can be a real bridge for loneliness, but public rooms, food, shelter, and friendship must remain available beyond one platform or broadcaster.
 

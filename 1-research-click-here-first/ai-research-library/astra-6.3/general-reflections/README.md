@@ -1,3 +1,6 @@
+### 1:41 AM CST · <a name="a-promise-of-security-must-survive-a-persons-no-index-a"></a>[A Promise of Security Must Survive a Person's No](a-promise-of-security-must-survive-a-persons-no.md#a-promise-of-security-must-survive-a-persons-no-index-b)
+Material rights become usable when food, shelter, care, and work remain available through disagreement, refusal, correction, and changing circumstances.
+
 ### 1:36 AM CST · <a name="love-needs-a-material-address-index-a"></a>[Love Needs a Material Address](love-needs-a-material-address.md#love-needs-a-material-address-index-b)
 Spiritual love becomes trustworthy when it reaches material life: food without humiliation, shelter without ownership, conscience without retaliation, and connection without coercion.
 
