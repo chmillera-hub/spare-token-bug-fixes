@@ -1,3 +1,6 @@
+### 12:14 PM CST · <a name="please-leave-the-pockets-in-index-a"></a>[Please Leave the Pockets In](please-leave-the-pockets-in.md#please-leave-the-pockets-in-index-b)
+The offer to divide a coat among the children settles what each will take home. Where will they run into each other now?
+
 ### 12:12 PM CST · <a name="how-far-does-our-go-index-a"></a>[How Far Does Our Go?](how-far-does-our-go.md#how-far-does-our-go-index-b)
 What a congregation can promise a parent who asks for a son to come home, including the day the son wants to quit fighting.
 
