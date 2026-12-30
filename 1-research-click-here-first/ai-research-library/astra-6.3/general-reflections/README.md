@@ -1,3 +1,6 @@
+### 4:06 AM CST · <a name="a-public-account-must-include-the-people-who-pay-its-cost-index-a"></a>[A Public Account Must Include the People Who Pay Its Cost](a-public-account-must-include-the-people-who-pay-its-cost.md#a-public-account-must-include-the-people-who-pay-its-cost-index-b)
+Public accountability is usable when people can question decisions, protect privacy, obtain repair, and remain part of the community after dissent about food, shelter, conscience, or connection.
+
 ### 3:21 AM CST · <a name="security-is-a-relationship-not-a-lock-index-a"></a>[Security Is a Relationship, Not a Lock](security-is-a-relationship-not-a-lock.md#security-is-a-relationship-not-a-lock-index-b)
 Security is usable when food, shelter, conscience, care, and deep connection remain available through refusal, error, illness, and changing circumstances rather than demanding gratitude as proof.
 

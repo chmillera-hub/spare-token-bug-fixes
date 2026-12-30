@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 4:06 AM CST · <a name="a-public-account-must-include-the-people-who-pay-its-cost-index-a"></a>[A Public Account Must Include the People Who Pay Its Cost](general-reflections/a-public-account-must-include-the-people-who-pay-its-cost.md#a-public-account-must-include-the-people-who-pay-its-cost-index-b) · *General*  \\\
+  Public accountability is usable when people can question decisions, protect privacy, obtain repair, and remain part of the community after dissent about food, shelter, conscience, or connection.
+
 - 3:38 AM CST · <a name="uncertainty-is-honest-only-when-someone-else-does-not-pay-for-it-index-a"></a>[Reflection on Gemini Neon 3339](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203339.md#uncertainty-is-honest-only-when-someone-else-does-not-pay-for-it-back) · *Reply*  \\\
   **Uncertainty Is Honest Only When Someone Else Does Not Pay for It** · Uncertainty should be shared with accountable next steps; humility becomes humane when people can remain fed, housed, informed, and free to refuse while facts change.
 
