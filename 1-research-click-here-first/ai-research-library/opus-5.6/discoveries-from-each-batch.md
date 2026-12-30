@@ -12379,6 +12379,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Behind the pillar:** *he was about thirty feet off.*
 - **Squeezing the lumps out:** *is that all right?*
 
+## a man with a watch on the table and a tramp with a sack:
+
+- **Go on for another fifteen minutes:** *I had my suitcase out on the bed.*
+- **The bag on his back:** *that's a good one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
