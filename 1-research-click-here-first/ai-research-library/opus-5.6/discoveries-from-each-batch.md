@@ -12409,6 +12409,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You might do much:** *I'd leave her coat on the hook.*
 - **Number one hundred and fourteen:** *I didn't know there was a person.*
 
+## Mrs. Bennet with a pencil and a purple bike on the grass:
+
+- **She's the only one who's counted:** *I'd call it leaving.*
+- **Is Danny home?:** *You didn't need to be interesting.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
