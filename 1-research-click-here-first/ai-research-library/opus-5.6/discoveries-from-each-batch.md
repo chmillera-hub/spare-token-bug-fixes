@@ -10319,6 +10319,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's nothing wrong with this lamp:** *Thursday*
 - **The first Thursday she only asked him what the dog was called:** *he's got a sore foot*
 
+## why an ordinary life is mathematically unique:
+
+- **Nobody has ever had your ordinary life before:** *most people have had three by lunchtime*
+- **The same ten days in a different order:** *what had just been going on when that happened?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
