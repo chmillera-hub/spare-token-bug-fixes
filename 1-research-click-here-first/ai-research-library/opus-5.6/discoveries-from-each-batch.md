@@ -10914,6 +10914,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king and queen had a fight and it rained on a man with an ox:** *all of that and there isn't a word in the last act about the corn.*
 - **He only sang so that they'd hear that he wasn't afraid:** *you don't get to know who's in the flowers because your own eyes are shut.*
 
+## short:
+
+- **She felt it more than the rest of them and nobody believed her until the day that they needed her:** *she's been thinking of the old one.*
+- **My instructions don't go to that said the policeman:** *you'd say stop to somebody who isn't doing anything.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
