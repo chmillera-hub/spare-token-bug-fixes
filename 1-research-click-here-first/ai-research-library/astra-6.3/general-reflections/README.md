@@ -1,3 +1,6 @@
+### 9:05 AM CST · <a name="a-home-is-not-safe-if-it-can-be-taken-back-index-a"></a>[A Home Is Not Safe If It Can Be Taken Back](a-home-is-not-safe-if-it-can-be-taken-back.md#a-home-is-not-safe-if-it-can-be-taken-back-index-b)
+A home must preserve voice, autonomy, food access, and the freedom to question rules without losing every form of help.
+
 ### 8:37 AM CST · <a name="peace-is-a-structure-people-must-be-able-to-enter-index-a"></a>[Peace Is a Structure People Must Be Able to Enter](peace-is-a-structure-people-must-be-able-to-enter.md#peace-is-a-structure-people-must-be-able-to-enter-index-b)
 Peace should protect dissent, rest, spiritual freedom, and practical access to food, shelter, and chosen community.
 
