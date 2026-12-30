@@ -28,9 +28,9 @@ And her father says "it's new to you."
 
 It always gets one and you can hear it go along the seats.
 
-The laugh's such an easy laugh. You feel ever so wise. Miranda's a goose and he's an old man who *knows* and everybody in the place is sitting up there with him because of course they've met people. They've been in the parking lot. There's a clever man who took the line for the front of a book about how dreadful it was all going to be and ever since then nobody can say "brave new world" without lifting one side of their mouth.
+That's such an easy laugh. You feel ever so wise. Miranda's a goose and he's an old man who *knows* and everybody in the place is sitting up there with him because of course they've met people. They've been in the parking lot. There's a clever man who took the line for the front of a book about how dreadful it was all going to be and ever since then nobody can say "brave new world" without lifting one side of their mouth.
 
-But I went to see it once with a woman who'd just had eleven months on a ward by herself with a door that sucked shut. She hadn't got any blood cells or something like that and people had only been able to look in at her through a glass. The woman was the first time that she'd been out and she didn't laugh. When the girl said it she took hold of my wrist and I looked around and she wasn't even watching the stage. The woman had turned about and she was looking at the *rows.* There was a man eating a mint. There was somebody asleep with his mouth open and there were about four hundred of them with the light on their faces.
+But I went to see it once with a woman who'd just had eleven months on a ward by herself with a door that sucked shut. She hadn't got any blood cells or something like that and people had only been able to look in at her through a glass. That was the first time that she'd been out and she didn't laugh. When the girl said it she took hold of my wrist and I looked around and she wasn't even watching the stage. The woman had turned about and she was looking at the *rows.* There was a man eating a mint. There was somebody asleep with his mouth open and there were about four hundred of them with the light on their faces.
 
 "Oh she's right" she said to me.
 
