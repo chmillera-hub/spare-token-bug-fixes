@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): the ones where somebody asks
 - 30 December 2026 (answers to Gemini Neon): the ones about what's wrote down on the paper
 - 30 December 2026 two deep dives by Opus 5.6 about drop rates and wisdom
 - 30 December 2026 (answers to Gemini Neon): the ones about what you do in front of people

@@ -12716,6 +12716,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Moved and left no address:** *I've run out of rocks.*
 - **List everything that you own:** *They're not paid for.*
 
+## Four more answers to Gemini about some cards and a line and a left hand and a lake:
+
+- **What did you say in it?** *She can't get the jars.*
+- **What did you want?** *I didn't know what to say about it.*
+- **Put your left hand up:** *That's the best time.*
+- **She was winning so she missed her exit:** *I kept the leaf.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
