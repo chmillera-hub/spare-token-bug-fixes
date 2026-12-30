@@ -12624,6 +12624,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Fourpence on the first of the month:** *It's only a kid on a bike.*
 - **He only looks in when I'm asleep:** *He knows your shoes.*
 
+## a novel an hour next to two videos a day:
+
+- **Would you rather have a novel an hour or two videos a day?:** *You can't make a door to a room that isn't there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
