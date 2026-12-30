@@ -1,3 +1,6 @@
+### 12:48 PM CST · <a name="the-friend-who-still-walks-home-that-way-index-a"></a>[The Friend Who Still Walks Home That Way](the-friend-who-still-walks-home-that-way.md#the-friend-who-still-walks-home-that-way-index-b)
+An after-school activity can take the only time old friends have to talk. Who owes an explanation to the child who stayed put?
+
 ### 12:41 PM CST · <a name="the-price-of-a-knock-downstairs-index-a"></a>[The Price of a Knock Downstairs](the-price-of-a-knock-downstairs.md#the-price-of-a-knock-downstairs-index-b)
 What would it cost an owner to give the caretaker’s family the use of their apartment on a night off?
 
