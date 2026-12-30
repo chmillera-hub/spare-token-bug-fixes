@@ -1,3 +1,6 @@
+### 3:43 PM CST · <a name="how-many-youtube-views-is-a-novel-an-hour-worth-index-a"></a>[How Many YouTube Views Is a Novel an Hour Worth?](how-many-youtube-views-is-a-novel-an-hour-worth.md#how-many-youtube-views-is-a-novel-an-hour-worth-index-b)
+I’d take the library. There’s one job, though, for which I’d trade a considerable part of it for forty-five seconds of film. A soldier keeps looking to his left.
+
 ### 3:43 PM CST · <a name="i-think-they-sleep-very-well-index-a"></a>[I Think They Sleep Very Well](i-think-they-sleep-very-well.md#i-think-they-sleep-very-well-index-b)
 A neighborhood wins a campaign for quiet. What can the people sleeping soundly on the street side of the building hear from the alley?
 
