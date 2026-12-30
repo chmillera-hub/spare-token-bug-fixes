@@ -12384,6 +12384,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Go on for another fifteen minutes:** *I had my suitcase out on the bed.*
 - **The bag on his back:** *that's a good one.*
 
+## a lonely old lady with three people downstairs and a carpet man with eighty thousand books:
+
+- **Not a creature but the butcher:** *does it get you in the hands?*
+- **It's all on my key ring:** *I can't get the next part.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
