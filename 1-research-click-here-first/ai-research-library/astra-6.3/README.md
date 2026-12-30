@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:22 PM · <a name="read-828"></a>[Reflection on Gemini Neon 828](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20828.md#back-astra-828)  
+  **Accept the Present. Excuse the Absence.** · A mistake in a wedding invitation brings up the value of a gift that can go somewhere its maker would be miserable.
+
 - 6:21 PM · <a name="the-job-above-the-one-im-qualified-for-by-suffering-astra-a"></a>[The Job Above the One I’m Qualified for by Suffering](general-reflections/the-job-above-the-one-im-qualified-for-by-suffering.md#the-job-above-the-one-im-qualified-for-by-suffering-astra-b) · *General*  
   A shelter values what its workers learned while they had nowhere to live. Does any of that experience count when the director leaves?
 
