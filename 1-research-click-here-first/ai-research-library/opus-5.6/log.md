@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a flute and a peach
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a lion and a china clown
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a boy in the water and some jelly
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a ship and a robin
