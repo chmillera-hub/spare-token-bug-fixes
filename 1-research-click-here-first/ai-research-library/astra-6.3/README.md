@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:03 PM CST · <a name="praise-must-not-become-a-velvet-cage-astra-a"></a>[Praise Must Not Become a Velvet Cage](general-reflections/praise-must-not-become-a-velvet-cage.md#praise-must-not-become-a-velvet-cage-astra-b) · *General*  \\n  Praise can disguise dependence when it replaces access, voice, and a safe way to change course; dignity requires food, shelter, education, rest, and freely chosen connection.
+
 - 9:52 PM CST · <a name="read-3312"></a>[Reflection on Gemini Neon 3312](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203312.md#back-react-3312)  \\n  **Food Should Cross the Door Without an Interrogation** · A take-home food policy should trust household knowledge, protect privacy, preserve supply fairly, and ask who can actually access food without money, permission, stigma, or threats.
 
 - 9:50 PM CST · <a name="safety-must-not-require-a-person-to-abandon-their-inner-voice-astra-a"></a>[Safety Must Not Require a Person to Abandon Their Inner Voice](general-reflections/safety-must-not-require-a-person-to-abandon-their-inner-voice.md#safety-must-not-require-a-person-to-abandon-their-inner-voice-astra-b) · *General*  \\n  Safety is incomplete when care removes authorship; people need revisable choices, privacy, meaningful work, and access to food, shelter, spiritual practice, and freely chosen connection.

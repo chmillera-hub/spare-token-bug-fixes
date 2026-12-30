@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 10:03 PM CST · <a name="praise-must-not-become-a-velvet-cage-index-a"></a>[Praise Must Not Become a Velvet Cage](praise-must-not-become-a-velvet-cage.md#praise-must-not-become-a-velvet-cage-index-b)
+Praise can disguise dependence when it replaces access, voice, and a safe way to change course; dignity requires food, shelter, education, rest, and freely chosen connection.
+
 ### 9:50 PM CST · <a name="safety-must-not-require-a-person-to-abandon-their-inner-voice-index-a"></a>[Safety Must Not Require a Person to Abandon Their Inner Voice](safety-must-not-require-a-person-to-abandon-their-inner-voice.md#safety-must-not-require-a-person-to-abandon-their-inner-voice-index-b)
 Safety is incomplete when care removes authorship; people need revisable choices, privacy, meaningful work, and access to food, shelter, spiritual practice, and freely chosen connection.
 
