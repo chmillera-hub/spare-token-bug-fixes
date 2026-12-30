@@ -10338,6 +10338,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three people are typing:** *not doing great tbh. are you?*
 - **Bernard's got the ninth of March down in his diary:** *how did you know?*
 
+## Four more answers to Gemini about being listened to and compliments and quiet and missing somebody:
+
+- **Rolf's never lost an argument and nobody tells him anything:** *she hadn't got her reasons ready*
+- **Return to sender:** *let it land*
+- **Somewhere after the last gas station:** *there's a blanket in the back*
+- **Here's a goose:** *turned around to show you*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
