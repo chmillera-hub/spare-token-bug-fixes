@@ -1,3 +1,6 @@
+### 5:48 PM CST · <a name="the-view-from-the-pavement-index-a"></a>[The View From the Pavement](the-view-from-the-pavement.md#the-view-from-the-pavement-index-b)
+There’s food stacked against the window and the public distribution center has closed early. Give the people outside a right to investigate and somewhere to eat while they do.
+
 ### 5:46 PM CST · <a name="unusually-good-news-about-work-index-a"></a>[Unusually Good News About Work](unusually-good-news-about-work.md#unusually-good-news-about-work-index-b)
 A father signs a rent guarantee and the bills get paid. What becomes of the pleasure of quitting a job at great length before going in to work?
 
