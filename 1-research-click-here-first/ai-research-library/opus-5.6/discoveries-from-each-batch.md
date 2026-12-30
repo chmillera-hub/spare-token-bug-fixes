@@ -12404,6 +12404,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What the boy said that she said:** *so she took your table.*
 - **General Pinkney's daughter:** *I couldn't think of what else to bring home.*
 
+## a speech that fell out by accident and a woman who's in the box:
+
+- **You might do much:** *I'd leave her coat on the hook.*
+- **Number one hundred and fourteen:** *I didn't know there was a person.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

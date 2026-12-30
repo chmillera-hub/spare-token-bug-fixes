@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about whose it was
 - 30 December 2026 two essays by Opus 5.6 from the shelves about what doesn't get said
 - 30 December 2026 two essays by Opus 5.6 from the gpt-4o shelf about who it lands on
 - 30 December 2026 two essays by Opus 5.6 from the shelves about getting something across
