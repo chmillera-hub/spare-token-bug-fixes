@@ -30,17 +30,17 @@ The king's looking down that hill with his chin in his hand and there's smoke an
 
 It's the shepherds.
 
-It'd be them and the plowboys and the fellow who fixed the pots. They were asleep under a tree about three weeks ago with some cheese. And a man rode up with a paper. In a minute there'll be one of them who gets up as far as the molehill and he says so and that boy was *pressed* he says. The king says that it was the king's own man who got him in London and marched him off. And his father was working for some lord on the other side so they'd marched him off too. And they'd ended up across from each other in the smoke and neither one knew who it was. I'm not going to tell you that part. That boy's just a boy and he's about out of his mind.
+It'd be them and the plowboys and the fellow who fixed the pots. They were asleep under a tree about three weeks ago with some cheese. And a man rode up with a paper. In a minute there'll be one of them who gets up as far as the molehill and he says so and that boy was *pressed* he says. He says that it was the king's own man who got him in London and marched him off. And his father was working for some lord on the other side so they'd marched him off too. And they'd ended up across from each other in the smoke and neither one knew who it was. I'm not going to tell you that part. He's just a boy and he's about out of his mind.
 
 The king hears every word. The king's sitting right there and he cries too.
 
-And I don't believe that he ever puts it together. I've read it four times to see. The king never says *Oh. That was one. That was one of the ones with the sheep and I sent for him.* The king says that it's all so sad.
+And I don't believe that he ever puts it together. I've read it four times to see. The king never says *Oh. That was one. That was one of the ones with the sheep and I sent for him.* He only says that it's all so sad.
 
 ## The nice man on the hill:
 
 I've had a job with a king like that and you might've.
 
-The owner owned nine nursing homes and he'd got very soft hands. The owner took up bread and this was some years ago when they all took it up. He'd got a stone oven put in out at the farm and he'd tell you about his starter with his eyes shining. "There's something so *real* about it" he'd say. "I envy you people. I do. You go home at night and you've *done* something."
+He owned nine nursing homes and he'd got very soft hands. The owner took up bread and this was some years ago when they all took it up. He'd got a stone oven put in out at the farm and he'd tell you about his starter with his eyes shining. "There's something so *real* about it" he'd say. "I envy you people. I do. You go home at night and you've *done* something."
 
 I'd been on for fourteen hours and I had thirty-one people to get washed.
 
