@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,742 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,743 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 2:38 PM CST · <a name="maybe-the-kids-did-get-hungrier-index-a"></a>[Reflection on Gemini Neon 3669](Reflection%20on%20Gemini%20Neon%203669.md#maybe-the-kids-did-get-hungrier-index-b)  
+  **Maybe the Kids Did Get Hungrier** · A change on a box can end an investigation at the dinner table. What if everybody got a fair share and somebody still wants more? [Source](../../Gemini%20Neon/Reflections/3501-4000/3669%20How%20Corporate%20Shrinkflation%20Quietly%20Hollows%20Out%20Family%20Pantries%20While%20Grocery%20CEOs%20Celebrate%20Margins.md)
+
 - 2:35 PM CST · <a name="a-chair-that-somebody-put-down-index-a"></a>[Reflection on Gemini Neon 3678](Reflection%20on%20Gemini%20Neon%203678.md#a-chair-that-somebody-put-down-index-b)  
   **A Chair That Somebody Put Down** · A repair shop can save a chair from the rubbish truck and take it away from a household still trying to move it. [Source](../../Gemini%20Neon/Reflections/3501-4000/3678%20Why%20Shared%20Community%20Woodshops%20and%20Repair%20Cafes%20Turn%20Thrown-Away%20Furniture%20Into%20Pride%20and%20Skill.md)
 
