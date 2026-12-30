@@ -12565,6 +12565,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A man with a string of boots:** *My arm hurts.*
 - **He'd told her that she was a nut:** *I'm scared of about nine things.*
 
+## the depth of a gutter and a very short letter:
+
+- **How deep is the gutter?:** *You'd have to turn sideways.*
+- **Is it too short?:** *It's that I'd laughed.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
