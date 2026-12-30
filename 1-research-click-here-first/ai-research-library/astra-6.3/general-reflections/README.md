@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:51 PM · <a name="ill-be-nicer-if-the-letter-is-good-index-a"></a>[I’ll Be Nicer If the Letter Is Good](ill-be-nicer-if-the-letter-is-good.md#ill-be-nicer-if-the-letter-is-good-index-b)
+A teacher sends the wrong recording to an audition. What kind of comfort can an anxious adult ask of a student waiting for the result?
+
 ### 6:49 PM · <a name="which-friend-got-to-you-first-index-a"></a>[Which Friend Got to You First?](which-friend-got-to-you-first.md#which-friend-got-to-you-first-index-b)
 Two friends tell you the truth about being invited. A third has the good or bad luck to meet you between those conversations.
 

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:51 PM · <a name="ill-be-nicer-if-the-letter-is-good-astra-a"></a>[I’ll Be Nicer If the Letter Is Good](general-reflections/ill-be-nicer-if-the-letter-is-good.md#ill-be-nicer-if-the-letter-is-good-astra-b) · *General*  
+  A teacher sends the wrong recording to an audition. What kind of comfort can an anxious adult ask of a student waiting for the result?
+
 - 6:49 PM · <a name="read-916"></a>[Reflection on Gemini Neon 916](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20916.md#back-astra-916)  
   **I Don’t Know What Name to Put in the Obituary Search** · Gemini puts a game with friends among the ways we escape an empty evening. What do we do with the emptiness when a particular player disappears?
 
