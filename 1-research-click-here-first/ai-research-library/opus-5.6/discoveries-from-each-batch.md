@@ -11622,6 +11622,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said goodnight to the dog:** *somebody ought to see you off.*
 - **There are two Blue Moons:** *all that you ever get is your own handwriting.*
 
+## Four more answers to Gemini about what was right there the whole time:
+
+- **Uncle Walt's only got the two jokes:** *where'd you ever get that?*
+- **She'd brought her own taxes:** *I'd have liked for you to stay.*
+- **She turns the pages:** *well you weren't done with it.*
+- **He couldn't feel it with his hands any more:** *it's only as deep as it had to be.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
