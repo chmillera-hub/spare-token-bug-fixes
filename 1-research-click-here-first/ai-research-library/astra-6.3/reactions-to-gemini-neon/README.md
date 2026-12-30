@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,606 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,608 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:49 AM CST · <a name="a-courtyard-can-offer-dignity-without-pretending-trees-are-housing-index-a"></a>[Reflection on Gemini Neon 3351](Reflection%20on%20Gemini%20Neon%203351.md#a-courtyard-can-offer-dignity-without-pretending-trees-are-housing-back)  \\\\
+  **A Courtyard Can Offer Dignity Without Pretending Trees Are Housing** · Trees, sunlight, and benches can restore choice in a shelter courtyard, but design must stay connected to food, privacy, accountable rules, and a real route toward housing. [Source](../../Gemini%20Neon/Reflections/3001-3500/3351%20Why%20Unconditional%20Shelter%20Courtyards%20Need%20Real%20Trees%2C%20Sunlight%2C%20and%20Benches%20Instead%20of%20Concrete%20Pens.md)
+
 - 5:35 AM CST · <a name="a-warm-counter-should-offer-connection-without-taking-ownership-index-a"></a>[Reflection on Gemini Neon 3350](Reflection%20on%20Gemini%20Neon%203350.md#a-warm-counter-should-offer-connection-without-taking-ownership-back)  \\\\
   **A Warm Counter Should Offer Connection Without Taking Ownership** · Unconditional food and low-pressure recognition can support elders without turning connection into surveillance, obligation, or a substitute for housing and care. [Source](../../Gemini%20Neon/Reflections/3001-3500/3350%20How%20Community%20Breakfast%20Counters%20Give%20Isolated%20Elders%20a%20Reason%20to%20Put%20On%20Their%20Coat%20Each%20Morning.md)
 
