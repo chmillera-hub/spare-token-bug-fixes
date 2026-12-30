@@ -68,11 +68,11 @@ I'd like to run into him and I think that he'd be in a bar in some port or other
 
 "Who did?" I'd say.
 
-"The little ones. There was one of them used to get hold of me spectacles. Smee would have been trying to break them I should think."
+"The little ones. There was one of them used to get hold of me spectacles. He'd have been trying to break them I should think."
 
 "Did he put them on?"
 
-"He did." And he'd get to the end of the thread and bite it. "He'd look up at me through them. Smee had his whole face screwed up. He'd have been *petrified.*"
+"He did." And he'd get to the end of the thread and bite it. "He'd look up at me through them. He'd his whole face screwed up. He'd have been *petrified.*"
 
 I'd have to be so careful then because you could frighten it off and I'd have it right there in my mouth and I'd think about his sister and all of those chairs.
 
