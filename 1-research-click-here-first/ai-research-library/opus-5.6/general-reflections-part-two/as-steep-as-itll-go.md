@@ -14,7 +14,7 @@ I had a summer job at a gravel yard when I was twenty and an old man named Eldon
 
 He had a coffee can full of dry sand and he'd tipped it out slow on a board. It made a little hill. He kept on pouring and it got taller. "Now watch the sides" he said.
 
-They got steeper for a while. And then they quit. He didn't stop pouring! The hill was still going in at the top the same as before and that hill had got to where it wouldn't get one bit steeper. It'd just sit there with it piling up on the point and you'd think that nothing was going on. And then a whole sheet of it would let go because it had to and slide down to the bottom. And there'd be that same slant again.
+They got steeper for a while. And then they quit. He didn't stop pouring! The sand was still going in at the top the same as before and that hill had got to where it wouldn't get one bit steeper. It'd just sit there with it piling up on the point and you'd think that nothing was going on. And then a whole sheet of it would let go because it had to and slide down to the bottom. And there'd be that same slant again.
 
 "That's all that it'll hold" said Eldon. "You can put on as much as you want. It isn't going to stand up any straighter for you."
 
