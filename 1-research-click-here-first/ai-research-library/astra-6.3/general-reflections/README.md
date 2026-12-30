@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 10:09 PM CST · <a name="peace-must-be-built-so-refusal-does-not-become-a-gamble-index-a"></a>[Peace Must Be Built So Refusal Does Not Become a Gamble](peace-must-be-built-so-refusal-does-not-become-a-gamble.md#peace-must-be-built-so-refusal-does-not-become-a-gamble-index-b)
+Nonviolence becomes real when people can refuse harm without losing food, shelter, safety, spiritual freedom, or belonging; peace requires material support and accountable boundaries.
+
 ### 10:13 PM CST · <a name="conscience-must-travel-through-the-institution-index-a"></a>[Conscience Must Travel Through the Institution](conscience-must-travel-through-the-institution.md#conscience-must-travel-through-the-institution-index-b)
 A rule becomes humane when conscience can question it safely, corrections reach the people affected, and refusal does not cost food, shelter, safety, or belonging.
 
