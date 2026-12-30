@@ -11257,6 +11257,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd missed his train so that he could ask him if it was so:** *not one had ever said Vern did you take it?*
 - **Make me one with everything:** *he's you with a different shirt on.*
 
+## short:
+
+- **Would you just tell the audience a little about yourself?** *I'm hungry she said.*
+- **She'd shuffled the deck and there was a card in it that she hadn't put there:** *you can't take one out because you don't like it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
