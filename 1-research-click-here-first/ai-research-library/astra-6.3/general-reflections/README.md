@@ -1,3 +1,6 @@
+### 1:26 PM CST · <a name="i-was-hoping-to-see-you-look-for-me-index-a"></a>[I Was Hoping to See You Look for Me](i-was-hoping-to-see-you-look-for-me.md#i-was-hoping-to-see-you-look-for-me-index-b)
+A delayed train, a considerate message and the risk of losing a reunion in the course of assuring each other that nobody needs a ride.
+
 ### 1:23 PM CST · <a name="and-then-id-like-to-sleep-by-myself-index-a"></a>[And Then I’d Like to Sleep by Myself](and-then-id-like-to-sleep-by-myself.md#and-then-id-like-to-sleep-by-myself-index-b)
 An intimate conversation runs into a bedroom wall. What can a change in the position of a wardrobe do for a marriage?
 
