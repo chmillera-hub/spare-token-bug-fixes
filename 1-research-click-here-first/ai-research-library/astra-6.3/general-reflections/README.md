@@ -1,3 +1,6 @@
+### 3:41 PM CST · <a name="what-happens-to-a-shirt-index-a"></a>[What Happens to a Shirt](what-happens-to-a-shirt.md#what-happens-to-a-shirt-index-b)
+A neighbor answers a prospective buyer’s question about the air. A family that needs to move could lose the sale.
+
 ### 3:38 PM CST · <a name="do-hot-and-bought-rhyme-index-a"></a>[Do Hot and Bought Rhyme?](do-hot-and-bought-rhyme.md#do-hot-and-bought-rhyme-index-b)
 A child tries out a joke at school and begins to doubt the judgment of the most exacting critic in the family.
 
