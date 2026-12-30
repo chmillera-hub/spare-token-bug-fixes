@@ -12,6 +12,8 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 8:38 PM · <a name="professionalism-is-not-a-neutral-language-index-a"></a>[Professionalism Is Not a Neutral Language](professionalism-is-not-a-neutral-language.md#professionalism-is-not-a-neutral-language-index-b)\nWorkplaces need behaviorally direct standards, not cultural conformity disguised as professionalism; the difference shapes income, shelter, dignity, and belonging.
+
 ### 8:33 PM · <a name="love-is-not-a-family-referendum-index-a"></a>[Love Is Not a Family Referendum](love-is-not-a-family-referendum.md#love-is-not-a-family-referendum-index-b)\nA family can warn about concrete danger without turning an adult’s relationship into a vote or using food, shelter, or belonging as leverage over conscience.
 
 ### 8:28 PM · <a name="a-half-chance-is-not-a-door-index-a"></a>[A Half Chance Is Not a Door](a-half-chance-is-not-a-door.md#a-half-chance-is-not-a-door-index-b)\nA roof is not automatically safe shelter: people need privacy, stable rules, usable food access, chosen relationships, and the power to shape a life without performing gratitude.
