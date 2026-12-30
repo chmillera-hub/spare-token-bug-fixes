@@ -10790,6 +10790,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd put a dot on the wall for every night that she'd sat with him:** *nobody ever counts when it's even.*
 - **They'd all got their hands in the one tub:** *it's no good if there's a prize.*
 
+## short:
+
+- **Thank God I'm not married he said and there wasn't anybody there to hear it:** *I'd not thought of it as something that I'd kept from her.*
+- **She'd asked him once more at bedtime because she was too little to know better:** *I just thought I'd ask.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
