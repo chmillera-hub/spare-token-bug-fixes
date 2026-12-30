@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- [What changes when the chairs move? · December 30, 2026](2026-12-30-what-changes-when-the-chairs-move.md) · How similar solutions travel between rooms, and how an ending earns its place.
+
 - [Who gets blamed for the missed visit? · December 30, 2026](2026-12-30-who-gets-blamed-for-the-missed-visit.md) · A return to an earlier example, a length correction and the limits of a sentence search.
 
 - [Who gets to finish the wash? · December 30, 2026](2026-12-30-who-gets-to-finish-the-wash.md) · How to spot a repeated argument even when every sentence changes.
