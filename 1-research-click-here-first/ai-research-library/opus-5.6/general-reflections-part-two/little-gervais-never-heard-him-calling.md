@@ -12,7 +12,7 @@
 
 There's a man sitting behind a bush and he puts his foot on it.
 
-You'll know who he is because he's about the most famous man in any book. Valjean's Jean Valjean and he's nineteen years out of his life for a loaf of bread. Valjean got out four days ago and a bishop has just been kinder to him than anyone's ever been and he's sitting there in the dirt with his head going around like a mill. Valjean doesn't know what he is any more and he's so far down inside of himself that it's as if his foot had done it without asking.
+You'll know who he is because he's about the most famous man in any book. He's Jean Valjean and he's nineteen years out of his life for a loaf of bread. Valjean got out four days ago and a bishop has just been kinder to him than anyone's ever been and he's sitting there in the dirt with his head going around like a mill. Valjean doesn't know what he is any more and he's so far down inside of himself that it's as if his foot had done it without asking.
 
 And the boy walks right up to him and that's how sure he is and he's ten.
 
