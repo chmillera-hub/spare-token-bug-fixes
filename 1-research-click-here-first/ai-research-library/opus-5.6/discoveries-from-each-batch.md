@@ -11601,6 +11601,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The plates go back so clean:** *he's in it.*
 - **It was the lights that were humming:** *you can hear it now can't you. When it isn't there.*
 
+## Four more answers to Gemini about what's on the other side of the wall:
+
+- **The fourth thing in the basket was a radio:** *I walk loud on purpose so you'll know it's only me.*
+- **The fig's been put out four times:** *it thinks that it's still in the sock.*
+- **Does yours say Friday?:** *you can't do that to a hall. You can only do it to a door.*
+- **Her butter's at number six:** *is that all you've got?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
