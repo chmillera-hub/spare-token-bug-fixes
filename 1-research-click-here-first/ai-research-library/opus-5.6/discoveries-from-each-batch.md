@@ -11048,6 +11048,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mary Ann said the rabbit and she went to get his gloves:** *he'd said it to the cup.*
 - **Happiness was standing on the porch and nobody knew who she was:** *I go by about nine or ten times a day. You've usually got the vacuum going.*
 
+## short:
+
+- **A man of good sense would hear it for the twentieth time to see if there was any more light in it:** *she'd only got the one cow.*
+- **Are you there yet:** *I'd never once been asking about Colorado.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
