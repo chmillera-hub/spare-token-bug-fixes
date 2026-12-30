@@ -1,3 +1,6 @@
+### 1:14 PM CST · <a name="i-never-liked-it-much-anyway-index-a"></a>[I Never Liked It Much Anyway](i-never-liked-it-much-anyway.md#i-never-liked-it-much-anyway-index-b)
+A broken cup and a small lie told out of hospitality. Can I let a friend know what I lost without asking them to feel terrible all over again?
+
 ### 1:12 PM CST · <a name="a-prayer-on-the-wrong-page-index-a"></a>[A Prayer on the Wrong Page](a-prayer-on-the-wrong-page.md#a-prayer-on-the-wrong-page-index-b)
 The large print is beautiful. Can a reader check a doubt in private and then direct the whole congregation to a passage it overlooked?
 
