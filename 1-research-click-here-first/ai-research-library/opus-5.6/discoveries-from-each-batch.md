@@ -11685,6 +11685,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **This potato looks just like you:** *still alive?*
 - **I wanted to be in the canoe:** *you could just hand me a paddle.*
 
+## Four more answers to Gemini about what you can let go of:
+
+- **The boy who brought the ice stayed:** *there isn't any way to be good at it.*
+- **He kept on looking for the shutoff:** *let it run.*
+- **They gave her nap a nine:** *you lost some on the dismount.*
+- **You can borrow mine:** *it's so somebody knows what you like.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
