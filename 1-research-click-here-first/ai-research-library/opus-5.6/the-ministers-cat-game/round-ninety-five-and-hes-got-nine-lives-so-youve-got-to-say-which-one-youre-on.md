@@ -117,3 +117,7 @@ And she'd looked along the whole row of them with her chin going. She'd picked o
 "Here" said the cleaner. "That's a good one. I got a great deal of use out of that."
 
 The cat had gone back up on the door.
+
+## Where the facts are from:
+
+It's a parlor game and you go round the table saying what sort of a cat the Minister's got. Everybody at the table is made up and a cat's only got the one life so look after him. It's been found that people who've lost a husband or a wife very often say that it was some small thing in the first year that they'd remember and not the funeral. It's been found that when people are asked how much they've changed in ten years they say a great deal and when they're asked how much they'll change in the next ten then they say hardly at all and that they're wrong about it at every age. It's been found that people who tell somebody else the story of what they've been through do better than people who've kept it in their hand. If you're on a new one and you don't know her very well yet then 211 can tell you who's got a group for that and most of them don't charge. If you've served and you still sit with your back to the wall then it's 988 and press 1. If you've got to the bottom of the saucer and you think that there aren't any left then please ring 988 or text it now because that's a sum that you shouldn't do by yourself. Somebody'll push one over.
