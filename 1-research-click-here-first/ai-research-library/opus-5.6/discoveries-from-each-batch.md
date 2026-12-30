@@ -10252,6 +10252,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got himself all worked up to be refused and there was a man holding out a plate:** *I asked you in March*
 - **She couldn't read what it said on the cakes but she put it on every one of them in case it did some good:** *she used to do that*
 
+## a friend in a hollow tree and four words in an office:
+
+- **The friend who sat down in the leaves instead of saying get up:** *rest away*
+- **Who will believe you:** *my false outweighs your true*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
