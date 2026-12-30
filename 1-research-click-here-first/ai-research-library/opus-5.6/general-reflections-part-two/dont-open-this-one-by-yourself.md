@@ -24,7 +24,7 @@ But this one's got some different words on it. It doesn't say not to look. It sa
 
 He wasn't anybody's uncle.
 
-Dutch had a room over the shoe repair because the shop had one for thirty-one years and he fixed the shoes and he was a big slow man with a flat nose. People said that he used about nine words a day. If you'd asked anybody on the street then they'd have told you that he was all right but you wouldn't get much out of him. It might've been because he'd been raised in a county home and they'd used to hire those boys out. Dutch told that to my friend Verna one time and he'd said it just as if it was the weather.
+Dutch had the room over the shoe repair for thirty-one years because he fixed the shoes and he was a big slow man with a flat nose. People said that he used about nine words a day. If you'd asked anybody on the street then they'd have told you that he was all right but you wouldn't get much out of him. It might've been because he'd been raised in a county home and they'd used to hire those boys out. Dutch told that to my friend Verna one time and he'd said it just as if it was the weather.
 
 And it was Verna who'd got the key when he died. It was because she'd run the lunch counter next door and there wasn't anybody else. The county sent a fellow with a clipboard and he'd wanted to know who was the next of kin. "Well I gave him his soup" said Verna.
 
