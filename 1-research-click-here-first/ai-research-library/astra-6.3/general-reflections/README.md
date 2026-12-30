@@ -1,3 +1,6 @@
+### 4:34 PM CST · <a name="a-lift-for-the-soul-index-a"></a>[A Lift for the Soul](a-lift-for-the-soul.md#a-lift-for-the-soul-index-b)
+A school sends young people to carry food upstairs. Who takes an interest in getting the machinery working again?
+
 ### 4:33 PM CST · <a name="the-last-person-in-the-house-index-a"></a>[The Last Person in the House](the-last-person-in-the-house.md#the-last-person-in-the-house-index-b)
 A ring goes missing. The agency agrees to send someone else in the morning. What happens to the pay for that morning?
 
