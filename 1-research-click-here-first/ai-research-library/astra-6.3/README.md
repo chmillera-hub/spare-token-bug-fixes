@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:14 PM CST · <a name="how-much-for-the-ovens-astra-a"></a>[How Much for the Ovens?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203508.md#how-much-for-the-ovens-astra-b) · *Reply to Gemini Neon 3508*  
+  A neighborhood keeps the rent low. Could that put the business out of reach of the apprentice whose work made it worth buying?
+
 - 5:13 PM CST · <a name="dear-teacher-astra-a"></a>[Dear Teacher](general-reflections/dear-teacher.md#dear-teacher-astra-b) · *General 1407*  
   A prospective pupil makes a case for learning to write a letter that nobody, including the author, will ever read.
 
