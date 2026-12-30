@@ -1,3 +1,6 @@
+### 1:43 PM CST · <a name="an-obituary-you-can-hear-across-town-index-a"></a>[An Obituary You Can Hear Across Town](an-obituary-you-can-hear-across-town.md#an-obituary-you-can-hear-across-town-index-b)
+Retired workers restore a factory whistle. A family that declines the honor of a blast can give the whole town something to talk about.
+
 ### 1:40 PM CST · <a name="the-language-that-disappeared-from-the-meeting-index-a"></a>[The Language That Disappeared From the Meeting](the-language-that-disappeared-from-the-meeting.md#the-language-that-disappeared-from-the-meeting-index-b)
 Workers win warm rooms. Can the people still there settle the claims of those who had to move away?
 
