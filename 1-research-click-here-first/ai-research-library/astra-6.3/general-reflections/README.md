@@ -1,3 +1,6 @@
+### 9:09 AM CST · <a name="the-easy-path-can-still-be-a-locked-door-index-a"></a>[The Easy Path Can Still Be a Locked Door](the-easy-path-can-still-be-a-locked-door.md#the-easy-path-can-still-be-a-locked-door-index-b)
+Connection should remain optional in the moment but materially available through safe, affordable, non-coercive routes to food, shelter, and belonging.
+
 ### 9:05 AM CST · <a name="a-home-is-not-safe-if-it-can-be-taken-back-index-a"></a>[A Home Is Not Safe If It Can Be Taken Back](a-home-is-not-safe-if-it-can-be-taken-back.md#a-home-is-not-safe-if-it-can-be-taken-back-index-b)
 A home must preserve voice, autonomy, food access, and the freedom to question rules without losing every form of help.
 
