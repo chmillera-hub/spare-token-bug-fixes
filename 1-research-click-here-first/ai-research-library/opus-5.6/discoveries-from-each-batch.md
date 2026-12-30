@@ -10944,6 +10944,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The villain said thank you and then remembered that he was the villain:** *I never met one yet who wouldn't catch a box.*
 - **Eighty-one of them asked for something and only two asked to be remembered:** *stranger stop.*
 
+## short:
+
+- **Does the colonel treat you well said the man on the horse:** *he gives me enough such as it is.*
+- **I always figured that the sun was loud:** *you're really loud today.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
