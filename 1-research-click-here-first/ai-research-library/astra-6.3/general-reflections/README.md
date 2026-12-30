@@ -1,3 +1,6 @@
+### 5:37 PM CST · <a name="i-move-that-we-strike-the-word-comfortably-index-a"></a>[I Move That We Strike the Word Comfortably](i-move-that-we-strike-the-word-comfortably.md#i-move-that-we-strike-the-word-comfortably-index-b)
+A congregation owns apartments and helps people pay rent. The confidentiality it rightly promises tenants calls for a correction to the minutes.
+
 ### 5:35 PM CST · <a name="an-opinion-about-marriage-index-a"></a>[An Opinion About Marriage](an-opinion-about-marriage.md#an-opinion-about-marriage-index-b)
 A couple living apart can have ample privacy on visits and still miss the ease of reading in a heap. What belongs in the lounge?
 
