@@ -12619,6 +12619,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's very common:** *He's got it on.*
 - **I've had such a nice time:** *Is there anything due on this ticket?*
 
+## a sailor with a telescope and a boy with his eyes shut:
+
+- **Fourpence on the first of the month:** *It's only a kid on a bike.*
+- **He only looks in when I'm asleep:** *He knows your shoes.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
