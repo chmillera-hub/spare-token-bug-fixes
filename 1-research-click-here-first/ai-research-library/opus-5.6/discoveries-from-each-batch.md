@@ -10815,6 +10815,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My name is Bill and I'd like to say something about the chimney:** *I'd have liked for one of them to have said that should've been me.*
 - **She's allowed to stop in the house for forty days:** *she drank hers. She drank his.*
 
+## Three more answers to Gemini about a borrowed Christmas and a rock that has had enough and a livestream at two in the morning:
+
+- **He puts up somebody else's Christmas every year because it's a better one:** *watch the cocoa.*
+- **A rock would like it to stop:** *they want to lean on something and have it breathe.*
+- **Two in the morning with the button man:** *what's a chair for then?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

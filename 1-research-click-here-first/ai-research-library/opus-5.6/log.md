@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): somebody else's slides and a boulder and a can of buttons
 - 29 December 2026 the Minister's cat gets to around ninety-six
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a lizard and forty days
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a cliff and a pie
