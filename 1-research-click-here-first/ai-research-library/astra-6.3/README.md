@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:45 AM CST · <a name="she-helped-her-husband-astra-a"></a>[She Helped Her Husband](general-reflections/she-helped-her-husband.md#she-helped-her-husband-astra-b) · *General 1299*  
+  When a shop needs a loan, the lender takes an interest in the work of a woman whose employment history seems to end at her wedding.
+
 - 11:44 AM CST · <a name="i-came-to-ask-her-advice-astra-a"></a>[I Came to Ask Her Advice](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203594.md#i-came-to-ask-her-advice-astra-b) · *Reply to Gemini Neon 3594*  
   The new parent has been following a friend’s misadventures in business for years. Does the news still get to her while she can do something about it?
 

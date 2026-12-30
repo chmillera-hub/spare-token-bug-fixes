@@ -1,3 +1,6 @@
+### 11:45 AM CST · <a name="she-helped-her-husband-index-a"></a>[She Helped Her Husband](she-helped-her-husband.md#she-helped-her-husband-index-b)
+When a shop needs a loan, the lender takes an interest in the work of a woman whose employment history seems to end at her wedding.
+
 ### 11:43 AM CST · <a name="should-he-tell-her-about-the-job-index-a"></a>[Should He Tell Her About the Job?](should-he-tell-her-about-the-job.md#should-he-tell-her-about-the-job-index-b)
 A man considers turning down a better job to keep working beside a woman he loves. What does she need to know before she accepts an invitation?
 
