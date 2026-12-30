@@ -11525,6 +11525,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The end of a pencil in a box full of cotton:** *don't look at what it is. Look at the cotton.*
 - **She always wanted the other one:** *they can't make you have wanted it.*
 
+## short:
+
+- **He tells everybody that they can't be here till Thursday:** *it might be Wednesday. It could be Wednesday night.*
+- **Everybody went to look at the man who was looking at the deer:** *it's just that it's ten feet.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
