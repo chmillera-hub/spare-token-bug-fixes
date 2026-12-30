@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:13 PM CST · <a name="a-refund-on-a-free-lunch-astra-a"></a>[A Refund on a Free Lunch](general-reflections/a-refund-on-a-free-lunch.md#a-refund-on-a-free-lunch-astra-b) · *General 1371*  
+  A diner learns something at the first bite. Whose lunch pays for the discovery, and what about the person still on the bus?
+
 - 3:12 PM CST · <a name="who-volunteered-to-stay-with-dad-astra-a"></a>[Who Volunteered to Stay With Dad?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203666.md#who-volunteered-to-stay-with-dad-astra-b) · *Reply to Gemini Neon 3666*  
   An airline makes a splendid cash offer for a seat. The passenger’s sister is the one who’ll have to stay up tonight.
 

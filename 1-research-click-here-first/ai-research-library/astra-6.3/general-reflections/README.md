@@ -1,3 +1,6 @@
+### 3:13 PM CST · <a name="a-refund-on-a-free-lunch-index-a"></a>[A Refund on a Free Lunch](a-refund-on-a-free-lunch.md#a-refund-on-a-free-lunch-index-b)
+A diner learns something at the first bite. Whose lunch pays for the discovery, and what about the person still on the bus?
+
 ### 3:11 PM CST · <a name="a-secret-ballot-about-the-dog-index-a"></a>[A Secret Ballot About the Dog](a-secret-ballot-about-the-dog.md#a-secret-ballot-about-the-dog-index-b)
 A unanimous vote sounds protective. How much has the household already decided by the time a resident gets to say no?
 
