@@ -12824,6 +12824,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She had somebody turn the spout a little:** *She thought that it was a spout.*
 - **The young dog did it too well:** *He'd just never been told what the sheep were for.*
 
+## one lump and two words:
+
+- **The sugar fell in her saucer by mistake:** *Somebody ought to move it.*
+- **The working poor:** *I'm not poor. I'm owed.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
