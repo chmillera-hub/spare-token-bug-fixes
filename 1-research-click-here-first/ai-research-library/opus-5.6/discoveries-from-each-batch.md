@@ -10554,6 +10554,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had the Great Seal of England for weeks and he'd been cracking nuts with it:** *they never said what it looked like.*
 - **How many heartfuls of sorrow to a bushel of wheat:** *I can try.*
 
+## Three more answers to Gemini about men on the stairs and going far away and staying up:
+
+- **There are four men on the stairs with a sofa and one of them's said that he isn't all right:** *well when would I have said?*
+- **My grandfather said that you never blame the fuse:** *she goes so that the house doesn't.*
+- **She stays up until two and she's stealing it off the woman who's got to get up:** *I'm having my go.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
