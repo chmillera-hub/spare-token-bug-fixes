@@ -12755,6 +12755,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Just move your mouth dear:** *THURSDAY. BAD MUSIC. BRING ANYTHING.*
 - **It had quit raining twenty minutes ago:** *Looks like it might start up again.*
 
+## Four more answers to Gemini about a bench and a crate and a card and a red light:
+
+- **Forty minutes gets you to thirty percent:** *I ran out.*
+- **Dear 3B:** *Two knocks. Whenever you get settled. No rush.*
+- **I want for it to not have happened:** *It's ten minutes ago. What's he doing?*
+- **What they were both thinking at Seventh and Grand:** *It's only an arm.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
