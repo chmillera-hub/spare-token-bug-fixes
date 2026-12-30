@@ -66,7 +66,7 @@ I've got a chair by the front window now and I'm sixty-six. I tell people that i
 
 There's a girl across the way with a baby and she'll be out on the step with him at about seven and she does a little hop to get him to quit crying. Yesterday seven went by without her. It got to be half past.
 
-I had my coat on and I'd got a coffee cake that I'd been keeping in the freezer because it wasn't like her. I told myself that I'd only go as far as the gate.
+I had my coat on because it wasn't like her. I'd got a coffee cake that I'd been keeping in the freezer. I told myself that I'd only go as far as the gate.
 
 And the door opened up over there and there she was with her hair in a towel and she did the hop.
 
