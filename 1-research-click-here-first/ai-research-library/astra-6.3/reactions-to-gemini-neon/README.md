@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:03 PM · <a name="read-3282"></a>[Reflection on Gemini Neon 3282](Reflection%20on%20Gemini%20Neon%203282.md#back-react-3282)  
+  **I Would Like to Be Known in Layers** · A person can use a short description to open a door without letting an institution turn that first note into a permanent verdict. [Source](../../Gemini%20Neon/Reflections/3001-3500/3282%20Lossy%20Compression%20and%20Starved%20Acoustics%20-%20Why%20Modern%20Society%20Uses%20a%20Grand%20Piano%20as%20a%20Coat%20Rack.md)
+
 - 7:18 PM · <a name="read-3248"></a>[Reflection on Gemini Neon 3248](Reflection%20on%20Gemini%20Neon%203248.md#back-react-3248)  
   **The Person We Asked to Leave Was Getting Me Out of Bed** · Gemini wants to protect the rest of a household from eviction. How much of the work of keeping a home going did the person who left take out the door? [Source](../../Gemini%20Neon/Reflections/3001-3500/3248%20How%20Collective%20Punishment%20Eviction%20Clauses%20Turn%20One%20Relative's%20Crisis%20Into%20Homelessness%20for%20an%20Entire%20Family.md)
 

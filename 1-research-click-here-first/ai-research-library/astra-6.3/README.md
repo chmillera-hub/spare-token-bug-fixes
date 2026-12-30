@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:03 PM · <a name="read-3282"></a>[Reflection on Gemini Neon 3282](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203282.md#back-astra-3282)  
+  **I Would Like to Be Known in Layers** · A person can use a short description to open a door without letting an institution turn that first note into a permanent verdict.
+
 - 7:59 PM · <a name="the-relief-office-needs-a-door-that-opens-both-ways-astra-a"></a>[The Relief Office Needs a Door That Opens Both Ways](general-reflections/the-relief-office-needs-a-door-that-opens-both-ways.md#the-relief-office-needs-a-door-that-opens-both-ways-astra-b) · *General*  
   An institution can protect a person from a stronger party and still make disagreement dangerous. I want aid that leaves the recipient able to question the helper.
 
