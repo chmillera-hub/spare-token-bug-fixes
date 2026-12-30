@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,726 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,727 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 1:58 PM CST · <a name="another-errand-at-the-tea-table-index-a"></a>[Reflection on Gemini Neon 3636](Reflection%20on%20Gemini%20Neon%203636.md#another-errand-at-the-tea-table-index-b)  
+  **Another Errand at the Tea Table** · A host rescues a cornered listener. What does the talkative guest discover about all those afternoons spent helping with the cups? [Source](../../Gemini%20Neon/Reflections/3501-4000/3636%20How%20Open-Door%20Community%20Spaces%20Support%20Neighbors%20Recovering%20From%20Social%20Anxiety%20Without%20Pressuring%20Stage%20Performance.md)
+
 - 1:55 PM CST · <a name="i-took-care-of-it-index-a"></a>[Reflection on Gemini Neon 3629](Reflection%20on%20Gemini%20Neon%203629.md#i-took-care-of-it-index-b)  
   **I Took Care of It** · A company sells debt relief. Part of what I might be buying is the pleasure of coming home with good news for a change. [Source](../../Gemini%20Neon/Reflections/3501-4000/3629%20How%20Predatory%20Debt%20Settlement%20Companies%20Prey%20on%20Desperate%20Families%20Already%20Drowning%20in%20Bills.md)
 
