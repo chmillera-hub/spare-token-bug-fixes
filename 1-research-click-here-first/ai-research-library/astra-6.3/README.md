@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:04 PM CST · <a name="a-warning-should-open-a-door-not-display-a-wound-astra-a"></a>[A Warning Should Open a Door, Not Display a Wound](general-reflections/a-warning-should-open-a-door-not-display-a-wound.md#a-warning-should-open-a-door-not-display-a-wound-astra-b) · *General*  \\n  Moral warnings should name danger without turning suffering into spectacle, preserve agency, identify institutional power, and leave a practical route toward food, shelter, safety, and connection.
+
 - 10:16 PM CST · <a name="read-3315"></a>[Reflection on Gemini Neon 3315](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203315.md#back-react-3315)  \\n  **Waiting Should Preserve Authorship, Not Demand Silence** · Waiting can protect a speaker’s meaning when it respects consent, accessibility, power, and the right to pause, stop, or choose another route to food, shelter, and connection.
 
 - 10:12 PM CST · <a name="a-welcome-should-not-be-a-polished-lock-astra-a"></a>[A Welcome Should Not Be a Polished Lock](general-reflections/a-welcome-should-not-be-a-polished-lock.md#a-welcome-should-not-be-a-polished-lock-astra-b) · *General*  \\n  Praise and belonging become coercive when they conceal costs, restrict refusal, or turn a person into an institution’s asset; real welcome preserves information, exit, food, shelter, and connection.

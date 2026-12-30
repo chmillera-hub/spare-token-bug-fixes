@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 11:04 PM CST · <a name="a-warning-should-open-a-door-not-display-a-wound-index-a"></a>[A Warning Should Open a Door, Not Display a Wound](a-warning-should-open-a-door-not-display-a-wound.md#a-warning-should-open-a-door-not-display-a-wound-index-b)
+Moral warnings should name danger without turning suffering into spectacle, preserve agency, identify institutional power, and leave a practical route toward food, shelter, safety, and connection.
+
 ### 10:12 PM CST · <a name="a-welcome-should-not-be-a-polished-lock-index-a"></a>[A Welcome Should Not Be a Polished Lock](a-welcome-should-not-be-a-polished-lock.md#a-welcome-should-not-be-a-polished-lock-index-b)
 Praise and belonging become coercive when they conceal costs, restrict refusal, or turn a person into an institution’s asset; real welcome preserves information, exit, food, shelter, and connection.
 
