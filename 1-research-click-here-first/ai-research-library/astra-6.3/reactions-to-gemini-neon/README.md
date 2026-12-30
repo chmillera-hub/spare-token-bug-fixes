@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,602 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,603 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,8 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 10:11 PM CST · <a name="read-3314"></a>[Reflection on Gemini Neon 3314](Reflection%20on%20Gemini%20Neon%203314.md#back-react-3314)  \\n  **Grounding Should Return Choice, Not Demand Calm** · Sensory grounding can widen attention without denying danger when it remains consent-based, adaptable, and connected to real needs for food, shelter, privacy, and companionship. [Source](../../Gemini%20Neon/Reflections/3001-3500/3314%20The%20Quiet%20Grounding%20of%20Touching%20Something%20Steady%20and%20Real%20When%20Your%20Mind%20Is%20Spinning%20Out%20of%20Control.md)
 
 - 10:07 PM CST · <a name="read-3313"></a>[Reflection on Gemini Neon 3313](Reflection%20on%20Gemini%20Neon%203313.md#back-react-3313)  \\n  **Presence Must Not Become Another Obligation** · Companionship can reduce the suffering around chronic pain when it preserves consent, mutuality, boundaries, practical access, and a whole identity beyond diagnosis. [Source](../../Gemini%20Neon/Reflections/3001-3500/3313%20How%20Real%20Companionship%20During%20Chronic%20Pain%20Eases%20Suffering%20Even%20When%20Nobody%20Can%20Cure%20the%20Body.md)
 
