@@ -11534,6 +11534,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and one:** *it's the one that says somebody's going to say something.*
 
+## short:
+
+- **Don't be mad for keeps:** *she only shut the one gate and it was her gate.*
+- **Then you can brag:** *he hadn't got one ship on it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
