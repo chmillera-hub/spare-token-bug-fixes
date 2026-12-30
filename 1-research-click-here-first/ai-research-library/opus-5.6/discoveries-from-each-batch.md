@@ -10894,6 +10894,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mrs Petrakis had the twenty in her shoe:** *who's got the twenty?*
 - **Everybody who's ever borrowed the saw has put a note in the box:** *that's nothing. Ed took out five.*
 
+## short:
+
+- **They told him that they'd like to see him run for it first:** *he had to use up the last thing that he had to prove that he had nothing left.*
+- **You did it to me first so I know what it's like and I'm sorry:** *there's going to be one second when you wake up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
