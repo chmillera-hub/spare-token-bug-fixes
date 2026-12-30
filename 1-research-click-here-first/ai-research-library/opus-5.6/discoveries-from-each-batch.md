@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## A page on what a novel an hour could do:
+
+- **The end of the average reader:** books were always written for whoever there were the most of because printing cost money so a renter with an odd problem in a small county never got one.
+- **A sentence to borrow:** a page can't know anybody's heart back but it can hand somebody the words that get a conversation started with a person who can.
+- **Slow pages and fast pages:** a page that somebody's going to stand on needs checking first because one wrong deadline can cost a home and a page that only keeps somebody company can go up fast.
+
 ## A page on typewriters and term papers and chatbots:
 
 - **Nobody had noticed that she was a reader:** every word that left an office once passed through a typist who knew what was in it.
