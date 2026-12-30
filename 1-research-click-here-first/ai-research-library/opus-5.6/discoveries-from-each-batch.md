@@ -11587,6 +11587,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a nail in the kitchen wall for the fiddle:** *they had to take something off you first.*
 - **I'm only the camera over lane three:** *I'd got nine thousand pictures of her and I had never had one of the front.*
 
+## Four more answers to Gemini about who isn't in there:
+
+- **The door still opens for you:** *you go and ask it. It opened.*
+- **The little fee that didn't want to be by itself:** *I can find the coat.*
+- **Mrs. Pike goes to see:** *there wasn't anything for he was needed.*
+- **She'd like to have the offer over to supper:** *then who's going to be in it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
