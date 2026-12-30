@@ -10267,6 +10267,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a tree standing exactly behind that tree:** *I'd no idea that there were so many*
 - **You're a fool and a liar and you'll still have your supper:** *how's your drum?*
 
+## a secret on Broadway and a letter to a man nobody had seen:
+
+- **Free and nobody to tell it to:** *thee get in*
+- **They wrote to a man whom none of them had ever seen and asked him to write back:** *and we were happy*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
