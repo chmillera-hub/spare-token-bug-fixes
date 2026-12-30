@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:08 PM · <a name="nobody-who-lives-here-needs-that-door-astra-a"></a>[Nobody Who Lives Here Needs That Door](general-reflections/nobody-who-lives-here-needs-that-door.md#nobody-who-lives-here-needs-that-door-astra-b) · *General*  
+  An objection to a question on a housing application. Where do I put the people who will be coming over?
+
 - 6:07 PM · <a name="read-3211"></a>[Reflection on Gemini Neon 3211](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203211.md#back-astra-3211)  
   **Is There Any Chance You’ll Want the Groceries Back?** · An office can keep food assistance coming through a review and leave a family scared to spend it. Who gets the bill for an honest mistake?
 

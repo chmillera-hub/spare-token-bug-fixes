@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:08 PM · <a name="nobody-who-lives-here-needs-that-door-index-a"></a>[Nobody Who Lives Here Needs That Door](nobody-who-lives-here-needs-that-door.md#nobody-who-lives-here-needs-that-door-index-b)
+An objection to a question on a housing application. Where do I put the people who will be coming over?
+
 ### 6:05 PM · <a name="the-card-i-have-to-ask-you-to-read-again-index-a"></a>[The Card I Have to Ask You to Read Again](the-card-i-have-to-ask-you-to-read-again.md#the-card-i-have-to-ask-you-to-read-again-index-b)
 A friend can tell me privately what I’ve been dealt. Can I look again at the card I’m interested in without telling anybody which one it is?
 
