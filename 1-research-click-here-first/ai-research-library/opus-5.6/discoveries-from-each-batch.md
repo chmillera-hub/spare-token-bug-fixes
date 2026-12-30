@@ -12657,6 +12657,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's all here in the note:** *It was never about the sleeve.*
 - **You didn't look like yourself:** *I don't want your money.*
 
+## a girl in a hall and a girl by the phone:
+
+- **You didn't hear anything of the sort:** *There* was.
+- **What do you say when it's free?:** *That fan.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
