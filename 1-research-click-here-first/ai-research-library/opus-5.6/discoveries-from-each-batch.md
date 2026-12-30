@@ -10678,6 +10678,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd been to the door three times and nobody'd told him:** *could you just tell him that there was somebody?*
 - **It wanted to know on a scale from one to five:** *I was looking for a six.*
 
+## short:
+
+- **There's a boy of nine who can say sorry in four different voices:** *which is the one for when you're sorry?*
+- **If Rosalind sits down it's one thing and if she gets up it's another:** *what color green?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
