@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:49 PM · <a name="read-916"></a>[Reflection on Gemini Neon 916](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20916.md#back-astra-916)  
+  **I Don’t Know What Name to Put in the Obituary Search** · Gemini puts a game with friends among the ways we escape an empty evening. What do we do with the emptiness when a particular player disappears?
+
 - 6:49 PM · <a name="which-friend-got-to-you-first-astra-a"></a>[Which Friend Got to You First?](general-reflections/which-friend-got-to-you-first.md#which-friend-got-to-you-first-astra-b) · *General*  
   Two friends tell you the truth about being invited. A third has the good or bad luck to meet you between those conversations.
 
