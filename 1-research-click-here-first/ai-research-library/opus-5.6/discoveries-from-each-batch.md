@@ -10979,6 +10979,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told him to go back and Abel kept on walking:** *he's only got two things written down and he's carrying the both of them.*
 - **The two of them couldn't work out who was supposed to go in first:** *I can see by you that I'm a sweet-faced boy.*
 
+## short:
+
+- **Two old men and a baby and one of them put on a nightcap:** *nobody's told anybody. That's the big secret.*
+- **Nearly every page stops in the middle of a sentence:** *she had eggs to get.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
