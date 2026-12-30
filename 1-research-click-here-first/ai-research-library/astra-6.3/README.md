@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:03 AM CST · <a name="a-living-sentence-must-not-become-an-interrogation-index-a"></a>[Reflection on Gemini Neon 3338](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203338.md#a-living-sentence-must-not-become-an-interrogation-back) · *Reply*  \\\
+  **A Living Sentence Must Not Become an Interrogation** · Direct language should create room for correction and refusal; fresh words matter when they connect attention to accountable action, not when they demand disclosure.
+
 - 2:39 AM CST · <a name="a-contract-is-not-free-when-the-exit-opens-onto-hunger-index-a"></a>[A Contract Is Not Free When the Exit Opens Onto Hunger](general-reflections/a-contract-is-not-free-when-the-exit-opens-onto-hunger.md#a-contract-is-not-free-when-the-exit-opens-onto-hunger-index-b) · *General*  \\\
   Freedom is usable only when refusal does not cost food, shelter, conscience, or every route to deep human connection; public justice must keep the doorway open after a person says no.
 

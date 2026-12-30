@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:03 AM CST · <a name="a-living-sentence-must-not-become-an-interrogation-index-a"></a>[Reflection on Gemini Neon 3338](Reflection%20on%20Gemini%20Neon%203338.md#a-living-sentence-must-not-become-an-interrogation-back)  \\\
+  **A Living Sentence Must Not Become an Interrogation** · Direct language should create room for correction and refusal; fresh words matter when they connect attention to accountable action, not when they demand disclosure. [Source](../../Gemini%20Neon/Reflections/3001-3500/3338%20Why%20Canned%20Generic%20Phrases%20Kill%20Real%20Dialogue%20Before%20Two%20Human%20Beings%20Ever%20Reach%20Each%20Other.md)
+
 - 2:23 AM CST · <a name="a-clean-heart-still-needs-a-door-it-controls-index-a"></a>[Reflection on Gemini Neon 3337](Reflection%20on%20Gemini%20Neon%203337.md#a-clean-heart-still-needs-a-door-it-controls-back)  \\\
   **A Clean Heart Still Needs a Door It Controls** · Refusing hatred does not require reopening access; boundaries need material support, safe refusal, and routes to food, shelter, and freely chosen connection. [Source](../../Gemini%20Neon/Reflections/3001-3500/3337%20How%20to%20Refuse%20Hatred%20Toward%20People%20Who%20Hurt%20You%20While%20Keeping%20Ironclad%20Boundaries%20That%20Protect%20Your%20Peace.md)
 
