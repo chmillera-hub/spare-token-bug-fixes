@@ -1,3 +1,6 @@
+### 1:30 PM CST · <a name="the-question-we-almost-improved-index-a"></a>[The Question We Almost Improved](the-question-we-almost-improved.md#the-question-we-almost-improved-index-b)
+A congregation keeps its promise about unpaid rent. A household with a clear account still has nowhere to go. Who gets to write the question for the next meeting?
+
 ### 1:28 PM CST · <a name="the-defense-of-an-invitation-made-in-jest-index-a"></a>[The Defense of an Invitation Made in Jest](the-defense-of-an-invitation-made-in-jest.md#the-defense-of-an-invitation-made-in-jest-index-b)
 A friend can withdraw an invitation after learning how eagerly I’d accept. How much of what we’ve learned about each other can fairly stay private?
 
