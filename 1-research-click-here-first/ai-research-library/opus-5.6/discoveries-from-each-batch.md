@@ -10988,6 +10988,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round ninety-seven:** *you don't do it for the smash. You do it for whoever's got to look up.*
 
+## short:
+
+- **What is it to me said the detective about the sun:** *I don't use it. I just like having it around.*
+- **He had them all back to dinner and under the lids there was warm water:** *he never let one of them do a thing for him.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
