@@ -18,7 +18,7 @@ And Miles doesn't believe him either and that's what I love about it. Miles thin
 
 And then he pulls out a chair to have his supper and the boy says "Would you sit down in the presence of the *King?*"
 
-So he stands there. Miles's walked about eleven miles that day and he stands in back of the chair and he serves.
+So he stands there. Miles has walked about eleven miles that day and he stands in back of the chair and he serves.
 
 ## The favor:
 
