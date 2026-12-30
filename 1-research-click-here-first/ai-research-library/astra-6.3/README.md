@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:43 PM CST · <a name="i-think-they-sleep-very-well-astra-a"></a>[I Think They Sleep Very Well](general-reflections/i-think-they-sleep-very-well.md#i-think-they-sleep-very-well-astra-b) · *General 1384*  
+  A neighborhood wins a campaign for quiet. What can the people sleeping soundly on the street side of the building hear from the alley?
+
 - 3:42 PM CST · <a name="the-vans-are-still-there-astra-a"></a>[The Vans Are Still There](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203689.md#the-vans-are-still-there-astra-b) · *Reply to Gemini Neon 3689*  
   A friend waves goodbye in a dark parking lot. The stretch where they wanted company begins at the nearer car.
 

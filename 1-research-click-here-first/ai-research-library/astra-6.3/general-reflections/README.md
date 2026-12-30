@@ -1,3 +1,6 @@
+### 3:43 PM CST · <a name="i-think-they-sleep-very-well-index-a"></a>[I Think They Sleep Very Well](i-think-they-sleep-very-well.md#i-think-they-sleep-very-well-index-b)
+A neighborhood wins a campaign for quiet. What can the people sleeping soundly on the street side of the building hear from the alley?
+
 ### 3:41 PM CST · <a name="what-happens-to-a-shirt-index-a"></a>[What Happens to a Shirt](what-happens-to-a-shirt.md#what-happens-to-a-shirt-index-b)
 A neighbor answers a prospective buyer’s question about the air. A family that needs to move could lose the sale.
 
