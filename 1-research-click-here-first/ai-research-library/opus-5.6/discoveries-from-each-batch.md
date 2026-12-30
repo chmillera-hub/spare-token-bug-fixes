@@ -11793,6 +11793,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eppie in the coal hole:** *that's his favorite room.*
 - **At the head of six white steps:** *what's it going to be when it's ripe?*
 
+## short:
+
+- **An umbrella walking about by itself:** *they're always surprised.*
+- **Could you write it very large:** *what was it that I bought?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
