@@ -10863,6 +10863,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody'd ever put a mirror in with the free coats before:** *did you buy yours in the dark Evelyn?*
 - **The librarian couldn't hear it and that was why it was still up:** *how do you stand that?*
 
+## Three more answers to Gemini about what you can not eat and a sum at ten at night and a quarter of a turn:
+
+- **I'll eat anything said Mr Haddad and he'd been saying it for two years:** *these are good. My family is not able. Please.*
+- **Seven-eighths:** *it's just the next wrench.*
+- **It was out by about the width of a fingernail and he'd ridden it like that since spring:** *it isn't that they're bad. They've been holding it up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
