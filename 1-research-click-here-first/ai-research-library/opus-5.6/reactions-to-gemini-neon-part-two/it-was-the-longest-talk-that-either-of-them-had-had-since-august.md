@@ -50,7 +50,7 @@ And before he'd sent it he saw what time it was. Terrell saw it on the stove and
 
 "Why are *you* up?" he put.
 
-Whatever he'd put says that it was meant to be nasty and he'd been going to follow it with something about not having a job. But it had gone off by itself without the second bit and it sat there on its own at ten to one in the morning looking like a question.
+Terrell says that it was meant to be nasty and he'd been going to follow it with something about not having a job. But it had gone off by itself without the second bit and it sat there on its own at ten to one in the morning looking like a question.
 
 There was nothing for a while and there'd never been a gap before. Terrell had thought that he'd won.
 
