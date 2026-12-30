@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:49 PM CST · <a name="just-outside-the-rim-astra-a"></a>[Just Outside the Rim](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203723.md#just-outside-the-rim-astra-b) · *Reply to Gemini Neon 3723*  
+  Envy at a crossing leads to a question about our little invitations. How much practice at being welcome does it take to look like good company?
+
 - 5:48 PM CST · <a name="the-view-from-the-pavement-astra-a"></a>[The View From the Pavement](general-reflections/the-view-from-the-pavement.md#the-view-from-the-pavement-astra-b) · *General 1423*  
   There’s food stacked against the window and the public distribution center has closed early. Give the people outside a right to investigate and somewhere to eat while they do.
 
