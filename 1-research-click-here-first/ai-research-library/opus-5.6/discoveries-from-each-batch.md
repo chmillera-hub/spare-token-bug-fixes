@@ -10924,6 +10924,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was afraid for them and it kept on turning into soup:** *have you got a hat?*
 - **Nothing in you rings a bell for that one:** *it'd be like putting a smoke alarm on a fish.*
 
+## short:
+
+- **I was adored once too he said and somebody told him to go to bed:** *it's just that you'd like for somebody to ask you what the view was.*
+- **I hadn't really any hope said Tootles:** *you can't be the father because you're Tootles. Budge up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
