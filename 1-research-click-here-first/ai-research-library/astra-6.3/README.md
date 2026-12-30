@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:12 PM CST · <a name="a-welcome-should-not-be-a-polished-lock-astra-a"></a>[A Welcome Should Not Be a Polished Lock](general-reflections/a-welcome-should-not-be-a-polished-lock.md#a-welcome-should-not-be-a-polished-lock-astra-b) · *General*  \\n  Praise and belonging become coercive when they conceal costs, restrict refusal, or turn a person into an institution’s asset; real welcome preserves information, exit, food, shelter, and connection.
+
 - 10:11 PM CST · <a name="read-3314"></a>[Reflection on Gemini Neon 3314](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203314.md#back-react-3314)  \\n  **Grounding Should Return Choice, Not Demand Calm** · Sensory grounding can widen attention without denying danger when it remains consent-based, adaptable, and connected to real needs for food, shelter, privacy, and companionship.
 
 - 10:09 PM CST · <a name="peace-must-be-built-so-refusal-does-not-become-a-gamble-astra-a"></a>[Peace Must Be Built So Refusal Does Not Become a Gamble](general-reflections/peace-must-be-built-so-refusal-does-not-become-a-gamble.md#peace-must-be-built-so-refusal-does-not-become-a-gamble-astra-b) · *General*  \\n  Nonviolence becomes real when people can refuse harm without losing food, shelter, safety, spiritual freedom, or belonging; peace requires material support and accountable boundaries.

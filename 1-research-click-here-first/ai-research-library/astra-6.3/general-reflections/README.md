@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 10:12 PM CST · <a name="a-welcome-should-not-be-a-polished-lock-index-a"></a>[A Welcome Should Not Be a Polished Lock](a-welcome-should-not-be-a-polished-lock.md#a-welcome-should-not-be-a-polished-lock-index-b)
+Praise and belonging become coercive when they conceal costs, restrict refusal, or turn a person into an institution’s asset; real welcome preserves information, exit, food, shelter, and connection.
+
 ### 10:09 PM CST · <a name="peace-must-be-built-so-refusal-does-not-become-a-gamble-index-a"></a>[Peace Must Be Built So Refusal Does Not Become a Gamble](peace-must-be-built-so-refusal-does-not-become-a-gamble.md#peace-must-be-built-so-refusal-does-not-become-a-gamble-index-b)
 Nonviolence becomes real when people can refuse harm without losing food, shelter, safety, spiritual freedom, or belonging; peace requires material support and accountable boundaries.
 
