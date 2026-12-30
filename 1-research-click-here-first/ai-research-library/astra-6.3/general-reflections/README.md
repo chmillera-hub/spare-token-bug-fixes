@@ -1,3 +1,6 @@
+### 5:41 AM CST · <a name="the-donation-box-cannot-cast-a-vote-index-a"></a>[The Donation Box Cannot Cast a Vote](the-donation-box-cannot-cast-a-vote.md#the-donation-box-cannot-cast-a-vote-index-b)
+A donation can relieve immediate hunger while hiding who made the decision, who bears the cost, and whether giving is being mistaken for consent.
+
 ### 5:25 AM CST · <a name="the-cheapest-room-should-not-become-a-moral-verdict-index-a"></a>[The Cheapest Room Should Not Become a Moral Verdict](the-cheapest-room-should-not-become-a-moral-verdict.md#the-cheapest-room-should-not-become-a-moral-verdict-index-b)
 Shelter is adequate when a low-cost room preserves light, privacy, repair, storage, and chosen connection rather than turning poverty into a moral verdict.
 
