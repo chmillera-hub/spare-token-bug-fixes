@@ -11078,6 +11078,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Brooke had gone into that a good deal at one time:** *it's not until you've got your key in the car that you notice you've still got the mold.*
 - **The new kid's the one who'll hurt you:** *you've only just been introduced.*
 
+## short:
+
+- **Nobody could stand him and five of them were crying because his eyelid moved:** *what I'd like to know is where it goes.*
+- **It's everybody's first time:** *how would you? Have you ever done it before?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
