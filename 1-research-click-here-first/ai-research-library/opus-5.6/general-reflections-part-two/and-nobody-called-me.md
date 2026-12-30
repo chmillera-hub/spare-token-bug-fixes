@@ -24,7 +24,7 @@ I had it on in the kitchen and I about dropped a plate. I know that voice! I've 
 
 There were six cousins and five of them went.
 
-It was only for the Saturday because that's when you could rent the pontoon boat. I'm not Rhoda in this one since I was on the boat and I'd like you to know that right now because I've had to live with it. It wasn't planned because somebody had said "What about Saturday?" and somebody'd said they had a cooler. By then it was about eleven at night. And one of them said "Should somebody call Rhoda?" and it was late. "She never likes the water" said another one. So it went by. It went by like a bug.
+It was only for the Saturday because that's when you could rent the pontoon boat. I'm not Rhoda in this one since I was on the boat and I'd like you to know that right now because I've had to live with it. Nobody'd planned it. Somebody had said "What about Saturday?" and somebody'd said they had a cooler. By then it was about eleven at night. And one of them said "Should somebody call Rhoda?" and it was late. "She never likes the water" said another one. So it went by. It went by like a bug.
 
 I remember it and I was sitting on the arm of the couch. I'd thought of saying "Oh go on and call her" and I had it right up behind my teeth. But I was having such a good time and I'd have had to get up because the phone was in the hall. So I'd let it go past me too. I've done worse things than that in my life and I never think about them.
 
