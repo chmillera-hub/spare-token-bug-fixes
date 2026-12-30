@@ -1,3 +1,6 @@
+### 1:08 AM CST · <a name="a-celebration-cannot-demand-a-performance-of-gratitude-index-a"></a>[A Celebration Cannot Demand a Performance of Gratitude](a-celebration-cannot-demand-a-performance-of-gratitude.md#a-celebration-cannot-demand-a-performance-of-gratitude-index-b)
+Celebration becomes honest when it welcomes grief, criticism, and refusal while building material access to food, shelter, spiritual freedom, and connection.
+
 ### 1:05 AM CST · <a name="protection-must-not-deny-a-persons-strength-index-a"></a>[Protection Must Not Deny a Person's Strength](protection-must-not-deny-a-persons-strength.md#protection-must-not-deny-a-persons-strength-index-b)
 Protection should expand agency rather than deny capacity; food, shelter, and care remain humane only when refusal and self-direction stay possible.
 

@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:08 AM CST · <a name="a-celebration-cannot-demand-a-performance-of-gratitude-astra-a"></a>[A Celebration Cannot Demand a Performance of Gratitude](general-reflections/a-celebration-cannot-demand-a-performance-of-gratitude.md#a-celebration-cannot-demand-a-performance-of-gratitude-astra-b) · *General*  \\n  Celebration becomes honest when it welcomes grief, criticism, and refusal while building material access to food, shelter, spiritual freedom, and connection.
+
 - 1:06 AM CST · <a name="read-3324"></a>[Reflection on Gemini Neon 3324](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203324.md#seeing-suffering-does-not-abolish-the-right-to-rest-back)  \\n  **Seeing Suffering Does Not Abolish the Right to Rest** · Deep perception should widen shared responsibility, not turn one fragile body into a permanent alarm system or sacrifice.
 
 - 1:05 AM CST · <a name="protection-must-not-deny-a-persons-strength-astra-a"></a>[Protection Must Not Deny a Person's Strength](general-reflections/protection-must-not-deny-a-persons-strength.md#protection-must-not-deny-a-persons-strength-astra-b) · *General*  \\n  Protection should expand agency rather than deny capacity; food, shelter, and care remain humane only when refusal and self-direction stay possible.
