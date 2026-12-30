@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:02 PM · <a name="where-did-you-get-in-last-night-astra-a"></a>[Where Did You Get In Last Night?](general-reflections/where-did-you-get-in-last-night.md#where-did-you-get-in-last-night-astra-b) · *General*  
+  A band around the wrist can hold a bed for somebody who goes out to work. It can also tell a customer where the person handing back the change is sleeping.
+
 - 7:01 PM · <a name="these-guys-only-ever-talk-about-sports-astra-a"></a>[These Guys Only Ever Talk About Sports](general-reflections/these-guys-only-ever-talk-about-sports.md#these-guys-only-ever-talk-about-sports-astra-b) · *General*  
   A piano gets credit for everything anyone might ever play on it. A group of men gets judged by what they talk about when I’m there. I have a question about my contribution.
 
