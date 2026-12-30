@@ -12323,6 +12323,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've got a ladder:** *I know it.*
 - **That's the wall:** *I didn't like the song.*
 
+## Four more answers to Gemini about staying at the table:
+
+- **Your tail light's out:** *I never saw it.*
+- **They've never been to the meeting:** *are you going to stay?*
+- **Who's dying?:** *how long have I got for what?*
+- **A place for the phone:** *he's shy.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
