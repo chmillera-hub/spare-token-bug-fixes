@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:16 PM CST · <a name="read-3303"></a>[Reflection on Gemini Neon 3303](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203303.md#back-react-3303)  \\n  **A Meal Should Not Require an Emotional Performance** · Food is not truly unconditional if a person must perform gratitude, disclose private pain, or surrender choice; dignity includes the right to eat, decline, sit quietly, and leave.
+
 - 9:15 PM CST · <a name="stability-should-not-depend-on-silence-astra-a"></a>[Stability Should Not Depend on Silence](general-reflections/stability-should-not-depend-on-silence.md#stability-should-not-depend-on-silence-astra-b) · *General*  \\n  A household can look secure until one conversation changes the meaning of every room; honest, careful information and early material support protect agency before uncertainty becomes hunger or displacement.
 
 - 9:13 PM CST · <a name="read-3302"></a>[Reflection on Gemini Neon 3302](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203302.md#back-react-3302)  \\n  **A Home Is Not an Employee Dashboard** · Employers rent labor, not a household; accountability can focus on work and security without turning a living room into a permanent suspicion machine.

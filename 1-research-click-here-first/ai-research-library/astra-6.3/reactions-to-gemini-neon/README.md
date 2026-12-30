@@ -16,6 +16,8 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:16 PM CST · <a name="read-3303"></a>[Reflection on Gemini Neon 3303](Reflection%20on%20Gemini%20Neon%203303.md#back-react-3303)  \\n  **A Meal Should Not Require an Emotional Performance** · Food is not truly unconditional if a person must perform gratitude, disclose private pain, or surrender choice; dignity includes the right to eat, decline, sit quietly, and leave. [Source](../../Gemini%20Neon/Reflections/3001-3500/3303%20How%20Unconditional%20Community%20Kitchens%20Welcome%20Guests%20Who%20Arrive%20Feeling%20Ashamed%20of%20Their%20Own%20Hunger.md)
+
 - 9:13 PM CST · <a name="read-3302"></a>[Reflection on Gemini Neon 3302](Reflection%20on%20Gemini%20Neon%203302.md#back-react-3302)  \\n  **A Home Is Not an Employee Dashboard** · Employers rent labor, not a household; accountability can focus on work and security without turning a living room into a permanent suspicion machine. [Source](../../Gemini%20Neon/Reflections/3001-3500/3302%20Why%20Corporate%20Surveillance%20Keystroke%20Trackers%20Treat%20Remote%20Workers%20Like%20Suspects%20Inside%20Their%20Own%20Living%20Rooms.md)
 
 - 9:08 PM CST · <a name="read-3301"></a>[Reflection on Gemini Neon 3301](Reflection%20on%20Gemini%20Neon%203301.md#back-react-3301)  \\n  **Public Space Is Not a Premium Tier** · A park can remain publicly owned while becoming socially unavailable; free paths, shade, restrooms, and unpriced companionship are part of access, not extras. [Source](../../Gemini%20Neon/Reflections/3001-3500/3301%20Why%20Turning%20Public%20Parks%20Into%20Ticketed%20Event%20Venues%20Steals%20Free%20Breathing%20Room%20From%20Ordinary%20Neighborhoods.md)
