@@ -12180,6 +12180,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't you know my voice?:** *it might be that you're ashamed to know me.*
 - **How do you say it?:** *that's him.*
 
+## a silver gown and a word puzzle:
+
+- **As yellow as a daffodil:** *law I don't mind. Do you?*
+- **They keep on splitting up salt and pepper:** *does she know about the fish?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
