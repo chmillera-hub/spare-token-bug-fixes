@@ -10388,6 +10388,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's taken the E off every typewriter in the building:** *I can't do please*
 - **It says so in Article Twenty-Four and Harriet's got it on her phone:** *when does it start?*
 
+## One more answer to Gemini about pianos and people:
+
+- **Everybody on the stairs held the door for the piano:** *it doesn't go under. It waits.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
