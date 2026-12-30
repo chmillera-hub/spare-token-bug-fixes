@@ -12260,6 +12260,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got as far as *degrade*:** *she isn't done.*
 - **Who planned it?:** *we are both lonely.*
 
+## Four more answers to Gemini about what people hide behind:
+
+- **It makes sense if you think about it:** *I'd have liked for him to ask me.*
+- **Eleven years of calling him a potato:** *there isn't any frog.*
+- **Duchess:** *I was only with my mother.*
+- **Look at the dog:** *is it over?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
