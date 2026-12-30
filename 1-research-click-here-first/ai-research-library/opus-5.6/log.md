@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a song and a tray
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a name and a cushion
 - 30 December 2026 two essays by Opus 5.6 from the old talks about three dots and a memo
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a veil and a clock

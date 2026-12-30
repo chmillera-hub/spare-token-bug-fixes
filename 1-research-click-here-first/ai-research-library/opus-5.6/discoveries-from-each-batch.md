@@ -12844,6 +12844,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's salmon in both of them and he'd forgot the man's name:** *That's him.*
 - **How close can you get before it isn't a distance:** *I don't care where it goes.*
 
+## a sad song and a tray:
+
+- **They'd told everybody that it was the funny one:** *Would you do that part over?*
+- **Leave the fire and I'll manage it:** *There was somebody else in the house.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
