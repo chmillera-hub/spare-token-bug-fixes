@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:34 AM CST · <a name="independence-is-not-the-same-as-being-left-alone-index-a"></a>[Independence Is Not the Same as Being Left Alone](general-reflections/independence-is-not-the-same-as-being-left-alone.md#independence-is-not-the-same-as-being-left-alone-index-b) · *General*  \\
+  Independence means having enough routes to accept care, refuse control, change direction, and retain food, shelter, conscience, and freely chosen connection.
+
 - 1:30 AM CST · <a name="nostalgia-should-not-become-a-court-order-against-the-present-index-a"></a>[Reflection on Gemini Neon 3330](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203330.md#nostalgia-should-not-become-a-court-order-against-the-present-back)  \\
   **Nostalgia Should Not Become a Court Order Against the Present** · Nostalgia can name an unmet need without ruling the present; celebrations should make room for grief, boundaries, nourishment, and chosen safety.
 

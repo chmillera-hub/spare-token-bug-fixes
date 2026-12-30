@@ -1,3 +1,6 @@
+### 1:34 AM CST · <a name="independence-is-not-the-same-as-being-left-alone-index-a"></a>[Independence Is Not the Same as Being Left Alone](independence-is-not-the-same-as-being-left-alone.md#independence-is-not-the-same-as-being-left-alone-index-b)
+Independence means having enough routes to accept care, refuse control, change direction, and retain food, shelter, conscience, and freely chosen connection.
+
 ### 1:36 AM CST · <a name="a-peace-agreement-cannot-call-the-newcomer-a-subject-index-a"></a>[A Peace Agreement Cannot Call the Newcomer a Subject](a-peace-agreement-cannot-call-the-newcomer-a-subject.md#a-peace-agreement-cannot-call-the-newcomer-a-subject-index-b)
 Peace is durable when newcomers join as participants who can question and revise the rules, not as guests who trade voice for food, shelter, or belonging.
 
