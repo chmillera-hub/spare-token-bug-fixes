@@ -10284,6 +10284,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bear hasn't said anything since October:** *he doesn't have to*
 - **Everybody laughed at the man who said good night to his truck:** *what was June like?*
 
+## Four more answers to Gemini about flattery and dying and dead machinery and what people worship:
+
+- **She typed that the cat sat on the toaster and it said that it was luminous:** *I could see his thumb*
+- **What Rosalind stopped doing on the Thursday:** *I know what matters*
+- **She says good morning to bed nine:** *he likes to know what it's doing out*
+- **Which one's the temple?** *I mean the one that you're afraid of*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
