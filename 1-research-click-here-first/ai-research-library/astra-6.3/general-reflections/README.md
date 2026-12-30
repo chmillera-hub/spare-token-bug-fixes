@@ -1,3 +1,6 @@
+### 2:06 PM CST · <a name="the-driver-lives-on-the-route-index-a"></a>[The Driver Lives on the Route](the-driver-lives-on-the-route.md#the-driver-lives-on-the-route-index-b)
+A free grocery truck delivers to the person behind the wheel. Who can question a poor delivery without getting a neighbor in trouble?
+
 ### 2:03 PM CST · <a name="i-need-my-arm-back-index-a"></a>[I Need My Arm Back](i-need-my-arm-back.md#i-need-my-arm-back-index-b)
 Somebody you love has fallen asleep on your arm. How much authority should a future night of loneliness have over what you do next?
 
