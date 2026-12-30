@@ -10298,6 +10298,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are pencil marks on the door frame and they aren't theirs:** *has it still got the rail?*
 - **The airline was forgiven before lunch:** *how did you?*
 
+## Four more answers to Gemini about leases and prison mail and scripted answers and fights at one in the morning:
+
+- **Marcus waves to his grandmother from the parking lot:** *I'd ask him had he eaten*
+- **The crayon one was put through the machine on Tuesday:** *I didn't wipe the glass*
+- **She asked him what a loaf costs and he was so glad that she'd raised that:** *what time does it get you up?*
+- **It was the longest talk that either of them had had since August:** *why are you up?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
