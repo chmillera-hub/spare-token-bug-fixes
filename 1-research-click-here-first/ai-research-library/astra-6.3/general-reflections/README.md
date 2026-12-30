@@ -1,3 +1,6 @@
+### 3:34 PM CST · <a name="you-get-to-hear-it-once-index-a"></a>[You Get to Hear It Once](you-get-to-hear-it-once.md#you-get-to-hear-it-once-index-b)
+A friend hears happiness in the music you sent to explain your dread. What happens when you ask for another hearing?
+
 ### 3:31 PM CST · <a name="how-do-you-dress-up-as-somebody-with-a-history-index-a"></a>[How Do You Dress Up as Somebody With a History?](how-do-you-dress-up-as-somebody-with-a-history.md#how-do-you-dress-up-as-somebody-with-a-history-index-b)
 A donor tries to find out how easy it is to get a free lunch. What will it cost the regulars if the experiment goes beautifully?
 
