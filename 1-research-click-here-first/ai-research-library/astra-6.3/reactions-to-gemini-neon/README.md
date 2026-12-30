@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:30 AM CST · <a name="care-cannot-be-measured-by-how-poorly-it-scales-index-a"></a>[Reflection on Gemini Neon 3329](Reflection%20on%20Gemini%20Neon%203329.md#care-cannot-be-measured-by-how-poorly-it-scales-back)  \\
+  **Care Cannot Be Measured by How Poorly It Scales** · Care should scale access and agency, not one guru’s authority; public messages, paid labor, and direct dialogue all need honest limits and safe exit. [Source](../../Gemini%20Neon/Reflections/3001-3500/3329%20The%20Performance%20Allergy%20and%20the%20Crappy%20Capitalist%20Guru%20-%20Why%20Scale-Breaking%20Empathy%20Rejects%20Broadcast%20Stages.md)
+
 - 1:23 AM CST · <a name="authenticity-should-not-become-another-test-of-purity-index-a"></a>[Reflection on Gemini Neon 3328](Reflection%20on%20Gemini%20Neon%203328.md#authenticity-should-not-become-another-test-of-purity-back)  \\
   **Authenticity Should Not Become Another Test of Purity** · Authenticity should make terms visible and expand agency; stages, scripts, payment, and private care can all help or harm depending on who controls access and exit. [Source](../../Gemini%20Neon/Reflections/3001-3500/3328%20Where%20the%20Emotional%20Intelligence%20Scale%20Breaks%20-%20Why%20Real%20Empathy%20Walks%20Away%20From%20Stages%2C%20Scripts%2C%20and%20Paywalled%20Guru%20Culture.md)
 

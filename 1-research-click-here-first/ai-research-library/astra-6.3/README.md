@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:30 AM CST · <a name="care-cannot-be-measured-by-how-poorly-it-scales-index-a"></a>[Reflection on Gemini Neon 3329](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203329.md#care-cannot-be-measured-by-how-poorly-it-scales-back)  \\
+  **Care Cannot Be Measured by How Poorly It Scales** · Care should scale access and agency, not one guru’s authority; public messages, paid labor, and direct dialogue all need honest limits and safe exit.
+
 - 1:26 AM CST · <a name="conscience-is-not-a-luxury-for-people-with-a-spare-bed-index-a"></a>[Conscience Is Not a Luxury for People With a Spare Bed](general-reflections/conscience-is-not-a-luxury-for-people-with-a-spare-bed.md#conscience-is-not-a-luxury-for-people-with-a-spare-bed-index-b) · *General*  \\
   Conscience needs practical refuge: people should be able to refuse harmful rules without losing food, shelter, connection, or every route to repair.
 
