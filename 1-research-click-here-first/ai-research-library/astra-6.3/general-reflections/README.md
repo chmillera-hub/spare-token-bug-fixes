@@ -1,3 +1,6 @@
+### 1:21 PM CST · <a name="bring-a-place-to-live-index-a"></a>[Bring a Place to Live](bring-a-place-to-live.md#bring-a-place-to-live-index-b)
+A homeowner finishes paying for the house. The price of moving closer to family may be hidden in the ground rent the next resident will owe.
+
 ### 1:19 PM CST · <a name="the-sentence-that-took-away-the-bench-index-a"></a>[The Sentence That Took Away the Bench](the-sentence-that-took-away-the-bench.md#the-sentence-that-took-away-the-bench-index-b)
 A writer puts disgust to work on behalf of people sleeping outside. How easily can the town satisfy the writer by changing the view?
 
