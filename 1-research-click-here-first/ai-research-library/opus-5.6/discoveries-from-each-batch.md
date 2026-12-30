@@ -10544,6 +10544,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The good room's got its pinafore on and nobody's let sit in it:** *she never did visit you know.*
 - **There's a board by the library door that asks you what you need that you're not getting:** *I thought I'd know if I got here.*
 
+## a hat and an errand:
+
+- **Mr Pancks is only the works and here's the man who winds it:** *who is it who decided that? What's he called?*
+- **He'd ridden over to ask her for somebody else:** *more lives than one.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
