@@ -11277,6 +11277,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd put in some money so that the stranger would be treated better while he was alive:** *it was only that there was a box in the way of it.*
 - **The void would like a word if you've got a minute:** *I've got some things of yours.*
 
+## short:
+
+- **The law said there had to be chairs so they'd bought some very nice ones:** *it ought to have been ruined.*
+- **The people in the paintings watched her go by:** *what are you looking at?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
