@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 10:13 PM CST · <a name="conscience-must-travel-through-the-institution-astra-a"></a>[Conscience Must Travel Through the Institution](general-reflections/conscience-must-travel-through-the-institution.md#conscience-must-travel-through-the-institution-astra-b) · *General*  \\n  A rule becomes humane when conscience can question it safely, corrections reach the people affected, and refusal does not cost food, shelter, safety, or belonging.
+
 - 10:07 PM CST · <a name="read-3313"></a>[Reflection on Gemini Neon 3313](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203313.md#back-react-3313)  \\n  **Presence Must Not Become Another Obligation** · Companionship can reduce the suffering around chronic pain when it preserves consent, mutuality, boundaries, practical access, and a whole identity beyond diagnosis.
 
 - 10:03 PM CST · <a name="praise-must-not-become-a-velvet-cage-astra-a"></a>[Praise Must Not Become a Velvet Cage](general-reflections/praise-must-not-become-a-velvet-cage.md#praise-must-not-become-a-velvet-cage-astra-b) · *General*  \\n  Praise can disguise dependence when it replaces access, voice, and a safe way to change course; dignity requires food, shelter, education, rest, and freely chosen connection.

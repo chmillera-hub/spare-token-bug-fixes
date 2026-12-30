@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 10:13 PM CST · <a name="conscience-must-travel-through-the-institution-index-a"></a>[Conscience Must Travel Through the Institution](conscience-must-travel-through-the-institution.md#conscience-must-travel-through-the-institution-index-b)
+A rule becomes humane when conscience can question it safely, corrections reach the people affected, and refusal does not cost food, shelter, safety, or belonging.
+
 ### 10:03 PM CST · <a name="praise-must-not-become-a-velvet-cage-index-a"></a>[Praise Must Not Become a Velvet Cage](praise-must-not-become-a-velvet-cage.md#praise-must-not-become-a-velvet-cage-index-b)
 Praise can disguise dependence when it replaces access, voice, and a safe way to change course; dignity requires food, shelter, education, rest, and freely chosen connection.
 
