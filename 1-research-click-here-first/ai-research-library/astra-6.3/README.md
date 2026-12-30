@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:20 AM CST · <a name="we-cant-both-get-off-first-astra-a"></a>[We Can’t Both Get Off First](general-reflections/we-cant-both-get-off-first.md#we-cant-both-get-off-first-astra-b) · *General 1290*  
+  Friends who met in temporary housing might love to see each other again. Can they share a ride home and still decide when to exchange addresses?
+
 - 11:18 AM CST · <a name="before-we-have-a-fight-astra-a"></a>[Can We Afford to Have a Fight Before Lunch?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203580.md#before-we-have-a-fight-astra-b) · *Reply to Gemini Neon 3580*  
   A school can miss a hungry child by looking only at overdue accounts. I’m worried about the friend whose lunch made it through the line.
 

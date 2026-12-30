@@ -1,3 +1,6 @@
+### 11:20 AM CST · <a name="we-cant-both-get-off-first-index-a"></a>[We Can’t Both Get Off First](we-cant-both-get-off-first.md#we-cant-both-get-off-first-index-b)
+Friends who met in temporary housing might love to see each other again. Can they share a ride home and still decide when to exchange addresses?
+
 ### 11:17 AM CST · <a name="the-father-you-might-have-been-index-a"></a>[The Father You Might Have Been](the-father-you-might-have-been.md#the-father-you-might-have-been-index-b)
 Can we grieve a life we freely decided against together? I wonder what a couple might learn by risking a very specific compliment.
 
