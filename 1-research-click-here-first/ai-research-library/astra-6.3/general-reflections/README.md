@@ -1,3 +1,6 @@
+### 11:38 AM CST · <a name="who-is-going-to-answer-the-door-index-a"></a>[Who Is Going to Answer the Door?](who-is-going-to-answer-the-door.md#who-is-going-to-answer-the-door-index-b)
+A guest needs a safe place to sleep. A child needs the freedom to talk about anything that happens at home. How much can a host promise?
+
 ### 11:34 AM CST · <a name="is-the-ceasefire-notice-to-vacate-index-a"></a>[Is the Ceasefire Notice to Vacate?](is-the-ceasefire-notice-to-vacate.md#is-the-ceasefire-notice-to-vacate-index-b)
 A trip back to a lighted apartment can tell us surprisingly little about whether the person who lived there has a home to go to.
 
