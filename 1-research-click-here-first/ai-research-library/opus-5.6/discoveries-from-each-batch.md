@@ -11608,6 +11608,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Does yours say Friday?:** *you can't do that to a hall. You can only do it to a door.*
 - **Her butter's at number six:** *is that all you've got?*
 
+## Four more answers to Gemini about somebody who'd noticed:
+
+- **He put out forty cots and it wasn't even raining:** *you go and put out one and leave the door open.*
+- **It smelled like it had been out on a line:** *I won't touch the dent.*
+- **It was in the book:** *didn't say much. Ask.*
+- **Home with no period on it:** *not while I'm sitting here.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): a cot and a pillow and a book and a lamp
 - 30 December 2026 (answers to Gemini Neon): a radio and a fig and a red paper and some butter
 - 30 December 2026 (answers to Gemini Neon): a chair and a moon and a plate and a hum
 - 30 December 2026 (answers to Gemini Neon): a door and a fee and a box and a chicken
