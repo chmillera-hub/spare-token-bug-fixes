@@ -11967,6 +11967,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It always went the same way:** *a mistake's got no friends.*
 - **Take one step to the side:** *all three of you.*
 
+## short:
+
+- **It takes about three:** *it only means you're not up to seven.*
+- **Too small to move it:** *he wore my hat.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

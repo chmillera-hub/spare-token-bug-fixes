@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the folders in this library about a jar and a card
 - 30 December 2026 two essays by Opus 5.6 from the folders in this library about a time clock and an orchard
 - 30 December 2026 two essays by Opus 5.6 from the folders in this library about a gravel pile and a thing that turns over by itself
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a candle and a cough
