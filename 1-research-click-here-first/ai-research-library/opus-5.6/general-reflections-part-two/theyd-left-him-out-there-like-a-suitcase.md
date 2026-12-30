@@ -40,7 +40,7 @@ I've been in that office. "I sent it over to them" she says. "Oh that never got 
 
 The ship had only gone by there because of luck and somebody looked down.
 
-Pip had got him up on the deck and he was never right after that. Pip went around ringing a bell that wasn't there and he'd be looking for himself. "Who's seen Pip?" he'd say. "Has anybody seen Pip? He's five foot high. He's a coward. There's a reward." The men would shove him out of the way. *Crazy.* They'd got a word for it so they were done with him.
+The men got him up on the deck and he was never right after that. Pip went around ringing a bell that wasn't there and he'd be looking for himself. "Who's seen Pip?" he'd say. "Has anybody seen Pip? He's five foot high. He's a coward. There's a reward." The men would shove him out of the way. *Crazy.* They'd got a word for it so they were done with him.
 
 But Melville says it wasn't like that. He says that the sea had kept his body up and it'd let the rest of him go down. And it had gone down alive. He'd been down to where it all gets made and he'd seen God's foot on the pedal of the loom. And he'd told them so. So they called him mad.
 
