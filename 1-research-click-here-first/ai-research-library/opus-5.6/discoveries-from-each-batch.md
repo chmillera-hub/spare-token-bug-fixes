@@ -10919,6 +10919,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She felt it more than the rest of them and nobody believed her until the day that they needed her:** *she's been thinking of the old one.*
 - **My instructions don't go to that said the policeman:** *you'd say stop to somebody who isn't doing anything.*
 
+## short:
+
+- **He was afraid for them and it kept on turning into soup:** *have you got a hat?*
+- **Nothing in you rings a bell for that one:** *it'd be like putting a smoke alarm on a fish.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
