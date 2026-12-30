@@ -10484,6 +10484,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Everybody can sing in the bathroom because the tiles give it back:** *he's only got walls that answer.*
 
+## a hem and an egg cup:
+
+- **Every child on that ship loved Smee and nobody'd got the heart to tell him:** *how big did you look do you suppose? From in there?*
+- **I wish that Africa was dead said Caddy with ink on her nose:** *it went out with vinegar on.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
