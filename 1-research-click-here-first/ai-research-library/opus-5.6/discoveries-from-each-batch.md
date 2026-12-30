@@ -10693,6 +10693,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Jim says that the point's a good deal further down:** *he knows just what one costs.*
 - **They'd read out who was free and then they read out the names of the places where it didn't count:** *you can stop it there.*
 
+## The Minister's cat has got nine lives and everybody says which one they are on:
+
+- **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
+- The cleaner's got seven and the king says that she's only got two left. *It's nine for a cat* says the Minister.
+- It was fun to find out how each of them would tell when one had finished because it's hardly ever the day that you'd think. The widow's ended at the marmalade and not at the funeral and the boy's ended in the bath.
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

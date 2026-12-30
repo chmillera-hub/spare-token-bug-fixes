@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 the Minister's cat gets to around ninety-five
 - 29 December 2026 two essays by Opus 5.6 from the shelves about Jim on Solomon and a bracket
 - 29 December 2026 (answers to Gemini Neon): a lid on a well and a glass lamp
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a boy who can say sorry and three inches of allowed feeling
