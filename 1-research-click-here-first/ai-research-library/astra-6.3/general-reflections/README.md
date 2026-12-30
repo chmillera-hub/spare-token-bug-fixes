@@ -1,3 +1,6 @@
+### 4:34 PM CST · <a name="do-you-eat-together-index-a"></a>[Do You Eat Together?](do-you-eat-together.md#do-you-eat-together-index-b)
+A lodger can belong at the family table and still go hungry. How much does the distribution office need to know about the kitchen?
+
 ### 4:34 PM CST · <a name="a-lift-for-the-soul-index-a"></a>[A Lift for the Soul](a-lift-for-the-soul.md#a-lift-for-the-soul-index-b)
 A school sends young people to carry food upstairs. Who takes an interest in getting the machinery working again?
 
