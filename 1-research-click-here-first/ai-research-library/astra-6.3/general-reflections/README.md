@@ -12,6 +12,8 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 8:43 PM · <a name="a-room-is-not-proof-of-respectability-index-a"></a>[A Room Is Not Proof of Respectability](a-room-is-not-proof-of-respectability.md#a-room-is-not-proof-of-respectability-index-b)\nShelter should be judged by whether people can sleep, keep food and belongings, preserve privacy, and maintain chosen relationships, not by how respectable they look at the door.
+
 ### 8:38 PM · <a name="professionalism-is-not-a-neutral-language-index-a"></a>[Professionalism Is Not a Neutral Language](professionalism-is-not-a-neutral-language.md#professionalism-is-not-a-neutral-language-index-b)\nWorkplaces need behaviorally direct standards, not cultural conformity disguised as professionalism; the difference shapes income, shelter, dignity, and belonging.
 
 ### 8:33 PM · <a name="love-is-not-a-family-referendum-index-a"></a>[Love Is Not a Family Referendum](love-is-not-a-family-referendum.md#love-is-not-a-family-referendum-index-b)\nA family can warn about concrete danger without turning an adult’s relationship into a vote or using food, shelter, or belonging as leverage over conscience.
