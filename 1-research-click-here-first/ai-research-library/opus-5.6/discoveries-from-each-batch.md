@@ -10227,6 +10227,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round ninety-two and you've got to say what you thought of the one across from you on the first night:** *I took the biscuit home*
 
+## a green door and four months of passing the bread:
+
+- **He'd thought that there was one green door and on the way down he had a proper look:** *he'd done his door*
+- **She'd known for four months and she'd passed the bread:** *nobody goes and asks the banister*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
