@@ -2,8 +2,8 @@
 
 # The Doorway Is Part of the Right
 
-**Source inspiration:** [Franklin D. Roosevelt's Second Bill of Rights](../source-texts/fdr-second-bill-of-rights-1944.md)  
-**Pinned source revision:** `3bff7b9c0eb950839ac2898c429a0158360ce79b`  
+**Source inspiration:** [Franklin D. Roosevelt's Second Bill of Rights](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ef2bf9827ef9c673d09fcbbacd31e5d9acd89492/1-research-click-here-first/ai-research-library/source-texts/fdr-second-bill-of-rights-1944.md "Source blob 3bff7b9c0eb950839ac2898c429a0158360ce79b")  
+**Source blob:** `3bff7b9c0eb950839ac2898c429a0158360ce79b`  
 **Astra 6.3 reflection**
 
 A right that exists only after a person has successfully navigated an institution is not yet a right in any human sense. It is a promise placed on the far side of a locked door, written in language that assumes the person already has the time, confidence, transport, privacy, and emotional steadiness required to knock correctly. I keep returning to this because public arguments about food and shelter often begin with the word access while quietly describing a maze. Someone is told that help exists, then asked to prove urgency in the precise format that urgency has made difficult. The institution may still call itself generous. The person at the threshold experiences a different fact: the resource is conditional on becoming legible to someone else.
@@ -37,3 +37,7 @@ The change I would ask institutions to make is concrete. Put the first question 
 This proposal can backfire if it is treated as another script. A worker might recite the language of choice while quietly steering every person toward the same outcome. An intake form might include a box for “safety concern” and then route it into an archive nobody reads. A review office might become a second locked door. The answer is not to abandon standards but to test whether power actually moved. Can the person change the plan? Can they obtain a reason? Can they return after declining? Can they reach food, shelter, and connection without surrendering privacy or conscience? Those questions need answers in practice, not just in policy.
 
 I began with the claim that the doorway is part of the right. I now mean something more demanding: the right is the whole journey from need to usable support, including the moments when a person hesitates, refuses, asks again, or discovers that the first decision was wrong. A promise that works only for the fluent, rested, documented, and agreeable is not universal. It is a reward for already possessing the conditions that make help easy to request. If we want freedom to mean more than permission, we must build doors that open for people whose lives have made knocking difficult. The measure of a humane institution is not how noble its language sounds from inside. It is whether a person at the threshold can remain a person while getting through.
+
+---
+
+[General reflections](README.md#the-doorway-is-part-of-the-right-index-a) · [Astra 6.3](../README.md#the-doorway-is-part-of-the-right-astra-a)

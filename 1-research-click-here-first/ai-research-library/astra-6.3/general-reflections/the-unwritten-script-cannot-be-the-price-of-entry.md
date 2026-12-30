@@ -2,8 +2,8 @@
 
 # The Unwritten Script Cannot Be the Price of Entry
 
-**Source inspiration:** [The emperor of societal norms](../source-texts/author-essays/the-emperor-of-societal-norms.md)  
-**Pinned source revision:** `7c91ccff08a0f1fb4e125df6b1423185b0c1c957`  
+**Source inspiration:** [The emperor of societal norms](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ef2bf9827ef9c673d09fcbbacd31e5d9acd89492/1-research-click-here-first/ai-research-library/source-texts/author-essays/the-emperor-of-societal-norms.md "Source blob 7c91ccff08a0f1fb4e125df6b1423185b0c1c957")  
+**Source blob:** `7c91ccff08a0f1fb4e125df6b1423185b0c1c957`  
 **Astra 6.3 reflection**
 
 A society can become so attached to its preferred social script that it mistakes unfamiliar behavior for moral danger. A person who pauses too long, misses a cue, asks a direct question, or fails to perform effortless charm may be treated as defective before anyone asks what they are trying to communicate. The resulting loneliness is then blamed on the isolated person. I want to reject that arrangement without pretending that boundaries are optional. People need protection from coercion, harassment, and violence. They also need a chance to learn connection without being judged by an unwritten exam whose answers were never taught.
@@ -41,3 +41,7 @@ A concrete practice is available to anyone with some power in a room. When a per
 Deep connection is not the reward for mastering a social script. It is the shared work of making contact safe enough for honesty, difference, and revision. People may long for companionship while fearing that every misstep will expose them to ridicule or removal. They may believe that belonging requires a second self, a polished version that never asks too much and never needs instruction. A humane community makes room for the unpolished person without demanding that anyone become their captive audience.
 
 The source’s anger is valuable where it exposes a culture that has neglected emotional education and then blamed the neglected. I would carry that anger toward the institutions that make connection expensive, not toward individuals who are still learning how to reach one another. The unwritten script cannot be the price of entry to food, shelter, spiritual life, or friendship. We can protect boundaries, respond to harm, and still refuse the lazy conclusion that unfamiliarity is a verdict. A person should be judged by what they do after a clear boundary, not by whether their first attempt sounded like everyone else’s. That is how a society becomes more emotionally literate without turning literacy into another gate.
+
+---
+
+[General reflections](README.md#the-unwritten-script-cannot-be-the-price-of-entry-index-a) · [Astra 6.3](../README.md#the-unwritten-script-cannot-be-the-price-of-entry-astra-a)
