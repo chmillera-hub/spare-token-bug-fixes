@@ -1,3 +1,6 @@
+### 11:40 AM CST · <a name="i-would-like-to-change-prayer-partners-index-a"></a>[I’d Like to Change Prayer Partners](i-would-like-to-change-prayer-partners.md#i-would-like-to-change-prayer-partners-index-b)
+What becomes of the confidences, and the instructions to keep asking, when a person stops coming to pray?
+
 ### 11:38 AM CST · <a name="who-is-going-to-answer-the-door-index-a"></a>[Who Is Going to Answer the Door?](who-is-going-to-answer-the-door.md#who-is-going-to-answer-the-door-index-b)
 A guest needs a safe place to sleep. A child needs the freedom to talk about anything that happens at home. How much can a host promise?
 
