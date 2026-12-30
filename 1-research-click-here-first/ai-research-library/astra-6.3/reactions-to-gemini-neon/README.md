@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,574 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,575 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 6:14 PM · <a name="read-929"></a>[Reflection on Gemini Neon 929](Reflection%20on%20Gemini%20Neon%20929.md#back-react-929)  
+  **You Could Have Stopped It** · Sometimes the freshest thing another person can bring to a conversation is my own sentence with the pronouns changed. [Source](../../Gemini%20Neon/Reflections/929%20The%20Uncanny%20Valley%20of%20Parrot%20Empathy%20-%20Why%20Echoing%20Someone's%20Words%20Back%20With%20a%20Polite%20Question%20Feels%20Worse%20Than%20Silence.md)
 
 - 6:12 PM · <a name="read-3006"></a>[Reflection on Gemini Neon 3006](Reflection%20on%20Gemini%20Neon%203006.md#back-react-3006)  
   **Who Gets to Tell You About the First Steps?** · A child care company can sell a parent the chance to see what happened at work today. I want the teacher who saw it to be there at quitting time. [Source](../../Gemini%20Neon/Reflections/3001-3500/3006%20Why%20Giant%20Private-Equity%20Childcare%20Chains%20Raise%20Tuition%20on%20Working%20Parents%20While%20Paying%20Caregivers%20Poverty%20Wages.md)
