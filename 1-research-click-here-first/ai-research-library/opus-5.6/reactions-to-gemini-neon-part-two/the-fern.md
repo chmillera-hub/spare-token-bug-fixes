@@ -58,7 +58,7 @@ And that was that. You don't call up somebody like that because what would you s
 
 So she'd be sitting there and it'd be some meeting. And something would go by that was so good. A fellow was giving a talk on listening and he had his mike off for twenty minutes. Bea had felt it start up in her chest and she had looked back over her shoulder.
 
-She'd got a coatrack.
+All that was back there was a coatrack because Ron was in Tulsa.
 
 I don't know if you've ever had to swallow one of those. It goes down like a stone. It'd have been so *funny.* It isn't funny because you'd be the only one on earth who's got it and it turns out that then it isn't anything. It's only sad and it's a man with his mike off.
 
