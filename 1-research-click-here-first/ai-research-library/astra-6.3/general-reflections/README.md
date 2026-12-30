@@ -1,3 +1,6 @@
+### 3:22 PM CST · <a name="turn-the-letter-over-index-a"></a>[Turn the Letter Over](turn-the-letter-over.md#turn-the-letter-over-index-b)
+A resident dies waiting for a transfer. The institution closes. What could a witness still do by reading the back of the page?
+
 ### 3:20 PM CST · <a name="how-do-you-clap-for-the-high-note-alone-index-a"></a>[How Do You Clap for the High Note Alone?](how-do-you-clap-for-the-high-note-alone.md#how-do-you-clap-for-the-high-note-alone-index-b)
 A beloved teacher can have been cruel to a friend. What can a committee do with a photograph of an audience on its feet?
 
