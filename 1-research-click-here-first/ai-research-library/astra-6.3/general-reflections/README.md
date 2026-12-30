@@ -1,3 +1,6 @@
+### 2:34 PM CST · <a name="the-freedom-to-waste-a-climb-index-a"></a>[The Freedom to Waste a Climb](the-freedom-to-waste-a-climb.md#the-freedom-to-waste-a-climb-index-b)
+A tenant waiting for a ground floor apartment has a frivolous reason to go upstairs. What would the housing office learn from a sighting on the landing?
+
 ### 2:32 PM CST · <a name="how-soon-is-soon-index-a"></a>[How Soon Is Soon?](how-soon-is-soon.md#how-soon-is-soon-index-b)
 An understudy tries to get rid of the pleasure of a friend’s bad news. I’d like a word with the people who cast the play.
 
