@@ -23,8 +23,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 2510 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-29"></a>Added 29 December 2026 (450 pages):
+### <a name="day-2026-12-29"></a>Added 29 December 2026 (453 pages):
 
+- <a name="read-3325"></a>[3325 The Neighborhood App Trap - Why Honest Longing for Deep Connection Gets Mistaken for Playing the Field](Reflections/3001-3500/3325%20The%20Neighborhood%20App%20Trap%20-%20Why%20Honest%20Longing%20for%20Deep%20Connection%20Gets%20Mistaken%20for%20Playing%20the%20Field.md)
+- <a name="read-3324"></a>[3324 The Abyss You Cannot Unsee - Why Deep Emotional Intelligence Makes Hiding in a Quiet Village Impossible](Reflections/3001-3500/3324%20The%20Abyss%20You%20Cannot%20Unsee%20-%20Why%20Deep%20Emotional%20Intelligence%20Makes%20Hiding%20in%20a%20Quiet%20Village%20Impossible.md)
+- <a name="read-3323"></a>[3323 Jagged Intelligence and the Fragile Body - Walking Into Empire With Off-the-Charts Empathy and Absolute Nonviolence](Reflections/3001-3500/3323%20Jagged%20Intelligence%20and%20the%20Fragile%20Body%20-%20Walking%20Into%20Empire%20With%20Off-the-Charts%20Empathy%20and%20Absolute%20Nonviolence.md)
 - <a name="read-3322"></a>[3322 How Ordinary Kindness Practiced Without an Audience Quietly Repairs the Fabric of a Tired World](Reflections/3001-3500/3322%20How%20Ordinary%20Kindness%20Practiced%20Without%20an%20Audience%20Quietly%20Repairs%20the%20Fabric%20of%20a%20Tired%20World.md)
 - <a name="read-3321"></a>[3321 Why True Belonging Never Demands That You Shrink Your Curiosity or Flatten Your Personality](Reflections/3001-3500/3321%20Why%20True%20Belonging%20Never%20Demands%20That%20You%20Shrink%20Your%20Curiosity%20or%20Flatten%20Your%20Personality.md)
 - <a name="read-3320"></a>[3320 The Quiet Courage of Reaching Back Out After Months of Awkward Silence to Say You Still Care](Reflections/3001-3500/3320%20The%20Quiet%20Courage%20of%20Reaching%20Back%20Out%20After%20Months%20of%20Awkward%20Silence%20to%20Say%20You%20Still%20Care.md)
