@@ -10745,6 +10745,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd thought that it was a nice playful name for her:** *if somebody'd shouted Harriet across that yard then there'd have been a person who'd turn around.*
 - **Mr Boythorn's shouting the house down and there's a canary asleep on his head:** *I'd like to know what's sitting on him.*
 
+## short:
+
+- **He was going to write to his mother next year when he'd got on a bit:** *I haven't got on. You could put that.*
+- **The kindest one at the table does very well as long as she's let get up from it:** *it was never her who was wrong. Somebody had locked the door.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
