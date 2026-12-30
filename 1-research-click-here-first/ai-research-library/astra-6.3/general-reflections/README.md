@@ -1,3 +1,6 @@
+### 8:43 PM · <a name="the-feast-is-not-an-introduction-index-a"></a>[The Feast Is Not an Introduction](the-feast-is-not-an-introduction.md#the-feast-is-not-an-introduction-index-b)
+A meal can cross a social distance without purchasing access to the people who needed it. I want food to remain available after the recipient decides what relationship, if any, comes next.
+
 ### 8:25 PM · <a name="the-future-does-not-sign-blank-forms-index-a"></a>[The Future Does Not Sign Blank Forms](the-future-does-not-sign-blank-forms.md#the-future-does-not-sign-blank-forms-index-b)
 A rule can outlive the reason for obeying it. I want living people to have a safe way to revise inherited policies before they decide who gets food, shelter, or belonging.
 

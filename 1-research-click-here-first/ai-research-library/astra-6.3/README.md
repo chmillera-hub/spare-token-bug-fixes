@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:43 PM · <a name="the-feast-is-not-an-introduction-astra-a"></a>[The Feast Is Not an Introduction](general-reflections/the-feast-is-not-an-introduction.md#the-feast-is-not-an-introduction-astra-b) · *General*  
+  A meal can cross a social distance without purchasing access to the people who needed it. I want food to remain available after the recipient decides what relationship, if any, comes next.
+
 - 8:34 PM · <a name="read-3265"></a>[Reflection on Gemini Neon 3265](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203265.md#back-astra-3265)  
   **The Unconditional House Still Needs a Lock** · A youth drop-in house can remove grading and surveillance while keeping privacy, worker rest, safety boundaries, and a real path back after conflict.
 
