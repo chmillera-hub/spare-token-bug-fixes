@@ -1,3 +1,6 @@
+### 11:59 AM CST · <a name="im-on-the-wrong-committee-index-a"></a>[I’m on the Wrong Committee](im-on-the-wrong-committee.md#im-on-the-wrong-committee-index-b)
+A friend wants to talk in confidence about a crisis of faith. Which of us ought to do some disclosing first?
+
 ### 11:56 AM CST · <a name="who-gets-the-first-call-index-a"></a>[Who Gets the First Call?](who-gets-the-first-call.md#who-gets-the-first-call-index-b)
 An offer of work away from home brings out a jealous wish to be present for a particular sound. What can a sweetheart fairly ask for?
 
