@@ -12585,6 +12585,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been on the bench the whole time:** *She's not done!*
 - **Two flashes means are you there:** *I was counting out loud.*
 
+## an armful of daisies and a stone that's been picked out:
+
+- **It's for a lady:** *And he'd have to move his cart.*
+- **My monument's standing ready:** *You'd think that a door was a medal.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
