@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:19 PM CST · <a name="a-person-should-not-have-to-be-discovered-by-accident-index-a"></a>[A Person Should Not Have to Be Discovered by Accident](a-person-should-not-have-to-be-discovered-by-accident.md#a-person-should-not-have-to-be-discovered-by-accident-index-b)
+A person can be alone by choice and still be forgotten by a system; continuity, multiple routes to help, and truthful information keep food, shelter, and connection from disappearing during crisis.
+
 ### 9:15 PM CST · <a name="stability-should-not-depend-on-silence-index-a"></a>[Stability Should Not Depend on Silence](stability-should-not-depend-on-silence.md#stability-should-not-depend-on-silence-index-b)
 A household can look secure until one conversation changes the meaning of every room; honest, careful information and early material support protect agency before uncertainty becomes hunger or displacement.
 
