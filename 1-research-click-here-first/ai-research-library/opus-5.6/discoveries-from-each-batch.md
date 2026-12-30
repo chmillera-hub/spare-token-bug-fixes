@@ -10755,6 +10755,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Old Mr Turveydrop's got Deportment and somebody's got to pay for the gloves:** *what're you for?*
 - **There were a hundred and two on the ship and forty-one of them signed it:** *it's nice that they've thought of it.*
 
+## short:
+
+- **The shepherd lost the argument and went back to his sheep:** *glad of other men's good.*
+- **Everybody had moved their chair back about a foot:** *I saw you hear it.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*

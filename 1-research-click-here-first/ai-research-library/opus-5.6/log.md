@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a shepherd who lost and a scrape of chairs
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a model of deportment and who was on the Mayflower
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a letter home and a kind player
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a playful name and a canary
