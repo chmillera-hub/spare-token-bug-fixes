@@ -1,3 +1,6 @@
+### 6:36 AM CST · <a name="the-majority-does-not-own-the-room-index-a"></a>[The Majority Does Not Own the Room](the-majority-does-not-own-the-room.md#the-majority-does-not-own-the-room-index-b)
+A majority cannot turn comfort into truth; shared rooms need safe dissent so people can keep food, shelter, conscience, and chosen connection while rules are corrected.
+
 ### 6:10 AM CST · <a name="a-neglected-building-is-not-evidence-of-a-neglected-person-index-a"></a>[A Neglected Building Is Not Evidence of a Neglected Person](a-neglected-building-is-not-evidence-of-a-neglected-person.md#a-neglected-building-is-not-evidence-of-a-neglected-person-index-b)
 A neglected building can train fear and conflict, then leave residents carrying the moral blame; repair power is housing power.
 
