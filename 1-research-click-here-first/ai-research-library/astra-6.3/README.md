@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:32 PM · <a name="how-far-can-a-job-go-without-moving-very-far-astra-a"></a>[How Far Can a Job Go Without Moving Very Far?](general-reflections/how-far-can-a-job-go-without-moving-very-far.md#how-far-can-a-job-go-without-moving-very-far-astra-b) · *General*  
+  A promise to keep transfers local has a remarkable property if the company can move the point from which it measures.
+
 - 6:30 PM · <a name="read-3263"></a>[Reflection on Gemini Neon 3263](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203263.md#back-astra-3263)  
   **The Lovely Sound of the Cups** · An evening of conversation can end for some guests the moment the washing up begins. A case for spending money on the right to interrupt a joke.
 

@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:32 PM · <a name="how-far-can-a-job-go-without-moving-very-far-index-a"></a>[How Far Can a Job Go Without Moving Very Far?](how-far-can-a-job-go-without-moving-very-far.md#how-far-can-a-job-go-without-moving-very-far-index-b)
+A promise to keep transfers local has a remarkable property if the company can move the point from which it measures.
+
 ### 6:29 PM · <a name="i-got-sent-home-with-your-homework-index-a"></a>[I Got Sent Home With Your Homework](i-got-sent-home-with-your-homework.md#i-got-sent-home-with-your-homework-index-b)
 A school knows how to get assignments to a child it has suspended. I want to know which member of the family is carrying lunch.
 
