@@ -68,7 +68,7 @@ There are whole buildings full of people who'd be glad of a hint. They're the ki
 
 He's run out and he couldn't stand it. Fred had felt he says to himself that his being sorry wasn't much *use* to the Garths. It's the best thought that he's had in his life and he had it halfway through a gate.
 
-He doesn't turn into a saint. Fred takes him another five hundred pages and I'll not spoil it. But he learns to do sums. There's a day a good while after when he's in Caleb's office with his sleeves rolled up and his handwriting's terrible and he's *working* and there's such a lot of ink on him.
+He doesn't turn into a saint. It takes him another five hundred pages and I'll not spoil it. But he learns to do sums. There's a day a good while after when he's in Caleb's office with his sleeves rolled up and his handwriting's terrible and he's *working* and there's such a lot of ink on him.
 
 Mrs Garth would have finished the pastry and she'd have had to and she'd got it all rolled out.
 
