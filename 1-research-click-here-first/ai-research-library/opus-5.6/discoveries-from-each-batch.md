@@ -10401,6 +10401,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round ninety-three and everybody's got the same three words and it's only the order that you're let to change:** *do they have to have stopped?*
 
+## a cross old maid and two blue lights:
+
+- **Everybody in the parish did an impression of Miss Mann:** *where's my place in the world?*
+- **He told her to put it away and he'd got his own in his hand:** *is it like when I pick my lip?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
