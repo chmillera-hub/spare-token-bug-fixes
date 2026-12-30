@@ -12369,6 +12369,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I want to know:** *have you got a pen?*
 - **What was in the front room:** *I'm having company.*
 
+## a sum on an envelope and a kitchen under a hill:
+
+- **Not athletes:** *well how many is that?*
+- **He never said it:** *do the ears.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
