@@ -11222,6 +11222,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The pigeon called her a snake and she hadn't slept in three weeks:** *I said that I didn't think she'd made one.*
 - **He'd got it down to one word and it was fine:** *what kind of a lake?*
 
+## short:
+
+- **He only asked them for one thing and it was to stay up:** *he got up out of the dirt and went to see if Pete was awake.*
+- **How did so few of them get hold of so many?** *you could put down your broom if you'd seen the pot.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

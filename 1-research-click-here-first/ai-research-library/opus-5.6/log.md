@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a garden at night and a sum on a napkin
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a pigeon and a man with one word left
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a cup and a clay doll
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a shut curtain and a paper that nobody signed
