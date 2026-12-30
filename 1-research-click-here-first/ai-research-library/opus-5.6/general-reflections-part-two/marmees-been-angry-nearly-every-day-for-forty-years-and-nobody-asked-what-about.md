@@ -64,7 +64,7 @@ I don't want for her to have thrown a plate because somebody'd only have had to 
 
 It frightened Jo what it could do and she was right and it'd nearly cost her a sister. There's a thing that goes off in you that doesn't care whom it lands on and it nearly always lands on whoever's smaller. I've had that. You've got to be able to hold it. I think that her mother knew more about how to do that than anybody and that she might've been the very one to teach it.
 
-But you can hold a horse so that he doesn't trample somebody and you can still go where he's trying to *take* you. Marmee would only ever learned to do the one half and she'd got forty years of it with her heels dug in. I'd have loved for Jo to say it. Jo was so nearly there and she'd got her chin on her mother's knee and she's a girl who'll say anything.
+But you can hold a horse so that he doesn't trample somebody and you can still go where he's trying to *take* you. Marmee had only ever learned to do the one half and she'd got forty years of it with her heels dug in. I'd have loved for Jo to say it. Jo was so nearly there and she'd got her chin on her mother's knee and she's a girl who'll say anything.
 
 "What's it *about?*" she could've said. "When you go out in the hall?"
 
