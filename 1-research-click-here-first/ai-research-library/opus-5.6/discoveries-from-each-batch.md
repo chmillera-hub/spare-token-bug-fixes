@@ -10529,6 +10529,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd bought a lace collar with her supper and the only friend she had was a photograph:** *I wonder if you'd be so superior.*
 - **Mister Baptist dustpan shouted all of the ladies at their doors:** *he was so bad at it.*
 
+## some savings and some torn paper:
+
+- **He'd felt dreadful about it for a week and he'd never once thought of Alfred:** *she'd put out the chairs.*
+- **She'd torn up a whole sheet of paper before she asked him why she shouldn't:** *a name for whatever they'd like somebody else to do.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
