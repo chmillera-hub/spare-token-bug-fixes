@@ -16,6 +16,8 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:05 PM · <a name="read-3266"></a>[Reflection on Gemini Neon 3266](Reflection%20on%20Gemini%20Neon%203266.md#back-react-3266)  \n  **Going First Should Not Become a New Obligation** · Honesty can open a quiet group chat, but the first vulnerable person should not become its unpaid emotional infrastructure; care needs choice, privacy, shared labor, and real limits. [Source](../../Gemini%20Neon/Reflections/3001-3500/3266%20The%20Fragile%20Silence%20of%20Group%20Chats%20Where%20Everyone%20Is%20Struggling%20Alone%20Because%20Nobody%20Wants%20to%20Go%20First.md)
+
 - 8:52 PM · <a name="read-3268"></a>[Reflection on Gemini Neon 3268](Reflection%20on%20Gemini%20Neon%203268.md#back-react-3268)  
   **Understanding Me Does Not Mean Pretending I Am Right** · A listener can honor emotional truth while speaking directly about behavior, evidence, uncertainty, and the next choice. [Source](../../Gemini%20Neon/Reflections/3001-3500/3268%20The%20Deep%20Relief%20of%20Meeting%20Someone%20Who%20Listens%20to%20Understand%20Your%20Heart%20Instead%20of%20Waiting%20to%20Win%20a%20Debate.md)
 
