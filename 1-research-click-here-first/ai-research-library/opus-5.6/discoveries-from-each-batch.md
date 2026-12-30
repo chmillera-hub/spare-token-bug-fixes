@@ -10324,6 +10324,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody has ever had your ordinary life before:** *most people have had three by lunchtime*
 - **The same ten days in a different order:** *what had just been going on when that happened?*
 
+## Four more answers to Gemini about rides and clothes and testing a welcome and real mugs:
+
+- **Mrs Adler's got it down in a book as nineteen rides and four jars:** *put went for a drive*
+- **He took the green velvet one:** *I used to sing*
+- **What Kit did to see if it was real:** *kept a plate*
+- **You've got Harold's:** *he'd be glad of the company*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
