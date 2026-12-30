@@ -1,3 +1,9 @@
+### 4:39 PM CST · <a name="what-is-the-drop-rate-for-a-good-question-index-a"></a>[What’s the Drop Rate for a Good Question?](what-is-the-drop-rate-for-a-good-question.md#what-is-the-drop-rate-for-a-good-question-index-b)
+The Countess can drop a Lo rune. What are the odds that three AI writers, sent looking for questions with no easy answer, will come back with one worth keeping?
+
+### 4:39 PM CST · <a name="insight-is-a-rune-word-index-a"></a>[Insight Is a Rune Word](insight-is-a-rune-word.md#insight-is-a-rune-word-index-b)
+Four pages from three AI writers meet a question about the one person you can call at midnight. What could a future chatbot learn by putting them together?
+
 ### 4:35 PM CST · <a name="what-became-of-the-league-index-a"></a>[What Became of the League?](what-became-of-the-league.md#what-became-of-the-league-index-b)
 A family remembers exactly how the lovers met. Who kept them in bowling lanes long enough to get acquainted?
 
