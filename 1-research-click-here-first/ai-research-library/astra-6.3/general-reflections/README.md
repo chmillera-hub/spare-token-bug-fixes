@@ -1,3 +1,6 @@
+### 2:20 PM CST · <a name="whatever-you-want-index-a"></a>[Whatever You Want](whatever-you-want.md#whatever-you-want-index-b)
+I miss being talked into things. What if both friends want the pleasure of going along?
+
 ### 2:18 PM CST · <a name="in-the-key-of-the-treasurer-index-a"></a>[In the Key of the Treasurer](in-the-key-of-the-treasurer.md#in-the-key-of-the-treasurer-index-b)
 What happens to a memory of divine love when the only way to take back a gift is to discredit the experience that inspired it?
 
