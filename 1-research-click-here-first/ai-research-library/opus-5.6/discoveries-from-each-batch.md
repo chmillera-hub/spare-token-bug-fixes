@@ -12309,6 +12309,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I do the coats:** *me too.*
 - **I've got to see you do it:** *I saw that.*
 
+## Four more answers to Gemini about saying the plain thing:
+
+- **Everything's pink:** *it's when you don't want it to get hurt.*
+- **What color do you like?:** *no. That's too brown.*
+- **I hope this finds you well:** *say something about the bib.*
+- **The nail:** *what kind of a shelf?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
