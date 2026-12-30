@@ -11898,6 +11898,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd sold it for four coins:** *what else have i got?*
 - **Are you two all right up there:** *let him finish.*
 
+## short:
+
+- **There is a law but it's not for you:** *what if you all went in on it?*
+- **It was the laughing that scared her:** *I'll save that.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
