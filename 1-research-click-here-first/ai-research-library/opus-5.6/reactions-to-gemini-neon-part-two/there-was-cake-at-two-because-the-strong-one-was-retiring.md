@@ -12,7 +12,7 @@
 
 It was her daughter's idea. Gail's got a job in an office and she knows how it's done.
 
-They'd thrown it because they'd found her on the floor of the laundry room in March. She was only sitting there because she couldn't get up and she couldn't get up and there wasn't anything the matter with her. She'd told the ambulance man that she was sorry for the trouble and she asked him if he'd eaten.
+They'd thrown it because they'd found her on the floor of the laundry room in March. She was only sitting there because she couldn't get up and there wasn't anything the matter with her. She'd told the ambulance man that she was sorry for the trouble and she asked him if he'd eaten.
 
 It'd scared them because it was her. Ruth was The Strong One and that's what everyone called her. You'd say it to people. "How's your mother?" "Oh you know Ruth. She's a *rock.*"
 
