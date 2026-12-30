@@ -1,3 +1,6 @@
+### 12:52 PM CST · <a name="supper-after-the-applause-index-a"></a>[Supper After the Applause](supper-after-the-applause.md#supper-after-the-applause-index-b)
+Stage fright can last longer than a free meal. A singer, the person putting away the stands and the ride waiting outside all belong in the discussion when we hire the hall.
+
 ### 12:48 PM CST · <a name="the-friend-who-still-walks-home-that-way-index-a"></a>[The Friend Who Still Walks Home That Way](the-friend-who-still-walks-home-that-way.md#the-friend-who-still-walks-home-that-way-index-b)
 An after-school activity can take the only time old friends have to talk. Who owes an explanation to the child who stayed put?
 
