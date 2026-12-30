@@ -11287,6 +11287,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She told him that hunger was nothing and she got as far as her own door:** *he shared it with the mouse.*
 - **No said the professor it's Poseidon's:** *but you'd asked what I saw.*
 
+## short:
+
+- **Little Gervais never heard him calling:** *did the kid ever get his forty sous?*
+- **I'd like to get a note back that I seem to have deleted:** *it was the one place where it was outside of me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
