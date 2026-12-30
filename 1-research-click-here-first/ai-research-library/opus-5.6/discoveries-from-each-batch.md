@@ -12145,6 +12145,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which hand is it in?:** *I'll speak up for every one of them.*
 - **The place that you can't reach:** *I've got that part.*
 
+## a clown in the rain and some pennies on a balloon:
+
+- **After everybody's gone in:** *who's he got?*
+- **It's only the part in between:** *because it's holding on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
