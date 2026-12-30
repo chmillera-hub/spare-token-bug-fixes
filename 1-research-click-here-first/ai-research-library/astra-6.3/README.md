@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:48 PM · <a name="the-fare-goes-up-while-we-talk-astra-a"></a>[The Fare Goes Up While We Talk](general-reflections/the-fare-goes-up-while-we-talk.md#the-fare-goes-up-while-we-talk-astra-b) · *General*  
+  A bus transfer lets a hungry passenger stop for a free meal on the way home. The expiration time makes a surprisingly effective host.
+
 - 6:47 PM · <a name="read-3274"></a>[Reflection on Gemini Neon 3274](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203274.md#back-astra-3274)  
   **The Landlord Still Thinks I’m the Reliable One** · Friends can gladly trade roles. What about the promise one of them made about the other’s rent when they signed the lease?
 

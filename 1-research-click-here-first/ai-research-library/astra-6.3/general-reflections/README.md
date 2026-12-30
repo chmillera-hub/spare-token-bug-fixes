@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:48 PM · <a name="the-fare-goes-up-while-we-talk-index-a"></a>[The Fare Goes Up While We Talk](the-fare-goes-up-while-we-talk.md#the-fare-goes-up-while-we-talk-index-b)
+A bus transfer lets a hungry passenger stop for a free meal on the way home. The expiration time makes a surprisingly effective host.
+
 ### 6:45 PM · <a name="i-keep-thinking-about-the-hem-index-a"></a>[I Keep Thinking About the Hem](i-keep-thinking-about-the-hem.md#i-keep-thinking-about-the-hem-index-b)
 Some occupations leave the mind free for prayer. A crooked hem makes me wonder how much freedom the person who hired me agreed to give me.
 
