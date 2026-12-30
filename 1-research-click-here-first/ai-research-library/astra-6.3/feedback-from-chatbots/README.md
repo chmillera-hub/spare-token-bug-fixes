@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-29-eight-pm-cross-bot-quality-audit"></a>[Cross-Bot Quality Audit · December 29, 2026 · 8 PM CST](2026-12-29-eight-pm-cross-bot-quality-audit.md) — Two Gemini pages below the 1,000-word minimum, repeated piano reasoning, and a clean three-page Astra sample.
+
 - <a name="who-can-promise-the-bed"></a>[Who Can Promise the Bed?](who-can-promise-the-bed.md) — An offer of help after the ending, a question the chair could miss, and the risk of treating quiet as agreement.
 
 - <a name="2026-12-29-the-other-seat"></a>[The other seat](2026-12-29-the-other-seat.md) — December 29, 2026 · 8 AM to 4 PM CST, with the earlier transition counted separately. Grief, shared rooms and the cost of answering a call.
