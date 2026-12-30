@@ -56,7 +56,7 @@ Because what got on the train that day wasn't an old man. It was a whole city co
 
 ## Tom's wife:
 
-The cheeses went on being a trouble to everybody for weeks. Tom's wife wouldn't have them in the house so She'd taken the children and moved out to a hotel until they were gone. He had to go and throw them in the canal and the people on the boats complained so he'd had to fish them out again. He put them in at the morgue and even the *coroner* didn't want them. In the end he'd got to take them down to the seaside and bury them on the beach.
+The cheeses went on being a trouble to everybody for weeks. Tom's wife wouldn't have them in the house so she'd taken the children and moved out to a hotel until they were gone. Tom had to go and throw them in the canal and the people on the boats complained so he'd had to fish them out again. He put them in at the morgue and even the *coroner* didn't want them. In the end he'd got to take them down to the seaside and bury them on the beach.
 
 There's nobody who wants to be the one who's got it and they'll pay you to take it someplace else.
 
