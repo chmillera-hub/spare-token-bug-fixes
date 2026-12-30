@@ -1,3 +1,6 @@
+### 11:48 AM CST · <a name="he-was-very-reasonable-with-me-index-a"></a>[He Was Very Reasonable With Me](he-was-very-reasonable-with-me.md#he-was-very-reasonable-with-me-index-b)
+A worker watches a representative laughing with the boss. Even a victory might leave some hard feelings on the other side of the glass.
+
 ### 11:45 AM CST · <a name="she-helped-her-husband-index-a"></a>[She Helped Her Husband](she-helped-her-husband.md#she-helped-her-husband-index-b)
 When a shop needs a loan, the lender takes an interest in the work of a woman whose employment history seems to end at her wedding.
 
