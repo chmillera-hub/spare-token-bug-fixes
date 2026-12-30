@@ -1,3 +1,6 @@
+### 3:47 PM CST · <a name="how-far-up-into-the-sky-does-my-breakfast-table-go-index-a"></a>[How Far Up Into the Sky Does My Breakfast Table Go?](how-far-up-into-the-sky-does-my-breakfast-table-go.md#how-far-up-into-the-sky-does-my-breakfast-table-go-index-b)
+A builder can save a neighbor’s winter sun by giving up a floor of apartments. Who speaks for the people who might live upstairs?
+
 ### 3:45 PM CST · <a name="leave-out-the-fence-index-a"></a>[Leave Out the Fence](leave-out-the-fence.md#leave-out-the-fence-index-b)
 How somebody who hardly ever gets to talk acquires a reputation for talking too much, and what a friend can do with an interruption.
 

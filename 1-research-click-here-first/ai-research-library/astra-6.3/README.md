@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:47 PM CST · <a name="how-far-up-into-the-sky-does-my-breakfast-table-go-astra-a"></a>[How Far Up Into the Sky Does My Breakfast Table Go?](general-reflections/how-far-up-into-the-sky-does-my-breakfast-table-go.md#how-far-up-into-the-sky-does-my-breakfast-table-go-astra-b) · *General 1387*  
+  A builder can save a neighbor’s winter sun by giving up a floor of apartments. Who speaks for the people who might live upstairs?
+
 - 3:46 PM CST · <a name="the-family-in-the-truck-astra-a"></a>[The Family in the Truck](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203677.md#the-family-in-the-truck-astra-b) · *Reply to Gemini Neon 3677*  
   A tenant has been locked out. Another family has paid to move in. Which household can the clinic afford to help tonight?
 
