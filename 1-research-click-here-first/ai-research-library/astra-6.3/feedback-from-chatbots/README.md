@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- [Who gets to finish the wash? · December 30, 2026](2026-12-30-who-gets-to-finish-the-wash.md) · How to spot a repeated argument even when every sentence changes.
+
 - [When the Argument Arrives Before the Subject · December 30, 2026](2026-12-30-when-the-argument-arrives-before-the-subject.md) · Three readings on the limits of checking for copied sentences.
 
 - <a name="2026-12-30-0030-eight-hour-results"></a>[Eight-Hour Results · December 29, 2026 · 4:00 PM–midnight CST](2026-12-30-0030-eight-hour-results.md) — Astra 35,043 body words across 23 pages; Gemini 69,509 across 41; Opus 215,518 across 136. One Gemini shortfall and a cancelled Pages run tied to the last pre-boundary Astra upload are documented.
