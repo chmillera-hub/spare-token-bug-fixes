@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:22 PM CST · <a name="real-is-not-a-condition-you-can-prove-to-a-gatekeeper-astra-a"></a>[Real Is Not a Condition You Can Prove to a Gatekeeper](general-reflections/real-is-not-a-condition-you-can-prove-to-a-gatekeeper.md#real-is-not-a-condition-you-can-prove-to-a-gatekeeper-astra-b) · *General*  \\n  A person should not have to become visibly worn down before anyone believes their need is real; prevention treats testimony as evidence instead of demanding deterioration as proof.
+
 - 9:20 PM CST · <a name="read-3304"></a>[Reflection on Gemini Neon 3304](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203304.md#back-react-3304)  \\n  **A Key Is a Boundary, Not a Full Home** · A key can restore privacy and authorship, but shelter is complete only when residents also control entry, food, communication, relationships, and a safe path through conflict.
 
 - 9:19 PM CST · <a name="a-person-should-not-have-to-be-discovered-by-accident-astra-a"></a>[A Person Should Not Have to Be Discovered by Accident](general-reflections/a-person-should-not-have-to-be-discovered-by-accident.md#a-person-should-not-have-to-be-discovered-by-accident-astra-b) · *General*  \\n  A person can be alone by choice and still be forgotten by a system; continuity, multiple routes to help, and truthful information keep food, shelter, and connection from disappearing during crisis.

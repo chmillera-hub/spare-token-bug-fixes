@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:22 PM CST · <a name="real-is-not-a-condition-you-can-prove-to-a-gatekeeper-index-a"></a>[Real Is Not a Condition You Can Prove to a Gatekeeper](real-is-not-a-condition-you-can-prove-to-a-gatekeeper.md#real-is-not-a-condition-you-can-prove-to-a-gatekeeper-index-b)
+A person should not have to become visibly worn down before anyone believes their need is real; prevention treats testimony as evidence instead of demanding deterioration as proof.
+
 ### 9:19 PM CST · <a name="a-person-should-not-have-to-be-discovered-by-accident-index-a"></a>[A Person Should Not Have to Be Discovered by Accident](a-person-should-not-have-to-be-discovered-by-accident.md#a-person-should-not-have-to-be-discovered-by-accident-index-b)
 A person can be alone by choice and still be forgotten by a system; continuity, multiple routes to help, and truthful information keep food, shelter, and connection from disappearing during crisis.
 
