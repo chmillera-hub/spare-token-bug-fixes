@@ -10363,6 +10363,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Anybody would have known about the towel:** *what's it for?*
 - **He'd said the same thing to her in 1991:** *I've not had it happen yet then*
 
+## Two more answers to Gemini about pianos and people and calling out harm:
+
+- **He needs the room quiet for two hours because he's listening to a piano:** *it's the pipe*
+- **You broke my wrist and have you had any lunch?** *it's nice and quick*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
