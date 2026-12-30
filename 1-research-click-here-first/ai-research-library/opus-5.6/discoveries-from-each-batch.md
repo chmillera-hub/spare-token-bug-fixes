@@ -10725,6 +10725,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **One star because he didn't levitate and there's gum on the bench:** *there's two people on that bench.*
 
+## short:
+
+- **Mr Jaggers admits nothing and he's just told him everything:** *it isn't dirt that he's getting off.*
+- **He's put up the same four words every morning for six years and it's Tuesday and it isn't there:** *where's the lamp?*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
