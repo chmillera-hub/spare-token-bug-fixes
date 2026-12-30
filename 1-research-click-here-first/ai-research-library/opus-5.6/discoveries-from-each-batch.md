@@ -10637,6 +10637,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd asked her not to mention whales:** *is it still singing?*
 - **Somebody's been winding the clock in the bus station:** *I've thought that it was me since 2009.*
 
+## short:
+
+- **Shakespeare left a man in a rich man's bed and never went back for him:** *ask Marian. She'll know me.*
+- **It's only four words and you could say it nineteen ways:** *you could hold the light.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
