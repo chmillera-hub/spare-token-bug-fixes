@@ -12160,6 +12160,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you'd told me six years ago:** *did you think that I'd have said no?*
 - **FINEH:** *what kind?*
 
+## a shepherd and a letter in a medicine cabinet:
+
+- **A smile that got dropped:** *I'll live on that.*
+- **To whoever's got the fourth floor back:** *the hot's on the right.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
