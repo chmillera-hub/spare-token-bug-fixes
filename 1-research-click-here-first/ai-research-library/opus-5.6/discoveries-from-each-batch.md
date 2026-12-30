@@ -12335,6 +12335,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The envelope with the stamps in it:** *which one's yours?*
 - **Would you write to them?:** *I got your letter.*
 
+## a woman who took every kindness for a pin and an inn with a joke on the front:
+
+- **What Miss Wade could see:** *do you smell that?*
+- **The sign at the inn:** *it's a penny and you'll have to share.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
