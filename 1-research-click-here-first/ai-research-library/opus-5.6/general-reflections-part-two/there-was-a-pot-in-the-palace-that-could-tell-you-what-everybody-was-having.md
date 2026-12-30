@@ -56,7 +56,7 @@ I've been thinking about it all week when I should have been doing the dishes. Y
 
 "God help them" somebody says.
 
-And he'd go on down the street with it and he'd get to the end. And he would stop and he'd sort of move his finger a little. Dutch had put down the pencil.
+And he'd go on down the street with it and he'd get to the end. And he would stop and he'd sort of move his finger a little. Dutch would put down the pencil.
 
 "I'm not getting anything out of 40."
 
