@@ -10805,6 +10805,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd fixed the entire house and he wouldn't set foot in it:** *I know what you think of me without being told.*
 - **They always put the salt and the pepper in different groups:** *the row looked wrong because she'd been doing it for so long that it looked like a mistake.*
 
+## short:
+
+- **I think I am a little John:** *she thinks that if there's somebody whom you love and he's out there then what you do is you put your coat on.*
+- **I passed the pie nine times:** *I put my finger up to my own chin to show her where.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
