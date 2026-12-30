@@ -11188,6 +11188,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who can see this?** *it's three hundred and eleven cakes.*
 - **He was sure about it and he told himself to hush:** *you ate the soup.*
 
+## short:
+
+- **Welcome to the Museum of How It Got Like This:** *fascinating he said.*
+- **It's been bothering the one who crossed over:** *I'd say that there was about the width of a cart between him and me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
