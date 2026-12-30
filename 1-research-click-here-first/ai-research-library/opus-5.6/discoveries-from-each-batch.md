@@ -11450,6 +11450,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Mole had sat on him until it went by:** *a pencil isn't a ship.*
 - **She could have got the door herself if she'd only moved a step:** *leave it. I'd like the other thing.*
 
+## short:
+
+- **She'd named them all and Hope was in the first cage:** *he is a little slow for human life.*
+- **He'd cry for a while and then he'd draw skeletons:** *they're easy. I'll show you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
