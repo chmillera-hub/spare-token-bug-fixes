@@ -11073,6 +11073,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was about to tell the king that it's the same sun:** *it's the about to that I love.*
 - **His father asked him the way to his own house and he sent him around in a circle:** *you say it to somebody that you've stopped to ask the way.*
 
+## short:
+
+- **Mr. Brooke had gone into that a good deal at one time:** *it's not until you've got your key in the car that you notice you've still got the mold.*
+- **The new kid's the one who'll hurt you:** *you've only just been introduced.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
