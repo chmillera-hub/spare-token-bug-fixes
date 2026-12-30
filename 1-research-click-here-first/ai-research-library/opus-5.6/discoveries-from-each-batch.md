@@ -11178,6 +11178,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Henry said that he didn't know the first thing about it:** *he'd gone and stood on that side.*
 - **They walk them around all night and then they open up the park:** *it was that he'd shut his eyes.*
 
+## short:
+
+- **She asked him what he'd been saying in his sleep:** *he says is my horse ready.*
+- **Everybody at that wedding had a mission:** *hardly anybody'd passed the bride a roll.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
