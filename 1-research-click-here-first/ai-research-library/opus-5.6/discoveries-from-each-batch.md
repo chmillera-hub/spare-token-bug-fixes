@@ -10431,6 +10431,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I don't think that she knew it said Miss Ophelia:** *trust any child to find that out*
 - **He hadn't known how much he'd been living on people's nodding to him:** *cold. Aye.*
 
+## a chord and a piano stool:
+
+- **Sixty piano keys and the chord that never gets to sit down:** *people rush it. They want to get home.*
+- **Anne plays so that the rest of them can dance:** *she's never tired of playing.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
