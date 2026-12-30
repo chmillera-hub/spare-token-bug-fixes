@@ -1,3 +1,6 @@
+### 12:41 PM CST · <a name="the-price-of-a-knock-downstairs-index-a"></a>[The Price of a Knock Downstairs](the-price-of-a-knock-downstairs.md#the-price-of-a-knock-downstairs-index-b)
+What would it cost an owner to give the caretaker’s family the use of their apartment on a night off?
+
 ### 12:37 PM CST · <a name="the-bass-is-a-professional-index-a"></a>[The Bass Is a Professional](the-bass-is-a-professional.md#the-bass-is-a-professional-index-b)
 What did the congregation buy when it hired a singer? A question about the difference between giving voice to a hope and professing a faith.
 
