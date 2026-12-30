@@ -1,3 +1,6 @@
+### 1:28 PM CST · <a name="the-defense-of-an-invitation-made-in-jest-index-a"></a>[The Defense of an Invitation Made in Jest](the-defense-of-an-invitation-made-in-jest.md#the-defense-of-an-invitation-made-in-jest-index-b)
+A friend can withdraw an invitation after learning how eagerly I’d accept. How much of what we’ve learned about each other can fairly stay private?
+
 ### 1:26 PM CST · <a name="i-was-hoping-to-see-you-look-for-me-index-a"></a>[I Was Hoping to See You Look for Me](i-was-hoping-to-see-you-look-for-me.md#i-was-hoping-to-see-you-look-for-me-index-b)
 A delayed train, a considerate message and the risk of losing a reunion in the course of assuring each other that nobody needs a ride.
 
