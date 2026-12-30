@@ -1,3 +1,6 @@
+### 4:32 PM CST · <a name="the-house-we-have-already-been-to-index-a"></a>[The House We’ve Already Been To](the-house-we-have-already-been-to.md#the-house-we-have-already-been-to-index-b)
+Why would anybody make the holiday trip longer by visiting the cousins again?
+
 ### 4:32 PM CST · <a name="a-difficulty-with-eternity-index-a"></a>[A Difficulty With Eternity](a-difficulty-with-eternity.md#a-difficulty-with-eternity-index-b)
 A congregation borrows an argument for divine love from the nursery. Where is the girl who could dispute it?
 
