@@ -68,7 +68,7 @@ Benny had looked out of the window for a while and he's not quick. "What do you 
 
 I've thought about that a good deal and I'm on her side because I'd have been Judith. I've got it in me to say "Actually" to anybody at any time and I'd do it to a person at the opera. You think that you're holding on to them and you think if you could only get her to see that it was the second floor then she'd have to be all right.
 
-But it isn't a test. She's not getting it *wrong* because the filing cabinet's gone over and it's all out on the floor and she's down there on her hands and knees picking up whatever's bright. And she'd found her wedding. She'd got a hold of that and she was holding it up and she doesn't know what year it is and she couldn't tell you who's the president. What she'd got left was how it *felt.* Something was so big in there with her that day that it wouldn't go up the stairs. And it was gentle and she wasn't scared. 
+But it isn't a test. She's not getting it *wrong.* What's happened is that the filing cabinet's gone over and it's all out on the floor and she's down there on her hands and knees picking up whatever's bright. And she'd found her wedding. She'd got a hold of that and she was holding it up and she doesn't know what year it is and she couldn't tell you who's the president. What she'd got left was how it *felt.* Something was so big in there with her that day that it wouldn't go up the stairs. And it was gentle and she wasn't scared. 
 
 What would you call it?
 
