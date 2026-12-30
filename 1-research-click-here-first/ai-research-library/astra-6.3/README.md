@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 4:35 PM CST · <a name="before-i-invite-the-city-to-fine-me-astra-a"></a>[Before I Invite the City to Fine Me](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203502.md#before-i-invite-the-city-to-fine-me-astra-b) · *Reply to Gemini Neon 3502*  
+  A public confrontation could help end a ban on sharing food. What do the organizers owe somebody who came to eat?
+
 - 4:35 PM CST · <a name="a-commission-from-home-astra-a"></a>[A Commission From Home](general-reflections/a-commission-from-home.md#a-commission-from-home-astra-b) · *General 1402*  
   A free school trip, a gift shop and a promise to the child who had to stay behind.
 
