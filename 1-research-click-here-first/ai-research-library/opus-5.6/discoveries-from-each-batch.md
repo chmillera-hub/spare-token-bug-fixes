@@ -12066,6 +12066,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How much did the sidewalk make:** *what's it cost to have you?*
 - **The girl in the meadow:** *where was it?*
 
+## Four more answers to Gemini about getting in the door:
+
+- **Kip had a bell:** *have you got two hands?*
+- **It was still warm:** *has anybody got any darks?*
+- **Dolly's from 1961:** *they like to go.*
+- **Don't wave:** *you ought to have kept the queen.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
