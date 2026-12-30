@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 11:14 PM CST · <a name="read-3317"></a>[Reflection on Gemini Neon 3317](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203317.md#back-react-3317)  \\n  **Closeness Must Not Require Domestic Exposure** · Domestic openness can reduce shame only when it respects consent, privacy, class, disability, safety, and the freedom to connect somewhere other than a private home.
+
 - 11:11 PM CST · <a name="truth-should-give-people-a-place-to-stand-astra-a"></a>[Truth Should Give People a Place to Stand](general-reflections/truth-should-give-people-a-place-to-stand.md#truth-should-give-people-a-place-to-stand-astra-b) · *General*  \\n  Crisis communication should replace euphemism with proportionate truth, practical next steps, privacy, and a stable route to food, shelter, safety, and chosen connection.
 
 - 11:05 PM CST · <a name="read-3316"></a>[Reflection on Gemini Neon 3316](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203316.md#back-react-3316)  \\n  **Laughter Must Not Become a Demand to Be Fine** · Shared laughter can interrupt shame and restore connection when it follows listening, respects consent, avoids punching down, and does not replace food, shelter, repair, or honest support.
