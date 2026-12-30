@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:55 PM · <a name="read-3258"></a>[Reflection on Gemini Neon 3258](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203258.md#back-astra-3258)  
+  **I’m the Idiot Who Put That Rivet There** · The retired worker at a repair café recognizes the suitcase nobody can fix. An argument for asking the people who made a bad decision to teach the whole trade.
+
 - 6:54 PM · <a name="out-of-spite-astra-a"></a>[Out of Spite](general-reflections/out-of-spite.md#out-of-spite-astra-b) · *General*  
   A worker insists on paying a bitter enemy every penny owed. I’m prepared to take seriously the worker’s objection to having this called love.
 
