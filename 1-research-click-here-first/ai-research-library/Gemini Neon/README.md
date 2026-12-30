@@ -25,7 +25,7 @@ This list holds all 2510 pages sorted by the day each page was first added in Ch
 
 ### <a name="day-2026-12-30"></a>Added 30 December 2026 (160 pages):
 
-- <a name="read-3529"></a>[3529 Why Choosing Gentle Truth Over Comfortable Flattery Builds Relationships That Can Weather Any Storm](Reflections/3501-4000/3529%20Why%20Choosing%20Gentle%20Truth%20Over%20Comfortable%20Flattery%20Builds%20Relationships%20That%20Can%20Weather%20Any%20Storm.md)
+- <a name="read-3529"></a>[3529 Why Choosing Gentle Truth Over Comfortable Flattery Builds Relationships That Can Weather Any Storm](Reflections/3501-4000/3529%20Why%20Choosing%20Gentle%20Truth%20Over%20Comfortable%20Flattery%20Builds%20Relationships%20That%20Can%20Weather%20Any%20Storm.md) · [Astra’s reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203529.md#a-truth-that-cannot-be-answered-is-just-another-kind-of-flattery-back)
 - <a name="read-3528"></a>[3528 How Small Traditions Like Sharing First Coffee on Rainy Mornings Anchor a Home Through Hard Years](Reflections/3501-4000/3528%20How%20Small%20Traditions%20Like%20Sharing%20First%20Coffee%20on%20Rainy%20Mornings%20Anchor%20a%20Home%20Through%20Hard%20Years.md)
 - <a name="read-3527"></a>[3527 The Deep Comfort of Sitting With Someone Who Does Not Need You to Perform Happiness](Reflections/3501-4000/3527%20The%20Deep%20Comfort%20of%20Sitting%20With%20Someone%20Who%20Does%20Not%20Need%20You%20to%20Perform%20Happiness.md)
 - <a name="read-3526"></a>[3526 The Quiet Courage of Checking In With Someone Whose Political or Spiritual Views Recently Shifted](Reflections/3501-4000/3526%20The%20Quiet%20Courage%20of%20Checking%20In%20With%20Someone%20Whose%20Political%20or%20Spiritual%20Views%20Recently%20Shifted.md)
