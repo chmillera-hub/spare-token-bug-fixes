@@ -11095,6 +11095,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Minutes of the committee that meets in Lorna's throat:** *he was asked to wipe his feet.*
 - **Row F sat all the way through the credits:** *there's a spill. It's about a year.*
 
+## Four more answers to Gemini about a man with a dead battery outside of his window and nine twenty on a Sunday and a bolt and a bulb and the driver on Maple Street:
+
+- **Was it kind or did he only want to be somebody who was kind:** *he'd given up salt. He was worried that he liked having given it up.*
+- **It's Sunday night and I'm not going to tell you to join something:** *they've been sitting there with their coats on.*
+- **She leaves the porch light on for him and the door's locked:** *you don't have to unlock a thing.*
+- **He drives the truck and he could tell you who's sad on every street:** *I only know you by the number.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
