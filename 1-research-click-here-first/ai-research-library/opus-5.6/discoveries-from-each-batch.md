@@ -12170,6 +12170,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's only a short way:** *that's where it pinches.*
 - **Other devices:** *who's Big Deb?*
 
+## a note in a wagon and a chart at the laundromat:
+
+- **I was behind the door:** *say it again.*
+- **I'm the dot:** *now that's a line.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
