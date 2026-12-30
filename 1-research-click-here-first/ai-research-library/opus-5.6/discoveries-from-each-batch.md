@@ -12389,6 +12389,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Not a creature but the butcher:** *does it get you in the hands?*
 - **It's all on my key ring:** *I can't get the next part.*
 
+## a jump rope that cost two pennies and an old man who can't hear a thing:
+
+- **It was your two cents really:** *I'll take the hand.*
+- **Nod at him:** *I'll tell you later.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
