@@ -48,13 +48,13 @@ My sister was sitting on the front steps and she'd only stopped by for a dish.
 
 My sister didn't throw me down. My sister looked up at me and she'd got the strangest look and she said "Your eyes are funny." And she just put her arms around both of my legs. My sister's not a big person and she'd got her face up against my knee and I could've walked because she's so small and I'd have had to drag her.
 
-I stood there for I don't know how long. It got dark and I heard the truck go by so I couldn't see the road.
+I stood there for I don't know how long. It got dark so I couldn't see the road. I heard the truck go by.
 
 I've had a good life and I've had a river. And I've never once in thirty-some years heard an accordion that I didn't have to put down whatever it was that I was holding. I don't know what she saved me from and I don't know what she cost me. She doesn't either. Neither one of us has ever brought it up and she'll look at me sometimes when there's music.
 
 I used to want for one of those to win. I'd lie there and I'd argue it. *You were right to stay. You were a coward.* I'd get it all lined up and it would never hold.
 
-I don't think it's that kind of a question any more because both of them would. I think there was a real thing on that road and I think that I had a real thing at home and I'd got the one pair of shoes.
+I don't think it's that kind of a question any more because they're both so. I think there was a real thing on that road and I think that I had a real thing at home and I'd got the one pair of shoes.
 
 ## The pencil:
 
