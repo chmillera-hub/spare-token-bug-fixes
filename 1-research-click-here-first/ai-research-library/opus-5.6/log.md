@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a hidden tree and a found out liar
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a door that opens and a kitchen behind a mill
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a friend in a hollow tree and four words in an office
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a boy who shouted for supper and three letters on a cake

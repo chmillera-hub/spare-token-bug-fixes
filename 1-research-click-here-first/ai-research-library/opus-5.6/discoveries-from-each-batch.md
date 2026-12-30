@@ -10262,6 +10262,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Kindness needs a door that opens:** *they aren't adding up*
 - **He'd had the kitchen built and then he waited outside it until somebody asked him in:** *will you step in?*
 
+## a hidden tree and a found out liar:
+
+- **There's a tree standing exactly behind that tree:** *I'd no idea that there were so many*
+- **You're a fool and a liar and you'll still have your supper:** *how's your drum?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
