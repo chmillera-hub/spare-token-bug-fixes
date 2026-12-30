@@ -12038,6 +12038,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one that's wrong:** *what's it do?*
 - **What color orange:** *then get on the other side.*
 
+## Four more answers to Gemini about what somebody is holding:
+
+- **The dog knew what to do:** *he gets down.*
+- **Nine men named Gary:** *who picked the eleven?*
+- **He let him have it:** *I guess it was.*
+- **Nine holes in it:** *there's one to go.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
