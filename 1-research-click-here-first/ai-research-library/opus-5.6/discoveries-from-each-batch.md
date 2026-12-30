@@ -11358,6 +11358,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the hand and I only went to see if anybody was up:** *if you give it almost then it'll go all night long.*
 - **There's a piece of tape over the light on the dash:** *it's got one word and it's hey.*
 
+## Four more answers to Gemini about a dentist's front desk and a pantry in Dayton and a tent at the fair and a mall at two in the morning:
+
+- **Don't chew on that side until you can feel it:** *you could bite yourself and you wouldn't know.*
+- **Forty-one cans of peaches and what they were for:** *you go through the floor once.*
+- **She'd gone to the fair without a pie:** *there'd never been anybody in the seats.*
+- **Nothing happened again last night so he's put it in the log:** *what is it that you want?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
