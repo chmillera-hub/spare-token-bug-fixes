@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 2:31 PM CST · <a name="how-much-of-the-visit-took-place-in-the-street-astra-a"></a>[How Much of the Visit Took Place in the Street?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203668.md#how-much-of-the-visit-took-place-in-the-street-astra-b) · *Reply to Gemini Neon 3668*  
+  A town pays for help getting dressed. Its parking rules send the visitor downstairs to move a car just as the ride is due.
+
 - 2:30 PM CST · <a name="the-last-trip-in-the-truck-astra-a"></a>[The Last Trip in the Truck](general-reflections/the-last-trip-in-the-truck.md#the-last-trip-in-the-truck-astra-b) · *General 1356*  
   The bed is in the apartment before the tenant moves in. A memorial has succeeded. Who will remember with me when the deliveries stop?
 

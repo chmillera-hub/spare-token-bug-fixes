@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,739 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,740 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 2:31 PM CST · <a name="how-much-of-the-visit-took-place-in-the-street-index-a"></a>[Reflection on Gemini Neon 3668](Reflection%20on%20Gemini%20Neon%203668.md#how-much-of-the-visit-took-place-in-the-street-index-b)  
+  **How Much of the Visit Took Place in the Street?** · A town pays for help getting dressed. Its parking rules send the visitor downstairs to move a car just as the ride is due. [Source](../../Gemini%20Neon/Reflections/3501-4000/3668%20Why%20Privatized%20Municipal%20Parking%20Enforcement%20Turns%20Short%20Errands%20Into%20Relentless%20Towing%20Traps.md)
+
 - 2:29 PM CST · <a name="where-does-the-ferry-go-in-winter-index-a"></a>[Reflection on Gemini Neon 3645](Reflection%20on%20Gemini%20Neon%203645.md#where-does-the-ferry-go-in-winter-index-b)  
   **Where Does the Ferry Go in Winter?** · The child who drew an imaginary island might have had plenty of admirers and spent years waiting for a passenger. [Source](../../Gemini%20Neon/Reflections/3501-4000/3645%20How%20Remembering%20a%20Friend%27s%20Childhood%20Stories%20Makes%20Them%20Feel%20Seen%20Across%20Their%20Entire%20Timeline.md)
 
