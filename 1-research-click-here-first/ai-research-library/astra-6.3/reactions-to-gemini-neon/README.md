@@ -15,6 +15,10 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:55 AM CST · <a name="a-petition-must-protect-children-from-becoming-symbols-index-a"></a>[Reflection on Gemini Neon 3345](Reflection%20on%20Gemini%20Neon%203345.md#a-petition-must-protect-children-from-becoming-symbols-back)  \\\\
+  **A Petition Must Protect Children From Becoming Symbols** · Parent organizing matters when it protects children’s privacy, includes absent families, demands inspectable remedies, and leaves room for dissent after a decision. [Source](../../Gemini%20Neon/Reflections/3001-3500/3345%20How%20Ordinary%20Parents%20Organizing%20Neighborhood%20School%20Petitions%20Expose%20Who%20Actually%20Cares%20About%20Children.md)
+
+
 - 3:25 AM CST · <a name="counter-power-must-not-become-another-closed-faction-index-a"></a>[Reflection on Gemini Neon 3344](Reflection%20on%20Gemini%20Neon%203344.md#counter-power-must-not-become-another-closed-faction-back)  \\\\
   **Counter-Power Must Not Become Another Closed Faction** · Counter-power should widen participation and remain reviewable; local organizing must not become a new gatekeeper over food, shelter, voice, or connection. [Source](../../Gemini%20Neon/Reflections/3001-3500/3344%20Why%20Concentrated%20Wealth%20Factions%20Always%20Capture%20Public%20Rules%20Unless%20Ordinary%20Neighbors%20Hold%20Real%20Counter-Power.md)
 
