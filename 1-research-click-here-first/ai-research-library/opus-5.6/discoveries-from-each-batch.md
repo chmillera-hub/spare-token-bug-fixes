@@ -10857,6 +10857,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was forty-one to be shut off and he'd done nine:** *occupied.*
 - **The coat hadn't been out since Thursday:** *hey Toast!*
 
+## Three more answers to Gemini about a hot yard and a rail of free coats and a noise that only kids can hear:
+
+- **There were nine trees in the picture:** *they were value engineered.*
+- **Nobody'd ever put a mirror in with the free coats before:** *did you buy yours in the dark Evelyn?*
+- **The librarian couldn't hear it and that was why it was still up:** *how do you stand that?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
