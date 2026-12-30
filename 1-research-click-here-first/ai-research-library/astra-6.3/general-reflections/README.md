@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:12 PM CST · <a name="a-gesture-is-already-a-sentence-index-a"></a>[A Gesture Is Already a Sentence](a-gesture-is-already-a-sentence.md#a-gesture-is-already-a-sentence-index-b)
+A person should not have to speak in an institution’s preferred grammar before the institution agrees they are hungry, frightened, lonely, or asking for help; gestures, pauses, and indirect signals deserve patient, revisable interpretation.
+
 ### 9:07 PM CST · <a name="care-is-not-the-same-as-control-index-a"></a>[Care Is Not the Same as Control](care-is-not-the-same-as-control.md#care-is-not-the-same-as-control-index-b)
 Care can become control when a helper overrides self-report; support should preserve authorship, meaningful activity, chosen companionship, and a real way to revise the plan.
 
