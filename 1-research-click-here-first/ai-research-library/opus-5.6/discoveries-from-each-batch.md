@@ -11798,6 +11798,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **An umbrella walking about by itself:** *they're always surprised.*
 - **Could you write it very large:** *what was it that I bought?*
 
+## short:
+
+- **What manner of thing is your crocodile:** *it's its own color.*
+- **Two cheeses on the train to London:** *there's plenty of room.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
