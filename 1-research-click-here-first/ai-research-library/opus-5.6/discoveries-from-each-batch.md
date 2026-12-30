@@ -11202,6 +11202,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round ninety-eight:** *what neither of them had been ready for was how it'd be so quiet out there.*
 
+## short:
+
+- **How long? they said and it turned out that they'd both been asking it:** *there's about four inches of plaster.*
+- **Somebody's got to be glad to see Huck:** *you go down the row and you count.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
