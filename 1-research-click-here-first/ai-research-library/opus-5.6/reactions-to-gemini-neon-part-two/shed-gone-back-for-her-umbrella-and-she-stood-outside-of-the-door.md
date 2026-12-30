@@ -80,7 +80,7 @@ Colleen had knocked.
 
 There was a chair pushed back. It was Ruth who'd opened it and she'd got the thing in her hand already. Ruth had got her shoes half on and she'd been on her way down with it.
 
-The others had looked at each other and there was soup on her sleeve. You could see all of the way in to the table and there was the cloth with a big red map on it and there was salt all over that and the other three were looking around with their eyebrows up to see who it was.
+She and Ruth had looked at each other and there was soup on her sleeve. You could see all of the way in to the table and there was the cloth with a big red map on it and there was salt all over that and the other three were looking around with their eyebrows up to see who it was.
 
 "I've been out here for a bit" said Colleen.
 
