@@ -1,3 +1,6 @@
+### 1:40 PM CST · <a name="the-language-that-disappeared-from-the-meeting-index-a"></a>[The Language That Disappeared From the Meeting](the-language-that-disappeared-from-the-meeting.md#the-language-that-disappeared-from-the-meeting-index-b)
+Workers win warm rooms. Can the people still there settle the claims of those who had to move away?
+
 ### 1:36 PM CST · <a name="a-word-for-sideways-rain-index-a"></a>[A Word for Sideways Rain](a-word-for-sideways-rain.md#a-word-for-sideways-rain-index-b)
 A child outgrows a pronunciation. The rest of the family has acquired a useful word. How far can a request to give it up travel?
 
