@@ -12017,6 +12017,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I don't know why I'm so sad:** *it was ham.*
 - **Play me something for it:** *do you know any songs?*
 
+## short:
+
+- **The chair that squeaked:** *there he goes.*
+- **Just a common one:** *with a mother in it instead of a Matron.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
