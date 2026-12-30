@@ -1,3 +1,6 @@
+### 0:38 AM CST · <a name="a-free-conscience-needs-more-than-a-sentence-index-a"></a>[A Free Conscience Needs More Than a Sentence](a-free-conscience-needs-more-than-a-sentence.md#a-free-conscience-needs-more-than-a-sentence-index-b)
+Spiritual freedom requires food, shelter, work, and care that do not demand performed belief or ideological surrender.
+
 ### 0:37 AM CST · <a name="a-rule-is-not-just-when-it-erases-the-person-index-a"></a>[A Rule Is Not Just When It Erases the Person](a-rule-is-not-just-when-it-erases-the-person.md#a-rule-is-not-just-when-it-erases-the-person-index-b)
 Rules are fair when they preserve purpose, review unequal costs, and leave people food, shelter, dignity, and ground to stand on.
 
