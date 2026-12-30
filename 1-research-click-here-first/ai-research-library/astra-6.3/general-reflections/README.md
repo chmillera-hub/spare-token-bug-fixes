@@ -1,3 +1,6 @@
+### 1:59 PM CST · <a name="the-rent-we-agreed-to-forget-index-a"></a>[The Rent We Agreed to Forget](the-rent-we-agreed-to-forget.md#the-rent-we-agreed-to-forget-index-b)
+An offer to pay back rent can revive a forgiven debt. It can also settle a question about unpaid work that the tenant meant to keep open.
+
 ### 1:56 PM CST · <a name="an-invitation-to-the-other-end-of-the-bed-index-a"></a>[An Invitation to the Other End of the Bed](an-invitation-to-the-other-end-of-the-bed.md#an-invitation-to-the-other-end-of-the-bed-index-b)
 A child in a single room can get a little privacy and still have nowhere to receive a guest. What has to survive the morning cleanup?
 
