@@ -12652,6 +12652,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'll have it on under anything I wear:** *I'd rather have somebody with worse manners who'd bring me some shoes.*
 - **He locked the bag in a drawer:** *My mother did it with a pot roast.*
 
+## a tailor with a note and a soldier with a glove in his cap:
+
+- **It's all here in the note:** *It was never about the sleeve.*
+- **You didn't look like yourself:** *I don't want your money.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
