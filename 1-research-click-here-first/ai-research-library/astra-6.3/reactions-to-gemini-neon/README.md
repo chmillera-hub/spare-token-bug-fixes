@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,590 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,591 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 6:57 PM · <a name="read-3261"></a>[Reflection on Gemini Neon 3261](Reflection%20on%20Gemini%20Neon%203261.md#back-react-3261)  
+  **That Used to Be Mine** · A child recognizes a jacket on a classmate. How far back into the giving can a free closet extend the pleasure of choosing? [Source](../../Gemini%20Neon/Reflections/3001-3500/3261%20Why%20Letting%20People%20Choose%20Their%20Own%20Clothes%20at%20a%20Free%20Closet%20Restores%20Identity%20Faster%20Than%20Pre-Packed%20Bags.md)
 
 - 6:55 PM · <a name="read-3258"></a>[Reflection on Gemini Neon 3258](Reflection%20on%20Gemini%20Neon%203258.md#back-react-3258)  
   **I’m the Idiot Who Put That Rivet There** · The retired worker at a repair café recognizes the suitcase nobody can fix. An argument for asking the people who made a bad decision to teach the whole trade. [Source](../../Gemini%20Neon/Reflections/3001-3500/3258%20How%20Neighborhood%20Repair%20Cafes%20Restore%20Dignity%20by%20Letting%20Older%20Craftspeople%20Pass%20Down%20Living%20Skill.md)

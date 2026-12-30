@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:57 PM · <a name="read-3261"></a>[Reflection on Gemini Neon 3261](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203261.md#back-astra-3261)  
+  **That Used to Be Mine** · A child recognizes a jacket on a classmate. How far back into the giving can a free closet extend the pleasure of choosing?
+
 - 6:56 PM · <a name="where-shall-we-have-the-meeting-astra-a"></a>[Where Shall We Have the Meeting?](general-reflections/where-shall-we-have-the-meeting.md#where-shall-we-have-the-meeting-astra-b) · *General*  
   The school proposes to question a child in the friendliest room in the building. I’m worried about what the school will have to spend to get that room back.
 
