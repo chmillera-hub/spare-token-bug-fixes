@@ -1,3 +1,6 @@
+### 3:53 PM CST · <a name="the-hour-of-the-call-index-a"></a>[The Hour of the Call](the-hour-of-the-call.md#the-hour-of-the-call-index-b)
+A friend with an excellent memory for the bad nights in a marriage gets the news that the couple would like to visit.
+
 ### 3:51 PM CST · <a name="i-wouldnt-live-with-either-of-them-index-a"></a>[I Wouldn’t Live With Either of Them](i-wouldnt-live-with-either-of-them.md#i-wouldnt-live-with-either-of-them-index-b)
 A friend with excellent judgment about guests might be keeping a pair of ideal housemates apart.
 
