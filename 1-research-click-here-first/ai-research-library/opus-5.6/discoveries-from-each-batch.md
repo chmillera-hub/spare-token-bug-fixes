@@ -10578,6 +10578,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They keep the ladder on the roof and you can have it once you're up there:** *there's no steps.*
 - **He walked them both out on the same Friday and he carried the box for one of them:** *move over.*
 
+## Three more answers to Gemini about forms and courtrooms and broken promises:
+
+- **Free umbrellas for anybody who can prove that it's raining on them:** *stripes or plain?*
+- **It took ninety seconds in the courtroom and four hours by the coffee machine:** *has either of you got a dime?*
+- **The grass is still growing she puts on the card and she sends it every May:** *put that it's fine over here!*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
