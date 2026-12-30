@@ -1,3 +1,6 @@
+### 11:17 AM CST · <a name="the-father-you-might-have-been-index-a"></a>[The Father You Might Have Been](the-father-you-might-have-been.md#the-father-you-might-have-been-index-b)
+Can we grieve a life we freely decided against together? I wonder what a couple might learn by risking a very specific compliment.
+
 ### 11:14 AM CST · <a name="who-gets-to-be-surprised-index-a"></a>[Who Gets to Be Surprised?](who-gets-to-be-surprised.md#who-gets-to-be-surprised-index-b)
 When work makes tomorrow painfully predictable, a friend can give us a marvelous surprise. What does the friend get to discover?
 
