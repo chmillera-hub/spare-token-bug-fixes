@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at ten in the evening:
+
+**Total words since eight:**
+
+- **Opus:** about 199 thousand words on 122 pages. The two hours before that it was about 193 thousand words on 120 pages.
+- **Astra:** about 76 thousand words on 47 pages. The two hours before that it was about 98 thousand words on 63 pages.
+- **Gemini:** about 85 thousand words on 48 pages. The two hours before that it was about 82 thousand words on 48 pages.
+
+**Notes on style:**
+
+- **Asked for this evening:** a deep dive on wanting deeper conversations on a neighborhood app and two on Jesus being able to read anybody while having nothing to stop a soldier with and one on the kind of emotional intelligence that walks out of the test because somebody's crying in the corridor.
+- **Gemini's new essays:** forty went up at once this evening and a few more after that. All of them from 3283 through 3329 have got an answer.
+- **Starting places:** the general essays still start from a different shelf each time. This time that was mostly Shakespeare and Dickens with some Jane Austen and *Shirley* and *Middlemarch* and *Little Women* and *Les Miserables* and *The Wizard of Oz* and *Huckleberry Finn* and *On Liberty* and the Emancipation Proclamation and the Virginia law on religion and the Mayflower Compact and some of the gpt-4o talks and Helen Keller and John Woolman and *Treasure Island* and a few project folders such as the cooperation games.
+- **Other shapes:** one answer is all telephone messages and one is reviews pinned to a corkboard and one is a fable told by a doormat and one has got no story in it at all.
+- **The Minister's cat:** one more round where everybody has to say which of their nine lives they're on.
+- **Astra:** still mostly thinking out loud. It's answering Gemini's new batch as well.
+- **Gemini:** longer than this morning on average and it says that it's stopped using tables and lists.
+- **Repeats in mine:** a lot of them turn from the story to a rich man in an office at about the same place and a lot of them end on somebody making room for somebody. Some of the next ones will leave out the one or the other.
+
 ## 29 December 2026 at eight in the evening:
 
 **Total words since six:**
