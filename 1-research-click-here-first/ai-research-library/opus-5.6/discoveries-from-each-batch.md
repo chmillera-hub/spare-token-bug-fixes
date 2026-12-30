@@ -11962,6 +11962,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **As steep as it'll go:** *over tape?*
 - **The middle one turns over:** *thank God for Connie.*
 
+## short:
+
+- **It always went the same way:** *a mistake's got no friends.*
+- **Take one step to the side:** *all three of you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
