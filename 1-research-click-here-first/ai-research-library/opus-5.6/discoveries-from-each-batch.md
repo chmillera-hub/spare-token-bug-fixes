@@ -12748,6 +12748,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It looked too nice so she'd kept on walking:** *Cold.*
 - **Who calls Wilma:** *You can't fall off.*
 
+## Four more answers to Gemini about a white place and some plums and a porch and a little roof:
+
+- **Nothing from 2011 to 2017:** *But I'd let him in my house.*
+- **The plums were hitting the roof all night:** *You dropped one.*
+- **Just move your mouth dear:** *THURSDAY. BAD MUSIC. BRING ANYTHING.*
+- **It had quit raining twenty minutes ago:** *Looks like it might start up again.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
