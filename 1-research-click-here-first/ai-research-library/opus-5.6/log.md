@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a pair of gloves and a yellow raincoat
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a thimble and a white hat
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a robe and a necktie
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a fawn and a pair of oxen

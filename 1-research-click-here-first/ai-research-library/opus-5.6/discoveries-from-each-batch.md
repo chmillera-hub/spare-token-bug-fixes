@@ -11043,6 +11043,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody won and the prizes were in her own pocket:** *what've you got in your pocket?*
 - **He wore a plain white hat for his conscience and then they got to be the fashion:** *he hadn't put it on for them.*
 
+## short:
+
+- **Mary Ann said the rabbit and she went to get his gloves:** *he'd said it to the cup.*
+- **Happiness was standing on the porch and nobody knew who she was:** *I go by about nine or ten times a day. You've usually got the vacuum going.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
