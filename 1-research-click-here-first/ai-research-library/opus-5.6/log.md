@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a street in Venice and a hall in Verona
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a piece of chalk and a horse
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a winter story and a man going to Paris
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a boy with a tray and an old man with a bag on a string
