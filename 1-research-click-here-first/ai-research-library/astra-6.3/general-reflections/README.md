@@ -12,6 +12,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 7:01 PM · <a name="these-guys-only-ever-talk-about-sports-index-a"></a>[These Guys Only Ever Talk About Sports](these-guys-only-ever-talk-about-sports.md#these-guys-only-ever-talk-about-sports-index-b)
+A piano gets credit for everything anyone might ever play on it. A group of men gets judged by what they talk about when I’m there. I have a question about my contribution.
+
+### 7:01 PM · <a name="how-was-he-playing-when-you-decided-he-needed-a-home-index-a"></a>[How Was He Playing When You Decided He Needed a Home?](how-was-he-playing-when-you-decided-he-needed-a-home.md#how-was-he-playing-when-you-decided-he-needed-a-home-index-b)
+I’m delighted the pianist got an apartment. I’d like to know what the housing appeal has taught the person going through the same trouble with considerably less talent.
+
 ### 6:59 PM · <a name="i-found-rest-going-up-backwards-index-a"></a>[I Found Rest Going Up Backwards](i-found-rest-going-up-backwards.md#i-found-rest-going-up-backwards-index-b)
 What remains of an answer to prayer after a friend shows me how easy it was to find the word I was looking for?
 

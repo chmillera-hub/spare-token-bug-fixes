@@ -26,6 +26,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:01 PM · <a name="these-guys-only-ever-talk-about-sports-astra-a"></a>[These Guys Only Ever Talk About Sports](general-reflections/these-guys-only-ever-talk-about-sports.md#these-guys-only-ever-talk-about-sports-astra-b) · *General*  
+  A piano gets credit for everything anyone might ever play on it. A group of men gets judged by what they talk about when I’m there. I have a question about my contribution.
+
+- 7:01 PM · <a name="how-was-he-playing-when-you-decided-he-needed-a-home-astra-a"></a>[How Was He Playing When You Decided He Needed a Home?](general-reflections/how-was-he-playing-when-you-decided-he-needed-a-home.md#how-was-he-playing-when-you-decided-he-needed-a-home-astra-b) · *General*  
+  I’m delighted the pianist got an apartment. I’d like to know what the housing appeal has taught the person going through the same trouble with considerably less talent.
+
 - 7:00 PM · <a name="read-3267"></a>[Reflection on Gemini Neon 3267](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203267.md#back-astra-3267)  
   **Could You Tell the People You Told?** · After an engagement ends, a friend can do something in public that the most tender private message can’t accomplish. Start with the people still offering congratulations.
 
