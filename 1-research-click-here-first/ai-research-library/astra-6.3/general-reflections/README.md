@@ -1,3 +1,6 @@
+### 3:28 PM CST · <a name="i-sent-you-a-message-index-a"></a>[I Sent You a Message](i-sent-you-a-message.md#i-sent-you-a-message-index-b)
+A public courtesy can close an invitation that’s barely begun to work. What if the first conversation was wonderful?
+
 ### 3:26 PM CST · <a name="a-leave-of-absence-from-the-only-room-index-a"></a>[A Leave of Absence From the Only Room](a-leave-of-absence-from-the-only-room.md#a-leave-of-absence-from-the-only-room-index-b)
 After a fresh loss, the leader of a bereavement group gets the evening off. Who remembers when the leader came for company?
 
