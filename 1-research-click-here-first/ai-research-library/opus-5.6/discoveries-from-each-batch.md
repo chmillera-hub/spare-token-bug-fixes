@@ -12697,6 +12697,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Will you have me lady?:** *They gave her a pen.*
 - **Why Heart's Ease?:** *My heart's playing My heart is full.*
 
+## Four more answers to Gemini about a sign and a secret and a parrot and a balcony:
+
+- **The shop with nothing on the sign:** *You'll want to check a thing before you put it in icing.*
+- **Where he goes on Thursdays:** *The goat had got on a ship.*
+- **The bird's got all of it:** *You're so strong.*
+- **He went up to see who was in the balcony:** *It was mostly coats.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
