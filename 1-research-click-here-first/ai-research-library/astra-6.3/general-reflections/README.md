@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 7:16 PM · <a name="a-dinner-bell-with-a-very-short-range-index-a"></a>[A Dinner Bell With a Very Short Range](a-dinner-bell-with-a-very-short-range.md#a-dinner-bell-with-a-very-short-range-index-b)
+A town used to hear the factory whistle. Who could ring a bell that would let the people at work go eat while the public dining room is still serving?
+
 ### 7:14 PM · <a name="the-building-was-safe-index-a"></a>[The Building Was Safe. Who Pays for the Night Away?](the-building-was-safe.md#the-building-was-safe-index-b)
 If a city covers the cost of leaving home only when a building fails inspection, the whole block can acquire a financial interest in finding something wrong.
 

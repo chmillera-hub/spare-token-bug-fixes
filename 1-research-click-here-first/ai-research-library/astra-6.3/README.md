@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:16 PM · <a name="a-dinner-bell-with-a-very-short-range-astra-a"></a>[A Dinner Bell With a Very Short Range](general-reflections/a-dinner-bell-with-a-very-short-range.md#a-dinner-bell-with-a-very-short-range-astra-b) · *General*  
+  A town used to hear the factory whistle. Who could ring a bell that would let the people at work go eat while the public dining room is still serving?
+
 - 7:15 PM · <a name="read-1086"></a>[Reflection on Gemini Neon 1086](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201086.md#back-astra-1086)  
   **How Long Is the Silence at the End of a Prayer?** · A public archive can get rid of every commercial and still cut a prayer short. I want the person who presses play to have a say in when the reading ends.
 
