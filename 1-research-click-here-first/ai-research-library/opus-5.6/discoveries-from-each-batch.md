@@ -12677,6 +12677,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the same word:** *You'd be saying that it's raining and it's dry.*
 - **It had to be the blue cup:** *What cup?*
 
+## a hat that used to be black and a blacksmith on a train:
+
+- **By the time he'd worked around to the hat:** *She'd* owe *herself.*
+- **He held his peace:** *Cold out there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
