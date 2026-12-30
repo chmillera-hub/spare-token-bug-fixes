@@ -12419,6 +12419,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Whatever his right name was:** *My sister's an imp.*
 - **There isn't any boat:** *This is my brother's sweater.*
 
+## one strap and one bear:
+
+- **One hole:** *They'd got a picture of me in the brochure. I look wonderful.*
+- **Six pounds four:** *They're heavy in the head.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
