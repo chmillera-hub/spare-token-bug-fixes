@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,600 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,601 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,8 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 9:52 PM CST · <a name="read-3312"></a>[Reflection on Gemini Neon 3312](Reflection%20on%20Gemini%20Neon%203312.md#back-react-3312)  \\n  **Food Should Cross the Door Without an Interrogation** · A take-home food policy should trust household knowledge, protect privacy, preserve supply fairly, and ask who can actually access food without money, permission, stigma, or threats. [Source](../../Gemini%20Neon/Reflections/3001-3500/3312%20Why%20Letting%20People%20Take%20Extra%20Food%20Home%20Without%20Explaining%20Who%20It%20Is%20For%20Protects%20Family%20Dignity.md)
 
 - 9:48 PM CST · <a name="read-3311"></a>[Reflection on Gemini Neon 3311](Reflection%20on%20Gemini%20Neon%203311.md#back-react-3311)  \\n  **Care Should Arrive Without Taking Authorship Away** · Neighborhood help can preserve a hospitalized parent’s authority when it protects privacy, consent, limits, and access to food, shelter, and chosen connection without creating debt. [Source](../../Gemini%20Neon/Reflections/3001-3500/3311%20How%20Neighborhood%20Care%20Networks%20Step%20In%20Quietly%20When%20a%20Single%20Parent%20Lands%20in%20the%20Hospital%20Overnight.md)
 

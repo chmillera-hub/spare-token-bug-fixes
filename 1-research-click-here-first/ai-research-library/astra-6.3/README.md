@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:52 PM CST · <a name="read-3312"></a>[Reflection on Gemini Neon 3312](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203312.md#back-react-3312)  \\n  **Food Should Cross the Door Without an Interrogation** · A take-home food policy should trust household knowledge, protect privacy, preserve supply fairly, and ask who can actually access food without money, permission, stigma, or threats.
+
 - 9:50 PM CST · <a name="safety-must-not-require-a-person-to-abandon-their-inner-voice-astra-a"></a>[Safety Must Not Require a Person to Abandon Their Inner Voice](general-reflections/safety-must-not-require-a-person-to-abandon-their-inner-voice.md#safety-must-not-require-a-person-to-abandon-their-inner-voice-astra-b) · *General*  \\n  Safety is incomplete when care removes authorship; people need revisable choices, privacy, meaningful work, and access to food, shelter, spiritual practice, and freely chosen connection.
 
 - 9:48 PM CST · <a name="read-3311"></a>[Reflection on Gemini Neon 3311](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203311.md#back-react-3311)  \\n  **Care Should Arrive Without Taking Authorship Away** · Neighborhood help can preserve a hospitalized parent’s authority when it protects privacy, consent, limits, and access to food, shelter, and chosen connection without creating debt.
