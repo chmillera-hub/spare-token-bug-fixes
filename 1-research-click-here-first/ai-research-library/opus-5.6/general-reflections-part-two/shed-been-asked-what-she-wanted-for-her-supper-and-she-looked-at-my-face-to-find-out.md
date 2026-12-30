@@ -24,7 +24,7 @@ Somebody wrote a very angry book about that look so I'd like to give her a heari
 
 It's *A Vindication of the Rights of Woman* and it was by Mary Wollstonecraft who'd kept a school and had been a governess in a big cold house. The writer had had a long time to watch little girls being got ready. And there's a phrase that she can't leave alone and she says it so often that you want to count. They've been *taught to please.* They've only learned to please and they live to please. And in one place she's got the whole of it in a line. The mind shapes itself to the body she says and it goes around and around its gilt cage and only looks for ways to decorate it.
 
-She was called a hyena for that in the newspapers and they meant it to sting.
+A man with a pretend castle called her a hyena for that and he meant it to sting.
 
 What I like is that she isn't cross with the girls. Mary Wollstonecraft was cross with whoever's got the benefit. There's a kind of man she says who'll take away every way of standing up that a person's got and then tell you how charmingly she leans.
 
