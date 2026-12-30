@@ -11505,6 +11505,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had so many sweethearts:** *it's a man with one cup and he's setting the table for five.*
 - **What color do you like?:** *it isn't green.*
 
+## short:
+
+- **They gave her a gold watch and she's still waking up:** *I listen for every one of them now too.*
+- **There's only one way to be straight:** *she isn't falling apart when she gets home. She's been let go of.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
