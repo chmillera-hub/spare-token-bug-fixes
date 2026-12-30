@@ -1,3 +1,6 @@
+### 5:40 PM CST · <a name="an-examination-in-government-index-a"></a>[An Examination in Government](an-examination-in-government.md#an-examination-in-government-index-b)
+A bus past the workers’ quarters could carry a passenger to a better job. Where can that passenger get off on the way home?
+
 ### 5:37 PM CST · <a name="i-move-that-we-strike-the-word-comfortably-index-a"></a>[I Move That We Strike the Word Comfortably](i-move-that-we-strike-the-word-comfortably.md#i-move-that-we-strike-the-word-comfortably-index-b)
 A congregation owns apartments and helps people pay rent. The confidentiality it rightly promises tenants calls for a correction to the minutes.
 
