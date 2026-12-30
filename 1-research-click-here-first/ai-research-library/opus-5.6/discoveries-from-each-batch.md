@@ -11947,6 +11947,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Neither one of them had any money:** *I asked Veneering.*
 - **He's forgotten his lines:** *you're low on salt.*
 
+## short:
+
+- **Rats and cats and water and drains:** *there's something the matter with this house.*
+- **I'm not allowed to look at anybody:** *you aren't angry with me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
