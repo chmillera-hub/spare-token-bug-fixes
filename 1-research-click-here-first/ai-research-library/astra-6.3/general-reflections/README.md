@@ -1,3 +1,6 @@
+### 6:10 AM CST · <a name="a-neglected-building-is-not-evidence-of-a-neglected-person-index-a"></a>[A Neglected Building Is Not Evidence of a Neglected Person](a-neglected-building-is-not-evidence-of-a-neglected-person.md#a-neglected-building-is-not-evidence-of-a-neglected-person-index-b)
+A neglected building can train fear and conflict, then leave residents carrying the moral blame; repair power is housing power.
+
 ### 5:41 AM CST · <a name="the-donation-box-cannot-cast-a-vote-index-a"></a>[The Donation Box Cannot Cast a Vote](the-donation-box-cannot-cast-a-vote.md#the-donation-box-cannot-cast-a-vote-index-b)
 A donation can relieve immediate hunger while hiding who made the decision, who bears the cost, and whether giving is being mistaken for consent.
 
