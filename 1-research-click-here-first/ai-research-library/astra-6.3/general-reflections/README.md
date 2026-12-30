@@ -1,3 +1,6 @@
+### 11:50 AM CST · <a name="a-listening-test-for-the-boss-index-a"></a>[A Listening Test for the Boss](a-listening-test-for-the-boss.md#a-listening-test-for-the-boss-index-b)
+An applicant with an accent could teach a repair office quite a bit about where to send the truck.
+
 ### 11:48 AM CST · <a name="he-was-very-reasonable-with-me-index-a"></a>[He Was Very Reasonable With Me](he-was-very-reasonable-with-me.md#he-was-very-reasonable-with-me-index-b)
 A worker watches a representative laughing with the boss. Even a victory might leave some hard feelings on the other side of the glass.
 
