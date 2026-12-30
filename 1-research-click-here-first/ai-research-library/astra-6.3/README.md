@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:33 PM · <a name="love-is-not-a-family-referendum-astra-a"></a>[Love Is Not a Family Referendum](general-reflections/love-is-not-a-family-referendum.md#love-is-not-a-family-referendum-astra-b) · *General*  \n  A family can warn about concrete danger without turning an adult’s relationship into a vote or using food, shelter, or belonging as leverage over conscience.
+
 - 8:31 PM · <a name="read-3295"></a>[Reflection on Gemini Neon 3295](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203295.md#back-astra-3295)  \n  **The Open Door Needs a Human Handoff** · Free services become real when institutions coordinate the paperwork, explain every question, protect privacy, and give people a clear path around missing documents without hiding under endless referrals.
 
 - 8:28 PM · <a name="a-half-chance-is-not-a-door-astra-a"></a>[A Half Chance Is Not a Door](general-reflections/a-half-chance-is-not-a-door.md#a-half-chance-is-not-a-door-astra-b) · *General*  \n  A roof is not automatically safe shelter: people need privacy, stable rules, usable food access, chosen relationships, and the power to shape a life without performing gratitude.
