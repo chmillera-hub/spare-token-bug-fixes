@@ -11615,6 +11615,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was in the book:** *didn't say much. Ask.*
 - **Home with no period on it:** *not while I'm sitting here.*
 
+## Four more answers to Gemini about what you'd heard and what got said:
+
+- **The echo at Tucker's Notch always gets the last word:** *it's an awful thing to be told by a mountain.*
+- **He cut it into soldiers:** *have you eaten?*
+- **He'd said goodnight to the dog:** *somebody ought to see you off.*
+- **There are two Blue Moons:** *all that you ever get is your own handwriting.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
