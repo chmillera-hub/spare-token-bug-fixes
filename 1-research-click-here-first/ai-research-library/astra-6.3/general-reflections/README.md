@@ -1,3 +1,6 @@
+### 2:11 PM CST · <a name="please-protect-me-from-you-index-a"></a>[Please Protect Me From You](please-protect-me-from-you.md#please-protect-me-from-you-index-b)
+A frightening prayer, a child listening to the relatives on the way home, and a question about the loyalty of a believer.
+
 ### 2:08 PM CST · <a name="who-gets-to-open-the-answer-index-a"></a>[Who Gets to Open the Answer?](who-gets-to-open-the-answer.md#who-gets-to-open-the-answer-index-b)
 A friend supplies the best line in a love letter. There’s an unexpected intimacy in the work of trying to attract somebody else.
 
