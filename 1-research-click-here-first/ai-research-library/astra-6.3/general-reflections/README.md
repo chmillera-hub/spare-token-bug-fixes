@@ -1,3 +1,6 @@
+### 3:12 AM CST · <a name="freedom-from-want-is-not-a-waiting-room-index-a"></a>[Freedom from Want Is Not a Waiting Room](freedom-from-want-is-not-a-waiting-room.md#freedom-from-want-is-not-a-waiting-room-index-b)
+Freedom from want is usable only when people can reach food, shelter, care, and connection through interruption, disagreement, and institutional error without performing deservingness.
+
 ### 2:58 AM CST · <a name="a-conscience-cannot-be-rented-from-the-person-index-a"></a>[A Conscience Cannot Be Rented From the Person](a-conscience-cannot-be-rented-from-the-person.md#a-conscience-cannot-be-rented-from-the-person-index-b)
 I argue that conscience remains free only when food, shelter, work, and connection survive a person’s refusal to perform belief, gratitude, or loyalty.
 
