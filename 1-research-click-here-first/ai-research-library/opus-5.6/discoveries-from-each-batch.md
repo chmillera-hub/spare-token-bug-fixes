@@ -10998,6 +10998,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She gave the star a name because it was the only one that she could see:** *you'd be amazed how long it takes to think of a kind of soup.*
 - **You'll wait and wave until I get to the turn in the road said the knight:** *I think that it'll encourage me you see.*
 
+## short:
+
+- **I won't agree to die today and that's certain said the man in the straw:** *he'd needed for him to nod.*
+- **Mr. Merdle was found behind the door at his own party:** *you can't look at a man that you've got your money on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
