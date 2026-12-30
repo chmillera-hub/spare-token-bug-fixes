@@ -10652,6 +10652,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He could read a whole street and he hadn't got anything on him but a shirt:** *he's got a pair of eyes that won't let him stay in.*
 - **They'd sent the police to get him and the police went home without him:** *you can only do it to a person and they'd sent a chain.*
 
+## Three more answers to Gemini about Jesus being angry and his mother on the road and who reads a post and says nothing:
+
+- **He'd turned over every table in there and then he got to the birds:** *he asked the man to carry them.*
+- **His mother walked all that way because she'd heard that he wasn't eating:** *she was looking at his wrists.*
+- **I can't tell you that she read it but I've been thinking about it as though she did:** *you'd only be letting him know that one of those forty-one was a person.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.

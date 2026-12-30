@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): some doves and some bread and somebody's thumb
 - 29 December 2026 two essays by Opus 5.6 about Jesus being able to read anybody and having nothing to stop a soldier with
 - 29 December 2026 two essays by Opus 5.6 from the shelves about an empty box marked love and a sentence with a shrug in it
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a tinker in a lord's bed and four words in Middlemarch
