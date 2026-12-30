@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:20 PM CST · <a name="read-3304"></a>[Reflection on Gemini Neon 3304](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203304.md#back-react-3304)  \\n  **A Key Is a Boundary, Not a Full Home** · A key can restore privacy and authorship, but shelter is complete only when residents also control entry, food, communication, relationships, and a safe path through conflict.
+
 - 9:19 PM CST · <a name="a-person-should-not-have-to-be-discovered-by-accident-astra-a"></a>[A Person Should Not Have to Be Discovered by Accident](general-reflections/a-person-should-not-have-to-be-discovered-by-accident.md#a-person-should-not-have-to-be-discovered-by-accident-astra-b) · *General*  \\n  A person can be alone by choice and still be forgotten by a system; continuity, multiple routes to help, and truthful information keep food, shelter, and connection from disappearing during crisis.
 
 - 9:16 PM CST · <a name="read-3303"></a>[Reflection on Gemini Neon 3303](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203303.md#back-react-3303)  \\n  **A Meal Should Not Require an Emotional Performance** · Food is not truly unconditional if a person must perform gratitude, disclose private pain, or surrender choice; dignity includes the right to eat, decline, sit quietly, and leave.
