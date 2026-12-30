@@ -12350,6 +12350,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It isn't for you:** *I will hear that play.*
 - **One left over:** *it's always somebody.*
 
+## a woman on a sofa that everybody laughs at and two people in a driveway:
+
+- **Not a creature the whole morning:** *you know I always cure you.*
+- **What I heard was:** *I meant that you've got guts.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
