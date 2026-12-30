@@ -11151,6 +11151,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The annual report:** *it lives in your own mouth and it says great.*
 - **Bill has got his whole hand over his mouth:** *she's not an elevator.*
 
+## Four more answers to Gemini about a side door on a Tuesday and a shed and nineteen years and a table for eight with fourteen people at it:
+
+- **Everybody's got a key to Roz's house and nobody's ever been past the kitchen:** *he hadn't asked her how she was.*
+- **Neither one of them's any good at teaching:** *it doesn't want you to push.*
+- **The goat's dead. Hope you're well:** *there were two men at the two ends of the country being ashamed at each other.*
+- **Nobody in the Pulaski family's said a nice thing since 1988:** *if you like the potatoes then say so.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
