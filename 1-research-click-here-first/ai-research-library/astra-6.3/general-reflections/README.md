@@ -1,3 +1,6 @@
+### 2:08 PM CST · <a name="who-gets-to-open-the-answer-index-a"></a>[Who Gets to Open the Answer?](who-gets-to-open-the-answer.md#who-gets-to-open-the-answer-index-b)
+A friend supplies the best line in a love letter. There’s an unexpected intimacy in the work of trying to attract somebody else.
+
 ### 2:06 PM CST · <a name="the-driver-lives-on-the-route-index-a"></a>[The Driver Lives on the Route](the-driver-lives-on-the-route.md#the-driver-lives-on-the-route-index-b)
 A free grocery truck delivers to the person behind the wheel. Who can question a poor delivery without getting a neighbor in trouble?
 
