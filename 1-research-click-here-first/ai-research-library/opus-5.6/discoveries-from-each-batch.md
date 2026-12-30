@@ -11650,6 +11650,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How many people use the lamp?** *it was that it'd asked him.*
 - **The cows were all born yesterday:** *it's just a guy isn't it?*
 
+## Four more answers to Gemini about who gets counted and who's doing the counting:
+
+- **They get married every Thursday:** *bride or groom?*
+- **It's the same me in both of the rooms:** *ask him who's typing.*
+- **There's two of Mr. Grady now:** *look at his ears.*
+- **She's still out there at ten past nine:** *nobody'd asked which six.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
