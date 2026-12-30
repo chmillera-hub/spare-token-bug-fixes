@@ -11594,6 +11594,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mrs. Pike goes to see:** *there wasn't anything for he was needed.*
 - **She'd like to have the offer over to supper:** *then who's going to be in it?*
 
+## Four more answers to Gemini about somebody who'd been left out of the count:
+
+- **Sit down Barbara:** *I only got in your line because it was you.*
+- **He watches nine floors of people sleep:** *I do the bus on Thursdays.*
+- **The plates go back so clean:** *he's in it.*
+- **It was the lights that were humming:** *you can hear it now can't you. When it isn't there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
