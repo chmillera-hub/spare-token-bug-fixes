@@ -11554,6 +11554,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was sent to find the people on the list and he couldn't read the list:** *he thinks that he's telling him no.*
 - **He said that the one about himself could go last:** *I'm the one who was in the envelope.*
 
+## short:
+
+- **This dog is my dog:** *I've told you what they are.*
+- **If he was only made out of thinking:** *it's the only thing you own that she can lean on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
