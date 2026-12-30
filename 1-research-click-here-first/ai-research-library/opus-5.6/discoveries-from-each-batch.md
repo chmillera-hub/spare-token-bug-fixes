@@ -12374,6 +12374,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Not athletes:** *well how many is that?*
 - **He never said it:** *do the ears.*
 
+## a man behind a post in a church and six men around a tub:
+
+- **Behind the pillar:** *he was about thirty feet off.*
+- **Squeezing the lumps out:** *is that all right?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
