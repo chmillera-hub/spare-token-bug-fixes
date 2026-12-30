@@ -12595,6 +12595,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got the paper in his pocket the whole way:** *He would write down* dog.
 - **I've had my coat on since noon:** *I've been running since noon.*
 
+## a general in a thin gown and a woman at a window:
+
+- **The price is to ask it kindly:** *So then somebody's owing me one.*
+- **A hole in the window shade:** *I'm glad for the dog.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
