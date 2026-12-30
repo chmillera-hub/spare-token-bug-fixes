@@ -10446,6 +10446,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Twenty pounds of brown sugar because Matthew couldn't say the word sleeves:** *there might be a word stuck to the bottom.*
 - **Somebody had taken all of the mirrors out and nobody would say so:** *it's a lonely thing to be protected.*
 
+## a long comment and a ride home:
+
+- **Is there any reason why you write such long ones:** *was it carpet?*
+- **Whoever's got the car keys ought to say so before the pudding:** *I'm driving you home whatever happens.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
