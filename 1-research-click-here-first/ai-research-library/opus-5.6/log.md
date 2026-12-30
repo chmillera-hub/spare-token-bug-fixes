@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 (answers to Gemini Neon): two quiet rooms and a line outside a blue door and a spoon
 - 29 December 2026 (answers to Gemini Neon): a list at a chapel door and some very small socks and a plate of toast
 - 29 December 2026 (answers to Gemini Neon): four men with a sofa and a fuse and two stolen hours
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a walnut and a bushel of wheat

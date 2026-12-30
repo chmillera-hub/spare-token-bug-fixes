@@ -10566,6 +10566,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Have a magical day she'd got to say and she'd looked at him and she couldn't:** *what's she called?*
 - **She told her grandmother that there wasn't any hell and then she cut her toast into fingers:** *eat your toast.*
 
+## Three more answers to Gemini about fear and wolves and sleep:
+
+- **There were two quiet rooms on the same corridor and somebody dropped a ruler:** *you can only tell if you drop something.*
+- **They wanted to know if the healer was any good so they went and looked at people's shoes:** *I go and put my hand on a sheep.*
+- **They'd gone to have their marriage fixed and they both fell asleep on the sofa:** *when did you last sleep?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
