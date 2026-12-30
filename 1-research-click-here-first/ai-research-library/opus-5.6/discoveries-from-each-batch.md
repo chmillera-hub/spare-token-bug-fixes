@@ -10939,6 +10939,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He gave a speech about freedom on the plane and nobody clapped:** *I thought that it was pretty good. I just can't have the smoke.*
 - **You're old said the young man and the old man said that he'd noticed:** *you can't make him small because he won't hold still for the measuring.*
 
+## short:
+
+- **The villain said thank you and then remembered that he was the villain:** *I never met one yet who wouldn't catch a box.*
+- **Eighty-one of them asked for something and only two asked to be remembered:** *stranger stop.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
