@@ -11193,6 +11193,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Welcome to the Museum of How It Got Like This:** *fascinating he said.*
 - **It's been bothering the one who crossed over:** *I'd say that there was about the width of a cart between him and me.*
 
+## short:
+
+- **He'd said True and it was up there for eleven minutes:** *he'd put a period after it.*
+- **It was a lovely party and she went and stood in the pantry:** *you've gone along being polite to that hole all evening.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
