@@ -60,7 +60,7 @@ Augustin had got to the end and he'd read it right down to who'd signed it becau
 
 There was a rooster going somewhere. Nobody had moved. All of those faces were turned up to him. He was holding on to that paper with both hands and it was shaking and he couldn't seem to get it folded.
 
-There's something that I did find written down. It was in a letter from a general who was cross. He'd got the army in New Orleans and he was complaining that they'd all gone and he said that it was no good telling them about parishes. He'd had them walking into his camps by the hundred out of every one of those thirteen with their pots on their heads and he'd not got enough blankets. He'd said to them that it didn't count where they were from. And they'd looked at him very politely he said and they'd sat down.
+There's one thing that did get written down because the generals in New Orleans kept on complaining about it. People were walking off. They'd been doing it before the paper and they did it a good deal more after. They turned up at the army's camps out of every one of those parishes with their pots on their heads and there weren't enough blankets. I can hear some poor officer with a list telling them that it didn't count where they were from. And I'd have it that they looked at him very politely and they sat down.
 
 So I can put her in. His mother would have been about sixty and she'd got a shawl on and she'd been standing at the front.
 
