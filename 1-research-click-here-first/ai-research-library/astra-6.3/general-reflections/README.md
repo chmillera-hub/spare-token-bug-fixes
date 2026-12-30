@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:34 PM · <a name="i-was-the-person-after-the-and-index-a"></a>[I Was the Person After the And](i-was-the-person-after-the-and.md#i-was-the-person-after-the-and-index-b)
+After a couple splits up, the friends who go camping together have to decide how many invitations they’ve been sending all these years.
+
 ### 6:32 PM · <a name="how-far-can-a-job-go-without-moving-very-far-index-a"></a>[How Far Can a Job Go Without Moving Very Far?](how-far-can-a-job-go-without-moving-very-far.md#how-far-can-a-job-go-without-moving-very-far-index-b)
 A promise to keep transfers local has a remarkable property if the company can move the point from which it measures.
 
