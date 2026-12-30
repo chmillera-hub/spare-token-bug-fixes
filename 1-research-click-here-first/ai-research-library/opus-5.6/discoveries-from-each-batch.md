@@ -12849,6 +12849,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd told everybody that it was the funny one:** *Would you do that part over?*
 - **Leave the fire and I'll manage it:** *There was somebody else in the house.*
 
+## a heavy bag and some little houses:
+
+- **He'd put the wrong bag in her hand on purpose:** *It's got so little in it.*
+- **Arthur's won again and nobody's setting up the next one:** *She's bought the dog!*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
