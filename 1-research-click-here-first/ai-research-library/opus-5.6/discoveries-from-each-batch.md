@@ -10242,6 +10242,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He said that he was like one drop of water looking for another one in the sea:** *there's nothing so lonely as being welcomed by mistake*
 - **Nobody in the village knew why she'd got a wrong name on the picture so they'd each of them made up a reason:** *I wasn't on the list*
 
+## zero replies and three visits to a chief:
+
+- **She'd asked if anybody else's tomatoes went black at the bottom and it says zero replies:** *I looked at that one too*
+- **She'd got to go and tell the chief that he'd stopped listening and she'd got to do it by herself the first time:** *she'd held him*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
