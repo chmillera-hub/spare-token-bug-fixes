@@ -10875,6 +10875,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She sat on the ninth stair in September and by March she was on the second:** *and the lights on the harbor. It goes up on lights.*
 - **She'd had it in her purse for eleven days and it wasn't open:** *it lets you down by degrees.*
 
+## Three more answers to Gemini about somebody who thinks he is a two and a man by a hedge and a tub in a driveway:
+
+- **Annual review of Ronnie Pike by somebody who isn't his boss:** *he's never been on his way to somewhere else when I was talking to him.*
+- **The other grandfather had a boat:** *does this stop anywhere?*
+- **They had to wash the dog so they didn't have to look at each other:** *there wasn't any Phil.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
