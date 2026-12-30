@@ -10984,6 +10984,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two old men and a baby and one of them put on a nightcap:** *nobody's told anybody. That's the big secret.*
 - **Nearly every page stops in the middle of a sentence:** *she had eggs to get.*
 
+## the one where he looks you in the eye:
+
+- **Round ninety-seven:** *you don't do it for the smash. You do it for whoever's got to look up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
