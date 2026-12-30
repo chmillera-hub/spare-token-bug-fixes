@@ -11893,6 +11893,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **And if he'd had a good night's sleep:** *you don't have to be for anything.*
 - **He was there about the horse:** *how did he go?*
 
+## short:
+
+- **He'd sold it for four coins:** *what else have i got?*
+- **Are you two all right up there:** *let him finish.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
