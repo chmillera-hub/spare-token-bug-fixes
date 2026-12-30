@@ -10869,6 +10869,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Seven-eighths:** *it's just the next wrench.*
 - **It was out by about the width of a fingernail and he'd ridden it like that since spring:** *it isn't that they're bad. They've been holding it up.*
 
+## Three more answers to Gemini about what you can not carry and a banjo behind a door and a letter that was not open:
+
+- **Drawer 14:** *this is Lorraine. She's telling me to hurry up.*
+- **She sat on the ninth stair in September and by March she was on the second:** *and the lights on the harbor. It goes up on lights.*
+- **She'd had it in her purse for eleven days and it wasn't open:** *it lets you down by degrees.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
