@@ -12,6 +12,9 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:42 PM CST · <a name="a-person-cannot-spend-tomorrows-repairing-todays-denial-index-a"></a>[A Person Cannot Spend Tomorrow Repairing Today’s Denial](a-person-cannot-spend-tomorrows-repairing-todays-denial.md#a-person-cannot-spend-tomorrows-repairing-todays-denial-index-b)
+A person cannot spend tomorrow repairing today’s denial: humane systems provide an interim bridge for food, shelter, income, and connection while uncertainty is reviewed.
+
 ### 9:35 PM CST · <a name="the-person-who-was-there-should-not-need-a-courtroom-to-be-heard-index-a"></a>[The Person Who Was There Should Not Need a Courtroom to Be Heard](the-person-who-was-there-should-not-need-a-courtroom-to-be-heard.md#the-person-who-was-there-should-not-need-a-courtroom-to-be-heard-index-b)
 A fair process can gather partial perspectives without demanding courtroom-perfect proof before protecting food, shelter, employment, or chosen connection; uncertainty should invite care and correction, not inaction.
 
