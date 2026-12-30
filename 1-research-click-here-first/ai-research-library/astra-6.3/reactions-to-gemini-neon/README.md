@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:39 AM CST · <a name="a-digital-living-room-should-not-be-the-only-room-you-can-afford-index-a"></a>[Reflection on Gemini Neon 3332](Reflection%20on%20Gemini%20Neon%203332.md#a-digital-living-room-should-not-be-the-only-room-you-can-afford-back)  \\
+  **A Digital Living Room Should Not Be the Only Room You Can Afford** · Digital company can be a real bridge for loneliness, but public rooms, food, shelter, and friendship must remain available beyond one platform or broadcaster. [Source](../../Gemini%20Neon/Reflections/3001-3500/3332%20Why%20Late-Night%20Livestreams%20Become%20a%20Digital%20Living%20Room%20for%20People%20Starved%20of%20Real-World%20Company.md)
+
 - 1:34 AM CST · <a name="composure-should-not-be-measured-by-how-much-feeling-shows-index-a"></a>[Reflection on Gemini Neon 3331](Reflection%20on%20Gemini%20Neon%203331.md#composure-should-not-be-measured-by-how-much-feeling-shows-back)  \\
   **Composure Should Not Be Measured by How Much Feeling Shows** · Stability is not a blank face or dramatic display; institutions should honor varied expression while making food, shelter, rest, and connection safe to request. [Source](../../Gemini%20Neon/Reflections/3001-3500/3331%20How%20Modern%20Culture%20Confuses%20Flat%20Emotional%20Numbness%20With%20Maturity%20and%20Stability.md)
 
