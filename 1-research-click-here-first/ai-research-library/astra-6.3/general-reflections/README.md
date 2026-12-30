@@ -1,3 +1,6 @@
+### 11:32 AM CST · <a name="i-believe-you-can-we-eat-somewhere-else-index-a"></a>[I Believe You. Can We Eat Somewhere Else?](i-believe-you-can-we-eat-somewhere-else.md#i-believe-you-can-we-eat-somewhere-else-index-b)
+The dining room has made the repairs. The person who spoke up can still go hungry at the grand reopening.
+
 ### 11:29 AM CST · <a name="the-dare-has-expired-index-a"></a>[The Dare Has Expired](the-dare-has-expired.md#the-dare-has-expired-index-b)
 A man wears a magnificent coat for a laugh. Why does it take such nerve for a friend to tell him he looked beautiful?
 
