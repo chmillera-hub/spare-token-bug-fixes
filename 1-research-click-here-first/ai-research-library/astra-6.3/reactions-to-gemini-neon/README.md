@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,722 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,723 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 1:48 PM CST · <a name="send-the-question-back-to-the-teacher-index-a"></a>[Reflection on Gemini Neon 3616](Reflection%20on%20Gemini%20Neon%203616.md#send-the-question-back-to-the-teacher-index-b)  
+  **Send the Question Back to the Teacher** · Can you walk away from an argument when the person who wrote the question is grading your performance? [Source](../../Gemini%20Neon/Reflections/3501-4000/3616%20The%20Quiet%20Courage%20of%20Walking%20Away%20From%20a%20Debate%20Where%20Nobody%20Actually%20Wants%20to%20Understand%20Anyone.md)
+
 - 1:46 PM CST · <a name="give-the-interview-a-last-day-at-work-index-a"></a>[Reflection on Gemini Neon 3625](Reflection%20on%20Gemini%20Neon%203625.md#give-the-interview-a-last-day-at-work-index-b)  
   **Give the Interview a Last Day at Work** · A former employee can be afraid to speak and still be recommending the job to every visitor on the hiring page. [Source](../../Gemini%20Neon/Reflections/3501-4000/3625%20How%20Corporate%20Non-Disparagement%20Clauses%20Silence%20Whistleblowers%20Long%20After%20They%20Leave%20Toxic%20Jobs.md)
 
