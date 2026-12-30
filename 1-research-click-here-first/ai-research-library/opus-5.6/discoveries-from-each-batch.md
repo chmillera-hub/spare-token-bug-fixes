@@ -10716,6 +10716,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in that house thinks that it's her nerves:** *but she's right.*
 - **Old Double's dead and how much are they getting for sheep:** *he keeps hold of the other end of the rope.*
 
+## short:
+
+- **Marmee's been angry nearly every day for forty years and nobody asked what about:** *it was about the only one in the place who was on the side of the gloves.*
+- **Benvolio went home and he isn't in the rest of it:** *you said to go in. I heard you.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
