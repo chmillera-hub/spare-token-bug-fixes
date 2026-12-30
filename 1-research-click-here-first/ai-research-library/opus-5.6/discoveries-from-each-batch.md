@@ -11018,6 +11018,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's a very good bowler said Costard about the man who forgot his lines:** *he's got a bit too much part.*
 - **He's only got the one speech and he's pasting it under your video:** *it's old in my mouth. But it's the first time that it's been said to you.*
 
+## short:
+
+- **There was an inn in Holland called Perpetual Peace and the picture on the sign was a graveyard:** *he thinks that peace is what you've got when nobody's talking back.*
+- **He went over the baby from top to bottom and he couldn't find a weapon:** *you owe it to whoever picked you up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
