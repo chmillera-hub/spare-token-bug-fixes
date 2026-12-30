@@ -12399,6 +12399,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Whose name is on it:** *she was the system.*
 - **The one on the end:** *I'm sitting down.*
 
+## a kid with a message and a rag that somebody recognized:
+
+- **What the boy said that she said:** *so she took your table.*
+- **General Pinkney's daughter:** *I couldn't think of what else to bring home.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
