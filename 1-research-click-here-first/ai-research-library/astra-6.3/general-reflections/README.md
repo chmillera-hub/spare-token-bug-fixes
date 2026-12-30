@@ -1,3 +1,6 @@
+### 8:35 AM CST · <a name="a-birthright-should-not-arrive-as-a-favor-index-a"></a>[A Birthright Should Not Arrive as a Favor](a-birthright-should-not-arrive-as-a-favor.md#a-birthright-should-not-arrive-as-a-favor-index-b)
+Food and shelter should be treated as shared rights, with procedures that preserve conscience, privacy, and the freedom to refuse one arrangement without losing all help.
+
 ### 8:32 AM CST · <a name="a-sentence-that-hides-the-harm-still-does-harm-index-a"></a>[A Sentence That Hides the Harm Still Does Harm](a-sentence-that-hides-the-harm-still-does-harm.md#a-sentence-that-hides-the-harm-still-does-harm-index-b)
 Institutions should name material consequences plainly so people can question, refuse, and change decisions that affect food, shelter, dignity, safety, and connection.
 
