@@ -1,3 +1,6 @@
+### 1:09 PM CST · <a name="the-face-we-left-in-the-film-index-a"></a>[The Face We Left in the Film](the-face-we-left-in-the-film.md#the-face-we-left-in-the-film-index-b)
+A tenant gets anonymity. The interpreter delivers a scathing complaint beautifully. Who agreed to have that expression travel?
+
 ### 1:07 PM CST · <a name="the-passenger-who-has-a-church-already-index-a"></a>[The Passenger Who Has a Church Already](the-passenger-who-has-a-church-already.md#the-passenger-who-has-a-church-already-index-b)
 A congregation sends a van to a motel. Who will give the person who used to unlock a different church a way back to an unfinished conversation?
 
