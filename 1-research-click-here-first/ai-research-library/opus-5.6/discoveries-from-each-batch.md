@@ -12130,6 +12130,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tea-pot!:** *me ope you leg well soon.*
 - **One times one:** *it's just one looking at one.*
 
+## thirty crooked pictures and a jar of peaches:
+
+- **It's the house that's crooked:** *I quit holding on.*
+- **Two thousand people had looked at it:** *Dear Walt. I don't know either.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
