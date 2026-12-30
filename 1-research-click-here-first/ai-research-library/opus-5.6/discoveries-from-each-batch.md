@@ -11063,6 +11063,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There wasn't any other place to get in out of the rain so he got in under the monster:** *I never knew that he was saying it with his head up under somebody's arm.*
 - **Then there are enough liars to beat up the men who do the hanging said the little boy:** *well how many of each have you got?*
 
+## short:
+
+- **He was going to send back the bread and his roommate grabbed it:** *he had it in his bones that somebody's aunt was going to turn up.*
+- **It says that everybody's got a right to rest:** *he never gave her one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
