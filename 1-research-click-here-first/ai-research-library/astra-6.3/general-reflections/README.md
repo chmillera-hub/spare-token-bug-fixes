@@ -1,3 +1,6 @@
+### 11:43 AM CST · <a name="should-he-tell-her-about-the-job-index-a"></a>[Should He Tell Her About the Job?](should-he-tell-her-about-the-job.md#should-he-tell-her-about-the-job-index-b)
+A man considers turning down a better job to keep working beside a woman he loves. What does she need to know before she accepts an invitation?
+
 ### 11:40 AM CST · <a name="i-would-like-to-change-prayer-partners-index-a"></a>[I’d Like to Change Prayer Partners](i-would-like-to-change-prayer-partners.md#i-would-like-to-change-prayer-partners-index-b)
 What becomes of the confidences, and the instructions to keep asking, when a person stops coming to pray?
 
