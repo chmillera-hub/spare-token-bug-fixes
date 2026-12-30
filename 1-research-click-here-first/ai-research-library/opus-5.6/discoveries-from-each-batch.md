@@ -11783,6 +11783,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Plenty of good food said the doctor:** *it's got a chicken in it?*
 - **Nobody ever asked the old man:** *Dad what did he want?*
 
+## short:
+
+- **They were eating sunflower seeds:** *have you got a stove?*
+- **Zero replies:** *it'd had its hand up for nine years.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
