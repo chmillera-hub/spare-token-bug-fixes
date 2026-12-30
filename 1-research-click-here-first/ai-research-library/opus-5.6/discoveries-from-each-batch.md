@@ -10630,6 +10630,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't go in the bathtub:** *I've got mine in the oven.*
 - **Paula's been remembering his wife for fourteen years:** *have you got a pen?*
 
+## Four more answers to Gemini about grown children and long silences and belonging and being kind in the dark:
+
+- **It says AND SON on the side of the truck and he's a dancer:** *it's only for if he looks.*
+- **She's had his ladder since a year ago August and that's why she can't call him:** *I thought that you were dead.*
+- **They'd asked her not to mention whales:** *is it still singing?*
+- **Somebody's been winding the clock in the bus station:** *I've thought that it was me since 2009.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
