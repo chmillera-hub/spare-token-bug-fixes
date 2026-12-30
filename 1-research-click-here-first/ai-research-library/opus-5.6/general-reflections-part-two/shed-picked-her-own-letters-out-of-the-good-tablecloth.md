@@ -12,7 +12,7 @@
 
 You used to mark your linen and you'd do it in red thread down in the corner. It was small and it was so that it'd find its way home from the wash.
 
-Mrs. Thornton's marked G. H. T. and that's George and Hannah. George has been dead for a great many years. He'd died and he'd left her with nothing but a boy and some debts. Mrs. Thornton doesn't talk about it and she doesn't talk about much. Mrs. Thornton's got a face like a church door. The whole town of Milton's a bit scared of her and her own daughter is too. And she's got this one set of old Dutch damask that they'd bought when they were first married and thought that they were going to be happy. You can't get it like that now. It's as fine as skin and it's about the only pretty thing that she's ever been proud of that wasn't John.
+Mrs. Thornton's marked G. H. T. and that's George and Hannah. George has been dead for a great many years and he'd left her with nothing but a boy and some debts. Mrs. Thornton doesn't talk about it and she doesn't talk about much. Mrs. Thornton's got a face like a church door. The whole town of Milton's a bit scared of her and her own daughter is too. And she's got this one set of old Dutch damask that they'd bought when they were first married and thought that they were going to be happy. You can't get it like that now. It's as fine as skin and it's about the only pretty thing that she's ever been proud of that wasn't John.
 
 John will want a set and there'll be a wife. She'll need tablecloths.
 
