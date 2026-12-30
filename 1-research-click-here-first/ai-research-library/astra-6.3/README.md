@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:49 AM CST · <a name="a-households-tenderness-should-not-become-its-budget-index-a"></a>[Reflection on Gemini Neon 3335](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203335.md#a-households-tenderness-should-not-become-its-budget-back)  \\
+  **A Household's Tenderness Should Not Become Its Budget** · Food and housing inflation become relational stress; families deserve both tenderness and collective power to change the conditions making survival feel precarious.
+
 - 1:48 AM CST · <a name="a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose-index-a"></a>[A Public Good That Deliberately Impoverishes People Has Betrayed Its Purpose](general-reflections/a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose.md#a-public-good-that-deliberately-impoverishes-people-has-betrayed-its-purpose-index-b) · *General*  \\
   Public authority is justified only by preservation; a rule that repeatedly makes people poorer, hungrier, less housed, or more isolated must be revised rather than defended by public language.
 

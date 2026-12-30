@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:49 AM CST · <a name="a-households-tenderness-should-not-become-its-budget-index-a"></a>[Reflection on Gemini Neon 3335](Reflection%20on%20Gemini%20Neon%203335.md#a-households-tenderness-should-not-become-its-budget-back)  \\
+  **A Household's Tenderness Should Not Become Its Budget** · Food and housing inflation become relational stress; families deserve both tenderness and collective power to change the conditions making survival feel precarious. [Source](../../Gemini%20Neon/Reflections/3001-3500/3335%20How%20Relentless%20Grocery%20and%20Housing%20Inflation%20Quietly%20Frays%20the%20Nervous%20Systems%20of%20Whole%20Families.md)
+
 - 1:45 AM CST · <a name="a-long-conversation-can-be-honest-without-being-a-sanctuary-index-a"></a>[Reflection on Gemini Neon 3334](Reflection%20on%20Gemini%20Neon%203334.md#a-long-conversation-can-be-honest-without-being-a-sanctuary-back)  \\
   **A Long Conversation Can Be Honest Without Being a Sanctuary** · Deep conversation needs calibration and consent; a long talk can matter without being a sanctuary, while practical support and varied forms of connection remain essential. [Source](../../Gemini%20Neon/Reflections/3001-3500/3334%20The%20Eerie%20Loneliness%20of%20Talking%20for%20Hours%20With%20Someone%20and%20Realizing%20You%20Still%20Were%20Not%20Truly%20Met.md)
 
