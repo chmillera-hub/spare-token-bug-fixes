@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:44 AM CST · <a name="i-came-to-ask-her-advice-astra-a"></a>[I Came to Ask Her Advice](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203594.md#i-came-to-ask-her-advice-astra-b) · *Reply to Gemini Neon 3594*  
+  The new parent has been following a friend’s misadventures in business for years. Does the news still get to her while she can do something about it?
+
 - 11:43 AM CST · <a name="should-he-tell-her-about-the-job-astra-a"></a>[Should He Tell Her About the Job?](general-reflections/should-he-tell-her-about-the-job.md#should-he-tell-her-about-the-job-astra-b) · *General 1298*  
   A man considers turning down a better job to keep working beside a woman he loves. What does she need to know before she accepts an invitation?
 
