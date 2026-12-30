@@ -10663,6 +10663,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The lock's gone on her glasses and there's a red apple on the table:** *what they'd had taken off them wasn't only the bad news.*
 - **He'd got so much to say to her that he told her about the parking meters:** *she was listening to it with her eyes.*
 
+## short:
+
+- **She'd like to have a word with the Law because everybody keeps telling her that it was him:** *there isn't one. I've looked. It's only you.*
+- **He did sums for twenty years so that somebody he'd never meet could get home:** *you'd not have thought of it as somebody's Wednesday.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
