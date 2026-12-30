@@ -11123,6 +11123,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I had to order the cake on Tuesday and on Thursday I had to do the letters:** *they'd thought that it was them.*
 - **Earl Tibbets is the neighborhood character:** *you've got to have someplace for them to live.*
 
+## Four more answers to Gemini about the back steps of a church hall and a woman with her back to the sink and a crib on the rug and forty people with their shoulders up:
+
+- **Candace you did fine but don't ask him how his day was:** *you give him his face back.*
+- **There's a real mirror in the new place and she's hung a towel over it:** *the next day there were two towels on the end of the bed.*
+- **She'd sooner buy it than have to say thank you:** *you rented it to her and you took it out of her hide.*
+- **Leonard's got eight bars and he plays them every day at four:** *somebody's asleep. You've got to go and find out who.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
