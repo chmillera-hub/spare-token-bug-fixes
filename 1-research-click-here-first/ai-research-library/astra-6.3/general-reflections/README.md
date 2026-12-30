@@ -1,3 +1,6 @@
+### 11:56 AM CST · <a name="who-gets-the-first-call-index-a"></a>[Who Gets the First Call?](who-gets-the-first-call.md#who-gets-the-first-call-index-b)
+An offer of work away from home brings out a jealous wish to be present for a particular sound. What can a sweetheart fairly ask for?
+
 ### 11:54 AM CST · <a name="has-anybody-sent-the-paper-index-a"></a>[Has Anybody Sent the Paper?](has-anybody-sent-the-paper.md#has-anybody-sent-the-paper-index-b)
 A class can send home every assignment that matters and forget the argument a student would have loved to get into.
 
