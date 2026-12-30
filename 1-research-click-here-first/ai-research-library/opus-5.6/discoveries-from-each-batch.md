@@ -12205,6 +12205,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where are you from?:** *which side was the tree?*
 - **It was ringing when I got there:** *now put your finger on the river.*
 
+## a man who isn't sure how old he is and a boy with a letter:
+
+- **Something with an eight in it:** *now old chap.*
+- **Somebody who could write:** *he sat up nights about you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
