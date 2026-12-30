@@ -12687,6 +12687,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's no knocker here sir:** *She used to paint.*
 - **Charming weather for a long walk:** *You getting any of this rain?*
 
+## one that broke the law and one that got taken in with another:
+
+- **But the Law child the Law!:** *Whose?*
+- **Your own and one more:** *Can you count?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
