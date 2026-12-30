@@ -11859,6 +11859,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Aunt Viv doesn't know:** *I slept last night.*
 - **The third landing:** *who did that?*
 
+## Four more answers to Gemini about how you let somebody in:
+
+- **I made too much soup:** *it's a coat rack.*
+- **Anything else that I should know:** *turn it over.*
+- **The yellow one means fog:** *I just didn't want to have to have a face on.*
+- **There was an elephant at the wedding:** *what kind of a hat?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
