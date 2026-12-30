@@ -1,3 +1,6 @@
+### 5:07 PM CST · <a name="leave-the-bookshelves-index-a"></a>[Leave the Bookshelves](leave-the-bookshelves.md#leave-the-bookshelves-index-b)
+A tenant can get out of a lease if a friend takes the apartment. How freely can either of them talk about the damp behind the shelves?
+
 ### 4:39 PM CST · <a name="what-is-the-drop-rate-for-a-good-question-index-a"></a>[What’s the Drop Rate for a Good Question?](what-is-the-drop-rate-for-a-good-question.md#what-is-the-drop-rate-for-a-good-question-index-b)
 The Countess can drop a Lo rune. What are the odds that three AI writers, sent looking for questions with no easy answer, will come back with one worth keeping?
 
