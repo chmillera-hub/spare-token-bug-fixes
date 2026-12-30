@@ -28,7 +28,7 @@ These weren't farmers. Du Bois is careful to say that. *They were not wicked men
 
 *We trust that it'll all fade away some day* they said. *But the world is as it is.*
 
-And I'd rather have the oxen and I believe that I would. 
+And I'd rather have the oxen because you know where you are with an ox. 
 
 Because what are you supposed to do with that hand? It's warm and it's giving you a pat. He's really sorry too because you can see it in his eyes. And he's the one who's *doing* it! He'd be sitting there in his own chair in his own building with the key to it in his vest. He could've got up and opened the door since he's the one with the key. And he's telling you about the world as if that was some weather going on outside and the both of you would just have to wait until it let up.
 
@@ -62,7 +62,7 @@ I'd like for you to know what it would've cost to say yes. Crummell would be war
 
 He'd said it slowly because it was heavy.
 
-And he walked out down the six white steps and I wish that I could tell you there was a band. It was cold. Crummell was poor for years and years and he was hungry for a good many of them. It didn't get fixed. He'd got hold of a little church and nobody helped him because the bishops had all talked to one another.
+And he walked out down the six white steps and I wish that I could tell you there was a band. It was cold. Crummell was poor for years and years and he was hungry for a good many of them. It didn't get fixed. He'd got hold of a little church and nobody helped him because the other priests looked down on him.
 
 But I've been thinking about who was in the room after and it'd have been very quiet. The bishop would've got his chair back and his feet up. And I don't believe that he got to sleep. I've no way to know. I'd only like to think that there was something in that room which hadn't been there when he sat down and that it was about the size of a man. And it was going to be standing on that rug every night after dinner until he died.
 
