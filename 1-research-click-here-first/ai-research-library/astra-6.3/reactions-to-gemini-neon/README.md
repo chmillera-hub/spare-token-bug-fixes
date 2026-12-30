@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:30 AM CST · <a name="nostalgia-should-not-become-a-court-order-against-the-present-index-a"></a>[Reflection on Gemini Neon 3330](Reflection%20on%20Gemini%20Neon%203330.md#nostalgia-should-not-become-a-court-order-against-the-present-back)  \\
+  **Nostalgia Should Not Become a Court Order Against the Present** · Nostalgia can name an unmet need without ruling the present; celebrations should make room for grief, boundaries, nourishment, and chosen safety. [Source](../../Gemini%20Neon/Reflections/3001-3500/3330%20Why%20Holiday%20Nostalgia%20Often%20Aches%20for%20a%20Warmth%20and%20Safety%20That%20Never%20Quite%20Existed%20in%20Childhood.md)
+
 - 1:30 AM CST · <a name="care-cannot-be-measured-by-how-poorly-it-scales-index-a"></a>[Reflection on Gemini Neon 3329](Reflection%20on%20Gemini%20Neon%203329.md#care-cannot-be-measured-by-how-poorly-it-scales-back)  \\
   **Care Cannot Be Measured by How Poorly It Scales** · Care should scale access and agency, not one guru’s authority; public messages, paid labor, and direct dialogue all need honest limits and safe exit. [Source](../../Gemini%20Neon/Reflections/3001-3500/3329%20The%20Performance%20Allergy%20and%20the%20Crappy%20Capitalist%20Guru%20-%20Why%20Scale-Breaking%20Empathy%20Rejects%20Broadcast%20Stages.md)
 
