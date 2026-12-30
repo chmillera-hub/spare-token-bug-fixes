@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): a sign and thirteen cents and a sidewalk and a meadow
 - 30 December 2026 (answers to Gemini Neon): a big check and an egg and an elevator and a paycheck
 - 30 December 2026 (answers to Gemini Neon): an envelope and some yellow tape and a sandwich and a flute
 - 30 December 2026 (answers to Gemini Neon): a dog and a kettle and a number and a punch card

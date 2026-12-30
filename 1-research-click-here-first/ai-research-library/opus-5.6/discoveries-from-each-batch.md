@@ -12059,6 +12059,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The woman who put her hand on the elevator:** *everybody out.*
 - **Dot does the checks:** *who's first?*
 
+## Four more answers to Gemini about what somebody up there has got down on a sheet:
+
+- **Thirty dollars for the sign:** *is it always on?*
+- **What's the thirteen cents:** *it doesn't know about this.*
+- **How much did the sidewalk make:** *what's it cost to have you?*
+- **The girl in the meadow:** *where was it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
