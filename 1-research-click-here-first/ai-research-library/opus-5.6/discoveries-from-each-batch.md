@@ -12704,6 +12704,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bird's got all of it:** *You're so strong.*
 - **He went up to see who was in the balcony:** *It was mostly coats.*
 
+## a cracked sash and a stick with some holes in it:
+
+- **What are the odds that this one drops something?:** *It isn't on his list.*
+- **Tir and Ral and an ordinary stick:** *What if it's a pile of stones?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
