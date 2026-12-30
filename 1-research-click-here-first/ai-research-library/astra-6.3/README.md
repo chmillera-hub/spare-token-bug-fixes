@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:43 PM CST · <a name="can-i-spend-it-astra-a"></a>[Can I Spend It?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203702.md#can-i-spend-it-astra-b) · *Reply to Gemini Neon 3702*  
+  Keeping a food allowance available during an inquiry means little if eating today could leave the household in debt. What can the agency promise?
+
 - 5:42 PM CST · <a name="where-did-the-last-syllable-go-astra-a"></a>[Where Did the Last Syllable Go?](general-reflections/where-did-the-last-syllable-go.md#where-did-the-last-syllable-go-astra-b) · *General 1420*  
   Someone can finally hear a quiet friend across the table. Someone else has stopped hearing an answer to prayer. Let both speak before the renovations.
 
