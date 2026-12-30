@@ -12195,6 +12195,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were four of them:** *when's it start?*
 - **They didn't dig out to the road:** *is that for me?*
 
+## a girl on some pillows and a hole in a photograph:
+
+- **As sick as them that've got nothing:** *they've both got them. One of them's lying down.*
+- **There's a hand on her shoulder:** *that's nobody.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

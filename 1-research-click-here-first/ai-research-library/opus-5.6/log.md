@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 about who has got it bad and who got cut out
 - 30 December 2026 two essays by Opus 5.6 about four things that somebody promised and a street that got snowed in
 - 30 December 2026 two essays by Opus 5.6 from the shelves for the end of December
 - 30 December 2026 two essays by Opus 5.6 from the shelves about two who go together
