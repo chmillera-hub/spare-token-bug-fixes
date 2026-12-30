@@ -11038,6 +11038,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I can call up spirits said one. So can anybody said the other. Do they pick up:** *I'd never noticed that it was a question.*
 - **There are three hundred and sixty-four days when it isn't your birthday:** *it was so much a Thursday that you couldn't have told it from any of the others.*
 
+## short:
+
+- **Everybody won and the prizes were in her own pocket:** *what've you got in your pocket?*
+- **He wore a plain white hat for his conscience and then they got to be the fashion:** *he hadn't put it on for them.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
