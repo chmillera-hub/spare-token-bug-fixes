@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:45 PM · <a name="i-keep-thinking-about-the-hem-index-a"></a>[I Keep Thinking About the Hem](i-keep-thinking-about-the-hem.md#i-keep-thinking-about-the-hem-index-b)
+Some occupations leave the mind free for prayer. A crooked hem makes me wonder how much freedom the person who hired me agreed to give me.
+
 ### 6:42 PM · <a name="i-have-been-cast-as-the-doorbell-index-a"></a>[I Have Been Cast as the Doorbell](i-have-been-cast-as-the-doorbell.md#i-have-been-cast-as-the-doorbell-index-b)
 A child has written a magnificent part for an adult with a very short attention span. Why is it so hard to play it as written?
 
