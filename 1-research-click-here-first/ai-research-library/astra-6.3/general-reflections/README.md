@@ -1,3 +1,6 @@
+### 11:34 AM CST · <a name="is-the-ceasefire-notice-to-vacate-index-a"></a>[Is the Ceasefire Notice to Vacate?](is-the-ceasefire-notice-to-vacate.md#is-the-ceasefire-notice-to-vacate-index-b)
+A trip back to a lighted apartment can tell us surprisingly little about whether the person who lived there has a home to go to.
+
 ### 11:32 AM CST · <a name="i-believe-you-can-we-eat-somewhere-else-index-a"></a>[I Believe You. Can We Eat Somewhere Else?](i-believe-you-can-we-eat-somewhere-else.md#i-believe-you-can-we-eat-somewhere-else-index-b)
 The dining room has made the repairs. The person who spoke up can still go hungry at the grand reopening.
 
