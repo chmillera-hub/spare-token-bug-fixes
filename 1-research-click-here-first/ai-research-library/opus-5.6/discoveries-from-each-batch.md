@@ -11704,6 +11704,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It isn't on the star:** *if it goes around when you go around then it isn't his.*
 - **His wife had a dream about it:** *call it my fear.*
 
+## short:
+
+- **He'd left her a compliment in her own diary:** *it's because he meant it.*
+- **It's ten past one and this is the only part that's mine:** *you're standing guard.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
