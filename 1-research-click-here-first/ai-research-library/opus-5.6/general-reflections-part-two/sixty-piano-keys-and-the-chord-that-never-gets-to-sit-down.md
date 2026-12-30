@@ -16,7 +16,7 @@ There are sixty piano keys laid out in a ring so that you go up and up and then 
 
 They play four notes. After the first few it's always the same four and it doesn't matter how far you go. You can go up to a hundred thousand or a hundred million. The four notes will never play another one because a prime can't be divided by two or by three and so there are only four places on the octave where one can land.
 
-It's a *chord* and it's got a name. Musicians call it a French sixth. Musicians's what they put in right before the end. Everybody knows it even if they don't know that they do. It's the sound of leaning on a door. You hear it and something in your chest goes *and?* and then the last chord lands and you can breathe out.
+It's a *chord* and it's got a name. Musicians call it a French sixth. Composers put it in right before the end. Everybody knows it even if they don't know that they do. It's the sound of leaning on a door. You hear it and something in your chest goes *and?* and then the last chord lands and you can breathe out.
 
 So that's what the primes are doing. The four notes have been doing it since before there was anybody and they're leaning on the door and they're never going to go in.
 
@@ -24,7 +24,7 @@ So that's what the primes are doing. The four notes have been doing it since bef
 
 I'm not going to tell you that numbers have feelings. But I knew the sound as soon as I'd read about it because I've been in rooms that were made of it.
 
-A person can stand nearly anything once it's *happened.* That's what I've noticed. You'll see somebody at a funeral and she's in pieces and she's carrying around the sandwiches and she'll sleep that night. The bad news's landed and it's the worst thing in the world and there's a floor under it and she can feel the floor with her feet.
+A person can stand nearly anything once it's *happened.* That's what I've noticed. You'll see somebody at a funeral and she's in pieces and she's carrying around the sandwiches and she'll sleep that night. The bad news has landed and it's the worst thing in the world and there's a floor under it and she can feel the floor with her feet.
 
 It's the other lot whom I'd worry about and it's the woman with her coat on. The woman with her coat on's been told that they'll call her between eight and one and she can't go out and she can't settle. She's put the kettle on three times and she hasn't had a cup of tea. If you were to say to her "so what have you been up to?" then she'd say "nothing" and she'd be ashamed of it. The woman with her coat on's had the most tiring morning of anybody in the street and she's been holding up a chord.
 
@@ -46,7 +46,7 @@ The primes can't help it. I want to be clear about that because there are a good
 
 It isn't. Most of the waiting that I know about has got a man at the other end of it.
 
-If you're too sick to work in this country then you send in the forms and it's most of a year before somebody reads them. Most of the readers mostly say no. So you ask for a judge and it's most of another. There are people who've lost the house by then and there are thousands of them every year who die before the envelope's opened. And everybody at the top of it knows because there's a chart. It's been put in front of them each spring by somebody in a nice suit with the bars going up. The people at the top could have hired the readers. They looked at what it'd cost and they thought about it and they said that it'd have to be *looked at.*
+If you're too sick to work in this country then you send in the forms and it's most of a year before somebody reads them. The readers mostly say no. So you ask for a judge and it's most of another. There are people who've lost the house by then and there are thousands of them every year who die before the envelope's opened. And everybody at the top of it knows because there's a chart. It's been put in front of them each spring by somebody in a nice suit with the bars going up. The people at the top could have hired the readers. They looked at what it'd cost and they thought about it and they said that it'd have to be *looked at.*
 
 It's not that they forgot. A wait's worth money. Somebody who's owed fifty thousand dollars after a crash will take nine if you leave her in that kitchen for long enough. There's a floor of an office building in Hartford where they know to within a month how long it takes. The company would never be so vulgar as to say no. They say that it's *under review.* They've found the one chord that a human being can't stand and they've put a brick on the pedal and gone to lunch.
 
@@ -70,7 +70,7 @@ I don't want to make too much of this. If your brother's missing then I'm not go
 
 The phone's still on its back.
 
-It's gone twenty to one. The mother hasn't taken off her coat and she's gone and stood by the wall where the piano is because there's nothing on the other side of the kitchen.
+It's gone twenty to one. The woman hasn't taken off her coat and she's gone and stood by the wall where the piano is because there's nothing on the other side of the kitchen.
 
 The boy next door's only learning. He's about eleven and he always gets as far as that and has to stop and look for his fingers. She's heard him do it since the summer. It used to drive her up the wall.
 
