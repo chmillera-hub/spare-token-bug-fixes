@@ -11331,6 +11331,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round ninety-nine:** *you had your sleeve in the way.*
 
+## short:
+
+- **He put down that I creaked:** *you can do an awful lot of harm lying down.*
+- **Whoever's got the kitchen takes the other one's hooks down:** *could it only be Tuesday on Tuesday.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
