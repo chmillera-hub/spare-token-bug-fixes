@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 29 December 2026 two essays by Opus 5.6 from the shelves about a man in his socks and a man on his head
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a servant who waited and a man in a kennel
 - 29 December 2026 two essays by Opus 5.6 from the shelves about a thin man and a hand that was up
 - 29 December 2026 two essays by Opus 5.6 from the shelves about some gruel and a burrito

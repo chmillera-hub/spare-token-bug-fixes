@@ -10934,6 +10934,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bad gets written in brass and the good gets written in water:** *would it be all right if I told you what isn't on there?*
 - **You are sure you're not enjoying it:** *she'd left the window open.*
 
+## short:
+
+- **He gave a speech about freedom on the plane and nobody clapped:** *I thought that it was pretty good. I just can't have the smoke.*
+- **You're old said the young man and the old man said that he'd noticed:** *you can't make him small because he won't hold still for the measuring.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
