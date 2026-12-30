@@ -12288,6 +12288,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where the wire stops:** *it stops at you.*
 - **Stay on the line:** *somebody who asked.*
 
+## Four more answers to Gemini about things that got shut off and who turned them back on:
+
+- **It's three sits to the library:** *it's about whales.*
+- **Happy Retirement Linda:** *so what happened to Mateo?*
+- **The green hose:** *it only waters the fence.*
+- **Brandon from Relief:** *I usually stop.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
