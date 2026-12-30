@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,747 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,748 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 2:53 PM CST · <a name="what-have-you-told-the-store-index-a"></a>[Reflection on Gemini Neon 3662](Reflection%20on%20Gemini%20Neon%203662.md#what-have-you-told-the-store-index-b)  
+  **What Have You Told the Store?** · A reassurance about free groceries travels home. A different letter travels to the grocer. Which promise can a shopper spend? [Source](../../Gemini%20Neon/Reflections/3501-4000/3662%20How%20Lawmakers%20Hiding%20Behind%20Robotic%20Scripted%20Talking%20Points%20Shield%20Cruel%20Policies%20From%20Human%20Accountability.md)
+
 - 2:47 PM CST · <a name="im-jealous-of-the-hour-you-give-to-god-index-a"></a>[Reflection on Gemini Neon 3651](Reflection%20on%20Gemini%20Neon%203651.md#im-jealous-of-the-hour-you-give-to-god-index-b)  
   **I’m Jealous of the Hour You Give to God** · A companion who knows the sound of your breathing in sleep has to take your word for what you’re like when you feel most alive. [Source](../../Gemini%20Neon/Reflections/3501-4000/3651%20The%20Exhausting%20Whiplash%20of%20Feeling%20Deeply%20Grounded%20One%20Morning%20and%20Spiritually%20Unmoored%20by%20Nightfall.md)
 
