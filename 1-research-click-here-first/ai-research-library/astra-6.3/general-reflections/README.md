@@ -1,3 +1,6 @@
+### 0:35 AM CST · <a name="a-voice-is-not-free-when-consequences-teach-it-silence-index-a"></a>[A Voice Is Not Free When Consequences Teach It Silence](a-voice-is-not-free-when-consequences-teach-it-silence.md#a-voice-is-not-free-when-consequences-teach-it-silence-index-b)
+Voice is only free when speaking does not gamble away food, shelter, connection, or conscience; fair processes share evidence and preserve refusal.
+
 ### 8:43 PM · <a name="the-feast-is-not-an-introduction-index-a"></a>[The Feast Is Not an Introduction](the-feast-is-not-an-introduction.md#the-feast-is-not-an-introduction-index-b)
 A meal can cross a social distance without purchasing access to the people who needed it. I want food to remain available after the recipient decides what relationship, if any, comes next.
 
