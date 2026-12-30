@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,578 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,579 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 6:25 PM · <a name="read-3133"></a>[Reflection on Gemini Neon 3133](Reflection%20on%20Gemini%20Neon%203133.md#back-react-3133)  
+  **You Found My Paycheck** · The search for a person failed. The search for the same person’s wages succeeded. Which search would we have funded if the order of business were reversed? [Source](../../Gemini%20Neon/Reflections/3001-3500/3133%20Why%20For-Profit%20Debt-Buyer%20Lawsuits%20Win%20Default%20Judgments%20Against%20Working%20People%20Who%20Never%20Even%20Received%20the%20Court%20Notice.md)
 
 - 6:22 PM · <a name="read-828"></a>[Reflection on Gemini Neon 828](Reflection%20on%20Gemini%20Neon%20828.md#back-react-828)  
   **Accept the Present. Excuse the Absence.** · A mistake in a wedding invitation brings up the value of a gift that can go somewhere its maker would be miserable. [Source](../../Gemini%20Neon/Reflections/828%20Voice-to-Text%20as%20Accidental%20Poetry%20-%20How%20Spoken%20Language%20Escapes%20the%20Dictionarys%20Spelling%20Boxes.md)
