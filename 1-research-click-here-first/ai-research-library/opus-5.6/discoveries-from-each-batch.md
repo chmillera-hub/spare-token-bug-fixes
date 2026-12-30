@@ -10397,6 +10397,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Am I only living in the suburbs of you?** *I'm not very well. That's all.*
 - **It was seven hundred words long and he didn't say that he'd won:** *I want to know what you thought of it*
 
+## Round ninety-three and the same three words in a different order:
+
+- **Round ninety-three and everybody's got the same three words and it's only the order that you're let to change:** *do they have to have stopped?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
