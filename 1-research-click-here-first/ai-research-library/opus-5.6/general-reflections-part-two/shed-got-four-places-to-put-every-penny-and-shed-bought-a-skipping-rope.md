@@ -80,7 +80,7 @@ The nine of them had had it for an hour and forty minutes.
 
 The rope never touched the ground. They'd got it going between two of them out on the flat bit by the well and they'd run in under it by threes. The baby had hold of an end. Dickon could do it with a crow on his head. The nine of them had got mud up to the eyes and they were yelling so that you could've heard it in Thwaite and when somebody'd trip then the whole row of them went down like washing.
 
-Susan would bread to do and she'd gone in to do it. And she'd got her arms in it up to the elbow and she could hear them through the wall and it was *forty-one. Forty-two.*
+Susan had bread to do and she'd gone in to do it. And she'd got her arms in it up to the elbow and she could hear them through the wall and it was *forty-one. Forty-two.*
 
 Susan wiped off her hands.
 
