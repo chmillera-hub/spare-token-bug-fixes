@@ -10257,6 +10257,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The friend who sat down in the leaves instead of saying get up:** *rest away*
 - **Who will believe you:** *my false outweighs your true*
 
+## a door that opens and a kitchen behind a mill:
+
+- **Kindness needs a door that opens:** *they aren't adding up*
+- **He'd had the kitchen built and then he waited outside it until somebody asked him in:** *will you step in?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
