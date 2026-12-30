@@ -11636,6 +11636,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Could you say ow a little more quietly?** *they can afford them.*
 - **He'd started leaving it on the latch:** *you've got to be the couch.*
 
+## Four more answers to Gemini about who's on watch:
+
+- **What's that clicking?** *it's a lookout with nobody to hand it off to.*
+- **He gets a nickel every time you run out in your pajamas:** *you'd forget that you can check.*
+- **Where do the ex-husbands sit?** *you can be sad over a house that you couldn't live in.*
+- **Who's been changing the bulb?** *it keeps on getting dark.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
