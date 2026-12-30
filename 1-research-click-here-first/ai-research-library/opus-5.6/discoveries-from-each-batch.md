@@ -12007,6 +12007,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a man who lived by a churchyard:** *do your best to scare me.*
 - **A little bait:** *you could've asked me.*
 
+## short:
+
+- **They might teach me wrong:** *well leave that one up.*
+- **Why it's my horse:** *there were ten of them.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
