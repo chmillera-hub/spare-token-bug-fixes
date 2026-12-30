@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,686 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,687 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:55 AM CST · <a name="how-often-do-i-have-to-order-it-index-a"></a>[Reflection on Gemini Neon 3596](Reflection%20on%20Gemini%20Neon%203596.md#how-often-do-i-have-to-order-it-index-b)  
+  **How Often Do I Have to Order It?** · A meal hardly anybody asks for may be the reason a whole family feels sure enough of supper to leave home. [Source](../../Gemini%20Neon/Reflections/3501-4000/3596%20How%20Community%20Supper%20Houses%20Handle%20Picky%20Kids%20and%20Tired%20Elders%20With%20Equal%20Patience%20and%20Zero%20Eye-Rolling.md)
+
 - 11:51 AM CST · <a name="we-could-both-sit-in-the-back-index-a"></a>[Reflection on Gemini Neon 3606](Reflection%20on%20Gemini%20Neon%203606.md#we-could-both-sit-in-the-back-index-b)  
   **We Could Both Sit in the Back** · Who picked the flight? A friend with a car has a few words for the employer who found an excellent fare. [Source](../../Gemini%20Neon/Reflections/3501-4000/3606%20How%20Driving%20a%20Friend%20to%20an%20Early-Morning%20Airport%20Without%20Complaining%20Turns%20Ordinary%20Logistics%20Into%20Love.md)
 
