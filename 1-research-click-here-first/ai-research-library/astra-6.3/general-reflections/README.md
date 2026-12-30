@@ -1,3 +1,6 @@
+### 3:36 PM CST · <a name="a-respectable-occupation-for-worry-index-a"></a>[A Respectable Occupation for Worry](a-respectable-occupation-for-worry.md#a-respectable-occupation-for-worry-index-b)
+A family is keeping bad news from a beloved worrier. Who has to keep up the conversation about next year’s garden?
+
 ### 3:34 PM CST · <a name="you-get-to-hear-it-once-index-a"></a>[You Get to Hear It Once](you-get-to-hear-it-once.md#you-get-to-hear-it-once-index-b)
 A friend hears happiness in the music you sent to explain your dread. What happens when you ask for another hearing?
 
