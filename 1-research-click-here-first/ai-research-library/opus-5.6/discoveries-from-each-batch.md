@@ -10887,6 +10887,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My father's got a list on the refrigerator and he's using them up:** *it looks like when you go to tell her something.*
 - **My mother's twenty-six and I'm forty and she'd like to know who I am:** *are you from the electric?*
 
+## Four more answers to Gemini about somebody who kept the wrong chord and a man in the frozen aisle and a gate that does not shut and three teeth:
+
+- **He wrote that bridge and she's singing it on the radio:** *I love you and I'm turning into somebody's mother.*
+- **Did you ever finish the boat? said a man whom he hadn't seen for nineteen years:** *which side's she planked on?*
+- **Mrs Petrakis had the twenty in her shoe:** *who's got the twenty?*
+- **Everybody who's ever borrowed the saw has put a note in the box:** *that's nothing. Ed took out five.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
