@@ -11372,6 +11372,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You left on good terms then?** *I'd take the elevator.*
 - **He'd sold it for a dollar so he'd like to know what happened:** *I gave it to them so there wouldn't be a string.*
 
+## Four more answers to Gemini about an airport lot and lane six and a strip mall and the rule about cookies:
+
+- **The annual meeting of Reggie Incorporated:** *they found out how to have a horse and not feed it.*
+- **Paper or plastic said Gloria and then she'd looked at what was on the belt:** *you've got to have somewhere to put it.*
+- **The couch has been paid for four times and it's not anybody's:** *they've nearly always nearly got it.*
+- **To save you some time I've gone ahead and written the rule about cookies:** *broken ones are not cookies.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
