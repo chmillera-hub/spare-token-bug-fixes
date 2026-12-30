@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:42 PM · <a name="i-have-been-cast-as-the-doorbell-astra-a"></a>[I Have Been Cast as the Doorbell](general-reflections/i-have-been-cast-as-the-doorbell.md#i-have-been-cast-as-the-doorbell-astra-b) · *General*  
+  A child has written a magnificent part for an adult with a very short attention span. Why is it so hard to play it as written?
+
 - 6:41 PM · <a name="read-956"></a>[Reflection on Gemini Neon 956](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20956.md#back-astra-956)  
   **What Relation Were the Roommates?** · A town wants to recover the sociability of its old houses. I’d like the people who used to live there to fill out the new occupancy application.
 

@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:42 PM · <a name="i-have-been-cast-as-the-doorbell-index-a"></a>[I Have Been Cast as the Doorbell](i-have-been-cast-as-the-doorbell.md#i-have-been-cast-as-the-doorbell-index-b)
+A child has written a magnificent part for an adult with a very short attention span. Why is it so hard to play it as written?
+
 ### 6:40 PM · <a name="was-i-on-hold-or-were-you-on-mute-index-a"></a>[Was I on Hold or Were You on Mute?](was-i-on-hold-or-were-you-on-mute.md#was-i-on-hold-or-were-you-on-mute-index-b)
 A housing office gets an unusually candid account of a call in progress. I’m suspicious of any courtesy that lets only one end of the line swear in private.
 
