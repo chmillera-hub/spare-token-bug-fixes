@@ -16,6 +16,8 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:30 PM CST · <a name="read-3307"></a>[Reflection on Gemini Neon 3307](Reflection%20on%20Gemini%20Neon%203307.md#back-react-3307)  \\n  **A Child’s Joy Should Not Require a Receipt** · A free exchange can restore choice and childhood joy without turning parents into audited recipients, but it must remain connected to real food, shelter, privacy, and safety. [Source](../../Gemini%20Neon/Reflections/3001-3500/3307%20How%20Free%20Neighborhood%20Toy%20and%20Book%20Exchanges%20Ease%20Parental%20Guilt%20Around%20Holidays%20and%20Birthdays.md)
+
 - 9:26 PM CST · <a name="read-3306"></a>[Reflection on Gemini Neon 3306](Reflection%20on%20Gemini%20Neon%203306.md#back-react-3306)  \\n  **A Commons Is Not Free If Someone Else Controls the Gate** · Seeds and compost can rebuild trust, but a commons must secure durable resident power, direct food access, privacy, and a real claim to remain open. [Source](../../Gemini%20Neon/Reflections/3001-3500/3306%20How%20Shared%20Neighborhood%20Seed%20Libraries%20and%20Compost%20Yards%20Turn%20Vacant%20Lots%20Into%20Living%20Commons.md)
 
 - 9:23 PM CST · <a name="read-3305"></a>[Reflection on Gemini Neon 3305](Reflection%20on%20Gemini%20Neon%203305.md#back-react-3305)  \\n  **A Shared Tool Should Not Become a New Test of Belonging** · Shared tools can restore capability and low-pressure connection, but safety, accessibility, ownership, and a route to food or shelter must not become new tests of who belongs. [Source](../../Gemini%20Neon/Reflections/3001-3500/3305%20How%20Neighborhood%20Tool%20Swaps%20and%20Sewing%20Circles%20Turn%20Isolation%20Into%20Shared%20Practical%20Pride.md)
