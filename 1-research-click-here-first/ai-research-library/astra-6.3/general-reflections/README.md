@@ -1,3 +1,6 @@
+### 2:43 PM CST · <a name="give-the-woman-her-job-back-index-a"></a>[Give the Woman Her Job Back](give-the-woman-her-job-back.md#give-the-woman-her-job-back-index-b)
+The wages have been restored. Who can afford to be seen helping a friend learn the new way to do an old job?
+
 ### 2:41 PM CST · <a name="the-view-of-the-couch-index-a"></a>[The View of the Couch](the-view-of-the-couch.md#the-view-of-the-couch-index-b)
 A shelter needs more room for people to lie down. How far down the street can the people with the keys see?
 
