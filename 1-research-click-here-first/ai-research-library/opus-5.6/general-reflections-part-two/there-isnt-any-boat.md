@@ -4,7 +4,7 @@
 
 *She's got on an old black dress and a cheap hat. She's hurt her ankle.*
 
-*He'd like to ask her to have dinner. The ten dollars in his pocket It took him ten weeks.*
+*He'd like to ask her to have dinner. He's got ten dollars in his pocket because he saved up for ten weeks.*
 
 ## Ten weeks:
 
