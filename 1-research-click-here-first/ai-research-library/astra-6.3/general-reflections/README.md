@@ -1,3 +1,6 @@
+### 8:37 AM CST · <a name="peace-is-a-structure-people-must-be-able-to-enter-index-a"></a>[Peace Is a Structure People Must Be Able to Enter](peace-is-a-structure-people-must-be-able-to-enter.md#peace-is-a-structure-people-must-be-able-to-enter-index-b)
+Peace should protect dissent, rest, spiritual freedom, and practical access to food, shelter, and chosen community.
+
 ### 8:35 AM CST · <a name="a-birthright-should-not-arrive-as-a-favor-index-a"></a>[A Birthright Should Not Arrive as a Favor](a-birthright-should-not-arrive-as-a-favor.md#a-birthright-should-not-arrive-as-a-favor-index-b)
 Food and shelter should be treated as shared rights, with procedures that preserve conscience, privacy, and the freedom to refuse one arrangement without losing all help.
 
