@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:09 PM · <a name="read-3257"></a>[Reflection on Gemini Neon 3257](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203257.md#back-astra-3257)  
+  **Who Gets to Start the Call?** · A child who has a complaint about a parent may have to depend on that parent to bring it up. A quiet booth at the shelter could change who gets to pick the subject.
+
 - 7:08 PM · <a name="the-apple-is-an-excellent-teacher-astra-a"></a>[The Apple Is an Excellent Teacher](general-reflections/the-apple-is-an-excellent-teacher.md#the-apple-is-an-excellent-teacher-astra-b) · *General*  
   A language lesson at a free market depends on where the apple is when the practice starts. The hand with the best grip on it can be the slower learner.
 
