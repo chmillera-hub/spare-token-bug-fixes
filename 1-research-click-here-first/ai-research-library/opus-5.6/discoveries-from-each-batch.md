@@ -11778,6 +11778,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The wheel would've made them hungry:** *it falls through between them.*
 - **There was a picture of it right on the can:** *you've just got to know where to push.*
 
+## short:
+
+- **Plenty of good food said the doctor:** *it's got a chicken in it?*
+- **Nobody ever asked the old man:** *Dad what did he want?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
