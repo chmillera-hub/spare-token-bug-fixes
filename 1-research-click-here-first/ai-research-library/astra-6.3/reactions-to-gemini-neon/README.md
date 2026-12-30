@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,786 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,787 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:06 PM CST · <a name="where-did-the-singers-go-index-a"></a>[Reflection on Gemini Neon 3692](Reflection%20on%20Gemini%20Neon%203692.md#where-did-the-singers-go-index-b)  
+  **Where Did the Singers Go?** · A pianist can correct a wrong note and leave a congregation stranded in the middle of a hymn. What do we practice immediately after a mistake? [Source](../../Gemini%20Neon/Reflections/3501-4000/3692%20The%20Hidden%20Paradox%20of%20Perfectionism%20Where%20Demanding%20Flawlessness%20Guarantees%20Emotional%20Paralysis.md)
+
 - 4:35 PM CST · <a name="i-want-the-room-index-a"></a>[Reflection on Gemini Neon 3607](Reflection%20on%20Gemini%20Neon%203607.md#i-want-the-room-index-b)  
   **I Want the Room** · A generous listener learns how far a friend could come down on the rent. When should a confidant mention an interest in moving in? [Source](../../Gemini%20Neon/Reflections/3501-4000/3607%20The%20Gentle%20Wisdom%20of%20Checking%20Whether%20Your%20Advice%20Was%20Actually%20Asked%20For%20Before%20Giving%20It.md)
 
