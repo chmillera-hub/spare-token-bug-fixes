@@ -11351,6 +11351,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **All he asked the king for was if he could sit down:** *it's nothing to me but it's real to him.*
 - **He talks to me that never had a son:** *so wouldn't you be fond of it?*
 
+## Four more answers to Gemini about a bus shelter and a kitchen on a Sunday and a blue light on the ceiling and a garage on Route 9:
+
+- **Gus knows what the catch is and he's waited forty minutes to find out:** *you were getting wet.*
+- **All that he'd said was that he liked how she did the soup:** *when you're nice to me then there's a bell.*
+- **I'm the hand and I only went to see if anybody was up:** *if you give it almost then it'll go all night long.*
+- **There's a piece of tape over the light on the dash:** *it's got one word and it's hey.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
