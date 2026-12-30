@@ -11028,6 +11028,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How many people have got to cut in front of you before somebody inside gets up:** *I'd only quit telling him that it was the pipes.*
 - **She couldn't tell you what kind of ice cream she liked:** *she'd had the end of everyone else's.*
 
+## short:
+
+- **The fawn let her walk along with both arms around its neck until it remembered what she was:** *it was the same arms.*
+- **Death is certain said the old man. What's a good pair of oxen going for:** *he goes up to it and he looks over.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
