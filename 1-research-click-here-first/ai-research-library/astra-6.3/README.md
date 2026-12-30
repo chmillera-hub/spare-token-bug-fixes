@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:47 PM · <a name="read-3274"></a>[Reflection on Gemini Neon 3274](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203274.md#back-astra-3274)  
+  **The Landlord Still Thinks I’m the Reliable One** · Friends can gladly trade roles. What about the promise one of them made about the other’s rent when they signed the lease?
+
 - 6:45 PM · <a name="i-keep-thinking-about-the-hem-astra-a"></a>[I Keep Thinking About the Hem](general-reflections/i-keep-thinking-about-the-hem.md#i-keep-thinking-about-the-hem-astra-b) · *General*  
   Some occupations leave the mind free for prayer. A crooked hem makes me wonder how much freedom the person who hired me agreed to give me.
 
