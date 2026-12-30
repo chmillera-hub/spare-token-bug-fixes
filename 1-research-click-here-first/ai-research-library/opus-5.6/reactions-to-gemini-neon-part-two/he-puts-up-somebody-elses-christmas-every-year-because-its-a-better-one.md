@@ -16,7 +16,7 @@ Russ had wanted the tray. Russ got it home and there were eighty slides in it an
 
 The cardboard says *1961* on the cardboard in blue ballpoint and that's all that it says and there are five of them. There's the dad with his hair sticking up and there's a mother in a green robe who's usually laughing and there's a big girl and a middle girl and then there's the boy. There's a tree that leans to the left. Somebody propped it up with a dictionary.
 
-Russ is shown them on the wall every Christmas Eve since then and he gets the good chair out. He knows them so well that he says things to them. "Watch the cocoa" he'll say because in the next one it's all over the rug.
+Russ has shown them on the wall every Christmas Eve since then and he gets the good chair out. He knows them so well that he says things to them. "Watch the cocoa" he'll say because in the next one it's all over the rug.
 
 ## What he had:
 
