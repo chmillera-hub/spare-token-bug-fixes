@@ -12609,6 +12609,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and eight:** *Well nobody told me.*
 
+## the captain in the road and the fourth witch:
+
+- **I wouldn't rent it for five:** *They were thinking about their socks.*
+- **And nobody called me:** *I'd bought a suit.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
