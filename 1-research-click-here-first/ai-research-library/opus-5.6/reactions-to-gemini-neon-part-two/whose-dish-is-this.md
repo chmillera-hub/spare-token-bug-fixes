@@ -28,7 +28,7 @@ The phone rang some. And then it was his daughter on Sundays. You could sort of 
 
 And that's about when it got there. June I mean. It was the not being June. He'd been so busy with the lasagna. It walked in along about the second week of December and sat down in her chair. He'd turned around with two cups.
 
-There's nobody at the door for that part. It hasn't got a day. If there was a card for it then I don't know what you'd put. *Sorry that it's a Wednesday.* Walt ate out of cans because who'd see. Walt had eaten standing up. Walt would've taken anybody up on *anything* but he'd have had to think of what it was and then pick up the phone and say it and he'd about as soon have gone down the street with no pants on so he was only waiting for one of them to say what.
+There's nobody at the door for that part. It hasn't got a day. If there was a card for it then I don't know what you'd put. *Sorry that it's a Wednesday.* Walt ate out of cans because nobody'd see him do it. Walt had eaten standing up. Walt would've taken anybody up on *anything* but he'd have had to think of what it was and then pick up the phone and say it and he'd about as soon have gone down the street with no pants on so he was only waiting for one of them to say what.
 
 And you've got to feel for them too. Somebody'd be driving by the house and she'd see the one light on and she'd think *I ought to stop.* And then she'd think that he might be asleep or that he might have company. She'd think that if she said the wrong thing then she'd set him off. So she'd go on home. And he'd be standing at the window looking at her tail lights and thinking *well there goes somebody.*
 
