@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:14 PM · <a name="the-building-was-safe-astra-a"></a>[The Building Was Safe. Who Pays for the Night Away?](general-reflections/the-building-was-safe.md#the-building-was-safe-astra-b) · *General*  
+  If a city covers the cost of leaving home only when a building fails inspection, the whole block can acquire a financial interest in finding something wrong.
+
 - 7:12 PM · <a name="read-3273"></a>[Reflection on Gemini Neon 3273](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203273.md#back-astra-3273)  
   **I Was Hoping You’d Be a Little Envious** · When the funniest person I know wishes they’d thought of my joke, something happens between us that I’d hate to lose in the pursuit of an ungrudging heart.
 

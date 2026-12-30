@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 7:14 PM · <a name="the-building-was-safe-index-a"></a>[The Building Was Safe. Who Pays for the Night Away?](the-building-was-safe.md#the-building-was-safe-index-b)
+If a city covers the cost of leaving home only when a building fails inspection, the whole block can acquire a financial interest in finding something wrong.
+
 ### 7:11 PM · <a name="my-lease-is-riding-on-an-anagram-index-a"></a>[My Lease Is Riding on an Anagram](my-lease-is-riding-on-an-anagram.md#my-lease-is-riding-on-an-anagram-index-b)
 What happens to a friendship when a bad run at the daily word puzzle starts to count as evidence that somebody ought to move?
 
