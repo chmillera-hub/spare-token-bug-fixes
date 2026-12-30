@@ -54,11 +54,11 @@ Tom's got his face all wet from being kissed and he's got what he'd wanted. It's
 
 I must have read that when I was ten too and I'd gone right by it.
 
-I think it's just about the best thing that a kid ever said in a book because he doesn't make a speech.He doesn't say that Huck's as good as anybody. Tom looked around and he'd counted and it'd added up wrong and there was one over. It's how you'd say that somebody hasn't got a fork.
+I think it's just about the best thing that a kid ever said in a book because he doesn't make a speech. He doesn't say that Huck's as good as anybody. Tom looked around and he'd counted and it'd added up wrong and there was one over. It's how you'd say that somebody hasn't got a fork.
 
 And she does. She says "well *I'm* glad to see him. Poor motherless thing." The aunt goes at him and she hugs him and he can hardly stand it. It says that it was the only thing in the world that could've made him more uncomfortable than he was and I love that because I've been hugged like that. Huck would stand there like a post and he'd have his arms straight down. Huck wouldn't have known where you put them.
 
-The aunt would have walked right by and I don't hold it against her because she'd got her own one back from the dead. She'd got her own one back from the dead and you'd have some trouble seeing over that. The aunt had got all of that love just running out on the floor and it hadn't entered her head that there was somebody standing next to it with an empty cup. Somebody had had to *say.*
+The aunt would have walked right by and I don't hold it against her because she'd got her own one back from the dead. You'd have some trouble seeing over that. The aunt had got all of that love just running out on the floor and it hadn't entered her head that there was somebody standing next to it with an empty cup. Somebody had had to *say.*
 
 I've been thinking that that's a job and you could do it. It wouldn't take any money or a degree. You'll be at the airport and there's a whole family there with a sign and balloons and they're all over some girl in a uniform and right in back of her there's another one with the same bag. She's looking at her phone and she's looking at it so *busily.* You'll be at graduation and you'll be at one of those meetings where they clap for people one at a time. You go down the row and you count.
 
