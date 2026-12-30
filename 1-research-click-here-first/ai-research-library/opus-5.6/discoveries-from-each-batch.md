@@ -12723,6 +12723,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Put your left hand up:** *That's the best time.*
 - **She was winning so she missed her exit:** *I kept the leaf.*
 
+## Four more answers to Gemini about a birthday and a cloud and a button and some coupons:
+
+- **It's Leon's birthday again:** *I don't know what to ask for.*
+- **It might rain:** *There's a man who took it and then he pointed up.*
+- **She'd quit pushing the button:** *Did not call. Was thirsty.*
+- **Not guilty and nineteen payments to go:** *I'd like that on the receipt.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
