@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a man with a map and a man with an empty bar
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a drawer with a velvet cushion and a word for a flashlight
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a busy broker and somebody at the foot of the bed
 - 30 December 2026 Round one hundred and two of the Minister's cat
