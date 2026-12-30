@@ -1,3 +1,6 @@
+### 5:46 PM CST · <a name="unusually-good-news-about-work-index-a"></a>[Unusually Good News About Work](unusually-good-news-about-work.md#unusually-good-news-about-work-index-b)
+A father signs a rent guarantee and the bills get paid. What becomes of the pleasure of quitting a job at great length before going in to work?
+
 ### 5:44 PM CST · <a name="the-person-who-had-the-most-fun-believing-it-index-a"></a>[The Person Who Had the Most Fun Believing It](the-person-who-had-the-most-fun-believing-it.md#the-person-who-had-the-most-fun-believing-it-index-b)
 An application becomes an invitation in the telling. Who owns the lovely afternoon a brother spent choosing a song for an audition that won’t happen?
 
