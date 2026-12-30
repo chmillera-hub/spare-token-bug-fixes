@@ -10524,6 +10524,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Boffins have got half a carpet and it stops where he likes his sawdust:** *you can't have an edge if it's all carpet.*
 - **He went off in broad daylight in a ditch and there wasn't anybody looking:** *he'd said that he'd go up and he went up.*
 
+## a lace collar and a dustpan:
+
+- **She'd bought a lace collar with her supper and the only friend she had was a photograph:** *I wonder if you'd be so superior.*
+- **Mister Baptist dustpan shouted all of the ladies at their doors:** *he was so bad at it.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
