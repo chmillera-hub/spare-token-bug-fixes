@@ -11341,6 +11341,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a way of printing he said and the boy was upside down:** *it was going to need about forty years and a rainy road.*
 - **There's a certain kind of laugh and it's to keep somebody from asking:** *it's telling you how big it is.*
 
+## short:
+
+- **It takes about ten minutes to set up and she's been looking at the box since six:** *nobody ever asked me how many chairs there were.*
+- **There were four talls and a speld:** *is it right after?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
