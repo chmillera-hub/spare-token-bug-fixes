@@ -11495,6 +11495,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody had one page of Hollis:** *it's an awfully crowded way to be lonesome.*
 - **Well what'd you leave for then?:** *they weren't your figs.*
 
+## short:
+
+- **He'd known about it for five years and he gave him the town:** *it's always somebody else who's in the room when they give it.*
+- **It took about three of them to get her home:** *so I'd kept my socks on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
