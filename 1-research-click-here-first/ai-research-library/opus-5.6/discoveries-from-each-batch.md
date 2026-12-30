@@ -12829,6 +12829,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sugar fell in her saucer by mistake:** *Somebody ought to move it.*
 - **The working poor:** *I'm not poor. I'm owed.*
 
+## bad tea and four minutes to six:
+
+- **The happiest half hour that she'd had in years was somebody else's:** *He liked the funny ones.*
+- **The four minutes before anybody needs you:** *You're not late.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
