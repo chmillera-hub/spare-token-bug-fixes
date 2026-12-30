@@ -36,7 +36,7 @@ He says "I hear how I'm censured."
 
 That's what he does. Benedick's standing there and he's thinking about what they said that *he's* like. "They say I'll be proud about it" he says. And then he says the nicest thing that he says in the whole play. "Happy are they that can hear what's wrong with them and can put it to fixing."
 
-Benedick doesn't argue and he'd been called scornful by the people who love him when they thought that he couldn't hear because there's nobody there to argue with. And he believed it because they weren't saying it to him.
+Benedick doesn't argue because there's nobody there to argue with. He'd been called scornful by the people who love him when they thought that he couldn't hear. And he believed it because they weren't saying it to him.
 
 ## What a hedge is for:
 
