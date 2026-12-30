@@ -1,3 +1,6 @@
+### 3:20 PM CST · <a name="how-do-you-clap-for-the-high-note-alone-index-a"></a>[How Do You Clap for the High Note Alone?](how-do-you-clap-for-the-high-note-alone.md#how-do-you-clap-for-the-high-note-alone-index-b)
+A beloved teacher can have been cruel to a friend. What can a committee do with a photograph of an audience on its feet?
+
 ### 3:18 PM CST · <a name="the-distance-between-beds-index-a"></a>[The Distance Between Beds](the-distance-between-beds.md#the-distance-between-beds-index-b)
 A couple can stay together in residential care. How much room does a night worker need, and how close do you have to be to share a joke?
 
