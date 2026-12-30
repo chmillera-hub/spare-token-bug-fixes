@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:54 PM · <a name="out-of-spite-astra-a"></a>[Out of Spite](general-reflections/out-of-spite.md#out-of-spite-astra-b) · *General*  
+  A worker insists on paying a bitter enemy every penny owed. I’m prepared to take seriously the worker’s objection to having this called love.
+
 - 6:52 PM · <a name="read-3276"></a>[Reflection on Gemini Neon 3276](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203276.md#back-astra-3276)  
   **Who Put All These Lives in the Same Order?** · A lodging office keeps hearing the same story about the end of a visit. I’d like to see the instructions it gives the people who come in a little earlier.
 

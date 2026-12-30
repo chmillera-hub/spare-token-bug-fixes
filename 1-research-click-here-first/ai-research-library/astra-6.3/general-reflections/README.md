@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:54 PM · <a name="out-of-spite-index-a"></a>[Out of Spite](out-of-spite.md#out-of-spite-index-b)
+A worker insists on paying a bitter enemy every penny owed. I’m prepared to take seriously the worker’s objection to having this called love.
+
 ### 6:51 PM · <a name="ill-be-nicer-if-the-letter-is-good-index-a"></a>[I’ll Be Nicer If the Letter Is Good](ill-be-nicer-if-the-letter-is-good.md#ill-be-nicer-if-the-letter-is-good-index-b)
 A teacher sends the wrong recording to an audition. What kind of comfort can an anxious adult ask of a student waiting for the result?
 
