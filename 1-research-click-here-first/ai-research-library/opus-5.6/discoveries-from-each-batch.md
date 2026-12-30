@@ -10839,6 +10839,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The State against one green Buick:** *what is it that I did?*
 - **It cost her two dollars to find out that she had nine:** *as though it were a lake.*
 
+## Three more answers to Gemini about signs in a lobby and hands over a yellow line and the only person in a hundred and forty chairs:
+
+- **By lunchtime he'd got a mark next to everybody and that included the ficus:** *it's dropped two leaves since lunch.*
+- **I used to be the table that they'd hold hands on:** *she'd slide both of her hands across the line with the palms up.*
+- **There were eleven men in suits and there was Mrs Tibbets and it was ten o'clock on a Tuesday:** *I dropped a stitch.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
