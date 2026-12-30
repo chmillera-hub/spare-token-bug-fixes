@@ -12,7 +12,7 @@
 
 Her name's Constance and she's in *King John* and hardly anybody ever puts it on.
 
-They've taken her boy. His name's Arthur and he's about twelve and he had a better claim to a throne than the man who was sitting in it. They'd been fighting over him like you'd fight over a coat. And now the other side's got him and she knows what that means. Constance's not wrong and she isn't ever going to see him again. Constance can't stop saying how pretty he was.
+They've taken her boy. His name's Arthur and he's about twelve and he had a better claim to a throne than the man who was sitting in it. They'd been fighting over him like you'd fight over a coat. And now the other side's got him and she knows what that means. Constance isn't wrong and she isn't ever going to see him again. Constance can't stop saying how pretty he was.
 
 And the churchman says to her that she's making too much of it. He's got a word for it and he says that she holds "too heinous a respect of grief."
 
@@ -24,7 +24,7 @@ I had to go and walk around the block when I got to that. Somebody had said it t
 
 ## What it's for:
 
-I had a friend I'll call Wren who died at thirty-four and a year after that somebody that I liked very much took me out for lunch. My friend had got a salad. She said "I'm only going to say this because I care about you. I think that you're *holding on* to it. I think there's a part of you that likes it."
+I had a friend I'll call Wren who died at thirty-four and a year after that somebody that I liked very much took me out for lunch. This other one had ordered a salad. She said "I'm only going to say this because I care about you. I think that you're *holding on* to it. I think there's a part of you that likes it."
 
 And I hadn't got anything to say! I went home on the train and I thought *do I?* I looked. I'd kept her voice on my phone and I played it on Sundays. I still had her awful boots in my closet and I'd put my foot in one sometimes. And I thought *well that's what it looks like isn't it.* That's what a person would do who was fond of it.
 
