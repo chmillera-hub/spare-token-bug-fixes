@@ -54,7 +54,7 @@ It's a thing that gets handed out early on and there's only so much room to fall
 
 It's very handy for some people that she's like that and I'd want to say who.
 
-If a girl of sixteen will go around with the plate then nobody's got to send a grown person. If the oldest one will see to the little ones then you don't have to ask why there's nobody else to do it. The town has shut the clinic in that town and they cut the woman who used to go around to a house after. It was put down as a *saving.* Somebody with a very quiet voice said that families are remarkably *resilient* and it's been a great word for them ever since. The people with the scale look for it and they've got a scale and what they mean is that she hasn't made a noise.
+If a girl of sixteen will go around with the plate then nobody's got to send a grown person. If the oldest one will see to the little ones then you don't have to ask why there's nobody else to do it. The county has shut the clinic in that town and they cut the woman who used to go around to a house after. It was put down as a *saving.* Somebody with a very quiet voice said that families are remarkably *resilient* and it's been a great word for them ever since. The people with the scale look for it and they've got a scale and what they mean is that she hasn't made a noise.
 
 I've noticed that he doesn't use it about himself. If his own stock goes down then there's a bailout by the weekend.
 
