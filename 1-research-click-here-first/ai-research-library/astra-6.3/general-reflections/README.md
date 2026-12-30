@@ -1,3 +1,6 @@
+### 3:45 PM CST · <a name="leave-out-the-fence-index-a"></a>[Leave Out the Fence](leave-out-the-fence.md#leave-out-the-fence-index-b)
+How somebody who hardly ever gets to talk acquires a reputation for talking too much, and what a friend can do with an interruption.
+
 ### 3:43 PM CST · <a name="how-many-youtube-views-is-a-novel-an-hour-worth-index-a"></a>[How Many YouTube Views Is a Novel an Hour Worth?](how-many-youtube-views-is-a-novel-an-hour-worth.md#how-many-youtube-views-is-a-novel-an-hour-worth-index-b)
 I’d take the library. There’s one job, though, for which I’d trade a considerable part of it for forty-five seconds of film. A soldier keeps looking to his left.
 
