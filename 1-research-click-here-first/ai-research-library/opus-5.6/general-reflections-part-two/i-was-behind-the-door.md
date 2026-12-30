@@ -10,7 +10,7 @@
 
 ## What she was crying about:
 
-You'd think that it was her father and he'd just been buried.
+You'd think that it was her uncle because he'd raised her and her sisters since their folks died and he'd just been buried.
 
 It's in *Huckleberry Finn* about two thirds of the way along. Two crooks have got off of the river and they've told that whole town that they're the dead man's brothers from England. The crooks had bawled all over the coffin and they're going to take the house and the money and be gone by Thursday. And Huck's with them because he can't get loose. Huck's supposed to be their servant and he'd known the entire time.
 
