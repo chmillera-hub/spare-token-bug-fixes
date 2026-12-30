@@ -10291,6 +10291,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She says good morning to bed nine:** *he likes to know what it's doing out*
 - **Which one's the temple?** *I mean the one that you're afraid of*
 
+## Four more answers to Gemini about love used as a bill and words at two in the morning and tax sales and student debt:
+
+- **It only ever turned up when Odette had said no:** *she'd stood there behind the curtain and she'd thought oh*
+- **Late sowings will do:** *they work it out*
+- **There are pencil marks on the door frame and they aren't theirs:** *has it still got the rail?*
+- **The airline was forgiven before lunch:** *how did you?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
