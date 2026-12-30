@@ -12,7 +12,7 @@
 
 I've been trying to think of a room in a book that I'd sooner live in and I can't do it.
 
-It's in *Our Mutual Friend* by Charles Dickens. Mr Boffin's an old dustman with a stick who's had some money left to him and he can't read and he's as happy as a dog. Mrs Boffin's stout and cheerful and she's got a black velvet hat with feathers on it. Mrs Boffin had always wanted to be *fashionable.* Mr Boffin's what he calls a high-flyer. And he likes a bench by the fire and his boots on and a shelf where he can see the cold beef.
+It's in *Our Mutual Friend* by Charles Dickens. Mr Boffin's an old dustman with a stick who's had some money left to him and he can't read and he's as happy as a dog. Mrs Boffin's stout and cheerful and she's got a black velvet hat with feathers on it. Mrs Boffin had always wanted to be *fashionable.* She's what he calls a high-flyer. And he likes a bench by the fire and his boots on and a shelf where he can see the cold beef.
 
 So you'd think that you'd know how this goes and one of them gives in. He sits on the edge of a little gold chair for the next twenty years with his knees together or she lies awake and thinks about wax fruit.
 
@@ -52,7 +52,7 @@ If you'd asked me when I was younger what love looked like then I'd have told yo
 
 I had one of those and it was very restful. She and I would say it at the same time. "Oh I *love* that." It lasted for about a year and a half. I found out after that she'd never cared for the sea. She'd only seen my face.
 
-And now I'd draw you that edge. The edge's where the flowers stop and the sawdust starts and I can see it so plainly. There'd be a bit of a ridge there where it's been hemmed and he'd catch his toe on it and there'd be some sawdust on the last of the roses. She'd say "Noddy *look* at this" and he'd say "sorry old lady" and he'd get down there with the brush and she'd hand him a slice of something while he was about it.
+And now I'd draw you that edge. It's where the flowers stop and the sawdust starts and I can see it so plainly. There'd be a bit of a ridge there where it's been hemmed and he'd catch his toe on it and there'd be some sawdust on the last of the roses. She'd say "Noddy *look* at this" and he'd say "sorry old lady" and he'd get down there with the brush and she'd hand him a slice of something while he was about it.
 
 That is the warmest spot in the house because it is right in front of the fire. Neither of them could've put it there if they'd been the same and you can't have an edge if it's all carpet.
 
