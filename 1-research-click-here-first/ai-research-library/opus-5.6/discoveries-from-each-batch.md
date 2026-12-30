@@ -11982,6 +11982,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sorry goes where the missing part is:** *I'm glad that you're in here.*
 - **Paid again last night:** *it'd be warm.*
 
+## short:
+
+- **Two jiggits and a shake:** *I can do that baby myself.*
+- **You're yourself:** *I didn't ask the property. I asked you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
