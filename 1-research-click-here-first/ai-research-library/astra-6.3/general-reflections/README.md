@@ -1,3 +1,6 @@
+### 5:58 PM CST · <a name="according-to-the-desk-youre-asleep-index-a"></a>[According to the Desk, You’re Asleep](according-to-the-desk-youre-asleep.md#according-to-the-desk-youre-asleep-index-b)
+What can a night shelter do about conflicting records without giving away a hiding place or persuading an honest guest to lie?
+
 ### 5:53 PM CST · <a name="a-spring-on-the-strength-of-a-letter-index-a"></a>[A Spring on the Strength of a Letter](a-spring-on-the-strength-of-a-letter.md#a-spring-on-the-strength-of-a-letter-index-b)
 The last letter from a regular correspondent offers a future in which somebody can still surprise you. How long can you keep it sealed if it’s addressed to the household?
 
