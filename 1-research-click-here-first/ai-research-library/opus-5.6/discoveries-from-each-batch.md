@@ -10612,6 +10612,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the doormat and I've met everybody:** *it never crossed my mind that it was from anybody.*
 - **Nobody at the table would tell her who Gerald was:** *I've been laughing at him for an hour.*
 
+## Three more answers to Gemini about water on a hot street and a parent in the hospital and something to take home:
+
+- **There's a bowl of water out for the dogs and it's got their names on it:** *it says welcome.*
+- **It's the blue cup and not the green one and she wrote it down on the bedsheet:** *you have to look.*
+- **The chairman's been asked who the second Danish is for:** *there isn't one for that.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
