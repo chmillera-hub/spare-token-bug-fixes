@@ -11307,6 +11307,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd thrown his hat out of the window so that he'd have to go and get it:** *it only needs one thing and it's that nobody leaves.*
 - **Everybody was cheering and she was the only one who'd got it right:** *there's always a trumpet.*
 
+## short:
+
+- **It really is very heavy he said:** *he'd started with the bucket.*
+- **What are we going to talk about when we're as old as you?** *we haven't seen anything.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
