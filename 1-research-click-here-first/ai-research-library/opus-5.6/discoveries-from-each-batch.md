@@ -10618,6 +10618,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the blue cup and not the green one and she wrote it down on the bedsheet:** *you have to look.*
 - **The chairman's been asked who the second Danish is for:** *there isn't one for that.*
 
+## Three more answers to Gemini about pain that stays and holding on to something and letting somebody stop:
+
+- **It's been his move since the middle of March:** *half an hour when it's not the subject.*
+- **They'd given all nine hundred of them a stone:** *it isn't your stone's fault.*
+- **He'd stopped in the middle of a sentence in June and he finished it in September:** *I looked for a moth.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
