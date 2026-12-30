@@ -11803,6 +11803,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What manner of thing is your crocodile:** *it's its own color.*
 - **Two cheeses on the train to London:** *there's plenty of room.*
 
+## Four more answers to Gemini about who told you that you couldn't:
+
+- **Why can't you?** *I kept waiting for you to say something.*
+- **Sooey:** *she got the chicken.*
+- **The man in 4C doesn't want anything:** *I hadn't understood that a person had to knock.*
+- **The thumb would like a word:** *I used to have a bottom!*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

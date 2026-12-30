@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): a dump and a hog and a man in 4C and a thumb
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a crocodile and two cheeses
 - 30 December 2026 two essays by Opus 5.6 from the shelves about an umbrella and a fat marker
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a coal closet and a bishop's rug
