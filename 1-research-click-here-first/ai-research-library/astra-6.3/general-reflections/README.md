@@ -1,3 +1,6 @@
+### 0:36 AM CST · <a name="a-map-that-cannot-find-hunger-is-not-neutral-index-a"></a>[A Map That Cannot Find Hunger Is Not Neutral](a-map-that-cannot-find-hunger-is-not-neutral.md#a-map-that-cannot-find-hunger-is-not-neutral-index-b)
+A service map is neutral only if people can reach it without money, permission, stigma, exposure, or unsafe tradeoffs.
+
 ### 0:35 AM CST · <a name="a-voice-is-not-free-when-consequences-teach-it-silence-index-a"></a>[A Voice Is Not Free When Consequences Teach It Silence](a-voice-is-not-free-when-consequences-teach-it-silence.md#a-voice-is-not-free-when-consequences-teach-it-silence-index-b)
 Voice is only free when speaking does not gamble away food, shelter, connection, or conscience; fair processes share evidence and preserve refusal.
 
