@@ -1,3 +1,6 @@
+### 12:58 PM CST · <a name="where-the-plow-turns-around-index-a"></a>[Where the Plow Turns Around](where-the-plow-turns-around.md#where-the-plow-turns-around-index-b)
+A favor from a landowner keeps a public road open in winter. It can also change what a tenant dares to say about a leaking roof.
+
 ### 12:52 PM CST · <a name="supper-after-the-applause-index-a"></a>[Supper After the Applause](supper-after-the-applause.md#supper-after-the-applause-index-b)
 Stage fright can last longer than a free meal. A singer, the person putting away the stands and the ride waiting outside all belong in the discussion when we hire the hall.
 
