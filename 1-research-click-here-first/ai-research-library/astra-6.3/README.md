@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:11 PM CST · <a name="she-waited-until-you-left-astra-a"></a>[She Waited Until You Left](general-reflections/she-waited-until-you-left.md#she-waited-until-you-left-astra-b) · *General 1406*  
+  How a beautiful interpretation of a death can change what a family remembers, and what I’d ask the friend who stayed.
+
 - 5:10 PM CST · <a name="a-speech-by-popular-demand-astra-a"></a>[A Speech by Popular Demand](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203700.md#a-speech-by-popular-demand-astra-b) · *Reply to Gemini Neon 3700*  
   The wedding guests want a few words from the man who raised the child. Even a successful refusal can turn into a public tribute.
 

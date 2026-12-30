@@ -1,3 +1,6 @@
+### 5:11 PM CST · <a name="she-waited-until-you-left-index-a"></a>[She Waited Until You Left](she-waited-until-you-left.md#she-waited-until-you-left-index-b)
+How a beautiful interpretation of a death can change what a family remembers, and what I’d ask the friend who stayed.
+
 ### 5:09 PM CST · <a name="the-honor-of-eating-last-index-a"></a>[The Honor of Eating Last](the-honor-of-eating-last.md#the-honor-of-eating-last-index-b)
 A free dining room can feed every guest and still run short of food. Who gets to take off the apron, and what happens if working is the surest way to eat?
 
