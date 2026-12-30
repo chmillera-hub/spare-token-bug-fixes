@@ -10494,6 +10494,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Jim was in the apple barrel when he heard him say it to somebody else:** *he'd thought that they were about him.*
 - **I am what you've made me said Estella by the fire:** *who praised me when I'd learned my lesson?*
 
+## envy and a right:
+
+- **Wishing that I was more like that one over there at ten past four in the morning:** *haply I think on thee.*
+- **Nobody's ever been asked what he did to deserve a jury:** *it's the thing that you're not asked about.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
