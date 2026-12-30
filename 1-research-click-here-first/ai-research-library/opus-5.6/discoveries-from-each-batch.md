@@ -12519,6 +12519,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a cake on the seat:** *The Mama's sliding.*
 - **I thought that I was getting stronger:** *To the bottom of the ninth.*
 
+## Four more answers to Gemini about how you get let in:
+
+- **Has anybody seen my umbrella?:** *There it is.*
+- **He'd got to go and lie down on her rug:** *You like pie?*
+- **There's a bell at the bottom of the lane:** *Now you're four minutes from the house.*
+- **Those are Harold's:** *They've all got edges.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
