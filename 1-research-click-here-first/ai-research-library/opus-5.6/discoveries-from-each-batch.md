@@ -10596,6 +10596,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's Biscuit who's the most productive member of the claims department:** *he does the afternoons.*
 - **There's a man who sweeps the sidewalk outside the kitchen and it's been clean since Tuesday:** *I'm at six.*
 
+## short:
+
+- **Somebody's put a coat on the chair next to him and gone out for the evening:** *she can't be there and nobody else had better be.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
