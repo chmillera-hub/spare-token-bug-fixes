@@ -11927,6 +11927,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd left him out there like a suitcase:** *what's this?*
 - **It looks like there'll be a new moon my dear:** *I've no objection.*
 
+## short:
+
+- **He'd roared at them because he was scared:** *I look at the hands.*
+- **Mr. Joker's been fixed in a hundred places:** *who's got the glue?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
