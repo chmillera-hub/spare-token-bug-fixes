@@ -40,7 +40,7 @@ A doctor was someplace in back of a beer wagon and he'd got his bag on his knees
 
 A boy had a tray of hot rolls on his head and they'd dock him because it'd be his fault. And I'd got a horse in there. I'd thought about that horse for some time because he'd have been in the shafts since noon and it was cold and he'd got no idea that there was anybody in love.
 
-And there'd be a fellow who was going to ask a girl something himself. The baker had got it all ready and it was on the other side of 34th Street. She'd said that she'd wait until nine.
+And there'd be a fellow who was going to ask a girl something himself. That fellow had got it all ready and she was on the other side of 34th Street. She'd said that she'd wait until nine.
 
 ## How it's done now:
 
