@@ -11753,6 +11753,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He always fell asleep before the bell:** *I was resting my eyes.*
 - **The one in the middle hardly moves:** *it's fast isn't it?*
 
+## short:
+
+- **Whoever's got a rope on it:** *so it's yours up until you're in trouble.*
+- **On the chance:** *I'm not here for anything. I couldn't sleep.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
