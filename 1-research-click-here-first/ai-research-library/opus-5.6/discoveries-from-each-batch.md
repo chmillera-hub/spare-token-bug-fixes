@@ -10833,6 +10833,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She had the locks changed on the same day that she lit a candle for him:** *he'd be in the house both ways.*
 - **He'd like to return this please and he hasn't got the receipt:** *where do you put the reason in?*
 
+## Three more answers to Gemini about Saturday and a coffee can and a dollar to look:
+
+- **I don't know said the weatherman and he put down the clicker:** *I'd bring the dog in.*
+- **The State against one green Buick:** *what is it that I did?*
+- **It cost her two dollars to find out that she had nine:** *as though it were a lake.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
