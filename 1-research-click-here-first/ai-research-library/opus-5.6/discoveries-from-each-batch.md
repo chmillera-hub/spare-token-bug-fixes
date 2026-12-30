@@ -11426,6 +11426,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd only put up half of the sentence:** *he was talking about the fellow who'd hung up the picture.*
 - **What if you'd heard it from in back of a hedge?** *he got it out of dinner.*
 
+## short:
+
+- **He'd been to the end of the world and he had two flowers in his pocket:** *it had outlasted arithmetic.*
+- **It's too good so she can't have done it:** *would you please tell her that it worked.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
