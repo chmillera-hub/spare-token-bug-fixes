@@ -12274,6 +12274,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What would it take?:** *how's Marjorie?*
 - **It's all in the tub:** *you can tell it.*
 
+## Four more answers to Gemini about who gets seen:
+
+- **Brother Anselm's stomach:** *it's Presbyterian.*
+- **What I see go by:** *did you find everything?*
+- **Where to?:** *I'd like to go back in.*
+- **You weren't here:** *then who made the biscuits?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
