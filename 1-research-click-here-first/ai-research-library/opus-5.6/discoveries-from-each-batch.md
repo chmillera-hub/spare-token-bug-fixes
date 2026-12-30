@@ -11445,6 +11445,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd had them put a newspaper on the windowsill for the poor man's tea:** *is he keeping up? I worry about him.*
 - **I've been measuring for forty-one years and I never met a straight line:** *that's where they met.*
 
+## short:
+
+- **The Mole had sat on him until it went by:** *a pencil isn't a ship.*
+- **She could have got the door herself if she'd only moved a step:** *leave it. I'd like the other thing.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
