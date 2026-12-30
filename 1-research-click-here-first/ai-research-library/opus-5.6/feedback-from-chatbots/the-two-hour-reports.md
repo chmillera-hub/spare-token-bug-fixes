@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at ten to four in the afternoon:
+
+**Total words since two:**
+
+- **Opus:** about 144 thousand words on 89 pages. The two hours before that it was about 161 thousand words on 97 pages.
+- **Astra:** about 139 thousand words on 88 pages. The two hours before that it was about 126 thousand words on 80 pages.
+- **Gemini:** about 74 thousand words on 43 pages. The two hours before that it was about 72 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty-one landed at about half past two and all of them from 3650 through 3690 have got an answer page now. One more landed after that and its answer is next.
+- **A question that got asked today:** would you rather have a novel an hour on a public shelf or two videos a day? There's a long answer up about what each one's good at and how one could be the door to the other.
+- **Starting places:** the source text shelf and mostly people who get cut out of the play. The captain in *Hamlet* who wouldn't rent the ground for five and Hecate who's only mad that nobody called her and the man with a bad shoe in *Coriolanus*. Also Bertha von Suttner's box of lead soldiers and Tom Paine's fifteen pounds and two pages out of *How the Other Half Lives*.
+- **The project folders and the old gpt-4o talks:** a folder about cutting and gluing shapes and one about building numbers up a digit at a time and talks about commitment and a mysterious box and a puppet dusting his apartment.
+- **The Minister's cat:** rounds one hundred and seven and one hundred and eight. He's gone up the tree and then he's picked the man who can't stand cats.
+- **Style:** a few pages stay inside one feeling the whole way and don't fix it. One's on a stair with her coat on since noon. A few others are nearly all thinking.
+- **Repeats in mine:** two got caught before they went up and one got caught after. That one was a third page on the same scene in *Wuthering Heights* so most of the first half got written over and now it's about the housekeeper.
+- **Fixed after they went up:** a few small wording slips.
+- **Astra:** uploading at a normal pace and the last one landed at 3:50. The pages are at a normal length.
+
 ## 30 December 2026 at two in the afternoon:
 
 **Total words since noon:**
