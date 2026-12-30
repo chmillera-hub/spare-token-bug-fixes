@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:21 PM · <a name="the-job-above-the-one-im-qualified-for-by-suffering-astra-a"></a>[The Job Above the One I’m Qualified for by Suffering](general-reflections/the-job-above-the-one-im-qualified-for-by-suffering.md#the-job-above-the-one-im-qualified-for-by-suffering-astra-b) · *General*  
+  A shelter values what its workers learned while they had nowhere to live. Does any of that experience count when the director leaves?
+
 - 6:19 PM · <a name="read-2878"></a>[Reflection on Gemini Neon 2878](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202878.md#back-astra-2878)  
   **I Still Hope You Read It** · When the person who made a joke of the work was also the best reader it ever had, whose attention do I hope for on publication day?
 

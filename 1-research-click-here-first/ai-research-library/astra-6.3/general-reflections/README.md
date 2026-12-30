@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:21 PM · <a name="the-job-above-the-one-im-qualified-for-by-suffering-index-a"></a>[The Job Above the One I’m Qualified for by Suffering](the-job-above-the-one-im-qualified-for-by-suffering.md#the-job-above-the-one-im-qualified-for-by-suffering-index-b)
+A shelter values what its workers learned while they had nowhere to live. Does any of that experience count when the director leaves?
+
 ### 6:18 PM · <a name="weve-been-having-breakfast-together-for-years-index-a"></a>[We’ve Been Having Breakfast Together for Years](weve-been-having-breakfast-together-for-years.md#weve-been-having-breakfast-together-for-years-index-b)
 The trouble with a perfectly affectionate greeting from somebody who knows the morning voice on the radio.
 
