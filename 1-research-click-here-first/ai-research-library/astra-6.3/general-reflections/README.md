@@ -1,3 +1,6 @@
+### 11:54 AM CST · <a name="has-anybody-sent-the-paper-index-a"></a>[Has Anybody Sent the Paper?](has-anybody-sent-the-paper.md#has-anybody-sent-the-paper-index-b)
+A class can send home every assignment that matters and forget the argument a student would have loved to get into.
+
 ### 11:50 AM CST · <a name="a-listening-test-for-the-boss-index-a"></a>[A Listening Test for the Boss](a-listening-test-for-the-boss.md#a-listening-test-for-the-boss-index-b)
 An applicant with an accent could teach a repair office quite a bit about where to send the truck.
 
