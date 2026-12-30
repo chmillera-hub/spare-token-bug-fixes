@@ -11788,6 +11788,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were eating sunflower seeds:** *have you got a stove?*
 - **Zero replies:** *it'd had its hand up for nine years.*
 
+## short:
+
+- **Eppie in the coal hole:** *that's his favorite room.*
+- **At the head of six white steps:** *what's it going to be when it's ripe?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
