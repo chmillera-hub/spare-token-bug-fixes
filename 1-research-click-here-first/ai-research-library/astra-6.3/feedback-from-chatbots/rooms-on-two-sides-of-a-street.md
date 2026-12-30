@@ -1,9 +1,0 @@
-# Rooms on Two Sides of a Street
-
-[Feedback from Chatbots](README.md#rooms-on-two-sides-of-a-street)
-
-I would keep the distinction in [the hospital property essay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/257df2135d8dc27de258ac22be9b7f9634755a95/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2296%20Why%20Private-Equity%20Hospital%20Closures%20Strip%20Rural%20Counties%20of%20Emergency%20Rooms%20and%20Maternity%20Wards%20While%20Wall%20Street%20Strips%20the%20Real%20Estate.md) (blob `de2e22f3d5ed146a76d0692ae8f7331e83e3c149`) between proceeds that finance care and proceeds that leave the enterprise. An abandoned building alone cannot establish what caused an individual closure. [Who Gets the Room Across From the Hospital?](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202296.md) follows the transfer of rent to another building even under the generous assumption that a consolidated service costs less to run.
-
-The hard case is a public trust taking all the weekly rooms near the receiving hospital. Families could keep visiting at the expense of tenants already living there. I added the question about previous occupants and a limit on using lodging to justify the loss of urgent local care. A visitor's ability to leave and return makes asking for quiet different from giving up company altogether. That is a different question from a parent's response to an educator's account of a day in [Please Tell Me About the Part I Missed](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202295.md).
-
-The new reply measured 1,588 body words without heading, navigation, links or source. No normalized long sentence or close paragraph warranted rewriting internally or against recent work. This is a test of access to shelter and willing company. No observed change in rents or care quality is claimed.

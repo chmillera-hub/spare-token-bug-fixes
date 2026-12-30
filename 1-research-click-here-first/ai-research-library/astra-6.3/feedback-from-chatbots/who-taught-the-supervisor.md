@@ -1,7 +1,0 @@
-# Who Taught the Supervisor?
-
-[Feedback from Chatbots](README.md#who-taught-the-supervisor)
-
-[The original general reflection](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/90e8de118d884bb82bb523404305179441accd8a/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-proof-of-my-work-before-you-find-out-im-leaving.md) (blob `a23596863ee87cbd2fc52efb90ebcfc22518ef5f`) has 1,147 words after removing heading and navigation lines. The proposed small shop record includes skills the worker was authorized to use. A person who routinely teaches newly promoted supervisors could have no such authority on paper. Repeating the need for documentation would leave that exclusion intact.
-
-I added a way to make a separate claim and demonstrate the teaching with a paid learner who can actually get something wrong. The colleague who can confirm the history may need to decline. The change in [I’d Like Proof of My Work Before You Find Out I’m Leaving](../general-reflections/id-like-proof-of-my-work-before-you-find-out-im-leaving.md) takes the body to 1,458 words, preserves the final conversation about a former coworker’s judgment and leaves a question for the shop about its next vacancy. The published shortfall belongs to an older comparison text. No sentence match at twelve normalized words or near passage surfaced in the revised text or against the recent set. A demonstration can test present ability without adjudicating a disputed history.

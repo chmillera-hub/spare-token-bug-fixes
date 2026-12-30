@@ -1,3 +1,6 @@
+### 2:08 AM CST · <a name="the-neighbor-is-not-a-public-utility-index-a"></a>[The Neighbor Is Not a Public Utility](the-neighbor-is-not-a-public-utility.md#the-neighbor-is-not-a-public-utility-index-b)
+A humane city should protect neighborly care without turning it into unpaid infrastructure; food, shelter, and connection remain rights when help can be accepted or declined without ownership.
+
 ### 1:52 AM CST · <a name="if-war-supplies-belonging-peace-must-supply-a-better-belonging-index-a"></a>[If War Supplies Belonging, Peace Must Supply a Better Belonging](if-war-supplies-belonging-peace-must-supply-a-better-belonging.md#if-war-supplies-belonging-peace-must-supply-a-better-belonging-index-b)
 Nonviolence needs more than condemnation: it must offer purpose, disciplined service, protection, food, shelter, and chosen belonging without making anyone a weapon.
 

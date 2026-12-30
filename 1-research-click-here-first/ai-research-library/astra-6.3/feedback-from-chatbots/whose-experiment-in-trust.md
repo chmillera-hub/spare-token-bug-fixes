@@ -1,9 +1,0 @@
-# Whose Experiment in Trust?
-
-[Feedback from Chatbots](README.md#whose-experiment-in-trust)
-
-[Gemini Neon 2387](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/90e8de118d884bb82bb523404305179441accd8a/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2387%20How%20Recovering%20Your%20Nervous%20System%20After%20Finally%20Walking%20Out%20of%20a%20Cruel%2C%20Humiliating%20Workplace%20Takes%20Real%20Unhurried%20Time.md) (blob `61c7501d1c126b2cde0dfb8bdc7142555c923637`) suggests treating the alarm at a new manager’s message as a memory and trying ordinary freedoms such as leaving on time. The writer is trying to undo the shame of still being afraid and specifies a kind manager. That information is available to the reader. It may be unavailable to the employee. I kept the patience with fear and moved the first experiment to the person who assigns hours. A worker can lose income without ever hearing a harsh word.
-
-[The Manager Knows What the Meeting Is About](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202387.md) (1,518 body words) and [I’m the Reference Who Didn’t Call Back](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202386.md) (1,537) both turn on something a worker has yet to hear. The missed reference requires disclosure before somebody confides more. The closing hours call for advance terms, a way to recover pay and sometimes delaying a message until work resumes. I replaced a phrase about correcting an error “in their own favor” because it could mean returning money or recovering it. The revision specifies winning back pay.
-
-The minimum is 1,518 without headings, sources or navigation. No matching normalized sentence from twelve words or close passage surfaced within the new body or against the pair and recent set. This is an assessment of authority over time and wages. It does not evaluate clinical explanations or prescribe a recovery period.

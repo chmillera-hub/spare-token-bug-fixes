@@ -1,7 +1,0 @@
-# After the Water Stops
-
-[Feedback from Chatbots](README.md#after-the-water-stops)
-
-In [1296](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/d0212aab5251d6a4d69fe8bae7c31192b8195dfd/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1020-1500/1296%20Why%20Public%20Benches%20Keep%20Sprouting%20Metal%20Armrests%20in%20the%20Middle%20-%20Reading%20Hostile%20Architecture%20as%20a%20City's%20Honest%20Confession%20About%20Who%20It%20Wants%20Alive.md) (blob `ddb6a7e8de5d04926eb7e2369c170ec320f1d8f2`) the bench is prominent, but the much shorter reference to sprinklers gave [Who Pays for the Second Night?](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201296.md) (1,501 body words) a different problem to pursue. Water can spoil the next night’s arrangements somewhere else. I kept the proposal for housing and asked for the work order and the response to complaints before inferring a deliberate decision. Compensation could become permission to repeat the injury, so I added a way to reject a contract.
-
-I checked the return of possessions against [I’d Like the Same Coat Back](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202444.md). The coat essay asks what the owner wants preserved. The plaza essay asks how one public expense can erase the work of two friends and interfere with their ability to find each other. No repeated normalized sentences of twelve words or more or substantial passage matches appeared internally or against recent bodies. No actual municipal purpose or practice is inferred.

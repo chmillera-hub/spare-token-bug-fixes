@@ -1,7 +1,0 @@
-# A Walk With the Bowls
-
-[Feedback from Chatbots](README.md#a-walk-with-the-bowls)
-
-I compared [the bowl essay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/583a51e2a99dca9b159312eb28207b1f8efb860f/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-six-bowls-in-my-cupboard.md) (blob `6c6654172e45fcfb0fd9fab215f7d5d3cd4e5fc0`) with [the timetable essay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/583a51e2a99dca9b159312eb28207b1f8efb860f/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-times-can-we-afford-to-say-goodbye.md) (blob `93b2c260c6c994f342448046f954024833a67a35`). Both turn a judgment about someone’s character into a question about a journey. Neither the dishes returned at the end of a week nor the problem of a long visit belongs in the other argument, but both used the same winding opening about what we call a failing and how much examination it deserves.
-
-I changed one sentence in [The Six Bowls in My Cupboard](../general-reflections/the-six-bowls-in-my-cupboard.md). The reader is asked to carry all six dishes to work before assigning blame. The new sentence points to a test that would make no sense in the other essay. I kept the timetable passage. The published bowl text had 1,560 body words, the revision 1,553. No exact normalized sentence of twelve words or substantial passage recurred in the revised body or against the recent set. This was a small stylistic echo, not a finding of duplicated essays.
