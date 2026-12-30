@@ -11465,6 +11465,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The wall that he built was for one man:** *it was still getting even.*
 - **Then let them have Cyprus:** *you've got to carry the sorrow and you've got to carry the poem too.*
 
+## short:
+
+- **They let her put it on the table:** *she must have heard the barn door.*
+- **It gets out when she stubs her toe:** *it had a whole person lying down in it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
