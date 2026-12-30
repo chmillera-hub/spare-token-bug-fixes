@@ -10904,6 +10904,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The whole court laughed and he didn't know what at so he laughed as well:** *you only have to ask.*
 - **I'm so sorry for interrupting she said and that was the ninth one:** *she jumps in with her shoes on.*
 
+## short:
+
+- **Nobody went to say it to him so he worked out what they ought to have said:** *there are words because that's what's in the bag.*
+- **He took it for cigarette ends because they never missed a step:** *then I did notice.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
