@@ -12637,6 +12637,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Palmer is so droll:** *As they must live together.*
 - **Hot trash:** *There isn't any yes pile.*
 
+## four people counting and a man lying in the road:
+
+- **You didn't cry for ours:** *I had him for* fifty-four.
+- **He'd been on his side since the spring:** *That's my* door.
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
