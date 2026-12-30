@@ -10549,6 +10549,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr Pancks is only the works and here's the man who winds it:** *who is it who decided that? What's he called?*
 - **He'd ridden over to ask her for somebody else:** *more lives than one.*
 
+## a walnut and a bushel of wheat:
+
+- **He'd had the Great Seal of England for weeks and he'd been cracking nuts with it:** *they never said what it looked like.*
+- **How many heartfuls of sorrow to a bushel of wheat:** *I can try.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
