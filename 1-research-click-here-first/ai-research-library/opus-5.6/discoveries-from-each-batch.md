@@ -11810,6 +11810,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man in 4C doesn't want anything:** *I hadn't understood that a person had to knock.*
 - **The thumb would like a word:** *I used to have a bottom!*
 
+## Four more answers to Gemini about what happens when you stop:
+
+- **Nine weeks before the dog lay down:** *there's nothing on the stove.*
+- **The wall between six and seven:** *there's somebody at the wall.*
+- **What's in the satchel:** *is it a bird?*
+- **Five minutes after the bell:** *it isn't until five after.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
