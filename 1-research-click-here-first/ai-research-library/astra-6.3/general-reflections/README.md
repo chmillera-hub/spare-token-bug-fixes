@@ -1,3 +1,6 @@
+### 6:41 AM CST · <a name="what-were-you-doing-with-the-rest-of-your-mind-index-a"></a>[What Were You Doing With the Rest of Your Mind?](what-were-you-doing-with-the-rest-of-your-mind.md#what-were-you-doing-with-the-rest-of-your-mind-index-b)
+A laundry wants to make the work more interesting. A worker might dearly want a turn at the phone or enough quiet to reconsider an apology.
+
 ### 6:36 AM CST · <a name="the-majority-does-not-own-the-room-index-a"></a>[The Majority Does Not Own the Room](the-majority-does-not-own-the-room.md#the-majority-does-not-own-the-room-index-b)
 A majority cannot turn comfort into truth; shared rooms need safe dissent so people can keep food, shelter, conscience, and chosen connection while rules are corrected.
 
