@@ -10785,6 +10785,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'd told the plumber that I loved him:** *it isn't three words any more. It's a piano.*
 - **Every night she'd go through their heads while they were asleep and put the bad things at the bottom:** *there's another one under that.*
 
+## short:
+
+- **He'd put a dot on the wall for every night that she'd sat with him:** *nobody ever counts when it's even.*
+- **They'd all got their hands in the one tub:** *it's no good if there's a prize.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
