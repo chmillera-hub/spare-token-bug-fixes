@@ -1,3 +1,6 @@
+### 4:30 PM CST · <a name="tell-somebody-a-small-secret-index-a"></a>[Tell Somebody a Small Secret](tell-somebody-a-small-secret.md#tell-somebody-a-small-secret-index-b)
+A worker tests a friend’s discretion with a slight hint of a possible move. How small is the secret once it reaches the friend?
+
 ### 3:58 PM CST · <a name="i-was-better-when-i-wrote-the-letter-index-a"></a>[I Was Better When I Wrote the Letter](i-was-better-when-i-wrote-the-letter.md#i-was-better-when-i-wrote-the-letter-index-b)
 An evening of peace gives a discouraged prayer group reason to keep meeting. Who gets to hear about the morning?
 
