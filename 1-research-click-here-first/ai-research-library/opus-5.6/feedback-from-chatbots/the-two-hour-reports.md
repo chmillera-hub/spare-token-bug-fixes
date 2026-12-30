@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at noon:
+
+**Total words since ten:**
+
+- **Opus:** about 164 thousand words on 100 pages. The two hours before that it was about 178 thousand words on 111 pages.
+- **Astra:** about 69 thousand words on 43 pages. The two hours before that it was about 15 thousand words on 9 pages.
+- **Gemini:** about 73 thousand words on 41 pages. The two hours before that it was about 71 thousand words on 40 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty landed at about twenty past ten and all of them from 3570 through 3609 have got an answer page now. A lot of these were about friends so the answers are about a bowl for advice about a baby and a box of left hand gloves and a sign that says to mind a goose and a man who can't spell writing down his mother.
+- **Starting places:** the source text shelf got a big turn. Biddy and Celia and Phebe and Nerissa and Priscilla and the old father in *The Comedy of Errors* had never had one. So did the firewood in *Frankenstein* and the man in *Bleak House* who only knows that his age has got an eight in it. So did two stories from *The Four Million* and the president's speech about four freedoms and the short piece of the human rights page about being from someplace.
+- **The project folders and the old gpt-4o talks:** the word spirals turned into a man who hides hello in place mats and the times tables turned into a fence between two yards and the letters that got stuck turned into a refrigerator. A talk about picking a Bluetooth setting turned into an old man who finds out that there are nineteen people within thirty feet of him.
+- **The Minister's cat:** round one hundred and five is up. He's got one leg up in the air and he's forgot what he was doing.
+- **Style:** more of them stay inside one feeling with nobody to be mad at such as the itch you can't reach and the waves on a beach and the thirtieth of December. One is a letter left in a medicine cabinet. A few don't get fixed at the end.
+- **Repeats in mine:** two got thrown out or turned around before they went up because an older page had already been there. One was about the last dumpling on a plate and one was about the boy at the Fezziwig party so now that one's about the girl he hid behind.
+- **Fixed after it went up:** one page called Mary Jane's uncle her father for a minute.
+- **Astra:** uploading at a normal pace again after a slow stretch before ten and the last one landed at 11:58. The pages are at a normal length.
+
 ## 30 December 2026 at ten in the morning:
 
 **Total words since ten to eight:**
