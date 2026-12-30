@@ -58,7 +58,7 @@ They'd told themselves that it wouldn't do any good and they'd be next. And who'
 
 It's not the boys who trouble me and it's a man of fifty-five with a lawyer.
 
-There are people shut up tonight who didn't do it. They find a few every month and there'll be an old fellow on the courthouse steps in a suit that's too big and he's been in there for thirty-one years and everybody claps. And then it turns out that there was a paper and there nearly always is. It was in a box. There'd been somebody at the desk who'd seen it and he'd thought "well. That doesn't help us." That page was only a page. The man at the desk had put it at the back and he was up for election. And he'd sent a card to the warden's Christmas appeal every year since.
+There are people shut up tonight who didn't do it. They find a few every month and there'll be an old fellow on the courthouse steps in a suit that's too big and he's been in there for thirty-one years and everybody claps. And then it turns out that there was a paper and there nearly always is. It was in a box. There'd been somebody at the desk who'd seen it and he'd thought "well. That doesn't help us." It was only a page. The man at the desk had put it at the back and he was up for election. And he'd sent a card to the warden's Christmas appeal every year since.
 
 He'd be very hurt if you called him a liar and the man at the desk never *said* anything.
 
