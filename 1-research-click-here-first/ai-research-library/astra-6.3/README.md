@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 12:08 PM CST · <a name="which-way-did-the-stick-go-astra-a"></a>[Which Way Did the Stick Go?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203576.md#which-way-did-the-stick-go-astra-b) · *Reply to Gemini Neon 3576*  
+  The teacher concedes a point in private. A defense of the pupil who wants the whole class back for the occasion.
+
 - 12:07 PM CST · <a name="is-the-sun-included-in-the-rent-astra-a"></a>[Is the Sun Included in the Rent?](general-reflections/is-the-sun-included-in-the-rent.md#is-the-sun-included-in-the-rent-astra-b) · *General 1306*  
   A ban on visible laundry gives the owner of a coin machine a fine business advantage. What would a tenant need to be free to use the yard or decline it?
 
