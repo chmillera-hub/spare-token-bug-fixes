@@ -11903,6 +11903,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There is a law but it's not for you:** *what if you all went in on it?*
 - **It was the laughing that scared her:** *I'll save that.*
 
+## short:
+
+- **Were you sent for:** *is it a free visit?*
+- **Time's got a sack on his back:** *you don't have to do anything.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
