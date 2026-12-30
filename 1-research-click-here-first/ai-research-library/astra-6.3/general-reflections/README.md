@@ -1,3 +1,6 @@
+### 12:32 PM CST · <a name="what-would-you-take-for-the-ring-index-a"></a>[What Would You Take for the Ring?](what-would-you-take-for-the-ring.md#what-would-you-take-for-the-ring-index-b)
+A rent office can put a buyer of secondhand jewelry in a magnificent bargaining position. A defense of selling a wedding ring at leisure.
+
 ### 12:27 PM CST · <a name="leave-the-train-in-the-sentence-index-a"></a>[Leave the Train in the Sentence](leave-the-train-in-the-sentence.md#leave-the-train-in-the-sentence-index-b)
 A neighborhood gets the quiet it fought for. What happens to the person who admits to missing the freight trains?
 
