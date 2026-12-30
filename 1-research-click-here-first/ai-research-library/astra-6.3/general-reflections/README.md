@@ -1,3 +1,6 @@
+### 4:05 AM CST · <a name="a-celebration-is-not-a-substitute-for-an-answer-index-a"></a>[A Celebration Is Not a Substitute for an Answer](a-celebration-is-not-a-substitute-for-an-answer.md#a-celebration-is-not-a-substitute-for-an-answer-index-b)
+Celebration becomes truthful when it can hear grief and criticism, protect conscience, and turn public promises into material access to food, shelter, safety, and connection.
+
 ### 4:10 AM CST · <a name="a-public-trustee-must-leave-the-door-open-to-correction-index-a"></a>[A Public Trustee Must Leave the Door Open to Correction](a-public-trustee-must-leave-the-door-open-to-correction.md#a-public-trustee-must-leave-the-door-open-to-correction-index-b)
 Public trusteeship means making power legible, reviewable, and usable for food, shelter, safety, conscience, and connection without demanding emotional submission.
 
