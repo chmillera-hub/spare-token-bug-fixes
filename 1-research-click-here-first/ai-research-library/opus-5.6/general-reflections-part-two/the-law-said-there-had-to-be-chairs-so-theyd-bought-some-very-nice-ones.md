@@ -14,7 +14,7 @@ I'd like to start with the ladies who got that law passed because they'd earned 
 
 They'd gone up to Albany in the snow and they'd told those men what sixteen hours does to a pair of legs and they brought a doctor. And some of those fellows had daughters after all and so it went through and it was all written down there with a seal on it. *Seats shall be provided for the saleswomen.*
 
-There was cake and I'd have had some too because they'd earned it.
+There was cake and I'd have had some too because I've never been one to pass on a cake.
 
 And most of the stores went right on as if they'd never heard about it. But there was a big one that did everything just as it was supposed to. It was a model. They had an inspector in and he'd walked along behind the counters with his pencil and he counted them. There they were! One and two and three and four. He could've had his picture taken with them.
 
