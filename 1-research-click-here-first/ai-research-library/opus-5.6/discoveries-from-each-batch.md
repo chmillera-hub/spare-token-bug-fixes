@@ -10378,6 +10378,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She got up out of her chair and went and knelt down in front of him:** *you keep walking*
 - **They'd just sworn that they'd never need anybody else and somebody walked by the window:** *is there anywhere that pinches?*
 
+## a tower of blocks and a number with no known ties:
+
+- **Every block's leaning out as far as it can and there isn't room for a feather:** *it was only a sore throat*
+- **It hasn't got any known relatives:** *there's nobody that you'd have heard of*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
