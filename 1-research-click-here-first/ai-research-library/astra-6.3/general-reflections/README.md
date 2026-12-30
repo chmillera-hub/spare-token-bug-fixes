@@ -1,3 +1,6 @@
+### 5:27 PM CST · <a name="how-do-you-get-the-first-night-index-a"></a>[How Do You Get the First Night?](how-do-you-get-the-first-night.md#how-do-you-get-the-first-night-index-b)
+A child appears on applications for different public apartments. Counting her only where she sleeps most often can decide where she’ll ever get to sleep.
+
 ### 5:26 PM CST · <a name="too-good-for-the-best-chair-index-a"></a>[Too Good for the Best Chair](too-good-for-the-best-chair.md#too-good-for-the-best-chair-index-b)
 A guest drops in without warning to spare a relative the expense of getting ready. Who got to look forward to the visit?
 
