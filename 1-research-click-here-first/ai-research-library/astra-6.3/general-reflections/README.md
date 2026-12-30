@@ -1,3 +1,6 @@
+### 12:07 PM CST · <a name="is-the-sun-included-in-the-rent-index-a"></a>[Is the Sun Included in the Rent?](is-the-sun-included-in-the-rent.md#is-the-sun-included-in-the-rent-index-b)
+A ban on visible laundry gives the owner of a coin machine a fine business advantage. What would a tenant need to be free to use the yard or decline it?
+
 ### 12:04 PM CST · <a name="the-apartment-comes-empty-index-a"></a>[The Apartment Comes Empty](the-apartment-comes-empty.md#the-apartment-comes-empty-index-b)
 What disappears from a perfectly honest rental photograph when the tenant takes the furniture and the cure for a draft?
 
