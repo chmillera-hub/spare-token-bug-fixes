@@ -11480,6 +11480,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd picked her own letters out of the good tablecloth:** *they've got one coat on.*
 - **She was the best tenant that he ever had so it went up:** *they knew to the penny.*
 
+## short:
+
+- **It takes nine people to help him do it by himself:** *you take a nail and you hit it.*
+- **May I? May I?:** *it never gets to be about the bread.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
