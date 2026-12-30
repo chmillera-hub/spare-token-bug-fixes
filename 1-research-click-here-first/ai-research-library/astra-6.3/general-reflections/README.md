@@ -1,3 +1,6 @@
+### 3:04 PM CST · <a name="here-comes-another-van-index-a"></a>[Here Comes Another Van](here-comes-another-van.md#here-comes-another-van-index-b)
+Every sponsor gets a turn to give a party. Who gets to invite a school friend over for an ordinary supper?
+
 ### 3:02 PM CST · <a name="the-friend-who-puts-on-a-coat-index-a"></a>[The Friend Who Puts On a Coat](the-friend-who-puts-on-a-coat.md#the-friend-who-puts-on-a-coat-index-b)
 An adult headed to a reading class asks a friend to insist. How can you lend somebody your stubbornness and still know when to quit?
 
