@@ -12512,6 +12512,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He writes it on the mirror:** *How do you know my number?*
 - **He'd like to tell you about the Dart:** *He's stranded.*
 
+## Four more answers to Gemini about who gets left holding it:
+
+- **Seat thirty-one F:** *What's everybody doing there?*
+- **That isn't her Q:** *He's done you a lollipop.*
+- **There's a cake on the seat:** *The Mama's sliding.*
+- **I thought that I was getting stronger:** *To the bottom of the ninth.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
