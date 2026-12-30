@@ -1,3 +1,6 @@
+### 5:42 PM CST · <a name="where-did-the-last-syllable-go-index-a"></a>[Where Did the Last Syllable Go?](where-did-the-last-syllable-go.md#where-did-the-last-syllable-go-index-b)
+Someone can finally hear a quiet friend across the table. Someone else has stopped hearing an answer to prayer. Let both speak before the renovations.
+
 ### 5:40 PM CST · <a name="an-examination-in-government-index-a"></a>[An Examination in Government](an-examination-in-government.md#an-examination-in-government-index-b)
 A bus past the workers’ quarters could carry a passenger to a better job. Where can that passenger get off on the way home?
 
