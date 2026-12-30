@@ -1,3 +1,6 @@
+### 1:56 PM CST · <a name="an-invitation-to-the-other-end-of-the-bed-index-a"></a>[An Invitation to the Other End of the Bed](an-invitation-to-the-other-end-of-the-bed.md#an-invitation-to-the-other-end-of-the-bed-index-b)
+A child in a single room can get a little privacy and still have nowhere to receive a guest. What has to survive the morning cleanup?
+
 ### 1:54 PM CST · <a name="an-appeal-on-behalf-of-is-index-a"></a>[An Appeal on Behalf of “Is”](an-appeal-on-behalf-of-is.md#an-appeal-on-behalf-of-is-index-b)
 A writer asks for help with the grammar of a remembrance. How much authority over a family does that give the editor?
 
