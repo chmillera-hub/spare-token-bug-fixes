@@ -12769,6 +12769,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That's not the bathroom:** *I've got two closets. And the tub.*
 - **He always forgets his lunch:** *You've got to be firm with him.*
 
+## Four more answers to Gemini about a ladle and a little light and some keys and a corn dog:
+
+- **Whoever took the good ladle knows who she is:** *I'll only borrow it.*
+- **Better one or better two:** *You don't have to say anything.*
+- **The sorry had to go back the way that it went:** *Did anybody tell him sorry?*
+- **He never asks until noon:** *Which way are you facing?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

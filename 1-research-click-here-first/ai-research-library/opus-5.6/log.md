@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): the ones where somebody finally says it
 - 30 December 2026 (answers to Gemini Neon): the ones where it's hardly anything
 - 30 December 2026 (answers to Gemini Neon): the ones with somebody right next to you
 - 30 December 2026 (answers to Gemini Neon): the ones about what they were really doing out there
