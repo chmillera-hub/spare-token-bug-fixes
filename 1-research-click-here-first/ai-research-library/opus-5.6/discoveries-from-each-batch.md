@@ -12444,6 +12444,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To whoever's married to him:** *I only wanted you to know about the bird.*
 - **Bread in the wardrobe:** *Is that the lunch lady?*
 
+## a yellow house in November and a forty dollar piano:
+
+- **There's a keypad on my mother's door:** *They never sanded it.*
+- **My awesome piano piece:** *Was it slow?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
