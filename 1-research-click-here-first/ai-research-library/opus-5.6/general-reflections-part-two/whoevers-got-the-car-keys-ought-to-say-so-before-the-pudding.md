@@ -12,7 +12,7 @@
 
 There's nothing the matter with him. I'd like to start with that because if there was then it'd be an easy one.
 
-He's called Neil and he's forty-four and he's been on his own for six years. She's called Ruth and they've been out four times and she likes him. Neil likes how he is with waiters. Neil had told her over the soup about the night when his dog died and he hadn't tried to make it funny. He'd said that he'd found a place and that it was a bit of a drive but it was worth it and he'd picked her up from her door at six.
+He's called Neil and he's forty-four and he's been on his own for six years. She's called Ruth and they've been out four times and she likes him. Ruth likes how he is with waiters. Neil had told her over the soup about the night when his dog died and he hadn't tried to make it funny. He'd said that he'd found a place and that it was a bit of a drive but it was worth it and he'd picked her up from her door at six.
 
 And he's said that he thinks that he's falling in love with her. Neil would like to know whether she felt that it might be going that way.
 
