@@ -64,7 +64,7 @@ And then with about the last of his breath he tells her what he'd been turning i
 
 It took him about two seconds to say it.
 
-I had an uncle who did the same thing with his brother and it was about some money. The brothers would neither of them mentioned it since 1974. It was the last day and the one of them had got a tube in and he said "it was me who took it." "I know" said the other. "I saw you. I've been wanting to tell you for forty years that I didn't mind." The nurse said that she'd had to go and see what the noise was. The brothers were *laughing.*
+I had an uncle who did the same thing with his brother and it was about some money. Neither of them had mentioned it since 1974. It was the last day and the one of them had got a tube in and he said "it was me who took it." "I know" said the other. "I saw you. I've been wanting to tell you for forty years that I didn't mind." The nurse said that she'd had to go and see what the noise was. The brothers were *laughing.*
 
 I'm not going to tell you that they'd wasted the rest and I don't believe that they had. You don't get that hour out of nothing. Ralph had put six years of keeping still into it. But I do think about how small it was. I think about how it had been there in his pocket at every one of those teas and it wasn't any bigger than a key.
 
