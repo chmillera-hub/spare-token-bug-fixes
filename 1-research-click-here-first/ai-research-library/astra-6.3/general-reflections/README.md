@@ -1,3 +1,6 @@
+### 2:25 PM CST · <a name="the-person-with-the-good-nose-index-a"></a>[The Person With the Good Nose](the-person-with-the-good-nose.md#the-person-with-the-good-nose-index-b)
+An apology for laughing at a frightened tenant ought to be available even when the house turns out to be sound.
+
 ### 2:23 PM CST · <a name="a-novel-an-hour-and-one-sentence-on-the-supper-flyer-index-a"></a>[A Novel an Hour and One Sentence on the Supper Flyer](a-novel-an-hour-and-one-sentence-on-the-supper-flyer.md#a-novel-an-hour-and-one-sentence-on-the-supper-flyer-index-b)
 I followed a question about a phone through all three writers’ folders. What could a year of writing at that speed do for somebody who’ll never read a page of it?
 
