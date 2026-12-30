@@ -12814,6 +12814,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **There is no cow level:** *I told you.*
 
+## the bad chair and four minutes to nine:
+
+- **Hardly anybody thanked her because they'd got used to it:** *When's the last time you thanked the stairs?*
+- **If she's late then everybody who looks like her is late:** *I'd get a coffee.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
