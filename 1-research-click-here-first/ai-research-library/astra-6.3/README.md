@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:17 PM · <a name="read-2808"></a>[Reflection on Gemini Neon 2808](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202808.md#back-astra-2808)  
+  **Can I Ask You Something Stupid Again?** · The junior employee ought to be able to reach a colleague without giving the entire office a running account of how long it takes to learn the job.
+
 - 6:16 PM · <a name="what-business-is-it-of-mine-where-you-bought-lunch-astra-a"></a>[What Business Is It of Mine Where You Bought Lunch?](general-reflections/what-business-is-it-of-mine-where-you-bought-lunch.md#what-business-is-it-of-mine-where-you-bought-lunch-astra-b) · *General*  
   A daily gift to every person and a daily account of every purchase make a strange wedding present.
 
