@@ -18,7 +18,7 @@ Then he's too tall. And he's heard about ships. So it'll start when he's a mast.
 
 He's so sure that it's going to be something even better and he can feel it.
 
-The fir tree took him up to the attic in the morning.
+They took him up to the attic in the morning.
 
 ## What everybody says about it:
 
@@ -40,7 +40,7 @@ And then there's a squeak. There are a couple of mice and they're dreadfully nos
 
 The fir tree doesn't know the larder. But he says that he could tell them about the wood.
 
-And he starts off and he tells them how the sun got in and he does the birds. The fir tree tells them about that hare because it's the first thing that he thinks of. The mice has never heard anything like it and they've got their mouths open. "Well!" they say. "What a lot you've seen! How happy you must have been!"
+And he starts off and he tells them how the sun got in and he does the birds. The fir tree tells them about that hare because it's the first thing that he thinks of. The mice have never heard anything like it and they've got their mouths open. "Well!" they say. "What a lot you've seen! How happy you must have been!"
 
 "*Me?*" says the tree.
 
@@ -48,7 +48,7 @@ And he stops and he thinks over what he's just said. "Yes" he says. "Those were 
 
 That's it and you could put your finger on the line and the fir tree hadn't known it until he heard himself say so to somebody who wanted to know. He'd been carrying it about for years like a package that he thought was for next door.
 
-The mice was back the next night with four more. And the more that he told them the more he remembered.
+The mice were back the next night with four more. And the more that he told them the more he remembered.
 
 ## Where it's kept:
 
