@@ -1,3 +1,6 @@
+### 2:41 PM CST · <a name="the-view-of-the-couch-index-a"></a>[The View of the Couch](the-view-of-the-couch.md#the-view-of-the-couch-index-b)
+A shelter needs more room for people to lie down. How far down the street can the people with the keys see?
+
 ### 2:39 PM CST · <a name="i-believe-you-found-it-index-a"></a>[I Believe You Found It](i-believe-you-found-it.md#i-believe-you-found-it-index-b)
 A word discovered backward on a page, a prayer about going home and a friend who owes a less evasive answer.
 
