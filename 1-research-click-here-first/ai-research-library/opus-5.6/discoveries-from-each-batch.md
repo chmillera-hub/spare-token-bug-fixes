@@ -11102,6 +11102,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She leaves the porch light on for him and the door's locked:** *you don't have to unlock a thing.*
 - **He drives the truck and he could tell you who's sad on every street:** *I only know you by the number.*
 
+## Four more answers to Gemini told by a pair of shoulders and about the class of 1984 and a man in a basket under the roof and a knob that was still wet:
+
+- **Nobody ever asks the shoulders:** *I can tell you what it weighed.*
+- **They opened up the box and everybody'd been so sure:** *oh you poor little thing said Arlene.*
+- **He runs the big light and one night he pointed it up:** *the dark glass doesn't do you any good if there's two thousand watts on it.*
+- **They'd painted a bakery on the wall and a kid tried to go in:** *where do you go to get it then?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
