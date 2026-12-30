@@ -11544,6 +11544,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If he'd had a fever it would have been all right:** *they were good people and it was the fever that they were sitting up with.*
 - **She's got her chair right in the window:** *you put your cans out on a Tuesday.*
 
+## short:
+
+- **He told the owl his name:** *he gave it his whole name and where he was from.*
+- **They're paid in thank-yous and they haven't been paid:** *it's got to be somebody who's looked at the window.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
