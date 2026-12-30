@@ -10357,6 +10357,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody listens to a piano for four seconds and says that pianos are mostly the same:** *that was the second page*
 - **There is no such thing as a garbage person and there is no end to the good ones:** *are you bad?*
 
+## Three more answers to Gemini about why nobody else has had your ordinary life:
+
+- **Mr Lund calls them back and asks what order it was in:** *she grew beans when she had to and roses after*
+- **Anybody would have known about the towel:** *what's it for?*
+- **He'd said the same thing to her in 1991:** *I've not had it happen yet then*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
