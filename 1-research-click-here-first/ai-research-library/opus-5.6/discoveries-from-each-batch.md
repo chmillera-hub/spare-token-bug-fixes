@@ -10730,6 +10730,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr Jaggers admits nothing and he's just told him everything:** *it isn't dirt that he's getting off.*
 - **He's put up the same four words every morning for six years and it's Tuesday and it isn't there:** *where's the lamp?*
 
+## short:
+
+- **Nobody had told Friar John what was in the letter:** *you can only ever go at the speed of what you've been told.*
+- **There are nine thousand shows and she's been looking for one since eight o'clock:** *she's been holding up a backpack since April.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
