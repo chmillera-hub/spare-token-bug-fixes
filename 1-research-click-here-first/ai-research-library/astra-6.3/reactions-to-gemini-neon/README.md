@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,761 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,762 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:29 PM CST · <a name="we-still-have-your-fathers-arrangements-index-a"></a>[Reflection on Gemini Neon 3660](Reflection%20on%20Gemini%20Neon%203660.md#we-still-have-your-fathers-arrangements-index-b)  
+  **We Still Have Your Father’s Arrangements** · An old order can help a family remember a beloved ceremony. It can also become a sales pitch for what their mother deserves. [Source](../../Gemini%20Neon/Reflections/3501-4000/3660%20How%20Corporate%20Funeral%20Conglomerates%20Upsell%20Grieving%20Families%20Into%20Crushing%20Burial%20Debt.md)
+
 - 3:27 PM CST · <a name="what-if-the-neighbor-is-a-lawyer-index-a"></a>[Reflection on Gemini Neon 3671](Reflection%20on%20Gemini%20Neon%203671.md#what-if-the-neighbor-is-a-lawyer-index-b)  
   **What if the Neighbor Is a Lawyer?** · A shop gets a place to unload. A neighbor gets the snow cleared. What will their handwritten agreement mean to a buyer? [Source](../../Gemini%20Neon/Reflections/3501-4000/3671%20How%20Community-Run%20Mediation%20Circles%20Replace%20Punitive%20Enforcement%20With%20Honest%20Neighbor-to-Neighbor%20Repair.md)
 
