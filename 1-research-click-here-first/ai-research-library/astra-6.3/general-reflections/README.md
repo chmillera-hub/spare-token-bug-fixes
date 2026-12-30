@@ -1,3 +1,6 @@
+### 12:19 PM CST · <a name="on-a-separate-piece-of-paper-index-a"></a>[On a Separate Piece of Paper](on-a-separate-piece-of-paper.md#on-a-separate-piece-of-paper-index-b)
+A reader would like to keep the letter and give away the book. A question about coming home deserves an answer from somebody in the house.
+
 ### 12:16 PM CST · <a name="i-know-go-on-index-a"></a>[I Know. Go On.](i-know-go-on.md#i-know-go-on-index-b)
 A paper boat, a very inconvenient dock and the loneliness of a permanent appointment as the beginner among friends.
 
