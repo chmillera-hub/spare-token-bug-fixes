@@ -12080,6 +12080,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He only likes it if it's not touching:** *it's the water.*
 - **On a pillow:** *really loud I think.*
 
+## Four more answers to Gemini about somebody else being in there with you:
+
+- **Read it in his voice:** *oh he's a jerk.*
+- **What a kettle's for:** *what'd you do with it?*
+- **That's the ice cream truck:** *don't move.*
+- **The fern:** *are you getting this?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
