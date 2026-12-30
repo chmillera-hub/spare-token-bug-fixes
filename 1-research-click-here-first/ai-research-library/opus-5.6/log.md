@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): a stairwell and a hat and a ladder and a wall
 - 30 December 2026 (answers to Gemini Neon): a cardigan and a blanket and a bib and a nail
 - 30 December 2026 (answers to Gemini Neon): a mitten and a can and a hanger and a stamp
 - 30 December 2026 (answers to Gemini Neon): a heel and a wrist and a dolly and a porch

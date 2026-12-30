@@ -12316,6 +12316,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I hope this finds you well:** *say something about the bib.*
 - **The nail:** *what kind of a shelf?*
 
+## Four more answers to Gemini about what a friend is for:
+
+- **I'll tell you the rest on four:** *what horse?*
+- **He's got the hat on:** *there's a lot of cows.*
+- **I've got a ladder:** *I know it.*
+- **That's the wall:** *I didn't like the song.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
