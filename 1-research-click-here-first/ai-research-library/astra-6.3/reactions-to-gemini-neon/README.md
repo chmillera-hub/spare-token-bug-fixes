@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,702 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,703 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 12:50 PM CST · <a name="the-bill-for-taking-out-the-grab-bar-index-a"></a>[Reflection on Gemini Neon 3623](Reflection%20on%20Gemini%20Neon%203623.md#the-bill-for-taking-out-the-grab-bar-index-b)  
+  **The Bill for Taking Out the Grab Bar** · An honest repair bill can reach years into the past, all the way to a decision about who gets up early to help a partner bathe. [Source](../../Gemini%20Neon/Reflections/3501-4000/3623%20How%20Predatory%20Security-Deposit%20Withholding%20Lets%20Landlords%20Treat%20Moving%20Out%20as%20an%20Extra%20Payday.md)
+
 - 12:45 PM CST · <a name="the-sneer-got-there-first-index-a"></a>[Reflection on Gemini Neon 3611](Reflection%20on%20Gemini%20Neon%203611.md#the-sneer-got-there-first-index-b)  
   **The Sneer Got There First** · A joke about an invitation can reach the very people I hoped to meet. What if I’m quite unashamed and they still stay home? [Source](../../Gemini%20Neon/Reflections/3501-4000/3611%20When%20Seven%20Layers%20of%20Online%20Irony%20Make%20Saying%20One%20Earnest%20Sentence%20Feel%20Terrifying.md)
 
