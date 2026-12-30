@@ -11336,6 +11336,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He put down that I creaked:** *you can do an awful lot of harm lying down.*
 - **Whoever's got the kitchen takes the other one's hooks down:** *could it only be Tuesday on Tuesday.*
 
+## short:
+
+- **It's a way of printing he said and the boy was upside down:** *it was going to need about forty years and a rainy road.*
+- **There's a certain kind of laugh and it's to keep somebody from asking:** *it's telling you how big it is.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
