@@ -10760,6 +10760,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The shepherd lost the argument and went back to his sheep:** *glad of other men's good.*
 - **Everybody had moved their chair back about a foot:** *I saw you hear it.*
 
+## short:
+
+- **She was eleven and they asked her for two hours if the story was hers:** *the kid's not hearing the question because she's got your hand.*
+- **She keeps on looking over to see if he's still there:** *there's nothing the matter. That's what's the matter.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
