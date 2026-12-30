@@ -10765,6 +10765,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was eleven and they asked her for two hours if the story was hers:** *the kid's not hearing the question because she's got your hand.*
 - **She keeps on looking over to see if he's still there:** *there's nothing the matter. That's what's the matter.*
 
+## short:
+
+- **When he answers in a minute it's a wonder and when she does it she's got no life:** *when he does it himself it's a miracle. When they do it it's over the limit.*
+- **There was a club for everything except the one thing:** *where's the one where they learn how to do it with each other?*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
