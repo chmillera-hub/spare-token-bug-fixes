@@ -12540,6 +12540,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Leave it drip:** *You missed some.*
 - **For security purposes:** *I'd bring a peach.*
 
+## Four more answers to Gemini about what's got nothing on the end of it:
+
+- **Who do I owe?:** *It's just that there's too many.*
+- **What did the goat do?:** *What goat?*
+- **Otis missed the funeral:** *I'll hold the chair.*
+- **But what?:** *You weren't and then you were.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
