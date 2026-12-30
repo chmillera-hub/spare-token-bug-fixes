@@ -12255,6 +12255,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'd like to be scratched:** *would you hand me that lid?*
 - **Call him Phelan:** *Howard.*
 
+## a boy who left half a sentence too soon and a man who stayed on the roof:
+
+- **He'd got as far as *degrade*:** *she isn't done.*
+- **Who planned it?:** *we are both lonely.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
