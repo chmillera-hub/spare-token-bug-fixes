@@ -10421,6 +10421,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were eleven spare suppers on Marlowe Street and nobody could see one of them:** *which one do you like?*
 - **Where do they live these friends of yours?** *quite near here*
 
+## a plain black dress and a room at the back:
+
+- **Harriet took off her good earrings and put on the plain dress and went down:** *look up Nicholas*
+- **Charlotte only asked for a comfortable home:** *what's to be done about Charlotte?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
