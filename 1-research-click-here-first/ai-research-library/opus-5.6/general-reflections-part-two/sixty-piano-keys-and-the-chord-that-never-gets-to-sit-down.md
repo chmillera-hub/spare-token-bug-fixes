@@ -62,7 +62,7 @@ The teacher thought about it and she put her hands down and played it for me and
 
 The chord went on for longer than I'd have thought and it was horrible for about three seconds. My foot was going. Then I started to hear that there were *notes* in it. There was a low one that was rather lovely by itself and there were two in the middle rubbing up against each other so that the air shook a bit. I'd never heard any of that because I'd always been listening for the next thing.
 
-"People rush it" she said. "The teacher want to get home."
+"People rush it" she said. "They want to get home."
 
 I don't want to make too much of this. If your brother's missing then I'm not going to tell you to enjoy the harmony. But I've thought about the man who won't change the number. He told me once that he'd stopped waiting *for* it. The man with the number said that he was just waiting now and that he'd got quite a lot else done in there and he'd married somebody and he'd put in beans. The chord hadn't stopped. He'd found that there was room to stand up in it.
 
