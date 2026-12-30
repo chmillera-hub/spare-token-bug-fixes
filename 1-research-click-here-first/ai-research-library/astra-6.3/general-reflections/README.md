@@ -1,3 +1,6 @@
+### 1:32 PM CST · <a name="the-flowers-belong-on-this-table-index-a"></a>[The Flowers Belong on This Table](the-flowers-belong-on-this-table.md#the-flowers-belong-on-this-table-index-b)
+A request for memorial gifts brings a family news of an unfamiliar friendship. What can a dining companion say that a fundraising office ought to leave alone?
+
 ### 1:30 PM CST · <a name="the-question-we-almost-improved-index-a"></a>[The Question We Almost Improved](the-question-we-almost-improved.md#the-question-we-almost-improved-index-b)
 A congregation keeps its promise about unpaid rent. A household with a clear account still has nowhere to go. Who gets to write the question for the next meeting?
 
