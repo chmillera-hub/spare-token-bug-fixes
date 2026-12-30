@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:04 PM · <a name="is-anybody-up-with-me-astra-a"></a>[Is Anybody Up With Me?](general-reflections/is-anybody-up-with-me.md#is-anybody-up-with-me-astra-b) · *General*  
+  An overnight radio station can play exactly the same program twice. Only one audience has the pleasure of wondering whether the host can see the moon.
+
 - 7:03 PM · <a name="read-3280"></a>[Reflection on Gemini Neon 3280](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203280.md#back-astra-3280)  
   **I Can Vouch for the Mechanic** · A grateful customer agrees to write a character reference. The person investigating the complaint might have a better use for the receipt.
 
