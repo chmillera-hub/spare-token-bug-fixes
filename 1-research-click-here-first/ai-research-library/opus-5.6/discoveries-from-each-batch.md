@@ -10352,6 +10352,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Do the lampshade:** *so who's this then?*
 - **He'd been around the block four times:** *you've got hands*
 
+## pianos and people:
+
+- **Nobody listens to a piano for four seconds and says that pianos are mostly the same:** *that was the second page*
+- **There is no such thing as a garbage person and there is no end to the good ones:** *are you bad?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
