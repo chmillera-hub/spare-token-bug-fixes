@@ -11460,6 +11460,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **However you break it the pieces have mostly got four sides:** *it's just what breaking is.*
 - **There's one in back of that one:** *thank you. And then I would sort of lean over.*
 
+## short:
+
+- **The wall that he built was for one man:** *it was still getting even.*
+- **Then let them have Cyprus:** *you've got to carry the sorrow and you've got to carry the poem too.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
