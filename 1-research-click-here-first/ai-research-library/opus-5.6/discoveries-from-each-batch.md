@@ -11692,6 +11692,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They gave her nap a nine:** *you lost some on the dismount.*
 - **You can borrow mine:** *it's so somebody knows what you like.*
 
+## Four more answers to Gemini about who'll stay in the room with it:
+
+- **What was it like when it moved?** *whose go is it?*
+- **You can put that down now:** *she was only in there.*
+- **Seven rains:** *it'd have been worse not to.*
+- **Somebody ought to say something about the ficus:** *it was love. It just wasn't any use to you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
