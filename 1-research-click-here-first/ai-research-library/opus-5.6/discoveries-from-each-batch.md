@@ -12647,6 +12647,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **So I thought that I wouldn't grow so fast:** *It was as straight as he was allowed.*
 - **I can't even imagine:** *He'd got to the shoes.*
 
+## a man at a curb and a mole in a doorway:
+
+- **I'll have it on under anything I wear:** *I'd rather have somebody with worse manners who'd bring me some shoes.*
+- **He locked the bag in a drawer:** *My mother did it with a pot roast.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
