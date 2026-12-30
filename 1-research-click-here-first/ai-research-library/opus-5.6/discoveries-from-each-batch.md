@@ -10851,6 +10851,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were two letters going up on the same cart:** *I made the coffee this morning. I got here early.*
 - **How much is it? said the man on the floor:** *it's a lot.*
 
+## Three more answers to Gemini about four cars by a fence and foil on the windows and a reason to put your coat on:
+
+- **He was supposed to knock on the glass and he'd walk around them instead:** *it's as clear as he can get it.*
+- **It was forty-one to be shut off and he'd done nine:** *occupied.*
+- **The coat hadn't been out since Thursday:** *hey Toast!*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
