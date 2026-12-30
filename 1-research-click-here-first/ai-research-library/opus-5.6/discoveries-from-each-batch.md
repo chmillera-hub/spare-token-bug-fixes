@@ -12135,6 +12135,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the house that's crooked:** *I quit holding on.*
 - **Two thousand people had looked at it:** *Dear Walt. I don't know either.*
 
+## a school lunch menu and a constable named Elbow:
+
+- **Fish sticks and corn and Danny:** *she said to say what's he like.*
+- **A night in Russia:** *tell me once more.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
