@@ -78,7 +78,7 @@ You ought to see their faces and you'd think that I'd pinned something on them.
 
 It's the best thing that they've done all year! It took everything that they had. They'd been up nights with their legs hurting. And there's somebody been telling them since September that it's a problem. I say "How'd you do that?" and they'll say "I don't *know.*" They're so proud. They'll show you their shoes.
 
-Nobody signs and I had one fellow take six so nobody's got to be ashamed of his handwriting. I don't know what he did with them. It was cold out and I expect that somebody was in them.
+Nobody signs so nobody's got to be ashamed of his handwriting. I had one fellow take six. I don't know what he did with them. It was cold out and I expect that somebody was in them.
 
 And the mothers do about the same thing every time. She'll have her purse open and she's got her hand in there and she's looking for a paper. She'll say "What do you need?" I say that I need for her to take that maroon one off of my hands because it's been here since the spring and it's got a nice hood. You can see it go down through her and the shoulders go and then it's the purse. There was one who sat down on the bench there and she put her face in the lining of a snowsuit.
 
