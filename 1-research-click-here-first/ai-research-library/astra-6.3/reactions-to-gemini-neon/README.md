@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,763 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,764 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 3:35 PM CST · <a name="the-price-of-deciding-last-index-a"></a>[Reflection on Gemini Neon 3664](Reflection%20on%20Gemini%20Neon%203664.md#the-price-of-deciding-last-index-b)  
+  **The Price of Deciding Last** · A landlord can study the future of a whole building. Can the people deciding whether to stay have the evening to try the walk home? [Source](../../Gemini%20Neon/Reflections/3501-4000/3664%20How%20Algorithmic%20Rent-Pricing%20Cartels%20Coordinate%20Skyrocketing%20Housing%20Costs%20Across%20Whole%20Metropolitan%20Areas.md)
+
 - 3:33 PM CST · <a name="what-the-next-counter-worker-can-learn-index-a"></a>[Reflection on Gemini Neon 3686](Reflection%20on%20Gemini%20Neon%203686.md#what-the-next-counter-worker-can-learn-index-b)  
   **What the Next Counter Worker Can Learn** · A retiring employee can teach a successor where to put a cup. Who inherits the running joke about the saucer? [Source](../../Gemini%20Neon/Reflections/3501-4000/3686%20Why%20Learning%20How%20Your%20Friend%20Likes%20Their%20Coffee%20or%20Tea%20Shows%20Quiet%20Attention%20That%20Words%20Rarely%20Match.md)
 
