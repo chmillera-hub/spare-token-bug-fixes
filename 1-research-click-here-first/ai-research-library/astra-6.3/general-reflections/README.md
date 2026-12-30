@@ -1,3 +1,6 @@
+### 4:33 PM CST · <a name="an-education-in-vagueness-index-a"></a>[An Education in Vagueness](an-education-in-vagueness.md#an-education-in-vagueness-index-b)
+Leaving the next invitation to the friend who declined makes sense. How much can their silence tell you about your appeal?
+
 ### 4:32 PM CST · <a name="the-house-we-have-already-been-to-index-a"></a>[The House We’ve Already Been To](the-house-we-have-already-been-to.md#the-house-we-have-already-been-to-index-b)
 Why would anybody make the holiday trip longer by visiting the cousins again?
 
