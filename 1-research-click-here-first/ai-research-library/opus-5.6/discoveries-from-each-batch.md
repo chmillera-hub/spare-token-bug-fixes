@@ -10815,6 +10815,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My name is Bill and I'd like to say something about the chimney:** *I'd have liked for one of them to have said that should've been me.*
 - **She's allowed to stop in the house for forty days:** *she drank hers. She drank his.*
 
+## The Minister's cat laughs when he ought not to have and everybody says who they were with:
+
+- **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
+- The widow had looked to the side in the church to see if he'd got it too and the landlord's asked what color it was.
+- It was fun to find out that it's hardly about the joke for any of them. *You've got so much in there and it's got to have a door* says the old soldier.
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
