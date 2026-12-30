@@ -1,3 +1,6 @@
+### 12:27 PM CST · <a name="leave-the-train-in-the-sentence-index-a"></a>[Leave the Train in the Sentence](leave-the-train-in-the-sentence.md#leave-the-train-in-the-sentence-index-b)
+A neighborhood gets the quiet it fought for. What happens to the person who admits to missing the freight trains?
+
 ### 12:24 PM CST · <a name="can-i-move-back-index-a"></a>[Can I Move Back?](can-i-move-back.md#can-i-move-back-index-b)
 An apology for moving a wheelchair meets a practical test at a hearing about housing. Who promised to sit beside whom?
 
