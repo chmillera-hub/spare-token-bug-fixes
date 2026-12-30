@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:06 PM · <a name="read-3253"></a>[Reflection on Gemini Neon 3253](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203253.md#back-astra-3253)  
+  **I’d Like to Change Employers Without Getting Up** · A town invites competition for the work of feeding children. Can the person at the register accept a better offer and still be at the register when school opens?
+
 - 7:04 PM · <a name="is-anybody-up-with-me-astra-a"></a>[Is Anybody Up With Me?](general-reflections/is-anybody-up-with-me.md#is-anybody-up-with-me-astra-b) · *General*  
   An overnight radio station can play exactly the same program twice. Only one audience has the pleasure of wondering whether the host can see the moon.
 

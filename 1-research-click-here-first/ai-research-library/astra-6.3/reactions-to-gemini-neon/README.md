@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,593 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,594 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 7:06 PM · <a name="read-3253"></a>[Reflection on Gemini Neon 3253](Reflection%20on%20Gemini%20Neon%203253.md#back-react-3253)  
+  **I’d Like to Change Employers Without Getting Up** · A town invites competition for the work of feeding children. Can the person at the register accept a better offer and still be at the register when school opens? [Source](../../Gemini%20Neon/Reflections/3001-3500/3253%20Why%20Corporate%20Non-Compete%20Clauses%20Treat%20Working%20People%20Like%20Leased%20Property%20Instead%20of%20Free%20Citizens.md)
 
 - 7:03 PM · <a name="read-3280"></a>[Reflection on Gemini Neon 3280](Reflection%20on%20Gemini%20Neon%203280.md#back-react-3280)  
   **I Can Vouch for the Mechanic** · A grateful customer agrees to write a character reference. The person investigating the complaint might have a better use for the receipt. [Source](../../Gemini%20Neon/Reflections/3001-3500/3280%20Why%20Human%20Beings%20Are%20Better%20Than%20Pianos%20-%20Calling%20Out%20Harm%20Without%20Calling%20Anyone%20a%20Garbage%20Song%2C%20and%20the%20Infinite%20Variety%20of%20Good%20People.md)
