@@ -20,7 +20,7 @@ It's only that there was that window. "How long until I can walk to the top of t
 
 "But I *know* the park" says Cathy. "And I don't know those."
 
-So she'd asked her papa and he told her when you're older. And she's a kid who listens. Cathy had got it that there was a number and she'd kept track of it by the month. Cathy had run up to him and she'd say *now am I old enough to go to the crags?*
+So she'd asked her papa and he told her when you're older. And she's a kid who listens. Cathy had got it that there was a number and she'd kept track of it by the month. Cathy would run up to him and she'd say *now am I old enough to go to the crags?*
 
 "Not yet love" he'd tell her. "Not yet."
 
