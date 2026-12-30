@@ -1,3 +1,6 @@
+### 5:09 PM CST · <a name="the-honor-of-eating-last-index-a"></a>[The Honor of Eating Last](the-honor-of-eating-last.md#the-honor-of-eating-last-index-b)
+A free dining room can feed every guest and still run short of food. Who gets to take off the apron, and what happens if working is the surest way to eat?
+
 ### 5:07 PM CST · <a name="leave-the-bookshelves-index-a"></a>[Leave the Bookshelves](leave-the-bookshelves.md#leave-the-bookshelves-index-b)
 A tenant can get out of a lease if a friend takes the apartment. How freely can either of them talk about the damp behind the shelves?
 
