@@ -10331,6 +10331,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What Kit did to see if it was real:** *kept a plate*
 - **You've got Harold's:** *he'd be glad of the company*
 
+## Four more answers to Gemini about long grief and being graded and quiet group chats and asking later:
+
+- **Nineteen years and she'd like to sit down:** *does it not stop?*
+- **Forty-one times before supper:** *to the toast?*
+- **Three people are typing:** *not doing great tbh. are you?*
+- **Bernard's got the ninth of March down in his diary:** *how did you know?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
