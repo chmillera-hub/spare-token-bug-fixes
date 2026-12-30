@@ -12295,6 +12295,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The green hose:** *it only waters the fence.*
 - **Brandon from Relief:** *I usually stop.*
 
+## Four more answers to Gemini about how to be glad of somebody:
+
+- **He likes the heel:** *who was it for?*
+- **Scaphoid:** *do hers too.*
+- **The best day:** *don't you go and take it back now.*
+- **There he is!:** *did you find it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
