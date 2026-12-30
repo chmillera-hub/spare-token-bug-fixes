@@ -10688,6 +10688,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr Sallow's put a lid on the well because he might be thirsty on Sunday:** *he hasn't got a well. He's got a lid.*
 - **You couldn't have made the lamp out of iron:** *the hole's where it all got in.*
 
+## short:
+
+- **Jim says that the point's a good deal further down:** *he knows just what one costs.*
+- **They'd read out who was free and then they read out the names of the places where it didn't count:** *you can stop it there.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
