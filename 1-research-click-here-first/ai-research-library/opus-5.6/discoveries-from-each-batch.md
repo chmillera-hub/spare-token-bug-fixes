@@ -10647,6 +10647,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a box on the belt that says LOVE on the outside and it doesn't weigh anything:** *it was like that when it got here.*
 - **It wouldn't have made any difference:** *a report on an experiment by the man who stayed in the car.*
 
+## short:
+
+- **He could read a whole street and he hadn't got anything on him but a shirt:** *he's got a pair of eyes that won't let him stay in.*
+- **They'd sent the police to get him and the police went home without him:** *you can only do it to a person and they'd sent a chain.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
