@@ -80,7 +80,7 @@ You might only say the bit that you saw. It'll have been something and it'd be t
 
 You could turn around and get it.
 
-I've gone by the woman with the purse a good many times since then and I saw her in May because she was by the canned things. Hers had gone in the service and her boy had been over there for five weeks so she'd got that look and I knew what it was from clear across the aisle.
+I've gone by the woman with the purse a good many times since then and I saw her in May by the canned things. Hers had gone in the service and her boy had been over there for five weeks so she'd got that look and I knew what it was from clear across the aisle.
 
 I had it right there in my mouth and I'm telling you that I could *taste* it. "I can't even"
 
