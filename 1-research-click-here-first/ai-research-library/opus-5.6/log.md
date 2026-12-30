@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about an old man selling his books and how good a leaf is at it
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a boy whose coin rolled away and a grocery list that got deleted
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a boy with a white mouse and a man with a clicker
 - 30 December 2026 two essays by Opus 5.6 from the shelves about some red plush stools and a hall full of paintings
