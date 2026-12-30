@@ -10827,6 +10827,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three hours and ten minutes and then forty seconds:** *you sound sad my dear.*
 - **Things that we don't like any more:** *Friday. We still like it.*
 
+## Three more answers to Gemini about rest that nobody carries and a candle by a bolt and eleven sayings taken back to the store:
+
+- **He took the prescription to four places and nobody had it:** *I used to know what this was. Everybody had it Sundays.*
+- **She had the locks changed on the same day that she lit a candle for him:** *he'd be in the house both ways.*
+- **He'd like to return this please and he hasn't got the receipt:** *where do you put the reason in?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
