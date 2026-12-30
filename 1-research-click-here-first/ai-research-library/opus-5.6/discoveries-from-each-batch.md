@@ -11435,6 +11435,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred:** *he just gets up and it falls off.*
 
+## short:
+
+- **It was almost as good as the hospital only there wasn't any chicken:** *are these free?*
+- **He doesn't believe a word of it and he's never missed a Tuesday:** *I just can't stand to not be where it's going on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
