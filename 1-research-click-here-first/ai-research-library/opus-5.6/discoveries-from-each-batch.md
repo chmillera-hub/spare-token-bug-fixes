@@ -10232,6 +10232,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd thought that there was one green door and on the way down he had a proper look:** *he'd done his door*
 - **She'd known for four months and she'd passed the bread:** *nobody goes and asks the banister*
 
+## a coronation night and a pair of slippers:
+
+- **She said that the duchesses' dresses were beautiful and that it was only lonesome because she'd been by herself:** *I'd yelled something intelligent*
+- **There were nine languages on that staircase and not one of them had the word for what they'd done:** *you can't rob a landing*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
