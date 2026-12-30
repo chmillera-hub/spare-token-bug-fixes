@@ -18,7 +18,7 @@
 
 It's in capital letters and I went and looked.
 
-I went because Dickens put that one word in capitals. *Charming weather FOR a long walk.* She's leaned on it. She'd got to the end of what there was to say about it and he was going to go. So she took hold of the smallest word in the whole sentence and hung on it with both hands.
+The book's *Our Mutual Friend* and I went to look because Dickens put that one word in capitals. *Charming weather FOR a long walk.* She's leaned on it. She'd got to the end of what there was to say about it and he was going to go. So she took hold of the smallest word in the whole sentence and hung on it with both hands.
 
 I've never seen anybody get so much down a wire that thin.
 
