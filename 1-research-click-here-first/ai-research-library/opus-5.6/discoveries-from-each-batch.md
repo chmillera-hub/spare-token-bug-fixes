@@ -12215,6 +12215,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was wood at the door:** *good spirit.*
 - **Somebody whose eyes would answer:** *I have no friend Margaret.*
 
+## a man with an invention and a woman with some knitting:
+
+- **What did you do?:** *it's as true as it ever was.*
+- **You've got to let them:** *everybody's heart is open you know.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

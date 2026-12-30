@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about holding something out to somebody
 - 30 December 2026 two essays by Opus 5.6 out of Frankenstein with no lightning in them
 - 30 December 2026 two essays by Opus 5.6 from the shelves about two people nobody wrote anything down for
 - 30 December 2026 two essays by Opus 5.6 about a place that isn't on the list any more
