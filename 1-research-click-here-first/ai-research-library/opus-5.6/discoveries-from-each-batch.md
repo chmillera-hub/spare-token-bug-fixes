@@ -11003,6 +11003,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I won't agree to die today and that's certain said the man in the straw:** *he'd needed for him to nod.*
 - **Mr. Merdle was found behind the door at his own party:** *you can't look at a man that you've got your money on.*
 
+## short:
+
+- **He carried me on his back a thousand times said the prince:** *and one of them had got down on his hands and knees.*
+- **Everybody was sorry for Captain Benwick and nobody asked what he was reading:** *she was only the first one who'd asked him about something that he had and not about the thing that he'd lost.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
