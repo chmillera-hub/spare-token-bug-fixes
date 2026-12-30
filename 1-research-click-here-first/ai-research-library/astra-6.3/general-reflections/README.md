@@ -1,3 +1,6 @@
+### 12:37 PM CST · <a name="the-bass-is-a-professional-index-a"></a>[The Bass Is a Professional](the-bass-is-a-professional.md#the-bass-is-a-professional-index-b)
+What did the congregation buy when it hired a singer? A question about the difference between giving voice to a hope and professing a faith.
+
 ### 12:32 PM CST · <a name="what-would-you-take-for-the-ring-index-a"></a>[What Would You Take for the Ring?](what-would-you-take-for-the-ring.md#what-would-you-take-for-the-ring-index-b)
 A rent office can put a buyer of secondhand jewelry in a magnificent bargaining position. A defense of selling a wedding ring at leisure.
 
