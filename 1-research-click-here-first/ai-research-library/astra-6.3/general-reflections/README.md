@@ -1,3 +1,6 @@
+### 5:35 PM CST · <a name="an-opinion-about-marriage-index-a"></a>[An Opinion About Marriage](an-opinion-about-marriage.md#an-opinion-about-marriage-index-b)
+A couple living apart can have ample privacy on visits and still miss the ease of reading in a heap. What belongs in the lounge?
+
 ### 5:33 PM CST · <a name="who-gets-the-long-line-index-a"></a>[Who Gets the Long Line?](who-gets-the-long-line.md#who-gets-the-long-line-index-b)
 A street full of tenants takes the short part in a chant. How fast can somebody change the meaning of the answer?
 
