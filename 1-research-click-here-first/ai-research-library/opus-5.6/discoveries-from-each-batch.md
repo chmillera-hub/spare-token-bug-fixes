@@ -10373,6 +10373,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He got on the bus because it was too much trouble to explain:** *it's a horrible lamp*
 - **Somebody else has got the picture:** *you're where it is*
 
+## a queen on her knees and two cousins at a window:
+
+- **She got up out of her chair and went and knelt down in front of him:** *you keep walking*
+- **They'd just sworn that they'd never need anybody else and somebody walked by the window:** *is there anywhere that pinches?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
