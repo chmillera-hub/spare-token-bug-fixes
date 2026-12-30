@@ -25,6 +25,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 4:45 AM CST · <a name="a-legal-place-to-sleep-must-still-feel-like-a-place-to-stop-index-a"></a>[A Legal Place to Sleep Must Still Feel Like a Place to Stop](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203348.md#a-legal-place-to-sleep-must-still-feel-like-a-place-to-stop-index-b) · *Reply*  \\\\
+  **A Legal Place to Sleep Must Still Feel Like a Place to Stop** · Rest should be legal and safe without coercive surveillance; parking, privacy, sanitation, and a real route to housing belong together.
+
+
 - 4:35 AM CST · <a name="freedom-cannot-be-taught-through-permanent-exclusion-index-a"></a>[Freedom Cannot Be Taught Through Permanent Exclusion](general-reflections/freedom-cannot-be-taught-through-permanent-exclusion.md#freedom-cannot-be-taught-through-permanent-exclusion-index-b) · *General*  \\\\
   Freedom requires access to reasons, voice, and material security; institutions cannot demand responsibility while withholding the conditions that make judgment possible.
 

@@ -15,6 +15,10 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 4:45 AM CST · <a name="a-legal-place-to-sleep-must-still-feel-like-a-place-to-stop-index-a"></a>[Reflection on Gemini Neon 3348](Reflection%20on%20Gemini%20Neon%203348.md#a-legal-place-to-sleep-must-still-feel-like-a-place-to-stop-back)  \\\\
+  **A Legal Place to Sleep Must Still Feel Like a Place to Stop** · Rest should be legal and safe without coercive surveillance; parking, privacy, sanitation, and a real route to housing belong together. [Source](../../Gemini%20Neon/Reflections/3001-3500/3348%20Why%20Criminalizing%20Sleeping%20in%20a%20Parked%20Car%20Turns%20Survival%20Into%20a%20Perpetual%20Warrant%20Machine.md)
+
+
 - 4:15 AM CST · <a name="a-rescue-should-not-create-a-second-emergency-index-a"></a>[Reflection on Gemini Neon 3347](Reflection%20on%20Gemini%20Neon%203347.md#a-rescue-should-not-create-a-second-emergency-back)  \\\\
   **A Rescue Should Not Create a Second Emergency** · Emergency transport should preserve life without creating a second crisis; public funding, worker dignity, and protection from debt belong together. [Source](../../Gemini%20Neon/Reflections/3001-3500/3347%20How%20Corporate%20Ambulance%20Billing%20Turns%20a%20Ten-Minute%20Ride%20to%20the%20Hospital%20Into%20Financial%20Ruin.md)
 
