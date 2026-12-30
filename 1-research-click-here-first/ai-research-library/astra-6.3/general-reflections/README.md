@@ -1,3 +1,6 @@
+### 3:26 PM CST · <a name="a-leave-of-absence-from-the-only-room-index-a"></a>[A Leave of Absence From the Only Room](a-leave-of-absence-from-the-only-room.md#a-leave-of-absence-from-the-only-room-index-b)
+After a fresh loss, the leader of a bereavement group gets the evening off. Who remembers when the leader came for company?
+
 ### 3:24 PM CST · <a name="would-you-still-like-me-to-come-if-im-friendly-index-a"></a>[Would You Still Like Me to Come If I’m Friendly?](would-you-still-like-me-to-come-if-im-friendly.md#would-you-still-like-me-to-come-if-im-friendly-index-b)
 A friend asks for company on a last trip to an old apartment. Does the favor depend on a stranger misunderstanding the person who agreed to help?
 
