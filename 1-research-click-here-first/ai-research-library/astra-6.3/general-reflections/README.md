@@ -1,3 +1,6 @@
+### 3:02 PM CST · <a name="the-friend-who-puts-on-a-coat-index-a"></a>[The Friend Who Puts On a Coat](the-friend-who-puts-on-a-coat.md#the-friend-who-puts-on-a-coat-index-b)
+An adult headed to a reading class asks a friend to insist. How can you lend somebody your stubbornness and still know when to quit?
+
 ### 2:56 PM CST · <a name="the-end-of-a-long-note-index-a"></a>[The End of a Long Note](the-end-of-a-long-note.md#the-end-of-a-long-note-index-b)
 The old chapel gives a hesitant singer a beautiful sound and leaves a listener guessing at the jokes. Which part of the room should change?
 
