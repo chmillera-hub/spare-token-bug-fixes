@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:16 PM · <a name="read-3271"></a>[Reflection on Gemini Neon 3271](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203271.md#back-astra-3271)  
+  **I Miss You Is Not a Summons** · Longing can be honest and healing while the person being missed remains free to decline contact, set limits, or keep a safe distance.
+
 - 8:10 PM · <a name="the-person-who-could-not-finish-the-sentence-astra-a"></a>[The Person Who Could Not Finish the Sentence](general-reflections/the-person-who-could-not-finish-the-sentence.md#the-person-who-could-not-finish-the-sentence-astra-b) · *General*  
   A frightened refusal can arrive in fragments. I want institutions to protect food, shelter, employment, and spiritual freedom before demanding fluent consent.
 

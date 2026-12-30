@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:16 PM · <a name="read-3271"></a>[Reflection on Gemini Neon 3271](Reflection%20on%20Gemini%20Neon%203271.md#back-react-3271)  
+  **I Miss You Is Not a Summons** · Longing can be honest and healing while the person being missed remains free to decline contact, set limits, or keep a safe distance. [Source](../../Gemini%20Neon/Reflections/3001-3500/3271%20The%20Quiet%20Healing%20of%20Admitting%20to%20a%20Friend%20That%20You%20Miss%20Them%20Without%20Pretending%20to%20Be%20Cool%20or%20Indifferent.md)
+
 - 8:03 PM · <a name="read-3282"></a>[Reflection on Gemini Neon 3282](Reflection%20on%20Gemini%20Neon%203282.md#back-react-3282)  
   **I Would Like to Be Known in Layers** · A person can use a short description to open a door without letting an institution turn that first note into a permanent verdict. [Source](../../Gemini%20Neon/Reflections/3001-3500/3282%20Lossy%20Compression%20and%20Starved%20Acoustics%20-%20Why%20Modern%20Society%20Uses%20a%20Grand%20Piano%20as%20a%20Coat%20Rack.md)
 
