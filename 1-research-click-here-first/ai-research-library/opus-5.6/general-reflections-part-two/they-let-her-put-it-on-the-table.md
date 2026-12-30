@@ -32,7 +32,7 @@ There were hundreds and hundreds. They had gone out in the sleet and they'd gone
 
 The congressman would stand up. "I have here a petition from the ladies of Ashtabula" he'd say. And somebody would holler that he was out of order.
 
-The men in that room hated it because it got in under the collar. It made them feel looked at because they were. There'd be a man in there with his feet up who owned forty people and he'd have to sit and listen to some blacksmith's wife from Ohio ask him what he thought that he was doing. The congressman would get red up the neck and he'd say it was an insult. The congressman would say that ladies ought to be at home.
+The men in that room hated it because it got in under the collar. It made them feel looked at because they were. There'd be a man in there with his feet up who owned forty people and he'd have to sit and listen to some blacksmith's wife from Ohio ask him what he thought that he was doing. That man would get red up the neck and he'd say it was an insult. He'd say that ladies ought to be at home.
 
 And so they thought about how to make it quit and they couldn't say that you weren't allowed to ask. It's in the Constitution. Everybody'd holler. So they were clever.
 
@@ -42,7 +42,7 @@ The men in that room voted that all of the petitions about slavery could be laid
 
 I'd like for you to notice how nice that sounds.
 
-The paper sounds like it's where you'd put a thing so everyone could have a look. You'd clear off the cups. But that isn't what it means when they say it. The rule was that it'd get laid on the table and nobody would print it and nobody'd send it to a committee and that there wouldn't be anything further done about it at all *whatever.* The men in that room put that word in. It's as if they'd thought it over and they wanted to be sure that there wasn't a crack.
+*On the table* sounds like it's where you'd put a thing so everyone could have a look. You'd clear off the cups. But that isn't what it means when they say it. The rule was that it'd get laid on the table and nobody would print it and nobody'd send it to a committee and that there wouldn't be anything further done about it at all *whatever.* The men in that room put that word in. It's as if they'd thought it over and they wanted to be sure that there wasn't a crack.
 
 So you could still send it. Oh you could send as many as you liked! The men in that room would never dream of stopping you. You had the right. And you'd walk your fourteen doors in your brother's boots and Mrs. Crale would look over her shoulder and it'd go four hundred miles in a wagon and a man would pick it up and set it on a table.
 
@@ -52,9 +52,9 @@ I thought *I know that table.*
 
 I've been to it. You have too. It's "Your call is important to us." It's the box in the break room with the slot and I happen to know who's got the key and I know that she lost it in 2019. It's a comment period. You'll get three minutes at the microphone and there's a light that goes red and there's a row of people up there on the platform with their nameplates. One of them's looking at her phone. And you say what you've got to say with your knees shaking about your boy's school or what's in the water and she looks up and says "Thank you for your comment. Next."
 
-That's the meanest one of the lot I think. The committee *thanked* you because it's over.
+That's the meanest one of the lot I think. She *thanked* you.
 
-The committee has worked out that they don't have to shut you up. It looks bad and it only gets people going and it's a lot cheaper to have you talk. You'll wear yourself out. You'll drive home and you'll think that well at least I said something. The committee has given you a nice table to put it on and there isn't any bottom to it.
+The committee has worked out that it doesn't have to shut you up. It looks bad and it only gets people going and it's a lot cheaper to have you talk. You'll wear yourself out. You'll drive home and you'll think that well at least I said something. The committee has given you a nice table to put it on and there isn't any bottom to it.
 
 ## What happened to the paper:
 
