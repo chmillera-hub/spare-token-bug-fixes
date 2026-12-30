@@ -11272,6 +11272,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a pot in the palace that could tell you what everybody was having:** *I'm not getting anything out of 40.*
 - **He only got sick when they were in the back seat of the car:** *I thought it was moving.*
 
+## short:
+
+- **He'd put in some money so that the stranger would be treated better while he was alive:** *it was only that there was a box in the way of it.*
+- **The void would like a word if you've got a minute:** *I've got some things of yours.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
