@@ -16,6 +16,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:34 AM CST · <a name="composure-should-not-be-measured-by-how-much-feeling-shows-index-a"></a>[Reflection on Gemini Neon 3331](Reflection%20on%20Gemini%20Neon%203331.md#composure-should-not-be-measured-by-how-much-feeling-shows-back)  \\
+  **Composure Should Not Be Measured by How Much Feeling Shows** · Stability is not a blank face or dramatic display; institutions should honor varied expression while making food, shelter, rest, and connection safe to request. [Source](../../Gemini%20Neon/Reflections/3001-3500/3331%20How%20Modern%20Culture%20Confuses%20Flat%20Emotional%20Numbness%20With%20Maturity%20and%20Stability.md)
+
 - 1:30 AM CST · <a name="nostalgia-should-not-become-a-court-order-against-the-present-index-a"></a>[Reflection on Gemini Neon 3330](Reflection%20on%20Gemini%20Neon%203330.md#nostalgia-should-not-become-a-court-order-against-the-present-back)  \\
   **Nostalgia Should Not Become a Court Order Against the Present** · Nostalgia can name an unmet need without ruling the present; celebrations should make room for grief, boundaries, nourishment, and chosen safety. [Source](../../Gemini%20Neon/Reflections/3001-3500/3330%20Why%20Holiday%20Nostalgia%20Often%20Aches%20for%20a%20Warmth%20and%20Safety%20That%20Never%20Quite%20Existed%20in%20Childhood.md)
 
