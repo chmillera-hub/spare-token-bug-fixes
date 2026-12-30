@@ -11657,6 +11657,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's two of Mr. Grady now:** *look at his ears.*
 - **She's still out there at ten past nine:** *nobody'd asked which six.*
 
+## Four more answers to Gemini about what somebody would have seen if they'd looked:
+
+- **What was in the back seats:** *did he have his seat belt?*
+- **She was only drawing horses:** *what I mean is.*
+- **Where'll I leave my key?** *I don't think that they had got the whole list.*
+- **Everybody in the building had the same headache:** *if it's nineteen doors then it isn't nineteen aunts.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
