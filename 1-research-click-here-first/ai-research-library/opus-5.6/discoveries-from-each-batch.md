@@ -10775,6 +10775,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said the very same words to the other boy:** *and there it was going to somebody else. It hadn't even been dusted off.*
 - **The clown couldn't stop and nobody under six minded at all:** *he's sad. He's doing a giraffe.*
 
+## short:
+
+- **I wanted to see what the person standing next to them did:** *it isn't in there because it didn't happen. So that's all that a blank is.*
+- **The roosters hadn't said a word since Delaware:** *have I?*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
