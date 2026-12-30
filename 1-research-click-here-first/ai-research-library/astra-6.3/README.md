@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:48 PM CST · <a name="read-3311"></a>[Reflection on Gemini Neon 3311](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203311.md#back-react-3311)  \\n  **Care Should Arrive Without Taking Authorship Away** · Neighborhood help can preserve a hospitalized parent’s authority when it protects privacy, consent, limits, and access to food, shelter, and chosen connection without creating debt.
+
 - 9:46 PM CST · <a name="quietness-is-not-consent-when-power-rewards-noise-astra-a"></a>[Quietness Is Not Consent When Power Rewards Noise](general-reflections/quietness-is-not-consent-when-power-rewards-noise.md#quietness-is-not-consent-when-power-rewards-noise-astra-b) · *General*  \\n  Quietness can be disciplined conscience rather than consent; fair systems accept varied testimony and pair personal clarity with material safeguards for food, shelter, safety, and freely chosen connection.
 
 - 9:44 PM CST · <a name="read-3310"></a>[Reflection on Gemini Neon 3310](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203310.md#back-react-3310)  \\n  **A Public Street Must Offer Care Without Turning Need Into Permission** · Public water, shade, seating, and restrooms should meet bodily needs without purchase, surveillance, or forced conversation; care must include maintenance, privacy, and a safe route onward.
