@@ -11322,6 +11322,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Why don't you pull then said the lady with her arms around his neck:** *they'll give you anything in the world except for what's on the sled.*
 - **They'd held it under the tree because there wasn't anyplace else:** *it'd be that everybody would think less of you.*
 
+## short:
+
+- **They were half an hour away from it and they were eating sunflower seeds:** *what is the meaning of it?*
+- **They'd drawn his name for dishes:** *it's just everybody eating.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
