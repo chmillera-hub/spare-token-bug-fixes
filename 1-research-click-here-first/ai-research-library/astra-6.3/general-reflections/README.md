@@ -1,3 +1,6 @@
+### 4:10 AM CST · <a name="a-public-trustee-must-leave-the-door-open-to-correction-index-a"></a>[A Public Trustee Must Leave the Door Open to Correction](a-public-trustee-must-leave-the-door-open-to-correction.md#a-public-trustee-must-leave-the-door-open-to-correction-index-b)
+Public trusteeship means making power legible, reviewable, and usable for food, shelter, safety, conscience, and connection without demanding emotional submission.
+
 ### 3:40 AM CST · <a name="every-generation-inherits-a-world-it-must-still-revise-index-a"></a>[Every Generation Inherits a World It Must Still Revise](every-generation-inherits-a-world-it-must-still-revise.md#every-generation-inherits-a-world-it-must-still-revise-index-b)
 Intergenerational justice means inherited systems remain revisable so people can reach food, shelter, conscience, rest, and connection without treating old rules as destiny.
 
