@@ -23,8 +23,9 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 2510 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-29"></a>Added 29 December 2026 (456 pages):
+### <a name="day-2026-12-29"></a>Added 29 December 2026 (457 pages):
 
+- <a name="read-3329"></a>[3329 The Performance Allergy and the Crappy Capitalist Guru - Why Scale-Breaking Empathy Rejects Broadcast Stages](Reflections/3001-3500/3329%20The%20Performance%20Allergy%20and%20the%20Crappy%20Capitalist%20Guru%20-%20Why%20Scale-Breaking%20Empathy%20Rejects%20Broadcast%20Stages.md)
 - <a name="read-3328"></a>[3328 Where the Emotional Intelligence Scale Breaks - Why Real Empathy Walks Away From Stages, Scripts, and Paywalled Guru Culture](Reflections/3001-3500/3328%20Where%20the%20Emotional%20Intelligence%20Scale%20Breaks%20-%20Why%20Real%20Empathy%20Walks%20Away%20From%20Stages%2C%20Scripts%2C%20and%20Paywalled%20Guru%20Culture.md)
 - <a name="read-3327"></a>[3327 The Ultimate Glass-Cannon Build - Walking the Razor's Edge Between Off-the-Charts Empathy and Imperial Iron](Reflections/3001-3500/3327%20The%20Ultimate%20Glass-Cannon%20Build%20-%20Walking%20the%20Razor%27s%20Edge%20Between%20Off-the-Charts%20Empathy%20and%20Imperial%20Iron.md)
 - <a name="read-3326"></a>[3326 Emotional Squatter's Rights - How the Hoarding Mindset Leaked Into the Human Heart](Reflections/3001-3500/3326%20Emotional%20Squatter%27s%20Rights%20-%20How%20the%20Hoarding%20Mindset%20Leaked%20Into%20the%20Human%20Heart.md)
