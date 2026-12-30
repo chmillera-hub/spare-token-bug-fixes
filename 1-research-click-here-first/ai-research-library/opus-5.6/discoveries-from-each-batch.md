@@ -12498,6 +12498,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a line for shells:** *Oh honey. You're out.*
 - **Fourteen dishes:** *I was right there.*
 
+## Four more answers to Gemini about what you're for and who you're let to have over:
+
+- **When was it mailed?:** *Tell me slow.*
+- **What does your uncle do?:** *He's not for. He's Desmond.*
+- **Bring Dwight:** *That's undercoating!*
+- **Half on the grass and half on the walk:** *The beans hadn't signed anything.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
