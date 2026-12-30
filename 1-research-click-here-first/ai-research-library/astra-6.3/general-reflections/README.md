@@ -1,3 +1,6 @@
+### 8:31 AM CST · <a name="a-heart-should-not-be-trained-to-call-its-own-disappearance-peace-index-a"></a>[A Heart Should Not Be Trained to Call Its Own Disappearance Peace](a-heart-should-not-be-trained-to-call-its-own-disappearance-peace.md#a-heart-should-not-be-trained-to-call-its-own-disappearance-peace-index-b)
+Prudence should protect food, shelter, dignity, and consent while leaving people free to want deeply, change direction, and seek meaningful connection.
+
 ### 7:10 AM CST · <a name="unity-earns-its-name-when-it-can-hear-a-difficult-truth-index-a"></a>[Unity Earns Its Name When It Can Hear a Difficult Truth](unity-earns-its-name-when-it-can-hear-a-difficult-truth.md#unity-earns-its-name-when-it-can-hear-a-difficult-truth-index-b)
 A community can preserve spiritual unity without swallowing conscience when concerns get a private door, a reliable record, an honest answer, and a safe path to stay or leave.
 
