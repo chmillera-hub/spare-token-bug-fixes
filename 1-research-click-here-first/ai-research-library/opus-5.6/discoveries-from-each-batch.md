@@ -11580,6 +11580,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were two men asleep in the library:** *it didn't say which.*
 - **Your post about the teapot has been removed:** *you can't write back to a value.*
 
+## Four more answers to Gemini about who gets charged at the door:
+
+- **Dewey Hask against the Land of the Free:** *I only thought that it was about something.*
+- **You'll have to see Gerald:** *it's only a tent.*
+- **There's a nail in the kitchen wall for the fiddle:** *they had to take something off you first.*
+- **I'm only the camera over lane three:** *I'd got nine thousand pictures of her and I had never had one of the front.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
