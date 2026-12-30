@@ -10693,6 +10693,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Jim says that the point's a good deal further down:** *he knows just what one costs.*
 - **They'd read out who was free and then they read out the names of the places where it didn't count:** *you can stop it there.*
 
+## short:
+
+- **They were giving a test for it and the one who'd have got top marks was out in the corridor:** *is it about this?*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
