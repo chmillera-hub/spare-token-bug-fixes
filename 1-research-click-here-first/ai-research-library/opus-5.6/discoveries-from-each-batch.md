@@ -12185,6 +12185,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **As yellow as a daffodil:** *law I don't mind. Do you?*
 - **They keep on splitting up salt and pepper:** *does she know about the fish?*
 
+## a girl at a party and a day with no song:
+
+- **The girl from next door but one:** *stand here.*
+- **The thirtieth:** *you're in the sock with me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
