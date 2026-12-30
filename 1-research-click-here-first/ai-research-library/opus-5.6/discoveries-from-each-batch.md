@@ -12240,6 +12240,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Offices for the sale of it:** *I'll stay where I am and as I am.*
 - **The Mole didn't understand one word of it:** *even if it's only the rhymes.*
 
+## a message that got written down wrong and a seat that won't get warm:
+
+- **Message from Dad (maybe):** *who's Ted?*
+- **You'll own nothing:** *all that he'd ever made was the chain.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
