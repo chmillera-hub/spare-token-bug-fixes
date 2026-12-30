@@ -10800,6 +10800,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A judge got up on a bench and asked everybody to please not tell the neighbors:** *it took a neighbor.*
 - **She'd got four places to put every penny and she'd bought a skipping rope:** *is it for the little girl with nobody?*
 
+## short:
+
+- **He'd fixed the entire house and he wouldn't set foot in it:** *I know what you think of me without being told.*
+- **They always put the salt and the pepper in different groups:** *the row looked wrong because she'd been doing it for so long that it looked like a mistake.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
