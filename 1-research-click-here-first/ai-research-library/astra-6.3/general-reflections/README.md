@@ -1,3 +1,6 @@
+### 1:52 PM CST · <a name="where-are-we-eating-the-night-of-the-benefit-index-a"></a>[Where Are We Eating the Night of the Benefit?](where-are-we-eating-the-night-of-the-benefit.md#where-are-we-eating-the-night-of-the-benefit-index-b)
+A supper to raise money for a free dining room has a generous contributor nobody thought to thank. Follow the cook to find out who.
+
 ### 1:50 PM CST · <a name="send-the-deposit-back-before-the-vote-index-a"></a>[Send the Deposit Back Before the Vote](send-the-deposit-back-before-the-vote.md#send-the-deposit-back-before-the-vote-index-b)
 A town can put a price on a congregation’s fear. Even a full hall can leave somebody painfully alone.
 
