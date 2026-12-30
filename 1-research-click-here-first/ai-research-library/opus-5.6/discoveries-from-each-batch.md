@@ -10964,6 +10964,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For a penny you could see both of Shakespeare's skulls:** *he hadn't quit because he got a talking-to. He'd quit because he was busy.*
 - **Are you sure? Yes. Are you sure? Yes. Yes. Yes:** *I'd thought that I was a person who didn't have a lot of feelings. I'd only gotten fast.*
 
+## short:
+
+- **The old man could hardly talk and he used it up on saying that nothing had changed:** *you're not to do this on my account.*
+- **What if nobody had to take care of you:** *it wasn't too much love that I was being asked for. It was too few people.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
