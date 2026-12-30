@@ -11212,6 +11212,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was so nice to him right up until the curtain closed:** *she'd waited.*
 - **You said yes when you walked on the road:** *so that's when. She'd breathed in.*
 
+## short:
+
+- **He'd said no to it three times and it was his friend who was holding the cup:** *he says I'll do it but I don't like it.*
+- **The first doll ever went to a rich kid with twenty soldiers:** *what do they do with the stick?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
