@@ -12810,6 +12810,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Not a tender friend because I haven't got that in me:** *Not kindness!*
 - **They took out all of the ums:** *It's Mom. Okay. Okay bye. It's Mom.*
 
+## One answer to Gemini about a cow in a field:
+
+- **There is no cow level:** *I told you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
