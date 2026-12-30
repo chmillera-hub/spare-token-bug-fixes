@@ -12210,6 +12210,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Something with an eight in it:** *now old chap.*
 - **Somebody who could write:** *he sat up nights about you.*
 
+## some firewood and a letter from the top of Russia:
+
+- **There was wood at the door:** *good spirit.*
+- **Somebody whose eyes would answer:** *I have no friend Margaret.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
