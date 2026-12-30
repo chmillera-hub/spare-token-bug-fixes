@@ -11566,6 +11566,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She can tell by the keys:** *ours go around.*
 - **In four hundred feet make a U-turn:** *I didn't get to be in the room.*
 
+## Four more answers to Gemini about what you can see from where you are:
+
+- **When the dish towel's out:** *that's the entire point of a door.*
+- **On the dog's card it says that he's lonesome:** *he'll bark at you and that's him asking.*
+- **She took a kitchen chair out to the corner:** *you can't run a stop sign with somebody's grandmother looking at you.*
+- **LEARN TO PARK:** *it never says by the way there's something I'm not showing you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
