@@ -1,3 +1,6 @@
+### 2:45 PM CST · <a name="who-invited-the-goalkeeper-index-a"></a>[Who Invited the Goalkeeper?](who-invited-the-goalkeeper.md#who-invited-the-goalkeeper-index-b)
+A yard welcomes guests in the company of a tenant. How old does a resident have to be to issue an invitation?
+
 ### 2:43 PM CST · <a name="give-the-woman-her-job-back-index-a"></a>[Give the Woman Her Job Back](give-the-woman-her-job-back.md#give-the-woman-her-job-back-index-b)
 The wages have been restored. Who can afford to be seen helping a friend learn the new way to do an old job?
 
