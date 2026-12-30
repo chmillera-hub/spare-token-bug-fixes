@@ -40,7 +40,7 @@ Darlene read that over and it had surprised her and she'd known that man for twe
 
 There's a thing that happens to you if you're on those forms for long enough and she'd seen it and you start to carry it around. You'll be brushing your teeth and there's a fellow with a clipboard in the back of the mirror. Was that a good day? What did you *get* out of it? You'd be out on the lake with the sun going down and there'd be some small voice wanting to know if you'd made the most of it. She's got women on her line who say that they're sorry when they've got a cold. The women on her line will be sixty-eight and they've raised five kids on their feet and if they sit down then they'll look around to see who saw.
 
-The women on her line gets told that it's to help them grow. It's so that there'll be a piece of paper and there's a man who's only got so much for raises and it's nothing. He'd got to have half of them be twos or he'd have to say so. Darlene knows that because they'd told *her* how many twos she'd got to find and she'd found them. It'd been somebody's name every time.
+The women on her line get told that it's to help them grow. It's so that there'll be a piece of paper and there's a man who's only got so much for raises and it's nothing. He'd got to have half of them be twos or he'd have to say so. Darlene knows that because they'd told *her* how many twos she'd got to find and she'd found them. It'd been somebody's name every time.
 
 Darlene had put her pencil down there for a while.
 
