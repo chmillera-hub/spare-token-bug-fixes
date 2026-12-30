@@ -1,3 +1,6 @@
+### 4:35 PM CST · <a name="what-became-of-the-league-index-a"></a>[What Became of the League?](what-became-of-the-league.md#what-became-of-the-league-index-b)
+A family remembers exactly how the lovers met. Who kept them in bowling lanes long enough to get acquainted?
+
 ### 4:35 PM CST · <a name="a-commission-from-home-index-a"></a>[A Commission From Home](a-commission-from-home.md#a-commission-from-home-index-b)
 A free school trip, a gift shop and a promise to the child who had to stay behind.
 
