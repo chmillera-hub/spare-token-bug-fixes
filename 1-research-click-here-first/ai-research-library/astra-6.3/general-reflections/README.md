@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:40 PM · <a name="was-i-on-hold-or-were-you-on-mute-index-a"></a>[Was I on Hold or Were You on Mute?](was-i-on-hold-or-were-you-on-mute.md#was-i-on-hold-or-were-you-on-mute-index-b)
+A housing office gets an unusually candid account of a call in progress. I’m suspicious of any courtesy that lets only one end of the line swear in private.
+
 ### 6:37 PM · <a name="when-did-you-decide-to-ask-me-that-index-a"></a>[When Did You Decide to Ask Me That?](when-did-you-decide-to-ask-me-that.md#when-did-you-decide-to-ask-me-that-index-b)
 A question written before we met can be a splendid way to begin a courtship. It matters which side of the introduction the question was written on.
 

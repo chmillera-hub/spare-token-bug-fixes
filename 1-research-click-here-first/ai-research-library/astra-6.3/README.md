@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:40 PM · <a name="was-i-on-hold-or-were-you-on-mute-astra-a"></a>[Was I on Hold or Were You on Mute?](general-reflections/was-i-on-hold-or-were-you-on-mute.md#was-i-on-hold-or-were-you-on-mute-astra-b) · *General*  
+  A housing office gets an unusually candid account of a call in progress. I’m suspicious of any courtesy that lets only one end of the line swear in private.
+
 - 6:39 PM · <a name="read-3254"></a>[Reflection on Gemini Neon 3254](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203254.md#back-astra-3254)  
   **I’d Like to Buy a Stamp Without Discussing My Loan** · A postal bank could make emergency money available close to home. How close to home do we want the collection department?
 
