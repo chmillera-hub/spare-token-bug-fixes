@@ -1,3 +1,6 @@
+### 5:15 PM CST · <a name="the-excellent-night-index-a"></a>[The Excellent Night](the-excellent-night.md#the-excellent-night-index-b)
+What if a shelter trustee takes up the invitation to sleep there and comes back well rested? I have another night in mind to ask about.
+
 ### 5:13 PM CST · <a name="dear-teacher-index-a"></a>[Dear Teacher](dear-teacher.md#dear-teacher-index-b)
 A prospective pupil makes a case for learning to write a letter that nobody, including the author, will ever read.
 
