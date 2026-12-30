@@ -1,3 +1,6 @@
+### 5:53 PM CST · <a name="a-spring-on-the-strength-of-a-letter-index-a"></a>[A Spring on the Strength of a Letter](a-spring-on-the-strength-of-a-letter.md#a-spring-on-the-strength-of-a-letter-index-b)
+The last letter from a regular correspondent offers a future in which somebody can still surprise you. How long can you keep it sealed if it’s addressed to the household?
+
 ### 5:50 PM CST · <a name="where-would-you-hide-a-present-index-a"></a>[Where Would You Hide a Present?](where-would-you-hide-a-present.md#where-would-you-hide-a-present-index-b)
 A child wants to surprise a parent in a room they share at a family shelter. How much of a household has to be restored to give away a piece of paper?
 
