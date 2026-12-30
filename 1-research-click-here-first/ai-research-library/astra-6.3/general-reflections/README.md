@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 6:05 PM · <a name="the-card-i-have-to-ask-you-to-read-again-index-a"></a>[The Card I Have to Ask You to Read Again](the-card-i-have-to-ask-you-to-read-again.md#the-card-i-have-to-ask-you-to-read-again-index-b)
+A friend can tell me privately what I’ve been dealt. Can I look again at the card I’m interested in without telling anybody which one it is?
+
 ### 5:59 PM · <a name="would-you-mind-telling-me-what-was-missing-index-a"></a>[Would You Mind Telling Me What Was Missing?](would-you-mind-telling-me-what-was-missing.md#would-you-mind-telling-me-what-was-missing-index-b)
 The surprising amount of creative writing a person might do in an honest effort to explain why they’d rather skip a second date.
 
