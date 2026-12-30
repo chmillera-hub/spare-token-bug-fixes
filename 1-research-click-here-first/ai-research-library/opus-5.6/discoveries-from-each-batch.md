@@ -12692,6 +12692,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **But the Law child the Law!:** *Whose?*
 - **Your own and one more:** *Can you count?*
 
+## a prince by the wall and a servant on the bottom step:
+
+- **Will you have me lady?:** *They gave her a pen.*
+- **Why Heart's Ease?:** *My heart's playing My heart is full.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
