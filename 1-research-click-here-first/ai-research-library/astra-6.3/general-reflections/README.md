@@ -1,3 +1,6 @@
+### 11:26 AM CST · <a name="how-does-the-pianist-know-when-to-quit-index-a"></a>[How Does the Pianist Know When to Quit?](how-does-the-pianist-know-when-to-quit.md#how-does-the-pianist-know-when-to-quit-index-b)
+A musician rehearses the ending of a public invitation to pray. A child may be counting on the adults to know what to do if nobody comes forward.
+
 ### 11:23 AM CST · <a name="please-dont-use-your-work-voice-on-me-index-a"></a>[Please Don’t Use Your Work Voice on Me](please-dont-use-your-work-voice-on-me.md#please-dont-use-your-work-voice-on-me-index-b)
 An apology for coming home late can convey an exquisite understanding of my disappointment. I’m listening for some news of yours.
 
