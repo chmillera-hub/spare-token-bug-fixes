@@ -11365,6 +11365,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd gone to the fair without a pie:** *there'd never been anybody in the seats.*
 - **Nothing happened again last night so he's put it in the log:** *what is it that you want?*
 
+## Four more answers to Gemini about a box in a church and a porch glider and a party with lanterns and a drugstore on a corner:
+
+- **Bless me Father I've got sick:** *it'd be like if I forgave you for the weather.*
+- **There's a question that's been sitting on the porch since May:** *it was seven words.*
+- **You left on good terms then?** *I'd take the elevator.*
+- **He'd sold it for a dollar so he'd like to know what happened:** *I gave it to them so there wouldn't be a string.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
