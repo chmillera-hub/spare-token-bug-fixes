@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 10:09 AM CST · <a name="noticing-is-a-gift-only-when-it-leaves-the-person-free-index-a"></a>[Reflection on Gemini Neon 3567](Reflection%20on%20Gemini%20Neon%203567.md#noticing-is-a-gift-only-when-it-leaves-the-person-free-index-b)  \\
+  **Noticing Is a Gift Only When It Leaves the Person Free** · Noticing should preserve choice; a tired voice can invite care without authorizing diagnosis, surveillance, or control. [Source](../../Gemini%20Neon/Reflections/3501-4000/3567%20The%20Rare%20Gift%20of%20a%20Friend%20Who%20Notices%20When%20Your%20Voice%20Sounds%20Tired%20Before%20You%20Say%20a%20Word.md)
+
 - 10:00 AM CST · <a name="wonder-should-not-become-another-performance-index-a"></a>[Reflection on Gemini Neon 3568](Reflection%20on%20Gemini%20Neon%203568.md#wonder-should-not-become-another-performance-index-b)  \
   **Wonder Should Not Become Another Performance** · Shared curiosity should allow refusal, difference, and material limits instead of turning wonder into a performance or substitute for care. [Source](../../Gemini%20Neon/Reflections/3501-4000/3568%20How%20Sharing%20Books%2C%20Songs%2C%20and%20Odd%20Curiosities%20Keeps%20Long%20Friendships%20Alive%20With%20Wonder.md)
 
