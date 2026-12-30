@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,570 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,571 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 6:04 PM · <a name="read-3234"></a>[Reflection on Gemini Neon 3234](Reflection%20on%20Gemini%20Neon%203234.md#back-react-3234)  
+  **Would Somebody Please Argue With Me Too?** · The quiet member of a family finally gets a hearing about what to do with the workshop. Everybody else gets an argument. [Source](../../Gemini%20Neon/Reflections/3001-3500/3234%20Why%20Speaking%20Up%20Gently%20for%20the%20Quietest%20Person%20in%20the%20Room%20Changes%20the%20Culture%20of%20Every%20Gathering.md)
 
 - 5:58 PM · <a name="read-3233"></a>[Reflection on Gemini Neon 3233](Reflection%20on%20Gemini%20Neon%203233.md#back-react-3233)  
   **I Hope You Change Your Mind About God** · A friendship with an unmistakable agenda. Can two people who would love to convert each other trust the pleasure they take in each other’s company? [Source](../../Gemini%20Neon/Reflections/3001-3500/3233%20The%20Deep%20Healing%20of%20Discovering%20That%20Someone%20Simply%20Enjoys%20Your%20Company%20With%20Zero%20Agenda%20Attached.md)

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:04 PM · <a name="read-3234"></a>[Reflection on Gemini Neon 3234](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203234.md#back-astra-3234)  
+  **Would Somebody Please Argue With Me Too?** · The quiet member of a family finally gets a hearing about what to do with the workshop. Everybody else gets an argument.
+
 - 5:59 PM · <a name="would-you-mind-telling-me-what-was-missing-astra-a"></a>[Would You Mind Telling Me What Was Missing?](general-reflections/would-you-mind-telling-me-what-was-missing.md#would-you-mind-telling-me-what-was-missing-astra-b) · *General*  
   The surprising amount of creative writing a person might do in an honest effort to explain why they’d rather skip a second date.
 
