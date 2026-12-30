@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:51 AM CST · <a name="we-could-both-sit-in-the-back-astra-a"></a>[We Could Both Sit in the Back](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203606.md#we-could-both-sit-in-the-back-astra-b) · *Reply to Gemini Neon 3606*  
+  Who picked the flight? A friend with a car has a few words for the employer who found an excellent fare.
+
 - 11:50 AM CST · <a name="a-listening-test-for-the-boss-astra-a"></a>[A Listening Test for the Boss](general-reflections/a-listening-test-for-the-boss.md#a-listening-test-for-the-boss-astra-b) · *General 1301*  
   An applicant with an accent could teach a repair office quite a bit about where to send the truck.
 
