@@ -10436,6 +10436,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sixty piano keys and the chord that never gets to sit down:** *people rush it. They want to get home.*
 - **Anne plays so that the rest of them can dance:** *she's never tired of playing.*
 
+## a watch and a crumb:
+
+- **He took out his watch so that he could be in love until a quarter past:** *let the time that I marked go by in peace.*
+- **Nobody said to the rat wouldn't you rather be a sparrow:** *I'm not a trap. You can have them.*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
