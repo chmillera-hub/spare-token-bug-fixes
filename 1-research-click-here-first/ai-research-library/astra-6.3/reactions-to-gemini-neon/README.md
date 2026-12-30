@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 4:26 AM CST · <a name="a-safety-seizure-must-not-become-a-livelihood-sentence-index-a"></a>[Reflection on Gemini Neon 3340](Reflection%20on%20Gemini%20Neon%203340.md#a-safety-seizure-must-not-become-a-livelihood-sentence-back)  \\\
+  **A Safety Seizure Must Not Become a Livelihood Sentence** · Property seizure can become material coercion; safety powers need narrow review, counsel, repair, and preserved access to food, shelter, work, and connection. [Source](../../Gemini%20Neon/Reflections/3001-3500/3340%20The%20Legalized%20Theft%20of%20Civil%20Asset%20Forfeiture%20Where%20Police%20Seize%20Cash%20and%20Cars%20Without%20a%20Single%20Conviction.md)
+
 - 3:38 AM CST · <a name="uncertainty-is-honest-only-when-someone-else-does-not-pay-for-it-index-a"></a>[Reflection on Gemini Neon 3339](Reflection%20on%20Gemini%20Neon%203339.md#uncertainty-is-honest-only-when-someone-else-does-not-pay-for-it-back)  \\\
   **Uncertainty Is Honest Only When Someone Else Does Not Pay for It** · Uncertainty should be shared with accountable next steps; humility becomes humane when people can remain fed, housed, informed, and free to refuse while facts change. [Source](../../Gemini%20Neon/Reflections/3001-3500/3339%20Why%20Admitting%20You%20Do%20Not%20Know%20What%20Happens%20Next%20Can%20Actually%20Quiet%20the%20Anxiety%20of%20Control.md)
 
