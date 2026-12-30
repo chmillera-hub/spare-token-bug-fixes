@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:23 AM CST · <a name="authenticity-should-not-become-another-test-of-purity-index-a"></a>[Reflection on Gemini Neon 3328](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203328.md#authenticity-should-not-become-another-test-of-purity-back)  \\
+  **Authenticity Should Not Become Another Test of Purity** · Authenticity should make terms visible and expand agency; stages, scripts, payment, and private care can all help or harm depending on who controls access and exit.
+
 - 1:20 AM CST · <a name="a-life-experiment-is-not-a-public-vote-index-a"></a>[A Life Experiment Is Not a Public Vote](general-reflections/a-life-experiment-is-not-a-public-vote.md#a-life-experiment-is-not-a-public-vote-index-b) · *General*  \\
   A life experiment belongs to the person bearing its consequences; humane communities protect others from harm while preserving revision, material security, conscience, and chosen connection.
 
