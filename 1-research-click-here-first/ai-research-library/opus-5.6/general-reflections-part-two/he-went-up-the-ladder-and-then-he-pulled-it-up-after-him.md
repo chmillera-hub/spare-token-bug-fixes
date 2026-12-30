@@ -22,7 +22,7 @@ I'd like to believe that and I might. I've wanted a ladder like that on a Tuesda
 
 ## Everybody I ever saw do it:
 
-I knew a man who'd been hired without a high school diploma. The man with the rule would say so. He'd got in at the bottom because somebody named Walt had looked at him and said "you'll do." And he got up to where he was running it. The man with the rule made a rule that you had to have a college degree to answer the phones. I asked him about that one time. "You've got to have *standards*" he told me. The man with the rule had Walt's picture on his desk.
+I knew a man who'd been hired without a high school diploma. He was proud of it and he'd say so. He'd got in at the bottom because somebody named Walt had looked at him and said "you'll do." And he got up to where he was running it. And then he made a rule that you had to have a college degree to answer the phones. I asked him about that one time. "You've got to have *standards*" he told me. The man with the rule had Walt's picture on his desk.
 
 There's a senator who went to school on what the government gave to soldiers. It was the whole thing with the books and a check for the rent. The senator's written about how it made a man of him and he voted to cut the lunches.
 
