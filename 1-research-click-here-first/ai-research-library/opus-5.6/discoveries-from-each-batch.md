@@ -12834,6 +12834,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The happiest half hour that she'd had in years was somebody else's:** *He liked the funny ones.*
 - **The four minutes before anybody needs you:** *You're not late.*
 
+## three dots and nine pages:
+
+- **The one at the top of the mountain only had three dots:** *Take your time.*
+- **Your stomach tried sending it in writing:** *There? It was a bit lower.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
