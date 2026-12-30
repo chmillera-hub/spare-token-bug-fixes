@@ -11972,6 +11972,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It takes about three:** *it only means you're not up to seven.*
 - **Too small to move it:** *he wore my hat.*
 
+## short:
+
+- **Half of what's left:** *they keep on dividing it by two. But there's three.*
+- **Which one's closest:** *you've got to have the pie.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
