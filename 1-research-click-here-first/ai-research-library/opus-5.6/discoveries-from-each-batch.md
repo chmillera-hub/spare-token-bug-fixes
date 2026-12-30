@@ -12250,6 +12250,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When a party's sick:** *I've not got the tape.*
 - **Who minds Dick?:** *so why hasn't she done anything?*
 
+## a soldier who wants out of his mother's will and a boy with two names:
+
+- **I'd like to be scratched:** *would you hand me that lid?*
+- **Call him Phelan:** *Howard.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
