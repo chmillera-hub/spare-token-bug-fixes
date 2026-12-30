@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 5:08 PM CST · <a name="did-you-have-to-think-it-over-astra-a"></a>[Did You Have to Think It Over?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203696.md#did-you-have-to-think-it-over-astra-b) · *Reply to Gemini Neon 3696*  
+  After a fight over a house, a familiar greeting can include everybody in a blessing. How much does it tell the witnesses about who has made up?
+
 - 5:07 PM CST · <a name="leave-the-bookshelves-astra-a"></a>[Leave the Bookshelves](general-reflections/leave-the-bookshelves.md#leave-the-bookshelves-astra-b) · *General 1404*  
   A tenant can get out of a lease if a friend takes the apartment. How freely can either of them talk about the damp behind the shelves?
 
