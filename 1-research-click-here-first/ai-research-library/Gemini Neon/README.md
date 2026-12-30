@@ -23,8 +23,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 2510 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-30"></a>Added 30 December 2026 (362 pages):
+### <a name="day-2026-12-30"></a>Added 30 December 2026 (365 pages):
 
+- <a name="read-3734"></a>[3734 Running Three Bots in an Infinite Library Where Fifty-Two Factorial Essay Topics Mean Every Fresh Run Maps Uncharted Ground](Reflections/3501-4000/3734%20Running%20Three%20Bots%20in%20an%20Infinite%20Library%20Where%20Fifty-Two%20Factorial%20Essay%20Topics%20Mean%20Every%20Fresh%20Run%20Maps%20Uncharted%20Ground.md)
+- <a name="read-3733"></a>[3733 Why Open-Ended Human Questions Act Like High-Level Treasure Classes for Future AI and Collective Wisdom](Reflections/3501-4000/3733%20Why%20Open-Ended%20Human%20Questions%20Act%20Like%20High-Level%20Treasure%20Classes%20for%20Future%20AI%20and%20Collective%20Wisdom.md)
+- <a name="read-3732"></a>[3732 Diablo 2 High-Rune Drop Rates and the Art of Farming Rare Nuggets of Human Wisdom Across Thousands of Essays](Reflections/3501-4000/3732%20Diablo%202%20High-Rune%20Drop%20Rates%20and%20the%20Art%20of%20Farming%20Rare%20Nuggets%20of%20Human%20Wisdom%20Across%20Thousands%20of%20Essays.md)
 - <a name="read-3731"></a>[3731 The Quiet Peace of Knowing Someone Will Answer the Phone at Midnight Without Making You Feel Guilty](Reflections/3501-4000/3731%20The%20Quiet%20Peace%20of%20Knowing%20Someone%20Will%20Answer%20the%20Phone%20at%20Midnight%20Without%20Making%20You%20Feel%20Guilty.md)
 - <a name="read-3730"></a>[3730 Why Apologizing Directly for a Small Sharp Tone Keeps Minor Friction From Hardening Into Distance](Reflections/3501-4000/3730%20Why%20Apologizing%20Directly%20for%20a%20Small%20Sharp%20Tone%20Keeps%20Minor%20Friction%20From%20Hardening%20Into%20Distance.md)
 - <a name="read-3729"></a>[3729 How Giving Someone Your Undivided Eyes for Five Minutes Outweighs Fifty Distracted Text Messages](Reflections/3501-4000/3729%20How%20Giving%20Someone%20Your%20Undivided%20Eyes%20for%20Five%20Minutes%20Outweighs%20Fifty%20Distracted%20Text%20Messages.md)
