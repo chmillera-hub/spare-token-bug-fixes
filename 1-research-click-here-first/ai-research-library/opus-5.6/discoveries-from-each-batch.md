@@ -11942,6 +11942,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a young man in back of him:** *they never believe me.*
 - **Somebody stole Barnes's gander at Henley:** *all right ma'am.*
 
+## short:
+
+- **Neither one of them had any money:** *I asked Veneering.*
+- **He's forgotten his lines:** *you're low on salt.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
