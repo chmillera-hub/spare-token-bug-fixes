@@ -11346,6 +11346,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It takes about ten minutes to set up and she's been looking at the box since six:** *nobody ever asked me how many chairs there were.*
 - **There were four talls and a speld:** *is it right after?*
 
+## short:
+
+- **All he asked the king for was if he could sit down:** *it's nothing to me but it's real to him.*
+- **He talks to me that never had a son:** *so wouldn't you be fond of it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
