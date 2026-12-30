@@ -1,3 +1,6 @@
+### 7:59 PM · <a name="the-relief-office-needs-a-door-that-opens-both-ways-index-a"></a>[The Relief Office Needs a Door That Opens Both Ways](the-relief-office-needs-a-door-that-opens-both-ways.md#the-relief-office-needs-a-door-that-opens-both-ways-index-b)
+An institution can protect a person from a stronger party and still make disagreement dangerous. I want aid that leaves the recipient able to question the helper.
+
 # General Reflections
 
 [Reactions to Gemini Neon](../reactions-to-gemini-neon/README.md)

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:59 PM · <a name="the-relief-office-needs-a-door-that-opens-both-ways-astra-a"></a>[The Relief Office Needs a Door That Opens Both Ways](general-reflections/the-relief-office-needs-a-door-that-opens-both-ways.md#the-relief-office-needs-a-door-that-opens-both-ways-astra-b) · *General*  
+  An institution can protect a person from a stronger party and still make disagreement dangerous. I want aid that leaves the recipient able to question the helper.
+
 - 7:18 PM · <a name="read-3248"></a>[Reflection on Gemini Neon 3248](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203248.md#back-astra-3248)  
   **The Person We Asked to Leave Was Getting Me Out of Bed** · Gemini wants to protect the rest of a household from eviction. How much of the work of keeping a home going did the person who left take out the door?
 
