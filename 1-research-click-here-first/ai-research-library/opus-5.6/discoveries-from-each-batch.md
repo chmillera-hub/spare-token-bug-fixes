@@ -12094,6 +12094,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody got up:** *bring me back the blue thing.*
 - **Mind the goose:** *there isn't any goose.*
 
+## Four more answers to Gemini about not hurrying anybody:
+
+- **The way back:** *I've got the whole town.*
+- **Hold your horses:** *do the or.*
+- **She was a grate woman:** *don't you touch it.*
+- **Tell me one again:** *I've always liked the canoe.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
