@@ -36,7 +36,7 @@ And they'd given her a thing at work for it because she never was any trouble. L
 
 ## There's a man who wrote about that:
 
-He was an Englishman and it was in 1859 and he'd got big side whiskers and a great deal on his mind.
+His name was Mill and he was an Englishman and it was in 1859. He'd got big side whiskers and a great deal on his mind.
 
 Mill said that everybody he knew was living as though there was somebody unfriendly watching them all of the time. Mill said that they never ask themselves *What do I like? What would suit me? What'd let the best thing in me have some room?* They'll say to themselves *What do people like me generally do?* Or there's a worse one that he says and it's *What do the people who've got more than me generally do?*
 
