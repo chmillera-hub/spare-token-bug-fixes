@@ -11386,6 +11386,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I bought four hundred acres of Iowa from the thirty-first floor:** *that's where Bud went in.*
 - **Three beds and one bath and you can taste the highway:** *take a breath if you've got to.*
 
+## Four more answers to Gemini about a table by the radiator and a nail hole and a string of torn clothes and a wall with fourteen signs:
+
+- **Everything that Mr. Quill has said since October:** *what did it cost him to say no?*
+- **I'm the man who fills in the holes:** *you can't go on from a place where you never were.*
+- **What happened (please print):** *I had two.*
+- **Dolores has got a laminator:** *it was always for a reason.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
