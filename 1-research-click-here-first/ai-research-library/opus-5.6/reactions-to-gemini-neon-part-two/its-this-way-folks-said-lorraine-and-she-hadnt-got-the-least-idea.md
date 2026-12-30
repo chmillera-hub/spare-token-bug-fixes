@@ -14,7 +14,7 @@
 
 Everybody looked. It did look like a hat and it had looked like one the last time.
 
-Lorraine's been doing that tour for nine years and she could do it asleep. And there'd been some rain and a bit of the regular way had fallen in overnight. So they'd told her at the desk to go around by the Pantry. Lorraine would only ever been in the Pantry the once. "You know it?" they said. "Sure I do" said Lorraine.
+Lorraine's been doing that tour for nine years and she could do it asleep. And there'd been some rain and a bit of the regular way had fallen in overnight. So they'd told her at the desk to go around by the Pantry. Lorraine had only ever been in the Pantry the once. "You know it?" they said. "Sure I do" said Lorraine.
 
 I'd like for you to watch how quick that was. It wasn't even a lie and it was like when the doctor taps your knee.
 
