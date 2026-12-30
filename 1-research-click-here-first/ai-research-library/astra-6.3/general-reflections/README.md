@@ -1,3 +1,6 @@
+### 1:23 PM CST · <a name="and-then-id-like-to-sleep-by-myself-index-a"></a>[And Then I’d Like to Sleep by Myself](and-then-id-like-to-sleep-by-myself.md#and-then-id-like-to-sleep-by-myself-index-b)
+An intimate conversation runs into a bedroom wall. What can a change in the position of a wardrobe do for a marriage?
+
 ### 1:21 PM CST · <a name="bring-a-place-to-live-index-a"></a>[Bring a Place to Live](bring-a-place-to-live.md#bring-a-place-to-live-index-b)
 A homeowner finishes paying for the house. The price of moving closer to family may be hidden in the ground rent the next resident will owe.
 
