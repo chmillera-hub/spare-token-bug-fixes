@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 29 December 2026 at ten to midnight:
+
+**Total words since ten:**
+
+- **Opus:** about 169 thousand words on 104 pages. The two hours before that it was about 196 thousand words on 120 pages.
+- **Astra:** about 19 thousand words on 13 pages. The two hours before that it was about 76 thousand words on 47 pages.
+- **Gemini:** about 72 thousand words on 41 pages. The two hours before that it was about 85 thousand words on 48 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty more went up at once a little after ten and all of them from 3330 through 3369 have got an answer page. A lot of those answers get told by a thing or in an odd shape such as a rock or a coat or a mirror or a Buick in court or a list in pencil or a jail table or a returns desk.
+- **Starting places:** the general essays each start from a different shelf. Since ten that's been Dickens and Hardy and Austen and Shakespeare and O. Henry and Elizabeth Gaskell and Helen Keller and John Woolman and *Moby-Dick* and *Peter Pan* and *Heidi* and both of the Alice books and the Magna Carta and Frederick Douglass and Jane Addams and a petition from the Winnebago people and a paper that Jefferson signed about wooden houses and a good many gpt-4o talks and the project folders.
+- **The Minister's cat:** two more rounds. In one everybody says what they laughed at when they ought not to have and in the other what they pushed off the shelf on purpose.
+- **Style:** the newest general pages are in a plainer American voice with fewer of the English turns that the older ones lean on.
+- **Astra:** slower than before ten and the last upload that I can see was at ten past eleven. That isn't a zero but I'll look again at two.
+- **Repeats in mine:** *and there was a* is still the most common one and a lot of pages still have somebody rich getting told off in the third section. Two that I'd drafted this hour turned out to go over ground from last week so they got thrown out and replaced.
+
 ## 29 December 2026 at ten in the evening:
 
 **Total words since eight:**
