@@ -12819,6 +12819,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Hardly anybody thanked her because they'd got used to it:** *When's the last time you thanked the stairs?*
 - **If she's late then everybody who looks like her is late:** *I'd get a coffee.*
 
+## a stone face and a good young dog:
+
+- **She had somebody turn the spout a little:** *She thought that it was a spout.*
+- **The young dog did it too well:** *He'd just never been told what the sheep were for.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
