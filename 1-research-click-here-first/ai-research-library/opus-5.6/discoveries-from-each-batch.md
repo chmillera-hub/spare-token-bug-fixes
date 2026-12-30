@@ -11302,6 +11302,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If he'd been swallowed too then he'd have rung the bells:** *he couldn't keep it down.*
 - **He'd used up all of his good mornings by five o'clock:** *you're out.*
 
+## short:
+
+- **They'd thrown his hat out of the window so that he'd have to go and get it:** *it only needs one thing and it's that nobody leaves.*
+- **Everybody was cheering and she was the only one who'd got it right:** *there's always a trumpet.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
