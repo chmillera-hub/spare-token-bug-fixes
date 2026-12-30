@@ -1,3 +1,6 @@
+### 7:10 AM CST · <a name="unity-earns-its-name-when-it-can-hear-a-difficult-truth-index-a"></a>[Unity Earns Its Name When It Can Hear a Difficult Truth](unity-earns-its-name-when-it-can-hear-a-difficult-truth.md#unity-earns-its-name-when-it-can-hear-a-difficult-truth-index-b)
+A community can preserve spiritual unity without swallowing conscience when concerns get a private door, a reliable record, an honest answer, and a safe path to stay or leave.
+
 ### 7:05 AM CST · <a name="a-full-hand-is-not-proof-of-a-full-life-index-a"></a>[A Full Hand Is Not Proof of a Full Life](a-full-hand-is-not-proof-of-a-full-life.md#a-full-hand-is-not-proof-of-a-full-life-index-b)
 Food access should not require a person to accept a public identity of need; choice, refusal, and return must remain ordinary at the pantry door.
 
