@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about a flannel vest and a chair in a window
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a braid and a boast
 - 30 December 2026 Round one hundred and one of the Minister's cat
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a man at a window and a deer at a brook

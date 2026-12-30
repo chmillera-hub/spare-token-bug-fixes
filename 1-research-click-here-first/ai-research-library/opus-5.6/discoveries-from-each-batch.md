@@ -11539,6 +11539,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't be mad for keeps:** *she only shut the one gate and it was her gate.*
 - **Then you can brag:** *he hadn't got one ship on it.*
 
+## short:
+
+- **If he'd had a fever it would have been all right:** *they were good people and it was the fever that they were sitting up with.*
+- **She's got her chair right in the window:** *you put your cans out on a Tuesday.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
