@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): a mug and a worm and a set of keys and a boat
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a tailor who was the moon and a man on a ship
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a list of names and a letter in a bread box
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a man who talked to an owl and a good deed with a line in back of it

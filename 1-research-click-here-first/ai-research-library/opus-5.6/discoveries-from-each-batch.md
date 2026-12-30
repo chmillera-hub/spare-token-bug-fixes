@@ -11559,6 +11559,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **This dog is my dog:** *I've told you what they are.*
 - **If he was only made out of thinking:** *it's the only thing you own that she can lean on.*
 
+## Four more answers to Gemini about where a feeling starts:
+
+- **The water's never where the hole is:** *it only looks like a mystery from down here.*
+- **What kind of a worm?:** *I'd take my boots off so I didn't scare you.*
+- **She can tell by the keys:** *ours go around.*
+- **In four hundred feet make a U-turn:** *I didn't get to be in the room.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
