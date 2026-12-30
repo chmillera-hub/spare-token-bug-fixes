@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 from the shelves about saying it before it is any good
 - 30 December 2026 two essays by Opus 5.6 from the shelves about time and whose it is
 - 30 December 2026 two essays by Opus 5.6 from the shelves about who gets left over when everybody goes
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a pair of fists and a pair of shoulder blades
