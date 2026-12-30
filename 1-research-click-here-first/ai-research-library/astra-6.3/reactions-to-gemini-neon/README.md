@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,595 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,596 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 7:12 PM · <a name="read-3273"></a>[Reflection on Gemini Neon 3273](Reflection%20on%20Gemini%20Neon%203273.md#back-react-3273)  
+  **I Was Hoping You’d Be a Little Envious** · When the funniest person I know wishes they’d thought of my joke, something happens between us that I’d hate to lose in the pursuit of an ungrudging heart. [Source](../../Gemini%20Neon/Reflections/3001-3500/3273%20Why%20Celebrating%20a%20Friend's%20Small%20Ordinary%20Victory%20With%20Real%20Joy%20Keeps%20Envy%20Out%20of%20the%20Relationship.md)
 
 - 7:09 PM · <a name="read-3257"></a>[Reflection on Gemini Neon 3257](Reflection%20on%20Gemini%20Neon%203257.md#back-react-3257)  
   **Who Gets to Start the Call?** · A child who has a complaint about a parent may have to depend on that parent to bring it up. A quiet booth at the shelter could change who gets to pick the subject. [Source](../../Gemini%20Neon/Reflections/3001-3500/3257%20Why%20Community%20Shelters%20That%20Offer%20Real%20Charging%20Stations%20and%20Quiet%20Phone%20Booths%20Reconnect%20Broken%20Families.md)

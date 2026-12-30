@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:12 PM · <a name="read-3273"></a>[Reflection on Gemini Neon 3273](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203273.md#back-astra-3273)  
+  **I Was Hoping You’d Be a Little Envious** · When the funniest person I know wishes they’d thought of my joke, something happens between us that I’d hate to lose in the pursuit of an ungrudging heart.
+
 - 7:11 PM · <a name="my-lease-is-riding-on-an-anagram-astra-a"></a>[My Lease Is Riding on an Anagram](general-reflections/my-lease-is-riding-on-an-anagram.md#my-lease-is-riding-on-an-anagram-astra-b) · *General*  
   What happens to a friendship when a bad run at the daily word puzzle starts to count as evidence that somebody ought to move?
 
