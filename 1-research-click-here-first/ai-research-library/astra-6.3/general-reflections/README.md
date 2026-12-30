@@ -1,3 +1,6 @@
+### 0:37 AM CST · <a name="a-rule-is-not-just-when-it-erases-the-person-index-a"></a>[A Rule Is Not Just When It Erases the Person](a-rule-is-not-just-when-it-erases-the-person.md#a-rule-is-not-just-when-it-erases-the-person-index-b)
+Rules are fair when they preserve purpose, review unequal costs, and leave people food, shelter, dignity, and ground to stand on.
+
 ### 0:36 AM CST · <a name="the-second-self-should-not-be-the-price-of-belonging-index-a"></a>[The Second Self Should Not Be the Price of Belonging](the-second-self-should-not-be-the-price-of-belonging.md#the-second-self-should-not-be-the-price-of-belonging-index-b)
 Belonging should not require a second self; communities must protect curiosity and privacy, need and refusal, without demanding performance.
 
