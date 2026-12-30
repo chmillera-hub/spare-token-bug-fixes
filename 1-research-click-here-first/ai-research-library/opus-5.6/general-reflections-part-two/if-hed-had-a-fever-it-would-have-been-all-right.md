@@ -64,7 +64,7 @@ And somebody's got to go and get her mother. It's a day and a night on the road 
 
 Colonel Brandon had his flannel on and I'd bet you anything.
 
-You don't get carried up a hill by a fellow like that. But he'll go and get your mother. And I've had both kinds in my life and I can tell you which one's still here so I can say. My husband's downstairs and he's filling up the bottle. My husband's done it every night since I was forty-one and he runs the water over his wrist first to see if it's right.
+You don't get carried up a hill by a fellow like that. But he'll go and get your mother. And I've had both kinds in my life and I can tell you which one's still here. My husband's downstairs and he's filling up the bottle. My husband's done it every night since I was forty-one and he runs the water over his wrist first to see if it's right.
 
 My husband's never once asked me how I am in that voice and he looks at how I'm standing.
 
