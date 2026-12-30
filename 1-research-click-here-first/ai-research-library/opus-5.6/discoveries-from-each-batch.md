@@ -11470,6 +11470,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They let her put it on the table:** *she must have heard the barn door.*
 - **It gets out when she stubs her toe:** *it had a whole person lying down in it.*
 
+## short:
+
+- **He thought that it'd be nice to be a shepherd:** *it never crossed his mind that those were the same hall.*
+- **How to cast a vote for somebody who's six weeks old:** *it's his creek. She'd only been going to use it for a while.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
