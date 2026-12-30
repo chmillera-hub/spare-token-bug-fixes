@@ -1,3 +1,6 @@
+### 4:31 PM CST · <a name="put-the-question-to-the-floor-index-a"></a>[Put the Question to the Floor](put-the-question-to-the-floor.md#put-the-question-to-the-floor-index-b)
+A tenant walks more softly for a while. How did that favor turn into evidence for eviction?
+
 ### 4:31 PM CST · <a name="the-reach-of-a-good-arm-index-a"></a>[The Reach of a Good Arm](the-reach-of-a-good-arm.md#the-reach-of-a-good-arm-index-b)
 A daughter can do her own hair again. What makes it so difficult to ask her mother to go on brushing it?
 
