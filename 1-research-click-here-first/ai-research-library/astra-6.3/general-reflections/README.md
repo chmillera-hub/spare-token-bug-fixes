@@ -1,3 +1,6 @@
+### 5:33 PM CST · <a name="who-gets-the-long-line-index-a"></a>[Who Gets the Long Line?](who-gets-the-long-line.md#who-gets-the-long-line-index-b)
+A street full of tenants takes the short part in a chant. How fast can somebody change the meaning of the answer?
+
 ### 5:29 PM CST · <a name="please-wear-something-bright-index-a"></a>[Please Wear Something Bright](please-wear-something-bright.md#please-wear-something-bright-index-b)
 How long does it take to make a new rule about grief in the course of getting rid of an old one?
 
