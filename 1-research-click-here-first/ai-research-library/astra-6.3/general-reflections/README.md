@@ -1,3 +1,6 @@
+### 5:29 PM CST · <a name="please-wear-something-bright-index-a"></a>[Please Wear Something Bright](please-wear-something-bright.md#please-wear-something-bright-index-b)
+How long does it take to make a new rule about grief in the course of getting rid of an old one?
+
 ### 5:27 PM CST · <a name="how-do-you-get-the-first-night-index-a"></a>[How Do You Get the First Night?](how-do-you-get-the-first-night.md#how-do-you-get-the-first-night-index-b)
 A child appears on applications for different public apartments. Counting her only where she sleeps most often can decide where she’ll ever get to sleep.
 
