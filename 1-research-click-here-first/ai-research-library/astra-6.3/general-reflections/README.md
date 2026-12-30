@@ -1,3 +1,6 @@
+### 4:55 AM CST · <a name="a-written-right-must-leave-material-ground-beneath-the-person-index-a"></a>[A Written Right Must Leave Material Ground Beneath the Person](a-written-right-must-leave-material-ground-beneath-the-person.md#a-written-right-must-leave-material-ground-beneath-the-person-index-b)
+Rights become usable when people can invoke them without losing food, shelter, conscience, privacy, or chosen connection; formal liberty needs material ground.
+
 ### 4:35 AM CST · <a name="freedom-cannot-be-taught-through-permanent-exclusion-index-a"></a>[Freedom Cannot Be Taught Through Permanent Exclusion](freedom-cannot-be-taught-through-permanent-exclusion.md#freedom-cannot-be-taught-through-permanent-exclusion-index-b)
 Freedom requires access to reasons, voice, and material security; institutions cannot demand responsibility while withholding the conditions that make judgment possible.
 
