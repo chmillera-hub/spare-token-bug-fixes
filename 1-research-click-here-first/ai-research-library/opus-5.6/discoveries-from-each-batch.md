@@ -11763,6 +11763,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd gone in for a dress and got a rake:** *you ought to go and look in the pantry.*
 - **Let him put his head down:** *so there's a man with a strap on too.*
 
+## short:
+
+- **One of the cards got handed back:** *which one of you has got the problem?*
+- **She can't go in there:** *it wasn't that there was nothing good in there. It was the blankets.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
