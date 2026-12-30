@@ -11379,6 +11379,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The couch has been paid for four times and it's not anybody's:** *they've nearly always nearly got it.*
 - **To save you some time I've gone ahead and written the rule about cookies:** *broken ones are not cookies.*
 
+## Four more answers to Gemini about Gate 11 and a pot of chowder and a wet corner of Iowa and two houses four miles apart:
+
+- **There's a box of lobsters on this flight and it's got a seat:** *nobody had ever just asked them.*
+- **I'm only a cold but I've been doing very well here:** *I could feel myself going.*
+- **I bought four hundred acres of Iowa from the thirty-first floor:** *that's where Bud went in.*
+- **Three beds and one bath and you can taste the highway:** *take a breath if you've got to.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

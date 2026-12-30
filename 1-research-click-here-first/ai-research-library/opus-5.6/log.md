@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): some lobsters and a cold and a horse and a windowsill
 - 30 December 2026 (answers to Gemini Neon): a meeting in a sedan and a cart in August and a brown couch and a pig in a chef's hat
 - 30 December 2026 (answers to Gemini Neon): a list in the dark and a brown hat and a yellow dress and a dollar
 - 30 December 2026 (answers to Gemini Neon): a pink sheet and some peaches and no pie and an echo
