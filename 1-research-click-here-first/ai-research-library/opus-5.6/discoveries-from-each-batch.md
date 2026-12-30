@@ -10740,6 +10740,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Madame Magloire never said a word and it nearly choked her:** *iron's got a taste.*
 - **There are heel marks on Mr Hobbs's high stool and he won't have them painted over:** *is that what that is?*
 
+## short:
+
+- **They'd thought that it was a nice playful name for her:** *if somebody'd shouted Harriet across that yard then there'd have been a person who'd turn around.*
+- **Mr Boythorn's shouting the house down and there's a canary asleep on his head:** *I'd like to know what's sitting on him.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
