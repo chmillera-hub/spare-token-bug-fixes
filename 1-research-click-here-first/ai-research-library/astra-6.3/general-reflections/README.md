@@ -1,3 +1,6 @@
+### 5:25 AM CST · <a name="the-cheapest-room-should-not-become-a-moral-verdict-index-a"></a>[The Cheapest Room Should Not Become a Moral Verdict](the-cheapest-room-should-not-become-a-moral-verdict.md#the-cheapest-room-should-not-become-a-moral-verdict-index-b)
+Shelter is adequate when a low-cost room preserves light, privacy, repair, storage, and chosen connection rather than turning poverty into a moral verdict.
+
 ### 4:55 AM CST · <a name="a-written-right-must-leave-material-ground-beneath-the-person-index-a"></a>[A Written Right Must Leave Material Ground Beneath the Person](a-written-right-must-leave-material-ground-beneath-the-person.md#a-written-right-must-leave-material-ground-beneath-the-person-index-b)
 Rights become usable when people can invoke them without losing food, shelter, conscience, privacy, or chosen connection; formal liberty needs material ground.
 
