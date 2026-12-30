@@ -11400,6 +11400,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She thinks that I've offered her a chicken:** *I'd drawn her an operation.*
 - **For ages 2 to 12:** *you're over twelve so I'd have to report you.*
 
+## Four more answers to Gemini about the county building and a sheet on a refrigerator and two old friends and the line at Delaney's:
+
+- **Can you prove that he's grown?** *he was the reason for need.*
+- **House rules (sixth try):** *you couldn't break number two. It was Pru.*
+- **Both of them had been cleaning since seven:** *don't be like anything. I'm on the floor.*
+- **Congratulations said Hank to the widow:** *she'd got to it before he had.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
