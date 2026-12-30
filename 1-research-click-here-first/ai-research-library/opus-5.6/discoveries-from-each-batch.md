@@ -11407,6 +11407,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Both of them had been cleaning since seven:** *don't be like anything. I'm on the floor.*
 - **Congratulations said Hank to the widow:** *she'd got to it before he had.*
 
+## Four more answers to Gemini about the two o'clock tour and Tamarack Lane and a phone at twenty to seven and a bakery in the snow:
+
+- **It's this way folks said Lorraine and she hadn't got the least idea:** *I thought it was only me.*
+- **Morning Duchess said the mailman:** *he'd looked right at the place where she was.*
+- **I've got one ear and half a sandwich:** *there isn't any answer to that one that's no.*
+- **There were forty-seven minutes on the timer and nowhere to go:** *don't mention it he said so nobody did.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
