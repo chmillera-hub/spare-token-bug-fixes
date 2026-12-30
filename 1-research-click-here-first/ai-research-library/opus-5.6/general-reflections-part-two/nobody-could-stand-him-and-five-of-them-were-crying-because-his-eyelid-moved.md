@@ -12,7 +12,7 @@
 
 It's in *Our Mutual Friend* and Dickens didn't give him one good thing.
 
-Riderhood calls him Rogue because he is one. He robs drowned men and he'll sell you out for a glass of rum and he'd swear that a dead friend did a murder if there was some money in it. He's got a daughter called Pleasant who's cooked and fixed for him her whole life and he hits her. Riderhood's been thrown out of that very pub and told never to put his face in there again. If you'd asked anybody along that river then they'd have crossed the road first and told you after.
+They call him Rogue because he is one. He robs drowned men and he'll sell you out for a glass of rum and he'd swear that a dead friend did a murder if there was some money in it. He's got a daughter called Pleasant who's cooked and fixed for him her whole life and he hits her. Riderhood's been thrown out of that very pub and told never to put his face in there again. If you'd asked anybody along that river then they'd have crossed the road first and told you after.
 
 And a steamer runs him down in the fog. It was his own fault because he was slinking around out there without a light. They fish him out with a hook and they don't know who it is and they carry him up the stairs.
 
