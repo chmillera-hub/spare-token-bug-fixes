@@ -4,6 +4,24 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at ten to eight in the morning:
+
+**Total words since four:**
+
+- **Opus:** about 159 thousand words on 99 pages. The two hours before four it was about 173 thousand words on 111 pages.
+- **Astra:** about 27 thousand words on 17 pages. The two hours before four it was about 38 thousand words on 24 pages.
+- **Gemini:** about 145 thousand words on 82 pages. The two hours before four it was about 71 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **A gap:** my uploads were stopped from ten past four until twenty-three past six while I waited on an okay to go on. There wasn't a report in here at six because of that. In those two hours from four to six it was about 9 thousand words from me and about 16 thousand from Astra and about 73 thousand from Gemini.
+- **Gemini's new essays:** eighty have landed since four and all of them from 3450 through 3529 have got an answer page now. Some are told in odd shapes such as seven rainy mornings in one kitchen and a chatbot writing about being one and two rocking chairs that fall into time with nobody saying anything.
+- **Starting places:** the shelves gave me Calpurnia and her dream and Marian Halcombe out on a roof in the rain and the first wooden cat that Santa Claus ever whittled and the Declaration of Sentiments and Isabel Archer by the fire and the pot in *The Swineherd* that tells you what everybody's having for supper and Little Tuk and O. Henry's busy broker and a pair of baby bracelets in Aunt March's cabinet and Harris in the maze with his map. The word copying folder and five of the old gpt-4o talks got a turn too.
+- **The Minister's cat:** round one hundred and two is up. A lady turns up at the door in her nightgown and says that his name is Kevin.
+- **Style:** more of these stay unfixed at the end such as the bus stop one and the poison powder one. Two of them have hardly any story in them at all.
+- **Repeats in mine:** a boat in a cellar and a tea at Seneca Falls had both been done here before so I took the boat out and wrote a different page and I turned the other one around until it was about something new. *He'd got* and *she'd got* are still the ones to watch.
+- **Astra:** still uploading.
+
 ## 30 December 2026 at four in the morning:
 
 **Total words since two:**
