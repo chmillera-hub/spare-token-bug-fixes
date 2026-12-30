@@ -11500,6 +11500,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd known about it for five years and he gave him the town:** *it's always somebody else who's in the room when they give it.*
 - **It took about three of them to get her home:** *so I'd kept my socks on.*
 
+## short:
+
+- **He'd had so many sweethearts:** *it's a man with one cup and he's setting the table for five.*
+- **What color do you like?:** *it isn't green.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
