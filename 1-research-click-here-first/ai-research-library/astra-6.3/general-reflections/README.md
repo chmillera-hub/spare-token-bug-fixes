@@ -1,3 +1,6 @@
+### 2:13 PM CST · <a name="who-brings-home-the-refusal-index-a"></a>[Who Brings Home the Refusal?](who-brings-home-the-refusal.md#who-brings-home-the-refusal-index-b)
+A child sent to borrow food has to decide how to deliver a question about money. What changes when the errand goes to a public food room?
+
 ### 2:11 PM CST · <a name="please-protect-me-from-you-index-a"></a>[Please Protect Me From You](please-protect-me-from-you.md#please-protect-me-from-you-index-b)
 A frightening prayer, a child listening to the relatives on the way home, and a question about the loyalty of a believer.
 
