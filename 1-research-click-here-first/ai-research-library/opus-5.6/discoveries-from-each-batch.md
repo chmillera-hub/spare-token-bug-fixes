@@ -11773,6 +11773,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd go through their heads after they were asleep:** *what's on the top?*
 - **He'd been so worried about what they'd think:** *boys can't very well be apprenticed in the end.*
 
+## short:
+
+- **The wheel would've made them hungry:** *it falls through between them.*
+- **There was a picture of it right on the can:** *you've just got to know where to push.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
