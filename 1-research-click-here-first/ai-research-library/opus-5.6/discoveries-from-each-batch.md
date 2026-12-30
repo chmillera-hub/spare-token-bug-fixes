@@ -12575,6 +12575,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That's nice. You've called me Éponine:** *I don't want your money.*
 - **It's no matter:** *That wasn't me.*
 
+## five clean glasses and a box that's tied with a bootlace:
+
+- **Have you tried a succulent?:** *You could see the lamps.*
+- **Don't open this one by yourself:** *Didn't wipe his after.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
