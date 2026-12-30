@@ -10697,6 +10697,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **They were giving a test for it and the one who'd have got top marks was out in the corridor:** *is it about this?*
 
+## short:
+
+- **What do you want to give him money for?:** *there was a hungry person and there was some meat and now there isn't either one.*
+- **They've each got a quarter of her and nobody's got the page that goes next:** *do how she went.*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
