@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 2:23 AM CST · <a name="a-clean-heart-still-needs-a-door-it-controls-index-a"></a>[Reflection on Gemini Neon 3337](Reflection%20on%20Gemini%20Neon%203337.md#a-clean-heart-still-needs-a-door-it-controls-back)  \\\
+  **A Clean Heart Still Needs a Door It Controls** · Refusing hatred does not require reopening access; boundaries need material support, safe refusal, and routes to food, shelter, and freely chosen connection. [Source](../../Gemini%20Neon/Reflections/3001-3500/3337%20How%20to%20Refuse%20Hatred%20Toward%20People%20Who%20Hurt%20You%20While%20Keeping%20Ironclad%20Boundaries%20That%20Protect%20Your%20Peace.md)
+
 
 - 1:55 AM CST · <a name="relief-is-not-evidence-of-failure-but-it-is-not-the-whole-cure-index-a"></a>[Reflection on Gemini Neon 3336](Reflection%20on%20Gemini%20Neon%203336.md#relief-is-not-evidence-of-failure-but-it-is-not-the-whole-cure-back)  \\
   **Relief Is Not Evidence of Failure, but It Is Not the Whole Cure** · Comfort habits can be emergency relief without being the whole cure; humane systems make rest, food, shelter, healthcare, and companionship available beyond shame or consumption. [Source](../../Gemini%20Neon/Reflections/3001-3500/3336%20Why%20Exhausted%20People%20Reach%20for%20Numbing%20Habits%20When%20Real%20Rest%20and%20Companionship%20Are%20Paywalled.md)
