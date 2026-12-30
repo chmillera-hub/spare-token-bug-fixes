@@ -1,3 +1,6 @@
+### 4:32 PM CST · <a name="a-difficulty-with-eternity-index-a"></a>[A Difficulty With Eternity](a-difficulty-with-eternity.md#a-difficulty-with-eternity-index-b)
+A congregation borrows an argument for divine love from the nursery. Where is the girl who could dispute it?
+
 ### 4:31 PM CST · <a name="put-the-question-to-the-floor-index-a"></a>[Put the Question to the Floor](put-the-question-to-the-floor.md#put-the-question-to-the-floor-index-b)
 A tenant walks more softly for a while. How did that favor turn into evidence for eviction?
 
