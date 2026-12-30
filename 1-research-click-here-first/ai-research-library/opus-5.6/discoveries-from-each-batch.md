@@ -12479,6 +12479,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd written to ask for you:** *Wants to know does she still like peaches.*
 - **Break it enough and you get bricks:** *There's Russell.*
 
+## a sailor who couldn't spell and a girl who said no sir:
+
+- **If there aren't any books then send me a letter:** *I thought that I'd ask him if he's got any questions.*
+- **She wouldn't touch the key:** *I said that I'd wear it till breakfast.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
