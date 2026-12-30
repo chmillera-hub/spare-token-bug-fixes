@@ -1,3 +1,6 @@
+### 5:26 PM CST · <a name="too-good-for-the-best-chair-index-a"></a>[Too Good for the Best Chair](too-good-for-the-best-chair.md#too-good-for-the-best-chair-index-b)
+A guest drops in without warning to spare a relative the expense of getting ready. Who got to look forward to the visit?
+
 ### 5:24 PM CST · <a name="could-i-give-it-all-away-index-a"></a>[Could I Give It All Away?](could-i-give-it-all-away.md#could-i-give-it-all-away-index-b)
 A vow of poverty, a daily gift and the cost of a room for somebody who might come back.
 
