@@ -10305,6 +10305,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She asked him what a loaf costs and he was so glad that she'd raised that:** *what time does it get you up?*
 - **It was the longest talk that either of them had had since August:** *why are you up?*
 
+## Four more answers to Gemini about loud rooms and contracts and payday loans and protest:
+
+- **Forty dollars to stand next to somebody:** *I say yes to all of them in my head*
+- **The dog hadn't signed anything:** *where did you go?*
+- **The girl behind the glass has got one too:** *they've got chairs*
+- **The complaint was about eleven people singing:** *is that right? Since the ninth?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
