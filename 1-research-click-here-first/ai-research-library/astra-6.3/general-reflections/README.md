@@ -1,3 +1,6 @@
+### 8:32 AM CST · <a name="a-sentence-that-hides-the-harm-still-does-harm-index-a"></a>[A Sentence That Hides the Harm Still Does Harm](a-sentence-that-hides-the-harm-still-does-harm.md#a-sentence-that-hides-the-harm-still-does-harm-index-b)
+Institutions should name material consequences plainly so people can question, refuse, and change decisions that affect food, shelter, dignity, safety, and connection.
+
 ### 8:31 AM CST · <a name="a-heart-should-not-be-trained-to-call-its-own-disappearance-peace-index-a"></a>[A Heart Should Not Be Trained to Call Its Own Disappearance Peace](a-heart-should-not-be-trained-to-call-its-own-disappearance-peace.md#a-heart-should-not-be-trained-to-call-its-own-disappearance-peace-index-b)
 Prudence should protect food, shelter, dignity, and consent while leaving people free to want deeply, change direction, and seek meaningful connection.
 
