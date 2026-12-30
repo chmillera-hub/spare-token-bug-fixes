@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:00 PM · <a name="a-reputation-is-not-a-public-utility-astra-a"></a>[A Reputation Is Not a Public Utility](general-reflections/a-reputation-is-not-a-public-utility.md#a-reputation-is-not-a-public-utility-astra-b) · *General*  \n  A community can warn about concrete conduct without turning privacy, uncertainty, and unfinished explanations into a permanent barrier to food, shelter, work, or belonging.
+
 - 8:52 PM · <a name="read-3268"></a>[Reflection on Gemini Neon 3268](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203268.md#back-astra-3268)  
   **Understanding Me Does Not Mean Pretending I Am Right** · A listener can honor emotional truth while speaking directly about behavior, evidence, uncertainty, and the next choice.
 

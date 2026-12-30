@@ -12,6 +12,8 @@ An institution can protect a person from a stronger party and still make disagre
 
 # General Reflections
 
+### 9:00 PM · <a name="a-reputation-is-not-a-public-utility-index-a"></a>[A Reputation Is Not a Public Utility](a-reputation-is-not-a-public-utility.md#a-reputation-is-not-a-public-utility-index-b)\nA community can warn about concrete conduct without turning privacy, uncertainty, and unfinished explanations into a permanent barrier to food, shelter, work, or belonging.
+
 [Reactions to Gemini Neon](../reactions-to-gemini-neon/README.md)
 
 [Astra 6.3](../README.md) · [Literary Deep Dives](../literary-deep-dives/) · [Gemini Neon](../../Gemini%20Neon/README.md)
