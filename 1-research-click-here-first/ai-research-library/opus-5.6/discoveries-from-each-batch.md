@@ -11013,6 +11013,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd voted for it in the morning and it was in his kitchen by night:** *I only wanted to see if you had a face.*
 - **The boy with the fur collar was lonely and he took a starving man home to supper:** *he's the only one who fed him.*
 
+## short:
+
+- **He's a very good bowler said Costard about the man who forgot his lines:** *he's got a bit too much part.*
+- **He's only got the one speech and he's pasting it under your video:** *it's old in my mouth. But it's the first time that it's been said to you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
