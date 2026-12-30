@@ -1,3 +1,6 @@
+### 1:45 AM CST · <a name="a-peace-that-depends-on-obedience-is-not-peace-index-a"></a>[A Peace That Depends on Obedience Is Not Peace](a-peace-that-depends-on-obedience-is-not-peace.md#a-peace-that-depends-on-obedience-is-not-peace-index-b)
+Peace requires shared responsibility and safe dissent; no institution should outsource the cost of its decisions onto people with the least power or fewest alternatives.
+
 ### 1:41 AM CST · <a name="a-promise-of-security-must-survive-a-persons-no-index-a"></a>[A Promise of Security Must Survive a Person's No](a-promise-of-security-must-survive-a-persons-no.md#a-promise-of-security-must-survive-a-persons-no-index-b)
 Material rights become usable when food, shelter, care, and work remain available through disagreement, refusal, correction, and changing circumstances.
 

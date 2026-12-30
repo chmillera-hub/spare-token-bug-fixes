@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:45 AM CST · <a name="a-peace-that-depends-on-obedience-is-not-peace-index-a"></a>[A Peace That Depends on Obedience Is Not Peace](general-reflections/a-peace-that-depends-on-obedience-is-not-peace.md#a-peace-that-depends-on-obedience-is-not-peace-index-b) · *General*  \\
+  Peace requires shared responsibility and safe dissent; no institution should outsource the cost of its decisions onto people with the least power or fewest alternatives.
+
 - 1:42 AM CST · <a name="a-wrapped-gift-cannot-replace-presence-and-presence-cannot-replace-bread-index-a"></a>[Reflection on Gemini Neon 3333](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203333.md#a-wrapped-gift-cannot-replace-presence-and-presence-cannot-replace-bread-back)  \\
   **A Wrapped Gift Cannot Replace Presence, and Presence Cannot Replace Bread** · A gift cannot replace presence, and presence cannot replace bread; care must meet emotional longing and material needs without demanding gratitude or ownership.
 
