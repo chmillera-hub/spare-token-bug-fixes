@@ -11068,6 +11068,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was going to send back the bread and his roommate grabbed it:** *he had it in his bones that somebody's aunt was going to turn up.*
 - **It says that everybody's got a right to rest:** *he never gave her one.*
 
+## short:
+
+- **She was about to tell the king that it's the same sun:** *it's the about to that I love.*
+- **His father asked him the way to his own house and he sent him around in a circle:** *you say it to somebody that you've stopped to ask the way.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
