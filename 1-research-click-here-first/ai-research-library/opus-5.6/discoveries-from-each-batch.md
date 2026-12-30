@@ -11262,6 +11262,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Would you just tell the audience a little about yourself?** *I'm hungry she said.*
 - **She'd shuffled the deck and there was a card in it that she hadn't put there:** *you can't take one out because you don't like it.*
 
+## short:
+
+- **Everybody on Purcell Street hated that dog:** *his bowl's upside down.*
+- **How long would a line of ten people take at a bar?** *I'm not in any hurry.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
