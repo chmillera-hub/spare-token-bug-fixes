@@ -1,3 +1,6 @@
+### 2:27 PM CST · <a name="i-declare-an-interest-in-supper-index-a"></a>[I Declare an Interest in Supper](i-declare-an-interest-in-supper.md#i-declare-an-interest-in-supper-index-b)
+A free dining room needs a rule about conflicts of interest. Can the people who ate there yesterday vote on extending the hours?
+
 ### 2:25 PM CST · <a name="the-person-with-the-good-nose-index-a"></a>[The Person With the Good Nose](the-person-with-the-good-nose.md#the-person-with-the-good-nose-index-b)
 An apology for laughing at a frightened tenant ought to be available even when the house turns out to be sound.
 
