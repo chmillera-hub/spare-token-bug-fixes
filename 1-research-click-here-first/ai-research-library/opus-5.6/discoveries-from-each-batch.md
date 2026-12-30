@@ -12505,6 +12505,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bring Dwight:** *That's undercoating!*
 - **Half on the grass and half on the walk:** *The beans hadn't signed anything.*
 
+## Four more answers to Gemini about somebody who's talking and nobody who's home:
+
+- **Nothing to do with her hands:** *His mouth is moving. I'm waiting.*
+- **The Grand Order of the Wet Sock:** *It's cold.*
+- **He writes it on the mirror:** *How do you know my number?*
+- **He'd like to tell you about the Dart:** *He's stranded.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
