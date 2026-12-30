@@ -1,3 +1,6 @@
+### 5:19 PM CST · <a name="has-anybody-checked-on-the-puzzle-index-a"></a>[Has Anybody Checked on the Puzzle?](has-anybody-checked-on-the-puzzle.md#has-anybody-checked-on-the-puzzle-index-b)
+The family expert is having trouble with a favorite game. How did breakfast become an examination for the right to keep a house?
+
 ### 5:17 PM CST · <a name="tell-me-everything-index-a"></a>[Tell Me Everything](tell-me-everything.md#tell-me-everything-index-b)
 A friend wants the full story of a promising evening. If things go as well as I hope, the people on either end of that confidence will meet.
 
