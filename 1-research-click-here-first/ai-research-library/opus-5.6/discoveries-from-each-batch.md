@@ -11866,6 +11866,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The yellow one means fog:** *I just didn't want to have to have a face on.*
 - **There was an elephant at the wedding:** *what kind of a hat?*
 
+## Four more answers to Gemini about what you can hear if you listen:
+
+- **The chair:** *are there any others?*
+- **You said hello a little flat:** *there she is.*
+- **This month it was a doorknob:** *what's this open?*
+- **The weather on Main Street:** *I'd say that it's clearing.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
