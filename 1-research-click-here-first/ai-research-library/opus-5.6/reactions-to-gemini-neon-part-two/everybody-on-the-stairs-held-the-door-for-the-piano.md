@@ -14,7 +14,7 @@ They were wonderful about it and I'd like to say that first because I was one of
 
 A door had opened on every floor. Somebody had run down to move a bicycle. There was a Mrs Kaplan on the second who'd got hold of a lamp so that nothing would knock it. "Oh be *careful*" she said. "Oh mind her corner. Oh isn't she *beautiful.*" A man on the third held back the fire door with his whole body and he was there for eleven minutes. Children had been let stay up on the banisters because you don't see that every day. And everybody'd gone quiet as she went by as if it was a bride.
 
-The girl belonged to a girl on the fifth who'd won something and she'd play for a bit in the evenings and people used to leave their windows up. "It's got a whole world in it" said Mr Pruitt from 3B. "Just think. There's nothing that you couldn't play on that."
+The piano belonged to a girl on the fifth who'd won something and she'd play for a bit in the evenings and people used to leave their windows up. "It's got a whole world in it" said Mr Pruitt from 3B. "Just think. There's nothing that you couldn't play on that."
 
 The piano had got stuck on the turn at the fourth floor and you could hear somebody breathing.
 
