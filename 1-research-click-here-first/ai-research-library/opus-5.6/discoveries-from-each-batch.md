@@ -10499,6 +10499,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Wishing that I was more like that one over there at ten past four in the morning:** *haply I think on thee.*
 - **Nobody's ever been asked what he did to deserve a jury:** *it's the thing that you're not asked about.*
 
+## a green shirt and a second call:
+
+- **An old lady said that she liked his shirt in 2009 and he's got it yet:** *it brings out your eyes.*
+- **So who do you call when it's the ringing that went wrong:** *did you get to say it?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
