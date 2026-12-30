@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 0:37 AM CST · <a name="read-3322"></a>[Reflection on Gemini Neon 3322](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203322.md#kindness-must-leave-people-with-more-choice-back)  \\n  **Kindness Must Leave People With More Choice** · Unwatched kindness matters when it preserves choice, avoids emotional debt, and accompanies structural changes to food, shelter, and connection.
+
 - 0:37 AM CST · <a name="a-rule-is-not-just-when-it-erases-the-person-astra-a"></a>[A Rule Is Not Just When It Erases the Person](general-reflections/a-rule-is-not-just-when-it-erases-the-person.md#a-rule-is-not-just-when-it-erases-the-person-astra-b) · *General*  \\n  Rules are fair when they preserve purpose, review unequal costs, and leave people food, shelter, dignity, and ground to stand on.
 
 - 0:37 AM CST · <a name="read-3321"></a>[Reflection on Gemini Neon 3321](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203321.md#belonging-must-make-room-for-voice-and-refusal-back)  \\n  **Belonging Must Make Room for Voice and Refusal** · A full personality needs room for curiosity and boundaries; belonging is mutual when voice, quiet, difference, and no can coexist.
