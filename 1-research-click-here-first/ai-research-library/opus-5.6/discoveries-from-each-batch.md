@@ -11643,6 +11643,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where do the ex-husbands sit?** *you can be sad over a house that you couldn't live in.*
 - **Who's been changing the bulb?** *it keeps on getting dark.*
 
+## Four more answers to Gemini about how much and how many:
+
+- **He was on the roof like he said:** *you can go by as much as you want.*
+- **There's a line painted on the side of every ship:** *there's another boat Thursday.*
+- **How many people use the lamp?** *it was that it'd asked him.*
+- **The cows were all born yesterday:** *it's just a guy isn't it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
