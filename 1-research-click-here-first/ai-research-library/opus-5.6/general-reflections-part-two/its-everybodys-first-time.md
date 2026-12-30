@@ -40,7 +40,7 @@ I'd look out for that and there's a lot of money in it.
 
 There's always somebody who'll tell you that he's been here a hundred times and he's got a very calm voice and he's got a seven-step thing. If your husband's died then he'll send you a binder and I went to see one when I was laid off myself. It was called *outplacement* and they'd paid for it and there was a man in a vest who said that this was a *journey* and that he'd walked it with thousands. I asked him if he'd ever been let go and he said no.
 
-And there's the kind who've got you signing and that's when they like you. It's your first house or it's your first time in court or your first time in a hospital with your boy and you don't know what you're supposed to ask. The man with the tabs's done it eleven times since breakfast and he knows that you don't know. He's got it all marked with little yellow tabs and he says "this is just standard." You've got your good blouse on. And you say thank you because you don't want for him to find out that it's your first time.
+And there's the kind who've got you signing and that's when they like you. It's your first house or it's your first time in court or your first time in a hospital with your boy and you don't know what you're supposed to ask. The man with the tabs has done it eleven times since breakfast and he knows that you don't know. He's got it all marked with little yellow tabs and he says "this is just standard." You've got your good blouse on. And you say thank you because you don't want for him to find out that it's your first time.
 
 He knows honey and that's why there are tabs.
 
