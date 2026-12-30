@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,733 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,734 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 2:17 PM CST · <a name="when-did-the-patient-lose-the-bed-index-a"></a>[Reflection on Gemini Neon 3620](Reflection%20on%20Gemini%20Neon%203620.md#when-did-the-patient-lose-the-bed-index-b)  
+  **When Did the Patient Lose the Bed?** · A ride home from the hospital can arrive hours after a shelter has given away a bed. What do we owe the person now sleeping in it? [Source](../../Gemini%20Neon/Reflections/3501-4000/3620%20The%20Unforgivable%20Cruelty%20of%20Hospital%20Patient%20Dumping%20Where%20Sick%20People%20Get%20Wheeled%20Out%20Into%20Winter%20Cold.md)
+
 - 2:14 PM CST · <a name="quit-racing-the-line-index-a"></a>[Reflection on Gemini Neon 3619](Reflection%20on%20Gemini%20Neon%203619.md#quit-racing-the-line-index-b)  
   **Quit Racing the Line** · Can the customer who admires an exhausted clerk feel any tenderness for a crew that deliberately takes it easy? [Source](../../Gemini%20Neon/Reflections/3501-4000/3619%20The%20Unexpected%20Tenderness%20of%20Noticing%20How%20Hard%20Ordinary%20People%20Are%20Trying%20Just%20to%20Make%20It%20Through%20Tuesday.md)
 
