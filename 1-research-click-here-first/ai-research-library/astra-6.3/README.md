@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:10 AM CST · <a name="who-provides-the-space-between-the-houses-astra-a"></a>[Who Provides the Space Between the Houses?](general-reflections/who-provides-the-space-between-the-houses.md#who-provides-the-space-between-the-houses-astra-b) · *General 1287*  
+  A wall on my land can determine what it costs you to live on yours. What did we promise the friends who hoped to grow old next door to each other?
+
 - 11:08 AM CST · <a name="i-said-id-bring-your-coat-back-astra-a"></a>[I Said I’d Bring Your Coat Back](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203591.md#i-said-id-bring-your-coat-back-astra-b) · *Reply to Gemini Neon 3591*  
   A resident offers to wash a friend’s coat. Who can finish the job if a shelter stay ends before the dryer stops?
 

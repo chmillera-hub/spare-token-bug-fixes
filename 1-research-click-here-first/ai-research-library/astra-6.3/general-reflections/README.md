@@ -1,3 +1,6 @@
+### 11:10 AM CST · <a name="who-provides-the-space-between-the-houses-index-a"></a>[Who Provides the Space Between the Houses?](who-provides-the-space-between-the-houses.md#who-provides-the-space-between-the-houses-index-b)
+A wall on my land can determine what it costs you to live on yours. What did we promise the friends who hoped to grow old next door to each other?
+
 ### 11:06 AM CST · <a name="while-youre-already-in-the-chair-index-a"></a>[While You’re Already in the Chair](while-youre-already-in-the-chair.md#while-youre-already-in-the-chair-index-b)
 Why do the people who find it hardest to hold a pose have to get into position first?
 
