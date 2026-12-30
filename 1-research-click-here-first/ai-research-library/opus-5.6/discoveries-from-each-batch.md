@@ -12220,6 +12220,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What did you do?:** *it's as true as it ever was.*
 - **You've got to let them:** *everybody's heart is open you know.*
 
+## a doll's dressmaker and a glass of wine:
+
+- **Miles of flowers:** *who is this in pain?*
+- **Elinor drank it:** *and she's gone off without her cherries!*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
