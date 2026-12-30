@@ -32,7 +32,7 @@ There's a wall and there are only about six blocks in the whole city where someb
 
 He is and he's got his back up against it. The agent's the one who tells the nice street that it'll be ruined and he's the one who tells you that it's taken. The agent will make it off of you because you've got no place else to go and he's the *reason* you've got no place else to go. And then he takes out his handkerchief and he's got the nerve to say that it's prejudice and it's a pity.
 
-It wasn't that he hated anybody. I'd almost sooner that he did and it was thirteen percent because you can get tired of hating.
+It wasn't that he hated anybody. I'd almost sooner that he did because a man can get tired of hating. It was thirteen percent.
 
 There was a man who went around with a notebook and wrote it all up and he called it *systematic robbery.* That was in 1890. The man with the notebook had thought that it was on its way out! He says so and he says that its time had about come.
 
