@@ -1,3 +1,6 @@
+### 2:23 PM CST · <a name="will-you-save-my-place-index-a"></a>[Will You Save My Place?](will-you-save-my-place.md#will-you-save-my-place-index-b)
+How much of a trip to the toilet should a person have to explain to keep a place in line for free groceries?
+
 ### 2:20 PM CST · <a name="whatever-you-want-index-a"></a>[Whatever You Want](whatever-you-want.md#whatever-you-want-index-b)
 I miss being talked into things. What if both friends want the pleasure of going along?
 
