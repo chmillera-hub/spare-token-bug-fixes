@@ -10735,6 +10735,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody had told Friar John what was in the letter:** *you can only ever go at the speed of what you've been told.*
 - **There are nine thousand shows and she's been looking for one since eight o'clock:** *she's been holding up a backpack since April.*
 
+## short:
+
+- **Madame Magloire never said a word and it nearly choked her:** *iron's got a taste.*
+- **There are heel marks on Mr Hobbs's high stool and he won't have them painted over:** *is that what that is?*
+
 ## The Minister's cat has got nine lives and everybody says which one they are on:
 
 - **Round ninety-five:** *you've got to say which one you're on. The only thing that you weren't allowed to say was that the last one had been a waste.*
