@@ -1,3 +1,6 @@
+### 3:49 PM CST · <a name="a-public-with-opinions-about-frogs-index-a"></a>[A Public With Opinions About Frogs](a-public-with-opinions-about-frogs.md#a-public-with-opinions-about-frogs-index-b)
+A difficult word comes home from school. A student would like to trade a little of a parent’s admiration for a good argument.
+
 ### 3:47 PM CST · <a name="how-far-up-into-the-sky-does-my-breakfast-table-go-index-a"></a>[How Far Up Into the Sky Does My Breakfast Table Go?](how-far-up-into-the-sky-does-my-breakfast-table-go.md#how-far-up-into-the-sky-does-my-breakfast-table-go-index-b)
 A builder can save a neighbor’s winter sun by giving up a floor of apartments. Who speaks for the people who might live upstairs?
 
