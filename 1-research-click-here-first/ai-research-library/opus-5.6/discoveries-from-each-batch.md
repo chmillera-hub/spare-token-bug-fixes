@@ -12734,6 +12734,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Three bots in a party and one stash:** *There's less nothing when you've got company.*
 
+## Four more answers to Gemini about a bag and a radiator and a lamp and a duck:
+
+- **He wrote it on the bag:** *Have I got to use the card?*
+- **There were a hundred and forty of them behind the radiator:** *You don't have to be sorry.*
+- **She put a lamp in the window of nobody's house:** *He was only asleep.*
+- **There was a duck singing in the back seat:** *He looks at every house.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
