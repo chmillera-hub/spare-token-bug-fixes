@@ -1,3 +1,6 @@
+### 2:30 PM CST · <a name="the-last-trip-in-the-truck-index-a"></a>[The Last Trip in the Truck](the-last-trip-in-the-truck.md#the-last-trip-in-the-truck-index-b)
+The bed is in the apartment before the tenant moves in. A memorial has succeeded. Who will remember with me when the deliveries stop?
+
 ### 2:27 PM CST · <a name="i-declare-an-interest-in-supper-index-a"></a>[I Declare an Interest in Supper](i-declare-an-interest-in-supper.md#i-declare-an-interest-in-supper-index-b)
 A free dining room needs a rule about conflicts of interest. Can the people who ate there yesterday vote on extending the hours?
 
