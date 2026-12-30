@@ -11530,6 +11530,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He tells everybody that they can't be here till Thursday:** *it might be Wednesday. It could be Wednesday night.*
 - **Everybody went to look at the man who was looking at the deer:** *it's just that it's ten feet.*
 
+## the one where he looks over his shoulder:
+
+- **Round one hundred and one:** *it's the one that says somebody's going to say something.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
