@@ -12281,6 +12281,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where to?:** *I'd like to go back in.*
 - **You weren't here:** *then who made the biscuits?*
 
+## Four more answers to Gemini about people who found out that it wasn't only them:
+
+- **Not the bird:** *I never did like this house.*
+- **The stain at 2B:** *it's the best tenant he's got.*
+- **Where the wire stops:** *it stops at you.*
+- **Stay on the line:** *somebody who asked.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
