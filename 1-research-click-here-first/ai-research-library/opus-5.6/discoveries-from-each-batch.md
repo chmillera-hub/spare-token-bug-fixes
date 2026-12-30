@@ -12439,6 +12439,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The first one you can't make:** *I'd thought that she didn't need one.*
 - **They're on the edge of their seats:** *I wouldn't wait for the replay.*
 
+## a letter to a wife and a pile of rolls:
+
+- **To whoever's married to him:** *I only wanted you to know about the bird.*
+- **Bread in the wardrobe:** *Is that the lunch lady?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
