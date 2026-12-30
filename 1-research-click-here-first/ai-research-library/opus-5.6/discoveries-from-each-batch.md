@@ -11937,6 +11937,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He went on patting him the whole time:** *yes. I thought so.*
 - **He's only a child about money:** *I only look at which way.*
 
+## short:
+
+- **There's a young man in back of him:** *they never believe me.*
+- **Somebody stole Barnes's gander at Henley:** *all right ma'am.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
