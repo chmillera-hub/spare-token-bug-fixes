@@ -10949,6 +10949,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Does the colonel treat you well said the man on the horse:** *he gives me enough such as it is.*
 - **I always figured that the sun was loud:** *you're really loud today.*
 
+## short:
+
+- **She said goodnight to a man who was looking for her in Moscow:** *she's the only one of the two who had the right house.*
+- **He turned the crown down three times and slower every time:** *I'd like it very much. I've been looking at it for ten minutes.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
