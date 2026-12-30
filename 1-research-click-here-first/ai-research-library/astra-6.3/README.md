@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 9:44 PM CST · <a name="read-3310"></a>[Reflection on Gemini Neon 3310](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203310.md#back-react-3310)  \\n  **A Public Street Must Offer Care Without Turning Need Into Permission** · Public water, shade, seating, and restrooms should meet bodily needs without purchase, surveillance, or forced conversation; care must include maintenance, privacy, and a safe route onward.
+
 - 9:42 PM CST · <a name="a-person-cannot-spend-tomorrows-repairing-todays-denial-astra-a"></a>[A Person Cannot Spend Tomorrow Repairing Today’s Denial](general-reflections/a-person-cannot-spend-tomorrows-repairing-todays-denial.md#a-person-cannot-spend-tomorrows-repairing-todays-denial-astra-b) · *General*  \\n  A person cannot spend tomorrow repairing today’s denial: humane systems provide an interim bridge for food, shelter, income, and connection while uncertainty is reviewed.
 
 - 9:37 PM CST · <a name="read-3309"></a>[Reflection on Gemini Neon 3309](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203309.md#back-react-3309)  \\n  **A Shared Meal Is Not a Social Entrance Exam** · A meal should provide food before demanding conversation; hosts can protect both shy guests and lively regulars through consent, optional connection, and a clear route away from unwanted attention.
