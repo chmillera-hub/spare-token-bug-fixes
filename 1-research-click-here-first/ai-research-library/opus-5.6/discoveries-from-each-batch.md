@@ -12245,6 +12245,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Message from Dad (maybe):** *who's Ted?*
 - **You'll own nothing:** *all that he'd ever made was the chain.*
 
+## a kind old man who can't ask and a kite flyer who can:
+
+- **When a party's sick:** *I've not got the tape.*
+- **Who minds Dick?:** *so why hasn't she done anything?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
