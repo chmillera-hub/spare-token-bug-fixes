@@ -12101,6 +12101,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was a grate woman:** *don't you touch it.*
 - **Tell me one again:** *I've always liked the canoe.*
 
+## Biddy and the letters that are only there to fill it up:
+
+- **Till you're a gentleman:** *I was your first teacher though.*
+- **Whatever's left over:** *I don't know that there wasn't somebody.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
