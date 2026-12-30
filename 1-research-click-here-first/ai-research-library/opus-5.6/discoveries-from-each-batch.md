@@ -10237,6 +10237,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She said that the duchesses' dresses were beautiful and that it was only lonesome because she'd been by herself:** *I'd yelled something intelligent*
 - **There were nine languages on that staircase and not one of them had the word for what they'd done:** *you can't rob a landing*
 
+## a drop of water and a wrong name on a picture:
+
+- **He said that he was like one drop of water looking for another one in the sea:** *there's nothing so lonely as being welcomed by mistake*
+- **Nobody in the village knew why she'd got a wrong name on the picture so they'd each of them made up a reason:** *I wasn't on the list*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
