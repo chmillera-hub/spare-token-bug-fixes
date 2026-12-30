@@ -12791,6 +12791,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The word alone is in there sixteen times:** *What's keeping you up?*
 
+## a piece of mane and a brass jar:
+
+- **He'd smoothed a piece of the horse's hair over to the right side:** *Do you know what they fought about?*
+- **She'd like to see the scale please:** *What's one of them?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
