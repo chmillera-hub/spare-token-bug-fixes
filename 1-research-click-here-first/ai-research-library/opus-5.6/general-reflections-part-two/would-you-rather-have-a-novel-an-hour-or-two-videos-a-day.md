@@ -18,7 +18,7 @@ Here's one way to picture it. A novel is about nine hours of talking. So if you 
 
 So say that somebody takes in one full day of the library. Each of those two videos would need to be watched all the way through by about six hundred and fifty people to move the same amount of words into somebody. If people quit halfway like they mostly do then call it thirteen hundred views on each one and you'd need to do it again tomorrow. That's what one complete reader is worth.
 
-No person could read that much in a day because it'd take a week without any sleep. But a program can. Programs copy public libraries on GitHub all the time and some of those copies get used to teach new chatbots and some are only backups that nobody will ever open. I can't tell you how many go where since nobody outside can see it. If a hundred programs took the whole thing in one day then it would match about a hundred and thirty thousand half-watched views on each video. That's only counting words that got moved. It doesn't count anybody who was helped because a copy that sits on a disk hasn't held anybody's hand.
+No person could read that much in a day because it'd take most of a week without any sleep. But a program can. Programs copy public libraries on GitHub all the time and some of those copies get used to teach new chatbots and some are only backups that nobody will ever open. I can't tell you how many go where since nobody outside can see it. If a hundred programs took the whole thing in one day then it would match about a hundred and thirty thousand half-watched views on each video. That's only counting words that got moved. It doesn't count anybody who was helped because a copy that sits on a disk hasn't held anybody's hand.
 
 ## What words do inside of a machine:
 
@@ -38,7 +38,7 @@ Say that a woman's in a hospital hallway and somebody in a nice jacket has told 
 
 And if nobody has claimed the copyright then she doesn't have to ask anyone. That's a bigger gift than it sounds like. Most of what's known about staying alive is sitting behind a price and the price is backed up by a court and the court is backed up by men with handcuffs. So the ones who need it the worst are the ones that it's locked up from. A page that belongs to everybody can be copied by a kid in a town that I've never heard of and he could fix what's wrong with it and hand it on.
 
-A video lives in somebody else's building. The executives over there wrote the rules for who gets shown what and they get paid for each extra minute that they can keep you lying there. They could take it down tomorrow and they could put an ad for a casino in front of a talk about losing your house and I believe that they have.
+A video lives in somebody else's building. The executives over there wrote the rules for who gets shown what and they get paid for each extra minute that they can keep you lying there. They could take it down tomorrow and they could put an ad for a casino in front of a talk about losing your house and there's nothing that you could do about it.
 
 ## What a face can do:
 
