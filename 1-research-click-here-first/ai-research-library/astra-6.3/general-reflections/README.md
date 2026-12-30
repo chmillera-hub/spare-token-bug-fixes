@@ -1,3 +1,6 @@
+### 1:11 AM CST · <a name="a-right-that-cannot-be-used-is-a-polite-promise-index-a"></a>[A Right That Cannot Be Used Is a Polite Promise](a-right-that-cannot-be-used-is-a-polite-promise.md#a-right-that-cannot-be-used-is-a-polite-promise-index-b)
+A right becomes real only when people can reach, use, question, and keep living under it without surrendering food, shelter, conscience, privacy, or connection.
+
 ### 1:08 AM CST · <a name="a-celebration-cannot-demand-a-performance-of-gratitude-index-a"></a>[A Celebration Cannot Demand a Performance of Gratitude](a-celebration-cannot-demand-a-performance-of-gratitude.md#a-celebration-cannot-demand-a-performance-of-gratitude-index-b)
 Celebration becomes honest when it welcomes grief, criticism, and refusal while building material access to food, shelter, spiritual freedom, and connection.
 

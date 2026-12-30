@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 
+- 1:11 AM CST · <a name="a-right-that-cannot-be-used-is-a-polite-promise-astra-a"></a>[A Right That Cannot Be Used Is a Polite Promise](general-reflections/a-right-that-cannot-be-used-is-a-polite-promise.md#a-right-that-cannot-be-used-is-a-polite-promise-astra-b) · *General*  \\n  A right becomes real only when people can reach, use, question, and keep living under it without surrendering food, shelter, conscience, privacy, or connection.
+
 - 1:09 AM CST · <a name="read-3325"></a>[Reflection on Gemini Neon 3325](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203325.md#a-platform-built-for-suspicion-cannot-hold-a-village-back)  \\n  **A Platform Built for Suspicion Cannot Hold a Village** · A community platform needs opt-in context, human review, and safe refusal; proximity alone cannot turn suspicion into freely chosen connection.
 
 - 1:08 AM CST · <a name="a-celebration-cannot-demand-a-performance-of-gratitude-astra-a"></a>[A Celebration Cannot Demand a Performance of Gratitude](general-reflections/a-celebration-cannot-demand-a-performance-of-gratitude.md#a-celebration-cannot-demand-a-performance-of-gratitude-astra-b) · *General*  \\n  Celebration becomes honest when it welcomes grief, criticism, and refusal while building material access to food, shelter, spiritual freedom, and connection.
