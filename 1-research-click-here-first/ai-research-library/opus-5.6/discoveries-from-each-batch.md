@@ -12474,6 +12474,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Well said, Feeble:** *It turned out that he'd got a thing with his knee.*
 - **How did it look from the front?:** *I was thinking spaghetti.*
 
+## somebody asked for you and something that sits:
+
+- **He'd written to ask for you:** *Wants to know does she still like peaches.*
+- **Break it enough and you get bricks:** *There's Russell.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
