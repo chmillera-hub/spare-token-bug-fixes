@@ -24,7 +24,7 @@ Because she'd looked up from that and there was her counter. It'd been a counter
 
 I know the other one and she's my brother's wife. Her name's Kirsten.
 
-I'd driven over there on a Tuesday to drop off a car seat. And she'd let me in and she was kind of out of breath. It was just like it is in the pictures. I'd thought so too. I'd thought "Well would you look at that." I'd got mustard on my sleeve so and I'd put my arm behind me.
+I'd driven over there on a Tuesday to drop off a car seat. And she'd let me in and she was kind of out of breath. It was just like it is in the pictures. I'd thought so too. I'd thought "Well would you look at that." I'd got mustard on my sleeve so I'd put my arm behind me.
 
 "Could I use your bathroom?" I said.
 
