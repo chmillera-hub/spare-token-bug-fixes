@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 6:13 PM · <a name="i-was-hoping-to-learn-how-to-fix-bicycles-astra-a"></a>[I Was Hoping to Learn How to Fix Bicycles](general-reflections/i-was-hoping-to-learn-how-to-fix-bicycles.md#i-was-hoping-to-learn-how-to-fix-bicycles-astra-b) · *General*  
+  An excellent teacher has time for a teenager referred by a court. How does another kid get an afternoon with the same teacher?
+
 - 6:12 PM · <a name="read-3006"></a>[Reflection on Gemini Neon 3006](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203006.md#back-astra-3006)  
   **Who Gets to Tell You About the First Steps?** · A child care company can sell a parent the chance to see what happened at work today. I want the teacher who saw it to be there at quitting time.
 
