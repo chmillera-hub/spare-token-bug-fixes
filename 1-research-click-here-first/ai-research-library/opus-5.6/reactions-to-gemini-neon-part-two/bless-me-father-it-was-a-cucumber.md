@@ -44,7 +44,7 @@ He'd got to thinking about it at night. *Who told them that it was theirs?*
 
 I can tell you that and it was on the television. They ran a commercial a long time ago with a man in feathers and he'd got one tear going down and it said that people start pollution and that people can stop it. Everybody remembers him because they'd cried right along with him. So nobody'd read what it said at the end about who had paid for that. It was the bottle people and it was the can people. There'd been a law about to go through that would've made them take every one of those bottles *back.* So they'd got together and they passed around a hat and they'd bought that man a tear.
 
-He wasn't even an Indian and he was from Louisiana.
+He was an actor and his mother and father were from Italy.
 
 They'd looked at a mountain that they were making and they'd thought *Where can I put this?* And somebody'd said "Put it in Dolores."
 
