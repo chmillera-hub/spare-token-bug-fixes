@@ -34,7 +34,7 @@ And they tell him no. The lord and his friends all say it at once and they've go
 
 That's why your family doesn't visit they say because you keep on with this about pots and that's why your wife's been crying and they're very kind to him about it. The lord and his friends are so *sorry* for him. They've got nineteen people and a bowl of rose water and an entire house on their side and he's got fourteen pence.
 
-Christopher Sly holds out for longer than I would have. Then you can hear it go. He says that he isn't asleep because he can see and hear and there's something that smells sweet and the bed's soft. So it must be so. Christopher Sly's a lord and he isn't Christopher Sly after all and he asks to have his wife in.
+Christopher Sly holds out for longer than I would have. Then you can hear it go. He says that he isn't asleep because he can see and hear and there's something that smells sweet and the bed's soft. So it must be so. So he must be a lord and he can't be Christopher Sly after all and he asks to have his wife in.
 
 There's a word for that now but I don't care for it because people throw it about. I'd only like to say what it is that's been done. There was a person who knew one thing for certain which was who he was and he'd got it from his father and from a bear. And some people with a great deal of money thought that it would be *funny* if he didn't.
 
