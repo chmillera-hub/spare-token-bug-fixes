@@ -12632,6 +12632,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Zero point zero:** *It's got to be there before they turn it on.*
 
+## a woman who laughs at her husband and a man with gloves on:
+
+- **Mr. Palmer is so droll:** *As they must live together.*
+- **Hot trash:** *There isn't any yes pile.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
