@@ -12045,6 +12045,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He let him have it:** *I guess it was.*
 - **Nine holes in it:** *there's one to go.*
 
+## Four more answers to Gemini about waiting and who has got you waiting:
+
+- **The envelope on the refrigerator:** *I hope that it's rabbit.*
+- **Miss Loomis wouldn't sit:** *I asked you what it's for.*
+- **The cold sandwich:** *oh that's terrible.*
+- **Your call is important:** *what do you do for the flute?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
