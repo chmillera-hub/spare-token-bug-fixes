@@ -1,3 +1,6 @@
+### 3:21 AM CST · <a name="security-is-a-relationship-not-a-lock-index-a"></a>[Security Is a Relationship, Not a Lock](security-is-a-relationship-not-a-lock.md#security-is-a-relationship-not-a-lock-index-b)
+Security is usable when food, shelter, conscience, care, and deep connection remain available through refusal, error, illness, and changing circumstances rather than demanding gratitude as proof.
+
 ### 2:39 AM CST · <a name="a-contract-is-not-free-when-the-exit-opens-onto-hunger-index-a"></a>[A Contract Is Not Free When the Exit Opens Onto Hunger](a-contract-is-not-free-when-the-exit-opens-onto-hunger.md#a-contract-is-not-free-when-the-exit-opens-onto-hunger-index-b)
 Freedom is usable only when refusal does not cost food, shelter, conscience, or every route to deep human connection; public justice must keep the doorway open after a person says no.
 
