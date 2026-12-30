@@ -10969,6 +10969,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The old man could hardly talk and he used it up on saying that nothing had changed:** *you're not to do this on my account.*
 - **What if nobody had to take care of you:** *it wasn't too much love that I was being asked for. It was too few people.*
 
+## short:
+
+- **A week on the job and he said that you could build it out of wood:** *is it stopping a fire? Then leave it be. Is it stopping a carpenter?*
+- **There were four thousand comments and not one of them was about her:** *put out nine chairs.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
