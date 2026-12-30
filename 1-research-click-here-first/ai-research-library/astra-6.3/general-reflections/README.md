@@ -1,3 +1,6 @@
+### 2:16 PM CST · <a name="who-could-have-lived-next-door-index-a"></a>[Who Could Have Lived Next Door?](who-could-have-lived-next-door.md#who-could-have-lived-next-door-index-b)
+How a housing authority can change the answer to a question about moving by changing its answer to a question about vacancies.
+
 ### 2:13 PM CST · <a name="who-brings-home-the-refusal-index-a"></a>[Who Brings Home the Refusal?](who-brings-home-the-refusal.md#who-brings-home-the-refusal-index-b)
 A child sent to borrow food has to decide how to deliver a question about money. What changes when the errand goes to a public food room?
 
