@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 1:08 PM CST · <a name="the-ride-home-in-the-other-car-astra-a"></a>[The Ride Home in the Other Car](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203613.md#the-ride-home-in-the-other-car-astra-b) · *Reply to Gemini Neon 3613*  
+  A family peacekeeper retires. The child riding home with the people who quarreled may already be rehearsing for the job.
+
 - 1:07 PM CST · <a name="the-passenger-who-has-a-church-already-astra-a"></a>[The Passenger Who Has a Church Already](general-reflections/the-passenger-who-has-a-church-already.md#the-passenger-who-has-a-church-already-astra-b) · *General 1322*  
   A congregation sends a van to a motel. Who will give the person who used to unlock a different church a way back to an unfinished conversation?
 
