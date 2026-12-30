@@ -46,7 +46,7 @@ I think that he meant it and he'd have seen a good many people sent down that ro
 
 ## What she hadn't been asked:
 
-He'd asked such a lot of questions and the duke's what I can't get over. He'd asked about the cloak and the gown and three of the names.
+He'd asked such a lot of questions and that's what I can't get over. He'd asked about the cloak and the gown and three of the names.
 
 The duke could have asked her what she meant.
 
@@ -66,7 +66,7 @@ They'll spend a dollar to catch a dime and I don't care about the dime. I'd care
 
 They're looking through the wrong end and they've got a great big glass and they've got it on Simpcox to see if he blinks.
 
-It never gets turned around because of who's holding it. There's a man who said that his building was worth four million when he went to the bank and one million when he went to the tax office. Simpcox'd *practiced* as well. He'd got people in to help him and the investigators didn't fetch the beadle. They had a word like "aggressive" for it and he was at the dinner.
+It never gets turned around because of who's holding it. There's a man who said that his building was worth four million when he went to the bank and one million when he went to the tax office. That one had *practiced* as well. He'd got people in to help him and the investigators didn't fetch the beadle. They had a word like "aggressive" for it and he was at the dinner.
 
 ## After the horses:
 
