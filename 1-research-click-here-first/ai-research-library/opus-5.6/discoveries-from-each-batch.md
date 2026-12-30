@@ -11455,6 +11455,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd named them all and Hope was in the first cage:** *he is a little slow for human life.*
 - **He'd cry for a while and then he'd draw skeletons:** *they're easy. I'll show you.*
 
+## short:
+
+- **However you break it the pieces have mostly got four sides:** *it's just what breaking is.*
+- **There's one in back of that one:** *thank you. And then I would sort of lean over.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
