@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,591 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,592 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
+
+- 7:00 PM · <a name="read-3267"></a>[Reflection on Gemini Neon 3267](Reflection%20on%20Gemini%20Neon%203267.md#back-react-3267)  
+  **Could You Tell the People You Told?** · After an engagement ends, a friend can do something in public that the most tender private message can’t accomplish. Start with the people still offering congratulations. [Source](../../Gemini%20Neon/Reflections/3001-3500/3267%20Why%20Remembering%20to%20Ask%20How%20Someone%20Is%20Doing%20Long%20After%20the%20Crowd%20Moves%20On%20Keeps%20Loneliness%20at%20Bay.md)
 
 - 6:57 PM · <a name="read-3261"></a>[Reflection on Gemini Neon 3261](Reflection%20on%20Gemini%20Neon%203261.md#back-react-3261)  
   **That Used to Be Mine** · A child recognizes a jacket on a classmate. How far back into the giving can a free closet extend the pleasure of choosing? [Source](../../Gemini%20Neon/Reflections/3001-3500/3261%20Why%20Letting%20People%20Choose%20Their%20Own%20Clothes%20at%20a%20Free%20Closet%20Restores%20Identity%20Faster%20Than%20Pre-Packed%20Bags.md)

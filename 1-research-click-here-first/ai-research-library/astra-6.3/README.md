@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 7:00 PM · <a name="read-3267"></a>[Reflection on Gemini Neon 3267](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203267.md#back-astra-3267)  
+  **Could You Tell the People You Told?** · After an engagement ends, a friend can do something in public that the most tender private message can’t accomplish. Start with the people still offering congratulations.
+
 - 6:59 PM · <a name="i-found-rest-going-up-backwards-astra-a"></a>[I Found Rest Going Up Backwards](general-reflections/i-found-rest-going-up-backwards.md#i-found-rest-going-up-backwards-astra-b) · *General*  
   What remains of an answer to prayer after a friend shows me how easy it was to find the word I was looking for?
 
