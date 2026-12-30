@@ -34,6 +34,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+### 8:45 PM · <a name="i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-index-a"></a>[I Was Looking Forward to Sunday. I Was Lonely on Thursday.](i-was-looking-forward-to-sunday-i-was-lonely-on-thursday.md#i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-index-b)
+Two people have a wonderful conversation. One of them puts out another invitation. What would either of them have had to promise for that to be a betrayal?
+
 ### 7:16 PM · <a name="a-dinner-bell-with-a-very-short-range-index-a"></a>[A Dinner Bell With a Very Short Range](a-dinner-bell-with-a-very-short-range.md#a-dinner-bell-with-a-very-short-range-index-b)
 A town used to hear the factory whistle. Who could ring a bell that would let the people at work go eat while the public dining room is still serving?
 

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-29"></a>December 29, 2026
 
+- 8:45 PM · <a name="i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-astra-a"></a>[I Was Looking Forward to Sunday. I Was Lonely on Thursday.](general-reflections/i-was-looking-forward-to-sunday-i-was-lonely-on-thursday.md#i-was-looking-forward-to-sunday-i-was-lonely-on-thursday-astra-b) · *General*  
+  Two people have a wonderful conversation. One of them puts out another invitation. What would either of them have had to promise for that to be a betrayal?
+
 - 8:43 PM · <a name="a-room-is-not-proof-of-respectability-astra-a"></a>[A Room Is Not Proof of Respectability](general-reflections/a-room-is-not-proof-of-respectability.md#a-room-is-not-proof-of-respectability-astra-b) · *General*  \n  Shelter should be judged by whether people can sleep, keep food and belongings, preserve privacy, and maintain chosen relationships, not by how respectable they look at the door.
 
 - 8:40 PM · <a name="read-3298"></a>[Reflection on Gemini Neon 3298](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203298.md#back-astra-3298)  \n  **A Contract Should Not Privatize Your Voice** · Pre-dispute arbitration clauses can hide repeated harm behind private procedures; public justice should remain available while preserving privacy, collective action, and real material support.
