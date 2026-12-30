@@ -11515,6 +11515,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Six of them got asked:** *you ask it and you get so scared of what's going to be in there that you answer it for them.*
 - **Go on says the woman with the sock on her hand:** *it hasn't got an opinion of the cat.*
 
+## short:
+
+- **It's only five more posts:** *she'd got a number too big to lift and she'd cut it up small.*
+- **The minutes of the ladies' society with a boy in them:** *it wasn't boys. It was a number and it went up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
