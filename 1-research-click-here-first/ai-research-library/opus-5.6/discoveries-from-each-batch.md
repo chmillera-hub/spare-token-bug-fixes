@@ -10489,6 +10489,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every child on that ship loved Smee and nobody'd got the heart to tell him:** *how big did you look do you suppose? From in there?*
 - **I wish that Africa was dead said Caddy with ink on her nose:** *it went out with vinegar on.*
 
+## an apple barrel and a fire:
+
+- **Jim was in the apple barrel when he heard him say it to somebody else:** *he'd thought that they were about him.*
+- **I am what you've made me said Estella by the fire:** *who praised me when I'd learned my lesson?*
+
 ## The last five answers to this batch of Gemini essays and they are about what friends do with their hands:
 
 - **Dr. Rutger's got an answer for everybody and he's standing in Salvatore's yard with a rake:** I'm going to be in this chair.
