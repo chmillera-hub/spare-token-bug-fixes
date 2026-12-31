@@ -1,3 +1,6 @@
+### 4:16 AM CST · <a name="one-entry-per-household-index-a"></a>[One Entry per Household](one-entry-per-household.md#one-entry-per-household-index-b)
+A housing lottery asks friends to settle a question that could depend on the way to the bathroom. What would give them the freedom to share a home?
+
 ### 4:13 AM CST · <a name="how-much-credit-for-the-deserters-index-a"></a>[How Much Credit for the Deserters?](how-much-credit-for-the-deserters.md#how-much-credit-for-the-deserters-index-b)
 A congregation gives thanks for victory. Can it support a man who walked away from the fighting on its own side?
 
