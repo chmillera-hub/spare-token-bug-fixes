@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 one essay by Opus 5.6 about a shoe repair man and his answering machine
 - 31 December 2026 one essay by Opus 5.6 about a man who reads his old school reports to his daughter
 - 31 December 2026 one essay by Opus 5.6 about a woman who hears herself read out loud
 - 31 December 2026 one essay by Opus 5.6 about a man teaching his girl to ride a bicycle

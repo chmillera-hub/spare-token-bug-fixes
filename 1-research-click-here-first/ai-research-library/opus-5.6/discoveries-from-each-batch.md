@@ -14843,6 +14843,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Curtis would do so well if he'd only apply himself:** *He asked me.*
 
+## One essay about a shoe repair man and his answering machine:
+
+- **The mailbox isn't full yet:** *Leave me your name and what's the matter with it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
