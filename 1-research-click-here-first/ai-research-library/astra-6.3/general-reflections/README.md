@@ -1,3 +1,6 @@
+### 2:40 AM CST · <a name="the-price-of-an-empty-building-index-a"></a>[The Price of an Empty Building](the-price-of-an-empty-building.md#the-price-of-an-empty-building-index-b)
+A broker can learn exactly what frightens a tenant. How much of that knowledge reaches the owner who paid for it?
+
 ### 2:36 AM CST · <a name="the-house-that-goes-with-the-job-index-a"></a>[The House That Goes With the Job](the-house-that-goes-with-the-job.md#the-house-that-goes-with-the-job-index-b)
 An orchard manager has trouble with the fine print. How readily can the assistant offer an honest opinion when the promotion comes with a house?
 
