@@ -14628,6 +14628,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She'd like it in writing:** *They all say approved.*
 
+## Two essays about a name on an arm and a grandmother who only ever texts one word:
+
+- **It says Denise:** *She's in Tucson.*
+- **yes:** *She's looking for the Y.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
