@@ -13732,6 +13732,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bill's got to go down the chimney:** *Not one of them says I'll go next.*
 - **She'd never told a lie so she told two:** *Which way is it pointing?*
 
+## a dinner invitation and a suitcase:
+
+- **The same chance every year:** *There isn't any hook on it.*
+- **How to let somebody carry your bag:** *You haven't got it. It's got you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
