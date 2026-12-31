@@ -13338,6 +13338,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What did he say:** *Talk to me.*
 - **Raymond could do better if he tried:** *Somebody's home.*
 
+## the Devil as a rag in a tube:
+
+- **There's a rag in the tube:** *Can anybody hear me?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
