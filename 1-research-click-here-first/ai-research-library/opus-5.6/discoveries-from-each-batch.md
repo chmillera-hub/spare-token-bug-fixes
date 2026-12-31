@@ -13479,6 +13479,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They sent her a candle:** *Who's got the jug?*
 - **The dog can't hear him and he can't see the dog:** *He likes the baseball. It's a good low number.*
 
+## a yellow form and a late letter:
+
+- **There's a line on the form for his father:** *It's just a hole.*
+- **It was in back of the sorting machine:** *It's a little late.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
