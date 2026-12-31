@@ -13384,6 +13384,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a line on the floor and it costs two hundred and forty dollars:** *Scoot over.*
 - **He'd have been home in April:** *The blue one's got a chip in it.*
 
+## Four more answers to Gemini about some glasses and a box and a coat and a flash card:
+
+- **Whose fingerprints are these:** *I could do around it.*
+- **This box has been to eleven kitchens:** *And one tooth.*
+- **The lining's gone but the pocket's all right:** *Or.*
+- **Name one thing that Benjamin Franklin did:** *This is right.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
