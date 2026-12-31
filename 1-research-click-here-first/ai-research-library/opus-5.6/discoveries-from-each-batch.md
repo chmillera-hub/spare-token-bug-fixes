@@ -13377,6 +13377,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three flights and a case of water:** *Move over, Terrence.*
 - **There's a hose going across from her window to mine:** *My plants.*
 
+## Four more answers to Gemini about a row of years and a window and a strip of brass and a blue cup:
+
+- **According to the government she was hardly there:** *That can't be me.*
+- **He pushed it under the glass to her:** *It's her father.*
+- **There's a line on the floor and it costs two hundred and forty dollars:** *Scoot over.*
+- **He'd have been home in April:** *The blue one's got a chip in it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
