@@ -13866,6 +13866,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Things that I didn't say this week:** *There's no star on it.*
 - **She's seventy-one and she's never been let to drive:** *I did that with my foot.*
 
+## a list on a calendar and a chair in a hall:
+
+- **She'd wrote it down off of the radio:** *It's what's next.*
+- **The chair outside of the office:** *He'd have to read it with his thumb.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
