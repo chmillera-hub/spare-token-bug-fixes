@@ -1,3 +1,6 @@
+### 12:36 AM CST · <a name="walk-around-the-embrace-index-a"></a>[Walk Around the Embrace](walk-around-the-embrace.md#walk-around-the-embrace-index-b)
+A committee commissions a monument to a homecoming. How much room will it leave for a look at the person expected to be there?
+
 ### 12:36 AM CST · <a name="when-does-she-get-to-go-index-a"></a>[When Does She Get to Go?](when-does-she-get-to-go.md#when-does-she-get-to-go-index-b)
 A young man learns the value of hard work in a laundry. Send his teacher to the office that put the laundry so far from the lift.
 
