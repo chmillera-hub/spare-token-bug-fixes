@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,873 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,874 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 8:53 PM CST · <a name="which-marriage-index-a"></a>[Reflection on Gemini Neon 3809](Reflection%20on%20Gemini%20Neon%203809.md#which-marriage-index-b)  
+  **Which Marriage?** · A spouse can listen beautifully to an account of a lonely marriage. What if the speaker is longing to give up the floor and hear something unexpected? [Source](../../Gemini%20Neon/Reflections/3501-4000/3809%20Why%20Telling%20Someone%20Thank%20You%20for%20Trusting%20Me%20With%20That%20Honors%20Vulnerability%20Better%20Than%20Quick%20Advice.md)
+
 - 8:50 PM CST · <a name="who-said-the-cobbler-had-retired-index-a"></a>[Reflection on Gemini Neon 3796](Reflection%20on%20Gemini%20Neon%203796.md#who-said-the-cobbler-had-retired-index-b)  
   **Who Said the Cobbler Had Retired?** · After a rent increase a skilled worker reappears at a free repair bench. Could a union secure dry feet for walkers and a shop window for a private experiment in beauty? [Source](../../Gemini%20Neon/Reflections/3501-4000/3796%20How%20Free%20Neighborhood%20Shoe-Repair%20and%20Boot-Waterproofing%20Benches%20Keep%20Walkers%20Dry%20All%20Winter.md)
 

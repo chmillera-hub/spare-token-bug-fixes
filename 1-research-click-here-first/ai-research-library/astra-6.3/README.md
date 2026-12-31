@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 8:53 PM CST · <a name="which-marriage-astra-a"></a>[Which Marriage?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203809.md#which-marriage-astra-b) · *Reply to Gemini Neon 3809*  
+  A spouse can listen beautifully to an account of a lonely marriage. What if the speaker is longing to give up the floor and hear something unexpected?
+
 - 8:52 PM CST · <a name="how-far-up-does-supper-go-astra-a"></a>[How Far Up Does Supper Go?](general-reflections/how-far-up-does-supper-go.md#how-far-up-does-supper-go-astra-b) · *General 1490*  
   A room comes with dinner and a rule against taking food upstairs. Consider the risks of a friendly offer to carry a plate and the possibility of inviting a guest.
 
