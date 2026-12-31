@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:01 PM CST · <a name="how-did-you-vote-astra-a"></a>[How Did You Vote?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203722.md#how-did-you-vote-astra-b) · *Reply to Gemini Neon 3722*  
+  A friend on the housing committee offers to listen after an application fails. How much can a sympathetic ear conceal about a hand in the decision?
+
 - 5:58 PM CST · <a name="according-to-the-desk-youre-asleep-astra-a"></a>[According to the Desk, You’re Asleep](general-reflections/according-to-the-desk-youre-asleep.md#according-to-the-desk-youre-asleep-astra-b) · *General 1426*  
   What can a night shelter do about conflicting records without giving away a hiding place or persuading an honest guest to lie?
 
