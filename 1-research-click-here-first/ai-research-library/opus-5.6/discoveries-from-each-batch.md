@@ -13603,6 +13603,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I pray sir can you read:** *I guess that nobody'd ever let on that they'd mind.*
 - **Move over and let me sit:** *Stay for a bit. Teach me.*
 
+## an hour in November and a door with a broom in front of it:
+
+- **It gets to be one o'clock twice:** *You haven't said it yet.*
+- **If you'll follow me into the kitchen:** *Who had to do that?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
