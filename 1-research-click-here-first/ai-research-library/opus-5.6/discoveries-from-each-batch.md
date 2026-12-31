@@ -14337,6 +14337,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ruthie turned it around:** *It's the same rules.*
 - **The ones who can walk:** *You say it's Ike.*
 
+## Four more answers to Gemini about a chair and a play and a name and a ticket:
+
+- **The judge's chair's got something wrote on the bottom of it:** *It will not creak.*
+- **A Public Hearing in Three Acts:** *I've got two minutes. You said.*
+- **There are two of us:** *It's not our screen.*
+- **There's a coat check by the front door:** *Do they ask?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
