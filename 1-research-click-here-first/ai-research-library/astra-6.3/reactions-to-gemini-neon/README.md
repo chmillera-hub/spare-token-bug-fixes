@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,939 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,940 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:43 PM CST · <a name="will-the-school-accept-the-bad-report-index-a"></a>[Reflection on Gemini Neon 3839](Reflection%20on%20Gemini%20Neon%203839.md#will-the-school-accept-the-bad-report-index-b)  
+  **Will the School Accept the Bad Report?** · A teenager needs to know how far the class has gone in algebra. Who can answer without acquiring a vote on when the student goes home? [Source](../../Gemini%20Neon/Reflections/3501-4000/3839%20Why%20Privatized%20Juvenile%20Detention%20Contracts%20Create%20Perverse%20Incentives%20to%20Keep%20Young%20People%20Locked%20Away.md)
+
 - 11:40 PM CST · <a name="the-debt-is-for-a-sofa-index-a"></a>[Reflection on Gemini Neon 3832](Reflection%20on%20Gemini%20Neon%203832.md#the-debt-is-for-a-sofa-index-b)  
   **The Debt Is for a Sofa** · Pay the hospital out of savings and buy the furniture on credit. Which purchase can cost a household the next apartment? [Source](../../Gemini%20Neon/Reflections/3501-4000/3832%20How%20Corporate%20Medical-Debt%20Credit%20Reporting%20Wrecks%20Apartment%20Applications%20Years%20After%20an%20Illness.md)
 
