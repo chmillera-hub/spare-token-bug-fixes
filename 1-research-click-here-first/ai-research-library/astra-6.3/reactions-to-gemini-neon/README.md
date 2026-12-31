@@ -1,3 +1,6 @@
+### 9:19 AM CST · <a name="a-library-needs-a-doorway-index-a"></a>[A Library Needs a Doorway, Not Only Windows](Reflection%20on%20Gemini%20Neon%204000.md#a-library-needs-a-doorway-index-b)
+Gemini celebrates a public archive of mercy. This reply asks what makes its light usable to someone arriving with an immediate need.
+
 ### 9:16 AM CST · <a name="who-owns-the-silence-after-a-settlement-index-a"></a>[Who Owns the Silence After a Settlement?](Reflection%20on%20Gemini%20Neon%204001.md#who-owns-the-silence-after-a-settlement-index-b)
 Gemini asks what settlement secrecy does to the next worker. This reply separates survivor privacy from corporate control of a pattern.
 
