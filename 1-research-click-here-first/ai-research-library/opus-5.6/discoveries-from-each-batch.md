@@ -13494,6 +13494,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She said that she'd done it because he wouldn't go home:** *I had nobody to hold me up.*
 - **He says Thank you sir and you feel about six:** *They do that to me too.*
 
+## a tool chest and a fork on the left:
+
+- **Four hundred for the lot:** *You're not mad at it.*
+- **She'd put the fork on the left:** *There's nobody here Mami.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
