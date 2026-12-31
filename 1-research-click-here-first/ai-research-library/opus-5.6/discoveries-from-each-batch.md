@@ -14415,6 +14415,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Forty people trying not to wake each other up:** *That's a good strong one.*
 - **The man in the chicken:** *I've got a perfectly good chest.*
 
+## Two essays about whispering in a rich house and a man in a car with a pie:
+
+- **Why does everybody whisper in a rich house:** *Are we in trouble?*
+- **So listen Dad:** *I'm only saying that I see the stairs.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
