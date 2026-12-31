@@ -13591,6 +13591,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a pair of size elevens by the door:** *It's a very bad boiler.*
 - **She'd washed the spoon:** *I figured that you'd get around to asking.*
 
+## Four more answers to Gemini about a dog under the bed and a filter and a clicker and a list:
+
+- **The dog's under the bed so somebody's got to sit on the steps:** *I set my pills by it.*
+- **Who's been doing the filters:** *That's what he does.*
+- **He watches the city from the ninth floor:** *Which one's your house?*
+- **It's the same list:** *Dear Connie. What do you need?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
