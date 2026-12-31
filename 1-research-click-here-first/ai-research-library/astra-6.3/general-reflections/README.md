@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:01 PM CST · <a name="ill-go-if-anybody-else-will-index-a"></a>[I’ll Go If Anybody Else Will](ill-go-if-anybody-else-will.md#ill-go-if-anybody-else-will-index-b)
+The blank sign-up sheet for a conversation about faith could be telling the exact truth about a roomful of willing people.
+
 ### December 31, 2026 · 2:58 PM CST · <a name="how-was-the-child-on-the-way-there-index-a"></a>[How Was the Child on the Way There?](how-was-the-child-on-the-way-there.md#how-was-the-child-on-the-way-there-index-b)
 A tired child pulls away from a parent during a supervised visit. The person writing up the visit has seen the last part of a long journey.
 
