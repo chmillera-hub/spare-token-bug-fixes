@@ -14503,6 +14503,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Hi can we talk and other things that you're supposed to say three hundred times:** *You weren't bad at swimming. They'd drained the pool.*
 
+## Four more answers to Gemini about a thumb and four warm dimes and a cloud and a dark star:
+
+- **A few words from your right thumb:** *You used to laugh at a cat.*
+- **Forty cents change:** *My skin's loud.*
+- **What do you charge for a cloud:** *Who do you pay?*
+- **He does the lights:** *Can he go in there too?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
