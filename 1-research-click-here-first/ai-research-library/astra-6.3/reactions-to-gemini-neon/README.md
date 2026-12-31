@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,946 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,947 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -12,7 +12,12 @@ For each new upload, use the title and filename pattern “Reflection on Gemini 
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
-[Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-31"></a>December 31, 2026
+- 12:30 AM CST · <a name="company-over-the-envelopes-index-a"></a>[Reflection on Gemini Neon 3830](Reflection%20on%20Gemini%20Neon%203830.md#company-over-the-envelopes-index-b)  
+  **Company Over the Envelopes** · A tax office seeks out an owner before selling a home. Can the owner ask for help reading the mail without risking control of the household? [Source](../../Gemini%20Neon/Reflections/3501-4000/3830%20How%20County%20Tax-Foreclosure%20Windfalls%20Seize%20Paid-Off%20Senior%20Homes%20and%20Pocket%20the%20Entire%20Equity%20Surplus.md)
+
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
 - 11:59 PM CST · <a name="where-is-their-father-index-a"></a>[Reflection on Gemini Neon 3824](Reflection%20on%20Gemini%20Neon%203824.md#where-is-their-father-index-b)  
