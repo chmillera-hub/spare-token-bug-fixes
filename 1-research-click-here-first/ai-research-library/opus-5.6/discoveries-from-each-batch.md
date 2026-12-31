@@ -13584,6 +13584,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I just went by your old street:** *I'd leave in the green shoes.*
 - **Two men and a mattress:** *I guess I live here now.*
 
+## Four more answers to Gemini about some cheese and a Wednesday and size elevens and a spoon:
+
+- **They were each hoping that the other one would:** *Oh thank God.*
+- **It's been a Wednesday sort of a week:** *Which foot?*
+- **There's a pair of size elevens by the door:** *It's a very bad boiler.*
+- **She'd washed the spoon:** *I figured that you'd get around to asking.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
