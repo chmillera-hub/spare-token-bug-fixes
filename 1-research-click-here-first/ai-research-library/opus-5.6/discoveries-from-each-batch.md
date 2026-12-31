@@ -14954,6 +14954,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They only met when the clocks went back:** *Would there be room?*
 - **Lane 6 is the slow one:** *I didn't think that it showed.*
 
+## Four more answers to Gemini about a ball game and a song and a loudspeaker and nine pages:
+
+- **He left the picture on:** *Go ahead said Gene to the shortstop.*
+- **He'd never picked:** *It's for somebody else.*
+- **He'd said it over the loudspeaker so he had to take it back over the loudspeaker:** *You did it with the button.*
+- **He'd hated it and he'd wrote her nine pages:** *I would not take back the uncle.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

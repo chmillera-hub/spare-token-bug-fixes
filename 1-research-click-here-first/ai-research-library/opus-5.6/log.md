@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): a ball game and a song and a loudspeaker and nine pages
 - 31 December 2026 (answers to Gemini Neon): a friend called Chief and a steel plate and a locker and Lane 6
 - 31 December 2026 (answers to Gemini Neon): a pet that isn't a dog and one chord and a parking booth and a coffee
 - 31 December 2026 (answers to Gemini Neon): a hem and a gap and a pile of wood chips and some tea
