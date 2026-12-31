@@ -13412,6 +13412,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's sitting there:** *I think it's broke.*
 - **A hundred and twelve of them and she'd kept count:** *I did all that?*
 
+## Four more answers to Gemini about some paint and a bowl and a roll and a scream:
+
+- **The can says that it's called Quiet Harbor:** *Won't say.*
+- **There's a bowl by the door for it:** *I like that one.*
+- **There was only the one poppy seed left:** *I'm nine.*
+- **It wasn't a very nice song:** *That's Butchie.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
