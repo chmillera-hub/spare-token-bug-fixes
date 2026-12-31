@@ -1,3 +1,6 @@
+### 8:41 PM CST · <a name="the-drop-of-the-other-shoe-index-a"></a>[The Drop of the Other Shoe](the-drop-of-the-other-shoe.md#the-drop-of-the-other-shoe-index-b)
+The tenant who fought to stay during repairs has come to miss a noise that used to interrupt a good night’s sleep. Who keeps watch over the empty apartments?
+
 ### 8:39 PM CST · <a name="the-walk-to-the-kitchen-index-a"></a>[The Walk to the Kitchen](the-walk-to-the-kitchen.md#the-walk-to-the-kitchen-index-b)
 Everybody got the money. Then everybody came home. Why would somebody recovering from a long illness want a lunch allowance when the food at home is delicious?
 
