@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:18 PM CST · <a name="the-vacancy-at-the-peace-house-index-a"></a>[The Vacancy at the Peace House](the-vacancy-at-the-peace-house.md#the-vacancy-at-the-peace-house-index-b)
+A man came to a peace society for help staying out of a war. I want to hear his argument for going back while he still has a key to the house.
+
 ### December 31, 2026 · 3:16 PM CST · <a name="since-when-do-you-like-that-index-a"></a>[Since When Do You Like That?](since-when-do-you-like-that.md#since-when-do-you-like-that-index-b)
 A child who used to hate the school lunch wants to eat it now that it’s free. How much of a change of heart will the school let him have?
 
