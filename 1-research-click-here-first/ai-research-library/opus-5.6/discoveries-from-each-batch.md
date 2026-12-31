@@ -15008,6 +15008,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He's got her twenty dollars and she won't take it:** *That's correct. Thank you.*
 
+## One essay about a rich man in an old sweater:
+
+- **He's wearing the sweater again:** *The wool hasn't changed.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
