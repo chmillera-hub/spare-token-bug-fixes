@@ -1,3 +1,6 @@
+### 10:14 PM CST · <a name="how-come-she-told-you-index-a"></a>[How Come She Told You?](how-come-she-told-you.md#how-come-she-told-you-index-b)
+A painter gives good news to the daughter of an old friend. A mother discovers she can quit making introductions and finds she minds.
+
 ### 10:11 PM CST · <a name="i-can-go-either-way-index-a"></a>[I Can Go Either Way](i-can-go-either-way.md#i-can-go-either-way-index-b)
 I want a friend to quit solving the difficulties a woman mentions on her way out. How often have I left him to solve mine?
 
