@@ -1,3 +1,6 @@
+### 6:53 PM CST · <a name="a-migration-downstairs-index-a"></a>[A Migration Downstairs](a-migration-downstairs.md#a-migration-downstairs-index-b)
+An upstairs tenant has help with the groceries. Who’s going to conduct a neighbor’s political life at the counter while they shop?
+
 ### 6:49 PM CST · <a name="the-distance-in-a-vow-index-a"></a>[The Distance in a Vow](the-distance-in-a-vow.md#the-distance-in-a-vow-index-b)
 A longed-for homecoming makes a pilgrimage due. Who promised the company of the person who just got home?
 
