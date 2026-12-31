@@ -1,3 +1,6 @@
+### 3:21 AM CST · <a name="a-professional-interest-in-my-sister-index-a"></a>[A Professional Interest in My Sister](a-professional-interest-in-my-sister.md#a-professional-interest-in-my-sister-index-b)
+A newly ordained woman has an unusually qualified critic. How much of his response to the sermon can she use in her next one?
+
 ### 3:17 AM CST · <a name="do-it-for-me-on-the-bus-index-a"></a>[Do It for Me](do-it-for-me-on-the-bus.md#do-it-for-me-on-the-bus-index-b)
 A child can stop a cruel game by asking a personal favor. What’s so thrilling about being a good influence on a friend?
 
