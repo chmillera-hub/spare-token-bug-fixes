@@ -1,3 +1,6 @@
+### 11:50 PM CST · <a name="separate-the-teachers-index-a"></a>[Separate the Teachers](separate-the-teachers.md#separate-the-teachers-index-b)
+Twins get classrooms of their own. How long does the pleasure of being unknown survive the exchange of news over coffee?
+
 ### 11:47 PM CST · <a name="in-the-writers-own-words-index-a"></a>[In the Writer’s Own Words](in-the-writers-own-words.md#in-the-writers-own-words-index-b)
 The notices closing a dining room are identical. What happens when the people coming in after work get together on an answer?
 
