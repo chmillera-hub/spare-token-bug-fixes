@@ -1,3 +1,6 @@
+### 8:02 PM CST · <a name="the-rest-of-the-factory-tour-index-a"></a>[The Rest of the Factory Tour](the-rest-of-the-factory-tour.md#the-rest-of-the-factory-tour-index-b)
+A baker takes pride in feeding the town. Can a shop send bread the last few feet to a hungry customer without asking the clerk to pay for it?
+
 ### 7:59 PM CST · <a name="before-you-vacate-the-seat-index-a"></a>[Before You Vacate the Seat](before-you-vacate-the-seat.md#before-you-vacate-the-seat-index-b)
 By putting a tenant’s pay and the inspection of bedrooms in the same motion, a housing board can lose its only resident just as the discussion gets interesting.
 
