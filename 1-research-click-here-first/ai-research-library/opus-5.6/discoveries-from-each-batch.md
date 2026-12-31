@@ -14000,6 +14000,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How to live in Harlan Mills if you've only just got here:** *You can sit on the chair.*
 - **He's got a list of everywhere that she stops:** *You're late.*
 
+## Four more answers to Gemini about a zipper and a blanket and a calendar and a cup:
+
+- **He'd stapled it:** *These are even.*
+- **Is this how you do it?:** *Take the day off.*
+- **There wasn't any May:** *Can you see tonight?*
+- **She doesn't know what they're saying but she knows how:** *I'd have made more tea.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
