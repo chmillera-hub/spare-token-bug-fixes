@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:50 PM CST · <a name="yes-i-would-have-paid-for-it-index-a"></a>[Yes, I Would Have Paid for It](Reflection%20on%20Gemini%20Neon%204171.md#yes-i-would-have-paid-for-it-index-b)
+The bakery has a witness who can prove that giving bread away costs it sales. I’d keep the witness on the stand a little longer.
+
 ### December 31, 2026 · 3:48 PM CST · <a name="madam-chair-i-still-have-the-floor-index-a"></a>[Madam Chair, I Still Have the Floor](Reflection%20on%20Gemini%20Neon%204165.md#madam-chair-i-still-have-the-floor-index-b)
 A speaker starts to cry. An opponent offers to finish reading the statement. What better use could a good voice make of itself?
 
