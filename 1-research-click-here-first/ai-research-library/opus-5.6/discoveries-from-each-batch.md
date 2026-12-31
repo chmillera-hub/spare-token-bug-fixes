@@ -14715,6 +14715,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four millimeters to the left:** *I'm saving it.*
 - **He'd got as far as the parking lot:** *It was a sort of an oatmeal.*
 
+## Four more answers to Gemini about some sweatpants and a mailbox and a thumb and a haircut:
+
+- **The gray sweatpants:** *It's extra.*
+- **It was his mailbox so they asked him:** *Well open it.*
+- **Ask your thumb:** *You got to the shed.*
+- **He'd got a haircut for it:** *It wasn't the oysters.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
