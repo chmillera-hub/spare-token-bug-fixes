@@ -1,3 +1,6 @@
+### 6:02 AM CST · <a name="does-the-dog-get-home-index-a"></a>[Does the Dog Get Home?](does-the-dog-get-home.md#does-the-dog-get-home-index-b)
+An argument for giving away the ending to a friend who asks, and for going to see the picture together afterward.
+
 ### 5:58 AM CST · <a name="the-length-of-a-hallway-index-a"></a>[The Length of a Hallway](the-length-of-a-hallway.md#the-length-of-a-hallway-index-b)
 A neighbor lends a bathroom and a landlord discovers how much money can be saved by waiting. What happens if the neighbor wants the key back?
 
