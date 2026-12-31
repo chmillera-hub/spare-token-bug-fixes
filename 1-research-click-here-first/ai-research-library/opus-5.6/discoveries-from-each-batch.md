@@ -14620,6 +14620,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd only scold him when the carriage was making a noise:** *But he let slip about the sofa.*
 - **He wanted to be thanked properly:** *That's just what happened.*
 
+## One essay that was asked for about a game with the difficulty turned up to real life:
+
+- **She turned the difficulty up to real life:** *There's nothing the matter with Greg.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
