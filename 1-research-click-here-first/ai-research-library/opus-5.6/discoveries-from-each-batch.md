@@ -14667,6 +14667,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Notes on the refrigerator:** *I didn't know about the neck.*
 - **Good morning Clara B.:** *When she's tired she says offa.*
 
+## Two essays about three people on a Tuesday and a man who was always early:
+
+- **So what did everybody get done today?:** *He's thinking that's nice.*
+- **He was always twenty minutes early:** *He'd be doing something to the rail.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
