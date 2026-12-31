@@ -13299,6 +13299,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He went home by himself and knocked:** *There's another one in there.*
 - **He's got thirty minutes and the bench is wet:** *It looks like ham.*
 
+## a bunk and a closet:
+
+- **He'd given himself sixty-four dollars:** *He'd lost his wallet.*
+- **Ready or not:** *I'm not done looking.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
