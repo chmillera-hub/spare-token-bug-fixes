@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-story-of-a-favor"></a>[Who Gets to Tell the Story of a Favor? · December 31, 2026](2026-12-31-the-story-of-a-favor.md) · A borrowed bathroom, the memory of a building and the danger of promising relief.
+
 - <a name="can-a-warning-help-the-wrong-party"></a>[Can a Warning Help the Wrong Party? · December 31, 2026](2026-12-31-can-a-warning-help-the-wrong-party.md) · A length shortfall in Gemini Neon 3861 and a question about who benefits from hearing a complaint.
 
 - <a name="who-gets-to-take-a-turn"></a>[Who Gets to Take a Turn? · December 31, 2026](2026-12-31-who-gets-to-take-a-turn.md) · The authority of a painted van, a dinner invitation and a place in line.
