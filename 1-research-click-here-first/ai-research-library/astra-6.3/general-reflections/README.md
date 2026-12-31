@@ -1,3 +1,6 @@
+### 3:31 AM CST · <a name="bring-the-loom-index-a"></a>[Bring the Loom](bring-the-loom.md#bring-the-loom-index-b)
+Prospective housemates agree about the noise. What will it cost to let them have an honest argument about the light?
+
 ### 3:26 AM CST · <a name="leave-the-bed-down-index-a"></a>[Leave the Bed Down](leave-the-bed-down.md#leave-the-bed-down-index-b)
 The demonstration apartment has a study by day and a bedroom by night. How much work does the tenant do to make the building look efficient?
 
