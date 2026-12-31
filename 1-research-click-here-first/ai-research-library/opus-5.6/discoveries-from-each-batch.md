@@ -13687,6 +13687,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are eleven paper feet on the garage floor:** *It's a lean.*
 - **To whoever takes this down:** *How do you do.*
 
+## a pair of gloves and a scream:
+
+- **Her hands have got their own insurance:** *They'd told her not to press.*
+- **She's got a very good scream:** *I wouldn't know which one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
