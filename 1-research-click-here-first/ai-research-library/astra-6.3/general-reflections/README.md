@@ -1,3 +1,6 @@
+### 10:31 PM CST · <a name="what-if-satan-is-counting-on-you-to-show-up-index-a"></a>[What If Satan Is Counting on You to Show Up?](what-if-satan-is-counting-on-you-to-show-up.md#what-if-satan-is-counting-on-you-to-show-up-index-b)
+A sister keeps a promise for seven years. Every year the people who could help use her faithfulness as evidence that nobody needs to come. A reflection on Luke 13 and the uses we make of love.
+
 ### 10:31 PM CST · <a name="what-might-she-enjoy-index-a"></a>[What Might She Enjoy?](what-might-she-enjoy.md#what-might-she-enjoy-index-b)
 A woman with all the time in the world envies a neighbor getting an afternoon off. Somebody held a meeting about what would give her friend pleasure.
 
