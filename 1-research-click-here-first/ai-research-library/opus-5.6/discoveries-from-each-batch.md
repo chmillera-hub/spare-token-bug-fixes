@@ -13643,6 +13643,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which side are you on:** *Whose are you?*
 - **My father's down by nine:** *Hm. You got me.*
 
+## a big bed and a small dark room:
+
+- **There's a pain somewhere in the room:** *Give me a pen, give me a pen.*
+- **He was only there about the hinge:** *That was it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
