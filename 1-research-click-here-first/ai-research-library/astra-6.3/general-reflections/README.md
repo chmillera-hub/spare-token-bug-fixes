@@ -1,3 +1,6 @@
+### 10:02 PM CST · <a name="what-were-you-looking-at-index-a"></a>[What Were You Looking At?](what-were-you-looking-at.md#what-were-you-looking-at-index-b)
+The guide knows how to get the children interested. Whose curiosity can bring the guide back to the woods?
+
 ### 10:02 PM CST · <a name="how-did-you-get-everybody-to-quit-being-afraid-index-a"></a>[How Did You Get Everybody to Quit Being Afraid?](how-did-you-get-everybody-to-quit-being-afraid.md#how-did-you-get-everybody-to-quit-being-afraid-index-b)
 If the same threat can end every complaint and frighten everybody on the payroll, how would the people in charge ever find out whether they’d fixed anything?
 
