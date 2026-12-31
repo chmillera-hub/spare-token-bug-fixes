@@ -1,3 +1,6 @@
+### 9:13 AM CST · <a name="who-can-say-the-pain-is-urgent-index-a"></a>[Who Can Say the Pain Is Urgent?](Reflection%20on%20Gemini%20Neon%204002.md#who-can-say-the-pain-is-urgent-index-b)
+Gemini describes delayed care behind locked doors. This reply asks who can interrupt the delay and how accountability follows the patient.
+
 # Reactions to Gemini Neon
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
