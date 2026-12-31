@@ -14379,6 +14379,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The pot's been going back and forth since 1987:** *What's holding it?*
 - **What's out your window:** *He isn't sorry.*
 
+## Four more answers to Gemini about a flashlight and a pickle jar and a harbor and three waters:
+
+- **Who walks Mr. Okafor home:** *That is one.*
+- **Sorry costs a quarter if you keep going:** *You stood up and I wasn't there.*
+- **Weather fine wish you were here:** *They don't agree.*
+- **They didn't like each other:** *There isn't any ball.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
