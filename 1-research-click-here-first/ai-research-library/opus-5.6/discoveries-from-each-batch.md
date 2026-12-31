@@ -14847,6 +14847,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The mailbox isn't full yet:** *Leave me your name and what's the matter with it.*
 
+## Two essays about a thermostat and a coat:
+
+- **It's sixty-eight degrees in here and nobody is speaking:** *There's a blanket.*
+- **She'd had it for four winters before she found out it had pockets:** *No they're not.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
