@@ -1,3 +1,6 @@
+### 11:00 PM CST · <a name="before-we-burn-the-debts-index-a"></a>[Before We Burn the Debts](before-we-burn-the-debts.md#before-we-burn-the-debts-index-b)
+A family released from its grocery debt has a question for the new proprietor about supper. What else went up in smoke?
+
 ### 10:55 PM CST · <a name="put-the-chair-in-the-picture-index-a"></a>[Put the Chair in the Picture](put-the-chair-in-the-picture.md#put-the-chair-in-the-picture-index-b)
 A garden walk looks lovely from the window of an empty apartment. How much sky can a tenant keep in a furnished one?
 
