@@ -13054,6 +13054,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There isn't a light for that one:** *Where's yours?*
 - **The escalator's stopped and nobody knows how to walk on it:** *It gets everybody.*
 
+## a gardener and a night crew:
+
+- **He'd been throwing the lavender away:** *TOO MANY. PLEASE HELP.*
+- **The people who paint the stripes:** *I got home.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
