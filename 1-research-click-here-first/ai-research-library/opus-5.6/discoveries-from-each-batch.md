@@ -14808,6 +14808,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **And he's picked up the phone, folks:** *He's put it next to the pepper.*
 - **Lot nineteen is a Tuesday:** *It's had one owner.*
 
+## Two essays about a stranger at a door and a woman learning to whistle:
+
+- **You'd need somebody's mother to say yes:** *It isn't at ten past.*
+- **She got a noise out of it on the Thursday:** *Which teeth?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
