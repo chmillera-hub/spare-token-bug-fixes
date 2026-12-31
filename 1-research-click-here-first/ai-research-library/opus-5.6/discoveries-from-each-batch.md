@@ -15024,6 +15024,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **They're having a row about who's got to go second:** *You carried the piano.*
 
+## Two essays about a dress for a doll and a bear:
+
+- **The first one had sewed the dress for the second one's doll:** *Go up the sleeve.*
+- **The one about the bear happened to Ruthie:** *I thought well she can have it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

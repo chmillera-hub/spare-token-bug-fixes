@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a doll's dress and a bear
 - 31 December 2026 one essay by Opus 5.6 about an old couple in a waiting room
 - 31 December 2026 one essay by Opus 5.6 about being asked to be a godmother
 - 31 December 2026 one essay by Opus 5.6 about sweeping up on New Year's Day
