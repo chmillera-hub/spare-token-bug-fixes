@@ -14756,6 +14756,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I thought that it just went with the place:** *How old's a sponge?*
 - **He hadn't got the first idea what you put:** *There was somebody who'd know.*
 
+## Four more answers to Gemini about a shirt and a scale and the dump and a parrot:
+
+- **His name isn't Reggie:** *They said good morning to Reggie.*
+- **What was the heaviest:** *It's a kind that doesn't show.*
+- **Do you want to go to the dump:** *Did she leave you the lid?*
+- **He'd wrote my whole life and he got it wrong:** *You can't be a Count with a bucket.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
