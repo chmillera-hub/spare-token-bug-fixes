@@ -13712,6 +13712,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's easy to be patient about somebody else's husband:** *It's always the one who's sitting down.*
 - **They'd met through a friend:** *He used to put them in the plant.*
 
+## a Tuesday and a bathroom:
+
+- **You're not supposed to ask him what happened:** *I noticed that it's Tuesday.*
+- **There's a line for the bathroom at two minutes to twelve:** *I don't have to go.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
