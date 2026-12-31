@@ -13638,6 +13638,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It took two ticks of a watch:** *You too?*
 - **It was supposed to go off at ten past ten:** *What was it going to do?*
 
+## a wrong door and a pirate ship:
+
+- **Which side are you on:** *Whose are you?*
+- **My father's down by nine:** *Hm. You got me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
