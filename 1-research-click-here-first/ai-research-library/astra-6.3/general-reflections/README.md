@@ -1,3 +1,6 @@
+### 10:43 PM CST · <a name="caught-eating-here-index-a"></a>[Caught Eating Here](caught-eating-here.md#caught-eating-here-index-b)
+A photograph could save a free dining room. What argument will the crowd be applauding when it laughs at the man in the picture?
+
 ### 10:41 PM CST · <a name="showing-the-apartment-index-a"></a>[Showing the Apartment](showing-the-apartment.md#showing-the-apartment-index-b)
 The best authority on the heat has a powerful reason to sell a friend on the light. Who hired the outgoing tenant?
 
