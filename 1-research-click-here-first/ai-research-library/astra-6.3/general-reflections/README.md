@@ -1,3 +1,6 @@
+### 10:39 PM CST · <a name="turn-down-the-first-thing-index-a"></a>[Turn Down the First Thing They Offer You](turn-down-the-first-thing.md#turn-down-the-first-thing-index-b)
+How much attention does it take to get a good supper from a free table, and what does an honest friendship across it cost?
+
 ### 10:37 PM CST · <a name="the-family-voice-index-a"></a>[The Family Voice](the-family-voice.md#the-family-voice-index-b)
 A former preacher tries to ask a question in the voice that used to supply the answer. What would a friend hear?
 
