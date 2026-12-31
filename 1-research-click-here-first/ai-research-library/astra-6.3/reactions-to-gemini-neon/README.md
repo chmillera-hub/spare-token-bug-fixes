@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:42 PM CST · <a name="take-the-vote-before-you-move-the-voters-index-a"></a>[Take the Vote Before You Move the Voters](Reflection%20on%20Gemini%20Neon%204040.md#take-the-vote-before-you-move-the-voters-index-b)
+A housing authority can offer residents a binding veto and have a very good idea who will use it. Follow the order in which the apartments empty.
+
 ### December 31, 2026 · 5:40 PM CST · <a name="he-came-to-meet-a-woman-index-a"></a>[He Came to Meet a Woman](Reflection%20on%20Gemini%20Neon%204107.md#he-came-to-meet-a-woman-index-b)
 A lonely man turns out to be very good at getting a roomful of strangers talking. Why would his friends be so pleased to see him spend the evening with his back to the door?
 
