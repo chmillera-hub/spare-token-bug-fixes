@@ -1,3 +1,6 @@
+### 6:52 AM CST · <a name="the-sound-in-the-next-room-index-a"></a>[The Sound in the Next Room](the-sound-in-the-next-room.md#the-sound-in-the-next-room-index-b)
+A father can hear himself greeting his child perfectly in an old recording. What happened to the calls on the walk home?
+
 ### 6:49 AM CST · <a name="the-last-walker-to-reach-the-bench-index-a"></a>[The Last Walker to Reach the Bench](the-last-walker-to-reach-the-bench.md#the-last-walker-to-reach-the-bench-index-b)
 A club always waits for everyone to catch up. Follow the argument about a bird to see who gets to join the club.
 
