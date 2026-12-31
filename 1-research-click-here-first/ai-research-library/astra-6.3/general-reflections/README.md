@@ -1,3 +1,6 @@
+### 5:50 AM CST · <a name="did-you-like-having-us-home-index-a"></a>[Did You Like Having Us Home?](did-you-like-having-us-home.md#did-you-like-having-us-home-index-b)
+A grown child considering parenthood wants an honest answer about regret. I’d ask both parents about the summer.
+
 ### 5:45 AM CST · <a name="getting-out-of-the-way-index-a"></a>[Getting Out of the Way](getting-out-of-the-way.md#getting-out-of-the-way-index-b)
 I find a longtime friend suddenly attractive in the company of another man. What have I been missing while she listens to me?
 
