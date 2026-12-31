@@ -14662,6 +14662,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd asked everybody and it was him:** *He puts in a dime.*
 - **He thought that he'd got the house to himself:** *Where does she get it?*
 
+## Two essays about some notes on a refrigerator and a man in a glass house on a bridge:
+
+- **Notes on the refrigerator:** *I didn't know about the neck.*
+- **Good morning Clara B.:** *When she's tired she says offa.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
