@@ -13160,6 +13160,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The first thing that he'd said since Thursday:** *She was bossy.*
 - **He sends me a goose:** *That's a pigeon you idiot.*
 
+## Four more answers to Gemini about a stove fan and a green coat and some blue yarn and a fork:
+
+- **He'd heard the wrong word:** *I held the latch.*
+- **She'd left some things in the pockets:** *This one has got me through.*
+- **It's never opened anything:** *I only wanted to see if it worked.*
+- **He went and stood in it too:** *I heard another chair.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
