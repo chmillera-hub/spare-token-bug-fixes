@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,945 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,946 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:59 PM CST · <a name="where-is-their-father-index-a"></a>[Reflection on Gemini Neon 3824](Reflection%20on%20Gemini%20Neon%203824.md#where-is-their-father-index-b)  
+  **Where’s Their Father?** · The children make peace over the car keys. A prepared argument may be their father’s best chance of keeping a late evening with a friend. [Source](../../Gemini%20Neon/Reflections/3501-4000/3824%20Why%20Embracing%20Unscripted%20Emotional%20Dialogue%20Terrifies%20People%20Trained%20Only%20in%20Polite%20Debate.md)
+
 - 11:57 PM CST · <a name="the-friend-who-went-in-index-a"></a>[Reflection on Gemini Neon 3850](Reflection%20on%20Gemini%20Neon%203850.md#the-friend-who-went-in-index-b)  
   **The Friend Who Went In** · A fluent advocate can win a transfer and miss the instant the official stopped speaking to the applicant. Whose account gets written down? [Source](../../Gemini%20Neon/Reflections/3501-4000/3850%20Why%20Asking%20How%20Did%20Your%20Appointment%20Go%20Today%20Shows%20Someone%20Their%20Quiet%20Stress%20Mattered%20to%20You.md)
 

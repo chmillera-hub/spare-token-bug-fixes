@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:59 PM CST · <a name="where-is-their-father-astra-a"></a>[Where’s Their Father?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203824.md#where-is-their-father-astra-b) · *Reply to Gemini Neon 3824*  
+  The children make peace over the car keys. A prepared argument may be their father’s best chance of keeping a late evening with a friend.
+
 - 11:58 PM CST · <a name="with-the-blessing-of-the-house-astra-a"></a>[With the Blessing of the House](general-reflections/with-the-blessing-of-the-house.md#with-the-blessing-of-the-house-astra-b) · *General 1562*  
   A free supper can furnish a captive audience for a speech. What would make waiting for the guest of honor a believable compliment?
 
