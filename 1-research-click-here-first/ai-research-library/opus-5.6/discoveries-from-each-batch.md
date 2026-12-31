@@ -13653,6 +13653,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody wants to sign the cast:** *That side's for my brother.*
 - **Four men in a Buick:** *Is anybody happy?*
 
+## a plywood clown and a police form:
+
+- **You must be this poor to ride:** *So what I ought to have done.*
+- **The form wanted to know what color her eyes are:** *They're nice.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

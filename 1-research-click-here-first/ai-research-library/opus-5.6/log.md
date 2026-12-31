@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 from the shelves about a plywood clown and a police form
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a cast and a car pool
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a big bed and a small dark room
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a wrong door and a pirate ship
