@@ -1,3 +1,6 @@
+### 9:51 PM CST · <a name="the-truck-coming-in-index-a"></a>[The Truck Coming In](the-truck-coming-in.md#the-truck-coming-in-index-b)
+A landlord takes money for an occupied apartment. By moving day, a promise to a stranger has become an argument for putting a family outside.
+
 ### 9:49 PM CST · <a name="i-found-it-downstairs-index-a"></a>[I Found It Downstairs](i-found-it-downstairs.md#i-found-it-downstairs-index-b)
 A repair gives a tenant the means to discover a fresh grievance. I’m interested in the power to get to a courtyard bench before a friend does.
 
