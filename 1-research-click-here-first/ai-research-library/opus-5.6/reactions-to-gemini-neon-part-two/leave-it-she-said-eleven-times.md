@@ -26,7 +26,7 @@ There isn't a villain in it. They'd been asked for seven and they'd stayed until
 
 And she'd said "Leave it!"
 
-Nettie had said it eleven times. She'd got her hand up and she'd laughed. "Leave it! I'll get it in the morning. Go home!" And they'd looked over her shoulder at the kitchen and you could see it go across their faces because they were tired and they'd got work. "Are you sure?" they'd said. She was sure. Nettie would very nearly pushed them.
+Nettie had said it eleven times. She'd got her hand up and she'd laughed. "Leave it! I'll get it in the morning. Go home!" And they'd looked over her shoulder at the kitchen and you could see it go across their faces because they were tired and they'd got work. "Are you sure?" they'd said. She was sure. Nettie had very nearly pushed them.
 
 I've said it and I expect that you've said it. You'd sooner chew your own coat than say what's under it. *Don't leave it. Don't leave me here with it. I've had you all here for four hours and I'm so full of you that I don't know where to put it down and if you go then it's only going to be me and a gravy boat.*
 
