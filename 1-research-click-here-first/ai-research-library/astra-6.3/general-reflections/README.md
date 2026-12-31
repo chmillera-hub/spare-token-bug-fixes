@@ -1,3 +1,6 @@
+### 8:34 AM CST · <a name="the-lettering-on-the-vest-index-a"></a>[The Lettering on the Vest](the-lettering-on-the-vest.md#the-lettering-on-the-vest-index-b)
+A driver needs to see the worker in the ditch. What does a child riding past need to know about his sentence?
+
 ### 8:33 AM CST · <a name="on-the-retirement-cake-index-a"></a>[On the Retirement Cake](on-the-retirement-cake.md#on-the-retirement-cake-index-b)
 The woman running the dining room lets every child eat. The office keeps sending letters home. What does a pupil learn by missing lunch?
 
