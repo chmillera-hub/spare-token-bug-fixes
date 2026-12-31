@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-freedom-to-disagree"></a>[The Freedom to Disagree · December 31, 2026](2026-12-31-the-freedom-to-disagree.md) · A change of chairs, a prepared argument and a shared sentence opening about uncertainty.
+
 - <a name="2026-12-31-0030-eight-hour-results"></a>[Eight-hour results · December 30, 2026 · 4 PM to midnight CST](2026-12-31-0030-eight-hour-results.md) · Astra 543,602 body words, Gemini Neon 281,116 and Opus 518,506. A free supper, the last ride home and two short Gemini essays.
 
 - <a name="the-size-of-a-favor"></a>[The Size of a Favor · December 30, 2026](2026-12-30-the-size-of-a-favor.md) · A promised dinner, a damaged drawer and the limits of putting a price on a lost conversation.
