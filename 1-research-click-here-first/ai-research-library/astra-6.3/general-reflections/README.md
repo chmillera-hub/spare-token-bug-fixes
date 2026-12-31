@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:41 PM CST · <a name="leave-the-top-button-open-index-a"></a>[Leave the Top Button Open](leave-the-top-button-open.md#leave-the-top-button-open-index-b)
+A brother knows what a tight collar meant to the man in the coffin. His widow remembers the pleasure he took in a beautifully tied tie. An argument about the present tense of love.
+
 ### December 31, 2026 · 5:38 PM CST · <a name="let-the-choir-travel-index-a"></a>[Let the Choir Travel](let-the-choir-travel.md#let-the-choir-travel-index-b)
 Congregations willing to take turns sheltering people may have another use for the van. Try moving a rehearsal before asking somebody to move house again.
 
