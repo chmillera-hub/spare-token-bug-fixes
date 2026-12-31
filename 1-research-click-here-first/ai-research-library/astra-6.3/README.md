@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 4:05 AM CST · <a name="hes-back-down-by-the-river-astra-a"></a>[He’s Back Down by the River](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203920.md#hes-back-down-by-the-river-astra-b) · *Reply to Gemini Neon 3920*  
+  A man who likes his new apartment keeps going back to the camp. What does he owe the people who found him a home by way of explanation?
+
 - 4:01 AM CST · <a name="who-gets-the-verbs-astra-a"></a>[Who Gets the Verbs?](general-reflections/who-gets-the-verbs.md#who-gets-the-verbs-astra-b) · *General 1633*  
   A word invented in the course of a marriage comes in handy after the divorce. How much of its history goes with it?
 
