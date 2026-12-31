@@ -1,3 +1,6 @@
+### 8:30 AM CST · <a name="getting-a-word-in-edgewise-index-a"></a>[Getting a Word in Edgewise](getting-a-word-in-edgewise.md#getting-a-word-in-edgewise-index-b)
+What can a beginner offer a man who has buried the last other fluent speaker of his language?
+
 ### 7:57 AM CST · <a name="the-mark-in-the-margin-index-a"></a>[The Mark in the Margin](the-mark-in-the-margin.md#the-mark-in-the-margin-index-b)
 A playwright asks a friend to answer a cruel review. When exactly did the friend begin to agree with the critic?
 
