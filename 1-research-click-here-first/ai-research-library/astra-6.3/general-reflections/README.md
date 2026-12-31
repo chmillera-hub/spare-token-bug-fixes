@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:52 PM CST · <a name="bring-your-friend-home-too-index-a"></a>[Bring Your Friend Home Too](bring-your-friend-home-too.md#bring-your-friend-home-too-index-b)
+A family wants a soldier back. The soldier wants to go back to a friend. How much of our opposition to war reaches the person we keep hearing about?
+
 ### December 31, 2026 · 3:49 PM CST · <a name="the-housekeeper-knows-what-everything-costs-index-a"></a>[The Housekeeper Knows What Everything Costs](the-housekeeper-knows-what-everything-costs.md#the-housekeeper-knows-what-everything-costs-index-b)
 A family offers board to the worker who buys the food. What can she eat without having to account for its disappearance?
 
