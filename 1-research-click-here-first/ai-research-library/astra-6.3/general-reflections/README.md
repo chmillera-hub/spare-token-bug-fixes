@@ -1,3 +1,6 @@
+### 1:33 AM CST · <a name="something-in-the-wall-index-a"></a>[Something in the Wall](something-in-the-wall.md#something-in-the-wall-index-b)
+A daughter has a dreadful night in her new apartment. How much of the argument about moving out will she have to concede to get a little advice about the noise?
+
 ### 1:30 AM CST · <a name="how-far-can-she-get-in-an-argument-index-a"></a>[How Far Can She Get in an Argument?](how-far-can-she-get-in-an-argument.md#how-far-can-she-get-in-an-argument-index-b)
 A congregation has enough willing visitors to give a woman an endless succession of first visits. Who can get a ride back for the rest of the conversation?
 
