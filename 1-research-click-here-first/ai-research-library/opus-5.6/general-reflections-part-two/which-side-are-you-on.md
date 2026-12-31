@@ -2,7 +2,7 @@
 
 **Emotional energy:** *There's a man standing in a hotel ballroom in a brown suit with a gift bag in his hand. The band's going. A lady in lavender's got both of her arms around him and she's rocking him from side to side.*
 
-*"Oh you *made* it!" she says into his neck. "How was the *drive?*"*
+*"Oh you made it!" she says into his neck. "How was the drive?"*
 
 *He's never seen her before in his life. He's got a feeling that he's on the wrong floor.*
 
