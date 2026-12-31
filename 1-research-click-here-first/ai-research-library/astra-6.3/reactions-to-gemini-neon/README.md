@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,069 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,070 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:41 AM CST · <a name="the-coach-got-a-bigger-laugh-index-a"></a>[Reflection on Gemini Neon 4020](Reflection%20on%20Gemini%20Neon%204020.md#the-coach-got-a-bigger-laugh-index-b)  
+  **The Coach Got a Bigger Laugh** · A bully meets a better mimic. How do we defend him from humiliation without taking away the only effective help his teammate has ever received? [Source](../../Gemini%20Neon/Reflections/4001-4500/4020%20Why%20Telling%20a%20Younger%20Person%20You%20Did%20Not%20Deserve%20That%20Harshness%20Can%20Rewrite%20Years%20of%20Self-Blame.md)
+
 - 6:39 AM CST · <a name="who-is-awake-to-argue-index-a"></a>[Reflection on Gemini Neon 4012](Reflection%20on%20Gemini%20Neon%204012.md#who-is-awake-to-argue-index-b)  
   **Who Is Awake to Argue?** · A worker sends a question to class and sleeps through a magnificent discussion of it. What part of an education can a recording bring back? [Source](../../Gemini%20Neon/Reflections/4001-4500/4012%20How%20Community-Run%20Quiet%20Study-and-Nap%20Alcoves%20Welcome%20Night-Shift%20Workers%20Between%20Double%20Shifts.md)
 
