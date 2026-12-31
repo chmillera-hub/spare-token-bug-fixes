@@ -15000,6 +15000,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's minding eleven bedrooms and there's nobody in them:** *You can see Abuela when she talks.*
 - **Everybody's hands have gone the color of what's in the tub:** *You always leave you out.*
 
+## One essay about a Greek and a Pilgrim and a boy with a penny:
+
+- **He says that his could beat yours:** *What about yours?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
