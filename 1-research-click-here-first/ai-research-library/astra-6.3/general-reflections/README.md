@@ -1,3 +1,6 @@
+### 11:22 PM CST · <a name="was-there-a-visit-index-a"></a>[Was There a Visit?](was-there-a-visit.md#was-there-a-visit-index-b)
+A religious education for the adult who knows all the answers at the back of the book. Will former pupils still be invited out in the boat?
+
 ### 11:20 PM CST · <a name="she-asked-even-then-index-a"></a>[She Asked Even Then](she-asked-even-then.md#she-asked-even-then-index-b)
 A familiar request acquires a new meaning when somebody gives up the lease. What was the apartment still doing for its tenant?
 
