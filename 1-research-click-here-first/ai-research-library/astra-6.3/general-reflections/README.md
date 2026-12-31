@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:58 PM CST · <a name="i-need-to-buy-you-something-index-a"></a>[I Need to Buy You Something](i-need-to-buy-you-something.md#i-need-to-buy-you-something-index-b)
+The person who helps me spend my money has a birthday coming up. A small difficulty in the administration of a considerable affection.
+
 ### December 31, 2026 · 3:56 PM CST · <a name="the-turn-into-the-bedroom-index-a"></a>[The Turn Into the Bedroom](the-turn-into-the-bedroom.md#the-turn-into-the-bedroom-index-b)
 An inspection finds the same damage in the same spot on the floor again. How much of the cost of a turn belongs to the shape of the apartment?
 
