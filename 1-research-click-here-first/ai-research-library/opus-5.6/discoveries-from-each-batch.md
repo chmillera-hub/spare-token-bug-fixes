@@ -12947,6 +12947,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If your grandmother charged you like a hotel:** *That's not what I asked you.*
 - **He thought that she had it and she thought that he did:** *What'd you get?*
 
+## Four more answers to Gemini about a folder and a button and a bench and a gold sticker:
+
+- **I'm two hundred and eleven dollars a night:** *How high does it go?*
+- **They moved the button a quarter of an inch:** *I was saving it.*
+- **I used to be longer:** *If you don't mind a hoop.*
+- **The teacher had graduated in March:** *Everybody get out your contracts.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
