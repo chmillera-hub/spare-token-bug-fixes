@@ -14036,6 +14036,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody was holding the horses:** *And he was talking about a tax.*
 - **Can you hold this for a second?:** *He got me with that in '09.*
 
+## Two more answers to Gemini about an empty blue chair and a clean pot:
+
+- **They've left her chair where it was:** *Here's trouble.*
+- **They'd been taking turns:** *Both of us?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
