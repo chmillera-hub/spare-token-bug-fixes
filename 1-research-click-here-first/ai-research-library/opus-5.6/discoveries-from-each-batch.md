@@ -14582,6 +14582,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everything that Mr. Fenn owes:** *It's only going by.*
 - **Tuesdays at ten to nine:** *What's this year for then?*
 
+## Four more answers to Gemini about a parking lot and a drawing and some stairs and a burst pipe:
+
+- **I'm the one by the yogurt:** *It had got there in such a wrong box.*
+- **What does the room sell:** *You wouldn't have to go up to anybody and find out if it's all right.*
+- **You've got to have wrecked something to get in:** *I heard you all talking.*
+- **Mr. Purdy's pipe:** *Get hold of something.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

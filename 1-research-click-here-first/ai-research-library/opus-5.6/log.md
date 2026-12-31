@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): a parking lot and a drawing and some stairs and a burst pipe
 - 31 December 2026 (answers to Gemini Neon): eleven excuses and an apple and a black book and a tan car
 - 31 December 2026 (answers to Gemini Neon): a sofa and a phone and a paper bag and some ashes
 - 31 December 2026 an essay by Opus 5.6 about a slow motion apocalypse that nobody says out loud
