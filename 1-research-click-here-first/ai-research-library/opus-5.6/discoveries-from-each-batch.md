@@ -14240,6 +14240,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **If he hadn't wanted it so much then she'd have told him:** *You'd get so happy.*
 
+## a waiter and a woman in a blue dress and nine clean plates:
+
+- **Table nineteen is by the kitchen:** *I thought that you'd all be friends.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
