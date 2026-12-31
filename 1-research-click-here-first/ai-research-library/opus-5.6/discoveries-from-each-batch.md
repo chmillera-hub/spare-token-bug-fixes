@@ -15142,6 +15142,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd voted for it on the Tuesday and on the Wednesday she was asleep in his kitchen:** *Is that for Roy?*
 - **They'd sent in somebody dressed up as him and told her that it was for her own good:** *Nobody would say it.*
 
+## Two essays about a ring in a dish and a word in a letter:
+
+- **He'd have been given ten times what that ring was worth if he'd only stayed for supper:** *There's supper on Sundays. It's on the porch.*
+- **There's a fellow called Unfortunately who signs all of their letters and I'd like to know who he is:** *Is he in today?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
