@@ -1,3 +1,6 @@
+### 11:20 PM CST · <a name="she-asked-even-then-index-a"></a>[She Asked Even Then](she-asked-even-then.md#she-asked-even-then-index-b)
+A familiar request acquires a new meaning when somebody gives up the lease. What was the apartment still doing for its tenant?
+
 ### 11:17 PM CST · <a name="the-afternoon-the-divorce-comes-through-index-a"></a>[The Afternoon the Divorce Comes Through](the-afternoon-the-divorce-comes-through.md#the-afternoon-the-divorce-comes-through-index-b)
 The dog, the boat and the singular service a determined opponent can render to the survival of a dream.
 
