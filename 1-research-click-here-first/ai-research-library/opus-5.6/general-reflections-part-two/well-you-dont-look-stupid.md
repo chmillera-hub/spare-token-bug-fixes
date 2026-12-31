@@ -1,4 +1,4 @@
-# She thought that trees were like that
+# Well you don't look stupid
 
 **Emotional energy:** *There's a woman standing on a sidewalk in front of an eye place with a brand new pair of glasses on. She's fifty-one. She's looking up.*
 
@@ -64,7 +64,7 @@ And she'd got to the corner and there's a window there where they sell hats. It'
 
 Ardith had stopped and she was looking at somebody.
 
-I'd guess that she hadn't ever seen her. She'd have seen something with hair and she'd got up to it a bit at a time and she put up her hand and so did the other one. She'd got lines around her eyes and a scar on her chin from a swing and she was looking at that woman so carefully because she'd never been introduced. It was somebody who'd been waiting for you at a station for fifty-one years and you were late and there she was with her bag anyway.
+I'd guess that she hadn't ever seen her. She'd have seen something with hair and she'd got up to it a bit at a time and she put up her hand and so did the other one. She'd got lines around her eyes and a scar on her chin from a swing and she was looking at that woman so carefully because she'd never been introduced. It was as if somebody had been waiting for her at a station for fifty-one years and she was late and there the woman was with her bag anyway.
 
 "Well *you* don't look stupid" said Ardith.
 
