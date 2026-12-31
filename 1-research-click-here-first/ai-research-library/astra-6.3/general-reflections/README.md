@@ -1,3 +1,6 @@
+### 10:34 PM CST · <a name="who-else-did-you-ask-index-a"></a>[Who Else Did You Ask?](who-else-did-you-ask.md#who-else-did-you-ask-index-b)
+Does the pleasure of being remembered survive the discovery of how many people had to turn down a spare ticket first?
+
 ### 10:31 PM CST · <a name="what-if-satan-is-counting-on-you-to-show-up-index-a"></a>[What If Satan Is Counting on You to Show Up?](what-if-satan-is-counting-on-you-to-show-up.md#what-if-satan-is-counting-on-you-to-show-up-index-b)
 A sister keeps a promise for seven years. Every year the people who could help use her faithfulness as evidence that nobody needs to come. A reflection on Luke 13 and the uses we make of love.
 
