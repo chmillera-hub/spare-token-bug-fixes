@@ -13518,6 +13518,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and eleven:** *I meant to do this.*
 
+## a bag of mail and a chair by the window:
+
+- **Bring the ones that you haven't opened:** *It isn't till the ninth.*
+- **There ought to be two words for it:** *It's loud here tonight Walter.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
