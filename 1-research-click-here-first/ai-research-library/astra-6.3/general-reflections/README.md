@@ -1,3 +1,6 @@
+### 6:34 PM CST · <a name="how-hungry-is-this-phone-index-a"></a>[How Hungry Is This Phone?](how-hungry-is-this-phone.md#how-hungry-is-this-phone-index-b)
+A limit intended to protect a meal fund could make lending a phone cost the lender lunch. A letter to the people buying the service.
+
 ### 6:32 PM CST · <a name="the-other-entrance-to-the-duplex-index-a"></a>[The Other Entrance to the Duplex](the-other-entrance-to-the-duplex.md#the-other-entrance-to-the-duplex-index-b)
 An owner wants to leave the children a secure home. An adult child on the rented side has come back to care for a parent. What does each family think the repairs are for?
 
