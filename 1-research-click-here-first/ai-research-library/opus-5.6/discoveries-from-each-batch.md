@@ -13707,6 +13707,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **All the little hairs stood up:** *You'd know it by your arms.*
 - **To whom it may concern about myself:** *I ought to say right off that I am him.*
 
+## a cold dinner and a deviled egg:
+
+- **It's easy to be patient about somebody else's husband:** *It's always the one who's sitting down.*
+- **They'd met through a friend:** *He used to put them in the plant.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
