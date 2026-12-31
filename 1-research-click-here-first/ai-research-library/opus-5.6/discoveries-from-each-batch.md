@@ -12859,6 +12859,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd marry him so that she could call his mother old:** *I was awfully good.*
 - **It was a crazy idea right up until there was a plaque:** *What've you got there?*
 
+## a terrible partner and a red nose:
+
+- **I'm Mr. Jorkins and I'd like to object:** *I don't mind a bit.*
+- **Mr. Pidger never said a word about it:** *Is the window too much for you?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
