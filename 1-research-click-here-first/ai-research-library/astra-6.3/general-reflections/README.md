@@ -1,3 +1,6 @@
+### 7:23 AM CST · <a name="the-same-box-on-every-stair-index-a"></a>[The Same Box on Every Stair](the-same-box-on-every-stair.md#the-same-box-on-every-stair-index-b)
+A driver makes money trading donated groceries. Who paid for the trip, and when does a gift belong to the family that received it?
+
 ### 7:19 AM CST · <a name="a-gift-for-private-prayer-index-a"></a>[A Gift for Private Prayer](a-gift-for-private-prayer.md#a-gift-for-private-prayer-index-b)
 A grateful friend detects a calling. How much of the eloquence of a bedside prayer belongs to a wet coat and an old dog?
 
