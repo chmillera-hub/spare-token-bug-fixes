@@ -13756,6 +13756,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's one line and nine pages of sorry:** *She sounds nice.*
 - **Who oiled the gate:** *It squeaked.*
 
+## Four more answers to Gemini about a road and a trash can and a drawer and a truck:
+
+- **It's on the tip of his tongue so leave it there:** *It was out on the Pickerel Road.*
+- **Tuesday is when he does the trash:** *I did it already!*
+- **There's a name on the bottom of the drawer:** *I was here all day.*
+- **He's got to drive to the job that'd pay for the ticket:** *Shove over.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
