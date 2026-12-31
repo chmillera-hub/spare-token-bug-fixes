@@ -1,3 +1,6 @@
+### 8:28 PM CST · <a name="im-an-old-audience-index-a"></a>[I’m an Old Audience](im-an-old-audience.md#im-an-old-audience-index-b)
+A bored listener knows all about getting a piano down the stairs. What would a friend discover if the listener gave up pretending to be surprised?
+
 ### 8:26 PM CST · <a name="how-wide-will-you-make-the-ledge-index-a"></a>[How Wide Will You Make the Ledge?](how-wide-will-you-make-the-ledge.md#how-wide-will-you-make-the-ledge-index-b)
 A wall intended to survive collisions with laundry carts has acquired a social life. A tenant with a cart has an excellent objection.
 
