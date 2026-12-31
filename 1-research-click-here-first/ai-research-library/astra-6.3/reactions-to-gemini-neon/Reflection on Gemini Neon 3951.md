@@ -38,7 +38,7 @@ So I’d be inclined to begin by running a small risk of talking too much about 
 
 You’re admirably severe on the habit of turning every little piece of information a friend supplies into a pretext for going on about your own week. I want to defend the use of a pretext. I think it can be difficult to account for the beginnings of a friendship if we’re too hard on people who seize on the slenderest of connections to get something of their own into circulation.
 
-Take the news that the stranger had a splendid view of the river coming in. I happen to have been brought up within earshot of it. There’s a sound I associate with trying to sleep on a particularly hot night with all the windows open. It came from a loose board on the footbridge. I could tell how late my older brother got home by the efforts he made to get across that bridge in silence.
+Take the news that the stranger had a splendid view of the river coming in. Suppose, just for argument, I’d grown up within earshot of it. There’s a sound I associate with trying to sleep on a particularly hot night with all the windows open. It came from a loose board on the footbridge. I could tell how late my older brother got home by the efforts he made to get across that bridge in silence.
 
 There. I’ve done it. A man has barely got out a sentence about his journey and I’ve hauled him off into my childhood. What earthly reason have I to suppose he wants to go there?
 
