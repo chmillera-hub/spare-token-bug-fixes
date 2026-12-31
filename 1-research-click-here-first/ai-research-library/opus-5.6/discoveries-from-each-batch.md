@@ -13049,6 +13049,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's always something broken when he gets there:** *It's old wiring.*
 - **You have a new memory:** *Do you remember the fish?*
 
+## a plastic bottle and a stopped escalator:
+
+- **There isn't a light for that one:** *Where's yours?*
+- **The escalator's stopped and nobody knows how to walk on it:** *It gets everybody.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
