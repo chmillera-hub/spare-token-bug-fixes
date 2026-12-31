@@ -30,7 +30,7 @@ She'd turned her cup around on the saucer. She had it lined up just so. "I can't
 
 I'd like to tell you that I was quick. I wasn't.
 
-I'd nearly said "Oh you're just tired." I'd got it right up behind my teeth. I had about nine of those. There was "It's this weather" and there was "You ought to get a dog." I'd seen her every Thursday since she'd retired and I did and I'd have told you that she was the same as ever. She'd got her blouse ironed and she'd *asked after my foot.* And I'd sat there across from her all through March going on about the gutters.
+I'd nearly said "Oh you're just tired." I'd got it right up behind my teeth. I had about nine of those. There was "It's this weather" and there was "You ought to get a dog." I'd seen her every Thursday since the week that I retired and I'd have told you that she was the same as ever. She'd got her blouse ironed and she'd *asked after my foot.* And I'd sat there across from her all through March going on about the gutters.
 
 Because you don't want for it to be that. You'd do about anything so that it isn't. There's a sort of a cold that starts up in the back of your neck and you'll grab for the first thing that'll make it go away and it's always something cheerful. I've heard myself do it. You're not lying. You only want to get the both of you back to the eggs. And then she'd have laughed because she's got nice manners and she'd have said "You're right I'm just tired." And she'd have gone home with it by herself. I'd have *sent* her.
 
