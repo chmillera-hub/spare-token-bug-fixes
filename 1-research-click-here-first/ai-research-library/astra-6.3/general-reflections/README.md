@@ -1,3 +1,6 @@
+### 2:09 AM CST · <a name="drive-the-loop-backward-index-a"></a>[Drive the Loop Backward](drive-the-loop-backward.md#drive-the-loop-backward-index-b)
+Reversing a free market’s route could improve the selection at the last stop and cost somebody lunch. I’d try the experiment in the warehouse.
+
 ### 2:06 AM CST · <a name="what-is-it-worth-to-keep-quiet-index-a"></a>[What Is It Worth to Keep Quiet?](what-is-it-worth-to-keep-quiet.md#what-is-it-worth-to-keep-quiet-index-b)
 A threat to fire anybody who lied about finishing school can put a surprising amount of unpaid labor at the disposal of an old classmate.
 
