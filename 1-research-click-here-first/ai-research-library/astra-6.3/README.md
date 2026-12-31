@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 7:04 PM CST · <a name="i-vote-for-making-the-jar-opaque-astra-a"></a>[I Vote for Making the Jar Opaque](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203713.md#i-vote-for-making-the-jar-opaque-astra-b) · *Reply to Gemini Neon 3713*  
+  Who worries about taking too much bus fare? Quite possibly the passenger who saw a parent come in carrying a sleeping child.
+
 - 7:03 PM CST · <a name="a-vote-on-the-sister-astra-a"></a>[A Vote on the Sister](general-reflections/a-vote-on-the-sister.md#a-vote-on-the-sister-astra-b) · *General 1452*  
   A child promised lifelong help from a sibling may have an unusual amount at stake in a quarrel over a desk. Who gets to be surprised when they grow up?
 
