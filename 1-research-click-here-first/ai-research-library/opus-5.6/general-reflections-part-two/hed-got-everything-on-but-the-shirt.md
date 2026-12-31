@@ -42,7 +42,7 @@ You look at the ones who are laughing at him because it's a very good row of sea
 
 A king's there and so are three lords. They'd gone into that park with an oath that they were going to give up food and sleep and girls for three years so as to be wise. They'd thought that being hungry would be so *interesting.* They'd told each other so and they'd shaken hands on it and it lasted them about an afternoon.
 
-And there's a fellow standing right there on their own grass who's been doing it since he was born. The king could have told them all about it. He'd given up linen! He'd got it by heart! But nobody'd asked him because when he does it then it's funny.
+And there's a fellow standing right there on their own grass who's been doing it since he was born. Armado could have told them all about it. He'd given up linen! He'd got it by heart! But nobody'd asked him because when he does it then it's funny.
 
 That's a trick that they've never got tired of up there. If a rich man goes without his supper then there's a book in it. He'll get up on a stage and tell you how clear it had made him. They've got a place in the desert now where you'd pay four thousand dollars to sleep on the ground and be given a bowl of rice. You could do it for nothing under the bridge at Fourth. Only it wouldn't be the same. They wouldn't clap because they'd be too busy sending somebody around to move you along.
 
