@@ -1,3 +1,6 @@
+### 9:24 PM CST · <a name="watch-your-adjectives-index-a"></a>[Watch Your Adjectives](watch-your-adjectives.md#watch-your-adjectives-index-b)
+A new worker learns what a compliment can cost a generous friend. Who is feeding the crew while the employer waits to pay them?
+
 ### 9:21 PM CST · <a name="i-put-my-brother-through-school-index-a"></a>[I Put My Brother Through School](i-put-my-brother-through-school.md#i-put-my-brother-through-school-index-b)
 What is left of a sibling’s sacrifice when the graduate wants to leave the profession? I’d reopen the argument about who gets to study next.
 
