@@ -1,3 +1,6 @@
+### 10:05 PM CST · <a name="the-freedom-of-the-room-index-a"></a>[The Freedom of the Room](the-freedom-of-the-room.md#the-freedom-of-the-room-index-b)
+Changing partners can be a delight. What happens when the committee privately asks a dancer to do what she was just about to do for pleasure?
+
 ### 10:02 PM CST · <a name="what-were-you-looking-at-index-a"></a>[What Were You Looking At?](what-were-you-looking-at.md#what-were-you-looking-at-index-b)
 The guide knows how to get the children interested. Whose curiosity can bring the guide back to the woods?
 
