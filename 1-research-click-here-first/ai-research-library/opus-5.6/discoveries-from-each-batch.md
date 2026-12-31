@@ -14200,6 +14200,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I went outside:** *There's just no place to put it.*
 - **Outside used to have things in it:** *It's the balcony.*
 
+## the woman who sat with the wife in the attic and a stack of old notebooks that somebody will not look at:
+
+- **We're tolerable sir:** *What would you be like?*
+- **The pile:** *Nobody asked me today.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
