@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:11 PM CST · <a name="has-the-church-been-buying-my-coffee-index-a"></a>[Has the Church Been Buying My Coffee?](Reflection%20on%20Gemini%20Neon%204150.md#has-the-church-been-buying-my-coffee-index-b)
+An old friend takes a job finding out why people leave a congregation. I’d like to know which of us has been taking the other out for coffee.
+
 ### December 31, 2026 · 5:09 PM CST · <a name="how-much-for-the-blue-one-index-a"></a>[How Much for the Blue One?](Reflection%20on%20Gemini%20Neon%204224.md#how-much-for-the-blue-one-index-b)
 The missing quilts turn up for sale. A neighbor has enough money to buy one back and an excellent reason to pay the asking price.
 
