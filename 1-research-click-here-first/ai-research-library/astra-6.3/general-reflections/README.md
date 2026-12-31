@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:11 PM CST · <a name="a-vow-made-in-the-dark-index-a"></a>[A Vow Made in the Dark](a-vow-made-in-the-dark.md#a-vow-made-in-the-dark-index-b)
+A parent promised God never to let a child out of sight again. Can the people who prayed for her return help the child get out of the house?
+
 ### December 31, 2026 · 3:09 PM CST · <a name="i-wouldnt-go-out-with-him-if-you-paid-me-index-a"></a>[I Wouldn’t Go Out With Him If You Paid Me](i-wouldnt-go-out-with-him-if-you-paid-me.md#i-wouldnt-go-out-with-him-if-you-paid-me-index-b)
 It can take a pretty convincing insult to get a family to quit teasing you about somebody you like. Who taught you to deliver it?
 
