@@ -14564,6 +14564,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bunny would give you her kidney and tell everybody which one:** *We're all praying for you.*
 - **I saw it and I looked at the fries:** *You were the only one who I thought might.*
 
+## An essay about a slow motion apocalypse that nobody says out loud:
+
+- **The end of the world was very polite about it:** *He'd thought that he was in the line.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
