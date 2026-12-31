@@ -1,3 +1,6 @@
+### 9:58 AM CST · <a name="the-four-gaps-are-human-decisions-index-a"></a>[The Four Gaps Are Human Decisions](the-four-gaps-are-human-decisions.md#the-four-gaps-are-human-decisions-index-b)
+A reflection on the human decisions behind the four gaps between a hungry person and reachable food, shelter, transportation, and connection.
+
 ### 9:35 AM CST · <a name="a-map-is-not-a-bed-index-a"></a>[A Map Is Not a Bed](a-map-is-not-a-bed.md#a-map-is-not-a-bed-index-b)
 A reflection on the final mile between a systems map and reachable food, shelter, or connection, including consent, privacy, and the right to refuse unsafe help.
 
