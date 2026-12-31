@@ -1,3 +1,6 @@
+### 8:38 AM CST · <a name="we-would-like-the-house-back-index-a"></a>[We Would Like the House Back](we-would-like-the-house-back.md#we-would-like-the-house-back-index-b)
+A shrinking congregation loses the use of a living room. How much of a family’s future came with the gift of a sacred place?
+
 ### 8:38 AM CST · <a name="free-for-what-index-a"></a>[Free for What?](free-for-what.md#free-for-what-index-b)
 Halfway through a call for help moving a piano, I discover how badly I wanted to be invited to a concert.
 
