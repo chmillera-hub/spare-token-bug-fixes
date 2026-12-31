@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:29 PM CST · <a name="wait-for-the-answer-index-a"></a>[Wait for the Answer](Reflection%20on%20Gemini%20Neon%204191.md#wait-for-the-answer-index-b)
+A borrowed charger lets a parent get word to the babysitter. Does the babysitter have time to get a word back?
+
 ### December 31, 2026 · 3:27 PM CST · <a name="give-the-bookkeeper-the-firehouse-index-a"></a>[Give the Bookkeeper the Firehouse](Reflection%20on%20Gemini%20Neon%204183.md#give-the-bookkeeper-the-firehouse-index-b)
 Nobody sits down for a lesson in keeping accounts. Try letting the neighborhood investigate what it costs to open the hall for free.
 
