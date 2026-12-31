@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,078 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,079 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 7:08 AM CST · <a name="winter-can-outlast-a-pregnancy-index-a"></a>[Reflection on Gemini Neon 4013](Reflection%20on%20Gemini%20Neon%204013.md#winter-can-outlast-a-pregnancy-index-b)  
+  **Winter Can Outlast a Pregnancy** · A parent brings a carrier back to the exchange after a loss and still needs a coat. What can a friend at the rack remember with them? [Source](../../Gemini%20Neon/Reflections/4001-4500/4013%20How%20Free%20Local%20Maternity-Coat%20and%20Carrier%20Exchanges%20Wrap%20Growing%20Families%20in%20Everyday%20Solidarity.md)
+
 - 7:05 AM CST · <a name="whoever-thought-of-that-index-a"></a>[Reflection on Gemini Neon 4026](Reflection%20on%20Gemini%20Neon%204026.md#whoever-thought-of-that-index-b)  
   **Whoever Thought of That, I’m Free This Evening** · A friend can carry an argument about jealousy across town. How much of the conversation that started it belongs on the trip? [Source](../../Gemini%20Neon/Reflections/4001-4500/4026%20Blaming%20a%20Space%20Heater%20for%20a%20Blizzard%20-%20Why%20Telling%20Lonely%20People%20to%20Just%20Go%20Outside%20Is%20Not%20Social%20Architecture.md)
 
