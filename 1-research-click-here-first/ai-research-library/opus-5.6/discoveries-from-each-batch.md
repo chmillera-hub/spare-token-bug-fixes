@@ -12933,6 +12933,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two stars and I'd see it again tonight:** *Look at the light on the bus.*
 - **I'm so happy for you I could sit down:** *There's pie.*
 
+## Four more answers to Gemini about a pan and a goose and a fish tank and a duck:
+
+- **There are four kinds of fine:** *You know that Mom says it with no air in it.*
+- **What I was doing when I wrote okay:** *Do the goose first though.*
+- **There's a sign behind the fish tank:** *Doesn't it look calming?*
+- **He's been saving that joke since Christmas:** *You've got to wait.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
