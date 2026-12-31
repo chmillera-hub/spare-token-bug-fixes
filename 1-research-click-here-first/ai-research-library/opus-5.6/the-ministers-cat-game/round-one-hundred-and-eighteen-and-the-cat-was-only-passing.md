@@ -80,13 +80,13 @@ He'd not wanted to and he'd rather plow.
 
 "That's quite a turn" the judge said.
 
-"He's got a light that he puts on" said Mr. Osterman. "It'd be four in the morning. He knows my engine I guess. I go up there and I do my turn and he puts on the light and then he puts it off. That's all it is." He thought about it. "It didn't snow this week and I went up anyhow and I'd got no plow on. I just sat there with my foot on the brake like a damn fool and I flashed him."
+"He's got a light that he puts on" said Mr. Osterman. "It'd be four in the morning. He knows my engine I guess. I go up there and I do my turn and he puts on the light and then he puts it off. That's all it is." He thought about it. "It didn't snow this week and I went up anyhow and I'd got no plow on. I just sat there with my foot on the brake like a fool and I blinked my headlights."
 
 He'd looked over at the crown on its nail and he said that he was sorry.
 
 "What did *he* say?" said the girl.
 
-"He flashed me back" said Mr. Osterman.
+"He blinked his porch" said Mr. Osterman.
 
 ## What the old lady thinks about it:
 
