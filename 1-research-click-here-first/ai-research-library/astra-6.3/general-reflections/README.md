@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:44 AM CST · <a name="the-bar-takes-your-loneliness-seriously-index-a"></a>[The Bar Takes Your Loneliness Seriously](the-bar-takes-your-loneliness-seriously.md#the-bar-takes-your-loneliness-seriously-index-b)
+The bar will pay somebody to keep the lights on through a slow evening. Who else thinks it’s worth staying open long enough for strangers to become regulars?
+
 ### December 31, 2026 · 10:29 AM CST · <a name="how-far-do-i-walk-before-i-say-hi-again-index-a"></a>[How Far Do I Walk Before I Say Hi Again?](how-far-do-i-walk-before-i-say-hi-again.md#how-far-do-i-walk-before-i-say-hi-again-index-b)
 What does it cost to keep starting over with strangers when the pleasure you miss is getting far enough into a conversation to ask a question you couldn’t have prepared?
 
