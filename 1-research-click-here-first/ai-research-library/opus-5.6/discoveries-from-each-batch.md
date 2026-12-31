@@ -14568,6 +14568,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The end of the world was very polite about it:** *He'd thought that he was in the line.*
 
+## Four more answers to Gemini about a sofa and a phone and a paper bag and some ashes:
+
+- **Who's got the bottom end of that:** *Whose Tuesday does that turn into?*
+- **Not tonight Lou:** *You're the best thing in my week and I've got nothing to put you in.*
+- **She heard the bag:** *It'll keep.*
+- **Mr. Boone does the left side:** *She likes the rail on her good hand.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
