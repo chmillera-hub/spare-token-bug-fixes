@@ -13434,6 +13434,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd worn a veil to the oyster place:** *You go first.*
 - **The line went down at ten past two:** *Can't complain. You?*
 
+## a corn cob and a glass box:
+
+- **Which one do you want for the paper:** *He had a very nice chest.*
+- **He goes and sits with her at two in the morning:** *What'd they call you?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
