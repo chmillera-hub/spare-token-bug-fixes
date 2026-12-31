@@ -1,3 +1,6 @@
+### 11:39 PM CST · <a name="what-sent-him-across-the-room-index-a"></a>[What Sent Him Across the Room](what-sent-him-across-the-room.md#what-sent-him-across-the-room-index-b)
+A teacher notices a child eating alone. An act of kindness comes to light at a reunion and puts a cherished memory in doubt.
+
 ### 11:37 PM CST · <a name="i-voted-for-it-index-a"></a>[I Voted for It](i-voted-for-it.md#i-voted-for-it-index-b)
 A smile on the way out of a union hall, a right to go home on time and an argument about who gets the work when we leave.
 
