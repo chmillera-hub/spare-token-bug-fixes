@@ -14798,6 +14798,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It always happens, said the Gnat:** *Supposing it couldn't find any?*
 - **Number 312 for teeth:** *How long's yours been?*
 
+## Two essays about a man with a hose and an usher at a door:
+
+- **He'd declared war and nobody told me:** *I don't think I am though.*
+- **The ones who leave before the last hymn:** *There's some with a roast.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
