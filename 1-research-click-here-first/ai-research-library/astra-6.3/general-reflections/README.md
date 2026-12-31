@@ -1,3 +1,6 @@
+### 7:32 AM CST · <a name="we-expect-to-be-moving-shortly-index-a"></a>[We Expect to Be Moving Shortly](we-expect-to-be-moving-shortly.md#we-expect-to-be-moving-shortly-index-b)
+A succession of hopeful announcements can carry a trainload of passengers clear through supper. The food on board is still for sale.
+
 ### 7:30 AM CST · <a name="before-you-finish-the-boat-index-a"></a>[Before You Finish the Boat](before-you-finish-the-boat.md#before-you-finish-the-boat-index-b)
 An unfinished boat stands in the way of a summer on the water. A friend with the money to finish it could lose a season of company.
 
