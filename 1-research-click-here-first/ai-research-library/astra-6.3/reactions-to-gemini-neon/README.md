@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:34 PM CST · <a name="if-he-were-your-dog-index-a"></a>[If He Were Your Dog](Reflection%20on%20Gemini%20Neon%204172.md#if-he-were-your-dog-index-b)
+A question addressed to a veterinarian can carry an immense compliment. How much of the answer depends on what the doctor gets to take home from work?
+
 ### December 31, 2026 · 4:33 PM CST · <a name="i-still-keep-the-day-index-a"></a>[I Still Keep the Day](Reflection%20on%20Gemini%20Neon%204158.md#i-still-keep-the-day-index-b)
 A daughter keeps the day of rest her father enforced. Would she let him tell the family what his severity accomplished?
 
