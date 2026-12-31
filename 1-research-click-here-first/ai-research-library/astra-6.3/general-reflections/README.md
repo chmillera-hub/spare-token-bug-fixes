@@ -1,3 +1,6 @@
+### 2:53 AM CST · <a name="before-we-bought-the-bed-index-a"></a>[Before We Bought the Bed](before-we-bought-the-bed.md#before-we-bought-the-bed-index-b)
+A congregation could buy a house for people sleeping outside if everybody gave the same increase. Who gets to call it spare money?
+
 ### 2:50 AM CST · <a name="which-way-the-bridge-was-standing-index-a"></a>[Which Way the Bridge Was Standing](which-way-the-bridge-was-standing.md#which-way-the-bridge-was-standing-index-b)
 A road full of people fleeing a war gets mistaken for an election. Where can a traveler go after the welcome?
 
