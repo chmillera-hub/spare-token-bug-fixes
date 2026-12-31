@@ -15176,6 +15176,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He shuts the water off for a living and he's been putting it back on:** *Are you fixing it?*
 - **You asked me what the sky's like and I've been outside for three days trying to tell you:** *Do the stripes again.*
 
+## Two essays about a yellow hand and a hen called Doreen:
+
+- **He's poured that man eleven thousand drinks and tonight he's put the bottle back:** *I don't know if you've got a brother.*
+- **There are ninety thousand hens in there and he's gone and called one of them Doreen:** *She wants to know who I am.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
