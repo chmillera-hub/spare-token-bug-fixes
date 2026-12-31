@@ -1,3 +1,6 @@
+### 7:45 AM CST · <a name="supper-for-the-man-outside-index-a"></a>[Supper for the Man Outside](supper-for-the-man-outside.md#supper-for-the-man-outside-index-b)
+A cook refuses to admit the customer who threatened her. What does the town owe each of them before the dining room closes?
+
 ### 7:43 AM CST · <a name="the-run-of-the-chairs-index-a"></a>[The Run of the Chairs](the-run-of-the-chairs.md#the-run-of-the-chairs-index-b)
 A joke about a blush leaves a woman with nowhere to sit and a man with several excellent reasons to disguise his pleasure.
 
