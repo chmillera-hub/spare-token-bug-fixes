@@ -1,3 +1,6 @@
+### 8:46 PM CST · <a name="the-view-from-where-shes-standing-index-a"></a>[The View from Where She’s Standing](the-view-from-where-shes-standing.md#the-view-from-where-shes-standing-index-b)
+An examination of conscience for a man who hopes to look beautiful doing the dishes. How much trouble will he go to in order to avoid asking for a walk?
+
 ### 8:44 PM CST · <a name="as-long-as-it-isnt-the-same-day-index-a"></a>[As Long as It Isn’t the Same Day](as-long-as-it-isnt-the-same-day.md#as-long-as-it-isnt-the-same-day-index-b)
 Friends who teach each other the work can become permanent substitutes for each other. What would it take for them to go out in a boat?
 
