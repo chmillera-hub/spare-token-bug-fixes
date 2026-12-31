@@ -13861,6 +13861,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They say at home that you're so very lonely:** *And now you've dropped by too.*
 - **He'd followed the wrong man the whole way around the world:** *You can quit now.*
 
+## a green notebook and a car the color of pea soup:
+
+- **Things that I didn't say this week:** *There's no star on it.*
+- **She's seventy-one and she's never been let to drive:** *I did that with my foot.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
