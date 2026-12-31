@@ -15151,6 +15151,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty-one and there's a spoon gone:** *I'd got it in mine the whole time.*
 
+## Two essays about a rubber chicken and a Tuesday:
+
+- **They'd hired four people to be a family so that somebody'd buy the house and not one of them had got one:** *Did you hear that Mother?*
+- **He's only got the one word left and it's Tuesday:** *It wasn't the same one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
