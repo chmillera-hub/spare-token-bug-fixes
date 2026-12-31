@@ -1,3 +1,6 @@
+### 12:38 AM CST · <a name="sell-the-piano-while-i-still-play-it-index-a"></a>[Sell the Piano While I Still Play It](sell-the-piano-while-i-still-play-it.md#sell-the-piano-while-i-still-play-it-index-b)
+What happens to a cherished pleasure when the leisure to pursue it finally arrives and the appetite has gone?
+
 ### 12:37 AM CST · <a name="the-boy-with-the-yard-index-a"></a>[The Boy With the Yard](the-boy-with-the-yard.md#the-boy-with-the-yard-index-b)
 What could a public playing field give the child who already has the best place to play on the street?
 
