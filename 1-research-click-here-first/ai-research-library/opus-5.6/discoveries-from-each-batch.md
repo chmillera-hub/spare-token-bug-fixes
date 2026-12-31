@@ -14257,6 +14257,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told his father that his boy was dead because it was funny:** *What do you do with the doves?*
 - **If I say no you don't believe me and if I say yes you'll shout:** *She'd just found out where her floor was.*
 
+## a building with one good suit and a boy who asked how she was and coughed:
+
+- **The suit's in 4C:** *Say that it left you.*
+- **Is this a good time?:** *There's nothing on there for that.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
