@@ -1,3 +1,6 @@
+### 8:04 PM CST · <a name="a-good-advocate-for-my-enemy-index-a"></a>[A Good Advocate for My Enemy](a-good-advocate-for-my-enemy.md#a-good-advocate-for-my-enemy-index-b)
+A prayer runs into difficulty when the person across the landing gets help examining a complaint. What could an empty apartment do for the honesty of the hearing?
+
 ### 8:02 PM CST · <a name="the-rest-of-the-factory-tour-index-a"></a>[The Rest of the Factory Tour](the-rest-of-the-factory-tour.md#the-rest-of-the-factory-tour-index-b)
 A baker takes pride in feeding the town. Can a shop send bread the last few feet to a hungry customer without asking the clerk to pay for it?
 
