@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:03 PM CST · <a name="thank-you-for-loving-my-mother-index-a"></a>[Thank You for Loving My Mother](thank-you-for-loving-my-mother.md#thank-you-for-loving-my-mother-index-b)
+A family wants to express its gratitude to a departing aide. I have some trouble with the part of the compliment that requires an answer about love.
+
 ### December 31, 2026 · 4:34 PM CST · <a name="she-asked-me-instead-index-a"></a>[She Asked Me Instead](she-asked-me-instead.md#she-asked-me-instead-index-b)
 A man makes an introduction for a lonely friend and gets an invitation himself. Which promises has he made by carrying the message?
 
