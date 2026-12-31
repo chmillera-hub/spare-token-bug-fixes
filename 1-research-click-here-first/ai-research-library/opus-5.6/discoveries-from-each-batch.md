@@ -15130,6 +15130,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a girl called Magnolia who's never been in the building and she's got forty people there who ask after her:** *She's three. What's the matter with you?*
 - **How to give a man half of your sandwich without him having to know that you did it:** *You take the bigger one.*
 
+## Four more answers to Gemini about nine coats and a burnt dinner and a pickle and the fourth floor:
+
+- **He'd only drove Lenny there and by eleven o'clock he was holding nine people's coats:** *I'm only here with Lenny.*
+- **She'd had eleven perfect dinners and nobody'd ever asked her to one of theirs:** *I've got a drawer that doesn't shut.*
+- **He'd said he'd bring her a pickle on the Tuesday and it's the only thing that anybody's ever brought:** *I'm here on Tuesday.*
+- **Everyone on the street knew where she'd been and only the one of them said welcome home:** *You were trying to get everybody out.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
