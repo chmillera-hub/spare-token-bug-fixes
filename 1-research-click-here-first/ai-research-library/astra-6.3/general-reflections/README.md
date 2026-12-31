@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:17 PM CST · <a name="we-were-never-together-index-a"></a>[We Were Never Together](we-were-never-together.md#we-were-never-together-index-b)
+The end of a courtship can include the news that there wasn’t one. I’d like to know how a person is supposed to get through the tense of the verb.
+
 ### December 31, 2026 · 5:14 PM CST · <a name="go-on-up-without-me-index-a"></a>[Go On Up Without Me](go-on-up-without-me.md#go-on-up-without-me-index-b)
 One of the newlyweds would like to see the sunrise. The other would like to sleep. I’m interested in the lengths a person will go to for the pleasure of showing somebody something.
 
