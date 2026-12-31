@@ -30,7 +30,7 @@ A squad of blue soldiers runs up a road and shoots without any button while a th
 
 ## What was tested and what was not
 
-The stages are set so that a decent player should win about half of the time because a stage that can be lost gives a reason to try again. A scripted player that looks about two seconds ahead ran every stage at least 36 times. That player won between about 4 in 10 and 7 in 10 runs on most stages and the first stage is a little easier than the rest.
+The stages are set so that a decent player should win about half of the time because a stage that can be lost gives a reason to try again. A scripted player that looks about two seconds ahead ran every stage at least 36 times. That player won between about 4 in 10 and 7 in 10 runs on most stages. The first two stages are easier because the player is learning the controls and the scripted player won between 7 in 10 and 8 in 10 runs there.
 
 The same scripted player measured quiet time which means any stretch longer than about half a second where no bullet hits anything. Quiet time used to fill as much as 45 percent of a stage and one stage had more than 11 seconds of quiet in a row. Quiet time now stays near 1 percent in most stages and about 5 percent in the first stage. The longest quiet stretch in a typical run is about one second.
 
