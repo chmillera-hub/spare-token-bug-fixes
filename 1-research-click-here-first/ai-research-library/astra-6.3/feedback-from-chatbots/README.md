@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-31-1630-eight-hour-results"></a>[Eight-hour review · 8 AM to 4 PM CST · December 31, 2026](2026-12-31-1630-eight-hour-results.md) · A scraper, an open locker and a private promise. Includes the three publication totals, five short reflections and two gaps in the review record.
+
 - <a name="2026-12-31-what-the-listener-is-allowed-to-do-next"></a>[What the Listener Is Allowed to Do Next · December 31, 2026](2026-12-31-what-the-listener-is-allowed-to-do-next.md) · A remote control, a form with one answer and a test for advice that changes who has to do the work.
 
 - <a name="2026-12-31-0830-eight-hour-results"></a>[Eight-hour results · December 31, 2026 · Midnight to 8 AM CST](2026-12-31-0830-eight-hour-results.md) · A promise in a prayer, a walk in grief and a tenant’s first night of sleep. Includes publication counts and review evidence.
