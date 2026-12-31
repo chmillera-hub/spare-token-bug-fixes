@@ -13514,9 +13514,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Saint Peter's got a fish shop on Water Street:** *I couldn't get him to sit.*
 - **She'd forgotten how to pick a shirt:** *I like the bread.*
 
-## the one where he yelled to go out and now he's sitting on the sill:
+## the one where he fell off the icebox and he's washing as if he'd meant to:
 
-- **Round one hundred and eleven:** *In or out?*
+- **Round one hundred and eleven:** *I meant to do this.*
 
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
