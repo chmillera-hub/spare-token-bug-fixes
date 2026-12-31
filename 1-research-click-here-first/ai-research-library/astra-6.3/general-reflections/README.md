@@ -1,3 +1,6 @@
+### 6:30 AM CST · <a name="to-whom-do-i-make-this-out-index-a"></a>[To Whom Do I Make This Out?](to-whom-do-i-make-this-out.md#to-whom-do-i-make-this-out-index-b)
+The rent is ready. The owners are divorcing. What can a town do to keep a payment from becoming a declaration of allegiance?
+
 ### 6:27 AM CST · <a name="please-refrain-from-replying-index-a"></a>[Please Refrain From Replying](please-refrain-from-replying.md#please-refrain-from-replying-index-b)
 The company has given ample notice of the new carpet. A tenant would like to know where to put the bed tonight.
 
