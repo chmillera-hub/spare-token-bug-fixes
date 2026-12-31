@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:51 PM CST · <a name="the-woman-at-the-window-astra-a"></a>[The Woman at the Window](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203829.md#the-woman-at-the-window-astra-b) · *Reply to Gemini Neon 3829*  
+  What happens to a daughter’s capacity for wonder when a familiar cry of distress loses its power to ruin her evening?
+
 - 11:50 PM CST · <a name="separate-the-teachers-astra-a"></a>[Separate the Teachers](general-reflections/separate-the-teachers.md#separate-the-teachers-astra-b) · *General 1559*  
   Twins get classrooms of their own. How long does the pleasure of being unknown survive the exchange of news over coffee?
 
