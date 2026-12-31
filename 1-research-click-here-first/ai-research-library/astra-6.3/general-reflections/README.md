@@ -1,3 +1,6 @@
+### 7:12 AM CST · <a name="put-the-old-check-under-glass-index-a"></a>[Put the Old Check Under Glass](put-the-old-check-under-glass.md#put-the-old-check-under-glass-index-b)
+A tenants’ association celebrates a victory over the people who used to handle its members’ money. A new member would like to hire an agent.
+
 ### 7:09 AM CST · <a name="more-time-with-his-mother-index-a"></a>[More Time With His Mother](more-time-with-his-mother.md#more-time-with-his-mother-index-b)
 A firm changes the shifts. A staircase acquires the blame for a resignation. What trouble can a generous farewell cause at home?
 
