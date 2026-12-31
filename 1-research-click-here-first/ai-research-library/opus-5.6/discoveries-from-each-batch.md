@@ -13064,6 +13064,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He let them out by twos and threes:** *I've been writing it down since you had the dog.*
 - **When they call you and you're ready and it isn't you:** *I called your house.*
 
+## a truck and an armrest:
+
+- **It's necessary to tell him very little:** *I was going by there.*
+- **The armrest:** *You can get two arms on there if nobody's sorry.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
