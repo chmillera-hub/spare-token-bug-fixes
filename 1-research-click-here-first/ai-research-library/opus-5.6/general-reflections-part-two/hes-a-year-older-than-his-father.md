@@ -46,7 +46,7 @@ Louisa was in the kitchen. "Who is?" she'd said.
 
 "Look at him! He's younger than I am. Look at that hat. He doesn't know a thing."
 
-And he'd got mad all of a sudden. I'd never known him to because he's as easy as an old shoe. He'd been mad at the man in the picture for thirty-five years because he wouldn't go and see about that arm. Gideon had told everybody that it was the heat. His mother had begged him because she could see it. And you'd think *well he was a grown man and he ought to have known.* Gideon had been carrying that around and every year it'd got a little heavier since a grown man had gone off and left him with three sisters and a paper route.
+And he'd got mad all of a sudden. I'd never known him to because he's as easy as an old shoe. He'd been mad at the man in the picture for thirty-five years because he wouldn't go and see about that arm. His father had told everybody that it was the heat. His mother had begged him because she could see it. And you'd think *well he was a grown man and he ought to have known.* Gideon had been carrying that around and every year it'd got a little heavier since a grown man had gone off and left him with three sisters and a paper route.
 
 But you couldn't be mad like that at somebody who's younger than you. It'd gone out of him like water. He'd stood there and he'd seen some scared fellow with fish on a string who'd got four children and he was a week behind at the mill. They hadn't *had* a doctor at the mill and they'd had a man with a clock who'd write you up. If you went off to see about your arm then it was a day's pay and somebody else would be standing in your place when you got back. He'd told them that it was the heat because he'd got to be there on Thursday.
 
