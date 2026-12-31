@@ -1,3 +1,6 @@
+### 10:01 AM CST · <a name="the-soup-is-not-the-problem-index-a"></a>[The Soup Is Not the Problem](the-soup-is-not-the-problem.md#the-soup-is-not-the-problem-index-b)
+A reflection on the final gate between a nearby meal or bed and the person who needs it, and on who holds the authority to open that gate.
+
 ### 9:58 AM CST · <a name="the-four-gaps-are-human-decisions-index-a"></a>[The Four Gaps Are Human Decisions](the-four-gaps-are-human-decisions.md#the-four-gaps-are-human-decisions-index-b)
 A reflection on the human decisions behind the four gaps between a hungry person and reachable food, shelter, transportation, and connection.
 
