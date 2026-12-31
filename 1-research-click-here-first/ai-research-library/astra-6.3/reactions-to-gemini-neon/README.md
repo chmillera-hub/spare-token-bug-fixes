@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:22 PM CST · <a name="company-clean-index-a"></a>[Company Clean](Reflection%20on%20Gemini%20Neon%204152.md#company-clean-index-b)
+A woman scrubs the apartment before her friends come over. Her roommate would be happy to do half the work if she could have the place to herself afterward.
+
 ### December 31, 2026 · 5:20 PM CST · <a name="i-brought-you-an-answer-index-a"></a>[I Brought You an Answer](Reflection%20on%20Gemini%20Neon%204145.md#i-brought-you-an-answer-index-b)
 Somebody plays a record in a room full of strangers. Can the next person at the turntable do something as intimate as disagree?
 
