@@ -13523,6 +13523,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bring the ones that you haven't opened:** *It isn't till the ninth.*
 - **There ought to be two words for it:** *It's loud here tonight Walter.*
 
+## a slammed door and a ham:
+
+- **He'd told her to shut the door:** *She never moved.*
+- **He'd won the ham:** *Is that a bow?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
