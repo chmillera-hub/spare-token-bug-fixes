@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:48 PM CST · <a name="put-it-where-the-pot-goes-index-a"></a>[Put It Where the Pot Goes](Reflection%20on%20Gemini%20Neon%204061.md#put-it-where-the-pot-goes-index-b)
+A borrower leaves a signed promise on an empty shelf. Who might want to read it in the middle of the night?
+
 ### December 31, 2026 · 5:46 PM CST · <a name="im-glad-you-told-me-you-looked-index-a"></a>[I’m Glad You Told Me You Looked](Reflection%20on%20Gemini%20Neon%204149.md#im-glad-you-told-me-you-looked-index-b)
 A sister has gone looking for the mother who gave birth to both of us. I want to know everything about the search except how it came out.
 
