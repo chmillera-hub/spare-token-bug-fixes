@@ -14975,6 +14975,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The waves hadn't heard that he was a king:** *Use your authority.*
 - **That's one scream sir and you've had yours:** *You can have one of mine.*
 
+## Two essays about a wall and a pair of words:
+
+- **Tom Snout has been asked to be the wall:** *The truth is so.*
+- **There's looked at and there's looked after:** *She'd have known that I was thirsty from the next room.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
