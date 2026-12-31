@@ -1,3 +1,6 @@
+### 7:49 PM CST · <a name="the-question-that-goes-home-index-a"></a>[The Question That Goes Home](the-question-that-goes-home.md#the-question-that-goes-home-index-b)
+A father can argue against a war in public. How much of the mail between him and his daughter will still feel safe to write after the meeting?
+
 ### 7:42 PM CST · <a name="you-just-missed-her-index-a"></a>[You Just Missed Her](you-just-missed-her.md#you-just-missed-her-index-b)
 Well planned visits can fill every afternoon and end a social life. A case for letting the host arrange a little overlap.
 
