@@ -1,3 +1,6 @@
+### 9:39 PM CST · <a name="we-received-a-van-index-a"></a>[We Received a Van](we-received-a-van.md#we-received-a-van-index-b)
+A congregation gives thanks for an answer to prayer. The driver and the people just beyond the turn in the road may have asked for very different things.
+
 ### 9:37 PM CST · <a name="move-the-suggestion-box-index-a"></a>[Move the Suggestion Box](move-the-suggestion-box.md#move-the-suggestion-box-index-b)
 Someone who turned away hungry may have seen a favorite relative handing out plates. How much can a person explain in an unsigned note?
 
