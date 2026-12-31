@@ -14652,6 +14652,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The little wheel had quit going around:** *You're the one who shuts the gate.*
 - **He'd quit believing it on a Wednesday:** *They're asking for you in twelve.*
 
+## Two essays about a word that somebody said in a car and a list in a spelling book:
+
+- **What are you thinking?:** *I know what your back looks like when it's the gutter.*
+- **She'd kept a list of who said they'd be back:** *You learn all of the engines.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
