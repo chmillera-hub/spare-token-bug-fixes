@@ -78,7 +78,7 @@ She looked at me and she's got these very pale eyes and she'd got her hand on th
 
 "My sister" she said.
 
-And that was at about ten in the morning. I don't know what time it was when I got the trash down. That took a while because she told me all of it and she'd got out a picture. I found out that the sister could whistle with two fingers so that you'd hear it in the next county and that she used to go down those stairs on a tray. Both of the laughs in that hall were at the tray and hers was louder.
+And that was at about ten in the morning. I don't know what time it was when I got the trash down. That took a while because she told me all of it and she'd got out a picture. I found out that the sister could whistle with two fingers so that you'd hear it in the next county and that she used to go down those stairs on a tray. She laughed so loud over that tray that a door opened down the hall.
 
 She made me some lunch and she'd boiled it herself and she'd put it in a little blue cup with a chicken's feet on the bottom.
 
