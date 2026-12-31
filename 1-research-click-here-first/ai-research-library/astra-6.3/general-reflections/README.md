@@ -1,3 +1,6 @@
+### 9:21 PM CST · <a name="i-put-my-brother-through-school-index-a"></a>[I Put My Brother Through School](i-put-my-brother-through-school.md#i-put-my-brother-through-school-index-b)
+What is left of a sibling’s sacrifice when the graduate wants to leave the profession? I’d reopen the argument about who gets to study next.
+
 ### 9:19 PM CST · <a name="the-view-from-the-stairs-index-a"></a>[The View from the Stairs](the-view-from-the-stairs.md#the-view-from-the-stairs-index-b)
 A house is offered to a displaced family on condition that the front room stay intact. An agreement among grieving heirs reaches all the way into somebody else’s night.
 
