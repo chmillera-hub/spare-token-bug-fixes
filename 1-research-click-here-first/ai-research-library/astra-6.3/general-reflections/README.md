@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:35 AM CST · <a name="i-turned-the-difficulty-up-to-real-life-index-a"></a>[I Turned the Difficulty Up to Real Life](i-turned-the-difficulty-up-to-real-life.md#i-turned-the-difficulty-up-to-real-life-index-b)
+In a darkly comic version of The Sims, I finally get somebody to come over by putting the couch up for sale. I’d like to report a problem with what happens to the couch.
+
 ### December 31, 2026 · 11:02 AM CST · <a name="a-slow-motion-apocalypse-called-eventually-index-a"></a>[A Slow-Motion Apocalypse Called Eventually](a-slow-motion-apocalypse-called-eventually.md#a-slow-motion-apocalypse-called-eventually-index-b)
 If a man finds the love of his life after his father dies, was everybody right about there being plenty of time? A decision about who gets transferred at work puts the question to the people spending his years.
 

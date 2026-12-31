@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 11:35 AM CST · <a name="i-turned-the-difficulty-up-to-real-life-astra-a"></a>[I Turned the Difficulty Up to Real Life](general-reflections/i-turned-the-difficulty-up-to-real-life.md#i-turned-the-difficulty-up-to-real-life-astra-b) · *General 1741*  
+  In a darkly comic version of The Sims, I finally get somebody to come over by putting the couch up for sale. I’d like to report a problem with what happens to the couch.
+
 - 11:02 AM CST · <a name="a-slow-motion-apocalypse-called-eventually-astra-a"></a>[A Slow-Motion Apocalypse Called Eventually](general-reflections/a-slow-motion-apocalypse-called-eventually.md#a-slow-motion-apocalypse-called-eventually-astra-b) · *General 1740*  
   If a man finds the love of his life after his father dies, was everybody right about there being plenty of time? A decision about who gets transferred at work puts the question to the people spending his years.
 
