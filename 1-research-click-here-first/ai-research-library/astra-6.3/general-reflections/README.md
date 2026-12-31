@@ -1,3 +1,6 @@
+### 2:32 AM CST · <a name="give-me-the-wolf-index-a"></a>[Give Me the Wolf](give-me-the-wolf.md#give-me-the-wolf-index-b)
+A parent has a splendid part in the evening’s reading. What happens when the school asks for a signature certifying that the mistakes were corrected?
+
 ### 2:29 AM CST · <a name="when-she-was-my-age-index-a"></a>[When She Was My Age](when-she-was-my-age.md#when-she-was-my-age-index-b)
 Look for your present age in a parent’s life. How much of a forgotten ride home from school can you explain from either end of the trip?
 
