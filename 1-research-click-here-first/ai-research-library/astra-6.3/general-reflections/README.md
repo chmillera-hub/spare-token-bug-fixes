@@ -1,3 +1,6 @@
+### 11:05 PM CST · <a name="no-grownups-allowed-index-a"></a>[No Grownups Allowed](no-grownups-allowed.md#no-grownups-allowed-index-b)
+The young actor wants to make somebody cry. Can a family in temporary housing get the use of a room without supplying an audience?
+
 ### 11:00 PM CST · <a name="before-we-burn-the-debts-index-a"></a>[Before We Burn the Debts](before-we-burn-the-debts.md#before-we-burn-the-debts-index-b)
 A family released from its grocery debt has a question for the new proprietor about supper. What else went up in smoke?
 
