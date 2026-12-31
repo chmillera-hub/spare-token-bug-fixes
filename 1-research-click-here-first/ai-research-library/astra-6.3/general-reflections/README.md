@@ -1,3 +1,6 @@
+### 12:32 AM CST · <a name="broad-day-at-the-other-end-index-a"></a>[Broad Day at the Other End](broad-day-at-the-other-end.md#broad-day-at-the-other-end-index-b)
+A recording of a funeral can reach a shared bedroom in the morning. When does the family need to hear from the person in that bed?
+
 ### 12:32 AM CST · <a name="the-company-has-no-plans-to-go-fishing-index-a"></a>[The Company Has No Plans to Go Fishing](the-company-has-no-plans-to-go-fishing.md#the-company-has-no-plans-to-go-fishing-index-b)
 A parent gets paid leave through the generosity of the staff. Can the donors take the days they kept?
 
