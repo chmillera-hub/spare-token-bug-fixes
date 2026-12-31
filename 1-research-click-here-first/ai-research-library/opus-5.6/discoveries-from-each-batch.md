@@ -13356,6 +13356,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got hats all over town:** *You left these.*
 - **It's in the drawer under the lamp:** *What color is the ink?*
 
+## Four more answers to Gemini about a table and a gym and some peas and a can:
+
+- **He asked her to define her terms:** *I haven't got anything.*
+- **She went back to look at their hands:** *There's two t's.*
+- **Nobody's ever raised his voice at the Hallorans':** *I had it up to knock.*
+- **I've got it said Nan:** *It's stuck.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
