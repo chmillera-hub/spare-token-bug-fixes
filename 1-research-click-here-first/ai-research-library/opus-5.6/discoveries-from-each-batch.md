@@ -13264,6 +13264,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Forty-four minutes and he hasn't stopped:** *Say pineapple.*
 - **You're not to say sorry:** *Oh there you are.*
 
+## a submarine and a wastebasket:
+
+- **His sevens fall over:** *Well how's it get any light?*
+- **In the can on nine:** *This one isn't trash.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
