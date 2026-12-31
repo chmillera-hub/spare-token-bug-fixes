@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:47 PM CST · <a name="who-gets-the-afternoon-i-saved-astra-a"></a>[Who Gets the Afternoon I Saved?](general-reflections/who-gets-the-afternoon-i-saved.md#who-gets-the-afternoon-i-saved-astra-b) · *General 1742*  
+  I hang a sign on a hotel door to spare someone a job. The owner and I have very different ideas about where the time should go.
+
 - 2:45 PM CST · <a name="i-was-talking-about-the-show-astra-a"></a>[I Was Talking About the Show](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204194.md#i-was-talking-about-the-show-astra-b) · *Reply to Gemini Neon 4194*  
   A friend hates the ending. How much of what she says about the mother on television am I entitled to carry into a conversation about her own children?
 

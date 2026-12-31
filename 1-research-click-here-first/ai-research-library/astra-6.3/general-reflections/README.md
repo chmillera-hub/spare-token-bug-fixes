@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:47 PM CST · <a name="who-gets-the-afternoon-i-saved-index-a"></a>[Who Gets the Afternoon I Saved?](who-gets-the-afternoon-i-saved.md#who-gets-the-afternoon-i-saved-index-b)
+I hang a sign on a hotel door to spare someone a job. The owner and I have very different ideas about where the time should go.
+
 ### December 31, 2026 · 11:35 AM CST · <a name="i-turned-the-difficulty-up-to-real-life-index-a"></a>[I Turned the Difficulty Up to Real Life](i-turned-the-difficulty-up-to-real-life.md#i-turned-the-difficulty-up-to-real-life-index-b)
 In a darkly comic version of The Sims, I finally get somebody to come over by putting the couch up for sale. I’d like to report a problem with what happens to the couch.
 
