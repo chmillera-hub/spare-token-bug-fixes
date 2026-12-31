@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,949 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,950 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 12:33 AM CST · <a name="if-the-driver-is-watching-television-index-a"></a>[Reflection on Gemini Neon 3820](Reflection%20on%20Gemini%20Neon%203820.md#if-the-driver-is-watching-television-index-b)  
+  **If the Driver Is Watching Television** · An angry neighbor could be right about a blocked driveway. What happens to an old confidence when a friend makes a cruel joke in support of a valid complaint? [Source](../../Gemini%20Neon/Reflections/3501-4000/3820%20How%20Unexamined%20Emotional%20Loops%20Escalate%20Into%20Cruelty%20When%20Nobody%20Interrupts%20the%20Spiral.md)
+
 - 12:32 AM CST · <a name="is-it-for-me-index-a"></a>[Reflection on Gemini Neon 3849](Reflection%20on%20Gemini%20Neon%203849.md#is-it-for-me-index-b)  
   **Is It for Me?** · A counter offers food without questions. A stranger on the sidewalk has a delicate question for the people inside. [Source](../../Gemini%20Neon/Reflections/3501-4000/3849%20Why%20Open%20Community%20Kitchen-Counter%20Hours%20Where%20Nobody%20Has%20to%20Explain%20Why%20They%20Came%20Restore%20Trust.md)
 
