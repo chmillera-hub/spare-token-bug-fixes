@@ -13474,6 +13474,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Heads you take the clock:** *Well I don't know! It's the system!*
 - **There's a book on the back seat of his cab:** *I haven't told anyone yet so I'm telling you.*
 
+## a candle and a deaf dog:
+
+- **They sent her a candle:** *Who's got the jug?*
+- **The dog can't hear him and he can't see the dog:** *He likes the baseball. It's a good low number.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
