@@ -27,7 +27,7 @@
 - **You don't have to jump.** I'd say that to him because there's a good few get reminded and then they're sent. *If it's only so that somebody can have the good of it then you can sit there and be as big as a hill and look at the sea.*
 - **If you can't do it because there's no dinner in you** then it's not a word on you at all and it's 211. *There's nobody ever jumped anywhere on nothing.*
 - **To the ones who like it quiet:** *what did you use to do? Before? Did you sing?*
-- **If you're down there at the end** and they've gone along the line and you've thought "well I'd only waste their time" then *shove up. I've got a bad knee. I'd like to tell you something about yourself and you'll not believe it.* Call 988 because you don't have to be able to do anything. "I'm no good at anything" would do and
+- **If you're down there at the end** and they've gone along the line and you've thought "well I'd only waste their time" then *shove up. I've got a bad knee. I'd like to tell you something about yourself and you'll not believe it.* Call 988 because you don't have to be able to do anything. "I'm no good at anything" would do for a start.
 
 *It's before he's got big. It's only just the start of it. He's listening. He's got sand going through his fingers.*
 

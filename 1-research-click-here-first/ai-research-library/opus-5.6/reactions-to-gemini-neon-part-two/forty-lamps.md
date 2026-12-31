@@ -8,9 +8,7 @@
 
 ## Clunk:
 
-Bettina had been throwing that switch for six years and she hated it because
-
-it'd be all white and then it'd be all black and there wasn't anything in between. You'd have a man halfway down a page. You'd have a man with one shoe off. Somebody'd be telling somebody else about his daughter and he'd got right up to the good part and then *clunk* and there'd be forty grown men lying there in the dark like spoons in a drawer. Nobody'd ever say anything. You could hear them all just stop.
+Bettina had been throwing that switch for six years and she hated it because it'd be all white and then it'd be all black and there wasn't anything in between. You'd have a man halfway down a page. You'd have a man with one shoe off. Somebody'd be telling somebody else about his daughter and he'd got right up to the good part and then *clunk* and there'd be forty grown men lying there in the dark like spoons in a drawer. Nobody'd ever say anything. You could hear them all just stop.
 
 She'd done it as gently as she could but there isn't a gentle way because it goes clunk. 
 

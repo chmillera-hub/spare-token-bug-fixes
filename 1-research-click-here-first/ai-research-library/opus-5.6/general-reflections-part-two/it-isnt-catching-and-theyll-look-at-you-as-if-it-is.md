@@ -54,9 +54,7 @@ I think that's worth more to him than the money was. You'll not get anybody to s
 
 ## Her driveway:
 
-It was eleven weeks before I'd gone around there and
-
-Ginny was out front and she'd got a hose. I'd had a whole speech and I'd got out of the car and I was stood there on the gravel with a can of those mints and it had all gone out of my head.
+It was eleven weeks before I'd gone around there and Ginny was out front and she'd got a hose. I'd had a whole speech and I'd got out of the car and I was stood there on the gravel with a can of those mints and it had all gone out of my head.
 
 "I looked at my screen" I'd said.
 

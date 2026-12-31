@@ -30,9 +30,7 @@ And here's what he says. I've got it copied out on the back of an envelope and i
 
 "*The system!* They tell me on all hands that it's the system. I mustn't look at anybody. It's the system. I mustn't go in there and say to the judge 'Is this right or is it wrong? Have you got the face to tell me so?' *He* doesn't know anything about it. He only sits there. I mustn't go and ask the lawyer. *He* isn't responsible."
 
-I about dropped my cup because
-
-that's from 1853 and I'd had it said to me that week. I'd been on the phone about my mother's bill and I'd had a very pleasant young man tell me "Unfortunately the system won't let me do that." I'd said "Well who could?" He'd said "It's just how the system's set up." I'd said "Who set it?" And there was such a long quiet. I don't think that he'd ever been asked. I don't think he'd ever thought that there was a *who.*
+I about dropped my cup because that's from 1853 and I'd had it said to me that week. I'd been on the phone about my mother's bill and I'd had a very pleasant young man tell me "Unfortunately the system won't let me do that." I'd said "Well who could?" He'd said "It's just how the system's set up." I'd said "Who set it?" And there was such a long quiet. I don't think that he'd ever been asked. I don't think he'd ever thought that there was a *who.*
 
 It's the slickest trick that there is. If a man takes your farm then you know what he looks like. You could go and stand in his yard. But they've got it cut up into so many little pieces that there isn't one of them who's holding the whole thing and this one stamps it and that one mails it. Somebody else only looked to see if it had been stamped. They'll all go home and eat their supper because they've got clean hands. You could go down the entire line of them and ask and every one will point to the next one over like a bunch of kids around a lamp.
 
