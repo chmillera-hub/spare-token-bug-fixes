@@ -14852,6 +14852,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's sixty-eight degrees in here and nobody is speaking:** *There's a blanket.*
 - **She'd had it for four winters before she found out it had pockets:** *No they're not.*
 
+## Two essays about an organ tuner and a name:
+
+- **Somebody's got to hold down the note:** *Must be able to sit still.*
+- **Twelve years of good morning Ken:** *You've got to go up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
