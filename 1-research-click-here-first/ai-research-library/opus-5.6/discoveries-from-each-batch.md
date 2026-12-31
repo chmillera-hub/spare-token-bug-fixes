@@ -14788,6 +14788,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My cow has broken her leg:** *Don't chase me!*
 - **He didn't remember what he'd been going to do:** *It's been there since 1997.*
 
+## Two essays about a place to leave your cart and a man who goes with you:
+
+- **Ticket 41 is a shopping cart:** *How long do I get?*
+- **I'm only here to hold your folder:** *They don't have to be good ones.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
