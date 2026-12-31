@@ -14282,6 +14282,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a very good nest:** *You give him some work.*
 - **I'm awake now what:** *Is it all right if it's small?*
 
+## a wife who picked the worse room on purpose and a nurse who sold pincushions:
+
+- **She'd picked the room at the back:** *He sleeps till eight.*
+- **Everybody's got about half an hour:** *You're all so beautiful.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
