@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:45 PM CST · <a name="what-did-you-pay-for-the-bed-astra-a"></a>[What Did You Pay for the Bed?](general-reflections/what-did-you-pay-for-the-bed.md#what-did-you-pay-for-the-bed-astra-b) · *General 1557*  
+  A household that got its furniture for nothing has lost something expensive in a fire. It used to be able to wait.
+
 - 11:43 PM CST · <a name="will-the-school-accept-the-bad-report-astra-a"></a>[Will the School Accept the Bad Report?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203839.md#will-the-school-accept-the-bad-report-astra-b) · *Reply to Gemini Neon 3839*  
   A teenager needs to know how far the class has gone in algebra. Who can answer without acquiring a vote on when the student goes home?
 

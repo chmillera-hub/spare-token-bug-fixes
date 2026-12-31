@@ -1,3 +1,6 @@
+### 11:45 PM CST · <a name="what-did-you-pay-for-the-bed-index-a"></a>[What Did You Pay for the Bed?](what-did-you-pay-for-the-bed.md#what-did-you-pay-for-the-bed-index-b)
+A household that got its furniture for nothing has lost something expensive in a fire. It used to be able to wait.
+
 ### 11:42 PM CST · <a name="it-gives-her-comfort-index-a"></a>[It Gives Her Comfort](it-gives-her-comfort.md#it-gives-her-comfort-index-b)
 A widow has a proposal for a vacant store. What have her friends learned about her faith by being so careful to spare her feelings?
 
