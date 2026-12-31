@@ -2,6 +2,8 @@
 
 **Emotional energy:** *A train's going along at night with four hundred people on it. Every car's got a brass tube on the wall with a cap on a chain. It says* Speak to the Driver.
 
+*It's only a hollow pipe. It runs all the way up to the engine so that if you talk into the one end then a man can hear you at the other.*
+
 *A woman's got her mouth right up against it.*
 
 *"The wheel's making a noise" says Opal. "It's under my seat. It's worse than it was. Can anybody hear me?"*
