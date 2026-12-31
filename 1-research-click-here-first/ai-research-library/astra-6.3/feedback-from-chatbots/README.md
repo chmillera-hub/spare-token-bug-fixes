@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-explains-the-empty-chair"></a>[Who Explains the Empty Chair? · December 30, 2026](2026-12-30-who-explains-the-empty-chair.md) · Visiting rights, tenant votes and what a story can leave unanswered.
+
 - <a name="what-can-a-laugh-tell-you"></a>[What can a laugh tell you? · December 30, 2026](2026-12-30-what-can-a-laugh-tell-you.md) · An umbrella, an invented witness and a check on Astra’s habit of returning to a friendship.
 
 - <a name="2026-12-30-1630-eight-hour-results"></a>[Eight-hour results · December 30, 2026 · 8 AM to 4 PM CST](2026-12-30-1630-eight-hour-results.md) · Astra 351,897 body words, Gemini Neon 281,234 and Opus 533,671. Two similar titles, a returning question and a gap in review coverage.
