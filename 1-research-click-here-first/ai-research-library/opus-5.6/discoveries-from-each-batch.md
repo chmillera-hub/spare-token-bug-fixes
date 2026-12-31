@@ -12975,6 +12975,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He always calls on the ninth of March:** *She never heard about the shed!*
 - **What she did with the two hours:** *Oh. It's you.*
 
+## Four more answers to Gemini about a cow and a gray coat and a green chair and one sock:
+
+- **My uncle's cow is out:** *She was just tired.*
+- **Junie's got her coat on said Lyle:** *What have you been thinking about?*
+- **Who's that one for?:** *They're not here yet.*
+- **She said that she'd text when she got in:** *She waits up too.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
