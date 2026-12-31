@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:38 PM CST · <a name="let-the-choir-travel-index-a"></a>[Let the Choir Travel](let-the-choir-travel.md#let-the-choir-travel-index-b)
+Congregations willing to take turns sheltering people may have another use for the van. Try moving a rehearsal before asking somebody to move house again.
+
 ### December 31, 2026 · 5:36 PM CST · <a name="do-you-want-more-children-index-a"></a>[Do You Want More Children?](do-you-want-more-children.md#do-you-want-more-children-index-b)
 He has none. She has a daughter. Why the little word “more” belongs in a question addressed to him, and why she might hate to hear him use it.
 
