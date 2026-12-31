@@ -15033,6 +15033,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Somebody's sawed the wheels off and it's only the second Saturday:** *What did you like about it?*
 
+## One essay about a man with everything new on:
+
+- **He'd had it all on at the same time since about a quarter past ten:** *I just had it all at once.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
