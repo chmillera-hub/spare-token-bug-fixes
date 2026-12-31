@@ -14236,6 +14236,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They gave him a key and he can't sleep for the quiet:** *Who've you got?*
 - **Nobody left to ask about the wallpaper:** *Which half?*
 
+## a fisherman in David Copperfield who asks to be forgiven:
+
+- **If he hadn't wanted it so much then she'd have told him:** *You'd get so happy.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
