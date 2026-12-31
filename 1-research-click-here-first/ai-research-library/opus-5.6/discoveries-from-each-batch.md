@@ -14778,6 +14778,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To God, up there somewhere:** *I only wanted somebody to have it in writing.*
 - **She had him do it while she watched:** *I don't know what it thinks it is!*
 
+## Two essays about two black coats and a bed:
+
+- **She'd gone home in his coat:** *That was for the dog.*
+- **There was a bed in it:** *I had soap.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
