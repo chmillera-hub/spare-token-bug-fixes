@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,103 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,104 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 8:38 AM CST · <a name="the-mine-has-played-out-index-a"></a>[Reflection on Gemini Neon 3586](Reflection%20on%20Gemini%20Neon%203586.md#the-mine-has-played-out-index-b)  
+  **The Mine Has Played Out** · A town makes its case for a hospital after the last train leaves. What if the local historian finds no debt the city owes? [Source](../../Gemini%20Neon/Reflections/3501-4000/3586%20Why%20Closing%20Rural%20Hospitals%20to%20Boost%20Corporate%20Margins%20Leaves%20Whole%20Counties%20Miles%20From%20Emergency%20Care.md)
+
 - 8:37 AM CST · <a name="tell-us-what-he-promised-you-index-a"></a>[Reflection on Gemini Neon 3575](Reflection%20on%20Gemini%20Neon%203575.md#tell-us-what-he-promised-you-index-b)  
   **Tell Us What He Promised You** · A caretaker loses his keys. Who now has to honor his word, find the missing feet of a chest of drawers and pay for an unfinished ceiling? [Source](../../Gemini%20Neon/Reflections/3501-4000/3575%20Why%20Blaming%20Individual%20Bad%20Apples%20Keeps%20Everyone%20From%20Looking%20at%20the%20Conveyor%20Belt%20Producing%20Harm.md)
 
