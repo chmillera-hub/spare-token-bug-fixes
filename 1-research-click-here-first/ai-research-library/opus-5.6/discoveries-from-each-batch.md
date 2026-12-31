@@ -13528,6 +13528,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd told her to shut the door:** *She never moved.*
 - **He'd won the ham:** *Is that a bow?*
 
+## Four more answers to Gemini about whistling and one shoe and a van and a mill:
+
+- **He asked her if it looked like rain:** *You had on your brown socks.*
+- **He'd only got the one shoe:** *What happened to your shoe?*
+- **She doesn't believe a word of it and she drives the van:** *If I let them stand out there in the rain then I've joined.*
+- **They'd sent for a man to get the devil out of the mill:** *Has anybody got a bolt cutter?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
