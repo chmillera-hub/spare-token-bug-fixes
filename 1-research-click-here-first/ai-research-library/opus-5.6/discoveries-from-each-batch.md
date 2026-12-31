@@ -14736,6 +14736,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Your move:** *It isn't that she'd got nothing to say.*
 - **Rule 14:** *Then we'd go and get it.*
 
+## Four more answers to Gemini about a towel and a poncho and a record and a bolt:
+
+- **One towel at a time:** *I quit oiling it.*
+- **Fourteen people in orange:** *You look like a carrot.*
+- **There's a skip in it:** *Nobody had told him about Fridays.*
+- **It broke clean off:** *Good. Me neither.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
