@@ -1,3 +1,6 @@
+### 3:23 AM CST · <a name="free-meals-for-life-index-a"></a>[Free Meals for Life](free-meals-for-life.md#free-meals-for-life-index-b)
+A restaurant changes hands. A spelling champion and the regulars at the back door have an interest in the terms of the sale.
+
 ### 3:21 AM CST · <a name="a-professional-interest-in-my-sister-index-a"></a>[A Professional Interest in My Sister](a-professional-interest-in-my-sister.md#a-professional-interest-in-my-sister-index-b)
 A newly ordained woman has an unusually qualified critic. How much of his response to the sermon can she use in her next one?
 
