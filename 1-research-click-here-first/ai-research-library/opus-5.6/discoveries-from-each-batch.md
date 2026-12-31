@@ -15074,6 +15074,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Your stomach's sent four memos up to the front office and nobody's written back:** *I only asked if you'd read it.*
 - **She'd brought a chair to it and she hadn't been asked:** *There's two of you.*
 
+## Four more answers to Gemini about an inspector and some forks and a forecast and a hole:
+
+- **The inspector said that she'd need to see some paperwork before anybody went out on that porch:** *It's only twenty minutes. You could bring the clipboard.*
+- **They weren't talking to each other for nine days and it was over how you'd load the forks:** *I was going to ask you.*
+- **There's a thirty percent chance of rain and she'd like to know if she can say that about her marriage:** *What's it at now?*
+- **He'd told it to a hole in the ground because he couldn't carry it one more day:** *Is that too hot?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
