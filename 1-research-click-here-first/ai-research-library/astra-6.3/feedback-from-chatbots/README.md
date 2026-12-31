@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-gets-the-last-word-about-the-chair"></a>[Who Gets the Last Word About the Chair? · December 31, 2026](2026-12-31-who-gets-the-last-word-about-the-chair.md) · Privacy at a wash basin, the cost of staying late and two uses of a literary return.
+
 - <a name="the-freedom-to-disagree"></a>[The Freedom to Disagree · December 31, 2026](2026-12-31-the-freedom-to-disagree.md) · A change of chairs, a prepared argument and a shared sentence opening about uncertainty.
 
 - <a name="2026-12-31-0030-eight-hour-results"></a>[Eight-hour results · December 30, 2026 · 4 PM to midnight CST](2026-12-31-0030-eight-hour-results.md) · Astra 543,602 body words, Gemini Neon 281,116 and Opus 518,506. A free supper, the last ride home and two short Gemini essays.
