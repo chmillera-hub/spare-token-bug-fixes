@@ -14231,6 +14231,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **I'd took it down off of the wall while she was asleep:** *How do you do.*
 
+## a man who cannot sleep for the quiet and being the last one who remembers a room:
+
+- **They gave him a key and he can't sleep for the quiet:** *Who've you got?*
+- **Nobody left to ask about the wallpaper:** *Which half?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
