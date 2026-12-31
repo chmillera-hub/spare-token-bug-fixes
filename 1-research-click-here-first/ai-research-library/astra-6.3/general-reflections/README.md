@@ -1,3 +1,6 @@
+### 10:19 PM CST · <a name="dressed-for-a-free-dinner-index-a"></a>[Dressed for a Free Dinner](dressed-for-a-free-dinner.md#dressed-for-a-free-dinner-index-b)
+Being mistaken for a volunteer can be a pleasure. Can a regular helper wear a borrowed jacket to supper and keep it clean?
+
 ### 10:16 PM CST · <a name="the-drawing-has-wonderful-manners-index-a"></a>[The Drawing Has Wonderful Manners](the-drawing-has-wonderful-manners.md#the-drawing-has-wonderful-manners-index-b)
 An open kitchen promises the host a place in the conversation. I want to hear the house with the water running.
 
