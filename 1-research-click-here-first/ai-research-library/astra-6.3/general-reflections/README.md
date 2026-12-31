@@ -1,3 +1,6 @@
+### 8:39 PM CST · <a name="the-walk-to-the-kitchen-index-a"></a>[The Walk to the Kitchen](the-walk-to-the-kitchen.md#the-walk-to-the-kitchen-index-b)
+Everybody got the money. Then everybody came home. Why would somebody recovering from a long illness want a lunch allowance when the food at home is delicious?
+
 ### 8:37 PM CST · <a name="i-thought-you-wrote-it-index-a"></a>[I Thought You Wrote It](i-thought-you-wrote-it.md#i-thought-you-wrote-it-index-b)
 A copied poem, an extravagantly proud reader and the moment of hesitation in a familiar prayer. What does it take to sign your name to words you found in a shop?
 
