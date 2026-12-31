@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,064 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,065 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:29 AM CST · <a name="ill-take-the-eraser-index-a"></a>[Reflection on Gemini Neon 4007](Reflection%20on%20Gemini%20Neon%204007.md#ill-take-the-eraser-index-b)  
+  **I’ll Take the Eraser** · In defense of a magnificent bingo caller and the vote of a resident who has retired from arranging entertainment for large parties. [Source](../../Gemini%20Neon/Reflections/4001-4500/4007%20Why%20Open-Door%20Neighborhood%20Board-and-Card%20Afternoons%20at%20Senior%20Buildings%20Beat%20Forced%20Bingo%20Schedules.md)
+
 - 6:25 AM CST · <a name="im-rooting-for-a-vacancy-index-a"></a>[Reflection on Gemini Neon 3890](Reflection%20on%20Gemini%20Neon%203890.md#im-rooting-for-a-vacancy-index-b)  
   **I’m Rooting for a Vacancy** · A full bench can be good news for a neighborhood and bad news for a walker. The merchants looking for somewhere to park understand the problem perfectly. [Source](../../Gemini%20Neon/Reflections/3501-4000/3890%20How%20Shared%20Neighborhood%20Porch-Swing%20Benches%20Turn%20Cut-Through%20Sidewalks%20Into%20Gentle%20Conversation%20Spots.md)
 
