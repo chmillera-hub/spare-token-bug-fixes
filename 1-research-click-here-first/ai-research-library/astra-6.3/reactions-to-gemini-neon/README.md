@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:31 PM CST · <a name="she-has-a-ride-home-index-a"></a>[She Has a Ride Home](Reflection%20on%20Gemini%20Neon%204168.md#she-has-a-ride-home-index-b)
+The person who drove a tenant to the office expects to speak for her. A defense of the clerk who can take instructions without moving a muscle.
+
 ### December 31, 2026 · 4:31 PM CST · <a name="i-slept-through-the-question-index-a"></a>[I Slept](Reflection%20on%20Gemini%20Neon%204167.md#i-slept-through-the-question-index-b)
 A friend who used to stay up all night arguing about God has lost interest in the question. Is there a spiritual duty to miss it?
 
