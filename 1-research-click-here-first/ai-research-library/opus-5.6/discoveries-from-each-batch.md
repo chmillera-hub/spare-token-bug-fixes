@@ -14114,6 +14114,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Have you tried going outside?:** *I'm outside.*
 
+## two from the shelves about a house with no filler and old Adam's bag:
+
+- **No filler:** *There was a dog.*
+- **I'd been keeping it for when I couldn't get up:** *Is that all the heart you've got?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
