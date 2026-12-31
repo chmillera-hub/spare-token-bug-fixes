@@ -1,3 +1,6 @@
+### 9:12 PM CST · <a name="the-consolation-of-bad-company-index-a"></a>[The Consolation of Bad Company](the-consolation-of-bad-company.md#the-consolation-of-bad-company-index-b)
+Friends caring for aging parents compete to confess the worse offense. Somewhere in the contest a grievance against each other has gone missing.
+
 ### 9:10 PM CST · <a name="hes-settled-in-beautifully-index-a"></a>[He’s Settled In Beautifully](hes-settled-in-beautifully.md#hes-settled-in-beautifully-index-b)
 A family hears unmistakable pleasure in a relative’s voice during a temporary stay. Before giving up his apartment, find out what he’s heard from the people fixing the bathroom.
 
