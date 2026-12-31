@@ -13239,6 +13239,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sitting wasn't on the bill:** *What's it cost?*
 - **Who isn't speaking to who:** *Put for now.*
 
+## a pew and a text message:
+
+- **Somebody's in the third pew:** *It looks sat in.*
+- **They did it with a thumb:** *It only says Team.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
