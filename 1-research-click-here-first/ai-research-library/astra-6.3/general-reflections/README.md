@@ -1,3 +1,6 @@
+### 11:52 PM CST · <a name="till-the-rent-is-paid-index-a"></a>[Till the Rent Is Paid](till-the-rent-is-paid.md#till-the-rent-is-paid-index-b)
+A friend with doubts about a family fortune wants an honest opinion. What can he learn from somebody the money keeps housed?
+
 ### 11:50 PM CST · <a name="separate-the-teachers-index-a"></a>[Separate the Teachers](separate-the-teachers.md#separate-the-teachers-index-b)
 Twins get classrooms of their own. How long does the pleasure of being unknown survive the exchange of news over coffee?
 
