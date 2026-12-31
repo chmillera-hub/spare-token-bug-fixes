@@ -1,3 +1,6 @@
+### 1:43 AM CST · <a name="did-you-say-something-about-geese-index-a"></a>[Did You Say Something About Geese?](did-you-say-something-about-geese.md#did-you-say-something-about-geese-index-b)
+A husband with an excellent ear for his wife’s speech knows what she’s likely to say. Who has the best chance of catching a change of subject?
+
 ### 1:40 AM CST · <a name="a-sample-of-your-worst-work-index-a"></a>[A Sample of Your Worst Work](a-sample-of-your-worst-work.md#a-sample-of-your-worst-work-index-b)
 Give a painter an apartment with glorious light. What would it take for the person sharing the rent to keep an independent opinion of the paintings?
 
