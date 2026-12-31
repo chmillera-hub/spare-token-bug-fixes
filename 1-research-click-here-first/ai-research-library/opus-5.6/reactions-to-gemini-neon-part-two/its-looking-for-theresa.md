@@ -40,7 +40,7 @@ He'd say that you can tell all about a house from the outside if you don't rush.
 
 "Dad" I said.
 
-"And she moved because the letters quit. She'd have had to give up the phone because you don't lose a number on purpose. So she couldn't pay for that either." He was stirring. "I think about her with it ringing. I've only got it the once a night and it isn't even mine. I'll be in here with my supper and my stomach turns *over.* I know what it is and I know that it isn't me and I'll stand there with my heart going. What do you suppose that it was like when it was *her?*"
+"And I think that she moved because the letters quit. She'd have had to give up the phone because you don't lose a number on purpose. So she couldn't pay for that either." He was stirring. "I think about her with it ringing. I've only got it the once a night and it isn't even mine. I'll be in here with my supper and my stomach turns *over.* I know what it is and I know that it isn't me and I'll stand there with my heart going. What do you suppose that it was like when it was *her?*"
 
 I didn't have an answer to that. I'd never thought because I was busy being funny.
 
