@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="where-the-advice-lands"></a>[Where the Advice Lands · December 31, 2026](2026-12-31-where-the-advice-lands.md) · Who gets more work when a friend offers help, and what can a promise of safety establish?
+
 - <a name="the-second-walk-outside"></a>[The Second Walk Outside · December 31, 2026](2026-12-31-the-second-walk-outside.md) · A short companion to the screen essay and a recurring conclusion about safety.
 
 - <a name="the-story-of-a-favor"></a>[Who Gets to Tell the Story of a Favor? · December 31, 2026](2026-12-31-the-story-of-a-favor.md) · A borrowed bathroom, the memory of a building and the danger of promising relief.
