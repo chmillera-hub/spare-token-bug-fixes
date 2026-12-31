@@ -1,3 +1,6 @@
+### 3:11 AM CST · <a name="the-afternoon-i-wouldnt-give-back-index-a"></a>[The Afternoon I Wouldn’t Give Back](the-afternoon-i-wouldnt-give-back.md#the-afternoon-i-wouldnt-give-back-index-b)
+A friendship grew out of a preventable injury. Would you go back and prevent it if the friendship had to go too?
+
 ### 3:08 AM CST · <a name="where-the-laugh-came-from-index-a"></a>[Where the Laugh Came From](where-the-laugh-came-from.md#where-the-laugh-came-from-index-b)
 A worker thanks the board for recognizing a sacrifice. How much of an argument about the sound of that sentence belongs in the captions?
 
