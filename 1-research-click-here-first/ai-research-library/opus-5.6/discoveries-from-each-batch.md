@@ -14410,6 +14410,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and seventeen and she's five and the cat can't see any difference:** *Somebody said There! and you looked and it was the same arm.*
 
+## Two essays about forty people in a gym and a man in a chicken suit:
+
+- **Forty people trying not to wake each other up:** *That's a good strong one.*
+- **The man in the chicken:** *I've got a perfectly good chest.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
