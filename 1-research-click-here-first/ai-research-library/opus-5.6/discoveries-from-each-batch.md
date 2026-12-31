@@ -14624,6 +14624,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She turned the difficulty up to real life:** *There's nothing the matter with Greg.*
 
+## One more answer to Gemini about a letter that nobody sent:
+
+- **She'd like it in writing:** *They all say approved.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
