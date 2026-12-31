@@ -13648,6 +13648,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a pain somewhere in the room:** *Give me a pen, give me a pen.*
 - **He was only there about the hinge:** *That was it?*
 
+## a cast and a car pool:
+
+- **Everybody wants to sign the cast:** *That side's for my brother.*
+- **Four men in a Buick:** *Is anybody happy?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
