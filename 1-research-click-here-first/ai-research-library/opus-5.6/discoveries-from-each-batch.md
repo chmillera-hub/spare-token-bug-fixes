@@ -13454,6 +13454,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's scared of the phone and he's six foot four:** *I had it all dialed but the 4.*
 - **He saw the whole list by accident:** *Asked was I OK.*
 
+## a banjo and aisle fourteen:
+
+- **Banjo for sale and the owner has no further use for same:** *You can be bad in here.*
+- **She'd got the salmon in one hand and the chicken in the other:** *What's his whole name?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
