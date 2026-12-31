@@ -42,7 +42,7 @@ I did have a look at the oven and it's fine.
 
 There was a long time when there wasn't any of this and I'll tell you so that you won't think that I've always had it. It was after Frank and I'd got one glass and I would have it washed and up on the shelf before the thing was dry. You get to where you'd close up a room because it's a waste of a lamp. I'd got so good at it! I could do my supper and have no sign of it by twenty past five. And I'd have stood there on that very same rug with my hands hanging down and it's ten to six and there's nothing left to do. It was just the same and it was the same minute with the same clock and I'd have looked at that same road.
 
-What's funny is that the same quiet and can be a well with no bottom and the other one's a held breath and there's not one thing in the room that's any different. It's only what's going to happen to it.
+What's funny is that the same quiet can be a well with no bottom on one night and a held breath on another. There's not one thing in the room that's any different. It's only what's going to happen to it.
 
 I had called up Dolly and I hadn't known her but from the bank. I'd said "I've made too much." I hadn't made anything and I'd gone and made it then because I had an hour.
 
