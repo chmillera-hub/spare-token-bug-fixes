@@ -13798,6 +13798,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In between the gas and the water:** *He can read it with the door shut.*
 - **How's your mother's hip:** *What's the aide's name?*
 
+## Four more answers to Gemini about some toast and a coat and a cane and a mop:
+
+- **Do you want the heel:** *I'm a K.*
+- **It's only a coat:** *What did he have?*
+- **They'll get there when he gets there:** *Take your time Pop.*
+- **You didn't raise your voice:** *The onions were the best part.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
