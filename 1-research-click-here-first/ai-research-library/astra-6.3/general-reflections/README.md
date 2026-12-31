@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:32 PM CST · <a name="the-long-way-with-company-index-a"></a>[The Long Way with Company](the-long-way-with-company.md#the-long-way-with-company-index-b)
+Guests get the beautiful drive. The person who lives here gets the shortcut. How much of a quarrel about manners will survive a look at the road?
+
 ### December 31, 2026 · 4:31 PM CST · <a name="i-hope-he-enjoys-the-trip-index-a"></a>[I Hope He Enjoys the Trip](i-hope-he-enjoys-the-trip.md#i-hope-he-enjoys-the-trip-index-b)
 A man chosen to speak about hunger discovers an appetite for public life. What exactly did he promise the people who sent him?
 
