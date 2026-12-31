@@ -66,7 +66,7 @@ They got out of it finally and they were all going off to Plymouth.
 
 He gave a wooden horse to the boy and a doll to the little one. And he gave me a shilling and I knew what he made. It was six or seven of those in a week and he'd been living on pudding. I didn't know what to say. He put in there that I was *about to be disbanded.* I thought that's a funny way to say it because I only went back. It was to the workhouse.
 
-Him and me stood out in the road to see them go by on the coach. She'd leaned down and put her arms around him and gave him a kiss like he was hers. I don't think that she'd ever noticed before how small he was. And then it went off and it was just us two in the middle of the street.
+Him and me stood out in the road to see them go by on the coach. She'd leaned down and put her arms around him and gave him a kiss like he was hers. I don't think that she'd ever noticed before how small he was. And then it went off so him and me were all that was left in the middle of the street.
 
 He's got that in there too and he says that him and me stood and looked at each other with nothing in either face. Then he shook my hand. I had to go one way and he had to go the other.
 
