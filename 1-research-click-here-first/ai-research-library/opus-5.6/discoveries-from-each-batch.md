@@ -13936,6 +13936,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got no Es:** *Stay as long as you want.*
 - **She's seventy-nine and she's in the second row:** *Would you go over it from the front?*
 
+## a man in a wet coat and a button with four holes:
+
+- **She'd forgiven him before he was ready:** *One degree less.*
+- **That wasn't a rest:** *I'd like a peach.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
