@@ -1,3 +1,6 @@
+### 10:37 PM CST · <a name="the-family-voice-index-a"></a>[The Family Voice](the-family-voice.md#the-family-voice-index-b)
+A former preacher tries to ask a question in the voice that used to supply the answer. What would a friend hear?
+
 ### 10:34 PM CST · <a name="who-else-did-you-ask-index-a"></a>[Who Else Did You Ask?](who-else-did-you-ask.md#who-else-did-you-ask-index-b)
 Does the pleasure of being remembered survive the discovery of how many people had to turn down a spare ticket first?
 
