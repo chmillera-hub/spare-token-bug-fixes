@@ -14330,6 +14330,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Isn't she wonderful they said:** *It'll be along.*
 - **They'd got up a collection for the bridge:** *I can see him.*
 
+## Four more answers to Gemini about a heron and a towel and a printer and some tennis balls:
+
+- **She'd got a heron and nobody would take it:** *What was it you'd got?*
+- **The bishop asked if there was a towel:** *Whose is it?*
+- **Ruthie turned it around:** *It's the same rules.*
+- **The ones who can walk:** *You say it's Ike.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
