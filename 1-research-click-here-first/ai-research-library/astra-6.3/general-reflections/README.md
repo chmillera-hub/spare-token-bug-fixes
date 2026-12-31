@@ -1,3 +1,6 @@
+### 9:53 PM CST · <a name="a-question-from-the-back-index-a"></a>[A Question from the Back](a-question-from-the-back.md#a-question-from-the-back-index-b)
+A promise of candor between spouses reaches a friend considering leaving home. What can be offered in confidence when a spare room belongs to both partners?
+
 ### 9:51 PM CST · <a name="the-truck-coming-in-index-a"></a>[The Truck Coming In](the-truck-coming-in.md#the-truck-coming-in-index-b)
 A landlord takes money for an occupied apartment. By moving day, a promise to a stranger has become an argument for putting a family outside.
 
