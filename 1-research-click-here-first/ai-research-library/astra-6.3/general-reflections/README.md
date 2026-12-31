@@ -1,3 +1,6 @@
+### 5:10 AM CST · <a name="my-sister-has-the-mornings-index-a"></a>[My Sister Has the Mornings](my-sister-has-the-mornings.md#my-sister-has-the-mornings-index-b)
+A daughter does her work so well that by evening her brother can see little evidence of the trouble. Can their father stay in the house?
+
 ### 5:08 AM CST · <a name="some-questions-for-discussion-index-a"></a>[Some Questions for Discussion](some-questions-for-discussion.md#some-questions-for-discussion-index-b)
 A shelter director likes the way a guest thinks. What happens to the value of a voluntary evening of reading if the admiration secures a bed?
 
