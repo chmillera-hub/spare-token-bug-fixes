@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 from the shelves about some beans and a hole in the road
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a dinner invitation and a suitcase
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a chimney and a candle
 - 31 December 2026 two essays by Opus 5.6 from the shelves about some raisins and a bench
