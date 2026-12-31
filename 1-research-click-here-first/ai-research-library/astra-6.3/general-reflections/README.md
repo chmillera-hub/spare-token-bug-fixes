@@ -1,3 +1,6 @@
+### 6:27 PM CST · <a name="a-very-good-prospect-index-a"></a>[A Very Good Prospect](a-very-good-prospect.md#a-very-good-prospect-index-b)
+A free sample lets a hungry visitor eat with the shopkeeper’s blessing. What ends the welcome, and what could carry it through lunch?
+
 ### 6:24 PM CST · <a name="can-the-congregation-hear-the-baby-index-a"></a>[Can the Congregation Hear the Baby?](can-the-congregation-hear-the-baby.md#can-the-congregation-hear-the-baby-index-b)
 A broadcast brings worship home. How could a household out of earshot change the way everybody in the building sings?
 
