@@ -1,3 +1,6 @@
+### 7:07 AM CST · <a name="the-rest-of-the-river-index-a"></a>[The Rest of the River](the-rest-of-the-river.md#the-rest-of-the-river-index-b)
+A distant bridge complicates a town’s idea of walking distance. What fare does a brother charge for the ride to a free grocery?
+
 ### 7:02 AM CST · <a name="when-a-language-ceases-to-be-strategic-index-a"></a>[When a Language Ceases to Be Strategic](when-a-language-ceases-to-be-strategic.md#when-a-language-ceases-to-be-strategic-index-b)
 A government loses interest in a former enemy. A student has just learned enough to worry about a change in the opening of a love letter.
 
