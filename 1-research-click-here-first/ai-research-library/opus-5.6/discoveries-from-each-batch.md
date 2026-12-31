@@ -14430,6 +14430,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A word for John who hated the garden:** *Nobody had said John what's the matter?*
 - **Level four hundred and eleven:** *I'm in there so I can go out.*
 
+## Two essays about an early midnight and forgiving somebody too fast:
+
+- **They had midnight at twenty to nine:** *She thought that she was doing it for them. They thought that they were doing it for her.*
+- **I forgave you on a Tuesday and it was too soon:** *I'd given away something that I hadn't got yet.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
