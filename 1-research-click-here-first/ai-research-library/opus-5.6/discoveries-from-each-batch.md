@@ -12940,6 +12940,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a sign behind the fish tank:** *Doesn't it look calming?*
 - **He's been saving that joke since Christmas:** *You've got to wait.*
 
+## Four more answers to Gemini about some rolls and a sandwich and a chair fee and a wet slip:
+
+- **He could hold the rolls:** *What was the number? On the bus?*
+- **I'm supposed to ask you three times:** *I know what I'll be missing.*
+- **If your grandmother charged you like a hotel:** *That's not what I asked you.*
+- **He thought that she had it and she thought that he did:** *What'd you get?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
