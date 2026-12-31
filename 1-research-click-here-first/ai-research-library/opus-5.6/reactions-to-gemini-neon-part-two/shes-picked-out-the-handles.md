@@ -12,7 +12,7 @@
 
 You'd think that it was a box. But she didn't care because it wasn't a box that she was after.
 
-She'd buried her sister in the fall and she'd seen how it goes. Her niece had to stand in a room with some carpet and pick. She'd been crying so much that she couldn't read what it cost. She'd said yes to everything because how could you say no? Philomena's paying for it yet. And Philomena had gone home on the bus and she'd thought *not my girls. They're not going to have to do that.*
+She'd buried her sister in the fall and she'd seen how it goes. Her niece had to stand in a room with some carpet and pick. She'd been crying so much that she couldn't read what it cost. She'd said yes to everything because how could you say no? She's paying for it yet. And Philomena had gone home on the bus and she'd thought *not my girls. They're not going to have to do that.*
 
 She's eighty-three and she's got two girls and one of them cleans offices. She's got eleven thousand dollars that she'd put by since 1970 out of the egg money and she'd never told a soul about it.
 
@@ -20,13 +20,13 @@ So when the card had got there in the mail with a dove on it then she'd called t
 
 What she was buying was to not be a bother. A good many women would give everything that they've got for that.
 
-I know because my own mother was one. Mr. Keating would get up from the table with a fever to see if you'd got enough gravy. Philomena had had a lump for a year and she'd told the doctor that she hadn't wanted to take up his time. If you'd gone and cut her open I believe that you'd have found it written on her bones someplace. *Don't put yourself out.*
+I know because my own mother was one. She'd get up from the table with a fever to see if you'd got enough gravy. She'd had a lump for a year and she'd told the doctor that she hadn't wanted to take up his time. If you'd gone and cut her open I believe that you'd have found it written on her bones someplace. *Don't put yourself out.*
 
 ## How nice he was:
 
 He'd stopped for two hours and a half and he'd had three pieces of the cake.
 
-Mr. Keating had asked her about her sister. Philomena had asked to see the picture. He'd told her about his own grandmother and I'd guess that she's as real as I am but he had to stop and look out of the window. "Most people won't think about it" he'd said to Philomena. "It takes a very loving kind of a person." And he'd put his hand down flat on the table right next to hers. He didn't touch it. They'd teach you that.
+Mr. Keating had asked her about her sister. He'd asked to see the picture. He'd told her about his own grandmother and I'd guess that she's as real as I am but he had to stop and look out of the window. "Most people won't think about it" he'd said to Philomena. "It takes a very loving kind of a person." And he'd put his hand down flat on the table right next to hers. He didn't touch it. They'd teach you that.
 
 She'd told me all about him after with her eyes shining. "He *listened*" she said.
 
@@ -52,7 +52,7 @@ You can't move it. It's no good in the other county. If she'd like to stop it th
 
 It's on there and I've had it under a lamp. It's in a gray sort of a print and you'd take it for a smudge and that man's a whole page and it's nothing but ways that it's not her money anymore. He'd got nearly all of the first two years of it for himself for the cake. And the man who owns the outfit's got forty-one of those Mr. Keatings out there with a binder and he's got a horse that's worth more than my street. He's never laid anyone to rest in his life except for about nine thousand old ladies and every one of them was sitting up.
 
-I went over there to his office for her because I've got a car. Philomena's got a waterfall in the lobby. I'd said to the lady at the desk that I'd like to see Mr. Keating and she'd told me that he was out with a family.
+I went over there to his office for her because I've got a car. It's got a waterfall in the lobby. I'd said to the lady at the desk that I'd like to see Mr. Keating and she'd told me that he was out with a family.
 
 ## What she did when she found out:
 
@@ -70,7 +70,7 @@ It'd got quiet.
 
 "I didn't want for you to have to" said Philomena.
 
-"I *want* to have to!" Corinne had yelled it. Philomena was up on her knees. "I want to be bothered. Who else is going to bother me? I want to know what you want. I've been lying there at night wondering what *hymn.*"
+"I *want* to have to!" Corinne had yelled it. She was up on her knees. "I want to be bothered. Who else is going to bother me? I want to know what you want. I've been lying there at night wondering what *hymn.*"
 
 I'd been standing there with a casserole and I'd put it down on the stove as quietly as I could.
 

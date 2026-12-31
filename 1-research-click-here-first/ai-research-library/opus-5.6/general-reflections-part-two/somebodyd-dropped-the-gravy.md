@@ -10,7 +10,7 @@
 
 It's in *Uncle Tom's Cabin* and I'd like to give those two men their due because the book doesn't.
 
-Mrs. Stowe would wrote them as a couple of clowns. They're put in there so that you'd have a laugh between the sad parts and they get talked about in a way that'd make you want to wash. So you've got to look around the edge of what she's saying at what they *do.*
+Mrs. Stowe had wrote them as a couple of clowns. They're put in there so that you'd have a laugh between the sad parts and they get talked about in a way that'd make you want to wash. So you've got to look around the edge of what she's saying at what they *do.*
 
 Sam and Andy belong to the house. It's on the paper. A man could sell either one of them by suppertime and they've been told to go and get the horses so that Mr. Haley can ride down Eliza. And you can't say no. If you'd said no then you'd be on the next wagon. There isn't one thing that Sam's got in this world that he can say no with.
 

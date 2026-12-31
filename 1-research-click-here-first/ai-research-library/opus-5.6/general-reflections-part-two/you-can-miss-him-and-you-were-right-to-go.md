@@ -18,7 +18,7 @@ Missing somebody hasn't got an opinion and I'd tell you that because nobody told
 
 You had eleven years of a certain cough in the next room and you'd learned which stair. So of course your ear's going to go looking for it! It's only doing what you taught it. It'd be a funny sort of an ear if it didn't.
 
-And it picks such stupid things because it doesn't care what you'd think of it. It isn't ever the big trip to the lake. Lucille's a sort of a cracker. It's a song from an ad for tires. You'd have got yourself all ready for the anniversary with a friend on call and a bath and you'd sailed right through it like it was a Tuesday. So you'd put down your guard. Then on the Thursday a man in front of you in line had cleared his throat and you'd had to leave your cart and go and sit in the car with your head on the wheel.
+And it picks such stupid things because it doesn't care what you'd think of it. It isn't ever the big trip to the lake. It's a sort of a cracker. It's a song from an ad for tires. You'd have got yourself all ready for the anniversary with a friend on call and a bath and you'd sailed right through it like it was a Tuesday. So you'd put down your guard. Then on the Thursday a man in front of you in line had cleared his throat and you'd had to leave your cart and go and sit in the car with your head on the wheel.
 
 ## It isn't all him either:
 

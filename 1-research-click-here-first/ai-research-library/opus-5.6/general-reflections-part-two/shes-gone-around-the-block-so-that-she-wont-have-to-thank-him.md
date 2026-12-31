@@ -12,7 +12,7 @@
 
 He taught fifth grade in that town for thirty-one years.
 
-He wasn't anything special to look at. Mr. Abernathy had got a brown jacket and he smelled of cough drops. You'd ask anybody on Main Street and they'd say "Oh yes. Him." Mr. Abernathy would probably had about nine hundred kids. And Regina had been one of them. She'd been in the back by the radiator with her hair in her eyes because she was the one who'd got stains on her dress and nobody'd sit next to her.
+He wasn't anything special to look at. Mr. Abernathy had got a brown jacket and he smelled of cough drops. You'd ask anybody on Main Street and they'd say "Oh yes. Him." Mr. Abernathy had probably had about nine hundred kids. And Regina had been one of them. She'd been in the back by the radiator with her hair in her eyes because she was the one who'd got stains on her dress and nobody'd sit next to her.
 
 It was a Wednesday. He was going up and down the rows giving back a paper. Mr. Abernathy had got to hers and he'd stopped and he'd got down on one knee there so that he could say it quietly.
 
@@ -68,11 +68,11 @@ It was today and that's why I'm telling you.
 
 I was in line for stamps and I could see out through the glass. Regina was across the street with her bag and she'd stopped in the same old place. Regina had turned around and she'd gone about four steps and she stood there with her back to him.
 
-And I saw her get something out of her bag and it was a prescription pad. She'd written on it up against a mailbox. Regina didn't take her any time at all. Mr. Abernathy had torn it off and she'd walked straight across Main Street without looking and a truck had to stop for her.
+And I saw her get something out of her bag and it was a prescription pad. She'd written on it up against a mailbox. Regina didn't take her any time at all. She'd torn it off and she'd walked straight across Main Street without looking and a truck had to stop for her.
 
-He'd looked up. Regina had put his hand up over his eyes on account of the sun.
+He'd looked up. He'd put his hand up over his eyes on account of the sun.
 
-She didn't say a word. Mr. Abernathy had held it out at him with her arm as stiff as a board.
+She didn't say a word. She'd held it out at him with her arm as stiff as a board.
 
 He'd had to hunt for his glasses and they were on his head and he'd read it. And then I saw him go back up to the top and read it again.
 

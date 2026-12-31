@@ -28,11 +28,11 @@ I was the fourth at that table and I'll tell you what a hole like that's like.
 
 It's awful. It gets to be about two seconds and you'd start to sweat and your eyes go down. Everybody had got very interested in his hand and I'd wanted to cough. I'd got a dance hall of my own all ready to go and I'd have started right in on it so that nobody'd have to be in there. It's because you'd think that he's drowning and you see a man go under and you'd throw him anything.
 
-But I looked at Horace because there wasn't anyplace else to look. He wasn't drowning. He was *walking.* Horace had got his head over to the one side and his eyes were on something up by the light fixture and you could see that he was going along a road. He was going by the feed store and he'd gone by a big tree and he'd turned his head for it. Horace was looking at the *sign.* Horace would very nearly got there. And if anybody'd yelled out the name of it then he'd have been back in that kitchen with a deck of cards in his hand.
+But I looked at Horace because there wasn't anyplace else to look. He wasn't drowning. He was *walking.* Horace had got his head over to the one side and his eyes were on something up by the light fixture and you could see that he was going along a road. He was going by the feed store and he'd gone by a big tree and he'd turned his head for it. Horace was looking at the *sign.* Horace had very nearly got there. And if anybody'd yelled out the name of it then he'd have been back in that kitchen with a deck of cards in his hand.
 
 I'd never seen it before and I've been handing people their words for sixty years and I'd thought that I was being quick.
 
-You'd think that it was a kindness and I expect that about half of it is. But the other half's for *me.* I can't bear it so I'd get him out of there. That man's like when a child's learning to tie his shoe and you've got your coat on. You'd say "Here let me" and it's done and it's beautiful and he's six years old with a tied shoe and he didn't tie it.
+You'd think that it was a kindness and I expect that about half of it is. But the other half's for *me.* I can't bear it so I'd get him out of there. It's like when a child's learning to tie his shoe and you've got your coat on. You'd say "Here let me" and it's done and it's beautiful and he's six years old with a tied shoe and he didn't tie it.
 
 ## Who can't wait:
 
@@ -44,7 +44,7 @@ I'd gone in there with a whole speech and I'd practiced it in the truck. And I'd
 
 They'll tell you that it's because he's busy and I don't believe that. A man will stand there with his mouth shut for as long as it takes if it's somebody who can fire him. You'd just watch who gets let to look for a word. If a judge stops in the middle and looks up at the ceiling then forty people will hold their breath because he's *thinking.* If it's an old fellow with a cane then he's losing it. If it's a cleaning lady with an accent then somebody'll have it out of her mouth and be on to the next one before she's got her purse down.
 
-It's a sort of a stealing. It's so small that you'd never call the police. But there's people who go for weeks and never get to the end of one of their own sentences. Lorraine would be like a man who's always being carried across the street.
+It's a sort of a stealing. It's so small that you'd never call the police. But there's people who go for weeks and never get to the end of one of their own sentences. They'd be like a man who's always being carried across the street.
 
 ## How long it was:
 
@@ -52,7 +52,7 @@ It was nineteen seconds and I'd looked at the stove.
 
 Lorraine had gone white. She'd got both of her hands in between her knees and Mrs. Applewhite's shoe hadn't moved. I believe that it hurt that girl more than anything that had happened to her all year because she could *feel* it sitting in her mouth like a peppermint. All that she'd got to do was to open up.
 
-And his whole face got there and I don't know how else to say it. Horace was like when you've been watching a dark house and somebody inside has walked in and put on the lamp.
+And his whole face got there and I don't know how else to say it. It was like when you've been watching a dark house and somebody inside has walked in and put on the lamp.
 
 "*Pickerel*" said Horace. "It was out on the Pickerel Road."
 
@@ -66,7 +66,7 @@ Lorraine's mouth had dropped open.
 
 "I know who it is" said Horace.
 
-Horace had never heard about the pencil. She's fifty-five and she had been going to give him Quarry Road and he'd have taken it because he's a polite man.
+She'd never heard about the pencil. She's fifty-five and she had been going to give him Quarry Road and he'd have taken it because he's a polite man.
 
 He'd gone on for three quarters of an hour and there were a good many holes in it. You'd fall into one and it'd be as quiet as the bottom of a well in there and I'd look over and there'd be Mrs. Applewhite with her chin on her hand as if she'd got all night and nobody ever did deal that hand.
 

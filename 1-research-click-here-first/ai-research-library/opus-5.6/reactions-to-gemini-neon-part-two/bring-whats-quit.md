@@ -60,7 +60,7 @@ Osgood had got the end of it between his finger and his thumb. It was right at t
 
 ## The button:
 
-He'd cut it and he'd stripped it and he'd put on a new plug. Osgood's a kind of a pretty thing to watch. He'd tied a knot in the inside so that it'd never pull on the same place. Then he'd picked up the gum wrapper and he'd looked at her and he'd put it back just where it was.
+He'd cut it and he'd stripped it and he'd put on a new plug. It's a kind of a pretty thing to watch. He'd tied a knot in the inside so that it'd never pull on the same place. Then he'd picked up the gum wrapper and he'd looked at her and he'd put it back just where it was.
 
 He'd turned it around so that the front was to her.
 

@@ -20,13 +20,13 @@ Tobias had done nineteen lockers and four hundred plums. Tobias had watched a bu
 
 And the reason that you'd never notice is that it doesn't hurt while it's on. You'd only feel it when you've shut the thing off. You'd hear a kind of a ringing.
 
-His mother used to do it with a chair. Tobias would get home from the laundry and she'd sit down by the window with her hands in her lap and her shoes off and she'd look at nothing for about a quarter of an hour. You weren't let to talk to her. He'd used to think that she was sad. But she'd get up from there after a while like somebody who'd been watered.
+His mother used to do it with a chair. She'd get home from the laundry and she'd sit down by the window with her hands in her lap and her shoes off and she'd look at nothing for about a quarter of an hour. You weren't let to talk to her. He'd used to think that she was sad. But she'd get up from there after a while like somebody who'd been watered.
 
 ## The first ten minutes:
 
 They were awful. He'd like me to be fair about that.
 
-Tobias would lain there and he was *itching.* Tobias wasn't anyplace that you could get at. His hand kept going around on the cushion by itself like a crab. He'd thought about the eleven steps some more. Tobias had counted the slats in the blind. And he'd got mad because what kind of a grown man can't lie on his own couch? And then right in back of the mad there'd been something else that he hadn't liked the look of at all and he'd very nearly got up.
+Tobias had lain there and he was *itching.* Tobias wasn't anyplace that you could get at. His hand kept going around on the cushion by itself like a crab. He'd thought about the eleven steps some more. Tobias had counted the slats in the blind. And he'd got mad because what kind of a grown man can't lie on his own couch? And then right in back of the mad there'd been something else that he hadn't liked the look of at all and he'd very nearly got up.
 
 I'd say that this is where they've got you. If you bring in a crowd every night to stand between you and that ceiling then you're going to start to wonder what's up there. You'd think that it must be something dreadful. I've known people who'd leave the television on for the *dog.*
 
@@ -48,19 +48,19 @@ I don't think that Tobias had been bored since about 2011. He'd been *busy* on h
 
 So he'd looked at Ohio.
 
-Tobias had a sort of a lake at the top. And he'd got to thinking that you could put a road on it and he'd put one going down to about where Dayton would be. A stain over by the light would do for West Virginia. He'd been there one time. Tobias was in the back of a station wagon with his father driving and the windows down and he'd been about seven. They'd stopped at a place to get peaches.
+It had a sort of a lake at the top. And he'd got to thinking that you could put a road on it and he'd put one going down to about where Dayton would be. A stain over by the light would do for West Virginia. He'd been there one time. It was in the back of a station wagon with his father driving and the windows down and he'd been about seven. They'd stopped at a place to get peaches.
 
 He hadn't thought about that in forty years.
 
-His father was such a plain thing. He'd forgot it because it was only a man with one suspender. His father had bought a whole basket and he'd been so pleased with himself and he'd sat right there on the running board in his good pants and he'd eaten one with the juice going down his wrist. His father had looked over at Tobias. "Well this isn't bad is it?" he'd said. "This isn't half bad."
+It was such a plain thing. He'd forgot it because it was only a man with one suspender. His father had bought a whole basket and he'd been so pleased with himself and he'd sat right there on the running board in his good pants and he'd eaten one with the juice going down his wrist. His father had looked over at Tobias. "Well this isn't bad is it?" he'd said. "This isn't half bad."
 
 And there it had been. It was up there the whole time in back of the plums waiting for somebody to shut up.
 
 He'd cried some. Tobias had got his arm over his eyes. It ran down in his ears because of how he was lying. It wasn't like being run through a mangle. It was like when you've had something in your shoe since April and you'd finally sat down.
 
-Tobias had told me that he didn't know how long it was. It'd got dark and he hadn't put on the light. You could hear that the lady upstairs was walking around. You could hear the icebox. A car went by and the light from it had gone right across the ceiling from Pittsburgh to Indiana and he'd turned his head to watch it go and he was yawning. Tobias was the big kind that you'd feel in your knees.
+Tobias had told me that he didn't know how long it was. It'd got dark and he hadn't put on the light. You could hear that the lady upstairs was walking around. You could hear the icebox. A car went by and the light from it had gone right across the ceiling from Pittsburgh to Indiana and he'd turned his head to watch it go and he was yawning. It was the big kind that you'd feel in your knees.
 
-Tobias's a drawer in the kitchen with batteries in it. He knew that and he'd known it from the start.
+The drawer in the kitchen's got batteries in it. He knew that and he'd known it from the start.
 
 He'd pulled down the blanket off of the back.
 

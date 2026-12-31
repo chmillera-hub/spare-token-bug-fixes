@@ -1,6 +1,6 @@
 # Nana's in the trailer with the eggs
 
-**Emotional energy:** *There's a bicycle going up Tillman Hill at about the speed of a man looking for his glasses. Keisha's a young woman standing up on the pedals. She's got sweat running down in her eyes.*
+**Emotional energy:** *There's a bicycle going up Tillman Hill at about the speed of a man looking for his glasses. A young woman's standing up on the pedals. She's got sweat running down in her eyes.*
 
 *It's got a trailer on the back with two wheels and a flag. It's got a sack of potatoes in it and it's got milk. And sitting up in the middle of the whole business with a carton of eggs in her lap is a woman of eighty-six in a church hat.*
 
@@ -44,13 +44,13 @@ And the big store'd been so *proud* of itself. They'd had a ribbon. It's got a s
 
 You ought to have seen them go in. Keisha had unhooked it and she'd pushed the whole thing right in through the doors because it's got a handle.
 
-A boy in a vest had got up and he'd said "Ma'am you can't..." and Nana had looked at him. Nana's a look that she's got. Nana had got as far as *can't.*
+A boy in a vest had got up and he'd said "Ma'am you can't..." and Nana had looked at him. It's a look that she's got. He'd got as far as *can't.*
 
-Nana went down through the produce like the Queen of Sheba. Keisha had got her cane out over the side and she'd point. "Slow down. Not that one. Who's in charge of these *beans?*" And there was a woman by the onions who'd put both of her hands up to her face. "*Odessa?*" she'd said. "Odessa Grant! I thought that you'd *died!*"
+Nana went down through the produce like the Queen of Sheba. She'd got her cane out over the side and she'd point. "Slow down. Not that one. Who's in charge of these *beans?*" And there was a woman by the onions who'd put both of her hands up to her face. "*Odessa?*" she'd said. "Odessa Grant! I thought that you'd *died!*"
 
 "I thought so too" said Nana. "How're your feet?"
 
-It took two hours and they'd got eleven people around that trailer at one time. Keisha was sitting on a crate of oranges with her head in her hand. Keisha had got to be at work at four. And she'd looked up at that old woman with a peach in either hand and her hat on crooked and she was telling a man of sixty that he'd always been a liar. Keisha had got color in her and she looked about fifty.
+It took two hours and they'd got eleven people around that trailer at one time. Keisha was sitting on a crate of oranges with her head in her hand. Keisha had got to be at work at four. And she'd looked up at that old woman with a peach in either hand and her hat on crooked and she was telling a man of sixty that he'd always been a liar. She'd got color in her and she looked about fifty.
 
 And that's when Keisha had started thinking about the hill.
 
@@ -58,7 +58,7 @@ And that's when Keisha had started thinking about the hill.
 
 It's a good hill and I've done it in a car and I was sorry for the car.
 
-I was out on my step and I'd seen the flag first. The kid would stop and it'd go on a bit. Keisha had got forty pounds of potatoes and a hundred and nineteen pounds of grandmother. She was going so slow that a dog was walking next to her. You could hear her breathing from there and you could hear Nana telling her about when they'd paved it.
+I was out on my step and I'd seen the flag first. It'd stop and it'd go on a bit. Keisha had got forty pounds of potatoes and a hundred and nineteen pounds of grandmother. She was going so slow that a dog was walking next to her. You could hear her breathing from there and you could hear Nana telling her about when they'd paved it.
 
 "You want to get out?" Keisha had said. "For just this part?"
 

@@ -10,7 +10,7 @@
 
 He's a servant and he's in *David Copperfield.* He's so respectable that nobody's ever found out his first name.
 
-Littimer doesn't do one single thing. I've gone all through it with a pencil. He'd brought up the hot water. Littimer would laid out the coat as if it was a baby. David had asked what time it was and he took out a very good watch and he'd opened it about half an inch like it might be private. And David had thanked him. "Thank *you* sir" says Littimer with a little nod. "If you please."
+Littimer doesn't do one single thing. I've gone all through it with a pencil. He'd brought up the hot water. Littimer had laid out the coat as if it was a baby. David had asked what time it was and he took out a very good watch and he'd opened it about half an inch like it might be private. And David had thanked him. "Thank *you* sir" says Littimer with a little nod. "If you please."
 
 He'd gone out and he'd shut the door so softly that it was like it was for somebody who had just got to sleep.
 

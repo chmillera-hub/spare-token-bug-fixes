@@ -32,7 +32,7 @@ When you're down at the bottom you'd get a message sometimes that's about nine i
 
 But a dog in a raincoat doesn't want anything. He's just gone by your window. You don't have to stand up.
 
-*No need to answer.* It's four words and I think they're about the kindest ones there are. She's taken the handle off of it so you can't be asked to carry it. Priscilla had only opened up the door about an inch and she'd put a little something down inside and gone away again on her toes.
+*No need to answer.* It's four words and I think they're about the kindest ones there are. She's taken the handle off of it so you can't be asked to carry it. She'd only opened up the door about an inch and she'd put a little something down inside and gone away again on her toes.
 
 And there's hardly anything on that phone that'd ever do that for him. The rest of it all wants something. It's the drugstore and it's the bank and it's a man running for something who'd like five dollars by midnight. They'd got his number off of a list. They've got it worked out in a room somewhere how many times you can poke a person before he'll quit you and they'd poke him exactly that many times less one. They call that *reaching out.* I'd like to reach out to them.
 
@@ -56,7 +56,7 @@ And then one of them didn't buzz.
 
 Wendell had thought that she was late and he'd sat up until nine. The next Wednesday he'd got shaved. Wendell didn't know why he did it. Wendell had had the phone out on the table with the sound up as high as it goes and it got to be four and it got to be five. And on the third one he was standing up. He told me that he'd walked up and down in there for an hour and a half and he'd got his shoes on.
 
-It was her own mother and I only know because it all got told after. Priscilla was sitting in a hall in a hospital in Dayton on a plastic chair with her coat in her lap. Priscilla had been plenty to look at but she hadn't been able to find the size of anything. Everybody had been very good. She'd had nineteen messages and she'd turned the thing over on its face because every one of them had wanted to know how she was.
+It was her own mother and I only know because it all got told after. Priscilla was sitting in a hall in a hospital in Dayton on a plastic chair with her coat in her lap. There'd been plenty to look at but she hadn't been able to find the size of anything. Everybody had been very good. She'd had nineteen messages and she'd turned the thing over on its face because every one of them had wanted to know how she was.
 
 And it'd buzzed at ten past four.
 

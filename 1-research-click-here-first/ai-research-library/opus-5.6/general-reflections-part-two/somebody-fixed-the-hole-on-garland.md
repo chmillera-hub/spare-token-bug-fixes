@@ -18,7 +18,7 @@ And they'd called up the city. Everybody had. They've got a number for it and yo
 
 They'd got the tar though and I'd like you to know that. They'd done the road up to the country club in that same spring and it hadn't got a thing the matter with it. It's as smooth as a plate up there and you could roll an egg.
 
-Bautista had got tired of waiting around for them. She'd told me that she had written to the mayor herself and she'd put in a picture of the hole with her cane standing up in it so that he could see how deep it was. And he'd sent her a calendar.
+She'd got tired of waiting around for them. She'd told me that she had written to the mayor herself and she'd put in a picture of the hole with her cane standing up in it so that he could see how deep it was. And he'd sent her a calendar.
 
 ## Bautista:
 
@@ -28,9 +28,9 @@ He'd got no business with it and he'll tell you so and he was driving home from 
 
 "Nineteen" he told me. "I'd thought that I must have done it wrong."
 
-So he'd bought four bags of the cold kind at the lumberyard and he'd set his clock. Bautista had told his wife that he'd got to go and see about a leak. And he went down there and he swept it out first because you can't put anything into a dirty hole and he took the ring off with a wire brush. Bautista would laid it in a bit at a time and he'd tamped it and he laid in some more. He's very particular and he'd got a level.
+So he'd bought four bags of the cold kind at the lumberyard and he'd set his clock. Bautista had told his wife that he'd got to go and see about a leak. And he went down there and he swept it out first because you can't put anything into a dirty hole and he took the ring off with a wire brush. Bautista had laid it in a bit at a time and he'd tamped it and he laid in some more. He's very particular and he'd got a level.
 
-It'd taken him an hour and ten minutes. Dale had been eleven years.
+It'd taken him an hour and ten minutes. It had been eleven years.
 
 ## What the officer did:
 
@@ -42,7 +42,7 @@ He'd got out and he'd stood there with his thumbs in his belt and he'd told Baut
 
 Dale had thought about that and he'd got a little girl who gets carsick.
 
-And I want you to picture the fellow because he's got a rule book in his car as thick as your arm. It's got a page in there for a man who fixes a hole and that man isn't one for a man who'd left it there for eleven years. I've asked and nobody's ever been fined for that. The driver's got an office with a window and he's got a map on the wall with pins and Garland's got a pin in it. He'd told the paper once that it was a matter of *priorities* and that's so. You could see them from the country club.
+And I want you to picture the fellow because he's got a rule book in his car as thick as your arm. It's got a page in there for a man who fixes a hole and that man isn't one for a man who'd left it there for eleven years. I've asked and nobody's ever been fined for that. He's got an office with a window and he's got a map on the wall with pins and Garland's got a pin in it. He'd told the paper once that it was a matter of *priorities* and that's so. You could see them from the country club.
 
 "You're low on that side" said Dale.
 

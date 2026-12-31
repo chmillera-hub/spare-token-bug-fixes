@@ -24,11 +24,11 @@ You'd think that they'd do that to somebody who couldn't drive and that's what I
 
 There isn't any bus. I'd like for the fellow who thought of it to go out there and wait for one.
 
-He pours concrete. Clyde's nineteen miles out and they start at half past five and if you aren't there then there are nine other men who'd like to be. He's got to have it because it's what he'd *pay* them with. Clyde had sat down at the table with a pencil and he'd tried it every way that there was. Clyde could pay it off in about four months if he went to work and he couldn't go to work until he'd paid it off.
+He pours concrete. It's nineteen miles out and they start at half past five and if you aren't there then there are nine other men who'd like to be. He's got to have it because it's what he'd *pay* them with. Clyde had sat down at the table with a pencil and he'd tried it every way that there was. Clyde could pay it off in about four months if he went to work and he couldn't go to work until he'd paid it off.
 
 "It's like if somebody'd locked my shovel up in the hole" said Clyde. "And he says that I can have it back when I've dug it out."
 
-I'd told him to ask somebody for a ride and he did. Clyde had got Lonnie for a week. He'd got a cousin until the cousin's boss had moved him over to nights. Clyde would rode a girl's bicycle one time with a basket on it. It was pitch black and there's no shoulder on that road and a gravel truck had gone by him so close that it took his hat. His wife had cried when he told her and she'd told him that she'd sooner have him in jail.
+I'd told him to ask somebody for a ride and he did. Clyde had got Lonnie for a week. He'd got a cousin until the cousin's boss had moved him over to nights. Clyde had rode a girl's bicycle one time with a basket on it. It was pitch black and there's no shoulder on that road and a gravel truck had gone by him so close that it took his hat. His wife had cried when he told her and she'd told him that she'd sooner have him in jail.
 
 So that's what it had got down to. He'd got to pick because it was that or jail and they were both on the seat there in the envelope.
 

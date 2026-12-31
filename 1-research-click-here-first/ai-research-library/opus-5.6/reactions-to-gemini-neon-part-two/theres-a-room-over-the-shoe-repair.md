@@ -20,7 +20,7 @@ Marisol had told him yes and she'd told him that she'd like to know where it was
 
 I think that you could find out all about a town by walking across it with a baby. You'd see who it's for. You'd got a bank and a bank and a place where they'll put gold on your fingernails and they'd thought of dogs because there was a bowl.
 
-It'd have been easier if they'd been rude about it and you could yell at somebody who's rude. But they were all so sorry. The girl was sorry and the man with the wire was sorry and he'd held the door for her on her way back out into the rain. The room had told me that she'd started to say it herself. The room was going down that street and every time that he screamed she'd say "I'm sorry. I'm so sorry" to the parking meters.
+It'd have been easier if they'd been rude about it and you could yell at somebody who's rude. But they were all so sorry. The girl was sorry and the man with the wire was sorry and he'd held the door for her on her way back out into the rain. She'd told me that she'd started to say it herself. She was going down that street and every time that he screamed she'd say "I'm sorry. I'm so sorry" to the parking meters.
 
 ## Up the stairs:
 
@@ -38,7 +38,7 @@ Marisol had sat down in it. Marisol had got herself undone with one hand and she
 
 And it went *quiet.*
 
-You wouldn't know what that's like unless you'd had it. It was as if somebody'd shut a door on a train and it was only that small noise that they make and his grandmother could hear the rain. His grandmother had put her head back on the chair and it'd got a towel over it for just that and the tears had run right down into her ears.
+You wouldn't know what that's like unless you'd had it. It was as if somebody'd shut a door on a train and it was only that small noise that they make and his grandmother could hear the rain. She'd put her head back on the chair and it'd got a towel over it for just that and the tears had run right down into her ears.
 
 Nobody had asked her what was the matter and it was the sort of room where you'd know.
 
@@ -48,15 +48,15 @@ It used to be where Felix's grandmother kept the buttons.
 
 She'd had five and his grandmother had had the last one behind the counter on a Saturday in a rush. His grandmother had told him that when she was nursing she'd used to go in the *coat closet* in people's houses. His grandmother would go and stand in there with the galoshes. "Like I'd stolen him" she'd said. So when she'd died and he'd got the buttons cleared out then he'd stood there and looked at the space and he'd got a bed sheet for the window.
 
-The mayor doesn't cost him a thing but the bulb and people had started to leave stuff and it'd got a hot plate. Somebody had put a box of the little cloths there and a jar of the cream and there's a book you can write in. You'd be surprised what they'd put. *He slept!* it says. *I yelled at him and I'm so sorry and then he laughed.* The mayor's a page from last March that's only got *I don't think I'm good at this* on it and there are eleven different people's writing underneath.
+The mayor doesn't cost him a thing but the bulb and people had started to leave stuff and it'd got a hot plate. Somebody had put a box of the little cloths there and a jar of the cream and there's a book you can write in. You'd be surprised what they'd put. *He slept!* it says. *I yelled at him and I'm so sorry and then he laughed.* There's a page from last March that's only got *I don't think I'm good at this* on it and there are eleven different people's writing underneath.
 
-The mayor's a law that says that they can't throw you out of a place for feeding your baby and I'd like to say so. But there isn't any law that says that anybody's got to give you a chair. And there's a mayor who'll kiss it and he's got a picture of that up on his wall and he'd kissed nineteen of them in October. The mayor's very strong on *families.* The mayor had been asked if there could be a room like that in the new city hall and he'd had them look into it and it turned out that they'd needed it for the ice machine.
+There's a law that says that they can't throw you out of a place for feeding your baby and I'd like to say so. But there isn't any law that says that anybody's got to give you a chair. And there's a mayor who'll kiss it and he's got a picture of that up on his wall and he'd kissed nineteen of them in October. The mayor's very strong on *families.* The mayor had been asked if there could be a room like that in the new city hall and he'd had them look into it and it turned out that they'd needed it for the ice machine.
 
 ## The other one:
 
 She'd got up to go at about five and it'd quit raining.
 
-Marisol was a different color. She'd got him up on her shoulder and he was as limp as a sock with his mouth open. Marisol had stopped at the book. The girl had got the pen in her hand and she'd thought and thought and she couldn't think how to put it. The girl would wrote *Rocker's the good one.*
+Marisol was a different color. She'd got him up on her shoulder and he was as limp as a sock with his mouth open. Marisol had stopped at the book. She'd got the pen in her hand and she'd thought and thought and she couldn't think how to put it. The girl would wrote *Rocker's the good one.*
 
 And there was somebody on the stairs.
 

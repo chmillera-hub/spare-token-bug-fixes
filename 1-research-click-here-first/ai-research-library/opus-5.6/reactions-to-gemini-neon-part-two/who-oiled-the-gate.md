@@ -18,7 +18,7 @@ It was oil. She'd found it on the both of the hinges and it was the good kind an
 
 So she'd gone in and she'd sat at the front window with the lamp off. What was he after? Geraldine had gone over it like a tax man and he might want for her to sign something about the fence. Or it was because of the tree that she'd never said a word about and it could be that he was getting ready to have it cut and he'd need for her to be in a good mood. Or it was gutters because he'd got a nephew who sold them. Or he'd seen that her light was on late and he'd thought *there's a woman by herself* and she'd got up and checked the back door.
 
-Geraldine had taken her until about nine o'clock and then she'd got it. He was going to want to park in front of her house.
+It had taken her until about nine o'clock and then she'd got it. He was going to want to park in front of her house.
 
 Geraldine had felt a lot better. She'd got her chin up. *Well he can whistle for it* she thought.
 
@@ -38,7 +38,7 @@ They've got so many hooks out there with a bit of cake on that you'd have to be 
 
 She'd kept a sheet on him. Geraldine isn't one to do a thing halfway.
 
-*Weds: oil. Fri: brought in the can from the curb (mine). Sun: swept.* Mr. Tran would swept right along past his own line and he'd done hers and he'd stopped at the corner. Geraldine had stood back from the curtain and she had looked for his face when he did it. Geraldine had thought that he'd look up at the window. If he'd looked up then she'd have had him.
+*Weds: oil. Fri: brought in the can from the curb (mine). Sun: swept.* Mr. Tran had swept right along past his own line and he'd done hers and he'd stopped at the corner. Geraldine had stood back from the curtain and she had looked for his face when he did it. Geraldine had thought that he'd look up at the window. If he'd looked up then she'd have had him.
 
 He never looked up. Mr. Tran was singing something and he'd had the broom like it was a lady.
 

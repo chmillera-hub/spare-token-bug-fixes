@@ -28,7 +28,7 @@ You could do that goat in eleven seconds if you wanted to.
 
 *Goat gets in church. Goat eats the hymn number. Everybody sings the wrong song.* You'd put some music under it. You'd have a big arrow. You'd get four hundred thousand hearts and by about suppertime there wouldn't be one of them who could've told you that there was a goat.
 
-But when his grandmother does it then it's forty minutes because she's got to go and get everybody. She's got to tell you about the man who had the goat because he was sweet on the organist and you'd need that later on and she'll stop. His grandmother will say "No I'm a liar. That was the summer after." Those people's a place in the middle where she isn't telling it to you anymore. She's only looking at it. And if you're sitting there with your hand under your leg then you'd see her face when she's about nine and there's a goat walking up the aisle in the sun.
+But when his grandmother does it then it's forty minutes because she's got to go and get everybody. She's got to tell you about the man who had the goat because he was sweet on the organist and you'd need that later on and she'll stop. His grandmother will say "No I'm a liar. That was the summer after." He'd come to a place in the middle where she isn't telling it to you anymore. She's only looking at it. And if you're sitting there with your hand under your leg then you'd see her face when she's about nine and there's a goat walking up the aisle in the sun.
 
 That isn't *in* the story. You couldn't clip it. You'd only get it because you'd been sat there for thirty-one minutes when nothing was happening.
 
@@ -40,9 +40,9 @@ They take out the breaths. I didn't know that. Rory showed me.
 
 If a fellow's talking on one of those then somebody will go through it and he'll snip out every place where the fellow breathed in. So there's no hole. You'd never get let to look away because there's nothing to look away from. And there's a floor full of clever young people at a very big company who've got a chart of just where your thumb goes and if a hole lost them one person in fifty then out it goes. They're not wicked and they've got a nice cafeteria. But the man whose company it is has got more money than the state that you live in and he'd got every cent of it out of holes like that. He'd found out what you do when somebody stops to think. You *leave.*
 
-And so you'd get up from there and you'd go and sit across from your wife. Rory would say "I've been wanting to tell you something" and then she'd breathe.
+And so you'd get up from there and you'd go and sit across from your wife. She'd say "I've been wanting to tell you something" and then she'd breathe.
 
-Rory's three seconds and you'd feel it. It'd be like an itch. His grandmother's gone and got to the very edge of the only thing that she's wanted to say all year and she's getting her breath to say it. And your thumb goes up.
+It's three seconds and you'd feel it. It'd be like an itch. She's gone and got to the very edge of the only thing that she's wanted to say all year and she's getting her breath to say it. And your thumb goes up.
 
 She'll see it and she'd say "Never mind."
 
@@ -54,7 +54,7 @@ I wonder how much of it's gone like that. I don't mean the big fights. I only me
 
 "It was brown" said his grandmother. "It had a white foot."
 
-His grandmother had let go of his breath. He'd told me that it was the queerest feeling because it was like when your ears pop. He'd been hanging on so tight for the next thing and it was a white foot. And he could *see* it. His grandmother could see it going up that aisle and it'd put it down as careful as a lady.
+He'd let go of his breath. He'd told me that it was the queerest feeling because it was like when your ears pop. He'd been hanging on so tight for the next thing and it was a white foot. And he could *see* it. His grandmother could see it going up that aisle and it'd put it down as careful as a lady.
 
 "What was his name?" said Rory. "The one who was sweet on her?"
 

@@ -28,13 +28,13 @@ She'd got it from the both sides and that's what I'd wanted to tell you about.
 
 Her cousin had wanted for her to hate him. "I hope he freezes" the cousin would say. "You ought to hope so too." And if Dorothy would say that she'd been wondering if he had gloves then the cousin would throw up her hands. "*That's* how he gets you!" As if you'd got to keep a fire going under it night and day or else the chain would fall off.
 
-And her priest had wanted for her to open the door and he's a nice man. Dorothy had told her about the boy with the pigs. He'd said that seventy times seven is a good many times and she'd ought to think about what she'd got in her heart. She'd gone home from there and she'd stood with her hand on the chain for an hour.
+And her priest had wanted for her to open the door and he's a nice man. He'd told her about the boy with the pigs. He'd said that seventy times seven is a good many times and she'd ought to think about what she'd got in her heart. She'd gone home from there and she'd stood with her hand on the chain for an hour.
 
-Dorothy would both of them got it that there's only the one string. If you're kind then you've got to let him in. If you won't let him in then you've got to be stone. And it suits certain people very nicely to have it like that. I had a boss once who'd told me that if I really cared about the team then I'd work the Sunday. Dorothy had got it off of the same shelf. There's always been somebody up there who'd like you to believe that you can't love a person and say no to him because then he'd only ever have to ask you if you loved him.
+They'd both of them got it that there's only the one string. If you're kind then you've got to let him in. If you won't let him in then you've got to be stone. And it suits certain people very nicely to have it like that. I had a boss once who'd told me that if I really cared about the team then I'd work the Sunday. He'd got it off of the same shelf. There's always been somebody up there who'd like you to believe that you can't love a person and say no to him because then he'd only ever have to ask you if you loved him.
 
 But I'd watched her do it and it's two strings. Dorothy had got one in each hand.
 
-I'd never seen anybody do that before and I'd only ever known the ones who slam it and the ones who can't. My own mother couldn't. She'd say "This is the last time" and she'd be getting the sheets out of the cupboard while she was saying it and I'd learned that a kind person's somebody who gets walked on. Dorothy had taken me until I was fifty and living across the hall from Dorothy to find out that I'd been told wrong.
+I'd never seen anybody do that before and I'd only ever known the ones who slam it and the ones who can't. My own mother couldn't. She'd say "This is the last time" and she'd be getting the sheets out of the cupboard while she was saying it and I'd learned that a kind person's somebody who gets walked on. It had taken me until I was fifty and living across the hall from Dorothy to find out that I'd been told wrong.
 
 ## How she does it:
 
@@ -44,11 +44,11 @@ She'd hear him on the stairs and she knows his feet. She told me that the first 
 
 So she'd go and she'd open it as far as it goes.
 
-She won't yell and she doesn't tell him what he is. Dorothy doesn't tell him about her teeth. He'd say "Can I just get warm?" and she says "No Lenny." It's the same every time. She doesn't put any *because* on the end since he'd only get his foot in it. Lenny would say it like you'd say that it's Thursday.
+She won't yell and she doesn't tell him what he is. Dorothy doesn't tell him about her teeth. He'd say "Can I just get warm?" and she says "No Lenny." It's the same every time. She doesn't put any *because* on the end since he'd only get his foot in it. She'd say it like you'd say that it's Thursday.
 
 And then she'd say "Have you eaten?"
 
-She's got it all ready there on a stool next to the door and she has a jar with a lid that'll fit through four inches and she'd measured. Lenny's got the number for the mission written on the lid in grease pencil and who to ask for. She'd fed through a pair of socks one time and the coat had took some doing and she'd got to feed it through there one sleeve at a time.
+She's got it all ready there on a stool next to the door and she has a jar with a lid that'll fit through four inches and she'd measured. She's got the number for the mission written on the lid in grease pencil and who to ask for. She'd fed through a pair of socks one time and the coat had took some doing and she'd got to feed it through there one sleeve at a time.
 
 "I don't *hate* him" Dorothy told me. "I'd be so tired. I've got enough to do."
 
@@ -68,13 +68,13 @@ Dorothy had thought about it and she's a truthful person.
 
 "Some" she said.
 
-He'd nodded and he'd stood there. And I was waiting for it because I've heard him before. Dorothy's got a whole thing that he does with his voice. I could see her waiting for it too with her chin up and her one hand flat on the wood.
+He'd nodded and he'd stood there. And I was waiting for it because I've heard him before. He's got a whole thing that he does with his voice. I could see her waiting for it too with her chin up and her one hand flat on the wood.
 
 "I got that sled yet" said Lenny. "I mean I know where it is."
 
 I couldn't see any hook on it. He was only saying so.
 
-Dorothy had put her fingers through. Dorothy was just the ends of them and they'd fit. Dorothy had got ahold of the edge of that coat where it didn't meet and she'd done up the top button. It'd taken her a while with one hand.
+Dorothy had put her fingers through. It was just the ends of them and they'd fit. Dorothy had got ahold of the edge of that coat where it didn't meet and she'd done up the top button. It'd taken her a while with one hand.
 
 "You go right there now" she told him. "It's four blocks. Ask for Ray."
 

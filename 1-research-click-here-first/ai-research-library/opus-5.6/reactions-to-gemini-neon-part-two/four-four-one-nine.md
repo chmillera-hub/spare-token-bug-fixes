@@ -40,17 +40,17 @@ Her husband had wanted to know what was the matter with her. She'd get home and 
 
 There was a meeting about it and I'd gone since I've got a girl in the fourth.
 
-A man had stood up with a chart and he'd said that the district was *owed.* The man was eleven thousand dollars. He'd said it as though it was the kids who'd run up a tab in there with their feet on the rail. He told everybody that you've got to teach them about responsibility. If they got a hot lunch and it wasn't paid for then what would they learn?
+A man had stood up with a chart and he'd said that the district was *owed.* It was eleven thousand dollars. He'd said it as though it was the kids who'd run up a tab in there with their feet on the rail. He told everybody that you've got to teach them about responsibility. If they got a hot lunch and it wasn't paid for then what would they learn?
 
 I'd thought about it. I'd put my hand up. "They'd learn what chicken tastes like" I said.
 
-And they'd got to the next thing on the list and it was the lights for the ball field. The man was four hundred thousand. It went by in about a minute and a half and nobody'd said a word about what the ball field was going to learn.
+And they'd got to the next thing on the list and it was the lights for the ball field. That was four hundred thousand. It went by in about a minute and a half and nobody'd said a word about what the ball field was going to learn.
 
 You'd wonder how a man gets like that. I'd guess that he'd never had it go red. The man would have gone through that line with his tray for twelve years and he'd never once thought about the box. He'd think that it's only a machine and it tells you if you've paid. He's never stood there with thirty people in back of him who'd all gone quiet and felt his whole mother go up on a screen.
 
 They learn it all right and I'll give him that. The boy learn it by the time that they're seven. You'd see them get up to the end of that line and look over to see who's watching and put the peaches back.
 
-And they'd learn something else too and I don't think that he'd put it on the chart. The *other* ones learn it. The girl's a girl sitting there with her hot lunch and she sees somebody's tray go in the can and nobody gets up. The girl would know from then on that it's a thing that could happen to you and that you'd be by yourself when it did. She'd eat a bit faster.
+And they'd learn something else too and I don't think that he'd put it on the chart. The *other* ones learn it. There's a girl sitting there with her hot lunch and she sees somebody's tray go in the can and nobody gets up. She'd know from then on that it's a thing that could happen to you and that you'd be by yourself when it did. She'd eat a bit faster.
 
 ## The day that it was off:
 
@@ -60,7 +60,7 @@ They'd sent a girl over from the middle school and nobody'd told her a thing but
 
 *Blat.*
 
-And the girl had stopped. Leonard was looking at the card. She'd got a nice face and she'd gone red herself all the way up and she'd put out both of her hands for the tray.
+And the girl had stopped. She was looking at the card. She'd got a nice face and she'd gone red herself all the way up and she'd put out both of her hands for the tray.
 
 It got so quiet. My girl was four behind him and she told me and she said that it was like when somebody's dropped a glass and you're waiting for the teacher.
 

@@ -46,7 +46,7 @@ She'd be lying there in the dark thinking that there's nobody in the whole world
 
 I used to be scared that there was nobody watching and I think that everybody is. You'd go along for years in your one little life and you'd wonder if anybody at all had seen you do it. Well somebody has and he'd got every step of it down in a book. And it's a terrible kind of a joke because it's all that you'd ever wanted and he's gone and got it for a mattress company.
 
-I've turned that over and over. You could've found the woman a *friend* with that. Beatriz's another dot who sits in her car on Thursdays and it's two rows over.
+I've turned that over and over. You could've found the woman a *friend* with that. Another dot sits in her car on Thursdays and it's two rows over.
 
 ## Route 9:
 
@@ -58,7 +58,7 @@ I've turned that over and over. You could've found the woman a *friend* with tha
 
 *I'm not very strong. I'm about as big as a stamp. But I'm a light. I've only got the one thing that I can do and nobody had ever told me how* much *of it I could do. And I'd thought about every time that she said thank you. I'd got right up in his face and I went on.*
 
-*I'd gone on with everything that I'd got. Beatriz had put his arm up over his eyes. "Quit it!" he was yelling. "I can't see where she is!" I could hear him feeling around for the door. I'd never been so hot in my life. The whole phone had got hot. She'd nearly dropped it. She'd said "What on* earth?" *because there was a big white circle right in the middle of the road and it was so bright that you could see every stone and the moths were going around in it.*
+*I'd gone on with everything that I'd got. He'd put his arm up over his eyes. "Quit it!" he was yelling. "I can't see where she is!" I could hear him feeling around for the door. I'd never been so hot in my life. The whole phone had got hot. She'd nearly dropped it. She'd said "What on* earth?" *because there was a big white circle right in the middle of the road and it was so bright that you could see every stone and the moths were going around in it.*
 
 *And across the street the door had opened up.*
 

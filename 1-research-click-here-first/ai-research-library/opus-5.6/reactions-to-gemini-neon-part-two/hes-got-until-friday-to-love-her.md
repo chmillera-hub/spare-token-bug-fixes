@@ -28,7 +28,7 @@ I've seen it. He'd showed it to me across the fence and he wasn't trying to be f
 
 And he'd *done* it. Bruce would called her up at lunch and he'd asked her how her day was and you could hear him look at the clock. He'd held her hand in the car like you'd hold somebody's wallet. Bruce asked about her mother. "How's her hip?" he'd said and it was her eyes. He was so scared. Bruce had got it in his head that there was a right answer and she'd got it and she was up there at the front of the room with a red pencil.
 
-He does love her and that's what's so awful and he's been putting air in her tires since a year ago March. Noelle would get up at five on a cold morning and go around with the little gauge. He'd never told her about it because he hadn't thought that it was anything. It wasn't on the list.
+He does love her and that's what's so awful and he's been putting air in her tires since a year ago March. He'd get up at five on a cold morning and go around with the little gauge. He'd never told her about it because he hadn't thought that it was anything. It wasn't on the list.
 
 She couldn't see it either and she'd got the car washed one time and she had thought *well it rides so nice* and she'd put it down to that. That's how it is with the best of what anybody ever does for you because it doesn't make a noise.
 
@@ -42,7 +42,7 @@ So if that's the only language that you've been spoken to in then you'd think th
 
 I don't say that you've got to put up with nothing. You can tell a man what it is that you need and you ought to. You could say "I'm frightened when you go quiet and I'd like for you to tell me where you go." That's a door and he can walk in at it or he can't. But a Friday isn't a door because it's a wall with a clock on it and all that he could do was to run at it.
 
-And it works! Bruce's what fools you and you'll get flowers. You could get a man to do nearly anything by Friday. You'd only never find out what he'd have done on the Saturday.
+And it works! That's what fools you and you'll get flowers. You could get a man to do nearly anything by Friday. You'd only never find out what he'd have done on the Saturday.
 
 ## Ten past six:
 
@@ -50,7 +50,7 @@ She'd opened the door and there he was with the dyed ones and the rabbit.
 
 She'd looked at them and she told me that she'd been waiting for that all week and she'd got herself all ready to feel it. And she'd stood there with her hand on the knob and it was like biting into a wax pear. Bruce had got a little spot of paper on his chin from shaving twice and he was looking at her face to see what he'd got.
 
-Noelle's about the loneliest thing that there is to get just what you'd asked for. Bruce had wanted to be *picked.* And she'd fixed it so that there was no way on earth that she'd ever know if she had been. He might have done it because he loved her or he might've done it because it was Friday and those two look the very same with a rabbit on them.
+It's about the loneliest thing that there is to get just what you'd asked for. She'd wanted to be *picked.* And she'd fixed it so that there was no way on earth that she'd ever know if she had been. He might have done it because he loved her or he might've done it because it was Friday and those two look the very same with a rabbit on them.
 
 "I love you" said Bruce. Bruce had said it nice and clear. Bruce looked as if he was going to be sick.
 

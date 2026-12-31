@@ -16,7 +16,7 @@ The first ones are going down. They've got to be on at the hospital or they've g
 
 Everything's shut because nobody's supposed to be up and the coffee place doesn't open until seven because nobody who matters gets up before that. You could freeze right there against the window with your nose on a picture of a muffin.
 
-And one of them had stopped one morning. Ambrose was a fellow named Ambrose who mops the surgery and he was on his way up and he'd thought that somebody'd forgot it and he'd looked at the card. Ambrose had looked all around. Ambrose had told me that he'd put out one finger and touched it like you'd touch a stove.
+And one of them had stopped one morning. It was a fellow named Ambrose who mops the surgery and he was on his way up and he'd thought that somebody'd forgot it and he'd looked at the card. Ambrose had looked all around. Ambrose had told me that he'd put out one finger and touched it like you'd touch a stove.
 
 It was *hot.*
 

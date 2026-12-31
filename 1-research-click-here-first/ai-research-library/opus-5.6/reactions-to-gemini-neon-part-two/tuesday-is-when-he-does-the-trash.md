@@ -20,7 +20,7 @@ And there was this fellow named Alphonse by the refrigerator and he works at the
 
 He'd asked me what day it is that they pick up.
 
-I'd told him that it was Tuesday. I remember that I'd thought it was a funny thing to want to know at a time like that. Marguerite had nodded and he took out a pencil and he'd written it down on the inside of his wrist.
+I'd told him that it was Tuesday. I remember that I'd thought it was a funny thing to want to know at a time like that. He'd nodded and he took out a pencil and he'd written it down on the inside of his wrist.
 
 ## Nineteen days:
 
@@ -30,7 +30,7 @@ There's this great big beautiful noise and everybody's face is lit up and then i
 
 So the bigger that it was the less that she could use it. It's like if somebody'd given you a thousand-dollar bill and you're standing at the bus.
 
-And the back door had opened. Marguerite was that Tuesday and it was the first one. She'd heard the can go down the steps *bump bump bump.* Alphonse had heard it go down the drive. And then she had heard it being rinsed out with the hose because he's particular and he'd put his head in and he'd got a wool hat on.
+And the back door had opened. It was that Tuesday and it was the first one. She'd heard the can go down the steps *bump bump bump.* She'd heard it go down the drive. And then she had heard it being rinsed out with the hose because he's particular and he'd put his head in and he'd got a wool hat on.
 
 "It's Tuesday" said Alphonse.
 
@@ -40,7 +40,7 @@ And he'd gone home.
 
 He'd never said that he was going to do it. I'd like for you to notice that.
 
-If he had then she'd have told him not to. Alphonse would have said that she could manage. Alphonse had only turned up on the next one and he'd turned up on the one after that and he'd do the can. If there was a bulb out over the steps then there'd be a bulb. He took the nine vases out along about the fourth week and he'd washed them and he set them upside down on a towel. Alphonse didn't ask her how she was *doing.* Marguerite would say something about the road. Sometimes he'd sit down in the kitchen with his hat on and have a cup of coffee and look at the wall and she'd be in the front room looking at hers.
+If he had then she'd have told him not to. She'd have said that she could manage. Alphonse had only turned up on the next one and he'd turned up on the one after that and he'd do the can. If there was a bulb out over the steps then there'd be a bulb. He took the nine vases out along about the fourth week and he'd washed them and he set them upside down on a towel. Alphonse didn't ask her how she was *doing.* He'd say something about the road. Sometimes he'd sit down in the kitchen with his hat on and have a cup of coffee and look at the wall and she'd be in the front room looking at hers.
 
 She'd told me that she hadn't thought a thing about it and she was too far down and it was a noise that the house made.
 
@@ -54,7 +54,7 @@ And I'd say that there's a whole crowd of people in this world who've learned to
 
 It was in February and it'd been freezing rain since noon. I couldn't see a car on the road.
 
-I live across from her and I'd got up to look at the wires. Marguerite was about six and it was black dark. And I'd seen that her porch light was on. It hadn't been on since the funeral.
+I live across from her and I'd got up to look at the wires. It was about six and it was black dark. And I'd seen that her porch light was on. It hadn't been on since the funeral.
 
 Marguerite was standing out there in her coat and she'd got a scarf over her head. Marguerite was holding on to the post and she was looking up the road.
 

@@ -52,9 +52,9 @@ It's Percy. It's always the Percys. It's whoever's soft enough to hold it out. "
 
 He's got a sandbox. It's got a gate. He's got four hundred trucks in there and he's never so much as made the noise with one and some of them are in the box yet. And I've never in my life heard anybody lean up off a bench and say "Harrison! What do you do?"
 
-Percy would say that it's his. They'd be *shocked.* Percy would say that he'd worked for those. And here's a boy of four who was told that it's selfish to want the only one he's got.
+They'd say that it's his. They'd be *shocked.* They'd say that he'd worked for those. And here's a boy of four who was told that it's selfish to want the only one he's got.
 
-And it isn't that I want for Percy to turn into a boy who hangs on to it with his teeth. I've met that one too and he's nobody that you'd care to sit next to and I believe that he'd have given it and I'd bet you my house on it. If somebody'd let him have it until he was full of it then he'd have looked up all by himself and he'd have seen that other kid standing there and it would've been *his.* Percy would be his idea and his truck and his turn to be the one who showed somebody how the bed goes up. But nobody can give a thing away if it's already been taken out of his hand.
+And it isn't that I want for Percy to turn into a boy who hangs on to it with his teeth. I've met that one too and he's nobody that you'd care to sit next to and I believe that he'd have given it and I'd bet you my house on it. If somebody'd let him have it until he was full of it then he'd have looked up all by himself and he'd have seen that other kid standing there and it would've been *his.* It'd be his idea and his truck and his turn to be the one who showed somebody how the bed goes up. But nobody can give a thing away if it's already been taken out of his hand.
 
 So I've got to thinking that somebody's got that word on upside down and you wouldn't start with the one who's got one. You'd start with the one who's got four hundred and you'd walk right in at that gate and you'd say it in the very same voice. "There's a good boy."
 

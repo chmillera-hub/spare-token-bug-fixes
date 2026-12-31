@@ -36,7 +36,7 @@ After that it isn't something that Bill *did.* It's what Bill is for. It's who d
 
 You'd look at the ones who aren't Bill and they're not bad people and the guinea pigs are awfully sweet to him. When he'd gone up out of there and he'd landed on the lawn they were all over him. They'd got something in a bottle. "Hold up his head! Don't choke him! What happened to you old fellow? Tell us all about it!"
 
-I had an aunt who was one. There were six of them and when the old man got so that he couldn't be left then nobody'd ever said to her "Would you?" Bill was only that one Sunday they had all looked around the table and by the time that they'd got to the pie she'd moved in with him. That was in 1971. They'd bring a casserole. "I don't know *how* you do it" they'd tell her. She'd told me once that she used to lie there at night and think about that sentence because it had got such a pretty ribbon on it and there wasn't a thing in the box.
+I had an aunt who was one. There were six of them and when the old man got so that he couldn't be left then nobody'd ever said to her "Would you?" It was only that one Sunday they had all looked around the table and by the time that they'd got to the pie she'd moved in with him. That was in 1971. They'd bring a casserole. "I don't know *how* you do it" they'd tell her. She'd told me once that she used to lie there at night and think about that sentence because it had got such a pretty ribbon on it and there wasn't a thing in the box.
 
 But not one of them says "I'll go next."
 

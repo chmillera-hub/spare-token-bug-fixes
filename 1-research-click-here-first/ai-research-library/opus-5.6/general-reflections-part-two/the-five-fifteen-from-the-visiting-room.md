@@ -60,7 +60,7 @@ About halfway there's a gas station with a big lit-up cow and the bus had gone b
 
 "He got glitter on him" the boy said.
 
-It wasn't to anybody. The boy had got his hand up next to the window where the light was. "On his ear. I saw it. The man didn't see it. The father's going to have it on when he goes in."
+It wasn't to anybody. The boy had got his hand up next to the window where the light was. "On his ear. I saw it. The man didn't see it. He's going to have it on when he goes in."
 
 You could hear it go down the bus. It was like when the heat gets turned on in a cold house and the pipes start in to knock. The girl who'd got her hair done had put her hand up on her cheek. Somebody had laughed and it had a crack in it. "Mine's got purple nails" said a woman in the back.
 

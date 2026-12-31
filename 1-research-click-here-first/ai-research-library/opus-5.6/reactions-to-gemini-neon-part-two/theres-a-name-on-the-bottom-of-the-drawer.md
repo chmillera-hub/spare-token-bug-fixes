@@ -32,7 +32,7 @@ He'd got so good at it that he could tell you by his thumb if a board was going 
 
 They'd let him make the governor's desk because he was so good. And he couldn't get took on to make a birdhouse because of the box.
 
-I'd used to go up there with my mother when I was small. He wouldn't talk about the shop. His father would ask me what I'd had for my lunch. But he'd take ahold of the edge of that metal table that they've got and he'd run his hand along it while he was listening to you and he'd shake his head because of how badly it was done.
+I'd used to go up there with my mother when I was small. He wouldn't talk about the shop. He'd ask me what I'd had for my lunch. But he'd take ahold of the edge of that metal table that they've got and he'd run his hand along it while he was listening to you and he'd shake his head because of how badly it was done.
 
 ## What the boy's father said:
 
@@ -44,15 +44,15 @@ He'd put his hand over the phone.
 
 I know what was said because the girl who does the letters in there is a friend of mine. She was standing at the file.
 
-I won't say that he's a bad man because I don't know him. Preston's father's the one who does the budget for that whole end of the state. He'd had that desk since he got elected and he'd signed things on it. Preston had been a bill on there about the forty cents and some people had wanted to make it more and he'd told them that he'd got to be *responsible.* He'd put his coffee on it. And he'd written the word NO across the top with a very nice pen and he'd leaned his whole arm on the thing to do it.
+I won't say that he's a bad man because I don't know him. Preston's father's the one who does the budget for that whole end of the state. He'd had that desk since he got elected and he'd signed things on it. There'd been a bill on there about the forty cents and some people had wanted to make it more and he'd told them that he'd got to be *responsible.* He'd put his coffee on it. And he'd written the word NO across the top with a very nice pen and he'd leaned his whole arm on the thing to do it.
 
 "It's just some worker" said his father. "Get up out of there. You'll get your good pants dirty."
 
 "But is he here?" said Preston.
 
-Preston would stuck his head out. Preston had got sawdust in his hair and it was thirty-two years old.
+Preston had stuck his head out. Preston had got sawdust in his hair and it was thirty-two years old.
 
-You know how they'll get hold of a thing. Uncle Willie had got one hand up on the edge of the desk and he was patting it and he'd gone along it with his palm and it's as smooth as a horse. Somebody had gone over that until there wasn't one place in the entire length of it that'd catch on your sleeve. And there wasn't a person living who'd have ever known it if he hadn't.
+You know how they'll get hold of a thing. He'd got one hand up on the edge of the desk and he was patting it and he'd gone along it with his palm and it's as smooth as a horse. Somebody had gone over that until there wasn't one place in the entire length of it that'd catch on your sleeve. And there wasn't a person living who'd have ever known it if he hadn't.
 
 "He did a good job" said Preston.
 
@@ -60,7 +60,7 @@ You know how they'll get hold of a thing. Uncle Willie had got one hand up on th
 
 He's seventy-three and he's got a shed.
 
-He'll make things for people if they'll bring him the wood and he'd done a cradle for my sister's girl. And last month there'd been a car pull up out there in the dirt and it was one of those long ones with a state seal on the door. My uncle had stood right up. He'd got his hands out from his sides so that they could see them. Preston's been out for twenty-six years and he does that yet if a car door shuts.
+He'll make things for people if they'll bring him the wood and he'd done a cradle for my sister's girl. And last month there'd been a car pull up out there in the dirt and it was one of those long ones with a state seal on the door. My uncle had stood right up. He'd got his hands out from his sides so that they could see them. He's been out for twenty-six years and he does that yet if a car door shuts.
 
 It was a kid. He'd got a jacket and tie on. And there was a man in back of him who'd got his hand on the car like he might like to get in it again.
 
@@ -68,7 +68,7 @@ It was a kid. He'd got a jacket and tie on. And there was a man in back of him w
 
 "Who's asking?" said Uncle Willie.
 
-Preston had thought about that. Preston had got it all worked out in the car what he was going to say and it'd gone clean out of his head. Uncle Willie would stuck out his hand and it had a piece of paper in it. It was a rubbing. Preston would laid it up against the bottom of that drawer and gone over it with the side of a crayon and you could see every stroke of the nail.
+Preston had thought about that. Preston had got it all worked out in the car what he was going to say and it'd gone clean out of his head. He'd stuck out his hand and it had a piece of paper in it. It was a rubbing. Preston had laid it up against the bottom of that drawer and gone over it with the side of a crayon and you could see every stroke of the nail.
 
 "I was under there" said Preston. "I was there all day too."
 

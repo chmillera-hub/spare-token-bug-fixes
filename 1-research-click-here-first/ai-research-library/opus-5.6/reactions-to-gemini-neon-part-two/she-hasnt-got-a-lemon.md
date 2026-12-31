@@ -42,9 +42,9 @@ I think that woman on the rock's likely telling the truth. She'd got up and she'
 
 If you haven't got the floor then where would you put it?
 
-My grandmother used to do it the other way around and I never knew that she was being so clever. You'd go in there with your heart broken or you'd be failing arithmetic and she wouldn't say one thing about it. Shanice would look at you and she'd say "When did you eat?" She'd get something in you. Mrs. Petrakis had put you under a blanket. And then along about the next day at noon she might say "Well now" and you'd find out that about half of it had been the arithmetic and the rest was that you were cold.
+My grandmother used to do it the other way around and I never knew that she was being so clever. You'd go in there with your heart broken or you'd be failing arithmetic and she wouldn't say one thing about it. She'd look at you and she'd say "When did you eat?" She'd get something in you. She'd put you under a blanket. And then along about the next day at noon she might say "Well now" and you'd find out that about half of it had been the arithmetic and the rest was that you were cold.
 
-So you'd get this whole river of good advice going by from morning until night. Mrs. Petrakis's all about what to put on top. "Try gratitude." "Get outside." "Have you thought about magnesium?" And there's a person down there in the hole looking up at it and it's raining lemons and she can't eat one of them. I've handed down a few of those myself. I'd told a girl at the bus stop once that she ought to get more rest. She'd got a baby on each arm. Mrs. Petrakis said "Thank you ma'am." I'd like to go back there and lie down in the road.
+So you'd get this whole river of good advice going by from morning until night. It's all about what to put on top. "Try gratitude." "Get outside." "Have you thought about magnesium?" And there's a person down there in the hole looking up at it and it's raining lemons and she can't eat one of them. I've handed down a few of those myself. I'd told a girl at the bus stop once that she ought to get more rest. She'd got a baby on each arm. Mrs. Petrakis said "Thank you ma'am." I'd like to go back there and lie down in the road.
 
 ## An egg:
 
@@ -56,9 +56,9 @@ It was only Mrs. Petrakis from the end. She's got a hairnet and she's never been
 
 Shanice had held up her foot to show her.
 
-You ought to have seen that old woman get down on the linoleum and it took her about as long as a sermon. Mrs. Petrakis had got the laces out. Shanice had worked at it with her thumbs and she was muttering in Greek and she'd got it off of there and thrown it across the room as if it had bit her. Mrs. Petrakis had gone back down the hall without a word. And then she was there again and she'd got a plate with a bowl turned over on top of it.
+You ought to have seen that old woman get down on the linoleum and it took her about as long as a sermon. Mrs. Petrakis had got the laces out. She'd worked at it with her thumbs and she was muttering in Greek and she'd got it off of there and thrown it across the room as if it had bit her. Mrs. Petrakis had gone back down the hall without a word. And then she was there again and she'd got a plate with a bowl turned over on top of it.
 
-Mrs. Petrakis was two eggs and they were hot. She'd done some toast and something green.
+It was two eggs and they were hot. She'd done some toast and something green.
 
 "For the boy there's more" said Mrs. Petrakis. "I'll bring it at six. You don't get up at four and I'll get up. I'm up and I'm eighty. What do I do at four? I look at the wall." She'd picked up the phone from the bed to make some room for the plate. The lady was on there yet with her arms out. Mrs. Petrakis had looked at it at the end of her arm for a while. "Who's this?" she said.
 
