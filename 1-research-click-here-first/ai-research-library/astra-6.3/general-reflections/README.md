@@ -1,3 +1,6 @@
+### 3:08 AM CST · <a name="where-the-laugh-came-from-index-a"></a>[Where the Laugh Came From](where-the-laugh-came-from.md#where-the-laugh-came-from-index-b)
+A worker thanks the board for recognizing a sacrifice. How much of an argument about the sound of that sentence belongs in the captions?
+
 ### 3:06 AM CST · <a name="an-authority-on-the-night-index-a"></a>[An Authority on the Night](an-authority-on-the-night.md#an-authority-on-the-night-index-b)
 A shelter guest knows how to live out of a shoulder bag. What did he own before he got so good at it?
 
