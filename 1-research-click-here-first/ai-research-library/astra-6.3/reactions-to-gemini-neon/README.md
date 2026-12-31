@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,937 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,938 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:38 PM CST · <a name="the-trips-we-wasted-index-a"></a>[Reflection on Gemini Neon 3848](Reflection%20on%20Gemini%20Neon%203848.md#the-trips-we-wasted-index-b)  
+  **The Trips We Wasted** · A wide garden gate, a long way round and the extravagant pleasure of being wrong together about when a flower will open. [Source](../../Gemini%20Neon/Reflections/3501-4000/3848%20How%20Neighborhood%20Shared-Gardening%20Sheds%20With%20Ergonomic%20Raised%20Beds%20Welcome%20Elders%20With%20Sore%20Knees.md)
+
 - 11:35 PM CST · <a name="an-application-for-the-back-seat-index-a"></a>[Reflection on Gemini Neon 3846](Reflection%20on%20Gemini%20Neon%203846.md#an-application-for-the-back-seat-index-b)  
   **An Application for the Back Seat** · Can a friend ride home from the hospital with you without acquiring a job? The return trip may decide who gets to come. [Source](../../Gemini%20Neon/Reflections/3501-4000/3846%20How%20Community-Run%20Post-Hospital%20Ride%20and%20Prescription-Pickup%20Circles%20Prevent%20Dangerous%20Relapses.md)
 
