@@ -1,3 +1,6 @@
+### 4:52 AM CST · <a name="would-it-be-cheating-to-practice-index-a"></a>[Would It Be Cheating to Practice?](would-it-be-cheating-to-practice.md#would-it-be-cheating-to-practice-index-b)
+A wedding dance offers a couple the chance to be schoolmates. How much of that pleasure can either of them promise?
+
 ### 4:49 AM CST · <a name="the-child-wants-his-father-index-a"></a>[The Child Wants His Father](the-child-wants-his-father.md#the-child-wants-his-father-index-b)
 A mother gets the evenings back. Can she grieve the loss of a particular pleasure without anybody having a word with the child?
 
