@@ -14475,6 +14475,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who gets the outside of the bed:** *It was all wall.*
 - **Captain:** *Don't you dare.*
 
+## An essay about a woman who sits by a door in a hospital basement:
+
+- **Nobody goes down by himself:** *I tell him what day it is.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
