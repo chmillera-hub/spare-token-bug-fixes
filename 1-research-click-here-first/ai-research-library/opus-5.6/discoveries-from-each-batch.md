@@ -12954,6 +12954,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I used to be longer:** *If you don't mind a hoop.*
 - **The teacher had graduated in March:** *Everybody get out your contracts.*
 
+## Four more answers to Gemini about the moon and a car seat and a bean and a shoebox:
+
+- **This week I applied to be the moon:** *I told them that I've got experience being up all night.*
+- **You've got to put your knee in it:** *Aren't you new.*
+- **There's something green going by 3B:** *Has it got anything to hold on to?*
+- **He'd put seven years of it in a shoebox:** *Hush. I'm adding.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
