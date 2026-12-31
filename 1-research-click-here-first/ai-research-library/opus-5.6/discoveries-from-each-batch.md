@@ -13896,6 +13896,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've delighted them long enough:** *What's it for?*
 - **Which end of a cow gets up first:** *It's the same candle.*
 
+## a basket by a door and a jar of mustard:
+
+- **She'd asked them if it could be somebody else's turn:** *I've got Wednesday.*
+- **They told him that he's going to be all right:** *I haven't got a coat.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
