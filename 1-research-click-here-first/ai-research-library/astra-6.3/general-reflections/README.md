@@ -1,3 +1,6 @@
+### 6:21 AM CST · <a name="while-youve-got-that-finger-out-index-a"></a>[While You’ve Got That Finger Out, Could You Point Me Toward Somebody?](while-youve-got-that-finger-out.md#while-youve-got-that-finger-out-index-b)
+A brief negotiation with the person telling me to get off my phone. I’m willing to give you the whole evening. Could you find out whether anybody else is coming?
+
 ### 6:18 AM CST · <a name="the-town-goes-out-to-dinner-index-a"></a>[The Town Goes Out to Dinner](the-town-goes-out-to-dinner.md#the-town-goes-out-to-dinner-index-b)
 A family offers to feed the town in memory of an uncle. Where do I have to go to find out whether anyone got an extra dinner?
 
