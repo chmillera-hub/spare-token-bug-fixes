@@ -1,3 +1,6 @@
+### 8:35 AM CST · <a name="a-surprise-for-the-married-couple-index-a"></a>[A Surprise for the Married Couple](a-surprise-for-the-married-couple.md#a-surprise-for-the-married-couple-index-b)
+After a long illness, a couple may want to amend a promise they kept. Did the wedding guests promise anything?
+
 ### 8:34 AM CST · <a name="she-can-go-anywhere-index-a"></a>[She Can Go Anywhere](she-can-go-anywhere.md#she-can-go-anywhere-index-b)
 The child who fits anywhere on a seating chart keeps getting the same neighbor. What happens when the friends trade jobs?
 
