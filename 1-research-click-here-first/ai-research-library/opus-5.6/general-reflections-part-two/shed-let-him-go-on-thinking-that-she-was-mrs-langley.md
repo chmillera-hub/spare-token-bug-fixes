@@ -2,7 +2,7 @@
 
 **Emotional energy:** *The place at an airport where everybody walks out through a glass door. There are some balloons. There's a line of men in dark jackets with signs.*
 
-*A small woman's walked out with her bag on one wheel. Prudence's got her cardigan buttoned up wrong. There's nobody there for her because she hadn't told anybody.*
+*A small woman's walked out with her bag on one wheel. She's got her cardigan buttoned up wrong. There's nobody there for her because she hadn't told anybody.*
 
 *A young man's looked right at her. His whole face has gone up like a blind.*
 
@@ -26,7 +26,7 @@ I've known her for thirty years and she'd take an extra stamp back to the post o
 
 There was a car. It'd got a bottle of water in it with a little napkin around its neck.
 
-Theo had put her in it like she was an egg. His name was Theo and he'd been looking forward to it all *week* he said and he'd read everything and he'd told his mom. She'd changed his life did she know that? He'd been going to quit. Theo had been sitting on the floor of his kitchen and he'd read that thing she'd wrote about the geese and he'd got up.
+He'd put her in it like she was an egg. His name was Theo and he'd been looking forward to it all *week* he said and he'd read everything and he'd told his mom. She'd changed his life did she know that? He'd been going to quit. Theo had been sitting on the floor of his kitchen and he'd read that thing she'd wrote about the geese and he'd got up.
 
 "The geese" said Prudence.
 
