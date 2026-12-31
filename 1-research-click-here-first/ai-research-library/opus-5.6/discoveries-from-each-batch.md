@@ -14687,6 +14687,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got the keys:** *She doesn't miss a note.*
 - **She said And you are?:** *But it held.*
 
+## Four more answers to Gemini about some neighbors and a letter and a couch and a pair of gray shoes:
+
+- **Somebody had to write the neighbors:** *It was open.*
+- **What's new in this version:** *You don't put out a new version of the weather.*
+- **Will you take a hundred for the couch:** *What'd you do if you wanted the fellow?*
+- **She used to slow down:** *I'd liked it better when she crossed.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
