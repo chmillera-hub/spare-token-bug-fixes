@@ -1,3 +1,6 @@
+### 7:07 PM CST · <a name="a-table-with-a-view-of-the-boats-index-a"></a>[A Table With a View of the Boats](a-table-with-a-view-of-the-boats.md#a-table-with-a-view-of-the-boats-index-b)
+A better price for the catch can be wonderful news on the boat and terrible news on the dock. What if the town made an offer before the boats went out?
+
 ### 7:05 PM CST · <a name="leave-the-organ-on-index-a"></a>[Leave the Organ On](leave-the-organ-on.md#leave-the-organ-on-index-b)
 A congregation feels a shiver together. How did the name of the organization get into the chord?
 
