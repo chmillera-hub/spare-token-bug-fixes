@@ -14272,6 +14272,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you're going to take one of them then take the whole bridge:** *Who do you want on your hall?*
 - **The ten minutes after the doctor's gone out:** *She stays until you know which way you turn the key.*
 
+## a couple who each make out not to notice and a man who said that he did not want any fuss:
+
+- **He takes off his glasses so that he can't see it:** *It's whether you're lonely.*
+- **No flowers he said and no fuss:** *I want some fuss.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
