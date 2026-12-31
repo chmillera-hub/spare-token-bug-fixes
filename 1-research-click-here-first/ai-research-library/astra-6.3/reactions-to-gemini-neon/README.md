@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,034 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,035 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 4:53 AM CST · <a name="how-far-away-can-he-go-to-play-ball-index-a"></a>[Reflection on Gemini Neon 3971](Reflection%20on%20Gemini%20Neon%203971.md#how-far-away-can-he-go-to-play-ball-index-b)  
+  **How Far Away Can He Go to Play Ball?** · A long afternoon on a borrowed quilt might last exactly as long as the game. Who can get up to see what’s happening? [Source](../../Gemini%20Neon/Reflections/3501-4000/3971%20How%20Shared%20Neighborhood%20Picnic-Blanket%20and%20Cooler%20Closets%20Make%20Park%20Sundays%20Accessible%20to%20Everyone.md)
+
 - 4:50 AM CST · <a name="which-of-us-gets-a-sign-index-a"></a>[Reflection on Gemini Neon 3956](Reflection%20on%20Gemini%20Neon%203956.md#which-of-us-gets-a-sign-index-b)  
   **Which of Us Gets a Sign?** · The charity gets a gift. Can the person who brought in the donation draw against it for a room? [Source](../../Gemini%20Neon/Reflections/3501-4000/3956%20How%20Municipal%20Panhandling%20Bans%20Punish%20Visible%20Poverty%20While%20Ignoring%20Empty%20Luxury%20Towers.md)
 
