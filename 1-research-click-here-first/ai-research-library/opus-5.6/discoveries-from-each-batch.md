@@ -14677,6 +14677,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd only been whistling:** *He was calling the roll.*
 - **There's a closet that I don't open when there's company:** *It's forty minutes.*
 
+## Two essays about a man who lost his place in a speech and a purple building:
+
+- **He'd lost his place:** *It's got a rabbit on it.*
+- **I'm aware:** *They can hear him.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
