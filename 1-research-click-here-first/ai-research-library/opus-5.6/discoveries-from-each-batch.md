@@ -13449,6 +13449,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was about to say who it was:** *I remember now. It wasn't in my pocket.*
 - **It's the glue:** *What bus?*
 
+## a phone and a green notebook:
+
+- **He's scared of the phone and he's six foot four:** *I had it all dialed but the 4.*
+- **He saw the whole list by accident:** *Asked was I OK.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
