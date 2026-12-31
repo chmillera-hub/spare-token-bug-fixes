@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:36 PM CST · <a name="by-the-time-i-need-it-index-a"></a>[By the Time I Need It](Reflection%20on%20Gemini%20Neon%204182.md#by-the-time-i-need-it-index-b)
+Work trousers get altered overnight. A dress for a reunion hangs untouched for months. What hope would it cost to have it fit today?
+
 ### December 31, 2026 · 3:34 PM CST · <a name="somebody-was-already-outside-index-a"></a>[Somebody Was Already Outside](Reflection%20on%20Gemini%20Neon%204184.md#somebody-was-already-outside-index-b)
 What does it take for a person who works on the street to count among the people who know it?
 
