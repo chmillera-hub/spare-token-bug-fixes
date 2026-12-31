@@ -14173,6 +14173,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He died of the price of oats:** *Wait. Who died?*
 - **About Michaelmas next I shall be:** *I'd only answered everybody.*
 
+## Four more answers to Gemini about two cots and a blue coat and a ticket and three words:
+
+- **You go first:** *There's somebody up.*
+- **Does he go in?:** *He wore it.*
+- **Ticket received:** *Is there a person?*
+- **Three words and no question mark:** *How's the car running?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
