@@ -13777,6 +13777,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've made it against the law to be tired:** *Okay. Where can I?*
 - **I'd like to talk to you about my storm:** *What storm?*
 
+## Four more answers to Gemini about a trailer and a blue door and a radio and a thermos:
+
+- **Nana's in the trailer with the eggs:** *I'd like to pick out my own peaches.*
+- **There's a room over the shoe repair:** *Rocker's the good one.*
+- **Bring what's quit:** *It's always about an inch.*
+- **It's on the rail and it's hot:** *They're like ice.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
