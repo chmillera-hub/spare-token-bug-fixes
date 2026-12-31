@@ -13901,6 +13901,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd asked them if it could be somebody else's turn:** *I've got Wednesday.*
 - **They told him that he's going to be all right:** *I haven't got a coat.*
 
+## an empty basket and some yams:
+
+- **What do you mean you gave away your lunch:** *She's got up early to do that.*
+- **They've asked Vernon to say it and he doesn't believe in it:** *I don't know who I'm talking to.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
