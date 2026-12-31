@@ -12994,6 +12994,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She stalked in and she put them down and she stalked out:** *For what?*
 - **When you lose one then you shoot the other one the same way:** *It was a lousy truck.*
 
+## the good rolls and nine doors:
+
+- **It'll be better weather then anyhow:** *I bought the good rolls.*
+- **There ought to be a word for this one:** *Give it here.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
