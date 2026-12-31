@@ -1,3 +1,6 @@
+### 1:24 AM CST · <a name="im-calling-for-the-whole-building-index-a"></a>[I’m Calling for the Whole Building](im-calling-for-the-whole-building.md#im-calling-for-the-whole-building-index-b)
+A crew can do a great deal of good by fixing the line that serves the most homes. How big is an apartment house on the map behind the desk?
+
 ### 1:22 AM CST · <a name="no-i-didnt-see-it-coming-index-a"></a>[No, I Didn’t See It Coming](no-i-didnt-see-it-coming.md#no-i-didnt-see-it-coming-index-b)
 What can the dearest friend of a celebrated writer tell us about the book if we’ll let the friend be as astonished as the rest of us?
 
