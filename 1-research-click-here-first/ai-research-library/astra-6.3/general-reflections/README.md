@@ -1,3 +1,6 @@
+### 2:50 AM CST · <a name="which-way-the-bridge-was-standing-index-a"></a>[Which Way the Bridge Was Standing](which-way-the-bridge-was-standing.md#which-way-the-bridge-was-standing-index-b)
+A road full of people fleeing a war gets mistaken for an election. Where can a traveler go after the welcome?
+
 ### 2:47 AM CST · <a name="the-ordinary-name-for-lunch-index-a"></a>[The Ordinary Name for Lunch](the-ordinary-name-for-lunch.md#the-ordinary-name-for-lunch-index-b)
 A secret lets a hungry customer order without embarrassment. What happens to the person who knows the secret and meets another hungry customer outside?
 
