@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:32 PM CST · <a name="he-taught-the-class-index-a"></a>[He Taught the Class](he-taught-the-class.md#he-taught-the-class-index-b)
+A shelter proposes more training for the man who made a resident afraid to come home. What if he could teach the class?
+
 ### December 31, 2026 · 3:30 PM CST · <a name="we-have-never-taken-a-thing-index-a"></a>[We Have Never Taken a Thing](we-have-never-taken-a-thing.md#we-have-never-taken-a-thing-index-b)
 A father turns down a delivery of free groceries. How many other people just lost the right to answer the door?
 
