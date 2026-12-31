@@ -13993,6 +13993,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Something's chirping in 3B:** *She put that one in.*
 - **You'll want to loosen them before you lift it:** *The rest of them'll have been listening.*
 
+## Four more answers to Gemini about a chessboard and a rack and a notebook and a leash:
+
+- **It's been White's move since Tuesday:** *He waited for me.*
+- **Size three to six months:** *Somebody else did it too.*
+- **How to live in Harlan Mills if you've only just got here:** *You can sit on the chair.*
+- **He's got a list of everywhere that she stops:** *You're late.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
