@@ -1,3 +1,6 @@
+### 4:01 AM CST · <a name="who-gets-the-verbs-index-a"></a>[Who Gets the Verbs?](who-gets-the-verbs.md#who-gets-the-verbs-index-b)
+A word invented in the course of a marriage comes in handy after the divorce. How much of its history goes with it?
+
 ### 3:55 AM CST · <a name="the-day-i-took-to-my-bed-index-a"></a>[The Day I Took to My Bed](the-day-i-took-to-my-bed.md#the-day-i-took-to-my-bed-index-b)
 A man gives thanks for the illness that taught him to listen. How much of the message had he already received over the telephone?
 
