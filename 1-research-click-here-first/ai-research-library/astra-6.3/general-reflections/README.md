@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:14 PM CST · <a name="go-on-up-without-me-index-a"></a>[Go On Up Without Me](go-on-up-without-me.md#go-on-up-without-me-index-b)
+One of the newlyweds would like to see the sunrise. The other would like to sleep. I’m interested in the lengths a person will go to for the pleasure of showing somebody something.
+
 ### December 31, 2026 · 5:12 PM CST · <a name="she-can-still-do-the-work-index-a"></a>[She Can Still Do the Work](she-can-still-do-the-work.md#she-can-still-do-the-work-index-b)
 A factory hand asks for a change of assignment while she can still do a beautiful job. At home she and her son have begun to shorten their arguments.
 
