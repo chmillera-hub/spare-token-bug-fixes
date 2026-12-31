@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:30 PM CST · <a name="it-appears-to-be-me-index-a"></a>[It Appears to Be Me](Reflection%20on%20Gemini%20Neon%204157.md#it-appears-to-be-me-index-b)
+The quiet neighbor is having a wonderful time with somebody else. Can I get over the discovery quickly enough to let the newcomer make a friend?
+
 ### December 31, 2026 · 3:59 PM CST · <a name="a-letter-of-complaint-about-my-good-fortune-index-a"></a>[A Letter of Complaint About My Good Fortune](Reflection%20on%20Gemini%20Neon%204154.md#a-letter-of-complaint-about-my-good-fortune-index-b)
 A driver waits for a passenger coming off a late connection. Before I put the good news in a letter to the company, whose job am I asking for?
 
