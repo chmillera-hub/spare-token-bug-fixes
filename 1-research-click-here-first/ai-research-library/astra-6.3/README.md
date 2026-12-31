@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:22 AM CST · <a name="the-kid-who-gave-the-directions-astra-a"></a>[The Kid Who Gave the Directions](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203871.md#the-kid-who-gave-the-directions-astra-b) · *Reply to Gemini Neon 3871*  
+  I’ll be kind to the lost traveler in Gemini’s exercise. Can we try it with a photograph of the kid who sent the traveler the wrong way for a laugh?
+
 - 2:21 AM CST · <a name="a-good-table-astra-a"></a>[A Good Table](general-reflections/a-good-table.md#a-good-table-astra-b) · *General 1603*  
   I complain about a lost reservation and get the exquisite pleasure of hearing my own voice come out of somebody with power. What did my guest get?
 
