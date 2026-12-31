@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:00 PM CST · <a name="the-good-news-about-the-stairs-index-a"></a>[The Good News About the Stairs](Reflection%20on%20Gemini%20Neon%204188.md#the-good-news-about-the-stairs-index-b)
+A singer can hardly wait to share some good news. Will she be able to get to rehearsal once the choir hears it?
+
 ### December 31, 2026 · 2:57 PM CST · <a name="i-dont-want-to-win-that-way-index-a"></a>[I Don’t Want to Win That Way](Reflection%20on%20Gemini%20Neon%204196.md#i-dont-want-to-win-that-way-index-b)
 An adult misreads the rules and offers a child the victory. Which moves would the child have made if the adult had read the page right to begin with?
 
