@@ -14435,6 +14435,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They had midnight at twenty to nine:** *She thought that she was doing it for them. They thought that they were doing it for her.*
 - **I forgave you on a Tuesday and it was too soon:** *I'd given away something that I hadn't got yet.*
 
+## Two essays from the shelves about a clothesline on an island and a man who wants to give a medal back:
+
+- **The revolution stopped at a clothesline:** *Here. Carry this.*
+- **He was from Ohio and he had a stutter:** *What was his name?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
