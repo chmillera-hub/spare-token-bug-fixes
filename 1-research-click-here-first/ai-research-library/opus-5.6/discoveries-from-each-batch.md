@@ -14827,6 +14827,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How likely are you to recommend us:** *A nine's a zero.*
 - **The third stall:** *It's the loud kind.*
 
+## One essay about a truck stop on New Years Eve:
+
+- **Which midnight is it:** *I've got the paper towels.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
