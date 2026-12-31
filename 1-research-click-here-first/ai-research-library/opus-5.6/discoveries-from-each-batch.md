@@ -15191,6 +15191,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's sixty-four degrees in there and the box has got a lock on it and Mr. Feeney used to be an engineer:** *They'd thought that they were old. They'd been froze.*
 - **She's got to have the chair by the door and they'd been teasing her about it for eleven years:** *I'd like for somebody to just move.*
 
+## One essay about embarrassment and a waffle on a stick:
+
+- **Embarrassment's made him go past that shop four times and now he'd like to go in:** *You never said.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
