@@ -10,7 +10,7 @@
 
 There's an art to it and I'd like to tell you how she did it.
 
-You can't say "You look cold" because then she'll have to say that she isn't. I've had that done to me. A lady stopped her car once and got out and she took off her own scarf and she put it around my neck in front of about thirty people at a bus stop. The lady had tears in her eyes. I'm sure that she's a very nice person. I took it off later because I'd only been *cold.* I hadn't been a thing for somebody to cry at. I took it off when she'd gone around the corner and I froze.
+You can't say "You look cold" because then she'll have to say that she isn't. I've had that done to me. A lady stopped her car once and got out and she took off her own scarf and she put it around my neck in front of about thirty people at a bus stop. The lady had tears in her eyes. I'm sure that she's a very nice person. I was ashamed because I'd only been *cold.* I hadn't been a thing for somebody to cry at. I took it off when she'd gone around the corner and I froze.
 
 So Bettina had thought about it for a week. They're friends. The two of them pack boxes on the same line and they get their break at the same time. Bettina had seen that jacket. She'd seen Joanne say "Oh I run hot." Bettina knew that Joanne's husband had left and he took the car and that they'd had a fire sale's worth of bills behind him. She'd heard her cough.
 
