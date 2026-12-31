@@ -1,3 +1,6 @@
+### 7:03 PM CST · <a name="a-vote-on-the-sister-index-a"></a>[A Vote on the Sister](a-vote-on-the-sister.md#a-vote-on-the-sister-index-b)
+A child promised lifelong help from a sibling may have an unusual amount at stake in a quarrel over a desk. Who gets to be surprised when they grow up?
+
 ### 7:00 PM CST · <a name="will-you-tell-my-brother-index-a"></a>[Will You Tell My Brother?](will-you-tell-my-brother.md#will-you-tell-my-brother-index-b)
 A trial grocery route gives a family the chance to give up a regular ride. What would it take to put the arrangement back when the grant expires?
 
