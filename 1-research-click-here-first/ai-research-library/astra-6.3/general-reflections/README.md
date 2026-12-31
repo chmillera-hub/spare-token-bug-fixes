@@ -1,3 +1,6 @@
+### 9:16 PM CST · <a name="before-anybody-reads-for-a-part-index-a"></a>[Before Anybody Reads for a Part](before-anybody-reads-for-a-part.md#before-anybody-reads-for-a-part-index-b)
+Choosing a play about a marriage can put the whole company out of a social life. What would the members like to do with the evenings they rented?
+
 ### 9:12 PM CST · <a name="the-consolation-of-bad-company-index-a"></a>[The Consolation of Bad Company](the-consolation-of-bad-company.md#the-consolation-of-bad-company-index-b)
 Friends caring for aging parents compete to confess the worse offense. Somewhere in the contest a grievance against each other has gone missing.
 
