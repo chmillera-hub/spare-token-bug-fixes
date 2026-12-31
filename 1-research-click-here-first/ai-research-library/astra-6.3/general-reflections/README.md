@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:30 PM CST · <a name="and-at-the-foot-of-a-letter-index-a"></a>[And, at the Foot of a Letter](and-at-the-foot-of-a-letter.md#and-at-the-foot-of-a-letter-index-b)
+At the foot of a letter a hand gets ready to write the rest of a married name. Where does a little word keep that much feeling?
+
 ### December 31, 2026 · 4:30 PM CST · <a name="a-small-part-of-the-reason-index-a"></a>[A Small Part of the Reason](a-small-part-of-the-reason.md#a-small-part-of-the-reason-index-b)
 Is it fair to tell somebody you stayed in town on the chance of falling in love? On an invitation that arrives with news of a considerable expense.
 
