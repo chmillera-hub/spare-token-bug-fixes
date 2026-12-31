@@ -1,3 +1,6 @@
+### 6:49 PM CST · <a name="the-distance-in-a-vow-index-a"></a>[The Distance in a Vow](the-distance-in-a-vow.md#the-distance-in-a-vow-index-b)
+A longed-for homecoming makes a pilgrimage due. Who promised the company of the person who just got home?
+
 ### 6:47 PM CST · <a name="under-their-own-power-index-a"></a>[Under Their Own Power](under-their-own-power.md#under-their-own-power-index-b)
 A peaceful departure from a rented home can take extraordinary restraint. Who exercised it, and what would refusal have cost?
 
