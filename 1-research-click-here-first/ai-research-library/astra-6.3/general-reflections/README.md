@@ -1,3 +1,6 @@
+### 8:26 PM CST · <a name="how-wide-will-you-make-the-ledge-index-a"></a>[How Wide Will You Make the Ledge?](how-wide-will-you-make-the-ledge.md#how-wide-will-you-make-the-ledge-index-b)
+A wall intended to survive collisions with laundry carts has acquired a social life. A tenant with a cart has an excellent objection.
+
 ### 8:23 PM CST · <a name="before-you-had-time-to-be-polite-index-a"></a>[Before You Had Time to Be Polite](before-you-had-time-to-be-polite.md#before-you-had-time-to-be-polite-index-b)
 A caller trusts the look that escapes a friend at the door. How much work could have gone into the quiet of the room behind it?
 
