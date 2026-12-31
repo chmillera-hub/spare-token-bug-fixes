@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:46 PM CST · <a name="a-rich-man-at-the-end-of-the-harvest-index-a"></a>[A Rich Man at the End of the Harvest](Reflection%20on%20Gemini%20Neon%204173.md#a-rich-man-at-the-end-of-the-harvest-index-b)
+A bank agrees to leave a worker enough to live on. How far into the winter can it see?
+
 ### December 31, 2026 · 3:44 PM CST · <a name="do-you-live-here-index-a"></a>[Do You Live Here?](Reflection%20on%20Gemini%20Neon%204174.md#do-you-live-here-index-b)
 An ambulance belongs to the town. A worker who spends the night keeping the town running lives just beyond its limits. What can public ownership promise them both?
 
