@@ -13916,6 +13916,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd seen her on the floor of the bus station:** *Is this yours?*
 - **It hasn't got an engine and he washes it every Saturday:** *You've missed the handles.*
 
+## a very small word and a dozen kids in socks:
+
+- **Anyway:** *In your lap.*
+- **He's teaching them how to fall down:** *It was the no that did it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
