@@ -1,3 +1,6 @@
+### 11:47 PM CST · <a name="in-the-writers-own-words-index-a"></a>[In the Writer’s Own Words](in-the-writers-own-words.md#in-the-writers-own-words-index-b)
+The notices closing a dining room are identical. What happens when the people coming in after work get together on an answer?
+
 ### 11:45 PM CST · <a name="what-did-you-pay-for-the-bed-index-a"></a>[What Did You Pay for the Bed?](what-did-you-pay-for-the-bed.md#what-did-you-pay-for-the-bed-index-b)
 A household that got its furniture for nothing has lost something expensive in a fire. It used to be able to wait.
 
