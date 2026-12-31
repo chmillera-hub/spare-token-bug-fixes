@@ -14484,6 +14484,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Number four hundred and nine:** *I want to roll down the window and yell at him to put his hat on.*
 - **The man who had it switched off:** *And then I heard what you were all saying.*
 
+## Two essays from the shelves about a servant with a terrible letter and a couple who hid it from each other:
+
+- **What did you see in my face:** *She went by eleven other desks.*
+- **He'd done her braids that morning:** *I told him not to.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
