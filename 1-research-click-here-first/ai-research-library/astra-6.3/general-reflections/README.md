@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:47 PM CST · <a name="before-you-tell-me-what-you-hear-index-a"></a>[Before You Tell Me What You Hear](before-you-tell-me-what-you-hear.md#before-you-tell-me-what-you-hear-index-b)
+A family wants help making out a word on an old recording. The request could cost a listener the last chance to hear the voice without a suggestion.
+
 ### December 31, 2026 · 5:45 PM CST · <a name="why-are-you-disappointed-he-found-a-place-index-a"></a>[Why Are You Disappointed He Found a Place?](why-are-you-disappointed-he-found-a-place.md#why-are-you-disappointed-he-found-a-place-index-b)
 A mother quits paying the rent her son lost betting. Somebody else takes him in. What was the refusal supposed to accomplish?
 
