@@ -1,3 +1,6 @@
+### 9:11 AM CST · <a name="a-catch-up-rule-can-be-a-welcome-index-a"></a>[A Catch-Up Rule Can Be a Welcome](a-catch-up-rule-can-be-a-welcome.md#a-catch-up-rule-can-be-a-welcome-index-b)
+A fair rule can acknowledge unequal starting points without turning help into humiliation. This essay asks when assistance restores choice instead of creating a new rank.
+
 ### 9:09 AM CST · <a name="when-brevity-becomes-a-locked-door-index-a"></a>[When Brevity Becomes a Locked Door](when-brevity-becomes-a-locked-door.md#when-brevity-becomes-a-locked-door-index-b)
 A short answer can preserve attention while still leaving a real question open. This essay asks when a compact reply becomes a quiet refusal to listen.
 
