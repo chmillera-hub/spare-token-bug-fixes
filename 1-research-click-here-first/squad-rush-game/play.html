@@ -88,7 +88,7 @@ function LevelBuilder() {
   L.packs = (z0, z1, every, n0, n1, hp0, hp1, look) => { for (let z = z0; z <= z1; z += every) {
       let near = 0; for (const e of L.ents) if (e.t === 'e' && Math.abs(e.z - z) < every * 0.6) near += e.uhp ? 40 : 1; if (near >= 14) continue;
       const f = (z - z0) / Math.max(1, z1 - z0), n = Math.round(n0 + (n1 - n0) * f), hp = Math.round(hp0 + (hp1 - hp0) * f), cx = rnd(-2.2, 2.2);
-      for (let i = 0; i < n; i++) { const g = L.grunt(clamp(cx + rnd(-2, 2), -4.6, 4.6), z + rnd(-4, 4), hp); g.spd = 2.6; g.off = rnd(-0.7, 0.7); if (look === 'skel' || (look === 'mix' && i % 3 === 0)) g.look = 'skel'; } } };
+      for (let i = 0; i < n; i++) { const g = L.grunt(clamp(cx + rnd(-2, 2), -4.6, 4.6), z + rnd(-4, 4), hp); g.spd = 2.6; g.off = rnd(-0.7, 0.7); g.pep = 1; if (look === 'skel' || (look === 'mix' && i % 3 === 0)) g.look = 'skel'; } } };
   L.skel = (z0, z1, n, x0 = -4.6, x1 = 4.6, hp = 8) => { for (let i = 0; i < n; i++) { const g = L.grunt(rnd(x0, x1), rnd(z0, z1), hp); g.look = 'skel'; } };
   return L;
 }
@@ -454,6 +454,23 @@ const LEVELS = [
   }, boss: true },
 ];
 
+// ---- basic mobs that fill every quiet stretch ----
+// one row per stage: [share of the squad's fire one basic mob soaks up, HP multiplier for the hordes and champions, extra soldiers at the start, extra mobs in each group]
+const TUNE = [[0.08, 1.2, 0, 0], [0.08, 1.35, 0, 0], [0.08, 1.7, 0, 0], [0.08, 1.5, 0, 0], [0.13, 7.12, 1, 3], [0.08, 1.14, 0, 0], [0.08, 0.835, 0, 0], [0.08, 0.89, 0, 0], [0.08, 1.03, 0, 0], [0.05, 1, 8, 0], [0.08, 2.62, 0, 0], [0.08, 3.77, 0, 0], [0.11, 4.15, 0, 2], [0.08, 1.7, 0, 0], [0.08, 1.0, 0, 0], [0.11, 4.48, 0, 2], [0.08, 1.43, 0, 0], [0.08, 2.02, 0, 0], [0.08, 2.2, 4, 0], [0.08, 0.62, 0, 0]];
+const PEP_STEP = 5;                                     // look at the road in slices this long
+function firepower(G) { return G.n * 3 * G.rate * G.atk; }
+function pepOne(G, x, z, o) { const g = { t: 'e', kind: 'grunt', x: clamp(x, -4.5, 4.5), z, hp: 3, max: 3, r: 0.24, hw: 0.36, spd: 3, dmg: 1, off: rnd(-0.45, 0.45), pep: 1 }; if (G.idx === 19 && Math.random() < 0.4) g.look = 'skel'; Object.assign(g, o); G.ents.push(g); }
+function pepper(G, dt) {
+  const cam = G.camZ, last = G.L.end + 34;
+  while (G.band < cam + VIEW && G.band < last) {        // the slice at the far edge of the view gets a few mobs when nobody else stands there
+    const z = G.band; G.band += PEP_STEP; let near = 0, wall = false;
+    for (const e of G.ents) { if (e.dead) continue; const d = Math.abs(e.z - z); if (e.t === 'e' && d < 4) near += e.uhp ? 9 : e.kind === 'grunt' ? 1 : 2; if ((e.t === 'barrel' || e.t === 'cage' || e.lock > 0) && d < 3) wall = true; }
+    const want = G.n < 8 ? 1 : ((G.bandN = (G.bandN || 0) + 1) % 3 === 0 ? 3 : 2) + Math.floor(G.crowd * Math.min(1, z / (G.L.end * 0.6)) + 0.01); if (near >= want) continue;
+    const c = rnd(-3.4, 3.4); for (let i = near; i < want - (wall ? 1 : 0); i++) pepOne(G, c + rnd(-1.1, 1.1), z + rnd(-2.2, 2.2));
+  }
+  G.quietT = (G.quietT || 0) + dt;                      // seconds since a bullet last hit anything
+  if (G.quietT > 0.45 && (G.enemies > 0 || cam < G.L.end - 5)) { G.quietT = 0.1; const atEnd = cam >= G.L.end; for (let i = 0; i < (G.n > 60 ? 3 : 2); i++) pepOne(G, G.x + rnd(-1, 1) * Math.min(2.2, squadR(G)), cam + rnd(41, 47), { active: true, warp: 0.3, spd: atEnd ? 4.2 : 3 }); }
+}
 const HEROES = {
   laser: { name: 'LASER', msg: 'LASER GUNNER', c: '#ff6fe0' },
   flame: { name: 'FLAME', msg: 'FLAMETHROWER', c: '#ff8a1e' },
@@ -462,10 +479,11 @@ const HEROES = {
   frost: { name: 'FROST', msg: 'FROST MAGE  ENEMIES SLOWED', c: '#7fd8ff' },
   tesla: { name: 'TESLA', msg: 'TESLA COIL  CHAIN LIGHTNING', c: '#fff27a' } };
 function newGame(idx) {
-  const L = LevelBuilder(); LEVELS[idx].build(L);
+  const L = LevelBuilder(); LEVELS[idx].build(L); const tn = TUNE[idx]; L.start += tn[2];
+  for (const e of L.ents) if (e.t === 'e' && !e.pep && e.kind !== 'shooter' && e.kind !== 'portal') { const m = 1 + (tn[1] - 1) * (tn[1] > 1 ? Math.min(1, e.z / (L.end * 0.55)) : 1); e.hp = Math.max(1, e.uhp ? Math.round(e.max / e.uhp * m) * e.uhp : Math.round(e.hp * m)); e.max = e.hp; }
   const G = { idx, L, name: LEVELS[idx].name, hint: LEVELS[idx].hint, ents: L.ents, spawners: L.spawners,
     n: L.start, x: 0, camZ: 0, t: 0, rate: 1, atk: 1, expl: 0, allies: 0, allyAcc: 0, heroes: { laser: 0, flame: 0, blade: 0, rocket: 0, frost: 0, tesla: 0 }, blades: [], rockets: [], bladeT: 1, rocketT: 1, hero: false, bullets: [], eb: [], fireAcc: 0,
-    state: 'play', fx: [], kills: 0, shake: 0, hurt: 0, ev: [], endT: 0, invT: 0, zaps: [], mort: [], teslaT: 0.5, danger: 0, th: LEVELS[idx].th };
+    state: 'play', fx: [], kills: 0, shake: 0, hurt: 0, ev: [], endT: 0, invT: 0, zaps: [], mort: [], teslaT: 0.5, danger: 0, band: L.start < 8 ? 26 : 16, soak: tn[0], crowd: tn[3], th: LEVELS[idx].th };
   return G;
 }
 function heroSlots(G) { const hs = []; for (const h in G.heroes) for (let i = 0; i < G.heroes[h]; i++) hs.push(h); const R = squadR(G); return hs.map((h, i) => { const x = clamp(G.x + (i - (hs.length - 1) / 2) * 1.05, -RW + 0.4, RW - 0.4); return { h, x, gx: x + GUN[h], z: G.camZ + R + 0.45 }; }); }
@@ -583,6 +601,7 @@ function step(G, dt, targetX) {
   for (const e of G.ents) if (e.t === 'e' && !e.dead) { enemies += e.uhp ? units(e) : 1; if (e.kind === 'boss') bossAlive = true; }
   G.invT = Math.max(0, G.invT - dt);
   G.enemies = enemies; G.bossAlive = bossAlive;
+  pepper(G, dt);
 
   // conveyor spawners
   for (const s of G.spawners) {
@@ -616,7 +635,7 @@ function step(G, dt, targetX) {
     for (const e of tg) { if (e.dead) continue; if (e.z > b.z - 0.4 && e.z < z1 + 0.3 && Math.abs(e.x - b.x) < e.hw && (!best || e.z < best.z)) best = e; }
     b.z = z1; if (b.vx) { b.x += b.vx * dt; if (best) b.vx = 0; }
     if (best && G.expl) { const rad = 1.1 + 0.35 * G.expl, sp = b.dmg * (0.25 + 0.15 * G.expl); for (const e of tg) if (e !== best && !e.dead && e.t !== 'gate' && Math.abs(e.x - best.x) < rad && Math.abs(e.z - best.z) < rad) hit(G, e, sp); if (G.fx.length < 220) G.fx.push({ k: 'boom', x: b.x, z: best.z, life: 0.18, L: 0.18, r: rad * 0.8 }); }
-    if (best) { const d = best.op === 'shoot' ? b.dmg : best.t === 'gate' ? Math.min(b.dmg, best.lock) : Math.min(b.dmg, best.hp); hit(G, best, d); b.dmg -= d; if (b.ally) G.fx.push({ k: 'ring', x: b.x, z: best.z, life: 0.22 }); else if (G.fx.length < 200) G.fx.push({ k: 's', x: b.x, z: best.z, life: 0.12 }); }
+    if (best) { G.quietT = 0; const d = best.op === 'shoot' ? b.dmg : best.t === 'gate' ? Math.min(b.dmg, best.lock) : Math.min(b.dmg, best.hp); hit(G, best, d); b.dmg -= d; if (b.ally) G.fx.push({ k: 'ring', x: b.x, z: best.z, life: 0.22 }); else if (G.fx.length < 200) G.fx.push({ k: 's', x: b.x, z: best.z, life: 0.12 }); }
     if (b.dmg <= 0.01 || b.z - b.z0 > BULLET_RANGE) b.dead = true;
   }
   G.bullets = G.bullets.filter(b => !b.dead);
@@ -651,6 +670,7 @@ function step(G, dt, targetX) {
     if (e.t === 'e') {
       if (e.warp) e.warp = Math.max(0, e.warp - dt);
       if (!e.active && (d < 62 || atEnd)) e.active = true;
+      if (e.pep === 1 && d < 50) { e.pep = 2; e.hp = e.max = Math.max(2, firepower(G) * (G.soak < 0.08 ? G.soak : 0.08 + (G.soak - 0.08) * Math.min(1, cam / (G.L.end * 0.6))) * rnd(0.8, 1.2)); }   // toughness follows the squad so a basic mob never melts before anyone sees it
       const K = e.kind;
       if (e.active) {
         let spd = e.spd; if (atEnd && K === 'shooter' && d > 0) spd = 3; if (d < 34) spd *= slow;
