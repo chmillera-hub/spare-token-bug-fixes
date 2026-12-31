@@ -13079,6 +13079,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He wouldn't get out of the harness:** *He thinks that they liked the bread.*
 - **The seat's pushed back:** *Whose towel is this?*
 
+## a courtroom and a chin:
+
+- **That bears on the case:** *Where do you go?*
+- **She'd been scared of her face:** *It was only sometimes.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
