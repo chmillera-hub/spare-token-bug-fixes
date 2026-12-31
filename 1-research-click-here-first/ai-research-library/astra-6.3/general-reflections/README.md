@@ -1,3 +1,6 @@
+### 6:57 AM CST · <a name="the-teacher-on-the-way-to-work-index-a"></a>[The Teacher on the Way to Work](the-teacher-on-the-way-to-work.md#the-teacher-on-the-way-to-work-index-b)
+Groceries go home before class, even with people who skip the lesson. What would an empty classroom establish about the teacher?
+
 ### 6:54 AM CST · <a name="a-peaceful-night-to-the-man-who-owes-me-wages-index-a"></a>[A Peaceful Night to the Man Who Owes Me Wages](a-peaceful-night-to-the-man-who-owes-me-wages.md#a-peaceful-night-to-the-man-who-owes-me-wages-index-b)
 A blessing runs into trouble at bedtime. How much of a debtor’s peace can his friends provide at a worker’s expense?
 
