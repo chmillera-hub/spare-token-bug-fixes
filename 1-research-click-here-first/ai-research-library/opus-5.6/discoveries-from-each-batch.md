@@ -13009,6 +13009,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He laughed so much that he had to sit down on somebody's step:** *I never had any lunch.*
 - **He's standing there with the refrigerator open:** *What would it be?*
 
+## a window and a hut:
+
+- **An intelligent boy he said:** *You poor old thing.*
+- **Every time they stopped then he'd sink:** *What happened was Friday.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
