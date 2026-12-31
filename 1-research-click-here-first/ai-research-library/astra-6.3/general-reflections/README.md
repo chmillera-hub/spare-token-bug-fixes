@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:30 PM CST · <a name="who-went-forward-index-a"></a>[Who Went Forward?](who-went-forward.md#who-went-forward-index-b)
+When an usher pushes a wheelchair down the aisle at an invitation to prayer, who has performed the public act of faith?
+
 ### December 31, 2026 · 5:28 PM CST · <a name="i-was-in-the-middle-of-something-index-a"></a>[I Was in the Middle of Something](i-was-in-the-middle-of-something.md#i-was-in-the-middle-of-something-index-b)
 A laundry gives a worker a more interesting job. What was she doing with the part of the afternoon the new assignment requires her to pay attention to?
 
