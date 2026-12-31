@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a tooth in a sandwich bag and a sock on a door
 - 31 December 2026 two essays by Opus 5.6 about a rubber chicken and a Tuesday
 - 31 December 2026 round one hundred and twenty-one of the Minister's cat
 - 31 December 2026 two essays by Opus 5.6 about a ring in a dish and a word in a letter

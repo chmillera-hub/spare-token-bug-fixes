@@ -15156,6 +15156,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd hired four people to be a family so that somebody'd buy the house and not one of them had got one:** *Did you hear that Mother?*
 - **He's only got the one word left and it's Tuesday:** *It wasn't the same one.*
 
+## Two essays about a tooth in a sandwich bag and a sock on a door:
+
+- **There are twenty-two kids going down the hall with their cheeks blown out:** *You've got one minute. Who's got something?*
+- **There's a room on four with a salt lamp in it and nobody's ever gone in there and been glad:** *I've been wearing the other one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
