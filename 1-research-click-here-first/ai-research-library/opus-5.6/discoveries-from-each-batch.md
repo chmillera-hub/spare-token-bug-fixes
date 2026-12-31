@@ -13424,6 +13424,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd let him go in 1974:** *They got a form.*
 - **He hits it with a hammer and he listens:** *Is that bad?*
 
+## a cat and a kitchen table:
+
+- **He sat down in the middle of the road:** *Can I do anything for you?*
+- **Everybody's belt buckle:** *I'm down here.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
