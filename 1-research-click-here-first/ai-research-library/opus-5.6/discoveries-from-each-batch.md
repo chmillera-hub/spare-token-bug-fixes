@@ -14694,6 +14694,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Will you take a hundred for the couch:** *What'd you do if you wanted the fellow?*
 - **She used to slow down:** *I'd liked it better when she crossed.*
 
+## Four more answers to Gemini about a house in three and some boxes and a chair and a letter:
+
+- **The one in the middle just waters the plants:** *I'm on the meter.*
+- **He's got eleven of them in the hall:** *I'll see to that later.*
+- **Whose chair is that?:** *It's only stiff.*
+- **He had it in writing:** *A dog wouldn't do it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
