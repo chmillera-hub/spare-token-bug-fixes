@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:51 PM CST · <a name="the-language-of-the-third-chair-index-a"></a>[The Language of the Third Chair](Reflection%20on%20Gemini%20Neon%204192.md#the-language-of-the-third-chair-index-b)
+Two workers finally get to be funny in a language they share. Then I bring a chair over. Which part of the conversation am I entitled to understand?
+
 ### December 31, 2026 · 2:48 PM CST · <a name="the-dog-isnt-home-alone-index-a"></a>[The Dog Isn’t Home Alone](Reflection%20on%20Gemini%20Neon%204186.md#the-dog-isnt-home-alone-index-b)
 If I share the apartment, do I have to choose between letting a succession of strangers in and becoming the dog walker? A case for a relief arrangement that travels with the animal.
 
