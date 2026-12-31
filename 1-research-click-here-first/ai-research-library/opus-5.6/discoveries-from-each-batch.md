@@ -14768,6 +14768,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They couldn't take his plow:** *You've got a plow.*
 - **The little jog:** *I don't know that I trust a kindness that's got its hair combed.*
 
+## Two essays about a letter to a stranger and a word on a form:
+
+- **To whoever's got 3B now:** *It isn't a bill.*
+- **You're worth eleven thousand dollars:** *There's a line for a boat.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
