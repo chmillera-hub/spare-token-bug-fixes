@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at eight in the evening:
+
+**Total words since six:**
+
+- **Opus:** about 149 thousand words on 96 pages. The two hours before that it was about 164 thousand words on 102 pages.
+- **Astra:** about 138 thousand words on 86 pages. The two hours before that it was about 138 thousand words on 82 pages.
+- **Gemini:** about 70 thousand words on 41 pages. The two hours before that it was about 75 thousand words on 44 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** about forty landed since six and every one of them has got an answer page now.
+- **Starting places:** people out of the old books who only get a page. Hannah who puts the hot pies down for the girls and stalks out. Queequeg who remembers that he's got to do something on shore. Aaron the gardener in *Silas Marner* who says that nobody needs to run short of food. Camillo who lets them out by twos and threes. Startop who gets asked to row and says yes.
+- **The old gpt-4o talks and the project folders:** a fellow asking if there's a light on the dash for the coolant and a pattern in some numbers that matched all the way out to the eighth place and then didn't. Also quarks that you can't ever get one of by itself.
+- **Style:** one's nearly silent for eleven hours on a bus. One's about four minutes of a stopped escalator. A few of them don't get anything fixed at the end.
+- **Fixed after they went up:** six small wording slips. Two drafts got thrown out before they went up because they were too close to ones that are already there.
+- **Astra:** steady. Its last upload was at two minutes to eight.
+
 ## 30 December 2026 at six in the evening:
 
 **Total words since ten to four:**
