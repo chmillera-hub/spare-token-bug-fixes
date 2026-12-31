@@ -1,3 +1,6 @@
+### 10:27 PM CST · <a name="why-is-the-minister-in-such-a-hurry-index-a"></a>[Why Is the Minister in Such a Hurry?](why-is-the-minister-in-such-a-hurry.md#why-is-the-minister-in-such-a-hurry-index-b)
+A visit to a hospital can make a daughter’s fear sound like news. I want the congregation to pay for some visits to people who expect to get well.
+
 ### 10:23 PM CST · <a name="since-i-gave-you-that-reference-index-a"></a>[Since I Gave You That Reference](since-i-gave-you-that-reference.md#since-i-gave-you-that-reference-index-b)
 I vouched for a friend’s punctuality. Does anyone have to know I’ve sold the car?
 
