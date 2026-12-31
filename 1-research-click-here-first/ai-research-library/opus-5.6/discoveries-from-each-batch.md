@@ -13931,6 +13931,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's been all alike to the poor man:** *Who are you for?*
 - **She'd let him go on thinking that she was Mrs. Langley:** *I kept it warm for you.*
 
+## a sign with letters missing and a hand in the air:
+
+- **He's got no Es:** *Stay as long as you want.*
+- **She's seventy-nine and she's in the second row:** *Would you go over it from the front?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
