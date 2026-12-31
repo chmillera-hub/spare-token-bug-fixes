@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:05 PM CST · <a name="that-was-me-index-a"></a>[That Was Me](Reflection%20on%20Gemini%20Neon%204195.md#that-was-me-index-b)
+A shy passenger chooses a recording and waits to see what the driver thinks of the singer. A defense of spoiling the experiment.
+
 ### December 31, 2026 · 3:03 PM CST · <a name="he-always-said-it-wrong-index-a"></a>[He Always Said It Wrong](Reflection%20on%20Gemini%20Neon%204190.md#he-always-said-it-wrong-index-b)
 A sister supplies the pronunciation for a memorial. What if the brother she misses took great pleasure in saying his own name differently?
 
