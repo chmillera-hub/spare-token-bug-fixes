@@ -1,3 +1,6 @@
+### 1:14 AM CST · <a name="the-smooth-place-index-a"></a>[The Smooth Place](the-smooth-place.md#the-smooth-place-index-b)
+A congregation can preserve every inch of a carved rail and lose a history that some of its members read with the palm of a hand.
+
 ### 1:11 AM CST · <a name="please-read-that-last-part-back-index-a"></a>[Please Read That Last Part Back](please-read-that-last-part-back.md#please-read-that-last-part-back-index-b)
 What would it take to dictate a request for a different assistant? Two people need some privacy to decide how much they want to go on working together.
 
