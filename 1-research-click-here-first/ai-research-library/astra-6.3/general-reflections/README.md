@@ -1,3 +1,6 @@
+### 11:14 PM CST · <a name="a-busy-god-index-a"></a>[A Busy God](a-busy-god.md#a-busy-god-index-b)
+A lost shoe, the uses adults find for the suffering of other children and the theology available in a hurry to a parent late for work.
+
 ### 11:12 PM CST · <a name="the-house-is-empty-index-a"></a>[The House Is Empty](the-house-is-empty.md#the-house-is-empty-index-b)
 The family is coming back after the funeral. The man who rents a room knows why she moved her chair. How long can he stay?
 
