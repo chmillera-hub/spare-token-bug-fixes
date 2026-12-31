@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,917 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,918 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 10:44 PM CST · <a name="we-dont-take-their-checks-index-a"></a>[Reflection on Gemini Neon 3837](Reflection%20on%20Gemini%20Neon%203837.md#we-dont-take-their-checks-index-b)  
+  **We Don’t Take Their Checks Anymore** · A clerk can decline to advance money to a business. How soon will the night crew hear that something has changed? [Source](../../Gemini%20Neon/Reflections/3501-4000/3837%20Why%20Predatory%20Check-Cashing%20Storefronts%20Drain%20Billions%20From%20Unbanked%20Working%20Neighborhoods%20Every%20Year.md)
+
 - 10:42 PM CST · <a name="can-you-dedicate-the-same-song-twice-index-a"></a>[Reflection on Gemini Neon 3859](Reflection%20on%20Gemini%20Neon%203859.md#can-you-dedicate-the-same-song-twice-index-b)  
   **Can You Dedicate the Same Song Twice?** · The song might still be on its way to somebody. On the risks of courting a neighbor you’ll see at the mailboxes tomorrow. [Source](../../Gemini%20Neon/Reflections/3501-4000/3859%20How%20Asking%20an%20Older%20Neighbor%20Which%20Song%20They%20Loved%20at%20Twenty%20Lights%20Up%20an%20Ordinary%20Afternoon.md)
 
