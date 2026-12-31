@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,905 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,906 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 10:15 PM CST · <a name="the-benefit-of-the-doubt-index-a"></a>[Reflection on Gemini Neon 3779](Reflection%20on%20Gemini%20Neon%203779.md#the-benefit-of-the-doubt-index-b)  
+  **The Benefit of the Doubt** · The buyer knows enough about the back stairs to ask for a better price. What does the tenant have to know to get them fixed? [Source](../../Gemini%20Neon/Reflections/3501-4000/3779%20Why%20Weaponized%20Ignorance%20Lets%20Powerful%20Decision-Makers%20Pretend%20They%20Never%20Saw%20the%20Harm.md)
+
 - 10:12 PM CST · <a name="which-side-of-the-water-is-the-clock-on-index-a"></a>[Reflection on Gemini Neon 3760](Reflection%20on%20Gemini%20Neon%203760.md#which-side-of-the-water-is-the-clock-on-index-b)  
   **Which Side of the Water Is the Clock On?** · A depot offers dry socks. Does the crew that washes the floor get paid to change in time for the bus? [Source](../../Gemini%20Neon/Reflections/3501-4000/3760%20Why%20Community-Run%20Warm-Blanket%20and%20Dry-Sock%20Lockers%20Outside%20Bus%20Depots%20Save%20Lives%20in%20January.md)
 
