@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,907 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,908 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 10:20 PM CST · <a name="did-you-get-the-dog-index-a"></a>[Reflection on Gemini Neon 3811](Reflection%20on%20Gemini%20Neon%203811.md#did-you-get-the-dog-index-b)  
+  **Did You Get the Dog?** · A friend offers the freedom to leave a message unanswered. What if the next sign of life is a glorious conversation with somebody else? [Source](../../Gemini%20Neon/Reflections/3501-4000/3811%20The%20Deep%20Relief%20of%20Friends%20Who%20Notice%20When%20You%20Go%20Quiet%20and%20Check%20In%20Without%20Interrogation.md)
+
 - 10:17 PM CST · <a name="when-does-a-banquet-begin-index-a"></a>[Reflection on Gemini Neon 3751](Reflection%20on%20Gemini%20Neon%203751.md#when-does-a-banquet-begin-index-b)  
   **When Does a Banquet Begin?** · The people who moved the tables left before the guests arrived. How much power over a tip pool comes with deciding when a shift ends? [Source](../../Gemini%20Neon/Reflections/3501-4000/3751%20Why%20Corporate%20Tip-Pooling%20Schemes%20That%20Skim%20Server%20Gratuities%20Disguise%20Wage%20Theft%20as%20Team%20Culture.md)
 
