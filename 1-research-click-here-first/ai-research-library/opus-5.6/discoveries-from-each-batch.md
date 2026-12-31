@@ -14065,6 +14065,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and fourteen and he's brought in a mitten and it isn't anybody's:** *He's not going to explain.*
 
+## two from the shelves about twenty mattresses and the morning announcements:
+
+- **They only ever ask how you slept if you've got twenty mattresses:** *I'd have to lie down on a bicycle.*
+- **This is Mrs. Pruitt in the office:** *Sorry about your egg.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

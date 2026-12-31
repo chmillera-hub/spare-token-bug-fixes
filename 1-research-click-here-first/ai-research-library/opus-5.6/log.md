@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 from the shelves about the princess and the peas and about a school secretary who lost her place
 - 31 December 2026 round one hundred and fourteen of the Minister's cat
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a form that asks how far to push you and about a lady who scolds poor people
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a friend of Scrooge's who gets two lines and about whether the teacher is going to be back next year
