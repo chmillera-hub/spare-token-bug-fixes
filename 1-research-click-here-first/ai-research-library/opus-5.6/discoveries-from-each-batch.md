@@ -14615,6 +14615,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **We're all adults here:** *Nobody ever says it on a good day.*
 - **Pole C:** *You'd know if you'd got a tent and it won't stand up.*
 
+## Two essays about the sister of a saint and a man with a wallet:
+
+- **She'd only scold him when the carriage was making a noise:** *But he let slip about the sofa.*
+- **He wanted to be thanked properly:** *That's just what happened.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
