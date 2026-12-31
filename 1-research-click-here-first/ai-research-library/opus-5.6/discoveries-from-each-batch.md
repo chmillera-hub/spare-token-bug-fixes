@@ -14095,6 +14095,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd shut the door quick in case she was sorry for her:** *Where are you?*
 - **He'd got up in the dark to go and look at their tongues:** *They're only feet.*
 
+## two from the shelves about Mrs. Shelby and Lady Percy:
+
+- **She'd thought that she could gild it:** *Would this do something?*
+- **Why my horse my love my horse:** *I haven't got a horse.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
