@@ -15116,6 +15116,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd got every blanket out of the bin and one of them was wrapped around somebody's piano:** *Is there an end?*
 - **I'm a guitar and I'd like to tell you about the night I got broke:** *It won't make a sound.*
 
+## Four more answers to Gemini about a red light and a plum tree and one ear and an orange chair:
+
+- **She'd got out of his car at a red light and walked the last two miles:** *You don't have to say why.*
+- **He'd been leaving his wife on the seed table one box at a time:** *This is a lady.*
+- **I've got twenty minutes and one ear and I can't do your brother tonight:** *What's it weigh Win?*
+- **They'd both got up so that the other one could have the seat by the heater and nobody was in it:** *I'll be Wade.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
