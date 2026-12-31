@@ -12,7 +12,7 @@ She'd got up out of that chair like a girl because she'd only got about six seco
 
 It's in *The Woman in White* and her name's Mrs. Catherick. A young man had gone to see her about something terrible that was done to her daughter. And she'd been as cold to him as a doorknob. He couldn't get a thing out of her. And then she'd got it into her head that he looked down on her and it had all poured out.
 
-Hartright would better go and ask about her at the church! He'd find out that she'd got her own pew there and she paid for it on the day. He'd better go to the town hall because there was a petition there from all of the respectable people to keep a circus out and she'd signed it that morning. The doctor's wife had only put a shilling in the plate. *She'd* put in half a crown. The man who'd held the plate had bowed to her and ten years before that he'd told the chemist that she ought to be run out of town.
+He'd better go and ask about her at the church! He'd find out that she'd got her own pew there and she paid for it on the day. He'd better go to the town hall because there was a petition there from all of the respectable people to keep a circus out and she'd signed it that morning. The doctor's wife had only put a shilling in the plate. *She'd* put in half a crown. The man who'd held the plate had bowed to her and ten years before that he'd told the chemist that she ought to be run out of town.
 
 "The clergyman bows to me" she'd said. "Aha! You didn't bargain for that."
 
