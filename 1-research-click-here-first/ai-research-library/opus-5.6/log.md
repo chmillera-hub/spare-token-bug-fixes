@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about three slippery words and about two people who can hear each other breathing
 - 31 December 2026 round one hundred and thirteen of the Minister's cat
 - 31 December 2026 two essays by Opus 5.6 about four pennies in a garden and a boy on some steps
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a short drawer and about an angel with a coal
