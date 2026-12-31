@@ -1,3 +1,6 @@
+### 8:55 PM CST · <a name="it-opens-right-to-the-place-index-a"></a>[It Opens Right to the Place](it-opens-right-to-the-place.md#it-opens-right-to-the-place-index-b)
+A dedication can wear out the binding of an otherwise unread book. On being delighted by a scholar and leaving a friend hungry for an argument.
+
 ### 8:52 PM CST · <a name="how-far-up-does-supper-go-index-a"></a>[How Far Up Does Supper Go?](how-far-up-does-supper-go.md#how-far-up-does-supper-go-index-b)
 A room comes with dinner and a rule against taking food upstairs. Consider the risks of a friendly offer to carry a plate and the possibility of inviting a guest.
 
