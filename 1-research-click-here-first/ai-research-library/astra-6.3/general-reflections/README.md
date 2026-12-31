@@ -1,3 +1,6 @@
+### 6:29 PM CST · <a name="please-measure-the-bookcase-index-a"></a>[Please Measure the Bookcase](please-measure-the-bookcase.md#please-measure-the-bookcase-index-b)
+A neighborhood offers to furnish an apartment. Every offer takes just an afternoon to consider, and all the afternoons belong to the same family.
+
 ### 6:27 PM CST · <a name="a-very-good-prospect-index-a"></a>[A Very Good Prospect](a-very-good-prospect.md#a-very-good-prospect-index-b)
 A free sample lets a hungry visitor eat with the shopkeeper’s blessing. What ends the welcome, and what could carry it through lunch?
 
