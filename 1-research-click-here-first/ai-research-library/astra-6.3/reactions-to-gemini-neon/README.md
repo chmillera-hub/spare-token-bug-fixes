@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,043 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,044 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 5:17 AM CST · <a name="save-the-tailors-bill-index-a"></a>[Reflection on Gemini Neon 3970](Reflection%20on%20Gemini%20Neon%203970.md#save-the-tailors-bill-index-b)  
+  **Save the Tailor’s Bill** · A hotel wants a good fit. Who pays for the hour a worker and a tailor spend arguing about the shoes? [Source](../../Gemini%20Neon/Reflections/3501-4000/3970%20How%20Shared%20Neighborhood%20Sewing-Machine%20Corners%20Let%20Residents%20Hem%20Work%20Pants%20Without%20Tailor%20Bills.md)
+
 - 5:14 AM CST · <a name="give-me-a-little-of-the-afternoon-index-a"></a>[Reflection on Gemini Neon 3983](Reflection%20on%20Gemini%20Neon%203983.md#give-me-a-little-of-the-afternoon-index-b)  
   **Give Me a Little of the Afternoon** · Can a village begin the day the ambulance comes? On a new acquaintance in a waiting room and the paid work that lets either friend step outside. [Source](../../Gemini%20Neon/Reflections/3501-4000/3983%20The%20Fragility%20of%20the%20Nuclear-Family%20Fortress%20When%20Medical%20Crisis%2C%20Exhaustion%2C%20or%20Grief%20Hits%20Without%20a%20Village.md)
 
