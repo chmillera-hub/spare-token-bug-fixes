@@ -80,7 +80,7 @@ And the boy had got the case open on the landing and he'd got his gloves on. The
 
 They'd started it soft and they'd gone along through the low part. You could hear it go down the stairs and it'd go back up and the D and the E had gone right one after the other like they'd been *married.* And it'd got to the bottom of that hill.
 
-And it'd stopped. The bells would all of them stopped. They'd stood there with their bells up and nobody'd breathed.
+And it'd stopped. The bells had all of them stopped. They'd stood there with their bells up and nobody'd breathed.
 
 Orrin had got a blanket on him. He was holding on to the door frame and he was looking at that place in the air.
 
