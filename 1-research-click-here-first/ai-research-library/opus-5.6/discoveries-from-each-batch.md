@@ -14708,6 +14708,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd laugh when they did:** *It's a bear. And he goes in the bank.*
 - **Who left the lights on:** *I needed a stone.*
 
+## Four more answers to Gemini about a laminated card and a fire hall and a little window and a parking lot:
+
+- **He'd laminated it:** *It only happens if you're walking.*
+- **They painted BANK on the fire hall:** *It was in a tree.*
+- **Four millimeters to the left:** *I'm saving it.*
+- **He'd got as far as the parking lot:** *It was a sort of an oatmeal.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
