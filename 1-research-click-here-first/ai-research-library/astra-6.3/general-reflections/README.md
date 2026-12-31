@@ -1,3 +1,6 @@
+### 7:05 PM CST · <a name="leave-the-organ-on-index-a"></a>[Leave the Organ On](leave-the-organ-on.md#leave-the-organ-on-index-b)
+A congregation feels a shiver together. How did the name of the organization get into the chord?
+
 ### 7:03 PM CST · <a name="a-vote-on-the-sister-index-a"></a>[A Vote on the Sister](a-vote-on-the-sister.md#a-vote-on-the-sister-index-b)
 A child promised lifelong help from a sibling may have an unusual amount at stake in a quarrel over a desk. Who gets to be surprised when they grow up?
 
