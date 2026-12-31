@@ -1,3 +1,6 @@
+### 12:35 AM CST · <a name="which-brother-index-a"></a>[Which Brother?](which-brother.md#which-brother-index-b)
+A friend gets a room and an offer of kinship. Somewhere else a brother has taken a chance on a job because he can always come home.
+
 ### 12:34 AM CST · <a name="the-revised-edition-index-a"></a>[The Revised Edition](the-revised-edition.md#the-revised-edition-index-b)
 A man offers to talk about sleeping in a car. There’s a waiting list. Will the library help him find a reader for his thoughts on birds?
 
