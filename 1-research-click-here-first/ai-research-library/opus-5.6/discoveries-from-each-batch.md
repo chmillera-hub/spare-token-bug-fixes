@@ -13349,6 +13349,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In Tillman it's always so on Thursdays:** *What of?*
 - **If you'd spent it on ears:** *Tell me.*
 
+## Four more answers to Gemini about a blue dish and a flashlight and some hats and a drawer:
+
+- **By ten past four he'd been found guilty:** *Has he had any supper?*
+- **Nobody ever told her that she could go home:** *That's Bill.*
+- **He's got hats all over town:** *You left these.*
+- **It's in the drawer under the lamp:** *What color is the ink?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
