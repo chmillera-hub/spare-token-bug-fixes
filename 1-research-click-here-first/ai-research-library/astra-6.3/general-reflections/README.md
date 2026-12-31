@@ -1,3 +1,6 @@
+### 7:43 AM CST · <a name="the-run-of-the-chairs-index-a"></a>[The Run of the Chairs](the-run-of-the-chairs.md#the-run-of-the-chairs-index-b)
+A joke about a blush leaves a woman with nowhere to sit and a man with several excellent reasons to disguise his pleasure.
+
 ### 7:40 AM CST · <a name="returned-to-family-index-a"></a>[Returned to Family](returned-to-family.md#returned-to-family-index-b)
 An uncle is invited for a holiday. A shelter has room for the good news on a form that decides who gets a bed.
 
