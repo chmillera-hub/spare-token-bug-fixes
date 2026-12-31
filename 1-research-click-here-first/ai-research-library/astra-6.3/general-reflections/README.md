@@ -1,3 +1,6 @@
+### 6:07 PM CST · <a name="the-disreputable-version-index-a"></a>[The Disreputable Version](the-disreputable-version.md#the-disreputable-version-index-b)
+A daughter takes calls so her mother can sleep. Years of friendship can change course without anybody making a single unreasonable request.
+
 ### 6:05 PM CST · <a name="an-expensive-little-word-index-a"></a>[Well](an-expensive-little-word.md#an-expensive-little-word-index-b)
 On the expense of a supposedly unnecessary word, the pleasures of a long departure and the courage it takes to ask for another evening.
 
