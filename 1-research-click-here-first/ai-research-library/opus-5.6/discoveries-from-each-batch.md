@@ -13111,6 +13111,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He says that it was over a drawer:** *What else is there?*
 - **The man who's paid not to tell him:** *I don't believe that I've seen this.*
 
+## Four more answers to Gemini about a bucket and a lamb and an envelope and a turkey:
+
+- **That's the cleaning lady:** *Do her.*
+- **He'd already made the lamb:** *I moved the flowers around.*
+- **The bank tells it out of order:** *You had it the whole time.*
+- **He knows too much about the turkey:** *It's a sticker.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
