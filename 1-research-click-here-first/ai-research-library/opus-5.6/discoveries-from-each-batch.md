@@ -13342,6 +13342,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **There's a rag in the tube:** *Can anybody hear me?*
 
+## Four more answers to Gemini about a list and some teeth and a Thursday and a sidewalk:
+
+- **She's got a list and there are forty-one people on it:** *You were right.*
+- **He can tell from the back teeth:** *Who aren't you saying it to?*
+- **In Tillman it's always so on Thursdays:** *What of?*
+- **If you'd spent it on ears:** *Tell me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
