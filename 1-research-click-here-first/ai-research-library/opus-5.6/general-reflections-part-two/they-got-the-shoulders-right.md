@@ -24,7 +24,7 @@ I ought to tell you about the shoulder because it'll sound like nothing. He'd dr
 
 ## Where he is:
 
-He's a hundred and ninety miles off and there's a wall around it. The sentence's for eleven years and he's done two of them.
+He's a hundred and ninety miles off and there's a wall around it. The sentence is for eleven years and he's done two of them.
 
 I'm not going to tell you what it was. I've noticed that people want to know that first and they'll get this look like they're holding a coupon. If I say the one thing then they'll be sorry for those boys and if I say the other then they won't. It was something that he had in the car. A fellow downtown has got a store now with a green cross on it and he sells it by the jar and he was in a magazine.
 
