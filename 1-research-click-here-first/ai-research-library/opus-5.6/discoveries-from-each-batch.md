@@ -13832,6 +13832,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a funeral at two:** *That's what there's more than the one of you for.*
 - **That wasn't the one:** *Ask me what I had.*
 
+## a tidy cube and a man with two notes:
+
+- **The neat one's furthest away:** *I'd counted that as one.*
+- **Orrin's only got two notes:** *I'm all right said the door.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
