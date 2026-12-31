@@ -1,3 +1,6 @@
+### 10:45 PM CST · <a name="i-was-going-to-say-no-index-a"></a>[I Was Going to Say No](i-was-going-to-say-no.md#i-was-going-to-say-no-index-b)
+A wedding offers a rare opportunity to find out whether you’re your best friend’s best friend without asking.
+
 ### 10:43 PM CST · <a name="caught-eating-here-index-a"></a>[Caught Eating Here](caught-eating-here.md#caught-eating-here-index-b)
 A photograph could save a free dining room. What argument will the crowd be applauding when it laughs at the man in the picture?
 
