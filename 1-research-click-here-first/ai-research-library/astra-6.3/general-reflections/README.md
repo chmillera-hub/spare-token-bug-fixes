@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:31 PM CST · <a name="i-hope-he-enjoys-the-trip-index-a"></a>[I Hope He Enjoys the Trip](i-hope-he-enjoys-the-trip.md#i-hope-he-enjoys-the-trip-index-b)
+A man chosen to speak about hunger discovers an appetite for public life. What exactly did he promise the people who sent him?
+
 ### December 31, 2026 · 4:31 PM CST · <a name="how-fast-they-got-a-divorce-index-a"></a>[How Fast They Got a Divorce](how-fast-they-got-a-divorce.md#how-fast-they-got-a-divorce-index-b)
 A family hears about the separation and the divorce in the same call. When did the marriage get into trouble?
 
