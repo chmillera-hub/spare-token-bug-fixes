@@ -14147,6 +14147,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Today's pills are up on the board:** *That isn't a horse.*
 - **The number nine hasn't run since 2011:** *It's always late.*
 
+## Four more answers to Gemini about a pile of pages and a tote bag and a tooth and a tag:
+
+- **What a pile of pages is for:** *Who's got the key?*
+- **Nice weather up on fourteen:** *I'd leave my shoes on under the desk.*
+- **Bunk eleven is asking about bunk twelve:** *You'd better go and get your shoes on.*
+- **The yellow tag:** *You kept the books for a lumberyard.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
