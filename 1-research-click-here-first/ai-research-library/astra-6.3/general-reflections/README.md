@@ -1,3 +1,6 @@
+### 6:11 PM CST · <a name="build-the-dining-room-to-last-index-a"></a>[Build the Dining Room to Last](build-the-dining-room-to-last.md#build-the-dining-room-to-last-index-b)
+A town that hopes to end hunger has good reason to keep serving dinner at public expense through a long run of prosperity.
+
 ### 6:09 PM CST · <a name="teach-me-enough-to-be-a-nuisance-index-a"></a>[Teach Me Enough to Be a Nuisance](teach-me-enough-to-be-a-nuisance.md#teach-me-enough-to-be-a-nuisance-index-b)
 The beginner taking notes in the dark has a question about the sky. Will it spoil a courtship to want a turn at the instrument?
 
