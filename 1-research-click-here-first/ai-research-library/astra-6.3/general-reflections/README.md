@@ -1,3 +1,6 @@
+### 6:17 PM CST · <a name="give-him-the-age-hed-be-now-index-a"></a>[Give Him the Age He’d Be Now](give-him-the-age-hed-be-now.md#give-him-the-age-hed-be-now-index-b)
+Can a family imagine a change of heart for a father who died unreconciled without changing the story of who kept whom away?
+
 ### 6:15 PM CST · <a name="which-way-round-index-a"></a>[Which Way Round?](which-way-round.md#which-way-round-index-b)
 A delivery loop measures the same distance in reverse. Turn the van around and somebody else gets to leave home after lunch.
 
