@@ -1,3 +1,6 @@
+### 6:09 PM CST · <a name="teach-me-enough-to-be-a-nuisance-index-a"></a>[Teach Me Enough to Be a Nuisance](teach-me-enough-to-be-a-nuisance.md#teach-me-enough-to-be-a-nuisance-index-b)
+The beginner taking notes in the dark has a question about the sky. Will it spoil a courtship to want a turn at the instrument?
+
 ### 6:07 PM CST · <a name="the-disreputable-version-index-a"></a>[The Disreputable Version](the-disreputable-version.md#the-disreputable-version-index-b)
 A daughter takes calls so her mother can sleep. Years of friendship can change course without anybody making a single unreasonable request.
 
