@@ -12879,6 +12879,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm ugly and there's no denying it said Priscilla with her arms up:** *Do you mind it? I don't.*
 - **You're switched off but you're plugged in:** *I'm on.*
 
+## a clean neck and a loud blackbird:
+
+- **Pa had washed:** *Would you like to hear it read?*
+- **My husband says that I'm a great observer:** *He was here yesterday.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
