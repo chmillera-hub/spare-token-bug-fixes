@@ -1,3 +1,6 @@
+### 6:32 PM CST · <a name="the-other-entrance-to-the-duplex-index-a"></a>[The Other Entrance to the Duplex](the-other-entrance-to-the-duplex.md#the-other-entrance-to-the-duplex-index-b)
+An owner wants to leave the children a secure home. An adult child on the rented side has come back to care for a parent. What does each family think the repairs are for?
+
 ### 6:29 PM CST · <a name="please-measure-the-bookcase-index-a"></a>[Please Measure the Bookcase](please-measure-the-bookcase.md#please-measure-the-bookcase-index-b)
 A neighborhood offers to furnish an apartment. Every offer takes just an afternoon to consider, and all the afternoons belong to the same family.
 
