@@ -1,3 +1,6 @@
+### 8:21 PM CST · <a name="a-new-use-for-the-bell-index-a"></a>[A New Use for the Bell](a-new-use-for-the-bell.md#a-new-use-for-the-bell-index-b)
+The chairman has an unmistakable accent. So does the neighbor who can explain exactly why his proposed route to a free supper will leave people hungry.
+
 ### 8:19 PM CST · <a name="there-goes-the-ending-index-a"></a>[There Goes the Ending](there-goes-the-ending.md#there-goes-the-ending-index-b)
 A reporter buys supper for a line of hungry people and loses the story of what they would have done without it. Follow the expense account.
 
