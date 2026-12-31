@@ -14995,6 +14995,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a tub handy said the woman who was steering:** *What a bit of luck!*
 - **He's the best listener in the park and he hasn't heard a word:** *What's YOURS?*
 
+## Two essays about an empty house and the hand of a dyer:
+
+- **He's minding eleven bedrooms and there's nobody in them:** *You can see Abuela when she talks.*
+- **Everybody's hands have gone the color of what's in the tub:** *You always leave you out.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
