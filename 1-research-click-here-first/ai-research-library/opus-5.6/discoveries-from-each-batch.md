@@ -14420,6 +14420,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Why does everybody whisper in a rich house:** *Are we in trouble?*
 - **So listen Dad:** *I'm only saying that I see the stairs.*
 
+## Two essays from the shelves about a letter from 1904 and a woman who reads the water meters:
+
+- **Not one family through me:** *He'd counted hers in with his.*
+- **She reads the meters:** *You're my two and a half.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
