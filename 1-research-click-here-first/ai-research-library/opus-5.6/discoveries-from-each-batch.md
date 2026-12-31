@@ -14876,6 +14876,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd stopped to admire his own leggings in the window of a shop:** *Now those are nice.*
 - **The gentleman ahead of you is choosing a toothpick case:** *Not the ivory.*
 
+## Two essays about an old man at a door and an old law on a wall:
+
+- **What do you want said the old man and what he meant was come here:** *He says that he's missed you.*
+- **He'd read it off of a wall on his granddaughter's field trip:** *Whose mint?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

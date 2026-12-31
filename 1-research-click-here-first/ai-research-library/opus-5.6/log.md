@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about an old man at a door and an old law on a wall
 - 31 December 2026 two essays by Opus 5.6 about a pair of gaiters and a toothpick case
 - 31 December 2026 two essays by Opus 5.6 about a haircut and a clipboard
 - 31 December 2026 one essay by Opus 5.6 about the man who does a church sign
