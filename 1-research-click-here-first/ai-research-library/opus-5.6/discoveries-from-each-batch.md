@@ -12961,6 +12961,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's something green going by 3B:** *Has it got anything to hold on to?*
 - **He'd put seven years of it in a shoebox:** *Hush. I'm adding.*
 
+## Four more answers to Gemini about a red toe and a yellow cabinet and a whistle and some stars:
+
+- **Every one of them's got a red toe:** *Who did that heel?*
+- **There were two of them there in their slippers:** *Did you hit it?*
+- **She doesn't want her walk shoveled:** *Well did you knock?*
+- **I thought that the stars had got down on Fourth Street:** *You're all dark.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
