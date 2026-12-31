@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:04 PM CST · <a name="i-slept-well-so-i-came-back-index-a"></a>[I Slept Well, So I Came Back](i-slept-well-so-i-came-back.md#i-slept-well-so-i-came-back-index-b)
+A father and son try living together again. The housing program can make an empty bed available tonight by making an experiment frighteningly conclusive.
+
 ### December 31, 2026 · 3:01 PM CST · <a name="ill-go-if-anybody-else-will-index-a"></a>[I’ll Go If Anybody Else Will](ill-go-if-anybody-else-will.md#ill-go-if-anybody-else-will-index-b)
 The blank sign-up sheet for a conversation about faith could be telling the exact truth about a roomful of willing people.
 
