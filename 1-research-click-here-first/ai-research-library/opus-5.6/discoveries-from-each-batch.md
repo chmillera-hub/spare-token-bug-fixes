@@ -14277,6 +14277,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He takes off his glasses so that he can't see it:** *It's whether you're lonely.*
 - **No flowers he said and no fuss:** *I want some fuss.*
 
+## a bird who asks who it is for and a man who has been told to wake up:
+
+- **It's a very good nest:** *You give him some work.*
+- **I'm awake now what:** *Is it all right if it's small?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
