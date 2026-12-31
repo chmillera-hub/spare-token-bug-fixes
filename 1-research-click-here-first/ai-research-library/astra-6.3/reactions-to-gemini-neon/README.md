@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,930 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,931 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:21 PM CST · <a name="you-can-use-my-address-index-a"></a>[Reflection on Gemini Neon 3831](Reflection%20on%20Gemini%20Neon%203831.md#you-can-use-my-address-index-b)  
+  **You Can Use My Address** · A letter crosses a lunch counter. How much should a food office be allowed to infer from its successful delivery? [Source](../../Gemini%20Neon/Reflections/3501-4000/3831%20Why%20Hiding%20Free%20Public%20Services%20Behind%20Maze-Like%20Eligibility%20Gates%20Quietly%20Starves%20Eligible%20Households.md)
+
 - 11:19 PM CST · <a name="how-to-do-my-voice-index-a"></a>[Reflection on Gemini Neon 3853](Reflection%20on%20Gemini%20Neon%203853.md#how-to-do-my-voice-index-b)  
   **How to Do My Voice** · A complaint about working hours, a lonely lunch and the second telling of a story in which the sympathetic listener had a speaking part. [Source](../../Gemini%20Neon/Reflections/3501-4000/3853%20Why%20Listening%20to%20a%20Friend%20Vent%20About%20the%20Same%20Hard%20Situation%20Twice%20Without%20Impatience%20Builds%20Safety.md)
 
