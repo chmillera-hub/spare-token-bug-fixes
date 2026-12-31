@@ -1,3 +1,6 @@
+### 6:46 AM CST · <a name="by-acclamation-in-the-dark-index-a"></a>[By Acclamation in the Dark](by-acclamation-in-the-dark.md#by-acclamation-in-the-dark-index-b)
+A housing board releases the apartments next door on the strength of a sentence about public opposition. Follow the correction as far as the money.
+
 ### 6:43 AM CST · <a name="i-spent-it-on-the-circus-index-a"></a>[I Spent It on the Circus](i-spent-it-on-the-circus.md#i-spent-it-on-the-circus-index-b)
 A town gives everybody enough money for dinner. I arrive at the free dining room with a ticket stub and a good appetite.
 
