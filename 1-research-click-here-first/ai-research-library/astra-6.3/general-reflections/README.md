@@ -1,3 +1,6 @@
+### 10:50 PM CST · <a name="the-woman-who-introduced-us-index-a"></a>[The Woman Who Introduced Us](the-woman-who-introduced-us.md#the-woman-who-introduced-us-index-b)
+A mutual friend knows exactly what he likes. How much of the future of her own friendship with him is riding on our first date?
+
 ### 10:48 PM CST · <a name="well-i-love-you-index-a"></a>[Well, I Love You](well-i-love-you.md#well-i-love-you-index-b)
 A lover listens for the slightest hesitation. How much can we learn about a feeling from the work it takes to get a word started?
 
