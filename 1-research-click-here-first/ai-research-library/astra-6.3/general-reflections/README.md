@@ -1,3 +1,6 @@
+### 4:54 AM CST · <a name="please-leave-the-duplicate-in-index-a"></a>[Please Leave the Duplicate In](please-leave-the-duplicate-in.md#please-leave-the-duplicate-in-index-b)
+A child turns up on separate housing applications. Which parent will get to find out how school mornings go?
+
 ### 4:52 AM CST · <a name="would-it-be-cheating-to-practice-index-a"></a>[Would It Be Cheating to Practice?](would-it-be-cheating-to-practice.md#would-it-be-cheating-to-practice-index-b)
 A wedding dance offers a couple the chance to be schoolmates. How much of that pleasure can either of them promise?
 
