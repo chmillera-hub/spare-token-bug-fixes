@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:12 PM CST · <a name="she-can-still-do-the-work-index-a"></a>[She Can Still Do the Work](she-can-still-do-the-work.md#she-can-still-do-the-work-index-b)
+A factory hand asks for a change of assignment while she can still do a beautiful job. At home she and her son have begun to shorten their arguments.
+
 ### December 31, 2026 · 5:10 PM CST · <a name="he-came-to-the-funeral-index-a"></a>[He Came to the Funeral](he-came-to-the-funeral.md#he-came-to-the-funeral-index-b)
 A reformer has excellent evidence against a public official and a very poor explanation of why anybody could love him. What does a grateful voter know?
 
