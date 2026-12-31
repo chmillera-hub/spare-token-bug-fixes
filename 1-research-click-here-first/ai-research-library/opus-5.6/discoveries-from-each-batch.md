@@ -14543,6 +14543,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Five hundred and twelve:** *What are you?*
 - **Draft nine:** *It's just a phrase Noreen.*
 
+## Four more answers to Gemini about a long towel and five pamphlets and some shallots and a crossword:
+
+- **Ask him for the long towel:** *It wasn't the food that cost anything. It was the walk.*
+- **Five pamphlets and one bowl:** *They've got a mouth.*
+- **To whoever put the onion skins in the good bin:** *Nobody was ever asked.*
+- **I'm the one who sits there and doesn't talk:** *She'd moved the sugar.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
