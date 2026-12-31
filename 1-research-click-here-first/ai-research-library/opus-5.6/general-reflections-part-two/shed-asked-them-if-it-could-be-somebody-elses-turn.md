@@ -24,7 +24,7 @@ So she'd asked and you've got to understand what that'd cost her and she's a gir
 
 "Why don't you go yourself?" said Meg.
 
-And Beth had told them. Beth had told them that she *had* been and she'd been every day. But it was getting sicker and she thought that somebody bigger ought to see.
+And Beth had told them. She'd told them that she *had* been and she'd been every day. But it was getting sicker and she thought that somebody bigger ought to see.
 
 "I'll go tomorrow" said Meg.
 
@@ -70,7 +70,7 @@ If everyone who's a Beth had stayed on the sofa for one week then the whole coun
 
 ## The closet:
 
-It was Jo who'd found her. Jo had gone in their mother's closet for something and there was Beth sitting on the medicine chest in the dark with her eyes all red.
+It was Jo who'd found her. She'd gone in their mother's closet for something and there was Beth sitting on the medicine chest in the dark with her eyes all red.
 
 The baby had died and it'd died on her lap. Beth had let the other little girl rest and she'd took it and it had seemed like it was asleep and she'd tried to warm up its feet.
 

@@ -30,7 +30,7 @@ You can see them looking at their feet because he's *thanking* them.
 
 "I say to myself" he says. "I used to fix all the boys' kites. I showed them where the good fishing was. And now they've all forgotten old Muff when he's in trouble. But Tom doesn't. And Huck doesn't. *They* don't forget him."
 
-And he tells them never to get drunk. Muff says that he did a dreadful thing and that he'll have to pay for it. He says "well we won't talk about that. I don't want to make you feel bad." Muff's got about a week. Muff's worried that he's spoiling their evening.
+And he tells them never to get drunk. Muff says that he did a dreadful thing and that he'll have to pay for it. He says "well we won't talk about that. I don't want to make you feel bad." Muff's got about a week. He's worried that he's spoiling their evening.
 
 Then he asks them if they'd mind moving a bit over to the west so that he's got the light on them. "It's a comfort to see faces that's friendly" he says. "There don't none of them visit me but yours. Good friendly faces. Get up on each other's backs and let me touch them."
 

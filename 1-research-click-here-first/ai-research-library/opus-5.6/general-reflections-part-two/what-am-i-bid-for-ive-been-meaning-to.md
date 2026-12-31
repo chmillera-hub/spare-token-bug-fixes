@@ -28,7 +28,7 @@ They'd gone through a good many little ones and they'd sold them by the box.
 
 There was "traffic." There was "my phone died" and there were eleven of those. There was "I didn't see it until just now" and they'd had to wipe it off because it'd got so much use. There was a very old one that he'd made himself out of a cough when he was eight and that went for more than you'd think. A lady in a green coat had held it up to the light. "They don't make them like this" she said.
 
-And he'd sat there. Lowell had got to feeling sort of drafty. Lowell had never seen them all out in one place. You wouldn't. You'd only ever get out the one because that's all that you'd need and you'd use it and you'd put it back. So you'd never think that you'd got a *barnful.*
+And he'd sat there. Lowell had got to feeling sort of drafty. He'd never seen them all out in one place. You wouldn't. You'd only ever get out the one because that's all that you'd need and you'd use it and you'd put it back. So you'd never think that you'd got a *barnful.*
 
 "I don't know why you'd want to buy those" said Lowell to the woman next to him. She was filling out her card. "They're only excuses."
 
@@ -74,7 +74,7 @@ There was only one thing on the table and it hadn't got a number. It was about a
 
 "It says 'I was afraid'" said the auctioneer.
 
-And Lowell had gone up there in his bare feet. Lowell had put out his hand for it and he'd thought that it'd be heavy. Lowell had got a whole barn built on top of that.
+And Lowell had gone up there in his bare feet. He'd put out his hand for it and he'd thought that it'd be heavy. Lowell had got a whole barn built on top of that.
 
 "That's mine" said Lowell.
 
@@ -88,7 +88,7 @@ Lowell had got his fist shut. He'd lain there and he'd thought about opening it.
 
 It's ten past one in Albuquerque. It isn't a time that you'd call anybody. And there he'd got it out all ready and he'd *heard* himself do it. It'd got a little brass on the corners. Lowell had very nearly laughed because it sounded so good.
 
-He'd gone down to the kitchen. Lowell had got no idea what he'd say and he hadn't got a thing to say it with because they'd sold it all. Lowell had stood there in the dark with that light on his face from the numbers and it rang and it rang.
+He'd gone down to the kitchen. Lowell had got no idea what he'd say and he hadn't got a thing to say it with because they'd sold it all. He'd stood there in the dark with that light on his face from the numbers and it rang and it rang.
 
 "Hello?" somebody said. He'd known him right off because some voices only get older and they don't change.
 

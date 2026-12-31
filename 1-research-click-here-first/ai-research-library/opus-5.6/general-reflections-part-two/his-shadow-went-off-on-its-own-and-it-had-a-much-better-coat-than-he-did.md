@@ -34,7 +34,7 @@ Well I didn't go all the way in he says. I was in the front hall. But I've seen 
 
 The shadow tells him that about four times and I thought that I'd split. You've sat next to that man because he's at everything and he's been to the front hall of about nine different things and he's got a card. He'll be at the head of the table and he'll tell you that he was *there* when they did the thing with the such-and-such. You'll say what was it like? He'll say you can't imagine.
 
-And do you know what he did after that? How he got the boots? The shadow had gone around town at night on the walls and looked in at people's windows. The shadow had found out what everybody had to be ashamed of. And he wrote it down and he mailed it to them. The shadow didn't put it in a newspaper and he'd only let each of them know that he knew. "They were so afraid of me" he says "and they got so *fond* of me."
+And do you know what he did after that? How he got the boots? The shadow had gone around town at night on the walls and looked in at people's windows. He'd found out what everybody had to be ashamed of. And he wrote it down and he mailed it to them. The shadow didn't put it in a newspaper and he'd only let each of them know that he knew. "They were so afraid of me" he says "and they got so *fond* of me."
 
 That's how he got the coat.
 
@@ -42,7 +42,7 @@ That's how he got the coat.
 
 The shadow goes away and he stops back in a few years. "How's it going?" he says.
 
-The scholar isn't so good because nobody's buying. The scholar's still doing it. He's writing about the good and the true and the beautiful and he says that nobody wants to hear about it and it's making him sick. He's gotten so thin that his friends have started to say you look like a shadow of yourself.
+The scholar isn't so good because nobody's buying. He's still doing it. He's writing about the good and the true and the beautiful and he says that nobody wants to hear about it and it's making him sick. He's gotten so thin that his friends have started to say you look like a shadow of yourself.
 
 "I'm getting fat" says the other one. "It's the thing to be."
 
@@ -50,7 +50,7 @@ And he's got a proposition. Why don't you get out of the house? You ought to hav
 
 The scholar says well that's going too far!
 
-The scholar goes though and it takes about a year but he goes. The scholar's sick and he's got no money and he's a very nice man and he thinks that they'll be pals. So there he is walking along a half a step back on whichever side the sun isn't and he calls him sir. The shadow calls him by his first name.
+The scholar goes though and it takes about a year but he goes. He's sick and he's got no money and he's a very nice man and he thinks that they'll be pals. So there he is walking along a half a step back on whichever side the sun isn't and he calls him sir. The shadow calls him by his first name.
 
 I'd better own up because I've done that. I had a job where I'd write it and there was a man who'd stand up there and say it. He was a great big good-looking fellow with a voice and I wrote a thing once about my mother. I'd stayed up all night. I had the way that she'd fold a dish towel in there. And I stood at the back by the coats and he got to that part and he let his voice catch and there were people crying. A lady had got hold of his hand after. "Your poor *mother*" she said to him.
 

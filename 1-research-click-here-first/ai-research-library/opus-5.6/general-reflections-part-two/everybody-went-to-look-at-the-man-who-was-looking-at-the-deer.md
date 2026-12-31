@@ -60,7 +60,7 @@ And there's a fellow who owns the brook and every one of those runs down to him.
 
 I'm not saying that he shouldn't have said it and I'd want that understood because I don't like it when they tell a sad person to get up and be useful. Somebody ought to see since it can't be nobody. Those deer went by and they never saw and I'd a hundred times sooner have Jaques than the herd.
 
-It's just that it's *ten feet.* Jaques was right there. Jaques had got a coat so he could've done something.
+It's just that it's *ten feet.* Jaques was right there. He'd got a coat so he could've done something.
 
 ## What a deer would like:
 

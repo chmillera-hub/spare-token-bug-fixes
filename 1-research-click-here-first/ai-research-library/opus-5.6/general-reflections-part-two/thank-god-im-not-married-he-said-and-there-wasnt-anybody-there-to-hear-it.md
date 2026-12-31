@@ -40,7 +40,7 @@ And I got my chance. I was thirty-nine. I'm not going to go through it but it wa
 
 I'd like to go back there and sit down on those stairs.
 
-I had it the wrong way up and I believe that Gabriel had too. Gabriel's just asked a girl to marry him and she's said no. So he's leaning there thinking about some wife that he hasn't got and all that he can see when he looks at her is one more thing that could've gone off the edge. He can see her hungry and with her hands over her face and he's thought about what he'd have done *to* her. It never once crosses his mind that she might've got her boots on.
+I had it the wrong way up and I believe that Gabriel had too. He's just asked a girl to marry him and she's said no. So he's leaning there thinking about some wife that he hasn't got and all that he can see when he looks at her is one more thing that could've gone off the edge. He can see her hungry and with her hands over her face and he's thought about what he'd have done *to* her. It never once crosses his mind that she might've got her boots on.
 
 She'd have been up there because where else would she be? If she'd any sense she'd have been about a minute behind him with her coat on over her nightgown. She'd have seen it and she'd have said something dreadful. And there'd have been two of them leaning on that rail.
 

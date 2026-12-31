@@ -22,7 +22,7 @@ And she'd said that she was sorry. Inez had said it on the stairs and she said i
 
 She'd looked at him sideways to see if he was being nice and she couldn't tell because it was dark.
 
-Inez was going to her brother. He'd got a thing on his lung and he hadn't told anybody until it was as big as a plum. Inez hadn't said so in a whole mile of saying that she was sorry. It was somewhere after the bridge that she'd said it to the glove compartment. And Wade had kept on driving. Wade had moved his hand over and he turned the heater so that it was blowing on her feet.
+Inez was going to her brother. He'd got a thing on his lung and he hadn't told anybody until it was as big as a plum. Inez hadn't said so in a whole mile of saying that she was sorry. It was somewhere after the bridge that she'd said it to the glove compartment. And Wade had kept on driving. He'd moved his hand over and he turned the heater so that it was blowing on her feet.
 
 That's the first part.
 

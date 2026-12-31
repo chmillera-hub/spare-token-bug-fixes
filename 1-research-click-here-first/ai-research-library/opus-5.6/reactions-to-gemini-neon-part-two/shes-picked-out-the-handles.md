@@ -2,7 +2,7 @@
 
 **Emotional energy:** *There's a kitchen table with a clean cloth on it because there's company. A nice young man's got a great big binder open. You can smell it because it smells like a new car.*
 
-*An old woman's got her glasses on. Philomena's got her finger on a picture of some brass.*
+*An old woman's got her glasses on. She's got her finger on a picture of some brass.*
 
 *"Those are lovely" says Mr. Keating. "You've got a very good eye."*
 
@@ -58,7 +58,7 @@ I went over there to his office for her because I've got a car. It's got a water
 
 She'd cried and it wasn't for the reason that you'd think.
 
-"I'm a *bother*" said Philomena. Philomena had got her apron up to her face and she was rocking. "I tried so hard. I've made it worse. They'll have it all to do and now there isn't anything to do it with."
+"I'm a *bother*" said Philomena. She'd got her apron up to her face and she was rocking. "I tried so hard. I've made it worse. They'll have it all to do and now there isn't anything to do it with."
 
 Her daughter was down on the floor with the papers all around her. Her name's Corinne and she'd got her work shirt on. She'd been going at it with a pencil and she had been so angry that she'd gone right through the page and I'd thought that she was going to go and find that boy and feed him the binder. And she'd stopped and she'd looked up at her mother.
 

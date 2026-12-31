@@ -36,7 +36,7 @@ The zip was very sweet and he's got a soft spot for that zip.
 
 I've been on both ends of that bench and I'll tell you what I know.
 
-It isn't bad manners and people always say so and it hardly ever is. Faye wasn't trying to get the floor. Faye was running along next to him and you'd say something and she would already be there at the other end of it with her arms out and a blanket. She's one of six and if you didn't jump in at that supper table then you didn't get any peas and she's frightened of a gap. Faye thinks that if it goes quiet then you must be drowning and she jumps in with her shoes on.
+It isn't bad manners and people always say so and it hardly ever is. Faye wasn't trying to get the floor. She was running along next to him and you'd say something and she would already be there at the other end of it with her arms out and a blanket. She's one of six and if you didn't jump in at that supper table then you didn't get any peas and she's frightened of a gap. Faye thinks that if it goes quiet then you must be drowning and she jumps in with her shoes on.
 
 And she *is* sorry because she can hear herself and she means it every time and you can see that it hurts her. She'll say it so beautifully that you find you're patting her arm and telling her that it's fine. And that's how it works and by the time you've finished telling her that it's fine then it's gone. You had hold of the end of something and you had to put it down so as to comfort her for having made you drop it.
 

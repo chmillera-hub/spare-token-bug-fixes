@@ -10,7 +10,7 @@
 
 There wasn't any scene. They'd given her a sandwich.
 
-Her name had been Sister Benedicta for thirty-one years and she'd got the other one back in an envelope with the money. It was *Joyce.* Joyce had said it out loud on the bus. It was like when you've put your tongue in the place where a tooth was.
+Her name had been Sister Benedicta for thirty-one years and she'd got the other one back in an envelope with the money. It was *Joyce.* She'd said it out loud on the bus. It was like when you've put your tongue in the place where a tooth was.
 
 People will ask her why. She can see them wanting for it to be a man or for somebody to have done something. Joyce would have liked to have one to give them. It was only that she'd gone in there with a kind of a hum in her and it had been the best thing that she'd ever had. Joyce would get up at four in the dark for it. And it'd got quieter and she'd waited and she'd waited for eleven years because they tell you to and they're right to tell you. And there was a morning in the winter when she'd been down on her knees on the stone and she had thought *I'm the only one in here.*
 
@@ -60,7 +60,7 @@ But there's this other thing that people do and you'd be surprised at how many. 
 
 It's awfully lonesome because you'd miss them. You'd hear a bell somewhere at six and you've got half of the way up out of your chair.
 
-And there's the money and I'll say that. Joyce had worked for thirty-one years and she'd run a school. The bishop's got a house with a fountain in it and he hadn't paid a nickel in for her because it was a *vocation* and you don't put a thing like that on a form. She was going to be sixty-seven with nothing. Joyce had got forty dollars and it was seven of that for the blouse. Joyce had slept two nights on a cot at a place on Third and she was scared to death of it.
+And there's the money and I'll say that. Joyce had worked for thirty-one years and she'd run a school. The bishop's got a house with a fountain in it and he hadn't paid a nickel in for her because it was a *vocation* and you don't put a thing like that on a form. She was going to be sixty-seven with nothing. Joyce had got forty dollars and it was seven of that for the blouse. She'd slept two nights on a cot at a place on Third and she was scared to death of it.
 
 You give a thing your whole life and it ought to be good for a door that locks.
 

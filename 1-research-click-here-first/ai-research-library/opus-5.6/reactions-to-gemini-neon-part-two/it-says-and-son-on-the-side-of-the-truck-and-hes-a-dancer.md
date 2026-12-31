@@ -56,7 +56,7 @@ Walt had stood like that until the boy was down.
 
 "That's my son" he'd said to her very loud. "He's *up* there."
 
-He'd waited around by the wrong door. It was raining and it was the one where they take the trash out and Peter had got out that way because he'd wanted some air. Peter had got a towel around his neck and he'd stopped dead.
+He'd waited around by the wrong door. It was raining and it was the one where they take the trash out and Peter had got out that way because he'd wanted some air. He'd got a towel around his neck and he'd stopped dead.
 
 They'd stood there and looked at one another.
 

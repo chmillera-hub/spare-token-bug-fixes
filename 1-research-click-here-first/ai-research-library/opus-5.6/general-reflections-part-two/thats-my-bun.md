@@ -16,7 +16,7 @@ He had a cousin up from the country so he was taking him around. Harris had look
 
 And they'd met some people and they'd been in there for three quarters of an hour and they'd had about enough. "You can follow me if you want to" said Harris. He was just going to go around the once. They told him that it was awfully good of him.
 
-So it went on like that. You'd get around a corner and there'd be somebody sitting on the ground who'd given up on ever seeing her own kitchen again. And she'd look up and there'd be this man. Harris had got such a nice straight back. Harris was *going* someplace. So they'd got up and they fell in behind him. Harris had picked up every last person in there and there was a woman with a baby and she'd been in since the morning. The woman with the baby had got him by the arm because she wasn't going to lose him.
+So it went on like that. You'd get around a corner and there'd be somebody sitting on the ground who'd given up on ever seeing her own kitchen again. And she'd look up and there'd be this man. Harris had got such a nice straight back. He was *going* someplace. So they'd got up and they fell in behind him. Harris had picked up every last person in there and there was a woman with a baby and she'd been in since the morning. The woman with the baby had got him by the arm because she wasn't going to lose him.
 
 You could feel it going down the line. Everyone was so relieved because somebody knew.
 

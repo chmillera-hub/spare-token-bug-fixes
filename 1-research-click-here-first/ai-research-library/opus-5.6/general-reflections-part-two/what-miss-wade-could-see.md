@@ -12,7 +12,7 @@
 
 It's in *Little Dorrit* and it's only the one chapter. You could take it out and it'd stand up by itself.
 
-Miss Wade's an orphan. Miss Wade had been raised in a house with nine other girls and there was a lady that she called her grandmother. And when she was about twelve it had started and she'd *noticed* something. The other girls were nice to her. If she got mad at one then in an hour that girl would be back to make up. They'd never once wait for her to do it first and they'd forgive her.
+Miss Wade's an orphan. She'd been raised in a house with nine other girls and there was a lady that she called her grandmother. And when she was about twelve it had started and she'd *noticed* something. The other girls were nice to her. If she got mad at one then in an hour that girl would be back to make up. They'd never once wait for her to do it first and they'd forgive her.
 
 You and I'd say "Well weren't they sweet." And Miss Wade had thought about it and she saw what was under it. They pitied her and they were doing it because they'd got a mother and she hadn't and it made them feel big. So every one of those smiles was a pin.
 

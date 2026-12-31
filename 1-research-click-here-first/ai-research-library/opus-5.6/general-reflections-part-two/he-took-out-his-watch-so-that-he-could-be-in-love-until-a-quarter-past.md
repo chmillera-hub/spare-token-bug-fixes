@@ -12,7 +12,7 @@
 
 His name's St John Rivers and he's in *Jane Eyre* and I've never been able to like him and I can't leave him alone.
 
-St John's a clergyman and he's about thirty and he looks like something off a Greek temple. He walks nine miles in the sleet to sit with an old woman and he doesn't complain and he doesn't talk about it either. St John's made up his mind that he's going to India to be a missionary and that it'll very likely finish him. Everybody in the parish thinks the world of him and nobody's ever gone up to him and told him a joke.
+St John's a clergyman and he's about thirty and he looks like something off a Greek temple. He walks nine miles in the sleet to sit with an old woman and he doesn't complain and he doesn't talk about it either. He's made up his mind that he's going to India to be a missionary and that it'll very likely finish him. Everybody in the parish thinks the world of him and nobody's ever gone up to him and told him a joke.
 
 And there's a girl. The girl's called Rosamond Oliver and she's got dimples and a rich father who'd have him tomorrow. She looks in at the school on a pony every time that she thinks he'll be there. St John goes white and he holds on to the gate and he says "it's late for you to be out alone" and that's as much as she ever gets from him.
 

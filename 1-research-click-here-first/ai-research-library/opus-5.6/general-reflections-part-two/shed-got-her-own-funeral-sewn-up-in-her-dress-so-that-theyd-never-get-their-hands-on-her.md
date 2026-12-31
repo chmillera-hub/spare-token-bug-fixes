@@ -54,7 +54,7 @@ Gran could have had the pills for that and she could have had them for about thr
 
 She'd got as far as she was going to get.
 
-The mill was a big building with a lot of lit up windows and a water wheel. Betty had thought that it was the city and she'd laid down against a tree. Betty had got something in her hand and it was a letter to say who she was and who to send it to.
+The mill was a big building with a lot of lit up windows and a water wheel. Betty had thought that it was the city and she'd laid down against a tree. She'd got something in her hand and it was a letter to say who she was and who to send it to.
 
 I don't want to make it pretty. She was cold and she was by herself and there was a barn full of hay across the road.
 
@@ -70,7 +70,7 @@ But somebody'd got there because the mill had let out. There was a girl who work
 
 And you could see it all let go. It'd been eighty years. It was only that there was somebody there who'd not got a *form.* "What's your name dear?" she says. Betty had wanted to know who it was. "Would you be scared to give me a kiss?"
 
-That's all that it'd have took. Betty had not been running from being helped. I'd got that so wrong. Betty would have let herself be helped by *anybody* who'd got down on the ground.
+That's all that it'd have took. Betty had not been running from being helped. I'd got that so wrong. She'd have let herself be helped by *anybody* who'd got down on the ground.
 
 They'd found that not one penny of it was gone. The money was all there in the front of her and there was enough for the box.
 

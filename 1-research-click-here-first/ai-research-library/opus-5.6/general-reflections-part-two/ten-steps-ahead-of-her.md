@@ -12,7 +12,7 @@
 
 It wasn't that she didn't love her. I'd like to get that in right off.
 
-It's only that she'd got it fixed up so nice. Assunta had worked at the box factory for a year and she'd bought that hat. Assunta could say "I should worry" and "Oh you kid." Assunta could walk past a bunch of girls on a stoop and they wouldn't laugh because there wasn't any way to tell. And then there'd be her mother. Concetta was as wide as she was tall and she had on about four skirts. Concetta would call out to her down the whole length of the street in a voice that you'd use for goats.
+It's only that she'd got it fixed up so nice. Assunta had worked at the box factory for a year and she'd bought that hat. Assunta could say "I should worry" and "Oh you kid." Assunta could walk past a bunch of girls on a stoop and they wouldn't laugh because there wasn't any way to tell. And then there'd be her mother. Concetta was as wide as she was tall and she had on about four skirts. She'd call out to her down the whole length of the street in a voice that you'd use for goats.
 
 "Assu'! *Assu'!*"
 
@@ -36,7 +36,7 @@ Assunta had said she guessed so and she'd gone red and she'd gone red because it
 
 "Would you bring her?" said the lady.
 
-So that's what they were doing out there in the mud. Her mother had got a stick in her bundle about as long as your arm and there was some wool. Concetta had brought that stick across the ocean. Concetta had left the good pot and she'd brought a *stick.* Assunta could have died. The one from Norway had held the front door for her because she had to and she'd got her in there and she pointed to where it was. And then she'd gone all the way around by the yard and she went in by the side.
+So that's what they were doing out there in the mud. Her mother had got a stick in her bundle about as long as your arm and there was some wool. Concetta had brought that stick across the ocean. She'd left the good pot and she'd brought a *stick.* Assunta could have died. The one from Norway had held the front door for her because she had to and she'd got her in there and she pointed to where it was. And then she'd gone all the way around by the yard and she went in by the side.
 
 She'd gone around because she'd got a friend in the English class and she'd told her that her mother was poorly.
 
@@ -68,7 +68,7 @@ Assunta was late for the dance and she'd got her hat on. Assunta couldn't see ov
 
 I've thought about that. There must have been about a second and a half.
 
-She'd have been seeing a woman and it was just some woman with her arms bare to the elbow. Concetta stood there like a tree does. Concetta had one hand way up over her head and there was a thread going from it that was so fine that you couldn't see it except when it got the light. It'd go down and it'd go up. Concetta wasn't in any hurry and she was looking out over the whole lot of them and she was as calm as a queen on a coin. You'd have wanted to know her and you'd have wanted to know who her people were.
+She'd have been seeing a woman and it was just some woman with her arms bare to the elbow. Concetta stood there like a tree does. She had one hand way up over her head and there was a thread going from it that was so fine that you couldn't see it except when it got the light. It'd go down and it'd go up. Concetta wasn't in any hurry and she was looking out over the whole lot of them and she was as calm as a queen on a coin. You'd have wanted to know her and you'd have wanted to know who her people were.
 
 Then she'd coughed. And Assunta knew the cough.
 
@@ -94,7 +94,7 @@ It wasn't fixed by any room. Concetta went back on Monday to picking over rags a
 
 They'd put her in for a dollar and they did pay her. Concetta had had it in her fist.
 
-The sun had gone and the wind was getting up off of the lake. Concetta had her bundle. Concetta had gone out by the front and she stood there on the step and she was looking up and down for the hat so that she'd know which way to go.
+The sun had gone and the wind was getting up off of the lake. Concetta had her bundle. She'd gone out by the front and she stood there on the step and she was looking up and down for the hat so that she'd know which way to go.
 
 She couldn't tell because the hat wasn't out there and she'd got a little bit scared.
 

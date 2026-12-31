@@ -4,7 +4,7 @@
 
 *She's telling them about the place that she's from. It had rocks as big as a house and heather up to your knees.*
 
-*"Maybe next summer I'll set off" says Alice. Alice's been saying that for about fifty years.*
+*"Maybe next summer I'll set off" says Alice. She's been saying that for about fifty years.*
 
 ## The quilt:
 

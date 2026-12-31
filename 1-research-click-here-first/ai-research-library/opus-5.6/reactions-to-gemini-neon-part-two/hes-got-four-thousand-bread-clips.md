@@ -50,7 +50,7 @@ I'd got my back to them and I was getting my dollar out of that machine with a c
 
 "What's a dumb thing?" said Simone.
 
-"The clip" said Delbert. Delbert had said it down into his shirt.
+"The clip" said Delbert. He'd said it down into his shirt.
 
 Simone had turned it around and she'd got it up close to her eye. So I'd held on to that machine and I'd thought *please.* I'd thought *don't be funny. You've got a funny face. For the love of God don't be funny.*
 

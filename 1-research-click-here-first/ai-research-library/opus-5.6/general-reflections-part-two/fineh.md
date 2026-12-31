@@ -20,7 +20,7 @@ It'd always be the same and it'd be HOW ARE YOU and it'd be FINE. It'd be EAT an
 
 And one night she'd put WHAT KIND.
 
-Lou had stood there with the light from the icebox on his socks and he'd never thought about that. Lou was forty-four years old and he'd been saying it since he could talk and nobody had ever asked him what kind.
+Lou had stood there with the light from the icebox on his socks and he'd never thought about that. He was forty-four years old and he'd been saying it since he could talk and nobody had ever asked him what kind.
 
 ## A thing about letters:
 
@@ -44,7 +44,7 @@ I wouldn't put it all on the coach. He'd got it from somebody.
 
 But you'd notice that it isn't for everybody. It isn't because some people get to say the first half of a thing. The man in the chair is in a chair that tips back. The man in the chair will say "I'm just thinking out loud here" and they'll all wait for him with their pens up and they'd *pay* him for that. The man in the chair could go through *cathe* and *cathed* all morning long and there'd be somebody with a pitcher of water.
 
-And you put Lou in front of a desk. Lou had got hurt on that dock last year. He'd got a form and there's a girl who says "On a scale of one to ten." And he's trying to tell her. "It's not that it hurts it's that when I go to pick up it's like" and she'd say "I just need a number sir." So he gave her a number. It was four because he didn't want to look like he was complaining. And they'd used it and they'd got it in the file. *Patient reports a four.* They'd sent him back up on the dock on a Monday and saved themselves about eleven thousand dollars.
+And you put Lou in front of a desk. He'd got hurt on that dock last year. He'd got a form and there's a girl who says "On a scale of one to ten." And he's trying to tell her. "It's not that it hurts it's that when I go to pick up it's like" and she'd say "I just need a number sir." So he gave her a number. It was four because he didn't want to look like he was complaining. And they'd used it and they'd got it in the file. *Patient reports a four.* They'd sent him back up on the dock on a Monday and saved themselves about eleven thousand dollars.
 
 They've got it set up so that whoever can say it nice gets the money. And it takes money to learn to say it nice. And everybody else is supposed to stay down there at the bottom on FINE.
 

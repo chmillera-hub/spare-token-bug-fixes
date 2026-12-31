@@ -54,7 +54,7 @@ I'd say that it's the nicest wall that anybody ever built. It's still a wall. So
 
 It was my husband's and I found it out by accident like that.
 
-He used to tell me about a fellow named Whitey that he ate lunch with. I'd get a bit of it every night. Whitey's wife had got a parrot. Whitey had got his tie caught in the stapler. I'd be washing up and he'd be sitting there with his feet in the pan and I'd laugh. I'd say "How's the parrot?" It went on for about four months. It was the winter that I'd lost the baby and I wasn't laughing at much.
+He used to tell me about a fellow named Whitey that he ate lunch with. I'd get a bit of it every night. Whitey's wife had got a parrot. He'd got his tie caught in the stapler. I'd be washing up and he'd be sitting there with his feet in the pan and I'd laugh. I'd say "How's the parrot?" It went on for about four months. It was the winter that I'd lost the baby and I wasn't laughing at much.
 
 And I ran into a woman at the market whose brother worked in that shop. "Oh I'm so glad that Ed's back on" she said to me. "It was such a shame when they let them all go in November."
 

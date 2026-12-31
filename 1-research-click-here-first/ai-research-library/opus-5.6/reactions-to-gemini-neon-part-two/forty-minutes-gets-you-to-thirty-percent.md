@@ -48,7 +48,7 @@ It goes quick after that and it'll do that if somebody only starts.
 
 They found out that Oscar was five weeks old. He was looking around because he had never been outside at night before. The man in the tie took his off and he said that he sold insurance and that he'd sold it to half of the people whose trees had just gone through their roofs and that he would like to sit there for another hour or so if it was all the same to them. One of the sisters had some butterscotch and the other sister told her that she wasn't supposed to have butterscotch.
 
-The old man's name was Reuben. Reuben had a machine at home that helps him breathe at night and it plugs into the wall.
+The old man's name was Reuben. He had a machine at home that helps him breathe at night and it plugs into the wall.
 
 He said it like you'd say that it was cold out and he told Devin that he had a tank for if the power goes and it's good for about six hours. It'd been four.
 

@@ -22,7 +22,7 @@ And then on a Thursday you'd be down there with the rest of them and it'll go al
 
 They'd got Bernice who's on the big ones because she used to throw hay and they'd got a boy who's only there on account of a judge. There are two sisters who haven't spoken since a wedding and they're the D and the E and they've got to go one right after the other. There's a man named Cheever who can't read music and he's got it all colored in with crayon.
 
-And there's Orrin. Orrin had got the A and the B up on the end.
+And there's Orrin. He'd got the A and the B up on the end.
 
 I don't suppose that he'd have told you that he had any friends in there. He's a night watchman. Orrin would walk in at two minutes to seven and he'd put on his gloves and he'd say "Evening." He'd say "Night" on his way out. That was about the size of it for six years. Orrin had got a sort of a stoop to him and his coat smelled like a cellar and somebody'd told me once that he lived in a room with a hot plate. I'd never asked him.
 

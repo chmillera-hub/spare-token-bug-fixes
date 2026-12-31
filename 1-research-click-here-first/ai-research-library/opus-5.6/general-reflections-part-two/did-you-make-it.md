@@ -4,7 +4,7 @@
 
 *Somebody's put up a rope for a line to stand in. There's only the one man in it.*
 
-*The man's got his hat on. The man's got a pencil in back of his ear and a big roll of paper under his arm.*
+*The man's got his hat on. He's got a pencil in back of his ear and a big roll of paper under his arm.*
 
 *There's a clerk. The clerk's eating a pear.*
 
@@ -58,7 +58,7 @@ The man had lowered his voice.
 
 "Say what?"
 
-"That it's mine. I'd write it down here. I've got a stamp." The man did. The man had made it out of a potato. "And I'd show it to people and they'd think that you'd given it to me. And whoever I'd sell it to would have a paper with my name on it. And he'd sell it. And by the time that it'd been around about nine times then nobody'd ever think to walk all the way back here and look."
+"That it's mine. I'd write it down here. I've got a stamp." The man did. He'd made it out of a potato. "And I'd show it to people and they'd think that you'd given it to me. And whoever I'd sell it to would have a paper with my name on it. And he'd sell it. And by the time that it'd been around about nine times then nobody'd ever think to walk all the way back here and look."
 
 The clerk had put the pear down because she'd quit being hungry.
 
@@ -96,7 +96,7 @@ The clerk could hear it from out in back and it was somebody humming. She was do
 
 But somebody was at the rope.
 
-It was a girl. The girl had got no shoes on and she was pretty dirty and she had a baby on her hip and she'd walked a good long way. The girl was looking at the sign and you could see that she couldn't read it and she'd got up to the counter and she didn't have a map. The girl hadn't got anything.
+It was a girl. The girl had got no shoes on and she was pretty dirty and she had a baby on her hip and she'd walked a good long way. She was looking at the sign and you could see that she couldn't read it and she'd got up to the counter and she didn't have a map. The girl hadn't got anything.
 
 "Is this where you ask?" said the girl.
 

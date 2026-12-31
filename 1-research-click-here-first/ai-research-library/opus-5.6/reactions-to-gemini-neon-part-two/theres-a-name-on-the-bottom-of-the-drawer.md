@@ -50,7 +50,7 @@ I won't say that he's a bad man because I don't know him. Preston's father's the
 
 "But is he here?" said Preston.
 
-Preston had stuck his head out. Preston had got sawdust in his hair and it was thirty-two years old.
+Preston had stuck his head out. He'd got sawdust in his hair and it was thirty-two years old.
 
 You know how they'll get hold of a thing. He'd got one hand up on the edge of the desk and he was patting it and he'd gone along it with his palm and it's as smooth as a horse. Somebody had gone over that until there wasn't one place in the entire length of it that'd catch on your sleeve. And there wasn't a person living who'd have ever known it if he hadn't.
 
@@ -68,7 +68,7 @@ It was a kid. He'd got a jacket and tie on. And there was a man in back of him w
 
 "Who's asking?" said Uncle Willie.
 
-Preston had thought about that. Preston had got it all worked out in the car what he was going to say and it'd gone clean out of his head. He'd stuck out his hand and it had a piece of paper in it. It was a rubbing. Preston had laid it up against the bottom of that drawer and gone over it with the side of a crayon and you could see every stroke of the nail.
+Preston had thought about that. He'd got it all worked out in the car what he was going to say and it'd gone clean out of his head. He'd stuck out his hand and it had a piece of paper in it. It was a rubbing. Preston had laid it up against the bottom of that drawer and gone over it with the side of a crayon and you could see every stroke of the nail.
 
 "I was under there" said Preston. "I was there all day too."
 

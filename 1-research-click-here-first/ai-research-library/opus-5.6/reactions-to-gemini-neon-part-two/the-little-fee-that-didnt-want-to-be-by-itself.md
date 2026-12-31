@@ -26,7 +26,7 @@ So the little fee went and got onto Tanya's account and it lay down on top of th
 
 It didn't have long to wait and there was one born on the Tuesday.
 
-Tanya had paid it you see. Tanya had. Tanya had seen it on her phone on her break and she'd felt sick so she sent them the whole thirty-nine and forty more on top. Tanya was very quick about it because she'd been raised to pay what you owe. And it had gone through on the same night as the light bill did. It was a dollar and ten cents short so that was that.
+Tanya had paid it you see. She'd. She'd seen it on her phone on her break and she'd felt sick so she sent them the whole thirty-nine and forty more on top. Tanya was very quick about it because she'd been raised to pay what you owe. And it had gone through on the same night as the light bill did. It was a dollar and ten cents short so that was that.
 
 There's another cold room for that. It's in Delaware. *Drip.*
 
@@ -60,7 +60,7 @@ It was a Sunday night and she'd got the boy down. Tanya had been on hold through
 
 "How can I make your day better?" said a girl.
 
-"I'd like to talk to somebody about these" said Tanya. Tanya had got it all printed out so she'd used up the ink. Tanya had been going down it with a ruler. "I can't tell which ones are *mine.* I bought a coat. I can find the coat. It's right here at the top. And then I don't know any of these other ones. I never bought a single one of them. It's like I had a party and I don't know who these people *are.*"
+"I'd like to talk to somebody about these" said Tanya. She'd got it all printed out so she'd used up the ink. Tanya had been going down it with a ruler. "I can't tell which ones are *mine.* I bought a coat. I can find the coat. It's right here at the top. And then I don't know any of these other ones. I never bought a single one of them. It's like I had a party and I don't know who these people *are.*"
 
 It was quiet on the other end. You could hear all of the other ones in back of her making days better.
 

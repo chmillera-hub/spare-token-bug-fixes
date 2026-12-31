@@ -30,7 +30,7 @@ He'd known Sid for forty years. They used to play in a wedding band and Sid was 
 
 It was a Tuesday and it had been about nine weeks.
 
-Sid's wife was all right and his kids were all right and nobody had died. If you'd asked him then he couldn't have told you what it was. Sid would wake up at four and lie there and he'd got a feeling like a truck idling out in front of the house. Sid would get up and he'd go to work and he'd tell the one about the rabbi and he's the funny one. Sid had got to where he had to stop on the landing before he went in anywhere and he'd find his face and put it on.
+Sid's wife was all right and his kids were all right and nobody had died. If you'd asked him then he couldn't have told you what it was. He'd wake up at four and lie there and he'd got a feeling like a truck idling out in front of the house. Sid would get up and he'd go to work and he'd tell the one about the rabbi and he's the funny one. He'd got to where he had to stop on the landing before he went in anywhere and he'd find his face and put it on.
 
 Sid had been in rooms full of people and he'd been to a christening. He'd had a physical! A very nice young woman had got him up on the paper and she'd asked him was he sleeping and he'd said "Like a baby. I wake up every two hours and cry" and she'd *laughed.* She'd put down *good spirits.*
 

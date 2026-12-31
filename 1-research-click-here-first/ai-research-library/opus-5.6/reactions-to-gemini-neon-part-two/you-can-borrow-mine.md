@@ -32,7 +32,7 @@ You could hear the water running because nobody'd got an answer.
 
 "You've got to say one thing. You can't pass."
 
-Roy had laughed and he'd started to say something and there'd been nothing in it. Roy had stood there with a plate and you could tell that he was really looking. It went on for so long that Del had thought the line was dead.
+Roy had laughed and he'd started to say something and there'd been nothing in it. He'd stood there with a plate and you could tell that he was really looking. It went on for so long that Del had thought the line was dead.
 
 "I don't know" said Roy.
 
@@ -40,7 +40,7 @@ Roy had laughed and he'd started to say something and there'd been nothing in it
 
 "I know I do honey. I'm trying." His voice had got sort of funny. "I can't think of one."
 
-I'd like for you to stand in that kitchen with him for a second. Roy had gone back through the whole of Monday and he'd gone in all of the rooms. There'd been six days and he could tell you every rotten thing that went on in them with the time and the place. Roy had got a perfect record. And he couldn't find one place in there where the light was on.
+I'd like for you to stand in that kitchen with him for a second. Roy had gone back through the whole of Monday and he'd gone in all of the rooms. There'd been six days and he could tell you every rotten thing that went on in them with the time and the place. He'd got a perfect record. And he couldn't find one place in there where the light was on.
 
 It'd scared him. Roy hadn't known because nobody'd ever asked.
 
@@ -74,7 +74,7 @@ Nobody had put in for it. So he never saw the dog.
 
 And somebody's glad that he didn't since there's money in it and I'm not going to say that it's only on you. They've got a screen that'll go and get you the worst thing that happened anywhere on earth today and it'll have it there before your eyes are open. They've found out that you'll look at that longer and there's no money in the duck. You wouldn't buy a thing on account of the duck because you wouldn't need one and you'd just be standing there by the sink feeling like it's not such a bad place.
 
-So it had got to be that Roy would be going along on a Wednesday and he'd think *I've got to have one for Sunday.* Roy had started keeping his eyes open because he didn't want to have to borrow again. Roy had got some pride. And there it'd be. It was a man at the light singing with the windows up and he was really giving it everything he'd got. It was a sign on a church that'd lost a letter. It was an old lady at the store who'd told the self checkout "Well I *never.*"
+So it had got to be that Roy would be going along on a Wednesday and he'd think *I've got to have one for Sunday.* Roy had started keeping his eyes open because he didn't want to have to borrow again. He'd got some pride. And there it'd be. It was a man at the light singing with the windows up and he was really giving it everything he'd got. It was a sign on a church that'd lost a letter. It was an old lady at the store who'd told the self checkout "Well I *never.*"
 
 They were small and they were all of them about as big as a dime. But he'd got a different kind of a week and it was the same one.
 
@@ -94,15 +94,15 @@ And there wasn't anything so he'd waited.
 
 It's a terrible quiet when it's a thousand miles long.
 
-The girl didn't tell him to look at the bright side and I'd like for you to notice that because she's *nine.* The girl had breathed on the phone for a bit.
+The girl didn't tell him to look at the bright side and I'd like for you to notice that because she's *nine.* She'd breathed on the phone for a bit.
 
 "You don't have to have one" she said. "It's not for that."
 
-"What's it for?" said Roy. Roy had got his hand over his eyes.
+"What's it for?" said Roy. He'd got his hand over his eyes.
 
 "It's so" she said and the girl had stopped to work it out. "It's so somebody knows what you like."
 
-Del had got his feet out of the tub. Del had got a pencil and he was looking for his keys and he'd still got the phone on his shoulder. "What's the address of that paper?" he was saying. "Who signed it? Read it to me. Have you got a bag packed? It's nine hundred miles. I could be there by"
+Del had got his feet out of the tub. He'd got a pencil and he was looking for his keys and he'd still got the phone on his shoulder. "What's the address of that paper?" he was saying. "Who signed it? Read it to me. Have you got a bag packed? It's nine hundred miles. I could be there by"
 
 "Dad" said the girl. "*Shh.* I'm not done."
 

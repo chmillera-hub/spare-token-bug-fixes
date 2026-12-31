@@ -20,7 +20,7 @@ You're free because it isn't on anybody's schedule. You couldn't be late for it.
 
 There's more than you'd think.
 
-A fellow in the station sleeps in back of the lockers. The guard's supposed to put him out at two. The guard's a big soft man called Winfield and he'd got his foot out to nudge him and he had looked up at the clock and it said *one.* He'd stood there. "Well" said Winfield to nobody "it isn't two yet." Winfield had gone and sat down.
+A fellow in the station sleeps in back of the lockers. The guard's supposed to put him out at two. He's a big soft man called Winfield and he'd got his foot out to nudge him and he had looked up at the clock and it said *one.* He'd stood there. "Well" said Winfield to nobody "it isn't two yet." He'd gone and sat down.
 
 Emmerich had seen that and it got him thinking.
 

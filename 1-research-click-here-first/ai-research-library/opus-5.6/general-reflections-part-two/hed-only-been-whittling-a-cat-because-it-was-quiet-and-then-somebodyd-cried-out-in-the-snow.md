@@ -16,7 +16,7 @@ I'd never once wondered who'd had the first one.
 
 There's a book by the same man who did Oz. It's *The Life and Adventures of Santa Claus* and he's young in it. Claus's not got a beard and he's got some neighbors a good way off who like him. And there isn't such a thing as a toy. Nobody had thought of it and there were sticks I suppose.
 
-It'd been a long evening. His cat had been out and he'd missed her. Claus had picked up a bit of wood that was a sort of a cat already and he'd got her ears. Claus had got her sat up with her tail around. And she'd got back in while he was at it and she'd arched her back at the thing and he'd laughed and laughed.
+It'd been a long evening. His cat had been out and he'd missed her. Claus had picked up a bit of wood that was a sort of a cat already and he'd got her ears. He'd got her sat up with her tail around. And she'd got back in while he was at it and she'd arched her back at the thing and he'd laughed and laughed.
 
 Claus had set it down there on the floor. Claus wasn't for anything. He'd not got it *for* anybody. Claus was only a man by himself who'd got something to put in the quiet.
 
@@ -30,7 +30,7 @@ He'd gone out because he couldn't have sat there and there wasn't anything to se
 
 It was a small boy called Weekum and he'd been going to see his aunt.
 
-So he'd got him in. Claus had got him in a blanket and he'd rubbed his feet and he'd got some warm milk in to him. Claus had sat there with him on his lap until he went off and he'd not got up and he'd not wanted to wake him. And when the boy woke he'd had a good look around and there was a cat.
+So he'd got him in. Claus had got him in a blanket and he'd rubbed his feet and he'd got some warm milk in to him. He'd sat there with him on his lap until he went off and he'd not got up and he'd not wanted to wake him. And when the boy woke he'd had a good look around and there was a cat.
 
 "Let me hold her" said Weekum.
 
@@ -58,7 +58,7 @@ Dolores had put her thumb on its face she told me and she'd thought that it look
 
 And there's a man who's got the whole of that. He'd have you know that it's all about *joy.* There's a jingle because there always is. That man's worked it out so that a kid will lie there from about October with a feeling like a hole in her and she'll have been told what goes in it. The man with the jingle's got it so that if there's no box then she'll think that somebody'd looked at her and wrote down *no.* I'd had that. There was a year that there'd been nothing and I'd worked it out for myself what I'd done. I'd been so careful after that and my mother had been laid off from the plant.
 
-You'd got to be *good.* I'd like to know who put that in. It isn't in there. Nobody had asked Weekum if he'd been good. Weekum was *cold.*
+You'd got to be *good.* I'd like to know who put that in. It isn't in there. Nobody had asked Weekum if he'd been good. He was *cold.*
 
 ## What he'd found:
 

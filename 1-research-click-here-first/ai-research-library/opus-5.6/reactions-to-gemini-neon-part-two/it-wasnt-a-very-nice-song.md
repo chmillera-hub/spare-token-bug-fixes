@@ -88,7 +88,7 @@ And it'd run out on him. I could see it. He'd got as far as *can't* and he'd sto
 
 He'd pushed himself up since you can't do it sitting down. It took him two tries. He'd got ahold of the post. Mr. Delacroix was standing there in his slippers and he got his feet apart and he had put back his shoulders and I heard him go in for the air. He'd gone way down for it. You wouldn't think that there'd be so many floors.
 
-Odile had put her fingers in her ears. Odile was grinning so that I could see her braces.
+Odile had put her fingers in her ears. She was grinning so that I could see her braces.
 
 The dog had got under the car because he knew.
 

@@ -42,7 +42,7 @@ I'll tell you what was there and there were forty-one steps. There was half an o
 
 Howard did it in five goes and he sat down on every landing with the bag.
 
-Howard had told them that it was a first floor. Howard had told them that there'd be somebody to do his bandage because it was around in back where he couldn't get at it. Howard had said that Warren was good at that kind of thing. By then he'd gotten so that he could about see him. Warren would have a mustache and he'd be one of those people who'll bring you a melon.
+Howard had told them that it was a first floor. He'd told them that there'd be somebody to do his bandage because it was around in back where he couldn't get at it. He'd said that Warren was good at that kind of thing. By then he'd gotten so that he could about see him. Warren would have a mustache and he'd be one of those people who'll bring you a melon.
 
 Howard got the door shut and he stood with his back up against it.
 

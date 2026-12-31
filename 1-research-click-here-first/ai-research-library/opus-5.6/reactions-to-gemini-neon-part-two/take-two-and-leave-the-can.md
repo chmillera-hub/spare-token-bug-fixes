@@ -2,7 +2,7 @@
 
 **Emotional energy:** *The whole hill's glass. It rained at three in the morning and then it quit and it's as slick as the inside of a bottle from the church down to the bus.*
 
-*An old man's standing on his bottom step with one foot out. Mr. Pasternak's holding on to the rail with both of his hands and he's looking at eleven inches of sidewalk like it was the Atlantic.*
+*An old man's standing on his bottom step with one foot out. He's holding on to the rail with both of his hands and he's looking at eleven inches of sidewalk like it was the Atlantic.*
 
 *A coffee can's sitting there by the post. It's got a rope handle. Somebody's painted on it.* TAKE TWO.
 

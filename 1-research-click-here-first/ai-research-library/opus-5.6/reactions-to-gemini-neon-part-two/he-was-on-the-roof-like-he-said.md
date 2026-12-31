@@ -78,7 +78,7 @@ Celia had got about as far as the bridge. The sun was going down in the river an
 
 *His brother's is the other way* she thought.
 
-Celia had looked for it and it gave her a turn. Celia had put her hand there right under her collarbone like you'd feel for your keys.
+Celia had looked for it and it gave her a turn. She'd put her hand there right under her collarbone like you'd feel for your keys.
 
 It was so quiet.
 

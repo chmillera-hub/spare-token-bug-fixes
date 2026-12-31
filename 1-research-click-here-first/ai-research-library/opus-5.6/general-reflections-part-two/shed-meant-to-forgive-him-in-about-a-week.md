@@ -54,7 +54,7 @@ I'd always thought that she had told that to be friendly and they were only talk
 
 But you look at who she'd told and that girl on the step had got a Blythe of her own. It was John's boy Gilbert who'd just gone by. He'd pulled her braid when she was eleven and called her *Carrots* and she'd broken a slate over his head and never spoken to him since. So that was five years and he'd said that he was sorry. Gilbert had fished her out of a river once and said it all over again and she'd told him no. And she'd known the minute that she'd said it that she didn't mean it and she'd been going around ever since then being the best in the class at him.
 
-Marilla wasn't blind. Marilla had been sitting on that porch for the whole five years. She had watched the very same thing go by on the road with its cap off.
+Marilla wasn't blind. She'd been sitting on that porch for the whole five years. She had watched the very same thing go by on the road with its cap off.
 
 I think that it must've cost her something. She's not a woman who'd undo a button and she'd have felt that get up to about her collar and she could've swallowed it like she'd swallowed all the rest. She would only have to say that it looked like rain. And she'd taken it out instead. The thing was forty years old and it was the only one that she had. Marilla had set it down on the step between them where the girl could see how big it was.
 

@@ -92,7 +92,7 @@ They'd put on their good coats.
 
 Something's hanging up over the bench in that room. You can't miss it. The thing's as big as a door and it's got a frame with an eagle on it and it's under glass and there's a light. It's got all of their names at the bottom. The three of them who were sitting there had got their backs to it. I don't suppose they'd looked at it in years.
 
-Mrs. Ortega had got up. Mrs. Ortega's about five feet tall and she'd got her paper and it was shaking so that you could hear it.
+Mrs. Ortega had got up. She's about five feet tall and she'd got her paper and it was shaking so that you could hear it.
 
 Mrs. Ortega didn't look at them and she was looking up over the top of their heads.
 
@@ -100,7 +100,7 @@ Mrs. Ortega didn't look at them and she was looking up over the top of their hea
 
 The one in the middle had been reading something in his lap and he'd stopped.
 
-Mrs. Ortega had gone right down it and she never raised her voice. Mrs. Ortega had got to where it says *he has* and she'd put her finger out and she'd pointed at the landlord's man. Mrs. Ortega had put it down and she put it out again. *He has cut off the heat in all parts of the building.* *He has* sent the same letter four times with the wrong name on it. *He has let the pipe over the crib run for eleven days.* She'd heard a rustle in back of her because the rest of them had got up. They'd started to say it with her because they'd got the two words. "*He has*" they'd say and then she'd say what.
+Mrs. Ortega had gone right down it and she never raised her voice. She'd got to where it says *he has* and she'd put her finger out and she'd pointed at the landlord's man. She'd put it down and she put it out again. *He has cut off the heat in all parts of the building.* *He has* sent the same letter four times with the wrong name on it. *He has let the pipe over the crib run for eleven days.* She'd heard a rustle in back of her because the rest of them had got up. They'd started to say it with her because they'd got the two words. "*He has*" they'd say and then she'd say what.
 
 You could see it get to them up there and it'd gone in at the ear. They'd all had to stand up in school. And there's a place down in your back that straightens up all by itself when you hear that no matter what you're doing. The three of them had sat up like boys. And you could see the one in the middle start to wonder which side of it he was on.
 

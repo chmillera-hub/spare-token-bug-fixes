@@ -16,7 +16,7 @@ It's *Anne of Green Gables.* All of the grown-ups had gone off to town to look a
 
 "She's *dying*" says Diana. "Nobody knows what to do!"
 
-"I know just what to do" said Anne. Anne had got her hood on. "You forget that Mrs. Hammond had twins three times. The twins would every one of them have it. I'll get the bottle."
+"I know just what to do" said Anne. She'd got her hood on. "You forget that Mrs. Hammond had twins three times. The twins would every one of them have it. I'll get the bottle."
 
 She'd said it like you'd say that you know how to do a buttonhole.
 
@@ -28,9 +28,9 @@ You want to stop there so have a look at that with me.
 
 Anne was an orphan. She'd been *had out* is what they called it and there was one lot who'd took her when she was a baby because she'd be handy later on. And that man died and she'd gone to a Mrs. Hammond up the river in a clearing with the stumps still in. And there were eight of them and that house was all twins and more twins.
 
-Anne would be about eight and she'd have been up at five with one on her hip. Anne would be doing the washing for ten people. She'd not been let to go to school in the winter because it was too far and she'd not been let in the summer because they'd wanted her. And at three in the morning there's one of them starts with that cough. She's got nobody to shout for. Anne would have stood there on that floor in her bare feet with somebody else's baby going blue on her and she was *eight.* She'd found out what to do. I don't like to think how.
+Anne would be about eight and she'd have been up at five with one on her hip. She'd be doing the washing for ten people. She'd not been let to go to school in the winter because it was too far and she'd not been let in the summer because they'd wanted her. And at three in the morning there's one of them starts with that cough. She's got nobody to shout for. Anne would have stood there on that floor in her bare feet with somebody else's baby going blue on her and she was *eight.* She'd found out what to do. I don't like to think how.
 
-"I like twins in moderation" she'd said once "but three pairs is too much." And they'd laughed because she'd told it so well. Anne gets a laugh. Anne had got very good at telling it so that you would.
+"I like twins in moderation" she'd said once "but three pairs is too much." And they'd laughed because she'd told it so well. Anne gets a laugh. She'd got very good at telling it so that you would.
 
 I had a friend like that. My friend would have the whole table in stitches about her mother and the dog. I'd wiped my eyes. I'd got home and got my coat half off and I'd sat down on the stairs.
 
@@ -38,7 +38,7 @@ I had a friend like that. My friend would have the whole table in stitches about
 
 I've been in kitchens like that one and there's always somebody who goes quiet.
 
-It wasn't her who'd been brave. I'd not call it that. Anne had just gone in there and she'd *known* it. Anne had had a look at the kettle and there was only a cup in it. "Fill that" she says. "Mary Joe you put some wood on." She'd got the baby stripped off and in flannel. She'd got the spoon in and she'd done that all night long and there's nobody told the other two how bad it was because she'd not let on. Anne had got to the very last drop in the bottle and she'd thought *this is it. If it's not this then she's gone.* She'd said it to herself. She'd not said it out loud because they were scared enough.
+It wasn't her who'd been brave. I'd not call it that. Anne had just gone in there and she'd *known* it. She'd had a look at the kettle and there was only a cup in it. "Fill that" she says. "Mary Joe you put some wood on." She'd got the baby stripped off and in flannel. She'd got the spoon in and she'd done that all night long and there's nobody told the other two how bad it was because she'd not let on. Anne had got to the very last drop in the bottle and she'd thought *this is it. If it's not this then she's gone.* She'd said it to herself. She'd not said it out loud because they were scared enough.
 
 She was *eleven.*
 
@@ -56,7 +56,7 @@ The doctor had told people after that it'd have been too late by the time that h
 
 There's something that everybody'd like me to put here and I won't.
 
-You can feel it because it's been left open. It'd go just nice. *So it was all for a reason.* Anne says it herself in the morning. Anne's going home over the white field and she can hardly see and she's so *glad* that Mrs. Hammond had three lots of twins and she's sorry she was ever cross about it.
+You can feel it because it's been left open. It'd go just nice. *So it was all for a reason.* Anne says it herself in the morning. She's going home over the white field and she can hardly see and she's so *glad* that Mrs. Hammond had three lots of twins and she's sorry she was ever cross about it.
 
 I'll let *her* have that. Anne's eleven and she'd just had somebody's life in her two hands and it's a beautiful morning and she can say what she likes.
 

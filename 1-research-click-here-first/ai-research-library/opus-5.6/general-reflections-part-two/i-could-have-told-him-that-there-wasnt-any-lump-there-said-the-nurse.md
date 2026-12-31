@@ -14,13 +14,13 @@ Colin Craven's ten and he's in *The Secret Garden* and he's been told that he's 
 
 It isn't that anybody sat down and said so. Colin's got it from the other side of the door. His mother died when he was born and his father can't look at him and the doctor's a cousin who'd get the house. They've got him lying flat in a carved bed with the curtains drawn and he's never been taken out because people might stare and the maids whisper. When he goes to sleep they talk over the top of him. And everybody does just what he says and nobody's ever told him no and he's worked out what that means because he's clever. You're only as nice as that to somebody who isn't going to be there long.
 
-His father's got a crooked back. So Colin's been waiting for his to start. Colin's lain there since he was about four with his own hand creeping around behind him in the dark.
+His father's got a crooked back. So Colin's been waiting for his to start. He's lain there since he was about four with his own hand creeping around behind him in the dark.
 
 And tonight he's found it and that's what the noise is and there's a *lump.*
 
 ## Show me:
 
-Mary's the child whom they've fetched. Mary's ten as well and she's his cousin and she's as cross as a cat.
+Mary's the child whom they've fetched. She's ten as well and she's his cousin and she's as cross as a cat.
 
 She doesn't say one nice thing to him and I'm not going to pretend that she does and she stamps her foot and tells him to stop. I wouldn't do it like that. You might make somebody a great deal worse. But then he says it. Colin gets it out between the sobs that he'd felt it and that he always knew that he would and that he's going to have a hump and then he'll be dead.
 
@@ -48,7 +48,7 @@ Colin turns his head around on the pillow. "C-could you?" he says.
 
 "Yes sir."
 
-The nurse had been in there every night and she'd washed that back and she'd have done it up in flannel and rubbed it with something. The nurse had had the answer in her two hands for years and he'd had the question about eight inches away and neither of them had ever said a word about it to the other.
+The nurse had been in there every night and she'd washed that back and she'd have done it up in flannel and rubbed it with something. She had the answer in her two hands for years and he'd had the question about eight inches away and neither of them had ever said a word about it to the other.
 
 I don't think that she was unkind. She'd been told that he wasn't to be upset. So she'd have seen him lying there with his eyes wide open and stiff as a board and she'd have thought "he's off again" and gone to warm the milk. It never crossed her mind that he was *thinking* something. Colin had got a hand behind him and the nurse would have moved it so that she could do the sheet.
 

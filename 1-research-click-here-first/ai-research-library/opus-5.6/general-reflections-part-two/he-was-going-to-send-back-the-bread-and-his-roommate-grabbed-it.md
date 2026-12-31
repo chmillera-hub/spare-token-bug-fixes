@@ -16,7 +16,7 @@ Thoreau wouldn't pay a tax because it was going for a war and for keeping people
 
 I like the middle of it best though and nobody ever quotes that part. It's only what it was like in there.
 
-Thoreau says that it was like going off to a far country that he'd never expected to see. Thoreau had lived in that town his whole life and he lay there and he heard the clock in the steeple strike and it seemed to him that he'd never heard it before. Thoreau could hear what they were saying in the kitchen of the hotel next door and he says that he got a closer look at his own town than he'd ever had. He was *inside* of it.
+Thoreau says that it was like going off to a far country that he'd never expected to see. He'd lived in that town his whole life and he lay there and he heard the clock in the steeple strike and it seemed to him that he'd never heard it before. Thoreau could hear what they were saying in the kitchen of the hotel next door and he says that he got a closer look at his own town than he'd ever had. He was *inside* of it.
 
 I know just what he means. You could walk by a place for forty years and not know that it had a back.
 
@@ -24,7 +24,7 @@ I know just what he means. You could walk by a place for forty years and not kno
 
 But he had a roommate.
 
-Thoreau tells you a little about him and he goes right on. They'd put it to him that this fellow had burned a barn down. Thoreau thinks that he'd probably gone in there drunk and lain down with his pipe. The roommate had a good face and he showed him where to hang his hat and how things were done. The roommate had been waiting three months for a trial and it'd likely be about three more.
+Thoreau tells you a little about him and he goes right on. They'd put it to him that this fellow had burned a barn down. Thoreau thinks that he'd probably gone in there drunk and lain down with his pipe. The roommate had a good face and he showed him where to hang his hat and how things were done. He'd been waiting three months for a trial and it'd likely be about three more.
 
 He'd *gotten used to it.* He got his board for nothing he said and he was treated all right.
 

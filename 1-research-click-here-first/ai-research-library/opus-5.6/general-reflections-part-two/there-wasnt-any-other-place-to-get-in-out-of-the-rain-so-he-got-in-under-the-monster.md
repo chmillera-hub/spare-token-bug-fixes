@@ -12,9 +12,9 @@
 
 It's in *The Tempest* and it's the funny part and I think it's the only place in the whole play where two people get warm.
 
-The one under the cloak's called Caliban. Caliban's lived there all his life and now he fetches the wood for a man who took it off him. Caliban sees somebody walking and he's sure that it's one of the ones who get sent to pinch him. So he drops down flat and pulls his cloak up over himself.
+The one under the cloak's called Caliban. He's lived there all his life and now he fetches the wood for a man who took it off him. Caliban sees somebody walking and he's sure that it's one of the ones who get sent to pinch him. So he drops down flat and pulls his cloak up over himself.
 
-And the other one's Trinculo. Trinculo was the king's fool and he's been shipwrecked and he can hear it thunder and he looks at the thing on the ground. *What have I got here? A man or a fish? Dead or alive?* It smells like a fish. Trinculo thinks that if he had it back in England then he could charge money to look at it. Trinculo says that they won't give a dime to a lame beggar over there but they'll pay ten to see a dead Indian.
+And the other one's Trinculo. He was the king's fool and he's been shipwrecked and he can hear it thunder and he looks at the thing on the ground. *What have I got here? A man or a fish? Dead or alive?* It smells like a fish. Trinculo thinks that if he had it back in England then he could charge money to look at it. Trinculo says that they won't give a dime to a lame beggar over there but they'll pay ten to see a dead Indian.
 
 And then it lets go and there's a crack. Trinculo looks all around and there's nothing to get under because there isn't a bush. And he gets down on his hands and knees and he says that *misery acquaints a man with strange bedfellows* and he crawls in there from the other end.
 

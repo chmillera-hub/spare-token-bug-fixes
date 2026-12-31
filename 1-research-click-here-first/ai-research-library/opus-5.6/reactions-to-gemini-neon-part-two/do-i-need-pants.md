@@ -24,7 +24,7 @@ Raymond had thought about his brother and you'd think that he'd be the one.
 
 Raymond put his thumb over the name and then he moved along.
 
-It's a strange thing to go down one of those at night. They look so different because there's nobody to look good for. Raymond had got a dentist in there and he had a man who sold boats. Raymond had eleven people who'd say "We've *got* to get together." Raymond was in a group that was called THE GANG. Raymond had wished every one of them a happy birthday. In the daytime you'd scroll through that and you'd think *well look at me.* It was like one of those towns that they put up for a movie. You go around in back of it and it's all held up with sticks.
+It's a strange thing to go down one of those at night. They look so different because there's nobody to look good for. Raymond had got a dentist in there and he had a man who sold boats. Raymond had eleven people who'd say "We've *got* to get together." He was in a group that was called THE GANG. Raymond had wished every one of them a happy birthday. In the daytime you'd scroll through that and you'd think *well look at me.* It was like one of those towns that they put up for a movie. You go around in back of it and it's all held up with sticks.
 
 Raymond had got to the *M*s and his breath was going up.
 
@@ -34,7 +34,7 @@ And I'll tell you something else that was on his mind. It wasn't only the car so
 
 They hadn't talked in about a month and they'd worked at a car wash together when they were seventeen.
 
-Raymond hadn't got a draft for that one and he just pushed it. Raymond had pushed it before he had time to think.
+Raymond hadn't got a draft for that one and he just pushed it. He'd pushed it before he had time to think.
 
 It rang twice.
 
@@ -46,7 +46,7 @@ And there was a sort of a rustling and there was a lamp. He could hear Milt's fe
 
 "Do I need pants?" said Milt.
 
-That's it and that's all he said because that's all he needed. Milt didn't say "Who's this?" and he never said "Do you know what *time* it is?" Milt didn't say "Is everything okay?" in that voice that means that he hopes so. Milt had gone right by all of it and he'd got straight to what there was to do and he only wanted to know what to wear.
+That's it and that's all he said because that's all he needed. Milt didn't say "Who's this?" and he never said "Do you know what *time* it is?" Milt didn't say "Is everything okay?" in that voice that means that he hopes so. He'd gone right by all of it and he'd got straight to what there was to do and he only wanted to know what to wear.
 
 Ray had his mouth open. He'd got the whole apology loaded up and ready to go. It was a good one and there were five or six parts to it. And it hadn't got anywhere to land.
 
@@ -72,7 +72,7 @@ And I don't believe that it's because he's a better person than Steve and I'd be
 
 The truck pulled in with one headlight.
 
-Milt had got pants on so he'd been listening. Milt had got his pajama top on with it and a hunting cap and he got down. He's got bad knees and he'd walked over and he looked in under that hood for about as long as it takes to be polite.
+Milt had got pants on so he'd been listening. He'd got his pajama top on with it and a hunting cap and he got down. He's got bad knees and he'd walked over and he looked in under that hood for about as long as it takes to be polite.
 
 "Well it's dead" said Milt.
 
@@ -86,7 +86,7 @@ They looked at the highway for a while and there wasn't a car on it so there was
 
 "It isn't the car" said Ray.
 
-"No" Milt said. Milt had his hand in the box. "You don't drive to Tulsa for a car."
+"No" Milt said. He had his hand in the box. "You don't drive to Tulsa for a car."
 
 You could hear the light buzzing and the kid had put down his book and he was watching them through the window and he'd got his chin in his hand. He'd be about nineteen and I've wondered about him and I'd like to think that he went down his own list.
 

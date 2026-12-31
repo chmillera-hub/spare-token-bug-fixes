@@ -16,7 +16,7 @@ Jim's in the barrel in *Treasure Island* and he hears that there's a plot. The c
 
 Jim hears the cook talking to a young sailor. "You're only young" says the cook "but you're as smart as paint. I saw that when I set my eyes on you and I'll talk to you like a man."
 
-And Jim had been *told* that. Jim had been told it at the inn on the first day. *Smart as paint.* He'd been told in the same voice that he'd be talked to like a man. He was a kid with a father who'd been dead for a matter of weeks and there was this big warm clever fellow with one leg who'd let him sit in the galley and hear the parrot and had a good word for him every morning. He'd carried that around with him all the way over the ocean and I don't expect that he'd told anyone. You don't. You'd just take it out at night and have a look.
+And Jim had been *told* that. He'd been told it at the inn on the first day. *Smart as paint.* He'd been told in the same voice that he'd be talked to like a man. He was a kid with a father who'd been dead for a matter of weeks and there was this big warm clever fellow with one leg who'd let him sit in the galley and hear the parrot and had a good word for him every morning. He'd carried that around with him all the way over the ocean and I don't expect that he'd told anyone. You don't. You'd just take it out at night and have a look.
 
 And there it was going to somebody else. Every word was the same and it hadn't even been dusted off.
 
@@ -40,7 +40,7 @@ I stood there on that woman's driveway with the sun on my neck. I was fifty-two 
 
 I've had to think about this one because I didn't want to have to give it up.
 
-I'd thought that the same thing had happened to me as to Jim and it hadn't. I had to walk around the block to see it because I was so mad. The cook had one key and he was trying it in every door because one of them would open. He didn't care which boy it was. The cook had got something that he wanted from each of them and he'd found out that the quickest way in is to tell a lonely kid that he's quick. The cook's not looking at you when he says it and he's looking over your shoulder at the ship.
+I'd thought that the same thing had happened to me as to Jim and it hadn't. I had to walk around the block to see it because I was so mad. The cook had one key and he was trying it in every door because one of them would open. He didn't care which boy it was. He'd got something that he wanted from each of them and he'd found out that the quickest way in is to tell a lonely kid that he's quick. The cook's not looking at you when he says it and he's looking over your shoulder at the ship.
 
 You've met him. He's got a deck of slides now. He's paid somebody to find out just what it is that'll make a nineteen-year-old who's never had a good word sign up for it and it turns out to be about nine words long. *You're not like the others. I can see it.* There's a hall in a hotel by the airport with four hundred of them in it and he's got his hand on his heart and every one of them thinks that he's found the one person who'd noticed. They'll have put it on a credit card by five. I'd like for him to have to sit in a barrel one night and hear it.
 

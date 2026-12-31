@@ -8,7 +8,7 @@
 
 ## The list:
 
-Their boy's name is Neil and he's forty-four and he lives fifty minutes away. Neil's got the kids and he's got a job where they can call him at supper and he's a good boy. If you ask him why he doesn't get over there more then he'll tell you that he's *meaning* to.
+Their boy's name is Neil and he's forty-four and he lives fifty minutes away. He's got the kids and he's got a job where they can call him at supper and he's a good boy. If you ask him why he doesn't get over there more then he'll tell you that he's *meaning* to.
 
 But if something's broken then he's there and he'll be there by ten with his box.
 

@@ -12,7 +12,7 @@
 
 June was nineteen days old and she'd got one eyebrow.
 
-And everybody wanted to know and that's how it is with a baby. Russell would get home and he'd hang up his coat and the phone would be going because there were two grandmothers and an aunt and a man he used to work with. "What did she *do?*" they'd say. So he'd tell them. June had looked at the lamp and she'd held on to his thumb. June had slept for three hours with her behind up in the air and she'd made a noise like a door.
+And everybody wanted to know and that's how it is with a baby. Russell would get home and he'd hang up his coat and the phone would be going because there were two grandmothers and an aunt and a man he used to work with. "What did she *do?*" they'd say. So he'd tell them. June had looked at the lamp and she'd held on to his thumb. She'd slept for three hours with her behind up in the air and she'd made a noise like a door.
 
 "Oh!" they'd say. You could hear them sit down since they'd want to give it their whole mind. "Oh the *lamb.*"
 
@@ -28,7 +28,7 @@ Russell hadn't told anybody and he'd tell them when he had something to say.
 
 So he'd sit out there with the heater on. Russell had got a pad and he would write down the things that he'd done that day because he'd always kept a list. On Monday it had said *called four places.* And on Tuesday it was two and on Thursday he had written *Thursday.*
 
-Russell had looked at that pad for a long time. Russell had got a feeling in his chest like when you've gone up to the counter and you've put your hand in your pocket.
+Russell had looked at that pad for a long time. He'd got a feeling in his chest like when you've gone up to the counter and you've put your hand in your pocket.
 
 *What are you even for* he'd thought.
 
@@ -46,11 +46,11 @@ They'll say that everyone's got to pull his weight and they'll say it about the 
 
 ## Four in the morning:
 
-June was up. June had been fed and she'd been changed and she only wanted somebody.
+June was up. She'd been fed and she'd been changed and she only wanted somebody.
 
-Russell had her on his chest in the big chair because his wife hadn't slept since Sunday. It was pitch dark and the furnace was running. June weighed about what a good roast weighs. June had got her ear right over his heart and she had quit fussing.
+Russell had her on his chest in the big chair because his wife hadn't slept since Sunday. It was pitch dark and the furnace was running. June weighed about what a good roast weighs. She'd got her ear right over his heart and she had quit fussing.
 
-"What have you got for me?" Russell whispered to her. Russell was only fooling.
+"What have you got for me?" Russell whispered to her. He was only fooling.
 
 June hadn't got anything and she'd got nothing at all. June hadn't done a lick of work since she got here and she'd cost them four hundred dollars and she'd ruined the sofa. June couldn't hold up her own head. And he'd have walked through a wall for her.
 

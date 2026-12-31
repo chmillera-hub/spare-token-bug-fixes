@@ -10,7 +10,7 @@
 
 I want to talk about the five.
 
-It's because you can tell more about a country from those than you could from the flag. I'll call her Corinne. Corinne stood in a store and she held one up to the light. Corinne was thinking about people so she saw them. There was a tall one leaning on the counter with his sleeves rolled up and there was somebody laughing so much that she'd have to set hers down. So she bought the whole box and she carried it up three flights. She washed them and dried them and lined them up.
+It's because you can tell more about a country from those than you could from the flag. I'll call her Corinne. Corinne stood in a store and she held one up to the light. She was thinking about people so she saw them. There was a tall one leaning on the counter with his sleeves rolled up and there was somebody laughing so much that she'd have to set hers down. So she bought the whole box and she carried it up three flights. She washed them and dried them and lined them up.
 
 And she's been drinking out of the one on the end for four years.
 

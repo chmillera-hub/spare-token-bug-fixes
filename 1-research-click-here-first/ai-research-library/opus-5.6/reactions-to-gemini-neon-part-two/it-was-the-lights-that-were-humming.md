@@ -34,11 +34,11 @@ It'd been going the whole time and it had been going for nineteen years.
 
 Dolores went and she threw the big switch.
 
-It went off and it was gray in there from the front windows. Dolores cut the music off and she shut down the coolers for a minute. Dolores had turned off the thing that says *Unexpected item.* And it got quiet. It kept on getting quieter and it went down like an elevator.
+It went off and it was gray in there from the front windows. Dolores cut the music off and she shut down the coolers for a minute. She'd turned off the thing that says *Unexpected item.* And it got quiet. It kept on getting quieter and it went down like an elevator.
 
 And something in Dolores let go.
 
-It was in the back of her neck and it was right up under her skull where it'd always been and she'd got pills for it. Her shoulders dropped about two inches. Dolores had stood there in the cereal with her mouth open. Dolores had thought for nineteen years that it was *her.* She'd thought that she was just a tense sort of a person. Her husband used to say to her "What are you so mad about?" when she walked in at night and she never could tell him because she wasn't mad about a thing. Dolores had only been holding something up all day and she hadn't known that she could put it down.
+It was in the back of her neck and it was right up under her skull where it'd always been and she'd got pills for it. Her shoulders dropped about two inches. Dolores had stood there in the cereal with her mouth open. She'd thought for nineteen years that it was *her.* She'd thought that she was just a tense sort of a person. Her husband used to say to her "What are you so mad about?" when she walked in at night and she never could tell him because she wasn't mad about a thing. Dolores had only been holding something up all day and she hadn't known that she could put it down.
 
 "Oh" said Dolores to the cornflakes.
 

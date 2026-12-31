@@ -1,6 +1,6 @@
 # He'd got everything on but the shirt
 
-**Emotional energy:** *There's a big noisy show going on out on the grass for a princess. Two of the actors have got into a row and they're supposed to settle it by taking off their coats. One's got his off already. Costard's down to his undershirt and he's hopping.*
+**Emotional energy:** *There's a big noisy show going on out on the grass for a princess. Two of the actors have got into a row and they're supposed to settle it by taking off their coats. One's got his off already. He's down to his undershirt and he's hopping.*
 
 *The other one's a Spaniard with a splendid mustache and a coat that's got about four pounds of braid on it. He won't.*
 
@@ -46,7 +46,7 @@ And there's a fellow standing right there on their own grass who's been doing it
 
 That's a trick that they've never got tired of up there. If a rich man goes without his supper then there's a book in it. He'll get up on a stage and tell you how clear it had made him. They've got a place in the desert now where you'd pay four thousand dollars to sleep on the ground and be given a bowl of rice. You could do it for nothing under the bridge at Fourth. Only it wouldn't be the same. They wouldn't clap because they'd be too busy sending somebody around to move you along.
 
-And they won't look under the coat because they're the ones who'd have to see to it. The king could've fixed that in about a minute. The king's got a chest with forty shirts in it. He'd only have to say "Go and get him one of mine." I read the rest of it over twice to see if he does.
+And they won't look under the coat because they're the ones who'd have to see to it. The king could've fixed that in about a minute. He's got a chest with forty shirts in it. He'd only have to say "Go and get him one of mine." I read the rest of it over twice to see if he does.
 
 ## The dishrag:
 
@@ -60,7 +60,7 @@ And look at what he'd got on instead and he'd got a dishrag. I'd guess that it w
 
 Armado's going to go and be a farmer for her. It's in there at the end and he'd vowed it. Three years he'd said behind a plow. The lords had only got to wait for their girls for one and they'd complained.
 
-I ran into Yvette and it'd be six or seven years ago at a funeral. Yvette had got gray and she had a good plain coat on. The two of us had stood there with the little sandwiches and I'd been trying to think of how to say it since I was nine.
+I ran into Yvette and it'd be six or seven years ago at a funeral. She'd got gray and she had a good plain coat on. The two of us had stood there with the little sandwiches and I'd been trying to think of how to say it since I was nine.
 
 "How's your uncle?" I said.
 

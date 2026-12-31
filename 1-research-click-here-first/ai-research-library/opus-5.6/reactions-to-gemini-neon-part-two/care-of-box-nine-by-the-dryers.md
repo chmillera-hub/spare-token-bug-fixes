@@ -56,7 +56,7 @@ It wasn't a window one. It was small and it was yellow and it had a real stamp o
 
 "That's Denise" said Reginald.
 
-He'd sat down on the floor right there with his back up against number six where it was going around. Reginald had told Dolores one time that he'd got a sister. She'd put him out in 2011 and he said that he'd have done the same. Reginald had wrote to her the week that he'd got the box. Reginald hadn't asked her for a thing. Reginald had only wanted to try it. He'd wanted to see how it looked with an address up in the corner so he'd put *Reginald Coombs, Box 9, by the dryers.*
+He'd sat down on the floor right there with his back up against number six where it was going around. Reginald had told Dolores one time that he'd got a sister. She'd put him out in 2011 and he said that he'd have done the same. He'd wrote to her the week that he'd got the box. Reginald hadn't asked her for a thing. He'd only wanted to try it. He'd wanted to see how it looked with an address up in the corner so he'd put *Reginald Coombs, Box 9, by the dryers.*
 
 Reginald couldn't get it open and his hands were going. Dolores had put down the pillowcase and she'd got down there on the linoleum on her bad knees and she'd held the one end of it for him and he'd torn along the top.
 

@@ -88,7 +88,7 @@ He pushed out the stool next to him with his foot.
 
 "Well sit down then" said Boyd. "I'll get the coffee."
 
-And he did. Boyd went around in back there with his big boots on and he didn't know where a thing was. Boyd had the pot in one hand and he went down the whole counter filling people up and he spilled it on every one.
+And he did. Boyd went around in back there with his big boots on and he didn't know where a thing was. He had the pot in one hand and he went down the whole counter filling people up and he spilled it on every one.
 
 He was terrible at it.
 

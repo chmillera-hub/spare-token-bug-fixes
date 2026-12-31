@@ -16,7 +16,7 @@
 
 It's in *Les Misérables* and it's over so fast that you'd turn the page before your heart had caught up.
 
-Javert's the policeman. Javert's been after that man for years and he's got him and he's got the whole hall full of men and he'd have turned over a bed to look for him. But he'd never doubt a nun because he thinks that there's only one door on her and it only opens to let the truth go by. And he knows *this* one. Everybody does and she's famous for it and she'd never so much as told somebody that she liked her hat.
+Javert's the policeman. He's been after that man for years and he's got him and he's got the whole hall full of men and he'd have turned over a bed to look for him. But he'd never doubt a nun because he thinks that there's only one door on her and it only opens to let the truth go by. And he knows *this* one. Everybody does and she's famous for it and she'd never so much as told somebody that she liked her hat.
 
 He's so sorry to trouble her and he asks her one more. Has she seen a man tonight?
 
@@ -30,7 +30,7 @@ I've read that to people and they'll cheer. They'd do that in a church.
 
 You'd have to go back to see what she'd paid for it and most people don't.
 
-Sister Simplice had taken that name on purpose. She'd got it from an old saint who'd got asked where she was born and it'd have saved her to say the wrong town and she wouldn't. Sister Simplice had died over *one town.* So that's who she'd picked out to be like and she'd thought that there's no such thing as a little one. If you'd told somebody that you were fine when you weren't then you'd shaken hands with the Devil on it and you'd given him the whole arm.
+Sister Simplice had taken that name on purpose. She'd got it from an old saint who'd got asked where she was born and it'd have saved her to say the wrong town and she wouldn't. She'd died over *one town.* So that's who she'd picked out to be like and she'd thought that there's no such thing as a little one. If you'd told somebody that you were fine when you weren't then you'd shaken hands with the Devil on it and you'd given him the whole arm.
 
 It was all she had and she didn't own a spoon and she'd given up sugar and she had given up getting letters because she'd liked them too much. She'd got one thing in the entire world that was her own and it was that nobody could ever say that she'd said what wasn't so. She'd kept it as clean as a plate and she'd been keeping it for about forty years. Sister Simplice was going to hand it to God.
 

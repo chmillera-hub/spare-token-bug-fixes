@@ -82,7 +82,7 @@ He'd looked at it and he was wiping his eyes with the back of his wrist. It'd be
 
 I'd asked her why it's got to be like that and I'm a slow sort of a person.
 
-"You know what it costs them if everybody gets it right?" said Yolande. Yolande was sharpening something. "There's four thousand people who could have it and there's six hundred places. They can't say that out loud because somebody'd get mad. So there's box nine. And three thousand of them go home with it in a bag and they think that it was *them.*" Yolande blew on the point. "It isn't a form. It's a fence."
+"You know what it costs them if everybody gets it right?" said Yolande. She was sharpening something. "There's four thousand people who could have it and there's six hundred places. They can't say that out loud because somebody'd get mad. So there's box nine. And three thousand of them go home with it in a bag and they think that it was *them.*" Yolande blew on the point. "It isn't a form. It's a fence."
 
 And I guess that there's somebody who's paid to keep that fence up and he's got a nice house with no form on it. They gave him his with a phone call. He gets some back every year for having it and I looked up how much that comes to for all of the people like that and it's more than for all of the ones with a bag. They don't ask him who was on the couch because he isn't the kind that you ask.
 

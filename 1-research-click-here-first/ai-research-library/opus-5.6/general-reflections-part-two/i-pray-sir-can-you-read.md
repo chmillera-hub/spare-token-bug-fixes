@@ -10,7 +10,7 @@
 
 He hasn't got a name himself. It says *Servant* in the book. It's in *Romeo and Juliet* and it's in the first act and he's only there for about a page.
 
-Old Capulet's having a party. Capulet had handed the fellow a list and told him to go all around the town and find the people on it. And then he'd gone in to see about something and he'd never asked. I don't think that it had crossed his mind. Capulet had got a man who'd been in his house for years and carried his wood and he had stood there and held out a page of writing to him like you'd hold out a hat.
+Old Capulet's having a party. He'd handed the fellow a list and told him to go all around the town and find the people on it. And then he'd gone in to see about something and he'd never asked. I don't think that it had crossed his mind. Capulet had got a man who'd been in his house for years and carried his wood and he had stood there and held out a page of writing to him like you'd hold out a hat.
 
 The man had taken it. He'd said "Yes sir." You would.
 

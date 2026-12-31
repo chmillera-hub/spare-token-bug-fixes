@@ -20,7 +20,7 @@ And this one had a key ring and a bus pass and eleven dollars. His name was Leon
 
 "So that's that" I said.
 
-"Well" said Harriet. Harriet had got her pencil and she put a little line under the one word.
+"Well" said Harriet. She'd got her pencil and she put a little line under the one word.
 
 It was *known.*
 
@@ -42,7 +42,7 @@ Harriet used the first one on the bus company.
 
 You wouldn't think of that. But she'd noticed that the pass was worn right through on the one side from getting pulled out. So he went someplace. They'd told her that it was the 14 and it was every day but Sunday at ten past nine.
 
-So she rode it. It isn't in her job. Harriet did it on her own time because she'd got to where she couldn't sleep. Harriet had sat up in front by the driver with the picture in her lap that they'd taken off of his card. "Oh that's Len!" said the driver. The driver had looked so glad and then he looked at her. "He sits right there. Is he sick?"
+So she rode it. It isn't in her job. Harriet did it on her own time because she'd got to where she couldn't sleep. She'd sat up in front by the driver with the picture in her lap that they'd taken off of his card. "Oh that's Len!" said the driver. The driver had looked so glad and then he looked at her. "He sits right there. Is he sick?"
 
 Leonard had got off at the library and he'd do the crossword and he'd do it in pencil and rub it out so that the next person could have it. The girl at the desk never knew who that was. She'd started to cry because she'd been finding that done for eleven years and it'd got little eraser crumbs on it.
 
@@ -58,7 +58,7 @@ And there was a dog.
 
 Harriet had showed it to me on the thirtieth day. It wasn't thin any more.
 
-Harriet had drawn it like the one with the numbers and she'd put him in the middle with a circle on him. And there were lines. Harriet had run out of room and she had to tape on another sheet. There was the 14 and there was the soup and there was the baby and there was the dog. There were lines from some of those over to each other because it turned out that the driver got his hair cut there. It took two sheets because there were twenty-six people on it.
+Harriet had drawn it like the one with the numbers and she'd put him in the middle with a circle on him. And there were lines. She'd run out of room and she had to tape on another sheet. There was the 14 and there was the soup and there was the baby and there was the dog. There were lines from some of those over to each other because it turned out that the driver got his hair cut there. It took two sheets because there were twenty-six people on it.
 
 "Every one of them told me that he didn't have anybody" said Harriet.
 

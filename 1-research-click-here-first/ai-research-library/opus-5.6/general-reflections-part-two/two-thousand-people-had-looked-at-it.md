@@ -2,11 +2,11 @@
 
 **Emotional energy:** *A kitchen at ten past two in the morning with only the light on over the stove. There's a jar on the counter.*
 
-*A woman named Lorraine's got her left arm up in a sling because of an operation. Lorraine's got her right one around the jar.*
+*A woman named Lorraine's got her left arm up in a sling because of an operation. She's got her right one around the jar.*
 
 *It's peaches. She's been at it for half an hour.*
 
-*Lorraine's put it between her knees. Lorraine's put it in a drawer and leaned on the drawer. She's crying some.*
+*Lorraine's put it between her knees. She's put it in a drawer and leaned on the drawer. She's crying some.*
 
 ## What she typed:
 

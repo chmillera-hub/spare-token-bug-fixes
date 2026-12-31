@@ -48,7 +48,7 @@ Estelle had shut her eyes and she was moving her fingers.
 
 "Like the bark on a tree" said Estelle "and he was warm."
 
-And Benny had got a lump in his throat like a baseball. Benny was sixty-three years old and he'd never heard that and he'd heard about Moe and the chair maybe four hundred times. But nobody'd ever told him that his father was a man who'd be scared of something and say so or that she was a girl who would walk right up.
+And Benny had got a lump in his throat like a baseball. He was sixty-three years old and he'd never heard that and he'd heard about Moe and the chair maybe four hundred times. But nobody'd ever told him that his father was a man who'd be scared of something and say so or that she was a girl who would walk right up.
 
 ## In the car:
 
@@ -78,13 +78,13 @@ They don't get asked about that in those places because they'll get asked what d
 
 Judith had gone in by herself and it was raining for real.
 
-Judith had got the clean socks and she'd sat down on the bed. Judith was holding on to her purse with both of her hands and she'd had a talk with herself in the elevator.
+Judith had got the clean socks and she'd sat down on the bed. She was holding on to her purse with both of her hands and she'd had a talk with herself in the elevator.
 
 Estelle had got as far as the band.
 
-"And then" said Estelle. Estelle had stopped and she'd looked at her daughter out of the side of her eye. She was ninety-one and she couldn't have told you what she'd had for lunch and she *knew.* She knew just who that was. That was the one who yanks on your coat. "And then it was late" she said "and everybody went home."
+"And then" said Estelle. She'd stopped and she'd looked at her daughter out of the side of her eye. She was ninety-one and she couldn't have told you what she'd had for lunch and she *knew.* She knew just who that was. That was the one who yanks on your coat. "And then it was late" she said "and everybody went home."
 
-And it had gone through Judith like a cold wind because she knew who'd taught her that. Judith had done that and she'd got her mother to put it away.
+And it had gone through Judith like a cold wind because she knew who'd taught her that. She'd done that and she'd got her mother to put it away.
 
 "Mama" said Judith. It was about the size of a pin. "Who took care of the elephant?"
 
@@ -106,7 +106,7 @@ It was in with some tax things. They found a picture that neither one of them ha
 
 It's gray and it goes up out of the top of the picture.
 
-Judith had looked at that for about five minutes. Judith had got her glasses on and then she took them off and she'd got out a magnifying glass and she's a historian so she knows how to look at a thing.
+Judith had looked at that for about five minutes. She'd got her glasses on and then she took them off and she'd got out a magnifying glass and she's a historian so she knows how to look at a thing.
 
 "Well?" said Benny.
 

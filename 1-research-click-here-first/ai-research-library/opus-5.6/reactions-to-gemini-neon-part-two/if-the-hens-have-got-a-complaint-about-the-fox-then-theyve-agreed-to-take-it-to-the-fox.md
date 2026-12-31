@@ -50,7 +50,7 @@ The white hen had got to pay two hundred dollars to be let start and she'd told 
 
 You'll have signed one of those because there's hardly any getting out of it and I'd be surprised if you'd got through this week without it.
 
-I went home and had a look because the essay that this goes with had got me worried. I'd signed it to get a phone. I'd signed it to open a savings account and I'd signed it for my knee. My niece had put her name to one so that she could stand behind a counter and sell pretzels. My niece's seventeen. It said that if the man who ran the place ever did anything to her then she'd have to tell it to somebody in a room and not to a judge and that she wasn't to tell the other girls. She'd thought that it was to do with the uniform.
+I went home and had a look because the essay that this goes with had got me worried. I'd signed it to get a phone. I'd signed it to open a savings account and I'd signed it for my knee. My niece had put her name to one so that she could stand behind a counter and sell pretzels. She's seventeen. It said that if the man who ran the place ever did anything to her then she'd have to tell it to somebody in a room and not to a judge and that she wasn't to tell the other girls. She'd thought that it was to do with the uniform.
 
 It isn't that anybody'd *hidden* it. They'll say that. It's right there and it's between the bit about parking and the bit about what to do with your lanyard. It's only that they know just how tired you are by page thirty because they've tested it.
 

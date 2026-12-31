@@ -10,7 +10,7 @@
 
 It was a mistake at the pound and I'd love to say that somebody'd planned it.
 
-Arthur had gone in there for company. Arthur had told the girl that he didn't mind what sort. He'd put his hand down through the wire and there was a lot of barking and jumping and one of them hadn't done any of that. It had only leaned. It'd put its whole side up against the wire where his hand was and stayed there. "This one" he'd said.
+Arthur had gone in there for company. He'd told the girl that he didn't mind what sort. He'd put his hand down through the wire and there was a lot of barking and jumping and one of them hadn't done any of that. It had only leaned. It'd put its whole side up against the wire where his hand was and stayed there. "This one" he'd said.
 
 And she'd meant to tell him and she'd got a phone call. Arthur was all of the way home on the bus before he'd worked it out and he'd said "Sit" about forty times.
 

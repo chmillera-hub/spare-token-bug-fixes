@@ -18,7 +18,7 @@ One evening he walks into the kitchen and there's a whole flock of girls in it p
 
 It was the sleeves. All of the others had them puffed out at the shoulder like a pair of balloons and Anne's went straight down.
 
-His sister dresses her so that she won't be vain. Everybody in the house knew that Anne had wanted them since the summer because she'd said so once and she'd been told not to be silly and she'd never brought it up again. Matthew hadn't known. Matthew had never looked at a sleeve in his life. He'd only looked at *her* and he'd seen that there was something that the others had got and she hadn't and it had taken him until then to find out where it was.
+His sister dresses her so that she won't be vain. Everybody in the house knew that Anne had wanted them since the summer because she'd said so once and she'd been told not to be silly and she'd never brought it up again. Matthew hadn't known. He'd never looked at a sleeve in his life. He'd only looked at *her* and he'd seen that there was something that the others had got and she hadn't and it had taken him until then to find out where it was.
 
 ## In the store:
 
@@ -38,7 +38,7 @@ She's counting out the change. He's got one more try in him and you can see him 
 
 "Oh well now. Brown" he says.
 
-Matthew bought twenty pounds of it. Matthew had got halfway home before he was himself again and he hid the rake in the tool house because there wasn't anything that you could say about a rake.
+Matthew bought twenty pounds of it. He'd got halfway home before he was himself again and he hid the rake in the tool house because there wasn't anything that you could say about a rake.
 
 I've laughed at that until I had to put the book down. And then I thought about it on the bus and it wasn't funny at all.
 
@@ -50,7 +50,7 @@ I've known a man drive two hundred miles to tell his brother that he was sorry a
 
 It's all sugar and it's what gets put on the counter when the word won't go.
 
-And whoever's on the other side has only got what's in front of them. They've got a rake in December. The young lady with the bangles went home and said that he was *entirely crazy* and what else was she going to say? The young lady had no way of knowing that she'd just watched the bravest thing that was done on that island all year.
+And whoever's on the other side has only got what's in front of them. They've got a rake in December. The young lady with the bangles went home and said that he was *entirely crazy* and what else was she going to say? She had no way of knowing that she'd just watched the bravest thing that was done on that island all year.
 
 If somebody's always giving you something that you never asked for then I'd have a look at it. I'd turn it over. There might be a word stuck to the bottom.
 

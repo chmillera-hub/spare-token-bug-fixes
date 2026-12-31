@@ -24,7 +24,7 @@ You'll know the feeling and you did something once and there was a year when you
 
 It was a long time before I'd read the bit just in front of that.
 
-It's a *trick.* I'd gone straight past it and the generals have got a problem and it's that Achilles won't fight any more. Achilles's sulking or he's in love or he's just had enough and it's losing them the war and the generals have tried asking. So Ulysses has worked out a plan. "Everybody walk by his tent" he tells them "and look at him as if you didn't know him." There were to be no hellos. Ulysses would stop behind with a book and when Achilles was good and frightened then he'd have a talk with him.
+It's a *trick.* I'd gone straight past it and the generals have got a problem and it's that Achilles won't fight any more. He's sulking or he's in love or he's just had enough and it's losing them the war and the generals have tried asking. So Ulysses has worked out a plan. "Everybody walk by his tent" he tells them "and look at him as if you didn't know him." There were to be no hellos. Ulysses would stop behind with a book and when Achilles was good and frightened then he'd have a talk with him.
 
 So it was all got up and he'd wound the whole camp like a clock because they needed him back by the weekend. Nobody'd forgotten Achilles and the generals couldn't sleep at night for thinking about Achilles.
 
@@ -34,7 +34,7 @@ It's a very great speech and it's true about a good deal. But I'd had it framed 
 
 I've had that speech and I'd be surprised if you haven't.
 
-Managers don't do it in verse. "What have you done for me *lately?*" is how it's put or it's on a poster with an eagle. There was a man at a place where I sold carpets who'd rub the board clean on the first of every month and he used to do it slowly so that you'd watch. A fellow there called Lennart had sold more than anybody in the history of the firm. Lennart had a bad March because his wife was dying and he'd walked in on the first of April and there was the clean board. The other men had been told to be a bit cool with him. It was thought that it'd give him some *hunger.*
+Managers don't do it in verse. "What have you done for me *lately?*" is how it's put or it's on a poster with an eagle. There was a man at a place where I sold carpets who'd rub the board clean on the first of every month and he used to do it slowly so that you'd watch. A fellow there called Lennart had sold more than anybody in the history of the firm. He had a bad March because his wife was dying and he'd walked in on the first of April and there was the clean board. The other men had been told to be a bit cool with him. It was thought that it'd give him some *hunger.*
 
 It works and that's what's so horrible. Lennart had sold eleven rolls that week with his eyes like two holes.
 

@@ -68,7 +68,7 @@ You'd turn your head and it's only a couple of inches. He'd had to teach it to e
 
 She gave him the keys and she'd have given them to anybody.
 
-Mr. Fenn took the stairs since the elevator would've stopped at four. He'd never gone down stairs like that. Mr. Fenn was sixty-nine. Mr. Fenn was saying "Oh Lord oh Lord oh Lord" the entire way. Mr. Fenn had left it there for close to an hour. Anybody could have seen it.
+Mr. Fenn took the stairs since the elevator would've stopped at four. He'd never gone down stairs like that. Mr. Fenn was sixty-nine. He was saying "Oh Lord oh Lord oh Lord" the entire way. Mr. Fenn had left it there for close to an hour. Anybody could have seen it.
 
 There it was. It was up under the wiper with his nice dark printing on.
 
@@ -80,13 +80,13 @@ And he saw that there was another one. It was on the other side and it was on th
 
 Mr. Fenn took that one too because she'd had enough.
 
-Mr. Fenn got in and there was a car seat in the back with some crackers in it. Mr. Fenn had adjusted the mirrors because you've got to. And then he turned his head all the way around and he looked since there was a child's seat in it. Mr. Fenn backed that little car up and he put it between the lines as if there'd been an egg on the roof.
+Mr. Fenn got in and there was a car seat in the back with some crackers in it. He'd adjusted the mirrors because you've got to. And then he turned his head all the way around and he looked since there was a child's seat in it. Mr. Fenn backed that little car up and he put it between the lines as if there'd been an egg on the roof.
 
 She was in the same chair when he got back and she had stood up. There was a doctor there in a green hat and he was nodding and he was *smiling.* She'd got both of her hands up over her nose.
 
 "He's asking for his frog" she said to Mr. Fenn.
 
-Mr. Fenn held it out to her and he couldn't say anything. Mr. Fenn had still got some of it in his cheek.
+Mr. Fenn held it out to her and he couldn't say anything. He'd still got some of it in his cheek.
 
 ## Where the facts are from:
 

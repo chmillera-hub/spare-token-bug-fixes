@@ -76,7 +76,7 @@ He'd stopped and he'd got it all loaded up.
 
 Nobody moved. You could hear the refrigerator. He'd got the whole of the back door open to him with the sun on the grass and a bicycle. Teddy had never been let go of like that in the middle and he didn't know what to do with his arms.
 
-He went. I'd like to be able to tell you that he didn't but he was out of there like a shot. His mother and I heard the bicycle go down the drive. His mother had put her head down on her knees. "Well *that's* torn it" she said.
+He went. I'd like to be able to tell you that he didn't but he was out of there like a shot. His mother and I heard the bicycle go down the drive. She'd put her head down on her knees. "Well *that's* torn it" she said.
 
 Teddy was gone for about a quarter of an hour.
 

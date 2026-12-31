@@ -72,7 +72,7 @@ And there's a board that wrote that letter in an afternoon and I'd bet they had 
 
 Jolene brought one with her to the hospital in her purse and she'd got a spoon in there as well.
 
-Ruth was sitting up with her hair combed. Ruth had got her handbag under the covers with her. "Did you turn the water off?" she said. "Did you check the back door? Did you do it twice?"
+Ruth was sitting up with her hair combed. She'd got her handbag under the covers with her. "Did you turn the water off?" she said. "Did you check the back door? Did you do it twice?"
 
 "I did it twice" said Jolene.
 

@@ -12,7 +12,7 @@
 
 I'd picked the neat one because I've got eyes.
 
-Percival's ten and he'd been waiting on somebody all day. Percival had took the messy one off of the sill and he'd gone *click click click click click.* It was done. I'd hardly got my glasses on. Every side was all one color.
+Percival's ten and he'd been waiting on somebody all day. He'd took the messy one off of the sill and he'd gone *click click click click click.* It was done. I'd hardly got my glasses on. Every side was all one color.
 
 "It was only five" said Percival.
 

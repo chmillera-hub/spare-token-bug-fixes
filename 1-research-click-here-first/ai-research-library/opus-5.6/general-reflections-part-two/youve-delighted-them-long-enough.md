@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A big house with every candle lit. The supper's been cleared and somebody's said that it'd be nice to have a song.*
 
-*Four sisters have looked at each other. The one in the middle's stood up already. She's got her music with her. Mary's had it with her all night.*
+*Four sisters have looked at each other. The one in the middle's stood up already. She's got her music with her. She's had it with her all night.*
 
 *She's got her chin up. Her ears are pink.*
 
@@ -14,7 +14,7 @@ There are five girls in that house and four of them have got something.
 
 You'll know the book because everybody does. It's *Pride and Prejudice* and Jane's the pretty one and Lizzy's the clever one and the two little ones are noisy and get into trouble. And then there's Mary. She's the plain one and the book tells you so right out. It says that she'd worked very hard to be good at things on account of it.
 
-So she'd practice. Mary would be in there by herself with the door shut going up and down her scales while everyone else was trimming a hat. She'd read all of the big thick books and she'd copy out bits of them. Mary would save up something to say. You'd be at the table and there'd be a gap in the talk and in she'd jump with it. It'd be about pride or it'd be about human nature. And there'd be a pause and somebody'd say "Pass the butter."
+So she'd practice. Mary would be in there by herself with the door shut going up and down her scales while everyone else was trimming a hat. She'd read all of the big thick books and she'd copy out bits of them. She'd save up something to say. You'd be at the table and there'd be a gap in the talk and in she'd jump with it. It'd be about pride or it'd be about human nature. And there'd be a pause and somebody'd say "Pass the butter."
 
 Everybody laughs at Mary and I'd laughed. I've read that book about nine times and I've been laughing at her since I was fifteen.
 

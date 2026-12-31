@@ -74,7 +74,7 @@ And the fellow with the watch was looking at his thumb and he'd turned it over. 
 
 It went up past two. It went up past three. The car was awfully quiet in there and it smelled like floor soap. Somebody had started to laugh through his nose. I don't know who started it. It went around in there like a yawn does.
 
-The man looked at that button. The man's got to have pushed it about nine hundred thousand times. He wasn't laughing and he'd got a look on him like a man who's been sent a bill for something and he's going back over the whole house in his mind.
+The man looked at that button. He's got to have pushed it about nine hundred thousand times. He wasn't laughing and he'd got a look on him like a man who's been sent a bill for something and he's going back over the whole house in his mind.
 
 It had got to nine. The lady was trying to work out which bag to pick up first.
 

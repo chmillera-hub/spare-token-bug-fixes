@@ -16,7 +16,7 @@ Belarius says that a low one's good for you. You have to bow your head to get ou
 
 I think that's awfully nice and I'd have it done on a pillow.
 
-His name's Belarius and he used to be at court. Belarius was a soldier and he'd been a good one and then two men told a lie about him and it was all gone in an afternoon. So he took what he could carry and he went off to live in a hole in a mountain and he's been there for twenty years. Belarius has brought up these two boys in it and he's told them that he's their father. And he isn't quite but that's for later on.
+His name's Belarius and he used to be at court. He was a soldier and he'd been a good one and then two men told a lie about him and it was all gone in an afternoon. So he took what he could carry and he went off to live in a hole in a mountain and he's been there for twenty years. Belarius has brought up these two boys in it and he's told them that he's their father. And he isn't quite but that's for later on.
 
 And every morning he tells them how lucky they are. Belarius tells them about the city. It's full of flatterers and you spend all your day waiting around for some lord to nod at you. You'd be in silk that you hadn't paid for and there's a beetle in the dirt who's safer than any eagle. "Oh this life's nobler" he says. "There's no life like it."
 
@@ -40,9 +40,9 @@ Because the old man's got stories. He's got a whole lifetime in there. Belarius 
 
 ## My mother's list:
 
-My mother was afraid of pools and she was afraid of boys with cars. My mother was afraid of the East and she'd got her heart broken once by a singing teacher. So I didn't sing.
+My mother was afraid of pools and she was afraid of boys with cars. She was afraid of the East and she'd got her heart broken once by a singing teacher. So I didn't sing.
 
-My mother told me so and she wasn't sneaky about it. "I just don't want for you to be hurt like I was" she said. My mother would be folding things. And I believed her because it was true. My mother had been hurt so badly that she had gone and found the smallest house on the smallest street that there was and she'd pulled me in after her and shut the gate.
+My mother told me so and she wasn't sneaky about it. "I just don't want for you to be hurt like I was" she said. My mother would be folding things. And I believed her because it was true. She'd been hurt so badly that she had gone and found the smallest house on the smallest street that there was and she'd pulled me in after her and shut the gate.
 
 It was so *safe* in there and I'm not making fun of it and I had a clean collar every single day. I never went hungry and nobody ever once raised a hand to me and there are children who'd have given anything for a week of it.
 

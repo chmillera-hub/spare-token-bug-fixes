@@ -12,7 +12,7 @@
 
 Her name's Yvonne and she'd got a headache.
 
-Yvonne had had it since November and she'd got so tired that she'd put her shoes in the icebox. Yvonne was crying at the sink. Yvonne would be sick to her stomach every morning until about ten and she'd get to work and she'd be a bit better and then she'd go home and it'd start in on her again. Yvonne had got two jobs and she was behind. Yvonne had thought *I'm falling apart.*
+Yvonne had had it since November and she'd got so tired that she'd put her shoes in the icebox. Yvonne was crying at the sink. She'd be sick to her stomach every morning until about ten and she'd get to work and she'd be a bit better and then she'd go home and it'd start in on her again. She'd got two jobs and she was behind. Yvonne had thought *I'm falling apart.*
 
 "Well you've got a lot on your plate" said the doctor. He was a kind man and he'd got eleven minutes because that's all they give him. "Is there any history of it in the family?"
 
@@ -28,7 +28,7 @@ There was a Mr. Boyd. Mr. Boyd is a night cook.
 
 His doctor had said that it was his sleep and they'd sent him to a class about it. Mr. Boyd had got a tape with some waves on it and he would lie there in the daytime with the shades down listening to the ocean with his head going like a drum.
 
-Mr. Boyd had thought that he was getting old and he was fifty. Mr. Boyd had quit calling his son because he'd get mixed up in the middle and he didn't want him to know.
+Mr. Boyd had thought that he was getting old and he was fifty. He'd quit calling his son because he'd get mixed up in the middle and he didn't want him to know.
 
 There was the boy in 4B and they'd had him tested. He couldn't sit still and then he couldn't stay awake and he'd got a folder at the school with his name on it and it was getting pretty thick. *Behavioral* it said. There was old Mrs. Lund on the first floor and they'd told her daughter that it was the start of what you'd think and they were looking at places for her because of it. She'd known all of the presidents in order and now she was stuck on Polk.
 
@@ -88,11 +88,11 @@ And there's a thing that they do and they do it on the stairs. It started that w
 
 "How's your head?" says Mr. Boyd.
 
-"It's all right" said Yvonne and that's what she said last Tuesday. Yvonne had got as far as the landing and she'd had her hand on the rail. Yvonne had stood there and there'd been a letter that day because the rent was going up.
+"It's all right" said Yvonne and that's what she said last Tuesday. Yvonne had got as far as the landing and she'd had her hand on the rail. She'd stood there and there'd been a letter that day because the rent was going up.
 
 "I didn't sleep" she said. "I can't get my breath. It's like something's sitting on me."
 
-Mr. Boyd looked at her and he'd got a sack of potatoes on his shoulder. Mr. Boyd had let it down onto the step.
+Mr. Boyd looked at her and he'd got a sack of potatoes on his shoulder. He'd let it down onto the step.
 
 "Huh" said Mr. Boyd. "Me too." And he had leaned way out over the rail with his hand up to his mouth and he hollered it up the whole four floors. "*Who else?*"
 

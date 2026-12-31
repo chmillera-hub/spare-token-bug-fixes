@@ -14,11 +14,11 @@ He knew because he'd made up his mind.
 
 Somebody had robbed the Bank of England of fifty-five thousand pounds. And they'd sent out men to every port with a description and there was a big fat reward on it. It was a well-dressed gentleman with good manners and that's about all that they'd got. And you'll meet him in *Around the World in Eighty Days.* It's Phileas Fogg and he'd bet his friends that he could go all the way around in that time. He's never stolen so much as a spoon.
 
-But Fix had smelled him and he'd said so to the consul. Fix had told him that you don't *see* these great robbers. You feel them and you'd have a scent for it.
+But Fix had smelled him and he'd said so to the consul. He'd told him that you don't *see* these great robbers. You feel them and you'd have a scent for it.
 
 So off he goes and he'd got on that boat with one little bag.
 
-And I'd like for you to watch what happens because it's the best picture that I've ever seen of a thing that goes on every day. Everything's a clue! Mr. Fogg pays for things with new banknotes. *Aha.* Mr. Fogg's in a hurry. *I'll bet he is.* Mr. Fogg's told everybody just where he's going and how. Well isn't that sly? And Mr. Fogg isn't nervous. Mr. Fogg sits there and plays cards. And you'd think that'd count for him. But oh no. A straight man would have been worried so that only shows you how *deep* he is.
+And I'd like for you to watch what happens because it's the best picture that I've ever seen of a thing that goes on every day. Everything's a clue! Mr. Fogg pays for things with new banknotes. *Aha.* Mr. Fogg's in a hurry. *I'll bet he is.* He's told everybody just where he's going and how. Well isn't that sly? And Mr. Fogg isn't nervous. Mr. Fogg sits there and plays cards. And you'd think that'd count for him. But oh no. A straight man would have been worried so that only shows you how *deep* he is.
 
 He's got no way out of it. If he'd run then he's guilty. If he'd stopped then he's bold. There's not one thing in this whole world that he could do with his face.
 
@@ -64,7 +64,7 @@ Cornell had been standing there by the gum. She'd turned around and she'd looked
 
 You'd think that it'd be only her and I'd always thought about it from her side of the cart.
 
-But I'd gone back to the book that night and I'd got to see it from Fix's. Fix had followed that man for eleven weeks! He'd been seasick. He'd been cold and he'd been broke. Fix had gone across a prairie in the snow. And Mr. Fogg had *paid* for him because he'd got no more money. Mr. Fogg had given him a berth on his own boat. He'd sat across the table from that fellow night after night and been passed the salt by him. He'd seen him stop everything and spend half of his money to go and get a friend out of trouble. Fix had seen with his own two eyes that this was about the best man that he was ever going to meet.
+But I'd gone back to the book that night and I'd got to see it from Fix's. He'd followed that man for eleven weeks! He'd been seasick. He'd been cold and he'd been broke. Fix had gone across a prairie in the snow. And Mr. Fogg had *paid* for him because he'd got no more money. Mr. Fogg had given him a berth on his own boat. He'd sat across the table from that fellow night after night and been passed the salt by him. He'd seen him stop everything and spend half of his money to go and get a friend out of trouble. Fix had seen with his own two eyes that this was about the best man that he was ever going to meet.
 
 And he couldn't *have* it and that's what'd break your heart if you'd got any to spare for him and he'd got the paper in his pocket. So every good thing that the man did would have to go in at the wrong door. It'd get turned around in the hall and it'd be one more trick. Fix had been around the entire world and he hadn't seen a single thing in it but the back of one coat.
 
@@ -76,7 +76,7 @@ So he'd done it. As soon as they'd put a foot on the dock in England then he'd c
 
 And then he'd found out and they'd caught the real one three days before that in Edinburgh. His name was James Strand.
 
-Fix had gone running back there. Fix had got no hat on and his hair was standing straight up. He could hardly get it out. "Sir. Sir. Forgive me. It was an unfortunate resemblance."
+Fix had gone running back there. He had got no hat on and his hair was standing straight up. He could hardly get it out. "Sir. Sir. Forgive me. It was an unfortunate resemblance."
 
 I've always wondered about that. There wasn't any resemblance because they'd never got a picture of him.
 

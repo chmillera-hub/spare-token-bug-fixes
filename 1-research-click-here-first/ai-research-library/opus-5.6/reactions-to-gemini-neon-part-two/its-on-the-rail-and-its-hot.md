@@ -16,7 +16,7 @@ The first ones are going down. They've got to be on at the hospital or they've g
 
 Everything's shut because nobody's supposed to be up and the coffee place doesn't open until seven because nobody who matters gets up before that. You could freeze right there against the window with your nose on a picture of a muffin.
 
-And one of them had stopped one morning. It was a fellow named Ambrose who mops the surgery and he was on his way up and he'd thought that somebody'd forgot it and he'd looked at the card. Ambrose had looked all around. Ambrose had told me that he'd put out one finger and touched it like you'd touch a stove.
+And one of them had stopped one morning. It was a fellow named Ambrose who mops the surgery and he was on his way up and he'd thought that somebody'd forgot it and he'd looked at the card. Ambrose had looked all around. He'd told me that he'd put out one finger and touched it like you'd touch a stove.
 
 It was *hot.*
 
@@ -30,7 +30,7 @@ Mrs. Whitcomb had got her own card one time and I mean that she was in there. It
 
 And then she'd said that she'd got to get her bus.
 
-Mrs. Whitcomb had lain there and she'd thought about it. Mrs. Whitcomb had thought *that girl's going to walk up my hill.* Mrs. Whitcomb had been hearing them go by for forty years. She hadn't cared because it was only shoes and she'd turn over in the bed. Mrs. Whitcomb had had no more idea who they were than if it was the rain.
+Mrs. Whitcomb had lain there and she'd thought about it. She'd thought *that girl's going to walk up my hill.* Mrs. Whitcomb had been hearing them go by for forty years. She hadn't cared because it was only shoes and she'd turn over in the bed. She'd had no more idea who they were than if it was the rain.
 
 So it's for the feet and she'd told me so.
 
@@ -50,7 +50,7 @@ She won't let on that she's there and she's got a chair in back of the curtain.
 
 Mrs. Whitcomb had put it out at half past four and she'd go and sit in the dark with her hand on the cat and she can't see their faces. But she'd got to know them by how they drink it. One of them will hold it in both hands and doesn't do a thing but breathe on it and a great big man sings a bit. Two girls had found out that they both stop there and they'll have a cigarette and a laugh and it's about the only one that she gets all day.
 
-They wash up the cups so that they'll be clean for the next one. Mrs. Whitcomb had never asked them to and there's a spigot. Mrs. Whitcomb would go out there at seven and they'd be upside down on the rail in a row.
+They wash up the cups so that they'll be clean for the next one. Mrs. Whitcomb had never asked them to and there's a spigot. She'd go out there at seven and they'd be upside down on the rail in a row.
 
 And things had started to turn up and there was a jar of sugar. Somebody had left a pair of gloves with a note on that said *Spare.* Somebody had fixed the step. One morning the card had a second card next to it in a nurse's handwriting and it said *Bed 11 opened his eyes.* It didn't say who it was to because they'd know. A line of people was standing there on that hill in the fog reading it over each other's shoulders with their cups. They'd all of them had him and one had done his feet and one had done his floor and one was going down there to do it all over again.
 
@@ -64,7 +64,7 @@ Ambrose was the one who'd stopped and he was going up. He'd stood there with his
 
 "She's never missed" said Ambrose.
 
-They'd found her on the kitchen floor. Mrs. Whitcomb had got the kettle on. Mrs. Whitcomb had got the cup in her hand and she was cross about it. "I only sat *down*" said Mrs. Whitcomb and her lips were blue. And I'll tell you that nobody ever fell down in the middle of so much help in her life. They were good at it because they do it all night. One had got her by the wrist and one had got her chin and the big man was on the phone giving them the cross street.
+They'd found her on the kitchen floor. Mrs. Whitcomb had got the kettle on. She'd got the cup in her hand and she was cross about it. "I only sat *down*" said Mrs. Whitcomb and her lips were blue. And I'll tell you that nobody ever fell down in the middle of so much help in her life. They were good at it because they do it all night. One had got her by the wrist and one had got her chin and the big man was on the phone giving them the cross street.
 
 And there was a girl who'd got in there through the back of them on her knees and the girl had got a bin bag tucked in her belt.
 

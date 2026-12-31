@@ -12,7 +12,7 @@ There ought to be a word for it because it happens in every house in the world a
 
 It doesn't matter how good it was. If it was a bad party then you'd be glad to see the back of them. But if it was good then there's a floor in you that you'd been dancing on for four hours and somebody's just taken it up and carried it out to his car. You'd be standing there with your face hot. Your ears are ringing because it's so quiet. And you'd think *was I all right? Did I talk too much?* You'd go back over it. You'd see somebody's face when you'd told the one about the ferry.
 
-Nettie had been cooking since Wednesday. She'd cut out the cards with everybody's name because she likes to do that. Nettie had moved the couch by herself. She'd wanted it so much that she couldn't eat. And they'd all been here! They were every one of them here and they'd yelled and somebody'd put on that record. Nettie had looked down the table at about nine o'clock with the candles going and she'd thought that if her heart got any bigger then it'd have to go and stand out in the yard.
+Nettie had been cooking since Wednesday. She'd cut out the cards with everybody's name because she likes to do that. She'd moved the couch by herself. She'd wanted it so much that she couldn't eat. And they'd all been here! They were every one of them here and they'd yelled and somebody'd put on that record. Nettie had looked down the table at about nine o'clock with the candles going and she'd thought that if her heart got any bigger then it'd have to go and stand out in the yard.
 
 And then it was "Well." It's a terrible word. It's got a slap on both of the knees that goes along with it. Somebody had said "Well" and they'd all looked at their wrists.
 

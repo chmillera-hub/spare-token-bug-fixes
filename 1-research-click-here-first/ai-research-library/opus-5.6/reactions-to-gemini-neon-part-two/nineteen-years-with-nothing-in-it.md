@@ -12,7 +12,7 @@
 
 It was a glove factory. When it shut they'd took everything out down to the light bulbs and then somebody at the insurance company said that it had to have a guard.
 
-So they hired Orval. Orval's very good because he's got a uniform and he shines his shoes and he's got a gate with a bar on it and nobody's drove through there since the Clinton administration. But if you did then he'd want to know your business and he had stopped a woman one time who'd wanted to pick some of the asters. She'd stopped because they grow all along the fence there. Orval had asked her for some *identification.*
+So they hired Orval. He's very good because he's got a uniform and he shines his shoes and he's got a gate with a bar on it and nobody's drove through there since the Clinton administration. But if you did then he'd want to know your business and he had stopped a woman one time who'd wanted to pick some of the asters. She'd stopped because they grow all along the fence there. Orval had asked her for some *identification.*
 
 He's proud of that because he never let anything get by him.
 

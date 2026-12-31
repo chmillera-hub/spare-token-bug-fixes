@@ -28,7 +28,7 @@ I was the fourth at that table and I'll tell you what a hole like that's like.
 
 It's awful. It gets to be about two seconds and you'd start to sweat and your eyes go down. Everybody had got very interested in his hand and I'd wanted to cough. I'd got a dance hall of my own all ready to go and I'd have started right in on it so that nobody'd have to be in there. It's because you'd think that he's drowning and you see a man go under and you'd throw him anything.
 
-But I looked at Horace because there wasn't anyplace else to look. He wasn't drowning. He was *walking.* Horace had got his head over to the one side and his eyes were on something up by the light fixture and you could see that he was going along a road. He was going by the feed store and he'd gone by a big tree and he'd turned his head for it. Horace was looking at the *sign.* Horace had very nearly got there. And if anybody'd yelled out the name of it then he'd have been back in that kitchen with a deck of cards in his hand.
+But I looked at Horace because there wasn't anyplace else to look. He wasn't drowning. He was *walking.* Horace had got his head over to the one side and his eyes were on something up by the light fixture and you could see that he was going along a road. He was going by the feed store and he'd gone by a big tree and he'd turned his head for it. Horace was looking at the *sign.* He'd very nearly got there. And if anybody'd yelled out the name of it then he'd have been back in that kitchen with a deck of cards in his hand.
 
 I'd never seen it before and I've been handing people their words for sixty years and I'd thought that I was being quick.
 

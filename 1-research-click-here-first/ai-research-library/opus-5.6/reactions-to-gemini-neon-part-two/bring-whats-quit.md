@@ -42,9 +42,9 @@ He never hurries because he says that the hurrying's what broke it. Osgood had g
 
 "That's to stop the rattle" said Osgood.
 
-"He *said* that he'd fixed it" said Hester. Hester had got her hand on her neck.
+"He *said* that he'd fixed it" said Hester. She'd got her hand on her neck.
 
-He was a trucker. Hester had told everybody by then. About six people were standing around because it was such a nice radio. Her husband had had it in the cab with him for thirty-one years and it had been on the kitchen windowsill after that and it was always the ball game. Her husband had died in the middle of a season and she'd kept it going. Hester doesn't care for baseball. Hester had only liked to hear those same two men in the next room going on about nothing. Hester would do the dishes to it. And on the Tuesday she had gone in there and turned the knob and there was just a click.
+He was a trucker. Hester had told everybody by then. About six people were standing around because it was such a nice radio. Her husband had had it in the cab with him for thirty-one years and it had been on the kitchen windowsill after that and it was always the ball game. He'd died in the middle of a season and she'd kept it going. Hester doesn't care for baseball. She'd only liked to hear those same two men in the next room going on about nothing. Hester would do the dishes to it. And on the Tuesday she had gone in there and turned the knob and there was just a click.
 
 "I'd thought *well now he's gone*" said Hester. "I know that it's stupid. It's a *radio.*"
 
@@ -66,7 +66,7 @@ He'd turned it around so that the front was to her.
 
 "Go ahead" he said.
 
-Hester had wiped her hand off on her skirt. Hester had got ahold of the knob. It was all worn down on the one side from somebody's thumb and it wasn't hers.
+Hester had wiped her hand off on her skirt. She'd got ahold of the knob. It was all worn down on the one side from somebody's thumb and it wasn't hers.
 
 It takes a minute with those because they've got to warm up. It got so quiet in that basement that you could hear the pipes. Even the hair dryers had quit and you could see her face going. Hester had started to shake her head and she'd said "It's all right. It's all *right*" to him as if she'd got to be the one to let him down easy. And there was a glow. It was orange and it was very small and it was down in the back. And there'd been a hum.
 
@@ -74,7 +74,7 @@ It takes a minute with those because they've got to warm up. It got so quiet in 
 
 You couldn't hear the rest of it because of the noise and every last one of them was yelling and the fellow with the waffle iron had kissed the woman with the fan. Hester had got both of her arms around that radio and her cheek down on the top of it and her shoulders were going.
 
-Osgood had pushed up the band on his forehead and his eye had gone back to being the regular size. Osgood had got it full of water.
+Osgood had pushed up the band on his forehead and his eye had gone back to being the regular size. He'd got it full of water.
 
 "Who's next?" he said. "Who's got something that's quit?"
 

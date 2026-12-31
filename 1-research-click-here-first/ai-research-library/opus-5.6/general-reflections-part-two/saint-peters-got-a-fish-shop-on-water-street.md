@@ -10,7 +10,7 @@
 
 The parish had saved up for it for nine years and it was going to be the Last Supper.
 
-They'd wanted it done nicely. The priest had shown him some others in a book with everybody in a blue robe with a clean beard and a light on around his head. You couldn't tell them apart because they'd all got the same face. Lazlo had said "Yes yes" to that. Lazlo had set up in an old laundry by the river with the light on the north side and he'd got a canvas on the wall that was fourteen feet long. And then he couldn't do it.
+They'd wanted it done nicely. The priest had shown him some others in a book with everybody in a blue robe with a clean beard and a light on around his head. You couldn't tell them apart because they'd all got the same face. Lazlo had said "Yes yes" to that. He'd set up in an old laundry by the river with the light on the north side and he'd got a canvas on the wall that was fourteen feet long. And then he couldn't do it.
 
 He'd do an apostle and scrape it off and he'd scrape it because it'd be lovely and there wasn't anybody in there.
 
@@ -22,7 +22,7 @@ So that was Peter. Lazlo had stood there in the road with a sandwich.
 
 He didn't tell them and I'm putting that in because it's what he was so scared about.
 
-Lazlo would say that he wanted to practice on some hands. They'd sit for him in the laundry for a dollar and a cup of soup and they never saw the big one because he'd got a sheet up. Lazlo had got a woman who drove the number six bus. He'd got two brothers who hadn't talked in years so he'd had them in on different days and he'd got a kid who stole. A man slept under the bridge and Lazlo had got him for James. He'd sat so well and he'd got a way of leaning in as if somebody'd just started to say something good.
+Lazlo would say that he wanted to practice on some hands. They'd sit for him in the laundry for a dollar and a cup of soup and they never saw the big one because he'd got a sheet up. He'd got a woman who drove the number six bus. He'd got two brothers who hadn't talked in years so he'd had them in on different days and he'd got a kid who stole. A man slept under the bridge and Lazlo had got him for James. He'd sat so well and he'd got a way of leaning in as if somebody'd just started to say something good.
 
 And there was Mrs. Kiraly who'd been put out of the choir because of a baby and he'd got her by the door with a pitcher. You won't find anyone by the door in the book. He'd thought that somebody must've brought in the water.
 
@@ -42,7 +42,7 @@ You saw the *table* first because it was the long one from the parish hall with 
 
 "That's *Gus*" said a kid.
 
-I was about six rows up and I'd turned around with the rest of them. Gus was on the aisle with his hat on his knee and he'd gone the color of a beet. Gus was looking up at himself. He's got his big hand flat down on the table up there and he's looking down to the end of it with such a face. You'd have given him your house keys. I'd bought haddock off of that man for twenty years and he's a robber. I had never once seen that he looked like that.
+I was about six rows up and I'd turned around with the rest of them. Gus was on the aisle with his hat on his knee and he'd gone the color of a beet. He was looking up at himself. He's got his big hand flat down on the table up there and he's looking down to the end of it with such a face. You'd have given him your house keys. I'd bought haddock off of that man for twenty years and he's a robber. I had never once seen that he looked like that.
 
 Gus had got his handkerchief out.
 
@@ -72,7 +72,7 @@ All that was there was the bench and you could see that somebody'd just that sec
 
 "Where is He?" the priest had said. He'd sounded like a little boy. "Mr. Lazlo? Where'd you put Him?"
 
-They'd all turned around. Lazlo had got as far as the font. Lazlo had got his hand on the door and he had some blue on his ear.
+They'd all turned around. Lazlo had got as far as the font. He'd got his hand on the door and he had some blue on his ear.
 
 "I couldn't get him to sit" said Lazlo.
 

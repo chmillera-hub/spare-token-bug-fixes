@@ -90,7 +90,7 @@ They stood there and the cat was up on the counter with his nose in the blue one
 
 Ida was drying her hands. She'd got her head on one side. "What've you got over there?"
 
-And Nora had thought about it. Nora had been living on crackers and soup out of a can and she'd got the cat's food and she'd got about half of a bag of rice.
+And Nora had thought about it. She'd been living on crackers and soup out of a can and she'd got the cat's food and she'd got about half of a bag of rice.
 
 "I've got a *lemon*" she said.
 

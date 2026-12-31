@@ -54,7 +54,7 @@ The mice were back the next night with four more. And the more that he told them
 
 I think that's how it works with most of it and I don't think that you *have* a good day and then tell somebody. I think that it isn't finished being a good day until you've told them.
 
-My neighbor worked on the ferries for thirty-one years and he'll tell you that nothing ever happened to him and he'd say it as though he was apologizing. One night the power was out and there were some of us on the steps and a little girl asked him what was the biggest fish that he ever saw. My neighbor laughed and he said that he'd never seen a fish and he said that he'd seen a piano once with a man asleep on top of it. And he was off. My neighbor went on until a quarter to twelve and there was a fog and a nun and a bride who'd got on the wrong boat. My neighbor would stop and look at his own hands. "I'd forgotten that" he kept on saying. "I'd forgotten all about her."
+My neighbor worked on the ferries for thirty-one years and he'll tell you that nothing ever happened to him and he'd say it as though he was apologizing. One night the power was out and there were some of us on the steps and a little girl asked him what was the biggest fish that he ever saw. My neighbor laughed and he said that he'd never seen a fish and he said that he'd seen a piano once with a man asleep on top of it. And he was off. My neighbor went on until a quarter to twelve and there was a fog and a nun and a bride who'd got on the wrong boat. He'd stop and look at his own hands. "I'd forgotten that" he kept on saying. "I'd forgotten all about her."
 
 My neighbor had had the lot in there and he'd had a whole life and he'd never been asked where it was.
 

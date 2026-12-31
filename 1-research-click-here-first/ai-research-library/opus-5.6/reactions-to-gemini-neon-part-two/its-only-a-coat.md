@@ -12,7 +12,7 @@
 
 Everybody knew that coat because it'd been to more funerals than the priest.
 
-Odile had bought it in 1988 with the first real money that she ever had. Odile had put it on layaway. She'd gone and visited it. And when she'd got it home then she'd hung it up by itself with a space on either side and nobody was to touch it. It'd got its own brush. Odile would wear it to the opera and she'd carry it through the lobby on her arm with the lining out. Odile had walked nine blocks once in the rain with it inside of her sweater.
+Odile had bought it in 1988 with the first real money that she ever had. She'd put it on layaway. She'd gone and visited it. And when she'd got it home then she'd hung it up by itself with a space on either side and nobody was to touch it. It'd got its own brush. Odile would wear it to the opera and she'd carry it through the lobby on her arm with the lining out. She'd walked nine blocks once in the rain with it inside of her sweater.
 
 I used to live with her and I'm her brother and I'd put my hat down on it one time and I'd heard about that hat until I moved out.
 

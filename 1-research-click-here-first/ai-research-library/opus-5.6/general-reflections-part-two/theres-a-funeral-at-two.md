@@ -14,7 +14,7 @@ It'd gone in March. He couldn't tell you the day because it isn't like a light g
 
 It's more like when you've lived by a river and you've quit hearing it. And then one night you're lying there and you think *what's that?* And it's that the river's stopped. Father Emil had got up on some ordinary Tuesday and he'd gone to say good morning like he'd said it since he was nine. And there wasn't anybody on the other end. It didn't feel like being hung up on and there'd only been that sort of a hollow sound that you'll get when a house is empty.
 
-Father Emil had kept on because he'd figured that it was the flu. Father Emil had fasted and he'd made a retreat and he'd read all of the ones who'd wrote about having it happen to them and they were very beautiful about it and they'd every one of them got it back by the last chapter.
+Father Emil had kept on because he'd figured that it was the flu. He'd fasted and he'd made a retreat and he'd read all of the ones who'd wrote about having it happen to them and they were very beautiful about it and they'd every one of them got it back by the last chapter.
 
 It's November now so that's eight months.
 
@@ -30,7 +30,7 @@ Wendell was sixty-one and he'd got a laugh that you could hear from the choir. H
 
 And right at the end of it she'd said "Father he's all right isn't he? Where he is?"
 
-He's got an answer to that and he's got about forty and they're very good ones. Father Emil had said them to people at bedsides and in parking lots and he'd *felt* them go across like you'd hand somebody a blanket. Father Emil had opened up his mouth last night and he'd looked inside of himself for one and it was like when you put your hand in your coat for your keys.
+He's got an answer to that and he's got about forty and they're very good ones. Father Emil had said them to people at bedsides and in parking lots and he'd *felt* them go across like you'd hand somebody a blanket. He'd opened up his mouth last night and he'd looked inside of himself for one and it was like when you put your hand in your coat for your keys.
 
 "I'll see you at two Jo" he'd said.
 
@@ -64,7 +64,7 @@ Mrs. Teague had picked up the tray.
 
 They were all in there and he'd used to feel that. Father Emil would go out through that door and it'd be like getting into a warm bath. He'd gone out there and it was a lot of people in coats.
 
-Father Emil had done it all right up until the middle. His hands knew where to go. Father Emil had got the book there and nobody could have told you. And Jo was right down in the front with her feet not reaching the floor and she was holding on to a hymn book upside down and she'd never once took her eyes off of his face.
+Father Emil had done it all right up until the middle. His hands knew where to go. He'd got the book there and nobody could have told you. And Jo was right down in the front with her feet not reaching the floor and she was holding on to a hymn book upside down and she'd never once took her eyes off of his face.
 
 And he'd got to it and it's where everybody stands up.
 
@@ -80,7 +80,7 @@ So somebody in back had picked it up. It was a terrible old crow of a voice and 
 
 It'd rolled up the whole length of that place and over him.
 
-Father Emil hadn't said a word of it. He'd told me so and he'd told me that I could tell you. Father Emil had stood there with his lips closed and it'd gone by him like weather. And he'd looked down at Jo. Jo wasn't saying it either. Jo had got her mouth shut tight and her chin sticking out and she was looking at him and he was looking at her.
+Father Emil hadn't said a word of it. He'd told me so and he'd told me that I could tell you. Father Emil had stood there with his lips closed and it'd gone by him like weather. And he'd looked down at Jo. Jo wasn't saying it either. She'd got her mouth shut tight and her chin sticking out and she was looking at him and he was looking at her.
 
 The two of them were the only quiet things in the entire church.
 

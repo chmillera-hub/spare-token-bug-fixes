@@ -38,7 +38,7 @@ There was a picture that they had up on a stand. It was a street and he knew tha
 
 It was the biggest one of the year and it was for the shoes and there was a singer who was going to walk down some stairs in them.
 
-They were made out of diamonds or they'd got diamonds on and they'd been in the news for about two weeks and there was a fight over it. Somebody else's shoes had been first and she'd said something and *she'd* said something back. His sister had been telling him about it on the phone. His sister was so tired and she'd been on her feet for eleven hours at the laundry and she'd got a letter that she couldn't make out because it was from a lawyer. "I'm just going to put on the shoe thing" she said. "I can't think about this now."
+They were made out of diamonds or they'd got diamonds on and they'd been in the news for about two weeks and there was a fight over it. Somebody else's shoes had been first and she'd said something and *she'd* said something back. His sister had been telling him about it on the phone. She was so tired and she'd been on her feet for eleven hours at the laundry and she'd got a letter that she couldn't make out because it was from a lawyer. "I'm just going to put on the shoe thing" she said. "I can't think about this now."
 
 
 

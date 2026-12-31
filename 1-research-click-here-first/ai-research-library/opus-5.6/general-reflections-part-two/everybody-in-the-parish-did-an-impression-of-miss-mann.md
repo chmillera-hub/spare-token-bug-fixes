@@ -4,7 +4,7 @@
 
 *A woman of about fifty's sitting bolt upright in a rocking chair that isn't rocking.*
 
-*Somebody's knocked. Miss Mann had got herself calm at last and it had taken her since breakfast.*
+*Somebody's knocked. She'd got herself calm at last and it had taken her since breakfast.*
 
 *She fixes her eye on the door.*
 
@@ -42,7 +42,7 @@ And Miss Mann had seen that. She'd been going along about somebody's curtains an
 
 It took her about a minute and I expect that she'd thought that it was meant for somebody behind her.
 
-Miss Mann told her then and she'd never told anyone because nobody'd ever wanted to know. She was in pain and she'd been in pain for years and it was the slow sort that doesn't let go and that's why she'd got to sit so still. The pain was why there was no smile. Miss Mann had none to spare and she'd got it from sitting up with other people. There'd been a father and there'd been a sister and there was one after another of them and it took them months and she'd done every one of their nights. There was a brother or some such who'd drunk himself into a ditch and she was keeping him now. Miss Mann was doing it out of what she had and she'd never mentioned that either. Miss Mann had only said that the butcher was a thief.
+Miss Mann told her then and she'd never told anyone because nobody'd ever wanted to know. She was in pain and she'd been in pain for years and it was the slow sort that doesn't let go and that's why she'd got to sit so still. The pain was why there was no smile. Miss Mann had none to spare and she'd got it from sitting up with other people. There'd been a father and there'd been a sister and there was one after another of them and it took them months and she'd done every one of their nights. There was a brother or some such who'd drunk himself into a ditch and she was keeping him now. Miss Mann was doing it out of what she had and she'd never mentioned that either. She'd only said that the butcher was a thief.
 
 "Reader" says Charlotte Brontë. Brontë doesn't often do that in this one so you know that she means it. She says that if you meet with somebody whose face is always like a wet Monday and it gets on your nerves because there doesn't seem to be any *reason* for it then you may be quite sure that there's a reason.
 

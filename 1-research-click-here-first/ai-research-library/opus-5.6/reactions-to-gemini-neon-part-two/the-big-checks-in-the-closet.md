@@ -56,7 +56,7 @@ It was somebody at the nursing home who'd thought of it. They had sixty people i
 
 "*Any* of it" she said.
 
-Hollis had sat there on the side of the bed and he was seventy-one. Hollis had got his long johns on.
+Hollis had sat there on the side of the bed and he was seventy-one. He'd got his long johns on.
 
 Well he went. Hollis had stood there in the middle of Main Street in the dark with the water going by over his boots. Half the town was out there in their coats. And he hadn't got his key. The company had kept it for a while and then somebody'd thrown it away. Hollis was holding on to a broom handle because it was what there was. Hollis put the one end down on the street and he leaned down because he'd got to put his ear on the other.
 

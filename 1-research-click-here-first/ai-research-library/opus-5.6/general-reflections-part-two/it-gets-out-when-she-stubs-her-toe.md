@@ -78,7 +78,7 @@ And Constance Hale started to laugh. Constance was sitting on forty pounds of do
 
 "Well give it here" she hollered. "Lord *God.* Give me that. You'uns are a-goin to talk about me I'll be in on it."
 
-There was a man out in the kitchen with a dish towel. The husband had been married to her for nineteen years and he'd stopped with a plate in his hand and his head on one side. The husband was listening at that door like you would if you'd heard somebody walking around upstairs in a house where you'd thought that you lived alone.
+There was a man out in the kitchen with a dish towel. The husband had been married to her for nineteen years and he'd stopped with a plate in his hand and his head on one side. He was listening at that door like you would if you'd heard somebody walking around upstairs in a house where you'd thought that you lived alone.
 
 "Connie?" he said.
 

@@ -10,7 +10,7 @@
 
 There were two of them going on that day. It's one of those places with a ballroom at each end and there's a sign on an easel and somebody'd bumped it.
 
-Her name's Bernadette. Bernadette was supposed to be at her cousin's girl's. She hadn't wanted to go because she'd have to go by herself. She'd had it on the icebox since June and she'd look at that card and it said *Bernadette and Guest.* She's sixty-four. Bernadette had thought about writing in "nobody." She'd got herself a dress and she'd got herself a bus and she'd stood out in the lot for ten minutes telling herself that she only had to stay through the cake.
+Her name's Bernadette. She was supposed to be at her cousin's girl's. She hadn't wanted to go because she'd have to go by herself. She'd had it on the icebox since June and she'd look at that card and it said *Bernadette and Guest.* She's sixty-four. Bernadette had thought about writing in "nobody." She'd got herself a dress and she'd got herself a bus and she'd stood out in the lot for ten minutes telling herself that she only had to stay through the cake.
 
 She knew how it'd go. The family would have her at the one by the kitchen. It'd be her and the photographer and a boy who was somebody's roommate. Some aunt would say "And are *you* seeing anybody?" She'd been going to those things for forty years by herself and she'd got it down. You bring a sweater because it's always cold by the kitchen. You get up and you help with the plates.
 

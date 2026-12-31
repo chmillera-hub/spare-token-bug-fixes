@@ -52,11 +52,11 @@ That was me. I'd like to say that I didn't know. I'm a camera and they'll tell y
 
 It was about ten past five and here was the blue one.
 
-The nurse was slow and I'd seen it a good way off. The nurse had got the blinker on and she pulled over onto the shoulder right underneath me and she put her head down on the wheel.
+The nurse was slow and I'd seen it a good way off. She'd got the blinker on and she pulled over onto the shoulder right underneath me and she put her head down on the wheel.
 
 I thought that it was the car because it usually is.
 
-The nurse was there for nineteen minutes and there was nobody. The sleet was ticking on the roof. Then the door had opened and she got out. The nurse had got those shoes on that they wear and she walked around to the back of it and she stood there and she looked straight up. The nurse was looking right at me.
+The nurse was there for nineteen minutes and there was nobody. The sleet was ticking on the roof. Then the door had opened and she got out. The nurse had got those shoes on that they wear and she walked around to the back of it and she stood there and she looked straight up. She was looking right at me.
 
 Nobody ever had. Not since he was in the seat.
 

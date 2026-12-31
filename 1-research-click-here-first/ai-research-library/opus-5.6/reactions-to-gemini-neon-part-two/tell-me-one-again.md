@@ -62,7 +62,7 @@ It'd got very quiet because everybody'd quit saying her name by then. It wasn't 
 
 There wasn't a soul left in the whole of the world who'd say *Lena.* It was only the fellow who fixed saws.
 
-"Tell me one that I haven't heard" said Ephraim. Ephraim was in the chair and he'd been let to sit in it since about the second Christmas and he'd never once put his arm on the cushion.
+"Tell me one that I haven't heard" said Ephraim. He was in the chair and he'd been let to sit in it since about the second Christmas and he'd never once put his arm on the cushion.
 
 Joaquin didn't say anything.
 
@@ -80,7 +80,7 @@ Ephraim had taken off his hat and he'd looked in it.
 
 Ephraim was thinking it over. The light was about gone and you could smell somebody's leaves. It's a thing that you can't fix and it was just as bad as what he said that it was. Lena wasn't going to do one more thing.
 
-"Well" said Ephraim. Ephraim had leaned back until the chair creaked. He put his boots out in front of him and he crossed them the way that you do when you've got no place in the world to be.
+"Well" said Ephraim. He'd leaned back until the chair creaked. He put his boots out in front of him and he crossed them the way that you do when you've got no place in the world to be.
 
 "Then tell me one again" he said.
 

@@ -46,7 +46,7 @@ Marcus didn't answer. And then there was a sound on there and it was somebody ho
 
 Kelsey's twenty-six and she'd gone to one of these herself.
 
-Kelsey had had a Kelsey of her own. Hers was called Brandon and he'd asked her about her mother. She'd cried and he'd said "I'm going to *fight* for you." Kelsey had thought that he meant it. Kelsey had owed thirty-one thousand dollars by the end of it and there was a certificate and she took it to four hospitals. And the lady at the fourth one was nice enough to shut the door. "Honey" she'd told her. "Nobody takes that. I'm so sorry. I wish somebody had told you."
+Kelsey had had a Kelsey of her own. Hers was called Brandon and he'd asked her about her mother. She'd cried and he'd said "I'm going to *fight* for you." Kelsey had thought that he meant it. She'd owed thirty-one thousand dollars by the end of it and there was a certificate and she took it to four hospitals. And the lady at the fourth one was nice enough to shut the door. "Honey" she'd told her. "Nobody takes that. I'm so sorry. I wish somebody had told you."
 
 So she'd needed a job right away because the payments had started. And they were hiring.
 
@@ -108,7 +108,7 @@ There was somebody's hand on the back of her chair.
 
 "What'll you do?"
 
-Kelsey didn't know because it'd been four years since anybody had asked her. Kelsey had looked at that sheet about eleven thousand times and she knew what it was that you say next and there wasn't a line for this.
+Kelsey didn't know because it'd been four years since anybody had asked her. She'd looked at that sheet about eleven thousand times and she knew what it was that you say next and there wasn't a line for this.
 
 *One* she was thinking. *Two. Three.*
 

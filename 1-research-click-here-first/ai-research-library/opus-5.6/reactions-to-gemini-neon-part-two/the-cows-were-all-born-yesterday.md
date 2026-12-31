@@ -48,7 +48,7 @@ I'd ask who wrote the book. But I expect that you've got there ahead of me.
 
 "He had two boats" said his grandfather since he'd carried the mail up there.
 
-It's the best part. Bascom would go down to the bank. Bascom would say "I've got a thousand cows" and the banker would jump up and get him a chair. Bascom would borrow as much as he liked because who wouldn't lend to a man with a thousand cows? Bascom had got his boats on that. Bascom got a house with a fountain. And it isn't *money.* I mean that it's not what you'd call money that you made. You can't tax a man on it because he owes it! It'd be cruel.
+It's the best part. Bascom would go down to the bank. He'd say "I've got a thousand cows" and the banker would jump up and get him a chair. He'd borrow as much as he liked because who wouldn't lend to a man with a thousand cows? Bascom had got his boats on that. Bascom got a house with a fountain. And it isn't *money.* I mean that it's not what you'd call money that you made. You can't tax a man on it because he owes it! It'd be cruel.
 
 Bascom would be sitting up there on his boat by the light of the moon telling people that he hadn't made a cent in twenty years. And he was right.
 

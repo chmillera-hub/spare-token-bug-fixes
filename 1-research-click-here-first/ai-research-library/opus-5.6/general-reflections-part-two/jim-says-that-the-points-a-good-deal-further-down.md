@@ -10,9 +10,9 @@
 
 ## Who he's talking about:
 
-It's Solomon. Solomon's supposed to have been the wisest man who ever lived.
+It's Solomon. He's supposed to have been the wisest man who ever lived.
 
-Huck's been telling him about kings. Huck's told him that they get a thousand dollars a month and that they've got nothing to do for it but lie about and Jim's eyes have been getting bigger and bigger. And then he gets to the one where there are two women and there's one baby and they both say that it's theirs. The king says that they'd better divide it then. The whole thing's a trick you see because it's to find out which of them will say "no let her have it." Everybody knows that. You get it in church and you're supposed to go *ahh.*
+Huck's been telling him about kings. He's told him that they get a thousand dollars a month and that they've got nothing to do for it but lie about and Jim's eyes have been getting bigger and bigger. And then he gets to the one where there are two women and there's one baby and they both say that it's theirs. The king says that they'd better divide it then. The whole thing's a trick you see because it's to find out which of them will say "no let her have it." Everybody knows that. You get it in church and you're supposed to go *ahh.*
 
 And Jim says that it's the stupidest thing that he ever heard.
 

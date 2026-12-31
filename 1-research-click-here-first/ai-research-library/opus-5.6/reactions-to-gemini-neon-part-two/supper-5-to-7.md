@@ -10,7 +10,7 @@
 
 ## How the sign got there:
 
-Gordon wrote it. Gordon had run that kitchen on Thursdays for fourteen years when he was still at the bank and he was very good at it and he'd bought the labeler.
+Gordon wrote it. He'd run that kitchen on Thursdays for fourteen years when he was still at the bank and he was very good at it and he'd bought the labeler.
 
 He wasn't a mean man so don't start on him and he'd be the first one there and he'd peel. But there'd been a fellow in a delivery jacket who used to show up at a quarter after seven when the pans were already in the sink. And then there were three of them. And Gordon had thought about it the way that you'd think about a thing at the bank. *If you open it for one then you've got to open it for everybody.* He'd felt that was only fair.
 

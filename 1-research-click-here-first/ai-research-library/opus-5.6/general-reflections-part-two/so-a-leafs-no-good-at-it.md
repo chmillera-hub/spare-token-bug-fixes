@@ -44,13 +44,13 @@ There wasn't anything that hit me that I didn't turn into something and I had my
 
 And I was proud of it because nobody'd ever told me that there was anything else to be. I'd go home on the bus and I would be going over what I'd let slip. I was never once in thirty-three years late with a thing. I couldn't have told you what my own street smelled like.
 
-And there was a boy who'd worked for me then. His name was Lonnie and he was hopeless. Lonnie would be about a two and he'd go out for stamps and it took him an hour. Lonnie would stop and talk to the man with the pretzels. Lonnie would be standing in the hall with his arms full of invoices and he was listening to somebody's *dream.* I'd had him in to talk about it. I had a chart.
+And there was a boy who'd worked for me then. His name was Lonnie and he was hopeless. He'd be about a two and he'd go out for stamps and it took him an hour. Lonnie would stop and talk to the man with the pretzels. Lonnie would be standing in the hall with his arms full of invoices and he was listening to somebody's *dream.* I'd had him in to talk about it. I had a chart.
 
 I let him go one May. They'd wanted for me to find one and he'd been the easy one to find.
 
 And I couldn't have told you what it was. I only knew that something was off because it got so *dry* in there. The numbers went up. Everybody was right on time because there was nothing to stop for and there wasn't anybody that quarreled but there wasn't anybody that brought a cake in either. People got to eating in their cars. By about Christmas four of them had given their notice and not one of them could say why. They'd just look at their hands. One of them told me "I don't know. It's got so there's no place to stand."
 
-Lonnie had been letting it through and it was ninety-eight percent of it. Lonnie would only take what he needed for his own two leaves and he'd let the rest go by and it had been landing on every one of them all down that hall and there'd been moss in there. I'd swept up the moss because it wasn't on my chart.
+Lonnie had been letting it through and it was ninety-eight percent of it. He'd only take what he needed for his own two leaves and he'd let the rest go by and it had been landing on every one of them all down that hall and there'd been moss in there. I'd swept up the moss because it wasn't on my chart.
 
 ## Who wants to know:
 

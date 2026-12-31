@@ -24,7 +24,7 @@ It's called a prior authorization and that means that your doctor went to school
 
 "Okay so I'm not showing that" said Kiki.
 
-There was a time when Joan would've cried. Joan had done that in week three and she was past it. She got her pencil and on the back of the gas bill she wrote *Nov 19. 10:52. Kiki. Not showing that.* It had about thirty lines on there because she'd run out of envelope.
+There was a time when Joan would've cried. She'd done that in week three and she was past it. She got her pencil and on the back of the gas bill she wrote *Nov 19. 10:52. Kiki. Not showing that.* It had about thirty lines on there because she'd run out of envelope.
 
 You ought to have seen that gas bill. It'd got the name of everybody who ever told her that he understood her frustration. She'd got a Brittany and two Kyles. She'd got a man who said that he'd call her back on the ninth and she had put a star next to him because he'd sounded so nice. It's still got the star. She'd be standing in line at the store with her leg thrown out to the side like a kickstand and she'd get to going over it in her head like you'd say the names of the saints.
 

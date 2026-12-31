@@ -64,7 +64,7 @@ So they only like it when it's going out.
 
 So I got into the way of doing a thing. It was after I retired and I'd have been ashamed for the boys to know about it.
 
-There's a loudmouth who sits at the end of the counter where I have my eggs and his name's Vince. Vince's against everyone and he spits when he talks and he takes other people's jam and he was going on last Tuesday about who ought to be shot. I had my fork in my hand and I wanted to put on my hat.
+There's a loudmouth who sits at the end of the counter where I have my eggs and his name's Vince. He's against everyone and he spits when he talks and he takes other people's jam and he was going on last Tuesday about who ought to be shot. I had my fork in my hand and I wanted to put on my hat.
 
 And I thought *what if he was blue?*
 

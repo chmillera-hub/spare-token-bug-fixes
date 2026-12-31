@@ -46,7 +46,7 @@ It only rolled. It went across the white line in front of his truck and down tow
 
 Penny used to say that and she'd say it to jar lids.
 
-Lew didn't know what was going on and he thought that he was having a stroke. It'd got him right in the middle. There was this noise in the cab and it was *him.* Lew had got both of his hands on the wheel and there was water just falling off of him and half of his mouth wasn't working right so he couldn't even do it properly. Lew was drooling and he was crying for his wife out of the one side.
+Lew didn't know what was going on and he thought that he was having a stroke. It'd got him right in the middle. There was this noise in the cab and it was *him.* Lew had got both of his hands on the wheel and there was water just falling off of him and half of his mouth wasn't working right so he couldn't even do it properly. He was drooling and he was crying for his wife out of the one side.
 
 The light went green and it went red again and it went green. Somebody had started to blow a horn.
 

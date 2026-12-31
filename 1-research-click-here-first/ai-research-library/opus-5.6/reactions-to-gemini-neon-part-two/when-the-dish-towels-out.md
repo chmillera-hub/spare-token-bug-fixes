@@ -12,7 +12,7 @@
 
 Oleta's got the kind of a face that people tell things to and she'd had it since she was about nine.
 
-It was the mailman and it was the boy who reads the meter and it was her sister-in-law every morning at seven. She'd open up the door to get the paper and there'd be somebody standing there already with his hat in his hands. And she'd say "Well get in here then" because she meant it. Oleta never minded *them.* Oleta had sat up with people. Oleta had held a woman's head over a bucket and she knew about everybody's boy.
+It was the mailman and it was the boy who reads the meter and it was her sister-in-law every morning at seven. She'd open up the door to get the paper and there'd be somebody standing there already with his hat in his hands. And she'd say "Well get in here then" because she meant it. Oleta never minded *them.* She'd sat up with people. Oleta had held a woman's head over a bucket and she knew about everybody's boy.
 
 And it got so that she'd hear a foot on the step and she'd lie down flat on the kitchen floor where you couldn't see her from the window.
 
@@ -54,7 +54,7 @@ Oleta had thought that she was going to get cold and that's what it was.
 
 Oleta had thought it was like a stove and if you ever once let it go out then you'd never get it lit and she'd known some people like that. They'd been so soft and somebody'd walked on them and walked on them and one day they put in a floor. There's a man over on Tyler Street who'd used to coach and he won't even wave now.
 
-But it went the other way with her. Oleta would hang that thing over the rail and she'd find that she was *looking* for them. Oleta would be sitting up. "Where's that boy with the meter?" she'd say. She'd got her coffee and she had her shoes off and there was nobody in her house that she was hiding from. So she could hear them. Oleta had never really heard Mr. Pruitt before. She'd had her eye on the clock and he'd known it. Mr. Pruitt told her the whole thing that June with his hat on his knee and it took him till it was dark and he'd told her about the time with the canoe.
+But it went the other way with her. Oleta would hang that thing over the rail and she'd find that she was *looking* for them. She'd be sitting up. "Where's that boy with the meter?" she'd say. She'd got her coffee and she had her shoes off and there was nobody in her house that she was hiding from. So she could hear them. Oleta had never really heard Mr. Pruitt before. She'd had her eye on the clock and he'd known it. Mr. Pruitt told her the whole thing that June with his hat on his knee and it took him till it was dark and he'd told her about the time with the canoe.
 
 I'd say that it's got a hem on it now so it holds. She hadn't got one bit less to give. It'd only quit running out on the floor.
 
@@ -68,7 +68,7 @@ The rail was bare. It'd been bare on Monday and it was bare on Tuesday. People h
 
 And Mr. Pruitt stopped at the bottom of the steps. Mr. Pruitt had stood there for a good while with his stick and he wouldn't go up. He'd have sooner gone home and never spoken to a soul than go up there when it was in and he knew what that thing had cost her.
 
-Mr. Pruitt took off his scarf because that was all he had on him that was bright. Mr. Pruitt had reached up as far as he could and he hung it on the very end of the rail down by the bottom post and then he went across the street. Mr. Pruitt sat down on the wall over there where she'd be able to see him if she looked and where she wouldn't have to.
+Mr. Pruitt took off his scarf because that was all he had on him that was bright. He'd reached up as far as he could and he hung it on the very end of the rail down by the bottom post and then he went across the street. Mr. Pruitt sat down on the wall over there where she'd be able to see him if she looked and where she wouldn't have to.
 
 Mr. Pruitt had brought a sandwich and he had all day.
 

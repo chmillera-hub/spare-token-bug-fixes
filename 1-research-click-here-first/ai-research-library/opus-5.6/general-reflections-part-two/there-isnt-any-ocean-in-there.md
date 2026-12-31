@@ -28,7 +28,7 @@ She'd been gone since the second of February. The house was so quiet by then tha
 
 It was still going in there.
 
-Merle had stood at that sink for I don't know how long with a wet rag in his other hand and he knew what it was. Merle had been told. It was the room and it was nothing but the room. And that was what had got him because he'd have sworn to you that there wasn't a sound in it. Merle had been telling everyone so. His daughter'd call up and she'd say "how is it Dad?" and he'd say "it's pretty quiet." And here it was. It was *roaring.*
+Merle had stood at that sink for I don't know how long with a wet rag in his other hand and he knew what it was. He'd been told. It was the room and it was nothing but the room. And that was what had got him because he'd have sworn to you that there wasn't a sound in it. Merle had been telling everyone so. His daughter'd call up and she'd say "how is it Dad?" and he'd say "it's pretty quiet." And here it was. It was *roaring.*
 
 He heard the furnace and he heard that one pipe. It was the clock that she'd got with the stamps. Merle could hear it all going around in there like it was a long way off and it'd been right there on top of him the whole time and he hadn't been able to hear it for the quiet.
 
@@ -64,7 +64,7 @@ Merle had the one on the one ear and the other on the other and he couldn't have
 
 "It's just the kitchen."
 
-His daughter had been quiet and she's quick. His daughter had been the one who'd told him about it at supper and she'd been so proud that she couldn't eat.
+His daughter had been quiet and she's quick. She'd been the one who'd told him about it at supper and she'd been so proud that she couldn't eat.
 
 "Is that Mom's shell?" she said.
 

@@ -24,7 +24,7 @@ And the sidewalk was about four feet away with people on it.
 
 ## The first one:
 
-Mr. Quan had been a baker and he got up at two in the morning for thirty-five years. Mr. Quan had never been able to see anything go to waste and he couldn't stand on one side of a thing and somebody be on the other side of it with their eyes like that.
+Mr. Quan had been a baker and he got up at two in the morning for thirty-five years. He'd never been able to see anything go to waste and he couldn't stand on one side of a thing and somebody be on the other side of it with their eyes like that.
 
 She was looking at the little orange ones and she'd got a boy of about two in the stroller and he'd got his whole arm out through the side. She'd read the sign and you could see her do it.
 

@@ -14,7 +14,7 @@ It was for Harriet. They'd taken a piece of something out of her neck about as b
 
 Her husband was Vern and he'd already decided and he'd had it all settled by supper on the day that she told him. "It's bad" he'd said. Vern had looked nearly comfortable and he'd gone out to the garage and he sorted the screws. If it was bad then at least he'd know where to stand and he'd been bringing her tea with that face on for nine days as if she'd already left.
 
-And their daughter Paige had it the other way because she couldn't stand that face. It was *nothing.* Paige had looked it up and she had a number. Paige had said that they're always nothing and she had said it so fast and so many times that you'd have thought there was somebody chasing her. Paige had bought her mother a kayak.
+And their daughter Paige had it the other way because she couldn't stand that face. It was *nothing.* Paige had looked it up and she had a number. She'd said that they're always nothing and she had said it so fast and so many times that you'd have thought there was somebody chasing her. She'd bought her mother a kayak.
 
 You see that they were doing the very same thing and they couldn't stand it so they'd each run out of the house by a different door.
 

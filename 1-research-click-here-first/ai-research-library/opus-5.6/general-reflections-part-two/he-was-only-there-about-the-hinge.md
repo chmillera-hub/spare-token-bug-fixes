@@ -66,9 +66,9 @@ It's got to be the right fellow. He's got to have the collar and the words and s
 
 But I've noticed that there've always been some people at the top of a thing like that who'd like you to think that the pipe only runs through their yard. They'd put a price on it once and you could buy a paper. If a man can get you to believe that you're filthy and that he's got the only soap in town then he won't ever have to worry about a roof. He'd have marble. And the poor woman with the cherry stone's out on the steps for thirty-one years because she thinks that she isn't clean enough to walk in and ask.
 
-I don't see Jesus doing it like that. Jesus would say it to people in the road. He'd say it to a woman at somebody else's supper with everyone looking at him and he'd got no box and he'd hardly got a coat. And what he'd told his friends to do was to go and do it for each other and he hadn't said one word about who was only there for the hinge.
+I don't see Jesus doing it like that. He'd say it to people in the road. He'd say it to a woman at somebody else's supper with everyone looking at him and he'd got no box and he'd hardly got a coat. And what he'd told his friends to do was to go and do it for each other and he hadn't said one word about who was only there for the hinge.
 
-What Walt had was a knee on the floor and he'd got the time. Walt had heard the entire thing and he was there yet and he hadn't got up. I think that's a good nine-tenths of it. You've been so sure that if anybody ever saw it then he'd leave. And you hand it through that little window and there's a fellow looking at it on his palm and he says "*That's* it?" and he doesn't move his feet.
+What Walt had was a knee on the floor and he'd got the time. He'd heard the entire thing and he was there yet and he hadn't got up. I think that's a good nine-tenths of it. You've been so sure that if anybody ever saw it then he'd leave. And you hand it through that little window and there's a fellow looking at it on his palm and he says "*That's* it?" and he doesn't move his feet.
 
 ## The other side:
 

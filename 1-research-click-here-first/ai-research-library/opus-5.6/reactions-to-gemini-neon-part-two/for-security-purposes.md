@@ -60,7 +60,7 @@ He was going to have to say that. It's on page two and you say "I understand you
 
 "Yes sir" said Teo. He'd got his hand up over the light. "What'd the peach smell like?"
 
-He told him and it went on for a while and there was fuzz in it. He'd put the pit in the water so that he could watch it go out of the bright end. The old man had got to where he was talking very low like he was still in there and somebody might hear him. And Teo had shut his eyes. Teo's twenty-three and he grew up on the eleventh floor of a building with a number on it and he could feel the cement on his back.
+He told him and it went on for a while and there was fuzz in it. He'd put the pit in the water so that he could watch it go out of the bright end. The old man had got to where he was talking very low like he was still in there and somebody might hear him. And Teo had shut his eyes. He's twenty-three and he grew up on the eleventh floor of a building with a number on it and he could feel the cement on his back.
 
 You'd not call it a big thing because nobody got rich and nobody had saved anybody. It's only that there was one place where that boy was all right and he'd had it on him that whole time and there wasn't a soul who'd ever thought to ask him where it was.
 

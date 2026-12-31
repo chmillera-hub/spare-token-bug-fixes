@@ -30,7 +30,7 @@ That's how you'd do it if you wanted to do it well. You wouldn't have a soldier 
 
 I've had a pair of those put on me. It was my first job and there was a man with a box. I was told that everybody there was one big family and that they'd never been so busy and that it was a very exciting time. And it *was.* It was all as green as anything. I'd worked there for three years and I'd got a rash up both my arms and I'd have told you that it was the nicest place in town. You'd have had to hold me down to get them off because I'd begun to be frightened of what I'd look like.
 
-And do notice who hasn't got any on. The wizard doesn't. The wizard's sat up there in his back room with his jacket off and he can see perfectly well what color his soup is. They never do have them on themselves. You could go and find the men who'll tell you that there's never been so much for everybody and I'd bet you that each one of them has had it valued.
+And do notice who hasn't got any on. The wizard doesn't. He's sat up there in his back room with his jacket off and he can see perfectly well what color his soup is. They never do have them on themselves. You could go and find the men who'll tell you that there's never been so much for everybody and I'd bet you that each one of them has had it valued.
 
 ## What I'd got wrong about it:
 

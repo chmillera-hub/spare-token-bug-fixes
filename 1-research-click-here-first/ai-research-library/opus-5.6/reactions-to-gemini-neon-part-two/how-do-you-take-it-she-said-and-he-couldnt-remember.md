@@ -58,7 +58,7 @@ And I wish that you could've seen that and you'd have thought that he'd found mo
 
 "Give him two."
 
-The girl had got about six of the cups lined up by then. The girl had put a bit in each. Philip went along and he'd got his coat sleeves pushed up. "That's closer" he'd say. He'd shut his eyes. "That's too much milk. It's too *white.*" There were people who had gotten out of the line so that they could see. They'd each got an opinion and the oat kind got a bad review because it was gray.
+The girl had got about six of the cups lined up by then. She'd put a bit in each. Philip went along and he'd got his coat sleeves pushed up. "That's closer" he'd say. He'd shut his eyes. "That's too much milk. It's too *white.*" There were people who had gotten out of the line so that they could see. They'd each got an opinion and the oat kind got a bad review because it was gray.
 
 And he'd picked up number five.
 

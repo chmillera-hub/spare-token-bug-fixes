@@ -26,7 +26,7 @@ It went on like that and it took about twenty minutes and they did one of them e
 
 You could've sold stock in it because it only ever went up.
 
-And Joyce would hang up and she'd feel like something that had been left out in the rain. Joyce would look around at her kitchen. Rick hadn't got a new job. Rick had got a chair and he'd been in it since April. And she'd think *Pat's got it all figured out. What in the world is the matter with me?*
+And Joyce would hang up and she'd feel like something that had been left out in the rain. She'd look around at her kitchen. Rick hadn't got a new job. Rick had got a chair and he'd been in it since April. And she'd think *Pat's got it all figured out. What in the world is the matter with me?*
 
 In Rochester there was a woman with her forehead on the refrigerator and the shop had been shut since the fall.
 
@@ -56,7 +56,7 @@ It was a sort of a crunch and it went on for a while.
 
 "It sounded like a garage door."
 
-"Well" said Pat and you could hear her thinking. Pat's never been quick. "I'm in one."
+"Well" said Pat and you could hear her thinking. She's never been quick. "I'm in one."
 
 "You're in a garage?"
 

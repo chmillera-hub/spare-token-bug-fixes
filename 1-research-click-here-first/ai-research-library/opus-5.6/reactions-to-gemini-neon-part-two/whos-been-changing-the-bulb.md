@@ -82,7 +82,7 @@ It was the next Sunday about four o'clock and it was sleeting. Mrs. Ocasek had g
 
 And there was somebody down there.
 
-Omar had got a new coat that went all the way down to his hands. Omar was standing there right by the wall with his bag on the ground and he looked as though he'd been at it for some time because his nose was running.
+Omar had got a new coat that went all the way down to his hands. He was standing there right by the wall with his bag on the ground and he looked as though he'd been at it for some time because his nose was running.
 
 "What are you doing out in this?" said Mrs. Ocasek.
 
@@ -100,7 +100,7 @@ It went black and they'd both stood there in it. You could hear them breathing.
 
 "I hate this part" said Omar.
 
-"So do I" said Mrs. Ocasek. Mrs. Ocasek had never told that to anyone.
+"So do I" said Mrs. Ocasek. She'd never told that to anyone.
 
 *Squeak* went the bulb. *Squeak. Squeak.*
 

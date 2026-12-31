@@ -12,7 +12,7 @@
 
 His name's Grantaire and he's in *Les Miserables* and he believes in nothing.
 
-Grantaire will tell you so and you could name it because it's the one thing that he's got. Progress and the rights of man and the Republic. He's got a joke for each of them and he says that the only thing that he's sure of is his glass when it's full. Grantaire sings during the speeches. Grantaire's not much to look at and he drinks like a drain and he'll go on for about an hour and there's nobody can get a word in. They wish he'd go home because he spoils it.
+Grantaire will tell you so and you could name it because it's the one thing that he's got. Progress and the rights of man and the Republic. He's got a joke for each of them and he says that the only thing that he's sure of is his glass when it's full. Grantaire sings during the speeches. He's not much to look at and he drinks like a drain and he'll go on for about an hour and there's nobody can get a word in. They wish he'd go home because he spoils it.
 
 And he's there every single week.
 

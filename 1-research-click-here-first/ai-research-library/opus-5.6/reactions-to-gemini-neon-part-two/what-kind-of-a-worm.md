@@ -48,7 +48,7 @@ It was only for some new glasses. And he'd looked in there for too long and he'd
 
 Patty does the books for the feed store and she does the quilts. Patty drives.
 
-Patty had got it all in a folder under the seat of the car and she'd gone around with it for three days and she made meat loaf. Patty would say to herself *I'll tell him after supper.* And he'd be sitting there telling her about somebody's soybeans with his whole face lit up. How do you do that to a person?
+Patty had got it all in a folder under the seat of the car and she'd gone around with it for three days and she made meat loaf. She'd say to herself *I'll tell him after supper.* And he'd be sitting there telling her about somebody's soybeans with his whole face lit up. How do you do that to a person?
 
 It isn't that she'd thought he would leave and he's not that kind. It's that he's so good at looking after a thing. She'd seen him with a sick calf and she didn't want to be the calf because she'd been his wife for thirty-one years and she had liked that so much.
 
@@ -78,7 +78,7 @@ Patty had got hold of his arm with both of her hands and she'd got it as if she 
 
 ## In the morning:
 
-Dale had gone out before she was up and she could hear him banging. Dale was up on the ladder and he'd got the gutter down.
+Dale had gone out before she was up and she could hear him banging. He was up on the ladder and he'd got the gutter down.
 
 There was a book on the kitchen table and he'd had it since college. It was open to the page and he'd put the salt on it to hold it flat. *They have no eyes* it said. *But the whole of the skin is sensitive to light.*
 

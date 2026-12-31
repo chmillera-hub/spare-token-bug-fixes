@@ -22,7 +22,7 @@ That makes forty-one replies in an hour and a half. I've read them all and what 
 
 I got to know a bit about both of them afterward and I'll put it next to each other because they never did.
 
-Terrell drives a van. Terrell's by himself in it from six until four and he'd been divorced for two years and he's got a boy whom he sees on the second weekend. Terrell day he'd spoken to a woman at a gas station and a man who signed for a box. Gordon had been a machinist until his eyes went. His brother used to call him up and then his brother died in August. Gordon had got in the way of leaving the television on for the voices.
+Terrell drives a van. He's by himself in it from six until four and he'd been divorced for two years and he's got a boy whom he sees on the second weekend. Terrell day he'd spoken to a woman at a gas station and a man who signed for a box. Gordon had been a machinist until his eyes went. His brother used to call him up and then his brother died in August. Gordon had got in the way of leaving the television on for the voices.
 
 Now somebody was asking Gordon what he thought. It wasn't very nicely put. But the phone had lit up and it lit up again and there was a man on there who wanted to know what Gordon Pell had to say for himself. Gordon was reading every word of it and he was going over it for mistakes. Nobody had paid that much attention to Gordon since the funeral.
 

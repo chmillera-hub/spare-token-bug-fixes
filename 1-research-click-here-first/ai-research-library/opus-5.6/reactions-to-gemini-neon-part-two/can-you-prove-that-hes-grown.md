@@ -24,7 +24,7 @@ It was in the folder and she'd got everything in there because she'd done this b
 
 "From whoever cut them" said C. Whitcomb.
 
-And Teddy was over there by the glass and he'd got his nose about up against it. Teddy had put his arms down very straight at his sides and he was trying to pull the sleeves over his hands and they'd go back up. They'd just go right back up like a window shade.
+And Teddy was over there by the glass and he'd got his nose about up against it. He'd put his arms down very straight at his sides and he was trying to pull the sleeves over his hands and they'd go back up. They'd just go right back up like a window shade.
 
 ## Part B:
 
@@ -36,7 +36,7 @@ And Teddy was over there by the glass and he'd got his nose about up against it.
 
 Anita looked at her. She looked over at the boy and back again. "He got bigger" she said.
 
-It's got a line on it for that. *Reason for need.* The lady had a box for a fire and she'd a box for a flood and there was one for a divorce. The lady was looking for it and she really was and the lady turned the page over.
+It's got a line on it for that. *Reason for need.* The lady had a box for a fire and she'd a box for a flood and there was one for a divorce. She was looking for it and she really was and the lady turned the page over.
 
 "Do you have anything that shows that?" said C. Whitcomb.
 
@@ -54,7 +54,7 @@ I worked it out once when I had a slow day. It was about forty dollars' worth of
 
 But that's only the money and I don't care about the money.
 
-It's Teddy. Teddy had turned around by then and he'd been listening to it. Teddy had looked at his mother and she was digging in that folder with her face all red and going "I've got it. I know I've got it here." Teddy had looked at his own arms. And he took a couple of steps back from the glass and he put them in back of him.
+It's Teddy. He'd turned around by then and he'd been listening to it. Teddy had looked at his mother and she was digging in that folder with her face all red and going "I've got it. I know I've got it here." He'd looked at his own arms. And he took a couple of steps back from the glass and he put them in back of him.
 
 "I'm not cold Mama" he said. "I don't need it."
 
@@ -90,7 +90,7 @@ The man wasn't there for a coat and he had eleven of them in the back seat. They
 
 "I only buy them big" he said.
 
-The man was hanging them up for me and he'd got a flannel shirt on and I was watching him do it. The man would reach up for the pole and I saw it and he's six foot three. They don't make them and there was about an inch and a half so I couldn't help it.
+The man was hanging them up for me and he'd got a flannel shirt on and I was watching him do it. He'd reach up for the pole and I saw it and he's six foot three. They don't make them and there was about an inch and a half so I couldn't help it.
 
 "Can you get your arms up?" I said.
 

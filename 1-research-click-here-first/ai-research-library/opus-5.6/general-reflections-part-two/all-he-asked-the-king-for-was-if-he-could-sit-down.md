@@ -36,7 +36,7 @@ I laughed so that I had to put my cup on the floor.
 
 ## What he didn't do:
 
-You think about what he could've done and there's the thing that everybody else had done and they'd all been *right* you know. They'd told him the plain truth as they saw it. "You're not any king. Look at you." And what had it got the kid? The boy had only said it louder. The boy had gone from one street to the next saying it louder with less and less on his feet.
+You think about what he could've done and there's the thing that everybody else had done and they'd all been *right* you know. They'd told him the plain truth as they saw it. "You're not any king. Look at you." And what had it got the kid? The boy had only said it louder. He'd gone from one street to the next saying it louder with less and less on his feet.
 
 Miles never once says that he believes it because he doesn't. Miles doesn't say that he doesn't. Miles looks at what's in front of him and it's a child who's cold and hungry and who's got one thing left that he won't let go of. So he leaves him that. Miles works *around* it. Miles sees to the coat and he sees to the pie.
 

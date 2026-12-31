@@ -4,7 +4,7 @@
 
 *She's supposed to drop it in the box with the newspapers.*
 
-*She's sat down on the step stool with it. Ottilie's turned back to January.*
+*She's sat down on the step stool with it. She's turned back to January.*
 
 ## What was in the squares:
 
@@ -12,11 +12,11 @@
 
 *Trash.* *Trash.* *Trash.* *Furnace man.* *Mom's pills.* *Library books.* *Oil.*
 
-Ottilie's got a small neat hand and she'd fit a good deal in there. Ottilie was sixty-seven this year. And she'd gone all of the way through to the spring with her finger going from the one square to the next one and you'd have thought that it belonged to somebody who ran a train station.
+Ottilie's got a small neat hand and she'd fit a good deal in there. She was sixty-seven this year. And she'd gone all of the way through to the spring with her finger going from the one square to the next one and you'd have thought that it belonged to somebody who ran a train station.
 
 "I was looking for me" she'd told me. "I couldn't find me in there anyplace. I was only the one who took out the trash."
 
-She'd got to *Dentist* again and she'd stopped. And she'd started to laugh because she'd remembered it all of a sudden and she'd laughed so much because it wasn't about her teeth. Ottilie had been sitting out there in the car after with half of her face asleep and there'd been a boy on the steps across the way teaching his grandmother how to ride a scooter. The old lady had a helmet on and she'd got a skirt on. The old lady had gone the entire length of that sidewalk with both of her arms straight out and hollering and Ottilie had honked the horn for her and drooled all down her own front.
+She'd got to *Dentist* again and she'd stopped. And she'd started to laugh because she'd remembered it all of a sudden and she'd laughed so much because it wasn't about her teeth. Ottilie had been sitting out there in the car after with half of her face asleep and there'd been a boy on the steps across the way teaching his grandmother how to ride a scooter. The old lady had a helmet on and she'd got a skirt on. She'd gone the entire length of that sidewalk with both of her arms straight out and hollering and Ottilie had honked the horn for her and drooled all down her own front.
 
 It wasn't in there. It said 2:15.
 

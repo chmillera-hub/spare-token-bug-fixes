@@ -18,7 +18,7 @@ She'd called up. Mrs. Abdi had told them "I have it in my hand." The fellow said
 
 The company gave her till Monday at five.
 
-Her sister had one of those letters. She couldn't work the page either and she was so ashamed that she never told anybody and the truck showed up and she was seventy-four. Her sister was in a chair on the sidewalk with her pills in a shoebox and somebody'd set the shoebox down in the wet. She'd gone eleven days without the one for her heart because they'd all run together and they'd put her in it because it was already out there. Mrs. Abdi's got that chair now.
+Her sister had one of those letters. She couldn't work the page either and she was so ashamed that she never told anybody and the truck showed up and she was seventy-four. She was in a chair on the sidewalk with her pills in a shoebox and somebody'd set the shoebox down in the wet. She'd gone eleven days without the one for her heart because they'd all run together and they'd put her in it because it was already out there. Mrs. Abdi's got that chair now.
 
 ## How they win:
 
@@ -54,7 +54,7 @@ The two of them did the whole bag. He did January and he did last January and he
 
 It was about forty pages by the time that they'd got it squared up. She was going to put it in the grocery sack because that's where it had been.
 
-"Hold on" said Mr. Lindqvist. He's retired. Mr. Lindqvist was thirty-one years with the county and he sits down at the end there with a thermos and he does the envelopes. Mr. Lindqvist's got glasses like the bottoms of jars. "Don't you give it to them loose" he said. "You give it to them loose and page six'll fall behind a radiator."
+"Hold on" said Mr. Lindqvist. He's retired. Mr. Lindqvist was thirty-one years with the county and he sits down at the end there with a thermos and he does the envelopes. He's got glasses like the bottoms of jars. "Don't you give it to them loose" he said. "You give it to them loose and page six'll fall behind a radiator."
 
 He had the big stapler and it weighs about as much as a brick. Mr. Lindqvist got it up there on the corner and he looked at her.
 

@@ -62,11 +62,11 @@ Corinne sat down on the lid.
 
 Dale had turned around and he looked at her as if she'd said it in Greek and he'd understood it.
 
-So they had a rule after that. It wasn't much. When he gets in then he doesn't have to be anybody and there's a chair in the back hall between the boots and the dryer. Dale goes in there and he sits down and he takes that shirt off and it goes straight in the machine. Dale's got twenty minutes and he's let to have any kind of a face that he wants. And nobody's to say "How was your day" to him because he'd have to look for one.
+So they had a rule after that. It wasn't much. When he gets in then he doesn't have to be anybody and there's a chair in the back hall between the boots and the dryer. Dale goes in there and he sits down and he takes that shirt off and it goes straight in the machine. He's got twenty minutes and he's let to have any kind of a face that he wants. And nobody's to say "How was your day" to him because he'd have to look for one.
 
 And the girl can go in and that was her idea. Only she's got to go in and be out too.
 
-I've seen the pair of them and they've got their backs up against the dryer because it's warm. Dale's in his undershirt and he looks like the wrath of God and she's next to him with *exactly* the same face on. The girl's six and she'd had to be good all day. The girl had to put her hand up and she had to say that she was sorry to a boy when she wasn't.
+I've seen the pair of them and they've got their backs up against the dryer because it's warm. Dale's in his undershirt and he looks like the wrath of God and she's next to him with *exactly* the same face on. The girl's six and she'd had to be good all day. She had to put her hand up and she had to say that she was sorry to a boy when she wasn't.
 
 They don't say a word. You can hear a button going around in there.
 

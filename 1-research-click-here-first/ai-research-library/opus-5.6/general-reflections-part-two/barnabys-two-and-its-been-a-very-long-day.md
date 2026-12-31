@@ -2,11 +2,11 @@
 
 **Emotional energy:** *There's a bar of sun on a rug. It's got dust going around in it like fish.*
 
-*Somebody very short's looking at it. Barnaby's got one sock and he's got a wooden spoon. He's put his hand in it.*
+*Somebody very short's looking at it. He's got one sock and he's got a wooden spoon. He's put his hand in it.*
 
 *It's on his* hand. *It's on both of the sides.*
 
-*He's got no word for that. Barnaby's turned around to see if there's anybody to tell.*
+*He's got no word for that. He's turned around to see if there's anybody to tell.*
 
 ## Six in the morning:
 
@@ -38,7 +38,7 @@ There was a dog. It was going the other way and it'd *looked* at him.
 
 There was a drain. You could hear something in it. You'd put down your ear and it'd go *glup* and he'd said "Glup" and it had said it right back. They'd talked for some time because it was a good drain.
 
-Barnaby had found a leaf and it was the best one. Barnaby had carried it for three blocks. And then he'd looked in his hand and there was a leaf and it wasn't that one and he didn't know when that'd happened. Barnaby had stood there on the sidewalk and his whole face had gone square. It'd got to be the biggest thing that ever was and there'd been a *leaf.* And it was the old lady with the cart who'd leaned down by him. She hadn't said that there were a lot more. The lady had took a look at it and then she'd looked at him.
+Barnaby had found a leaf and it was the best one. He'd carried it for three blocks. And then he'd looked in his hand and there was a leaf and it wasn't that one and he didn't know when that'd happened. Barnaby had stood there on the sidewalk and his whole face had gone square. It'd got to be the biggest thing that ever was and there'd been a *leaf.* And it was the old lady with the cart who'd leaned down by him. She hadn't said that there were a lot more. The lady had took a look at it and then she'd looked at him.
 
 "Oh no" said the lady.
 

@@ -46,7 +46,7 @@ And she looks at him. "Isn't that where the white folks are going?" says Prue. "
 
 She puts her basket up on her head and she goes on down the street.
 
-I've heard a good many sermons and I don't know that I ever heard one that got it said as well as that. Prue had looked at the whole thing that they'd built and they had the gates and they had the harps. Prue had worked out who'd be sitting at the table and who'd be bringing in the dish. That lady was going and she had a pew and she'd *paid* for it. And if that's who's in there then what in God's name have you got left to call the bad place?
+I've heard a good many sermons and I don't know that I ever heard one that got it said as well as that. Prue had looked at the whole thing that they'd built and they had the gates and they had the harps. She'd worked out who'd be sitting at the table and who'd be bringing in the dish. That lady was going and she had a pew and she'd *paid* for it. And if that's who's in there then what in God's name have you got left to call the bad place?
 
 Those people had had to invent a heaven that you could get into with a starved baby at the top of your stairs and you've got to give them credit. Men made a very good living off of preaching that.
 

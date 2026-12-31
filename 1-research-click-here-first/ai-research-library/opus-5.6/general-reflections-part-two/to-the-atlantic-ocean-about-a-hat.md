@@ -78,7 +78,7 @@ I'd said "Raymond that's who you ought to be writing to!" I'd got quite hot. I'd
 
 He'd gone and got it out of a drawer. They'd wrote him back inside of a week and it was on lovely paper.
 
-"They said that they appreciated my feedback" said Raymond. Raymond had folded it up along the same folds. "I'd sooner have the ocean. It doesn't appreciate anything."
+"They said that they appreciated my feedback" said Raymond. He'd folded it up along the same folds. "I'd sooner have the ocean. It doesn't appreciate anything."
 
 ## The last one:
 

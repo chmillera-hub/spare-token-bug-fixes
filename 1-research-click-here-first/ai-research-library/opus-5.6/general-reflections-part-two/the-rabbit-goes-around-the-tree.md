@@ -66,7 +66,7 @@ They'll say that there's nobody at home to teach them and they'll say it on the 
 
 "Stand over here" said Mr. Szabo. "Let me see you."
 
-The boy had turned around and he'd stood up straight with his arms at his sides and he's six feet tall. Kareem had got his sister's boyfriend's jacket on and his wrists were sticking out. Mr. Szabo had looked him up and down and up again. Mr. Szabo had looked at him as if he was going to have to know him in a crowd.
+The boy had turned around and he'd stood up straight with his arms at his sides and he's six feet tall. Kareem had got his sister's boyfriend's jacket on and his wrists were sticking out. Mr. Szabo had looked him up and down and up again. He'd looked at him as if he was going to have to know him in a crowd.
 
 "May I?" he'd said.
 
@@ -86,7 +86,7 @@ They were calling his name out in the hall and the boy had got as far as the doo
 
 "Hey" he'd said. "You've got a towel on."
 
-Mr. Szabo had looked down at himself. Mr. Szabo had done it up perfectly. It'd got a dimple in it.
+Mr. Szabo had looked down at himself. He'd done it up perfectly. It'd got a dimple in it.
 
 "I'll keep it on for a bit" said Mr. Szabo "because you might get nervous. I'll be right out there with the mop."
 

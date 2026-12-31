@@ -92,7 +92,7 @@ Somebody's camera was going.
 
 "It's fifty minutes" said Winifred. "They give him eleven."
 
-The clean man had got his mouth open. The clean man was looking for what it was that you say. The clean man had looked down at his paper and I'd swear to you that for about one second he looked like somebody'd called down to him real nice and asked him what he needed.
+The clean man had got his mouth open. He was looking for what it was that you say. The clean man had looked down at his paper and I'd swear to you that for about one second he looked like somebody'd called down to him real nice and asked him what he needed.
 
 "Who picked the eleven?" said a man in the front.
 

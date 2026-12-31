@@ -38,7 +38,7 @@ Doug's got a voice like I was telling you about and you'd believe it because he'
 
 I'd left my glasses in there.
 
-I'd only opened it a crack and he was sitting on the floor. Doug was in between the copier and the wall where there's about a foot and a half and he'd got himself folded up in there in his good suit with his knees under his chin. Doug was eating a pudding cup and he'd had to use his finger.
+I'd only opened it a crack and he was sitting on the floor. Doug was in between the copier and the wall where there's about a foot and a half and he'd got himself folded up in there in his good suit with his knees under his chin. He was eating a pudding cup and he'd had to use his finger.
 
 He'd looked up at me.
 

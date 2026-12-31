@@ -1,6 +1,6 @@
 # They did it with a thumb
 
-**Emotional energy:** *A phone buzzes on the edge of a sink. Rochelle's got her hands in the water. She dries off the one finger because she thinks that it's her sister.*
+**Emotional energy:** *A phone buzzes on the edge of a sink. She's got her hands in the water. She dries off the one finger because she thinks that it's her sister.*
 
 *It says "Hi Rochelle! Quick update. We won't be needing you going forward." A little yellow face is after it and it's waving.*
 

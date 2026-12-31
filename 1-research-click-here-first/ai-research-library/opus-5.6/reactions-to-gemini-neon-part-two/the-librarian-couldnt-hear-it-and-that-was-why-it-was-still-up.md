@@ -14,7 +14,7 @@ It was put up by the business council and nobody'd thought to mention it to the 
 
 The box makes a noise. You can't hear it if you're over about twenty-five because that's the part of your ears that goes first. If you're fourteen then it's like somebody holding a whistle against your teeth. The box goes from three in the afternoon until ten at night. It was four hundred dollars and it'd been in a catalog under *youth dispersal.* There's one by the bank and there's one in the park and it's got rid of them beautifully.
 
-Joan Kettering had been the librarian there for nineteen years. Joan had noticed that they'd quit turning up and she'd thought that it was phones. Joan had been to a workshop about it and they'd given her a poster with a skateboard on it that said READING ROCKS and she'd put it in the window.
+Joan Kettering had been the librarian there for nineteen years. She'd noticed that they'd quit turning up and she'd thought that it was phones. Joan had been to a workshop about it and they'd given her a poster with a skateboard on it that said READING ROCKS and she'd put it in the window.
 
 "They just don't want to be here" she'd told her husband and she was quite sad about it. "I don't know what else I can do."
 

@@ -66,9 +66,9 @@ They'd waited. The one with the tray had set it down on his hip and he'd waited.
 
 ## The chicken:
 
-Dale isn't quick. Dale had got it done up in squares. They were awful ones and there was one that he'd had to go back for.
+Dale isn't quick. He'd got it done up in squares. They were awful ones and there was one that he'd had to go back for.
 
-Dale had slid it over and he sat there with his big hands on both sides of his own plate looking straight ahead at the wall. Dale had driven in from Tulsa and he'd only stopped because of the sign.
+Dale had slid it over and he sat there with his big hands on both sides of his own plate looking straight ahead at the wall. He'd driven in from Tulsa and he'd only stopped because of the sign.
 
 "I did my dad" he said. "It was four years. You eat it hot. That's all I know about it."
 

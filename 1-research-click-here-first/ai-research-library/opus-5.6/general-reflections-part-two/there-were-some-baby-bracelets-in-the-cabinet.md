@@ -20,7 +20,7 @@ I must've read it nine or ten times and I'd do the voice because it's a good one
 
 ## The cabinet:
 
-There's a week when Amy's got to go and stay there and there's a fever at home. Amy's twelve and it's awful. The dog lies on his back when he wants something and that's twelve times a day and the parrot calls her names in front of company.
+There's a week when Amy's got to go and stay there and there's a fever at home. He's twelve and it's awful. The dog lies on his back when he wants something and that's twelve times a day and the parrot calls her names in front of company.
 
 But there's a maid named Esther who lets her look in the cabinet.
 
@@ -48,7 +48,7 @@ And she'd put them in a drawer with a velvet cushion and she'd got that whole ho
 
 He'd had all of that ready since there'd been somebody that it was for. So he'd used it up on whoever went by.
 
-And she couldn't do it like that. Aunt March had only got the yelling. Aunt March would get this one girl in the house with ink on her hands and she'd hear her go quiet someplace down in the library and she'd yell. *Josy-phine!* Jo thought that it was for the poodle.
+And she couldn't do it like that. Aunt March had only got the yelling. She'd get this one girl in the house with ink on her hands and she'd hear her go quiet someplace down in the library and she'd yell. *Josy-phine!* Jo thought that it was for the poodle.
 
 I think that she'd wanted to hear feet.
 
@@ -70,7 +70,7 @@ I don't want you to go away thinking that she was a dear. There's one more thing
 
 The maid's name isn't Esther.
 
-It's Estelle and she's French. Aunt March didn't care for it so she'd told her to change it and that was that. Aunt March had said it like you'd tell somebody to change the curtains. And Estelle had been with her for years. Estelle had got up her laces and she'd put her to bed and she'd had to answer to it. Estelle only ever got to put her foot down about the one thing and it was that she'd be let to keep her church.
+It's Estelle and she's French. Aunt March didn't care for it so she'd told her to change it and that was that. She'd said it like you'd tell somebody to change the curtains. And Estelle had been with her for years. She'd got up her laces and she'd put her to bed and she'd had to answer to it. Estelle only ever got to put her foot down about the one thing and it was that she'd be let to keep her church.
 
 So there's an old woman who'd got nobody left on this earth to say the name of the one that she'd lost. And there was somebody standing right there in the room with her every day holding a hairbrush and she'd gone and taken hers.
 

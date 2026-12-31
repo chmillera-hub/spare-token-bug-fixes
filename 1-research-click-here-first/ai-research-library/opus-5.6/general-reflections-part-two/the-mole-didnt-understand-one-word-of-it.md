@@ -28,7 +28,7 @@ So the Rat had gone home. The Rat had packed and he was moving around in there a
 
 The Mole had held on to him. I'd better say so because it wasn't gentle. He got him inside and he put his back up against the door because it wasn't his friend who was in there.
 
-It'd gone out of him all at once. The Rat had cried for a while in that way that's got no water in it and then he went to sleep. And when he woke up he was himself. The Rat was just very low and he'd got no color.
+It'd gone out of him all at once. The Rat had cried for a while in that way that's got no water in it and then he went to sleep. And when he woke up he was himself. He was just very low and he'd got no color.
 
 And he tried to tell it. I think that he'd wanted to so much. He'd say "It was. There was this." And he'd stop because he could hear what it sounded like. It'd been the whole sea and it'd been singing to him all afternoon. And he opened his mouth and there was some rat with an earring and some clams.
 
@@ -74,7 +74,7 @@ The Mole had washed a cup and he'd washed it again. It's an awful thing to wait 
 
 He'd put his nose around.
 
-They'd got the one lamp on. The Rat had his back to him. The Rat didn't look up and he couldn't hear a thing. The Rat had put down a word and he looked at it and then he'd suck on the top of his pencil and look at the ceiling. It says that he sucked it a good deal more than he scribbled.
+They'd got the one lamp on. The Rat had his back to him. The Rat didn't look up and he couldn't hear a thing. He'd put down a word and he looked at it and then he'd suck on the top of his pencil and look at the ceiling. It says that he sucked it a good deal more than he scribbled.
 
 The Mole never read it. It doesn't say that he asked.
 

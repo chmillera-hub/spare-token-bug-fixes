@@ -4,7 +4,7 @@
 
 *There's a man of seventy with a bow tie standing at the end of the line where they've got their trays.*
 
-*Mr. Pruett has got his arm out. Mr. Pruett's pointing.*
+*Mr. Pruett has got his arm out. He's pointing.*
 
 *It's a beautiful arm. He'd been an usher at the opera house for thirty years.*
 
@@ -12,7 +12,7 @@
 
 "Right this way" he'd say. "Fill in from the front please. No gaps."
 
-Mr. Pruett did it very well and he'd got a hundred and forty people sat down in eleven minutes and there wasn't one empty chair in the middle. Mr. Pruett was proud of that and it's a kind of a gift. Mr. Pruett would put you next to whoever was next and then it'd be the next one and it all went in like corn on a cob.
+Mr. Pruett did it very well and he'd got a hundred and forty people sat down in eleven minutes and there wasn't one empty chair in the middle. He was proud of that and it's a kind of a gift. Mr. Pruett would put you next to whoever was next and then it'd be the next one and it all went in like corn on a cob.
 
 And they'd eaten in nine minutes and he'd noticed that and you've never heard a room so quiet with that many in it and they'd got their heads down. There were some who'd take one look at that arm and they'd turn around and go out with the bread in their pocket.
 
@@ -78,7 +78,7 @@ Mr. Pruett had got his arm partway up out of habit and he'd stood there with it.
 
 He'd got stuck there and she'd put a tray in his hands. It had some soup on it.
 
-I watched him and I'd got my ladle in the air. Mr. Pruett's put other people in their seats since he was twenty-six years old and I don't believe that anyone in all of that time had ever put it to him. Mr. Pruett had stood up in the back in the dark for every single one of those operas. He'd got the best house in the city and he'd never seen the left side of the stage.
+I watched him and I'd got my ladle in the air. Mr. Pruett's put other people in their seats since he was twenty-six years old and I don't believe that anyone in all of that time had ever put it to him. He'd stood up in the back in the dark for every single one of those operas. He'd got the best house in the city and he'd never seen the left side of the stage.
 
 Mr. Pruett looked at the window and he'd looked over at the corner and Hollis had looked back at him.
 

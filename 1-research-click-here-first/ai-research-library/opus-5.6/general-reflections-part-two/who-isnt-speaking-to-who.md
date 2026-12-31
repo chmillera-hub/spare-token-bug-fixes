@@ -54,7 +54,7 @@ That's what I'd like to point out to you. You've got nine people who can't get b
 
 ## What Benny left off:
 
-It was Grandpop who'd found it and he'd put on his glasses. Grandpop had read it all the way down with his finger and he read it again.
+It was Grandpop who'd found it and he'd put on his glasses. He'd read it all the way down with his finger and he read it again.
 
 "Where's you?" he said.
 

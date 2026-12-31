@@ -12,7 +12,7 @@
 
 Phil had been getting ready for that since the first of June because he'd wanted for it to go right.
 
-He'd moved there in the winter and he'd met some people and you've got to do something with them. So he'd got the lanterns. Phil had made a list of songs that was three hours long so that nobody'd ever hear a silence and he'd got a thing that you squirt lemons with. Phil had even written down some *topics.* They were on a card in his pocket because he goes blank.
+He'd moved there in the winter and he'd met some people and you've got to do something with them. So he'd got the lanterns. Phil had made a list of songs that was three hours long so that nobody'd ever hear a silence and he'd got a thing that you squirt lemons with. He'd even written down some *topics.* They were on a card in his pocket because he goes blank.
 
 And it was four o'clock and the sky had gone the color of a plum. The phone had started in. *Rain check!* they'd put. *So sorry! Next time!* It went on for about ten minutes and it was sort of like getting shot at with marshmallows. That was the eighteen.
 
@@ -26,7 +26,7 @@ And there was a boy with a truck. The boy had got the ice and he was about ninet
 
 ## Three on a step:
 
-It was Mrs. Adeyemi from next door who made it three. Mrs. Adeyemi had only run out for her mail and she'd got caught halfway and she'd ducked in under there with a newspaper on her head. Mrs. Adeyemi had got house shoes on.
+It was Mrs. Adeyemi from next door who made it three. Mrs. Adeyemi had only run out for her mail and she'd got caught halfway and she'd ducked in under there with a newspaper on her head. She'd got house shoes on.
 
 "I'm not at your party" she'd told him so that there wouldn't be any mistake.
 

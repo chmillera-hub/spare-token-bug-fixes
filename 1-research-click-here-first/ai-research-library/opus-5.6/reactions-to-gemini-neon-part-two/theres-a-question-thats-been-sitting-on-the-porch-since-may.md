@@ -54,7 +54,7 @@ There wasn't one thing left in that garage to put anywhere.
 
 Burt stood in the middle of it and he'd turned off the radio to hear if something was dripping.
 
-And he went out there. Burt didn't go out as if he meant to and he sort of went by. Burt had a rag in his hand.
+And he went out there. Burt didn't go out as if he meant to and he sort of went by. He had a rag in his hand.
 
 "Afternoon" said the question.
 

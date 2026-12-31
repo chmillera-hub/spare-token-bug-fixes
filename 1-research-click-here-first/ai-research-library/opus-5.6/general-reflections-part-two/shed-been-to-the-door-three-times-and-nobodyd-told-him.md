@@ -50,7 +50,7 @@ And I've thought about all of the others and there's a man in a cell somewhere t
 
 There's a boy in that house and he can't stand women and he'll tell you so.
 
-He's called Martin and he's fifteen and he's reading a very bad novel. Martin had met Caroline in the woods and she'd got so white when she asked him that it'd interested him. And he'd like it understood that he doesn't *care.* Martin's got no use for Moore. He only wants to see if he could get around all of them because it'd be a good trick.
+He's called Martin and he's fifteen and he's reading a very bad novel. He'd met Caroline in the woods and she'd got so white when she asked him that it'd interested him. And he'd like it understood that he doesn't *care.* Martin's got no use for Moore. He only wants to see if he could get around all of them because it'd be a good trick.
 
 So he plans it like a general and he says that he's got a pain and stops at home. Martin picks a fight with his brother because he knows that if there's a fight then his mother will go to bed and that's her gone. He's got a black eye for it and he tells the man's sister something about the maid and she's off down the hill like a shot. And that leaves the wardrobe. Martin gets the keys out of a workbasket and he puts a bottle and a little glass out in the back parlor and he goes up there and he's *so* polite. He says would she care to step down for some refreshment as the family's out? Martin shuts the door on her.
 

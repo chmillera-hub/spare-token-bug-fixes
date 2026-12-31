@@ -44,7 +44,7 @@ And he'd turned around and there was a man in the way in a brown suit.
 
 I don't know how to tell you what his face did. Fred had lit up! Fred couldn't help it. Fred looked at that kid from the feet to the top of the head. He was *big.* The boy had got shoulders on him and the boy had a bit of a mustache. Fred had only ever seen them in the beds.
 
-"You're nineteen?" said Fred. Fred had got tears standing in his eyes. "You've had it for how long?"
+"You're nineteen?" said Fred. He'd got tears standing in his eyes. "You've had it for how long?"
 
 "Since I was six."
 

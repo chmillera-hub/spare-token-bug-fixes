@@ -32,7 +32,7 @@ I won't say what happened to Joey. You already know since it's always the same.
 
 I've turned that over a good many times. Here's somebody who's got a sickness and the thing about the sickness is that it gets back in. So you'd build him a house. And you'd make it so that on the one night when it does then that's the night he hasn't got one. It'd be like a hospital that puts you out if you run a fever. And they'd get paid by the bed and there's a waiting list and they could have a new one in there by the weekend.
 
-So Teddy knew. Teddy had walked home from there and it was four miles and he'd got it all worked out. Teddy would take it down first so that nobody else would have to look at it and then he'd get his bag.
+So Teddy knew. He'd walked home from there and it was four miles and he'd got it all worked out. Teddy would take it down first so that nobody else would have to look at it and then he'd get his bag.
 
 Teddy had got hold of the end one. It was day four hundred and twelve and it was a bit of yellow.
 
@@ -96,7 +96,7 @@ They'd all thought about that. Pearl had her teeth in.
 
 It was the new girl who'd got up. She'd gone over to where his coat was hanging up on the hook and it was the good black one from the funeral. The lining was all torn on the one side because he'd fallen. The new girl had got hold of a bit of it that was hanging loose and she'd looked at him to see if it was all right.
 
-The new girl had cut it and she'd made it into a loop. The new girl had got the paste and she held it shut between her finger and her thumb until it took.
+The new girl had cut it and she'd made it into a loop. She'd got the paste and she held it shut between her finger and her thumb until it took.
 
 It was black and it's up there now between a yellow one and a red one. You can find it if you know where to look because it's got a bit of a shine on it.
 

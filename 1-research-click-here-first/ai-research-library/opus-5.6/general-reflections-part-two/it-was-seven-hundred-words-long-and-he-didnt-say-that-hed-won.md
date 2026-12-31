@@ -28,7 +28,7 @@ You can feel them all lean forward. *Here it is.*
 
 "But let us judge not" says Lincoln and he finishes it from the Bible.
 
-I had an uncle who couldn't get by that line. My uncle had read it out at the table and he'd put the book down and say "*why* though?" My uncle had wanted him to have it. It'd been right there on the plate. My uncle had been in a war himself and somebody'd done something to a friend of his that he'd never tell anybody about and he used to get quite angry with that sheet of paper.
+I had an uncle who couldn't get by that line. My uncle had read it out at the table and he'd put the book down and say "*why* though?" He'd wanted him to have it. It'd been right there on the plate. My uncle had been in a war himself and somebody'd done something to a friend of his that he'd never tell anybody about and he used to get quite angry with that sheet of paper.
 
 I think that I was forty before I saw it. It wasn't that he was being nice to them and he was only halfway through.
 

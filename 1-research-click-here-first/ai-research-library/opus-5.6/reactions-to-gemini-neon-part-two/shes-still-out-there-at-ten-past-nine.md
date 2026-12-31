@@ -12,7 +12,7 @@
 
 It used to be the nine and it'd get there about ten past because of the light at the school.
 
-Mrs. Avila had been getting on it for twenty-six years. Mrs. Avila would ride it to work and then she'd quit work and she rode it to the store. It'd be Tuesday and Friday. Mrs. Avila would have her coins out already in her glove and she'd never learned to drive because Mr. Avila did and then he didn't.
+Mrs. Avila had been getting on it for twenty-six years. She'd ride it to work and then she'd quit work and she rode it to the store. It'd be Tuesday and Friday. Mrs. Avila would have her coins out already in her glove and she'd never learned to drive because Mr. Avila did and then he didn't.
 
 "Good morning Mrs. Avila" said the driver.
 
@@ -56,7 +56,7 @@ Mrs. Avila said it and she'd said it out loud right there by the air pump. "Mrs.
 
 So she'd put on the coat.
 
-Mrs. Avila isn't confused. I'd like for you to get that straight because there's a neighbor who's been calling people. Mrs. Avila knows that there's no bus and she can read a pole. Mrs. Avila had got up that morning and she'd done her hair and she got the cart and she'd got her coins in her glove. Mrs. Avila went out there for ten past nine and she stood where you stand.
+Mrs. Avila isn't confused. I'd like for you to get that straight because there's a neighbor who's been calling people. Mrs. Avila knows that there's no bus and she can read a pole. She'd got up that morning and she'd done her hair and she got the cart and she'd got her coins in her glove. Mrs. Avila went out there for ten past nine and she stood where you stand.
 
 It's only that it was the place. Mrs. Avila couldn't think of where else you'd go to be her.
 
@@ -94,7 +94,7 @@ And there was a city truck in front of me. It was one of those that does the lea
 
 I'd never have known what it was. I looked it up after.
 
-Mrs. Avila didn't smile or anything and she'd stood up about an inch and a half. Mrs. Avila had switched the cart around to the other hand.
+Mrs. Avila didn't smile or anything and she'd stood up about an inch and a half. She'd switched the cart around to the other hand.
 
 "You're late Raymond" she said.
 

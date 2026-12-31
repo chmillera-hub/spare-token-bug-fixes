@@ -74,7 +74,7 @@ The fellow had gone on. It was past the cat and past Thursday. The fellow had go
 
 The dryers had stopped by then. The fellow had quit talking and he had his mouth open a little bit and he was looking right at it.
 
-Mrs. Hobbs had all her socks done. Mrs. Hobbs had had them done for half an hour and she'd got a bus to drive at five.
+Mrs. Hobbs had all her socks done. She'd had them done for half an hour and she'd got a bus to drive at five.
 
 She didn't say "And how did that make you feel?" Mrs. Hobbs didn't tell him that it wasn't his fault because he'd get there. The fellow would get there and he was about two feet off from it and she could see that he was. If you hollered at him now then he'd look around at you and it'd be gone.
 

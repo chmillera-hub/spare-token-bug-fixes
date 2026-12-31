@@ -34,9 +34,9 @@ But here's what it does and you take a kid. She's six and she's drawn a horse an
 
 It was the potatoes that did it and that was at Easter.
 
-They'd got a new one there. Marcy had brought him and his name was Theo and he taught second grade. Theo had been told and she'd gone over it with him in the car. And he'd been doing all right. They'd done his shoes and they'd done his car and he'd just smiled because Marcy'd told him to.
+They'd got a new one there. Marcy had brought him and his name was Theo and he taught second grade. He'd been told and she'd gone over it with him in the car. And he'd been doing all right. They'd done his shoes and they'd done his car and he'd just smiled because Marcy'd told him to.
 
-Stan had made the potatoes. Stan's made them since his wife died. It's her card. He'd put them down in front of Theo and he said "there you go. They're lousy. I got them off of a truck."
+Stan had made the potatoes. He's made them since his wife died. It's her card. He'd put them down in front of Theo and he said "there you go. They're lousy. I got them off of a truck."
 
 Theo took a bite. And he put down his fork.
 
@@ -80,7 +80,7 @@ Well he'd sat down and he'd missed the chair some.
 
 "Because it's *true* you moron!"
 
-And that got them. Oh they went and there were people under the table. But I'd been there for eleven years and I'd swear to you that it was a different noise and I could tell because it'd got a floor in it. Stan had his whole face in the dish towel. Stan had reached out sideways without looking and he'd got hold of his daughter's ear and he just hung on to it.
+And that got them. Oh they went and there were people under the table. But I'd been there for eleven years and I'd swear to you that it was a different noise and I could tell because it'd got a floor in it. Stan had his whole face in the dish towel. He'd reached out sideways without looking and he'd got hold of his daughter's ear and he just hung on to it.
 
 "Lousy" he was saying. "Lousy kid."
 

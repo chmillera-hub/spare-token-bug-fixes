@@ -32,7 +32,7 @@ Philip would have the paper up and he didn't say it in a mean way. He'd only sor
 
 I used to wonder why he hadn't told *me* if he'd known it for so long. You'd think that it would've slipped out.
 
-So I quit bringing them in after a while and I'd think of something in the car and I'd hear the lid. My mother was the same with him. My mother would start in on about when they'd had the flood and the cow was on the roof and he'd say "you told me that one Vera." Well of course she had. My mother was eighty-four and she'd only got the one cow.
+So I quit bringing them in after a while and I'd think of something in the car and I'd hear the lid. My mother was the same with him. She'd start in on about when they'd had the flood and the cow was on the roof and he'd say "you told me that one Vera." Well of course she had. My mother was eighty-four and she'd only got the one cow.
 
 ## What he says that you'd do instead:
 

@@ -14,7 +14,7 @@
 
 *8:30.* Nan made a lemon thing. It fell. She'd got the other lemon thing out of the freezer.
 
-*9:15.* Nan wrote down some topics. Nan had *Portugal?* and she had *that show* and *don't bring up knee.* She'd put it on a card and stuck the card in the napkin holder.
+*9:15.* Nan wrote down some topics. She'd *Portugal?* and she had *that show* and *don't bring up knee.* She'd put it on a card and stuck the card in the napkin holder.
 
 Nan had been up since four with her back. If you had asked her what she wanted most in the entire world then she'd have said that it was to lie down on the kitchen floor with a bag of peas under it.
 
@@ -24,13 +24,13 @@ And Vi was going to be there at eleven. She was *so* looking forward to it. Nan 
 
 *7:10.* Vi was looking at the ceiling.
 
-Vi had got a grandson in some trouble and she had been on the phone about it for four nights. Vi had been to work and she'd smiled at people and she felt as if somebody'd let the air out of her and then folded her up.
+Vi had got a grandson in some trouble and she had been on the phone about it for four nights. She'd been to work and she'd smiled at people and she felt as if somebody'd let the air out of her and then folded her up.
 
 *8:30.* Vi tried to think of something funny that had happened.
 
 *9:15.* The blue blouse made her look tired. So did the green one.
 
-*9:40.* Vi had her hand on the phone. Vi could say that it was a cold. Nan would've been cooking though. Nan would be so disappointed.
+*9:40.* Vi had her hand on the phone. Vi could say that it was a cold. Nan would've been cooking though. She'd be so disappointed.
 
 *10:15.* Vi stopped to buy flowers because she'd got nothing to say.
 

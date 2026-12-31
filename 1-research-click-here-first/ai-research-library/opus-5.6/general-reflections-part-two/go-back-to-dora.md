@@ -24,7 +24,7 @@ You laugh and I'd laughed. She's keeping a diary about it because she'd hate to 
 
 And then I wrote down on the back of an envelope everything that she does for them.
 
-Julia sees it before they do and she gets them talking again. She leans out of the carriage and she calls him over and he thinks that he's in trouble and she says that Dora's going to stay at her house. Dora would be there on Thursday. If you'd like to call then I'm sure that Papa would be glad.
+Julia sees it before they do and she gets them talking again. She leans out of the carriage and she calls him over and he thinks that he's in trouble and she says that Dora's going to stay at her house. She'd be there on Thursday. If you'd like to call then I'm sure that Papa would be glad.
 
 She'd fixed it! So she'd give them a whole house. And when he starts to thank her she says "Go back to Dora."
 

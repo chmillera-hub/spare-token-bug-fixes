@@ -20,7 +20,7 @@ I've got to be fair about it. Not a one of those was counting *hushing.* They'd 
 
 ## Who gets a line:
 
-It was about nine at night when Emmett had put down his pencil. Emmett had seen something that he didn't like.
+It was about nine at night when Emmett had put down his pencil. He'd seen something that he didn't like.
 
 Emmett was looking at what they'd counted. It was all *work.* Every dollar on there was a dollar that somebody hadn't made for somebody else. So a man who can't get out of bed costs plenty if he's got a boss. If he hasn't got one then he's free. There's a grandmother who hasn't laughed since they told her that she was being dramatic and she isn't on there. There's a boy of nine who's stopped telling anyone anything and he works out to nothing. He'll cost something later and he'll get a line when he's twenty and he misses a shift.
 
@@ -50,7 +50,7 @@ He'd quit because he'd got to his brother.
 
 It was Dale. He'd been nineteen. Dale had stood in the door of that same kitchen one night with his coat on. Emmett had been doing the books for a feed store. "Em" he'd said "have you got a minute? I don't feel right." So Emmett had said what everybody said. He'd said it nicely and he hadn't even looked up because he was in the middle of a column. "You'll be fine" he'd told him. "Get some sleep."
 
-That's all of it. Dale lived to be seventy. Dale had worked and he'd paid his taxes and he'd sent a card on birthdays. You couldn't count a thing in there because nothing had gone wrong. It's only that he'd never asked again. They'd had fifty-one years of "How are you?" and "Can't complain" and he'd died in the fall and Emmett had stood up there in front of the flowers and he'd found that he hadn't got one thing to say about him that he couldn't have got off of a license.
+That's all of it. Dale lived to be seventy. He'd worked and he'd paid his taxes and he'd sent a card on birthdays. You couldn't count a thing in there because nothing had gone wrong. It's only that he'd never asked again. They'd had fifty-one years of "How are you?" and "Can't complain" and he'd died in the fall and Emmett had stood up there in front of the flowers and he'd found that he hadn't got one thing to say about him that he couldn't have got off of a license.
 
 "What do I put?" said Emmett.
 

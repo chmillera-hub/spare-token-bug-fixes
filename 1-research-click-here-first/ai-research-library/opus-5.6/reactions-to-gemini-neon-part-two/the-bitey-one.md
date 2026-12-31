@@ -98,7 +98,7 @@ It took her four tries with the wormy thing. Rosalie had got the stuff in the ho
 
 It wobbles a little. She likes that because that's how you know who did it.
 
-Rosalie's got it by the window and there's a plant on it. Rosalie had had some of the people from the garage over for supper and Dot had got down on her hands and knees with a flashlight to look at the underneath.
+Rosalie's got it by the window and there's a plant on it. She'd had some of the people from the garage over for supper and Dot had got down on her hands and knees with a flashlight to look at the underneath.
 
 "That's a nice job" said Dot from down there.
 

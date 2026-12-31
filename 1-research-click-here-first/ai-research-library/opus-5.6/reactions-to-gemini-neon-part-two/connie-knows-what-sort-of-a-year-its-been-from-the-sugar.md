@@ -26,7 +26,7 @@ And it's got to be a bit *unimportant* because nobody can lean on something that
 
 ## The sugar:
 
-Connie doesn't listen. Connie would like that to be known and she's got nine tables.
+Connie doesn't listen. She'd like that to be known and she's got nine tables.
 
 But she clears up after them so she knows. When things are all right then there'll be a couple of torn packets and a spoon. When something's wrong at Bea's then Bea builds. Bea will have got all of the packets out of the holder and she's made a wall of them and there'll be a second one behind it. Rhona tears hers into strips and there was a spring when Connie was sweeping up something like snow every single week and she'd thought *oh honey.* She'd never said a word about it. Connie had just started to fill the holder up right to the top on a Tuesday night so that there'd be enough to go around.
 
@@ -66,7 +66,7 @@ Rhona had already moved over. She'd got her hand flat on the red seat next to he
 
 "I can't" said Connie. "There's the sign."
 
-And Bea had stood up. Bea's quite a small woman. She'd walked into the kitchen as if it belonged to her and there was a bit of a noise in there and she'd walked out again with an apron on. She'd got the pot in her hand. It was her left hand so she was pouring from the wrong side of everybody. "Who's nine?" said Bea. "Who had the eggs?"
+And Bea had stood up. She's quite a small woman. She'd walked into the kitchen as if it belonged to her and there was a bit of a noise in there and she'd walked out again with an apron on. She'd got the pot in her hand. It was her left hand so she was pouring from the wrong side of everybody. "Who's nine?" said Bea. "Who had the eggs?"
 
 So there was a woman sitting down in that booth in view of the customers. Connie had got her bad foot up. Somebody had given her a cup with the handle the right way around for her because it turns out that she's left-handed too and she'd never mentioned it.
 

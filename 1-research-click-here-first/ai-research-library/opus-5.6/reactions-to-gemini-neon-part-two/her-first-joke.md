@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A round table's got nine people at it and a plate of cookies and a teapot with somebody's sock on it. It's Tuesday night in the basement of the library.*
 
-*A small woman in a cleaning smock has got her finger up. Mai's been trying to get in for about four minutes. Her face is going very red.*
+*A small woman in a cleaning smock has got her finger up. She's been trying to get in for about four minutes. Her face is going very red.*
 
 *"My..." says Truong Mai. "My husband. He is like... the refrigerator."*
 
@@ -14,7 +14,7 @@ She'd been in the other kind for a year and it's over at the college.
 
 It's got the lights that buzz. You'd sit in a row and a man with a stick would point at the board and you'd say it after him. "Is this a pen? Yes. This is a pen." Mai had said that about nine hundred times and she'd never in her whole life met anybody who wanted to know if it was a pen. And there was a test. You'd put on the headphones and a voice would say that Bob is going to the bank and you had eleven seconds to say where he was going. If you'd got it wrong then you'd go back to the pen.
 
-Mai was used to it going the other way because she'd been a schoolteacher. She'd taught *poetry.* Mai had had sixty children at a time and she could make every one of them laugh until he fell off the bench. And she'd sat there with those things on her ears and Bob was going to the bank and she'd got so frightened that her mind went as white as a plate.
+Mai was used to it going the other way because she'd been a schoolteacher. She'd taught *poetry.* She'd had sixty children at a time and she could make every one of them laugh until he fell off the bench. And she'd sat there with those things on her ears and Bob was going to the bank and she'd got so frightened that her mind went as white as a plate.
 
 "In my language I am funny" she'd told somebody later on. "In English I am a chair."
 
@@ -46,7 +46,7 @@ A person with no words is worth about two hours a night to that fellow. So you'd
 
 "He is like the refrigerator" said Mai.
 
-Everybody was leaning in because they'd all got a husband or they'd had one. Bettina had put down the teapot and you could see that Mai was looking for the rest of it. Mai had got her hand out in front of her with the fingers all spread as if it was hanging there someplace just out of reach and her lips were going. She'd got it in the other one and it was a very good one. Mai could see the whole thing over there on the other side all lit up. She couldn't find the bridge.
+Everybody was leaning in because they'd all got a husband or they'd had one. Bettina had put down the teapot and you could see that Mai was looking for the rest of it. She'd got her hand out in front of her with the fingers all spread as if it was hanging there someplace just out of reach and her lips were going. She'd got it in the other one and it was a very good one. Mai could see the whole thing over there on the other side all lit up. She couldn't find the bridge.
 
 "He's cold?" said the man from Eritrea.
 
@@ -72,7 +72,7 @@ I've never seen anything like it in my life. Mai was sitting there with her fing
 
 I know about the next part because she'd told it and she'd acted out Mr. Rusk.
 
-Mai had stopped in front of the memo and there were six of them there with their buckets. Mai had got her finger up and she'd gone along under the words and she'd read it out loud and it had taken her a while. And she'd turned around.
+Mai had stopped in front of the memo and there were six of them there with their buckets. She'd got her finger up and she'd gone along under the words and she'd read it out loud and it had taken her a while. And she'd turned around.
 
 "Mr. Rusk" she'd said. "Is this a pen?"
 

@@ -60,7 +60,7 @@ The boy had gone to sleep on the stairs with his head against the rail.
 
 It got to be about dark and she'd been watching that fan and she'd been counting. It'd stay on her for a count of eight and it'd stay on him for a count of six because the floor's crooked. Mrs. Kowalczyk had known that floor was crooked for nineteen years.
 
-Mr. Tran looked bad and he'd gone a kind of a gray. Mr. Tran had got his hands hanging down between his knees and they were *dry.*
+Mr. Tran looked bad and he'd gone a kind of a gray. He'd got his hands hanging down between his knees and they were *dry.*
 
 Mrs. Kowalczyk got up and she's got bad feet. She went over there and she got hold of the back of that fan and she gave it a shove with her hip until it was facing the one way. There was a little knob on the top and she pushed it down so that it'd stop turning.
 

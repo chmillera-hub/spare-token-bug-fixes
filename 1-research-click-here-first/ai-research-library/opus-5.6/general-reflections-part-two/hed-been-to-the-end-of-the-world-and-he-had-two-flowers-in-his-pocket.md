@@ -12,7 +12,7 @@
 
 It's *The Time Machine* and I'd forgotten the best part.
 
-The traveler's built this thing out of brass and he's gone off on it to the year eight hundred thousand and something and he'd thought that they'd be so clever by then. The traveler had thought that they'd have a book for him to read. And what he finds is a kind of little people who play all day and can't add. They've lost about everything and they'll lose interest in you while you're talking. One of them had fallen in the river and was going under right in front of the rest of them and they were only looking on. It wasn't that they were mean and it just didn't go in.
+The traveler's built this thing out of brass and he's gone off on it to the year eight hundred thousand and something and he'd thought that they'd be so clever by then. He'd thought that they'd have a book for him to read. And what he finds is a kind of little people who play all day and can't add. They've lost about everything and they'll lose interest in you while you're talking. One of them had fallen in the river and was going under right in front of the rest of them and they were only looking on. It wasn't that they were mean and it just didn't go in.
 
 So he pulled her out and her name's Weena. The traveler had rubbed her arms until she was all right and he put her down and he'd gone about his business and thought no more of it.
 
@@ -62,7 +62,7 @@ I think that's about the best news that anyone ever brought back from anywhere. 
 
 I went out and I bought a coat with good pockets.
 
-I'd been thinking about my grandfather. My grandfather had been an engineer and he'd done a bridge. My grandfather had read everything and he could do the crossword in ink and it all went. It went a bit at a time like somebody was carrying out the furniture and the bridge went and then it was the names. My grandfather had lost my mother. I used to go on Saturdays and I'd say who I was and by the end I didn't bother with that.
+I'd been thinking about my grandfather. My grandfather had been an engineer and he'd done a bridge. He'd read everything and he could do the crossword in ink and it all went. It went a bit at a time like somebody was carrying out the furniture and the bridge went and then it was the names. My grandfather had lost my mother. I used to go on Saturdays and I'd say who I was and by the end I didn't bother with that.
 
 And there was a girl who did the lunches and I never saw anything like it. My grandfather would be sitting there with his hands in his lap and nobody home. She'd put the tray down and she'd open up the little milk for him because he couldn't work it. And his whole face would sort of go up like a blind. My grandfather didn't know what a milk was. My grandfather couldn't have told you what *day* was. But he'd get hold of two of her fingers and he'd say it. My grandfather would say it every time. My grandfather said "That's *awfully* good of you."
 

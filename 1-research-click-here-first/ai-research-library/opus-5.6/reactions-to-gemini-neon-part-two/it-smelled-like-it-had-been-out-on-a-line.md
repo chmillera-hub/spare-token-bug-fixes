@@ -48,11 +48,11 @@ Emmett had put it down and he'd only set it on the very edge of the counter with
 
 Emmett had never told that to anyone and he'd slept on that thing for fourteen years with his head over to the one side.
 
-I'd like to tell you that she said something wise. Philomena didn't and she looked at it for a while with her hands on her hips. Philomena's got a face like a potato. And she went back in between the shelves and you could hear her muttering. When she got back she'd got a case with her. It was blue and white with a stripe and it'd been washed about a thousand times so that it was like the inside of your wrist.
+I'd like to tell you that she said something wise. Philomena didn't and she looked at it for a while with her hands on her hips. She's got a face like a potato. And she went back in between the shelves and you could hear her muttering. When she got back she'd got a case with her. It was blue and white with a stripe and it'd been washed about a thousand times so that it was like the inside of your wrist.
 
 "I won't touch the dent" said Philomena.
 
-Philomena picked it up so slowly. Philomena had it on her two palms and she eased that case up around it from the bottom without tipping it at all like you'd get a sleeping child into his pajamas. Philomena buttoned it. It was the kind with buttons.
+Philomena picked it up so slowly. She had it on her two palms and she eased that case up around it from the bottom without tipping it at all like you'd get a sleeping child into his pajamas. Philomena buttoned it. It was the kind with buttons.
 
 And she'd got him another one too. It was a new one and it was fat. "That's for your head" she told him. "You put the one next to you and you put the other one under you."
 

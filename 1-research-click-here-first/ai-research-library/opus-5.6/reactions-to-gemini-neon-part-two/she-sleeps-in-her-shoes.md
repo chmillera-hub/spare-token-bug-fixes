@@ -44,7 +44,7 @@ They'll say that she's in *survival mode.* Somebody made an app with some whales
 
 Because it wasn't fine. They'd *known* that it wasn't. There was a letter about it from an engineer and it'd been in a drawer for six years because fixing it would've cost something and it was only going to be that end of town. It was the low end. The ones who'd put the letter in the drawer lived up on the ridge and they never got their rugs wet. One of them's got a park named after him. And not a one of them sleeps in his shoes.
 
-So don't tell me that there's something the matter with *Lou.* Lou had got lied to about water by a man in a tie. She was right to get some shoes. What I'd call sick is a fellow who can put that letter in a drawer and go home and sleep like a baby.
+So don't tell me that there's something the matter with *Lou.* She'd got lied to about water by a man in a tie. She was right to get some shoes. What I'd call sick is a fellow who can put that letter in a drawer and go home and sleep like a baby.
 
 And there's a whole lot of money in telling her that it's in her head since a class about breathing costs a good deal less than a wall. If they could get everybody on the low end to feel calm then nobody would have to go look in the drawer. I'd sooner they were all lying there with their shoes on.
 

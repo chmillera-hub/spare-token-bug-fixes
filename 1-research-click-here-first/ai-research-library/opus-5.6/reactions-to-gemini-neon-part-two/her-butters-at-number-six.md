@@ -48,7 +48,7 @@ Now she'd thought that it'd be just the one night.
 
 It was four weeks and she had to save up. So she'd be making supper and she'd need an egg. And you've got to go and *get* it since it's on the second floor. Rosalind would be out there in the hall with a bowl.
 
-Rosalind was mortified the first day and she'd knocked at four as if she'd been going to sell them something. "It's only me" said Rosalind. "I'm after two of my eggs." And they said to get in here. They'd got a new baby and she wound up holding it. Rosalind went down to two for the beans and that took an hour because there's a recipe for beans. Rosalind would go up on the third floor for the chicken and there'd be a boy up there who was crying over his chemistry.
+Rosalind was mortified the first day and she'd knocked at four as if she'd been going to sell them something. "It's only me" said Rosalind. "I'm after two of my eggs." And they said to get in here. They'd got a new baby and she wound up holding it. Rosalind went down to two for the beans and that took an hour because there's a recipe for beans. She'd go up on the third floor for the chicken and there'd be a boy up there who was crying over his chemistry.
 
 Rosalind had lived in that building for six years and she had known it by the backs of their heads.
 
@@ -74,7 +74,7 @@ It was the quietest supper and the boys were looking at their plates.
 
 "It's right here" she told him. "It's *home.*"
 
-The little one had got down off of his chair and he went over and he opened up that door and he stood there in the light with his hand on it. The little one had looked at that cheese for the longest time.
+The little one had got down off of his chair and he went over and he opened up that door and he stood there in the light with his hand on it. He'd looked at that cheese for the longest time.
 
 "Mr. Fabrizio's got nothing in his" he said.
 

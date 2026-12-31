@@ -14,7 +14,7 @@
 
 She's in *Shirley* and she's only in a few pages and I've thought about her more than I have about the people that it's named for.
 
-A grown-up girl named Caroline has stopped by. Caroline's nice but nothing ever happens to her because she lives with her uncle in a dark house by the churchyard and nobody's ever asked her what she'd like. She gets down on the rug next to Rose and they read off of the same page. "Are you ready?" says Rose before she turns it.
+A grown-up girl named Caroline has stopped by. She's nice but nothing ever happens to her because she lives with her uncle in a dark house by the churchyard and nobody's ever asked her what she'd like. She gets down on the rug next to Rose and they read off of the same page. "Are you ready?" says Rose before she turns it.
 
 And then Rose tells her that she'd like to see the whole world and she'll do this half of it first and then the other half. Caroline says that maybe she'll get to when she's grown.
 

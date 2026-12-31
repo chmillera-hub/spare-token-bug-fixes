@@ -12,7 +12,7 @@
 
 "*Mm*" everybody said.
 
-It's what they'd said every Sunday for three years. Hub had started in on it when he'd retired because he'd got to do something with himself. Hub had stood in there from six in the morning with a towel over his shoulder and he'd be singing. And he'd carry it out like it was a baby.
+It's what they'd said every Sunday for three years. Hub had started in on it when he'd retired because he'd got to do something with himself. He'd stood in there from six in the morning with a towel over his shoulder and he'd be singing. And he'd carry it out like it was a baby.
 
 I don't know what he put in it and I've lain awake. There was something that was sweet and there was something that you'd use on a deck. It'd get up in back of your nose and it'd stay there until about the Wednesday.
 
@@ -62,7 +62,7 @@ Fern had looked at Hub and she looked at the paper and she'd looked back over th
 
 And she picked up her spoon and she ate the whole thing. Fern had got tears standing in her eyes and she scraped the bowl and I'd never seen anything like it.
 
-Fern had wiped her mouth. Fern had got up and she walked around that whole table to where he was and she'd got down on her heels by his chair so that he wouldn't have to look up. Fern took hold of his hand with the ladle in it.
+Fern had wiped her mouth. She'd got up and she walked around that whole table to where he was and she'd got down on her heels by his chair so that he wouldn't have to look up. Fern took hold of his hand with the ladle in it.
 
 "Hub" said Fern. "That's the worst thing that I ever ate in my life."
 
@@ -72,7 +72,7 @@ I'd like to tell you about that because it's the whole business.
 
 It wasn't sharp and there are people who'll tell you the truth like they're putting a rock through your window. "I'm just being *straight* with you" they'll say. You can hear that they've been looking forward to it and they'll do it in front of company and then they'll sit back.
 
-Fern had said it like you'd say "Your coat's on fire." Fern had said it like somebody who was going to stay there and help him get it off.
+Fern had said it like you'd say "Your coat's on fire." She'd said it like somebody who was going to stay there and help him get it off.
 
 "I ate it all" she said. "I'd eat it again if you needed me to. But I can't let you sign that."
 
@@ -92,7 +92,7 @@ Hub was mad at her and I want you to know that because it isn't like in a movie.
 
 Hub had told all of them to get out of his house and he'd said it pretty loud. And they'd gone and you never saw a room get empty that fast because it was a relief to be hollered at and there were ten coats and then there was one.
 
-Fern hadn't gone and she'd started in to wash up. Fern had got her back to him and her sleeves pushed up. Hub sat there with that pot.
+Fern hadn't gone and she'd started in to wash up. She'd got her back to him and her sleeves pushed up. Hub sat there with that pot.
 
 It'd be about an hour and I had it from her.
 

@@ -4,7 +4,7 @@
 
 *It smells like pennies and somebody's grandfather. The inside's all blue plush and it's worn bald in one place where a thumb goes.*
 
-*She doesn't touch it. Lakisha's looking at the lid. Somebody's stuck a piece of tape in there with a name on it and then another one under that and another one.*
+*She doesn't touch it. She's looking at the lid. Somebody's stuck a piece of tape in there with a name on it and then another one under that and another one.*
 
 *"Who's Harold?" says Lakisha.*
 
@@ -14,7 +14,7 @@ It'd gone home in everybody's bag in September and it'd got a boy on the front w
 
 Her mother had read it at the counter with her coat on. It was thirty-four dollars a month. Her mother had got to the back of it where they put the rest and it was forty-one with the *protection.* You'd pay that for three years and then you'd own it. And her mother does hair and she can add and she'd stood there with the pencil. "That's fourteen hundred dollars" she'd said. "For a *horn.* I could buy the boy."
 
-So she had put it down by the toaster and Lakisha had seen where she put it and she's a smart child. Lakisha had gone and got a tissue out of the box and folded it over a comb and she'd said that she'd just as soon play that.
+So she had put it down by the toaster and Lakisha had seen where she put it and she's a smart child. She'd gone and got a tissue out of the box and folded it over a comb and she'd said that she'd just as soon play that.
 
 You'd have to have been in that kitchen and her mother told me that it was *good.* That was the worst part because then nobody could laugh. It was "Amazing Grace" and she'd got it to shake at the end.
 
@@ -70,7 +70,7 @@ Lakisha had took it down off of her mouth and her eyes were as big as saucers.
 
 "That was *me*" she said.
 
-"That was you and Harold" said Mr. Beasley. Mr. Beasley was hunting through his pockets. He'd got a stub of a pencil and he'd got a roll of tape and he'd bit off a piece with his teeth. Mr. Beasley had smoothed it down in there right under Franklin. It was a good clean white piece and there was plenty of room under it.
+"That was you and Harold" said Mr. Beasley. Mr. Beasley was hunting through his pockets. He'd got a stub of a pencil and he'd got a roll of tape and he'd bit off a piece with his teeth. He'd smoothed it down in there right under Franklin. It was a good clean white piece and there was plenty of room under it.
 
 He'd held out the pencil to her.
 

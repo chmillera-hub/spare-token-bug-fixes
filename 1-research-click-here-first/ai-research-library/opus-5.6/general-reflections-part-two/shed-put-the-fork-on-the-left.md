@@ -14,7 +14,7 @@ She took him along because there wasn't anybody to leave him with. He was five a
 
 And she'd wake him up at two because that was when she had her own supper.
 
-He'd be so mad about it and he'd got a crease down his face. His mother would walk him over there with her hand on the back of his neck and there it'd be. His mother had got a white cloth down. She'd have put it down for only the one corner of one table so as not to have to wash the whole of it. His mother had got out two of the *good* plates with the gold around the edge. You'd got a glass for water with a stem on it and you'd got a napkin that she'd done up in a fan. She'd got the fork on the left and she'd got the spoon on the right.
+He'd be so mad about it and he'd got a crease down his face. His mother would walk him over there with her hand on the back of his neck and there it'd be. She'd got a white cloth down. She'd have put it down for only the one corner of one table so as not to have to wash the whole of it. His mother had got out two of the *good* plates with the gold around the edge. You'd got a glass for water with a stem on it and you'd got a napkin that she'd done up in a fan. She'd got the fork on the left and she'd got the spoon on the right.
 
 And there was a candle and she would light it last and she'd put her hand around it.
 

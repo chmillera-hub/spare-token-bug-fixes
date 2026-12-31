@@ -26,7 +26,7 @@ It got to the end and it was like a building falling down. They were all on thei
 
 And he'd got up and he was wet through. The piano man bowed and he put his hand on his heart and there was a little girl who ran out from the side with roses. And he bowed to the left and he bowed to the balcony and the piano man put his arm out to the *piano* so that they'd clap for that.
 
-Mrs. Abelard was picking up the music. Mrs. Abelard had got it squared off against her knee and she was walking away with it along the back by the curtain with her head down so that she wouldn't be in the picture. There's a way of walking that they've got and I've seen it on nurses.
+Mrs. Abelard was picking up the music. She'd got it squared off against her knee and she was walking away with it along the back by the curtain with her head down so that she wouldn't be in the picture. There's a way of walking that they've got and I've seen it on nurses.
 
 Mrs. Abelard was thinking about if she'd left the iron on.
 

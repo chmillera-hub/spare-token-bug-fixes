@@ -12,7 +12,7 @@
 
 They'd tried it in there first because that's where you'd talk.
 
-Dale had driven up for the weekend and it was four hours. Dale had got something to tell his father and he'd been getting it ready since about the state line. His father had put on a clean shirt and they'd sat down in the front room where nobody ever sits. There are two good chairs in there and they face each other across a glass table with a bowl on it and his father had got his hands on his knees.
+Dale had driven up for the weekend and it was four hours. He'd got something to tell his father and he'd been getting it ready since about the state line. His father had put on a clean shirt and they'd sat down in the front room where nobody ever sits. There are two good chairs in there and they face each other across a glass table with a bowl on it and his father had got his hands on his knees.
 
 "So" said his father.
 

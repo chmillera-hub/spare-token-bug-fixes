@@ -22,7 +22,7 @@ So she lied to herself. "I'll believe that it's five posts off" she said. "It's 
 
 And she says well it's five more then.
 
-Fanny did it all the way down that fence. She *knew* it wasn't so. Fanny was the one who'd made it up. And every time she got to the end of the five she'd look and there wasn't any house there and she'd say "But it's only five further." Fanny had gone a quarter of a mile like that. Fanny would have never gotten out from the ditch if she'd told herself the truth.
+Fanny did it all the way down that fence. She *knew* it wasn't so. Fanny was the one who'd made it up. And every time she got to the end of the five she'd look and there wasn't any house there and she'd say "But it's only five further." Fanny had gone a quarter of a mile like that. She'd have never gotten out from the ditch if she'd told herself the truth.
 
 I've done that. I'd bet you have. *I'll just get through till lunch.* You know that there's an afternoon in back of it. You're not a fool. It's only that if you look at the whole of it at once then it'll sit down on you.
 

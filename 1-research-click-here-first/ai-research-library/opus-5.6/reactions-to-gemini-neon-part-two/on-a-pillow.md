@@ -18,7 +18,7 @@ And there was a letter. It was the second one. It said *noise* and it said *leas
 
 So it had to be the pillow because of the letter.
 
-Winnie had done that for a year and a half and she was very good and you could see it if you knew because her wrists were like water. Winnie would be going along and she'd get to some place where it was all rolling up and her foot would be going and her whole face was lit up like a pumpkin and she'd *hit* it. And it'd go *puff.*
+Winnie had done that for a year and a half and she was very good and you could see it if you knew because her wrists were like water. She'd be going along and she'd get to some place where it was all rolling up and her foot would be going and her whole face was lit up like a pumpkin and she'd *hit* it. And it'd go *puff.*
 
 You'd see some dust.
 
@@ -86,7 +86,7 @@ Winnie saw who it was and she'd backed up and she put the sticks behind her.
 
 "It's *loud*" said Winnie.
 
-"I should hope so" said Mr. Krol. Mr. Krol was having some trouble with his face and he'd got his hat off and he was turning it around by the brim. "That part in the middle. Where it goes over the top. How long have you been working on that?"
+"I should hope so" said Mr. Krol. He was having some trouble with his face and he'd got his hat off and he was turning it around by the brim. "That part in the middle. Where it goes over the top. How long have you been working on that?"
 
 "A year and a half" said Winnie.
 

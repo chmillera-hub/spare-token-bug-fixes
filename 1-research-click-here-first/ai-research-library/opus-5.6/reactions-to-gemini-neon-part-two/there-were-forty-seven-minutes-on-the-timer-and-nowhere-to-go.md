@@ -26,13 +26,13 @@ I didn't know what she meant and I'd got a father who yelled so I thought that I
 
 It was from 1999 and I only got it in pieces.
 
-Leon's wife had been sick and he'd taken some money out of the till. It was four thousand dollars. Leon was going to put it back. Leon had told Sal about it afterward on a Sunday and Sal had said "Don't mention it."
+Leon's wife had been sick and he'd taken some money out of the till. It was four thousand dollars. Leon was going to put it back. He'd told Sal about it afterward on a Sunday and Sal had said "Don't mention it."
 
 So nobody did because he'd said so.
 
-That was the whole thing. "Don't mention it" he said and for twenty-four years they hadn't. Sal'd *meant* that it was all right. Sal had thought so. And then he'd gone home and he'd found that it wasn't. It was that he hadn't been asked. Sal would have given him the shirt off of his back! Sal had loved that woman. Sal had stood up at the wedding. And Leon had gone around him like you'd go around a cop. And you can't say that after you've already said not to mention it. It'd be petty.
+That was the whole thing. "Don't mention it" he said and for twenty-four years they hadn't. Sal'd *meant* that it was all right. He'd thought so. And then he'd gone home and he'd found that it wasn't. It was that he hadn't been asked. Sal would have given him the shirt off of his back! He'd loved that woman. Sal had stood up at the wedding. And Leon had gone around him like you'd go around a cop. And you can't say that after you've already said not to mention it. It'd be petty.
 
-And Leon knew because you can tell. Leon had seen something shut. So he'd been as polite as he knew how ever since. Leon had paid it back in a year. Leon had put it in an envelope and Sal had said "Much obliged."
+And Leon knew because you can tell. He'd seen something shut. So he'd been as polite as he knew how ever since. Leon had paid it back in a year. He'd put it in an envelope and Sal had said "Much obliged."
 
 The two of them used to sing. That's what the old lady out front told me and the two of them used to throw *dough* at each other and the two of them went fishing. And she said it just sort of went out from under them and there wasn't any day that you could point to. It was "after you" and then it was "after you" and there's two men who don't know each other's grandchildren's names.
 
@@ -60,7 +60,7 @@ It just sat there and I could see it through the crack in the door. They were bo
 
 "I should have asked you."
 
-Oh the *silence.* I'd got a raisin in my mouth and I didn't dare to bite it and I could see Sal's ears and they'd gone up the color of a stove. Sal was wiping down the bench and it was clean and he was going around and around.
+Oh the *silence.* I'd got a raisin in my mouth and I didn't dare to bite it and I could see Sal's ears and they'd gone up the color of a stove. He was wiping down the bench and it was clean and he was going around and around.
 
 "It was a long time ago" said Sal.
 
@@ -70,7 +70,7 @@ Oh the *silence.* I'd got a raisin in my mouth and I didn't dare to bite it and 
 
 And I'd like to tell you that they hugged and it was awful!
 
-You never saw two people do a thing so badly. Sal said that he wasn't mad. Sal had said it so loud that the pans called and he said that he had never been mad and then he was mad for about twelve minutes. It was all in there and it had been keeping. "I'd have sold my *car!*" he was yelling. "You didn't even ask me! You looked at me like I was the *bank!*" And Leon got red and he said that he couldn't. He'd said "She was so *sick* and I couldn't stand to have you look at me!" And then they'd both stopped. The two of them were breathing like horses. Neither one of them knew what to do with his hands.
+You never saw two people do a thing so badly. Sal said that he wasn't mad. He'd said it so loud that the pans called and he said that he had never been mad and then he was mad for about twelve minutes. It was all in there and it had been keeping. "I'd have sold my *car!*" he was yelling. "You didn't even ask me! You looked at me like I was the *bank!*" And Leon got red and he said that he couldn't. He'd said "She was so *sick* and I couldn't stand to have you look at me!" And then they'd both stopped. The two of them were breathing like horses. Neither one of them knew what to do with his hands.
 
 And nobody could go and that's the thing I've thought about so that's what did it. Any other time one of them would have said that he had to go and see about the truck and I've done that. You get about to the bad part and you'll remember something that you've got on the stove and there's always a door so you use it. And there wasn't one and there were nineteen minutes on the timer and there was four feet of snow and a boy in the pantry.
 

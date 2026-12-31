@@ -4,7 +4,7 @@
 
 *One of them's got a list. She's done the bank and she's done the shoes.*
 
-*The other one's in the chair by the window with a cup that's gone cold. Nan's got her mother's robe on over her clothes.*
+*The other one's in the chair by the window with a cup that's gone cold. She's got her mother's robe on over her clothes.*
 
 *"You've got to try Nan" says the one with the list.*
 

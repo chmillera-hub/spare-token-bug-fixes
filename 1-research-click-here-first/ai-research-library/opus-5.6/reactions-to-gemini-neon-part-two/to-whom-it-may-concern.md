@@ -28,7 +28,7 @@ He'd thought about it. Lester was looking at the pencil and he'd got his head do
 
 ## Him:
 
-Josie had started to write it. Josie had got as far as *I would like for him* and she'd stopped.
+Josie had started to write it. She'd got as far as *I would like for him* and she'd stopped.
 
 "Who?" she said.
 
@@ -40,7 +40,7 @@ She'd waited and she's twenty-three and she's studying to be a teacher and I've 
 
 "I've got a boy" he'd said.
 
-He'd stopped because it had been seven years and he told it to the pen. Lester had got a son named Curtis who'd wanted to be a dancer. "I don't mean in a club. I mean with the shoes" said Lester. Lester had said some things about that in the yard. He'd said them loud since the neighbors were out and he'd wanted for them to know which side he was on. And the boy had stood there with his bag. He was nineteen and he'd said "Okay Dad" and that was the last time that he'd called him anything.
+He'd stopped because it had been seven years and he told it to the pen. Lester had got a son named Curtis who'd wanted to be a dancer. "I don't mean in a club. I mean with the shoes" said Lester. He'd said some things about that in the yard. He'd said them loud since the neighbors were out and he'd wanted for them to know which side he was on. And the boy had stood there with his bag. He was nineteen and he'd said "Okay Dad" and that was the last time that he'd called him anything.
 
 "I went to see him" said Lester. "He don't know it. He was in a thing up in Dayton and I sat in the back. I had my work coat on so I kept it on my lap." Lester had got his big square hand up in the air off of the table a little bit and it was going along like something on water. "He went like *that.* Clear across. He didn't make a sound and I never saw anything like it in my life and the lady next to me was crying and I wanted to tell her that's mine. That's my boy."
 

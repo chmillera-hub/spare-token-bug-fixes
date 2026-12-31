@@ -54,7 +54,7 @@ Nothing's broken about that house and I've been in it. It's got a lamp on and it
 
 So Mrs. Hatch was standing there with the chalk.
 
-Mrs. Hatch isn't a person who's quick and I'd have had some nice thing to say to him and it'd have been wrong. Mrs. Hatch was looking at that triangle like she'd never seen it before.
+Mrs. Hatch isn't a person who's quick and I'd have had some nice thing to say to him and it'd have been wrong. She was looking at that triangle like she'd never seen it before.
 
 "Andre" she said. "Get up here a minute."
 

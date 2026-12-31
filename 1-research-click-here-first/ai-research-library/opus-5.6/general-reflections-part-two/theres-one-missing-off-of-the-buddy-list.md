@@ -12,7 +12,7 @@
 
 I'd never heard of it because it isn't one of the famous ones. They'd gone by it in about four seconds.
 
-They do about ninety pictures in an hour because the bus is at noon. The lady with the flag's very good at it. The lady would stop them in front of a big one and she'd say what year it was and she'd say what it's worth. That always gets an "Ooh." Then the flag would go up and the shirts would all go off after it like ducks.
+They do about ninety pictures in an hour because the bus is at noon. The lady with the flag's very good at it. She'd stop them in front of a big one and she'd say what year it was and she'd say what it's worth. That always gets an "Ooh." Then the flag would go up and the shirts would all go off after it like ducks.
 
 Clement had been at the end and he's nine. Clement's got a buddy named Rory and Rory had wanted to see the mummies.
 

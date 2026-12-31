@@ -26,7 +26,7 @@ Leon had practiced it in the car. He'd took out all of the parts that had got *b
 
 He did it very well and I'd like to give him that.
 
-He hadn't cried because he'd thought that it wouldn't be fair to make her look after him and he hadn't asked her for anything. Leon had told her just what he did and he'd told her what day it was. Leon had said "I took it from you. I've known it every day since. I'm sorry Winnie." And he'd shut up. He'd got his hands under the table so that she wouldn't see them.
+He hadn't cried because he'd thought that it wouldn't be fair to make her look after him and he hadn't asked her for anything. Leon had told her just what he did and he'd told her what day it was. He'd said "I took it from you. I've known it every day since. I'm sorry Winnie." And he'd shut up. He'd got his hands under the table so that she wouldn't see them.
 
 She'd been looking at him with her head on one side.
 

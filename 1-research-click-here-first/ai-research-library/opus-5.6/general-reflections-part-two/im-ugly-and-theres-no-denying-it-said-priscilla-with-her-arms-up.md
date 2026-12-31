@@ -12,7 +12,7 @@ There's a sad old book about a weaver and in the middle of it somebody throws a 
 
 It's upstairs and the young ladies are putting on their necklaces and there's one named Nancy who's so pretty that it's nearly a job. And there are two Miss Gunns from the city and they aren't pretty and they're being very careful about it. Both of them have got their dresses cut low because that's what's in style and they've got a way of standing and nobody would ever say a thing.
 
-And in walks Nancy's sister. Priscilla's older and she runs their father's dairy and she's got hands like a farmer. Priscilla's got on the same exact dress and it's silver and that color makes Nancy look like cream and it makes Priscilla look like something that you'd want to have a doctor see. Nancy always wants for them to match because they've got no mother and she'd like for people to know that they're sisters. So Priscilla does it. She thinks it's the silliest thing in the world and she's done it every year since Nancy could walk.
+And in walks Nancy's sister. Priscilla's older and she runs their father's dairy and she's got hands like a farmer. She's got on the same exact dress and it's silver and that color makes Nancy look like cream and it makes Priscilla look like something that you'd want to have a doctor see. Nancy always wants for them to match because they've got no mother and she'd like for people to know that they're sisters. So Priscilla does it. She thinks it's the silliest thing in the world and she's done it every year since Nancy could walk.
 
 And she tells everyone and she's got the thing half over her head and she says that she *is* ugly and there's no denying it since she takes after her father's side. And she turns around to the Miss Gunns.
 
@@ -38,7 +38,7 @@ I got to wondering how she'd got that way because I'd like to bottle it.
 
 She says it herself. Priscilla says that she can't see why any woman ought to sit and stew from morning until night over what they're thinking about her if she's got a good father and a good home. Let the ones do that who've got no choice about it.
 
-And there you have the whole secret and it's as plain as a post. Priscilla's got a *roof.* Priscilla's got a dairy that she runs and it's a good one. If nobody ever asks her to dance then she'll go home and she'll have a hot supper and forty cows who think that she's wonderful. So she can say what she's got on her face. Saying so can't cost her anything because nobody's supper is riding on it.
+And there you have the whole secret and it's as plain as a post. Priscilla's got a *roof.* She's got a dairy that she runs and it's a good one. If nobody ever asks her to dance then she'll go home and she'll have a hot supper and forty cows who think that she's wonderful. So she can say what she's got on her face. Saying so can't cost her anything because nobody's supper is riding on it.
 
 And the Miss Gunns couldn't and the Gunns are nice girls and their father sells beer in a town and there'll be a brother who gets it all. What happens to them if nobody asks? Somebody's got to be the aunt. An aunt would get the cold end of the table and she'd hem the sheets. So it wasn't vanity that they had on. It was *rent.* When some men have fixed it up so that the only way for a girl to eat is that a fellow's got to like the look of her then she's going to have a feeling or two about her nose.
 
@@ -52,7 +52,7 @@ So if I wanted there to be more Priscillas then I wouldn't give out compliments 
 
 There's one more thing that I like and it's about the dress.
 
-Nancy's upset. Nancy says that she'd *begged* her to pick something else. Nancy would have worn anything and she'd have gone in cheese-colored if that's what Priscilla looked good in. Nancy only couldn't stand to have them go around looking like they weren't anything to each other. *There's only the two of us* she says.
+Nancy's upset. Nancy says that she'd *begged* her to pick something else. She'd have worn anything and she'd have gone in cheese-colored if that's what Priscilla looked good in. Nancy only couldn't stand to have them go around looking like they weren't anything to each other. *There's only the two of us* she says.
 
 And Priscilla makes fun of her. She tells her that she's always got her own way since she was two years old and she'd do it without ever raising her voice. Priscilla says that it'll be fun to see her handle a husband.
 
@@ -72,7 +72,7 @@ But I'm over by the wall and I've been keeping an eye on one of those Miss Gunns
 
 Miss Gunn had got a chair and she's sitting there just how you're supposed to. She's got her chin at the right angle and she's holding her fan so that it covers up the side that's not so good. She's been doing that since she was fifteen and there's a place between her shoulders that never quits aching.
 
-And there goes Priscilla. Priscilla's got their old father out there on the floor. Priscilla can't dance at all. She's bright yellow and she's laughing with her mouth wide open and her elbows are going and somebody's had to move a lamp.
+And there goes Priscilla. She's got their old father out there on the floor. Priscilla can't dance at all. She's bright yellow and she's laughing with her mouth wide open and her elbows are going and somebody's had to move a lamp.
 
 I saw the fan go down. Only about an inch! Miss Gunn forgot that she was holding it because she was watching.
 

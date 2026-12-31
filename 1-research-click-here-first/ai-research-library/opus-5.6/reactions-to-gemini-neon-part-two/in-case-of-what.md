@@ -90,7 +90,7 @@ I must've looked at it for ten minutes. The coffee had got cold.
 
 *I'm not fine* I wrote. *I say that I am. He thinks that I like the quiet.*
 
-Bea had read it out and nobody had said a word. Bea had put it in the plastic and she'd run it through that machine and it had got out the other end hot. She'd held on to it for a second before she gave it to me.
+Bea had read it out and nobody had said a word. She'd put it in the plastic and she'd run it through that machine and it had got out the other end hot. She'd held on to it for a second before she gave it to me.
 
 "That one doesn't go on the icebox" said Bea. "That one you hand to him."
 

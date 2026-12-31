@@ -96,7 +96,7 @@ Nobody had wanted to and they'd looked at Winston.
 
 He'd shaken his head. Winston had got ahold of the bedpost. "That's hers" he said.
 
-Gil had got his one slipper back on. Gil was looking at the wall and he'd got a thumb on it where there was a bit of a hole.
+Gil had got his one slipper back on. He was looking at the wall and he'd got a thumb on it where there was a bit of a hole.
 
 "I've got some paint" said Gil. "It's yellow. It's only sitting there. I'd need somebody to hold the ladder."
 

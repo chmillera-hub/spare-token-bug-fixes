@@ -14,7 +14,7 @@
 
 That's all there was. He knew who it was because it'd been mailed in Maine. The stamp was on crooked.
 
-Lamar read it about nine times. Lamar had turned it over and there was the lighthouse and he turned it back. And he'd got down into a chair with his keys still in his hand and he'd started making a noise so that his wife had stuck her head in.
+Lamar read it about nine times. He'd turned it over and there was the lighthouse and he turned it back. And he'd got down into a chair with his keys still in his hand and he'd started making a noise so that his wife had stuck her head in.
 
 "Who died?" said Yvette.
 
@@ -38,7 +38,7 @@ Lamar had told Fitz things on that floor that he's never told since. I don't thi
 
 There wasn't any fight. I know because I asked.
 
-People always want for there to have been. Lamar had gone home when his mother got sick. He'd said "I'll call you when I get in." And he had got in at three in the morning and it was too late to call. Then it was the hospital. He'd thought *I'll do it Sunday when I've got some time to talk.* Lamar had meant that. Lamar had wanted to do it right because it was Fitz.
+People always want for there to have been. Lamar had gone home when his mother got sick. He'd said "I'll call you when I get in." And he had got in at three in the morning and it was too late to call. Then it was the hospital. He'd thought *I'll do it Sunday when I've got some time to talk.* Lamar had meant that. He'd wanted to do it right because it was Fitz.
 
 And it'd got to be a month and he'd thought *well now I've got to say something about it being a month.* Then it was the spring. It'd grown and it's like when you haven't paid some little bill and every time that you go by the drawer it's got bigger. After about two years you'd have needed a *speech.* You'd have had to account for yourself. He'd had one about half written in his head for the last seventeen and it began "I know that I've got no right to."
 
@@ -58,7 +58,7 @@ He'd got out a pad and he'd done about three pages by midnight.
 
 *Dear Fitz. I don't know where to begin.* Lamar had torn that up. *Dear Fitz. I know it's been.* Lamar had one that went back to the hospital. He'd put in about his kids and the job and then it sounded like he was bragging and so he'd put in about his heart and then it sounded like he was asking for something. He had his head in his hands.
 
-Yvette had her robe on. Yvette had picked up the lighthouse and she was reading the back of it for about the fourth time.
+Yvette had her robe on. She'd picked up the lighthouse and she was reading the back of it for about the fourth time.
 
 "How long do you suppose it took him to write this?" she said.
 

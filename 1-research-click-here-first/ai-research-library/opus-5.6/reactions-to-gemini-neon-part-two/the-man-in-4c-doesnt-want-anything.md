@@ -24,7 +24,7 @@ I don't blame one of them and I'd like to have that in here. If your kid needs s
 
 Mr. Abernathy had opened the door in his socks.
 
-He was somewhere around seventy and he had a chair and a bed and a teapot. He had a plant and he sat on the floor in there every morning with his legs crossed and nobody knew what he did. The kids said that he was a wizard since nobody else sits like that. The ones who had been doing all the marching didn't think that he was much use. "He's up there breathing" said Denny from 2B. Denny had been arrested four times. "The place could burn down around him and he'd say it was *interesting.*"
+He was somewhere around seventy and he had a chair and a bed and a teapot. He had a plant and he sat on the floor in there every morning with his legs crossed and nobody knew what he did. The kids said that he was a wizard since nobody else sits like that. The ones who had been doing all the marching didn't think that he was much use. "He's up there breathing" said Denny from 2B. He'd been arrested four times. "The place could burn down around him and he'd say it was *interesting.*"
 
 And that's fair and I've known some of those. They'll go off for a week in the mountains and they get so calm that you could rob a bank in front of them. You tell them that somebody's sleeping out on the sidewalk and they say that suffering's an illusion and would you hand them the honey and I've got no patience with it. If your peace only works with the door shut then it isn't peace. It's a nice door.
 

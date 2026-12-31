@@ -32,7 +32,7 @@ She's thirty. She'd had a spoon so it went clear across the room. "Oh my God. Oh
 
 You wouldn't believe how that'll hit you. You go to say it and you hear it. It's me. Well how do they know?
 
-Joanne had been at the table with the crossword. She hadn't said a word. Joanne had put down her pencil and she took off her glasses. Joanne had been looking at him all this time like you'd look at a house that you used to live in.
+Joanne had been at the table with the crossword. She hadn't said a word. She'd put down her pencil and she took off her glasses. Joanne had been looking at him all this time like you'd look at a house that you used to live in.
 
 "There you are" she said very quietly.
 
@@ -70,13 +70,13 @@ It'd be about nine that night and he was out on the back steps with the light of
 
 He'd heard the screen. It was his daughter. She'd sat down on the step next to him and she'd got something in her hand and she was turning it around.
 
-"I made this" said Abby. Abby had taken up carving. He hadn't known that. It was a spoon and it was about the worst-looking one that you've ever seen in your life. It leaned. "It's my first one. It's for you. I was going to give it to you at supper but I threw the other one at you."
+"I made this" said Abby. He'd taken up carving. He hadn't known that. It was a spoon and it was about the worst-looking one that you've ever seen in your life. It leaned. "It's my first one. It's for you. I was going to give it to you at supper but I threw the other one at you."
 
 Walt had got it in his hands. He'd got a moon and what you'd get from the kitchen and she was looking up.
 
 Abby was looking up at his mouth.
 
-Walt had felt it go to do it. It's got its own mind. The joke was all ready and he hadn't even gone to get it. The joke was right there on the end of his tongue because it'd been in there since he was six. *Is it supposed to have a hole in it?*
+Walt had felt it go to do it. It's got its own mind. The joke was all ready and he hadn't even gone to get it. He was right there on the end of his tongue because it'd been in there since he was six. *Is it supposed to have a hole in it?*
 
 He'd nothing to be in back of since it was in the sink. So he'd got air all over his chin.
 

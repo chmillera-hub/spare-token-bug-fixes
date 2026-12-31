@@ -80,7 +80,7 @@ I was there when he told them. They were all at the counter at the feed store an
 
 "It's wonderful" said Ruth Ann. Ruth Ann was very busy with a bag of something.
 
-Curtis had got his envelope out. Curtis had put a line through nearly all of it and he was looking at what was left right at the top. "I've been thinking" he said. "It's rough on a car that road."
+Curtis had got his envelope out. He'd put a line through nearly all of it and he was looking at what was left right at the top. "I've been thinking" he said. "It's rough on a car that road."
 
 "It's *terrible* on a car" said the man with the milk.
 

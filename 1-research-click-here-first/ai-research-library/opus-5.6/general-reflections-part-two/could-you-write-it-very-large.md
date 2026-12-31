@@ -40,7 +40,7 @@ Down went another one. He couldn't help it because the pain was back. *Nothing l
 
 "Yes my poor boy."
 
-And Jo had laughed. Jo was so pleased because he'd got it all worked out. After he'd been moved on for as far as he'd ever go and he couldn't be moved on any farther then would Mr. Snagsby write it out for him? It'd have to be big enough so that anybody could see it. It'd say that he was very truly sorry and he'd never meant to do it.
+And Jo had laughed. He was so pleased because he'd got it all worked out. After he'd been moved on for as far as he'd ever go and he couldn't be moved on any farther then would Mr. Snagsby write it out for him? It'd have to be big enough so that anybody could see it. It'd say that he was very truly sorry and he'd never meant to do it.
 
 Jo had never learned how to read you see. So he didn't know how you make a thing be true and all that he'd ever noticed about it was that the important ones were *big.*
 

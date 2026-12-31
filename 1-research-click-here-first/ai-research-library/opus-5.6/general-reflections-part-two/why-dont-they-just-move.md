@@ -40,7 +40,7 @@ He put that down and he chewed on the pen.
 
 "They'll want forty-five just to look at you" said Mr. Bell. "They keep that."
 
-Felix crossed something out and I could see that he was getting mad. Felix's good at arithmetic and he isn't used to it not going. "I could go by myself first" he said. "And get a job. And then you could follow me."
+Felix crossed something out and I could see that he was getting mad. He's good at arithmetic and he isn't used to it not going. "I could go by myself first" he said. "And get a job. And then you could follow me."
 
 "What'd you do about Dad's mother?" she said. "She's in the bed. Who'd turn her?"
 

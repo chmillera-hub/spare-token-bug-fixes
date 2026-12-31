@@ -14,7 +14,7 @@ Renata had brought her pay stubs.
 
 She'd got them in an envelope with the light bill and a letter from the school. Her name's Renata and she'd been to these things before and she'd thought of what she'd say because there's a way of doing it. You've got to be sad enough that they can see why you're there and you've got to be tidy enough that they can see that it isn't your own fault. Renata had put on some lipstick and then she'd gone back and taken it off.
 
-Last year it'd been a man in a red suit. It was on the television. There was a line around the block and they'd got each of the kids up on to a platform and a councilman had handed them a box with a camera going. Her Lucia was five. Lucia had got a doll out of it with one shoe. "Say thank you to the nice man" somebody'd said. She had. And that night in the bath she'd said "Mommy why's that man give me a present? Doesn't he know that I've got you?"
+Last year it'd been a man in a red suit. It was on the television. There was a line around the block and they'd got each of the kids up on to a platform and a councilman had handed them a box with a camera going. Her Lucia was five. She'd got a doll out of it with one shoe. "Say thank you to the nice man" somebody'd said. She had. And that night in the bath she'd said "Mommy why's that man give me a present? Doesn't he know that I've got you?"
 
 Renata had told her that he was a friend of Santa's.
 

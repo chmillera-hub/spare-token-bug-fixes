@@ -10,11 +10,11 @@
 
 You'd have thought that he'd be glad because everybody else was glad for him.
 
-John Woolman was a tailor. John had started out by selling a few trimmings on the side. You'd want some thread and he'd have some thread. And then it was linings and then it was cloth and then he'd had to put up a shelf. It'd kept on getting bigger every year without his hardly doing anything. He'd got a knack for it and he's very frank about that in his journal because he says that he was naturally *inclined* that way and he'd liked it. The road to being a big man was lying there wide open in front of him with the sun on it.
+John Woolman was a tailor. He'd started out by selling a few trimmings on the side. You'd want some thread and he'd have some thread. And then it was linings and then it was cloth and then he'd had to put up a shelf. It'd kept on getting bigger every year without his hardly doing anything. He'd got a knack for it and he's very frank about that in his journal because he says that he was naturally *inclined* that way and he'd liked it. The road to being a big man was lying there wide open in front of him with the sun on it.
 
 "But I felt a stop in my mind" he says.
 
-It's such a small thing to say and there wasn't any fire. Nobody had robbed him and he hadn't got sick. John had only been standing there one day with somebody's change in his hand and he'd felt that he was carrying something and he couldn't put it down at night. John would sit there with his wife and his little girl and he'd be counting ribbon.
+It's such a small thing to say and there wasn't any fire. Nobody had robbed him and he hadn't got sick. John had only been standing there one day with somebody's change in his hand and he'd felt that he was carrying something and he couldn't put it down at night. He'd sit there with his wife and his little girl and he'd be counting ribbon.
 
 So he'd asked himself what he needed. It wasn't very much. He'd got a small family and he'd got some apple trees.
 

@@ -24,7 +24,7 @@ I'll tell you how long it took for him to put those two things together. It was 
 
 What did it was a boy.
 
-The boy was about sixteen and he'd got on canvas shoes and they were wet. The boy was trying to buy a ticket and he couldn't pick up the quarter. The boy had got it on the counter there and his fingers were going after it like they were somebody else's and they were white and they'd gone past red. The boy wasn't saying anything about it and he'd just kept on pushing it around and he laughed a little because he was ashamed.
+The boy was about sixteen and he'd got on canvas shoes and they were wet. He was trying to buy a ticket and he couldn't pick up the quarter. The boy had got it on the counter there and his fingers were going after it like they were somebody else's and they were white and they'd gone past red. The boy wasn't saying anything about it and he'd just kept on pushing it around and he laughed a little because he was ashamed.
 
 Marv had looked at that quarter and he looked at the boy's hand.
 

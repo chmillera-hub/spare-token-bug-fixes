@@ -34,7 +34,7 @@ And they'd let her go on a Friday along with twelve hundred of the rest of them.
 
 I had an aunt who sewed parachutes in the war. She'd told me that nobody ever wrote to say that it had opened. You wouldn't because you'd got on the ground and you'd gone and had a beer. She used to say that she must've had about nine thousand fellows walking around who didn't know that she'd been careful and that's what Bev had. She'd go by a building and look up at it and she'd think *Forty floors* and nobody in there had the least idea.
 
-Bev watched it and she'd got her boots off. Bev was a line that went up because she was gone.
+Bev watched it and she'd got her boots off. She was a line that went up because she was gone.
 
 ## Two years:
 

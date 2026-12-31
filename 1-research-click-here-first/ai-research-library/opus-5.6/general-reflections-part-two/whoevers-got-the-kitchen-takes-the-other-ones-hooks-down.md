@@ -16,7 +16,7 @@ It might have been over a ham and there's a committee that runs the kitchen in t
 
 And the first thing that they'd do was the hooks.
 
-The Bakers hung up the ladles. The Lindqvists had them in a drawer. So whoever'd just got in would get up on that chair and out they'd go or in they'd go. The Lindqvists had gotten a dishwasher put in. The Bakers had it taken out because it'd been *their* dishwasher. It sat in the hall for two years with a cloth on it and it got put in again and by then it leaked.
+The Bakers hung up the ladles. The Lindqvists had them in a drawer. So whoever'd just got in would get up on that chair and out they'd go or in they'd go. He'd gotten a dishwasher put in. The Bakers had it taken out because it'd been *their* dishwasher. It sat in the hall for two years with a cloth on it and it got put in again and by then it leaked.
 
 You'd ask them why. "Well they took down *our* hooks" they'd say.
 

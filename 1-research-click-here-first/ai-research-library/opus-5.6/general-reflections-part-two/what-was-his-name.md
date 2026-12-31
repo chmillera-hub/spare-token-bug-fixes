@@ -48,7 +48,7 @@ He'd have gone on thinking so for a good long while and that's what gets me and 
 
 Look at how close it was and I can't leave that alone.
 
-He'd got the wish and he'd got the power. Nobody in that field would have said no because they were all in love with him. Coriolanus had remembered the *kindness* and he'd carried that around with him for years. I'll bet you that he could've told you about the bread. Coriolanus had stood up in front of everybody and said it because he'd felt it. You could see his whole face go soft.
+He'd got the wish and he'd got the power. Nobody in that field would have said no because they were all in love with him. Coriolanus had remembered the *kindness* and he'd carried that around with him for years. I'll bet you that he could've told you about the bread. He'd stood up in front of everybody and said it because he'd felt it. You could see his whole face go soft.
 
 And it was all worth exactly nothing since he'd never asked the man what he was called. Or else he had and it went by him. "Thank you my good fellow." He'd have said that at the door in the morning with his boots on and he'd have meant it.
 

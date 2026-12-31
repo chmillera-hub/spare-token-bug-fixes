@@ -76,7 +76,7 @@ I'd wanted to know where the best place was and I thought that it'd have to be t
 
 "It's different for every orchard" said my grandfather.
 
-My grandfather had got up off of the crate and it took him a couple of tries. My grandfather was looking down one of the long rows with his hat pushed back and he'd got a look on him that I didn't know. I was only a kid and I had never thought that there was anything in back of *him.*
+My grandfather had got up off of the crate and it took him a couple of tries. He was looking down one of the long rows with his hat pushed back and he'd got a look on him that I didn't know. I was only a kid and I had never thought that there was anything in back of *him.*
 
 "Your Uncle Ray's in there" he said.
 
@@ -86,7 +86,7 @@ I didn't have an Uncle Ray.
 
 I had been in and out of that orchard since I could walk. I'd eaten off of those trees and I looked down there and I saw some trees.
 
-My grandfather had stood right in front of it all my life and he was such a big man. My grandfather had a big laugh. It'd never once crossed my mind to lean over.
+My grandfather had stood right in front of it all my life and he was such a big man. He had a big laugh. It'd never once crossed my mind to lean over.
 
 So I went and got hold of his hand and I didn't know what you say and I was eleven. I said "Which one's the first one?"
 

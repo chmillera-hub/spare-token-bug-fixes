@@ -14,7 +14,7 @@ You know which one it is or you've got one like it and it hardly matters.
 
 It isn't even that good. Colin had found that out and he'd been hearing it in his head all these years as if it was the best thing that anybody ever made. And here he was looking right at it with the lights off and a bowl on his knees and it was a lot of people in hats. The snow's soap flakes and there's a kid who can't act. You'd think that somebody had let the air out of it.
 
-His name is Colin and he's been in that city for six years. It got away from him and it's a good job. Colin would go home for it if he could but there's always somebody who's got to be on and he hasn't got any kids so he'll say "I'll do it." Colin had got takeout. Colin had put on the good socks.
+His name is Colin and he's been in that city for six years. It got away from him and it's a good job. Colin would go home for it if he could but there's always somebody who's got to be on and he hasn't got any kids so he'll say "I'll do it." He'd got takeout. He'd put on the good socks.
 
 He used to get a thing right about when the music starts. It would go all down the backs of his arms and he'd be so *warm.* Colin had thought that it was in the movie.
 
@@ -56,9 +56,9 @@ Colin had got a blanket around him and it was about ten.
 
 Colin had thought about calling. He hadn't because it wasn't the same house. They'd sold it and she was down there near his brother with a little place and his sister was in Oregon. And there wasn't any use in calling about the corner and that'd be four years in March.
 
-Colin had just let it run and he was so tired. Colin had been on since the twenty-third.
+Colin had just let it run and he was so tired. He'd been on since the twenty-third.
 
-There's the part with the bank and there was that kid who can't act. Colin had found that he was doing the words and he was doing it about a half a second ahead and there was nobody there to hear so he did all of them. Colin had put a pillow down over his own feet because they'd got cold.
+There's the part with the bank and there was that kid who can't act. Colin had found that he was doing the words and he was doing it about a half a second ahead and there was nobody there to hear so he did all of them. He'd put a pillow down over his own feet because they'd got cold.
 
 And the uncle had lost the envelope.
 

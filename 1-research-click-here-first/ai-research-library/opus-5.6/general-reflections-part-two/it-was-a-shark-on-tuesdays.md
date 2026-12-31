@@ -16,7 +16,7 @@ It's a shark on Tuesdays. It was a bull once and it's been a lion tamer's wife. 
 
 He's quick at it. You'd never see the place where he goes to get it and he's had since he was four.
 
-Desmond had learned it in a lunchroom. Desmond had told it straight up until then. "I had a bad heart" he'd say. "They fixed it. I was dead for a little bit." And he'd seen what that did. A kid with a carton of milk would've been about to say do you want to play and it'd go all down his face like a shade. He'd got *careful.* So nobody'd throw a ball at him for a year. Some mother had told her boy that he mustn't make Desmond laugh too much.
+Desmond had learned it in a lunchroom. He'd told it straight up until then. "I had a bad heart" he'd say. "They fixed it. I was dead for a little bit." And he'd seen what that did. A kid with a carton of milk would've been about to say do you want to play and it'd go all down his face like a shade. He'd got *careful.* So nobody'd throw a ball at him for a year. Some mother had told her boy that he mustn't make Desmond laugh too much.
 
 So there'd been a shark and everybody was crazy about the shark.
 

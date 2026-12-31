@@ -12,7 +12,7 @@
 
 He was seven years old and he was about the best friend that Mr Hobbs ever had.
 
-It's from *Little Lord Fauntleroy.* You'll have it in your head as a boy in a velvet suit whom you'd like to push in a pond. I did too. But if you read it then there's a grocer in it and he's got no people and he's got a temper. There's a widow's boy from around the corner who'd go in there for crackers and he'd got up on the high stool one day and they'd started to talk and that was that. The two of them did the Fourth of July together. They did the *Republicans* because there was an election. Mr Hobbs read him the paper and told him what was the matter with it and Cedric would sit there with his hat on the back of his head and bang his heels against the side and say what he thought. Mr Hobbs had been very down on lords. Mr Hobbs had said that he wouldn't have one sitting around on his cracker barrels.
+It's from *Little Lord Fauntleroy.* You'll have it in your head as a boy in a velvet suit whom you'd like to push in a pond. I did too. But if you read it then there's a grocer in it and he's got no people and he's got a temper. There's a widow's boy from around the corner who'd go in there for crackers and he'd got up on the high stool one day and they'd started to talk and that was that. The two of them did the Fourth of July together. They did the *Republicans* because there was an election. Mr Hobbs read him the paper and told him what was the matter with it and Cedric would sit there with his hat on the back of his head and bang his heels against the side and say what he thought. Mr Hobbs had been very down on lords. He'd said that he wouldn't have one sitting around on his cracker barrels.
 
 And then the boy had had some news and he'd got to tell him and there was one sitting on it and he'd turned out to be one himself.
 
@@ -38,7 +38,7 @@ I don't know where there's a better picture of it than that. I've read a good ma
 
 I had a neighbor and he'd lost a dog.
 
-Bill was the sort who'd tell you to get off his grass and he'd got a big voice. Bill had taken to standing at the end of his drive. I'd go by with the trash and he'd say something about the council. There was one night that he'd got hold of my arm. "D'you know I can't seem to taste anything" he'd said. "I had a chop." He sounded so *puzzled.* He'd been to have his teeth looked at.
+Bill was the sort who'd tell you to get off his grass and he'd got a big voice. He'd taken to standing at the end of his drive. I'd go by with the trash and he'd say something about the council. There was one night that he'd got hold of my arm. "D'you know I can't seem to taste anything" he'd said. "I had a chop." He sounded so *puzzled.* He'd been to have his teeth looked at.
 
 Bill had thought that it was his teeth. Nobody'd ever told him that you could miss a thing until it got in your mouth. He'd been brought up to think that he'd got an appetite and a temper and that was all that they'd put in. Bill could've told you what was up with a carburetor from across the street. And here was something that'd got him by the back of the neck every night at six when it used to be time to go around the block and he was going to a *dentist.*
 

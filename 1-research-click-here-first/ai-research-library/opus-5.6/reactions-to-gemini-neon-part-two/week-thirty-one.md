@@ -32,7 +32,7 @@ Dot and Winnie called up to give it back. They said "You can have it. You don't 
 
 And a man said that they didn't take those back.
 
-So how do you like that? You can get out of a marriage and you can get out of the army. Hardly anything in this world's forever and they'd found it over a dumpster. Dot's on eleven hundred a month and she'd quit running the heat because she'd got a letter that said that they'd go after the house. Dot was sitting in there in February in her husband's coat with a bill for a beach. She got so that her chest was rattling. She was so cold that she'd turned the oven on and opened up the door of it to sit by and that'll kill you as quick as anything.
+So how do you like that? You can get out of a marriage and you can get out of the army. Hardly anything in this world's forever and they'd found it over a dumpster. Dot's on eleven hundred a month and she'd quit running the heat because she'd got a letter that said that they'd go after the house. She was sitting in there in February in her husband's coat with a bill for a beach. She got so that her chest was rattling. She was so cold that she'd turned the oven on and opened up the door of it to sit by and that'll kill you as quick as anything.
 
 And it goes to the kids and that was the part that was so. They really could leave it to their children.
 
@@ -52,7 +52,7 @@ They went back. It was August and Winnie said that if they'd got to pay for it t
 
 It smells like you'd think because of the dumpsters. The two of them had got their two chairs out on the little balcony and Dot was looking down at the dumpsters and there was a gull. Dot said "Harold would've liked that gull."
 
-And Winnie wasn't listening. Winnie was looking the other way down there at the boardwalk. A girl was there with a clipboard and so was an old couple. The old man had got a cane and she'd got a hat with a flower on it. The girl was pointing at the building. And you could see the two of them look at each other like "Oh could we?"
+And Winnie wasn't listening. She was looking the other way down there at the boardwalk. A girl was there with a clipboard and so was an old couple. The old man had got a cane and she'd got a hat with a flower on it. The girl was pointing at the building. And you could see the two of them look at each other like "Oh could we?"
 
 "Dot" said Winnie. "Get your shoes on."
 
@@ -60,7 +60,7 @@ They've got a white couch in there and it's a different one and they've got the 
 
 The new boy had got a nice smile too. The boy had just pulled up his chair.
 
-"Hello" said Winnie to the woman with the hat. Winnie opened up her purse. Winnie's a big woman and she'd been busy. Out of there she took four sandwiches in wax paper and a clock because that's what the room hadn't got. The clock was a wind-up one from the kitchen and she put that down on the glass table right next to the mints. It was ticking away. "I'm week thirty-one" she told her. "Are you hungry?"
+"Hello" said Winnie to the woman with the hat. Winnie opened up her purse. She's a big woman and she'd been busy. Out of there she took four sandwiches in wax paper and a clock because that's what the room hadn't got. The clock was a wind-up one from the kitchen and she put that down on the glass table right next to the mints. It was ticking away. "I'm week thirty-one" she told her. "Are you hungry?"
 
 The boy had started to say something.
 

@@ -44,11 +44,11 @@ But you'd have to have stood in that hall. The nine of them haven't and they wou
 
 And I love the game. I'm not going to act like I don't.
 
-My father took me. My father had two jobs and he'd fall asleep in about the fifth with his hat on his knee. He didn't talk much and neither did I and it was the only place where that was all right. I know why people go. There are forty thousand of them down there tonight and there's a great big man with no shirt on hugging somebody that he's never met. There's a woman who's yelling at the shortstop as if he was her son. Most of those people have been alone all week and they'll pay ninety dollars and eat something terrible because for three hours they'd like to all want the same thing.
+My father took me. He had two jobs and he'd fall asleep in about the fifth with his hat on his knee. He didn't talk much and neither did I and it was the only place where that was all right. I know why people go. There are forty thousand of them down there tonight and there's a great big man with no shirt on hugging somebody that he's never met. There's a woman who's yelling at the shortstop as if he was her son. Most of those people have been alone all week and they'll pay ninety dollars and eat something terrible because for three hours they'd like to all want the same thing.
 
 That's what's so *low* about it. It's a real need and it's about the best one that people have got. And there's some fellow up there behind the glass who's found out that if he stands in back of it then he can get his roof. The owner's got hold of what you felt for your father and he's using it to pick your pocket and he picked Belmont Street's while he was in there.
 
-There's a man who sells the peanuts and his name's Cleve. Cleve's been doing it since the old place and he got up to my row about the sixth and he'd quit yelling. Cleve was just standing there in the aisle with that box on his front and he was looking out past the scoreboard.
+There's a man who sells the peanuts and his name's Cleve. Cleve's been doing it since the old place and he got up to my row about the sixth and he'd quit yelling. He was just standing there in the aisle with that box on his front and he was looking out past the scoreboard.
 
 "You see that lot?" said Cleve. "With the lights on it? That's Gold Parking. That was my kitchen."
 

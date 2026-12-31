@@ -68,7 +68,7 @@ And it only works if you'll look at your shoes. That's the one thing that he can
 
 "Four four one nine" said the girl behind the glass.
 
-Miss Loomis looked at her slip of paper. Miss Loomis had gone up to the window and she'd hung her cane on the edge of the counter and she took off her glove.
+Miss Loomis looked at her slip of paper. She'd gone up to the window and she'd hung her cane on the edge of the counter and she took off her glove.
 
 "My name's Augusta Loomis" she said. "What's yours?"
 

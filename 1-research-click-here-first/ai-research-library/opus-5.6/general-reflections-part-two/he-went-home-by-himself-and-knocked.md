@@ -12,7 +12,7 @@ They called him Bersicker and he's a wolf and he's in *Dracula* for about four p
 
 You wouldn't have remembered it and the part's stuck in there as a piece out of a newspaper. A reporter's gone to the zoo to talk to the keeper because one of the wolves got loose in the night and the keeper's name is Bilder. He's got a pipe and a wife and he won't say one word about it until he's had his tea and he says that he does the same for the wolves. You ought to feed a person before you ask him anything.
 
-So he tells it and the wolf was the nicest one that he had. Bersicker had never been any trouble. And the day before there'd been a man at the rail. He was a tall one and a thin one with a pointed beard and he'd got white kid gloves on. All of the wolves had gone wild at the sight of him. Then they'd quit all at once and lain down flat. The man put his hand through the bars and he'd scratched that wolf behind the ears. The man had lifted his hat to the keeper as nice as you please. He'd walked off.
+So he tells it and the wolf was the nicest one that he had. Bersicker had never been any trouble. And the day before there'd been a man at the rail. He was a tall one and a thin one with a pointed beard and he'd got white kid gloves on. All of the wolves had gone wild at the sight of him. Then they'd quit all at once and lain down flat. The man put his hand through the bars and he'd scratched that wolf behind the ears. He'd lifted his hat to the keeper as nice as you please. He'd walked off.
 
 Bersicker had watched him the whole way out of sight. Then he went and lay down in a corner and he wouldn't get up all evening.
 

@@ -68,7 +68,7 @@ They need for you to be a little bit like Silvius. It would all fall right over 
 
 Silvius gets her and I'd forgot that. It's a comedy.
 
-It turned out that the rude boy was a girl. So Phebe's stuck. Phebe had given her word that if it wasn't him then she'd have the shepherd. And there's a wedding and they're in the back with the other three couples. "Your faith's joined my fancy to you" she says. It's sort of sour and it's about like when you'd get the last sandwich.
+It turned out that the rude boy was a girl. So Phebe's stuck. She'd given her word that if it wasn't him then she'd have the shepherd. And there's a wedding and they're in the back with the other three couples. "Your faith's joined my fancy to you" she says. It's sort of sour and it's about like when you'd get the last sandwich.
 
 And he's beaming and he'd got the entire field.
 

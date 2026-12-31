@@ -28,7 +28,7 @@ She'd told him and she'd tried the turkey and she'd tried it warm. She had tried
 
 He's called Admiral and he's about as heavy as a loaf of bread and he used to be a big cat and he'd used to be able to open the icebox.
 
-The woman could tell that she was talking too much and you could see it. The woman had got her hand up to her collar. She had gone two weeks with nobody to tell since who would you? Her sister had said "Well he's had a good run." The girl at work told her that she'd got a cousin who bred them. And she'd say "Yes. Yes he has" and she would go in the ladies' and run the water.
+The woman could tell that she was talking too much and you could see it. She'd got her hand up to her collar. She had gone two weeks with nobody to tell since who would you? Her sister had said "Well he's had a good run." The girl at work told her that she'd got a cousin who bred them. And she'd say "Yes. Yes he has" and she would go in the ladies' and run the water.
 
 She'd had that cat since she was thirty-one and she'd got him out of a box in front of the bank and she'd been married then. Admiral had been on the end of the bed for the whole of that and he'd been there after when there was nobody on the other side. He'd walked over in the night and he had put himself down in the warm place that the man had left. So he'd weighed about a ton and he had stayed there for sixteen years.
 

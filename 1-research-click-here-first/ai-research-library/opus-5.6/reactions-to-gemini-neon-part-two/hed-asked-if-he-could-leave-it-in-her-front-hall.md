@@ -2,7 +2,7 @@
 
 **Emotional energy:** *There's a brown suitcase standing by the umbrella stand. It isn't hers.*
 
-*She's walked around it for eleven years. Marguerite's got a bruise on her shin that's always in the same place.*
+*She's walked around it for eleven years. She's got a bruise on her shin that's always in the same place.*
 
 *Nobody's ever told her what's in it. She only knows that it's heavy.*
 

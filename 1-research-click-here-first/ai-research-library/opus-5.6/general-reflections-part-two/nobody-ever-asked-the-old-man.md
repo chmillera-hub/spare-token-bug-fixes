@@ -42,7 +42,7 @@ So then he'd told him. The one in the shed had done it the way that you'd do it 
 
 I can't read that without getting up out of my chair.
 
-And the old man had thought it over. The old man had said that he couldn't see his face but there was something in how he talked and he believed him. The old man had said that he was poor and he'd been thrown out of his own country and that it would be a real pleasure to him to be of some use to another human creature.
+And the old man had thought it over. The old man had said that he couldn't see his face but there was something in how he talked and he believed him. He'd said that he was poor and he'd been thrown out of his own country and that it would be a real pleasure to him to be of some use to another human creature.
 
 *Human* he'd said and the old man had put it right in there like it was nothing.
 
@@ -62,7 +62,7 @@ I want to know about the old man.
 
 The old man was right there and he was in the chair.
 
-The old man had been the only one in the room who knew what was going on and he'd just had a talk with him. The old man had said that he'd help because he'd liked him! The old man had got it all in his head and it was about ten minutes old. And there's chairs going over and his girl's fainted and somebody's running and he's calling out "What is it? Who *are* you?"
+The old man had been the only one in the room who knew what was going on and he'd just had a talk with him. He'd said that he'd help because he'd liked him! He'd got it all in his head and it was about ten minutes old. And there's chairs going over and his girl's fainted and somebody's running and he's calling out "What is it? Who *are* you?"
 
 And she never writes it and I've gone back and looked. I've been through there with a pencil. She tells you what the boy did and she tells you that they gave up the house because the father had had such a fright and he was in danger. That's what the boy says. *My father's life is in danger.*
 

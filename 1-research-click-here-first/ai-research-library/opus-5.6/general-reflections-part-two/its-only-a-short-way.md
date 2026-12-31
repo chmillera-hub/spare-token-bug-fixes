@@ -74,7 +74,7 @@ And they get out there and the girl goes in to her mother. And a young fellow wa
 
 They took off his harness. The horse says that he didn't know what to do first and he couldn't think if he ought to eat or lie down or roll over on his back or just run. So he did all of it.
 
-And Jerry's down by the brook with his coat off. Jerry's picking some flowers to take home to his wife. He's *singing.*
+And Jerry's down by the brook with his coat off. He's picking some flowers to take home to his wife. He's *singing.*
 
 The horse says that the day didn't seem long enough. It's the only time that he ever says that.
 

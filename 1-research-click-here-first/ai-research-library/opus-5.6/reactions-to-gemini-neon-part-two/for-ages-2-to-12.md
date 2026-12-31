@@ -34,7 +34,7 @@ There's a big plastic thing with a slide off of it and it's the color of a cold 
 
 You'd see them out there at four o'clock. They'd be sitting on their own hands because the metal's so hot and they've got their phones out. They've got a look like people at a bus station. "Mom look!" you'd hear. "I'm looking" she'd say.
 
-And you know there's a whole building of old folks right on the corner. It's nine floors and you'd never see one of those in there. They'll walk all the way around the outside of the fence and I asked Mr. Fung about it once. Mr. Fung used to teach gymnastics in Shanghai. "It's for the children" he said. "They would think that I'm a strange man." Mr. Fung had his hands in back of him. Mr. Fung was watching a boy who couldn't get up on the bar and I saw his shoulders move and he'd gone up it for him.
+And you know there's a whole building of old folks right on the corner. It's nine floors and you'd never see one of those in there. They'll walk all the way around the outside of the fence and I asked Mr. Fung about it once. Mr. Fung used to teach gymnastics in Shanghai. "It's for the children" he said. "They would think that I'm a strange man." Mr. Fung had his hands in back of him. He was watching a boy who couldn't get up on the bar and I saw his shoulders move and he'd gone up it for him.
 
 Somebody had got it all sorted out on a drawing and there's a place for the ones who run and there's a place for the ones who wait. And the ones who're done with both they've got a dayroom with a fish.
 

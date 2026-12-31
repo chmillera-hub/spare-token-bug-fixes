@@ -76,7 +76,7 @@ He'd rolled out. Arturo had sat there on that little cart on the floor with his 
 
 The dog had put its chin down.
 
-"Is it the flux?" said Carol. Carol had tried to do it funny because the boy was there. Her voice had cracked right up the middle.
+"Is it the flux?" said Carol. She'd tried to do it funny because the boy was there. Her voice had cracked right up the middle.
 
 He'd looked at her. He'd got these brown eyes and he looked so tired. "You knew?" he said.
 

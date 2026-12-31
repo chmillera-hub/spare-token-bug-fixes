@@ -78,7 +78,7 @@ Bettina hadn't been going to mention that. She'd thought that it'd keep.
 
 "They said no" said Bettina.
 
-Fern had sat up. Fern had got the mark of the wheel across her forehead. And you'd have thought that the no had been said to *her*. "They said *what?*" said Fern. She'd got the engine started again and she was looking over her shoulder and she'd got her signal on. "Which *branch?*" she said.
+Fern had sat up. She'd got the mark of the wheel across her forehead. And you'd have thought that the no had been said to *her*. "They said *what?*" said Fern. She'd got the engine started again and she was looking over her shoulder and she'd got her signal on. "Which *branch?*" she said.
 
 ## Where the facts are from:
 

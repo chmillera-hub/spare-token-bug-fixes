@@ -34,7 +34,7 @@ It was nine days.
 
 There were twelve houses on that block and there was a paper on his step and then there were nine papers. I asked every one of them when I went home for it. They all felt terrible because they'd each of them walked right by it. "I'd *seen* that" they said. "I thought that he'd gone to his daughter's." "I didn't want to be nosy."
 
-Mrs. Kowalczyk would have been over there by ten in the morning on the first day and she'd have had her coat on over her housedress. Mrs. Kowalczyk would have been banging on that door with a shoe and she wouldn't have cared if he was in the bath. "It's Tuesday" she'd have hollered. "You put your cans out on a *Tuesday.*"
+Mrs. Kowalczyk would have been over there by ten in the morning on the first day and she'd have had her coat on over her housedress. She'd have been banging on that door with a shoe and she wouldn't have cared if he was in the bath. "It's Tuesday" she'd have hollered. "You put your cans out on a *Tuesday.*"
 
 ## The two kinds of looking:
 
@@ -52,11 +52,11 @@ And people have gotten so scared of being *her.* You'll see a woman crying in he
 
 Mrs. Kowalczyk would pry and it was awful. You'd have her up your nose about that boy that you were seeing. And she'd get it wrong half of the time and she'd tell it to the whole parish. I'm not going to put a halo on her because she'd have had something to say about it.
 
-But she was looking at *you.* Mrs. Kowalczyk wasn't looking to see if you were a burglar. Mrs. Kowalczyk had got you by heart and she knew your walk. It's a thing that I didn't know I had till it was gone and there was one person on this earth who if I didn't get home would have known what time.
+But she was looking at *you.* Mrs. Kowalczyk wasn't looking to see if you were a burglar. She'd got you by heart and she knew your walk. It's a thing that I didn't know I had till it was gone and there was one person on this earth who if I didn't get home would have known what time.
 
 ## Matthew in his collar:
 
-Matthew had gone right on by and he nodded at her. Matthew was shy.
+Matthew had gone right on by and he nodded at her. He was shy.
 
 And she'd stood it for about as long as she could and she got up and she went over there. It's a quarter of a mile. Mrs. Lynde had on her good shawl. "I *said* to myself that something must have happened" she told them. "I saw him go by. I thought that maybe somebody was sick."
 

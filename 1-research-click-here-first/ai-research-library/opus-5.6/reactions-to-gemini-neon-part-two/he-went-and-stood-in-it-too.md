@@ -28,7 +28,7 @@ The vice president had got a smile on and he'd left it there. It was like a ligh
 
 You wouldn't believe how much room there gets to be around a person. A hundred and forty people were in there and nobody was within ten feet of him. He hadn't moved. It was as though the floor had tipped and everybody'd slid down to the edges.
 
-And I was looking at my fork. I want to say so. It's got four tines. I'd known Curtis since I was about seven. Curtis had pulled me out of the quarry one time. I've got a mortgage. I've got a kid with a thing with his kidneys and he can't miss a month of it or he'll swell up and that's all. It's all on that man's insurance. I was looking at that fork and I was thinking "Sit down Curtis. Oh please sit down."
+And I was looking at my fork. I want to say so. It's got four tines. I'd known Curtis since I was about seven. He'd pulled me out of the quarry one time. I've got a mortgage. I've got a kid with a thing with his kidneys and he can't miss a month of it or he'll swell up and that's all. It's all on that man's insurance. I was looking at that fork and I was thinking "Sit down Curtis. Oh please sit down."
 
 I'd like to say what goes through your head because I've heard people say that they'd never. You think that somebody else will. You think that it'd only embarrass him more. You think that you'll go and find him afterward by the coats and shake his hand. I had that one all ready. I was going to say "That took guts" and I was going to say it in the parking lot because nobody'd be there. Every one of those was a good reason and I believed them all. They'd got so good because I'd been using them for years.
 

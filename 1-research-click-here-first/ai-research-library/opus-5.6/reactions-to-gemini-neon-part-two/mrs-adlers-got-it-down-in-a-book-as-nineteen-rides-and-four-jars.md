@@ -12,7 +12,7 @@ Mrs Adler had been a bookkeeper for thirty-eight years and she can't leave a col
 
 So when her eyes went and they took away her license she got out a clean ledger with a green spine. There were nine people on the street who'd got together about it. The neighbors had made up a list so that somebody would always be going to the store or the clinic with a seat free. "It's no trouble" they'd all said. Mrs Adler has never in her life believed anybody who said that. She put each one of them down with the date and the miles. On the other side of the page she put what she'd given back.
 
-It didn't balance and it kept her awake. Mrs Adler would lie there and she'd see it. *Rides nineteen. Chutney four.* Mrs Adler had knitted a hat for a man who doesn't wear one. By the fall she'd begun to call up and say that she didn't need anything this week. Mrs Adler had got a cold she said and she was living on crackers.
+It didn't balance and it kept her awake. Mrs Adler would lie there and she'd see it. *Rides nineteen. Chutney four.* Mrs Adler had knitted a hat for a man who doesn't wear one. By the fall she'd begun to call up and say that she didn't need anything this week. She'd got a cold she said and she was living on crackers.
 
 It's no use telling a person like that not to be silly. Mrs Adler had been brought up in a house where you went without before you'd owe somebody. It isn't pride or it isn't only that. She thinks that there's so much good will in the jar and that when it's gone it's gone and she'd seen that happen to an aunt.
 
@@ -54,7 +54,7 @@ It rained. Mrs Adler sat with her purse on her knees and listened to somebody br
 
 Then she'd thought about what she'd just said.
 
-Mrs Adler had been looking at that book for eight months. Mrs Adler had put down every ride as something that she'd *taken.* It had never once struck her that there might be somebody who'd got a different book. If you looked at it from over there then there was a man on a bag of dog food getting the first sleep that he'd had since September. What would you put for that? Mrs Adler had always kept a very straight set of books and she'd only ever been shown the one half of it.
+Mrs Adler had been looking at that book for eight months. She'd put down every ride as something that she'd *taken.* It had never once struck her that there might be somebody who'd got a different book. If you looked at it from over there then there was a man on a bag of dog food getting the first sleep that he'd had since September. What would you put for that? Mrs Adler had always kept a very straight set of books and she'd only ever been shown the one half of it.
 
 The baby had opened its eyes and it looked at the back of her hat. It didn't cry and it'd only wanted to see who was on duty.
 

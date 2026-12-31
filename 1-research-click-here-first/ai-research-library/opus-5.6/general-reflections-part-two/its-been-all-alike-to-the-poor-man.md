@@ -12,7 +12,7 @@
 
 It was a very good speech because Caleb Garth's a good man and he'd meant every word.
 
-It's in *Middlemarch.* He's no lord. Caleb's worked with his hands all his life and he'd sooner lose his shirt than hurt anybody. Caleb had told them that somebody had been telling them lies. The railroad's going to be made whether they like it or not and if they meddle with it then they'll end up in the jail. "It may do a bit of harm here and there" he'd said. "And so does the sun. But the railway's a good thing."
+It's in *Middlemarch.* He's no lord. Caleb's worked with his hands all his life and he'd sooner lose his shirt than hurt anybody. He'd told them that somebody had been telling them lies. The railroad's going to be made whether they like it or not and if they meddle with it then they'll end up in the jail. "It may do a bit of harm here and there" he'd said. "And so does the sun. But the railway's a good thing."
 
 And there was a bit of a pause while they all looked at their boots.
 
@@ -24,11 +24,11 @@ His name's Timothy Cooper and he's got about a page in a book of eight hundred. 
 
 He'd gone down the list.
 
-He'd told Caleb that he'd seen a lot of things turn up since he was a young one. Timothy had seen the war and he'd seen the peace and he'd seen the canals put in. Timothy had seen the old king and the next one and the one after. And every time there'd been somebody in a good coat who'd stood up in a field and told him that it was going to be grand. "And it's been all alike to the poor man" said Timothy. What had the canals ever been to him? They'd never brought him any meat. They'd never brought him a wage that he could lay by unless he'd starved his own insides to do it. Times had got worse since he was young. "And so it'll be with the railroads. They'll only leave the poor man further behind."
+He'd told Caleb that he'd seen a lot of things turn up since he was a young one. Timothy had seen the war and he'd seen the peace and he'd seen the canals put in. He'd seen the old king and the next one and the one after. And every time there'd been somebody in a good coat who'd stood up in a field and told him that it was going to be grand. "And it's been all alike to the poor man" said Timothy. What had the canals ever been to him? They'd never brought him any meat. They'd never brought him a wage that he could lay by unless he'd starved his own insides to do it. Times had got worse since he was young. "And so it'll be with the railroads. They'll only leave the poor man further behind."
 
 Timothy hadn't even been one of the ones who'd run at them with a fork. He'd thought that was foolish. "This is the big folks' world this is" he'd said. "But you're for the big folks Mr. Garth. You are."
 
-And it says that Caleb hadn't got an answer. Caleb had stood there with one hand in his pocket. It says there that he was up against somebody who'd got hold of a true thing and he'd got it by *feeling* it over a long time and it could land on top of your nice neat argument like a club.
+And it says that Caleb hadn't got an answer. He'd stood there with one hand in his pocket. It says there that he was up against somebody who'd got hold of a true thing and he'd got it by *feeling* it over a long time and it could land on top of your nice neat argument like a club.
 
 So Caleb had said something about how he'd always tried not to make things any worse for a poor man. And Timothy had told him that he wasn't promising anything.
 

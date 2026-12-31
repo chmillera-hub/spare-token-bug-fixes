@@ -58,7 +58,7 @@ And you'll notice who set it up and it's the brother. The brother owned that kit
 
 I was a Nelly the one time and I'd just as soon get it over with.
 
-It was at a clinic and I had the front desk. Two sisters had a dress shop and they'd been in business for thirty years and the older one was sick. Her name was Leota. Leota was behind the curtain with the doctor. And the younger one was Faye and she'd got me by the desk and she was just about in pieces. "I can't do it" she said to me. "I can't take care of her. I'm not going to do it."
+It was at a clinic and I had the front desk. Two sisters had a dress shop and they'd been in business for thirty years and the older one was sick. Her name was Leota. She was behind the curtain with the doctor. And the younger one was Faye and she'd got me by the desk and she was just about in pieces. "I can't do it" she said to me. "I can't take care of her. I'm not going to do it."
 
 And I'd seen the curtain and it's about six inches off the floor. I'd seen Leota's shoes. Those shoes had been pointed out and I saw them turn around.
 

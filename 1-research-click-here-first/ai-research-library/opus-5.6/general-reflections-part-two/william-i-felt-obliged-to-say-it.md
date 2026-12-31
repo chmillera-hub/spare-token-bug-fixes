@@ -78,7 +78,7 @@ There was a dead quiet. And you could see it go out of him and his hand had got 
 
 And he goes out. Frederick goes out of that palace room all hunched over with his eyes on the floor just the same as he used to go out at the prison gate.
 
-I've known men like that and you'd have thought that there was nobody in there. You'd get used to going around them. And I think about how long he'd had it. Frederick had sat in that pit with the stage lights on the top of his head and never looked up and everybody took it that he didn't see. Frederick had seen all of it and he'd seen her go by with her supper in her pocket.
+I've known men like that and you'd have thought that there was nobody in there. You'd get used to going around them. And I think about how long he'd had it. Frederick had sat in that pit with the stage lights on the top of his head and never looked up and everybody took it that he didn't see. He'd seen all of it and he'd seen her go by with her supper in her pocket.
 
 He just hadn't known that there was going to be a time when it was only him.
 

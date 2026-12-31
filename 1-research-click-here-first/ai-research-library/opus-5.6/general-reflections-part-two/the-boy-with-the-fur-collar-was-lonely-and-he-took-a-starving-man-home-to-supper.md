@@ -12,7 +12,7 @@
 
 It's in *The Jungle* and it's the only time in the entire book when somebody rich talks to him.
 
-Jurgis had worked in the stockyards. Jurgis had worked in the fertilizer plant and he'd lost his wife and his little boy and his house. He'd been in the hospital with a broken arm and they put him out of there in January before it'd set because they needed the bed. Jurgis has been asking people for a dime all night.
+Jurgis had worked in the stockyards. He'd worked in the fertilizer plant and he'd lost his wife and his little boy and his house. He'd been in the hospital with a broken arm and they put him out of there in January before it'd set because they needed the bed. Jurgis has been asking people for a dime all night.
 
 And he asks this kid.
 

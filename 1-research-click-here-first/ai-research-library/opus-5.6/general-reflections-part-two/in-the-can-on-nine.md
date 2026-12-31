@@ -2,7 +2,7 @@
 
 **Emotional energy:** *It's ten past two in the morning. There are forty desks on that floor and there's one man on it.*
 
-*He's got a gray can on wheels. Ramon's tipping a little basket into it. A yellow square's stuck to the bottom of the basket.*
+*He's got a gray can on wheels. He's tipping a little basket into it. A yellow square's stuck to the bottom of the basket.*
 
 *It says* I can't do this anymore.
 

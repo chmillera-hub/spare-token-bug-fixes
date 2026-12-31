@@ -40,13 +40,13 @@ The muffler shop had printed up forty thousand.
 
 I can't tell you what that did to him. He didn't sleep because he was thinking about it going out on the trucks. Somebody's eggs would be on it and somebody's elbow. Forty thousand people would be looking right at it for a duck and it'd be saying hello to them and there wasn't one who'd know.
 
-Duane did it on the next one and he'd got a little braver. Duane had put *IS ANYBODY THERE* and he ran it on a slant.
+Duane did it on the next one and he'd got a little braver. He'd put *IS ANYBODY THERE* and he ran it on a slant.
 
 ## Seventeen years:
 
 You'd think that he'd have quit. Duane says that he'd got to where he couldn't do it without.
 
-It wasn't ever very much. Duane had put *SNOWED TODAY.* Duane had put *MY KNEE.* One time around Christmas he'd done one with ORNAMENT and SLEIGH in it and all of the rest of the letters if you read them straight across from the top said *I MADE A HAM FOR ONE PERSON AND IT WAS A MISTAKE.* That took him two days. Duane had laughed until he had to sit down.
+It wasn't ever very much. Duane had put *SNOWED TODAY.* He'd put *MY KNEE.* One time around Christmas he'd done one with ORNAMENT and SLEIGH in it and all of the rest of the letters if you read them straight across from the top said *I MADE A HAM FOR ONE PERSON AND IT WAS A MISTAKE.* That took him two days. Duane had laughed until he had to sit down.
 
 And one of them's got a name in it because that was the year that Joyce died. He'd seen it in the paper when he was working on COLORS. And there's something about a yellow place mat with a clown on it that's got a dead woman's name in the corner going up backwards.
 
@@ -76,7 +76,7 @@ It was in June and he'd got an envelope.
 
 The muffler people had sent it because they get the complaints. They'd sent it on to him and there was a yellow sticker that said *??* and there was a place mat folded in four with some syrup on it.
 
-It was THINGS IN THE SKY. Duane remembered it and he'd had the flu when he did that one. Duane had put down the side in the leftovers *WHO ARE YOU* and he'd run out of room.
+It was THINGS IN THE SKY. Duane remembered it and he'd had the flu when he did that one. He'd put down the side in the leftovers *WHO ARE YOU* and he'd run out of room.
 
 Rosie had got PLANE and she'd got MOON and STAR. They'd got green loops around them and she'd got all twelve. You could see that they'd been waiting on their food for a good long time because she'd gone on and colored in the muffler.
 

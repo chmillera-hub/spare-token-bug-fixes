@@ -12,7 +12,7 @@
 
 Lyle had been told that there'd only be a few.
 
-Lyle's forty-four and he does the lettering on maps. Lyle had been working himself up to it since Tuesday. He'd got a question all ready for if somebody talked to him and it was *how do you know Barbara?* And he'd rung the bell and the door had opened and it was like when you open an oven. There were sixty people. They'd all gone "*HEYYYY!*" at him and they'd all looked and then they'd seen that he was nobody in particular and they looked away.
+Lyle's forty-four and he does the lettering on maps. He'd been working himself up to it since Tuesday. He'd got a question all ready for if somebody talked to him and it was *how do you know Barbara?* And he'd rung the bell and the door had opened and it was like when you open an oven. There were sixty people. They'd all gone "*HEYYYY!*" at him and they'd all looked and then they'd seen that he was nobody in particular and they looked away.
 
 Lyle got it out one time. "How do you know Barbara?" he'd asked a man with a beard.
 
@@ -38,7 +38,7 @@ Only nobody plans for a stove because they're in a hurry. You get about nine sec
 
 Lyle had hung it up. Then he'd thought that he'd better do the one under it.
 
-The coats had been thrown in there in a heap. And Lyle can't leave a heap. Lyle had found some hangers and he'd gone along and turned all the sleeves right side out and he put the scarf that went with it down the arm. Some of them were wet so he'd got those over by the radiator and he'd moved a glove and there was a kid's mitten on a string.
+The coats had been thrown in there in a heap. And Lyle can't leave a heap. He'd found some hangers and he'd gone along and turned all the sleeves right side out and he put the scarf that went with it down the arm. Some of them were wet so he'd got those over by the radiator and he'd moved a glove and there was a kid's mitten on a string.
 
 You find out a lot from a coat because nobody thinks to watch what it says. There was one with the lining sewed up by somebody who didn't know how and there was a very good one with a pawn ticket in the pocket where it was sticking out. Lyle had tucked it down. There was one that had dog hair on it and there was a man's overcoat that'd been cut down for a woman and it still had his name in the neck.
 

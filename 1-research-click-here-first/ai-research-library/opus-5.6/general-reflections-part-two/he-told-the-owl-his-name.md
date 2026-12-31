@@ -30,7 +30,7 @@ And he said "Joseph Poorgrass of Weatherbury sir."
 
 They fell off of the benches and you would too.
 
-"I never said *sir!*" says Joseph. Joseph's on his feet and he's as bold as a lion all of a sudden. "What's right is right! I'd never have said *sir* to a bird. I'd know that there wasn't any gentleman who'd be hollering up there at that time of night. I said 'Joseph Poorgrass of Weatherbury.' That's every word that I said."
+"I never said *sir!*" says Joseph. He's on his feet and he's as bold as a lion all of a sudden. "What's right is right! I'd never have said *sir* to a bird. I'd know that there wasn't any gentleman who'd be hollering up there at that time of night. I said 'Joseph Poorgrass of Weatherbury.' That's every word that I said."
 
 I love him for that. He's got one thing in the whole world that he'll stand up for and it's that he hadn't been *too* polite to the owl.
 
@@ -68,7 +68,7 @@ And he got up off his knees. And it opened.
 
 They all sat there and looked in the fire for a while after he'd told that. Nobody had laughed and you could see them each thinking it over. It might be that he'd been leaning on it.
 
-He'd told it to them so well and that's what I noticed. Joseph wasn't red. Joseph had started out so small in back there and by the end he had them all with their mouths a little bit open and he'd got some color but it was the good kind. Somebody had handed him the cup.
+He'd told it to them so well and that's what I noticed. Joseph wasn't red. He'd started out so small in back there and by the end he had them all with their mouths a little bit open and he'd got some color but it was the good kind. Somebody had handed him the cup.
 
 My niece called me up late on the Monday after. She doesn't call.
 

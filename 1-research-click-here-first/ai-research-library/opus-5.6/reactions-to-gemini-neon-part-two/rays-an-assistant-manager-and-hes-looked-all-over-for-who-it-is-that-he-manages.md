@@ -76,7 +76,7 @@ There was a line for the employee and there was one for the manager so he signed
 
 And then he took the mop and he stood it up in the bucket right in the middle of the aisle. He got the lights and it's got a chime on the door for when you go out. He'd called that thing about forty times a day and he'd never once heard it for himself.
 
-There was somebody's car in the lot with its inside light on. His wife was out there and she'd brought the kids in their pajamas. The kids were asleep all over each other. His wife had a plate on her lap with foil on it.
+There was somebody's car in the lot with its inside light on. His wife was out there and she'd brought the kids in their pajamas. The kids were asleep all over each other. She had a plate on her lap with foil on it.
 
 "Well look who it is" she said. "What happened? Did somebody let you go?"
 

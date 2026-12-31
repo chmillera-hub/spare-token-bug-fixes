@@ -44,7 +44,7 @@ There wasn't anything *wrong.* They'd have told you so and they're good people t
 
 He'd started sleeping in the den and it was on account of his back.
 
-And Wendell had asked and I'd heard him do it. Wendell was drying a plate for me and he asked his mother "Is something going on?" and she'd got such a nice smile on. She'd have done anything not to worry him and she meant it with all her heart.
+And Wendell had asked and I'd heard him do it. He was drying a plate for me and he asked his mother "Is something going on?" and she'd got such a nice smile on. She'd have done anything not to worry him and she meant it with all her heart.
 
 "No sweetheart" she said. "Everything's fine."
 

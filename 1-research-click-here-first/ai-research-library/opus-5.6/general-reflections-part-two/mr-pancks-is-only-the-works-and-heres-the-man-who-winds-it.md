@@ -68,7 +68,7 @@ They laughed until they had to hold on to the railings and you could hear them o
 
 I've wondered what it was like after. It'd have been a Monday morning and nobody'd knocked. They'd have been sitting there with the money in a cup. Casby's not going to show himself. He's got a stewpan on his head. So you'd have had forty-one families all in the one place with the rent in their hands and there was no one there to frighten them into keeping quiet about it.
 
-Mrs Plornish has got her door open. Mrs Plornish's looking across at the one opposite and that one's looking at her.
+Mrs Plornish has got her door open. She's looking across at the one opposite and that one's looking at her.
 
 "What do *you* pay?" she says.
 

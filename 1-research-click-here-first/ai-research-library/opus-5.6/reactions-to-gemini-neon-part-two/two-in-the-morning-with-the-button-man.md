@@ -22,7 +22,7 @@ It's about forty now. They work nights or they've got a baby or they've got a hi
 
 ## Why they're there:
 
-My aunt's one of them. My aunt would kill me for telling you which.
+My aunt's one of them. She'd kill me for telling you which.
 
 I found out when I was staying with her because I got up for a glass of water and there was a man's voice in the kitchen. I thought that she'd met somebody and I stood there in the hall in my socks and I was so happy for her. And I put my head around the door and she was sitting there in her robe with her chin on her fist and her tea was cold and he was saying "brown. Brown. This one's more what you'd call a tan."
 

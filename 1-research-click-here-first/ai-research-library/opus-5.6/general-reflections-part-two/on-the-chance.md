@@ -22,7 +22,7 @@ Otter was going down to the ford and he'd been going every night.
 
 "Why there?" said the Mole.
 
-Otter had taught him how to swim there because there's a little spit that goes out. The boy had caught his first fish off of that and he'd been so proud of it. The boy had loved that spot. And Otter thought that if he was wandering around someplace in the dark and he was trying to get home then he might make for that. Or he might just run across it and he'd know it and he might stop there and play.
+Otter had taught him how to swim there because there's a little spit that goes out. The boy had caught his first fish off of that and he'd been so proud of it. He'd loved that spot. And Otter thought that if he was wandering around someplace in the dark and he was trying to get home then he might make for that. Or he might just run across it and he'd know it and he might stop there and play.
 
 So he sat there and it was on the chance.
 
@@ -30,7 +30,7 @@ So he sat there and it was on the chance.
 
 I can't read that part without putting my hand flat on the page.
 
-You could think that he'd be out beating the bushes since that's what you'd do. Otter had done that and he'd done it until he couldn't stand. And when there wasn't one more place to look then he'd quit asking where the boy *was.* Otter had thought about who he was. Otter had gone back through the whole of that short little life with a lamp and he'd looked for the spot with the most light on it. And he'd gone and sat down there.
+You could think that he'd be out beating the bushes since that's what you'd do. Otter had done that and he'd done it until he couldn't stand. And when there wasn't one more place to look then he'd quit asking where the boy *was.* Otter had thought about who he was. He'd gone back through the whole of that short little life with a lamp and he'd looked for the spot with the most light on it. And he'd gone and sat down there.
 
 A woman on my street has had the same phone number for nineteen years because of a boy. The phone's got a wire on it. Louise pays forty dollars a month for that and nobody has ever called it but the pharmacy. You'd say "Louise why don't you get rid of that thing?" and she'd say that she likes the ring.
 

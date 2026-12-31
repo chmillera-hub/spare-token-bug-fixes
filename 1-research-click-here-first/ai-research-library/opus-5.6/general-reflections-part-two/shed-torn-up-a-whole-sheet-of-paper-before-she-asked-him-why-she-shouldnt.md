@@ -58,7 +58,7 @@ I'm not saying that you ought to snatch at things. Klesmer mightn't have loved h
 
 So she goes down the hall and tells her parents. Catherine goes that same minute and I love her.
 
-Her mother's written a book about a poet who died of love for a princess. Her mother had cried when she wrote it and she'd thought that the people who'd kept them apart were monsters. And now she's got one of her own standing on the hearthrug and she screams the place down.
+Her mother's written a book about a poet who died of love for a princess. She'd cried when she wrote it and she'd thought that the people who'd kept them apart were monsters. And now she's got one of her own standing on the hearthrug and she screams the place down.
 
 "You've got a great property to think of" they tell her. "You've got your *duty.*" It's got to go to the right hands.
 

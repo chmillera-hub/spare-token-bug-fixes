@@ -28,7 +28,7 @@ It went on for thirty-one years and there'd be the drain and there'd be the snow
 
 Mrs. Fenn had put down who it was that had voted. Mrs. Fenn never called anybody a name. She'd write "Mr. Ives said that if people were cold then they ought to have planned better. Mr. Ives was wearing a very nice coat." And you'd turn over the page and it'd be February and she'd put "Mr. Ives sat up four nights with his brother."
 
-That's what had got Ottilie down on to the paint can. Ottilie had had a good hold on him and it had slipped.
+That's what had got Ottilie down on to the paint can. She'd had a good hold on him and it had slipped.
 
 ## 2131:
 
@@ -60,7 +60,7 @@ And she'd stuck in a flower.
 
 It was five o'clock. The fellow had put his head in to see how she was getting along.
 
-Ottilie had the cart about half full and she'd got all of the other ones in it. Ottilie had got the thirty-one out on the floor in a ring around the paint can and she was in the middle of them with her knees up and there were some streaks down through the dust on her face.
+Ottilie had the cart about half full and she'd got all of the other ones in it. She'd got the thirty-one out on the floor in a ring around the paint can and she was in the middle of them with her knees up and there were some streaks down through the dust on her face.
 
 "You've got to finish those by Friday" he'd told her. "It's all been scanned anyhow. It's only the motions that anybody'd want."
 

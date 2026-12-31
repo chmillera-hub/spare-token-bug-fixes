@@ -72,7 +72,7 @@ Walker had took the pins out of his mouth.
 
 "You said that you were completely happy" said Walker.
 
-The man was looking at himself in a bit of glass. He'd got his chin up and he put his hand flat on the front of that coat about where it goes over the ribs. The man had felt something so he'd pushed on it and you could hear it crackle. He was looking at Walker in the glass and Walker was looking at him and neither one hurried.
+The man was looking at himself in a bit of glass. He'd got his chin up and he put his hand flat on the front of that coat about where it goes over the ribs. He'd felt something so he'd pushed on it and you could hear it crackle. He was looking at Walker in the glass and Walker was looking at him and neither one hurried.
 
 He didn't ask what it was because he knew.
 

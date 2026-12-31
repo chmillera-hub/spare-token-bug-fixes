@@ -12,7 +12,7 @@
 
 Idris is the night man and he's very good because he thinks about it.
 
-Idris knows who's in 412 and that she's got a baby. So he'll put nobody in 512 if he can help it on account of heels. Idris sends a boy up with a pillow for a bad neck. Idris goes along the halls himself at two in his soft shoes and he'll pick up a tray so that it won't rattle. Idris had told the truck to back in from the other side. "You'd think that it was *quiet* in a hotel" he says. "It isn't. Somebody's got to make it."
+Idris knows who's in 412 and that she's got a baby. So he'll put nobody in 512 if he can help it on account of heels. Idris sends a boy up with a pillow for a bad neck. Idris goes along the halls himself at two in his soft shoes and he'll pick up a tray so that it won't rattle. He'd told the truck to back in from the other side. "You'd think that it was *quiet* in a hotel" he says. "It isn't. Somebody's got to make it."
 
 There's a card on every bed. It's got a moon on it. *Sleep Is Sacred* it says. And under that it says *Guarded like gold.* They'd paid a firm to think of that.
 
@@ -30,9 +30,9 @@ But they lock the door at seven and everybody's got to be out by then and you ca
 
 Constance was sorry about it and she really was. It's only that the ones who gave the money had wanted it that way. They'd got an idea of what a man looks like when he's trying and it's a man who's up at seven with his hair wet. They'd never thought that somebody might be going the other way. So he pays for a bed by being good and he's never once been in it when he was tired.
 
-It's eleven hours and you try it. Idris would go to the library and there's a sign. Idris would ride the bus out to the end and back again and there's a driver who'd let him and one who wouldn't. Idris had sat in the back of a matinee and there's a church that's open until noon if you kneel. Idris is a Muslim but he'd asked God about it and he thought that it would be all right.
+It's eleven hours and you try it. Idris would go to the library and there's a sign. He'd ride the bus out to the end and back again and there's a driver who'd let him and one who wouldn't. He'd sat in the back of a matinee and there's a church that's open until noon if you kneel. Idris is a Muslim but he'd asked God about it and he thought that it would be all right.
 
-Idris has gotten so that he can sleep on his feet. Idris had done it at a bus stop in the rain with his eyes open and a woman had asked him the time.
+Idris has gotten so that he can sleep on his feet. He'd done it at a bus stop in the rain with his eyes open and a woman had asked him the time.
 
 You'd see him nod off on a bench at two in the afternoon and I know what you'd think. You'd look at the bag. *Why doesn't he get a job?*
 
@@ -50,7 +50,7 @@ And it'd be so cheap! It's a dark room. It's six cots and a curtain and you'd ha
 
 Her name's Constance and she'd had to stay at that hotel.
 
-It was some conference and it was on how to end it. They'd put her in 412 and she was so worn out that she could've wept. And she'd lain down on that bed and it was *black* in there. It was like being at the bottom of a lake. Constance never heard a door. Constance had slept for nine hours and she woke up with the card on her chest and she couldn't think when she had ever felt so much like a person.
+It was some conference and it was on how to end it. They'd put her in 412 and she was so worn out that she could've wept. And she'd lain down on that bed and it was *black* in there. It was like being at the bottom of a lake. Constance never heard a door. She'd slept for nine hours and she woke up with the card on her chest and she couldn't think when she had ever felt so much like a person.
 
 Constance went down to say thank you and she'd wanted to know who it was that did that because she's a polite woman.
 
@@ -60,7 +60,7 @@ They looked at one another.
 
 "You were in 412" said Idris. "Was it all right? I'd had them oil the cart."
 
-Constance couldn't get her mouth to work and she was looking at the bag. Constance had seen that bag go out of her own front door every morning for five months. Constance had *held* it for him. "Have a good day now!" she used to say.
+Constance couldn't get her mouth to work and she was looking at the bag. She'd seen that bag go out of her own front door every morning for five months. Constance had *held* it for him. "Have a good day now!" she used to say.
 
 "Where are you going to go?" said Constance.
 
@@ -70,15 +70,15 @@ Constance couldn't get her mouth to work and she was looking at the bag. Constan
 
 There's a closet at Front Street where they'd kept the Christmas things.
 
-Constance had got it empty by nine and she'd done it in her conference shoes. Constance was throwing plastic holly out into the hall with both hands and there was a fellow who had asked her what the board was going to say. "I'll tell them that it's a *routine*" said Constance.
+Constance had got it empty by nine and she'd done it in her conference shoes. She was throwing plastic holly out into the hall with both hands and there was a fellow who had asked her what the board was going to say. "I'll tell them that it's a *routine*" said Constance.
 
 There wasn't a window so that was good. Constance had got a blanket and she nailed it up over the crack. They had carried his bed in there. And there were two more by the afternoon because there was a woman who cleans at the airport and a boy who loads trucks and you wouldn't have guessed it. They'd been walking around that town all day long going by each other.
 
-Constance had made a sign for it out of the back of a box and she had thought about what to put. Constance had left the card from the hotel in her pocket and she got it out and looked at it and then she'd cut the moon out with some scissors and she stuck that on.
+Constance had made a sign for it out of the back of a box and she had thought about what to put. She'd left the card from the hotel in her pocket and she got it out and looked at it and then she'd cut the moon out with some scissors and she stuck that on.
 
 *SHH* it says. *DAY SLEEPERS.*
 
-Idris lay down with his shoes on because he couldn't believe it. Idris was looking up at the dark and you could hear somebody going by out there in the hall. They'd got as far as the door and they must've seen the moon and they'd stopped. And then he heard them take off their shoes.
+Idris lay down with his shoes on because he couldn't believe it. He was looking up at the dark and you could hear somebody going by out there in the hall. They'd got as far as the door and they must've seen the moon and they'd stopped. And then he heard them take off their shoes.
 
 Idris knows that sound and he'd never been on this side of it.
 

@@ -12,7 +12,7 @@
 
 It's in *The Secret Garden* and it's one line.
 
-You'll know the rest of it and there's the sour little girl and there's the key and the robin. The girl hears somebody crying at night and she goes down the hall with a candle and there's Colin. Colin's sick or they've told him that he is. His mother died having him and he's got gray eyes just like hers. And his father had one look at those and he turned as white as a sheet and went off to Italy.
+You'll know the rest of it and there's the sour little girl and there's the key and the robin. The girl hears somebody crying at night and she goes down the hall with a candle and there's Colin. He's sick or they've told him that he is. His mother died having him and he's got gray eyes just like hers. And his father had one look at those and he turned as white as a sheet and went off to Italy.
 
 "Does your father ever look in on you?" Mary wants to know.
 

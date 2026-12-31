@@ -48,7 +48,7 @@ The boy had never pulled another one. It doesn't say so. But you'll notice he's 
 
 And then somebody died at her house. Anne had had a scholarship and she gave it up so that she could stay at home and look after the old lady. There wasn't any job close by so that was that and there was only the school right there in town and it'd been promised already. It was promised to him.
 
-The boy went and gave it back and he told them to give it to her. The boy would have to teach in some other place that's miles away and pay for his board out of it and it'd set him back a whole year or two on being a doctor.
+The boy went and gave it back and he told them to give it to her. He'd have to teach in some other place that's miles away and pay for his board out of it and it'd set him back a whole year or two on being a doctor.
 
 The boy didn't *tell* her and that's what I like and she had to hear about it from a neighbor.
 
@@ -58,7 +58,7 @@ It's got no string on it. The boy hadn't even gone by to see how she took it and
 
 Anne had been at the graveyard with some water for the roses and she was walking down in the last of the light and he walked out of his gate whistling.
 
-The boy quit whistling and he took off his cap and he was going to go on by. The boy would have and he'd got so that he could.
+The boy quit whistling and he took off his cap and he was going to go on by. He'd have and he'd got so that he could.
 
 And she put out her hand.
 

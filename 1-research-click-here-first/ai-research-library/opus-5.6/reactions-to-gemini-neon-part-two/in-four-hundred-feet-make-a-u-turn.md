@@ -12,7 +12,7 @@
 
 Glenn had got four hours of it and he's on his way up to his brother's.
 
-Glenn hasn't seen him for six years. It was over a boat and their dad had one and he'd left it to the both of them and Ray sold it. Ray had sent a check for half and it was a fair check. And Glenn had torn it up and mailed it back and that was the last that either one of them ever said.
+Glenn hasn't seen him for six years. It was over a boat and their dad had one and he'd left it to the both of them and Ray sold it. He'd sent a check for half and it was a fair check. And Glenn had torn it up and mailed it back and that was the last that either one of them ever said.
 
 And now Ray's wife had called. "I think that you ought to get up here" she said. "He won't ask you."
 
@@ -48,7 +48,7 @@ I don't know who that's good for. You're supposed to keep it in there and look n
 
 And it's gone six years.
 
-Glenn had gotten past the boat and he was somewhere up by the reservoir. Glenn was going about forty and there was a line of cars in back of him and he hadn't noticed.
+Glenn had gotten past the boat and he was somewhere up by the reservoir. He was going about forty and there was a line of cars in back of him and he hadn't noticed.
 
 "You were *there* though" he was saying. "You were in the room. I was at the airport. You got to be in there with him and I got to hear about it at a gate. And then you went and sold the only" He'd hit the steering wheel with the flat of his hand. Glenn couldn't see so well. It wasn't the rain.
 
@@ -64,7 +64,7 @@ Glenn had missed it and he'd gone right by the road.
 
 ## The rest of the way:
 
-Glenn pulled over at a place that sold bait and he sat there with the engine on. Glenn was laughing a little and he'd got his sleeve up to his nose.
+Glenn pulled over at a place that sold bait and he sat there with the engine on. He was laughing a little and he'd got his sleeve up to his nose.
 
 "Recalculating" she said.
 
@@ -76,9 +76,9 @@ Glenn had got about forty minutes left and he tried to do the speech. Glenn coul
 
 "You have arrived" said the lady.
 
-There was a porch light on and there was a man sitting under it in a lawn chair with a blanket on him. Ray had gotten so *small.* Ray was looking at the truck as if he'd been looking at that driveway for some time.
+There was a porch light on and there was a man sitting under it in a lawn chair with a blanket on him. Ray had gotten so *small.* He was looking at the truck as if he'd been looking at that driveway for some time.
 
-Glenn got out. Glenn had left the door open so the truck was going *ding ding ding.* Glenn had had it all worked out for six years what he was going to say when he got there and he'd used it all up on the road.
+Glenn got out. He'd left the door open so the truck was going *ding ding ding.* Glenn had had it all worked out for six years what he was going to say when he got there and he'd used it all up on the road.
 
 "What was it like?" he said. "When he went. I never asked you."
 

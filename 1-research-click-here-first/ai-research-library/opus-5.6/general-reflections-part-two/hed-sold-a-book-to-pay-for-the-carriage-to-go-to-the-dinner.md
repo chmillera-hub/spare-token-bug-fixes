@@ -10,7 +10,7 @@
 
 ## What there was for dinner:
 
-There's an old man in *Les Miserables* that people mostly don't recall and his name's Father Mabeuf. Father Mabeuf's almost eighty and he likes plants. Father Mabeuf had made one book in his life and it was about the flowers that grow around one town and it had colored plates that he'd done himself. It'd been a good one.
+There's an old man in *Les Miserables* that people mostly don't recall and his name's Father Mabeuf. Father Mabeuf's almost eighty and he likes plants. He'd made one book in his life and it was about the flowers that grow around one town and it had colored plates that he'd done himself. It'd been a good one.
 
 But it quit selling. So the copper plates went to the pawnshop and a man there sold them for scrap and somebody made them into saucepans.
 
@@ -78,7 +78,7 @@ They do it all the time and they'll fly you in. There'll be a panel and a gala a
 
 It wasn't dinner that he needed and somebody could have gone *there.* It's one flight up. Any one of those people had only to climb it once in his good shoes and stand in that room for as long as it takes you to see that there's a bookcase and a cot and nothing else. You'd smell that there wasn't any fire and you wouldn't have to have a feeling about it. You'd just say "Where's your wood?"
 
-Mother Plutarque was still up. Mother Plutarque would have been sitting there with a shawl around her and she'd have heard him on the stairs and I think that she'd have known from the stairs.
+Mother Plutarque was still up. She'd have been sitting there with a shawl around her and she'd have heard him on the stairs and I think that she'd have known from the stairs.
 
 Mother Plutarque didn't ask him and she took the coat and she hung it over the chair. There was one potato and she'd kept it warm in her apron because she'd thought that he might be too nervous to eat much.
 

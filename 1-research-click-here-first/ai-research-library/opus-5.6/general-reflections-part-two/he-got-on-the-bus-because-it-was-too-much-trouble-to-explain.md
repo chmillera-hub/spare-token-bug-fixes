@@ -22,7 +22,7 @@ That's just how it is and I'd never seen it written down before. People will ask
 
 There's half a sentence in there that I've read more often than anything else in the book.
 
-He goes by a doorstep and there's a small child on it. The child's howling. The child's red in the face and he's furious because somebody's done something to him and he's letting the whole street know. And this big stiff man in his black coat looks at him and what he wants more than anything is to sit down on the step next to him and join in.
+He goes by a doorstep and there's a small child on it. The child's howling. He's red in the face and he's furious because somebody's done something to him and he's letting the whole street know. And this big stiff man in his black coat looks at him and what he wants more than anything is to sit down on the step next to him and join in.
 
 Thornton doesn't of course and he walks on.
 
@@ -34,7 +34,7 @@ It's a thing that's taken off people so early that they think it was their own i
 
 So he'd stopped at the edge of the road to get hold of himself and that's when the bus pulled up.
 
-The conductor had seen a gentleman who was standing still and had thought that he wanted a seat. It was a perfectly good guess. And Thornton looked at him and it was too much. Thornton would have had to say *no thank you I was only standing here.* He'd have had to have a face on while he said it. It was easier to go into the country.
+The conductor had seen a gentleman who was standing still and had thought that he wanted a seat. It was a perfectly good guess. And Thornton looked at him and it was too much. He'd have had to say *no thank you I was only standing here.* He'd have had to have a face on while he said it. It was easier to go into the country.
 
 I laughed when I read that. Then I had to put the book down because I'd done it.
 

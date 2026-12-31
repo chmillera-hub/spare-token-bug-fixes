@@ -80,13 +80,13 @@ The boy was looking at the queen.
 
 I'd like to tell you what she said and I don't know because a bus had gone by.
 
-They were at it until it got dark and I'd gone to get my coat. And when I'd got back there the pieces were all over the place and I couldn't tell who was who. It was Isadore's move and he'd got his chin on his hand. Isadore had picked up a rook and he'd put it over in the corner and he let go.
+They were at it until it got dark and I'd gone to get my coat. And when I'd got back there the pieces were all over the place and I couldn't tell who was who. It was Isadore's move and he'd got his chin on his hand. He'd picked up a rook and he'd put it over in the corner and he let go.
 
 His hand had stayed up there over the board because he'd seen it and he's eighty-three. You could've driven a truck through the hole that he'd left and I'd seen it too. The fellow from the sixth table had walked over with his clock under his arm and he'd let out a whistle.
 
 "Oh" said Isadore. "Oh for heaven's sake."
 
-The boy had it. He'd got him in one. The boy had got his fingers on the queen already. He was looking right at the place where she'd go and you could see how much he wanted it because his foot was going under the table.
+The boy had it. He'd got him in one. He'd got his fingers on the queen already. He was looking right at the place where she'd go and you could see how much he wanted it because his foot was going under the table.
 
 You could hear the pigeons.
 

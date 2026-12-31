@@ -38,7 +38,7 @@ It's a very old trick and nobody's ever got tired of it. "I'd love to" they say.
 
 He got to be a priest and he'd done it by going around some other way. And there was a bishop in Philadelphia and somebody'd sent him there with a letter.
 
-The bishop lived up six white steps. The bishop had written some books about who gets to be a bishop and he'd just had a big dinner. He had read the letter through and he'd frowned and then he'd stopped frowning because he remembered that he had this one all worked out.
+The bishop lived up six white steps. He'd written some books about who gets to be a bishop and he'd just had a big dinner. He had read the letter through and he'd frowned and then he'd stopped frowning because he remembered that he had this one all worked out.
 
 "I'll take you" he said very slowly "on one condition." He could have a church. But he couldn't ever sit down with the rest of them. None of his people could ever ask for a chair at that meeting.
 

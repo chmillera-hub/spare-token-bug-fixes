@@ -16,7 +16,7 @@ If you'd holler at them then it won't go. It won't because a holler gives out ab
 
 And then you'd hear a bell.
 
-It was the women who did it. Ragna knew how because her grandmother did it and her mother did. They'd each of them got their own because a cow will only go to the one that she knows. Ragna had been doing it since she was seven and she'd got it so good that her uncle said it'd make the hair stand up on a rock. Ragna would stand there in her brother's boots and she'd sing it up into that black hill and she'd say every one of them by her name. And down they'd walk. The cows would be all in a line with their big faces and their breath smoking. The cows would go by her in at the door and she'd touch each one on the shoulder and she'd count.
+It was the women who did it. Ragna knew how because her grandmother did it and her mother did. They'd each of them got their own because a cow will only go to the one that she knows. Ragna had been doing it since she was seven and she'd got it so good that her uncle said it'd make the hair stand up on a rock. Ragna would stand there in her brother's boots and she'd sing it up into that black hill and she'd say every one of them by her name. And down they'd walk. The cows would be all in a line with their big faces and their breath smoking. She'd go by her in at the door and she'd touch each one on the shoulder and she'd count.
 
 It's a wonderful thing to have forty of something go in at a door because you asked.
 
@@ -40,7 +40,7 @@ It didn't make a bit of sense. Ragna had turned off the stove and she went out b
 
 Ragna didn't think that there'd be anything in there. It'd been fifty-five years.
 
-It was like putting your hand down a well. Ragna had got her two fingers there and she shut her eyes. And what she got was a croak so she'd laughed at herself. Ragna was an old woman on a roof and there was a siren going someplace. Ragna tried it over lower and she got hold of the end of it.
+It was like putting your hand down a well. Ragna had got her two fingers there and she shut her eyes. And what she got was a croak so she'd laughed at herself. She was an old woman on a roof and there was a siren going someplace. Ragna tried it over lower and she got hold of the end of it.
 
 And it had gone *up.*
 
@@ -88,7 +88,7 @@ You ought to have seen her face. Ragna had gone back a step and she'd put her ha
 
 Nobody knew what you'd say. The fellow with half of a tie had opened up his mouth and he'd shut it.
 
-It was Oscar who was in the front. Oscar's got big brown eyes and he doesn't talk much and he'd just gone on ahead. Oscar had walked across there past the lawn chair and he had got up to where she was and he stopped.
+It was Oscar who was in the front. He's got big brown eyes and he doesn't talk much and he'd just gone on ahead. Oscar had walked across there past the lawn chair and he had got up to where she was and he stopped.
 
 And she'd looked down at him. I don't think that she knew that she was going to. She did it because somebody'd got there before dark. Ragna had reached out and she touched him on the shoulder.
 

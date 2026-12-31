@@ -56,7 +56,7 @@ I've never heard him say that she's wrong.
 
 It doesn't help her much. I'd like to be fair about that. She works it all out on her back with a needle in her hand and then she's got to go down to tea and she even gets sick from it later on. You can see right through a coat like that and still be cold.
 
-But I think it did one thing. Caroline had gone up those stairs believing that there was something wrong with her for wanting what she wanted. And when she was finished she'd moved it. Caroline had picked it up and set it down over there where it belonged. *God hears many a groan that man stops his ears against.* That's how she put it. Caroline had quit thinking that nobody'd answered because she hadn't asked nicely.
+But I think it did one thing. Caroline had gone up those stairs believing that there was something wrong with her for wanting what she wanted. And when she was finished she'd moved it. She'd picked it up and set it down over there where it belonged. *God hears many a groan that man stops his ears against.* That's how she put it. Caroline had quit thinking that nobody'd answered because she hadn't asked nicely.
 
 I'm sixty-six and I've been trying to do it out loud. I'm no good at being brave so I've got it down to one thing. I don't argue. When I hear that laugh I just wait until it's over and you'd be surprised at how short it is. It hasn't got anything to stand on and there's a sort of a gap after it where they're looking for the salt.
 

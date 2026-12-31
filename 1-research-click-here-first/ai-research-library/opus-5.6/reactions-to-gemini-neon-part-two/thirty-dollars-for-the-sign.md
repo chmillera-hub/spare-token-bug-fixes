@@ -80,7 +80,7 @@ It was a little one and he couldn't get his breath and it was croup. Wanda had k
 
 It had loosened up in about ten minutes and you could hear it let go.
 
-The boy had sat down on the bottom step. The boy had his face in his hands and he was about nineteen.
+The boy had sat down on the bottom step. He had his face in his hands and he was about nineteen.
 
 "Is it always on?" he said.
 

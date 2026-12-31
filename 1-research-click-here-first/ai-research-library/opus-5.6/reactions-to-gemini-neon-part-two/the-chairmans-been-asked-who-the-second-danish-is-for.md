@@ -12,7 +12,7 @@
 
 Denise had only been sent up there to help.
 
-There was a girl off sick on the forty-first floor and somebody'd called down to ask if there was anyone who'd worked in food. So they'd got Denise and she'd worked in food for six years. Denise's on the line at the free kitchen on Water Street and it's the foundation of that very same company that pays for it and she's got her own tablet. Denise had put on a clean apron and nobody had told her that there was any difference. So she'd stood at the end of the table and she'd got it switched on.
+There was a girl off sick on the forty-first floor and somebody'd called down to ask if there was anyone who'd worked in food. So they'd got Denise and she'd worked in food for six years. She's on the line at the free kitchen on Water Street and it's the foundation of that very same company that pays for it and she's got her own tablet. Denise had put on a clean apron and nobody had told her that there was any difference. So she'd stood at the end of the table and she'd got it switched on.
 
 "I beg your pardon?" said the chairman.
 

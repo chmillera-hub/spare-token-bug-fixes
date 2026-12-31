@@ -14,7 +14,7 @@
 
 I'd like to take you under there because there's a good deal more going on.
 
-Ansel's foot's jiggling and it's been going since he sat down. Ansel's got his jaw shut so tight that there's a knot in it by his ear and he's not having any fun. I want you to see that. He's got the numbers right there and he's *right* and his heart's going like somebody's after him.
+Ansel's foot's jiggling and it's been going since he sat down. He's got his jaw shut so tight that there's a knot in it by his ear and he's not having any fun. I want you to see that. He's got the numbers right there and he's *right* and his heart's going like somebody's after him.
 
 It isn't about baseball.
 

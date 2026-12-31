@@ -60,7 +60,7 @@ And I'd got mad. I don't get mad at Nan. I'm sixty-one and I've been a little bi
 
 She'd put down the opener because her hand had quit.
 
-I don't think that it had ever been said to her. Nan had always figured that it was a kindness and she'd thought that she was keeping it off of everybody. Nan was looking at me with her mouth a little bit open and there was a noodle in her hair.
+I don't think that it had ever been said to her. Nan had always figured that it was a kindness and she'd thought that she was keeping it off of everybody. She was looking at me with her mouth a little bit open and there was a noodle in her hair.
 
 "I thought" she said and she'd stopped and she'd got very red. "If I put it down then they'll take the kids."
 

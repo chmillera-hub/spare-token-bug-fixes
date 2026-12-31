@@ -14,7 +14,7 @@ It had been taken off the list in 2009.
 
 Milo had got it there in front of him. *Clock (wall) (1).* It's a wind-up one from when they'd built the place and it wants doing by hand every eight days with a key as long as your forearm and there'd been a fellow called Mr Tibbs who did it. The company had let him go. Somebody had worked out what he cost and put up a screen with the times on and an ad for a law firm. So the clock was meant to have stopped at some point in the April of that year. Somebody'd put it down as *decorative.*
 
-He's from the head office and he's called Milo and it's his job to go around and find out where there's any waste. Milo had only looked up at it to see if it was right by his watch so that he could laugh.
+He's from the head office and he's called Milo and it's his job to go around and find out where there's any waste. He'd only looked up at it to see if it was right by his watch so that he could laugh.
 
 The clock was dead right.
 

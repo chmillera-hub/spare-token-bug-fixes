@@ -38,7 +38,7 @@ So you'd want for somebody to have a lamp on. It doesn't do a thing. She couldn'
 
 Dorothy died in the winter. It was in the hospital and it was quick and everybody'd been there.
 
-Nan did all of it. Nan had done the flowers and she did the ham and she was the one who'd got the coats for people. "Watch the step" she told them. "You let me know when you're in."
+Nan did all of it. She'd done the flowers and she did the ham and she was the one who'd got the coats for people. "Watch the step" she told them. "You let me know when you're in."
 
 And they'd all gone and she'd washed the cup.
 
@@ -48,7 +48,7 @@ It didn't light up.
 
 Nan had had her good and proper cry at the church and she'd thought that she was through with the worst of it. And it was that. It was that little black square. *She isn't in* thought Nan. *She's still out there. She never told me that she got in.*
 
-Nan had picked it up and she was going back through it. Nan had her glasses on. It went up and up and it was like one of those poems. *Home. Home. Home.* There was the once when it said *hmoe.* There'd been the night with the ice so that one said *home on my behind.* It was four hundred and some since she'd got the phone. Nan read all of them and there was that word going up the whole side of the glass as far as you could push it like a set of stairs.
+Nan had picked it up and she was going back through it. She had her glasses on. It went up and up and it was like one of those poems. *Home. Home. Home.* There was the once when it said *hmoe.* There'd been the night with the ice so that one said *home on my behind.* It was four hundred and some since she'd got the phone. Nan read all of them and there was that word going up the whole side of the glass as far as you could push it like a set of stairs.
 
 Nan fell asleep right there at about three with her cheek on the place mat.
 
@@ -74,7 +74,7 @@ Nan had read it about four times and she went in the kitchen and she turned the 
 
 Nan had set the clock so that she'd be up and she'd made herself a cup of tea.
 
-It was the phone and the sugar bowl. Nan had got her two hands around the cup and it was as black as a boot out there and there was some wind. *He'll be at the light by now* she thought. *He'll be going by the bank.* Nan had never paid any mind to that way. Nan had got it all in her head like a map. *That's the underpass. Pick up your feet honey.*
+It was the phone and the sugar bowl. Nan had got her two hands around the cup and it was as black as a boot out there and there was some wind. *He'll be at the light by now* she thought. *He'll be going by the bank.* Nan had never paid any mind to that way. She'd got it all in her head like a map. *That's the underpass. Pick up your feet honey.*
 
 It was fourteen minutes. Nan didn't take one breath all the way to the bottom.
 

@@ -74,7 +74,7 @@ They sent him to a place where there wasn't one weapon like they'd said that the
 
 Toby's home. I don't want you to think that. He's forty-one now.
 
-Toby doesn't bake because he can't have the timer go off and he's got a room over the garage and he's got a dog. Toby's very gentle and he'll say "I'm fine" and he's got a way of sitting where he can see both doors. The fellow with the trucks will buy him a beer on that day in November. He'd do it right in front of people.
+Toby doesn't bake because he can't have the timer go off and he's got a room over the garage and he's got a dog. He's very gentle and he'll say "I'm fine" and he's got a way of sitting where he can see both doors. The fellow with the trucks will buy him a beer on that day in November. He'd do it right in front of people.
 
 I was over there last month and I'd got a hem down. It's an old gray skirt. I was going on about it because there's nobody who does that anymore.
 

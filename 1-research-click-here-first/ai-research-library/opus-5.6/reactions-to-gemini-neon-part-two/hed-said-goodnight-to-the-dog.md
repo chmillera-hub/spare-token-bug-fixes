@@ -12,7 +12,7 @@
 
 It was meant for the dog and she knew that.
 
-He's named Biscuit and he sleeps on the mat. And Hal had got down on one knee to do it. Hal's got bad knees and he'd rubbed him behind the ears and he'd told him that he would see him in the morning. Joan could see the top of his head from up there. And then he'd got up holding on to the counter and he put out the light and he walked up right by her and got in on his side and he turned over.
+He's named Biscuit and he sleeps on the mat. And Hal had got down on one knee to do it. He's got bad knees and he'd rubbed him behind the ears and he'd told him that he would see him in the morning. Joan could see the top of his head from up there. And then he'd got up holding on to the counter and he put out the light and he walked up right by her and got in on his side and he turned over.
 
 He'd said "Did you do the lock?"
 
@@ -60,7 +60,7 @@ Joan had got her nightgown on. Joan had got down there on the kitchen floor next
 
 Hal had stopped with his hand on the lamp.
 
-Hal's not a quick man and you could see it going around in there. Hal had looked at his wife and he looked at the dog and the dog looked at him.
+Hal's not a quick man and you could see it going around in there. He'd looked at his wife and he looked at the dog and the dog looked at him.
 
 Hal got down on one knee. *Crack* it went.
 
@@ -90,7 +90,7 @@ It isn't a big thing and you'd miss it if you were in the hall.
 
 There was a night in May when he'd got in so late that she was gone. Joan was really asleep that time with her mouth open. Hal stood there in his socks with his belt in his hand and he'd driven nine hours. Hal could have just lain down.
 
-Hal had gone around to her side. Hal had got down there with his bad knee on the rug and he put his mouth right up by her ear so that it wouldn't wake her.
+Hal had gone around to her side. He'd got down there with his bad knee on the rug and he put his mouth right up by her ear so that it wouldn't wake her.
 
 "Night Joanie" he said. "You're a good girl. I'll see you in the morning."
 

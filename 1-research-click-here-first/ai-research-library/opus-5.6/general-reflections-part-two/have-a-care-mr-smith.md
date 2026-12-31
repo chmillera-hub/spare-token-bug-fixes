@@ -48,7 +48,7 @@ Everybody pitied her and it says so.
 
 His name was Glenn and he drove a cement truck and he'd got three girls.
 
-Glenn had been off of it for fourteen months. Glenn had one of those coins and he'd turn it over on the bar while he drank his cola. I *liked* him because he'd ask how my feet were and I'd got to where I looked for him. And one night he walked up and he'd got his hand flat on the wood and I saw it and I'd swear to you that I saw it. His wife had been in for some tests.
+Glenn had been off of it for fourteen months. He had one of those coins and he'd turn it over on the bar while he drank his cola. I *liked* him because he'd ask how my feet were and I'd got to where I looked for him. And one night he walked up and he'd got his hand flat on the wood and I saw it and I'd swear to you that I saw it. His wife had been in for some tests.
 
 He said "Give me a real one."
 

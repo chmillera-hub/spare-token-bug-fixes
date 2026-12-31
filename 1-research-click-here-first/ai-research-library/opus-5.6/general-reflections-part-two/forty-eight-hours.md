@@ -68,7 +68,7 @@ It'd have been forty-eight hours. Ahab was going to be dead in about three days 
 
 So the two of them had gone off. And if you were up on Ahab's deck you could see her for a long time.
 
-The Rachel would go a little way and she'd turn and she'd go back. If she saw a dark spot anywhere on that sea and it was no bigger than a hat then she'd go over there. The Rachel was all over the place and she went straight at the wind and she went away from it. You'd have thought that nobody was steering. And she still had every man that she'd got up in the ropes with their hands over their eyes.
+The Rachel would go a little way and she'd turn and she'd go back. If she saw a dark spot anywhere on that sea and it was no bigger than a hat then she'd go over there. She was all over the place and she went straight at the wind and she went away from it. You'd have thought that nobody was steering. And she still had every man that she'd got up in the ropes with their hands over their eyes.
 
 It doesn't look like much. If you'd got a chart then you'd say *What's the matter with her? She isn't getting anywhere.*
 

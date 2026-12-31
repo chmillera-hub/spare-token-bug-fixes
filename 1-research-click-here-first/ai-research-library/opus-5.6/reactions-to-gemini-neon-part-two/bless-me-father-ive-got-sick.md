@@ -34,7 +34,7 @@ And he heard it.
 
 Father Dan had heard about nine of those since the fall and that's what he was thinking and there'd been a man who confessed to being laid off. Father Dan had had a woman in there in March who said that her boy was autistic and she'd eaten fish. There was a fellow about thirty who whispered that he was *depressed* the way that you'd say you'd robbed a bank. And he'd always told them that it was all right. Father Dan had said that God was very merciful and he would give them three Hail Marys because they seemed to want something.
 
-Father Dan'd *absolved* them. Father Dan had been in there with his hand up forgiving people for being sick.
+Father Dan'd *absolved* them. He'd been in there with his hand up forgiving people for being sick.
 
 "Rosemary" he said. "Who told you that?"
 

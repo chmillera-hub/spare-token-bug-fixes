@@ -12,7 +12,7 @@
 
 It had got a window in it with her name and there was a seal in the corner that had an eagle on it.
 
-Pearl Whitcomb had known what it was from across the kitchen and you get so that you can tell from how it lands. Pearl had put it under the bread bin. She'd put it in the drawer with the string and she'd taken it out again and put it in her purse and she'd carried it about to work and to church. Pearl had had it by her on the bed. For eleven days she'd been going around with her shoulders up as if somebody was going to drop something on her and she'd told her sister that it was her neck.
+Pearl Whitcomb had known what it was from across the kitchen and you get so that you can tell from how it lands. She'd put it under the bread bin. She'd put it in the drawer with the string and she'd taken it out again and put it in her purse and she'd carried it about to work and to church. Pearl had had it by her on the bed. For eleven days she'd been going around with her shoulders up as if somebody was going to drop something on her and she'd told her sister that it was her neck.
 
 She isn't a fool and she'd raised three and buried one. Pearl's run a school kitchen with four hundred kids through it by a quarter to one. So she couldn't have told you why she couldn't open a letter.
 
@@ -34,7 +34,7 @@ So there's a whole lot of folks who are put out on the street by an envelope. Th
 
 ## A chair:
 
-Sofia was the one who'd got the armchairs. Sofia had gotten them one at a time off of the curb.
+Sofia was the one who'd got the armchairs. She'd gotten them one at a time off of the curb.
 
 And there was an old fellow named Ephraim who used to be a barber and he does the tea. Ephraim won't be hurried and he'd walked over to Pearl with a cup and a saucer and the cup had a chicken on it. Ephraim had set it down by her on a little table. He didn't say "can I help you?" and he didn't ask her for a number.
 

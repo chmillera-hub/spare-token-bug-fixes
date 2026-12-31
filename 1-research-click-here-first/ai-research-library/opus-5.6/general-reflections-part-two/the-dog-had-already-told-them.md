@@ -20,7 +20,7 @@ It's about fifteen years ago now. Sissy got taken in by some people in town and 
 
 And here's the dog.
 
-Merrylegs had walked from someplace and there's no knowing where. Merrylegs was all bones and he got himself up on his two front legs with his back feet in the air like he used to do for the finish. Merrylegs was so weak that he was shaking all over. And he wagged his tail. And that was the last thing that he did.
+Merrylegs had walked from someplace and there's no knowing where. He was all bones and he got himself up on his two front legs with his back feet in the air like he used to do for the finish. Merrylegs was so weak that he was shaking all over. And he wagged his tail. And that was the last thing that he did.
 
 "So that man was dead" says Mr. Sleary. Mr. Sleary would take his oath on it and that dog would never have left him if he wasn't.
 
@@ -32,7 +32,7 @@ It gets told over a drink and he's telling it to a Mr. Gradgrind and Mr. Gradgri
 
 "Is that what it is" says Mr. Sleary.
 
-Mr. Sleary doesn't know what it is and he'd like somebody to tell him. Mr. Sleary's been all over England with that show and there've been dogs that found him that he'd never met and he says that he's wondered if they ask each other. One of them will say "You don't happen to know a fellow by the name of Sleary do you?" and the other one says that he doesn't personally but he's got a friend who might.
+Mr. Sleary doesn't know what it is and he'd like somebody to tell him. He's been all over England with that show and there've been dogs that found him that he'd never met and he says that he's wondered if they ask each other. One of them will say "You don't happen to know a fellow by the name of Sleary do you?" and the other one says that he doesn't personally but he's got a friend who might.
 
 I love that so much because it's just what I'd have thought at six. Mr. Sleary's not joking either. It's the best that he's been able to do with it.
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A long gray wall down by the rail yard. It's got nothing on it but a patch about as big as a door that's a slightly different gray.*
 
-*A man in a city vest's got a roller on a pole. He's dipped it. Prentiss's got it up over his head and there's a drip on his glasses.*
+*A man in a city vest's got a roller on a pole. He's dipped it. He's got it up over his head and there's a drip on his glasses.*
 
 *There are two words on the wall in blue. They're about as high as he can reach.*
 
@@ -12,7 +12,7 @@
 
 He'd rolled right over it because that's what he's for.
 
-His name's Prentiss and he drives the graffiti truck. Prentiss had got a hundred and forty walls. There's a line that you call up if you see something and it goes on a sheet and he'd be out there by nine with a bucket of the city's gray. He'd told me that you don't read them because you'd go crazy. It's just a shape. You'd start in at the top left.
+His name's Prentiss and he drives the graffiti truck. He'd got a hundred and forty walls. There's a line that you call up if you see something and it goes on a sheet and he'd be out there by nine with a bucket of the city's gray. He'd told me that you don't read them because you'd go crazy. It's just a shape. You'd start in at the top left.
 
 So he'd done it on the Tuesday and on the Wednesday there it was. It was the same blue and it'd got the same shaky Y.
 
@@ -20,7 +20,7 @@ So he'd done it on the Tuesday and on the Wednesday there it was. It was the sam
 
 Prentiss had sighed and he'd got his pole.
 
-It'd gone on for about two weeks like that. Prentiss would be sent out and he'd cover it up and it would be there again the next day a bit to the left. Prentiss had got to know the hand. "He makes his Bs from the bottom" he'd say to me. I'm his wife. Prentiss had got to where he'd bring it up at supper.
+It'd gone on for about two weeks like that. Prentiss would be sent out and he'd cover it up and it would be there again the next day a bit to the left. He'd got to know the hand. "He makes his Bs from the bottom" he'd say to me. I'm his wife. Prentiss had got to where he'd bring it up at supper.
 
 "What do you suppose he wants?" I'd said.
 
@@ -48,7 +48,7 @@ Prentiss had been doing that for nineteen years. He'd done a hundred and forty w
 
 There's a woman who'd rung in about it and he'd got the sheet.
 
-She lives up in the new flats that have got a view of the yard. The woman had put it down that it made her feel unsafe. And I'm not going to be hard on her because I'd bet you that she's up there on the ninth floor with three locks and she doesn't know a soul. The woman had paid all that money for the window. The woman would look out of it at night and there'd be somebody asking her a question. She'd have had it on the tip of her tongue too.
+She lives up in the new flats that have got a view of the yard. The woman had put it down that it made her feel unsafe. And I'm not going to be hard on her because I'd bet you that she's up there on the ninth floor with three locks and she doesn't know a soul. She'd paid all that money for the window. The woman would look out of it at night and there'd be somebody asking her a question. She'd have had it on the tip of her tongue too.
 
 But there's a great big sign on the *other* side of that same wall and nobody's ever rung in about it. The sign's forty feet long and it's lit up. It's got a girl on it who's got a perfect face and she's holding a phone. It says ARE YOU ENOUGH? That's a question too! And it's in every single window of those flats. It's meant to get in there. They'd had some people in a room testing it to see which one'd make you feel the worst. And that one's *art direction* because that fellow had got a permit.
 
@@ -76,7 +76,7 @@ Prentiss had hardly ate and he was up at three. I could hear him going around do
 
 He'd got there at nine and I was with him because it was a Saturday and he'd told me that he only wanted to go by and look.
 
-It wasn't on there. I mean the ANYBODY UP. There was his nice square and it hadn't been touched. Prentiss had got out of the truck. Prentiss had walked up to it and I'd seen his shoulders go. He'd scared him off and that's what he'd thought. Prentiss had thought that the boy had seen it and he'd figured that it was a trap.
+It wasn't on there. I mean the ANYBODY UP. There was his nice square and it hadn't been touched. Prentiss had got out of the truck. He'd walked up to it and I'd seen his shoulders go. He'd scared him off and that's what he'd thought. Prentiss had thought that the boy had seen it and he'd figured that it was a trap.
 
 And he'd gone up closer. Prentiss had put his face right down by it with his cheek against the wall like you'd do to see if a table's level.
 

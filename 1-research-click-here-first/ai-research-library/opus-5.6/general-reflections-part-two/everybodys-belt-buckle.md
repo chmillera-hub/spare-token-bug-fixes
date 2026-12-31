@@ -44,7 +44,7 @@ He only wanted to sit there without a face on and he had his chin down. And that
 
 So he saw that it's got writing on it.
 
-Bertil had leaned in and he made that table and he'd made it out of an old door in 1996 and he had sanded the top of it until it was like glass. Bertil had never thought to look on the bottom and there was some gum. One was a sticker of a horse and so was the next one. The whole row of them went back into the dark. *INGA* it said in purple crayon with the N backward. Next to that was a drawing of a man and he was all legs since that was what they'd seen of him. They went up and up and up and way at the top there was a little round head with a smile on it and there were two very small people holding on to him down around the ankle.
+Bertil had leaned in and he made that table and he'd made it out of an old door in 1996 and he had sanded the top of it until it was like glass. He'd never thought to look on the bottom and there was some gum. One was a sticker of a horse and so was the next one. The whole row of them went back into the dark. *INGA* it said in purple crayon with the N backward. Next to that was a drawing of a man and he was all legs since that was what they'd seen of him. They went up and up and up and way at the top there was a little round head with a smile on it and there were two very small people holding on to him down around the ankle.
 
 *DAD* it said.
 

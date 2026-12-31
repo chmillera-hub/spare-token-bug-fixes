@@ -58,7 +58,7 @@ I'd had to be the one to tell him. I had gone out from behind the glass and I'd 
 
 "I haven't got a ticket" said Barnaby. "I've never had one. Where would I go?"
 
-Barnaby had said it as if he was really asking. Barnaby's told about a hundred thousand people how to get to where they were going. And you could see him look up at that board with all of the names on it. *Dayton. Memphis. Points West.* He'd got his hands hanging down between his knees.
+Barnaby had said it as if he was really asking. He's told about a hundred thousand people how to get to where they were going. And you could see him look up at that board with all of the names on it. *Dayton. Memphis. Points West.* He'd got his hands hanging down between his knees.
 
 I'm not brave and I'd like for you to know that and I've got a boy in school.
 
@@ -92,7 +92,7 @@ It was an address and it's been a parking lot for years.
 
 "I got the last bus" he said. "I was nineteen. And it all went another way after that because of the bus. It's been fine and I only wanted to see it and I've thought about it my whole life. I'd always wondered if it was close."
 
-Barnaby had looked at that paper and I saw his face go. Barnaby had put his hand over his eyes and then he'd taken it off.
+Barnaby had looked at that paper and I saw his face go. He'd put his hand over his eyes and then he'd taken it off.
 
 "It's two blocks" said Barnaby. "It was a red door."
 

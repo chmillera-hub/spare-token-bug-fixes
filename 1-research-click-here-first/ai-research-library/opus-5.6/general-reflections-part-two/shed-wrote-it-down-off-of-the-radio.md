@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A kitchen in January with the oven door open for the heat. There's a radio on the shelf over the sink with a cloth front and there's a man's voice in it. The man sounds like he's got a cold.*
 
-*A woman with flour up to her elbows has turned around. Pearl's looking at the radio.*
+*A woman with flour up to her elbows has turned around. She's looking at the radio.*
 
 *She's grabbed a pencil. There isn't any paper so she's took the calendar down off of the nail and she's turned over December.*
 
@@ -34,7 +34,7 @@ And she'd hung it up. Pearl had hung it up backward on the nail by the icebox an
 
 ## The pencil on a string:
 
-She was a very practical woman and that's what gets me. Pearl didn't cry over it and she didn't frame it. Pearl had tied a pencil to the nail.
+She was a very practical woman and that's what gets me. Pearl didn't cry over it and she didn't frame it. She'd tied a pencil to the nail.
 
 She'd figured that it was like a grocery list. He'd *said.* It was the president and he'd read it out over the air and there were a hundred and thirty million people who'd heard him. So they'd be getting to it and it'd be a while on account of the war. And as each one turned up then she was going to put a tick next to it.
 

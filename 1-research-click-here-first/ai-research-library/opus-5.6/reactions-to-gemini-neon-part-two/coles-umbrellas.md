@@ -12,7 +12,7 @@
 
 It was a good idea and I want to say so because it all got to be such a mess.
 
-His mother had said that he could if he stayed where she could see him from the window. Cole had got the umbrellas out of the hall closet and you'd pay a dollar and he'd walk you across to the train and then he'd bring it back. Cole had done it on Monday in a drizzle and he'd made four dollars and an old man had told him that he was a gentleman.
+His mother had said that he could if he stayed where she could see him from the window. Cole had got the umbrellas out of the hall closet and you'd pay a dollar and he'd walk you across to the train and then he'd bring it back. He'd done it on Monday in a drizzle and he'd made four dollars and an old man had told him that he was a gentleman.
 
 And his mother works late. She'd got a car on her phone on Monday night to get home from the hospital where she cleans and Cole had been sitting next to her with his feet up. Cole had seen the number. He'd seen it *change.*
 

@@ -12,11 +12,11 @@
 
 George Eliot put this in a book called *Daniel Deronda* and it's not the part that anyone talks about.
 
-His name's Mordecai and he fixes watches and toys for a family over a shop. Mordecai's dying and he knows it. It's his chest. And he's got a thing in him that he's never been able to get anybody to take. It's a poem or it's more than a poem. Mordecai had written it when he was young and it's got everything in it that he thinks and it's in a language that there aren't four people on that street who can follow.
+His name's Mordecai and he fixes watches and toys for a family over a shop. He's dying and he knows it. It's his chest. And he's got a thing in him that he's never been able to get anybody to take. It's a poem or it's more than a poem. Mordecai had written it when he was young and it's got everything in it that he thinks and it's in a language that there aren't four people on that street who can follow.
 
 The Cohens are nice to him so they give him his dinner and they think that he's a bit cracked.
 
-And there's their boy. It's Jacob. Jacob's about as tall as a table and he's all elbows. Jacob's got a jackknife and string and a good many ideas about money and he'll go up there to have something fixed. So Mordecai gets him between his knees and he says a line and he has him say it back.
+And there's their boy. It's Jacob. He's about as tall as a table and he's all elbows. Jacob's got a jackknife and string and a good many ideas about money and he'll go up there to have something fixed. So Mordecai gets him between his knees and he says a line and he has him say it back.
 
 He can't understand one word of it because nobody's told him! Mordecai knows that. He thinks *the boy will get them engraved in him. It's a way of printing.*
 
@@ -30,7 +30,7 @@ And Jacob's emptying his pockets out. The boy's saying it all right and he's say
 
 And then the boy's off. Jacob will go all around the room hopping and shouting out whichever bit he liked the sound of and he finds out that it'll make the baby crow. If you do it in a low voice then it'll put the cat under the dresser. He's saving it up to scare a boy that he knows.
 
-And there's the one day that I was telling you about. Mordecai's gotten to the very top of it. Mordecai's calling on the angel Gabriel and he's got his eyes shut and he's not even talking he's nearly singing. And he notices that he's by himself. Mordecai looks. Jacob's on his hands with his feet up in the air because he'd seen a fellow do it in the street. Jacob's trying to pick up a penny off of the floor with his lips.
+And there's the one day that I was telling you about. Mordecai's gotten to the very top of it. He's calling on the angel Gabriel and he's got his eyes shut and he's not even talking he's nearly singing. And he notices that he's by himself. Mordecai looks. Jacob's on his hands with his feet up in the air because he'd seen a fellow do it in the street. Jacob's trying to pick up a penny off of the floor with his lips.
 
 ## I had a class:
 

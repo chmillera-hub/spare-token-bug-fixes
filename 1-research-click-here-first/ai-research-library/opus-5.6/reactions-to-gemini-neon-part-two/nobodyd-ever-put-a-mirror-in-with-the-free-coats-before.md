@@ -62,7 +62,7 @@ His mother had seen it as well. "That's too much" she said to him quietly. "That
 
 That's a terrible thing to have been taught. She was a good woman and she'd believed it and she'd have walked right by anything that was nice because it'd got to be for some other people.
 
-"Is it his size?" said Mrs Pettiford with her back to them. Mrs Pettiford was counting mints and she'd counted them twice. "It's been in my way all morning."
+"Is it his size?" said Mrs Pettiford with her back to them. She was counting mints and she'd counted them twice. "It's been in my way all morning."
 
 ## Over his shoulder:
 
@@ -78,7 +78,7 @@ Tomas put the one shoulder back. It was only a bit. He'd got his chin up out of 
 
 "Oh" said Tomas.
 
-Mrs Pettiford had got a peppermint stuck to her thumb. Mrs Pettiford was looking at the window.
+Mrs Pettiford had got a peppermint stuck to her thumb. She was looking at the window.
 
 His mother hadn't got anything on herself but a cardigan and his mother had been standing there dripping on the polish for a quarter of an hour. I'd seen her look over at the rail and I'd seen her look away and she'd put her hand on the sleeve of a green one just to feel it. And she'd taken it off again.
 

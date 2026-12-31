@@ -12,7 +12,7 @@
 
 It was four words. It was *I'm not doing great.*
 
-Nell had typed out about nine others before that and she'd rubbed them out and there was one that had gone on for two pages. Nell had put in a joke and taken it out and she does people's taxes and everybody'd say that she's the steady one. And then her thumb had done it and she'd heard the little noise that it makes when it goes.
+Nell had typed out about nine others before that and she'd rubbed them out and there was one that had gone on for two pages. She'd put in a joke and taken it out and she does people's taxes and everybody'd say that she's the steady one. And then her thumb had done it and she'd heard the little noise that it makes when it goes.
 
 So now it was out there. Nell sat and looked at it. And what went through her wasn't *I hope that somebody'll help me.* It was *oh no who's got that?*
 

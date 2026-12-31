@@ -32,7 +32,7 @@ The trouble was that it didn't say who.
 
 They'd wrote it up in a hurry and nobody'd thought to put in that it was only for *those* people and you can't put that in. It wouldn't look nice. So it had only said *any person.*
 
-Pruitt had got three hours of sleep himself because he'd been out all night waking everyone up. Pruitt had gone along Main Street at noon with his pad and it was a warm day. And there was a lady on the bench outside of the shoe store with four bags and she'd got her head back against the glass. The lady was snoring a little and he'd looked at his watch. Pruitt had given her the minute.
+Pruitt had got three hours of sleep himself because he'd been out all night waking everyone up. He'd gone along Main Street at noon with his pad and it was a warm day. And there was a lady on the bench outside of the shoe store with four bags and she'd got her head back against the glass. The lady was snoring a little and he'd looked at his watch. Pruitt had given her the minute.
 
 She was the mayor's sister.
 
@@ -90,7 +90,7 @@ Up in the back row there were four people in from the cold because it's a public
 
 "Where am I supposed to *go?*" said the councilman.
 
-Pruitt had got his book out. Pruitt had looked all through it.
+Pruitt had got his book out. He'd looked all through it.
 
 ## Where the facts are from:
 

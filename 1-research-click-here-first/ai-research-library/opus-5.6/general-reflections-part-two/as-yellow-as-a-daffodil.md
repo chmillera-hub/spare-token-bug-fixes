@@ -28,7 +28,7 @@ I nearly fell off of the couch because I read that in an ugly year. It did me mo
 
 But I want for you to look at the gown because that's what I'd wanted to talk about.
 
-She hates it. It's the wrong color for her and she'd known it in the shop and she only wears it because Nancy won't have anything unless her sister's got one just the same. Nancy's funny that way. Nancy thinks that if you're sisters then you ought to look like it and she'd cried. Nancy had begged her to pick out something else that'd suit her better and then they'd both have *that.* "I was willing to have your choice" says Nancy. "You know I was."
+She hates it. It's the wrong color for her and she'd known it in the shop and she only wears it because Nancy won't have anything unless her sister's got one just the same. Nancy's funny that way. Nancy thinks that if you're sisters then you ought to look like it and she'd cried. She'd begged her to pick out something else that'd suit her better and then they'd both have *that.* "I was willing to have your choice" says Nancy. "You know I was."
 
 And Priscilla had said don't be silly. Priscilla said that you'd look a fright. And she went and put on the silver.
 
@@ -36,7 +36,7 @@ So there's the two of them in the mirror. It goes on for about a page. And I don
 
 People would laugh when those two went by. You could hear them. "Why does she *let* her?" They thought that it was that the plain one didn't know. They thought that she was trying to look like Nancy.
 
-Priscilla knew what she looked like and she'd got a mirror. Priscilla was wearing it so that somebody'd know whose sister she was.
+Priscilla knew what she looked like and she'd got a mirror. She was wearing it so that somebody'd know whose sister she was.
 
 ## Who's selling you the glass:
 

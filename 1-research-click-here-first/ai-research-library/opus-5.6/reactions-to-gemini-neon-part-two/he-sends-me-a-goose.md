@@ -28,7 +28,7 @@ I'm not mad at them. I've sent that text. I've sent it to people and I've felt v
 
 ## Who's got everybody so that they can't sit:
 
-I think that people used to just walk in. My grandmother never asked anybody if they were okay. My grandmother would hear that you were poorly and she'd be in your kitchen shelling peas. My grandmother wouldn't say a thing. She might say that the peas were small. You'd lie there and you'd hear them go in the bowl.
+I think that people used to just walk in. My grandmother never asked anybody if they were okay. She'd hear that you were poorly and she'd be in your kitchen shelling peas. My grandmother wouldn't say a thing. She might say that the peas were small. You'd lie there and you'd hear them go in the bowl.
 
 You can't do that now because she'd be at work and she'd have two of them. Everybody who'd have sat with you is running for a bus. So they've got nine seconds between the one and the other and they send you a question mark. It's not that nobody loves anybody. It's that somebody's gone and bought up all of the afternoons. He's got them stacked up someplace like cordwood and he'll never burn them in his life. And there's an old friend of mine who went eleven days like I did and hers was twenty-six. She was on the third floor and they'd every one of them figured that somebody else had been by and that woman had got two hundred and four messages on that phone.
 
@@ -36,7 +36,7 @@ I think about that. Two hundred and four of them and not one was a pea.
 
 ## The goose:
 
-Warren drives for the parks and I've known him since the two of us were about twelve. Warren's not a deep fellow. He'd be the first to say so.
+Warren drives for the parks and I've known him since the two of us were about twelve. He's not a deep fellow. He'd be the first to say so.
 
 He sent the goose on the twelfth day and I looked at it for a while. It had its chest stuck out and it was standing right in the door of the bank as if it'd been turned down for a loan. I turned the phone over.
 

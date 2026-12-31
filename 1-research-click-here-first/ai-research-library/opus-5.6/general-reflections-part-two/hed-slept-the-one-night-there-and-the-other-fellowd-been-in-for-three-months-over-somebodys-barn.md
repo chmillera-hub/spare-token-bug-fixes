@@ -52,11 +52,11 @@ It's a third of all of the ones who're in there tonight. Those folk have not bee
 
 It's the bit that I'd want to have been there for and he's got it down in about a line.
 
-Thoreau had talked half the night. Thoreau had pumped him dry he says because he'd thought that he might never see him again. Thoreau had wanted to know it *all.* Who'd been in there before? Who'd sawed through that? There were some verses because there's nothing else to do in there. There'd been fellows who'd tried to get out and been caught and they'd got their own back by making up a song. The song had never got any further than the stairs. Thoreau says that there was a whole history in there with its own jokes and its own poets and nobody in the town had any idea of it. It was right over their heads.
+Thoreau had talked half the night. He'd pumped him dry he says because he'd thought that he might never see him again. He'd wanted to know it *all.* Who'd been in there before? Who'd sawed through that? There were some verses because there's nothing else to do in there. There'd been fellows who'd tried to get out and been caught and they'd got their own back by making up a song. The song had never got any further than the stairs. Thoreau says that there was a whole history in there with its own jokes and its own poets and nobody in the town had any idea of it. It was right over their heads.
 
 And they'd blown out the lamp.
 
-Thoreau had laid there with the window open and he'd heard the clock. Thoreau had lived there his whole life and he'd never heard it before and he could hear them putting the plates away in the inn. He'd thought that it was like looking at your own street from a very long way off.
+Thoreau had laid there with the window open and he'd heard the clock. He'd lived there his whole life and he'd never heard it before and he could hear them putting the plates away in the inn. He'd thought that it was like looking at your own street from a very long way off.
 
 I'd like to know if the other one was awake.
 
@@ -72,7 +72,7 @@ There was more than he'd wanted and he'd gone to shove the rest of his bread bac
 
 He'd got his hat to go off to the hay and he'd be gone until noon. "I'll say goodbye" he said. "I don't suppose that I'll see you."
 
-And he didn't and there'd been the aunt. The door was open because it'd been paid. Thoreau's got a shoe to pick up that was being fixed and he'd done that and he'd gone off up a hill with some people to look for huckleberries. Thoreau had said that from up there you couldn't see the state anywhere.
+And he didn't and there'd been the aunt. The door was open because it'd been paid. Thoreau's got a shoe to pick up that was being fixed and he'd done that and he'd gone off up a hill with some people to look for huckleberries. He'd said that from up there you couldn't see the state anywhere.
 
 It's a lovely ending and I've got it underlined.
 

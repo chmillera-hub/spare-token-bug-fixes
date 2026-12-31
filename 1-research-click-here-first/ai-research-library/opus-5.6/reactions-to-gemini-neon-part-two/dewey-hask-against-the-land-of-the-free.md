@@ -44,7 +44,7 @@ It was quiet.
 
 "Do you want to show me what's in there?" said the judge.
 
-Dewey had got it all in order and he's a methodical man. Dewey was a millwright until they'd shipped the mill.
+Dewey had got it all in order and he's a methodical man. He was a millwright until they'd shipped the mill.
 
 Dewey took out a can opener because that was the first thing and he'd got nothing to open so it was only there to show that he was willing. Then there was a letter that said that he made nine dollars a month too much to get the card. And there was another one that said he'd lost the medical since he'd been late with a form. Dewey had been late with it because it went to the address where he used to live and there was a ticket and it was for sleeping in his truck. And there was one more ticket since he hadn't gone to court over the first one. It had been on the same day as his chemotherapy.
 

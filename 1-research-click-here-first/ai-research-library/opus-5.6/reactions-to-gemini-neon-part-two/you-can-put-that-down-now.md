@@ -26,13 +26,13 @@ Mr. Abernathy had looked at the clock and he's about eighty and he taught drawin
 
 It's about four minutes and you ought to try it and you'll be fine for one because it's fresh.
 
-It starts in your cheeks and there's a kind of a flutter that gets going up under your eye. It'd gone dry and she'd run her tongue around her teeth. Bev could feel the corners of it. Bev had never in her life been able to *feel* it before. It was like when you've been carrying a tray for so long that you've forgotten and then somebody asks if that's heavy.
+It starts in your cheeks and there's a kind of a flutter that gets going up under your eye. It'd gone dry and she'd run her tongue around her teeth. Bev could feel the corners of it. She'd never in her life been able to *feel* it before. It was like when you've been carrying a tray for so long that you've forgotten and then somebody asks if that's heavy.
 
 *What am I doing it at?* thought Bev.
 
 Mr. Abernathy was only looking and he wasn't sad and he wasn't glad and he'd look like that at a pear.
 
-Bev had started to go back over it and she'd had it on at seven when she went by the man at the desk downstairs. Bev had had it on for the bus and she'd stopped in to see her sister and her sister had just got the new counters. Bev had had it on so high for that one that it'd given her a headache. Bev had had it on in the *elevator.* There wasn't anybody in the elevator so what was that for?
+Bev had started to go back over it and she'd had it on at seven when she went by the man at the desk downstairs. Bev had had it on for the bus and she'd stopped in to see her sister and her sister had just got the new counters. Bev had had it on so high for that one that it'd given her a headache. She'd had it on in the *elevator.* There wasn't anybody in the elevator so what was that for?
 
 Bev had thought about her own bathroom and she'd done it in the mirror that morning to see if it was working.
 
@@ -66,7 +66,7 @@ Mr. Abernathy didn't say "Are you all right?" Mr. Abernathy never told her that 
 
 There was the radiator and there was some child out in the front getting read to about a bear and the light went over by about an inch.
 
-Bev wasn't sad and I'd like to say that because it's what you'd think if you'd walked in. Bev was only *in* there. Bev had gone all the way down to the bottom floor of the place with nobody at the desk and she was just walking around looking at things. There was a good deal in there that she'd forgotten and there was some of it that was sad. There was a chair by a window that was her grandmother's and she'd had the thought about her lunch.
+Bev wasn't sad and I'd like to say that because it's what you'd think if you'd walked in. She was only *in* there. Bev had gone all the way down to the bottom floor of the place with nobody at the desk and she was just walking around looking at things. There was a good deal in there that she'd forgotten and there was some of it that was sad. There was a chair by a window that was her grandmother's and she'd had the thought about her lunch.
 
 There was some water running down by her nose at one point and he'd put that in. Mr. Abernathy had licked his thumb and he did it very carefully.
 

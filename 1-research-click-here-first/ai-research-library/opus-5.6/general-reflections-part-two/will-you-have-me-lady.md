@@ -16,7 +16,7 @@
 
 I'd seen it about six times before I ever noticed that he asked her.
 
-It's *Much Ado About Nothing* and you go to that for the two who fight. Beatrice and Benedick are so quick that you're busy keeping up. Don Pedro's the one who stands next to them. Don Pedro's rich and he's a good sport and he's the boss. When his young friend was too shy to talk to a girl then it was Don Pedro who put on a mask and went and courted her *for* him. He'd got it into his head after that to fix up Beatrice and Benedick and he runs the whole trick with the hedge. He's got everyone in that house matched up by the last act like socks.
+It's *Much Ado About Nothing* and you go to that for the two who fight. Beatrice and Benedick are so quick that you're busy keeping up. Don Pedro's the one who stands next to them. He's rich and he's a good sport and he's the boss. When his young friend was too shy to talk to a girl then it was Don Pedro who put on a mask and went and courted her *for* him. He'd got it into his head after that to fix up Beatrice and Benedick and he runs the whole trick with the hedge. He's got everyone in that house matched up by the last act like socks.
 
 And right in the middle he says that. *Will you have me?* It's four words. I looked twice because there isn't any joke on it.
 

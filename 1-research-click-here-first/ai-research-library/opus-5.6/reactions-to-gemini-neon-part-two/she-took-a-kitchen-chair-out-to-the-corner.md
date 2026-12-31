@@ -12,19 +12,19 @@
 
 It went by about two inches off of him and it was a big white one with ladders on it. He'd never even touched the brakes.
 
-Now you've got to know that Wilhelmina Oakes doesn't get mad. Wilhelmina would be the first to tell you and she was raised that it's ugly. Her father was a shouter and there were holes in the wall. So she'd made up her mind when she was six that there wasn't going to be any of that in her and she'd sat on it. Wilhelmina would say "Oh well" and she'd bake something. Wilhelmina had been sitting on it for sixty-three years and she had some trouble with her stomach.
+Now you've got to know that Wilhelmina Oakes doesn't get mad. Wilhelmina would be the first to tell you and she was raised that it's ugly. Her father was a shouter and there were holes in the wall. So she'd made up her mind when she was six that there wasn't going to be any of that in her and she'd sat on it. Wilhelmina would say "Oh well" and she'd bake something. She'd been sitting on it for sixty-three years and she had some trouble with her stomach.
 
 And it stood up.
 
-It didn't feel like she'd thought. Wilhelmina had always thought that it'd be like him because he was the only one she'd ever seen do it. Wilhelmina had thought that if it ever got out then there'd be plates. But it wasn't hot at all. It was as if somebody'd turned on a light in the kitchen and you could see where everything was. *That's my boy* it said. *That's the third one this month. No.*
+It didn't feel like she'd thought. Wilhelmina had always thought that it'd be like him because he was the only one she'd ever seen do it. She'd thought that if it ever got out then there'd be plates. But it wasn't hot at all. It was as if somebody'd turned on a light in the kitchen and you could see where everything was. *That's my boy* it said. *That's the third one this month. No.*
 
-Wilhelmina picked up the shoe and she got it on him. Wilhelmina had walked him the whole rest of the way with his hand in hers and she kissed him on the top of the head.
+Wilhelmina picked up the shoe and she got it on him. She'd walked him the whole rest of the way with his hand in hers and she kissed him on the top of the head.
 
 And then she'd gone home and got a chair because it was what there was.
 
 ## The chair:
 
-It's a plain wood one with a red seat. Wilhelmina took it down to the corner and she set it on the strip of grass right up by the edge and she sat down on it. Wilhelmina had got her good coat on and her church hat.
+It's a plain wood one with a red seat. Wilhelmina took it down to the corner and she set it on the strip of grass right up by the edge and she sat down on it. She'd got her good coat on and her church hat.
 
 That's all. Wilhelmina had brought her knitting but she didn't knit because she'd need her eyes.
 
@@ -46,7 +46,7 @@ There was a young woman from the county out there by Thursday and they'd had som
 
 "Well then" said Wilhelmina "I'm glad to meet you. I'm her."
 
-Wilhelmina had written to them about that corner and she had it all in a folder. It was nine letters over four years and she'd typed them. Wilhelmina had said *I hope that you are well.* Wilhelmina had said *At your convenience.* And there'd been a letter back that told her there'd have to be a study. There'd need to be a certain number of incidents. She'd asked what an incident was and there was a man on the phone who told her. It'd have to be somebody's child.
+Wilhelmina had written to them about that corner and she had it all in a folder. It was nine letters over four years and she'd typed them. Wilhelmina had said *I hope that you are well.* She'd said *At your convenience.* And there'd been a letter back that told her there'd have to be a study. There'd need to be a certain number of incidents. She'd asked what an incident was and there was a man on the phone who told her. It'd have to be somebody's child.
 
 The man on the phone said it as pleasantly as you like and he'd got a table he was reading it off of.
 
@@ -68,7 +68,7 @@ There were five of them by Wednesday and they'd got all four corners. There was 
 
 The white truck went by and she knew it by the ladders. He'd slowed way down and he had his window open and he was about to say something. It was going to be something smart since he'd got his elbow out.
 
-Wilhelmina had gotten up and she walked over to him and she had the thing in her pocket. Wilhelmina had stopped by the store for it. It was only the one and it was brand new and you could see that it was about as long as your hand.
+Wilhelmina had gotten up and she walked over to him and she had the thing in her pocket. She'd stopped by the store for it. It was only the one and it was brand new and you could see that it was about as long as your hand.
 
 Wilhelmina didn't yell and she'd leaned over so that she could see his face. Wilhelmina held it out flat on her palm and she pressed on the heel with her thumb and it blinked. It was red and then it was blue.
 

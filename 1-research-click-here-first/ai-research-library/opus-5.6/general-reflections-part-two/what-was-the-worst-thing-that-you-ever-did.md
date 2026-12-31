@@ -48,7 +48,7 @@ Winnie had thought it over with her mouth open a little.
 
 "No" said my father. "Nobody ever knew. That's what was the matter with it."
 
-My father had gone to the quarry. It was just a hole with some water in it. My father told her that he could see Alvin's face yet and he hadn't got mad. Alvin had only stopped walking. He'd got a look on him like when you've put your foot down for a step and it isn't there. And then he'd said to his brother "This way Teddy. That isn't him." He'd *covered* for him. He had turned that boy around by the shoulders and the boy kept on looking back and he had his arms up yet.
+My father had gone to the quarry. It was just a hole with some water in it. My father told her that he could see Alvin's face yet and he hadn't got mad. He'd only stopped walking. He'd got a look on him like when you've put your foot down for a step and it isn't there. And then he'd said to his brother "This way Teddy. That isn't him." He'd *covered* for him. He had turned that boy around by the shoulders and the boy kept on looking back and he had his arms up yet.
 
 "I'm seventy-nine" said my father. "I was in the army. I've had some things happen. I've thought about that about once a week."
 
@@ -78,7 +78,7 @@ He didn't tell her that it was all right and he didn't say that she was a good g
 
 "That's a bad one" he said.
 
-"I *know*" said Winnie and she'd started to bawl. Winnie had crawled right over on top of him with her shoes on and the beans had gone everywhere. He'd got her head under his chin.
+"I *know*" said Winnie and she'd started to bawl. She'd crawled right over on top of him with her shoes on and the beans had gone everywhere. He'd got her head under his chin.
 
 "When's the bus?" said my father after a while. "Is it tomorrow?"
 

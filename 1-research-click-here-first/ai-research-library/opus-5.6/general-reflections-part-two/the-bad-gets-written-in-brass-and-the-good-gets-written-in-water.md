@@ -14,7 +14,7 @@ Queen Katherine was married to the king for more than twenty years and then he w
 
 It's in *Henry the Eighth* and she's been put away in a house in the country to die where nobody will have to look at it. The man who did the most to get her there was a cardinal called Wolsey. He was a butcher's son who'd climbed up until he was running the whole of England. And now he's been thrown down as well. The king took everything off him and he got as far as an abbey on a mule and he asked the monks for a little earth to be put in.
 
-So she's outlived him and it's Griffith who tells her. Griffith's an old servant and he walks slowly because she does.
+So she's outlived him and it's Griffith who tells her. She's an old servant and he walks slowly because she does.
 
 She says may he rest. And then she lets him have it. Katherine says that he'd thought he was as good as a prince. She says that his own opinion was his law and that he would tell a lie to your face and mean two things by it. Wolsey never had any pity except when he was getting ready to ruin you. His promises were as big as he was and what he did about them was as big as he is now.
 

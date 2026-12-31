@@ -16,7 +16,7 @@ It's in *Sense and Sensibility.* He'd got her sister to love him. Willoughby had
 
 He'd been in that carriage since eight in the morning and he'd only got out of it once for ten minutes to have some cold beef.
 
-So Elinor's got to stand there and she's been up for two nights. Elinor would like for him to go away. And she'd told him that he could save his breath because Marianne had forgiven him already. Marianne had done it a long time ago.
+So Elinor's got to stand there and she's been up for two nights. She'd like for him to go away. And she'd told him that he could save his breath because Marianne had forgiven him already. She'd done it a long time ago.
 
 And he'd looked at her.
 

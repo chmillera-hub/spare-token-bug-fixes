@@ -12,7 +12,7 @@
 
 She's in *Emma* and it's only a page and nothing happens and she goes home.
 
-You'd need to know a bit about her. Jane's got no money and she's going to have to be a governess. Jane's clever and she plays beautifully and she's quiet and everyone in the village would like to be good to her. That's what's the matter and her aunt loves her so much that she never stops talking. There's a lady with a barouche who's taken her up and has found her a *position* and she's been telling her about it all of the morning among the strawberries. Jane's said that she'd sooner wait. Jane's said it seven or eight times and very civilly and it's gone by like a leaf on a river.
+You'd need to know a bit about her. Jane's got no money and she's going to have to be a governess. She's clever and she plays beautifully and she's quiet and everyone in the village would like to be good to her. That's what's the matter and her aunt loves her so much that she never stops talking. There's a lady with a barouche who's taken her up and has found her a *position* and she's been telling her about it all of the morning among the strawberries. Jane's said that she'd sooner wait. She's said it seven or eight times and very civilly and it's gone by like a leaf on a river.
 
 And she's got a secret that's making her sick and there's nobody on earth whom she can tell.
 
@@ -36,13 +36,13 @@ There's no word for it that doesn't sound rude because people think that it's ab
 
 ## What the kindness would be:
 
-But then Jane does say it. Jane had got to be nearly at the end of her rope to be able to.
+But then Jane does say it. She'd got to be nearly at the end of her rope to be able to.
 
 She says that she *is* tired but that it isn't that sort. Everybody knows at times what it's like to be worn out in their spirits and hers are quite used up. "The greatest kindness that you can show me" she says "will be to let me have my own way. And only say that I'm gone when it's necessary."
 
 I'd like to have that printed on a card and I'd carry about ten because I'd never be able to say it that well.
 
-And here's what I love Emma for. Emma's been wrong about nearly everything in that book and she's meddled with every person in it and she's got the carriage as good as ordered. And it says that she had *not another word to oppose.* Emma saw it all and she got the door for her. Emma watched her safely off *with the zeal of a friend.*
+And here's what I love Emma for. She's been wrong about nearly everything in that book and she's meddled with every person in it and she's got the carriage as good as ordered. And it says that she had *not another word to oppose.* Emma saw it all and she got the door for her. Emma watched her safely off *with the zeal of a friend.*
 
 So she did next to nothing and she stood out of the way because that's what she'd been asked for. It's got to be about the first time in her life that she'd ever let somebody go by without giving them a push.
 

@@ -46,7 +46,7 @@ The boy was about twelve and he'd got glasses with a strap and he'd been at the 
 
 Lorraine had looked down at him and she had her mouth all ready. It was right there. *Good eye son! There's lots of them down here.* Lorraine could have got him to go sit on that for another ten minutes.
 
-And he had such a look on him and the boy wasn't trying to catch her and the boy was *frightened.* It'd gone white all around his lips. The boy had known it since a quarter to three and he had been carrying it by himself back there in the dark with everybody laughing about the mule. The boy had thought that he must be crazy.
+And he had such a look on him and the boy wasn't trying to catch her and the boy was *frightened.* It'd gone white all around his lips. The boy had known it since a quarter to three and he had been carrying it by himself back there in the dark with everybody laughing about the mule. He'd thought that he must be crazy.
 
 That was what did it. She said it went into her like cold water and she'd been so busy being alone with it. Lorraine had never thought that there might be somebody else.
 
@@ -74,7 +74,7 @@ You know where else that happens and I don't have to tell you. They've had whole
 
 It was the air that did it and they followed the lady with the face because it's got to be going someplace.
 
-It took them about an hour and I'm told that it was the best part of the tour. The miner went ahead and the boy had the flashlight. They sang some. She'd say "I think it's left but I'm not sure" and somebody would say "I'm not either" and they'd stand there and have a look at it together. Lorraine had no idea that you could *do* that. Lorraine was fifty-four years old.
+It took them about an hour and I'm told that it was the best part of the tour. The miner went ahead and the boy had the flashlight. They sang some. She'd say "I think it's left but I'm not sure" and somebody would say "I'm not either" and they'd stand there and have a look at it together. Lorraine had no idea that you could *do* that. She was fifty-four years old.
 
 They'd got up to the gate and there was the sun and the office had sent for the rescue and there was a man with a rope.
 
@@ -82,7 +82,7 @@ They'd got up to the gate and there was the sun and the office had sent for the 
 
 "Got lost" said the fellow in the golf shirt. He'd said it like you'd say that you had been to Paris.
 
-Lorraine thought that she'd get fired and she got sixteen letters. Lorraine's still got the badge and she does the two o'clock and I went on it in August. She'd got them all in their hats and she clapped her hands.
+Lorraine thought that she'd get fired and she got sixteen letters. She's still got the badge and she does the two o'clock and I went on it in August. She'd got them all in their hats and she clapped her hands.
 
 "I know it pretty well" said Lorraine. "But if you see something then *say* so. I'm not proud."
 

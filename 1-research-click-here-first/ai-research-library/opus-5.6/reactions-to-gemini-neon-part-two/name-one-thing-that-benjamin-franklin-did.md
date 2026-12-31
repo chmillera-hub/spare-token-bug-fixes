@@ -16,7 +16,7 @@
 
 There are a hundred of them and she's got to know them cold. They'll ask her ten.
 
-She's got ninety-four already because she'd do them everywhere. Mrs. Haddad would do them at the sink. She did them in the walk-in at the bakery with her breath making smoke. Mrs. Haddad had got the kids to hold them up at red lights. *How many amendments? What ocean is on the West Coast?* You could wake up Samira Haddad at three in the morning and say "Who was President during World War One?" and she'd have told you and asked you if you'd eaten.
+She's got ninety-four already because she'd do them everywhere. Mrs. Haddad would do them at the sink. She did them in the walk-in at the bakery with her breath making smoke. She'd got the kids to hold them up at red lights. *How many amendments? What ocean is on the West Coast?* You could wake up Samira Haddad at three in the morning and say "Who was President during World War One?" and she'd have told you and asked you if you'd eaten.
 
 Mr. Finch hadn't known that one himself. He's a retired accountant and he'd thought that he would be the one who knew things. Mr. Finch had got there on the first Thursday and gone through the stack to get ready and he'd had to go and sit in his car.
 

@@ -10,7 +10,7 @@
 
 ## What he had on:
 
-Gerald had the whole thing on and he'd got the breastplate and the legs and the shoes with the points. Gerald had got a shield and he was having some trouble with the banister.
+Gerald had the whole thing on and he'd got the breastplate and the legs and the shoes with the points. He'd got a shield and he was having some trouble with the banister.
 
 Nobody knew where he was from because nobody'd asked. Gerald had moved into the Pruett place and somebody had put a flyer in the door and his name was Gerald.
 
@@ -50,9 +50,9 @@ I went over and sat by him the next month and I'd brought my own rolls and I put
 
 I don't know a thing about it. But I'd had a brother. So I had an idea.
 
-You don't put on all of that in one day and you're about six and it's a glove and somebody slaps it when you hold it out so you'll put something over it. And it *works.* So the next year it's an arm. Gerald had had some people it seems who thought that everything he did was funny and he'd drawn a picture. Gerald had wanted to be a dancer for about a week and he told me that much through the slot in about the fourth month and he told it to the mustard. So there'd be the chest. And then it was a job where if you'd made one mistake then they had it read out and that was the helmet.
+You don't put on all of that in one day and you're about six and it's a glove and somebody slaps it when you hold it out so you'll put something over it. And it *works.* So the next year it's an arm. Gerald had had some people it seems who thought that everything he did was funny and he'd drawn a picture. He'd wanted to be a dancer for about a week and he told me that much through the slot in about the fourth month and he told it to the mustard. So there'd be the chest. And then it was a job where if you'd made one mistake then they had it read out and that was the helmet.
 
-And there he was. Gerald was fifty-one and he'd made it and there wasn't anything that could get in there. Gerald had rusted some at the elbows so that he couldn't put his arms around anybody if he wanted to. And he had to drink his soup with a straw.
+And there he was. Gerald was fifty-one and he'd made it and there wasn't anything that could get in there. He'd rusted some at the elbows so that he couldn't put his arms around anybody if he wanted to. And he had to drink his soup with a straw.
 
 You don't tell a man like that to take it off. He *can't.* He doesn't know what's under there himself. It's holding him up. If you'd gone at him with a wrench then he would've been out of the door and up those stairs and you'd have heard him clear to Fulton.
 
@@ -102,7 +102,7 @@ I'd got my coat half off and I had my mouth open and I didn't say anything about
 
 There was a boy who'd just moved here standing on the bottom step. He was about fifteen. He'd got his hood pulled up and the string tied and he had his fists down in his pockets and he was looking to see where the doors were.
 
-Gerald looked at him for a while. Gerald had got something out of his sweater. It was a little oil can.
+Gerald looked at him for a while. He'd got something out of his sweater. It was a little oil can.
 
 "There's a chair down on the end" he said.
 

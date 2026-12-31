@@ -48,7 +48,7 @@ I don't know what it'd take. You could stand that man on the fourth floor landin
 
 The piano wouldn't go. They'd tried it on its end and they'd tried it the other way.
 
-"Set her down a minute" said the lad. So they had and they'd got a box under the one corner and she was sitting there on the landing half on her side with everybody leaning over to look. Mateo had got out from behind her. He'd done it a bit at a time like somebody getting out of a car that's been in a wreck and he sat down on the stairs. Mateo had gone a kind of a putty color and he was wet through.
+"Set her down a minute" said the lad. So they had and they'd got a box under the one corner and she was sitting there on the landing half on her side with everybody leaning over to look. Mateo had got out from behind her. He'd done it a bit at a time like somebody getting out of a car that's been in a wreck and he sat down on the stairs. He'd gone a kind of a putty color and he was wet through.
 
 I'm ashamed to tell you what everybody did because I did it as well. They'd looked at the *leg.* "Is she all right?" said Mr Pruitt. "She's not cracked is she?" Somebody had got a flashlight.
 

@@ -32,7 +32,7 @@ They wanted it over again at four and they'd like it in *writing.* There was one
 
 My neighbor gave them all of it and she'd have given them her hair.
 
-And I was standing there with that folder and I saw what it was. They'd got a *lake.* It was there because there was somebody way up over all of those windows who'd worked it out. The man upstairs never said no and he'd have been shocked if you'd said that he had. The man upstairs had only put a thing here and a thing there and he knew that there'd be some who'd turn around at the thornbush. There'd be some who'd get as far as the water. It's in a report. So many of them "don't complete." It saves him about nine million dollars a year and he's never had to look at one of their faces because he's got it set up so that they'll quit by themselves.
+And I was standing there with that folder and I saw what it was. They'd got a *lake.* It was there because there was somebody way up over all of those windows who'd worked it out. The man upstairs never said no and he'd have been shocked if you'd said that he had. He'd only put a thing here and a thing there and he knew that there'd be some who'd turn around at the thornbush. There'd be some who'd get as far as the water. It's in a report. So many of them "don't complete." It saves him about nine million dollars a year and he's never had to look at one of their faces because he's got it set up so that they'll quit by themselves.
 
 I wouldn't trust myself to be in a room with him because I held the folder. I'd only ask him to sing.
 
@@ -60,7 +60,7 @@ I've never gotten any farther than that because it's all I need. There's more of
 
 But I'd put that one line up against anything because it's got the whole business in it.
 
-The mother had been all night getting there and she'd sung for it and frozen for it and she's got nothing left to give. The mother's standing there with her hair gone white and she can't see. If there was ever anybody who'd got a right to pull something up by the roots then it was her. The mother had got them. It was the only thing that anyone had let her get her hands on since she'd left the house and it might have *worked.* Death was scared of it. He'd have to answer for those.
+The mother had been all night getting there and she'd sung for it and frozen for it and she's got nothing left to give. She's standing there with her hair gone white and she can't see. If there was ever anybody who'd got a right to pull something up by the roots then it was her. The mother had got them. It was the only thing that anyone had let her get her hands on since she'd left the house and it might have *worked.* Death was scared of it. He'd have to answer for those.
 
 And he only had to say that it was somebody's. It took two words and it went right through her. She'd never see that other one. It could've been some woman in China. So both of her hands flew open as if they'd been burned.
 

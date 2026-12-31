@@ -24,7 +24,7 @@ And she can't hear the baby because she's reading.
 
 I was all ready to be mad at her and then I'd looked at who did it.
 
-Her father did. Her father had got a *Sir* for handing some duke a trowel and he'd gone off his head with it. Her father had made up his mind that she was going to marry a title. So he'd given orders. She wasn't to be let to learn one useful thing. If she'd ever boiled an egg then it'd show. If she'd tied somebody's shoe then a lord could tell. They'd stood guard over that little girl so that nobody would ever teach her how to hold anything.
+Her father did. He'd got a *Sir* for handing some duke a trowel and he'd gone off his head with it. Her father had made up his mind that she was going to marry a title. So he'd given orders. She wasn't to be let to learn one useful thing. If she'd ever boiled an egg then it'd show. If she'd tied somebody's shoe then a lord could tell. They'd stood guard over that little girl so that nobody would ever teach her how to hold anything.
 
 And it *took.* You can't blame a person for not seeing the footstool when they'd spent twenty years teaching her that she hasn't got any feet.
 
@@ -66,7 +66,7 @@ They'd carried that baby out and it'd put up a fight. It had gone as stiff as a 
 
 There it was in the window and it had got what it was after. It was in Jane's lap.
 
-Jane would have been told to go and lie down. So she hadn't. Jane would be sitting there on the floor with her short little legs out and that great heavy thing all over her and she'd be humming some piece of nonsense through the place where her teeth were gone. She'd got nobody to show her how. I don't know where she'd found it. You'd think that it'd have died out in a house like that with everyone standing guard.
+Jane would have been told to go and lie down. So she hadn't. She'd be sitting there on the floor with her short little legs out and that great heavy thing all over her and she'd be humming some piece of nonsense through the place where her teeth were gone. She'd got nobody to show her how. I don't know where she'd found it. You'd think that it'd have died out in a house like that with everyone standing guard.
 
 I like to think that her mother had gone by the door and she'd have had her book under her arm. She'd stop for a second because of the noise.
 

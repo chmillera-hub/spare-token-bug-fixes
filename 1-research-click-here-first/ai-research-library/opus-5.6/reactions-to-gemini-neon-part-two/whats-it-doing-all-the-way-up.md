@@ -22,7 +22,7 @@ They'd quit asking who and it was about the third year of that. Then they'd quit
 
 So that's what the fellow in the truck had meant. It had been down for so long that it looked funny to him.
 
-Arnold had laughed. Arnold had said "I know it!" Arnold had tied it off and he'd gone inside and he put out the pens. And it was about ten o'clock and he was weighing somebody's package for Tulsa. Arnold had stopped with his hand on the scale.
+Arnold had laughed. He'd said "I know it!" He'd tied it off and he'd gone inside and he put out the pens. And it was about ten o'clock and he was weighing somebody's package for Tulsa. Arnold had stopped with his hand on the scale.
 
 *I laughed* he thought.
 

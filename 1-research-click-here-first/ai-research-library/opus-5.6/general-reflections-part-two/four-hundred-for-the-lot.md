@@ -14,7 +14,7 @@ He'd put them in order the night before because he couldn't sleep.
 
 He had got a drawer for the sockets and one for the wrenches and they'd each got a place cut out in the foam that was the shape of them. You could tell in the dark if there was one gone. He'd bought that chest in 1988 off of a truck that used to stop at the shop on Fridays. It took him three years to pay for it and he'd eaten a lot of soup.
 
-Wendell fixed transmissions. Wendell had done that for thirty-four years and then the shop got bought and they'd got a machine in that tells you to throw the whole thing out and order a new one. He was let go on a Friday. And his hands had started to go by that time anyhow and it's in the one thumb.
+Wendell fixed transmissions. He'd done that for thirty-four years and then the shop got bought and they'd got a machine in that tells you to throw the whole thing out and order a new one. He was let go on a Friday. And his hands had started to go by that time anyhow and it's in the one thumb.
 
 So he'd put up a card at the laundromat because the furnace had quit. *Tools. Good. $900.*
 

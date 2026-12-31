@@ -18,7 +18,7 @@ There's a great deal of love goes into that and I'd like to say so. The family w
 
 And the girl's called Tess and she hadn't been taught the steps because she'd only been born in the middle of it.
 
-"It's got a crack all the way down it" said Tess. Tess had got her finger on it. "What happened?"
+"It's got a crack all the way down it" said Tess. She'd got her finger on it. "What happened?"
 
 ## The hush:
 

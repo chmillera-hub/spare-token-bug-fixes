@@ -72,7 +72,7 @@ There'd been a fellow on there every night. The man on the bus would ride it to 
 
 "I did" he'd say. "I got them all but the one."
 
-It'd been about a year. And it was the Christmas and she'd got an orange in her lunch. The driver had pulled in at the end of the line where you've got to wait your nine minutes and she'd turned off the engine and she'd peeled it. The driver had gone down the bus with it on a bit of paper towel.
+It'd been about a year. And it was the Christmas and she'd got an orange in her lunch. The driver had pulled in at the end of the line where you've got to wait your nine minutes and she'd turned off the engine and she'd peeled it. She'd gone down the bus with it on a bit of paper towel.
 
 That fellow had looked at that and he'd not took it right off.
 

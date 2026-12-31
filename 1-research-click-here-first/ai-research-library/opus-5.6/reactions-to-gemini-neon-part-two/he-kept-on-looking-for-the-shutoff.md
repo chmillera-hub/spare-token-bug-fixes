@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A kitchen with a girl of twenty-two at the table and her head's down on her arms.*
 
-*There's a big man in a work shirt with his name on it. Ray's just walked in.*
+*There's a big man in a work shirt with his name on it. He's just walked in.*
 
 *Ray's looking at her back. It's going up and down.*
 
@@ -22,7 +22,7 @@ It was Kim and it was a boy named Travis and it was four years. Kim had had the 
 
 Kim had got louder.
 
-"You're young" he said. Ray had got his hands going. "You'll look back on this. It's better that you found out *now.*" Ray was talking faster. Ray had got sweat on him. "He had those little ears. At least you never bought the house."
+"You're young" he said. Ray had got his hands going. "You'll look back on this. It's better that you found out *now.*" Ray was talking faster. He'd got sweat on him. "He had those little ears. At least you never bought the house."
 
 You could hear it and he was grabbing one after the other and there'd got to be one down there someplace that'd turn.
 
@@ -50,11 +50,11 @@ It'd been about ten years ago and it was a drain that kept on backing up. There'
 
 "Ma'am" he'd said "there's nothing the matter with your pipes. There's just a lot of water. It's got to go *someplace.* You're going to have to let it run."
 
-Ray had told her that it'd be ugly and he'd said that it'd be about a day. And he hadn't left because you don't. Ray had sat on an upside down bucket the whole time so that somebody'd be there. She'd made him a sandwich.
+Ray had told her that it'd be ugly and he'd said that it'd be about a day. And he hadn't left because you don't. He'd sat on an upside down bucket the whole time so that somebody'd be there. She'd made him a sandwich.
 
 *Well for crying out loud* thought Ray.
 
-It gave him goose bumps and he'd looked up at Kim. Kim was going again but she was trying to do it quiet and she'd got her fist up against her mouth. Kim was putting in a plug.
+It gave him goose bumps and he'd looked up at Kim. She was going again but she was trying to do it quiet and she'd got her fist up against her mouth. Kim was putting in a plug.
 
 ## The bucket:
 
@@ -68,7 +68,7 @@ Kim had looked at him.
 
 "I'm not going to say anything" he told her. "I'll just be here on the bucket."
 
-I'd like for you to know what that took because he's not built for it. He'd got both of his hands holding on to the edge of the stool. There was one on its way up right then. *At least you've got your health.* Ray could feel it in back of his teeth. Ray had clamped down on it.
+I'd like for you to know what that took because he's not built for it. He'd got both of his hands holding on to the edge of the stool. There was one on its way up right then. *At least you've got your health.* Ray could feel it in back of his teeth. He'd clamped down on it.
 
 It got a good deal worse and it always does because she'd been holding on to it with both arms. Kim was *howling.* It was Travis and then it was the ring and it was her grandmother who'd been going to do the flowers. It'd got back to things that he'd never even heard about and there was something from eighth grade and there was a part where it wasn't about anything. It was only noise and it was so loud that the dog had gone under the bed.
 
@@ -102,7 +102,7 @@ Ray had thought about whether he ought to.
 
 "I was thinking about Mrs. Hendricks's drain" said Ray.
 
-Kim had laughed so that it'd gone right up her nose and she'd had to use the towel. Kim was laughing and it'd turned back into the other thing in the middle of it and she'd got hold of the front of his shirt.
+Kim had laughed so that it'd gone right up her nose and she'd had to use the towel. She was laughing and it'd turned back into the other thing in the middle of it and she'd got hold of the front of his shirt.
 
 "Go ahead" he said. "I've got all day. She made me a sandwich."
 

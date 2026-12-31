@@ -80,7 +80,7 @@ They were all doing it. They'd got their hands around their mouths. "I've got a 
 
 It was off and you could see the little red light on the box go out.
 
-Nobody moved. And up at the end there's a set of iron steps and a door at the top. It opened. Russ was a much smaller man than I'd have thought and he'd got his coat over his arm. Russ was standing there at the top and he'd got hold of the rail and he was looking at every single one of those faces.
+Nobody moved. And up at the end there's a set of iron steps and a door at the top. It opened. Russ was a much smaller man than I'd have thought and he'd got his coat over his arm. He was standing there at the top and he'd got hold of the rail and he was looking at every single one of those faces.
 
 "Well go *on*" said Russ in his own voice. It was sort of thin. "It's ten to four."
 

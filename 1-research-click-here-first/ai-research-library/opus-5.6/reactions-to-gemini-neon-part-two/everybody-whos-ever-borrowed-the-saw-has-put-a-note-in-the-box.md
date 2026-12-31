@@ -12,7 +12,7 @@
 
 Wren had had it for eleven days and it had been in the back of her closet for nine of them.
 
-Her name's Wren and she rents the room over the dry cleaner's and she'd needed a saw because there was a shelf that she'd wanted. Wren had asked around and somebody'd said to try old Mr Achterberg on Vine. Mr Achterberg was up on a ladder. He'd looked down at her for a while and he'd said "you'd better have the good one" and he'd got it out of this box and wrapped it in a towel. Mr Achterberg hadn't asked for her number or anything and he'd told her that it likes to be pulled and not pushed.
+Her name's Wren and she rents the room over the dry cleaner's and she'd needed a saw because there was a shelf that she'd wanted. She'd asked around and somebody'd said to try old Mr Achterberg on Vine. Mr Achterberg was up on a ladder. He'd looked down at her for a while and he'd said "you'd better have the good one" and he'd got it out of this box and wrapped it in a towel. Mr Achterberg hadn't asked for her number or anything and he'd told her that it likes to be pulled and not pushed.
 
 And she'd pushed it and there was a nail. Wren had heard it and the saw had made a noise that she could feel in her fillings and there was a place on it now where there used to be three teeth.
 

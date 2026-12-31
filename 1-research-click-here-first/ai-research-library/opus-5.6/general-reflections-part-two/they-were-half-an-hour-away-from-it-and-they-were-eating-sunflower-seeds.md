@@ -10,7 +10,7 @@
 
 ## What he saw:
 
-That was Tolstoy and he was on his way to where people were starving that year. Tolstoy had gone to set up kitchens.
+That was Tolstoy and he was on his way to where people were starving that year. He'd gone to set up kitchens.
 
 And his train had stopped next to that one and he found out where it was going and there was a rich young man who'd got hold of some woods. The woods had always been where a village got its firewood and they hadn't got anything else. He didn't need it. And they'd gone out there and stood in front of the trees and said no. So there was a trainload of soldiers on the way there with the governor to make them sorry for it.
 

@@ -42,7 +42,7 @@ They had some fun with him.
 
 They'd stick their heads in. "You having a sleepover Wes?" There was a fellow from the paper who took his picture with all of those cots in rows. Wes had put a pillow on each one and there was a blanket on the pillow folded up in a square and he'd got the big coffee urn out. Wes plugged it in and it wasn't even three o'clock.
 
-Wes had gotten red and he isn't somebody who likes to be looked at. Wes had thought about folding them all back up. His hand was on one. You know how it is because you'll have had it too when you were a kid and you'd brought an umbrella and it was the only one. *I'm a silly old man* thought Wes. *I'm a silly old man with a knee.*
+Wes had gotten red and he isn't somebody who likes to be looked at. He'd thought about folding them all back up. His hand was on one. You know how it is because you'll have had it too when you were a kid and you'd brought an umbrella and it was the only one. *I'm a silly old man* thought Wes. *I'm a silly old man with a knee.*
 
 Wes went and he got the box of socks.
 

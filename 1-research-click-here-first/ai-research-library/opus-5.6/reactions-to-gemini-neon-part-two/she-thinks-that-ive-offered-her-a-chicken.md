@@ -30,7 +30,7 @@ I had a pencil and I turned the form over.
 
 I should tell you that I can't draw because it matters later on and I got a C in it and I drew a house. It had a chimney and I tapped it and I pointed at the floor. *Here.* And I drew three little lines for the rain and I crossed that out. I drew a bed and it looked like a table. I'd put a person in it so that she'd get the idea and it looked like a table with a person on it.
 
-Elif had leaned over and she looked at that for some time. Elif had the oddest look on her face and she pulled the boy in a bit closer.
+Elif had leaned over and she looked at that for some time. She had the oddest look on her face and she pulled the boy in a bit closer.
 
 I've thought about it since and I'd drawn her an *operation.*
 
@@ -44,13 +44,13 @@ Elif held out her hand for the pencil.
 
 ## Her turn:
 
-She could *draw.* I ought to have known. Elif had done a pot in about four lines and you could see the steam and she drew a bowl. Elif had put her finger on the boy and then she put her finger on the bowl and raised up her eyebrows.
+She could *draw.* I ought to have known. Elif had done a pot in about four lines and you could see the steam and she drew a bowl. She'd put her finger on the boy and then she put her finger on the bowl and raised up her eyebrows.
 
 "Oh!" I said. "Food. Yes. Yes ma'am." There was some soup. And I wanted to tell her what kind it was and I don't know why. It seemed like the least that you could do. So I drew her a chicken.
 
 It wasn't bad and it had the feet. And she looked at that and she'd got very serious. Elif shook her head and she was sort of patting the air and she was telling me no. Elif put her hand on her heart and she pointed at her bag and at the floor and all around at the ceiling.
 
-I couldn't get it and I had to think. Elif had thought that I was *giving* her one and a live one. Elif was thanking me very much but she'd no place to keep it.
+I couldn't get it and I had to think. Elif had thought that I was *giving* her one and a live one. She was thanking me very much but she'd no place to keep it.
 
 I just lost it and I had my head down on the desk because she was so polite and I was making this noise. And I did it all over so she'd see and I drew the chicken and I drew an arrow and I drew the pot. And she'd put it together. Elif looked at the pot and she looked at the poor chicken and she looked at me.
 

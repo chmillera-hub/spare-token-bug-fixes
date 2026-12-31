@@ -16,7 +16,7 @@ They'd made him king at nine months old. He'd have been teething and he liked bo
 
 And he's thinking about what it'd be like to have some sheep.
 
-The king's got it all worked out and he'd carve a little sundial on the grass with a stick. The king would see how many minutes it takes to fill up an hour and he would have so many hours for minding the flock. He'd have so many for a sleep and so many for thinking things over and so many just to fool around in and he'd know how many weeks till the lambs. He'd know how many years till there was wool. It'd go along like that and it'd be nice and even and his hair would turn white and then there'd be a quiet grave. The king thinks a thornbush would give a better shade than the big gold awning that he's got over his bed and he'd have a lump of cheese. He'd drink something thin and cold out of a leather bottle and he'd go off to sleep under a tree and there'd be nobody up in the leaves with a grudge.
+The king's got it all worked out and he'd carve a little sundial on the grass with a stick. He'd see how many minutes it takes to fill up an hour and he would have so many hours for minding the flock. He'd have so many for a sleep and so many for thinking things over and so many just to fool around in and he'd know how many weeks till the lambs. He'd know how many years till there was wool. It'd go along like that and it'd be nice and even and his hair would turn white and then there'd be a quiet grave. The king thinks a thornbush would give a better shade than the big gold awning that he's got over his bed and he'd have a lump of cheese. He'd drink something thin and cold out of a leather bottle and he'd go off to sleep under a tree and there'd be nobody up in the leaves with a grudge.
 
 "Oh what a life that'd be" he says. "How sweet."
 
@@ -32,7 +32,7 @@ It's the shepherds.
 
 It'd be them and the plowboys and the fellow who fixed the pots. They were asleep under a tree about three weeks ago with some cheese. And a man rode up with a paper. In a minute there'll be one of them who gets up as far as the molehill and he says so and that boy was *pressed* he says. He says that it was the king's own man who got him in London and marched him off. And his father was working for some lord on the other side so they'd marched him off too. And they'd ended up across from each other in the smoke and neither one knew who it was. I'm not going to tell you that part. He's just a boy and he's about out of his mind.
 
-The king hears every word. The king's sitting right there and he cries too.
+The king hears every word. He's sitting right there and he cries too.
 
 And I don't believe that he ever puts it together. I've read it four times to see. The king never says *Oh. That was one. That was one of the ones with the sheep and I sent for him.* He only says that it's all so sad.
 
@@ -44,7 +44,7 @@ He owned nine nursing homes and he'd got very soft hands. The owner took up brea
 
 I'd been on for fourteen hours and I had thirty-one people to get washed.
 
-The owner meant it! That's what I'd like to get over to you. It wasn't put on since he'd nobody to put it on for. The owner had an awful life. He'd got two phones and three wives' worth of lawyers and he took a pill to sleep and another one to get up. The owner would have given a good deal to be let off. The owner would stand at the end of my hall with his coat on and he'd look at me putting a warm washcloth on Mrs. Ebersole's face and it'd be like he was looking in at a window. "That's what it's all about" he said.
+The owner meant it! That's what I'd like to get over to you. It wasn't put on since he'd nobody to put it on for. The owner had an awful life. He'd got two phones and three wives' worth of lawyers and he took a pill to sleep and another one to get up. He'd have given a good deal to be let off. The owner would stand at the end of my hall with his coat on and he'd look at me putting a warm washcloth on Mrs. Ebersole's face and it'd be like he was looking in at a window. "That's what it's all about" he said.
 
 And he went back up the hill and he cut us from five on a shift to three.
 

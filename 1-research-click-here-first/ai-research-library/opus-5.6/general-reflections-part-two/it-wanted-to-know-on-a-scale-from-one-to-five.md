@@ -56,7 +56,7 @@ If you'd got a man standing on your foot and he gave you a form to fill in about
 
 And I've got to say something for it because I'd be leaving out the oddest part.
 
-Lorraine had got as far as number nine and it'd done something to her. It wasn't what they'd meant by it. Lorraine had never been asked. Nobody had in six years. Her husband will say "all right?" and that isn't the same because there's only the one answer. And here was a bit of paper with a silly sun on it and it'd gone down inside of her with a lamp. *Do you dread it? Does it get in your sleep? Do you ever feel as though you're watching yourself do it from a long way off?* Somebody'd *known.* Somebody had sat in a room at some time or other and written that down because it'd happened to him. He'd seen it and there must be enough of them that you could print it.
+Lorraine had got as far as number nine and it'd done something to her. It wasn't what they'd meant by it. She'd never been asked. Nobody had in six years. Her husband will say "all right?" and that isn't the same because there's only the one answer. And here was a bit of paper with a silly sun on it and it'd gone down inside of her with a lamp. *Do you dread it? Does it get in your sleep? Do you ever feel as though you're watching yourself do it from a long way off?* Somebody'd *known.* Somebody had sat in a room at some time or other and written that down because it'd happened to him. He'd seen it and there must be enough of them that you could print it.
 
 She'd thought that she was just getting old because nobody'd told her that there was a word for it.
 
@@ -78,7 +78,7 @@ There was a boy who'd got a sandwich across from her. The boy does the floors an
 
 "I couldn't find it" said Lorraine. "I was looking for a six."
 
-The boy had laughed. And then he hadn't and he'd looked at his own and he turned it around on the table so that she could see and he'd not circled anything. The boy had drawn a line out from the end of the five that went off over the edge of the paper because there wasn't any more paper. He'd gone on with it on the *table* in pencil. The line went right along past the napkins and around the back of the machine.
+The boy had laughed. And then he hadn't and he'd looked at his own and he turned it around on the table so that she could see and he'd not circled anything. He'd drawn a line out from the end of the five that went off over the edge of the paper because there wasn't any more paper. He'd gone on with it on the *table* in pencil. The line went right along past the napkins and around the back of the machine.
 
 She'd put her finger on it and she'd followed it for a bit.
 

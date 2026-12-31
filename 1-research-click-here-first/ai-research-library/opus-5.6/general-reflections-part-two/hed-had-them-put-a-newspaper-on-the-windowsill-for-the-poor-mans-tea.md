@@ -16,7 +16,7 @@ Mr. Dorrit's got a title in there and they call him the Father of the place. Whe
 
 And he's got a pensioner.
 
-It's Old Nandy. Old Nandy's a tiny little man with a reedy voice and he used to bind up music. Old Nandy had got so poor that he put himself in the workhouse so as not to be a weight on his daughter and they let him out for the day on his birthday. And he'll go over there to the prison to pay his respects and it's a big day for the both of them so they get dressed for it.
+It's Old Nandy. Old Nandy's a tiny little man with a reedy voice and he used to bind up music. He'd got so poor that he put himself in the workhouse so as not to be a weight on his daughter and they let him out for the day on his birthday. And he'll go over there to the prison to pay his respects and it's a big day for the both of them so they get dressed for it.
 
 "He's a very faithful old man" says Mr. Dorrit behind his hand. Mr. Dorrit always talks about him as if he was a hundred and he's two years younger than he is.
 

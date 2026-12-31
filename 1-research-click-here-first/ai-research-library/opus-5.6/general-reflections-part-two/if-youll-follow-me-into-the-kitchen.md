@@ -74,9 +74,9 @@ It'd gone right in up to the wrist and she'd spread out her fingers. So she'd go
 
 "He's *warm*" she said.
 
-The old man had made a sound. The old man had got ahold of the mantel.
+The old man had made a sound. He'd got ahold of the mantel.
 
-Mrs. Trask was in the door. I don't know how long she had been there. Mrs. Trask had got a brochure in her hand. She'd got her mouth open to say something and you could see her looking at all of those backs and at the bottoms of their shoes.
+Mrs. Trask was in the door. I don't know how long she had been there. She'd got a brochure in her hand. She'd got her mouth open to say something and you could see her looking at all of those backs and at the bottoms of their shoes.
 
 "Who's this?" the girl had said to Tamika. She'd got her ear down.
 

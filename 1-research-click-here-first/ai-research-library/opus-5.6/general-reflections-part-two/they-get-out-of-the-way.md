@@ -42,7 +42,7 @@ It's a funny feeling because I don't think that there's a word for it.
 
 Dolores had had the middle of the bed and she'd been the one that they called. If there was a fever then it was "Where's Ma?" and she knew where the thermometer was and she knew what to do. The turkey was at her house. She'd had that for so long that she'd thought that it was just what she was like.
 
-And then it was somebody else's kitchen. It wasn't on any day. Dolores had got up to see about the gravy and her daughter had said "Sit Ma. I've got it." She'd said it so nicely. And Dolores had sat. Dolores had got her hands in her lap. And she'd got a good minute there when she didn't know what they were for.
+And then it was somebody else's kitchen. It wasn't on any day. Dolores had got up to see about the gravy and her daughter had said "Sit Ma. I've got it." She'd said it so nicely. And Dolores had sat. She'd got her hands in her lap. And she'd got a good minute there when she didn't know what they were for.
 
 It isn't sad. I mean that it is but it's got something else in it. You've had a big bag of groceries on your hip for forty years and somebody takes it. You're standing there. Your arm floats up. You could cry because it's so light and you'd kind of like to have it back.
 
@@ -68,11 +68,11 @@ So they'd got her out of the coat. She's called June and she's all wrists and sh
 
 There was one on its way and you could see it from a long way out. It was a good one.
 
-June had looked at it. June had never seen a thing that big that was going to do something. Her mouth was open. It'd got up and it went over and it was all white and it was hissing and it was running at her like a dog that knows you.
+June had looked at it. She'd never seen a thing that big that was going to do something. Her mouth was open. It'd got up and it went over and it was all white and it was hissing and it was running at her like a dog that knows you.
 
 It went right over her feet.
 
-You ought to have seen it and she'd sucked in all of the air on that beach. Her toes went out like a couple of fans. June was so *insulted.* June had looked up at her mother to see who was going to be spoken to about this.
+You ought to have seen it and she'd sucked in all of the air on that beach. Her toes went out like a couple of fans. June was so *insulted.* She'd looked up at her mother to see who was going to be spoken to about this.
 
 And they'd laughed and they'd laughed right from the bottom and it was the same laugh. You couldn't have told which of them it was if you'd had your eyes shut. They were all in a row there and they'd each got hold of the one in front.
 

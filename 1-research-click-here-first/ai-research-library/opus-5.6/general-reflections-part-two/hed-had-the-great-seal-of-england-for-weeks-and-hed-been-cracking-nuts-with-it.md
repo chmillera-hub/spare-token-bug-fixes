@@ -20,7 +20,7 @@ Tom says that it was easy because he'd been using it.
 
 "*Using* it? And you couldn't tell them where it was?"
 
-"They never said what it looked like" says Tom. Tom had gone red up to his hair and he's looking at his shoes and they've got to get it out of him.
+"They never said what it looked like" says Tom. He'd gone red up to his hair and he's looking at his shoes and they've got to get it out of him.
 
 "How did you use the Great Seal of England?"
 
@@ -30,7 +30,7 @@ Tom says that it was easy because he'd been using it.
 
 The whole abbey fell about. It nearly blew him off his feet it says. And it settled the matter for anybody who'd got a doubt left because no king who ever lived would've done that.
 
-I laughed as well and then I thought about it from where Tom was standing. Tom had got some walnuts and he was hungry because he'd been hungry for the whole of his life and it takes more than a couple of weeks at a palace to get out of the way of that. And there was this good heavy thing in the arm of a suit of armor. It was just right and it'd got a flat side. And so out of all of those people in all of those rooms he's the only one who'd found out what it would *do.*
+I laughed as well and then I thought about it from where Tom was standing. He'd got some walnuts and he was hungry because he'd been hungry for the whole of his life and it takes more than a couple of weeks at a palace to get out of the way of that. And there was this good heavy thing in the arm of a suit of armor. It was just right and it'd got a flat side. And so out of all of those people in all of those rooms he's the only one who'd found out what it would *do.*
 
 You could ask what they'd been doing with it. It's worth thinking about because it's a very odd thing when you look at it straight. The lords had got a lump of metal and they pressed it on a bit of wax and after that a man in Yorkshire would lose his farm. It didn't do it by being heavy and it did it because everybody had agreed to go pale when they saw it. If they'd all looked at it some morning as Tom had then it'd have been a nutcracker by dinnertime.
 

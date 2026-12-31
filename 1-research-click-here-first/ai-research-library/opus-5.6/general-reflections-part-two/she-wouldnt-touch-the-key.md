@@ -34,7 +34,7 @@ I used to teach it. I'd ask the kids if she did right because it's a good fight 
 
 So then I'd tell them and she finds out later on what was in there. The old man had two wills and he'd wanted to burn the second one. If he had then the first one was going to be good. And the first one gave ten thousand pounds to a boy named Fred.
 
-Fred's who she loves and she's loved him since they were six and he gave her an umbrella call. Fred's broke and he owes her own father money that her father hasn't got.
+Fred's who she loves and she's loved him since they were six and he gave her an umbrella call. He's broke and he owes her own father money that her father hasn't got.
 
 She'd only have had to walk across the room.
 

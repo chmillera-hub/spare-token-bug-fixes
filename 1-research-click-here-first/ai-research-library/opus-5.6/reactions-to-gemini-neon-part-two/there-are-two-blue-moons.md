@@ -14,7 +14,7 @@
 
 They'd been friends since the ninth grade. It was Opal's lunch hour so she'd got to be back at one.
 
-Opal had picked it. Opal had said "The Blue Moon at noon on Friday" and Trudy had said "I'll be there with bells on." It was for Trudy's birthday. Trudy was going to be sixty. And Opal had found her that bird. It was a china one that matched the one that got broken in 1979 and it'd taken her four years.
+Opal had picked it. She'd said "The Blue Moon at noon on Friday" and Trudy had said "I'll be there with bells on." It was for Trudy's birthday. She was going to be sixty. And Opal had found her that bird. It was a china one that matched the one that got broken in 1979 and it'd taken her four years.
 
 It got to be ten past and you make excuses for people. She'd have hit the train. It got to be twenty past and Opal had straightened the bow.
 
@@ -28,15 +28,15 @@ It was ten to one and she'd gone clear back to a bridesmaid's dress.
 
 There was a diner booth by the window with a glass of water in it.
 
-There was a woman of fifty-nine in it with bells on. Trudy had really done it and she had them on her shoes because it was a joke of theirs from the ninth grade. Trudy had had her hair done and she'd been looking at the door so much that her neck had a crick in it.
+There was a woman of fifty-nine in it with bells on. Trudy had really done it and she had them on her shoes because it was a joke of theirs from the ninth grade. She'd had her hair done and she'd been looking at the door so much that her neck had a crick in it.
 
 *She isn't going to show up* thought Trudy.
 
 Trudy had jingled a little every time that she moved so she'd quit moving.
 
-It was twenty-five to one. "I guess I'll just have the coffee" she told the boy. *It's what I said at Easter* she was thinking. *I shouldn't have said that about her sister. She told me that it was all right but she'd looked at her shoes.* And she'd thought of the time that Opal didn't call about the biopsy. Opal had said that she was busy. *Busy.* It had been sitting in there since 2011 and it stood right up.
+It was twenty-five to one. "I guess I'll just have the coffee" she told the boy. *It's what I said at Easter* she was thinking. *I shouldn't have said that about her sister. She told me that it was all right but she'd looked at her shoes.* And she'd thought of the time that Opal didn't call about the biopsy. She'd said that she was busy. *Busy.* It had been sitting in there since 2011 and it stood right up.
 
-Trudy had got her phone in her purse so she could have. Trudy had *looked* at it and there wasn't anything on there. Well she wasn't going to be the one.
+Trudy had got her phone in her purse so she could have. She'd *looked* at it and there wasn't anything on there. Well she wasn't going to be the one.
 
 Trudy took off her shoes under the table so that she could undo the bells.
 
@@ -68,7 +68,7 @@ She'd got the fork in her hand. And you could have knocked down that whole house
 
 "Oh my Lord" said Opal. "She'll be sitting there."
 
-Opal had left a twenty because she hadn't got time for the change and she ran. Opal's got a bad foot and she ran right across that parking lot with a bow in her teeth and she was going to be late back. Opal had worked at that place for thirty-one years and she had never been late.
+Opal had left a twenty because she hadn't got time for the change and she ran. She's got a bad foot and she ran right across that parking lot with a bow in her teeth and she was going to be late back. Opal had worked at that place for thirty-one years and she had never been late.
 
 Opal had got out onto Route 9 and she was going like the devil and there's a light by the feed store. Opal was sitting at it and hitting the wheel with the heel of her hand.
 

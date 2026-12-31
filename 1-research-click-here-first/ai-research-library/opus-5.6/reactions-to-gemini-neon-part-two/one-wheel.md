@@ -70,7 +70,7 @@ Curtis had been standing there the whole time with his hands in his pockets.
 
 So he'd got to take his hands out.
 
-Ferris had moved over on the bench. Ferris had got something in his eye and he had to do something to his headband. "I can't see so well this morning" he said. "There's a drill. Would you mind?"
+Ferris had moved over on the bench. He'd got something in his eye and he had to do something to his headband. "I can't see so well this morning" he said. "There's a drill. Would you mind?"
 
 Curtis had looked at the drill and he'd looked at Ferris and I think that he knew what was being done to him and he'd got pretty hands for a big man. Curtis had put the bit in and he set it up against the axle and he'd got his breath held and his son was holding on to the back end with both hands. You could hear it go in.
 

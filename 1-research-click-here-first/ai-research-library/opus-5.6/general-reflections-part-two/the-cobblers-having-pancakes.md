@@ -72,7 +72,7 @@ The Princess had sung a bit of that old song because it was the only one she cou
 
 He doesn't tell you what happened next. I'd like to give her something.
 
-I'd have it get dark. The Princess would be walking along by the wall with her dress in the mud and she'd be cold for the first time in her life. There'd be all of those windows with a light in them and she'd know. The Princess would know them like the back of her hand. *That's soup. That's the cobbler's. He has it with an onion.* The Princess would be the only person in the entire city who knew every one of those houses by its smell and she'd never been inside of any.
+I'd have it get dark. The Princess would be walking along by the wall with her dress in the mud and she'd be cold for the first time in her life. There'd be all of those windows with a light in them and she'd know. She'd know them like the back of her hand. *That's soup. That's the cobbler's. He has it with an onion.* The Princess would be the only person in the entire city who knew every one of those houses by its smell and she'd never been inside of any.
 
 And she'd get to one at the end of the row. The Princess would stop and she'd put up her nose.
 

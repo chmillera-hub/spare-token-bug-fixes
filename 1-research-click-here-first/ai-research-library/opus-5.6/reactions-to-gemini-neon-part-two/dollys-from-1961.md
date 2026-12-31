@@ -54,7 +54,7 @@ And one morning in May a little green thing was there with its head still down. 
 
 "Well good morning" said Quincy.
 
-Quincy couldn't have told you what happened. It's just that he'd had to be there. Quincy had got something that would mind if he wasn't and he had bought a stake. Quincy had put up some string and he'd got to put in a *nail* to hold it and he stood there with the hammer for a good long while. And he hung up his mother while he was at it because he'd got the hammer out.
+Quincy couldn't have told you what happened. It's just that he'd had to be there. Quincy had got something that would mind if he wasn't and he had bought a stake. He'd put up some string and he'd got to put in a *nail* to hold it and he stood there with the hammer for a good long while. And he hung up his mother while he was at it because he'd got the hammer out.
 
 By July you couldn't see the dumpsters. It'd gone up the rail and it was starting in on the drainpipe and it smelled so strong and green that it got in his curtains. A little girl on three would hang out of her window and look up. She'd say "Has it got any *yet?*" And there was an old man across the alley who he'd never said one word to and he held up a fork one night out of his kitchen window. He was pointing at it because he'd smelled it and he'd put his hand on his heart.
 

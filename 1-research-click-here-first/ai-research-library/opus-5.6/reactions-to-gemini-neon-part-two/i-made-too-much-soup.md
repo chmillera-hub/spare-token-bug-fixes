@@ -52,7 +52,7 @@ He heard the drag. It got up to the other side and it stopped and he knew that s
 
 It was quiet in there.
 
-I'd like to be able to tell you what went through him. Abe had shut his eyes and he was seventy-three years old and he'd run a warehouse with ninety men under him and he was standing in a hall in a cardigan. Abe would have given anything to be back in there with the coat rack and he'd started to turn around.
+I'd like to be able to tell you what went through him. Abe had shut his eyes and he was seventy-three years old and he'd run a warehouse with ninety men under him and he was standing in a hall in a cardigan. He'd have given anything to be back in there with the coat rack and he'd started to turn around.
 
 There was a chain and there was a bolt and then there was another one.
 

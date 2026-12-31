@@ -12,7 +12,7 @@
 
 Mrs. Hadley's got a chair for it and she's got a pad.
 
-*4:02* she put down. *Male. Tall. Green coat. Bag (heavy?). Looking at houses.* She'd underlined that. Mrs. Hadley's on the neighborhood page and there are three hundred and forty people on there and most of what they've got to say to each other is *Did anyone else see.* Mrs. Hadley had got a little doorbell with an eye in it as a present from her son. It talks to her. "There's motion at your front door" it'll say and it's a leaf.
+*4:02* she put down. *Male. Tall. Green coat. Bag (heavy?). Looking at houses.* She'd underlined that. Mrs. Hadley's on the neighborhood page and there are three hundred and forty people on there and most of what they've got to say to each other is *Did anyone else see.* She'd got a little doorbell with an eye in it as a present from her son. It talks to her. "There's motion at your front door" it'll say and it's a leaf.
 
 Mrs. Hadley had had a very good look at him and I'll give her that. She could've told you about the shoes and she'd have been able to pick him out of a line.
 
@@ -34,7 +34,7 @@ He'd wiped off the glass with his sleeve and he'd got both of his hands up on it
 
 *I hope he finds it* thought Otis.
 
-So that's all of the difference that there is and I've been over it and over it. They'd both got their nose up to a window and they'd both got a stranger and neither one of them knew one thing. But Otis had left him some room. Otis had put about six stories on the man and he'd have been glad to be wrong about any of them. It was a coat that he was holding out. *Is it this? Is it this one?* And the other one was measuring him for a box.
+So that's all of the difference that there is and I've been over it and over it. They'd both got their nose up to a window and they'd both got a stranger and neither one of them knew one thing. But Otis had left him some room. He'd put about six stories on the man and he'd have been glad to be wrong about any of them. It was a coat that he was holding out. *Is it this? Is it this one?* And the other one was measuring him for a box.
 
 You can feel it on you too when you're the one who's walking and you can feel that on the side of your face from clear across a street. I've been looked at like I was a clock and I've been looked at like I was going to take one. So you walk differently and your hands don't know where to go because somebody's looking at them. You start to do something with your face so that they'll know you're all right and it makes you look like a crook.
 
@@ -54,7 +54,7 @@ Mrs. Hadley had got her finger over it.
 
 The door had opened at number fifteen. And a boy ran out in his pajamas with a coat on over them.
 
-Otis was out in the middle of the street. She couldn't believe it. Otis was going right up to him! She'd got up out of the chair.
+Otis was out in the middle of the street. She couldn't believe it. He was going right up to him! She'd got up out of the chair.
 
 "HEY" yelled Otis. "IS IT A BIRD?"
 

@@ -28,7 +28,7 @@ Somebody'll hold out something that they made themselves and the other one'll pu
 
 But look at the other one. She's standing there with her arm out and she'd looked at you when you didn't know. She'd seen something that was true and she'd carried it about all day under her coat and got up her nerve. And you've told her that she's got no taste. You've said "you're wrong about that. You must be a bit simple." You'd never dream of doing it if it was a cake because you'd see her face.
 
-I don't think that Patrice had any idea. Patrice would have been horrified. She thought that she was being *modest.*
+I don't think that Patrice had any idea. She'd have been horrified. She thought that she was being *modest.*
 
 ## Who taught her:
 

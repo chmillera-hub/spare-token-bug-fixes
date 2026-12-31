@@ -82,7 +82,7 @@ You ought to have seen their faces.
 
 There's a wall going in and there's a row of trees and it's three deep and the trucks have got to shut off now. They've got eight months to go on it and I'll believe it when I see it. It'll be about twenty years before there's any shade.
 
-Connie bought it. Connie had got the son to hold it for her. Connie's out there most evenings in a lawn chair with her plaques in the garage and she's got a bucket and a rag. There's a boy next door who does the low ones.
+Connie bought it. She'd got the son to hold it for her. Connie's out there most evenings in a lawn chair with her plaques in the garage and she's got a bucket and a rag. There's a boy next door who does the low ones.
 
 I drove by there and I asked her how it was.
 

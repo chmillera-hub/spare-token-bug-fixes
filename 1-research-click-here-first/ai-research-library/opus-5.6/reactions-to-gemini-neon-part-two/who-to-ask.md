@@ -32,7 +32,7 @@ She'd gone two stops past her own because she couldn't quit and it went on like 
 
 ## What she'd say:
 
-I'd better tell you about Corinne because she did claims. Corinne had just been let go from that and she'd been to a party on the Saturday and somebody'd asked her what she did and she'd opened her mouth.
+I'd better tell you about Corinne because she did claims. She'd just been let go from that and she'd been to a party on the Saturday and somebody'd asked her what she did and she'd opened her mouth.
 
 You'll have been there and there are only about two things that you can say any more. You can say who pays you. Or you'd say what you've been watching. She couldn't do the first one so she told them about a show. And she'd stood there with a little plate and she'd thought *That's all there is of me. I'm a person who's seen a show.*
 
@@ -58,7 +58,7 @@ It was in three different pens because it went on for years and it went over ont
 
 That was her mother.
 
-Corinne sat back on her heels. Corinne had had her mother for forty years and she'd have told you that she kept house. She'd have told you that because it's what she'd put on the form at the hospital. *Occupation* it said and there was a line and Corinne had put *none.* She'd *written* that. She'd pushed so hard that it went through.
+Corinne sat back on her heels. She'd had her mother for forty years and she'd have told you that she kept house. She'd have told you that because it's what she'd put on the form at the hospital. *Occupation* it said and there was a line and Corinne had put *none.* She'd *written* that. She'd pushed so hard that it went through.
 
 
 

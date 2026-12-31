@@ -54,11 +54,11 @@ The woman was about sixty with a rolling suitcase that had only got the one whee
 
 "This one's just opened up" said Mrs Tenenbaum. "It's thirty-one. Do you want to try the key?"
 
-The woman hadn't moved. The woman had got her chin down on the top of that purse. "What if there's a fire?" she said.
+The woman hadn't moved. She'd got her chin down on the top of that purse. "What if there's a fire?" she said.
 
 You couldn't have told her that there wouldn't be. She'd been told things by people with nice voices. Mrs Tenenbaum had started to say something and thought better of it.
 
-The room had got very quiet because everybody'd heard her. Wendell was on his stool with his back to them. Wendell would ordinarily have shut it and he doesn't like for anyone to see and he'd got his hand out over the lot of them and his number was going to be called.
+The room had got very quiet because everybody'd heard her. Wendell was on his stool with his back to them. He'd ordinarily have shut it and he doesn't like for anyone to see and he'd got his hand out over the lot of them and his number was going to be called.
 
 Wendell had turned around.
 

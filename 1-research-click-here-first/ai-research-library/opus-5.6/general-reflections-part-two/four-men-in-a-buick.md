@@ -26,7 +26,7 @@ I know this because I got it from Marcus and he says that the thing about it was
 
 "I'd thought about saying 'Who wants to know?'" said Marcus. "I had it all ready. I could've got a laugh with it. That's what I'm *for.*"
 
-But he'd looked in the mirror on his side and you could see Len in it. Len was looking out at the dark with his forehead up against the glass. Len's got a big plain face. Len had put it out there and he'd left it out there.
+But he'd looked in the mirror on his side and you could see Len in it. He was looking out at the dark with his forehead up against the glass. Len's got a big plain face. He'd put it out there and he'd left it out there.
 
 They'd gone by the exit for the outlet mall.
 
@@ -46,7 +46,7 @@ There'd been another mile or two of it.
 
 "I was happy once in a boat" said Dutch.
 
-You could've knocked Marcus over because he'd known Dutch for nineteen years and he'd never heard one thing about a boat. And Dutch had told them. Dutch had told it to the inside of his hat. It was with his uncle and it was on a lake and he was about twelve. They'd only sat there because they hadn't caught anything and the uncle had fallen asleep. And there was a time when the sun was on the water in a certain way and he'd thought *I'm here.* That was it. That's all that it was. "I've been back to that lake" said Dutch "and I don't get it. I sit there. I've bought a boat."
+You could've knocked Marcus over because he'd known Dutch for nineteen years and he'd never heard one thing about a boat. And Dutch had told them. He'd told it to the inside of his hat. It was with his uncle and it was on a lake and he was about twelve. They'd only sat there because they hadn't caught anything and the uncle had fallen asleep. And there was a time when the sun was on the water in a certain way and he'd thought *I'm here.* That was it. That's all that it was. "I've been back to that lake" said Dutch "and I don't get it. I sit there. I've bought a boat."
 
 "I don't think I am" said Hal.
 
@@ -82,7 +82,7 @@ It was quiet and it was a different sort of quiet from the regular one.
 
 They were at the ramp and you could see the stacks from there with the red lights on them and there was a whole long line of cars turning in at the gate. You've got to be through there by five of or they'll dock you a quarter of an hour. Hal had put his blinker on. And there was something for it to blink at that time because there's a diner on the other side of the road. It's been there for the whole nine years. They'd never been in it because there wasn't time.
 
-Marcus told me that he'd looked over at Hal. Hal's never been late for anything. He's got a pin for it because of that.
+Marcus told me that he'd looked over at Hal. He's never been late for anything. He's got a pin for it because of that.
 
 Hal was sitting there looking at the light and it'd gone green and somebody in back of them had tapped his horn.
 

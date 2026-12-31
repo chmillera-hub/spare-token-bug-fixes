@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A kitchen on a very hot night in July. The windows are open and there's a fan going on top of the refrigerator.*
 
-*Lester Hume has got the phone in front of him. Lester's got eleven index cards laid out in a row and he's numbered them.*
+*Lester Hume has got the phone in front of him. He's got eleven index cards laid out in a row and he's numbered them.*
 
 *He's going to call his daughter. It's been four years.*
 

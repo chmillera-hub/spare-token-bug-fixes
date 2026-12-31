@@ -34,7 +34,7 @@ The owners count on that and there's a sheet in the back room and it's got a tar
 
 You'd like to think that there'd be a certain sort of person behind the glass.
 
-Tiana was a customer and she'd borrowed two hundred for a crib. Tiana had been going in there every other Friday for the best part of a year and the woman who had the job before her said that there was an opening. It's twelve dollars an hour. They take her payment straight out of her wages now so that she doesn't have to line up for it. Tiana sits on her own debt all day like a hen.
+Tiana was a customer and she'd borrowed two hundred for a crib. She'd been going in there every other Friday for the best part of a year and the woman who had the job before her said that there was an opening. It's twelve dollars an hour. They take her payment straight out of her wages now so that she doesn't have to line up for it. Tiana sits on her own debt all day like a hen.
 
 Tiana does it nicely. I've watched her. She asked the man with the eyebrows about the tooth. And she'd told him under her breath not to tick the box about insurance and she could be fired for that. Then he'd signed and she slid it through to him and he said "God bless you" and he meant it because she was the only person all week who'd said yes.
 

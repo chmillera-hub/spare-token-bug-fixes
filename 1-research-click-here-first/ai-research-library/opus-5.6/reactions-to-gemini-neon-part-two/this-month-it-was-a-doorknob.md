@@ -34,7 +34,7 @@ They never made any. But I've noticed that there are some.
 
 You can't say how you are. It's got to fit in the box and it has to be a thing that you've been turning over in your pocket. And you've got to send it on the first.
 
-She's had a piece of a meteor and she'd had a menu from a restaurant that was only for one day. Fern had had a jar with a label on it that said *Thunder* and she's never opened that. Fern had sent him a book with every third word cut out and he'd sent her the words. One month there was nothing in it at all. She'd shaken it and it was so light. It was June of 2003. She'd turned it upside down and looked. And way down in the corner he'd put in pencil *I listened to this for an hour first.*
+She's had a piece of a meteor and she'd had a menu from a restaurant that was only for one day. Fern had had a jar with a label on it that said *Thunder* and she's never opened that. She'd sent him a book with every third word cut out and he'd sent her the words. One month there was nothing in it at all. She'd shaken it and it was so light. It was June of 2003. She'd turned it upside down and looked. And way down in the corner he'd put in pencil *I listened to this for an hour first.*
 
 She thought about that one for the whole month.
 

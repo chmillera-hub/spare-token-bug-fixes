@@ -6,13 +6,13 @@
 
 *And there's somebody in the last row.*
 
-*Toni's about sixteen. Toni's got a notebook and she's writing something down.*
+*Toni's about sixteen. She's got a notebook and she's writing something down.*
 
 ## Who used to sit there:
 
 There used to be a man named Mr. Oakes. Mr. Oakes had a brown hat and he was from the paper.
 
-Mr. Oakes would sit in that same chair by the radiator and he never said anything. Mr. Oakes had got a cough. The five of them would be up there talking about sewer pipe and every once in a while you'd hear his pencil. It was only a little scratch. And whoever was talking would slow up. He'd say "What I *mean* is." He'd go back and he'd do it over so that it'd look all right in print.
+Mr. Oakes would sit in that same chair by the radiator and he never said anything. He'd got a cough. The five of them would be up there talking about sewer pipe and every once in a while you'd hear his pencil. It was only a little scratch. And whoever was talking would slow up. He'd say "What I *mean* is." He'd go back and he'd do it over so that it'd look all right in print.
 
 That was all of the job and I don't think that he ever caught anybody at anything big. Mr. Oakes had caught them *before.* You can't write that up. It's like trying to take a picture of a fire that never started.
 
@@ -36,7 +36,7 @@ They were still nice men and they'd hold a door. It's just that you can get used
 
 She'd only been put in there because of her mouth.
 
-Her name's Toni. Toni had told a teacher what she thought and there was a new thing where you'd have to do *civic hours* instead of sitting in the gym. So there she was. Toni had got her boots up on the chair in front of her and she'd never been so bored in her life.
+Her name's Toni. She'd told a teacher what she thought and there was a new thing where you'd have to do *civic hours* instead of sitting in the gym. So there she was. Toni had got her boots up on the chair in front of her and she'd never been so bored in her life.
 
 So she was drawing horses and she does a very nice one. It was running.
 
@@ -46,7 +46,7 @@ The tile man had stopped.
 
 Somebody's pencil was going.
 
-All five of them looked. Toni had her head down. Toni had got her tongue in the corner of her mouth and that pencil was just *flying.* It was the mane.
+All five of them looked. Toni had her head down. She'd got her tongue in the corner of her mouth and that pencil was just *flying.* It was the mane.
 
 "Item nine" he'd said. The tile man got out a handkerchief. "I suppose that I'd better read that out. It's the uh. It's the thing by the creek."
 

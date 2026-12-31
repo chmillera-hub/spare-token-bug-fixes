@@ -14,7 +14,7 @@ I'd like to talk about Biddy because there's a whole big book there and people g
 
 She's in *Great Expectations.* Everybody remembers the old lady in the wedding dress. They remember the cake with the spiders in it. And they forget because there's only a girl over on the side of about half the pages with something in her lap that she's fixing and she's an orphan. Biddy had been raised up by hand in a shop that was about as big as a closet and there was an old woman asleep in it who was supposed to be running a school. So it was Biddy who ran it and she was a child and her hair needed brushing and her shoes were down at the heel. Biddy would stand up there and holler the lesson over the top of a bunch of boys who were stepping on each other's feet and then she'd drag the old lady off to bed.
 
-And Pip had wanted to get smart. Pip had been over to the big house and he'd been told that he had coarse hands because a girl there said so. Pip had thought it over and he figured that the quickest way was to get it all out of Biddy.
+And Pip had wanted to get smart. He'd been over to the big house and he'd been told that he had coarse hands because a girl there said so. Pip had thought it over and he figured that the quickest way was to get it all out of Biddy.
 
 Pip says it just like that and he'd get everything out of her that she knew. And she said yes that same night and she'd started him off on a price list for the sugar. Biddy gave him a big fancy letter D to copy that she'd got off of the top of a newspaper and he thought it was a picture of a buckle.
 
@@ -80,7 +80,7 @@ And he's crying by then. Pip's got his face down on his sleeve because the beaut
 
 And she'd reached over. It says that it was a comfortable hand and that it was rough from work. Biddy took hold of his fingers one at a time and she got them out of his hair and she did it very gently. And she patted him on the shoulder the way that you'd do with a horse and she didn't say a word.
 
-*That's* the lesson. It's right there. Pip had wanted to be somebody. Pip had wanted it so much that he was tearing his own hair out and there it was sitting next to him on the grass. Pip had been trying to find out how a real lady acts.
+*That's* the lesson. It's right there. Pip had wanted to be somebody. He'd wanted it so much that he was tearing his own hair out and there it was sitting next to him on the grass. He'd been trying to find out how a real lady acts.
 
 "I'll always tell you everything" said Pip. He'd felt a lot better.
 

@@ -40,7 +40,7 @@ There's a reason that he's got to be the one in trouble.
 
 You think about it from in back of the desk. Here's this little man with a box. And he's saying that there's a better way to do it. Well if there is then what have they been doing? They've been doing it the other way for forty years and there's nine hundred of them who get paid for that. So either all of that was wrong or there's something the matter with *him.* It's a lot easier to have it be him. And you don't even have to say so. You'd only have to make him wait on a bench until he thinks so too.
 
-I know a woman named Odette who cleaned the rooms at a big hospital. Odette had noticed that people kept getting sick on the one hall and she'd worked it out because she was the only one who was ever in there with her head down by the drain. Odette had told somebody. She was so *pleased.* Odette thought that they'd be glad because it'd save people. And they had asked her to sit down. "How long have you been looking at that?" they said to her. "Who told you to look?" They'd wanted to know was she having any trouble at home.
+I know a woman named Odette who cleaned the rooms at a big hospital. Odette had noticed that people kept getting sick on the one hall and she'd worked it out because she was the only one who was ever in there with her head down by the drain. She'd told somebody. She was so *pleased.* Odette thought that they'd be glad because it'd save people. And they had asked her to sit down. "How long have you been looking at that?" they said to her. "Who told you to look?" They'd wanted to know was she having any trouble at home.
 
 Odette had gone in there with a present in her two hands and she walked out with a letter in her file.
 

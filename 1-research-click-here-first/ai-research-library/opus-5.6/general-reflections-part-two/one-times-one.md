@@ -92,7 +92,7 @@ Terrell looked at it and you could see him working on it for quite a while.
 
 Terrell had got a hundred on the ones and the twos and he had it with him and it'd got a sticker on it.
 
-They'd found a place down at the end where the fence had never been put on right and you could lift it up. Mr. Abernathy hadn't been on his stomach in the grass since the army. Mr. Abernathy had got his good pants on. A boy was on the other end pulling on his arm and a woman was on the back step with a dish towel who was saying "Terrell what in the world are you *doing* to that man?"
+They'd found a place down at the end where the fence had never been put on right and you could lift it up. Mr. Abernathy hadn't been on his stomach in the grass since the army. He'd got his good pants on. A boy was on the other end pulling on his arm and a woman was on the back step with a dish towel who was saying "Terrell what in the world are you *doing* to that man?"
 
 "He's two" said Terrell.
 

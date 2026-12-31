@@ -12,7 +12,7 @@
 
 There's a big one and there's a small one. I won't give you their names because they didn't.
 
-The small one's fast. The small one has been going like that all day and she'd had to be at an office at nine and at another one at eleven and she'd got a number at each. The small one had got a paper that said that she'd need a different paper. The small one is sitting way up on the edge of it with her purse on her knees and she's rocking like she's got to get someplace.
+The small one's fast. The small one has been going like that all day and she'd had to be at an office at nine and at another one at eleven and she'd got a number at each. She'd got a paper that said that she'd need a different paper. The small one is sitting way up on the edge of it with her purse on her knees and she's rocking like she's got to get someplace.
 
 The big one's just tired and he's let his hands hang down off of the arms.
 
@@ -96,7 +96,7 @@ The small one got her purse and she got up and she stood there and she'd got one
 
 She'd gone up the hall. I was drying the same plate. And I'd listened to her feet on the stairs. I'd listened all the way up. She was taking them slowly because there wasn't any hurry. You'd hear one foot and then you'd hear the next.
 
-The big one was still out there. I could see the top of his head. The big one had started up again and he was going along.
+The big one was still out there. I could see the top of his head. He'd started up again and he was going along.
 
 He was doing her part too.
 

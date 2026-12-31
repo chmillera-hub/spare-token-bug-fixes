@@ -12,11 +12,11 @@
 
 It's from an old book about Santa Claus before he was anybody.
 
-He's just called Claus and he's by himself. Claus had been brought up in a forest by some very nice people who can't die and he'd gone out to live where the regular people are since that's what he was. So he'd built a house. Claus had got his wood in and his windows stopped up. And then it snowed and he'd got nothing to do.
+He's just called Claus and he's by himself. He'd been brought up in a forest by some very nice people who can't die and he'd gone out to live where the regular people are since that's what he was. So he'd built a house. Claus had got his wood in and his windows stopped up. And then it snowed and he'd got nothing to do.
 
 It's a long night when you've got it all done. You'll have had one. You've wiped off the counter twice. It's ten past seven.
 
-So he'd picked up a stick because it was lying there. Claus had started in to cut on it just to have something in his hands and he'd whistled some. And he'd looked over at his cat with her feet tucked up under her and he'd thought *I wonder if I could do that.* Claus did the ears. Claus had got the back of her where it goes up in a hump. It took him most of the evening.
+So he'd picked up a stick because it was lying there. Claus had started in to cut on it just to have something in his hands and he'd whistled some. And he'd looked over at his cat with her feet tucked up under her and he'd thought *I wonder if I could do that.* Claus did the ears. He'd got the back of her where it goes up in a hump. It took him most of the evening.
 
 When he'd got it done he set it down on the floor next to her. The cat had walked all the way around it because she'd wanted to see and she'd smelled it and then she went back and sat down.
 
@@ -32,15 +32,15 @@ It was the next night I think and it was blowing so that the whole house was tal
 
 Claus had heard something that wasn't wind.
 
-You know how you'll lie there. You'll say *It's nothing.* Claus had stood up. Claus had listened and the wind had banged on everything that it could find so that he wouldn't be sure and he'd waited for it to run out of breath. There it was. It was way out there and it was very small.
+You know how you'll lie there. You'll say *It's nothing.* Claus had stood up. He'd listened and the wind had banged on everything that it could find so that he wouldn't be sure and he'd waited for it to run out of breath. There it was. It was way out there and it was very small.
 
-Claus had put on his coat and he opened up the door and it blew his fire all over the floor. Claus had stood out there with the snow going in his eyes and he couldn't see his own hand and it didn't do it again. Nothing else made a sound. He'd turned around to go in.
+Claus had put on his coat and he opened up the door and it blew his fire all over the floor. He'd stood out there with the snow going in his eyes and he couldn't see his own hand and it didn't do it again. Nothing else made a sound. He'd turned around to go in.
 
 And he fell and that's all it was. Claus had tripped over a drift and he'd put down his hand to catch himself and it went in up to the elbow and there was something in there that wasn't snow.
 
 It was a boy named Weekum. Weekum had been going to his auntie's.
 
-Claus had got him inside and he got the frost rubbed off of him and he warmed up some milk. Claus had sat there in the chair with that child in his lap for hours until he'd gone to sleep. And you can tell how he felt because he didn't put him down.
+Claus had got him inside and he got the frost rubbed off of him and he warmed up some milk. He'd sat there in the chair with that child in his lap for hours until he'd gone to sleep. And you can tell how he felt because he didn't put him down.
 
 ## What the boy saw:
 
@@ -88,7 +88,7 @@ It'd have been just getting dark. He'd have stamped off his boots and he'd got t
 
 Claus was just as alone as he'd been on the first night. Nobody was expected because nobody lives out there. It had even started to snow.
 
-Claus had put a log on and he sat down and he'd felt around on the floor by his foot until he'd found another bit of wood. Claus had turned it over to see which way it ran.
+Claus had put a log on and he sat down and he'd felt around on the floor by his foot until he'd found another bit of wood. He'd turned it over to see which way it ran.
 
 It wasn't the same though. You couldn't have seen it through the window because it was in his neck. It'd look to you like a man by himself with a stick.
 

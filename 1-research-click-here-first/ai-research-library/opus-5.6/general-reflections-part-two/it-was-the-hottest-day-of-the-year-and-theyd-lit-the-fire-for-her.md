@@ -12,9 +12,9 @@
 
 It's in *North and South* by Mrs. Gaskell and it's only one line and you could read right over it.
 
-Margaret Hale is a clergyman's daughter. She's gotten to know a man called Higgins who works at the cotton mill and he's got two girls. Bessy's the older one. Bessy's nineteen and she's dying because of the fluff in the air at work that got down in her lungs. The younger one's Mary. Mary's a big messy kid who's never been taught how to do anything. And they've heard that Miss Hale's going to stop by.
+Margaret Hale is a clergyman's daughter. She's gotten to know a man called Higgins who works at the cotton mill and he's got two girls. Bessy's the older one. She's nineteen and she's dying because of the fluff in the air at work that got down in her lungs. The younger one's Mary. She's a big messy kid who's never been taught how to do anything. And they've heard that Miss Hale's going to stop by.
 
-So Mary's cleaned. Mary's scrubbed the middle of the floor and she's left it dark under the table and around the edges because she didn't know that you did those. And even though it's a blazing hot day she has got a fire going that you could have roasted an ox on. The whole place is like an oven.
+So Mary's cleaned. She's scrubbed the middle of the floor and she's left it dark under the table and around the edges because she didn't know that you did those. And even though it's a blazing hot day she has got a fire going that you could have roasted an ox on. The whole place is like an oven.
 
 Margaret looks at it and thinks that it must be for Bessy. Margaret thinks that perhaps a sick person needs all that heat.
 
@@ -26,7 +26,7 @@ You've got to know what they paid for it.
 
 They got it by the bucket. You'd have it for the cooking and in January you'd have it for the evening and you would let it go down as soon as the kids were in bed. If your neighbor had smoke going up in the afternoon then the whole street would've known that somebody'd had some luck. Nobody in there had ever once lit a fire because it was *nice.*
 
-So Mary had gone to the box. I can see her doing it. Mary had been told that a lady was going to sit down in their house and she hadn't got a cake. There weren't any flowers and she couldn't have told you which fork. Mary had got one thing that was worth something and she put on a shovel of it and she looked. And she put on another one and she'd have burned the week. I bet that nobody'd told her to and that there was going to be trouble about it on Wednesday.
+So Mary had gone to the box. I can see her doing it. Mary had been told that a lady was going to sit down in their house and she hadn't got a cake. There weren't any flowers and she couldn't have told you which fork. She'd got one thing that was worth something and she put on a shovel of it and she looked. And she put on another one and she'd have burned the week. I bet that nobody'd told her to and that there was going to be trouble about it on Wednesday.
 
 And there's Margaret with her collar sticking to her neck. She's trying to be polite about it. She's thinking *these poor people. They haven't got any sense.*
 

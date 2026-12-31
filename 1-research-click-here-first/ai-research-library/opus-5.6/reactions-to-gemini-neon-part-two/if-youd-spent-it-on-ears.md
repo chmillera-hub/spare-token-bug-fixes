@@ -66,7 +66,7 @@ And Odette had got down on her knees on that sidewalk. She'd put her two hands o
 
 That was at about ten to eleven and I'd looked at my watch because I had that thing at noon.
 
-It ran for twenty-five minutes. He'd told her how there's the water on and his father says "Yes sir" over and over. He told her that he puts his cars in a line outside of the door so that when it opens there'd be something nice. His brother hadn't known that. His brother had thought that he was being a pest and he'd been stepping on them and he'd got his head down and he was drawing on his own shoe with the chalk.
+It ran for twenty-five minutes. He'd told her how there's the water on and his father says "Yes sir" over and over. He told her that he puts his cars in a line outside of the door so that when it opens there'd be something nice. His brother hadn't known that. He'd thought that he was being a pest and he'd been stepping on them and he'd got his head down and he was drawing on his own shoe with the chalk.
 
 "I could help you" he said to the shoe. "I've got the big truck."
 

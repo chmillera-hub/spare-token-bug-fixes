@@ -32,7 +32,7 @@ But I'd got to thinking about *corners.*
 
 He worked in that house for over sixty years and he'd have got up before anybody and lit the fires. He'd carried that boy around on his shoulders and he knew where every spoon was. And in all of that time there was not one minute when it had entered anybody's head to say to him "Adam you'll always have a chair here."
 
-He *knew* it. Adam wasn't complaining and he'd looked at what was done with the old ones. Adam would have been about thirty and seen one of them sitting out by the ash heap with his mouth open and he'd gone back to his room and he'd got a bag and a string. He'd put a penny in it. And then he went and did what they told him for fifty years with that hanging against his chest.
+He *knew* it. Adam wasn't complaining and he'd looked at what was done with the old ones. He'd have been about thirty and seen one of them sitting out by the ash heap with his mouth open and he'd gone back to his room and he'd got a bag and a string. He'd put a penny in it. And then he went and did what they told him for fifty years with that hanging against his chest.
 
 You think what it'd weigh.
 

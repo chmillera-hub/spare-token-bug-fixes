@@ -12,7 +12,7 @@
 
 She's being let in.
 
-Dolores would tell you so if you asked her. She'd been in there for about two hours and she'd sat on the end of the bed with her coat on and her bag on her lap. Dolores had looked at the kettle. It's a nice room and it's yellow. Dolores had turned the lock from the inside and heard it go and she'd waited to feel better because everybody'd said that she would.
+Dolores would tell you so if you asked her. She'd been in there for about two hours and she'd sat on the end of the bed with her coat on and her bag on her lap. She'd looked at the kettle. It's a nice room and it's yellow. Dolores had turned the lock from the inside and heard it go and she'd waited to feel better because everybody'd said that she would.
 
 And she hadn't and she'd felt like a person who's sitting very quietly in somebody else's house.
 

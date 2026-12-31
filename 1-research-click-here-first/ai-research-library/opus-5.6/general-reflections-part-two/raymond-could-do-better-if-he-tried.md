@@ -66,7 +66,7 @@ Ray had gone gray and he'd known what it was from clear over there. I guess you'
 
 Nobody said anything for a while and there was a dog someplace. He'd got a face on him that Teo had never seen before because it was about ten years old. Ray looked like he was waiting to be told to go to the office.
 
-I don't think that Teo knew what he was going to do until he'd done it. Teo had felt around behind his ear and he'd got a pencil there. He'd put that old card up against the fence post and he had flattened it with his arm and he'd found the line down at the bottom that said *Parent or Guardian.* He wrote on it. It's forty years late and you can't hardly read it because he's got terrible writing.
+I don't think that Teo knew what he was going to do until he'd done it. He'd felt around behind his ear and he'd got a pencil there. He'd put that old card up against the fence post and he had flattened it with his arm and he'd found the line down at the bottom that said *Parent or Guardian.* He wrote on it. It's forty years late and you can't hardly read it because he's got terrible writing.
 
 *Teo* he'd put. *Somebody's home.*
 

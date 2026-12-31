@@ -12,7 +12,7 @@
 
 He's called Emmett and he's sixty-six and there isn't a thing there to sweep.
 
-You'd think that he was a bit simple if you didn't know. Emmett starts at the drainpipe and he goes along to the mailbox and he looks at it and he goes back. Emmett's got a cap on and he's got a cigarette that he doesn't light because he gave it up. Emmett's out there from half past eleven until they shut and they do get through a lot of brooms.
+You'd think that he was a bit simple if you didn't know. Emmett starts at the drainpipe and he goes along to the mailbox and he looks at it and he goes back. He's got a cap on and he's got a cigarette that he doesn't light because he gave it up. Emmett's out there from half past eleven until they shut and they do get through a lot of brooms.
 
 There's a kitchen in there and it's for anybody and there's no sign up to speak of. They'd *had* one. The sign said ALL WELCOME and it had got a heart on it and somebody'd meant it with all of her might. And Emmett had said when he'd been there for about a month "that's what's stopping them." He'd said that if you've got to stand on a sidewalk in the daylight and read that you're welcome then everybody who's going by can see what it is that you're reading.
 
@@ -36,7 +36,7 @@ The essay that this goes with says that the heaviest bit of the whole thing's th
 
 It's not that he talks to them and he doesn't say hello.
 
-Emmett had found out that hello's no good because then they've been *seen.* Emmett's got his back half to the road. He's just a man who's busy. If you walk by a man with a broom then you're not walking by a kitchen. You could've been going anywhere. And you could slow down a bit because there's something in the way.
+Emmett had found out that hello's no good because then they've been *seen.* He's got his back half to the road. He's just a man who's busy. If you walk by a man with a broom then you're not walking by a kitchen. You could've been going anywhere. And you could slow down a bit because there's something in the way.
 
 When they've gone by for the third time then he'll have got a problem. It's a different one each day since they'd talk otherwise. He can't get the lid off of something and he's got a trash can that wants the other end lifting. Emmett says it to the broom. "Well I'll be darned" he'll say. "That's never going to go."
 

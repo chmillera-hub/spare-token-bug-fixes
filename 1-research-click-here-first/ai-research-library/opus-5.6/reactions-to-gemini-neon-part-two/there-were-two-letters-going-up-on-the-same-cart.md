@@ -28,7 +28,7 @@ Winston goes by floors and he does four first and then he does five.
 
 The wheel sticks and it makes a noise like a duck. Everybody knows it because he won't let them oil it. People would generally look up and somebody'd say "here's Winston" and there'd be something said about the game. On four that morning they'd all looked up at it at once and nobody'd said anything. The people on four had heard. You always hear because it's in how people shut a door. It's like dogs before a storm.
 
-There was Priya and there was Big Steve and there was the fellow whose wife had just had twins. Winston had put them down one after another. Winston had thought that he ought to say something and he'd found that he was saying "good morning." He was saying it very quietly to each of them as if he was in church. Winston said it to Dolores who'd been there for longer than he had and she'd got her cardigan on the back of the chair and a picture of her cat. She'd looked at the window with her name in it.
+There was Priya and there was Big Steve and there was the fellow whose wife had just had twins. Winston had put them down one after another. He'd thought that he ought to say something and he'd found that he was saying "good morning." He was saying it very quietly to each of them as if he was in church. Winston said it to Dolores who'd been there for longer than he had and she'd got her cardigan on the back of the chair and a picture of her cat. She'd looked at the window with her name in it.
 
 "Is it that?" said Dolores.
 

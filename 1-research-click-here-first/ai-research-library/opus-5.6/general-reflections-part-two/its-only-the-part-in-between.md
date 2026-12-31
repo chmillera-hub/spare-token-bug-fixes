@@ -62,7 +62,7 @@ Mr. Oyelaran had looked at the boy and he'd taught that boy's sister. Mr. Oyelar
 
 "No. Go up and look at *one.*"
 
-Emmett had got up. Emmett's tall and he doesn't know what to do with it and he'd put his face up close to it like you'd look at a bug. They'd all got quiet because they wanted to see what he'd see.
+Emmett had got up. He's tall and he doesn't know what to do with it and he'd put his face up close to it like you'd look at a bug. They'd all got quiet because they wanted to see what he'd see.
 
 "It's a penny" said Emmett.
 
@@ -98,19 +98,19 @@ But nobody'd told him that there *was* anything. They'd told him that it was lik
 
 They'd all gone and you know how they go in June. It's like water out of a tub.
 
-Mr. Oyelaran was putting things in a box. Mr. Oyelaran had got a mug and he'd got a rock that somebody gave him in 1996. The balloon was on the desk still and it'd gone down some. Mr. Oyelaran would be by himself by Monday and he had been trying not to look at that. His wife had been gone for two years and he'd got a brother in Lagos who he hadn't called since Easter.
+Mr. Oyelaran was putting things in a box. He'd got a mug and he'd got a rock that somebody gave him in 1996. The balloon was on the desk still and it'd gone down some. Mr. Oyelaran would be by himself by Monday and he had been trying not to look at that. His wife had been gone for two years and he'd got a brother in Lagos who he hadn't called since Easter.
 
 He'd turned around because somebody was in the door.
 
 "Can I have some of the glue?" said Emmett.
 
-Emmett had got his hand shut on something and he'd walked up to the desk and he opened it and there were two pennies in it. Emmett had taken them off of there when nobody was looking and they'd still got the red on the back.
+Emmett had got his hand shut on something and he'd walked up to the desk and he opened it and there were two pennies in it. He'd taken them off of there when nobody was looking and they'd still got the red on the back.
 
 He put a good big drop on the one and he'd got his tongue between his teeth. Emmett set the other one down on it and he got it lined up so that you couldn't see where the edge was. And he pushed. He'd put his whole weight on it and he stood there leaning down on that desk with his thumb going white and neither of them said a word for about a minute.
 
 "How long do you have to hold it?" said Emmett.
 
-Mr. Oyelaran had the rock in his hand. Mr. Oyelaran was thinking of what it was the right time of day for in Lagos.
+Mr. Oyelaran had the rock in his hand. He was thinking of what it was the right time of day for in Lagos.
 
 "I don't know" he said. "Nobody's ever told me when to stop."
 

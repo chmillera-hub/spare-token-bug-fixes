@@ -44,7 +44,7 @@ And there's nobody for Huck.
 
 It says so and it says that he stood there and he didn't know what to do or where he could hide himself from so many eyes that weren't glad. Huck hadn't got anybody and his father's a drunk and he'd be under a boat someplace. If you go back you'll see that there wasn't a word in that whole sermon about him that you could pick out. They'd cried over three and there were two of them who'd been missed. Huck had been to his own funeral and he'd listened to the whole thing with his chin on the rail and he'd found out what he already knew.
 
-So he'd started to back up. Huck's good at that and he was just going to slide out by the wall. Huck would have been gone in about four seconds and I don't believe that there was one person in there who'd have been able to tell you afterward that he'd left.
+So he'd started to back up. Huck's good at that and he was just going to slide out by the wall. He'd have been gone in about four seconds and I don't believe that there was one person in there who'd have been able to tell you afterward that he'd left.
 
 And Tom grabs him.
 
@@ -58,7 +58,7 @@ I think it's just about the best thing that a kid ever said in a book because he
 
 And she does. She says "well *I'm* glad to see him. Poor motherless thing." The aunt goes at him and she hugs him and he can hardly stand it. It says that it was the only thing in the world that could've made him more uncomfortable than he was and I love that because I've been hugged like that. Huck would stand there like a post and he'd have his arms straight down. Huck wouldn't have known where you put them.
 
-The aunt would have walked right by and I don't hold it against her because she'd got her own one back from the dead. You'd have some trouble seeing over that. The aunt had got all of that love just running out on the floor and it hadn't entered her head that there was somebody standing next to it with an empty cup. Somebody had had to *say.*
+The aunt would have walked right by and I don't hold it against her because she'd got her own one back from the dead. You'd have some trouble seeing over that. She'd got all of that love just running out on the floor and it hadn't entered her head that there was somebody standing next to it with an empty cup. Somebody had had to *say.*
 
 I've been thinking that that's a job and you could do it. It wouldn't take any money or a degree. You'll be at the airport and there's a whole family there with a sign and balloons and they're all over some girl in a uniform and right in back of her there's another one with the same bag. She's looking at her phone and she's looking at it so *busily.* You'll be at graduation and you'll be at one of those meetings where they clap for people one at a time. You go down the row and you count.
 

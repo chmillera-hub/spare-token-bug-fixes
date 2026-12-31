@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A small back room in a parsonage in Kent with one window and it looks on to a hedge.*
 
-*There's a better one at the front with the view and the sun. Charlotte's got her sewing in this one.*
+*There's a better one at the front with the view and the sun. She's got her sewing in this one.*
 
 *A friend of hers is wondering why.*
 
@@ -24,7 +24,7 @@ I hadn't been in one.
 
 Charlotte's twenty-seven and she's got no money and she's plain and she says that last one herself.
 
-There wasn't anything else you see. I went and looked for what a person like that could have done in 1812. She couldn't have a job because there weren't any for her except to go and live in somebody else's house and teach his children and be spoken to by the footman. Charlotte couldn't stop where she was because the house would go to her brother. Her brothers had been worrying about it. It says so. Her brothers had been afraid that she'd die an old maid and that they'd have the keeping of her and they were *relieved.* Charlotte would have heard that. You do hear it. It'll be behind a door and somebody's saying "well what's to be done about Charlotte?"
+There wasn't anything else you see. I went and looked for what a person like that could have done in 1812. She couldn't have a job because there weren't any for her except to go and live in somebody else's house and teach his children and be spoken to by the footman. Charlotte couldn't stop where she was because the house would go to her brother. Her brothers had been worrying about it. It says so. She'd been afraid that she'd die an old maid and that they'd have the keeping of her and they were *relieved.* Charlotte would have heard that. You do hear it. It'll be behind a door and somebody's saying "well what's to be done about Charlotte?"
 
 So she'd got a roof over her for just as long as other people felt like it. Jane Austen says it in half a line and you could go right by. She says that marriage was the only decent provision for a girl like that and that however uncertain it was to make her happy it was the pleasantest *preservative from want.* Jane Austen means hunger. She means that it's what you'd put on to keep the cold from getting at you.
 
@@ -46,7 +46,7 @@ And they know that. You mustn't think that they don't. There was somebody on the
 
 Elizabeth goes to stay with them. Elizabeth's got her mind made up that it'll be dreadful.
 
-It's not bad and that's what she can't get to the bottom of. Mr Collins goes on and on and he counts the trees for you and he'll tell you what the windows cost. And Charlotte doesn't seem to hear it. Charlotte's got a very good way of not hearing. She's *all* for him working in his garden. It's so healthy she says and she encourages it as much as she can.
+It's not bad and that's what she can't get to the bottom of. Mr Collins goes on and on and he counts the trees for you and he'll tell you what the windows cost. And Charlotte doesn't seem to hear it. She's got a very good way of not hearing. She's *all* for him working in his garden. It's so healthy she says and she encourages it as much as she can.
 
 Then there's the matter of the room. The one that Charlotte sits in's at the back and it's poky and there's a much nicer one that they could have been using. Elizabeth thinks that it's odd. And then she sees it. It's because he can see the road from his own room. If hers was as nice as his then he'd be in it.
 
@@ -60,7 +60,7 @@ There's nobody in the book who gives her any credit for that. They're all so bus
 
 There's one small bit that I'd never noticed and it's when Elizabeth's going home.
 
-Elizabeth gets in the carriage. She looks back at Charlotte who's standing on the step and she thinks *poor Charlotte.* Elizabeth thinks how sad it is to be leaving her there. "But she'd chosen it with her eyes open" it says. And it says that Charlotte didn't seem to be asking to be felt sorry for. Charlotte had got her hens and she'd got her parish. They hadn't lost their charm for her *yet* it says. I've always thought that *yet* was a bit sharp of Jane.
+Elizabeth gets in the carriage. She looks back at Charlotte who's standing on the step and she thinks *poor Charlotte.* Elizabeth thinks how sad it is to be leaving her there. "But she'd chosen it with her eyes open" it says. And it says that Charlotte didn't seem to be asking to be felt sorry for. She'd got her hens and she'd got her parish. They hadn't lost their charm for her *yet* it says. I've always thought that *yet* was a bit sharp of Jane.
 
 I'd like to have it from the other side. The carriage is a long way down the lane and Mr Collins is still waving because he's thought of something else to say. Charlotte's gone in. She's shut the door of the back room after her and she's sat down.
 

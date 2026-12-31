@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A driveway on a street of small houses. There's a car up on four blocks with a tarp folded very square on its roof. It's a long low green thing and it's got no wheels.*
 
-*An old man's got a bucket. He's got a sponge. Alonzo's doing the door handle with a toothbrush.*
+*An old man's got a bucket. He's got a sponge. He's doing the door handle with a toothbrush.*
 
 *It isn't his car. It isn't his driveway.*
 
@@ -14,7 +14,7 @@ You'd have thought so too because there's nothing about it that makes sense unti
 
 He's called Alonzo Reed and he lives at number twelve. And the car's at number fourteen and it belongs to a fellow named Whit who I'd never seen. I'd asked about it. I'd said "Is he away?" to the lady across the road and she'd said "No he's in there." She'd nodded at a window with a sheet over it.
 
-So he was in there. And every Saturday at about ten this old man would walk across the grass with his bucket. Alonzo would do the roof first. He'd do the glass inside and out. Alonzo would get right down on his back on the cement and he'd do underneath of the fenders where nobody's going to look and there's no *wheel* there. He'd dry it with a proper cloth. Alonzo would say something to it now and then.
+So he was in there. And every Saturday at about ten this old man would walk across the grass with his bucket. Alonzo would do the roof first. He'd do the glass inside and out. He'd get right down on his back on the cement and he'd do underneath of the fenders where nobody's going to look and there's no *wheel* there. He'd dry it with a proper cloth. Alonzo would say something to it now and then.
 
 He'd be about an hour and a half and he'd fold up the tarp. And he'd go home. Nobody'd open up the door at fourteen and he'd never knock because he hadn't gone there for that.
 

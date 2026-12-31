@@ -50,7 +50,7 @@ It isn't that you've got to do anything and that's what I found out from being b
 
 I used to think that if somebody sang me something low then I ought to sing something back. I'd tell them about my own brother and I'd tell them what I'd do. I'd think of a man who had it worse. And they'd get smaller and smaller because I'd got my own noise going and a wall doesn't have a tune of its own.
 
-My aunt was the best room that I was ever in because she'd stay put. My aunt had left school at fourteen. You'd tell her a thing and she wouldn't say anything for a second and you could see it get to her. It'd hit. And then she'd give you your own last two words. "A lot" she'd have said and that's all. My aunt would say it just a shade lower than you had.
+My aunt was the best room that I was ever in because she'd stay put. She'd left school at fourteen. You'd tell her a thing and she wouldn't say anything for a second and you could see it get to her. It'd hit. And then she'd give you your own last two words. "A lot" she'd have said and that's all. My aunt would say it just a shade lower than you had.
 
 "A *lot*" you'd say and you'd hear it. You'd think "good grief it is as well." And you'd go on and it'd be bigger. You'd find that you'd got an entire bottom end that you'd never used. She'd be sitting there shelling peas. People used to walk out of that kitchen and stand about in the yard as though they'd been singing.
 

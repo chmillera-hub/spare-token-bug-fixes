@@ -12,7 +12,7 @@
 
 The thing was called *Unlocking Joy.* It was from nine until four.
 
-Bea had got there first. Bea had bowed and she'd sat down in the third row with her folder. And she looked back and there was the head of the whole division and he'd got on a suit that cost more than her car. He stopped in the door and he turned himself to the side and he sort of tucked in his chin and he bowed very low to a fern.
+Bea had got there first. She'd bowed and she'd sat down in the third row with her folder. And she looked back and there was the head of the whole division and he'd got on a suit that cost more than her car. He stopped in the door and he turned himself to the side and he sort of tucked in his chin and he bowed very low to a fern.
 
 Bea had looked around and nobody had seen it. They hadn't because they were all of them getting out their pens.
 
@@ -80,7 +80,7 @@ It was very quiet. The man was sawing something.
 
 And there was a noise. It was so small and it was like if somebody'd let a tiny bit of air out of a tire.
 
-A girl was sitting across from her. The girl couldn't have been more than nineteen and she'd got a ring in her nose and one of those boots on for a broken foot. The girl was looking straight down in her lap and she had her lips folded all the way in. And her shoulders were going.
+A girl was sitting across from her. The girl couldn't have been more than nineteen and she'd got a ring in her nose and one of those boots on for a broken foot. She was looking straight down in her lap and she had her lips folded all the way in. And her shoulders were going.
 
 Bea had looked up at the sign and she looked at the girl.
 

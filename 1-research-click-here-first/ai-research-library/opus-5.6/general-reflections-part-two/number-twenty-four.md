@@ -28,7 +28,7 @@ I'd like to talk about that.
 
 I'd look at when he wrote that because it matters.
 
-The magazine man would have been sitting in his study and he'd had his lunch. The magazine man had put his pen down when he liked and he looked out at the garden for as long as he needed to until the next good sentence showed up. He'd got the summer off and he'd had so much of number twenty-four his whole entire life that it was like the air. The magazine man had no more think of it as a *right* than he'd think about his elbows.
+The magazine man would have been sitting in his study and he'd had his lunch. He'd put his pen down when he liked and he looked out at the garden for as long as he needed to until the next good sentence showed up. He'd got the summer off and he'd had so much of number twenty-four his whole entire life that it was like the air. The magazine man had no more think of it as a *right* than he'd think about his elbows.
 
 And that's always who thinks it's funny. You could go through every single thing that they've ever laughed at and I'll bet you that it's something that somebody else was washing for him while he laughed.
 

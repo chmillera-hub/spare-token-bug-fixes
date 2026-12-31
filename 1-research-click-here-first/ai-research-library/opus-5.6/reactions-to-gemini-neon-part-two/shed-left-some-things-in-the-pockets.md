@@ -4,7 +4,7 @@
 
 *"It's too short on me" says Bettina. "It was always too short."*
 
-*It isn't. They both of them know that it isn't. Joanne's got her arms wrapped around herself in a jean jacket and it's nineteen degrees.*
+*It isn't. They both of them know that it isn't. She's got her arms wrapped around herself in a jean jacket and it's nineteen degrees.*
 
 ## How you give somebody a coat:
 
@@ -14,7 +14,7 @@ You can't say "You look cold" because then she'll have to say that she isn't. I'
 
 So Bettina had thought about it for a week. They're friends. The two of them pack boxes on the same line and they get their break at the same time. Bettina had seen that jacket. She'd seen Joanne say "Oh I run hot." Bettina knew that Joanne's husband had left and he took the car and that they'd had a fire sale's worth of bills behind him. She'd heard her cough.
 
-And she couldn't go to a store. You'd have to have a hundred and eighty dollars and she hasn't got it. And I've seen those. Those are made out of something like a trash bag with some fluff in it. A girl on the other side of the world gets eleven cents for sewing one up and they lock the doors on her. A building of them went down on top of a thousand of those girls in one morning. They'd *said* that there was a crack in it. The man had told them to go back in or they'd lose the month. The man had got a truck waiting. And that's what's hanging up in the window with a snowflake on it and it'll be in pieces by March.
+And she couldn't go to a store. You'd have to have a hundred and eighty dollars and she hasn't got it. And I've seen those. Those are made out of something like a trash bag with some fluff in it. A girl on the other side of the world gets eleven cents for sewing one up and they lock the doors on her. A building of them went down on top of a thousand of those girls in one morning. They'd *said* that there was a crack in it. The man had told them to go back in or they'd lose the month. He'd got a truck waiting. And that's what's hanging up in the window with a snowflake on it and it'll be in pieces by March.
 
 So it was going to have to be hers and it was a good one. It'd been her aunt's and it had a lining like the inside of a piano.
 

@@ -48,7 +48,7 @@ They ought to have a number for that and they'd have a lot of trouble with it be
 
 She'd done the Kowalskis' wedding in the back room for nothing because the hall fell through and she taught about eleven busboys to read off of the pie list. She'd told one girl "Honey you don't have to go home with him" and she'd kept that girl on a cot by the canned goods until the sister could get there with a car.
 
-And Bev was on with her for the first twenty. Bev had got a cough and she'd had to choose between that and a day's tips and you don't get a sick day off of two thirteen. She'd say that she'd go on Monday. The place was always shorthanded on a Monday. They'd shut the grill off for an hour for the service and the man from Dallas who owns it now had wanted to know who told them that they could.
+And Bev was on with her for the first twenty. She'd got a cough and she'd had to choose between that and a day's tips and you don't get a sick day off of two thirteen. She'd say that she'd go on Monday. The place was always shorthanded on a Monday. They'd shut the grill off for an hour for the service and the man from Dallas who owns it now had wanted to know who told them that they could.
 
 ## Back at the desk:
 

@@ -70,7 +70,7 @@ She could stand up and I don't think that people know what that'd be like becaus
 
 They tore ours down. It's houses now.
 
-But Boyd's got the clown. Boyd had got it off of a fellow at the dump and it's leaning up in the back of his garage behind the snow tires. The arm's loose. If you walk by it too fast then it swings down and gets you on the ear.
+But Boyd's got the clown. He'd got it off of a fellow at the dump and it's leaning up in the back of his garage behind the snow tires. The arm's loose. If you walk by it too fast then it swings down and gets you on the ear.
 
 Boyd had told me that he goes out there now and then and he's six foot two. He's on the card himself since his back went and he's got a letter on the refrigerator that he's scared to open because it's got the county's name up in the corner.
 

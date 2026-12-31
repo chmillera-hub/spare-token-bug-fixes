@@ -12,7 +12,7 @@
 
 It's his and it's a good one and it's been held shut with a stapler since his wife died.
 
-He's Walt and he can do anything. You could ask anybody. Walt had built the porch. He'd got a drill for each day of the week and he'd put in a whole bathroom for his brother over a weekend and there's a pump in the yard that he'd made out of something else. And there'd been a button off that coat since about the week after the funeral. Walt had got the button and he'd looked at it. Walt had got as far as buying a packet of needles and he'd sat there at the kitchen table under the lamp with his big hands and he could *not* get the thread to go in the hole.
+He's Walt and he can do anything. You could ask anybody. Walt had built the porch. He'd got a drill for each day of the week and he'd put in a whole bathroom for his brother over a weekend and there's a pump in the yard that he'd made out of something else. And there'd been a button off that coat since about the week after the funeral. Walt had got the button and he'd looked at it. He'd got as far as buying a packet of needles and he'd sat there at the kitchen table under the lamp with his big hands and he could *not* get the thread to go in the hole.
 
 Walt had never seen it done and that's what he couldn't get over. In forty-one years he'd have sat right across from her while she did about nine hundred buttons and he'd been looking at the television.
 

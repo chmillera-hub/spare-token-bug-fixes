@@ -16,7 +16,7 @@ You're supposed to put your name and that's all it's for. It's so that they'd kn
 
 *T. Oakes. 6 days. I had it blowing across a pan of ice my mother used to do that try it.*
 
-Lionel had only gone in there because he'd wanted to get cool for a minute. Lionel was fifty-nine and he'd got a room on the top floor in back with a window that somebody had painted shut in about 1970. It'd been ninety-eight for six days. He'd got so that he would wake up and not be sure where his arms were. He'd been sitting on the edge of the tub with his feet in it since four in the morning.
+Lionel had only gone in there because he'd wanted to get cool for a minute. He was fifty-nine and he'd got a room on the top floor in back with a window that somebody had painted shut in about 1970. It'd been ninety-eight for six days. He'd got so that he would wake up and not be sure where his arms were. He'd been sitting on the edge of the tub with his feet in it since four in the morning.
 
 "Take one" said the lady. She was going by with a mop. "Bring it back when you're cool."
 

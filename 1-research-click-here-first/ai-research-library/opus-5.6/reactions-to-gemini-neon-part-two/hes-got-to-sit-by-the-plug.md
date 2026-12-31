@@ -24,7 +24,7 @@ There's a company. It isn't the county. You'd think that it would be. The county
 
 He'd had a job. Micah was stocking at the hardware. It had gone off in the paint aisle and said "CALL YOUR OFFICER" to a lady with a roller and that had been about the end of that.
 
-So you see how it works. He can't work because of it and he's got to pay for it. If he doesn't pay for it then he's broken the rule and they'd put him in. So it was going on for seven months. His mother was behind on the lights. His mother was cleaning a second place at night and what she was cleaning it for was a box that'd holler at her son.
+So you see how it works. He can't work because of it and he's got to pay for it. If he doesn't pay for it then he's broken the rule and they'd put him in. So it was going on for seven months. His mother was behind on the lights. She was cleaning a second place at night and what she was cleaning it for was a box that'd holler at her son.
 
 "They told me that it was so I could be with my family" said Micah to me. He'd said it down at his knees. "I don't hardly see her."
 
@@ -70,7 +70,7 @@ The old man had sat down. It takes him a while. Mr. Easterly had got his plug ou
 
 Somebody had laughed and it'd got out by accident. And you could feel the whole room let go of whatever it'd been holding on to. The lady had set her purse back down on the floor and she'd set it down so you could hear it.
 
-Reverend Tull hadn't said anything. Reverend Tull had looked at his notes and he looked at the back of the church and he's a careful sort of a man and he's got a building fund. Then he'd picked up his chair and it's the big one with the red seat. He'd got it by the arms and he was bringing it down off of there one step at a time and it was banging on every one of them. Reverend Tull walked it clear up the length of that new carpet.
+Reverend Tull hadn't said anything. He'd looked at his notes and he looked at the back of the church and he's a careful sort of a man and he's got a building fund. Then he'd picked up his chair and it's the big one with the red seat. He'd got it by the arms and he was bringing it down off of there one step at a time and it was banging on every one of them. Reverend Tull walked it clear up the length of that new carpet.
 
 He'd put it down in the aisle by the last pew and he was all out of breath.
 

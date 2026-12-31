@@ -68,7 +68,7 @@ It's a nice desk and it's glass. It'd got to where he couldn't see his keyboard.
 
 By about four hundred he'd stopped saying anything and he was only looking. You can't look at that many people one after another and have it stay a number. There was a man with a brace on and there was somebody's *grandmother.* They'd all of them got the same gray under their eyes.
 
-It was Kiki who was last. Kiki had got hers held tight and she'd stood there on his carpet and you could see her thinking about it.
+It was Kiki who was last. She'd got hers held tight and she'd stood there on his carpet and you could see her thinking about it.
 
 "I'm going to keep mine" she said. "It isn't your stone's fault because all that it knows how to do is be heavy."
 

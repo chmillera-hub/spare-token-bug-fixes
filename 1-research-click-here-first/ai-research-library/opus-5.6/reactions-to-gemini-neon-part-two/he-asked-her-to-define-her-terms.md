@@ -22,7 +22,7 @@ Nobody was mean and I was there so I can tell you what I saw.
 
 Colin looked at the salt and their mother had got up to see about the rolls and there weren't any more rolls. Prue had started in to say something and shut her mouth because she'd reached for it and there wasn't one. She's got an answer for everything and you could see her go down the whole shelf.
 
-And Arthur had put his fingers together and he does that. Arthur had leaned back and his face had gone very kind and very far off.
+And Arthur had put his fingers together and he does that. He'd leaned back and his face had gone very kind and very far off.
 
 "When you say *lonely*" said Arthur. "What do you mean by it exactly?"
 

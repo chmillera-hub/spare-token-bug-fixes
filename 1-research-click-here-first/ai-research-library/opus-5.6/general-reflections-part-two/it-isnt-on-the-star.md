@@ -84,7 +84,7 @@ But he'd told her that there were three things and he'd counted them off on his 
 
 There was a woman two places back with a pair of field glasses around her neck that she'd got at a yard sale and she'd held them out.
 
-Pilar had put them up and they were about as big as her whole head. Pilar had hunted around for it and then she'd stopped.
+Pilar had put them up and they were about as big as her whole head. She'd hunted around for it and then she'd stopped.
 
 It was quiet and you could hear somebody's boots.
 

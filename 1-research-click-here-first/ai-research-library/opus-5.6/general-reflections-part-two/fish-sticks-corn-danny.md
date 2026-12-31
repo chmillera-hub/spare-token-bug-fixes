@@ -4,7 +4,7 @@
 
 *Three hundred of them have gone out already in the backpacks.*
 
-*A boy named Cooper's reading it out loud. Cooper's in second grade.*
+*A boy named Cooper's reading it out loud. He's in second grade.*
 
 *"Thursday" he reads. "Fish sticks. Corn. Danny. Milk."*
 
@@ -72,7 +72,7 @@ Mrs. Pruett hadn't sent out any slip and the principal had told her not to. "You
 
 So it got to be Thursday and it was twenty to twelve. She'd got her net on straight and she'd got her spoon and she'd made up her mind that she'd look at the trays and not up. You could hear them out in the hall and they sound like a river.
 
-It was Cooper in the front. Cooper had slid his tray along and he had fish sticks and he had corn.
+It was Cooper in the front. He'd slid his tray along and he had fish sticks and he had corn.
 
 Cooper had stopped there and he was holding up the entire second grade.
 

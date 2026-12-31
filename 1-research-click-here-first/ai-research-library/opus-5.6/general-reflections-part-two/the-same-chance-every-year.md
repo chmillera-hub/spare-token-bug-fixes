@@ -8,7 +8,7 @@
 
 *"Dine with me and my wife tomorrow!"*
 
-*He'd asked him that last year. Fred had asked him the year before. Fred's going to get told the same thing.*
+*He'd asked him that last year. He'd asked him the year before. He's going to get told the same thing.*
 
 *He's known that since he put his hand on the knob.*
 
@@ -16,7 +16,7 @@
 
 Everybody that you ask can tell you about the three ghosts and hardly anyone can tell you the nephew's name.
 
-It's Fred. Fred's the son of Scrooge's little sister and she's dead. So that's all the family there is. He hasn't got a lot of money because he'd married for love and his uncle thinks that it's the only thing sillier than Christmas. So once a year he walks over there in the fog and he gets five *good afternoons* in a row thrown at him like a man throwing out his bathwater. He asks him why. "I want nothing from you" he says. "I ask nothing of you. Why can't you and I be friends?"
+It's Fred. He's the son of Scrooge's little sister and she's dead. So that's all the family there is. He hasn't got a lot of money because he'd married for love and his uncle thinks that it's the only thing sillier than Christmas. So once a year he walks over there in the fog and he gets five *good afternoons* in a row thrown at him like a man throwing out his bathwater. He asks him why. "I want nothing from you" he says. "I ask nothing of you. Why can't you and I be friends?"
 
 "Good afternoon."
 

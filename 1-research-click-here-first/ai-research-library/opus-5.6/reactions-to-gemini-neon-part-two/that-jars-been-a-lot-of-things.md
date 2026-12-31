@@ -64,7 +64,7 @@ Nadine held it out and the girl had to put her sack down to get her arms around 
 
 "It holds twenty" Nadine told her. "It doesn't leak. You can put your own on. You just put it over the top."
 
-The girl had her chin on the lid. The girl was looking down through the glass sideways and her lips were moving. She'd got to the bottom.
+The girl had her chin on the lid. She was looking down through the glass sideways and her lips were moving. She'd got to the bottom.
 
 "It says 'Got there'" said the girl.
 

@@ -14,9 +14,9 @@
 
 He'd have sooner that she'd asked him to take off his pants.
 
-Vernon had told them all years ago. He'd done it at that same table when he was twenty-two and he'd just read a book. Vernon had stood up and he'd told them that there wasn't anybody up there and that it was all made up to keep poor people quiet. His aunt had cried in the pantry. And his Uncle Harlan had gone right on buttering. "Well" he'd said "pass him the yams any way."
+Vernon had told them all years ago. He'd done it at that same table when he was twenty-two and he'd just read a book. He'd stood up and he'd told them that there wasn't anybody up there and that it was all made up to keep poor people quiet. His aunt had cried in the pantry. And his Uncle Harlan had gone right on buttering. "Well" he'd said "pass him the yams any way."
 
-So it was *known.* It'd been known for thirty-four years. When it was time for the grace then they'd all put their heads down and Vernon would look at the salt. And Harlan would do it in that big slow voice like a tractor. Harlan would peek at Vernon in the middle of it with the one eye. He'd *wink.*
+So it was *known.* It'd been known for thirty-four years. When it was time for the grace then they'd all put their heads down and Vernon would look at the salt. And Harlan would do it in that big slow voice like a tractor. He'd peek at Vernon in the middle of it with the one eye. He'd *wink.*
 
 And they'd buried Harlan on the eleventh of October so that's whose chair it was.
 

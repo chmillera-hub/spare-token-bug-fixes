@@ -56,7 +56,7 @@ By four in the morning I couldn't feel my hand. I'd eaten a rose off of that cak
 
 And there was a knock and I about went through the ceiling.
 
-The girl from down the hall was out there. The girl had got her shoes off and she'd been crying and she was looking at the stacks. She'd picked one up before I could stop her and she stood there and she read it.
+The girl from down the hall was out there. She'd got her shoes off and she'd been crying and she was looking at the stacks. She'd picked one up before I could stop her and she stood there and she read it.
 
 I thought *well Peg that's that.*
 
@@ -70,7 +70,7 @@ You could see them down there at the doors. They'd put their card up to the thin
 
 And there were the guards with the envelopes. They'd open it and you'd see the shoulders go. And then they'd turn it over because there was something on the back.
 
-I saw Otis and I'd done his myself. Otis had stood off by the bicycle rack with the rain running off of his hat and he read it for a long time. I don't think I ought to say what I put. Otis folded it up and he put it in his inside pocket. And he looked up at the second floor.
+I saw Otis and I'd done his myself. He'd stood off by the bicycle rack with the rain running off of his hat and he read it for a long time. I don't think I ought to say what I put. Otis folded it up and he put it in his inside pocket. And he looked up at the second floor.
 
 Otis has got a wave that he does. It's just the two fingers.
 

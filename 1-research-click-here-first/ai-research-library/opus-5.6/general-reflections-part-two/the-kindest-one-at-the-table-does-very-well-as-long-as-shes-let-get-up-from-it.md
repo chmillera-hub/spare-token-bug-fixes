@@ -60,7 +60,7 @@ There was one more that they tried and they'd let everybody see what a person ha
 
 It was the old fellow by the window who'd noticed. The old fellow had got up to stretch his back.
 
-He'd tried the handle. "It's stuck" he said. The old fellow has got big hands and he'd had a look at it and he looked at who was sitting nearest to the key and he hadn't said anything about that. The old fellow had got out a little screwdriver that he uses for his glasses.
+He'd tried the handle. "It's stuck" he said. The old fellow has got big hands and he'd had a look at it and he looked at who was sitting nearest to the key and he hadn't said anything about that. He'd got out a little screwdriver that he uses for his glasses.
 
 You never heard such a small noise.
 

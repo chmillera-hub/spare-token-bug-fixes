@@ -44,7 +44,7 @@ The headmaster walks in. *A beggar?* he says. What's this?
 
 This is what I read it for.
 
-David's standing right there next to Mr. Mell. David's gone red all the way up and he knows where that got out. It could only have got out of one place in the world and it's *him.*
+David's standing right there next to Mr. Mell. He's gone red all the way up and he knows where that got out. It could only have got out of one place in the world and it's *him.*
 
 And Mr. Mell knows. Mr. Mell would have known it that second and he'd only ever taken the one kid home.
 

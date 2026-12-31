@@ -36,11 +36,11 @@ And then there's the loose ones. *What was America in 1492* he says *but a loose
 
 I'd read that and I was all right until I got to the park.
 
-There's a man there named Vernon. Vernon's got a green sleeping bag and a crate and a tarp and he keeps it very neat. Vernon had got a picture of his mother in a sandwich bag. And he'd gone to use the bathroom at the library because it's the only one. It was eleven minutes. Vernon had put a brick on top so that it wouldn't blow.
+There's a man there named Vernon. Vernon's got a green sleeping bag and a crate and a tarp and he keeps it very neat. He'd got a picture of his mother in a sandwich bag. And he'd gone to use the bathroom at the library because it's the only one. It was eleven minutes. Vernon had put a brick on top so that it wouldn't blow.
 
 There was a truck and there were two men in vests with a claw on a stick and a third one with a pad.
 
-"That's mine" said Vernon. Vernon was running.
+"That's mine" said Vernon. He was running.
 
 "There wasn't anybody with it" said the man with the pad. The man with the pad wasn't being ugly and he showed him. *Unattended* it said. The man with the pad had got it down to the minute. "If you leave it then it's abandoned property."
 
@@ -84,7 +84,7 @@ There was a fellow with a dog. He'd thought it over and he'd gone around to the 
 
 "I guess I'm with her" I said.
 
-Vernon had stopped running. Vernon was standing there with his chest going and his hands were still wet.
+Vernon had stopped running. He was standing there with his chest going and his hands were still wet.
 
 It doesn't say in the book what you do if there's nine people who've got hold of it and not one of them wants it. I don't believe that anybody'd ever thought of it. The man with the pad was going down his pad with his pencil and he was looking for a box.
 

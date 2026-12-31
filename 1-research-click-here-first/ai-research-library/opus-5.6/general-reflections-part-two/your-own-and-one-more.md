@@ -52,7 +52,7 @@ You couldn't tell that girl she's no good. You could tell her all day and she'd 
 
 I don't say that it was easy on her. There'd be two of them awake and never at the same time. She'd have been so tired that she couldn't have told you what day it was. But it's a different kind of tired because it's got somebody on the other end of it. She'd been tired out on the street too and that kind just goes down in the ground.
 
-I've known people who went through a program. I went to one with somebody. They had a room with a circle of chairs and it was a very nice young man and he told them that they were *worth it.* He told them every Monday. So they'd look at their shoes. And there was one old bird named Clete who ran the coffee. Clete had been in there himself and he'd got about nineteen days. A boy had walked in all gray and shaking and he'd got no place to put his hands. Clete looked at him. "Can you count?" he said. "I need somebody to count out these cups."
+I've known people who went through a program. I went to one with somebody. They had a room with a circle of chairs and it was a very nice young man and he told them that they were *worth it.* He told them every Monday. So they'd look at their shoes. And there was one old bird named Clete who ran the coffee. He'd been in there himself and he'd got about nineteen days. A boy had walked in all gray and shaking and he'd got no place to put his hands. Clete looked at him. "Can you count?" he said. "I need somebody to count out these cups."
 
 So that boy counted the cups. You never saw such care. He's got a truck now.
 

@@ -24,7 +24,7 @@ Nana had looked at it from the porch and she'd got both of her hands on her cane
 
 It'd been since a year ago May.
 
-I'd never thought about that before I heard it. They'd bring her peaches. Somebody had run in and get them for her and they'd be nice ones. But you know how it is when you've got to eat what somebody else had picked. Nana used to be a terror in that store and she'd go down the row with her thumb. Nana would smell the end of a cantaloupe and she'd look the man right in the eye and she'd put it down and she knew everybody. It would take her two hours to get a quart of milk because she'd have to hear about their feet.
+I'd never thought about that before I heard it. They'd bring her peaches. Somebody had run in and get them for her and they'd be nice ones. But you know how it is when you've got to eat what somebody else had picked. Nana used to be a terror in that store and she'd go down the row with her thumb. She'd smell the end of a cantaloupe and she'd look the man right in the eye and she'd put it down and she knew everybody. It would take her two hours to get a quart of milk because she'd have to hear about their feet.
 
 And then her hip went and they'd took the bus off and it got so that her whole world was the front room. She'd got the television and people were so good to her. They'd leave it on the step.
 
@@ -50,7 +50,7 @@ Nana went down through the produce like the Queen of Sheba. She'd got her cane o
 
 "I thought so too" said Nana. "How're your feet?"
 
-It took two hours and they'd got eleven people around that trailer at one time. Keisha was sitting on a crate of oranges with her head in her hand. Keisha had got to be at work at four. And she'd looked up at that old woman with a peach in either hand and her hat on crooked and she was telling a man of sixty that he'd always been a liar. She'd got color in her and she looked about fifty.
+It took two hours and they'd got eleven people around that trailer at one time. Keisha was sitting on a crate of oranges with her head in her hand. She'd got to be at work at four. And she'd looked up at that old woman with a peach in either hand and her hat on crooked and she was telling a man of sixty that he'd always been a liar. She'd got color in her and she looked about fifty.
 
 And that's when Keisha had started thinking about the hill.
 

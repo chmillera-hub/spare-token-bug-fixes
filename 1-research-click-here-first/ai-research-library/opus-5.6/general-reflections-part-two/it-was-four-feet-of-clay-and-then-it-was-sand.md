@@ -24,7 +24,7 @@ It was his idea. I want you to know that because he'd wanted to call it off by a
 
 It's sod. You've got to cut that and roll it so that you can put it back.
 
-Emil had got down through the roots by seven. Emil's fifty-five years old and he sells insurance and he'd got blisters up by the time that the sun was over the barn and he had wrapped his tie around the one hand. Emil was talking the entire time. I know because I'm his neighbor and I was on my way over with a thermos and I heard him before I'd got to the fence.
+Emil had got down through the roots by seven. He's fifty-five years old and he sells insurance and he'd got blisters up by the time that the sun was over the barn and he had wrapped his tie around the one hand. Emil was talking the entire time. I know because I'm his neighbor and I was on my way over with a thermos and I heard him before I'd got to the fence.
 
 "You never said it was *good*" he was saying to the hole. *Chuck.* "You'd say 'That'll hold water.'" *Chuck.* "I sold more policies than any man in the state and you'd asked me what it *was.*"
 
@@ -66,7 +66,7 @@ Then they took that off of people and they gave it a price. I don't think that t
 
 They'd got to it about noon and it was at four feet. You could hear it change.
 
-The sand was white and it was as fine as sugar. Emil was down there and he'd got to where you could only see the top of his head. Emil had quit talking a good while back. He'd got the bottom of it and he'd put down the shovel and he was going along it on his knees with his hand laid flat. He'd stop and he'd scrape a bit off of the one end with the side of his palm and then he'd go along it again.
+The sand was white and it was as fine as sugar. Emil was down there and he'd got to where you could only see the top of his head. He'd quit talking a good while back. He'd got the bottom of it and he'd put down the shovel and he was going along it on his knees with his hand laid flat. He'd stop and he'd scrape a bit off of the one end with the side of his palm and then he'd go along it again.
 
 "It's got to have a fall to it" he'd said to nobody. "About a half an inch. So it won't sit."
 

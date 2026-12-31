@@ -40,7 +40,7 @@ And here's what else had got her.
 
 Nine people were in that room. Winifred had sat there with them for an hour and ten minutes and there was a big fellow with a cap in his hands who'd let her have the chair by the window. A girl with a book hadn't turned over a page. They'd all said hello with their eyes and gone back to looking at the fish.
 
-She'd got to walk out through there with her folder and her face was all lit up. Winifred couldn't get it to go down. Winifred had put her hand up over it. And the man with the cap had looked up at her and he'd *seen.* She'd thought that he was going to hate her and she would have. She'd have thought *well why should it be you?*
+She'd got to walk out through there with her folder and her face was all lit up. Winifred couldn't get it to go down. She'd put her hand up over it. And the man with the cap had looked up at her and he'd *seen.* She'd thought that he was going to hate her and she would have. She'd have thought *well why should it be you?*
 
 He'd winked at her.
 
@@ -68,7 +68,7 @@ Abel didn't say congratulations. He'd thought about it and he said that it'd hav
 
 "Gerald."
 
-And that's what had done it. Winifred had got as far as the G and her whole face had gone. And I won't say that it was a pretty cry. Winifred had cried it all out in front of the brick building at a quarter past two with people stepping over her purse. She was crying for the dishes and the songs. It was for that poor other woman who'd worked so late every night getting it all ready and nobody was going to need it. Somebody ought to tell her. Somebody ought to say to her that it was beautiful work and she could go home.
+And that's what had done it. Winifred had got as far as the G and her whole face had gone. And I won't say that it was a pretty cry. She'd cried it all out in front of the brick building at a quarter past two with people stepping over her purse. She was crying for the dishes and the songs. It was for that poor other woman who'd worked so late every night getting it all ready and nobody was going to need it. Somebody ought to tell her. Somebody ought to say to her that it was beautiful work and she could go home.
 
 Abel had peeled an orange and it's what he'd got and he'd given her half of it and she sat there with the juice running down her good coat.
 
@@ -78,13 +78,13 @@ Abel had peeled an orange and it's what he'd got and he'd given her half of it a
 
 They'd got so that they were laughing some and he was telling her about his hip.
 
-Winifred had got her lipstick back. Winifred was looking at her own hands as if somebody'd just handed them to her. Winifred was turning them over. It was cold out and there was a smell of rain and a truck and she was breathing it in like it was a bakery.
+Winifred had got her lipstick back. She was looking at her own hands as if somebody'd just handed them to her. Winifred was turning them over. It was cold out and there was a smell of rain and a truck and she was breathing it in like it was a bakery.
 
 "I'm going to wreck it you know" she'd said to him. "I'll be mad about the parking by Thursday."
 
 "I hope so" said Abel.
 
-The door of the building had opened up in back of them and you could feel the warm air from it on your neck. It was the big fellow with the cap and he'd got it on his head now. The big fellow had got a folder and he was only standing on the top step with it. The big fellow was looking out over the street like he couldn't think of which way it was that he'd got there.
+The door of the building had opened up in back of them and you could feel the warm air from it on your neck. It was the big fellow with the cap and he'd got it on his head now. The big fellow had got a folder and he was only standing on the top step with it. He was looking out over the street like he couldn't think of which way it was that he'd got there.
 
 You couldn't tell. Abel's told me that he'd looked and looked and you couldn't tell from his face which one it was.
 

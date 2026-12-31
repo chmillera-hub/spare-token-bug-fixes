@@ -20,7 +20,7 @@ It's easy because if your number's even then you cut it in half. If it's odd the
 
 So that's three. And three's odd so that's ten. And ten's five and five's sixteen. And then you're on a slide because sixteen's eight and eight's four and four's two and two's one.
 
-"Home" said Simone. Simone had put a circle around it. "It *always* goes home. You can't pick one that doesn't."
+"Home" said Simone. She'd put a circle around it. "It *always* goes home. You can't pick one that doesn't."
 
 "Who says so?"
 
@@ -66,7 +66,7 @@ It was over nine thousand and it was nine thousand two hundred and thirty-two. A
 
 Simone had said it very low and she wasn't talking about any number.
 
-And I'll tell you what my friend Mrs. Fontaine did because she told me about it. Mrs. Fontaine had wanted to say "Oh honey it's all going to be fine." Mrs. Fontaine had had her mouth open and that's what you say. And she'd looked at how that girl's shoulders were and she thought "She's had that from everybody." She's had it in a bright voice every Sunday.
+And I'll tell you what my friend Mrs. Fontaine did because she told me about it. Mrs. Fontaine had wanted to say "Oh honey it's all going to be fine." She'd had her mouth open and that's what you say. And she'd looked at how that girl's shoulders were and she thought "She's had that from everybody." She's had it in a bright voice every Sunday.
 
 And she doesn't know if it'll be fine. Mrs. Fontaine's seventy-six and she'd had a brother who she'd never seen again.
 
@@ -86,7 +86,7 @@ Some fellows would have quit on twenty-seven because it's a lot of paper and I k
 
 They'd be wrong because you'd only have to have stayed on the porch.
 
-"It's even" said Simone. Simone had wiped her nose. "It's four thousand six hundred and sixteen."
+"It's even" said Simone. She'd wiped her nose. "It's four thousand six hundred and sixteen."
 
 "And then?"
 

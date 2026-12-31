@@ -22,7 +22,7 @@ If nobody'd spoken to her then she could've gone home and been angry. But they'd
 
 It's a ham.
 
-It was six years ago and somebody had given them a ham for the Christmas supper and it was about the size of a small child. The people at the table had got nowhere to keep it so it had been in the back of Phil's car with the seat belt on. Phil had got pulled over. And the officer'd put his flashlight in at the back window and said "who's this?" and Phil who's never told a joke in his life had said "Gerald."
+It was six years ago and somebody had given them a ham for the Christmas supper and it was about the size of a small child. The people at the table had got nowhere to keep it so it had been in the back of Phil's car with the seat belt on. He'd got pulled over. And the officer'd put his flashlight in at the back window and said "who's this?" and Phil who's never told a joke in his life had said "Gerald."
 
 You had to be there.
 
@@ -92,7 +92,7 @@ They were at the same table and there was a man there whom I'd never seen before
 
 "GERALD!" they went.
 
-Noor was next to him. Noor was crying with laughing and she'd got hold of the big woman's arm. And she'd wiped her eyes and she'd turned around to him to pass the rolls and she'd stopped.
+Noor was next to him. She was crying with laughing and she'd got hold of the big woman's arm. And she'd wiped her eyes and she'd turned around to him to pass the rolls and she'd stopped.
 
 Noor was looking at his plate.
 

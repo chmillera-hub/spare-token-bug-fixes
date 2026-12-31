@@ -18,7 +18,7 @@ Bill's a lizard and he's in *Alice in Wonderland* for about two pages.
 
 You'd remember the cat and you'd remember the fellow with the hat. But I'd read it to a little girl last week and I got to the part with the ladders and I'd had to stop because I knew him. I've worked with him and I *was* him from about 1983 until my back went.
 
-Bill's got the other ladder. Bill's to fetch it here. Somebody drops a slate and there's an awful crash. "Now who did that?" says a voice. "It was Bill I fancy." You never find out if he did. Then Bill's got to catch hold of the rope and then it's the chimney. "The master says that you're to go down the chimney" they tell him because there's always a master and he's always said.
+Bill's got the other ladder. He's to fetch it here. Somebody drops a slate and there's an awful crash. "Now who did that?" says a voice. "It was Bill I fancy." You never find out if he did. Then Bill's got to catch hold of the rope and then it's the chimney. "The master says that you're to go down the chimney" they tell him because there's always a master and he's always said.
 
 Alice can hear all of it from inside and she says that they seem to put everything on Bill. She wouldn't be in his place for a good deal and I'd liked her so much for that. And she stuck her foot up the flue and waited until he was good and close and she kicked him over the hedge.
 

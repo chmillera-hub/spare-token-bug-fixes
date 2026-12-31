@@ -12,7 +12,7 @@
 
 She'd quit in the March of the eighth grade in 1961 and nobody'd ever asked her to finish.
 
-It was cotton. It was her mother's back and there were six behind her. Verlene had put down her book on the desk on a Friday and she'd thought that she'd be there on the Monday. And she'd never told a soul. Her husband had thought that she'd lost her glasses for forty years. Verlene would sit at the kitchen table with a letter from the bank and she'd say "What do *you* make of that?" She'd run a house and she'd raised five and she'd buried two people. Verlene had done the books for a church in her head. But there was a place in her where it was always three o'clock on that Friday.
+It was cotton. It was her mother's back and there were six behind her. Verlene had put down her book on the desk on a Friday and she'd thought that she'd be there on the Monday. And she'd never told a soul. Her husband had thought that she'd lost her glasses for forty years. Verlene would sit at the kitchen table with a letter from the bank and she'd say "What do *you* make of that?" She'd run a house and she'd raised five and she'd buried two people. She'd done the books for a church in her head. But there was a place in her where it was always three o'clock on that Friday.
 
 Her name's Verlene and she'd gone to the night class first. It was at the library and there was a very nice young man with a computer and it had said WELCOME BACK LEARNER. She'd be there by herself with a headset on and she'd got to the second week.
 

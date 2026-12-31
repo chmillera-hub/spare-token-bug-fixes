@@ -26,7 +26,7 @@ They'd gone by about nine of those and they were fighting about his mother.
 
 It's a brown one and it's nailed up on the rail. *TUCKER'S NOTCH* it says. *World Famous Echo.*
 
-The boy was ten. The boy had put his hands up to his mouth. "*Hey!*" he hollered.
+The boy was ten. He'd put his hands up to his mouth. "*Hey!*" he hollered.
 
 *Hey* it said. *Hey. Hey.*
 

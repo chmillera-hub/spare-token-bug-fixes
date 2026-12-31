@@ -36,7 +36,7 @@ There was a lunch program at my kids' school for the ones who'd run up a bill. A
 
 The senator was up on that stage before she was and he'd got his arm around her. "This is what the schools can do" he said and there was a flash going. "This is what I've always believed in." The senator had turned to her. "*May* I?" he said and he wanted to hold up her hand.
 
-Delia was thirteen and she had a look on her as though she'd just smelled it. Delia had studied that mold for a year and it was off of a cheese sandwich.
+Delia was thirteen and she had a look on her as though she'd just smelled it. She'd studied that mold for a year and it was off of a cheese sandwich.
 
 ## And when it's gone:
 
@@ -56,7 +56,7 @@ It never gets to be about the bread.
 
 There was a blacksmith in the boy's own house. He's Joe and he isn't clever.
 
-Joe used to give Pip gravy and it's all that he could think of. Pip's sister would be going at the boy at the Christmas dinner with Pumblechook helping her and everybody at the table having a good shake of the head. And Joe couldn't stop it because his wife was worse when he tried. He never was any good at stopping it and he'd just reach over with the spoon and he'd put some more gravy on Pip's plate. If it was a very bad night then there'd be about half a pint.
+Joe used to give Pip gravy and it's all that he could think of. He's sister would be going at the boy at the Christmas dinner with Pumblechook helping her and everybody at the table having a good shake of the head. And Joe couldn't stop it because his wife was worse when he tried. He never was any good at stopping it and he'd just reach over with the spoon and he'd put some more gravy on Pip's plate. If it was a very bad night then there'd be about half a pint.
 
 And when the boy got rich he'd been ashamed of Joe and he'd let him call him sir. And when Pip lost it all and he's lying in a rented bed out of his head with a fever and there's a big slow fellow there with a cup. Joe's been there for weeks and he paid off the debt too. Joe never said a word about it. Joe got up early one morning and he went on home so that he wouldn't be in the way and Pip only found out from the receipt.
 

@@ -54,7 +54,7 @@ He never does find out who it was.
 
 Then the door opens and it's a man whom he's never seen before and that is to say that he's seen him every day for years. It's a groom from the stable. "I used to look after your horse when you were king" he says. He'd been on his way to York and he'd stopped and he'd asked and asked until somebody gave him leave to go in. He hadn't got a plan and he hadn't got a file in a cake. "I wanted to look at your face" he says.
 
-And it's such a small visit. They talk about the horse. The new king had ridden him through London on the day of the coronation and the groom had stood in the crowd and it had hurt him to see that because he'd brushed that horse himself every morning. "How did he go?" says Richard. "As if he was too proud for the ground." Richard's quite put out with the horse. Richard had used to feed him bread from his own hand. Then he says that he's sorry and that it isn't the horse's fault.
+And it's such a small visit. They talk about the horse. The new king had ridden him through London on the day of the coronation and the groom had stood in the crowd and it had hurt him to see that because he'd brushed that horse himself every morning. "How did he go?" says Richard. "As if he was too proud for the ground." Richard's quite put out with the horse. He'd used to feed him bread from his own hand. Then he says that he's sorry and that it isn't the horse's fault.
 
 So there they are. There's bread and want and grief and there's one friend.
 

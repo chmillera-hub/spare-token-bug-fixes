@@ -46,7 +46,7 @@ The joke of it is that he won't have what he had.
 
 I'd not thought about that and then I did and I couldn't think of anything else.
 
-It's the middle of the day and it's dark and there's a bit of light in a ring around the edge. The well can hear them up there and it can hear the baby. The well's got four hundred gallons in it and there's more getting in every minute through the stones at the bottom and there's nowhere for it to *go.* He'd told it that he'd be there on Sunday. So it's got itself as cold as it can. The well's thinking about what he'd said about his father and there's a step up there and it isn't him.
+It's the middle of the day and it's dark and there's a bit of light in a ring around the edge. The well can hear them up there and it can hear the baby. He's got four hundred gallons in it and there's more getting in every minute through the stones at the bottom and there's nowhere for it to *go.* He'd told it that he'd be there on Sunday. So it's got itself as cold as it can. The well's thinking about what he'd said about his father and there's a step up there and it isn't him.
 
 The well had been told that it was special and that's a queer thing to be shut in a hole with. You'd think that it'd be a comfort. You'd go over it. *If he thinks that much of me then why's it dark?*
 

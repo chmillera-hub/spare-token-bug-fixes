@@ -16,7 +16,7 @@ Opal's eighty-eight and she'd got that house when she was a bride. It's been sli
 
 And the pictures had hung every which way because of that. She'd got her mother up there and a horse and she'd got all of the babies. The pictures had got about three or four degrees of a tilt on them and it was the same way every time. You'd stand in that hall and you'd feel like you were on a boat.
 
-It had bothered Everett since the first time that he saw it. Everett would lie in bed and think of it. Everett had thought "That poor old lady. Nobody ever does a thing for her."
+It had bothered Everett since the first time that he saw it. He'd lie in bed and think of it. Everett had thought "That poor old lady. Nobody ever does a thing for her."
 
 So he'd gone and got the level. Everett did it on a Saturday while she was down for her nap and he did all thirty. Everett would get the bubble right in between the two little lines and he'd stand back and it'd be *perfect.*
 
@@ -58,7 +58,7 @@ You're not crooked and you're hung plumb with what they gave you.
 
 He was just about in tears and he's a good boy.
 
-Everett had got up on the chair and he was going to put them all back but he couldn't tell how and you can't measure for that. Everett had got the pencil out and he was trying to work out an angle on the back of an envelope and it only made it worse. Everett did the horse and it looked drunk.
+Everett had got up on the chair and he was going to put them all back but he couldn't tell how and you can't measure for that. He'd got the pencil out and he was trying to work out an angle on the back of an envelope and it only made it worse. Everett did the horse and it looked drunk.
 
 "Let me" said Opal.
 

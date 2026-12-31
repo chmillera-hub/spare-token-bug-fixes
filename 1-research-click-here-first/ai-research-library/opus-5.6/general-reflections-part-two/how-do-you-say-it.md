@@ -18,7 +18,7 @@ Alvin did it like that the first time and he'd got a tie on and he'd get a name 
 
 Alvin won't tell me what he said and he's never told anybody.
 
-The girl had stopped and it was only for a second. The girl was in the middle of that stage in front of four thousand people and she'd looked over at him and she wasn't even mad. She'd got a look like when you've been waiting on a bus for a long time and it went by. And she'd kept on walking.
+The girl had stopped and it was only for a second. She was in the middle of that stage in front of four thousand people and she'd looked over at him and she wasn't even mad. She'd got a look like when you've been waiting on a bus for a long time and it went by. And she'd kept on walking.
 
 She'd got a whole row of people up in the back and you couldn't miss them because there were about fourteen of them and they'd got a sign. The family had all stood up to holler. And they'd stopped because they hadn't been sure that it was her.
 
@@ -42,7 +42,7 @@ You ought to hear it. He puts it on the speaker so that he can write and there'l
 
 "You want to know how to *say* it?" she'd say.
 
-And she says it. It's not like you'd say it to a man at a desk. She'd say it the way that you would holler it down the stairs. It'd go up in some place where he'd never have thought to go up. And he says it back. "No" she says. "No it's in the front of your mouth. It's like you've got a grape." And he'd do it over. Alvin's a big man with a mustache. Alvin's down there in a basement with his eyes shut going *Gba. Gba.*
+And she says it. It's not like you'd say it to a man at a desk. She'd say it the way that you would holler it down the stairs. It'd go up in some place where he'd never have thought to go up. And he says it back. "No" she says. "No it's in the front of your mouth. It's like you've got a grape." And he'd do it over. Alvin's a big man with a mustache. He's down there in a basement with his eyes shut going *Gba. Gba.*
 
 "*Yes*" she'd say. "Oh that's him. That's *him.*"
 

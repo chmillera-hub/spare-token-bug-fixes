@@ -1,6 +1,6 @@
 # He'd got his bag on his shoulder and his eyes were the wrong color
 
-**Emotional energy:** *The Mole's got to the front door with some bread and there's his friend on the step. The Rat's got a bag over his shoulder and a stick. The Rat's looking straight through the Mole at something behind him and there isn't anything behind him but a field.*
+**Emotional energy:** *The Mole's got to the front door with some bread and there's his friend on the step. The Rat's got a bag over his shoulder and a stick. He's looking straight through the Mole at something behind him and there isn't anything behind him but a field.*
 
 *"Where are you off to Ratty?"*
 
@@ -12,7 +12,7 @@
 
 It's in *The Wind in the Willows* and people forget about it because they're thinking of the Toad.
 
-You'd have put your money on the Rat. The Rat's got his river and he's got his boat and he's got the opinion that there's nothing half as much worth doing as messing about in them. The Rat had never been anywhere. He never wanted to be. And one afternoon at the end of the summer when all of the birds were packing up there'd been an old seafaring rat on the road with earrings on.
+You'd have put your money on the Rat. The Rat's got his river and he's got his boat and he's got the opinion that there's nothing half as much worth doing as messing about in them. He'd never been anywhere. He never wanted to be. And one afternoon at the end of the summer when all of the birds were packing up there'd been an old seafaring rat on the road with earrings on.
 
 He'd only wanted some lunch. But he'd talked and the old rat had told him about Constantinople and about the lamps on the water and the little shellfish. He'd told him how it's nothing but to bang the door shut behind you and the old rat said that you'd only be young the once. And then he'd got up and brushed off the crumbs and gone on down the white road.
 
@@ -30,9 +30,9 @@ I can see how he'd got to it. He'd never been so frightened and you've known som
 
 But it's what he did after that I wanted to talk about because I think that it's about the kindest page in the English language.
 
-The Rat had cried himself out and the Rat was sitting in the chair and he'd got no more in him than a wet sock. He'd tried to say what it was and he couldn't. How would you tell somebody about a voice that isn't there now? The Rat had just looked at the floor. The Rat had lost all of his interest in things.
+The Rat had cried himself out and the Rat was sitting in the chair and he'd got no more in him than a wet sock. He'd tried to say what it was and he couldn't. How would you tell somebody about a voice that isn't there now? The Rat had just looked at the floor. He'd lost all of his interest in things.
 
-And the Mole didn't say that it was silly. He didn't say "Well that's over." The Mole had started talking about apples. The Mole had talked about the wagons and the moon on the wheat and he'd got around to the winter and the fire. He'd done it sideways as if it didn't matter. Then he'd slipped out and he'd got a pencil and a few half sheets of paper and he'd put them down by the Rat's elbow.
+And the Mole didn't say that it was silly. He didn't say "Well that's over." The Mole had started talking about apples. He'd talked about the wagons and the moon on the wheat and he'd got around to the winter and the fire. He'd done it sideways as if it didn't matter. Then he'd slipped out and he'd got a pencil and a few half sheets of paper and he'd put them down by the Rat's elbow.
 
 "It's quite a long time since you did any poetry" said the Mole.
 

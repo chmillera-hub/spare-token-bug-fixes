@@ -68,7 +68,7 @@ She was called Bettina and she'd told them "Not me thanks" every time that it ha
 
 I'd stayed for the Sunday and I'd got a bus at three.
 
-Ottoline had got out there on the green with it on and she looked like something that'd been washed and hung out on a line. Ottoline was as pale as milk and her boys had got ahold of her skirt and she'd wrote a letter. It was in her pocket with a stamp on it.
+Ottoline had got out there on the green with it on and she looked like something that'd been washed and hung out on a line. She was as pale as milk and her boys had got ahold of her skirt and she'd wrote a letter. It was in her pocket with a stamp on it.
 
 It was meant to go to the baker and he'd got his neck all ready. And before that there was the end house because it goes by the houses.
 
@@ -76,7 +76,7 @@ So up they'd all gone and I'd gone along with them. It was blowing a bit. And th
 
 "Bettina?" she'd said. "It's yours if you'd like it."
 
-Bettina was up on her ladder and she'd got nails in her mouth. Bettina had looked at that scarf and she'd looked at the sky and I'd seen her chin go to say it. She's got it down so well that it hardly takes her any breath.
+Bettina was up on her ladder and she'd got nails in her mouth. She'd looked at that scarf and she'd looked at the sky and I'd seen her chin go to say it. She's got it down so well that it hardly takes her any breath.
 
 She'd took out the nails one at a time and she'd put them in her apron.
 
@@ -86,7 +86,7 @@ She'd took out the nails one at a time and she'd put them in her apron.
 
 "I'd thought that it was more of a cream" she said. "I can't see a thing from up here."
 
-And she'd got down and it'd took her a while. It's eleven rungs and she'd got her back to everyone the whole way and you could have heard a mouse. Bettina had got to the bottom. She'd wiped off her hands and she'd walked over to the gate. Bettina had only put one finger on it and she'd rubbed it.
+And she'd got down and it'd took her a while. It's eleven rungs and she'd got her back to everyone the whole way and you could have heard a mouse. Bettina had got to the bottom. She'd wiped off her hands and she'd walked over to the gate. She'd only put one finger on it and she'd rubbed it.
 
 "It's *warm*" said Bettina.
 

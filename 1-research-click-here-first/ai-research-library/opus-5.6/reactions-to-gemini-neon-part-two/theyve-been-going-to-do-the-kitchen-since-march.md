@@ -12,7 +12,7 @@ She'd got it on the icebox under a magnet and it'd been there since the winter.
 
 *Dear Resident* it said. The owners were going to do a *substantial remodel.* It'd be so big and so dusty that she couldn't be in it and she'd have to be out by the first of June. They were very sorry and they were going to take out the walls. It'd got a drawing on it of a nice young couple looking at a faucet.
 
-Mrs. Zielinski had been in 3B for thirty-one years. Mrs. Zielinski had got her husband out of that front room in a chair with four men. She'd raised two and she'd half raised everybody else's. And she paid seven hundred and twelve dollars because there's a law there that says that they can only put it up a little at a time. The girl across the hall had got in last year and she was paying twenty-nine hundred.
+Mrs. Zielinski had been in 3B for thirty-one years. She'd got her husband out of that front room in a chair with four men. She'd raised two and she'd half raised everybody else's. And she paid seven hundred and twelve dollars because there's a law there that says that they can only put it up a little at a time. The girl across the hall had got in last year and she was paying twenty-nine hundred.
 
 So they were going to do the kitchen.
 
@@ -36,7 +36,7 @@ He'd sat down and he'd thought that he would just sit down for a minute because 
 
 You can't turn it off. If you've done that for thirty years then you can't be in a room and not see how it's made.
 
-Abel was looking at her cupboards. Abel had got a bite of that thing in his mouth and he'd stopped chewing. They went right up to the ceiling and they were rock maple. Somebody'd built them in there by hand in about 1920 and he had cut every joint like it was for his mother and there wasn't a nail in it. You could've shut a sheet of paper in the door. One place by the stove was where the edge had been worn down in a kind of a dip and it was as smooth as a spoon.
+Abel was looking at her cupboards. He'd got a bite of that thing in his mouth and he'd stopped chewing. They went right up to the ceiling and they were rock maple. Somebody'd built them in there by hand in about 1920 and he had cut every joint like it was for his mother and there wasn't a nail in it. You could've shut a sheet of paper in the door. One place by the stove was where the edge had been worn down in a kind of a dip and it was as smooth as a spoon.
 
 "That's my hip" she'd said and she had seen him looking. "I lean on it when I stir."
 
@@ -86,7 +86,7 @@ Abel had started in at the third floor with a hammer on the pipe and he'd gone r
 
 "There isn't any remodel" said Abel. *Bang.* "It's a lie. I'm the carpenter. I'm the only one that there is. She's got coffee on. It's 3B."
 
-She'd got fourteen of them in there by twenty past. I'd got the arm of the sofa. The girl who paid twenty-nine hundred was there with her hair in a towel and she'd got a cousin who was a lawyer and she was already on the phone. The mailman was on another one. You could hear him in Altoona. "They *what?*" he was saying. Mrs. Zielinski was going around with the pot. Mrs. Zielinski had got the letter down off of the icebox to pass from hand to hand so everybody'd got theirs out too and every one had the same couple and the same faucet.
+She'd got fourteen of them in there by twenty past. I'd got the arm of the sofa. The girl who paid twenty-nine hundred was there with her hair in a towel and she'd got a cousin who was a lawyer and she was already on the phone. The mailman was on another one. You could hear him in Altoona. "They *what?*" he was saying. Mrs. Zielinski was going around with the pot. She'd got the letter down off of the icebox to pass from hand to hand so everybody'd got theirs out too and every one had the same couple and the same faucet.
 
 And Abel was up on a chair. He'd got his good drill out. She'd told him where they went.
 

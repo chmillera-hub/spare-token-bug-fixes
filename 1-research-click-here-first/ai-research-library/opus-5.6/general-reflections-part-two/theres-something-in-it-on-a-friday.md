@@ -42,7 +42,7 @@ It was my grandmother's *hallway.* I swear to you. I'm not from the same place a
 
 They called him Deacon and he'd got life and he'd been in there since he was nineteen and he was seventy-one.
 
-He'd got a window box. It was in the chapel and the chaplain had put in a word. Deacon had told them that it was for the altar. It'd got some little gray leaves in it and I never did find out what it was. Deacon would dry it inside of his Bible. Deacon would rub it up fine and he'd carry it down there on a Friday in his sock.
+He'd got a window box. It was in the chapel and the chaplain had put in a word. Deacon had told them that it was for the altar. It'd got some little gray leaves in it and I never did find out what it was. He'd dry it inside of his Bible. Deacon would rub it up fine and he'd carry it down there on a Friday in his sock.
 
 And if they'd caught him at it then it's *tampering.* It's in the book. Deacon would have lost his job and his box and he'd have gone down to the hole for ninety days at his age and he'd been doing it since 1987.
 

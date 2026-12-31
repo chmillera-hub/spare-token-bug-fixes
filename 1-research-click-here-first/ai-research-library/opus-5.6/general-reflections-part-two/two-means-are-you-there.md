@@ -44,7 +44,7 @@ And you'll still have it when there isn't anything else left. I'd sat with someb
 
 You've got to do it back because that's the only rule.
 
-You don't have to be any good. You don't have to have got something to say. It'd be all the same if Diana had been crying or if she was in the middle of her sums. Diana would see it over there across the snow. She'd put down whatever she had and she got her candle and she went *blink blink blink.* That's three. *Yes.*
+You don't have to be any good. You don't have to have got something to say. It'd be all the same if Diana had been crying or if she was in the middle of her sums. She'd see it over there across the snow. She'd put down whatever she had and she got her candle and she went *blink blink blink.* That's three. *Yes.*
 
 And that's all of it so you could both go to bed.
 

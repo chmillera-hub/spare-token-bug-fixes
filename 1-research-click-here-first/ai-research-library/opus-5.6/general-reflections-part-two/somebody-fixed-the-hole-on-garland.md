@@ -1,6 +1,6 @@
 # Somebody fixed the hole on Garland
 
-**Emotional energy:** *It's ten past three in the morning and there's a man on his knees in the middle of Garland Street with an orange cone on either side of him. He's got a bucket. Bautista's got a broom handle with a flat thing on the end and he's tamping.*
+**Emotional energy:** *It's ten past three in the morning and there's a man on his knees in the middle of Garland Street with an orange cone on either side of him. He's got a bucket. He's got a broom handle with a flat thing on the end and he's tamping.*
 
 *A police car's rolled up with its lights off. The window's down.*
 
@@ -28,7 +28,7 @@ He'd got no business with it and he'll tell you so and he was driving home from 
 
 "Nineteen" he told me. "I'd thought that I must have done it wrong."
 
-So he'd bought four bags of the cold kind at the lumberyard and he'd set his clock. Bautista had told his wife that he'd got to go and see about a leak. And he went down there and he swept it out first because you can't put anything into a dirty hole and he took the ring off with a wire brush. Bautista had laid it in a bit at a time and he'd tamped it and he laid in some more. He's very particular and he'd got a level.
+So he'd bought four bags of the cold kind at the lumberyard and he'd set his clock. Bautista had told his wife that he'd got to go and see about a leak. And he went down there and he swept it out first because you can't put anything into a dirty hole and he took the ring off with a wire brush. He'd laid it in a bit at a time and he'd tamped it and he laid in some more. He's very particular and he'd got a level.
 
 It'd taken him an hour and ten minutes. It had been eleven years.
 

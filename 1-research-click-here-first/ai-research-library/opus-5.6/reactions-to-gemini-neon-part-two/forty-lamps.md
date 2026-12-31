@@ -24,7 +24,7 @@ Bettina and the boy who does the sheets had spent all of a Sunday on it. They'd 
 
 They'd walked in at six and they'd seen it.
 
-You'd have thought that somebody might cheer. It wasn't like that. They'd gone very careful and they were walking down the middle as you'd walk in a store where you couldn't buy anything. And one by one they'd each got to their own cot and they'd sat down on the edge of it and looked. A big fellow named Horace put out one finger. Horace had pushed the button and it went on and he'd pushed it and it went off.
+You'd have thought that somebody might cheer. It wasn't like that. They'd gone very careful and they were walking down the middle as you'd walk in a store where you couldn't buy anything. And one by one they'd each got to their own cot and they'd sat down on the edge of it and looked. A big fellow named Horace put out one finger. He'd pushed the button and it went on and he'd pushed it and it went off.
 
 He did it about nine times. Nobody told him to quit.
 
@@ -74,7 +74,7 @@ It was way down at the other end and it was the loudest thing that she ever hear
 
 ## How they went out:
 
-Bettina had sat down in her chair by the door. Bettina had got a book with her and she never opened it.
+Bettina had sat down in her chair by the door. She'd got a book with her and she never opened it.
 
 You'd have to have seen how they went. It wasn't all at once. One went at about ten past nine and that was the glass eye and he'd worked all day and there was a while when nothing happened. Then there'd be another one across the way. It was like when you're up on a hill at night and you're looking down at a town and you can't ever catch it. You look over here and there's one gone from over there. *Click.* Somebody had had enough. *Click.* Somebody had got to the end of a chapter.
 
@@ -82,7 +82,7 @@ And each one of them sounded different to her because a different thumb was doin
 
 By half past eleven there were only two.
 
-One was Horace. Horace wasn't reading and he was just lying there on his back with his hand up on the button. Horace had a look on him like a man with money in his pocket. He'd be fifty-one and I don't think that he'd been let to say when since he was nineteen and he was only having it and he was having every bit of it.
+One was Horace. Horace wasn't reading and he was just lying there on his back with his hand up on the button. He had a look on him like a man with money in his pocket. He'd be fifty-one and I don't think that he'd been let to say when since he was nineteen and he was only having it and he was having every bit of it.
 
 *Click.*
 

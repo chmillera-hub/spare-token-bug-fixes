@@ -1,6 +1,6 @@
 # Her hands have got their own insurance
 
-**Emotional energy:** *A woman's on the bus in July with gloves on. They're white cotton and they go up to the elbow. Lorraine's got her hands lying in her lap with the palms up like somebody'd put them there to dry.*
+**Emotional energy:** *A woman's on the bus in July with gloves on. They're white cotton and they go up to the elbow. She's got her hands lying in her lap with the palms up like somebody'd put them there to dry.*
 
 *A little boy's dropped his truck. It's rolled up against her shoe. He's looking at her.*
 
@@ -12,7 +12,7 @@
 
 You know them because you've been looking at them since you were a kid.
 
-They've held up every bar of soap that there is. Those hands have turned over a card and put a ring on a finger and poured out milk in slow motion. That's Lorraine tearing the bread and that's her with her fingertips on that baby's back in the one that always made you cry. Lorraine's never had a baby. The crew had brought it in for about four minutes and they'd told her not to press.
+They've held up every bar of soap that there is. Those hands have turned over a card and put a ring on a finger and poured out milk in slow motion. That's Lorraine tearing the bread and that's her with her fingertips on that baby's back in the one that always made you cry. She's never had a baby. The crew had brought it in for about four minutes and they'd told her not to press.
 
 Lorraine's forty-nine and she's got the hands of a girl of twenty. They've got a paper on them because it says that they're worth more than her house. It's got a list on the back of what they're not let to do and it's two pages long because the man who'd wrote it had thought of everything.
 
@@ -24,7 +24,7 @@ They can't do dishes and they can't open a can. Those hands can't go in the sun.
 
 I met her because she'd rung my bell with her elbow.
 
-Lorraine lives on the third floor. Lorraine had got a jar and she couldn't open it. I'd opened it for her and I'd given it back and she had thanked me very much and she'd gone on standing there. So I'd had her in. And I'd put a cup of coffee down in front of her and she'd looked at it and I'd got up and found her a straw.
+Lorraine lives on the third floor. She'd got a jar and she couldn't open it. I'd opened it for her and I'd given it back and she had thanked me very much and she'd gone on standing there. So I'd had her in. And I'd put a cup of coffee down in front of her and she'd looked at it and I'd got up and found her a straw.
 
 It's a funny thing to sit across from. Lorraine would talk and they'd just lie there. You don't know how much a person says with them until you've seen it with the sound off. She'd told me about her brother's boy getting sick and her whole face was going and her shoulders were going and down there in her lap it was as if two other people were asleep.
 
@@ -52,7 +52,7 @@ I know about the truck because she told me.
 
 It was one of those little metal ones and he'd have been about three and he'd got out of his seat. He had put out his hand and he'd stood there going back and forth with the bus and he'd waited for her to give it to him because that's what a grown-up does.
 
-"And I *looked* at it" said Lorraine. "It was right there. But I couldn't because I was thinking about the paint. It could have had a chip on it." Her chin had started to go. "His mother got it for him. His mother had said 'Leave the lady alone.' And he'd looked at them. The boy looked at the gloves and he looked at me and he'd put his own hands behind his back. The boy had thought that you weren't supposed to have any."
+"And I *looked* at it" said Lorraine. "It was right there. But I couldn't because I was thinking about the paint. It could have had a chip on it." Her chin had started to go. "His mother got it for him. She'd said 'Leave the lady alone.' And he'd looked at them. The boy looked at the gloves and he looked at me and he'd put his own hands behind his back. He'd thought that you weren't supposed to have any."
 
 Lorraine had ridden right past her stop.
 
@@ -74,7 +74,7 @@ I'd never seen them by themselves without a ring or a bar of soap. They were so 
 
 "To wreck them? About a week" I said.
 
-Lorraine put them in. Lorraine had gone in right up to the elbow. She'd let out the kind of a noise that you'd make if somebody had taken off your boots and she'd stood there. Lorraine wasn't washing anything. Lorraine had found my hand down there under the bubbles with the burn on it and she'd got ahold of it and she *pressed.*
+Lorraine put them in. She'd gone in right up to the elbow. She'd let out the kind of a noise that you'd make if somebody had taken off your boots and she'd stood there. Lorraine wasn't washing anything. She'd found my hand down there under the bubbles with the burn on it and she'd got ahold of it and she *pressed.*
 
 ## Where the facts are from:
 

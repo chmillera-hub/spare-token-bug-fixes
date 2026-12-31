@@ -70,7 +70,7 @@ So they'd stood around for a while and it was getting cold. Tibor's widow had go
 
 So she'd gone up to the first door and somebody had held the lamp. It'd got a chain on it as thick as your wrist. And she'd stood there in front of that with her chin shaking and she rang it. The bell's got a very clear sort of a sound. You could hear it go right down through that whole empty building and back.
 
-Voight had got the bolt cutter and he'd been home for it. Voight had walked back up through the middle of everybody and he wouldn't look at a soul. He'd got it open around the link and he was leaning and his whole face was wet.
+Voight had got the bolt cutter and he'd been home for it. He'd walked back up through the middle of everybody and he wouldn't look at a soul. He'd got it open around the link and he was leaning and his whole face was wet.
 
 It went with a *bang.* The chain slid down.
 

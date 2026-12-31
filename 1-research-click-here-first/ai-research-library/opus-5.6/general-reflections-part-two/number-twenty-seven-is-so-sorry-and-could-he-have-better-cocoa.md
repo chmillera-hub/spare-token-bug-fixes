@@ -12,7 +12,7 @@
 
 You won't have forgotten him if you ever read *David Copperfield.* His name's Creakle.
 
-When David was a little boy he was sent off to that school and it was the worst place that he'd ever been in. The headmaster would walk up and down between the desks and he *liked* it and that's what David says about him. Creakle couldn't see a round-cheeked kid without wanting to get at him and there'd be thirty of them in there sitting on their hands. Creakle had thrown his own son out of the house for asking him to go easier.
+When David was a little boy he was sent off to that school and it was the worst place that he'd ever been in. The headmaster would walk up and down between the desks and he *liked* it and that's what David says about him. Creakle couldn't see a round-cheeked kid without wanting to get at him and there'd be thirty of them in there sitting on their hands. He'd thrown his own son out of the house for asking him to go easier.
 
 And you go on through about a thousand pages. David's grown up and he's famous. And he gets a letter and it's all friendly. Would he like to stop by and see a new kind of a jail? And it's *him.* He's gotten to be a magistrate. Creakle's old and he's got the same hot red face and he says that he was always so fond of David.
 
@@ -64,7 +64,7 @@ I'm not mad at him because I'd have done the same.
 
 It's just that you can't find out what's in anybody by standing on him and you'd think that it'd be plain. If I've got hold of your supper and your blanket and whether you'll ever see your kid and I say *are you sorry?* then you're going to tell me yes. What I've got then is a yes and it's worth about what Uriah's was. You could have the most broken-hearted man on earth in the one room and in the next one you'd have a man who's counting the silver and you'd never know which was which. You'd let out the wrong one and you'd do it every time.
 
-And who is it that's asking? I can't get over that because of who it is. It's *Creakle.* Creakle's the one with the clipboard. Creakle used to go down that row of little boys with his face lit up and not one soul had ever put him in a room by himself to think about it. Creakle's a magistrate and he's got a system and I'd like for somebody to have looked through the hole at *him.*
+And who is it that's asking? I can't get over that because of who it is. It's *Creakle.* He's the one with the clipboard. Creakle used to go down that row of little boys with his face lit up and not one soul had ever put him in a room by himself to think about it. He's a magistrate and he's got a system and I'd like for somebody to have looked through the hole at *him.*
 
 ## The one that got away:
 
@@ -76,7 +76,7 @@ And he's standing there in that corridor and the old man's shaking his hand and 
 
 Traddles doesn't say anything. It says that he shrugged.
 
-I'd bet you something though and I'd bet that he was looking down the row at all of those doors with nobody's name on them. Traddles would have been counting and he'd know how it is in there and what you'd do. I'd bet that when they'd gone on ahead to see about the beef he'd hung back. Traddles would have had a stub of a pencil and he always did.
+I'd bet you something though and I'd bet that he was looking down the row at all of those doors with nobody's name on them. Traddles would have been counting and he'd know how it is in there and what you'd do. I'd bet that when they'd gone on ahead to see about the beef he'd hung back. He'd have had a stub of a pencil and he always did.
 
 There'd have been one along there who wasn't reading any hymn book. He'd just be sitting there on the edge of the cot looking at his hands.
 

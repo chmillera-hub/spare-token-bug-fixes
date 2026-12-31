@@ -60,7 +60,7 @@ They've got it so that you can be found for nine dollars now and there's a firm 
 
 There's always got to be one person in a village and I'd like to think that you could be it.
 
-It wasn't the young man who's telling it. The narrator had got himself in such a state that he quarreled with the only friend she'd got and there's an old servant though. She's called Rachel and she's hardly got a line and she knows all of it. Rachel had sat up with her the night that they went and she gets asked. She's at the pump and she's at the shop and they're so interested and there's a drop of something in a cup. She could have been the most popular woman in that county.
+It wasn't the young man who's telling it. The narrator had got himself in such a state that he quarreled with the only friend she'd got and there's an old servant though. She's called Rachel and she's hardly got a line and she knows all of it. She'd sat up with her the night that they went and she gets asked. She's at the pump and she's at the shop and they're so interested and there's a drop of something in a cup. She could have been the most popular woman in that county.
 
 And she says that it looks like rain.
 

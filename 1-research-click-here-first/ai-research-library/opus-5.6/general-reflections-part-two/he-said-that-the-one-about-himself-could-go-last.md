@@ -16,7 +16,7 @@ There were some men who meant to do Caesar harm that very morning and he'd got e
 
 So he's worked his way up to the front. And there's another fellow in there with a paper and he says that it's for Caesar to look at when he's got time. So Artemidorus says it as loudly as he can. "Read *mine* first. Mine's got more to do with Caesar."
 
-And Caesar draws himself up. Caesar's in front of all those people and he says it so beautifully that you'd want to have it carved.
+And Caesar draws himself up. He's in front of all those people and he says it so beautifully that you'd want to have it carved.
 
 "What has to do with me" he says "will be the last thing that I see to."
 
@@ -58,7 +58,7 @@ Well I'm somebody and I'm the one who was in the envelope.
 
 And here's the part that got me up off the stool.
 
-Caesar thought it was *noble.* Caesar's saying it for them. Caesar's saying that all of you go first. And it wasn't about him and that's what the fellow with the ink was trying to tell him and it was about everybody in that street. If he'd stopped for one minute and stepped in at a doorway and read it then he'd have gone home. And there'd have been no war and it went on for years and there were people in that crowd who'd been cheering him for it and it was their boys who went.
+Caesar thought it was *noble.* He's saying it for them. Caesar's saying that all of you go first. And it wasn't about him and that's what the fellow with the ink was trying to tell him and it was about everybody in that street. If he'd stopped for one minute and stepped in at a doorway and read it then he'd have gone home. And there'd have been no war and it went on for years and there were people in that crowd who'd been cheering him for it and it was their boys who went.
 
 You think you've got one little thing that's only to do with you and you've been so good as to put it at the bottom. And they're all standing on it and my dad's standing on it. The boy is.
 

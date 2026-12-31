@@ -56,7 +56,7 @@ He knows that voice too and he's got one like it on the wall.
 
 ## Wednesday:
 
-I can't tell you that she talked to Warren and he understood it all and there was music. Warren's a nice man and he'd gone home and he was thinking that he'd better not say anything about the soup.
+I can't tell you that she talked to Warren and he understood it all and there was music. He's a nice man and he'd gone home and he was thinking that he'd better not say anything about the soup.
 
 But on the Wednesday she was by herself and she was doing onions. And there was somebody next door out on the porch and he'd said to his dog "Well aren't you a good girl" and it went *off.* The woman had got the whole thing. She had the throat and the cold hands and it was over a *beagle.*
 

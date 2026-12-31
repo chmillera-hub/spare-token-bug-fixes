@@ -36,7 +36,7 @@ You'll want to know who thought that this was a good idea.
 
 I can tell you that it wasn't any of his teachers. There's a Mrs Bright who does history and she was crying in her car about the readiness chart. Mrs Bright gets marked as well. It's a long way up from there. It's sold to the schools by a company and it's a *platform* and there are four men who own most of it. They're very keen on *accountability.* The four men will tell you that what gets measured gets better.
 
-I went and had a look at where their own children go. It's got a wood and there aren't any grades until they're fourteen. Somebody'll write a letter to you twice a year to say what your daughter's been thinking about. The lady who showed me around had said that nobody there liked to put a number on a child. The lady had got a dog with her. It costs sixty-one thousand dollars a year for them not to put a number on you.
+I went and had a look at where their own children go. It's got a wood and there aren't any grades until they're fourteen. Somebody'll write a letter to you twice a year to say what your daughter's been thinking about. The lady who showed me around had said that nobody there liked to put a number on a child. She'd got a dog with her. It costs sixty-one thousand dollars a year for them not to put a number on you.
 
 None of those men's ever been followed around a shoe store. One of them lost four hundred million in an afternoon and that's not on any screen in a corridor. He called it *learning.*
 

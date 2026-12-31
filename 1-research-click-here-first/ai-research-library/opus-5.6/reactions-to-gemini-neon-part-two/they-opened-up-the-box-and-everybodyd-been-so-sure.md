@@ -50,7 +50,7 @@ Arlene knew what it was. It'd all gone through her at once like cold water becau
 
 You could've heard the basketball hoop creak.
 
-Arlene was sixty and she'd got a name tag on with a smiley face and she'd had a husband with a bad heart and they'd had a house with a porch. And it took fourteen months. Arlene had done everything and she'd had two jobs and she'd sold her mother's ring. Arlene had sat in an office with a number in her hand and a girl of about eighteen had looked at her across a desk and Arlene had known just exactly what was in that girl's head because she'd *put* it there. Arlene had as good as written it out for her.
+Arlene was sixty and she'd got a name tag on with a smiley face and she'd had a husband with a bad heart and they'd had a house with a porch. And it took fourteen months. She'd done everything and she'd had two jobs and she'd sold her mother's ring. Arlene had sat in an office with a number in her hand and a girl of about eighteen had looked at her across a desk and Arlene had known just exactly what was in that girl's head because she'd *put* it there. Arlene had as good as written it out for her.
 
 I was next to her and I'd got ready to put my hand on her arm and I thought that she'd get up and go.
 

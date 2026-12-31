@@ -28,7 +28,7 @@ Russ used to go on and on and he'd get off of the bus and he'd be talking before
 
 And his dad would say "spit it out."
 
-His father wasn't a bad man and he'd been on his feet since five and he liked a thing said and done with. His father would have his fork up and he'd wait and Russ could see him wait and he'd start over. Russ would try for a better one. And there'd be a sort of a breath that went out of his father's nose and that's all it was and he'd just kept the ones that sounded right.
+His father wasn't a bad man and he'd been on his feet since five and he liked a thing said and done with. He'd have his fork up and he'd wait and Russ could see him wait and he'd start over. He'd try for a better one. And there'd be a sort of a breath that went out of his father's nose and that's all it was and he'd just kept the ones that sounded right.
 
 There was a teacher who did it with a red pencil and there was a girl when he was seventeen. Russ had got it out by the lockers and it had taken him about a week to get it up to there and it was so *garbled.* It was all about a lake. "Um" she said. "OK?" And there'd been two of them in back of her who laughed.
 
@@ -42,7 +42,7 @@ His wife left in the spring and she'd told him why.
 
 "I don't know who's in there" she said to him and she was crying. "I've asked you and I've asked you."
 
-And he'd stood in the kitchen and he had known just exactly what was in there. It was as big as a barn. Russ could *see* it and there was a lake in it. Russ had opened up his mouth and he'd got hold of the front end of it and he could feel what it was going to sound like and that it'd be ugly and it would have a dog in it. She was standing there with her keys. Russ had wanted to get it right and he'd have given anything for ten minutes.
+And he'd stood in the kitchen and he had known just exactly what was in there. It was as big as a barn. Russ could *see* it and there was a lake in it. He'd opened up his mouth and he'd got hold of the front end of it and he could feel what it was going to sound like and that it'd be ugly and it would have a dog in it. She was standing there with her keys. Russ had wanted to get it right and he'd have given anything for ten minutes.
 
 "It's fine" said Russ.
 

@@ -24,7 +24,7 @@ So I got to thinking about it in the parking lot with some ice on my lip.
 
 You'd have said that the one with the most fight in him is the one to be scared of. But she'd got more of it in there than all the rest of that room put together. It's only that she knew her way around in it. The teacher had had it out on the mat every night for forty-five years because that was where you were let to and she knew how it starts. She could tell you that hers was in her left knee.
 
-And Kyle had never met his. Kyle had been told that he was easygoing. He'd been told it by his mother and by his wife and by four bosses and he'd believed it because nobody'd ever put a hand on his shoulder and waited to see. So it'd been down there in the dark for thirty-four years with the lid on and it had no manners at all.
+And Kyle had never met his. He'd been told that he was easygoing. He'd been told it by his mother and by his wife and by four bosses and he'd believed it because nobody'd ever put a hand on his shoulder and waited to see. So it'd been down there in the dark for thirty-four years with the lid on and it had no manners at all.
 
 I've seen that with crying too and I had an uncle who hadn't done it since 1962. You could tell because he'd leave the room. And it got him at a *car wash.* There wasn't a thing the matter and there was a song on. My uncle had got both of his hands on the wheel and the brushes were going and he couldn't breathe and he thought that he was having a heart attack. He'd never learned how it goes and somebody who does it all the time could've told him that it's about eleven minutes and then you want a sandwich.
 

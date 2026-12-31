@@ -12,7 +12,7 @@
 
 It's from *Cymbeline* by William Shakespeare which is about the oddest play that he ever wrote and hardly anybody's been to it.
 
-Her name's Imogen and she's a king's daughter. Imogen's had a terrible week. She's been told that her own husband has turned on her over a thing that she never did and she's cut her hair and got into some boy's clothes and she's been walking for two nights. Imogen's slept on the ground. She'd asked two beggars the way and they'd told her wrong and she's got something to say about that because she says that poor people have got a reason to lie and what's a rich man's? Imogen's never been hungry before. She'd have gone on being hungry until she fell over if she hadn't seen a path.
+Her name's Imogen and she's a king's daughter. She's had a terrible week. She's been told that her own husband has turned on her over a thing that she never did and she's cut her hair and got into some boy's clothes and she's been walking for two nights. Imogen's slept on the ground. She'd asked two beggars the way and they'd told her wrong and she's got something to say about that because she says that poor people have got a reason to lie and what's a rich man's? She's never been hungry before. She'd have gone on being hungry until she fell over if she hadn't seen a path.
 
 There's a hole in the rock and there's something cold in there on a shelf.
 

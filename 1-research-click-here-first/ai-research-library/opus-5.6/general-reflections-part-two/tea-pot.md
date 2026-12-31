@@ -40,7 +40,7 @@ I'm telling you because it's my favorite thing in the entire book. They'd though
 
 They all thought that it was nearly Italian and she'd begun to think so herself.
 
-And it caught on. Mr. Baptist couldn't put his nose out. Mr. Baptist would be going to the pump and there'd be doors banging open the whole length of the yard and there was a woman in every one of them with something from off of her shelf. "Mr. Baptist! *Dust-pan!*" "Mr. Baptist! *Coffee-pot!*" And she'd shake it at him so that he could see. And he'd stop and take off his hat. Mr. Baptist would look at that dust-pan as if it was the crown of England.
+And it caught on. Mr. Baptist couldn't put his nose out. He'd be going to the pump and there'd be doors banging open the whole length of the yard and there was a woman in every one of them with something from off of her shelf. "Mr. Baptist! *Dust-pan!*" "Mr. Baptist! *Coffee-pot!*" And she'd shake it at him so that he could see. And he'd stop and take off his hat. Mr. Baptist would look at that dust-pan as if it was the crown of England.
 
 ## On holding up a tea-pot:
 
@@ -48,11 +48,11 @@ You could laugh at her and I do.
 
 And I'd like to know when's the last time that anybody ran out of a door to show you a word.
 
-I think about that yard. Mrs. Plornish hasn't got anything and she's got a sick father and there's nothing for supper. It's cold. And she sees him go by and it goes right through her that there's somebody out there who's all by himself in the middle of everybody because he can't *say.* Mrs. Plornish couldn't stand it. Mrs. Plornish had looked around for what she had and she's not a schoolteacher and she'd got a tea-pot.
+I think about that yard. Mrs. Plornish hasn't got anything and she's got a sick father and there's nothing for supper. It's cold. And she sees him go by and it goes right through her that there's somebody out there who's all by himself in the middle of everybody because he can't *say.* Mrs. Plornish couldn't stand it. She'd looked around for what she had and she's not a schoolteacher and she'd got a tea-pot.
 
 It's the wrong way to do it and you'd know because you've been on the other end or you haven't. You've got a whole life in there and you used to be funny and you'd had an opinion about things and people would wait for it. And you get off of a boat and somebody's leaning into your face with her eyebrows up and going "*SPOON.*" You'd like to tell her that you've read Dante. And it's kind and you could cry because it's so kind and it's so small. There's just the one word and there's all of you.
 
-Mr. Baptist had laughed too and the book says so. Mr. Baptist had laughed as much as they did and that's why they'd loved him for it and I don't know what he did when he got up the stairs.
+Mr. Baptist had laughed too and the book says so. He'd laughed as much as they did and that's why they'd loved him for it and I don't know what he did when he got up the stairs.
 
 But I'll take her over the ones with the fish and I'd take her every time. *They* could've talked to him and they'd had tutors and they'd been to Rome.
 
@@ -80,7 +80,7 @@ And I'd think there'd be some night when it was very quiet and the kids had gone
 
 "Tea-cup" he'd say to himself. It'd be very soft.
 
-Mr. Baptist would try the wall and he'd got that one and he tried the hat. And he'd have got as far as the mat and he'd stop because nobody'd shown him what you call it. Mr. Baptist would look at the place on his own chest where it's sore and he'd put his hand there. There isn't one of them who ever ran out of a door and held *that* up.
+Mr. Baptist would try the wall and he'd got that one and he tried the hat. And he'd have got as far as the mat and he'd stop because nobody'd shown him what you call it. He'd look at the place on his own chest where it's sore and he'd put his hand there. There isn't one of them who ever ran out of a door and held *that* up.
 
 And down in the yard somebody's shutter goes back.
 

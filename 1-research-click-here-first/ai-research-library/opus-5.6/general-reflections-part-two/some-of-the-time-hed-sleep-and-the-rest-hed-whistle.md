@@ -30,7 +30,7 @@ And Kent says no don't bother. Kent says I've been up for a long time and I've h
 
 I've had that on a card over my sink for eleven years.
 
-Kent isn't being brave. I'd thought so when I put it up. There's a kind of a man who'd be out there with his jaw stuck out telling you that it doesn't hurt. Kent doesn't say that. Kent's cold. His legs have gone to sleep. He's just looked it over the way that you'd look at a night you've got to spend at the bus station and there's going to be so much of it. All right and you could cut it up and there'll be a piece that you can sleep through. And there's going to be a piece in there where you can't and for that you'll want a tune.
+Kent isn't being brave. I'd thought so when I put it up. There's a kind of a man who'd be out there with his jaw stuck out telling you that it doesn't hurt. Kent doesn't say that. He's cold. His legs have gone to sleep. He's just looked it over the way that you'd look at a night you've got to spend at the bus station and there's going to be so much of it. All right and you could cut it up and there'll be a piece that you can sleep through. And there's going to be a piece in there where you can't and for that you'll want a tune.
 
 And that's all he's got. It isn't hope. He hasn't said that it's going to turn out. If you know the play then you know that it doesn't. Kent's only not going to give them the whole night.
 
@@ -60,7 +60,7 @@ What it's *for* hasn't changed any. It's for whoever's riding by and it's so tha
 
 I had one of those nights. I won't go into whose fault it was.
 
-They've got a bench that's bolted down and there was a light that buzzed and there was a girl across from me on the other bench who couldn't have been more than nineteen. The girl had got her knees pulled up inside of her shirt and she'd been crying and she'd quit. The girl was just looking.
+They've got a bench that's bolted down and there was a light that buzzed and there was a girl across from me on the other bench who couldn't have been more than nineteen. The girl had got her knees pulled up inside of her shirt and she'd been crying and she'd quit. She was just looking.
 
 I'd slept some and I'd done that piece.
 

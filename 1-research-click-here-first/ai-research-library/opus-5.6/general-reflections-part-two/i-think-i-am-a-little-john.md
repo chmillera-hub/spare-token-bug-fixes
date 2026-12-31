@@ -14,7 +14,7 @@
 
 The whole town had been waiting on him for seven years.
 
-It's in *The Souls of Black Folk* and it's near the end. They'd scraped together what they'd got and sent John up north to go to school. John had been the best-natured boy in the place and he was a good hand at plowing and he sang in the fields and he was always laughing. "When John gets home" they'd say. It got to be the thing that they said about everything and there'd be parties when John got home and there'd be a school. His sister Jennie had bought a new dress.
+It's in *The Souls of Black Folk* and it's near the end. They'd scraped together what they'd got and sent John up north to go to school. He'd been the best-natured boy in the place and he was a good hand at plowing and he sang in the fields and he was always laughing. "When John gets home" they'd say. It got to be the thing that they said about everything and there'd be parties when John got home and there'd be a school. His sister Jennie had bought a new dress.
 
 And he got off the train and he didn't laugh.
 
@@ -50,7 +50,7 @@ I'd like to stay on that cliff for a while because I don't believe that anyone's
 
 There's a thing that happens to you if you find something out. It'll do it to you with books but you don't need a book. You can get it from having somebody die. You can get it by working in the back of a place where everybody else only sees the front. You know something now. And you go back home and there's your own mother in the window with her face all lit up and there are the same cups on the same hooks. Everything's just where you'd left it. And you can't get in. It's as if somebody'd put up a sheet of glass there while you were away. You can see them all talking. You say something and you can see it hit the glass.
 
-John had thought that he'd tell them. To me that's the saddest part because he'd meant it so well and he'd got it all ready for them and he wasn't being grand. John had been up there for seven years in a cold room thinking "wait until I can get home and *tell* them." And what they'd heard was a stranger talking about banks.
+John had thought that he'd tell them. To me that's the saddest part because he'd meant it so well and he'd got it all ready for them and he wasn't being grand. He'd been up there for seven years in a cold room thinking "wait until I can get home and *tell* them." And what they'd heard was a stranger talking about banks.
 
 So it hadn't once crossed his mind to look around and see who was behind him.
 

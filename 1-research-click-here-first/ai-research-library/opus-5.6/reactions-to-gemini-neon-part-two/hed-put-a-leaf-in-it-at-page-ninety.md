@@ -74,7 +74,7 @@ It was thin and it had a plain cover. Somebody'd put it through the wash at some
 
 *No rush.*
 
-Anders had turned it over. He'd got up off of the floor by holding on to the oven and he's a big man and he was holding that thing by the edges like you'd hold a photograph. Anders was going through the pages one at a time and he wasn't reading any of it and he was looking down the side.
+Anders had turned it over. He'd got up off of the floor by holding on to the oven and he's a big man and he was holding that thing by the edges like you'd hold a photograph. He was going through the pages one at a time and he wasn't reading any of it and he was looking down the side.
 
 "What are you doing?" I said.
 

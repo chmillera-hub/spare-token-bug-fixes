@@ -10,7 +10,7 @@
 
 He'd been asked. I'd like to say that because he'd want for you to know it.
 
-It was at a place downtown with a rope. It cost a hundred and ten dollars and you'd get a hat. Four of them from work were going and Darnell had said that he'd see. Darnell had stood in front of the closet at about eight. He had thought about yelling "WHAT?" at people until one in the morning. Darnell had thought about how at about five to twelve everyone starts to look around. You know that look. You'd be packed in there like pencils and you'd see it go over the whole room. *Who've I got?*
+It was at a place downtown with a rope. It cost a hundred and ten dollars and you'd get a hat. Four of them from work were going and Darnell had said that he'd see. He'd stood in front of the closet at about eight. He had thought about yelling "WHAT?" at people until one in the morning. Darnell had thought about how at about five to twelve everyone starts to look around. You know that look. You'd be packed in there like pencils and you'd see it go over the whole room. *Who've I got?*
 
 And then somebody had let one off over on Grand and Duchess had gone under the bed.
 
@@ -88,7 +88,7 @@ He heard a very odd sort of a noise in back of him and it was on the stairs. It 
 
 Darnell had held himself very quiet. Something wet was on the back of his neck and it was shaking so that it'd shaken his collar. And then about ninety pounds of dog had got itself in between the two of them on that step and shoved its whole head down inside of the front of a dead man's coat.
 
-"Well there you are" said Millie. Millie had done it up around her.
+"Well there you are" said Millie. She'd done it up around her.
 
 They'd saved the biggest one for the last. You could feel it in your teeth and nobody had moved because she was shaking so.
 

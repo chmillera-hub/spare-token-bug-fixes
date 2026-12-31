@@ -24,7 +24,7 @@ People ask him if it's a joke and he lets them think so since it's quicker.
 
 Russ had a Christmas of his own and he had about fourteen of them and he doesn't have a single picture. He'd tell you that nothing *happened.* That's what he always says because it's true. Nobody ever hit anybody and there was a tree and it was a silver one and it didn't lean because nobody was allowed near it. There were four presents and you opened them one at a time and said thank you. His mother would be watching his father and his father would be watching the wrapping paper so that it could be folded up and used again. It was so quiet that you could hear the oven. And at about ten in the morning his father would stand up and say "well that's that" and he'd go down to the basement and shut the door.
 
-Every year Russ would think that it was going to be different. Russ would lie there on the night before with his heart banging and he was sure that he could feel something on its way. It'd be the smell of the needles or a certain song in a store and he'd ache so badly for it that it made his teeth hurt. *I want to go home for Christmas.* Russ would think that and he'd be lying in his own bed.
+Every year Russ would think that it was going to be different. He'd lie there on the night before with his heart banging and he was sure that he could feel something on its way. It'd be the smell of the needles or a certain song in a store and he'd ache so badly for it that it made his teeth hurt. *I want to go home for Christmas.* Russ would think that and he'd be lying in his own bed.
 
 Russ is sixty-four now and he still gets it the first time that they put the lights up on Main Street. Russ used to wonder how you could be homesick for a place that you'd never been to and he figured that he must have something loose.
 
@@ -32,7 +32,7 @@ Russ is sixty-four now and he still gets it the first time that they put the lig
 
 Russ has seen that tray twenty-eight times and this year he had a cold so he was going slow.
 
-Number thirty-one is the one after the cocoa. They're all in a row on the sofa and the mother isn't in it because she must be the one who's got the camera. The boy has the truck on his head. The big girl's making a face. It's the best one on there and Russ always gives it a good long look. Russ had reached over for a peanut and he happened to see the edge of it and he'd never looked at the edge. You don't when there's a kid with a truck on his head.
+Number thirty-one is the one after the cocoa. They're all in a row on the sofa and the mother isn't in it because she must be the one who's got the camera. The boy has the truck on his head. The big girl's making a face. It's the best one on there and Russ always gives it a good long look. He'd reached over for a peanut and he happened to see the edge of it and he'd never looked at the edge. You don't when there's a kid with a truck on his head.
 
 It's the middle girl. The middle girl is about nine and she's at the end of the sofa and there's a gap in between her and her sister. The middle girl has her hands under her legs. Everybody else is looking at the camera and she's looking at her father's hand.
 

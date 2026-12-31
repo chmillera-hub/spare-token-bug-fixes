@@ -2,9 +2,9 @@
 
 **Emotional energy:** *There's a girl at a bank in a chair that's too big for her. She's got a parent on each side. A man in a blue tie is talking and his mouth's going very fast.*
 
-*Her mother touches her on the knee. Her mother's hands say* What did he say?
+*Her mother touches her on the knee. She's hands say* What did he say?
 
-*The girl's ten. The girl's looking at the man's face and she's deciding.*
+*The girl's ten. She's looking at the man's face and she's deciding.*
 
 ## What she knows how to do:
 
@@ -32,7 +32,7 @@ And her father was looking at her and he's a big quiet man with sawdust in his e
 
 I'd like for you to be ten with that in your hands.
 
-She could've passed it on just like he'd said it and she'd have had to make the shapes. Nadia would have to put her own two hands up in front of her mother's face and say *You're too much trouble.* It'd be in her own fingers because that's the only way it gets there. Nadia would have been the one who said it and that's what people don't think about. A thing like that doesn't go by you because you're the pipe.
+She could've passed it on just like he'd said it and she'd have had to make the shapes. Nadia would have to put her own two hands up in front of her mother's face and say *You're too much trouble.* It'd be in her own fingers because that's the only way it gets there. She'd have been the one who said it and that's what people don't think about. A thing like that doesn't go by you because you're the pipe.
 
 Or she could do what he'd told her. *It's the paperwork.* Nadia had done that before and she'd done it a good deal. When she was six there was a woman at the grocery who'd said "They let *those* have kids?" and her mother had said *What did she say?* And Nadia had thought about it with her head on one side. She'd told her *She likes your coat.*
 

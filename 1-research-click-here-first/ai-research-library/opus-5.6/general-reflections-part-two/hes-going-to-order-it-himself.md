@@ -56,7 +56,7 @@ The clock was at forty-one and the girl had her finger up. I saw her mouth start
 
 A big man with a tool belt was right behind him and he'd looked at his watch and he'd let out a breath through his nose.
 
-You could see it hit the back of that boy's neck. His ears went red. Wendell got his one hand on the edge of the counter and he shut his eyes. My sister had bit down on her own lip so that there was a white place. My sister was looking at the straws. She was looking at those straws as if they were the most interesting thing that anybody ever made.
+You could see it hit the back of that boy's neck. His ears went red. Wendell got his one hand on the edge of the counter and he shut his eyes. My sister had bit down on her own lip so that there was a white place. She was looking at the straws. She was looking at those straws as if they were the most interesting thing that anybody ever made.
 
 And the girl in the hat did a funny thing and she took her finger down. She looked up at the clock and it was at forty-eight and she turned around so that her back was to it and she put both of her elbows down on the counter. The girl had got her chin in her hands like you do when you've got all day and it's nice out and somebody's telling you about his dog.
 

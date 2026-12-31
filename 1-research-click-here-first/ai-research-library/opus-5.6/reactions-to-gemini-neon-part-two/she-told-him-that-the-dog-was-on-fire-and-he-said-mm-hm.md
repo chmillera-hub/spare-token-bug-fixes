@@ -12,7 +12,7 @@
 
 Nora had started it on the first of October because she thought that she was going out of her mind.
 
-It wasn't as though he'd gone anywhere. It couldn't be that because Walt was right there. Walt would sit down when it was ready and he passed things and he'd wipe his plate off after. Walt would say "how was your day?" and she'd tell him and there'd be a space and he would say "good." She'd had a root canal.
+It wasn't as though he'd gone anywhere. It couldn't be that because Walt was right there. He'd sit down when it was ready and he passed things and he'd wipe his plate off after. Walt would say "how was your day?" and she'd tell him and there'd be a space and he would say "good." She'd had a root canal.
 
 So she got a pad with a cat on it and she'd say a thing and she'd put down what she got.
 
@@ -52,7 +52,7 @@ She was looking at the cards. And she looked out through the window and there wa
 
 Walt had on his work shirt and it was the one with his name on it.
 
-Walt had a sandwich in there and she'd made it. Walt would take one bite and he would put it back in the bag and fold the top over and he'd sit there with his hands on it. The clock on the bank said eleven-oh-six and he looked up at it and you could see him working out how long it was until ten to six.
+Walt had a sandwich in there and she'd made it. He'd take one bite and he would put it back in the bag and fold the top over and he'd sit there with his hands on it. The clock on the bank said eleven-oh-six and he looked up at it and you could see him working out how long it was until ten to six.
 
 She'd known him since he was twenty and she'd never seen him look like that and he looked like a kid who hasn't been picked up.
 
@@ -68,7 +68,7 @@ Walt had gone out to the truck and he'd sat there with the box on his lap. And h
 
 And she'd had the peas on and she'd been humming. So he thought that he'd tell her tomorrow.
 
-Walt had got it all in there with him at the table and that's where he was. Walt was holding a door shut with his whole back and he'd been doing it for six weeks and somebody across from him was saying something about the dog.
+Walt had got it all in there with him at the table and that's where he was. He was holding a door shut with his whole back and he'd been doing it for six weeks and somebody across from him was saying something about the dog.
 
 ## Ten past six:
 

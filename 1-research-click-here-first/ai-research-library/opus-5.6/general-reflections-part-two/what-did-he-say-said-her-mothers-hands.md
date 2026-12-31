@@ -54,7 +54,7 @@ Coral pointed at her mother and her father and at herself. She shook her head.
 
 I've been in that business for thirty years and I never heard anybody say it so plain.
 
-There wasn't a sound and that's what I can't get over. Her mother had put her hand flat on her own chest and it was going up and down. Her father hadn't moved. Her father was looking at the place on that desk blotter where she'd put it. Her father had built that and he put on that porch.
+There wasn't a sound and that's what I can't get over. Her mother had put her hand flat on her own chest and it was going up and down. Her father hadn't moved. He was looking at the place on that desk blotter where she'd put it. Her father had built that and he put on that porch.
 
 The man had started in again and he was telling Coral about some options.
 

@@ -10,7 +10,7 @@
 
 It's for court and it's at nine.
 
-His name's Darnell and he'd never had to have one before. Darnell had got out of it at his cousin's wedding. They'd gone and got it last night at a place that was about to shut and it's blue and it's got some little anchors on it because that was the one that was eight dollars.
+His name's Darnell and he'd never had to have one before. He'd got out of it at his cousin's wedding. They'd gone and got it last night at a place that was about to shut and it's blue and it's got some little anchors on it because that was the one that was eight dollars.
 
 What he did was that he was sitting in a car. It was his friend's and there was a thing in the back seat that had been taken out of somebody's garage. He'd known that it was there and he hadn't known where it was from and he'd thought about asking and that's what he told his father. "I thought about asking."
 

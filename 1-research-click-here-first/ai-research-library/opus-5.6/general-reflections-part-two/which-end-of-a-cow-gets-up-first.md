@@ -6,7 +6,7 @@
 
 *She's trying to thread a needle. The girl's holding the thread still and she's poking the needle at it.*
 
-*The woman's put down her knitting. The woman's got a very pleasant look on her face because she's worked it out.*
+*The woman's put down her knitting. She's got a very pleasant look on her face because she's worked it out.*
 
 ## What gave him away:
 

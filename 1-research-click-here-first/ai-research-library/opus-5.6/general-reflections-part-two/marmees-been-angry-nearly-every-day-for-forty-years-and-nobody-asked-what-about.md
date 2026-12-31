@@ -12,19 +12,19 @@
 
 There's nobody who's read that book who isn't in love with her because she's what you'd have liked.
 
-She's Mrs March and the girls call her Marmee and she's in *Little Women.* She's the one whom everybody would have liked to get. Marmee's always got her hand on somebody's hair and she takes her own breakfast around to some people who haven't got any. The house is so full of her that you can practically smell the bread. And Jo's done a dreadful thing. Jo had got in a rage with her little sister and hadn't told her that the ice was thin and she'd gone through it and they'd only just got her out. Jo thinks that there's something in her that's going to do something terrible one day.
+She's Mrs March and the girls call her Marmee and she's in *Little Women.* She's the one whom everybody would have liked to get. Marmee's always got her hand on somebody's hair and she takes her own breakfast around to some people who haven't got any. The house is so full of her that you can practically smell the bread. And Jo's done a dreadful thing. She'd got in a rage with her little sister and hadn't told her that the ice was thin and she'd gone through it and they'd only just got her out. Jo thinks that there's something in her that's going to do something terrible one day.
 
 And her mother says that she used to be just the same.
 
 "*You?*" says Jo. "You're never angry."
 
-I'd forgotten what she says next. I had to read it three times. Marmee says that she's been trying to cure it for forty years and that all she's got to is that she can hold it. Marmee's angry nearly every day of her life and she's only learned not to show it. And she's got hopes that she might learn not to *feel* it and she thinks that it could take another forty.
+I'd forgotten what she says next. I had to read it three times. Marmee says that she's been trying to cure it for forty years and that all she's got to is that she can hold it. She's angry nearly every day of her life and she's only learned not to show it. And she's got hopes that she might learn not to *feel* it and she thinks that it could take another forty.
 
 It's as if you'd gone to put your hand on the stove in that lovely warm kitchen and somebody'd said "careful. That's been on since 1828."
 
 ## Folding her lips:
 
-Then Jo gets it. Jo's quick.
+Then Jo gets it. She's quick.
 
 She says "is that what it is when you fold your lips together and go out of the room?" She'd seen it. They all had and they'd thought that she'd gone to see about something. And it is. Marmee goes out in the hall and gives herself a shake for being weak and wicked and then she goes back in.
 
@@ -64,7 +64,7 @@ I don't want for her to have thrown a plate because somebody'd only have had to 
 
 It frightened Jo what it could do and she was right and it'd nearly cost her a sister. There's a thing that goes off in you that doesn't care whom it lands on and it nearly always lands on whoever's smaller. I've had that. You've got to be able to hold it. I think that her mother knew more about how to do that than anybody and that she might've been the very one to teach it.
 
-But you can hold a horse so that he doesn't trample somebody and you can still go where he's trying to *take* you. Marmee had only ever learned to do the one half and she'd got forty years of it with her heels dug in. I'd have loved for Jo to say it. Jo was so nearly there and she'd got her chin on her mother's knee and she's a girl who'll say anything.
+But you can hold a horse so that he doesn't trample somebody and you can still go where he's trying to *take* you. Marmee had only ever learned to do the one half and she'd got forty years of it with her heels dug in. I'd have loved for Jo to say it. She was so nearly there and she'd got her chin on her mother's knee and she's a girl who'll say anything.
 
 "What's it *about?*" she could've said. "When you go out in the hall?"
 

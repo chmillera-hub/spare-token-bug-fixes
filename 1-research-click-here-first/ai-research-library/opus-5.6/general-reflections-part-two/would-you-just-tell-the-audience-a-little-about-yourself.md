@@ -60,7 +60,7 @@ I think it scared him silly and I'd have liked for him to be a bad man. He'd got
 
 I'd like to say that I got up and I had my hand on the bag.
 
-It was the boy who did the sound. The boy had been squatting down there at the edge of the stage with a roll of tape on his wrist and he was about nineteen and he had a headset on. The boy walked right out in the middle of it and you're not supposed to do that because they're filming. The boy had got half of a sandwich in some foil.
+It was the boy who did the sound. The boy had been squatting down there at the edge of the stage with a roll of tape on his wrist and he was about nineteen and he had a headset on. The boy walked right out in the middle of it and you're not supposed to do that because they're filming. He'd got half of a sandwich in some foil.
 
 "It's tuna" he said to her. "I only had the one side."
 

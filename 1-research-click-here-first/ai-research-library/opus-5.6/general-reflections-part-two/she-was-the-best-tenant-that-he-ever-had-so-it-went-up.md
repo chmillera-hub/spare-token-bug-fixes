@@ -12,7 +12,7 @@
 
 ## What he'd told them:
 
-The agent had told them the truth and that's what I can't get over. The agent had it all in a ledger.
+The agent had told them the truth and that's what I can't get over. He had it all in a ledger.
 
 It was a whole bunch of them who got asked and they were the biggest agents in town. The magazine wanted to know what they thought of Black families for tenants and every one of those men said the same thing. They said that they'd *sooner* have them and they were quiet and they kept the stairs scrubbed. You'd have some other sort in there and they'd break up the banister for the fire. But these folks looked after a place. One of them called it *profitable.*
 
@@ -40,7 +40,7 @@ There was a man who went around with a notebook and wrote it all up and he calle
 
 I had one of these. I didn't know it till I was fifty.
 
-I'm Odessa. The family had her apartment to clear out and there was a hatbox and it was full of rent receipts. My grandmother had kept every one and there were forty-one years. My grandmother had them in bundles with a ribbon on like they were letters.
+I'm Odessa. The family had her apartment to clear out and there was a hatbox and it was full of rent receipts. My grandmother had kept every one and there were forty-one years. She had them in bundles with a ribbon on like they were letters.
 
 You never saw a house kept like that one. My grandmother would wash down that front stoop on her knees every Saturday of her life and it wasn't her stoop and she'd painted the hall twice. My grandmother paid for the paint. If there was a pipe going she'd fix it herself before he'd find out about it because she didn't want to be any trouble. "You be so good that they can't say a word about you" she told me. I couldn't run on the stairs. I couldn't have a ball. My grandmother would walk down there on the first of the month in her hat and her gloves and she put it right in his hand.
 

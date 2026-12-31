@@ -14,7 +14,7 @@
 
 It's in *Oliver Twist* and he's only in there about three times and everybody knows about the one who asked for more and this is his friend.
 
-They'd been little together in that place. And the day that Oliver ran off he'd gone by the gate at sunup and there was Dick out there pulling weeds. Dick had put his arms through the bars. He said "Goodbye dear. God bless you." It says that nobody'd ever said that to Oliver before in his whole life. Oliver had got it from a child who was about up to his elbow. And it says that he never once forgot it.
+They'd been little together in that place. And the day that Oliver ran off he'd gone by the gate at sunup and there was Dick out there pulling weeds. Dick had put his arms through the bars. He said "Goodbye dear. God bless you." It says that nobody'd ever said that to Oliver before in his whole life. He'd got it from a child who was about up to his elbow. And it says that he never once forgot it.
 
 So it's a year on or so. And they've got Dick in front of the stout man because he's got a cough. And he's been asked does he want for anything in the way that people ask you that.
 
@@ -24,7 +24,7 @@ The lady's up in the air. "Why you little wretch! Are you going to say that you 
 
 "Stop" says the man with the hat. He's kind of interested. "Like what?"
 
-I want you to think about what it might've been. Dick's six or seven and he hasn't had enough to eat on any day since he was born. Dick's cold and he's got on somebody else's shirt. They've got a fire in there and there's something hot on the hob that he could smell. And he's got the floor and he's never going to have it again.
+I want you to think about what it might've been. Dick's six or seven and he hasn't had enough to eat on any day since he was born. He's cold and he's got on somebody else's shirt. They've got a fire in there and there's something hot on the hob that he could smell. And he's got the floor and he's never going to have it again.
 
 "I'd like it" said Dick "if somebody who can write would put a few words down for me on a piece of paper and fold it up and seal it and keep it."
 

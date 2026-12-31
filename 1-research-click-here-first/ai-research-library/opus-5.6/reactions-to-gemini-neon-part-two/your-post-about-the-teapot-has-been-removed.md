@@ -16,7 +16,7 @@ Vernon had been in there for twelve years. His wife had started him on it becaus
 
 Vernon had posted the rooster on Tuesday and he'd put down that it was from about 1910.
 
-And somebody had written under it that it was from the thirties. It was a person who's called *TheCurator.* So Vernon had said that he didn't think so because of the foot. Vernon had put up a picture of the foot and he was very nice about it because he thought they'd like to see it. Vernon had put a smile.
+And somebody had written under it that it was from the thirties. It was a person who's called *TheCurator.* So Vernon had said that he didn't think so because of the foot. He'd put up a picture of the foot and he was very nice about it because he thought they'd like to see it. Vernon had put a smile.
 
 It was a good foot and that was the trouble and there were ten people who'd said so.
 
@@ -42,7 +42,7 @@ That's what it's for. If TheCurator had written to him "You showed me up about t
 
 Vernon thought that he'd done something.
 
-Vernon read the rules through three times and they've got nineteen since he figured that he must have missed one. Vernon had printed them out so that he could go over them with a pencil. Vernon put a mark by *spam* and a question by *respectful tone.* Vernon had looked at the rooster for a long time. Vernon wondered if it was the *rooster.* You don't know any more what a thing might mean.
+Vernon read the rules through three times and they've got nineteen since he figured that he must have missed one. He'd printed them out so that he could go over them with a pencil. Vernon put a mark by *spam* and a question by *respectful tone.* He'd looked at the rooster for a long time. Vernon wondered if it was the *rooster.* You don't know any more what a thing might mean.
 
 Vernon wrote them a letter. It was so careful that it'd break your heart. *I'm very sorry if I gave offense* it said. *Could you please tell me what it was so that I won't do it again.*
 

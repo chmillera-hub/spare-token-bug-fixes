@@ -78,7 +78,7 @@ And she'd got the giggles and she'd put her hand on the case. He'd got a very ru
 
 I'd shut the register and I'd got the lights to do. And I went in back and found an almond one that I'd been saving out for my break.
 
-"What do I owe you?" said Mr. Szabo when he saw it and he'd quit laughing. Mr. Szabo was looking down in that little box. He'd got his lip in his teeth.
+"What do I owe you?" said Mr. Szabo when he saw it and he'd quit laughing. He was looking down in that little box. He'd got his lip in his teeth.
 
 
 

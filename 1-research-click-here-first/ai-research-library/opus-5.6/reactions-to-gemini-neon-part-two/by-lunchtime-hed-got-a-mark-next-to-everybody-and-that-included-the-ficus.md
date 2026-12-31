@@ -12,7 +12,7 @@
 
 They'd had it in a room with no windows on the Monday and there'd been a muffin.
 
-Delroy's been on that desk for fourteen years. Delroy's a big soft-spoken man who knows what everybody's having for lunch. The company upstairs had brought in some people with a program. The one who gave the talk had a headset on although there were only six of them in there and he'd said that *behavior leaks.* The speaker said that you could tell what somebody was going to do before he did it himself if you knew how to look. There'd be a score. There were thirty-one signs and he put them up on the wall and he said that they'd been *validated.* Delroy had put his hand up and asked who by because he'd wanted to know. The speaker had said that it was proprietary.
+Delroy's been on that desk for fourteen years. He's a big soft-spoken man who knows what everybody's having for lunch. The company upstairs had brought in some people with a program. The one who gave the talk had a headset on although there were only six of them in there and he'd said that *behavior leaks.* The speaker said that you could tell what somebody was going to do before he did it himself if you knew how to look. There'd be a score. There were thirty-one signs and he put them up on the wall and he said that they'd been *validated.* Delroy had put his hand up and asked who by because he'd wanted to know. The speaker had said that it was proprietary.
 
 So now there's a clipboard and he'd like to do it properly because he does things properly.
 
@@ -70,7 +70,7 @@ It was a young man with a tablet and he'd got a lanyard. The young man flipped t
 
 "It's been leaning" said Delroy. "And it's dropped two leaves since lunch. I looked it up under change from baseline."
 
-The young man was trying to work out if he was being made fun of. The young man had a very tired face for somebody that age and there was a bit of paper stuck on his neck from where he'd nicked himself shaving. He'd bitten all of his nails down and he wasn't wearing a ring but there was a white place where one goes and he'd seen Delroy look.
+The young man was trying to work out if he was being made fun of. He had a very tired face for somebody that age and there was a bit of paper stuck on his neck from where he'd nicked himself shaving. He'd bitten all of his nails down and he wasn't wearing a ring but there was a white place where one goes and he'd seen Delroy look.
 
 Delroy still had hold of the pencil and there was half of a sheet left.
 

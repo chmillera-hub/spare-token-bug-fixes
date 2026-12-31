@@ -46,7 +46,7 @@ There's an old word for somebody who's not allowed to leave the land that he wor
 
 His name's Winston and he weighs seventy pounds.
 
-Nadine had kept to the back streets since the letter because she couldn't bear it. Nadine had got the idea that somebody might take a photograph. But she'd had to go to the drugstore for the inhaler and there he was across the road. She'd looked in a window and she'd pretended to be reading a card about a lost cat.
+Nadine had kept to the back streets since the letter because she couldn't bear it. She'd got the idea that somebody might take a photograph. But she'd had to go to the drugstore for the inhaler and there he was across the road. She'd looked in a window and she'd pretended to be reading a card about a lost cat.
 
 Winston had let out a noise like a door.
 

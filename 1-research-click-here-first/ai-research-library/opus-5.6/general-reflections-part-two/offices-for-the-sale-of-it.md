@@ -28,7 +28,7 @@ And Mrs. Elton jumps about a foot. "Oh my dear! *Human flesh!* You quite shock m
 
 "I didn't mean that" says Jane. She says that it isn't the same thing at all because the ones who do it aren't as guilty. Jane only means that she couldn't tell you which of the ones that it gets done to is the more miserable.
 
-I'd want to stop her there because she's wrong about that and nobody sold Jane's baby. Jane had got no business putting the two of them on the one scale and I expect that she knew it by the time she'd got to bed.
+I'd want to stop her there because she's wrong about that and nobody sold Jane's baby. She had got no business putting the two of them on the one scale and I expect that she knew it by the time she'd got to bed.
 
 But she'd only been trying to find a word for it. Jane had been sitting there with that lace in her face looking for some way to say what was about to happen to her and that's the one that got out.
 

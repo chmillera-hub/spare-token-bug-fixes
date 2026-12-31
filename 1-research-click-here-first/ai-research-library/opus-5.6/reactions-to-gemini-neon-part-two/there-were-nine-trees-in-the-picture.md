@@ -72,7 +72,7 @@ The people in the yard sit on the ground around it and you're not to sit on the 
 
 "Tell them about the horse" said Reggie to somebody.
 
-Hollis was leaning on the fence. Hollis had got a paper cup and he'd looked over at the picture in its frame there by the door and the sun was on it so that you couldn't see the balloon.
+Hollis was leaning on the fence. He'd got a paper cup and he'd looked over at the picture in its frame there by the door and the sun was on it so that you couldn't see the balloon.
 
 One of those people with no faces was looking right at him.
 

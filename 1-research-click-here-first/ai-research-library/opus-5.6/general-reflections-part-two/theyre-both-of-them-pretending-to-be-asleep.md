@@ -10,7 +10,7 @@
 
 They've been married for twenty-six years so they both know what the other one sounds like.
 
-When Rosemary's really asleep she whistles. It's only on the way out and it's got two notes. And Ferdinand sort of clicks. Ferdinand would do it for about an hour and then he'd say something to a man named Gus and he'd roll over. Neither one's ever told the other. You wouldn't because it'd be like telling somebody what the back of his head looks like.
+When Rosemary's really asleep she whistles. It's only on the way out and it's got two notes. And Ferdinand sort of clicks. He'd do it for about an hour and then he'd say something to a man named Gus and he'd roll over. Neither one's ever told the other. You wouldn't because it'd be like telling somebody what the back of his head looks like.
 
 And there wasn't any whistle and there wasn't any click. There was only *in* and *out* and *in* and *out.* It was like two people holding a door shut from opposite sides.
 
@@ -20,7 +20,7 @@ They'd each of them heard it. And they each of them knew that the other one had 
 
 It was about a casserole dish and it's always about something like that.
 
-Ferdinand had left it to soak and she'd said "Is that going to walk to the sink?" and he'd said "I was *getting* to it." And there'd been some more. It wasn't loud because they aren't loud people. Rosemary had gone up at ten and she'd shut the bathroom door in a certain way. Ferdinand had stayed down there and he'd washed that dish and he'd dried it. Ferdinand had put it away in the wrong place. He'd known it was the wrong place.
+Ferdinand had left it to soak and she'd said "Is that going to walk to the sink?" and he'd said "I was *getting* to it." And there'd been some more. It wasn't loud because they aren't loud people. Rosemary had gone up at ten and she'd shut the bathroom door in a certain way. Ferdinand had stayed down there and he'd washed that dish and he'd dried it. He'd put it away in the wrong place. He'd known it was the wrong place.
 
 And of course it wasn't about any dish because he'd had a letter from work that was folded up in his back pocket and he'd had it there since Tuesday. The office had put his name in with some others. The office would like for him to stop by a table on Friday and talk about *options.* And she'd found a place on herself about as big as a pea. Rosemary had found it on Monday in the shower. Rosemary had got the number of the doctor on the back of her hand in pen and she'd washed around it for three days.
 

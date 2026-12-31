@@ -12,7 +12,7 @@
 
 You wouldn't know about this unless you'd had one who quit early. But if you did then I'll bet that you've got the number.
 
-Gideon's was fifty-one years and eighty-eight days. Gideon had worked it out when he was sixteen on the back of a church bulletin. He hadn't told a soul because it'd sound morbid and he isn't and he's a cheerful man and he lays carpet. But he'd had it in there like you'd have a pebble in your boot and he'd got so used to walking on it that he never thought that he'd *got* a limp.
+Gideon's was fifty-one years and eighty-eight days. He'd worked it out when he was sixteen on the back of a church bulletin. He hadn't told a soul because it'd sound morbid and he isn't and he's a cheerful man and he lays carpet. But he'd had it in there like you'd have a pebble in your boot and he'd got so used to walking on it that he never thought that he'd *got* a limp.
 
 It's how he'd bought things and he'd never took out a loan for longer than that. Gideon had put off his teeth. When he'd married Louisa then he'd told her "I can't promise you a lot of time" and she'd thought it was just a thing to say and she'd thought that it was romantic. He had a will at twenty-four. And if you'd talked about when you were old then he'd laugh along and he'd get up to see about something in the other room.
 
@@ -54,7 +54,7 @@ And there was a man who'd owned that mill and he'd got to eighty-eight and there
 
 I'd like for you to go by and have a look at it sometime. It's got a fountain.
 
-"You dumb kid" said Gideon. Gideon had put his hand on the glass. "You dumb kid. I'd have drove you."
+"You dumb kid" said Gideon. He'd put his hand on the glass. "You dumb kid. I'd have drove you."
 
 ## What to do with it:
 

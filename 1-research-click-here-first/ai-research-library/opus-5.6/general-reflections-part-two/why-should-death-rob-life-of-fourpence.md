@@ -4,7 +4,7 @@
 
 *A woman with her sleeves up is telling them what the dead lady had said.*
 
-*It's about four pennies. They're big ones. Susan had gone through the whole house to find the heaviest.*
+*It's about four pennies. They're big ones. She'd gone through the whole house to find the heaviest.*
 
 ## What she'd left in the drawer:
 

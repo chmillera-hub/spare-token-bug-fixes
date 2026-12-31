@@ -40,15 +40,15 @@ They'd given him a leaflet about it.
 
 It was about a week after that and it was raining. Dolores had the thing all warmed up and she'd typed it and somebody had been *humming.*
 
-Dolores had got it as far as the slot and she had it by the two corners. And she looked up and out through the glass and there was Fern. Fern had had her scan and she'd just been told. Fern had got out as far as the top step and she was standing there and you could see that she needed to sit down.
+Dolores had got it as far as the slot and she had it by the two corners. And she looked up and out through the glass and there was Fern. She'd had her scan and she'd just been told. Fern had got out as far as the top step and she was standing there and you could see that she needed to sit down.
 
 And she looked at the wall.
 
-Fern read it and she'd read all of them. Fern started in at the top like you'd do with a menu. Fern was going along with her lips moving to see if there was one place there where she'd be let to have her legs go. And you could see her get to the end of it.
+Fern read it and she'd read all of them. Fern started in at the top like you'd do with a menu. She was going along with her lips moving to see if there was one place there where she'd be let to have her legs go. And you could see her get to the end of it.
 
 Fern said "I'm sorry" to the wall. And she went down the steps and out past the line and stood in the rain.
 
-Dolores had her hand over her mouth and you could smell something. Dolores had let go of the paper and it was going around in there and melting.
+Dolores had her hand over her mouth and you could smell something. She'd let go of the paper and it was going around in there and melting.
 
 "I made those" she said. "Joyce I *made* all of those."
 

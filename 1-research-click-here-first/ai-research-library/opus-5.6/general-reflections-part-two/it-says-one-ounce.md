@@ -10,7 +10,7 @@
 
 It was a key. You could feel it through the paper because she'd only used the one layer.
 
-The key was to a house on Garland Avenue. The key was a plain brass one and somebody'd put a dab of red nail polish on it so that you could find it in the dark. The woman had had it for twenty-two years. The woman was sending it to a man who she used to be married to because it said so on page six and it was due by Friday.
+The key was to a house on Garland Avenue. The key was a plain brass one and somebody'd put a dab of red nail polish on it so that you could find it in the dark. The woman had had it for twenty-two years. She was sending it to a man who she used to be married to because it said so on page six and it was due by Friday.
 
 The woman took her hand off. The needle had jumped and it went down and it shook a little.
 
@@ -90,7 +90,7 @@ The man with the lamp had quit sighing.
 
 "How much?" she said when she could.
 
-"I couldn't lift it all day" said Thaddeus. Thaddeus had got out the stamp and he did it by hand because the machine's loud. Thaddeus pressed it on there with his thumb and he held it down for some time after it was stuck. "I'd only have to charge you for the one though."
+"I couldn't lift it all day" said Thaddeus. He'd got out the stamp and he did it by hand because the machine's loud. Thaddeus pressed it on there with his thumb and he held it down for some time after it was stuck. "I'd only have to charge you for the one though."
 
 The woman had paid him. She'd got as far as the door and she stopped there and she was opening and shutting her hand.
 

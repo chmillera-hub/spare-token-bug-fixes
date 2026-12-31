@@ -56,7 +56,7 @@ I've wondered what he thought that she was for because he'd never once asked.
 
 The chairman had had his heart go in April and it was in the back of a car.
 
-It was a very large church and there were some people there who'd been a governor. And there was Paula at the end of a pew by a pillar in her good coat and she hadn't been going to go up to anybody. Paula had done the flowers and she'd told them no lilies. They'd called her up twice to say that it was *usual.*
+It was a very large church and there were some people there who'd been a governor. And there was Paula at the end of a pew by a pillar in her good coat and she hadn't been going to go up to anybody. She'd done the flowers and she'd told them no lilies. They'd called her up twice to say that it was *usual.*
 
 Paula had got her gloves on and she was nearly out of the door.
 

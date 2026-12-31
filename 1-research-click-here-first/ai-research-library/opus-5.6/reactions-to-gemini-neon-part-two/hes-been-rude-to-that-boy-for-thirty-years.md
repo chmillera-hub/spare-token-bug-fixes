@@ -48,13 +48,13 @@ And there's a good many who do it with a whole county. There's a judge over in P
 
 It was a Thursday in the winter and I was in for a belt.
 
-I'd heard a crash in the back. Porter had backed a customer's car into the lift and it was a nice one. Porter had been told not to move it. He'd only wanted to get it out of the wet and he'd thought that he could.
+I'd heard a crash in the back. Porter had backed a customer's car into the lift and it was a nice one. He'd been told not to move it. He'd only wanted to get it out of the wet and he'd thought that he could.
 
 He'd walked out to the front to say so and I'd give him that and he could have gone out by the alley. Porter was nineteen years old and he'd got grease on his chin and he was as white as a plate and he'd stood there in front of the register with his arms down at his sides.
 
 "I wrecked the Buick" said Porter. "I'm sorry. I'm really stupid. I don't know why I do things."
 
-Garland had breathed in and I saw it. Garland had got his shoulders up and that red had started up out of his collar.
+Garland had breathed in and I saw it. He'd got his shoulders up and that red had started up out of his collar.
 
 And the kid was standing right underneath of that picture.
 

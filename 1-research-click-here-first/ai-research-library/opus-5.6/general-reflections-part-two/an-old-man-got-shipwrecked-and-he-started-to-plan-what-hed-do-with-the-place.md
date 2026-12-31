@@ -32,7 +32,7 @@ I've been in that spot so I know. You get an idea at a dinner table and it's sti
 
 But I'd like for you to see who those two are.
 
-One of them's called Antonio. Antonio was the duke's brother and he stole the place out from under him and he put him in a leaky tub with a baby and pushed it off. And about five minutes after he's done laughing the old man goes to sleep. And the king does. And Antonio looks at the both of them lying there with their mouths open. He leans over and he says to the other one that he could make himself a king right now while they're asleep.
+One of them's called Antonio. He was the duke's brother and he stole the place out from under him and he put him in a leaky tub with a baby and pushed it off. And about five minutes after he's done laughing the old man goes to sleep. And the king does. And Antonio looks at the both of them lying there with their mouths open. He leans over and he says to the other one that he could make himself a king right now while they're asleep.
 
 So that's the two *realists.* I had to laugh. They'd thought it was hysterical that a person could suppose there might be somewhere without any swords and they'd had theirs on the entire time.
 

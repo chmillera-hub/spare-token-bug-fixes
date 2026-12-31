@@ -12,7 +12,7 @@
 
 Ronnie got his today and he'd got a *two.*
 
-The numbers go up to five. Ronnie had brought it over folded up in his back pocket and he hadn't said anything until he had finished his supper. Then he'd laid it down next to the potatoes and smoothed it out. Ronnie's worked at that place for eleven years and it's bolts for the most part. *Meets some expectations.* There'd been a line for comments and somebody'd typed *Needs to demonstrate more ownership.* He'd asked what that was and the fellow had told him that it was sort of a mindset.
+The numbers go up to five. Ronnie had brought it over folded up in his back pocket and he hadn't said anything until he had finished his supper. Then he'd laid it down next to the potatoes and smoothed it out. He's worked at that place for eleven years and it's bolts for the most part. *Meets some expectations.* There'd been a line for comments and somebody'd typed *Needs to demonstrate more ownership.* He'd asked what that was and the fellow had told him that it was sort of a mindset.
 
 "I guess that's about what I am then" said Ronnie. "A two."
 
@@ -24,7 +24,7 @@ Darlene does the reviews for the night shift at a bakery so she's got a whole st
 
 *Employee has turned up* she put. Darlene crossed out *employee.*
 
-*Ronnie turned up in February of 2009 when my car was in the ditch. Ronnie turned up when they did my biopsy and he sat there and read all of the pamphlets. He turned up at my mother's and he didn't know anybody and he washed the glasses and he was late to my wedding because he'd stopped for a turtle. Ronnie had carried it across and it had peed on his suit. Ronnie's in all of the pictures like that.*
+*Ronnie turned up in February of 2009 when my car was in the ditch. Ronnie turned up when they did my biopsy and he sat there and read all of the pamphlets. He turned up at my mother's and he didn't know anybody and he washed the glasses and he was late to my wedding because he'd stopped for a turtle. Ronnie had carried it across and it had peed on his suit. He's in all of the pictures like that.*
 
 There's a box for how many days were missed because they'd want to know. Darlene thought about it and there was the one when he had the flu. She'd left it.
 

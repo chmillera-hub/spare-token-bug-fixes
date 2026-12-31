@@ -12,7 +12,7 @@
 
 Everybody loves Wally and that's what's the matter with him.
 
-He's the other one and he's the husband's father. Wally had sold some tire shops and he's got a boat and a laugh that you can hear from the road and he's brown all the way around. Wally was the one who'd got the pony because he knows a man. Wally was out there in the middle of the lawn with his sleeves rolled up leading it by the nose and he'd got Milo hollering "faster Pop! Faster!"
+He's the other one and he's the husband's father. Wally had sold some tire shops and he's got a boat and a laugh that you can hear from the road and he's brown all the way around. He was the one who'd got the pony because he knows a man. Wally was out there in the middle of the lawn with his sleeves rolled up leading it by the nose and he'd got Milo hollering "faster Pop! Faster!"
 
 Gus used to be Pop. He was Pop for about four years because he'd lived close and he used to have him on Tuesdays. They'd do the bus and they'd ride the 11 to the end of the line and back because Milo liked the bell and they'd have a doughnut at the depot. Then his daughter had moved out here where there's lawns. It's an hour and a half. And somewhere in there it had got handed over and nobody'd said anything because it was only a thing that a kid calls you. "Which Pop?" they'd say. "Oh *boat* Pop."
 
@@ -40,7 +40,7 @@ Gus had got as far as the side gate with the envelope when there was somebody in
 
 Wally had got pony all over him and he was red in the face and he had a paper cup in either hand and he was holding one of them out. Gus had said something about the traffic and he'd said something about his back.
 
-"Ah" said Wally. Wally had looked down into his cup and he's a big man and he was standing there like a kid who's been left at the wrong stop. "Only I was hoping that you'd stay."
+"Ah" said Wally. He'd looked down into his cup and he's a big man and he was standing there like a kid who's been left at the wrong stop. "Only I was hoping that you'd stay."
 
 I can't tell you why he said it because there wasn't any reason to. Gus has been over it since then and he can't find one. It might've been the heat and it might've been that he'd seen it from there. He'd been looking over the man's shoulder and Milo was getting down off that pony and he'd turned around to see who'd been watching. Milo had looked at the house and he'd looked at the drive and he'd looked all the way along the whole of the hedge.
 
@@ -50,7 +50,7 @@ He couldn't take it back because it was out and it lay there on the grass.
 
 "I'm so jealous that I can't see straight. I had the *bus.*" His voice was going. "I had a bus and a doughnut. You've got a *boat.*"
 
-Wally had just stood there. He'd got his mouth a little open and he'd got something green on his chin. And what Gus was waiting for was the laugh. Gus had got himself all braced up for it like you would for a wave.
+Wally had just stood there. He'd got his mouth a little open and he'd got something green on his chin. And what Gus was waiting for was the laugh. He'd got himself all braced up for it like you would for a wave.
 
 "He cries on the boat" said Wally.
 
@@ -66,7 +66,7 @@ There was a long time there when you could only hear the pony.
 
 They'd neither of them known what to do with that.
 
-You've got no training for it because nobody'll admit that there is such a thing. Gus had looked at his shoes. Gus had looked at the envelope and it'd got a thumbprint on it. Gus was sixty-nine years old and he'd been carrying that thing for two years up a hill with both arms and there'd been another fellow the whole time going up the other side with one just like it.
+You've got no training for it because nobody'll admit that there is such a thing. Gus had looked at his shoes. He'd looked at the envelope and it'd got a thumbprint on it. He was sixty-nine years old and he'd been carrying that thing for two years up a hill with both arms and there'd been another fellow the whole time going up the other side with one just like it.
 
 "I haven't really got a bad back" said Gus.
 
@@ -82,7 +82,7 @@ Somebody was tugging on his jacket. He was about up to the pocket and he smelled
 
 "I saw every one."
 
-Milo had thought about that. Milo had looked at the one of them and he'd looked at the other and he's a kid who likes to get a thing settled. Milo had taken hold of two of Gus's fingers and he'd reached over and got a couple of Wally's.
+Milo had thought about that. He'd looked at the one of them and he'd looked at the other and he's a kid who likes to get a thing settled. Milo had taken hold of two of Gus's fingers and he'd reached over and got a couple of Wally's.
 
 "Is there a bus here?" he said.
 

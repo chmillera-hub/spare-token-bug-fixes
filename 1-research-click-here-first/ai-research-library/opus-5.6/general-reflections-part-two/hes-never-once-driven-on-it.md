@@ -40,7 +40,7 @@ It's Darlene's curve and she was his sister's girl. Darlene was nineteen and it 
 
 The county had saved about nine thousand dollars. One of them had told it to the paper like it was a fish that he'd caught.
 
-Virgil wasn't on the crew then. Virgil was laying tile and he'd put in for it that same week. They'd asked him what he knew about paint and he'd said that he could learn.
+Virgil wasn't on the crew then. He was laying tile and he'd put in for it that same week. They'd asked him what he knew about paint and he'd said that he could learn.
 
 I don't know if he's ever told it to Hutch. He'd told me because I asked him why he always gets off there and walks.
 
@@ -62,7 +62,7 @@ He's got to quit in the spring and it's his neck. You can't hang your head off o
 
 I'd gone out with them the once and I'd asked him if I could because I wanted to see. It was the last week in October and it was cold and there was a smell on it like a school.
 
-When they'd got to the Lutherans the kid pulled over without being told and he'd shut off the yellow one that goes around. Hutch had got down and he was looking at something across the field so I guess that he does know. Virgil had climbed off of the seat with one hand on his neck. Virgil had walked out in the middle. He stood there on the wet part since it's his.
+When they'd got to the Lutherans the kid pulled over without being told and he'd shut off the yellow one that goes around. Hutch had got down and he was looking at something across the field so I guess that he does know. Virgil had climbed off of the seat with one hand on his neck. He'd walked out in the middle. He stood there on the wet part since it's his.
 
 He doesn't drive. I hadn't known that. He'd never got his license because he'd never got around to it. His wife takes him to work.
 

@@ -62,7 +62,7 @@ Some old sailor's got Pip by the arm and he's hauling him off because he's been 
 
 And he looks at him for a long time. Then he looks up at the sky and he gives it to them up there. He says that they'd made this unlucky child and then they'd gone off and left him. "Here boy" he says. "My cabin's your home from now on. You've got hold of something in the very middle of me." And he'd put out his hand.
 
-Pip took it. Pip was turning it over and he was feeling of it all along the fingers like he'd found something on a beach.
+Pip took it. He was turning it over and he was feeling of it all along the fingers like he'd found something on a beach.
 
 "What's this?" says Pip. "It's like velvet."
 

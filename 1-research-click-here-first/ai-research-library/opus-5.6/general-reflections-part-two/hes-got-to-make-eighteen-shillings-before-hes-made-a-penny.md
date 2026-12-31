@@ -28,7 +28,7 @@ And you couldn't see Skinner. Nobody ever does. Skinner would be home and he'd b
 
 That's how you'd do it if you wanted to be cruel and be thought well of. You wouldn't do it yourself. You'd only fix it so that somebody who loves his kids has got to be cruel by about two o'clock or they don't eat. Then you'd go in and shut the door. All of the cruelty would get done by a poor man and it'd get done to a horse. And everyone who walked by would say isn't it dreadful what those people are like.
 
-Sam knew it too. Seedy Sam had said that it was a mockery to tell a man he mustn't when it was his wife and children on the one side and a tired animal on the other. He said there was wrong in it somewhere and he couldn't find where. Seedy Sam had been out in the rain for sixteen hours.
+Sam knew it too. Seedy Sam had said that it was a mockery to tell a man he mustn't when it was his wife and children on the one side and a tired animal on the other. He said there was wrong in it somewhere and he couldn't find where. He'd been out in the rain for sixteen hours.
 
 ## He's still got the stable:
 
@@ -36,7 +36,7 @@ I know a woman who drives. I won't say for who.
 
 The car isn't hers. There's an outfit that'll rent it to you by the week if you can't get a loan and they take it off the top before you ever see it. So on a Monday she's under. The woman who drives is under on Tuesday too. She told me that it's about Thursday noon that she looks down and she's working for herself and she said that she always notices it and that she'll buy a doughnut.
 
-There's no horse. But there's somebody in that car who gets worked past what you'd do to an animal and it's her. The woman who drives falls asleep at the lights and she's got it down to a science how you can shut one eye and she's got a tooth. And if she's short with somebody at the airport because she's been up since three then he can put it down on his phone that she'd got a poor attitude and that goes on her. It doesn't go on Skinner. Skinner's got a building with a slide in it and he was in a magazine because he'd given a lot of money to have people learn how to breathe.
+There's no horse. But there's somebody in that car who gets worked past what you'd do to an animal and it's her. The woman who drives falls asleep at the lights and she's got it down to a science how you can shut one eye and she's got a tooth. And if she's short with somebody at the airport because she's been up since three then he can put it down on his phone that she'd got a poor attitude and that goes on her. It doesn't go on Skinner. He's got a building with a slide in it and he was in a magazine because he'd given a lot of money to have people learn how to breathe.
 
 I'd like to have him in the front seat. I wouldn't raise my voice. I'd just say *you drive* and I'd get in the back with a big coat on and I'd have him do sixteen hours of it and hand me the first eleven. And I'd be on the phone the whole time talking about how you can't find good people anymore.
 
@@ -44,7 +44,7 @@ I'd like to have him in the front seat. I wouldn't raise my voice. I'd just say 
 
 There was that older man though and I think he's the best thing in the chapter.
 
-The older man had stood there with his hands in his pockets the whole way through. He'd *listened.* The older man was wrong and there were about ten men standing there who'd heard him be. And he took his handkerchief out of his hat and he wiped his face and told Sam that he was beaten. He said that it was all true and he said that he wouldn't bring up the police again and that it had only been the look in that horse's eye.
+The older man had stood there with his hands in his pockets the whole way through. He'd *listened.* He was wrong and there were about ten men standing there who'd heard him be. And he took his handkerchief out of his hat and he wiped his face and told Sam that he was beaten. He said that it was all true and he said that he wouldn't bring up the police again and that it had only been the look in that horse's eye.
 
 You don't see a lot of that. He didn't say "I hear you but." The older man had been mad at the wrong one and he put it down right there in the street. I think that if there were a few more people who could do that then Skinner would have to get up from his egg.
 

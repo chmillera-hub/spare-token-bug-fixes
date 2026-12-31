@@ -24,9 +24,9 @@ The girl had fainted. When she opened her eyes she looked at him quite calmly. "
 
 Rudolf said one word in German and ran down the stairs.
 
-It'd be twenty minutes. Rudolf was kicking at the bottom of that door with his toe because his arms were full and he'd got bread and a whole roast chicken and pies. He'd got a bottle of milk under his chin and he laid it all out and told her that it was ridiculous and that she'd got to stop making bets like that. Rudolf had gone straight for a pickle and he took it off her and gave her the milk first. You can tell that he'd got sisters or that he'd have liked some.
+It'd be twenty minutes. Rudolf was kicking at the bottom of that door with his toe because his arms were full and he'd got bread and a whole roast chicken and pies. He'd got a bottle of milk under his chin and he laid it all out and told her that it was ridiculous and that she'd got to stop making bets like that. He'd gone straight for a pickle and he took it off her and gave her the milk first. You can tell that he'd got sisters or that he'd have liked some.
 
-And while she ate she told him because he'd asked. It wasn't much of a story. The girl had worked in a shop. The manager took money out of her pay for being late and for sitting down. The girl had got sick and lost the place and after that there'd been nothing and then there'd been less.
+And while she ate she told him because he'd asked. It wasn't much of a story. The girl had worked in a shop. The manager took money out of her pay for being late and for sitting down. She'd got sick and lost the place and after that there'd been nothing and then there'd been less.
 
 The man who wrote it says that you could hear a thousand like it in that city any day. He says that the city *yawns.*
 
@@ -56,7 +56,7 @@ Think of what they'd have heard. There were feet on the stairs and a knock and t
 
 He'd thought that it was *the* green door. And the whole trouble with the world might be in that small word because it lets you off so sweetly. You find the one and you go up with your arms full. You feel as if you'd been sent. And you go down again past the rest of them with your hat on.
 
-I'm not going to be sharp with Rudolf. Rudolf's one fellow with a week's wages and he'd spent it. If he'd stopped at every landing then he'd have been on the floor himself by Friday. He'd done his door.
+I'm not going to be sharp with Rudolf. He's one fellow with a week's wages and he'd spent it. If he'd stopped at every landing then he'd have been on the floor himself by Friday. He'd done his door.
 
 I'd like to have a word with whoever owned the paint.
 

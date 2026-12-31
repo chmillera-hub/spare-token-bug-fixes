@@ -54,7 +54,7 @@ He'd got lovely gloves and they were calfskin. So there were two of them and the
 
 The bus was late and it's always late when it's like that.
 
-Leonard had got as far as the edge of the shelter. Leonard had stopped there where the roof quits and it was running down the back of his neck. He was pretty shy. You could see that he'd got an idea and that he was turning it over to see if there was anything the matter with it.
+Leonard had got as far as the edge of the shelter. He'd stopped there where the roof quits and it was running down the back of his neck. He was pretty shy. You could see that he'd got an idea and that he was turning it over to see if there was anything the matter with it.
 
 "I've got two lefts" he'd said because he couldn't stand there any longer.
 

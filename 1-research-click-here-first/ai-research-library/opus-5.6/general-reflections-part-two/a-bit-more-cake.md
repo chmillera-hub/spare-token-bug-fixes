@@ -64,7 +64,7 @@ That's just how it is. I never saw anybody say so.
 
 You'd be so tired from it and you've had to hold your face up for forty minutes. You'd hear the car start and you would let the whole thing go. It isn't that you didn't want them and it's that you're so deep down in there that it hurts to be looked at.
 
-And if you were Dolly then what would you think? Dolly's walking home and it's getting dark. She's got the boy by the hand and she'd done her very best thing and she'd brought out the *singing.* And he'd sat there like a stump. I'd have been going over it. I'd think that I'd talked too much. I'd say to myself "Well I won't bother him again."
+And if you were Dolly then what would you think? She's walking home and it's getting dark. She's got the boy by the hand and she'd done her very best thing and she'd brought out the *singing.* And he'd sat there like a stump. I'd have been going over it. I'd think that I'd talked too much. I'd say to myself "Well I won't bother him again."
 
 She'd have no way to know and that's what I wish that I could've run after her and told her. So she'd never find out about the plate and she'd held down the boy's hands and said "Oh no thank you Master Marner" because it's manners. The whole thing had gone right by her. Silas had reached clear up from the bottom of a well with the only thing that he'd got and she'd thought he was being polite.
 

@@ -30,7 +30,7 @@ Noreen had been fine all day and she was fine all week and she'd have told you s
 
 "It's a *mug*" said Noreen.
 
-Her husband had stuck his head in. Her husband's a good man and he looked at the mug and he looked at her. "I'll get you another one" he said. "They've got a whole box of them down there."
+Her husband had stuck his head in. He's a good man and he looked at the mug and he looked at her. "I'll get you another one" he said. "They've got a whole box of them down there."
 
 Her husband's a painter you see and he'd gone for the spot.
 
@@ -46,7 +46,7 @@ They'll buy you a mug and it's got the name of the company on it.
 
 It was about ten o'clock and he'd gone up.
 
-Noreen was sitting on the kitchen floor with her back to the stove and she'd got the flashlight out of her bag for some reason. Noreen was turning it on and off.
+Noreen was sitting on the kitchen floor with her back to the stove and she'd got the flashlight out of her bag for some reason. She was turning it on and off.
 
 "All right" said Noreen to nobody. "Where's it wet?"
 

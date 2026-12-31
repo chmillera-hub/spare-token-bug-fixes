@@ -56,7 +56,7 @@ Both of them looked up because nobody'd ever asked.
 
 "I've been sitting here for three hours" Pete said. "I've got who did what. I could tell you what was in the ham. But if you won then what is it that you'd get?"
 
-Gary had opened up his folder and he looked. Gary had gone all the way to the back and he looked in the pocket.
+Gary had opened up his folder and he looked. He'd gone all the way to the back and he looked in the pocket.
 
 "I'd want him to say it" he said finally.
 
@@ -74,7 +74,7 @@ You could hear the freezer.
 
 Nobody in that garage said a thing because what would you say?
 
-"You didn't put that in" Gary said. Gary had gotten very hoarse. "That's not in here. That's not in any of yours."
+"You didn't put that in" Gary said. He'd gotten very hoarse. "That's not in here. That's not in any of yours."
 
 "I didn't think that it was evidence" said Wayne.
 

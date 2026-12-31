@@ -16,7 +16,7 @@ It meant *you moved to Duluth in April and I don't know what to do with my Satur
 
 His friend's called Marvin. The two men had fished off the one bank for twenty-six years and they'd never talked about it. If you'd asked either of them if he was fond of the other then he'd have looked at you as though you'd asked him to dance. And then Marvin's wife got a job up there and he'd gone. They'd shaken hands in a driveway. "Don't be a stranger" said Hollis and he'd hit the roof of the truck twice with his palm.
 
-Hollis hadn't known. Hollis's what he told me and he'd gone down to the bank on the first Saturday and got out his chair and he'd got out the other chair.
+Hollis hadn't known. He's what he told me and he'd gone down to the bank on the first Saturday and got out his chair and he'd got out the other chair.
 
 ## A list of what people send:
 
@@ -66,7 +66,7 @@ Hollis didn't put a duck.
 
 It didn't answer and it didn't answer for eleven minutes and he'd aged about a year.
 
-Hollis had thought of everything by then. Hollis had thought that he'd say that somebody had got hold of his phone and he'd got as far as folding up the chairs.
+Hollis had thought of everything by then. He'd thought that he'd say that somebody had got hold of his phone and he'd got as far as folding up the chairs.
 
 And then it *called.* It'd never called. Neither of them ever did that. Hollis had nearly thrown it in the river. When he got it up to his ear there wasn't anybody there and there was just some wind and something banging that might have been a rope on a pole.
 
@@ -82,7 +82,7 @@ Neither of them said anything for a while after that since it had all been said.
 
 "It was about like that" said Hollis and he'd held up his hands.
 
-"Yeah?" Marvin said. Marvin had blown his nose. "That's a good one."
+"Yeah?" Marvin said. He'd blown his nose. "That's a good one."
 
 They still send the goose. But they've got it so that there's a word on the end of it now. It's only the one and neither of them's ever said a thing about it and it just turned up there one day underneath a video of a seal because it might fly off.
 

@@ -16,7 +16,7 @@ The Water Rat's as happy a person as there is in a book and he's got his river. 
 
 And a stranger walks up. He's a thin old seafaring rat with gold in his ears and he sits down to have his lunch. And he starts to *talk.*
 
-The stranger's got a voice that you could drown in and he tells him about the harbor lights and he tells him about the shellfish and the wine. The stranger's been to all of it and he looks at him with those gray eyes the whole time. And at the end of it he gets up and says "And you'll be along too young brother. It's only a banging of a door behind you. The days pass and they don't ever return and the South's still there."
+The stranger's got a voice that you could drown in and he tells him about the harbor lights and he tells him about the shellfish and the wine. He's been to all of it and he looks at him with those gray eyes the whole time. And at the end of it he gets up and says "And you'll be along too young brother. It's only a banging of a door behind you. The days pass and they don't ever return and the South's still there."
 
 The stranger goes on up the road and he doesn't look back.
 
@@ -68,11 +68,11 @@ And then he gets up as if he'd just thought of it. Mole goes and finds a pencil 
 
 The Rat pushes it away. And Mole goes out of the room.
 
-Mole goes *out.* Mole had been sitting on him all afternoon and he knew when to go out of the room. And when he put his head in again in a while the Rat was all wrapped up in it and he'd got no ears for anything. The Rat was sucking on the end of the pencil and scribbling. It says that he did a good deal more sucking than writing. But the Mole was so happy because he knew that it had started to fix.
+Mole goes *out.* He'd been sitting on him all afternoon and he knew when to go out of the room. And when he put his head in again in a while the Rat was all wrapped up in it and he'd got no ears for anything. The Rat was sucking on the end of the pencil and scribbling. It says that he did a good deal more sucking than writing. But the Mole was so happy because he knew that it had started to fix.
 
 The Rat didn't get the South and I want you to see that. It isn't the same and a pencil isn't a ship.
 
-But he'd got to keep the *wanting.* That's what Mole had given him. Mole had locked up the satchel and he handed him the other thing and he never said that it wasn't so about the harbor lights. Mole only said *there's some paper.*
+But he'd got to keep the *wanting.* That's what Mole had given him. He'd locked up the satchel and he handed him the other thing and he never said that it wasn't so about the harbor lights. Mole only said *there's some paper.*
 
 My sister gave me a dish and I'd like to put that in. It was about a week after that. My sister had said that it was hers and she'd only stopped by to get it and now she didn't want it. You never saw a thing so blue and there's a boat on the bottom of it.
 

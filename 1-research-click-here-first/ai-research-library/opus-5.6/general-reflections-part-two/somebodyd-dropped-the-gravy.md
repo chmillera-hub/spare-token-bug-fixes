@@ -52,7 +52,7 @@ What she's making back there is time. She's making it because that's all that El
 
 They hate it. You should hear them on it.
 
-The clipboards will call it *inefficiency.* A whole army of fellows with clipboards gets paid to go around and find out where the gravy went. They'd like to get it so that nobody's got to be asked and there'd be a button. If Haley had got a button then she'd never have got to the end of the lane. Haley would have pressed it with his thumb and there wouldn't be a Sam in it anywhere. And a button hasn't got a hand that slips.
+The clipboards will call it *inefficiency.* A whole army of fellows with clipboards gets paid to go around and find out where the gravy went. They'd like to get it so that nobody's got to be asked and there'd be a button. If Haley had got a button then she'd never have got to the end of the lane. He'd have pressed it with his thumb and there wouldn't be a Sam in it anywhere. And a button hasn't got a hand that slips.
 
 I think about that when they tell me how much faster it's all going to be. They'll be able to put a family out in a day and a half. You'd have a letter that sends itself and there's a lock that shuts itself. "It takes out the human error" they'll say.
 

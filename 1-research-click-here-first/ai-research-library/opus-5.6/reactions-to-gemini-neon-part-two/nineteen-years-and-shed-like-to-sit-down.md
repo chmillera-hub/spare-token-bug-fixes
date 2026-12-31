@@ -14,7 +14,7 @@
 
 People will give you a number for it if you wait. Ottoline's been given several.
 
-Her firm had said three days and that was for a husband and it'd have been one for an aunt. The doctor who gave her the pills thought about six months. Her sister had been very good and she'd thought a year since that's when you've been around every one of the days once. A man at a barbecue told her that it was half of however long you'd been married. Ottoline had done the sum on a napkin. Ottoline had used it up in 2014.
+Her firm had said three days and that was for a husband and it'd have been one for an aunt. The doctor who gave her the pills thought about six months. Her sister had been very good and she'd thought a year since that's when you've been around every one of the days once. A man at a barbecue told her that it was half of however long you'd been married. Ottoline had done the sum on a napkin. She'd used it up in 2014.
 
 It's a queer thing to be told that you've gone over. There's a look that goes with it and she knows it better than her own face because she's seen it on everybody that she loves. Their eyes go soft and then something behind the eyes checks its watch. They aren't unkind. I'd say that they're frightened because if it can last for nineteen years then it can last for nineteen years for *them.*
 

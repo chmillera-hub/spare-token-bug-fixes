@@ -28,7 +28,7 @@ It took about four minutes. "He could've said no" they said. "He could've just w
 
 Denny Pruitt was looking at his desk and somebody had carved a duck in it.
 
-Mr. Abbott hadn't said one word. Mr. Abbott's a rumpled sort of a man who eats an orange every day at ten and he was looking for something in his drawer.
+Mr. Abbott hadn't said one word. He's a rumpled sort of a man who eats an orange every day at ten and he was looking for something in his drawer.
 
 "Hold that thought" he said. "I've got to get these in before the bell. It's from the office."
 
@@ -52,7 +52,7 @@ He had. Denny had looked at his own name there and he'd felt the floor go.
 
 "I did say that" said Mr. Abbott.
 
-Mr. Abbott didn't say anything else and he only stood there. Mr. Abbott had got a bit of orange peel on his tie.
+Mr. Abbott didn't say anything else and he only stood there. He'd got a bit of orange peel on his tie.
 
 And you could see it get around to them. It went from the front to the back like when a cloud goes over a field and it was pizza and that's what it'd been. It wasn't a house and there wasn't anybody expecting. It was some pizza and a man in a cardigan and they hadn't even *read* it.
 

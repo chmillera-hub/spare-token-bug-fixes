@@ -10,13 +10,13 @@
 
 ## The noise:
 
-It was Augie. Augie was three and a half and he'd had it.
+It was Augie. He was three and a half and he'd had it.
 
 Augie had been in a car and he'd been at the clinic and he'd been at the other place where you sit. It was six o'clock and he'd had to be good since seven in the morning and there wasn't one drop of it left in him. Augie had got down off of his chair and he was flat on his back. And the sound that was getting out of him was so high that it made the lights hum.
 
 "Augie" said his mother. "Augie *please.* Get up. Everybody's *eating.*"
 
-Her name's Carmen. Carmen had got sauce on her sleeve. Carmen was bobbing up and down like a cork because she was trying to get him and get the bag and get her coat all at the one time. "I'm sorry" she was saying to them. "I'm sorry. I'm so sorry. I'll just take him out."
+Her name's Carmen. She'd got sauce on her sleeve. Carmen was bobbing up and down like a cork because she was trying to get him and get the bag and get her coat all at the one time. "I'm sorry" she was saying to them. "I'm sorry. I'm so sorry. I'll just take him out."
 
 Carmen hadn't had two bites and she'd been looking forward to it since Monday.
 
@@ -68,11 +68,11 @@ Augie had thought about it. He'd got a big shaky breath in him that went in abou
 
 They'd sat there.
 
-The paper rustled because Carmen was in it. Carmen had got her head in and she was down on her hands and knees with her coat hanging off of the one arm. "Sir I'm so *sorry*" she was saying. "You don't have to. I was just taking him"
+The paper rustled because Carmen was in it. She'd got her head in and she was down on her hands and knees with her coat hanging off of the one arm. "Sir I'm so *sorry*" she was saying. "You don't have to. I was just taking him"
 
 "There's a good deal more room under here" he told her. "You'd better get in. You're letting out the light."
 
-I don't think that she'd meant to. Carmen was just so tired and she'd crawled in there and she'd got her back up against the next leg over. Carmen was sitting in between a pair of work boots and somebody's nice red pumps. And there wasn't a soul in the world who was looking at her because they'd got no eyes down there. She'd let her head go back.
+I don't think that she'd meant to. Carmen was just so tired and she'd crawled in there and she'd got her back up against the next leg over. She was sitting in between a pair of work boots and somebody's nice red pumps. And there wasn't a soul in the world who was looking at her because they'd got no eyes down there. She'd let her head go back.
 
 Augie had got in her lap. Augie weighed about as much as a sack of flour and he'd put two fingers in his mouth.
 
@@ -92,7 +92,7 @@ It was all lit up in there. Thirty people were sitting on the floor with their k
 
 "I hate it up there" she whispered.
 
-Augie was asleep. Augie had gone out with a noodle in his hand and he was all spread out over three different people and one of them was a judge.
+Augie was asleep. He'd gone out with a noodle in his hand and he was all spread out over three different people and one of them was a judge.
 
 "He's very good" said Mr. Oduya. "He was the only one who said so."
 

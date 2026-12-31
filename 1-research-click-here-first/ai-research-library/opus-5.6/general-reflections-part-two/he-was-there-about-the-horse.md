@@ -14,7 +14,7 @@
 
 That's in *Richard the Second.* It's so close to the end that people have started to feel around for their shoes. Nobody's got a name for him. It only says *a Groom.* He's got about nine lines and then he's gone.
 
-And here's what you've got to know about where he's walked in. Everybody had left. Richard had been such a silly king. Richard had liked nice clothes and he'd liked to hear himself talk and he took people's land off of them and when it had all gone over they'd dropped him like a hot pan. Some were lords who had eaten at his table for twenty years and some were bishops. They'd thrown dirt at his head in the street. And you wouldn't want to be seen going near him now since the new one's got a list.
+And here's what you've got to know about where he's walked in. Everybody had left. Richard had been such a silly king. He'd liked nice clothes and he'd liked to hear himself talk and he took people's land off of them and when it had all gone over they'd dropped him like a hot pan. Some were lords who had eaten at his table for twenty years and some were bishops. They'd thrown dirt at his head in the street. And you wouldn't want to be seen going near him now since the new one's got a list.
 
 So who'd got leave? Who was it who had stood around in some office with his hat in his hands and said "Please sir" to one clerk after another until they'd let him have ten minutes? He says that it was *much ado.* I'll bet it was.
 

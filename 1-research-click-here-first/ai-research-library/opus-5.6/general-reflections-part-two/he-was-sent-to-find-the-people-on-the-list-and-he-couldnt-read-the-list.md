@@ -82,7 +82,7 @@ Romeo had quit moaning and he took the paper and he read it out. It's about a do
 
 And that's it and that's how the whole thing got started and you'll have heard how it went and there's not a person in the audience who isn't thinking *Oh no.*
 
-I used to have them read that part out loud on the last night and I'd give it to whoever'd been the most scared because it's a wonderful part. There was a big fellow named Curtis one year who drove a plow. Curtis was the servant and he had his finger under it. "I pray sir" said Curtis very slowly. "Can. You. Read."
+I used to have them read that part out loud on the last night and I'd give it to whoever'd been the most scared because it's a wonderful part. There was a big fellow named Curtis one year who drove a plow. He was the servant and he had his finger under it. "I pray sir" said Curtis very slowly. "Can. You. Read."
 
 The whole room had gone quiet because everybody in there had been him. And a lady in the back who hadn't ever said a word since September put up her hand.
 

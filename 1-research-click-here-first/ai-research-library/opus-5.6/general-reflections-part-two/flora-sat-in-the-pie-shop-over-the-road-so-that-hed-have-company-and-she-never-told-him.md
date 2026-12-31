@@ -34,7 +34,7 @@ And off she goes again and she's back on about her mother and a parasol.
 
 Flora had seen it and she'd have been the first one in the room to see it. Arthur had put his good face on but he'd have been about a second late with it and she'd been looking at the door for twenty years as well. Nobody had asked her what she'd kept in her head. It wouldn't have been a stout man with a brown face who said "my dear Mrs Finching."
 
-So she'd watched herself get broken to pieces in somebody's eyes. Flora would have felt it go. And what's she got to work with? Flora's got one way of doing things and it's the way that he used to love. She's only got the one tune. So she played it at him louder. Flora had tossed her head because when she was seventeen he'd *liked* it when she tossed her head.
+So she'd watched herself get broken to pieces in somebody's eyes. Flora would have felt it go. And what's she got to work with? She's got one way of doing things and it's the way that he used to love. She's only got the one tune. So she played it at him louder. Flora had tossed her head because when she was seventeen he'd *liked* it when she tossed her head.
 
 You could call that silly and I'd call it somebody going through all of the keys on the ring.
 

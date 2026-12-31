@@ -62,7 +62,7 @@ Marge passed the salt because he'd asked for it.
 
 Marge had got the cover off by then and she was in there up to the elbow with a flashlight in her teeth.
 
-The man had gotten up out of the chair and he was standing there next to the fender with his hands in back of him. The man had never seen in there before and he said that it was a lot dirtier than he'd thought.
+The man had gotten up out of the chair and he was standing there next to the fender with his hands in back of him. He'd never seen in there before and he said that it was a lot dirtier than he'd thought.
 
 "You see that?" she said. "That's your water pump. That's your spoons." Marge had him feel it. It wobbled. "It's sixty dollars. If you'd gone to about Friday then it'd have been the whole engine."
 

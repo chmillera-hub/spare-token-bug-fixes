@@ -14,7 +14,7 @@ He's a big man in a beautiful suit and he's standing on her foot.
 
 It's all of him. The big man has got the heel of his left shoe right down on top of her arch and he's got his back to her because he's telling somebody about a sailboat. The big man has been there for quite a while and he's comfortable. It's a nice soft place to stand.
 
-The woman had tried it the right way. I'd like that to be written down someplace because nobody ever does. The woman had said "Excuse me." The woman said "Pardon me sir" and she'd touched him on the elbow. The woman had waited for him to be through with the sentence. The woman had written him a note on a napkin! The woman had gone through every single thing that they teach you. It was about twenty minutes. And all the while that it was going on nobody'd looked over at all since she was being so polite.
+The woman had tried it the right way. I'd like that to be written down someplace because nobody ever does. She'd said "Excuse me." The woman said "Pardon me sir" and she'd touched him on the elbow. She'd waited for him to be through with the sentence. The woman had written him a note on a napkin! She'd gone through every single thing that they teach you. It was about twenty minutes. And all the while that it was going on nobody'd looked over at all since she was being so polite.
 
 So then she'd said "Ow."
 
@@ -64,7 +64,7 @@ And I'd say that there's something holy about it if you'd let me use the word. T
 
 It was the harp who did it and I mean that it was the girl who was playing it.
 
-The harp girl had been hired for the night and she was over by the ferns and nobody'd looked at her either. The harp girl was about twenty-two and she'd got her shoes off under her dress because they pinched. The harp girl had been watching that whole thing over the top of the strings for twenty minutes and playing something about a brook.
+The harp girl had been hired for the night and she was over by the ferns and nobody'd looked at her either. She was about twenty-two and she'd got her shoes off under her dress because they pinched. The harp girl had been watching that whole thing over the top of the strings for twenty minutes and playing something about a brook.
 
 The harp girl had stopped.
 

@@ -74,7 +74,7 @@ There was a girl next door who's called Priscilla and she does nails.
 
 The walls are like paper. Priscilla had got her bed on the other side from his and she'd never met him. She'd met his boots and she'd hear them go one and two because of the floor. And she'd lie there and he'd start.
 
-Priscilla had been furious with him for about a month and she'd got earplugs. Priscilla had got a thing that does the sea. And somewhere in the second month it'd *stopped* and she'd been so glad. Priscilla had laid there. She'd thought *oh thank you.* And she'd gone on laying there and she'd got her eyes open.
+Priscilla had been furious with him for about a month and she'd got earplugs. She'd got a thing that does the sea. And somewhere in the second month it'd *stopped* and she'd been so glad. Priscilla had laid there. She'd thought *oh thank you.* And she'd gone on laying there and she'd got her eyes open.
 
 *Seven* she'd thought. *Eight.*
 
@@ -90,7 +90,7 @@ Priscilla had stood behind her own door for a long time and she'd thought about 
 
 Lyle had got his key in the lock and his hat on and he'd got a face like an old sofa.
 
-"You don't know me" said Priscilla. Priscilla was scarlet. "I'm the wall."
+"You don't know me" said Priscilla. She was scarlet. "I'm the wall."
 
 ## Where the facts are from:
 

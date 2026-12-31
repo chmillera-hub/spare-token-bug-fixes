@@ -12,7 +12,7 @@ He's Peter and he minds the goats in *Heidi.* He'd had one thing.
 
 He's not a bright boy and he'd tell you so. What he'd got was a hut with a leak in it and a mother who fixed and a grandmother who couldn't see. Peter would be up there with the goats from the time that it was light and nobody ever said a word to him but *maa.* And then Heidi had turned up. Then Heidi would run around up there with him the whole day long. Heidi would get half of his lunch and he'd get half of hers and she would say "Oh look Peter! It's all on fire!" and it was only the sun going down. Peter had seen it go down every night of his life. And he'd never known that it was anything.
 
-Then some people had arrived from Frankfurt. One was a girl named Clara who couldn't walk and she'd got a white shawl and a chair with cushions that had wheels on it. Heidi was pushing the chair and she'd pushed it out under the trees the whole of every day. Peter would go by with his goats and he'd shake his stick. Peter would not had anyone up there with him for weeks.
+Then some people had arrived from Frankfurt. One was a girl named Clara who couldn't walk and she'd got a white shawl and a chair with cushions that had wheels on it. Heidi was pushing the chair and she'd pushed it out under the trees the whole of every day. Peter would go by with his goats and he'd shake his stick. He'd not had anyone up there with him for weeks.
 
 So on this one morning he'd got to the hut early and there it was by itself and he looked at it and he hated it because it'd got such *soft* cushions.
 
@@ -58,7 +58,7 @@ The old lady said that you've got to be fair to him and she said it right out lo
 
 It was her own granddaughter's *chair.* And she'd gone around and stood where he was so as to see what it looked like from there.
 
-The old lady had sat down on the bench and she'd got him to stand up close. The old lady had told him that it was wrong and he knew that it was. She told him about how it feels to have a little watchman in you with a stick who won't let you get any sleep. He'd nodded so fast. And she'd said that that was that and it was all done. And what would he like for a present?
+The old lady had sat down on the bench and she'd got him to stand up close. She'd told him that it was wrong and he knew that it was. She told him about how it feels to have a little watchman in you with a stick who won't let you get any sleep. He'd nodded so fast. And she'd said that that was that and it was all done. And what would he like for a present?
 
 I'd had to put it down on my knee.
 

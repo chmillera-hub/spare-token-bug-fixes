@@ -12,7 +12,7 @@
 
 She really is good at it and I don't want to take that away from her. Dinah will walk in a room and she'll know who's had a fight and she'll say "He's going to quit" and he'll quit. She can hear it in your voice on the phone when you've only said hello and she got that way because she'd had a mother who you had to watch. Dinah could tell from how the car door shut what kind of a night it'd be and she could have her brothers in the back room with the radio on before the key was in the lock. I wouldn't call that a party trick because she needed it. She'd kept three kids safe with it.
 
-So then she was grown and she'd got this *thing.* What she had was like having a very good nose. And people made a fuss over it. They'd say "Do me! Do me!" Dinah would look at them for a second and she'd say it and they'd scream because it was so close. She never told any of them that she was scared to death. Dinah was fifty years old and she'd never walked through a door in her life without counting the exits.
+So then she was grown and she'd got this *thing.* What she had was like having a very good nose. And people made a fuss over it. They'd say "Do me! Do me!" Dinah would look at them for a second and she'd say it and they'd scream because it was so close. She never told any of them that she was scared to death. She was fifty years old and she'd never walked through a door in her life without counting the exits.
 
 I think that it had got to where she'd rather *know* it than ask. If you ask then you've got to stand there and wait. You don't know what they'll say because they might say anything and that's the worst feeling in the world if you've had a mother like that.
 
@@ -66,7 +66,7 @@ He got ahold of her hand and he put it there.
 
 He nodded. She looked up. "He wants everybody to go away" she told them.
 
-Dinah hadn't moved. Dinah was watching that girl. I've known her for thirty years and I'd never seen that look. She was watching like you'd watch somebody walk out on the ice. The girl didn't *know.* She'd just said so out loud in front of everybody and she'd stayed right there not knowing. And nothing had happened to her and nobody had slammed a door.
+Dinah hadn't moved. She was watching that girl. I've known her for thirty years and I'd never seen that look. She was watching like you'd watch somebody walk out on the ice. The girl didn't *know.* She'd just said so out loud in front of everybody and she'd stayed right there not knowing. And nothing had happened to her and nobody had slammed a door.
 
 They got him off to the hospital so he's fine and he's got it in a jar.
 

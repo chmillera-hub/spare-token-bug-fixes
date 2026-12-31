@@ -4,7 +4,7 @@
 
 *She's wet right through the front of her shirt and it isn't from the rain.*
 
-*She's been in the coffee place. It's for customers. Marisol's been in the lobby with the marble.*
+*She's been in the coffee place. It's for customers. She's been in the lobby with the marble.*
 
 *There's a stairway with a paper sign.* SIT DOWN *it says.*
 
@@ -12,7 +12,7 @@
 
 Her name's Marisol and he was five weeks old and it was the first day that she'd been out.
 
-She'd only had to go and sign something. Marisol had thought *I can do that.* She'd got dressed. Marisol had put on the earrings and she was going to be a person for an hour. And it'd been fine until it wasn't and then it's like somebody's pulled the fire bell inside of your own chest and you can't think. You've got milk running down to your belt and he's purple and every single person on that street's got a look on his face as if you'd done it to him.
+She'd only had to go and sign something. Marisol had thought *I can do that.* She'd got dressed. She'd put on the earrings and she was going to be a person for an hour. And it'd been fine until it wasn't and then it's like somebody's pulled the fire bell inside of your own chest and you can't think. You've got milk running down to your belt and he's purple and every single person on that street's got a look on his face as if you'd done it to him.
 
 She'd counted on a bench because there used to be some. Marisol had remembered one by the bank and it's got a bar in the middle now and she'd tried it and there isn't room for your hip. The coffee place had a bathroom with a code on the door and the code's on the receipt. Marisol had said "Could I just..." and the girl had looked so sorry. A man in the marble lobby had a wire in his ear. "Is there someplace that you need to be ma'am?" he said.
 
@@ -34,7 +34,7 @@ It isn't anything and there's a rug. It's got three chairs and they're all diffe
 
 "Rocker's the good one" said the bus driver.
 
-Marisol had sat down in it. Marisol had got herself undone with one hand and she was shaking. Marisol had got him turned around and he'd yelled right into her and he'd yelled and he'd got ahold.
+Marisol had sat down in it. She'd got herself undone with one hand and she was shaking. She'd got him turned around and he'd yelled right into her and he'd yelled and he'd got ahold.
 
 And it went *quiet.*
 
@@ -46,7 +46,7 @@ Nobody had asked her what was the matter and it was the sort of room where you'd
 
 It used to be where Felix's grandmother kept the buttons.
 
-She'd had five and his grandmother had had the last one behind the counter on a Saturday in a rush. His grandmother had told him that when she was nursing she'd used to go in the *coat closet* in people's houses. His grandmother would go and stand in there with the galoshes. "Like I'd stolen him" she'd said. So when she'd died and he'd got the buttons cleared out then he'd stood there and looked at the space and he'd got a bed sheet for the window.
+She'd had five and his grandmother had had the last one behind the counter on a Saturday in a rush. His grandmother had told him that when she was nursing she'd used to go in the *coat closet* in people's houses. She'd go and stand in there with the galoshes. "Like I'd stolen him" she'd said. So when she'd died and he'd got the buttons cleared out then he'd stood there and looked at the space and he'd got a bed sheet for the window.
 
 The mayor doesn't cost him a thing but the bulb and people had started to leave stuff and it'd got a hot plate. Somebody had put a box of the little cloths there and a jar of the cream and there's a book you can write in. You'd be surprised what they'd put. *He slept!* it says. *I yelled at him and I'm so sorry and then he laughed.* There's a page from last March that's only got *I don't think I'm good at this* on it and there are eleven different people's writing underneath.
 
@@ -56,7 +56,7 @@ There's a law that says that they can't throw you out of a place for feeding you
 
 She'd got up to go at about five and it'd quit raining.
 
-Marisol was a different color. She'd got him up on her shoulder and he was as limp as a sock with his mouth open. Marisol had stopped at the book. She'd got the pen in her hand and she'd thought and thought and she couldn't think how to put it. The girl had wrote *Rocker's the good one.*
+Marisol was a different color. She'd got him up on her shoulder and he was as limp as a sock with his mouth open. She'd stopped at the book. She'd got the pen in her hand and she'd thought and thought and she couldn't think how to put it. The girl had wrote *Rocker's the good one.*
 
 And there was somebody on the stairs.
 

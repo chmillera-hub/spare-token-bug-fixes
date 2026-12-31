@@ -12,9 +12,9 @@
 
 If you say *Frankenstein* then people think of the big fellow. They'll do the walk.
 
-I'd like to say something about the friend. His name's Henry Clerval and I've never once seen him on a lunch box. Henry's in there from about the start. They'd grown up together. Henry was the one who liked stories and his father wanted for him to keep books and he'd had to beg for years to be let to go off to school. So he finally gets there. Henry climbs down out of the coach with his bag and there on the sidewalk is Victor.
+I'd like to say something about the friend. His name's Henry Clerval and I've never once seen him on a lunch box. Henry's in there from about the start. They'd grown up together. He was the one who liked stories and his father wanted for him to keep books and he'd had to beg for years to be let to go off to school. So he finally gets there. Henry climbs down out of the coach with his bag and there on the sidewalk is Victor.
 
-And Victor's a wreck. Victor had done the thing the night before and he had made a person out of what he shouldn't have and it had opened its eyes and he'd run out on it. Victor had been walking around in the rain until it got light and he's talking too fast. Victor laughs at nothing and he's jumping over the chairs. And Henry says "what's the *matter* with you?" and Victor points at the empty air and he goes down on the floor.
+And Victor's a wreck. He'd done the thing the night before and he had made a person out of what he shouldn't have and it had opened its eyes and he'd run out on it. Victor had been walking around in the rain until it got light and he's talking too fast. Victor laughs at nothing and he's jumping over the chairs. And Henry says "what's the *matter* with you?" and Victor points at the empty air and he goes down on the floor.
 
 That's Henry's first day at college. Henry never did get to his first class and he sat by a bed until spring.
 
@@ -22,7 +22,7 @@ That's Henry's first day at college. Henry never did get to his first class and 
 
 It's the next part that I want to show you because it goes by so fast.
 
-Victor was out of his head for months. And he talked. Victor talked about it day and night and it was always the same thing. So there's Henry with the basin. Henry had thought in the beginning that it was only the fever. But it didn't wander like a fever does. It kept on going back and back to the one spot. And he'd worked out by himself that something awful had happened and that it was *so.*
+Victor was out of his head for months. And he talked. Victor talked about it day and night and it was always the same thing. So there's Henry with the basin. He'd thought in the beginning that it was only the fever. But it didn't wander like a fever does. It kept on going back and back to the one spot. And he'd worked out by himself that something awful had happened and that it was *so.*
 
 You think about what you'd do and I know what I'd do. I'd have waited until he could sit up and I would have said "Victor. Who is *he?*"
 

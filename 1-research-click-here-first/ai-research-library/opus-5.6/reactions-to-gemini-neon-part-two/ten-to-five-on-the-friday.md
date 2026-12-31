@@ -56,7 +56,7 @@ She told me that it's the lightness that got her and she thinks that it ought to
 
 I'd like to say that she'd stood up on her chair. She isn't that kind.
 
-Kit had a can of orange pop there next to her and it was about half full. Kit had looked at it and she looked at the clock and she looked over at Mr. Lathrop who'd got frosting on his thumb. Her heart was going like anything. She'd never in her life done a thing like that because she'd always been the one who'd put the chairs up.
+Kit had a can of orange pop there next to her and it was about half full. She'd looked at it and she looked at the clock and she looked over at Mr. Lathrop who'd got frosting on his thumb. Her heart was going like anything. She'd never in her life done a thing like that because she'd always been the one who'd put the chairs up.
 
 "Oh no" said Kit. She said it out loud and it was about the worst acting that you ever heard. "Oh *no.* Oh look what I've done."
 
@@ -68,9 +68,9 @@ Everybody had turned around.
 
 "I don't know" said Kit. "It's all sticky." Kit had got a paper napkin with a pilgrim on it and she was dabbing. "Is there another one that could do it?"
 
-A man from the computers was named Oswin and he'd got his scarf on since it was five and he'd have been gone in about a minute. Oswin had walked over and he'd got down under there and he looked at where the pop had gone. Then he'd looked up at her from under the desk and he'd looked at the pilgrim and he's got a mother on oxygen. She hadn't known that and she only found it out later on.
+A man from the computers was named Oswin and he'd got his scarf on since it was five and he'd have been gone in about a minute. He'd walked over and he'd got down under there and he looked at where the pop had gone. Then he'd looked up at her from under the desk and he'd looked at the pilgrim and he's got a mother on oxygen. She hadn't known that and she only found it out later on.
 
-"Oh that's *bad*" said Oswin. Oswin was shaking his head very slowly. "That's gone clear through to the bus. I couldn't get to that until Tuesday."
+"Oh that's *bad*" said Oswin. He was shaking his head very slowly. "That's gone clear through to the bus. I couldn't get to that until Tuesday."
 
 It was four fifty-nine.
 

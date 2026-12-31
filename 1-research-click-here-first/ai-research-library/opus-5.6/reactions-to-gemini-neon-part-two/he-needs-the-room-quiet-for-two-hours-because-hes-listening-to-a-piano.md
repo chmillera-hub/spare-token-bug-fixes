@@ -26,7 +26,7 @@ The people in the chairs get eleven minutes because that's what's been paid for.
 
 It's written up on the inside of a cupboard and that's for being got up and washed and having your teeth put in. It's four for a visit from the nurse and there's a program that worked it out and it goes by which *kind* you are because there are five kinds. Number twos are the ones who can hold a spoon. If you're a three then you'd like the television on. *Threes enjoy music* it says.
 
-The woman by the window's a three. She's called Ruth Abelard and she doesn't much care for music as it happens. Ruth Abelard had worked for a man who built bridges and she'd done all of the sums for him and he'd got a medal for one of them and she'd a lover in Trieste. She can tell you the names of every one of the stars that you can see from that window in any month of the year and nobody's asked her to. Ruth Abelard's been told several times what threes like.
+The woman by the window's a three. She's called Ruth Abelard and she doesn't much care for music as it happens. Ruth Abelard had worked for a man who built bridges and she'd done all of the sums for him and he'd got a medal for one of them and she'd a lover in Trieste. She can tell you the names of every one of the stars that you can see from that window in any month of the year and nobody's asked her to. She's been told several times what threes like.
 
 I don't blame the girls who do the washing. The girls have got nineteen people each. One of them told me that she'd stopped asking anybody anything because the answer might be *long.*
 
@@ -40,7 +40,7 @@ There's a thing that he does that I've never seen a doctor do. When he's got to 
 
 And I've been at the other end of the building when somebody in a chair made a noise that wasn't on the chart. The man had been a quiet number four for two years and one afternoon he shouted a word. It was the same word over and over. They'd given him something for it. It was another six weeks before a cleaner who was from the same part of the world as he was had put her head around the door and told them that he was asking for his *shoes.*
 
-Halvard had walked by that man on his way in. He'd been sitting in the corridor in his socks. Halvard had nodded to him because he nods to everybody and he'd got as far as the day room before it struck him that the man had been looking at his feet. "I look at people's shoes" he told me "because of the pedals." He'd thought about going back. He was late.
+Halvard had walked by that man on his way in. He'd been sitting in the corridor in his socks. He'd nodded to him because he nods to everybody and he'd got as far as the day room before it struck him that the man had been looking at his feet. "I look at people's shoes" he told me "because of the pedals." He'd thought about going back. He was late.
 
 ## Who paid:
 

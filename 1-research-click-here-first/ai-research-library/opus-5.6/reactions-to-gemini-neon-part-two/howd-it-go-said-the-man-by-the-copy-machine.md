@@ -14,7 +14,7 @@ His name's Harris and he works in Shipping. Harris isn't anybody to her. They'd 
 
 And he'd *remembered.* It was Thursday so he'd carried that around with him for three days in there with his bolts and his string.
 
-Ines had opened her mouth to say "Oh fine." Ines had got a hundred of those. She'd been handing them out since breakfast.
+Ines had opened her mouth to say "Oh fine." She'd got a hundred of those. She'd been handing them out since breakfast.
 
 ## What it was:
 

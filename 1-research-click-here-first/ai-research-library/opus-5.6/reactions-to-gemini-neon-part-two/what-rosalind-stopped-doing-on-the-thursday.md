@@ -48,7 +48,7 @@ I told it to a woman called Dolores who cleans at the same hospital. Dolores doe
 
 "I do those" said Dolores. "They check them."
 
-She'd had a scare too. It was four years ago and she'd found it herself in the shower. Dolores had thought about it for eleven weeks because it took her that long to get a day off that wouldn't lose her the job and it wasn't nothing in her case. They got it out. Dolores had had all of the same thoughts about it that Rosalind had and she'd thought about her daughter's neck. And she went back on the Monday because the rent was due and she got up on a chair with a cloth and she did the tops of the doors.
+She'd had a scare too. It was four years ago and she'd found it herself in the shower. Dolores had thought about it for eleven weeks because it took her that long to get a day off that wouldn't lose her the job and it wasn't nothing in her case. They got it out. She'd had all of the same thoughts about it that Rosalind had and she'd thought about her daughter's neck. And she went back on the Monday because the rent was due and she got up on a chair with a cloth and she did the tops of the doors.
 
 "I know what matters" said Dolores. "I've known it for years. I'd just like somebody to tell *them.*"
 

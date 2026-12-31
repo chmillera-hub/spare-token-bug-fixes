@@ -8,7 +8,7 @@
 
 ## Four minutes:
 
-Doug's on that bus too and he works two desks over from her. Doug's got his head up against the glass and he's asleep.
+Doug's on that bus too and he works two desks over from her. He's got his head up against the glass and he's asleep.
 
 He'll walk in at ten past and he'll say "Bus!" and hold up both of his hands and people laugh. Doug's late about once in a week. Nobody's ever thought a thing about it. If you'd asked them then they would say that Doug's always late. It's a thing about *Doug.*
 

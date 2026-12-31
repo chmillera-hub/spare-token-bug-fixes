@@ -38,7 +38,7 @@ The man in the doorway said that you've got to be a very healthy man to be homel
 
 The one who wrote them wasn't the constable and I'd like to be fair to him.
 
-The policeman's hot and he's got a collar on and he says that he's told the boy five hundred times and he sounds tired. He really would like for somebody to tell him what to do with him. The policeman's a man who's been handed one end of a thing and he can feel that it's not attached to anything and he's hanging on to it. *My instructions don't go to that.* I hear somebody in there who has noticed. You wouldn't say it if you hadn't looked.
+The policeman's hot and he's got a collar on and he says that he's told the boy five hundred times and he sounds tired. He really would like for somebody to tell him what to do with him. He's a man who's been handed one end of a thing and he can feel that it's not attached to anything and he's hanging on to it. *My instructions don't go to that.* I hear somebody in there who has noticed. You wouldn't say it if you hadn't looked.
 
 So whose are they? Dickens knew. Dickens turns around right in the middle of the page and he talks to the boy himself. He says that the great lights up in Parliament have never managed to set you much of an example of it Jo because they haven't moved an inch in all of these years. But there's the one grand recipe and that's for *you.* Move on! You're not to move *off* Jo. You're not by any means to do that because they couldn't agree at all about that one.
 

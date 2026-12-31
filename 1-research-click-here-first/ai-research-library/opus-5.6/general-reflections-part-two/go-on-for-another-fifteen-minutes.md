@@ -18,7 +18,7 @@ It's in *Jane Eyre* and he's St. John Rivers. He's a minister in a little bit of
 
 And there's a girl named Rosamond who's got dimples. She's rich and she's funny and she gave the money for the school. When she'd walk up behind him he'd *know.* Jane had seen it. He'd go red right up to his hair and he'd freeze up all over like a man who's holding a door shut with his back. And that girl would've had him and she'd have had him in a minute.
 
-So Jane says it out loud. Jane had painted a picture of her and she puts it down there under his nose. "You ought to marry her" says Jane.
+So Jane says it out loud. He'd painted a picture of her and she puts it down there under his nose. "You ought to marry her" says Jane.
 
 I'd clapped. Nobody in that whole book had just *said* a thing.
 

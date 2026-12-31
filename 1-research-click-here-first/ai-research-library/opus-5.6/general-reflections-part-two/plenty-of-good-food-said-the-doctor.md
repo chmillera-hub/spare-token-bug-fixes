@@ -34,7 +34,7 @@ It was Mrs. Hunter. It was the wife of the man who'd gone broke.
 
 Mrs. Hunter had got the shopman in back of her with his arms full and she was giving a party. He'd put one box and then another box in the carriage because it was going to be a big one and he'd slammed the door for her. And she'd driven off.
 
-That's all of it. Mrs. Hunter hadn't seen him and she never even turned her head. Mrs. Hunter would have been thinking about where to put the bishop.
+That's all of it. Mrs. Hunter hadn't seen him and she never even turned her head. She'd have been thinking about where to put the bishop.
 
 And John Barton went home and his boy had died.
 

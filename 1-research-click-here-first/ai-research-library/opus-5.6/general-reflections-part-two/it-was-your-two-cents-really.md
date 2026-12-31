@@ -14,7 +14,7 @@
 
 It's in *The Secret Garden* and you'd go right by it because you're in a hurry to get to the door.
 
-Martha had been home on her day off. Martha had told them all about this child that she waits on who's got no mother and who wanders around by herself. And her mother had got up from what she was doing and she'd said "Now Martha you just think how you'd feel." She's got twelve of her own.
+Martha had been home on her day off. She'd told them all about this child that she waits on who's got no mother and who wanders around by herself. And her mother had got up from what she was doing and she'd said "Now Martha you just think how you'd feel." She's got twelve of her own.
 
 And there was a man who'd stopped out in front with a cart. It was pots and pans. She'd told him no because she'd got no money for it. He was pulling off. And one of the little ones hollered out that he's got some jump ropes with red and blue handles! And her mother had yelled out "Here! Stop mister! How much are they?"
 

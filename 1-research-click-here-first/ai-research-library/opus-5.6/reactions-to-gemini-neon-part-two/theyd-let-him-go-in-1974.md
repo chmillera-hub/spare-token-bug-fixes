@@ -70,7 +70,7 @@ I've never known what you do with that. He isn't a nice man. I'd got my hand abo
 
 The line was out of the door of that place and it went all of the way down to the corner. Everybody in it had got a number in his hand and he was looking at it. A fellow about in the middle had a bad cough. He'd got a piece of paper and that man was turning it over and over like there might be something on the back.
 
-The Devil had looked up. The Devil had wiped off his mustache with the back of his wrist and one end of it had gone down for good. He was looking at that man and he looked at him for so long that I'd started to get my things together.
+The Devil had looked up. He'd wiped off his mustache with the back of his wrist and one end of it had gone down for good. He was looking at that man and he looked at him for so long that I'd started to get my things together.
 
 "He can't get his breath" said the Devil.
 

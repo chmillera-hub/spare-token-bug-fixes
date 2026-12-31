@@ -2,7 +2,7 @@
 
 **Emotional energy:** *There's a small office over the plant with a window that looks down on the floor. A woman's got a paper in front of her with a judge's stamp on it. It's Thursday. The checks go out at three.*
 
-*She can see him from where she's sitting. Emilio's got a yellow hat on. He's laughing at something with a man on a forklift.*
+*She can see him from where she's sitting. He's got a yellow hat on. He's laughing at something with a man on a forklift.*
 
 *He doesn't know yet.*
 
@@ -76,7 +76,7 @@ And she'd looked down at the floor and he was looking up. Emilio had got his hat
 
 She'd put it in.
 
-Then she'd got up out of that chair and she had walked down the whole row of file drawers and pulled out the one that says G. She was sat there until six. Rosalind was looking for the rest of them and there were nineteen. Rosalind had got a pencil and a pad and she was writing down *the ninth.*
+Then she'd got up out of that chair and she had walked down the whole row of file drawers and pulled out the one that says G. She was sat there until six. Rosalind was looking for the rest of them and there were nineteen. She'd got a pencil and a pad and she was writing down *the ninth.*
 
 ## Where the facts are from:
 

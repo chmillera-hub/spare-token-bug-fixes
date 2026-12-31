@@ -38,7 +38,7 @@ Nobody said a word about that one and I'd like you to know how it went because I
 
 It was a good wool coat and the sleeve was about off and it had gone at the shoulder. You'd have to have a hold of the cuff and give it a real yank. Tina had hung it up there on the string and she'd gone and stood by the paint chips with her back to the room.
 
-And it was Alma who took it down. Alma's eighty and she read the tag. Alma got her glasses on and she turned that shoulder inside out and she'd looked at it for a good while. You can read a seam and I hadn't known that because I'd only ever looked at the front. Alma ran her thumb along it. And she moved over on the bench and there was a space there and she patted it.
+And it was Alma who took it down. She's eighty and she read the tag. Alma got her glasses on and she turned that shoulder inside out and she'd looked at it for a good while. You can read a seam and I hadn't known that because I'd only ever looked at the front. Alma ran her thumb along it. And she moved over on the bench and there was a space there and she patted it.
 
 "Hold this for me would you?" said Alma. "I've only got the two hands."
 

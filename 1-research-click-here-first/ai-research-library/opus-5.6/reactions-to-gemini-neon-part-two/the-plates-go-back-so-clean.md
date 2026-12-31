@@ -26,7 +26,7 @@ I'd never seen any *he.*
 
 It was in the fall and it was raining so she'd asked me if I wanted to stand in for a minute.
 
-He's named Admiral and he's about fourteen. Admiral's some kind of a hound and he's gone white in the face and he'd got up to say hello to me and it took him two tries. Admiral put his chin on my shoe. And I've had dogs all my life so I know what they feel like and I put my hand down on him. Admiral was *fat.*
+He's named Admiral and he's about fourteen. He's some kind of a hound and he's gone white in the face and he'd got up to say hello to me and it took him two tries. Admiral put his chin on my shoe. And I've had dogs all my life so I know what they feel like and I put my hand down on him. Admiral was *fat.*
 
 I looked at the dog and I looked at her.
 

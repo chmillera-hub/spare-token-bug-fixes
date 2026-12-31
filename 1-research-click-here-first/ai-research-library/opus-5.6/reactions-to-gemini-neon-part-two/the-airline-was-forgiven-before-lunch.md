@@ -24,7 +24,7 @@ The airline had spent a fair bit of that on buying its own shares because that m
 
 Miss Adebayo had borrowed thirty-one thousand and it was to learn how to be a nurse.
 
-Miss Adebayo had been nineteen. A lady with a scarf had sat with her for the whole of eleven minutes and told her that it was good debt. Miss Adebayo had never missed until her mother got sick and she'd paid back forty-four thousand on it by that Monday and she owed fifty-two. Barnaby had to ask her to say that again because he thought that she'd got it backward. It's how it's done she'd told him. If you miss some then what you didn't pay gets added on to it and then you pay rent on that. Miss Adebayo's fifty-eight and she's got it all in the folder with colored tabs.
+Miss Adebayo had been nineteen. A lady with a scarf had sat with her for the whole of eleven minutes and told her that it was good debt. She'd never missed until her mother got sick and she'd paid back forty-four thousand on it by that Monday and she owed fifty-two. Barnaby had to ask her to say that again because he thought that she'd got it backward. It's how it's done she'd told him. If you miss some then what you didn't pay gets added on to it and then you pay rent on that. Miss Adebayo's fifty-eight and she's got it all in the folder with colored tabs.
 
 ## The word that they use in six:
 

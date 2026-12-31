@@ -58,7 +58,7 @@ Mr. Tran had looked over his shoulder to see who it was.
 
 "You oiled my gate" she told him and she was shaking. Geraldine had got the sheet with her and she was reading off of it. "On the ninth. You took in my can and you did my walk four times and I've got it all down here. So what is it? Just tell me. I'd sooner know."
 
-Mr. Tran had wiped his hands off with a rag and he'd given it a good deal of thought. Mr. Tran had wanted to get it right and you could see that he was going back over it to find out for himself.
+Mr. Tran had wiped his hands off with a rag and he'd given it a good deal of thought. He'd wanted to get it right and you could see that he was going back over it to find out for himself.
 
 "It squeaked" said Mr. Tran.
 

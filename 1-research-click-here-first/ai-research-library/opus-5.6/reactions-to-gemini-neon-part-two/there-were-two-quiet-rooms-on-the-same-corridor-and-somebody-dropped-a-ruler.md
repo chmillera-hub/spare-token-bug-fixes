@@ -50,7 +50,7 @@ The class had been lying on their stomachs. They were all in a ring on the floor
 
 They all looked. "It's *all right*" somebody said and you could hear the whole room let its breath go. "It's only gone a bit wiggly. You've got to lie down mister. You're too tall."
 
-The teacher was down there too. The teacher had got chalk on her elbow and she just looked up at him over the box and she moved her feet.
+The teacher was down there too. She'd got chalk on her elbow and she just looked up at him over the box and she moved her feet.
 
 So he lay down and he was fifty-six and he'd got his good pants on.
 

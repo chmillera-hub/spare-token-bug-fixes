@@ -74,7 +74,7 @@ It wasn't loud and it'd got nothing left in it. You couldn't have said whose it 
 
 It's the last thing to go and they've done tests on that. You could change every other thing about a person. You can take his house and his hair and his name's on a tag. And there's some little scrape in how he says one word.
 
-That's what he's standing there holding out. Egeon hasn't got the thousand marks and he hasn't got his looks. Egeon's got the way that he used to call that boy in to supper.
+That's what he's standing there holding out. Egeon hasn't got the thousand marks and he hasn't got his looks. He's got the way that he used to call that boy in to supper.
 
 ## It's a comedy:
 

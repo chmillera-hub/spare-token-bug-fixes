@@ -94,7 +94,7 @@ Nobody had said anything. You could hear it backing up. *Beep. Beep. Beep.*
 
 Gene had looked at his cup. And nobody was putting on a coat.
 
-Annamarie's a nurse. Annamarie had got to go and she went out first and she stood there at the top of my walk with her bag. Annamarie had got her keys in her hand and she was looking at that road and then she looked at that great big heap where the path used to be.
+Annamarie's a nurse. Annamarie had got to go and she went out first and she stood there at the top of my walk with her bag. She'd got her keys in her hand and she was looking at that road and then she looked at that great big heap where the path used to be.
 
 Annamarie put the bag down in the snow.
 

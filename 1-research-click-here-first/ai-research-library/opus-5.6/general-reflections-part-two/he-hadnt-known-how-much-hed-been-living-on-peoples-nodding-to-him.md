@@ -4,7 +4,7 @@
 
 *They're all on the one side.*
 
-*There's one man on the other sidewalk by himself. Stephen's got his dinner in a handkerchief.*
+*There's one man on the other sidewalk by himself. He's got his dinner in a handkerchief.*
 
 *He's known every one of them since he was a boy.*
 
@@ -12,7 +12,7 @@
 
 His name's Stephen Blackpool and he's forty and he looks a good deal older.
 
-It's in *Hard Times* by Charles Dickens. The hands at the mill have got nothing. The master's called Bounderby and he's made of brass and he says that they all want turtle soup with a gold spoon. So they've made up their minds to stand together and I'd have stood there with them and there was a meeting. Stephen had got up in front of them all and said that he couldn't join. Stephen had made a promise to somebody and he wouldn't say what it was and he said that he'd got nothing against it. Stephen had asked them if they'd let him go on working by the side of them.
+It's in *Hard Times* by Charles Dickens. The hands at the mill have got nothing. The master's called Bounderby and he's made of brass and he says that they all want turtle soup with a gold spoon. So they've made up their minds to stand together and I'd have stood there with them and there was a meeting. Stephen had got up in front of them all and said that he couldn't join. He'd made a promise to somebody and he wouldn't say what it was and he said that he'd got nothing against it. He'd asked them if they'd let him go on working by the side of them.
 
 His friends let him. It's only that they weren't to speak to him.
 
@@ -26,7 +26,7 @@ Dickens goes quiet here and I think that it's one of the best things that he eve
 
 Dickens says that a stranger who's walked into a city and looked into ten thousand faces and hasn't found one that answers him is in *cheerful company* next to somebody who goes by ten every day that used to be his friends' and that turn away. Dickens says that it's the loneliest life that there is because it's done in the middle of people whom you know.
 
-Then he tells you something about Stephen. Stephen had never been a great one for company. He was a silent sort of a man and he'd always thought that he was happy enough with what was in his own head and he'd have told you so. And he found out that week that he'd been wrong about himself for forty years. Stephen hadn't known how much he *wanted* it. It wasn't talk that he missed and it was a nod. It was somebody's chin going up as he went by. It was "cold" and "aye." There'd been a great thirst in him the whole time and he'd never felt it because it had been getting a drop here and a drop there from morning until night.
+Then he tells you something about Stephen. He'd never been a great one for company. He was a silent sort of a man and he'd always thought that he was happy enough with what was in his own head and he'd have told you so. And he found out that week that he'd been wrong about himself for forty years. Stephen hadn't known how much he *wanted* it. It wasn't talk that he missed and it was a nod. It was somebody's chin going up as he went by. It was "cold" and "aye." There'd been a great thirst in him the whole time and he'd never felt it because it had been getting a drop here and a drop there from morning until night.
 
 I had to go and stand in the yard when I first read that.
 
@@ -46,7 +46,7 @@ It's done to one man at a time as well. A firm that I know of has got it down in
 
 ## What the master wanted to know:
 
-Bounderby sends for him on the fourth day. Bounderby had heard that there was a man whom nobody would talk to.
+Bounderby sends for him on the fourth day. He'd heard that there was a man whom nobody would talk to.
 
 The master's delighted and he thinks that he's got one of his own. "Now you tell me about these fellows" he says with his thumbs in his waistcoat. Bounderby gives him a chair by the fire and there's somebody who'd *talk* to him. You can see how that's meant to go. Four days without a word and there's a big warm room with a man in it who's saying his name.
 

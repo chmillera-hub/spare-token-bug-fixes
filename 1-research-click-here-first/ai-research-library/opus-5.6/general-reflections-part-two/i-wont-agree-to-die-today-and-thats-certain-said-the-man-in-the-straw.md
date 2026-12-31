@@ -12,7 +12,7 @@
 
 It's in *Measure for Measure* and he hardly gets to talk and I think that he's the greatest man in it.
 
-You don't need the plot and there's a judge who's gotten very strict and there's a duke who's going around dressed up like a friar to see how that's working out. And somebody's life could be saved if they only had a head to send to the judge. And there's this Barnardine. Barnardine's been in there for nine years and he's supposed to have killed a man and he says so. They'd kept putting it off because his friends would get a paper from somebody. Barnardine's drunk nearly all the time. If they leave the door open then he won't even bother to walk out of it. So it might as well be him.
+You don't need the plot and there's a judge who's gotten very strict and there's a duke who's going around dressed up like a friar to see how that's working out. And somebody's life could be saved if they only had a head to send to the judge. And there's this Barnardine. He's been in there for nine years and he's supposed to have killed a man and he says so. They'd kept putting it off because his friends would get a paper from somebody. Barnardine's drunk nearly all the time. If they leave the door open then he won't even bother to walk out of it. So it might as well be him.
 
 They go and call him. "Go away" he says. "I'm sleepy."
 

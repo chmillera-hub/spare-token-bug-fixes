@@ -12,7 +12,7 @@
 
 They'd go anyplace that he told them to and he knew it.
 
-His name was Dale and he'd been at it for six years. Dale had found out by accident what it was that they wanted. Dale had put up a picture of somebody who'd done something terrible and it'd be a certain *kind* of somebody. Dale never had to say so and he'd put a period after it. And they'd do the rest and you could hear it like when you kick a hive. By suppertime there'd be four thousand of them in there saying what ought to be done to those people and by morning he'd have sold some vitamins.
+His name was Dale and he'd been at it for six years. He'd found out by accident what it was that they wanted. Dale had put up a picture of somebody who'd done something terrible and it'd be a certain *kind* of somebody. Dale never had to say so and he'd put a period after it. And they'd do the rest and you could hear it like when you kick a hive. By suppertime there'd be four thousand of them in there saying what ought to be done to those people and by morning he'd have sold some vitamins.
 
 It'd bought the kitchen and I want you to look at it. It had a faucet over the stove just for filling a pot.
 
@@ -40,7 +40,7 @@ And his thumb did it and it was four letters.
 
 It was very quiet for the first one.
 
-Dale had felt so good. I'd like for that to be put down someplace since he won't ever tell you. Dale had set the spoon down and he looked at that little word sitting there with his name next to it and he'd thought *huh.* He'd breathed all the way in. It was as if he'd had on a pair of shoes for six years and somebody'd said that he could take them off.
+Dale had felt so good. I'd like for that to be put down someplace since he won't ever tell you. He'd set the spoon down and he looked at that little word sitting there with his name next to it and he'd thought *huh.* He'd breathed all the way in. It was as if he'd had on a pair of shoes for six years and somebody'd said that he could take them off.
 
 And then it started.
 

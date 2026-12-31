@@ -24,7 +24,7 @@ He's gone without and he'd had a tooth for a year that he could have hung a coat
 
 "Call me on Sunday" said Corinne.
 
-Boyd had had it out on the counter and he had put on a clean shirt for it. He'd dialed all of it but the last one and he stood there with his finger up. Boyd had done that every Sunday until about Thanksgiving.
+Boyd had had it out on the counter and he had put on a clean shirt for it. He'd dialed all of it but the last one and he stood there with his finger up. He'd done that every Sunday until about Thanksgiving.
 
 He told me that he'd bet she thinks that he didn't care for her.
 

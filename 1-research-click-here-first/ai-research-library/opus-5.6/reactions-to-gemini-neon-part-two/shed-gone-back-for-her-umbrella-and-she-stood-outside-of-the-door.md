@@ -24,7 +24,7 @@ So she'd gone back up and she'd got her fist about an inch off the wood.
 
 There isn't a person alive who doesn't know what that is because everybody's got a name.
 
-It goes down through the soles of your feet. Colleen had thought *here it is.* She knew just how it would go because she'd been on the other side of that door. Colleen had been on it for years at her last job and you all lean in because it's quiet. There's a kind of a *glow.* Somebody'll say "I'm a bit worried about her" and that's how you start and everyone moves up their chairs. It's the coziest thing in the world. You'll have three women who've got nothing at all to say to each other and you give them one who's just left and they're like sisters. Colleen used to go home from that as warm as toast and a good while went by before she'd noticed that she didn't like to be the first one to leave.
+It goes down through the soles of your feet. Colleen had thought *here it is.* She knew just how it would go because she'd been on the other side of that door. She'd been on it for years at her last job and you all lean in because it's quiet. There's a kind of a *glow.* Somebody'll say "I'm a bit worried about her" and that's how you start and everyone moves up their chairs. It's the coziest thing in the world. You'll have three women who've got nothing at all to say to each other and you give them one who's just left and they're like sisters. Colleen used to go home from that as warm as toast and a good while went by before she'd noticed that she didn't like to be the first one to leave.
 
 You'd stay until your eyes were shutting and you'd hang on because so long as you were *there* then it was somebody else. Colleen had once sat until a quarter past one with a fever.
 
@@ -40,7 +40,7 @@ Colleen ought to have knocked and she couldn't make her arm go.
 
 "It's there. Look. It's under the chair."
 
-There was a bit of a quiet. Colleen had got her eyes shut. Colleen had her forehead nearly on the door and she knew what was next and somebody would let some air out. It'd be "she's really not" or it would be "did you *see.*"
+There was a bit of a quiet. Colleen had got her eyes shut. She had her forehead nearly on the door and she knew what was next and somebody would let some air out. It'd be "she's really not" or it would be "did you *see.*"
 
 "It was a lot of wine" said a voice. The voice was the new one's and she was called Tricia and she'd only been about six times and she'd said it with a little laugh in it. You could hear that she was holding it out to them. "Does she always?"
 
@@ -78,7 +78,7 @@ I don't mean that they're saints. Ruth's got a tongue on her. You'll know about 
 
 Colleen had knocked.
 
-There was a chair pushed back. It was Ruth who'd opened it and she'd got the thing in her hand already. Ruth had got her shoes half on and she'd been on her way down with it.
+There was a chair pushed back. It was Ruth who'd opened it and she'd got the thing in her hand already. She'd got her shoes half on and she'd been on her way down with it.
 
 She and Ruth had looked at each other and there was soup on her sleeve. You could see all of the way in to the table and there was the cloth with a big red map on it and there was salt all over that and the other three were looking around with their eyebrows up to see who it was.
 

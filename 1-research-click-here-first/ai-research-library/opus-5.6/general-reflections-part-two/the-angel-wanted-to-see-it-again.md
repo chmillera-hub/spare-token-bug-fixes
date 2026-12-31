@@ -32,7 +32,7 @@ The angel had cleared its throat. It'd sounded like a lot of trumpets being move
 
 I don't want you to laugh at him. Well you can laugh and I'd only like for you to do it like you'd laugh at your own feet.
 
-Morris knew that it was there because he could feel the heat of it on the side of his face. Morris had waited for his entire life for somebody to turn up on that rug. And he couldn't *stop* because his thumb had gone on by itself. He'd told me that it was like when you're dreaming and you've got to run and your legs are in glue. There was a part of him down on its knees with its forehead on the floor. And it was yelling up at the rest of him. *Look up! Look up you fool!* And the next one was starting and it was a baby one.
+Morris knew that it was there because he could feel the heat of it on the side of his face. He'd waited for his entire life for somebody to turn up on that rug. And he couldn't *stop* because his thumb had gone on by itself. He'd told me that it was like when you're dreaming and you've got to run and your legs are in glue. There was a part of him down on its knees with its forehead on the floor. And it was yelling up at the rest of him. *Look up! Look up you fool!* And the next one was starting and it was a baby one.
 
 People will tell you that it's a weak character and I'd like to sit them down because it isn't so.
 
@@ -76,7 +76,7 @@ They'd watched it four times. "He's so *serious*" said the angel and the angel h
 
 The angel had looked around at him and it'd got plenty to do it with.
 
-"That's me" said Morris. Morris had got the phone down on his chest at last with the light going up under his chin. He was crying and he wasn't making any noise about it. "I'm that. I'd told everybody that I was going to do something. I get up in the morning and I've got my little arms out and I'm forty-four. I can't even put down a *phone.* You ought to go and see somebody else. There's a lady at my church. She's terrific. You've got the wrong house."
+"That's me" said Morris. He'd got the phone down on his chest at last with the light going up under his chin. He was crying and he wasn't making any noise about it. "I'm that. I'd told everybody that I was going to do something. I get up in the morning and I've got my little arms out and I'm forty-four. I can't even put down a *phone.* You ought to go and see somebody else. There's a lady at my church. She's terrific. You've got the wrong house."
 
 I'd have told him that it wasn't so. You'd have too. You'd have said "Oh no Morris you're a very important person!" And he'd have nodded because he's polite and he wouldn't have believed a word of it.
 

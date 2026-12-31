@@ -2,7 +2,7 @@
 
 **Emotional energy:** *One o'clock in the morning in a cold bedroom in London in a house where nothing's been washed.*
 
-*A girl of about eighteen's standing by the grate with an egg cup in her hand. Caddy's trying to get the ink off her fingers with vinegar.*
+*A girl of about eighteen's standing by the grate with an egg cup in her hand. She's trying to get the ink off her fingers with vinegar.*
 
 *She's knocked at the door of somebody whom she only met at dinner.*
 
@@ -52,7 +52,7 @@ And it all gives way at once. She's on the floor and she's got her face in Esthe
 
 I think that I'd have got it wrong in the first minute and I'd have thought that she'd got a grudge.
 
-But who'd she got to be polite to? Caddy had never been let have anybody. She'd sat at that table since she was a small girl writing *presents her compliments* to people whom she'd never see. Caddy had written it a hundred thousand times. She knew how to be civil to all of London in a good clear hand and she hadn't the least idea of how you tell somebody whom you've known for six hours that you'd give anything if she'd be your friend. Caddy had got no form for it. So it went out as it was and it went out with vinegar on.
+But who'd she got to be polite to? Caddy had never been let have anybody. She'd sat at that table since she was a small girl writing *presents her compliments* to people whom she'd never see. She'd written it a hundred thousand times. She knew how to be civil to all of London in a good clear hand and she hadn't the least idea of how you tell somebody whom you've known for six hours that you'd give anything if she'd be your friend. Caddy had got no form for it. So it went out as it was and it went out with vinegar on.
 
 I've been spoken to like that and I've been ever so dignified and I've thought "well *really.*" I've shut the door and I'd like to have some of those back. There was a boy who used to hang about after I'd locked up and tell me what was the matter with the place and with me. That boy did it for weeks and I said to somebody "I can't think why he keeps on turning up if he hates it so much."
 

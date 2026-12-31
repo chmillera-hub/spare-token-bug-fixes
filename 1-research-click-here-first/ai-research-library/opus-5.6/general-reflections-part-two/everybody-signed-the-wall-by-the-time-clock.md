@@ -38,7 +38,7 @@ He'd never made a shoe and I'm not saying that to be mean and the man in the coa
 
 I've felt that wind and it's got a watch on.
 
-And you ought to go through that town a year on. It wasn't only the paycheck. It was who'd bang on your door if you didn't show up. Delroy had got the sugar and he'd been getting his needles off of the plan. Delroy was splitting them and they took the one foot in the fall. It was the left. He told me that and he laughed until he had to stop because I'd *made* that shoe and he'd got so that he didn't answer the phone. They found him in his chair in January and the heat was off. It said on the paper that it was natural.
+And you ought to go through that town a year on. It wasn't only the paycheck. It was who'd bang on your door if you didn't show up. Delroy had got the sugar and he'd been getting his needles off of the plan. He was splitting them and they took the one foot in the fall. It was the left. He told me that and he laughed until he had to stop because I'd *made* that shoe and he'd got so that he didn't answer the phone. They found him in his chair in January and the heat was off. It said on the paper that it was natural.
 
 I went and stood in the back at the church. There were a good many of them from the plant and they'd every one of them got their good shoes on because they'd all taken a pair. Nobody knew what to do with their hands. They'd had something in them for so long.
 

@@ -12,9 +12,9 @@
 
 They're Elinor and Marianne Dashwood and they're in *Sense and Sensibility.*
 
-Marianne's had her heart broken by a man with a curricle and everybody within ten miles knows it. Marianne doesn't sleep and she doesn't eat and she plays all of the songs that he liked and cries on the keys. She's not putting it on. It's as real as a broken leg. And Elinor's been looking after her. Elinor's written the letters and she's told people that Marianne's got a headache. She's got her to have a spoonful of something and she's gone about in the carriage making conversation with dreadful old ladies so that her sister wouldn't have to.
+Marianne's had her heart broken by a man with a curricle and everybody within ten miles knows it. Marianne doesn't sleep and she doesn't eat and she plays all of the songs that he liked and cries on the keys. She's not putting it on. It's as real as a broken leg. And Elinor's been looking after her. She's written the letters and she's told people that Marianne's got a headache. She's got her to have a spoonful of something and she's gone about in the carriage making conversation with dreadful old ladies so that her sister wouldn't have to.
 
-Marianne's been a bit short with her about it. Marianne had told her that it was all right for *her.* "Happy happy Elinor" she'd said. "You can't have any idea of what I suffer."
+Marianne's been a bit short with her about it. She'd told her that it was all right for *her.* "Happy happy Elinor" she'd said. "You can't have any idea of what I suffer."
 
 And it turns out that Elinor's been in love with somebody the whole time and he's engaged to someone else and the girl had told her so herself. She'd got hold of Elinor on a walk one day in the fall and told her all about it as a great secret and watched her face. The girl had made her promise not to say and the girl had wanted her to *know.*
 
@@ -26,7 +26,7 @@ So Elinor had said "I see." And they'd walked back to the house and she'd sat do
 
 It's a good question and I'd have liked to ask it.
 
-Elinor says that it was by feeling that she was doing what she ought to. Elinor had given her word. And she hadn't wanted them all to be worried about her since there was nothing that they could do and she says all of this very calmly.
+Elinor says that it was by feeling that she was doing what she ought to. She'd given her word. And she hadn't wanted them all to be worried about her since there was nothing that they could do and she says all of this very calmly.
 
 And Marianne does what anybody would because it's easier than being ashamed. Marianne says "well. If you could do that then I suppose that you can't have minded as much as I did."
 

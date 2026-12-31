@@ -16,7 +16,7 @@ Then he'd got slow. A lady with a van had taken a bunch of them so that they wou
 
 "Give him time" the lady had told her. "He won't know what a couch is."
 
-Yolanda thought that it'd be a day or so and she'd bought the bed. Yolanda had put a blanket on it that had been in the dryer because who could stand up to that? And Wendell had looked at it. He'd put his nose down and he smelled the whole edge and then he'd looked at her and backed up one step. Wendell was very polite about it and it was like he thought that it must be for somebody else.
+Yolanda thought that it'd be a day or so and she'd bought the bed. She'd put a blanket on it that had been in the dryer because who could stand up to that? And Wendell had looked at it. He'd put his nose down and he smelled the whole edge and then he'd looked at her and backed up one step. Wendell was very polite about it and it was like he thought that it must be for somebody else.
 
 He'd sleep standing up. Yolanda had never known that a dog could. In the middle of the night she'd get up for a glass of water and there he'd be in the dark with his head hanging down and he'd snap to like a soldier.
 

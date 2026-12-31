@@ -28,7 +28,7 @@ It went on for about four seconds and it started out low. It went *up* at the en
 
 Nobody moved.
 
-Lorna had gone the color of a fire truck. Lorna was fifty-two and she's a deacon and she was staring at the box of tissues. "That was the chair" she said.
+Lorna had gone the color of a fire truck. She was fifty-two and she's a deacon and she was staring at the box of tissues. "That was the chair" she said.
 
 That was the worst thing that she could've said because you could see it go into the twins. The one had got her hand over her mouth and her shoulders had begun to go. The other one was looking right up at the ceiling with the tears rolling down into her ears.
 
@@ -36,7 +36,7 @@ That was the worst thing that she could've said because you could see it go into
 
 It did it longer.
 
-A noise was going on over by the wall like when a dog's got something in his throat and it was Dale. Dale had got his forehead up against the paint and he was hitting it very softly with his fist. "Don't" he was saying. "Oh don't. Oh *don't.*" And then the both of the twins had gone over sideways like a couple of sacks.
+A noise was going on over by the wall like when a dog's got something in his throat and it was Dale. He'd got his forehead up against the paint and he was hitting it very softly with his fist. "Don't" he was saying. "Oh don't. Oh *don't.*" And then the both of the twins had gone over sideways like a couple of sacks.
 
 And they'd remembered and you could see all of them do it at the same time. The four of them had stopped with their mouths open and they looked at Ma.
 

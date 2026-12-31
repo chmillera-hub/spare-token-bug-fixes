@@ -10,7 +10,7 @@
 
 He'd got it backward.
 
-It's in *Silas Marner* and it's old Mr. Macey who tells it at the pub. Mr. Macey tells it about once a week. He was clerk to the parson when he was young and he'd been stood right there with his mouth ready to say "Amen." The parson had looked at the bride and at the groom and he'd asked them it the wrong way around. The parson had asked if *he'd* have this man for his wife and he had asked if *she'd* have this woman for a husband.
+It's in *Silas Marner* and it's old Mr. Macey who tells it at the pub. Mr. Macey tells it about once a week. He was clerk to the parson when he was young and he'd been stood right there with his mouth ready to say "Amen." The parson had looked at the bride and at the groom and he'd asked them it the wrong way around. He'd asked if *he'd* have this man for his wife and he had asked if *she'd* have this woman for a husband.
 
 "Yes" they'd said and they'd both said it straight off because they were looking at each other and they'd have said yes to a bill for coal.
 
@@ -40,7 +40,7 @@ They're at 40 Pell and they've been married since the flood and I took this over
 
 "What's the glue?" I said.
 
-Royal had looked at me like I'd asked him for his teeth. Royal had got his feet in a tub. "What glue?" said Royal.
+Royal had looked at me like I'd asked him for his teeth. He'd got his feet in a tub. "What glue?" said Royal.
 
 I'd told them all about the parson. Dot had liked that. She'd laughed until she had to hold on to the counter. "*He* couldn't get it out at all" she said to me. "He'd fainted."
 

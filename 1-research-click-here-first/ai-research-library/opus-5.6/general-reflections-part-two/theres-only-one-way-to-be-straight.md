@@ -12,11 +12,11 @@
 
 It does and you can try it. You take a fat one and you yank it and you put it right up to your lip while it's still pulled. It's warm. And if you hold it like that and count to thirty and then let it go slack against your lip then it's cool.
 
-"That's funny" said Yvette. Yvette was looking at the mail.
+"That's funny" said Yvette. She was looking at the mail.
 
 "Do you want to know *why?*"
 
-Theo's nine and his name's Theo. Theo's got a way of not breathing till he's got to the end of it.
+Theo's nine and his name's Theo. He's got a way of not breathing till he's got to the end of it.
 
 Theo told her that it's all strings. It's these long skinny strings and you can't see them and there's about a zillion and they're all balled up. It's like when you leave the headphones in your pocket and nobody balled them up. They just *are.* They're wiggling the whole time because everything's wiggling and there are so many ways to be in a ball! There's a million ways. There's this way and there's that way. "And there's only one way to be straight" said Theo.
 
@@ -34,13 +34,13 @@ Yvette had put down the mail because she'd heard something.
 
 Yvette does the front desk at the Langham and it's got a waterfall.
 
-You'll see her there. Yvette's got her hair pulled back so that there's not a one of them loose. Yvette's got her shoulders down and she's got her chin up and she smiles with her eyes because they taught her how. "Absolutely" she says. "I do apologize for that." There was a man today who told her that she was a stupid girl. She's forty-one. He had the wrong hotel. "Absolutely" said Yvette. "Let me see what I can do for you."
+You'll see her there. Yvette's got her hair pulled back so that there's not a one of them loose. She's got her shoulders down and she's got her chin up and she smiles with her eyes because they taught her how. "Absolutely" she says. "I do apologize for that." There was a man today who told her that she was a stupid girl. She's forty-one. He had the wrong hotel. "Absolutely" said Yvette. "Let me see what I can do for you."
 
 They like her very much because she's never any trouble. It says on her review that she's *resilient.* It says it every year. She's *flexible.* There was a consultant who'd stopped in and he gave them all a talk about it with a slide of a rubber band. "Be like this" he'd said. "You can stretch and you'll always bounce back." The consultant makes four thousand dollars for the hour. There used to be three on the desk so there's more of it to go around.
 
 And he'd got it up there on the wall eight feet high and he was pulling on both of the ends to show them.
 
-Yvette would get on the bus and she'd sit up straight on the bus and she'd get in at the door and she'd have her jacket on until about nine. And she'd think that there must be something the matter with her because as soon as she was by herself she'd just go to pieces. Yvette would lie on the bathroom rug and she'd cry over a sock. Yvette would eat cereal out of the box standing up in the dark. *I can hold it together all day* she'd think. *Why can't I do it in my own house?* Yvette had figured that the one at the desk was the real one. And that the other one was what she was like when she failed at it.
+Yvette would get on the bus and she'd sit up straight on the bus and she'd get in at the door and she'd have her jacket on until about nine. And she'd think that there must be something the matter with her because as soon as she was by herself she'd just go to pieces. She'd lie on the bathroom rug and she'd cry over a sock. Yvette would eat cereal out of the box standing up in the dark. *I can hold it together all day* she'd think. *Why can't I do it in my own house?* Yvette had figured that the one at the desk was the real one. And that the other one was what she was like when she failed at it.
 
 ## So which one's the real one?
 

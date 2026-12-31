@@ -2,7 +2,7 @@
 
 **Emotional energy:** *There's an old man on a bench outside of the post office with a newspaper and a cane. The old man's got egg on his tie.*
 
-*A woman's stopped dead across the street. Regina's thirty-eight and she's a doctor and she's got a mortgage. She's looking at him as though he was on fire.*
+*A woman's stopped dead across the street. She's thirty-eight and she's a doctor and she's got a mortgage. She's looking at him as though he was on fire.*
 
 *She turns around. She goes back the other way.*
 
@@ -30,7 +30,7 @@ I'm her neighbor and I get told things over the fence. She'd told me this with a
 
 Regina said that nobody'd ever thought about her at supper. It'd never crossed her mind that anybody could. Regina had figured that she went out like a light when people turned around. And there'd been this man sitting at a table someplace with a chop getting cold and something out of *her* head was going around in his.
 
-So she'd stood on that. It wasn't very big. It was about the size of a paperback. But she'd got both of her feet on it and she could see over the edge of things from there. When they'd told her at sixteen that she might like hairdressing she'd thought *he read it three times.* Regina had thought it in the anatomy lab. Regina had thought it when her mother died. She'd needed it because there were some nights when it was the only board that she'd got.
+So she'd stood on that. It wasn't very big. It was about the size of a paperback. But she'd got both of her feet on it and she could see over the edge of things from there. When they'd told her at sixteen that she might like hairdressing she'd thought *he read it three times.* Regina had thought it in the anatomy lab. She'd thought it when her mother died. She'd needed it because there were some nights when it was the only board that she'd got.
 
 He'd never know and he couldn't. Mr. Abernathy had got up off of his knee and his mind was on the clock.
 
@@ -58,7 +58,7 @@ They'd got a film about him and they'd got the band. There were nine people who 
 
 Mr. Abernathy was there and he'd got a ticket because all of the old teachers did. Mr. Abernathy was at table nineteen in back of a post and he'd clapped.
 
-I'd looked over at Regina and she'd got her napkin in her fist. Regina was looking at that post like she could burn a hole in it. And she'd got halfway up out of her chair and I saw it. Her knees were off the seat.
+I'd looked over at Regina and she'd got her napkin in her fist. She was looking at that post like she could burn a hole in it. And she'd got halfway up out of her chair and I saw it. Her knees were off the seat.
 
 Then she'd sat down because they'd brought out the cake.
 
@@ -66,7 +66,7 @@ Then she'd sat down because they'd brought out the cake.
 
 It was today and that's why I'm telling you.
 
-I was in line for stamps and I could see out through the glass. Regina was across the street with her bag and she'd stopped in the same old place. Regina had turned around and she'd gone about four steps and she stood there with her back to him.
+I was in line for stamps and I could see out through the glass. Regina was across the street with her bag and she'd stopped in the same old place. She'd turned around and she'd gone about four steps and she stood there with her back to him.
 
 And I saw her get something out of her bag and it was a prescription pad. She'd written on it up against a mailbox. Regina didn't take her any time at all. She'd torn it off and she'd walked straight across Main Street without looking and a truck had to stop for her.
 

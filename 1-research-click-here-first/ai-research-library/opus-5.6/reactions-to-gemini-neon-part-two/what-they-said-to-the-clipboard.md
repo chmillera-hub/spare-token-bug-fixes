@@ -64,7 +64,7 @@ Mrs Purcell had slowed up.
 
 "He's seventeen" said Bernadette. "He wanted to know if he counted."
 
-"Well he doesn't" said Mrs Purcell. Mrs Purcell was still looking. Her finger had gone on down past the big square one that took up three lines and past the grandmother and it had gotten to the bottom. There was half a line left. It was right by the jelly.
+"Well he doesn't" said Mrs Purcell. She was still looking. Her finger had gone on down past the big square one that took up three lines and past the grandmother and it had gotten to the bottom. There was half a line left. It was right by the jelly.
 
 There was a camera up in the corner and there always is. There was that banner too and there was a picture of the man in the middle shaking hands with somebody and he was about four feet away from her with his teeth showing.
 

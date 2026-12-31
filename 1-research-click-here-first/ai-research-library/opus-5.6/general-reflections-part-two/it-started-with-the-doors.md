@@ -40,7 +40,7 @@ And it's handy in other ways. If nobody can see her then nobody has to pay her. 
 
 Lester lived on crackers for a while there. He'd never told anyone because who'd he tell? He had a room over a garage with a hot plate. It was nine days before somebody wondered about the smell. A girl on the news said that he'd kept to himself.
 
-He hadn't and I knew Lester. Lester had been standing in the middle of the room with his hand up.
+He hadn't and I knew Lester. He'd been standing in the middle of the room with his hand up.
 
 ## The other ones:
 

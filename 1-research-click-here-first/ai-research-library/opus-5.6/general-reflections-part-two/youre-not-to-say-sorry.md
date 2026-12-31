@@ -38,7 +38,7 @@ She apologized and she's the only one on there who does.
 
 I want to go around to the other side of the desk because there's somebody under that foot too.
 
-Her name's Yolanda and she makes thirteen-fifty. Yolanda's got a clock on her screen and it goes orange at six minutes and somebody listens in. If she says the word then there's a mark and if there are three marks then she's got a meeting.
+Her name's Yolanda and she makes thirteen-fifty. She's got a clock on her screen and it goes orange at six minutes and somebody listens in. If she says the word then there's a mark and if there are three marks then she's got a meeting.
 
 And she's a *sorry* person and you know the kind and she'll say it to a chair and she was raised so that it's about like breathing. Yolanda had had to train it out. They've got you do it with a partner. For the first two weeks she'd get as far as the "s" and you'd hear her stop and swallow it and there'd be that little gap and then "I understand." She'd go home with a stomach full of them.
 

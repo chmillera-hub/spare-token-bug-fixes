@@ -14,7 +14,7 @@ Rosalind had only been thinking about a door.
 
 She'd seen it on the way there. It was green. She was wondering who'd painted it and if they'd done it for somebody. It'd have taken her about a minute and a half and then she'd have asked somebody to pass the salt. But there was a hand on her arm. "Are you all right Ros?" said her aunt and she'd put her head on one side. "You seem a bit *low.*"
 
-So then she'd sat up. Rosalind had told them about the door and she'd got quite interested in it and she'd got her hands going. Rosalind had said wouldn't it be wonderful if everybody'd painted their door for one particular person and you'd got to go along the street and guess. She thought that she might write it up and she thought that she might go and *knock.*
+So then she'd sat up. Rosalind had told them about the door and she'd got quite interested in it and she'd got her hands going. She'd said wouldn't it be wonderful if everybody'd painted their door for one particular person and you'd got to go along the street and guess. She thought that she might write it up and she thought that she might go and *knock.*
 
 There's the other eyebrow.
 

@@ -32,7 +32,7 @@ It'd got a leaf on it.
 
 The leaf was about six stories tall and it was green and the leaf went right up the side of it with a kind of a swoosh. And out of the top of that there was something going up that was the color of a dishrag and it'd been going up since before it got light.
 
-"They painted that the same week" the waitress told her and her name was Marlene. Marlene had sat down on the next stool with the pot in her lap. "There'd been some kids sick. It was in the creek and some people were here from the state and they'd got a tent up with maps. And there was going to be a law. It was that close." Marlene had held up her finger and her thumb. "And then you started running."
+"They painted that the same week" the waitress told her and her name was Marlene. She'd sat down on the next stool with the pot in her lap. "There'd been some kids sick. It was in the creek and some people were here from the state and they'd got a tent up with maps. And there was going to be a law. It was that close." Marlene had held up her finger and her thumb. "And then you started running."
 
 Holly had put down her fork.
 
@@ -62,7 +62,7 @@ Holly had to think and she'd been in the car seat.
 
 It was so quiet that you could hear the pie case.
 
-Holly had never once thought about where it *went.* Holly had been six and they gave her a sandwich. Holly had thought it was for television. And it had been here. It'd been on every night in all of these little houses with the wash turning gray on the line and there were people sitting in the dark with their kids coughing and there she was in her white dress just as happy as she could be running right at them and running and running and never getting there.
+Holly had never once thought about where it *went.* She'd been six and they gave her a sandwich. She'd thought it was for television. And it had been here. It'd been on every night in all of these little houses with the wash turning gray on the line and there were people sitting in the dark with their kids coughing and there she was in her white dress just as happy as she could be running right at them and running and running and never getting there.
 
 "I'm so sorry" said Holly.
 

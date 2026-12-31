@@ -16,7 +16,7 @@ It's the Donors' Hall and there's twenty-six of them. They've all got their hand
 
 I was the one with the polisher and I did that floor for nine years on nights.
 
-The woman had gone past me on the way down there and she'd looked all right and she had her folder. The woman had got her good coat on because some people will dress for it. And I'd gotten about as far as the man with the dog when she was on her way back.
+The woman had gone past me on the way down there and she'd looked all right and she had her folder. She'd got her good coat on because some people will dress for it. And I'd gotten about as far as the man with the dog when she was on her way back.
 
 She got as far as number eleven and she had to put her hand on the wall.
 

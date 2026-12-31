@@ -74,7 +74,7 @@ I'm not going to tell you that somebody turned up. It was only October when I sa
 
 But I'd gone by there after supper and it's a dark road and you notice a light because there's nothing for about a mile either way. And I'd got to the bend and I saw that the end window had a lamp in it. It isn't a big one and the lamp was sitting there in back of the curtain and you could see the edge of the bed and the white cover turned down.
 
-Henrietta was out at the gate in her coat. Henrietta had got a screwdriver. She'd taken the latch off of it.
+Henrietta was out at the gate in her coat. She'd got a screwdriver. She'd taken the latch off of it.
 
 "It sticks" said Henrietta.
 

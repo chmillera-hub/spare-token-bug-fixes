@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A plank schoolhouse in the hills of Tennessee in the 1880s with the light showing through the walls.*
 
-*There's a thin girl of twenty on the bench with the small ones. Josie's got a blue speller and she's studying it as if somebody might take it back.*
+*There's a thin girl of twenty on the bench with the small ones. She's got a blue speller and she's studying it as if somebody might take it back.*
 
 *She's walked over the hill to get there because she's the one who told him that they needed a teacher.*
 
@@ -14,7 +14,7 @@ W. E. B. Du Bois wrote about her in *The Souls of Black Folk* and he only met he
 
 He was a student and he'd spent the whole of that hot summer walking from one county to the next asking if anybody'd got a school with no teacher in it. And Josie said that they had. There'd only been one there since the war. She told him about it loud and fast because she wanted it so badly herself and she'd wanted to learn ever since she could remember.
 
-So he taught there for two summers. The young man loved those people and he'd sit on the porch at Josie's house and eat peaches and her mother would tell him about her. The mother would tell him that Josie had bought the sewing machine. She'd worked at service all of the winter for four dollars a month and that was *little enough.* The mother would tell him that Josie wanted to go away to school but that it looked like they'd never get far enough ahead to let her.
+So he taught there for two summers. The young man loved those people and he'd sit on the porch at Josie's house and eat peaches and her mother would tell him about her. The mother would tell him that Josie had bought the sewing machine. She'd worked at service all of the winter for four dollars a month and that was *little enough.* She'd tell him that Josie wanted to go away to school but that it looked like they'd never get far enough ahead to let her.
 
 Du Bois says that there was something fine about her. He says that she'd have given the whole of her life without thinking about it so that things could be a bit wider for the ones around her.
 

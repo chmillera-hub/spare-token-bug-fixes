@@ -56,11 +56,11 @@ I'd want to know how it feels to be *her.* I'd like it if somebody'd ask that at
 
 He tells you and he doesn't dress it up.
 
-Will had made up his mind that he didn't care and he'd have nothing to do with it and he'd just be up above it in the blue sky. And the sky was the bluest he says when he could beat them all on the test or beat them in a race. Will had even liked it when he could beat their heads.
+Will had made up his mind that he didn't care and he'd have nothing to do with it and he'd just be up above it in the blue sky. And the sky was the bluest he says when he could beat them all on the test or beat them in a race. He'd even liked it when he could beat their heads.
 
 I laughed at that and he's got a very dry way.
 
-But he says it wore off. Will had found out that everything he wanted was over there on the other side. So he'd get it and he was going to take it away from them. Will would do it by being a lawyer or he'd heal the sick or he'd tell the stories that were going around in his head and he'd do it some way.
+But he says it wore off. Will had found out that everything he wanted was over there on the other side. So he'd get it and he was going to take it away from them. He'd do it by being a lawyer or he'd heal the sick or he'd tell the stories that were going around in his head and he'd do it some way.
 
 And look at what he's got to carry while he does it. It isn't only him who's in there now. He's got *her* in there with that look. He's got to see himself through the back of his own eyes like everybody does and he's got to see himself through hers as well. All day long. He'd be buttoning his coat and he says that it's like there's two of you in the one skin and it takes about everything you've got to keep it from tearing.
 

@@ -70,7 +70,7 @@ He'd do a front. "I've got something warm that's sitting on the bench by the pos
 
 Clement never would put a name on it if it was bad because he'd got a rule and he'd only say what corner.
 
-And he couldn't fix it all and he told me about a week in February. The plant had let two hundred of them go on a Tuesday. Clement had sat down there at ten to seven and he'd looked out of the window. Clement had got the mike open and it was going out and he couldn't find anything.
+And he couldn't fix it all and he told me about a week in February. The plant had let two hundred of them go on a Tuesday. Clement had sat down there at ten to seven and he'd looked out of the window. He'd got the mike open and it was going out and he couldn't find anything.
 
 "I've been doing this for forty-seven years" said Clement. "I haven't got a word for that."
 

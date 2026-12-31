@@ -4,7 +4,7 @@
 
 *Hardly any of them's got a coat on because a coat would spoil it.*
 
-*The man on the door's called Desi. Desi's six foot five and he's been told not to let anybody in for twenty minutes.*
+*The man on the door's called Desi. He's six foot five and he's been told not to let anybody in for twenty minutes.*
 
 *The room behind him's a third full.*
 

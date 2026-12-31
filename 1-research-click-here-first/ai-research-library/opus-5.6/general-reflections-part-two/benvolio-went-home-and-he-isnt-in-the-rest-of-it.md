@@ -32,7 +32,7 @@ The prince says that Romeo's to get out of the city. The prince says that they'v
 
 And then everybody goes off.
 
-Benvolio doesn't get another line and that's his lot and there are something like fifteen hundred of them left and he's not got one. It isn't as though he dies or goes to sea because then they'd have said. Nobody says "where's Benvolio?" Benvolio's just told the worst thing that ever happened to him to a man with a fine and he's gone out by the side and he isn't in it any more.
+Benvolio doesn't get another line and that's his lot and there are something like fifteen hundred of them left and he's not got one. It isn't as though he dies or goes to sea because then they'd have said. Nobody says "where's Benvolio?" He's just told the worst thing that ever happened to him to a man with a fine and he's gone out by the side and he isn't in it any more.
 
 ## Where's he gone?:
 

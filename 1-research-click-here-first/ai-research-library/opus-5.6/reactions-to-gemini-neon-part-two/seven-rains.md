@@ -26,7 +26,7 @@ The baby had got colic and this was the fifth night of it. Lou was walking him u
 
 And it had started. *Tick. Tick tick.* They'd both of them looked up at the ceiling since they knew what it was.
 
-Ben had put on the pot and he didn't look at her. Ben had put hers down on the counter because she'd got her arms full and he went and stood by the window with his back to her. Lou had picked it up. It was too hot and it was too strong because he couldn't make it.
+Ben had put on the pot and he didn't look at her. He'd put hers down on the counter because she'd got her arms full and he went and stood by the window with his back to her. Lou had picked it up. It was too hot and it was too strong because he couldn't make it.
 
 Neither one of them said a word. But you'll notice that they'd drunk it in the same room.
 
@@ -40,7 +40,7 @@ The rain was falling in sheets out there.
 
 "Sit down" said Lou. "It's raining."
 
-Ben couldn't very well say no because it's the rule and he sat. Ben had got his lunch box on his knees and he was looking at the cup and it had started to rattle on the saucer so he put it down.
+Ben couldn't very well say no because it's the rule and he sat. He'd got his lunch box on his knees and he was looking at the cup and it had started to rattle on the saucer so he put it down.
 
 "I found the letter" she said. "I was going to polish those."
 
@@ -80,7 +80,7 @@ It isn't everything because he'll know a saw. But he'll stand there in the bathr
 
 Lou had sat out on the edge of the tub until it was dark.
 
-And it was about five. Lou was lying there next to him not asleep and she'd got one hand on his back to see that he was going up and down. Lou was so tired of being strong at people that she could have put it out on the curb.
+And it was about five. Lou was lying there next to him not asleep and she'd got one hand on his back to see that he was going up and down. She was so tired of being strong at people that she could have put it out on the curb.
 
 *Tick.*
 

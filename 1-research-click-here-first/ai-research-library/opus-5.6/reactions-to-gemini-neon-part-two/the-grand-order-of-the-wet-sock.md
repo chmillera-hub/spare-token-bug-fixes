@@ -80,7 +80,7 @@ And he took it. What else could he do? He'd got it in his hand. It was so quiet 
 
 He'd only said it to himself. I don't believe that he knew the microphone was on.
 
-"Yes sir" said Mrs. Fitch. Mrs. Fitch had leaned over and she looked him in the eye. "That's the baby on four."
+"Yes sir" said Mrs. Fitch. She'd leaned over and she looked him in the eye. "That's the baby on four."
 
 *Thump* went the drum.
 

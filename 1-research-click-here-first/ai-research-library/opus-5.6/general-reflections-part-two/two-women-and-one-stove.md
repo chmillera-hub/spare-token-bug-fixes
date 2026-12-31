@@ -20,7 +20,7 @@ They'd never had one cross word. I'd like for you to know that they'd both been 
 
 "She uses so much *spice*" Rosalba would tell me. I'm next door. "I don't say anything. My son always had a delicate stomach."
 
-"She washes everything after I've washed it" said Priyanka. Priyanka would tell me that over the other fence. "I'm not going to say anything. It's her house."
+"She washes everything after I've washed it" said Priyanka. She'd tell me that over the other fence. "I'm not going to say anything. It's her house."
 
 I'd got so that I was scared to go out in the yard.
 
@@ -40,7 +40,7 @@ My husband had said that they ought to get another drawer. He's a sensible man s
 
 Rosalba's got a bad heart and a dead husband and a country that isn't there anymore. Rosalba couldn't tell you what's on the television. The bank's a machine. And there's one place on this entire earth where she could put out her hand in the dark and get what she's reaching for. It's that drawer. If the spoons aren't in there then where *is* she?
 
-And Priyanka had a kitchen and she'd had one with a window. Priyanka had picked out the knobs and there was a man who'd walked in there with a clipboard while the baby's bottle was on and she'd been given until noon. Priyanka hasn't got anything in that house now that she could call hers but a suitcase and a jar. If she can't have the jar then what's she for?
+And Priyanka had a kitchen and she'd had one with a window. She'd picked out the knobs and there was a man who'd walked in there with a clipboard while the baby's bottle was on and she'd been given until noon. Priyanka hasn't got anything in that house now that she could call hers but a suitcase and a jar. If she can't have the jar then what's she for?
 
 So it was two people hanging on to the same bit of wood out in the middle of the water. They'd each of them got the idea that it was the other one who was trying to push her off.
 
@@ -50,7 +50,7 @@ And I'd like to know how that fellow's doing who'd wrote the thing with the rate
 
 It was the littlest one and he'd got so hot that you could feel it from the door.
 
-It was two in the morning and they'd both of them got to him at the same time. Priyanka had her hair down. And she'd picked him up and she couldn't get him to take the bottle and he was making this thin sort of a noise. Priyanka had gone back and forth. She'd been doing it since eleven. Priyanka works at the airport and she'd got to be up at four. And she'd turned around and there was the old lady in her nightgown with a pan.
+It was two in the morning and they'd both of them got to him at the same time. Priyanka had her hair down. And she'd picked him up and she couldn't get him to take the bottle and he was making this thin sort of a noise. She'd gone back and forth. She'd been doing it since eleven. Priyanka works at the airport and she'd got to be up at four. And she'd turned around and there was the old lady in her nightgown with a pan.
 
 "What's that?" said Priyanka.
 

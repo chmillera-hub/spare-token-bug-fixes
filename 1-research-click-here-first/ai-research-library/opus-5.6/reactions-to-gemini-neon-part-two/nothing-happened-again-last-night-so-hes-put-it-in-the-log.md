@@ -44,7 +44,7 @@ He'd been wrong about it because it didn't want to be entertained and that's wha
 
 Calvin had offered it some things and he thought about the ball game. Calvin thought about a sandwich and he'd go through them like you'd go through a ring of keys and it only sat there and looked at him.
 
-And there was something that he hadn't had out since he was about nineteen. Calvin had to look at it twice because it had been so long. He used to sing. It was in a church basement with four other fellows and they'd matching jackets. Calvin was the low one and he'd go down for that note and it'd be like lowering yourself into a tub. Calvin had gotten married and there was the job. And you don't quit a thing like that and you only don't do it on a Thursday because you're worn out and then it's all Thursdays.
+And there was something that he hadn't had out since he was about nineteen. Calvin had to look at it twice because it had been so long. He used to sing. It was in a church basement with four other fellows and they'd matching jackets. Calvin was the low one and he'd go down for that note and it'd be like lowering yourself into a tub. He'd gotten married and there was the job. And you don't quit a thing like that and you only don't do it on a Thursday because you're worn out and then it's all Thursdays.
 
 It wasn't that he was sad. It was that he was a person with a thing in him that was the size of a building and he was using it to watch a floor.
 
@@ -70,7 +70,7 @@ Calvin only did a bit. It was rough and it'd been in the cellar for forty-one ye
 
 Calvin had stood there with his mouth open and there's a sign there that says PLEASE DO NOT SIT ON THE EDGE and he had to sit on the edge.
 
-And he did it the next night. Calvin would go around and check his doors and he would be through by two and he told me that he'd got so that he was looking forward to it from about lunch. Calvin had quit snapping at people and his wife had asked him again if he was drinking.
+And he did it the next night. Calvin would go around and check his doors and he would be through by two and he told me that he'd got so that he was looking forward to it from about lunch. He'd quit snapping at people and his wife had asked him again if he was drinking.
 
 *Nov. 24. 0220. Possible intruder. West escalator.*
 

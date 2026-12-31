@@ -54,7 +54,7 @@ He'd been nine. It was his cousin's birthday and he'd never been in there before
 
 "It sounded like God dropped something" said Winslow.
 
-Winslow had thought that they'd put him out and he was waiting for it. Winslow had been lying there on his back and everything had stopped and a man ran down from the counter. And it was Augie's father.
+Winslow had thought that they'd put him out and he was waiting for it. He'd been lying there on his back and everything had stopped and a man ran down from the counter. And it was Augie's father.
 
 "He looked at the hole" said Winslow. "He looked at me. He said "Well that's one way to do it." And he gave me another ball."
 

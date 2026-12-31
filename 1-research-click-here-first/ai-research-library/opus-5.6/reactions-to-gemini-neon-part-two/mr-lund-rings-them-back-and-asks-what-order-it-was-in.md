@@ -12,7 +12,7 @@
 
 The funeral home sends it over with the boxes filled in and there isn't a box for much.
 
-It's got a place for where she was born and one for who's left. There's one for *occupation* and one for *hobbies.* The daughter had filled it in at a counter with a pen on a chain. She'd put *gardening* because it was the first thing that she could think of and because there was a man behind her. So that's Agnes. Agnes's got a hometown and she's got a job and she's got a hobby and you could lay her down on top of any other woman in that cemetery and the edges would match.
+It's got a place for where she was born and one for who's left. There's one for *occupation* and one for *hobbies.* The daughter had filled it in at a counter with a pen on a chain. She'd put *gardening* because it was the first thing that she could think of and because there was a man behind her. So that's Agnes. She's got a hometown and she's got a job and she's got a hobby and you could lay her down on top of any other woman in that cemetery and the edges would match.
 
 Mr Lund had been doing it for sixteen years when it struck him. It was a slow sort of a day. He'd had two of them in together and they were both of them *born and married and cannery and garden.* Mr Lund had known them both. One had been so shy that she used to hide in the coal shed when the minister called and the other had once driven a tractor into a bank on purpose. He'd looked at the two bits of paper side by side and he couldn't have told you which was which.
 
@@ -36,7 +36,7 @@ Mr Lund keeps the ones that he can't fit in and he's got a shoebox of them under
 
 You'd think that somebody'd have wanted it done properly before she was dead.
 
-But there's hardly anyone with a desk who'd ask her that. Agnes had been in front of a good many. Agnes had gone to an office at sixty-one because her hands had got so that she couldn't hold a can and there was a young man with a screen and he'd wanted it in a list. *Age. Work history. Any other income.* The young man had got four minutes. If you'd told him that the hands were *after* the cannery had sped up the line and that they'd sped it up *after* the women asked for a break then he'd have seen something. It'd have been standing there in the room. As it was he'd got a woman with bad hands and he'd put her down as having declined a job in a call center.
+But there's hardly anyone with a desk who'd ask her that. Agnes had been in front of a good many. She'd gone to an office at sixty-one because her hands had got so that she couldn't hold a can and there was a young man with a screen and he'd wanted it in a list. *Age. Work history. Any other income.* The young man had got four minutes. If you'd told him that the hands were *after* the cannery had sped up the line and that they'd sped it up *after* the women asked for a break then he'd have seen something. It'd have been standing there in the room. As it was he'd got a woman with bad hands and he'd put her down as having declined a job in a call center.
 
 They're not stupid. I believe that somebody a long way up worked it out. If you let a person tell you what happened next and next then sooner or later you'll get to a man with his name on a building. If you make her give it to you in a list then she's just unlucky.
 

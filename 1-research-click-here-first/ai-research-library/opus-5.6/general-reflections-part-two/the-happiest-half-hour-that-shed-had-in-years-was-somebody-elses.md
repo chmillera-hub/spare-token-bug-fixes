@@ -12,7 +12,7 @@ Aunt Lavinia Penniman is in an old book about a girl in New York and she's a men
 
 The girl's her niece. Her name's Catherine and she's plain and quiet and she's in love for the first time in her life. Her father won't have it because he thinks that the young man's only after the money and he's right about that. So it's an awful time in that house. Catherine only wants for everybody to be good and for it to somehow work out. And her aunt's going up and down the stairs with her hand on her heart because she's having the time of her life.
 
-Mrs. Penniman's got it all planned. Mrs. Penniman would like for them to get married in secret in a chapel under the ground. There aren't any of those in New York but she isn't going to let that stop her. The pair of them would be whisked off in a fast carriage to some shabby rooms and she'd go and see them there in a veil. They'd be poor for a while and it would be beautiful. Then there'd be a big scene where everyone forgives everyone and if you looked to see who was standing in the middle of it then it'd be her.
+Mrs. Penniman's got it all planned. She'd like for them to get married in secret in a chapel under the ground. There aren't any of those in New York but she isn't going to let that stop her. The pair of them would be whisked off in a fast carriage to some shabby rooms and she'd go and see them there in a veil. They'd be poor for a while and it would be beautiful. Then there'd be a big scene where everyone forgives everyone and if you looked to see who was standing in the middle of it then it'd be her.
 
 She never asked Catherine about any of it because she'd have said no. She'd wrote the young man a note and she told him to meet her and she'd thought about a graveyard first but it was too far.
 

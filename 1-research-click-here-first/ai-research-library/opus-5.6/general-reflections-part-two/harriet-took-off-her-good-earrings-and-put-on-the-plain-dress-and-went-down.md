@@ -14,7 +14,7 @@ Harriet's married to the banker and she's the last person in the town to be told
 
 It's in *Middlemarch* and his name's Bulstrode. Bulstrode's been a great one for prayers and he'd sat on every board and he'd told a good many people what was wrong with their souls. And now it's all been let out. He'd made his first money in a way that he'd hidden from everyone and he'd cheated a widow's daughter out of hers. A man had turned up who knew about it and that man had been sick in Bulstrode's house and he hadn't got better when he might have. Nobody can prove anything. But the doctors won't sit in the same room with him and he'd been told to his face at a meeting to get out.
 
-Harriet had noticed that people were being very kind to her. Harriet had gone around from one friend to another all of an afternoon to find out why. Her friends had held on to her hand. They'd said things about *resignation.* It was her own brother who'd told her in the end and he'd said it with his eyes on the carpet. "You must bear up as well as you can Harriet" he said. "People don't blame *you.*"
+Harriet had noticed that people were being very kind to her. She'd gone around from one friend to another all of an afternoon to find out why. Her friends had held on to her hand. They'd said things about *resignation.* It was her own brother who'd told her in the end and he'd said it with his eyes on the carpet. "You must bear up as well as you can Harriet" he said. "People don't blame *you.*"
 
 Harriet went home and she told the maid that she wasn't well and she turned the key.
 

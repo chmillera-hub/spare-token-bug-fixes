@@ -4,7 +4,7 @@
 
 *There's been a miracle. A man who was born blind can see.*
 
-*He's being carried along in a chair. Simpcox's grinning all over his face.*
+*He's being carried along in a chair. He's grinning all over his face.*
 
 *There's a woman holding on to the arm of it and she isn't.*
 
@@ -12,7 +12,7 @@
 
 It's a little scene in the second part of *Henry VI* and nobody ever puts it on because there's nothing in it for the plot.
 
-His name's Simpcox and he's been cured at the shrine. The king's thrilled. The king's a gentle sort of a man and he's always hoping for something like that. "Now God be praised" he says. But the Duke of Gloucester's standing there with his thumbs in his belt. He's the best man in the whole play and he's fair and he's sharp and he looks after the common people. The duke's got one or two questions.
+His name's Simpcox and he's been cured at the shrine. The king's thrilled. He's a gentle sort of a man and he's always hoping for something like that. "Now God be praised" he says. But the Duke of Gloucester's standing there with his thumbs in his belt. He's the best man in the whole play and he's fair and he's sharp and he looks after the common people. The duke's got one or two questions.
 
 "What color's this cloak?"
 

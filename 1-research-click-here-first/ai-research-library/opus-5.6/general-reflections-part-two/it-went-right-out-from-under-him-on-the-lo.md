@@ -10,7 +10,7 @@
 
 You'd have to have heard it and I play the organ there so I've heard it more than most.
 
-I don't know where they get it. It isn't in the kid. His name's Desi and he's a perfectly ordinary boy who leaves his gum on the rail. Desi would be back there picking at something. And I'd give him the note and he'd open up his mouth and it'd go up into that roof like something you'd let out of a box. The sound hadn't got any edges on it. You'd see the ushers quit walking. A man in the fourth row had lost his wife in the spring and he'd told me that it was the only thing that he could stand to have touch him.
+I don't know where they get it. It isn't in the kid. His name's Desi and he's a perfectly ordinary boy who leaves his gum on the rail. He'd be back there picking at something. And I'd give him the note and he'd open up his mouth and it'd go up into that roof like something you'd let out of a box. The sound hadn't got any edges on it. You'd see the ushers quit walking. A man in the fourth row had lost his wife in the spring and he'd told me that it was the only thing that he could stand to have touch him.
 
 Desi didn't think much about it and that's what's so funny about it and he'd say that he was only getting out of the way.
 

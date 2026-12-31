@@ -56,7 +56,7 @@ It hadn't shrunk. If you'd put that plane down on the road and walked up to it t
 
 But there was all the rest of it and that's what she'd never had before. When you're in it you can't see that it's got an *edge.*
 
-Lucille was going along with her finger again and she'd got her nose up against the glass. Lucille had found out that there was a creek about four fields over and nobody'd ever told her and there was a church. She saw a whole road that she'd never been let to go down and there was a farm at the end of it with some white dots that must have been sheep.
+Lucille was going along with her finger again and she'd got her nose up against the glass. She'd found out that there was a creek about four fields over and nobody'd ever told her and there was a church. She saw a whole road that she'd never been let to go down and there was a farm at the end of it with some white dots that must have been sheep.
 
 "That's the Dorseys" Lucille said. "I'd forgotten the Dorseys. She used to give me a biscuit over the fence. She'd say 'You stop by any time.'" She'd quit for a second. "It isn't but an inch and a half."
 

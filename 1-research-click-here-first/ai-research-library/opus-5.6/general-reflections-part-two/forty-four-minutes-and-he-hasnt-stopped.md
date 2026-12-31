@@ -72,7 +72,7 @@ It wasn't that they were cold and I don't believe that about people. I think the
 
 It'd stopped and that's what gets me. The hiccup had stopped somewhere in the middle of the pineapple and nobody'd noticed. Everybody else was arguing over the penny.
 
-Mr. Abernathy had noticed and I saw it. Mr. Abernathy had got the cup in his hand and he was waiting for the next one with his eyebrows up and it hadn't shown up and he'd looked around at them. Eight or nine of them were standing there on that ugly rug in a bunch. The baby's mother was in it and so was Teague with her makeup down to her chin. Hector had got ahold of his belt.
+Mr. Abernathy had noticed and I saw it. He'd got the cup in his hand and he was waiting for the next one with his eyebrows up and it hadn't shown up and he'd looked around at them. Eight or nine of them were standing there on that ugly rug in a bunch. The baby's mother was in it and so was Teague with her makeup down to her chin. Hector had got ahold of his belt.
 
 If he said so then they'd all go and sit down.
 

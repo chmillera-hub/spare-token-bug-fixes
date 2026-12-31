@@ -80,7 +80,7 @@ She'd never done that before because it doesn't get you asked back and there isn
 
 Barbara had gone up to the till afterward as if she'd just walked in and she'd got her pen that she was pretending to buy.
 
-"Hi there" Nadia had said. Nadia had wiped her eyes on her sleeve. You could see her getting the glass down. "Did you find everything you were hoping for today?"
+"Hi there" Nadia had said. She'd wiped her eyes on her sleeve. You could see her getting the glass down. "Did you find everything you were hoping for today?"
 
 "Don't" said Barbara.
 

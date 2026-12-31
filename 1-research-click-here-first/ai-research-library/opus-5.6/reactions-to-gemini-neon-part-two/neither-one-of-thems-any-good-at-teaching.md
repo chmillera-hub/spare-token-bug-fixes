@@ -12,7 +12,7 @@
 
 It was all on account of the pharmacy.
 
-They'd gone and put Dot's pills on a *portal.* Dot had called up like she always did and there was a voice and it told her that she could manage her health on line. She'd said that she was managing it fine until just now and it told her to download something. Dot had hollered at it for a while and then she'd gone out in the yard to holler and the boy from the other side was there taking out the trash.
+They'd gone and put Dot's pills on a *portal.* She'd called up like she always did and there was a voice and it told her that she could manage her health on line. She'd said that she was managing it fine until just now and it told her to download something. Dot had hollered at it for a while and then she'd gone out in the yard to holler and the boy from the other side was there taking out the trash.
 
 "You just have to verify your email" said DeShawn.
 
@@ -110,7 +110,7 @@ It rang because it wanted to and the two of them about went over backward.
 
 It rang six times. There was a click and somebody said "who in the heck is this?" in a voice like a gate.
 
-"Winifred?" said Dot. Dot had grabbed hold of that boy by the front of his shirt. "It's Dorothy. Don't you hang up on me. I'm on the *portal.*"
+"Winifred?" said Dot. She'd grabbed hold of that boy by the front of his shirt. "It's Dorothy. Don't you hang up on me. I'm on the *portal.*"
 
 There was the longest wait and a leaf blew in.
 

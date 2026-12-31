@@ -28,7 +28,7 @@ She'd got her two feet on the kitchen floor and she had looked at him. Merritt h
 
 You'd feel strange because you'd be the only one in a room who's seen the cow. You'd start to feel for the wall. If somebody has hurt you and he knows it then there are two of you standing there looking at it and it's a terrible morning but you're not crazy. You've got a witness and he's a bad one but he's the only one that there was. And when he picks up the spatula and asks you about the weather then he's taken that off of you as well. So it wasn't only the house that he'd put up and he'd gone and mortgaged what had happened.
 
-Nadine's not a shouter. Nadine had got her mouth open and what she had heard get out of it was "It might."
+Nadine's not a shouter. She'd got her mouth open and what she had heard get out of it was "It might."
 
 Nadine had answered him about the *rain.* I think that it scared her worse than the loan.
 

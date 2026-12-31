@@ -10,7 +10,7 @@
 
 They're all of them queens. Or they were.
 
-It's in *Richard the Third* and it's a long way in. One's the Duchess of York and she's the mother of the one who's been doing it and one's Elizabeth who'd had two little boys as of about last week. And there's Margaret. Margaret had been queen before the both of them and it was *their* families that had finished off hers. She'd been thrown out years ago and she's only been lurking about the place in an old cloak and saying awful things to people from in back of the furniture.
+It's in *Richard the Third* and it's a long way in. One's the Duchess of York and she's the mother of the one who's been doing it and one's Elizabeth who'd had two little boys as of about last week. And there's Margaret. She'd been queen before the both of them and it was *their* families that had finished off hers. She'd been thrown out years ago and she's only been lurking about the place in an old cloak and saying awful things to people from in back of the furniture.
 
 Margaret had been standing there watching them cry and she'd been glad and she says so.
 
@@ -28,7 +28,7 @@ I used to think that it was meanness and I don't now and I think it's that you'r
 
 It isn't nothing. You only mean *Me too. Look at me too. Please.*
 
-And Margaret's had it for so long with nobody. Margaret had been going around the back halls for years with a whole family dead inside of her cloak.
+And Margaret's had it for so long with nobody. She'd been going around the back halls for years with a whole family dead inside of her cloak.
 
 ## I had a Richard:
 
@@ -46,7 +46,7 @@ You'd think that somebody'd planned it. If they're busy measuring each other's t
 
 She's going to go. Margaret is. She's had her say and she's off to France.
 
-And it's Elizabeth who says it and you've got to think what it'd cost her. Elizabeth had laughed at that woman once. She'd called her a witch in front of people. "Wait" she says. "You're good at this. Stay for a bit. Teach me how to curse."
+And it's Elizabeth who says it and you've got to think what it'd cost her. She'd laughed at that woman once. She'd called her a witch in front of people. "Wait" she says. "You're good at this. Stay for a bit. Teach me how to curse."
 
 It's the strangest sort of a thank you and she'd looked at her and in that whole long play nobody had ever looked at Margaret and seen anything but a crazy old bat. And here's somebody with her face all swelled up who'd said *You know how to do this. You've been doing it all this time. How do you do it?*
 

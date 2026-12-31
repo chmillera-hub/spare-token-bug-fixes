@@ -8,9 +8,9 @@
 
 ## Where she got it:
 
-Teresa hasn't got a dog. Teresa would like for that to be understood.
+Teresa hasn't got a dog. She'd like for that to be understood.
 
-What happened was that her boy had pneumonia and that was two years ago in March. Teresa cleans at a hospital and they don't pay you if you're home with somebody who ought to be in one. So she was out for a week and the rent was due on the first and she had it on the ninth. Teresa was eight days late on it. She'd *told* them. Teresa had gone down to the office and she'd said "It'll be Friday."
+What happened was that her boy had pneumonia and that was two years ago in March. Teresa cleans at a hospital and they don't pay you if you're home with somebody who ought to be in one. So she was out for a week and the rent was due on the first and she had it on the ninth. Teresa was eight days late on it. She'd *told* them. She'd gone down to the office and she'd said "It'll be Friday."
 
 But there's nobody in the office and there's a program. On the sixth it woke up and it saw that she hadn't paid and it sent a paper to the court because that's what it does on the sixth. No person ever touched it. And then it was Friday. She paid every bit of it and she paid the seventy-five on top. The lawyer told the judge "Never mind." The judge never saw her. Teresa never left the apartment. She never missed another one and when her boy was well they had a cake.
 

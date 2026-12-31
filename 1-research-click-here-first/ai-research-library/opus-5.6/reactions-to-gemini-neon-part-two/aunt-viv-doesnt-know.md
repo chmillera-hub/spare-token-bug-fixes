@@ -16,7 +16,7 @@ He had it all in a drawer in case he ran low. He'd got a *Set a boundary* one an
 
 People would cut her out and put her on the refrigerator. Howard had seen it and he'd be over at somebody's house and there she was under a magnet and he'd feel like he'd run into somebody he owed money to.
 
-Because Howard didn't know anything. Howard had been divorced for longer than he was married and he lived over the hardware store with a radio.
+Because Howard didn't know anything. He'd been divorced for longer than he was married and he lived over the hardware store with a radio.
 
 ## The letter:
 
@@ -74,7 +74,7 @@ Howard looked at that and it was about the shortest thing that he'd ever done an
 
 *My name's Howard. I'm not a widow. I live over the hardware.*
 
-Howard had got it out of the machine before he could look at it. Howard had run it up the front himself and he put it down on the tray with his hand flat on top of it.
+Howard had got it out of the machine before he could look at it. He'd run it up the front himself and he put it down on the tray with his hand flat on top of it.
 
 "It's short" said the man.
 

@@ -28,7 +28,7 @@ It was a kid out on his smoke break. The kid was from the kitchen and he'd got a
 
 And then he looked at them again.
 
-The kid hadn't got a car and he couldn't leave. The kid was about nineteen and he had forty minutes to go and his boss was a bear. The kid would have liked to do something and he couldn't think of a thing that'd be any *good.* That's where most people stop since it isn't any fun to be useless. You run through it in your head and it doesn't get her home and so you don't say anything at all. You feel lousy and you go in.
+The kid hadn't got a car and he couldn't leave. He was about nineteen and he had forty minutes to go and his boss was a bear. The kid would have liked to do something and he couldn't think of a thing that'd be any *good.* That's where most people stop since it isn't any fun to be useless. You run through it in your head and it doesn't get her home and so you don't say anything at all. You feel lousy and you go in.
 
 "You want my socks?" he said.
 
@@ -82,7 +82,7 @@ Renata got in at twenty past one and she'd got a key on a string. Renata sat the
 
 Renata had counted it up and there wasn't a single one of them who had gotten her home. If you'd asked any of the three they would have told you it must have been somebody else.
 
-Renata washed them in the sink with the good soap because they'd been so nice about it. Renata had put them on the radiator and she lay there in the dark with the snow on the window and she could smell them drying. She was thinking about who'd be up at that shelter around now and what size he'd be.
+Renata washed them in the sink with the good soap because they'd been so nice about it. She'd put them on the radiator and she lay there in the dark with the snow on the window and she could smell them drying. She was thinking about who'd be up at that shelter around now and what size he'd be.
 
 ## Where the facts are from:
 

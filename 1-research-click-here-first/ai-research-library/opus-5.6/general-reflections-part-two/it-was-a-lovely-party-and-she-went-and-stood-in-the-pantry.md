@@ -62,7 +62,7 @@ Her brother's a big loud man and he sells boats. Lenore couldn't think of anythi
 
 Lenore had waited for it. He'd do something with that and he'd have it for years.
 
-Her brother looked at her and he looked at the can and he pulled the door shut in back of him and it was pretty tight in there with the two of them. Her brother had still got on one of those hats with the elastic and you could hear the spoons going.
+Her brother looked at her and he looked at the can and he pulled the door shut in back of him and it was pretty tight in there with the two of them. He'd still got on one of those hats with the elastic and you could hear the spoons going.
 
 "I get that" he said.
 

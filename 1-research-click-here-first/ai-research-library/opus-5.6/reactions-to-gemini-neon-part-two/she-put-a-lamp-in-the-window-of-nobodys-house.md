@@ -76,7 +76,7 @@ I don't know how it'll go. A company with a box in Delaware's got a lawyer for e
 
 But there was a thing that happened about a week ago. It was snowing. The timer must have stuck because it got to be five and it got to be ten after. All those kids were standing out there in front of 418 and they'd got their hoods on and nobody was running. The kids were only looking at it. You could tell that they were worried about him.
 
-And Imani went up on the steps. Imani's only in the first grade. She went right up to that door that she used to hold her hand up against and she knocked on it.
+And Imani went up on the steps. She's only in the first grade. She went right up to that door that she used to hold her hand up against and she knocked on it.
 
 "Are you okay?" she said.
 

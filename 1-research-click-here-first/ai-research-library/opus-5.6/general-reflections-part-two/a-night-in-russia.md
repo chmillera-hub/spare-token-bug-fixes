@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A courtroom in Vienna about four hundred years ago. It's a play and it's supposed to be the funny part.*
 
-*There's a constable up at the front whose name is Elbow. Elbow's sweating. Elbow's brought in two men and he can't get it out right what it is that they did.*
+*There's a constable up at the front whose name is Elbow. He's sweating. Elbow's brought in two men and he can't get it out right what it is that they did.*
 
 *There are two judges. The one's got his chin in his hand.*
 

@@ -12,7 +12,7 @@
 
 She'd written a story and she'd given it to a man for his birthday.
 
-Helen couldn't see and she couldn't hear and it hadn't been five years since she'd found out that things have got names. Helen had gone at words like a kid who's been let into a candy store and she'd had them all over her fingers. And one fall her teacher had told her about how the leaves turn and it had got her so excited that she'd sat straight down and written about King Frost and his palace and how his jewels had melted all over the trees. Helen had never been so happy because the thing had run out of her as if it'd been waiting. She read it out at dinner and somebody'd asked if she'd read it in a book.
+Helen couldn't see and she couldn't hear and it hadn't been five years since she'd found out that things have got names. She'd gone at words like a kid who's been let into a candy store and she'd had them all over her fingers. And one fall her teacher had told her about how the leaves turn and it had got her so excited that she'd sat straight down and written about King Frost and his palace and how his jewels had melted all over the trees. Helen had never been so happy because the thing had run out of her as if it'd been waiting. She read it out at dinner and somebody'd asked if she'd read it in a book.
 
 Helen was so surprised because it hadn't crossed her mind. "Oh no it's *mine*" she said.
 

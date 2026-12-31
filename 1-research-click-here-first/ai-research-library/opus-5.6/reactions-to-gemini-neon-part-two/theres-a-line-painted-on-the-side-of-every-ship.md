@@ -64,7 +64,7 @@ Mr. Fagan had leaned out from the plank so far that Bridget had put down her bag
 
 "It's not to stop her *going*" he said. "It's so that she gets there. She's got people waiting on those oranges."
 
-Bridget had thought about it. Bridget had got a peanut shell and she was turning it over.
+Bridget had thought about it. She'd got a peanut shell and she was turning it over.
 
 "What happens if somebody's crying?" she said. "On the dock. With a piano."
 

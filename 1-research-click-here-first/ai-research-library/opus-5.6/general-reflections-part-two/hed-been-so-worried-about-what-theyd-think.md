@@ -12,7 +12,7 @@
 
 You'd like him and I do because I can't help it and I've tried.
 
-It's from *Middlemarch.* He's Fred Vincy. Fred's got lovely hair and he's always got a joke and he'll let the kids up on his horse. Fred's going to get left some money one of these days so he hadn't ever bothered with what he'd do in the meantime and he'd run up a bill. It was some cards and it was a horse. It was a hundred and sixty pounds and the man had wanted somebody else to put his name on the paper too in case.
+It's from *Middlemarch.* He's Fred Vincy. Fred's got lovely hair and he's always got a joke and he'll let the kids up on his horse. He's going to get left some money one of these days so he hadn't ever bothered with what he'd do in the meantime and he'd run up a bill. It was some cards and it was a horse. It was a hundred and sixty pounds and the man had wanted somebody else to put his name on the paper too in case.
 
 So he'd gone to Caleb Garth. He hadn't got any money and he measures land and he fixes things for people and he forgets to charge them. But he'd known Fred since he was in petticoats. "I'd got it all worked out" Fred told him and he'd be able to pay it back easy as you please. And Caleb had signed because he'd thought *He's a good lad.*
 
@@ -28,7 +28,7 @@ Fred had felt just terrible and he'd been up all night with it. I want you to no
 
 It'd never once crossed his mind to wonder what was going to happen to them.
 
-And Mrs. Garth is rolling out her crust. Mrs. Garth takes in pupils and she teaches them with one hand and she's cooking with the other. Mrs. Garth's making some talk because he looks so poorly.
+And Mrs. Garth is rolling out her crust. Mrs. Garth takes in pupils and she teaches them with one hand and she's cooking with the other. She's making some talk because he looks so poorly.
 
 "I haven't got but the one pupil now" she says. "But I've saved up my little purse for Alfred. It's ninety-two pounds. He's just the right age to be apprenticed." She was so pleased. It had taken her years and it'd been a shilling and then another shilling. He was going to be an engineer.
 
@@ -44,7 +44,7 @@ Mrs. Garth didn't say anything for a minute and you'd have to be looking right a
 
 Mary's the daughter. She's a sort of a nurse and a maid to a horrible old man. It was every cent that she'd ever earned. Fred's in love with her.
 
-And nobody yelled. Mrs. Garth hadn't even looked at him and she wasn't trying to make him feel anything because she'd got to think about what was to be done. Mrs. Garth had just turned over in her mind what they had and there it went. It was the boy and it was the girl.
+And nobody yelled. Mrs. Garth hadn't even looked at him and she wasn't trying to make him feel anything because she'd got to think about what was to be done. She'd just turned over in her mind what they had and there it went. It was the boy and it was the girl.
 
 And *that's* when he saw it. It had taken him that long. He'd looked at those two kids with the book and at that woman with flour on her nose and he'd thought *I'm robbing them.* It was as if somebody had got hold of his chin and turned his head around.
 

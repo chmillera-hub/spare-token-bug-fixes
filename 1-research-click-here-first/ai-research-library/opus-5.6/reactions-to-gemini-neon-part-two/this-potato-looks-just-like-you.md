@@ -28,7 +28,7 @@ Marv had pushed the button and he bought it since he couldn't very well leave hi
 
 Stan was in a chair in a hall and it was one of those halls.
 
-His wife was in back of a door. They'd told him that it'd be forty minutes and it had been two hours. Stan had read the sign about washing your hands and he'd got her purse on his knees and he was holding on to the strap of it. Stan had had this thing get into his head somewhere in the second hour. It was very quiet and it'd got a reasonable sort of a voice.
+His wife was in back of a door. They'd told him that it'd be forty minutes and it had been two hours. Stan had read the sign about washing your hands and he'd got her purse on his knees and he was holding on to the strap of it. He'd had this thing get into his head somewhere in the second hour. It was very quiet and it'd got a reasonable sort of a voice.
 
 *If you got up and walked out of here nobody'd know the difference* it said. *She's the only one alive who's got you in her head. If she goes then you'll be gone too. You'd just be a fellow in a chair.*
 
@@ -40,7 +40,7 @@ It was a potato.
 
 I'd like for you to see it from about where the nurse was. She'd got a clipboard and she was going by with it. There was this big heavy sad man all by himself on a plastic chair and he'd got his phone up about four inches from his nose. And his shoulders had started to go. She'd thought *Oh no.* She put her hand out.
 
-"It's *me*" said Stan. Stan was wheezing and he'd turned it around so that she could see and there were tears running down into his collar. "Look at the *chin.*"
+"It's *me*" said Stan. He was wheezing and he'd turned it around so that she could see and there were tears running down into his collar. "Look at the *chin.*"
 
 ## What it says:
 
@@ -72,7 +72,7 @@ Nothing got back to him for a while.
 
 *Mercy* it said. *3rd floor. It's Jeannie.*
 
-Marv had stood there and he'd got his thumb over the letters. Marv didn't know what a person says and he's got no gift for it. Marv had put *I'm so sorry* and he took it off because it looked like a card and he'd put *Let me know if* and he took that off too.
+Marv had stood there and he'd got his thumb over the letters. Marv didn't know what a person says and he's got no gift for it. He'd put *I'm so sorry* and he took it off because it looked like a card and he'd put *Let me know if* and he took that off too.
 
 It was starting to rain some and he'd looked down in the bag.
 

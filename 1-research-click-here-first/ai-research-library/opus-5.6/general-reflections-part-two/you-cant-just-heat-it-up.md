@@ -38,7 +38,7 @@ I'd like to leave it at that and I'd get to go home feeling pretty good. But I'v
 
 He's fourteen and he'd quit talking. It wasn't a fight. It just went down like a well. He'd get in the car and I'd say "How was it?" and he'd say "Fine." I was so scared. I'd lie there and I'd think about what goes on with boys. So I turned it up.
 
-I'd get him by the arm. I'd say "You can *tell* me." I sat him down at the table with no phones on it and I said that nobody was getting up until there'd been a conversation. I'd read that you should and I leaned in on him with my whole face. My boy was looking at the salt and you could see that he'd have given me anything. My boy would have made something up if he could've thought of it. Nothing was in there but steam because I'd boiled it all off.
+I'd get him by the arm. I'd say "You can *tell* me." I sat him down at the table with no phones on it and I said that nobody was getting up until there'd been a conversation. I'd read that you should and I leaned in on him with my whole face. My boy was looking at the salt and you could see that he'd have given me anything. He'd have made something up if he could've thought of it. Nothing was in there but steam because I'd boiled it all off.
 
 "Is there something the matter with you?" I said to him.
 

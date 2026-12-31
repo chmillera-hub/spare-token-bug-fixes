@@ -12,7 +12,7 @@
 
 It said that she'd got to take a fourth of it.
 
-Raymond drives the forklift. Raymond had had his appendix go in the spring and it'd gone all through him and he was in there for sixteen days and they'd put a card around. Dot had signed it and she had drawn a forklift with a bandage on. And he'd been so thin when he got back that his belt had an extra hole in it that he'd made with a nail.
+Raymond drives the forklift. He'd had his appendix go in the spring and it'd gone all through him and he was in there for sixteen days and they'd put a card around. Dot had signed it and she had drawn a forklift with a bandage on. And he'd been so thin when he got back that his belt had an extra hole in it that he'd made with a nail.
 
 And the hospital had sold it and I don't know if you knew that they did that. Raymond owed forty-one thousand dollars and they sold it to a fellow in an office park for about eight hundred. He'd sent some letters to the wrong house. And there was a day in court and Raymond didn't know about it so he wasn't there and it took the judge under a minute. They do them in a stack.
 
@@ -44,7 +44,7 @@ She couldn't press it.
 
 Dot had got her finger out and she'd done everybody else and she did herself. She'd got to hurry because it was twenty to three and the bank's got to have it and there are thirty-eight people down there with a Friday in front of them.
 
-Dot had gone and stood at the window and you could look right down on the floor from there. Raymond was moving some pallets and he's so careful with that thing. Raymond had got a way of setting it down like you'd put a baby in a crib and he'd give it a little pat after with his glove and he was singing something. You couldn't hear it through the glass.
+Dot had gone and stood at the window and you could look right down on the floor from there. Raymond was moving some pallets and he's so careful with that thing. He'd got a way of setting it down like you'd put a baby in a crib and he'd give it a little pat after with his glove and he was singing something. You couldn't hear it through the glass.
 
 He was singing because he didn't *know.* That's what was in there with her and he was going to open that up on Friday in his truck.
 

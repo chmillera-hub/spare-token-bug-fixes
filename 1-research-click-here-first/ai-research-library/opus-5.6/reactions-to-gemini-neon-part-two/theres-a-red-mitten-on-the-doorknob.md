@@ -40,7 +40,7 @@ There are some people who've figured this out and it suits them fine. The bosses
 
 ## Finding out sooner:
 
-What got Corinne was that she hadn't *known.* Corinne would have told you that she was fine and she had walked up those steps feeling about like you'd feel on any Thursday.
+What got Corinne was that she hadn't *known.* She'd have told you that she was fine and she had walked up those steps feeling about like you'd feel on any Thursday.
 
 
 
@@ -68,7 +68,7 @@ And in back of that door she's on the kitchen floor with her coat on and she's g
 
 I'd say that she had about a teaspoon left and she was looking at how much it was.
 
-Marcus had got to eleven minutes and I could see him from my window. Marcus had put his ear up against the wood.
+Marcus had got to eleven minutes and I could see him from my window. He'd put his ear up against the wood.
 
 The slot in that door for the mail went *clack.*
 

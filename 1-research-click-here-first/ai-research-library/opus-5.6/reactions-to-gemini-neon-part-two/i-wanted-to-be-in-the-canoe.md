@@ -48,7 +48,7 @@ Joyce had shut the shop and she'd put the sign around. Joyce didn't wash.
 
 It's six blocks. Joyce had got her heart going like a hammer and she'd thought of a good many ways to do it and she'd put them down again. *So I saw you all had a nice time.* No. *I guess that my invitation got lost.* No. They were no good because they'd all got a hook in them. You'd say one of those and she'd say "What do you mean?" and you'd say "Oh *nothing.*"
 
-Joyce had got to the porch and she was going to go home. Joyce had knocked.
+Joyce had got to the porch and she was going to go home. She'd knocked.
 
 And Dee had the door open with a dish towel over her shoulder. "Joyce!" she said. "What's all over your *arm?*"
 
@@ -70,7 +70,7 @@ It went in and you could see it go in.
 
 "Why?" said Joyce.
 
-"Because you've been so *sad*" said Dee. Dee was talking very fast. "Since your mother. And I don't know what to do. I say the wrong thing. I'd said that thing about the casket. I just wanted one day where I wasn't scared that I was going to say something." Dee had got her hand up to her neck. "It was a rotten thing to do. I knew it was when I did it. I didn't have any fun. I kept on looking at that stupid *cousin.*"
+"Because you've been so *sad*" said Dee. She was talking very fast. "Since your mother. And I don't know what to do. I say the wrong thing. I'd said that thing about the casket. I just wanted one day where I wasn't scared that I was going to say something." Dee had got her hand up to her neck. "It was a rotten thing to do. I knew it was when I did it. I didn't have any fun. I kept on looking at that stupid *cousin.*"
 
 There was a kid going by on a scooter and they'd both watched him until he'd got to the corner.
 

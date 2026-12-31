@@ -32,7 +32,7 @@ They'd got a thing in that town that they called your *character.* And you'd thi
 
 So what would you do? A good many would have gone someplace where nobody knew them. And she'd stayed because why should she be the one to go. She'd thought *all right then. I'll buy it back.* Mrs. Catherick had set herself to it like somebody digging a tunnel with a spoon and it'd took her twenty years. It was a pew and then it was a petition. It was half a crown when she'd have liked to have had some coal.
 
-I've known people at it. There's a man named Walter on my street who was in prison for four years when he was twenty-two and he's sixty and he puts on a *tie* to go and buy milk. I'd asked him about it once and he'd told me that if he's got a tie on then the boy at the door doesn't walk along behind him. Walter's got it figured to the button. Walter's never once been late with a library book. He told me "I don't get to be in a bad mood." I've thought about that for years. He's got to be better than everybody all day long just so that he could be let to be the same.
+I've known people at it. There's a man named Walter on my street who was in prison for four years when he was twenty-two and he's sixty and he puts on a *tie* to go and buy milk. I'd asked him about it once and he'd told me that if he's got a tie on then the boy at the door doesn't walk along behind him. Walter's got it figured to the button. He's never once been late with a library book. He told me "I don't get to be in a bad mood." I've thought about that for years. He's got to be better than everybody all day long just so that he could be let to be the same.
 
 It's got to be paid every single morning and that's what's so wicked about it. Mrs. Catherick had had it for years by then and she'd got to jump up out of that chair as if it was the first time.
 
@@ -40,7 +40,7 @@ It's got to be paid every single morning and that's what's so wicked about it. M
 
 And here's why I can't like her.
 
-She'd had a girl. Her name was Anne and she was a bit slow and she was as sweet as a pea. Anne had only wanted to wear white and that was the entire trouble with her. A kind lady had told her once that she looked nice in it and she'd made up her mind that she'd never wear anything else.
+She'd had a girl. Her name was Anne and she was a bit slow and she was as sweet as a pea. She'd only wanted to wear white and that was the entire trouble with her. A kind lady had told her once that she looked nice in it and she'd made up her mind that she'd never wear anything else.
 
 Mrs. Catherick had wanted that knocked out of her. And then she'd noticed something. When she'd walk down the street with that poor child in her white dress then people would go soft in the face. Somebody had nodded! So she'd let the girl keep it. Mrs. Catherick had figured that some of the pity was going to splash over onto *her.* She says so herself in a letter just as cool as you please. She'd got her seats in the church out of that and the first bow from the clergyman.
 

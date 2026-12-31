@@ -10,7 +10,7 @@
 
 It says *Father's name.* The one under it's for the mother.
 
-His name is Augustin and he's seven. Augustin lives with his grandparents over the shoe repair and he'd done the top of it by himself. Augustin had done his address and he'd put down the cat. And he was asking about that line the same as he would have asked you how to spell *allergies.*
+His name is Augustin and he's seven. Augustin lives with his grandparents over the shoe repair and he'd done the top of it by himself. He'd done his address and he'd put down the cat. And he was asking about that line the same as he would have asked you how to spell *allergies.*
 
 His grandfather had been doing the crossword. Pop didn't look up right away. His wife was at the sink with her back to them and the water was running and I'd swear to you that it got quieter.
 

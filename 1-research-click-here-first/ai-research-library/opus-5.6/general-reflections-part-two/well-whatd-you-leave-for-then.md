@@ -26,7 +26,7 @@ And there's an old codger in the back named Coney who's been thinking. He takes 
 
 I laughed out loud and I think that everybody who's ever met a homesick man has had that go through his head.
 
-And the boy hasn't got an answer and I noticed that. They hush up old Coney and they tell him not to be rude to a gentleman. And they get another song out of him and it's all smoothed over. But he never does say. Farfrae could've told them that there wasn't any work and I'd guess that it was that because it mostly is. Farfrae's got a way of fixing bad wheat and he's going to go and sell it in America.
+And the boy hasn't got an answer and I noticed that. They hush up old Coney and they tell him not to be rude to a gentleman. And they get another song out of him and it's all smoothed over. But he never does say. Farfrae could've told them that there wasn't any work and I'd guess that it was that because it mostly is. He's got a way of fixing bad wheat and he's going to go and sell it in America.
 
 But it isn't what he *sang.* It'd have made a pretty poor song since nobody cries over the rent till they get home and there's no verse in there about the rent.
 
@@ -50,7 +50,7 @@ There's a baker right there and he looks down at his hands and he'd know what si
 
 Coney gets a laugh for it and they all think that he's being a sour old goat.
 
-I don't and I think he's hit on something. Coney's lived in the one place for his whole life and it's never been *his* either. Coney's got a lark and it's the same bird. Coney's got a stream if he'd ever had an hour to go and look at it and there's a flower in the bud all over the place around there. The man who wrote that book couldn't leave off about how pretty it was. And there's Coney in the thick of it with his collar up looking at the ground for something to eat.
+I don't and I think he's hit on something. Coney's lived in the one place for his whole life and it's never been *his* either. He's got a lark and it's the same bird. Coney's got a stream if he'd ever had an hour to go and look at it and there's a flower in the bud all over the place around there. The man who wrote that book couldn't leave off about how pretty it was. And there's Coney in the thick of it with his collar up looking at the ground for something to eat.
 
 You've got to have gotten away from it to sing about it because you can't see it with your nose on it. Or else you've got to have had your supper.
 
@@ -76,7 +76,7 @@ And he did stay in the end because somebody'd asked him. Farfrae had got some wo
 
 I'd like to know if he ever sang that song there again and I don't think you could. He'd have been sitting where it was *about.*
 
-Old Coney had scooted over too. Coney had done it without being asked and he'd got about eight inches of bench there and he was patting it.
+Old Coney had scooted over too. He'd done it without being asked and he'd got about eight inches of bench there and he was patting it.
 
 ## Where the facts are from:
 

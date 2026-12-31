@@ -68,11 +68,11 @@ He'd read it and he'd turned it over to look at the back. And he'd got up out of
 
 His front door had opened.
 
-It was the twenty-second of June and that hedge had been done on the ninth. I couldn't see a leaf on it that was out of place. And he'd got the clippers. Mr. Lindqvist had put on a clean shirt and he'd got his hair wet down and he'd walked out there to the end of the walk. Mr. Lindqvist had stood in front of that thing looking at it and his ears were as red as two stoplights.
+It was the twenty-second of June and that hedge had been done on the ninth. I couldn't see a leaf on it that was out of place. And he'd got the clippers. Mr. Lindqvist had put on a clean shirt and he'd got his hair wet down and he'd walked out there to the end of the walk. He'd stood in front of that thing looking at it and his ears were as red as two stoplights.
 
 He'd held up the clippers and he'd gone *snip* in the air.
 
-Mr. Lindqvist had known it that time and that's what was so terrible and so lovely. Mr. Lindqvist had never done it before with anybody listening. He was trying to get his mouth to go and he couldn't because he'd got so dry and he got a sort of a hiss and he'd shut his eyes. And he tried it again.
+Mr. Lindqvist had known it that time and that's what was so terrible and so lovely. He'd never done it before with anybody listening. He was trying to get his mouth to go and he couldn't because he'd got so dry and he got a sort of a hiss and he'd shut his eyes. And he tried it again.
 
 It cracked on the first one because he was so scared.
 

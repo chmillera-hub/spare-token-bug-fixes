@@ -26,13 +26,13 @@ June turned over the next one. It said *Call Bobby.*
 
 She looked at that for some time.
 
-It was the same kind of card and it was cut in half the same as the rest of them. But it was in pencil and hers were all in blue. It was a kid's printing or it was somebody who'd been in a hurry. June lived by herself so there wasn't anybody to ask. June had got a key with a neighbor and there'd been her niece in August with the two boys and there was the man about the dishwasher.
+It was the same kind of card and it was cut in half the same as the rest of them. But it was in pencil and hers were all in blue. It was a kid's printing or it was somebody who'd been in a hurry. June lived by herself so there wasn't anybody to ask. She'd got a key with a neighbor and there'd been her niece in August with the two boys and there was the man about the dishwasher.
 
 June got up and she looked at the back door. It was locked.
 
 And nobody called him Bobby and nobody had called him that since he was about nine and he was *Robert.* Bobby had got a firm. He was her brother and he was in Seattle and it'd been six years in October and it was over the lake house. It was over a sofa in the lake house if you want to know. He'd said something and she'd said something. They'd each hung up at the same time so that there was nobody you could say had done it.
 
-"Well for heaven's sake" said June. June had said it to the kitchen.
+"Well for heaven's sake" said June. She'd said it to the kitchen.
 
 She put it back in and she shuffled and she vacuumed.
 
@@ -44,9 +44,9 @@ There's fifty-some of them in there. You'd figure that you ought to get the same
 
 I asked her why she didn't throw it out. It's what I would've done and she'd only have to put it in the trash.
 
-"It's in the *deck*" June said to me. June was shocked. "You can't take one out because you don't like it. Then it isn't anything."
+"It's in the *deck*" June said to me. She was shocked. "You can't take one out because you don't like it. Then it isn't anything."
 
-June wouldn't do it though and she'd broken her own rule. June would draw it and she'd say *not today* and put it under and take another one and then she'd go around all morning with a stomachache as if she'd kept the wrong change. She washed those windows four times.
+June wouldn't do it though and she'd broken her own rule. She'd draw it and she'd say *not today* and put it under and take another one and then she'd go around all morning with a stomachache as if she'd kept the wrong change. She washed those windows four times.
 
 I've thought about what it was and she's got more pride than anyone I know. If I'd gone over there and told her to call him then I'd have been out on the porch with my hat. If *he'd* written then she'd have looked for the catch. Nobody could have said it to her because there'd be somebody saying it. And here it was and there wasn't any person. It was just lying there on the table with its corner turned up between *oil change* and *pie.* It didn't want anything. It didn't think that she'd been wrong about the sofa and it was only what there was to do.
 
@@ -86,7 +86,7 @@ I've seen the card and she keeps it over the stove. I've had it in my hand and I
 
 She'd have had to do it with her left. You'd need a pencil.
 
-I didn't say a word because what would you say? "Isn't that the strangest thing?" June said to me. June was pouring the tea and she looked me right in the eye.
+I didn't say a word because what would you say? "Isn't that the strangest thing?" June said to me. She was pouring the tea and she looked me right in the eye.
 
 "It sure is" I said.
 

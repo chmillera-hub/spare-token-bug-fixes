@@ -14,7 +14,7 @@ It was a very good speech. Philippa had been working on it since about 2019. It'
 
 And she was and I want to be clear. You couldn't find a hole in it anywhere. You could have sailed that thing across the ocean.
 
-Bev had gone back to him on the Monday and it was Thursday. She'd turned up at the side door with her purse and one of her earrings and she hadn't said a word yet because she didn't have to. Bev had put her head down on Philippa's table next to the salt.
+Bev had gone back to him on the Monday and it was Thursday. She'd turned up at the side door with her purse and one of her earrings and she hadn't said a word yet because she didn't have to. She'd put her head down on Philippa's table next to the salt.
 
 Philippa had breathed in.
 
@@ -66,7 +66,7 @@ But that's a question. It's got four words in it and it hasn't got an *And anoth
 
 They'd got her done up right to the top and there wasn't an extra.
 
-Bev was looking at her front. Bev had got her hand on the last one and she was turning it. She'd got a crease on her cheek from her sleeve. "Aren't you going to say it?" she said.
+Bev was looking at her front. She'd got her hand on the last one and she was turning it. She'd got a crease on her cheek from her sleeve. "Aren't you going to say it?" she said.
 
 "Say what?"
 

@@ -18,7 +18,7 @@ So then it had been a year. And a year's got its own weight to it because you ca
 
 He didn't know if she still lived there.
 
-Cliff had torn up four and the first one had said that he was fine. Cliff had looked at that and he tore it up because she'd know. The second one was all about how it hadn't been his fault and there was one after it that was all about how it had been. The fourth one only had the weather in it.
+Cliff had torn up four and the first one had said that he was fine. He'd looked at that and he tore it up because she'd know. The second one was all about how it hadn't been his fault and there was one after it that was all about how it had been. The fourth one only had the weather in it.
 
 ## The desk:
 
@@ -44,9 +44,9 @@ Cliff was looking at that comma and he'd got his jaw going back and forth.
 
 "That's all right" said Bettina. "It'll be here tomorrow."
 
-Cliff had got up and he'd got his hat. Cliff had got about as far as the door and he stopped there with his back to her. I don't know what went through him. He's not a man who does things on a whim. Cliff had turned around and he walked back over to that desk and he picked up the envelope and he'd licked it.
+Cliff had got up and he'd got his hat. He'd got about as far as the door and he stopped there with his back to her. I don't know what went through him. He's not a man who does things on a whim. Cliff had turned around and he walked back over to that desk and he picked up the envelope and he'd licked it.
 
-Cliff shut it and there wasn't a thing in there. Cliff had run his thumb down it.
+Cliff shut it and there wasn't a thing in there. He'd run his thumb down it.
 
 And he'd gone out and he put it in the box on the corner before he could think.
 
@@ -54,13 +54,13 @@ And he'd gone out and he put it in the box on the corner before he could think.
 
 Cliff had felt like such a fool and he'd lain there on his cot and he went hot all over.
 
-*She'll think that I've lost my mind* he thought. *She'll think that it's a joke. She'll think that somebody stole what was in it.* Cliff had got so that he couldn't walk by the desk. Cliff would go around by the kitchen.
+*She'll think that I've lost my mind* he thought. *She'll think that it's a joke. She'll think that somebody stole what was in it.* Cliff had got so that he couldn't walk by the desk. He'd go around by the kitchen.
 
-And it was the Tuesday after. Bettina was standing at the end of the lunch line. Bettina had got something held up against her apron and she didn't say a word. Bettina had just turned it around.
+And it was the Tuesday after. Bettina was standing at the end of the lunch line. She'd got something held up against her apron and she didn't say a word. She'd just turned it around.
 
 It was the same envelope.
 
-It was his own printing. *Miss Angela Rourke.* Angela had crossed it out with one line and she'd put *Dad* over the top of it. Angela had put a new stamp on next to the old one. It'd been opened and it'd been taped shut again.
+It was his own printing. *Miss Angela Rourke.* Angela had crossed it out with one line and she'd put *Dad* over the top of it. He'd put a new stamp on next to the old one. It'd been opened and it'd been taped shut again.
 
 It was thick and it was so thick that she'd had to use two pieces.
 
@@ -78,7 +78,7 @@ I'm not going to tell you what all was in it because it's theirs. But he'd let m
 
 I've thought a good deal about what she read.
 
-There wasn't a word in there. But he'd got her street right. Cliff had remembered the *Apt 2.* It was that same hand that had been on her lunch bags. Cliff had used to do her name with a little flag on the A and he'd done it. Angela had seen that he pressed down and she could see that he'd got a stamp and that he had licked it himself. Angela had held it up to the light and she'd shook it and she had seen that there was somebody who'd sat down someplace with a pen. Cliff had tried and he couldn't. And he'd sent her *that.*
+There wasn't a word in there. But he'd got her street right. Cliff had remembered the *Apt 2.* It was that same hand that had been on her lunch bags. Cliff had used to do her name with a little flag on the A and he'd done it. Angela had seen that he pressed down and she could see that he'd got a stamp and that he had licked it himself. He'd held it up to the light and she'd shook it and she had seen that there was somebody who'd sat down someplace with a pen. Cliff had tried and he couldn't. And he'd sent her *that.*
 
 I'd say that it's about the most truthful letter that I ever heard of. I've had some that went on for six pages and there was nobody in them.
 
@@ -88,7 +88,7 @@ Cliff's at that desk most days and there's a line for it now so they'd got a sec
 
 There was a girl on Thursday. She's about twenty and she'd been sitting there at the yellow one with her chin down since lunch and there was a pile of balled up paper by her foot. She'd got as far as the comma.
 
-Cliff had watched her for a bit. Cliff had leaned over and he'd still got the pen in back of his ear.
+Cliff had watched her for a bit. He'd leaned over and he'd still got the pen in back of his ear.
 
 "Have you got the envelope done?" he said.
 

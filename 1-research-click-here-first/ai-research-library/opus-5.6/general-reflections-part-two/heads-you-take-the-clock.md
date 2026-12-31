@@ -70,7 +70,7 @@ They didn't fix it. I'd better say so. You'll want for it to have been that and 
 
 I don't know that I'd even call them friends now. He's called twice. It's mostly about the taxes since there's a form that they've both got to sign. He'll say "How's the knee?" and Neil says "It was your knee" and then there'll be a kind of a hole in it and one of them will say that he'd better let you go.
 
-But there was a thing that I saw and they'd got the truck loaded since it was starting to get dark. I'd gone up to check that the lights were off. And Gordon was up there by himself at the closet and he'd got his back against the jamb with his heels in. Gordon was standing up very straight and he had the clipboard flat on the top of his head and he was trying to reach around with the pencil and he couldn't see what he was doing.
+But there was a thing that I saw and they'd got the truck loaded since it was starting to get dark. I'd gone up to check that the lights were off. And Gordon was up there by himself at the closet and he'd got his back against the jamb with his heels in. He was standing up very straight and he had the clipboard flat on the top of his head and he was trying to reach around with the pencil and he couldn't see what he was doing.
 
 He'd heard me and he went so red and he's sixty-eight years old.
 

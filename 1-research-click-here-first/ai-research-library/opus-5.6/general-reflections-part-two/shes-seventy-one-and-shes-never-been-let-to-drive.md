@@ -2,7 +2,7 @@
 
 **Emotional energy:** *The parking lot in back of a church on a Wednesday. It's as empty as a plate. There's one car in it and it's the color of split pea soup.*
 
-*A little woman's got both of her hands on the wheel. Hyacinth's got a cushion under her and she's got another one in back of her. She's wearing gloves.*
+*A little woman's got both of her hands on the wheel. She's got a cushion under her and she's got another one in back of her. She's wearing gloves.*
 
 *"Which one's the go?" says Hyacinth.*
 
@@ -24,7 +24,7 @@ Hyacinth had ate a lot of toast because it keeps. She hadn't told anybody becaus
 
 ## The go:
 
-"It's the skinny one" said Imani. Imani's seventeen and she'd had her license for all of eleven weeks. "It's on the right. Just *breathe* on it."
+"It's the skinny one" said Imani. She's seventeen and she'd had her license for all of eleven weeks. "It's on the right. Just *breathe* on it."
 
 They'd gone about six feet and they'd gone it all at once because she'd stood on it.
 
@@ -56,7 +56,7 @@ Imani had looked up at me and I'd got very interested in a bracket.
 
 "He was being nice though" said Imani. "Wasn't he?"
 
-"He was" said Hyacinth. Hyacinth had got her face up and there was a mark across it from the wheel. "That's what makes me so mad because if he'd told me no then I'd have done it."
+"He was" said Hyacinth. She'd got her face up and there was a mark across it from the wheel. "That's what makes me so mad because if he'd told me no then I'd have done it."
 
 I've gone over that a good many times up on my ladder because it isn't only her. If somebody'd put up a fence then you'd see that it's a fence and you'd get your skirt over it. But you'd never think to climb over a man who's holding the door open for you and smiling. It'd be *rude* so you wouldn't. And you'd go along like that and it's all very pleasant. And you'd wake up at seventy-one and you can't get to the milk.
 

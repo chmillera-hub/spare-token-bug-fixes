@@ -14,7 +14,7 @@ There were nineteen of them.
 
 You never saw so much food because it was how they were sorry. Walt had them stacked up on the washing machine and there was a ham and there were four lasagnas and there was a thing with marshmallows. People were three deep in the front hall and they all had a hand on him. "If there's *anything*" they said. "You call us. Any time. Day or night."
 
-Walt had said that he would and he had no idea what he was saying. Walt had buried June that morning and he was looking at a woman's brooch.
+Walt had said that he would and he had no idea what he was saying. He'd buried June that morning and he was looking at a woman's brooch.
 
 And they'd each put a bit of masking tape on the bottom of it so that they'd get it back. *Hendricks. P. Dunleavy. The Shaws.* So he'd washed them. Walt had something to do for about a week and a half and he took them around one at a time on the front seat of the truck with the belt on.
 
@@ -28,7 +28,7 @@ The phone rang some. And then it was his daughter on Sundays. You could sort of 
 
 And that's about when it got there. June I mean. It was the not being June. He'd been so busy with the lasagna. It walked in along about the second week of December and sat down in her chair. He'd turned around with two cups.
 
-There's nobody at the door for that part. It hasn't got a day. If there was a card for it then I don't know what you'd put. *Sorry that it's a Wednesday.* Walt ate out of cans because nobody'd see him do it. Walt had eaten standing up. Walt would've taken anybody up on *anything* but he'd have had to think of what it was and then pick up the phone and say it and he'd about as soon have gone down the street with no pants on so he was only waiting for one of them to say what.
+There's nobody at the door for that part. It hasn't got a day. If there was a card for it then I don't know what you'd put. *Sorry that it's a Wednesday.* Walt ate out of cans because nobody'd see him do it. He'd eaten standing up. Walt would've taken anybody up on *anything* but he'd have had to think of what it was and then pick up the phone and say it and he'd about as soon have gone down the street with no pants on so he was only waiting for one of them to say what.
 
 And you've got to feel for them too. Somebody'd be driving by the house and she'd see the one light on and she'd think *I ought to stop.* And then she'd think that he might be asleep or that he might have company. She'd think that if she said the wrong thing then she'd set him off. So she'd go on home. And he'd be standing at the window looking at her tail lights and thinking *well there goes somebody.*
 
@@ -48,7 +48,7 @@ Well you can't keep somebody's dish. Walt was brought up right. So he put his go
 
 Walt tried the Shaws. It wasn't theirs. They had a boy who was building a volcano for school and they couldn't get it to go off and Walt had been a pipefitter so that took until about eight o'clock.
 
-It wasn't the Hendrickses' and it turned out that she'd lost a brother at Thanksgiving. Walt hadn't heard! Walt hadn't thought that anybody else would be having one. Walt had sat there with that thing on his knees and the two of them said hardly anything. "It's the *afternoons*" she said. "Oh the afternoons" said Walt.
+It wasn't the Hendrickses' and it turned out that she'd lost a brother at Thanksgiving. Walt hadn't heard! Walt hadn't thought that anybody else would be having one. He'd sat there with that thing on his knees and the two of them said hardly anything. "It's the *afternoons*" she said. "Oh the afternoons" said Walt.
 
 There was a young couple at 22 who'd never spoken to him. They had a baby who wouldn't stop. The girl opened the door with her hair in her face and he'd got as far as "Is this" and she'd put the baby in the dish. She'd been looking for somewhere to put it down. It was just the right size. It quit yelling because it could see the kitchen light in the bottom. He walked it up and down in there until ten.
 

@@ -44,7 +44,7 @@ So it isn't that he's a bad father. I'd like for you to go easy on him. Neil's o
 
 "Oh is he from your *work?*" said Nana Bea. She'd turned to the chair. "I hope they're not keeping you too busy. Do you want butter on that?"
 
-The little one had started to laugh. Her name's Junie. Junie had got down off of her own chair and she'd gone around there and she was looking at it with her hands behind her back.
+The little one had started to laugh. Her name's Junie. She'd got down off of her own chair and she'd gone around there and she was looking at it with her hands behind her back.
 
 "He's not eating" said Junie.
 
@@ -98,7 +98,7 @@ It was loud because everybody'd got something. And there was a place in there wh
 
 Nana Bea had said it to her plate. I don't think that she'd been going to. It was only that there was room.
 
-And Junie had got up on her knees. Junie had leaned over the bench and she'd put her finger on all of their mouths one at a time.
+And Junie had got up on her knees. She'd leaned over the bench and she'd put her finger on all of their mouths one at a time.
 
 "*Shh*" she told them. "You all be quiet now. Nana's talking."
 

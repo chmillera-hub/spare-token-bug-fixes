@@ -22,7 +22,7 @@ And Wanda had got a call about a year and a half ago. It was suppertime. There w
 
 "The best possible life."
 
-"Well I'm not doing any ten" she said. Wanda had thought about it and she's a careful person. Wanda had wanted to get it right for the girl. "What did the last fellow say?"
+"Well I'm not doing any ten" she said. Wanda had thought about it and she's a careful person. She'd wanted to get it right for the girl. "What did the last fellow say?"
 
 "I can't tell you that ma'am."
 
@@ -88,7 +88,7 @@ I'd looked at it and I'd got my glasses on. You could see that it was way down a
 
 The kid with the towels had stopped folding.
 
-Wanda had licked the end of the pen and she did it very carefully because it was newsprint and it'd run. Wanda had started at the one dot and she went along to the other for about as long as your fingernail. It didn't go up and it didn't go with anything because it only went right across under the arrow.
+Wanda had licked the end of the pen and she did it very carefully because it was newsprint and it'd run. She'd started at the one dot and she went along to the other for about as long as your fingernail. It didn't go up and it didn't go with anything because it only went right across under the arrow.
 
 Wanda had held it out to see how it looked.
 

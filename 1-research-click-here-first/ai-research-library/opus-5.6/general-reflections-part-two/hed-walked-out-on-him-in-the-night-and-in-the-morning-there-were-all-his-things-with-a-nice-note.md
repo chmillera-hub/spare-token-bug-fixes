@@ -70,7 +70,7 @@ There's a kind of person who'd do that on purpose so I've got to be careful.
 
 You'll have met one. It's "no no you go. Don't you worry about *me.*" It's all of your things in a neat pile on the porch. That's a scolding with a bow on it. You can always tell because she'll have told somebody.
 
-Antony had told nobody. Antony had told the fellow with the mules and he'd got a war in about an hour. He never knew what it did and he'd no more idea of it landing like that than you'd have when you hold a door.
+Antony had told nobody. He'd told the fellow with the mules and he'd got a war in about an hour. He never knew what it did and he'd no more idea of it landing like that than you'd have when you hold a door.
 
 And I don't say that you've got to because you mightn't have a mule. If somebody's left you in it then you can be as mad as you like. You can keep the mug and nobody'd blame you.
 

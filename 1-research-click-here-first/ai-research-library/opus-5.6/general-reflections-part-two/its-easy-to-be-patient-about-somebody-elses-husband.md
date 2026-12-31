@@ -10,7 +10,7 @@
 
 It's the first thing that you see of the two of them in *The Comedy of Errors* and it goes by in about a minute and a half. A couple of sets of twins are about to turn up and everybody's waiting for that.
 
-Adriana's husband hasn't shown up again. She's got a good idea of where he is. And she says so and she's loud about it. And Luciana tells her that a man's got business and that he'll be there when he's there. "Why should they get to be freer than you and me?" says Adriana. Luciana's got an answer for that one. Luciana's got a whole speech on it. She says that it's how it is with the fish. So it is with the birds and the he-fish tells the she-fish what to do and so you'd be happier if you quit pulling.
+Adriana's husband hasn't shown up again. She's got a good idea of where he is. And she says so and she's loud about it. And Luciana tells her that a man's got business and that he'll be there when he's there. "Why should they get to be freer than you and me?" says Adriana. Luciana's got an answer for that one. She's got a whole speech on it. She says that it's how it is with the fish. So it is with the birds and the he-fish tells the she-fish what to do and so you'd be happier if you quit pulling.
 
 It's a lovely speech. It's got a rhythm to it. It's just the kind of thing that'll sound very wise if nothing hurts.
 
@@ -66,13 +66,13 @@ She'd known right off which one.
 
 I've got one small thing to say for the sister and it's a line that people don't notice.
 
-Adriana's told her off. Adriana had told her that if she ever gets one of her own then all of that patience will go out the window. You'd think that Luciana would be offended and you'd think that she'd say that there's no call to be like that.
+Adriana's told her off. She'd told her that if she ever gets one of her own then all of that patience will go out the window. You'd think that Luciana would be offended and you'd think that she'd say that there's no call to be like that.
 
 Adriana says "Well I'll marry one day and see."
 
 I like her for it. She hadn't got a clue and she'd just about said so. She got told that she doesn't know what she's talking about and she'd thought it over and she said that it could be. You hardly ever get that and I've waited on a good many people for it.
 
-And if I'd been putting on that play then I'd have had her get up. Luciana wouldn't have to say anything. Luciana would only take her hands out of her lap. Luciana would go over there to where her sister's walking up and down and she'd walk up and down with her.
+And if I'd been putting on that play then I'd have had her get up. Luciana wouldn't have to say anything. She'd only take her hands out of her lap. Luciana would go over there to where her sister's walking up and down and she'd walk up and down with her.
 
 He's two hours late.
 

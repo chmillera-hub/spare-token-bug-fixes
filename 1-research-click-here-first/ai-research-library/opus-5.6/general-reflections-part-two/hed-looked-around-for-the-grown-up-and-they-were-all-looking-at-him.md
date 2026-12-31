@@ -44,7 +44,7 @@ The ones at the very top know it best of all. They'll get up at a big shiny tabl
 
 A little boy had started to cry. It was the kind where you're trying not to.
 
-Wade had cleared his throat. Wade had felt the voice there waiting. It's a good one because it's his dad's and it's got gravel in it. *All right everybody listen up.* He could've done it. They'd have lined up.
+Wade had cleared his throat. He'd felt the voice there waiting. It's a good one because it's his dad's and it's got gravel in it. *All right everybody listen up.* He could've done it. They'd have lined up.
 
 And he'd looked at that boy's face in its paper hat and he'd thought about how the kid would believe it. He'd go home and he'd grow up and he'd wait for it to go off.
 
@@ -86,7 +86,7 @@ Wade had moved over in the weeds and he patted the ground.
 
 "No" said Wade.
 
-The woman had stood there holding on to that clipboard and there was a truck going by and it had blown her hair all up on the one side. The woman had looked over at the kids and she'd looked at him.
+The woman had stood there holding on to that clipboard and there was a truck going by and it had blown her hair all up on the one side. She'd looked over at the kids and she'd looked at him.
 
 "Twelve" she said.
 

@@ -36,7 +36,7 @@ But I was lying there with the light off and I'd got a question and it wouldn't 
 
 The boy didn't. I went back and looked.
 
-The boy would never know that anybody had called him. It says so in the book and it says that if he'd heard that voice then he'd have hidden. The boy would be over in the next valley by then in back of somebody's wall with a marmot inside his shirt to keep warm. All that he's got is that there was a big man and he'd asked him politely.
+The boy would never know that anybody had called him. It says so in the book and it says that if he'd heard that voice then he'd have hidden. He'd be over in the next valley by then in back of somebody's wall with a marmot inside his shirt to keep warm. All that he's got is that there was a big man and he'd asked him politely.
 
 ## Whose story is it:
 

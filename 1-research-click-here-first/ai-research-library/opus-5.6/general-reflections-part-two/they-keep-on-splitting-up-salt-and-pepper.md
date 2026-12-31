@@ -36,7 +36,7 @@ The boys had been in the same bed since he was out of the crib. Marcus does for 
 
 And their mother had got sick and it was the pills. Their mother had hurt her back lifting old people for eleven dollars an hour and there was a doctor who'd give you a hundred of them and there'd been somebody upstairs from him who'd said that it was fine because they weren't habit forming. He'd got a wing on a museum. And she'd lost the place and they had slept in the car. Their mother had tucked them in and she'd done it every night with the one blanket until a man had shined a light in there.
 
-And they'd got a room with a fish tank in it and a lady who was so tired. The lady had got her shoes off and she'd been on the phone since four in the afternoon. "I can take the big one" somebody'd say. "I've got a bed for a little one." The lady had tried. The lady had called about forty of them. It was ten o'clock at night.
+And they'd got a room with a fish tank in it and a lady who was so tired. The lady had got her shoes off and she'd been on the phone since four in the afternoon. "I can take the big one" somebody'd say. "I've got a bed for a little one." The lady had tried. She'd called about forty of them. It was ten o'clock at night.
 
 They'd each got a trash bag and it's what they give you to put it in.
 
@@ -76,7 +76,7 @@ It was a long time.
 
 And he told her all of them because there's eleven. It's got to go in order and it was a clown and then it was a tang and there was one called a wrasse. She'd got the pencil behind her ear and she took it and she wrote it down on the edge of the puzzle in between the Salt and the Lake.
 
-Bernadette had got on the phone and I was there for some of that and I'd gone by to bring her back a dish. Bernadette had called the lady and it was a machine and she'd called over the lady's head and that was a machine. She called the police and they told her that it wasn't a police matter and she was wearing her church voice. "There's a six year old child" she said to somebody "and he's by himself with the closet open."
+Bernadette had got on the phone and I was there for some of that and I'd gone by to bring her back a dish. She'd called the lady and it was a machine and she'd called over the lady's head and that was a machine. She called the police and they told her that it wasn't a police matter and she was wearing her church voice. "There's a six year old child" she said to somebody "and he's by himself with the closet open."
 
 Bernadette had got through about four o'clock. It wasn't anybody who could do anything and it was only a girl with a list.
 

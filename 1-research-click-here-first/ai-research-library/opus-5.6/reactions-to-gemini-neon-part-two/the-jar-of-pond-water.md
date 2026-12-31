@@ -10,11 +10,11 @@
 
 ## What was in the jar:
 
-Theo had brought it home from the pond because his teacher said that everybody had to find a living thing. Theo had scooped it up right off the bottom with his sleeve in it. And it was mud and you couldn't have seen a trout in there.
+Theo had brought it home from the pond because his teacher said that everybody had to find a living thing. He'd scooped it up right off the bottom with his sleeve in it. And it was mud and you couldn't have seen a trout in there.
 
 "There's nothing in it" said Theo so he shook it to be sure.
 
-His mother didn't look up. Ivy had been at that table since four in the morning because something had to be decided by Monday. It was whether they'd sell the house and it was her mother's house and there were four of them in it and the roof was going. Ivy had got the bank in one pile and the roof man in another and she'd got a pile that was only lists of what was good about it and what wasn't. And she had been going from the one to the next one for eleven days. Ivy would get up in the night to move a paper from here to there.
+His mother didn't look up. Ivy had been at that table since four in the morning because something had to be decided by Monday. It was whether they'd sell the house and it was her mother's house and there were four of them in it and the roof was going. Ivy had got the bank in one pile and the roof man in another and she'd got a pile that was only lists of what was good about it and what wasn't. And she had been going from the one to the next one for eleven days. She'd get up in the night to move a paper from here to there.
 
 "I just need to *think*" Ivy kept on saying. So she'd think as fast as she could.
 
@@ -46,7 +46,7 @@ There wasn't any reason not to lie down and that's what it took. Ivy lay down on
 
 It rained for a while. You could hear it getting into the bucket in the hall. *Tock.* It would go about as long as a breath and then it went *tock.* Ivy had been hating that bucket for a year. And it wasn't bad when you weren't doing anything else.
 
-Ivy didn't sleep. Ivy would tell you that and she just sort of went flat. Ivy looked at the underneath of the table and somebody'd written on it in crayon. It said IVY and it had the Y the wrong way around so she must have been about five.
+Ivy didn't sleep. She'd tell you that and she just sort of went flat. Ivy looked at the underneath of the table and somebody'd written on it in crayon. It said IVY and it had the Y the wrong way around so she must have been about five.
 
 Ivy had forgotten that she used to live under there.
 

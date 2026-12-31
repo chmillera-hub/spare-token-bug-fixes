@@ -68,7 +68,7 @@ And he'd got his nickels anyway. The siren man had worked that out too and he ge
 
 They didn't all quit. I'd like to tell you that and there's some who are out there yet.
 
-It started with the dog's walk. Bud was out with his flashlight about a week after. Bud was feeling pretty low and he'd gone by the end there and he'd seen that chimney. And his brother was standing there and he'd got his hands in his pockets.
+It started with the dog's walk. Bud was out with his flashlight about a week after. He was feeling pretty low and he'd gone by the end there and he'd seen that chimney. And his brother was standing there and he'd got his hands in his pockets.
 
 The two of them looked at the bricks since you've got to look at something.
 

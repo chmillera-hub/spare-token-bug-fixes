@@ -50,7 +50,7 @@ It's a tire and they've just got somebody else to do the nail.
 
 He'd put it in his pocket and he'd got in the car.
 
-I've asked him what it was that did it. He'd said that he was down there on his knee and he saw the cap on the valve. It was a little brass one. Moe had put that on. Moe had noticed that it was gone back in the spring and he'd got one out of his own glove box and he never said a thing about it. Harvey had only found out because it was shiny.
+I've asked him what it was that did it. He'd said that he was down there on his knee and he saw the cap on the valve. It was a little brass one. Moe had put that on. He'd noticed that it was gone back in the spring and he'd got one out of his own glove box and he never said a thing about it. Harvey had only found out because it was shiny.
 
 "I couldn't put a hole in it" he told me. "It'd got his *cap* on."
 

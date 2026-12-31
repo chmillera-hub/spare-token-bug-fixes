@@ -60,7 +60,7 @@ She thought that he was Tom and he wasn't and he was a dirty kid off of a raft w
 
 So it was in there and that's all that I'm saying. Her love didn't need for him to be anybody. It didn't check. It ran down the steps with its arms open and grabbed hold of the first person who walked up and that's how it goes when nobody's told it yet who it's for.
 
-I think about her on that little stool. I think about what would've happened if somebody'd made a mistake like that a day sooner. If it had been getting dark and she'd run out there and it was Jim walking up. Jim had a little girl who he hadn't seen in a year and he'd have been that tired because he'd been running since the summer. And say that she'd got her arms around him before she saw.
+I think about her on that little stool. I think about what would've happened if somebody'd made a mistake like that a day sooner. If it had been getting dark and she'd run out there and it was Jim walking up. He had a little girl who he hadn't seen in a year and he'd have been that tired because he'd been running since the summer. And say that she'd got her arms around him before she saw.
 
 I don't know what she'd have done next. I don't think that she'd have known either. But she'd have had him in her arms by then and she'd have felt him breathing.
 

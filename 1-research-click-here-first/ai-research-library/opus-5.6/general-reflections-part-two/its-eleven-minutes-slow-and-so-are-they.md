@@ -44,7 +44,7 @@ It's a hazard and that's what he'd called it. A new plant was going in out by th
 
 Some people make their whole living out of you feeling late. I don't think that I'd ever seen it so plain. If you're late then you'll take what they hand you and you'll eat it in the car. You won't sit down on a bench and look at a man and find out that his wife's sick. You can't because you haven't got a *minute.* And there's a fellow someplace who does have. He's got all of them and he's got yours and that fellow's lying on a deck with his eyes shut and there isn't a clock on that boat.
 
-That plant had a girl named Dottie Voss on the line. Dottie had been sick to her stomach for a week and there was something the matter with her side. She'd got two *lates* already and three was the end of it. Dottie had gone in and she'd clocked in at one minute to. They'd found her in the break room at about ten and she was thirty-four and it was only her appendix and they'd have had it out of her in an hour. The time card says that she was on time.
+That plant had a girl named Dottie Voss on the line. Dottie had been sick to her stomach for a week and there was something the matter with her side. She'd got two *lates* already and three was the end of it. She'd gone in and she'd clocked in at one minute to. They'd found her in the break room at about ten and she was thirty-four and it was only her appendix and they'd have had it out of her in an hour. The time card says that she was on time.
 
 I've got that date and she's buried right up the road on ours.
 

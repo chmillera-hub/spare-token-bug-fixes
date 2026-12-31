@@ -26,7 +26,7 @@ That's how it got her. Mariana had lost her brother in the same week and she'd o
 
 That's what I'd like to talk to you about because I've read it for years and I went right by it every time.
 
-It's the Duke. The Duke's dressed up like a friar and he's the one who runs the whole city. The Duke's been dropping in on her to see how she's getting on and he's got a nice soft voice. "You know that I respect you" he says to her. "I know you do" she says.
+It's the Duke. The Duke's dressed up like a friar and he's the one who runs the whole city. He's been dropping in on her to see how she's getting on and he's got a nice soft voice. "You know that I respect you" he says to her. "I know you do" she says.
 
 And he knows every bit of it and he's the one who *tells* it. He's got the ship and he's got the money and he knows what Angelo said and that it was a lie. The Duke tells it beautifully and he's really moved.
 
@@ -34,7 +34,7 @@ Well hang on.
 
 If he knew that then he'd known it for five years. And about a month ago he'd wanted to go off on a trip. The Duke had to leave somebody in charge of the town with the keys to the jail and the last word on who lives and who dies. And he'd looked over everybody he'd got. And he picked *Angelo.*
 
-The Duke had known what he was! The Duke had known just what that man does to a girl when nobody's watching and she was sitting there in back of a ditch from it. And he gave him everybody.
+The Duke had known what he was! He'd known just what that man does to a girl when nobody's watching and she was sitting there in back of a ditch from it. And he gave him everybody.
 
 The Duke will say that it was a test and he'd wanted to see if he was as good as he looked. The Duke says that to another friar and he's rather pleased with it. "Let's see" he says "if power changes a man."
 

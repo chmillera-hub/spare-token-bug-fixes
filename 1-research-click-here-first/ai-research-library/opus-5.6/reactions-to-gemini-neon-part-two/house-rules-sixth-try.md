@@ -16,7 +16,7 @@ It was up when they'd moved in and nobody knew who wrote it.
 
 There's a lady named Mrs. Fitch who'd stop by on Fridays from the agency and she'd look and see if it was straight.
 
-I'm Joanne and I had the green shelf and I'll tell you about how that went. Gwen works nights at the hospital and she'd get in at twenty past seven in the morning so she'd be asleep at eight on a Saturday and she'd got a warning for not mopping. Pru can't sleep. Pru's got to walk around. So she'd do it in the dark with her hands out in front of her because of the lights and she broke a toe. And Wednesday at six is when Marisela gets to talk to her kids.
+I'm Joanne and I had the green shelf and I'll tell you about how that went. Gwen works nights at the hospital and she'd get in at twenty past seven in the morning so she'd be asleep at eight on a Saturday and she'd got a warning for not mopping. Pru can't sleep. She's got to walk around. So she'd do it in the dark with her hands out in front of her because of the lights and she broke a toe. And Wednesday at six is when Marisela gets to talk to her kids.
 
 So they'd have the meeting without her and she'd get a warning and what the meeting was about was why wasn't everybody at the meeting.
 
@@ -26,7 +26,7 @@ It's not that they were bad about it and they were the best bunch of liars that 
 
 Mrs. Fitch had the flu. She'd left it with them for three weeks. "Just keep things going" she said.
 
-It was Lou who took it down. Lou used to drive a truck. Lou had her hand on it and she said "Who wrote this?" and nobody knew. Lou said "Did *you?*" to every one of them and she went all the way around. "Well then what's everybody doing it for?" said Lou.
+It was Lou who took it down. Lou used to drive a truck. She had her hand on it and she said "Who wrote this?" and nobody knew. Lou said "Did *you?*" to every one of them and she went all the way around. "Well then what's everybody doing it for?" said Lou.
 
 So they threw it out and that was number two. It was blank and it lasted for four days and I hope that I never see the like of it.
 
@@ -48,7 +48,7 @@ You learn a good deal from one of those. It isn't rules at all and it's only a b
 
 Pru had an idea. She's the one who doesn't sleep so she'd had time.
 
-Pru said that they'd got to stop putting down what they weren't to do. Pru would like for each one to say what she *needed.* You'd only get the one. You'd say it out loud in front of everybody and nobody was let to fix it for you.
+Pru said that they'd got to stop putting down what they weren't to do. She'd like for each one to say what she *needed.* You'd only get the one. You'd say it out loud in front of everybody and nobody was let to fix it for you.
 
 It was a very long evening and you'd think that it'd be easy. They'd all been told what they needed for so long and they'd had it read to them off of a chart. And there's six grown women sitting around that table with their eyes going back and forth like somebody'd asked them in Greek.
 

@@ -64,7 +64,7 @@ You could see the hole and my mother next to it. My mother's about six in that o
 
 I'd thought that it was a flaw in the paper.
 
-It was fingers and it was Lorna's. Lorna had been standing there with her arm down around the little one. And whoever'd had the scissors had gone in at the elbow and down along the sleeve. And they'd got to there. And they couldn't go on because they'd have had to take some of the little one with it.
+It was fingers and it was Lorna's. She'd been standing there with her arm down around the little one. And whoever'd had the scissors had gone in at the elbow and down along the sleeve. And they'd got to there. And they couldn't go on because they'd have had to take some of the little one with it.
 
 So they'd stopped and you could see where and there was a tiny nick.
 

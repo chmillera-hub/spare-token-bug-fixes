@@ -24,7 +24,7 @@ He had and he'd cut about nineteen thousand heads at Fort Dix and it took him fo
 
 There was a silence.
 
-"I've got an interview at two" the man said. His name was Boyd and he'd got hair down to here with some leaf in it. Boyd had been in a tent since the summer and he'd been to four interviews and he'd seen it happen on every one of them. They'd look up from the desk and they'd look at his head and it was over. They'd still go on and ask him all of the questions and that's what gets you. He'd had to sit there and tell them where he saw himself in five years.
+"I've got an interview at two" the man said. His name was Boyd and he'd got hair down to here with some leaf in it. He'd been in a tent since the summer and he'd been to four interviews and he'd seen it happen on every one of them. They'd look up from the desk and they'd look at his head and it was over. They'd still go on and ask him all of the questions and that's what gets you. He'd had to sit there and tell them where he saw himself in five years.
 
 Boyd sat down in the chair.
 
@@ -36,9 +36,9 @@ It wasn't forty-one seconds because of something that he hadn't figured on. I'd 
 
 Stanley had never had one who wasn't scared of him. They'd be eighteen and it was their first day and you were *supposed* to. You did it to take something off of them. It was so that they'd look down and see it all on the floor and not know who they were. Stanley had been good at it and he used to think about that some at night.
 
-Stanley had put his hand on top of Boyd's head to tip it. And the man's whole neck let go and it just went. All of that weight went right into Stanley's palm like when a baby's finally dropped off. Stanley had stood there holding it and he didn't know what to do because nobody'd told him about this. Nobody at Fort Dix had ever *leaned* since you wouldn't.
+Stanley had put his hand on top of Boyd's head to tip it. And the man's whole neck let go and it just went. All of that weight went right into Stanley's palm like when a baby's finally dropped off. He'd stood there holding it and he didn't know what to do because nobody'd told him about this. Nobody at Fort Dix had ever *leaned* since you wouldn't.
 
-"Sorry" said Boyd. Boyd had got his eyes shut. "Nobody's had hold of my head in I don't know when."
+"Sorry" said Boyd. He'd got his eyes shut. "Nobody's had hold of my head in I don't know when."
 
 "Take your time" said Stanley.
 

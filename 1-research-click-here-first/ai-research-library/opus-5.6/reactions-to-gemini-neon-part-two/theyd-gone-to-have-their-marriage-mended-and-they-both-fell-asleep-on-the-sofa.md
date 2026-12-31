@@ -56,7 +56,7 @@ Mrs Amadi turned the big light off on her way by.
 
 I asked her about that and she said that it had been giving her a headache.
 
-She was gone for four minutes and then she put her eye to the crack in the door. Theo had gone first. His head was right back and his mouth was open and he was making a noise like somebody dragging a bench. And Bea had been looking at him with her lips pressed together. Bea had got her finger out as if she was going to poke him and she'd leaned over to do it.
+She was gone for four minutes and then she put her eye to the crack in the door. Theo had gone first. His head was right back and his mouth was open and he was making a noise like somebody dragging a bench. And Bea had been looking at him with her lips pressed together. She'd got her finger out as if she was going to poke him and she'd leaned over to do it.
 
 She hadn't got there and she'd just gone on leaning.
 

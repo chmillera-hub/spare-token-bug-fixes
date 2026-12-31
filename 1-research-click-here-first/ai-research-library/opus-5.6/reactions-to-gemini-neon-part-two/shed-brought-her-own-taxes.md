@@ -24,7 +24,7 @@ Carol had crawled back and she had left the glass where it was.
 
 ## Marge:
 
-"I said to stay home" said Carol. Carol had said it into the pillow.
+"I said to stay home" said Carol. She'd said it into the pillow.
 
 "I know what you said" said Marge. "I can read."
 
@@ -64,13 +64,13 @@ It was about nine when it broke. Carol was wringing wet and she lay there and sh
 
 "What'd you get back?" said Carol.
 
-"I owe them forty-one dollars" said Marge. Marge had taken off her glasses and she looked over at the bed for the first time in about two hours. "There you are" she said.
+"I owe them forty-one dollars" said Marge. She'd taken off her glasses and she looked over at the bed for the first time in about two hours. "There you are" she said.
 
 "I look like a drowned cat."
 
-"You do" said Marge. Marge had got up. It took her some time because of sitting. "There's some rice. There's ginger ale and I let it go flat. I'm going to sleep on your couch and I snore." Marge had the shoe box under her arm so she'd got the one hand. And she'd stopped with her hand on the door frame. Marge isn't somebody who says things.
+"You do" said Marge. She'd got up. It took her some time because of sitting. "There's some rice. There's ginger ale and I let it go flat. I'm going to sleep on your couch and I snore." Marge had the shoe box under her arm so she'd got the one hand. And she'd stopped with her hand on the door frame. Marge isn't somebody who says things.
 
-"You always do the *soup*" said Marge. Marge was looking at the light switch. "I've had it four times. I've had it when I'd got my knee and I've had it for Bill. You always leave it on the porch and you run back to your car like you'd robbed the place."
+"You always do the *soup*" said Marge. She was looking at the light switch. "I've had it four times. I've had it when I'd got my knee and I've had it for Bill. You always leave it on the porch and you run back to your car like you'd robbed the place."
 
 "I didn't want to bother you" said Carol.
 
@@ -78,7 +78,7 @@ It was about nine when it broke. Carol was wringing wet and she lay there and sh
 
 Marge put out the overhead and she'd left the lamp.
 
-You could hear her going down and you could hear the pipes and a chair and then it was the couch letting out its breath. Carol lay there in the clean pillowcase. Carol was listening and she'd got her hand flat on the wall because it was cool.
+You could hear her going down and you could hear the pipes and a chair and then it was the couch letting out its breath. Carol lay there in the clean pillowcase. She was listening and she'd got her hand flat on the wall because it was cool.
 
 It took about five minutes.
 

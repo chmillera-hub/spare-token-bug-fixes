@@ -62,7 +62,7 @@ I felt around for a bit and there was the sheet.
 
 And there was the left one.
 
-He's always been over there and he was under the pillow. The left one is a bit slow and he can't write. And I bumped into him and he sort of turned over and I'll tell you I about jumped. He was *warm.* The left one had got hold of me before I knew what it was and I don't think that he knew either. The left one had been lying there with his own word.
+He's always been over there and he was under the pillow. The left one is a bit slow and he can't write. And I bumped into him and he sort of turned over and I'll tell you I about jumped. He was *warm.* The left one had got hold of me before I knew what it was and I don't think that he knew either. He'd been lying there with his own word.
 
 It isn't what I was sent for and I know it isn't and you can't fool the chest with that. But I'd closed up on something and it closed up back.
 

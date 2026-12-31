@@ -36,7 +36,7 @@ Wilma doesn't understand it all and she'd be the first to say so. But she kept a
 
 The lawyers have all noticed it by now and there's a lawyer for the gas company who told his wife that he hears it in his sleep. He'll be going down a column and it's quiet and he looks up and she's got her head on one side. "Would you mind saying that one again?" says Mrs Tibbets. "I dropped a stitch."
 
-And he'll say it again. It sounds different the second time and it always does and there's something about having to say a thing out loud to an old lady with an egg. The lawyer was reading her one last spring and he'd got as far as the end of it and he heard what it was and he'd gone red up to the hair. The lawyer had said that he thought that there might be an error in that line.
+And he'll say it again. It sounds different the second time and it always does and there's something about having to say a thing out loud to an old lady with an egg. The lawyer was reading her one last spring and he'd got as far as the end of it and he heard what it was and he'd gone red up to the hair. He'd said that he thought that there might be an error in that line.
 
 The line was four million dollars.
 
@@ -48,7 +48,7 @@ She's one old woman and she's saved everybody about nine dollars. Mrs Tibbets ha
 
 I'll tell you what would do it. The answer's seven o'clock at night and that's nearly all there is to it. Have it at seven in a school and have some soup and have somebody mind the kids and pay a person to sit up there who's on the side of the ones with the radiators and let him have his own binders. There are places that do. They'd found that they couldn't get everybody in.
 
-The suits know that. The suits would be very sorry to have to say so but it wouldn't be *practical.*
+The suits know that. He'd be very sorry to have to say so but it wouldn't be *practical.*
 
 ## This Tuesday:
 

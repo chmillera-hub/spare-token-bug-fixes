@@ -12,7 +12,7 @@ He's in *Adventures of Huckleberry Finn.* He's run off because the woman who own
 
 Mostly people remember him for getting tricked. Jim's kind and he gets his leg pulled. The boy on the raft with him has grown up being told what a man like Jim is and isn't. He'd been a good while working out that it was wrong and he'd only got about halfway.
 
-And Jim hadn't woken him up for his turn. Jim had sat there and done the boy's watch along with his own. So Huck had opened his eyes and it was just daybreak and he saw him. He'd seen him like that before and he had always let on that he was asleep.
+And Jim hadn't woken him up for his turn. He'd sat there and done the boy's watch along with his own. So Huck had opened his eyes and it was just daybreak and he saw him. He'd seen him like that before and he had always let on that he was asleep.
 
 This time he'd asked him.
 

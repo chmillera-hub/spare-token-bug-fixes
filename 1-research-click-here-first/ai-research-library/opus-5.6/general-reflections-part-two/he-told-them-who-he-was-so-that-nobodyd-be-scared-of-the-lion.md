@@ -14,7 +14,7 @@ His name's Snug and he makes cabinets.
 
 He's in *A Midsummer Night's Dream* and you'd have to be looking for him because he's hardly got anything and there's a bunch of fellows in there who work with their hands. The duke's getting married and they've got it into their heads to do him a play. And Peter Quince is giving out the parts. Bottom wants every one of them. He'd like to be the hero and he'd like to be the girl. Everyone else has got a sheet of paper.
 
-And there's Snug at the end. Snug's been waiting. He says "have you got the lion's part written down? If you do then would you give it to me now because I'm slow at learning things."
+And there's Snug at the end. He's been waiting. He says "have you got the lion's part written down? If you do then would you give it to me now because I'm slow at learning things."
 
 Snug's said that in front of the whole room and I love him so much. It'd be about as easy as taking off your shirt. You could tell that he's been carrying it over there since he heard. Snug would have gone over it with his wife. *What if there's a lot of words?* And he wants to be in it so badly and he wants to do it right. Snug isn't asking to be let off and he'd only like to have it early.
 

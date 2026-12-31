@@ -30,7 +30,7 @@ So she stood there and the wind had got hold of her apron.
 
 There was a girl up at the house and that's all that it was.
 
-Martha had told them about her at dinner. They'd none of them heard anything like it. The girl had got to have somebody put her stockings on for her! There'd been a servant to do it out in India and she'd never once been hungry and she was as thin and yellow as a candle. The girl didn't know how to play at anything and she'd stood out there in the garden and she'd only stood there and she'd got a hundred rooms. The girl had got a man for an uncle who hadn't troubled to look at her yet and nobody'd thought to get her a nurse or a book or somebody to talk to. The lady who ran things had said that he'd get around to it in two or three years.
+Martha had told them about her at dinner. They'd none of them heard anything like it. The girl had got to have somebody put her stockings on for her! There'd been a servant to do it out in India and she'd never once been hungry and she was as thin and yellow as a candle. The girl didn't know how to play at anything and she'd stood out there in the garden and she'd only stood there and she'd got a hundred rooms. She'd got a man for an uncle who hadn't troubled to look at her yet and nobody'd thought to get her a nurse or a book or somebody to talk to. The lady who ran things had said that he'd get around to it in two or three years.
 
 The boys had laughed about the stockings. Dickon hadn't and his eyes had gone very round.
 

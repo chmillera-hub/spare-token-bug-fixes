@@ -74,7 +74,7 @@ And in January there was a meeting. The man with the folded arms was at it. He'd
 
 "It's working" he said. "You see? They got the message."
 
-Mrs. Pike had her pencil in her hair. Mrs. Pike had brought the stack and she took it out of her bag and she set it down in front of him and she squared it up. There were forty-one. There was a line at the bottom of every one that's for the box and she'd crossed out what was on it and she'd written it in again by hand.
+Mrs. Pike had her pencil in her hair. She'd brought the stack and she took it out of her bag and she set it down in front of him and she squared it up. There were forty-one. There was a line at the bottom of every one that's for the box and she'd crossed out what was on it and she'd written it in again by hand.
 
 *Refer to* it said. And then there was somebody's name and a phone number.
 

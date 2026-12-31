@@ -54,7 +54,7 @@ The hospital will hire for it now and I saw an ad. *Must be highly empathetic.* 
 
 So we were standing there and I'd made up my mind that I wasn't going to help her because nobody'd ever waited.
 
-There were people in back of her in the line and I know that she had all of them because of her shoulders. There was a man with a baby and he needed to go and there was a kid who was scared that they'd be out of blue. She had the girl in the window too who'd been on her feet since ten. It was all over Marian's face like weather. Marian was going to say vanilla and she'd say it because it was quick.
+There were people in back of her in the line and I know that she had all of them because of her shoulders. There was a man with a baby and he needed to go and there was a kid who was scared that they'd be out of blue. She had the girl in the window too who'd been on her feet since ten. It was all over Marian's face like weather. She was going to say vanilla and she'd say it because it was quick.
 
 "You could try some" said the girl. She'd got a little pink spoon.
 

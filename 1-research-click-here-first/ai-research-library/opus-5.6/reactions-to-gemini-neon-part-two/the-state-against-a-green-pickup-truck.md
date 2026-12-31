@@ -54,7 +54,7 @@ You couldn't do that with a mask on. They'd have put you in jail for it.
 
 I got this part from the pigeon because there's a ledge.
 
-Luis went in there without a lawyer. Luis had lost some work over it and he'd borrowed his cousin's car and he had on that same shirt. He'd brought the coffee can and he put it up on the table in front of the judge and the bailiff had to look inside it.
+Luis went in there without a lawyer. He'd lost some work over it and he'd borrowed his cousin's car and he had on that same shirt. He'd brought the coffee can and he put it up on the table in front of the judge and the bailiff had to look inside it.
 
 "What's this?" said the judge.
 

@@ -14,7 +14,7 @@ Emmett's never in his life turned up at anybody's door with his arms hanging dow
 
 Emmett was brought up like that. His mother had it that you didn't put your finger on a bell unless there was something in the other hand. So there'd be wine or there'd be flowers from the good place and he'd bring a toy for the boy. And he'd got a *story.* He'd get one ready on the way over and polish it up at the lights. He was one of those people whom you're pleased to see get out of a car.
 
-He'd been laid off in the May. By now it was October. Emmett had told them that he was *between things* and he had said it so well that they'd congratulated him. Emmett had gone on taking a bottle for as long as he could. Then he'd stopped going and he'd had a cold he said and he'd had a deadline. That's a good one and he'd got a deadline all right because it was nearly true.
+He'd been laid off in the May. By now it was October. Emmett had told them that he was *between things* and he had said it so well that they'd congratulated him. He'd gone on taking a bottle for as long as he could. Then he'd stopped going and he'd had a cold he said and he'd had a deadline. That's a good one and he'd got a deadline all right because it was nearly true.
 
 There'd been a text that day from Yusuf. *U around fri or what. Pipe's gone.*
 
@@ -26,7 +26,7 @@ I'd asked him what he was thinking about and he told me that he was doing sums.
 
 If he had the wine then he could stay for about two hours. That's how it had always worked. Nobody'd ever told him that but he'd known it since he was six because it isn't a thing that people say. You bring a thing in and you put it down on the counter and somebody says "oh you *shouldn't* have" and there's a sort of a click and you're paid up. You can take your coat off. If you're funny then it's three hours. Emmett could do a whole evening on a good one about an airport.
 
-And he'd gone through every one of his pockets as he walked. Emmett had got no wine and he'd got no story because nothing had happened to him that you'd tell anybody and he'd not shaved. He hadn't even got a good *mood.* Emmett was just a large gray man with a cold starting. What do you say? *Hello I've brought you some of this.*
+And he'd gone through every one of his pockets as he walked. Emmett had got no wine and he'd got no story because nothing had happened to him that you'd tell anybody and he'd not shaved. He hadn't even got a good *mood.* He was just a large gray man with a cold starting. What do you say? *Hello I've brought you some of this.*
 
 He'd stopped at the end by the mailbox and he'd nearly gone home.
 
@@ -46,7 +46,7 @@ I'd like to take a bit off him and give it to Emmett because he's got such a lot
 
 The door had opened by itself and that's how it looked from the mailbox.
 
-It was Yusuf. Yusuf was wet to the elbows and he'd got a wrench. Yusuf had walked out on the step in his socks and he was looking up and down the road.
+It was Yusuf. He was wet to the elbows and he'd got a wrench. Yusuf had walked out on the step in his socks and he was looking up and down the road.
 
 "I've seen you go by three times" he yelled. "What are you *doing?* Are you *lost?*"
 

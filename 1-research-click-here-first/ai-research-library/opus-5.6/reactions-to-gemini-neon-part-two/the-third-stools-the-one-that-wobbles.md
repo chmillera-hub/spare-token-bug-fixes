@@ -40,7 +40,7 @@ So she lets it go by and she's got so good at it that she'll hum.
 
 He was watching the clock and he had it down to where Phil was about to be late.
 
-A girl with a baby had been on the end one and she'd left. A fellow in a paint hat had walked in and got himself a cup off of the hook and drunk it standing up and looked out of the window and said "Well" and gone. He never told anybody a thing because nobody'd asked! Lyman had stared at him. Lyman had followed him out with his eyes. To Lyman it was as if he'd seen a man walk through a wall.
+A girl with a baby had been on the end one and she'd left. A fellow in a paint hat had walked in and got himself a cup off of the hook and drunk it standing up and looked out of the window and said "Well" and gone. He never told anybody a thing because nobody'd asked! Lyman had stared at him. He'd followed him out with his eyes. To Lyman it was as if he'd seen a man walk through a wall.
 
 I think that's what it was. He'd been getting his story ready for so long that he hadn't noticed that nobody'd put out a hand for it.
 

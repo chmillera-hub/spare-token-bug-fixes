@@ -80,7 +80,7 @@ Anton had got the tray up on his shoulder and he'd put it down again.
 
 So he was at that window with his chin down and it was only for a card to get his teeth looked at.
 
-The girl had tried it with nothing in the box. It'd gone *bong.* The girl had tried *Other* and there wasn't any Other. The girl wasn't mean and she'd got her hair falling down and there were forty people in back of him and the girl had got her mouth screwed over to the side.
+The girl had tried it with nothing in the box. It'd gone *bong.* She'd tried *Other* and there wasn't any Other. The girl wasn't mean and she'd got her hair falling down and there were forty people in back of him and the girl had got her mouth screwed over to the side.
 
 "I could put any of them" she said very low. "It wouldn't know."
 

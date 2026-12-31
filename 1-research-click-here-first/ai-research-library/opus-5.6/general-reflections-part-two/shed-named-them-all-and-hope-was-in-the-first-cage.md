@@ -44,7 +44,7 @@ And that's gone on for so long that they don't live to see it and they'll die on
 
 I had a cousin who'd been hurt at a plant and it was his hands. And there was a claim and he'd had a letter that said it was under review.
 
-My cousin was going to paint the boat when it got through and he'd got the paint. My cousin was going to ask Marlene and he had it all lined up there in the window. "As soon as I hear" he'd say. And he'd go down to the box at eleven and he'd go down again at two in case he'd missed it. My cousin could tell you the name of every person in that office and he got to talking like them. My cousin would say *pursuant.* My cousin was thirty-four. And then there was a day that he was fifty and the paint had gone solid in the can.
+My cousin was going to paint the boat when it got through and he'd got the paint. He was going to ask Marlene and he had it all lined up there in the window. "As soon as I hear" he'd say. And he'd go down to the box at eleven and he'd go down again at two in case he'd missed it. My cousin could tell you the name of every person in that office and he got to talking like them. He'd say *pursuant.* My cousin was thirty-four. And then there was a day that he was fifty and the paint had gone solid in the can.
 
 My cousin'd *won* you know and I'd like to put that in. It got through in the end and it was for about eleven thousand dollars and Marlene had been married to somebody else for nine years.
 

@@ -14,7 +14,7 @@ Everybody does. You've got it all worked out from when he's about two. You'd be 
 
 And Yolanda had got the call at work. She'd said "Is he hurt?" and there was a stop. "No" the lady had said to her. "It's not that he's hurt."
 
-Yolanda had driven over there with her badge on and it was raining. She'd thought that it had to be a mistake because it was *Teddy.* Teddy had cried when they took down the elm.
+Yolanda had driven over there with her badge on and it was raining. She'd thought that it had to be a mistake because it was *Teddy.* He'd cried when they took down the elm.
 
 ## What he'd done:
 
@@ -32,9 +32,9 @@ She felt like you would if you'd find out that there's another door in your hous
 
 Her name's Claudette and she hadn't yelled.
 
-Yolanda wished that she had because it'd have been a good deal easier. Yolanda had got herself ready for that. She'd have been able to get her back up. She'd got it halfway up already since she could feel her mouth wanting to say "Well what did *he* do?" Yolanda had got it right there behind her teeth. You wouldn't want to find a thing like that in your own mouth.
+Yolanda wished that she had because it'd have been a good deal easier. She'd got herself ready for that. She'd have been able to get her back up. She'd got it halfway up already since she could feel her mouth wanting to say "Well what did *he* do?" Yolanda had got it right there behind her teeth. You wouldn't want to find a thing like that in your own mouth.
 
-But Claudette was only looking at the edge of the desk. Claudette had got her boy's hand in her lap and she was rubbing it with her thumb. "He's quit eating his lunch" she said. She'd said it to the desk. "I thought that he didn't like the ham."
+But Claudette was only looking at the edge of the desk. She'd got her boy's hand in her lap and she was rubbing it with her thumb. "He's quit eating his lunch" she said. She'd said it to the desk. "I thought that he didn't like the ham."
 
 And Yolanda had thought about her. Claudette had been getting up in the dark in some kitchen on the other side of town. She'd tried the ham and she'd have tried the turkey. So she'd have cut it up in stars. She'd stood there with the bread in her hand wondering what in the world she was doing wrong and it was *Teddy.* It was Teddy all that time.
 

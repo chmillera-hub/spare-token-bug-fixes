@@ -46,7 +46,7 @@ She was from the Mercy sisters and she was filling in and she was called Sister 
 
 Sister Pat had gone out to her car and she got a pair of bolt cutters. I never did ask why she had them.
 
-And she went down to the basement and she'd done something to the coin box with a screwdriver so that it went by itself and she got out her own purse. Sister Pat had bought a jug of soap as big as a baby and she got the kind with no smell and she got the kind that smells like a mountain because some people like that and she'd set it up there on the shelf with the lid off. Sister Pat had put up a folding table and she stood back and looked. She went and got a radio.
+And she went down to the basement and she'd done something to the coin box with a screwdriver so that it went by itself and she got out her own purse. Sister Pat had bought a jug of soap as big as a baby and she got the kind with no smell and she got the kind that smells like a mountain because some people like that and she'd set it up there on the shelf with the lid off. She'd put up a folding table and she stood back and looked. She went and got a radio.
 
 She didn't put up a sign and I asked her about it. Sister Pat said that she'd thought about it and she couldn't think of what it'd say. "You don't have a sign on yours do you?" said Sister Pat.
 

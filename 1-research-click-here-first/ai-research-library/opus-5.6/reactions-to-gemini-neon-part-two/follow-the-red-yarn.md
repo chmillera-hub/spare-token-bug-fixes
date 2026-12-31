@@ -58,7 +58,7 @@ It was a supply room. A desk was jammed in there with the toilet paper and a wom
 
 Her name's Odessa. She's not on the list of who works there. Odessa had been one of the ones who quit about there and that was nineteen years ago and hers was a girl. She'd told me about it in four words and I won't put them down. When she'd got on her feet again she took a job in the building doing the floors because she'd wanted to see how it was made. Odessa had learned it and it took her two years with a mop. So she knows every one of those doors from the back.
 
-"I used to think that I was stupid" said Odessa. Odessa was stamping something. "I sat on those stairs and I thought *Anybody else could do this.*" She'd licked an envelope. "It isn't you. I want you to look at me. They built it so that you'd think that it was you."
+"I used to think that I was stupid" said Odessa. She was stamping something. "I sat on those stairs and I thought *Anybody else could do this.*" She'd licked an envelope. "It isn't you. I want you to look at me. They built it so that you'd think that it was you."
 
 Tamika couldn't say anything. The baby had got a hold of the sleeve and he was pulling on it and it was unraveling out in big loops all over the desk.
 

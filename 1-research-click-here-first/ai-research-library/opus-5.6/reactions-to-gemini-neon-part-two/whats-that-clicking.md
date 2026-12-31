@@ -14,7 +14,7 @@ Her name's Lorna and she'd bitten her nails since she was six.
 
 It wasn't a little and there wasn't anything there. Lorna would sit on them and she'd got a way of handing you your change so that you only saw the backs. And every New Year's she'd get out her notebook and she'd write it down because she was going to be *done* with it. Lorna had put on the stuff that tastes like poison and she'd found out that you can get to like it and there'd been the rubber band on her wrist. There was a program that you listened to in the car with a man on it. "You are the *boss* of your hands" he'd say. She would be driving along with four of them in her mouth.
 
-Lorna would make it nine days or she'd make it eleven. And then there'd be some night when the phone rang. Lorna would look down and she'd be bleeding on the envelope.
+Lorna would make it nine days or she'd make it eleven. And then there'd be some night when the phone rang. She'd look down and she'd be bleeding on the envelope.
 
 And she'd get in there under the light and she'd give herself what for. I won't write it all out. It was about what kind of a person can't even do *that.* You'd have known the voice because everybody's got one. It was her father's and it'd been in the ground since 1998 and she'd kept up the payments.
 
@@ -80,7 +80,7 @@ They'd all looked up. Sal thought it was the pipes. Winnie got up and she'd look
 
 It'd stopped. Then it went again. *Tick tick tick tick.*
 
-It was Lorna. Lorna was thinking about a hem and she'd got her chin in one hand and with the other one she'd been drumming on the table. Lorna had never even noticed that she was. *Tick tick tick tick* they went. It was all four of them in a row like a little horse.
+It was Lorna. She was thinking about a hem and she'd got her chin in one hand and with the other one she'd been drumming on the table. Lorna had never even noticed that she was. *Tick tick tick tick* they went. It was all four of them in a row like a little horse.
 
 Lorna stopped and she was looking at the end of her own hand.
 

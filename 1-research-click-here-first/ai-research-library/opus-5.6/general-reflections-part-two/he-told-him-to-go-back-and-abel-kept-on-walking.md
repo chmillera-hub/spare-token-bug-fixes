@@ -44,7 +44,7 @@ It's true and you've got to go back and look for it. It's a single line in the m
 
 Henchard had never told anyone and he wouldn't have and he'd have been ashamed to be caught at it.
 
-So Abel had known about that all along and I keep on thinking about him in his boots. Abel had gone down that street with the windows laughing and he had that in there with the rest of it. *He keeps her warm.* The coal wasn't instead. I don't think that he ever thought it was all right about the shirt. He says it to his face. *You were rough to me.* He's only got two things written down and he's carrying the both of them.
+So Abel had known about that all along and I keep on thinking about him in his boots. He'd gone down that street with the windows laughing and he had that in there with the rest of it. *He keeps her warm.* The coal wasn't instead. I don't think that he ever thought it was all right about the shirt. He says it to his face. *You were rough to me.* He's only got two things written down and he's carrying the both of them.
 
 Most people that I know can't carry two and I can't because I had a boss who made me cry in a walk-in freezer and I've got that written down in capital letters. It took me until about last Thursday to remember that he'd driven me to the hospital when my son was born. He ran every light and he had his hand on the horn the whole way and I'd left that out. When I tell that story I always leave that out because it spoils the ending.
 

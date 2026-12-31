@@ -62,7 +62,7 @@ It took nine dollars while they were filling it out and you could see it go and 
 
 "That's just the monthly" said the woman in the booth.
 
-And this is what I'd noticed about Hal. Hal had quit being angry and he had started out good and mad and he'd got his chin stuck out. And by about ten o'clock he'd begun to say things like "Well it's only nine." Hal said "I guess that I should've read it." Hal had got his hand over the star so that his wife wouldn't have to look at it. Hal was *ashamed.* Hal's a grown man and he'd let himself get stuck in a tent.
+And this is what I'd noticed about Hal. He'd quit being angry and he had started out good and mad and he'd got his chin stuck out. And by about ten o'clock he'd begun to say things like "Well it's only nine." Hal said "I guess that I should've read it." He'd got his hand over the star so that his wife wouldn't have to look at it. Hal was *ashamed.* He's a grown man and he'd let himself get stuck in a tent.
 
 They're counting on that and that's the best one of all their curtains and they've got about a million people in there who'd have hollered if somebody'd picked their pocket on a train. But they'll go around for ten years with a hand in there up to the wrist because they think that it's their own fault for having a pocket.
 
@@ -72,7 +72,7 @@ I know a lady who's been paying for a place to swim since her husband was alive.
 
 Hal's wife had gone for a walk.
 
-I haven't told you her name. It's Fern. Fern's from people who kept sheep and she'd been going along the canvas with one hand on it because there's always a place. If you've ever tried to keep a sheep in then you'll know it.
+I haven't told you her name. It's Fern. She's from people who kept sheep and she'd been going along the canvas with one hand on it because there's always a place. If you've ever tried to keep a sheep in then you'll know it.
 
 Fern had found it behind the popcorn and it was down low where the stake was and there was a bit of a gap and there was wind getting in. Fern got down on her stomach in her good dress and she'd looked through and there was grass out there. There was a streetlight and it was just as ordinary as could be.
 

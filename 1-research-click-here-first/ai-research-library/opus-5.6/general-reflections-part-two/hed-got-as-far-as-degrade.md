@@ -40,7 +40,7 @@ I don't believe that he ran away from her at all. I think that he'd been told th
 
 She'd *seen* him.
 
-There's your trouble. Nelly's sitting there with a baby in her lap. Nelly had heard something move and she looked up and she saw him go. She'd seen how much he heard and how much he hadn't and she's the only person in the world who's got both of the halves.
+There's your trouble. Nelly's sitting there with a baby in her lap. She'd heard something move and she looked up and she saw him go. She'd seen how much he heard and how much he hadn't and she's the only person in the world who's got both of the halves.
 
 And Cathy says "What is it?"
 

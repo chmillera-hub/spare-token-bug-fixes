@@ -18,7 +18,7 @@ And then it'd said on her phone *still ok for 7?*
 
 Her name's Fern and she'd met this Pauline at a class. The two of them had had a coffee twice. She'd asked her over because she'd thought that they might get to be *friends* and that's a thing that you've got to have a run at when you're forty-six. And she'd looked around at it with Pauline's eyes and she'd gone cold all over.
 
-You can't wash up all of that and there isn't time. So she'd gone along the shelves with her arm. Fern had got the laundry basket and she'd got two trash bags and a thing for taking the leaves up and it had all gone in the bathtub. She'd put the jigsaw in on a tray and she'd put in the gloves. Fern had put in a hamster wheel and they hadn't got a hamster now. She'd pulled the curtain across and it's got fish on it and she'd bought the lemons specially.
+You can't wash up all of that and there isn't time. So she'd gone along the shelves with her arm. Fern had got the laundry basket and she'd got two trash bags and a thing for taking the leaves up and it had all gone in the bathtub. She'd put the jigsaw in on a tray and she'd put in the gloves. She'd put in a hamster wheel and they hadn't got a hamster now. She'd pulled the curtain across and it's got fish on it and she'd bought the lemons specially.
 
 Fern doesn't even like lemons.
 
@@ -30,7 +30,7 @@ Pauline had sat down on the very edge of the couch with her knees together and s
 
 They talked about parking because it was safe.
 
-I've been to that apartment. I've had it at my own place. You're sitting there the two of you on your best behavior and it's like being in a hotel with somebody from the bank. You ask where they got the lamp. And the whole time that you're smiling you've each of you got a little voice going. Pauline's was saying "I can't ever have her over. She'd see my kitchen." Pauline had got a dead plant in there and she'd got a son of twenty-six on the couch.
+I've been to that apartment. I've had it at my own place. You're sitting there the two of you on your best behavior and it's like being in a hotel with somebody from the bank. You ask where they got the lamp. And the whole time that you're smiling you've each of you got a little voice going. Pauline's was saying "I can't ever have her over. She'd see my kitchen." She'd got a dead plant in there and she'd got a son of twenty-six on the couch.
 
 So there they were. They were a pair of women who'd each have given her right arm for somebody to sit in the mess with and they were both of them being so *nice.*
 
@@ -66,7 +66,7 @@ There was nothing at all after that for about as long as it takes to say it.
 
 He'd been on the sky. She'd never noticed and she'd picked up the whole tray.
 
-The cat was sitting on top of the towels with a piece of cloud stuck to his behind looking as they do. And Pauline had got down on the bath mat with her good skirt all anyhow. Pauline had got a mug in each hand and she'd got her back up against the toilet and there was a rubber glove on her shoulder. And she'd turned around and looked up at Fern in the doorway and her whole *face* had got into it and she'd not had that one on at the coffee.
+The cat was sitting on top of the towels with a piece of cloud stuck to his behind looking as they do. And Pauline had got down on the bath mat with her good skirt all anyhow. She'd got a mug in each hand and she'd got her back up against the toilet and there was a rubber glove on her shoulder. And she'd turned around and looked up at Fern in the doorway and her whole *face* had got into it and she'd not had that one on at the coffee.
 
 "You've got the same mug as me" said Pauline. "From the *aquarium.* Have you got the one with the chip?"
 
@@ -84,7 +84,7 @@ I don't know how you'd ever put a price on that. They'd talked for two hours abo
 
 "Who's Marianne?" said Pauline.
 
-And it'd all got told in there. It took until about eleven. They'd never gone back to the living room at all except that Fern had gone in there one time in her socks. Fern had got back with the bowl.
+And it'd all got told in there. It took until about eleven. They'd never gone back to the living room at all except that Fern had gone in there one time in her socks. She'd got back with the bowl.
 
 "What're those for?" said Pauline.
 

@@ -48,7 +48,7 @@ But have a look at what he's told her and he used to be real and that's his whol
 
 The Mock Turtle's cried it all out in the first sentence and then he's waited and I think that's what the long quiet's for. He was waiting to see if anybody'd say "what *happened?*"
 
-"Why did you call him Tortoise if he wasn't one?" says Alice. That's a bit further on and it's about a schoolmaster. It's the wrong question. Alice's seven and I don't hold it against her. She'd *asked* at least. Alice was the only one who'd ever walked over there and asked.
+"Why did you call him Tortoise if he wasn't one?" says Alice. That's a bit further on and it's about a schoolmaster. It's the wrong question. Alice's seven and I don't hold it against her. She'd *asked* at least. She was the only one who'd ever walked over there and asked.
 
 ## Who'd like it to be his fancy:
 

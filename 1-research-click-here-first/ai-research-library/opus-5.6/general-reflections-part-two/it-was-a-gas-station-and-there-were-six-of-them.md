@@ -76,7 +76,7 @@ And I saw all of them do it. They'd reached for their phones because the little 
 
 "Yep" said Al.
 
-Dwayne had got the key. Dwayne was standing there by the door and he'd got it in the lock and he wasn't turning it. Dwayne was looking back at the place on the floor. It didn't look like anything and all you'd see was some flat boxes.
+Dwayne had got the key. He was standing there by the door and he'd got it in the lock and he wasn't turning it. Dwayne was looking back at the place on the floor. It didn't look like anything and all you'd see was some flat boxes.
 
 The boxes were his to pick up since it was his shift.
 

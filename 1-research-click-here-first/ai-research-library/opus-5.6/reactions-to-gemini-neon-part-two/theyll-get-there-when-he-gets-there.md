@@ -12,13 +12,13 @@
 
 They were only going for the stamps because his great-grandfather likes to pick them out and it's two blocks and a half.
 
-Dashiell runs. Dashiell's seventeen and he does the eight hundred for the school and he's never in his life gone from one place to another without his hair blowing back. He'd been told to take his great-grandfather to the post office and he'd thought that it'd be about ten minutes and he'd said so to his mother with his keys in his mouth.
+Dashiell runs. He's seventeen and he does the eight hundred for the school and he's never in his life gone from one place to another without his hair blowing back. He'd been told to take his great-grandfather to the post office and he'd thought that it'd be about ten minutes and he'd said so to his mother with his keys in his mouth.
 
 And for the first half of a block it was nearly the death of him. He'd get out ahead and he couldn't help it. Dashiell would look around and there'd be Mr. Abel back there by the hydrant. So he'd go back and he'd get out ahead again and he'd walked that block about four times by the time that the old man had done it once. Dashiell was like a dog that's been let off.
 
 And Mr. Abel had started to hurry.
 
-That's what had done it. Dashiell had looked back and he'd seen the cane go faster. It'd got a sort of a wobble to it. Dashiell had seen the old man's lips go tight and he'd got his free hand out to the side a bit as if there was a wall there. Mr. Abel was ninety-six years old and he was *running.* He was doing it because a kid was looking at him.
+That's what had done it. Dashiell had looked back and he'd seen the cane go faster. It'd got a sort of a wobble to it. He'd seen the old man's lips go tight and he'd got his free hand out to the side a bit as if there was a wall there. Mr. Abel was ninety-six years old and he was *running.* He was doing it because a kid was looking at him.
 
 "Take your time Pop" said Dashiell.
 
@@ -64,7 +64,7 @@ Nobody had stopped him. I'd like to be able to tell you that the old man said so
 
 They'd got to it. The hand had turned white. It said eleven and it said ten.
 
-Mr. Abel had got one foot down off of the curb. Dashiell could feel him start up again because the sleeve had started to shake. Mr. Abel had got ahold of the boy's sleeve and he was going to try to do it. His jaw had gone out. It was nine. *Tock tock tock.*
+Mr. Abel had got one foot down off of the curb. Dashiell could feel him start up again because the sleeve had started to shake. He'd got ahold of the boy's sleeve and he was going to try to do it. His jaw had gone out. It was nine. *Tock tock tock.*
 
 And Dashiell had stopped in the middle of the street.
 
@@ -80,7 +80,7 @@ It got so quiet and you could hear it go all the way across. You wouldn't believ
 
 "It's the *rail*" said Mr. Abel. "Dash! Look here! It's the old trolley!"
 
-Dashiell had looked down. Dashiell had got his arms out yet.
+Dashiell had looked down. He'd got his arms out yet.
 
 "Where'd it go?" he said.
 

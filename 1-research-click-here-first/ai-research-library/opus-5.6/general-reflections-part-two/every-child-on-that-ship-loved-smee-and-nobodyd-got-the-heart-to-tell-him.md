@@ -12,7 +12,7 @@
 
 It's in *Peter and Wendy* and Barrie gives it about half a page and it's my favorite half a page in the book.
 
-Smee's the bosun. Smee's Irish and he's got spectacles and he works for Captain Hook. He's down on the list with a lot of real villains and he's sure that he's one of them and he'd be hurt if you said anything else. Smee thinks that whenever a child looks at him it wants to run and he's been saying horrid things to those boys all evening because that's what he's there for.
+Smee's the bosun. He's Irish and he's got spectacles and he works for Captain Hook. He's down on the list with a lot of real villains and he's sure that he's one of them and he'd be hurt if you said anything else. Smee thinks that whenever a child looks at him it wants to run and he's been saying horrid things to those boys all evening because that's what he's there for.
 
 And there isn't a single one of them who doesn't love him already. The children have only been on board for an hour or two and they've been captured and they're frightened to death and when he goes by they shuffle over so as to be nearer. The more horrid he is the more they hang on to him. Michael's about four and he's got hold of his glasses.
 

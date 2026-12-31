@@ -32,7 +32,7 @@ But it does something else that I hadn't known. I'd have thought that you would 
 
 You get a *picture.*
 
-Gil had been looking at it for some time before he'd seen that it was one. Gil had thought that it was his eyes. It was across from the window and it went up over the top of the dresser and out onto the ceiling and it was very faint. There was something green at the *top.* Some blue was down by the floor.
+Gil had been looking at it for some time before he'd seen that it was one. He'd thought that it was his eyes. It was across from the window and it went up over the top of the dresser and out onto the ceiling and it was very faint. There was something green at the *top.* Some blue was down by the floor.
 
 And there was a thing that went across. The thing was red and it went along the ceiling from the one side to the other and it'd got its wheels in the air.
 
@@ -68,11 +68,11 @@ A boy was out there with a ball and it had got away from him. It had rolled *up*
 
 Gil had found out that if he held a pillowcase up closer to the hole then it was smaller and it was so clear that you could see her clothespins.
 
-Gil was sitting on the floor holding a pillowcase out in front of him with both of his arms and he hadn't been on the floor in a long while. Gil had got his mouth open.
+Gil was sitting on the floor holding a pillowcase out in front of him with both of his arms and he hadn't been on the floor in a long while. He'd got his mouth open.
 
 And there was a car.
 
-The car was blue and it'd pulled up in front along the top of the pillowcase. The door had opened. A very little person got out and she was upside down. His sister had got a bag and she stood there by the car and she didn't move. His sister was looking up at the front of the house.
+The car was blue and it'd pulled up in front along the top of the pillowcase. The door had opened. A very little person got out and she was upside down. His sister had got a bag and she stood there by the car and she didn't move. She was looking up at the front of the house.
 
 His sister had put down the bag and she'd put her face in her hands.
 

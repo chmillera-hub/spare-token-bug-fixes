@@ -52,7 +52,7 @@ You don't just throw it on there like you would on a horse. Moses had gone up on
 
 It's fifty-one steps and I'd never known that anything could be so quiet. Even the van men had quit talking. You'd hear the wheels go *tup* and the girl would say "step" and there'd be this small sort of a chiming from inside and that was the cups. Philippa had left them in there because Moses had said to. "They hold each other" he'd told her.
 
-Philippa was going down in front of it backwards. Philippa had got both of her hands up on the blanket about where the shoulders would be.
+Philippa was going down in front of it backwards. She'd got both of her hands up on the blanket about where the shoulders would be.
 
 "I've got you" she was saying. "I know. I know it and I know. You've only got the one more after this."
 

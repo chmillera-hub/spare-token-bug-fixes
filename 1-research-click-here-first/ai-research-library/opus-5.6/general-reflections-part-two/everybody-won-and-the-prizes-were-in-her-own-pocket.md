@@ -54,7 +54,7 @@ I'd like somebody to get up on his toes in the middle of one of those and say "w
 
 I don't want to throw him out though. That's what I'm trying to say.
 
-The dodo had got it *nearly.* The dodo had gotten everybody dry. He'd said that there wasn't going to be a loser and I believe that it's the only time that I've ever heard somebody in charge say so. It's just that he'd never thought about where it'd be from and he looked around for whoever looked like she would have something and it was a little girl. It nearly always is and it'll be somebody's mother.
+The dodo had got it *nearly.* He'd gotten everybody dry. He'd said that there wasn't going to be a loser and I believe that it's the only time that I've ever heard somebody in charge say so. It's just that he'd never thought about where it'd be from and he looked around for whoever looked like she would have something and it was a little girl. It nearly always is and it'll be somebody's mother.
 
 And there wasn't one of them who was bad. They'd have been horrified if you'd told them and they really did think that they were being nice to her. That's what got me about the potato salad and that man from the head office shook my hand and he had tears in his eyes. The man from the head office had never made any and he thought that it had just shown up.
 

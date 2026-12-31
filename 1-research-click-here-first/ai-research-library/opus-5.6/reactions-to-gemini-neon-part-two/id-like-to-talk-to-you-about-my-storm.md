@@ -22,7 +22,7 @@ She'd had to go and look. It was in 2017 and it was the one in October. She'd to
 
 "Yes sir" said the girl. She'd blown her nose.
 
-Augie had thought about that. Augie's a retired mailman and he's got a very orderly kind of a mind.
+Augie had thought about that. He's a retired mailman and he's got a very orderly kind of a mind.
 
 "I was *in* that storm" he said.
 
@@ -30,11 +30,11 @@ Augie had thought about that. Augie's a retired mailman and he's got a very orde
 
 He was. I was in it with him because I've got the house next door.
 
-The wind hadn't been anything. Everybody on that street had seen worse. But there's an old elm down at the corner and it'd been leaning on that line since about 2009. Augie had called them up about it and he'd got it written down. Augie would called them up nine times. They'd had a crew that used to go around and trim and they'd let the crew go in 2012 because it looked better on a sheet. The man who'd thought of that got four million dollars for having thought of it. So the elm had sat down on the wire like you'd sit on a hat.
+The wind hadn't been anything. Everybody on that street had seen worse. But there's an old elm down at the corner and it'd been leaning on that line since about 2009. Augie had called them up about it and he'd got it written down. He'd called them up nine times. They'd had a crew that used to go around and trim and they'd let the crew go in 2012 because it looked better on a sheet. The man who'd thought of that got four million dollars for having thought of it. So the elm had sat down on the wire like you'd sit on a hat.
 
 It took them eleven days because the crew was gone.
 
-You'd have to know what that street was like. Mrs. Ferris was on a machine. Augie had got it running off of a truck battery and he went out every two hours all night long and swapped it. Augie had got everybody's milk down in his cellar in the creek water and there were six kids in his front room. He'd walked four miles for a bottle of oxygen with it in a mail sack and he wasn't young and he'd lost a toe. I'm not being funny. It was the little one and he'd got it froze.
+You'd have to know what that street was like. Mrs. Ferris was on a machine. Augie had got it running off of a truck battery and he went out every two hours all night long and swapped it. He'd got everybody's milk down in his cellar in the creek water and there were six kids in his front room. He'd walked four miles for a bottle of oxygen with it in a mail sack and he wasn't young and he'd lost a toe. I'm not being funny. It was the little one and he'd got it froze.
 
 And there'd been a nice card from the company and it said that they'd appreciated everyone's patience.
 

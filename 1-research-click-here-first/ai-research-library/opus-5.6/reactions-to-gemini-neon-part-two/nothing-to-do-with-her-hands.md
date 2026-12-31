@@ -84,7 +84,7 @@ But I'll tell you what I saw. He'd got as far as the door and he'd got to go by 
 
 He'd stopped because you do and he'd looked around for Inez. "What's she saying?" said the senator.
 
-And Inez had walked over there and I could see that she was tired. Inez's got a boy of her own at home and she knows what's in her icebox. She'd stood by Opal's shoulder and she watched it and she'd got her voice down so that it was only for him.
+And Inez had walked over there and I could see that she was tired. She's got a boy of her own at home and she knows what's in her icebox. She'd stood by Opal's shoulder and she watched it and she'd got her voice down so that it was only for him.
 
 "She says that she can read lips" said Inez. "She says that she's been doing it for seventy years. She wants to know if you'd say it to her again." She'd waited. "She says take your time."
 

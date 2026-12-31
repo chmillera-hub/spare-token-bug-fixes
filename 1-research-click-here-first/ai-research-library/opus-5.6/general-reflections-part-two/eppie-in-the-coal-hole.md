@@ -26,7 +26,7 @@ So he'd put it off and he'd tie her to the loom with a long piece of linen while
 
 And she'd got hold of the scissors. She'd sat down on the bed with her back to him so he'd think that she was being good. *Snip.* Eppie was out of that door like a cork.
 
-Silas had looked everywhere and he'd looked in the pit because she might have gone in. He'd run through a man's hay that he'd got no business to be in and he was saying what he'd give to whoever's in charge of it. And he got through to the next field and there was a little bit of a pond that had nearly dried up and there was Eppie. Eppie had got one shoe off and she was using that for a pail and she was having a long talk with it. A calf was looking at her through the hedge as if it might go and get somebody.
+Silas had looked everywhere and he'd looked in the pit because she might have gone in. He'd run through a man's hay that he'd got no business to be in and he was saying what he'd give to whoever's in charge of it. And he got through to the next field and there was a little bit of a pond that had nearly dried up and there was Eppie. She'd got one shoe off and she was using that for a pail and she was having a long talk with it. A calf was looking at her through the hedge as if it might go and get somebody.
 
 He'd grabbed her up and he was kissing her and crying all over the top of her head.
 

@@ -62,7 +62,7 @@ The flashlight had gone by on the Monday and it'd gone by on the Tuesday. I have
 
 It's gone right by.
 
-And it's stopped. Pat had gone about four shelves down and I'd heard that knee. Pat was on the phone. Pat had got it between her ear and her shoulder.
+And it's stopped. Pat had gone about four shelves down and I'd heard that knee. She was on the phone. Pat had got it between her ear and her shoulder.
 
 "Sweetheart I've been all through the browns" said Pat. "I've got nine hundred browns. Is there nothing *on* it? Was there a sticker?"
 

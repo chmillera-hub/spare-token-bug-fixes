@@ -58,7 +58,7 @@ Her sister had turned up at about a quarter past four and she'd got a bag of ora
 
 "I can't. I'm on."
 
-Her sister had put down the bag. Her sister's a big plain woman and she drives a truck and her sister didn't argue about it. That big woman walked over to the arm of the couch and she picked up that phone and she put it in the front pocket of her own overalls and she buttoned it.
+Her sister had put down the bag. She's a big plain woman and she drives a truck and her sister didn't argue about it. That big woman walked over to the arm of the couch and she picked up that phone and she put it in the front pocket of her own overalls and she buttoned it.
 
 "*I'm* on" said her sister. "If it goes then I'll holler. I've got nothing to do but sit here and eat your oranges."
 

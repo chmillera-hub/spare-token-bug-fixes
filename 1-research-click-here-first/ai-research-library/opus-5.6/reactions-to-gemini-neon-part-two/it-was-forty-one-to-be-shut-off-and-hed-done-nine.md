@@ -12,7 +12,7 @@
 
 The job takes about forty seconds. You pop the ring off and you put a sleeve on it and you put the call back.
 
-Curtis Lamb used to climb poles. Curtis had gone up them in ice storms when nobody else would because there'd be a whole town out there in the dark that was waiting on him and he can't tell you what it's like when you throw it over and you're up there by yourself in the wind and it goes *on.* You see it go. It's street by street with all of the windows. You can hear people yell because it's that quiet out. Curtis is fifty-four now and his knees went so they'd put him on disconnects.
+Curtis Lamb used to climb poles. He'd gone up them in ice storms when nobody else would because there'd be a whole town out there in the dark that was waiting on him and he can't tell you what it's like when you throw it over and you're up there by yourself in the wind and it goes *on.* You see it go. It's street by street with all of the windows. You can hear people yell because it's that quiet out. Curtis is fifty-four now and his knees went so they'd put him on disconnects.
 
 There's a tablet. You press the green one when it's done and it gives you the next. It's got the address on it and what they owe and it's got a little gray box at the bottom that says *notes.* There's hardly ever anything in it because they'd rather not say.
 

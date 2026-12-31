@@ -12,7 +12,7 @@
 
 It was for school so he'd had to put down everything.
 
-Wendell had put his building in the middle and there was the laundromat and there was the lot with the dog and there was the school because you've got to have that. Wendell had drawn the store and the church and the wall where you can sit. And then he'd made a big thick line across the one side of it with the black. That's the highway and he'd made another one down the other side because of the tracks.
+Wendell had put his building in the middle and there was the laundromat and there was the lot with the dog and there was the school because you've got to have that. He'd drawn the store and the church and the wall where you can sit. And then he'd made a big thick line across the one side of it with the black. That's the highway and he'd made another one down the other side because of the tracks.
 
 And that was the end of the paper and there was a good deal of brown left over so he'd filled it in with some sharks.
 
@@ -38,7 +38,7 @@ And there's a boy sixty years later at a kitchen table and he picks up the black
 
 It's a garage in back of the church. It's got a sign and it says *BICYCLES. TAKE ONE. BRING IT BACK SOMETIME.*
 
-A woman named Mo runs it and she's got grease up to here. Mo had started out with the ones that people had put out by the curb and she'd got about ninety of them now hanging up on hooks by the front wheel like sides of beef. Mo doesn't ask you where you live and she'll only look at your legs because she's got to know how high.
+A woman named Mo runs it and she's got grease up to here. She'd started out with the ones that people had put out by the curb and she'd got about ninety of them now hanging up on hooks by the front wheel like sides of beef. Mo doesn't ask you where you live and she'll only look at your legs because she's got to know how high.
 
 "Have you ever been on one?" she said.
 
@@ -88,7 +88,7 @@ Wendell had put it up in the hall. It covers most of the wall and people will st
 
 Wendell had got his crayon out. "What color was it?" said Wendell.
 
-And way over at the edge there was still some brown. Wendell had left it like that and he'd thought about sharks. Wendell had written on it instead in his best printing.
+And way over at the edge there was still some brown. Wendell had left it like that and he'd thought about sharks. He'd written on it instead in his best printing.
 
 *I HAVEN'T BEEN HERE* it said. *YET.*
 

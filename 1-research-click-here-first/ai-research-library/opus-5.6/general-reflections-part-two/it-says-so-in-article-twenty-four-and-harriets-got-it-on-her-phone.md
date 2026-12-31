@@ -74,7 +74,7 @@ You could hear the rain on the dock and I don't think that anybody knew what to 
 
 The horn went and it goes right through your teeth. They all got up on their feet and there were knees cracking. Harriet had put her phone away and pulled her gloves on.
 
-"Twenty-four" said Pim. Pim was holding on to Osman's shoulder and trying to get her foot into her boot. "I'm going to remember that. What was the one with the house in?"
+"Twenty-four" said Pim. She was holding on to Osman's shoulder and trying to get her foot into her boot. "I'm going to remember that. What was the one with the house in?"
 
 "Twenty-five."
 

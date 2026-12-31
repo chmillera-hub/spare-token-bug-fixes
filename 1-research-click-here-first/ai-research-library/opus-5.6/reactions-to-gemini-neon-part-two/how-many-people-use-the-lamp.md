@@ -22,7 +22,7 @@ Mr. Tull had scratched his neck and he's a long skinny man who'd used to teach t
 
 The man had got that down. The clipboard man had got a box for it. "And how many people would you say *use* it?"
 
-And Mr. Tull didn't know. Mr. Tull had never thought about it and he goes to bed at nine. It could be a hundred or it could be nobody at all. Mr. Tull had put it up there when his wife was alive because it was dark on that bend and he puts in a new one when it goes. Mr. Tull had never once stood out there and counted.
+And Mr. Tull didn't know. Mr. Tull had never thought about it and he goes to bed at nine. It could be a hundred or it could be nobody at all. He'd put it up there when his wife was alive because it was dark on that bend and he puts in a new one when it goes. Mr. Tull had never once stood out there and counted.
 
 "I couldn't tell you" he said.
 
@@ -68,7 +68,7 @@ He'd let them try it and he's a polite man and he'd thought that maybe he was be
 
 They'd put the box on. It was a Thursday and it'd got a nice sign.
 
-The nurse got to the bend at ten past three. The nurse had had one die and she'd got her window down so that she'd stay awake and she'd slowed up like she always does without ever noticing that she does. The nurse was looking for something and she couldn't think of what and the nurse had sat there with the engine running. *Something's wrong* she thought. *Something's happened to somebody.*
+The nurse got to the bend at ten past three. The nurse had had one die and she'd got her window down so that she'd stay awake and she'd slowed up like she always does without ever noticing that she does. She was looking for something and she couldn't think of what and the nurse had sat there with the engine running. *Something's wrong* she thought. *Something's happened to somebody.*
 
 The boy with the papers had gone off in the ditch because he'd been steering by it.
 
@@ -92,7 +92,7 @@ There were four people asleep on his steps because they'd meant to sit up with h
 
 Mr. Tull had stood there and held on to the door.
 
-Mr. Tull's not a man who'd ever thought that he did much and he'd taught for thirty years and there was a retirement clock. Mr. Tull looked at that whole bunch and he looked at the white shoes. Mr. Tull had got a feeling starting up in back of his nose.
+Mr. Tull's not a man who'd ever thought that he did much and he'd taught for thirty years and there was a retirement clock. Mr. Tull looked at that whole bunch and he looked at the white shoes. He'd got a feeling starting up in back of his nose.
 
 "Is that what it's" said Mr. Tull. "Were you all" He'd had to stop and do it over. "I'd have put in a bigger *bulb*" he said.
 

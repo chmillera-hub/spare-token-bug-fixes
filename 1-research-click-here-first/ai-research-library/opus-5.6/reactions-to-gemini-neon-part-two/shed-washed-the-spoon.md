@@ -10,7 +10,7 @@
 
 It's peanuts and it's most kinds of nuts but it's peanuts that'd do it.
 
-Suki had been doing that sum since she could read. You'd walk into a room and everybody else would see a *party.* Suki would see a bowl with a spoon in it. Who'd had hold of that spoon? Where had it been? A lady with her sleeve pushed up would be reaching from the one dish over to another dish with a drip on her thumb. She'd watch that thumb the length of the table. You'd be telling her about your trip to the lake and she'd be nodding.
+Suki had been doing that sum since she could read. You'd walk into a room and everybody else would see a *party.* She'd see a bowl with a spoon in it. Who'd had hold of that spoon? Where had it been? A lady with her sleeve pushed up would be reaching from the one dish over to another dish with a drip on her thumb. She'd watch that thumb the length of the table. You'd be telling her about your trip to the lake and she'd be nodding.
 
 She doesn't do it because she's a nervous person and she climbs and she'd gone up the side of a thing in Utah. But she'd been in an ambulance three times and the last one was from a *cookie* and it had said on the plate that it was oatmeal.
 

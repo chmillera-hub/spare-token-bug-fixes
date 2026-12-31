@@ -26,7 +26,7 @@ People can't stand it about the light.
 
 There are the ones who'll say "oh Joan. That's so *beautiful.* You've forgiven him." She was asked about it at the hairdresser's. The minister stopped by with a pie. He said that it'd mean a great deal to the congregation if the two of them could be seen to sit down together and he said that he believed Richard was *hurting.*
 
-"I'm sure that he is" said Joan. Joan had her hand on the chain. "He can hurt over there."
+"I'm sure that he is" said Joan. She had her hand on the chain. "He can hurt over there."
 
 And there are the other ones. Our brother's like that. He'd like to go around there with a couple of fellows from the plant and he can't walk by that bulb without kicking the step. "You want him back?" he'll yell at her. "You want to put out a *plate?* I hope that he never gets a night's sleep again."
 

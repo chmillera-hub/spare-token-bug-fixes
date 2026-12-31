@@ -38,7 +38,7 @@ I could tell you who likes it that way. Something like fifty million people are 
 
 The other one's Lorna and she isn't anything out of the way and she sells insurance.
 
-Lorna had only *remembered.* It was three weeks since they'd talked and Francine had said something about it at the end of a phone call. Francine had been halfway out of the door. She'd said "I've got to go I'm taking Mom in on the Tuesday about the hip." It was about nine seconds long. And Lorna had put down the phone and she'd wrote it on the back of her hand. Lorna's got a terrible memory. She'd told me that. So she's got to write things down. *F's mother. Hip. Tues.*
+Lorna had only *remembered.* It was three weeks since they'd talked and Francine had said something about it at the end of a phone call. She'd been halfway out of the door. She'd said "I've got to go I'm taking Mom in on the Tuesday about the hip." It was about nine seconds long. And Lorna had put down the phone and she'd wrote it on the back of her hand. She's got a terrible memory. She'd told me that. So she's got to write things down. *F's mother. Hip. Tues.*
 
 Lorna had wrote it on the calendar and she'd had it on there next to the dentist.
 
@@ -52,7 +52,7 @@ When you ask about a person's mother like that then you aren't asking about her 
 
 She'd got her sunglasses down and she was looking for her keys and they were in her hand.
 
-Lorna hadn't said anything. Lorna had shut Francine's car door. She'd just reached over and pushed it to until it clicked.
+Lorna hadn't said anything. She'd shut Francine's car door. She'd just reached over and pushed it to until it clicked.
 
 "She thought that I was the *nurse*" said Francine.
 
@@ -62,7 +62,7 @@ It'd got out by itself. Her mouth had gone all square.
 
 Neither of them had moved. A man had wanted that parking space. He'd been sitting there with his blinker on and he'd took a look through his windshield and he'd put it in reverse and gone all the way around to the other side.
 
-It was twenty minutes. Lorna was going to be late for something. She'd got mascara on her lapel and she didn't say that it was tough. Lorna had said "What did you tell her?"
+It was twenty minutes. Lorna was going to be late for something. She'd got mascara on her lapel and she didn't say that it was tough. She'd said "What did you tell her?"
 
 "I said that she sounded lovely" said Francine.
 

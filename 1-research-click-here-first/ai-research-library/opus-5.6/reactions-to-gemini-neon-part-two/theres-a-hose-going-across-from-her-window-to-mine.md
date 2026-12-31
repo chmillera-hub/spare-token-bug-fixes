@@ -42,7 +42,7 @@ I bought fifty feet of it and I've got a thing that screws on to the tap. I'd go
 
 I threw it and it'd hit the bricks and I threw it again. I'd got it on about the fifth one and it went *whap* right on the glass.
 
-Her window'd gone up and it was Renee. Renee had got a robe on and her hair was tied up in a scarf and she was ready to have it out with somebody. She was all set to be so mad.
+Her window'd gone up and it was Renee. She'd got a robe on and her hair was tied up in a scarf and she was ready to have it out with somebody. She was all set to be so mad.
 
 The two of us had looked at each other. It was about nine feet and the snow was falling down in between.
 

@@ -10,9 +10,9 @@
 
 Her name's Yolanda and she's not talking and she turns old people over for a living. She did fourteen of them today and then somebody didn't show up so she did eleven more.
 
-Tired's in the back and he's lying down. Tired's a great big fellow with a blanket and he's got no bones. He's got one arm hanging over the front seat and it's on her shoulder and it weighs about as much as a dog does.
+Tired's in the back and he's lying down. He's a great big fellow with a blanket and he's got no bones. He's got one arm hanging over the front seat and it's on her shoulder and it weighs about as much as a dog does.
 
-Hungry's in the front. Hungry's thin and she's quick and she keeps on looking at the clock. Her knees are going.
+Hungry's in the front. She's thin and she's quick and she keeps on looking at the clock. Her knees are going.
 
 "It's twenty minutes" says Hungry. "It takes them ten to make it. It's right *there.* I can see the man. He's putting the chairs up."
 

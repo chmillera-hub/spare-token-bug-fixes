@@ -12,7 +12,7 @@
 
 The twenty was for a cake pan and they'd never got it settled.
 
-Dolores had borrowed one and there'd been a dent. Dolores had walked over with a twenty and Voula Petrakis had said don't be crazy. "Take it" said Dolores. "I won't" said Voula. It had gone back and forth across that fence about six times with both of their voices going up and Dolores had finally got it down the front of Voula's apron and run. She was forty-four. And on the next morning when she went to put on her boots there it was in the left one.
+Dolores had borrowed one and there'd been a dent. She'd walked over with a twenty and Voula Petrakis had said don't be crazy. "Take it" said Dolores. "I won't" said Voula. It had gone back and forth across that fence about six times with both of their voices going up and Dolores had finally got it down the front of Voula's apron and run. She was forty-four. And on the next morning when she went to put on her boots there it was in the left one.
 
 So she'd waited and it was three weeks. Dolores had got it into Voula's mailbox in between the gas and the water.
 
@@ -46,7 +46,7 @@ My mother had her stroke on a Tuesday.
 
 It took her right side and it took her words. I'd drive up there on the weekends. My mother would lie there with her good hand going on the blanket and she'd get so mad. She'd look at you and it'd be on its way up and there'd be nothing there but *buh.* The therapist had a card with a picture of a cup.
 
-Voula was there every day. Voula's eighty-three and she'd walk over through the gate with her cane in the snow and she'd do her hair. Voula would tell her who'd died. She'd have the soup and she'd get about half of it in and wear the other half and she never once said how brave she was.
+Voula was there every day. She's eighty-three and she'd walk over through the gate with her cane in the snow and she'd do her hair. Voula would tell her who'd died. She'd have the soup and she'd get about half of it in and wear the other half and she never once said how brave she was.
 
 I'd got her in the kitchen. I was in a state. "You've got to let me *do* something" I said. "You're here all the time. I can't ever. How am I supposed to pay you back?"
 
@@ -62,13 +62,13 @@ I didn't know what she was talking about.
 
 "I've had it since Christmas" she said. "I had it all ready. I was going to put it in her slipper and then she fell down." Her mouth had started to go. "I don't know if she'd. I didn't want for her to not *know* it. If I put it there and she only looks at it."
 
-Voula had sat down on the step stool and she leaned down with a grunt and she'd got her shoe off and there it was. It'd got gravy on it and it was as soft as a piece of cloth. Voula was holding it in her lap with both of her hands and I'd never seen that woman frightened of anything.
+Voula had sat down on the step stool and she leaned down with a grunt and she'd got her shoe off and there it was. It'd got gravy on it and it was as soft as a piece of cloth. She was holding it in her lap with both of her hands and I'd never seen that woman frightened of anything.
 
 ## Sunday:
 
 It got done while they'd got her sitting up.
 
-There were only the three in the room. Voula had helped her with the blue slippers. Voula had done the one and she'd done the other and she was very slow about it and she'd gone and sat across from her with her cane in between her knees. She'd got her innocent face on and it was dreadful. You never saw anyone look so guilty.
+There were only the three in the room. Voula had helped her with the blue slippers. She'd done the one and she'd done the other and she was very slow about it and she'd gone and sat across from her with her cane in between her knees. She'd got her innocent face on and it was dreadful. You never saw anyone look so guilty.
 
 My mother was looking out of the window. She'd got her bad hand in her lap like something that belonged to somebody else.
 

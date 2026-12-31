@@ -46,7 +46,7 @@ So he'd got to where he'd take them out. Floyd couldn't let the hogs have the on
 
 His name's Cody and he's twenty and he's the one who'd do the yogurt.
 
-Cody wasn't much of a talker. Cody would turn up at five and he'd do his work and Floyd had noticed that he'd never brought any lunch. "I'm not hungry" he'd say. And one day Floyd went around in back of the truck to get a chain and there he was.
+Cody wasn't much of a talker. He'd turn up at five and he'd do his work and Floyd had noticed that he'd never brought any lunch. "I'm not hungry" he'd say. And one day Floyd went around in back of the truck to get a chain and there he was.
 
 He was sitting on a bucket with his back to the wheel and he'd got a peach. He'd wiped it off on his shirt and he was eating it over his knees so that he wouldn't get it on him. There was a whole bag beside him because he'd been picking through it. He'd got a loaf in there and some of the milk and he'd been taking it home because there wasn't any at home. He's got a baby and he's got a girl who's too proud to ask.
 

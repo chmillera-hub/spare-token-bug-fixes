@@ -12,7 +12,7 @@
 
 It's about two thirds of the way through *The Picture of Dorian Gray* and it's the only scene in there that I'd call friendly.
 
-You'll know the business with the painting. There's a very beautiful young man who never gets any older and there's a picture of him up in the attic that does it for him. Dorian's done some awful things by then and it's been eighteen years. And there's Basil and he's the one who'd painted it. Basil's a plain sort of a man with a good heart and a rough coat and he was fonder of that boy than he'd ever been of anyone.
+You'll know the business with the painting. There's a very beautiful young man who never gets any older and there's a picture of him up in the attic that does it for him. Dorian's done some awful things by then and it's been eighteen years. And there's Basil and he's the one who'd painted it. He's a plain sort of a man with a good heart and a rough coat and he was fonder of that boy than he'd ever been of anyone.
 
 Basil's off to Paris that night for six months and he'd sent his trunks on ahead and he's got an hour. And he'd spent it sitting in somebody's front room looking at the clock because there was a thing that he had to ask.
 
@@ -38,11 +38,11 @@ Now here's where I'd like to have a word with Basil.
 
 Basil's got a theory and he says that if a man's done something wicked then it's bound to show. He says that you'd see it in the corners of his mouth and in his hands. And he looks over at that face with the firelight on it and there's nothing. It's as smooth as a plate. So he can't believe it. Basil had gone all that way in the fog and it was mostly to be told that it wasn't so.
 
-And he lets something slip and I don't think that he even heard himself. Basil says that there was another man who'd been in to see him last year and had wanted his picture done and he'd offered him a great deal for it. And Basil said no. Basil had never laid eyes on him before and he'd never heard a thing about him and there was just something about the shape of his *fingers.*
+And he lets something slip and I don't think that he even heard himself. Basil says that there was another man who'd been in to see him last year and had wanted his picture done and he'd offered him a great deal for it. And Basil said no. He'd never laid eyes on him before and he'd never heard a thing about him and there was just something about the shape of his *fingers.*
 
 I'd stopped the book there and I went back.
 
-So there were two of them. There's one who's beautiful and he's got a house and half of London's told you that he's ruined people and you'll miss your train to ask him very gently if there's been some mistake. And there's the other one and he'd had the wrong hands. And did anybody go and wait in *his* front room? It turns out later on that there was a story about him too and maybe it was a bad one. But Basil hadn't known that. Basil had only looked at him and shut the door.
+So there were two of them. There's one who's beautiful and he's got a house and half of London's told you that he's ruined people and you'll miss your train to ask him very gently if there's been some mistake. And there's the other one and he'd had the wrong hands. And did anybody go and wait in *his* front room? It turns out later on that there was a story about him too and maybe it was a bad one. But Basil hadn't known that. He'd only looked at him and shut the door.
 
 I sat on a jury once. It was a boy with a thing on his neck. He wouldn't look at anybody. There was a lady in the back row and she'd whispered to me before anyone had so much as sworn to anything. "You can just *tell*" she said. The week before that there'd been a fellow in the paper with a very nice haircut who'd run off with the pensions of about four thousand people. They'd had his picture in there with a sailboat. Everybody who knew him had been *shocked.* They said that he was the last person and he got a talking-to and he got to keep the boat.
 
@@ -60,7 +60,7 @@ I don't know anything else in that book that's any good like that. Everyone else
 
 I went over to somebody's house last winter and I'd been hearing things. It was a man I used to fish with and I won't say what it was that they said and it was bad. I'd heard it at the barber's and I'd heard it at the bank. I'd laughed the first time because it couldn't be so.
 
-Walt isn't much to look at and he's got one eye that goes off. Walt's got his father's hands.
+Walt isn't much to look at and he's got one eye that goes off. He's got his father's hands.
 
 I sat out in front in the truck for about twenty minutes with the heater on. I could see him in there through the window and he had the television going. I'd got it all worked out how I'd start and none of it was any good. I thought *what if he says yes?*
 

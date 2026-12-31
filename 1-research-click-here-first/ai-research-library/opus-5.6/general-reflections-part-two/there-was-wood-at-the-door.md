@@ -28,7 +28,7 @@ And he'd been eating it. The monster had been going in there at night to get som
 
 The monster says it in about one line. When he'd found out that it hurt them he didn't do it any more. The monster went and got nuts and berries out in the snow.
 
-I want to stay on that because nobody'd told him. The monster's about four months old and he hasn't got one word of any language. The monster had never had a mother and he'd never been to church. The only man who ever laid eyes on him had run out of the room. And he worked it out through a crack in a wall that if you've got a thing and it's out of somebody's mouth then you'd have to put it back.
+I want to stay on that because nobody'd told him. The monster's about four months old and he hasn't got one word of any language. He'd never had a mother and he'd never been to church. The only man who ever laid eyes on him had run out of the room. And he worked it out through a crack in a wall that if you've got a thing and it's out of somebody's mouth then you'd have to put it back.
 
 I know a man with a law degree who's never got that far.
 

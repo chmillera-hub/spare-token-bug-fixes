@@ -14,7 +14,7 @@ He'd got so good at the other thing and that's what nobody'd thought of.
 
 He's called Garrison and he's fifty-one and he'd been told in the October before last that he'd got about a year. And he'd done it right. I ought to know because I'm his friend and I'd watched him. Garrison had had it all fixed up. He'd sold the boat and he'd wrote out the letters for his girls. He'd made it up with his brother because what was the use in not? He'd quit the job. Garrison had given me his good coat. "You'll get the wear out of it" he'd said and I'd took it and I'd gone in the men's room and run the water.
 
-Garrison had let go of things one at a time like you'd let go of balloons. And he told me that it had got so *light.* It was awful and it'd got light. Garrison would wake up and he'd hear a bird and there wasn't anything in between him and it. Garrison had stopped being scared of his boss. He'd stopped being scared of the *mail.* Garrison had told a woman at the bakery that she'd got beautiful hands and he'd never been that alive in his life.
+Garrison had let go of things one at a time like you'd let go of balloons. And he told me that it had got so *light.* It was awful and it'd got light. Garrison would wake up and he'd hear a bird and there wasn't anything in between him and it. He'd stopped being scared of his boss. He'd stopped being scared of the *mail.* Garrison had told a woman at the bakery that she'd got beautiful hands and he'd never been that alive in his life.
 
 And they'd put him on some new thing that starts with a V. They hadn't thought that it would take.
 
@@ -44,7 +44,7 @@ There was a cake and it'd got YOU DID IT on it. His girls had hung on his neck a
 
 You can't say it because who'd you say it to? There are people who'd give anything that they've got. There was a woman who he'd sat next to every Thursday with the drip in and she'd taught him to do the crossword upside down. Her name was Philippa and she'd died in June and she'd got little kids. And he'd got the *cake.*
 
-He hadn't earned it any more than she had. Garrison had gone over that until there wasn't any skin on it. *Why's it me?* Garrison had used to ask that in the one direction and now he was asking it in the other and it's got the very same echo.
+He hadn't earned it any more than she had. Garrison had gone over that until there wasn't any skin on it. *Why's it me?* He'd used to ask that in the one direction and now he was asking it in the other and it's got the very same echo.
 
 So he'd cut the cake. "I'm just so grateful" he'd told them.
 
@@ -58,7 +58,7 @@ It's a funny thing and there'd been a kind of a hush about it while he was dying
 
 It was four hundred and some thousand. It'd got a tear-off.
 
-You'd think that they'd let him have a week and there's a whole floor of people in some building who only do that and they're waiting on the ones who live. If you'd died then they'd have wrote it off and somebody'd have had a nice break on his taxes. But you'd gone and got well! So there's a leg to grab. Garrison had told me that he'd opened up that envelope and the first thing that he'd thought was *well they'd have had to leave me alone.* It'd gone through him like a cold wind. Garrison had had to sit down on the hall stairs.
+You'd think that they'd let him have a week and there's a whole floor of people in some building who only do that and they're waiting on the ones who live. If you'd died then they'd have wrote it off and somebody'd have had a nice break on his taxes. But you'd gone and got well! So there's a leg to grab. Garrison had told me that he'd opened up that envelope and the first thing that he'd thought was *well they'd have had to leave me alone.* It'd gone through him like a cold wind. He'd had to sit down on the hall stairs.
 
 He'd *told* me that. I'm glad that he did because you'd want to know. I'd sat right down there with him and I'd asked him about it straight out. I'd said it with the word in it. And he'd said "No. Not like that. But I'd heard it go by."
 
@@ -78,7 +78,7 @@ It was just some mustard.
 
 "So it is" I said.
 
-Garrison had stood there with the door hanging open and that light on his face. Garrison had quit looking at the dates a long time ago and you'd buy the small one. Garrison had held it like it was somebody's baby. And I'd kept quiet because I could see that he'd got ahold of something and he was seeing if it'd take his weight.
+Garrison had stood there with the door hanging open and that light on his face. He'd quit looking at the dates a long time ago and you'd buy the small one. He'd held it like it was somebody's baby. And I'd kept quiet because I could see that he'd got ahold of something and he was seeing if it'd take his weight.
 
 "I'll have to get some more ham" he'd said.
 

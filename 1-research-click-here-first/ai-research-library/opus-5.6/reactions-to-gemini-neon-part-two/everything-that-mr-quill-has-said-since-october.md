@@ -88,7 +88,7 @@ It's got a crack in it that goes up from the radiator and over and it's sort of 
 
 And there was a scrape.
 
-Mr. Quill had got the chair from the next table with his foot and he didn't turn his head. Mr. Quill had just hooked it over there with his boot and he slid it up beside of his. It was facing the same way.
+Mr. Quill had got the chair from the next table with his foot and he didn't turn his head. He'd just hooked it over there with his boot and he slid it up beside of his. It was facing the same way.
 
 I sat down.
 

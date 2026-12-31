@@ -22,7 +22,7 @@ He figured that it'd be a pill and he'd stuck it in his vest pocket and he didn'
 
 "We don't carry it" said the druggist.
 
-The druggist wasn't being smart because she really had looked. The druggist was about sixty and she had her glasses pushed up in her hair and she'd looked at that word for so long that he thought she might've fallen asleep. "I've got something that'll knock you *out*" she said. "I've got a shelf of it. It isn't the same though is it?" The druggist had given it a little shake as if there might be more on it. "I used to know what this was. Everybody had it Sundays."
+The druggist wasn't being smart because she really had looked. She was about sixty and she had her glasses pushed up in her hair and she'd looked at that word for so long that he thought she might've fallen asleep. "I've got something that'll knock you *out*" she said. "I've got a shelf of it. It isn't the same though is it?" The druggist had given it a little shake as if there might be more on it. "I used to know what this was. Everybody had it Sundays."
 
 There were nine people behind him and every one of them had leaned over to see what it said and you never heard such a quiet line.
 
@@ -56,7 +56,7 @@ And it'd be your willpower. They've got a book that you can buy about it and the
 
 His wife was at the kitchen table with her shoes off when he got in.
 
-Nadine does the early shift at the laundry. Nadine had her head on her arm and her own phone was going by her elbow with somebody on it who was making a cake the size of a bug. She wasn't watching it. It was only on so that there'd be something on.
+Nadine does the early shift at the laundry. She had her head on her arm and her own phone was going by her elbow with somebody on it who was making a cake the size of a bug. She wasn't watching it. It was only on so that there'd be something on.
 
 "What'd she give you?" said Nadine.
 

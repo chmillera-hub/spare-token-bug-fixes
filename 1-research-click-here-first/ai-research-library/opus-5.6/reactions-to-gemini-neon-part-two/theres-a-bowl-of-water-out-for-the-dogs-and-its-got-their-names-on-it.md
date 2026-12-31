@@ -74,7 +74,7 @@ The girl had taken him in and got him a pint glass and she'd not said one word a
 
 "I'd have got into trouble" she said. "I *know* that I'd have got into trouble and I wasn't even thinking about it. I just looked right at you and I thought about the *dog.*"
 
-Mr Quill had sat down on a crate and he told her about the fountain. He told her how there'd been a step for the kids and how you'd got to put your thumb half over it so that it'd go up. Mr Quill had fitted the washer on it himself in 1979.
+Mr Quill had sat down on a crate and he told her about the fountain. He told her how there'd been a step for the kids and how you'd got to put your thumb half over it so that it'd go up. He'd fitted the washer on it himself in 1979.
 
 She's got a marker. They all of them have. When I went by at half past four there was a table out on the sidewalk with an umbrella over it that said FOR DISPLAY ONLY and there was a big orange cooler and a stack of cups. The bowl was on the step. The girl had rubbed out PUPS with her thumb.
 
@@ -82,7 +82,7 @@ She's got a marker. They all of them have. When I went by at half past four ther
 
 The paw was where it'd always been because she likes dogs. There was a mail carrier in there and there was a woman with a stroller and somebody with a shopping cart was holding the cart for somebody else.
 
-There was a big car stopped at the curb with the window down. Mr Prentiss was in it. Mr Prentiss had got a face on him like a slammed door and he'd started to say what he thought and he'd been stuck behind a bus. It was ninety-eight. He's seventy-one and he's got the same heart as anyone.
+There was a big car stopped at the curb with the window down. Mr Prentiss was in it. He'd got a face on him like a slammed door and he'd started to say what he thought and he'd been stuck behind a bus. It was ninety-eight. He's seventy-one and he's got the same heart as anyone.
 
 "D'you want a cup of water?" said Mr Quill.
 

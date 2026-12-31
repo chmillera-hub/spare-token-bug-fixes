@@ -68,7 +68,7 @@ Lucius had walked out there in front of it. He had the hammer and he was shaking
 
 "I've got to get to *work!*" yelled the fellow.
 
-Lucius had got down on one knee in the middle of the road. Lucius had put his ear down on the sidewalk. He was tapping and he'd looked up at that man with his hair all blowing and he'd held out the hammer to him by the handle.
+Lucius had got down on one knee in the middle of the road. He'd put his ear down on the sidewalk. He was tapping and he'd looked up at that man with his hair all blowing and he'd held out the hammer to him by the handle.
 
 "Get down here a minute" said Lucius. "Get down here and listen."
 

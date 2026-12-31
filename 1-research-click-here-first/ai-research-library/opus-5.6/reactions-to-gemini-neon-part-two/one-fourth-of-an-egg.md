@@ -46,7 +46,7 @@ You've got to stop and look at that a minute. A whole country's full of people w
 
 The cloud means that he can go on paying her what he pays her. The cloud'll get her to Friday. The cloud's got its hand in her purse up to the elbow and it's telling her that she's doing *great.*
 
-And she'd thought that it was her! Janelle had told me so. She said "I'm just bad with money." Janelle had never been given enough of it to find out.
+And she'd thought that it was her! Janelle had told me so. She said "I'm just bad with money." She'd never been given enough of it to find out.
 
 ## The hat:
 
@@ -60,7 +60,7 @@ She'd been sitting there with her head against a dryer because it was warm. Her 
 
 "Birds" said Gloria.
 
-So Janelle told her. She'd never said the number out loud because it sounded so stupid. Gloria didn't say anything about it. Gloria had held out the other two corners of the sheet and Janelle got up and took them and they'd walked together and then apart and then together.
+So Janelle told her. She'd never said the number out loud because it sounded so stupid. Gloria didn't say anything about it. She'd held out the other two corners of the sheet and Janelle got up and took them and they'd walked together and then apart and then together.
 
 "I used to have five" said Gloria. "Now I've got the hat."
 

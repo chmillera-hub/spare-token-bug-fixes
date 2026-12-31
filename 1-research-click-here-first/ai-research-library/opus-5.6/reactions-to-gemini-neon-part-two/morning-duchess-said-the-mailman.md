@@ -12,7 +12,7 @@
 
 Duchess was a big ugly yellow thing with one eye and she'd been gone since the spring.
 
-Marguerite had had her for fourteen years. Marguerite had had her through the divorce and she'd had her through the chemo. And people had been so nice about it! They'd sent cards with a rainbow. There were some flowers and her sister called up.
+Marguerite had had her for fourteen years. She'd had her through the divorce and she'd had her through the chemo. And people had been so nice about it! They'd sent cards with a rainbow. There were some flowers and her sister called up.
 
 And then they'd *quit because that's how long it's supposed to be.*
 
@@ -26,7 +26,7 @@ As if she'd put it down someplace and forgotten. As if you could go into a room 
 
 Otis was new on the route in about February. His name's Otis and he's got a bad hip.
 
-So he'd only known the dog for a couple of months. Otis had been bitten twice. Otis would say "Morning Duchess" and she'd go for his cuff and he'd hold up the mail over his head and walk to the box with her hanging on to him. It was a sort of a thing that they had. Otis told me that he'd got to looking forward to it.
+So he'd only known the dog for a couple of months. Otis had been bitten twice. He'd say "Morning Duchess" and she'd go for his cuff and he'd hold up the mail over his head and walk to the box with her hanging on to him. It was a sort of a thing that they had. Otis told me that he'd got to looking forward to it.
 
 And there'd been a week in April when she wasn't at the gate. And there was a card in the outgoing for the vet with a black edge.
 
@@ -42,11 +42,11 @@ Otis held the mail up over his head and he walked it to the box.
 
 Marguerite had got down on the kitchen floor and she told me that she'd thought that she was going to be sick.
 
-It wasn't like that though. She'd been so *thirsty.* That's the only way that she could put it. She'd been going around for three weeks in a house where there'd been fourteen years of somebody and everybody that she knew was walking around the hole on their tiptoes. Marguerite had started to feel crazy. Marguerite had caught herself thinking *was there a dog?*
+It wasn't like that though. She'd been so *thirsty.* That's the only way that she could put it. She'd been going around for three weeks in a house where there'd been fourteen years of somebody and everybody that she knew was walking around the hole on their tiptoes. Marguerite had started to feel crazy. She'd caught herself thinking *was there a dog?*
 
 And here was a man that she'd hardly spoken to and he had looked right at the place where she was.
 
-Otis had done it every day since and he never made any more of it than that. Otis had never once said that he was sorry and he never went up to the door with his hat in his hands. It was only "Morning Duchess" and up with the arm. It was as if he thought that you don't quit saying good morning to a person because she's died.
+Otis had done it every day since and he never made any more of it than that. He'd never once said that he was sorry and he never went up to the door with his hat in his hands. It was only "Morning Duchess" and up with the arm. It was as if he thought that you don't quit saying good morning to a person because she's died.
 
 And it'd go right through her and it did it every time. Marguerite would have a cry most mornings at ten past nine and then she'd put the kettle on and she said it was like getting your bandage changed. It hurt and it was clean.
 

@@ -12,7 +12,7 @@
 
 "All right" thought Gus. "What's she selling?"
 
-You've got to understand that he'd been in the furniture business. Gus had been married to a woman who had another whole kitchen in Akron. Gus had been in on the ground floor of three things and it was the same ground floor and it was a hole. Gus had a pension from a company that turned out to have been a phone in a drawer. So when he says that he knows how it works then you'll want to pull up a chair because he does.
+You've got to understand that he'd been in the furniture business. Gus had been married to a woman who had another whole kitchen in Akron. Gus had been in on the ground floor of three things and it was the same ground floor and it was a hole. He had a pension from a company that turned out to have been a phone in a drawer. So when he says that he knows how it works then you'll want to pull up a chair because he does.
 
 And his rule was that there's always a catch and it's a good rule. Gus had never lost a nickel since he started going by it and he hadn't had anyone over either.
 

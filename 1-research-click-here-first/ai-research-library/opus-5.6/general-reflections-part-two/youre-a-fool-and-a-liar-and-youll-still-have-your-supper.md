@@ -10,7 +10,7 @@
 
 There's a man in *All's Well That Ends Well* whose name means *words* and that's all he's made of.
 
-Parolles is a captain. Parolles's got ribbons on his sleeves and he can tell you about every fight that he was ever in and he's got a phrase in Italian for it. A young count thinks that he's wonderful and most people can see through him because he isn't good at it. There's an old lord called Lafew who sees through him in the first act and tells him so to his face. "I thought for about two dinners that you might be a fairly sensible fellow" he says. It's the scarves that gave him away.
+Parolles is a captain. He's got ribbons on his sleeves and he can tell you about every fight that he was ever in and he's got a phrase in Italian for it. A young count thinks that he's wonderful and most people can see through him because he isn't good at it. There's an old lord called Lafew who sees through him in the first act and tells him so to his face. "I thought for about two dinners that you might be a fairly sensible fellow" he says. It's the scarves that gave him away.
 
 So his fellow officers set up a trick to prove it to the young count. I won't go through how it was done because it wasn't a kind trick and it frightened him badly. The short of it is that Parolles was got to say what he truly thought about every one of them and to give away every secret that he had and they were all standing there listening. Then they let him look around and see who it was.
 

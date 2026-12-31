@@ -36,7 +36,7 @@ Maureen will let it be the flights because that'll do.
 
 Because what would you say? You can see it from where they are. There's a house and it's got a wreath on it and there's a mother in there and she makes that thing with the marshmallows. There'd be twelve of them around the table and there's a chair. They'd call her up and cry because they'd want her! "Your room's just like you left it" her mother says. "I don't know what I ever did to you."
 
-Maureen had gone in and that's what they don't see. Maureen had gone in about nine times and she'd got it all set in her mind that it'd be different and she'd be so happy to see that wreath. And there'd be a noise. It was a kind of a scrape and it'd be about the second day. It would be the way that he set down his fork. And she would be thirty-six and then she'd be eleven and it'd take her until about March to get the water out.
+Maureen had gone in and that's what they don't see. She'd gone in about nine times and she'd got it all set in her mind that it'd be different and she'd be so happy to see that wreath. And there'd be a noise. It was a kind of a scrape and it'd be about the second day. It would be the way that he set down his fork. And she would be thirty-six and then she'd be eleven and it'd take her until about March to get the water out.
 
 It wasn't that there was nothing good in there. If it was all rocks then who'd have any trouble? It was the *blankets.*
 
@@ -66,7 +66,7 @@ It was the twenty-fourth and there were only the two of them in the building. Ma
 
 "You're not going home for it?" he said.
 
-Maureen had got her mouth all ready. *The flights.* Maureen had looked at him. Mr. Dunne's a gray sort of a man with a chin and he'd got hold of that ice tray like it was a rail.
+Maureen had got her mouth all ready. *The flights.* She'd looked at him. Mr. Dunne's a gray sort of a man with a chin and he'd got hold of that ice tray like it was a rail.
 
 "I can't go in there" said Maureen.
 

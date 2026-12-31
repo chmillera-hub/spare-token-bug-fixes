@@ -12,7 +12,7 @@ It's a hundred and seventeen marks. It'd be a hundred and eighteen now.
 
 Raymond did it like you'd do it in a cell. It's four and then a slash. Raymond had borrowed twenty-six thousand dollars to be a respiratory therapist and that's what he is. He'd signed a thing that said that if he worked at a public hospital and if he paid on it every month for ten years then the rest of it'd be let go. So it's a hundred and twenty. So he'd bought a can of white paint.
 
-Raymond's a big calm man and he puts tubes in people. Raymond had paid it when the roof went and he'd paid it when his wife was laid off. One month he'd sold his trumpet.
+Raymond's a big calm man and he puts tubes in people. He'd paid it when the roof went and he'd paid it when his wife was laid off. One month he'd sold his trumpet.
 
 And the letter had said that they'd got him down for four.
 

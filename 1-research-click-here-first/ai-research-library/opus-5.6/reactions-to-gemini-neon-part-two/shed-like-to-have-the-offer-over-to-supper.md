@@ -42,7 +42,7 @@ It was a very good corner lot so they'd sent Bradley.
 
 ## Tuesday:
 
-Bradley was twenty-six and he'd got a fleece vest on with a little tree. Bradley had parked a rental car out in front and he sat in it for a while because he'd never seen one of them up close.
+Bradley was twenty-six and he'd got a fleece vest on with a little tree. He'd parked a rental car out in front and he sat in it for a while because he'd never seen one of them up close.
 
 "You'll be Mr. Willow" said Mrs. Baptiste.
 
@@ -50,7 +50,7 @@ Bradley was twenty-six and he'd got a fleece vest on with a little tree. Bradley
 
 "Mind the step. Emil never did fix it."
 
-Mrs. Baptiste had set the table in the kitchen with the good plates because it was company. Mrs. Baptiste had got him in the chair with his back to the stove because it's the warm one. Bradley had thought that it would take ten minutes. Bradley had a form for her to look at in a folder and he'd put it down by his fork and she moved it over to put the peas there.
+Mrs. Baptiste had set the table in the kitchen with the good plates because it was company. Mrs. Baptiste had got him in the chair with his back to the stove because it's the warm one. Bradley had thought that it would take ten minutes. He had a form for her to look at in a folder and he'd put it down by his fork and she moved it over to put the peas there.
 
 "Do you say grace?" said Mrs. Baptiste.
 

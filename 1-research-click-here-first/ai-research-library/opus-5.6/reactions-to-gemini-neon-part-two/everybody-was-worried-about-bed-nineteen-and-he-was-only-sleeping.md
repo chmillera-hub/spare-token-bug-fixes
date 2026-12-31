@@ -12,7 +12,7 @@
 
 "*LET'S GO LADIES*" is what it was. "*FEET ON THE FLOOR!*"
 
-Marv had learned that in the army and he'd thought that it was funny. Marv would hit the lights and he'd walk down the middle and give every bed a kick on the leg. He'd got to have them all up and stripped and out on the sidewalk by six. It didn't matter if it was sleeting and the library doesn't open until ten. Marv would see them out there through the glass when he was having his roll.
+Marv had learned that in the army and he'd thought that it was funny. He'd hit the lights and he'd walk down the middle and give every bed a kick on the leg. He'd got to have them all up and stripped and out on the sidewalk by six. It didn't matter if it was sleeting and the library doesn't open until ten. Marv would see them out there through the glass when he was having his roll.
 
 Marv had asked about it when he was new. "It teaches them responsibility" the director had told him. It was on a sign. So Marv had figured that there was something to it and the director got in about nine-thirty.
 

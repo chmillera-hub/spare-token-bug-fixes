@@ -40,7 +40,7 @@ They'd dropped it so quietly. Nobody ever stood up and said "The third one's off
 
 I asked around to see if anybody'd noticed. I asked a fellow at the hardware store because he's got a hat with an eagle on it. He's a nice man and he got the first two before I'd even finished asking. And then he stood there with a box of screws and he was looking up at the ceiling. "Guns?" he said. I told him that it was very nearly the other way around.
 
-And he hadn't just said it. The president had said how and it's in there about a page up. The president said that nobody ought to get rich off of a thing like that and that they'd pay for it out of the taxes and that it would go by how much you had. The president had said that he was sure nobody'd mind.
+And he hadn't just said it. The president had said how and it's in there about a page up. The president said that nobody ought to get rich off of a thing like that and that they'd pay for it out of the taxes and that it would go by how much you had. He'd said that he was sure nobody'd mind.
 
 Some people minded because it'd have been their taxes. They've been minding for about eighty-six years and you wouldn't believe what they've spent on minding.
 
@@ -74,7 +74,7 @@ My nephew had thought about it. "Like in school?" he said. "You can say stuff. A
 
 I'd put up my hand. I showed him the other two fingers and I told him what they were. I told him how you're supposed to get to eat and nobody's supposed to be let to scare you.
 
-My nephew looked at my hand for a good long while and he'd got the truck stopped. My nephew's a boy who gets his lunch on a card and it's a different color from the other kids' card. They'd changed that and then they changed it back.
+My nephew looked at my hand for a good long while and he'd got the truck stopped. He's a boy who gets his lunch on a card and it's a different color from the other kids' card. They'd changed that and then they changed it back.
 
 "Everybody?" he said.
 

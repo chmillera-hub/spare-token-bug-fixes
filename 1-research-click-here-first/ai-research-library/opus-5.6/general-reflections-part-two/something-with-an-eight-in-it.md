@@ -42,7 +42,7 @@ Phil had got an eight and he put that in his pocket.
 
 Phil tells about it like you'd tell somebody about the weather.
 
-Phil had blown the fire with his mouth and it had spoiled his looks and the tinker drank. Phil had swallowed a good deal of smoke and he got singed at the gasworks and he'd put in a dozen years in a forge where the men liked their fun. And he'd been blown out of the window of a place that made fireworks. "I'm ugly enough to be made a show of" says Phil. Phil's not sorry for himself and he'd like some more coffee.
+Phil had blown the fire with his mouth and it had spoiled his looks and the tinker drank. He'd swallowed a good deal of smoke and he got singed at the gasworks and he'd put in a dozen years in a forge where the men liked their fun. And he'd been blown out of the window of a place that made fireworks. "I'm ugly enough to be made a show of" says Phil. He's not sorry for himself and he'd like some more coffee.
 
 And I thought "Well who was it that owned the fireworks place?"
 

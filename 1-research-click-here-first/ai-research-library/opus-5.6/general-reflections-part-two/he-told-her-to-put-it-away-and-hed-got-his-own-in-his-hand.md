@@ -12,7 +12,7 @@
 
 There's a word for him and he's already used it on himself.
 
-The word's *hypocrite.* His name's Dennis. He'd felt it go in like a tack. Dennis had turned the thing over on its face on the arm of the sofa as if that would do any good and he'd said "I'm *working*" and he'd been looking at a man falling off a jet ski. His daughter's nine. His daughter had put hers on the table in a very well behaved sort of a way and that was the worst of it.
+The word's *hypocrite.* His name's Dennis. He'd felt it go in like a tack. Dennis had turned the thing over on its face on the arm of the sofa as if that would do any good and he'd said "I'm *working*" and he'd been looking at a man falling off a jet ski. His daughter's nine. She'd put hers on the table in a very well behaved sort of a way and that was the worst of it.
 
 Dennis had lain awake and he was going to be one of those fathers and he'd had one. There'd been a man in a chair with a cigarette in his mouth who'd told him that he'd better never be caught with one.
 

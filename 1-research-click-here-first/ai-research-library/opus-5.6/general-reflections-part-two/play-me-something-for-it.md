@@ -16,7 +16,7 @@ But in the book there's this in between. The nurse has found her and they all th
 
 "Well I guess the pipes can go back in the bag" says one.
 
-And then it's Peter. Peter's nobody and he's the one who carries the nurse's fan. Peter's been in the play for some jokes and that's all. 
+And then it's Peter. He's nobody and he's the one who carries the nurse's fan. Peter's been in the play for some jokes and that's all. 
 
 "Oh musicians" says Peter. "Play 'Heart's Ease.' If you want me to go on living then play 'Heart's Ease.'"
 
@@ -30,7 +30,7 @@ And they tell him no. "It's not the time to play" says the fiddler.
 
 ## Nobody had asked him:
 
-You think about where he's been and he's worked in that house since he was a boy. She'd have been a baby in it. Peter would have seen her in her nightgown going down for a drink of water. She'd probably asked him for things. Peter had got up that morning at three to help with the pies and he was happy and he was happy because it was a *wedding.*
+You think about where he's been and he's worked in that house since he was a boy. She'd have been a baby in it. Peter would have seen her in her nightgown going down for a drink of water. She'd probably asked him for things. He'd got up that morning at three to help with the pies and he was happy and he was happy because it was a *wedding.*
 
 And now she's up there and the only ones who can go are the ones who are allowed.
 

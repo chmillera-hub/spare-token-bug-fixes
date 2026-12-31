@@ -24,7 +24,7 @@ And Ike had opened his mouth to say *Can't complain.* You could see it get to th
 
 "I'm scared all the time" said Ike.
 
-Four people were in line. You know what you'd say. You'd say "Oh what've *you* got to be scared of?" You'd say that everybody is. You might tell him to have a beer. Lem had all of those lined up like cans on a shelf and he couldn't use a one of them without it'd cost him two dollars. Lem had stood there with the hinge. You feel terrible because you've got nothing to say and you've got to go on standing there.
+Four people were in line. You know what you'd say. You'd say "Oh what've *you* got to be scared of?" You'd say that everybody is. You might tell him to have a beer. Lem had all of those lined up like cans on a shelf and he couldn't use a one of them without it'd cost him two dollars. He'd stood there with the hinge. You feel terrible because you've got nothing to say and you've got to go on standing there.
 
 "You're right" said Lem finally. He had to say it. It was the law.
 
@@ -72,7 +72,7 @@ It's Friday that's rough. You wake up and it's all back the way that it was.
 
 "I had an awful night" you'll say. "Oh you'll be all right" somebody says and you feel that go in. You'd never noticed it before. You didn't know that you'd been getting hit with those all your life. They're little and they're so little that they're about like gnats. And you've had one whole day with the screen shut.
 
-That grandmother had died in November. She went on a Wednesday and they were all there because she'd asked for them. That old lady had been going in and out. "I'm not ready" she'd said and she was very clear about it. Her son had hold of her hand. Her son was about to tell her that it was going to be fine. He'd got it right on his tongue and it's a loving thing to say.
+That grandmother had died in November. She went on a Wednesday and they were all there because she'd asked for them. That old lady had been going in and out. "I'm not ready" she'd said and she was very clear about it. Her son had hold of her hand. He was about to tell her that it was going to be fine. He'd got it right on his tongue and it's a loving thing to say.
 
 He'd looked over at the clock. It was four minutes to.
 

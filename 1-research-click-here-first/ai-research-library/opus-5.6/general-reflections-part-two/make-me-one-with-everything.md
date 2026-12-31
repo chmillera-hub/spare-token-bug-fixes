@@ -38,7 +38,7 @@ It was in the good hotel and there was a banner. *THE ONENESS SUMMIT* it said an
 
 And there was a fellow named Lou who's got that corner too.
 
-Lou had been there about as long as the cart and he sits on a milk crate by the mailbox. Lou's got a beard and a dog and he doesn't ask you for anything and he'd be sitting there looking at those buns go by. You'd have to step around the dog. So there'd be eleven people one after another who'd just been told that there wasn't any separation and I'd like for you to see how each one of them went around him. It was beautifully done. They'd sort of lift. There was a lady who was in the middle of saying "it's all just waves in the one ocean" and she got her skirt out of the way without so much as dropping a syllable.
+Lou had been there about as long as the cart and he sits on a milk crate by the mailbox. He's got a beard and a dog and he doesn't ask you for anything and he'd be sitting there looking at those buns go by. You'd have to step around the dog. So there'd be eleven people one after another who'd just been told that there wasn't any separation and I'd like for you to see how each one of them went around him. It was beautifully done. They'd sort of lift. There was a lady who was in the middle of saying "it's all just waves in the one ocean" and she got her skirt out of the way without so much as dropping a syllable.
 
 I'm not going to be mean about her because I've done it. I've had tears in my eyes over a sunset and gone home by the other street.
 
@@ -48,7 +48,7 @@ It's only that it's such an awfully good idea and they had it up there on the ni
 
 It was the second day and there was a lull. Ajay had a minute because they'd all gone in.
 
-Lou had got up. It was odd because Lou never got up and he'd walked over there with his hand on the dog and he stood in front of that cart. Lou was looking at the little sign with the prices and he'd got his mouth sort of working.
+Lou had got up. It was odd because Lou never got up and he'd walked over there with his hand on the dog and he stood in front of that cart. He was looking at the little sign with the prices and he'd got his mouth sort of working.
 
 "I heard it so many times yesterday" said Lou. "I've been thinking about it." He'd got a voice like a drain. "Make me one with *nothing.*"
 
@@ -60,7 +60,7 @@ Ajay looked at him and he'd seen that man every day for sixteen years. He'd slip
 
 Ajay got the oddest feeling and it was only for about a second. It was as if he'd been going by a store window and he had thought *who's that old man?* and it had stopped when he did.
 
-"Who are you mad at?" said Ajay. Ajay had no idea why he'd said it.
+"Who are you mad at?" said Ajay. He had no idea why he'd said it.
 
 "Nobody" said Lou. "I'm just hungry."
 

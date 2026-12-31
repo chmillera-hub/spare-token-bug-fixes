@@ -1,6 +1,6 @@
 # He'd only got the one shoe
 
-**Emotional energy:** *There's a woman at a restaurant table by the window. She's been there for forty minutes. Wilhelmina's got it all worked out.*
+**Emotional energy:** *There's a woman at a restaurant table by the window. She's been there for forty minutes. She's got it all worked out.*
 
 *She's on the third draft.*
 
@@ -62,7 +62,7 @@ He'd lost it because of a woman in the creek behind the bus depot. It's not deep
 
 Benny had got his phone out and it ran water.
 
-Wilhelmina had her napkin in her lap. Wilhelmina had had it folded into a sort of a swan. She had been going to say *You don't care about my time* and it was sitting right there on her tongue yet like a cough drop. She'd had to swallow it and she told me that it'd gone down sideways.
+Wilhelmina had her napkin in her lap. She'd had it folded into a sort of a swan. She had been going to say *You don't care about my time* and it was sitting right there on her tongue yet like a cough drop. She'd had to swallow it and she told me that it'd gone down sideways.
 
 "What was in the bag?" she said.
 

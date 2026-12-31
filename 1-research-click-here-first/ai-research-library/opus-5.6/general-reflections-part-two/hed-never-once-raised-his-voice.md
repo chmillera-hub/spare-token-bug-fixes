@@ -32,7 +32,7 @@ Osmond had made a little face at something that she had said. It was the first y
 
 It was all of them. Osmond had wanted her to have a mind so that it'd be *his.* Osmond had thought of it as a nice little garden that would go with the house. Osmond would rake it and he'd pick some flowers. And there she was in it with her own rake.
 
-So he hates her. Isabel had never let herself get as far as the word. Isabel's sitting there with her hands in her lap and the fire falls in on itself and she looks right at it. He *hates* her and it's not for anything that she did. It's for being somebody in there.
+So he hates her. Isabel had never let herself get as far as the word. She's sitting there with her hands in her lap and the fire falls in on itself and she looks right at it. He *hates* her and it's not for anything that she did. It's for being somebody in there.
 
 ## How you'd know:
 
@@ -56,7 +56,7 @@ It was the money and it was what her cousin had given her so that she'd be free.
 
 I don't say that he did wrong to give it to her. He'd have done anything for her. But it wasn't wind that she'd needed. It was somebody to say "Look at his eyes when you've got the floor."
 
-And there *were* some who had said it. Her cousin did. He'd got up his nerve and he'd told her in a garden that she was going to be put in a cage. Isabel had been so angry and she'd gone very straight up and down. Isabel had told him that she'd never be able to talk to him about her trouble if she had any.
+And there *were* some who had said it. Her cousin did. He'd got up his nerve and he'd told her in a garden that she was going to be put in a cage. Isabel had been so angry and she'd gone very straight up and down. She'd told him that she'd never be able to talk to him about her trouble if she had any.
 
 And she'd kept to it and that's what's so terrible. Isabel's been sitting on it for years because she'd *said* that. Isabel thinks that she made her bed and she thinks that it'd be mean to let him know that he was right when he's so sick.
 

@@ -24,7 +24,7 @@ I'd believed it too until I found out about the jars.
 
 There are four hundred and some of them in the cellar and they're empty and they're clean.
 
-Halyna used to do it. Halyna would have him up on the ladder at six in the morning and she'd be down below with her apron held out and she'd tell him that he was doing it wrong. They'd fill up the bathtub because nothing else was big enough. Then she'd put up two hundred quarts and then she'd get out the wagon and go up and down the block with it. Halyna did that for thirty years. She'd put a jar on every single porch and if it was a house with a baby in it then it got two. There was a man who used to say that you could tell it was September because you'd trip on it.
+Halyna used to do it. She'd have him up on the ladder at six in the morning and she'd be down below with her apron held out and she'd tell him that he was doing it wrong. They'd fill up the bathtub because nothing else was big enough. Then she'd put up two hundred quarts and then she'd get out the wagon and go up and down the block with it. Halyna did that for thirty years. She'd put a jar on every single porch and if it was a house with a baby in it then it got two. There was a man who used to say that you could tell it was September because you'd trip on it.
 
 She died in a February and that August the tree did just what it always did. Mr. Zelenko had stood out there and looked up at it. It hadn't heard.
 

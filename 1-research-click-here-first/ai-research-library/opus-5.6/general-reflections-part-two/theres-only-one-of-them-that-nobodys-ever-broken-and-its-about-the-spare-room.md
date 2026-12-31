@@ -64,7 +64,7 @@ I love it. There's one rule that's never been broken and when it did get broken 
 
 Renee had gone on with it after supper and she'd got the pencil behind her ear.
 
-Renee said that it had made her want to have a try at it herself and she'd turned to the back where there's a blank page. Renee had her brother there and he was up by then. She'd called in the girl from upstairs who'd only wanted to borrow an egg and there was the man who does the gutters and she told them that they'd each get one. "It can't be about what you think's right" she said. "It's got to be something that you could *smell.*"
+Renee said that it had made her want to have a try at it herself and she'd turned to the back where there's a blank page. She had her brother there and he was up by then. She'd called in the girl from upstairs who'd only wanted to borrow an egg and there was the man who does the gutters and she told them that they'd each get one. "It can't be about what you think's right" she said. "It's got to be something that you could *smell.*"
 
 It was quiet. The gutter man had his cap in his lap.
 

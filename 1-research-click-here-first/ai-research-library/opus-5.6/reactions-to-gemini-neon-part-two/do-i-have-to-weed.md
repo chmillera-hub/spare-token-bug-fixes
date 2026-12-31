@@ -68,7 +68,7 @@ It was a Thursday. I'd walked over from the other place and I'd got a man with m
 
 "I haven't got any corn" said Nestor. "I've got some beans."
 
-Mr. Hatch had stopped there at the brick and he'd got his hat in his hands. Mr. Hatch was looking at all of that green and he was looking at the gate and he'd got a look on him that I had helped to put there.
+Mr. Hatch had stopped there at the brick and he'd got his hat in his hands. He was looking at all of that green and he was looking at the gate and he'd got a look on him that I had helped to put there.
 
 "Do I..." said Mr. Hatch. "What do I have to..."
 

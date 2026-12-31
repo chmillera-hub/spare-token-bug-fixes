@@ -16,7 +16,7 @@ Yolanda means after they've all gone up and there's a sound that the house makes
 
 Yolanda's got toast and she doesn't even want it. It's only that nobody else is going to have half of it.
 
-She knows that she's got to be up at ten to six and she's a grown woman with a calendar. Yolanda's told herself on every one of the last nine hundred nights that she'd go up at eleven and she's had it explained to her by a magazine that she's got *poor sleep hygiene.* Yolanda had laughed at that until she had to hold on to the sink because it made it sound as though she hadn't washed.
+She knows that she's got to be up at ten to six and she's a grown woman with a calendar. Yolanda's told herself on every one of the last nine hundred nights that she'd go up at eleven and she's had it explained to her by a magazine that she's got *poor sleep hygiene.* She'd laughed at that until she had to hold on to the sink because it made it sound as though she hadn't washed.
 
 ## Who she's taking it from:
 
@@ -46,7 +46,7 @@ There used to be a bit in the middle for it. My grandparents had one. My grandpa
 
 You'll notice that nobody in that house had taken it. I'd want to be fair to them. If you'd asked her husband when it was that Yolanda sat down then he'd have opened his mouth to tell you and he'd have stood there with it open. He'd never seen her tired because he'd always gone up first.
 
-Her sister thought that she'd fix it for her. Her sister had given her a lavender thing for the pillow.
+Her sister thought that she'd fix it for her. She'd given her a lavender thing for the pillow.
 
 But it was the boy who did it and he's eleven and he'd only gone down for some water.
 

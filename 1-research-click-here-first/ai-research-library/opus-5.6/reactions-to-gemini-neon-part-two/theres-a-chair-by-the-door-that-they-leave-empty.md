@@ -44,7 +44,7 @@ The shoe looked at that chair for most of an hour and you could feel it. The fel
 
 Something creaked along about half past seven.
 
-The boy was in it and he was maybe thirteen. The boy had got his coat on and his hands in his pockets and his hood up and he was sitting on about two inches of it. He was looking at the floor.
+The boy was in it and he was maybe thirteen. He'd got his coat on and his hands in his pockets and his hood up and he was sitting on about two inches of it. He was looking at the floor.
 
 "Pass me the pliers" said Hattie to somebody and that was all that anybody said.
 

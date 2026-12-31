@@ -12,7 +12,7 @@
 
 It goes yellow after four minutes.
 
-Her name's Joanne and she does claims for people's teeth. The company had sent everybody home a few years back and she'd been so glad because it'd meant that she could have her mother with her. Joanne's good at it. Joanne would do about sixty in a day and she'd find the ones where some child was going to be turned down over a box that somebody'd ticked wrong and she'd *think* about it. Joanne would sit there with her chin on her hand. Then she'd call them up.
+Her name's Joanne and she does claims for people's teeth. The company had sent everybody home a few years back and she'd been so glad because it'd meant that she could have her mother with her. Joanne's good at it. She'd do about sixty in a day and she'd find the ones where some child was going to be turned down over a box that somebody'd ticked wrong and she'd *think* about it. She'd sit there with her chin on her hand. Then she'd call them up.
 
 And they'd put a thing on it and they'd sent an email about how excited they were. The program counts the keys and it counts how far the mouse has gone and it's got it in feet. It takes a picture of what you're looking at every ten minutes and once in a while it takes one of *you.* There's a number at the end of the week and there's a list with everybody on it from the top to the bottom.
 

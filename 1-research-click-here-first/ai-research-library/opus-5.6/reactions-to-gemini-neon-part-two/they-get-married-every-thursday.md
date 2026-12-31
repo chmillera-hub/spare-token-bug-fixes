@@ -26,7 +26,7 @@ So that's the crime. Nobody minds that the man's hungry and nobody minds that he
 
 ## The ducks:
 
-Opaline had got a cousin named Bea who does things to the letter. Bea had got the ordinance out of the library and she'd read it in the tub.
+Opaline had got a cousin named Bea who does things to the letter. She'd got the ordinance out of the library and she'd read it in the tub.
 
 "You can feed ducks" said Bea.
 
@@ -42,7 +42,7 @@ It was down at the bottom and it was in the small print because somebody on that
 
 They'd drawn for it. The straws went to a man named Curtis and a lady named Fay and they'd never said more than hello.
 
-Bea had a certificate from the back of a magazine so she could do it. Bea had got on a choir robe. Nobody signed a paper. Bea had been very careful about that because she wouldn't have anybody stuck with somebody. It's a wedding if you've got a wedding because the law never says what's in one. The law doesn't say that you've got to stay that way.
+Bea had a certificate from the back of a magazine so she could do it. She'd got on a choir robe. Nobody signed a paper. Bea had been very careful about that because she wouldn't have anybody stuck with somebody. It's a wedding if you've got a wedding because the law never says what's in one. The law doesn't say that you've got to stay that way.
 
 Somebody'd stuck some plastic lilies in a coffee can and there was a boy who could play four notes on a harmonica.
 
@@ -52,7 +52,7 @@ And there was that same policeman with his pad.
 
 "Bride or groom?" said Bea.
 
-The policeman had looked at her and he'd looked at the fifty people standing there in two rows with their hats off. Fay had got a doily on her head. Fay was holding on to a bunch of dandelions and she'd got her chin up.
+The policeman had looked at her and he'd looked at the fifty people standing there in two rows with their hats off. Fay had got a doily on her head. She was holding on to a bunch of dandelions and she'd got her chin up.
 
 The policeman's twenty-three and you could see him going through it in his mind. You could see him get down to the bottom of the page.
 

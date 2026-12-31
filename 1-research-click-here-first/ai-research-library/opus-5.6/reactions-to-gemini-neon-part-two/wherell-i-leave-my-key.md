@@ -46,9 +46,9 @@ I live across from it so I see them.
 
 There's him in the slippers and he's Mr. Bello and he's a bit confused and he'll stand there with his dollar until I go and get him. There's a woman who gets off the late bus and she used to wait in there by the ice cream if there was somebody in back of her that she didn't like. She walks right by it now with her keys out because there isn't anyplace to duck in.
 
-There's Junior. Junior's twenty now and I don't know what he owes and he'd stopped in front of it once with a suitcase. Junior had looked in through a rip in the paper for a good long time. Junior had got a letter that said that he'd got a job on a boat and there wasn't anyone to show it to.
+There's Junior. He's twenty now and I don't know what he owes and he'd stopped in front of it once with a suitcase. Junior had looked in through a rip in the paper for a good long time. He'd got a letter that said that he'd got a job on a boat and there wasn't anyone to show it to.
 
-And there was a little girl in the fall. It was about four o'clock and it was turning cold. The little girl had got a bag on her back and she'd got her hand flat on the glass and she'd tried the door. The little girl was knocking on it.
+And there was a little girl in the fall. It was about four o'clock and it was turning cold. The little girl had got a bag on her back and she'd got her hand flat on the glass and she'd tried the door. She was knocking on it.
 
 I'd gone over and I'd got down on my heels.
 

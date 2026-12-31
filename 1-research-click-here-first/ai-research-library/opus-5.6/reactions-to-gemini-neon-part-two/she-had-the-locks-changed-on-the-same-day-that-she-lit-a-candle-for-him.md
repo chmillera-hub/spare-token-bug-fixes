@@ -12,7 +12,7 @@
 
 It said *locks* and it said *candle* and she'd written them down one under the other like milk and eggs.
 
-Rosalind's brother is named Dean and I'm not going to go through what he did and there was money in it but it wasn't the money. Dean had lied to their mother when she was dying and he'd done it with her hand in his. He'd had a key to the house on Alder Street since he was eleven years old and the last time that he used it Rosalind had walked into her own kitchen and found him sitting there going through the drawer. "What?" he'd said. "It's *me.*"
+Rosalind's brother is named Dean and I'm not going to go through what he did and there was money in it but it wasn't the money. He'd lied to their mother when she was dying and he'd done it with her hand in his. He'd had a key to the house on Alder Street since he was eleven years old and the last time that he used it Rosalind had walked into her own kitchen and found him sitting there going through the drawer. "What?" he'd said. "It's *me.*"
 
 He says that a lot and it's his best one. It's worked on everybody for forty-six years because he's got a face like a choirboy that's been up all night.
 

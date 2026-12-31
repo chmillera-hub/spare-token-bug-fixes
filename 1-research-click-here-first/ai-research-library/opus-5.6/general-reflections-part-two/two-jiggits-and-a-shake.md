@@ -28,7 +28,7 @@ So there they are and they've got a baby and hardly any money and it's about two
 
 They don't know *anything.*
 
-It wants its supper so they ask for some bread and milk. Jennings goes first. The baby makes its mouth square and it all runs out at the corners. "*Shake* it Jennings" says Job. He'd seen how you get water to go down through a funnel. So he gives it a little joggle. It yells. "Give it to me" says Job. Job had thought that Jennings was only clumsy and he gets about a cup in and then he's wearing it.
+It wants its supper so they ask for some bread and milk. Jennings goes first. The baby makes its mouth square and it all runs out at the corners. "*Shake* it Jennings" says Job. He'd seen how you get water to go down through a funnel. So he gives it a little joggle. It yells. "Give it to me" says Job. He'd thought that Jennings was only clumsy and he gets about a cup in and then he's wearing it.
 
 They get charged for two dinners that they never got to eat because the coach was leaving and they get charged for what's on their coats.
 

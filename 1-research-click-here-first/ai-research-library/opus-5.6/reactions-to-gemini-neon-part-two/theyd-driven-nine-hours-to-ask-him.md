@@ -20,7 +20,7 @@ So Dr. Pell had the paper out. He stood there on the gravel and he cleared his t
 
 "Father" he said "is it possible for a soul to be finally lost?"
 
-The old man was looking at him. The old man had very pale eyes and they were wet the way that old people's are.
+The old man was looking at him. He'd very pale eyes and they were wet the way that old people's are.
 
 "I used to know that one" said Father Anselm.
 

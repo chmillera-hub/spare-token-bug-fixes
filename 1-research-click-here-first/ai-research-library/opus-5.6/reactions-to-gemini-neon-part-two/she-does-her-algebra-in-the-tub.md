@@ -22,11 +22,11 @@ Her office was going all right until the B's had started to be C's and then ther
 
 *Imani is a bright girl but she does not seem to apply herself at home.*
 
-Mr. Haskell had written that and he hadn't meant any harm. Mr. Haskell had got a hundred and sixty kids. He's got a den and he'd have been sitting in it when he wrote that with his feet up on something and the door pulled to and a lamp that he likes. He'd be thinking about how he'd used to do his own at a desk with a blotter while his mother went *shh* to the dog.
+Mr. Haskell had written that and he hadn't meant any harm. He'd got a hundred and sixty kids. He's got a den and he'd have been sitting in it when he wrote that with his feet up on something and the door pulled to and a lamp that he likes. He'd be thinking about how he'd used to do his own at a desk with a blotter while his mother went *shh* to the dog.
 
 And it's such a funny word. You'd *apply* yourself like you'd apply a coat of paint. What'd you put it on? She couldn't because she hadn't got a flat place.
 
-Imani's mother had read it standing up and she'd got a comb in her mouth. Imani's mother had read it twice and she'd looked around at that kitchen. I was there because I was the cousin. She'd looked at the table with the grease and the clips all over it and at the horses going by underneath. Her whole face had gone and she'd put the note in her apron.
+Imani's mother had read it standing up and she'd got a comb in her mouth. She's mother had read it twice and she'd looked around at that kitchen. I was there because I was the cousin. She'd looked at the table with the grease and the clips all over it and at the horses going by underneath. Her whole face had gone and she'd put the note in her apron.
 
 "I'll do better" said Imani.
 
@@ -70,7 +70,7 @@ Nobody'd woken her up. When she did there was a cracker by her elbow on a napkin
 
 ## Nine o'clock:
 
-"I didn't do it all" said Imani. Imani was putting on her coat. She'd thought that they might not let her back.
+"I didn't do it all" said Imani. She was putting on her coat. She'd thought that they might not let her back.
 
 "No?" said Mrs. Quon. She'd got to the end of a row. "What did you do?"
 
@@ -84,7 +84,7 @@ It's a mile home. Imani had got in at about half past and the horses were asleep
 
 She'd got a book. It was a library book. It'd got a lighthouse on it and she'd been in there since eight.
 
-Imani had sat down on the edge. Imani had got her chin on her knees.
+Imani had sat down on the edge. She'd got her chin on her knees.
 
 "There's a table" she said. "They've got a lamp. She doesn't ask you anything." She was picking at the caulk where her name was. "It's not only for kids. I looked."
 

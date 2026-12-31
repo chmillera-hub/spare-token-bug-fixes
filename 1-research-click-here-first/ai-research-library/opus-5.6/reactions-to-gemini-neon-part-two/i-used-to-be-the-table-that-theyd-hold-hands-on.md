@@ -68,7 +68,7 @@ Terrence's mother had put her hands up on it and she'd have had both of them fla
 
 There was somebody in here last night for paper cups.
 
-The one who'd got in was Pruitt. Pruitt's gotten heavy and he'd got the one box under his arm and he'd gone to turn the bulb off and he saw me. He stood there and he had a look over his shoulder and then he set the cups down on the floor and he took that chair off me.
+The one who'd got in was Pruitt. He's gotten heavy and he'd got the one box under his arm and he'd gone to turn the bulb off and he saw me. He stood there and he had a look over his shoulder and then he set the cups down on the floor and he took that chair off me.
 
 Pruitt turned me the right way up. It wasn't easy for him because he's got a back and he wiped my top with his sleeve and the tape's still there and it's gone brown.
 

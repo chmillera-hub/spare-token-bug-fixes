@@ -6,7 +6,7 @@
 
 *The box goes* blat. *It turns red so that everybody down to the second table can see it.*
 
-*The woman at the register doesn't look up. Mrs. Delacroix's got her finger on the keys already.*
+*The woman at the register doesn't look up. She's got her finger on the keys already.*
 
 ## Mrs. Delacroix:
 

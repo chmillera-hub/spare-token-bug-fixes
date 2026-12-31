@@ -18,7 +18,7 @@ There are shop windows. Renata had got good at those. If you look at the shoes a
 
 After that she'd looked at the ground.
 
-So she'd still got the other one in her head. It was from Danny's graduation and she'd had her hair done. Renata was forty-nine. When she'd think *I* that's who it was. Renata would be lying on a cot with somebody coughing and she'd have that blue dress on in there.
+So she'd still got the other one in her head. It was from Danny's graduation and she'd had her hair done. Renata was forty-nine. When she'd think *I* that's who it was. She'd be lying on a cot with somebody coughing and she'd have that blue dress on in there.
 
 ## The new place:
 

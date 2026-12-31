@@ -14,11 +14,11 @@ Her grandmother's called Alma and there isn't a kinder woman in the parish. I'd 
 
 Alma had taken in everybody. If your house burned down then you were on Alma's couch. She'd sat up with half of that street while they died. And she believed with the whole of her heart that God had got a fire that never went out and that most of the people whom she'd ever met were going to be put in it. Alma had been told it when she was four and she'd told her own children at bath time and she said it as you'd tell a child about a road.
 
-And the girl had lain awake. She's called June and she's thirty-one and she can still do you the whole of it. June had been seven and she'd hated her brother for a minute and she'd felt the bed get warm and she used to put her hand down the side to see. She'd grown up and moved off and read a good deal and she'd had to pay a woman ninety dollars an hour to help her get the smell of smoke out of her hair.
+And the girl had lain awake. She's called June and she's thirty-one and she can still do you the whole of it. She'd been seven and she'd hated her brother for a minute and she'd felt the bed get warm and she used to put her hand down the side to see. She'd grown up and moved off and read a good deal and she'd had to pay a woman ninety dollars an hour to help her get the smell of smoke out of her hair.
 
-So now there's a little one. June's got a boy of three. And she'd walked in from the car and he was on Alma's knee and she'd got her mouth down close to his ear. Alma was being so *gentle.* "And it never ever stops" she was saying.
+So now there's a little one. June's got a boy of three. And she'd walked in from the car and he was on Alma's knee and she'd got her mouth down close to his ear. She was being so *gentle.* "And it never ever stops" she was saying.
 
-June took him off her. June had carried him out to his dad in the yard and she'd walked back in and shut the door.
+June took him off her. She'd carried him out to his dad in the yard and she'd walked back in and shut the door.
 
 ## The two things that she could do:
 
@@ -30,7 +30,7 @@ And there's the other one. She'd got it ready and she'd had it ready since about
 
 She'd got her mouth open.
 
-And Alma had got up. Alma had seen that there was something wrong and so she'd done what she always did if there was something wrong and she'd put some bread in.
+And Alma had got up. She'd seen that there was something wrong and so she'd done what she always did if there was something wrong and she'd put some bread in.
 
 "You look peaky" she said. "Have you *eaten?*"
 
@@ -42,7 +42,7 @@ June said it quite loudly because she'd have cried otherwise. "There's no hell. 
 
 June had never said a thing like that to her in her life. It didn't go in with any butter on it. She hadn't said "I feel" and she hadn't said "I know that you didn't mean to." It was as plain as a plate.
 
-And Alma sat down. Alma had gone gray and she looked about a hundred and she'd got both hands on the table as if it might go up.
+And Alma sat down. She'd gone gray and she looked about a hundred and she'd got both hands on the table as if it might go up.
 
 There was the clock and there was the toaster ticking.
 

@@ -14,23 +14,23 @@ There was the one about the horse and there was the other one and it had a nun i
 
 Uncle Walt had told them both every year that anybody could remember because that's what he did and he'd fix your sink and he'd tell you about the horse. The kids used to do it along with him in the kitchen with their mouths. They had got his finger and they had got the way that he'd stop right before the end and look at everybody. "And the horse says" they'd go and fall all over each other.
 
-Uncle Walt knew about that and he wasn't deaf. Uncle Walt would be eighty-seven in the spring.
+Uncle Walt knew about that and he wasn't deaf. He'd be eighty-seven in the spring.
 
 There's one in every family and you've got them filed and there's the aunt who's cold and there's the one who drinks. You've had it settled since you were six and it saves a lot of time. He's *Uncle Walt.* He's a sweater. You'd no more ask him a question than you would ask the piano.
 
 ## Somebody asked:
 
-It was Nell. Nell had only married in that summer so she hadn't been told.
+It was Nell. She'd only married in that summer so she hadn't been told.
 
 Nell had been put down at the card table next to him because she was new. And he'd done the horse and he did all of it with the stop. And there was that little groan that goes around and somebody'd said "Good one Walt" and asked for the salt.
 
-Nell laughed and it'd got her. Nell had got her napkin up to her face.
+Nell laughed and it'd got her. She'd got her napkin up to her face.
 
 "That's *awful*" said Nell. "Where'd you ever get that?"
 
 His finger was still up.
 
-You've got to understand that he had told that joke about nine hundred times. Uncle Walt had told it to two presidents of the Elks. And he'd never been asked that. Uncle Walt had put his hand down on the cloth very slowly and he looked at it as if it'd been somebody else's.
+You've got to understand that he had told that joke about nine hundred times. Uncle Walt had told it to two presidents of the Elks. And he'd never been asked that. He'd put his hand down on the cloth very slowly and he looked at it as if it'd been somebody else's.
 
 "I got it off of Ruthie" said Uncle Walt.
 
@@ -42,7 +42,7 @@ I was at the other end and I'd got a bowl in my hand. I had known that man for m
 
 It was in 1959 and it was on a bus.
 
-Uncle Walt had been let go out of the Navy in Norfolk and he'd got a paper sack and nobody to see and he was twenty-two. Uncle Walt had been on a boat where some of them hadn't got back and he'd not said one word to anybody in about three weeks because he couldn't find where they were kept. Uncle Walt was looking out of the window so that nobody'd start. And there was this girl who sat down next to him somewhere around Roanoke with a hatbox.
+Uncle Walt had been let go out of the Navy in Norfolk and he'd got a paper sack and nobody to see and he was twenty-two. Uncle Walt had been on a boat where some of them hadn't got back and he'd not said one word to anybody in about three weeks because he couldn't find where they were kept. He was looking out of the window so that nobody'd start. And there was this girl who sat down next to him somewhere around Roanoke with a hatbox.
 
 Ruthie had looked at him for a while. "So a horse walks into a bank" she said.
 
@@ -54,7 +54,7 @@ Ruthie had looked at him for a while. "So a horse walks into a bank" she said.
 
 Uncle Walt was turning his fork over.
 
-They'd had nine days. Ruthie was on her way to nurse her sister in Memphis and he'd got off there too. They'd gone to see a river and they'd shared a sandwich. Ruthie had only known the two of them herself and she'd told him that you don't need any more than that. You need one for when they can't talk and you need the other one for the day after.
+They'd had nine days. Ruthie was on her way to nurse her sister in Memphis and he'd got off there too. They'd gone to see a river and they'd shared a sandwich. She'd only known the two of them herself and she'd told him that you don't need any more than that. You need one for when they can't talk and you need the other one for the day after.
 
 "And then what?" said Nell.
 

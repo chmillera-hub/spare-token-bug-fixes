@@ -18,7 +18,7 @@ It hit her at about the knees and she went down and some of it went by her and o
 
 Carol was standing there with the ice.
 
-Carol was sick about it because they'd known each other for six years and they ate lunch at the same table every day. Carol had been trying to have her over since about the first week and she'd always say "As soon as I get the place put together." First she'd said it about the backsplash. Then it was the floor. Carol had really truly meant to. And this was the night. She'd taken off half a day for it and she'd lit a candle that smelled like a hotel.
+Carol was sick about it because they'd known each other for six years and they ate lunch at the same table every day. She'd been trying to have her over since about the first week and she'd always say "As soon as I get the place put together." First she'd said it about the backsplash. Then it was the floor. Carol had really truly meant to. And this was the night. She'd taken off half a day for it and she'd lit a candle that smelled like a hotel.
 
 "Oh God" said Carol. Carol had put down the ice because her hands had quit. She was as white as a sheet. "I'm so sorry. I'm *so* sorry. Don't look at that. Oh please don't look at it."
 
@@ -50,11 +50,11 @@ And Yvonne had gone home every one of those nights too. She was lonesome because
 
 "I'm so sorry" said Carol and that was about the eleventh one.
 
-Yvonne hadn't said a thing. Yvonne had got the bra off of her shoulder and she was looking at the pile and she'd reached over and got something out of it. It was a sock and it had a sandwich in it.
+Yvonne hadn't said a thing. She'd got the bra off of her shoulder and she was looking at the pile and she'd reached over and got something out of it. It was a sock and it had a sandwich in it.
 
 "I don't *know*" said Carol.
 
-And Yvonne started to laugh and she'd got one hand flat on the floor. Yvonne was trying to say something and she couldn't get it out and she had to do it about four times.
+And Yvonne started to laugh and she'd got one hand flat on the floor. She was trying to say something and she couldn't get it out and she had to do it about four times.
 
 "I've got two" she said.
 
@@ -62,13 +62,13 @@ And Yvonne started to laugh and she'd got one hand flat on the floor. Yvonne was
 
 "I've got two *closets*" said Yvonne. "And the tub."
 
-Carol sat down and she sat right in it. Carol had landed on the guitar and it went *bwonnng.*
+Carol sat down and she sat right in it. She'd landed on the guitar and it went *bwonnng.*
 
 "The *tub?*" said Carol.
 
 "I've been going to the gym to take a shower since March" said Yvonne. She'd got tears running down. "I thought that you'd have a place like the lemon lady. I almost didn't wear this shirt and I went in the *store* to get this shirt because I haven't got one that hasn't got something on it. You always look so nice."
 
-"I keep this in the car" said Carol. Carol was holding out the front of her blouse. "It's the only one. I put it on in the parking lot."
+"I keep this in the car" said Carol. She was holding out the front of her blouse. "It's the only one. I put it on in the parking lot."
 
 They looked at each other and that's six years and they'd each been sitting across the table from somebody who'd got dressed in a parking lot.
 

@@ -66,7 +66,7 @@ The green paint would put up a line and he'd leave a word or two of it. So it ha
 
 And there wasn't anything for two weeks. All that he'd got was the gray.
 
-Desmond would go by there first thing and he'd go by there on his lunch and he'd told himself that she might have got a better job and it's what you'd want. Desmond had stood there with his hand flat on it one morning as if it'd be warm. He's got a whole city with things written all over it and he'd have given a week's pay for somebody to deface that wall.
+Desmond would go by there first thing and he'd go by there on his lunch and he'd told himself that she might have got a better job and it's what you'd want. He'd stood there with his hand flat on it one morning as if it'd be warm. He's got a whole city with things written all over it and he'd have given a week's pay for somebody to deface that wall.
 
 So it was a Wednesday and it'd frozen. Desmond had got the bucket out and he had taken a brush instead of the roller. It's only a little one and it's for around the pipes.
 

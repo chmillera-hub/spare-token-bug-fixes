@@ -82,7 +82,7 @@ Jo doesn't get better. I'm not going to go into it. He's moved on and he's moved
 
 But I don't think so much about that part. It's the stairs that I think of. He'd have had that pat for about a year.
 
-I don't know what a thing like that does. I can't see it on a chart. I only know that he goes to a good deal of trouble later on about somebody who'd been kind to him and he's sorry about somebody whom he'd made sick and he'd asked for it to be *written down very large* that he hadn't meant to. Nobody had taught him that. Mr Chadband hadn't. Mr Chadband had told him that he was a gem.
+I don't know what a thing like that does. I can't see it on a chart. I only know that he goes to a good deal of trouble later on about somebody who'd been kind to him and he's sorry about somebody whom he'd made sick and he'd asked for it to be *written down very large* that he hadn't meant to. Nobody had taught him that. Mr Chadband hadn't. He'd told him that he was a gem.
 
 I expect that she dusted the parlor in the morning. Guster would have gone without her supper. I hope that she thought about it a bit since it was as good a thing as had been done in London that year. She'd have been on her knees by the fender in the most beautiful room in the world and she'd have thought "he'd got no mother either."
 

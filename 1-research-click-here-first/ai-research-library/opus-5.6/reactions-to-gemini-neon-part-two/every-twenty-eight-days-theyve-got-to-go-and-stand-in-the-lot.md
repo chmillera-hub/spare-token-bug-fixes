@@ -28,7 +28,7 @@ And that woman will look at me and her name's Yesenia. Her boy lost his first to
 
 They've got so good at it that it's terrible to watch.
 
-It only takes them fifty minutes because of that. The father does the beds and he's got it all in bins and they've each got a color. The boy's eight and he's got the cords and he'll wind them up around his elbow like a sailor. The little one's got the fish. The little one's five and she told me that they're going *camping.* That's what they'd told her in the first month because she'd cried and it had stuck. So they've got a thermos and they've got a blanket for the bumper and they play a game with the license plates.
+It only takes them fifty minutes because of that. The father does the beds and he's got it all in bins and they've each got a color. The boy's eight and he's got the cords and he'll wind them up around his elbow like a sailor. The little one's got the fish. She's five and she told me that they're going *camping.* That's what they'd told her in the first month because she'd cried and it had stuck. So they've got a thermos and they've got a blanket for the bumper and they play a game with the license plates.
 
 I'd watch it out of my window and there's eleven other families that do it on some day or another. You'd get so that you'd know the lamps.
 
@@ -56,7 +56,7 @@ He's got a home and I looked it up. It's got its own name and I don't suppose th
 
 I'm not a brave man and I'm on eleven dollars an hour and I've got a mother.
 
-But it was February again and it was going to be a year. It was nineteen degrees out and there was a wind that would've took the hair off of a dog and I'd looked up and there was that little girl with the jar. The little girl had got it inside of her coat. She'd got it up against her stomach with both of her arms around it and she was folded right down over it with her back to the wind. The little girl was talking to it and I could see her mouth go.
+But it was February again and it was going to be a year. It was nineteen degrees out and there was a wind that would've took the hair off of a dog and I'd looked up and there was that little girl with the jar. The little girl had got it inside of her coat. She'd got it up against her stomach with both of her arms around it and she was folded right down over it with her back to the wind. She was talking to it and I could see her mouth go.
 
 I've got a clock on the wall behind me and it's the company's. It's got the name on it.
 
@@ -70,7 +70,7 @@ They'd all looked up and she'd looked at the sun because she can tell time by it
 
 "It's three by *that*" I said and I was pointing back in through the glass. "That's the one they go by. You'd better get in here and fill out your card."
 
-Yesenia had looked in at the clock and she'd looked at me. Yesenia had put her hand up over her mouth and the father had got the lamp off of the roof already. He'd gone by me with it and he didn't say a word and he'd stopped and he'd put his forehead down on my shoulder for about as long as you'd hold a door.
+Yesenia had looked in at the clock and she'd looked at me. She'd put her hand up over her mouth and the father had got the lamp off of the roof already. He'd gone by me with it and he didn't say a word and he'd stopped and he'd put his forehead down on my shoulder for about as long as you'd hold a door.
 
 I'd got back around in back of the desk and I'd got out the card. I did it all just like it says.
 

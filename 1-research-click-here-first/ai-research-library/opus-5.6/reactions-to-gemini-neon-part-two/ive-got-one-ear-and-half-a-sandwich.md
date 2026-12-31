@@ -4,7 +4,7 @@
 
 *It's twenty to seven on a Thursday.*
 
-*The one in the kitchen's a night nurse named Bernadette and she's got to be on at eight. Bernadette's only got the one shoe on.*
+*The one in the kitchen's a night nurse named Bernadette and she's got to be on at eight. She's only got the one shoe on.*
 
 *The other one's been looking at the number for six weeks.*
 

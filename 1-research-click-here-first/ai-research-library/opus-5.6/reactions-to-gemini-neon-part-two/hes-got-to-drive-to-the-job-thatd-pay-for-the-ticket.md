@@ -10,7 +10,7 @@
 
 ## What it was for:
 
-Clyde's never had an accident in his life. Clyde would want for me to put that first.
+Clyde's never had an accident in his life. He'd want for me to put that first.
 
 He'd got a ticket in the spring because there was a crack in his taillight. It was forty dollars and he'd meant to pay it. And then his little girl had got the croup and it'd gone in back of the toaster with the rest of them. So it was forty and it was forty more because it was late. They'd got a *fee* for that and they'd got a fee for the letter that told him about the fee. Clyde was supposed to go to court on it on a Thursday and he couldn't get the Thursday. So there was one for that.
 
@@ -28,7 +28,7 @@ He pours concrete. It's nineteen miles out and they start at half past five and 
 
 "It's like if somebody'd locked my shovel up in the hole" said Clyde. "And he says that I can have it back when I've dug it out."
 
-I'd told him to ask somebody for a ride and he did. Clyde had got Lonnie for a week. He'd got a cousin until the cousin's boss had moved him over to nights. Clyde had rode a girl's bicycle one time with a basket on it. It was pitch black and there's no shoulder on that road and a gravel truck had gone by him so close that it took his hat. His wife had cried when he told her and she'd told him that she'd sooner have him in jail.
+I'd told him to ask somebody for a ride and he did. Clyde had got Lonnie for a week. He'd got a cousin until the cousin's boss had moved him over to nights. He'd rode a girl's bicycle one time with a basket on it. It was pitch black and there's no shoulder on that road and a gravel truck had gone by him so close that it took his hat. His wife had cried when he told her and she'd told him that she'd sooner have him in jail.
 
 So that's what it had got down to. He'd got to pick because it was that or jail and they were both on the seat there in the envelope.
 
@@ -70,7 +70,7 @@ He'd slid over. Clyde had had to put the envelope someplace and he'd put it down
 
 I was doing about thirty. I'd got a whole string of cars in back of me by the time that I'd got to the bridge and every one of them was blowing his horn.
 
-"You look both ways here" said Clyde. Clyde had got a hold of the door. But he'd started to laugh. "You want to give the other fellow plenty of room."
+"You look both ways here" said Clyde. He'd got a hold of the door. But he'd started to laugh. "You want to give the other fellow plenty of room."
 
 Another truck was by the side of the road up ahead with its motor off. You could see somebody in there. Whoever it was had got both of his hands on the wheel.
 

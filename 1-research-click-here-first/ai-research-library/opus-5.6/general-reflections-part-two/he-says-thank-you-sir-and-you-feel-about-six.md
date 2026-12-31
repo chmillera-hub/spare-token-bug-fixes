@@ -16,7 +16,7 @@ He'd gone out and he'd shut the door so softly that it was like it was for someb
 
 And David's lying there and he's got the hot water and he's got his boots and he's never felt so young in his life. He's nearly eighteen and he'd been thinking that he was a man of the world up until about ten minutes ago.
 
-That goes on for the whole visit. They'd be riding a horse and there'd be Littimer at the gate. Littimer would never say that you were doing it wrong. He'd only be *there.* And you'd fall off.
+That goes on for the whole visit. They'd be riding a horse and there'd be Littimer at the gate. He'd never say that you were doing it wrong. He'd only be *there.* And you'd fall off.
 
 ## How it works:
 

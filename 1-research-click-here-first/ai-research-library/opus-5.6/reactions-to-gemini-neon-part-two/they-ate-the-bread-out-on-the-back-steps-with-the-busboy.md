@@ -48,7 +48,7 @@ Colm had got hold of one and he'd broken it and the steam went up in his face. T
 
 "*No*" said Colm. It had gotten out louder than he'd meant for it to and there was a woman who'd turned around. "There's nothing wrong with the roll."
 
-And Yusuf looked at him. Yusuf had known that face since it had a cowlick and he knew just exactly how long he'd got. It'd be about forty seconds.
+And Yusuf looked at him. He'd known that face since it had a cowlick and he knew just exactly how long he'd got. It'd be about forty seconds.
 
 Yusuf got up and he took the jacket off and he put it over his arm. He picked up the whole basket with the cloth and he got the butter. "Is there a back door?" he asked the man.
 
@@ -62,7 +62,7 @@ It was by the bins and there was a milk crate and there were three steps and it 
 
 Colm hadn't even got sat down before it hit him. I'm not going to go through it. It'd been seven months and it all went by like a train and it was the dog. It was that he'd been eating over the sink. Colm had been telling everybody at work that he had *plans* and he'd go and sit in the car at the park. "I didn't want to tell you" he kept on saying. "You'd got the jacket on." Colm had butter on his chin.
 
-Yusuf had an arm around him and he'd got the basket on his knees. Yusuf was tearing off bits and he'd hand him one every so often and Colm would eat it and go right on crying. You can do that with bread because it's soft. I don't think you could do it with a fork.
+Yusuf had an arm around him and he'd got the basket on his knees. He was tearing off bits and he'd hand him one every so often and Colm would eat it and go right on crying. You can do that with bread because it's soft. I don't think you could do it with a fork.
 
 There was a kid out there. The kid was about nineteen and he'd got a bow tie and he was sitting on the crate having his ten minutes and he'd started to get up.
 
@@ -72,7 +72,7 @@ There was a kid out there. The kid was about nineteen and he'd got a bow tie and
 
 "They throw *these* out?"
 
-"Every night. It's about two bags. They've got a lock on the bin because there were people." The kid had taken the roll. The kid was looking at it. "I've been here for a year and I never had one hot."
+"Every night. It's about two bags. They've got a lock on the bin because there were people." The kid had taken the roll. He was looking at it. "I've been here for a year and I never had one hot."
 
 So there were three of them and nobody had put down a napkin. Somebody's radio was going in the kitchen and there was a cat who'd gotten interested. You could see about one star. The kid's name was Emeka and he was going to school for bridges and it turned out that he hadn't been home for two years and he told them about his mother's pepper soup until all three were groaning. Emeka knew a good deal about dogs.
 
@@ -90,7 +90,7 @@ They were out there until they'd gotten to the bottom of the basket. It couldn't
 
 Yusuf had had them in there on the card for a hundred and ninety dollars and he's told me since that it was worth it. He said that it was the best place that he'd ever been taken to and you couldn't see it from the street.
 
-"Next time" said Colm. Colm was looking down into the basket. "I've got a bench."
+"Next time" said Colm. He was looking down into the basket. "I've got a bench."
 
 ## Where the facts are from:
 

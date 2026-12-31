@@ -44,7 +44,7 @@ It wasn't in the ring. He'd told me once when the place was shut.
 
 Teo had been on top for about a year and a half and there was a man in a cream suit who'd owned him and I don't know what else you'd call it. He'd had it in writing. And he'd put him in with a boy who was fifteen pounds too heavy because there was some money on it. And that was the eye. So he couldn't fight anymore and the man in the cream suit had shook his hand and he'd given him a watch and he'd got a new one in by the Friday.
 
-He'd gone down then all right and he'd had it all in the one place. Teo had never told anyone. He'd told everybody that he was fine and he'd gone around with his arm stuck out stiff in front of him and it'd broke everything that he'd put it on. Teo had broke his marriage on it and he'd drunk up a house.
+He'd gone down then all right and he'd had it all in the one place. Teo had never told anyone. He'd told everybody that he was fine and he'd gone around with his arm stuck out stiff in front of him and it'd broke everything that he'd put it on. He'd broke his marriage on it and he'd drunk up a house.
 
 "I was so busy not being down" said Teo. "I was down for eleven years and I was telling everybody that I was standing up."
 

@@ -62,7 +62,7 @@ But there's one more of them and he's the one whom I think about. It was a soldi
 
 So he'd listened. It's only what the first ones did and it just hadn't been got to him in time.
 
-The soldier said it out loud and he said that this was a good man. The soldier had got his helmet on and there were people about and it could've got him into all sorts of trouble. It doesn't say that anybody answered him.
+The soldier said it out loud and he said that this was a good man. He'd got his helmet on and there were people about and it could've got him into all sorts of trouble. It doesn't say that anybody answered him.
 
 I've often wondered what he said when he got in. I expect that there was somebody there who asked him how his day had been. You'd have your orders again in the morning and you'd have your boots to do.
 

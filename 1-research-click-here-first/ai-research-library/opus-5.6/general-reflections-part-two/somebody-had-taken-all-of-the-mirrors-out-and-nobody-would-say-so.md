@@ -82,7 +82,7 @@ Ada ran in and she was running out again when she saw her.
 
 The two of them are on the floor. Ada's got hold of that face and she's holding it against her own and she's rocking her about like a baby and calling her every name that she can think of.
 
-Charley's on the landing. Charley's got a looking glass under her arm that somebody'd brought up from the cellar and she's been wondering for ten minutes when it'd be all right to knock.
+Charley's on the landing. She's got a looking glass under her arm that somebody'd brought up from the cellar and she's been wondering for ten minutes when it'd be all right to knock.
 
 ## Where the facts are from:
 

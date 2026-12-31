@@ -12,7 +12,7 @@
 
 It was from her uncle Dov and he'd given it to her at a bus station.
 
-Judith had been going away to live with her father in Chicago. Judith was furious with everybody and she'd got a badge on. Uncle Dov was a small man with a hat who fixed shoes and he wasn't a talker. Uncle Dov had put an envelope in her pocket. She'd torn it open when the bus had got as far as the ring road because she thought that there might be some money.
+Judith had been going away to live with her father in Chicago. Judith was furious with everybody and she'd got a badge on. Uncle Dov was a small man with a hat who fixed shoes and he wasn't a talker. She'd put an envelope in her pocket. She'd torn it open when the bus had got as far as the ring road because she thought that there might be some money.
 
 *Dear Judith* it said. *Be careful who you are kind to in front of. Leave a light on. If you are ever not sure then eat something first. Your loving uncle.*
 
@@ -22,11 +22,11 @@ Judith had laughed out loud and she'd read it to the girl in the next seat. "*Ea
 
 Nobody's touched that letter so it can't have been changed. The letter had been in the dark for thirty-five years.
 
-So I'd like to know how it got all of that into it. Judith had sat there on the trunk and read the second line and she'd made a noise. *Leave a light on.* Judith had had a boy who'd gone off the rails when he was nineteen and she'd not known where he was for eleven months. She used to leave one on. It was in the hall. Judith had told herself that it was for the burglars. The boy had told her afterward that he'd driven by it four times. The boy had driven by and seen it and gone away again and it was the fifth time that he stopped.
+So I'd like to know how it got all of that into it. Judith had sat there on the trunk and read the second line and she'd made a noise. *Leave a light on.* She'd had a boy who'd gone off the rails when he was nineteen and she'd not known where he was for eleven months. She used to leave one on. It was in the hall. Judith had told herself that it was for the burglars. The boy had told her afterward that he'd driven by it four times. He'd driven by and seen it and gone away again and it was the fifth time that he stopped.
 
 Judith hadn't got that from her uncle and she'd have sworn to you that she'd thought of it herself.
 
-And *eat something first.* There'd been a night in a kitchen when she'd got a phone in her hand to call somebody up and finish it. It was with her sister. Judith had got the whole speech ready and it was all of it true and it would've been the end of the two of them. Judith had had half a cold potato out of the refrigerator because it was there. And she'd put the phone down and she couldn't have told you why and she'd only thought that it'd do in the morning.
+And *eat something first.* There'd been a night in a kitchen when she'd got a phone in her hand to call somebody up and finish it. It was with her sister. Judith had got the whole speech ready and it was all of it true and it would've been the end of the two of them. She'd had half a cold potato out of the refrigerator because it was there. And she'd put the phone down and she couldn't have told you why and she'd only thought that it'd do in the morning.
 
 You couldn't have said that to a girl of sixteen because she hadn't got anywhere to put it. I mean that he *had.* Uncle Dov had said it to her in blue ink. It went by her like a bus.
 
@@ -58,7 +58,7 @@ There was a long quiet and I could hear that she'd got a bird up there.
 
 "I've not had it happen yet then" she said.
 
-It gave me a shiver because I've got one or two of those. I think that it did her. Judith wasn't upset and she'd got a sort of a wondering voice on. Judith had got two of the lines at fifty-one and there was one that was still shut and it was sitting there quite quietly in his nice blue handwriting until she'd been through whatever it was.
+It gave me a shiver because I've got one or two of those. I think that it did her. Judith wasn't upset and she'd got a sort of a wondering voice on. She'd got two of the lines at fifty-one and there was one that was still shut and it was sitting there quite quietly in his nice blue handwriting until she'd been through whatever it was.
 
 ## The shoebox:
 

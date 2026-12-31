@@ -18,7 +18,7 @@ So I had the best seat in the house and I'd watched him set up. Ignacio had carr
 
 You've got to love a boy who moves them out.
 
-And then the judges had got there with their clipboards. Three of them had got there and there was a whole crowd in back of them because everybody'll walk away from mold to see a volcano. Ignacio had said his piece about the plates and the pressure and he'd only looked at his cards twice. Ignacio had taken the cup in both of his hands. He'd said "Please stand back."
+And then the judges had got there with their clipboards. Three of them had got there and there was a whole crowd in back of them because everybody'll walk away from mold to see a volcano. Ignacio had said his piece about the plates and the pressure and he'd only looked at his cards twice. He'd taken the cup in both of his hands. He'd said "Please stand back."
 
 He'd poured.
 

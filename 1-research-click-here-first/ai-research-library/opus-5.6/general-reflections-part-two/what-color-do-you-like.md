@@ -30,7 +30,7 @@ Loraine thought it over. "People seem to be doing gray" said Loraine.
 
 Loraine wasn't stupid and she could've told him what color her husband would stand for. That's beige since he didn't like to be surprised and he's been gone for two years and she'd have had it down to the shade. Loraine knew what the lady across the street would think of a yellow and she knew what they'd told her on the program about resale. Loraine had read that you ought to go with something *neutral* so that when you're dead the next people won't be put off.
 
-Loraine had always been good at that and she could walk into any room and tell you what everybody wanted. It'd be your chair and your coffee and if you'd had a fight. Loraine had known at her own wedding that her mother would like the lilies. They were lovely and they'd made her sneeze.
+Loraine had always been good at that and she could walk into any room and tell you what everybody wanted. It'd be your chair and your coffee and if you'd had a fight. She'd known at her own wedding that her mother would like the lilies. They were lovely and they'd made her sneeze.
 
 And they'd given her a thing at work for it because she never was any trouble. Loraine had been at the county for thirty years and there was a plaque. *Always Agreeable.* Loraine had hung it in the hall and it was only just now with that boy looking at her that it hit her what it said.
 
@@ -74,11 +74,11 @@ The boy had just wondered and he'd got a kid sister at home.
 
 "Is it green?"
 
-"It isn't *green*" said Loraine. Loraine had said it so loudly that a man over by the rollers turned around and she'd put her hand over her mouth.
+"It isn't *green*" said Loraine. She'd said it so loudly that a man over by the rollers turned around and she'd put her hand over her mouth.
 
 Loraine had never in her life told anybody that a thing wasn't green.
 
-The boy had a big grin on. The boy had pushed about twenty cards at her across the counter. "Is it like this?" "No." "Is it that?" "Lord no. That's a bathroom." "What about here?" Loraine was going through them like somebody hunting for a face at a train station. Loraine had dropped her purse. *No. No. It's more. It's got more brown in it.* Loraine was fifty-eight years old and she was saying no to every one of them and she'd got two red spots up on her cheeks.
+The boy had a big grin on. He'd pushed about twenty cards at her across the counter. "Is it like this?" "No." "Is it that?" "Lord no. That's a bathroom." "What about here?" Loraine was going through them like somebody hunting for a face at a train station. She'd dropped her purse. *No. No. It's more. It's got more brown in it.* Loraine was fifty-eight years old and she was saying no to every one of them and she'd got two red spots up on her cheeks.
 
 They had to mix it and it took them till ten to twelve because there wasn't a card for it and there was a line. The boy had put in a drop and he would let her look at it on the stick.
 

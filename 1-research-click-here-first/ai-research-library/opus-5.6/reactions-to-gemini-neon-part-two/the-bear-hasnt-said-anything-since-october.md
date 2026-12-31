@@ -14,7 +14,7 @@ The bear's called Mr Pruitt and he's from Alabama.
 
 Nobody had planned that. It was only what happened when Desmond had picked him up one night and opened his mouth. Mr Pruitt had very strong opinions. He was against broccoli and he'd once been in the navy and he believed that the cat was working for somebody. Every night for a year and a half he'd got something to complain about and Imogen would put the pillow over her face so that she could scream in it.
 
-Desmond isn't a funny man. Desmond would tell you so and he works in the back of a hospital where the sheets are washed. It was as much of a surprise to him as to anybody. He'd put the bear's face next to his ear and then he'd wait and it'd just be there. "Mr Pruitt says that he's not speaking to you until you give him back his hat."
+Desmond isn't a funny man. He'd tell you so and he works in the back of a hospital where the sheets are washed. It was as much of a surprise to him as to anybody. He'd put the bear's face next to his ear and then he'd wait and it'd just be there. "Mr Pruitt says that he's not speaking to you until you give him back his hat."
 
 He'd never thought about where it was from. I don't suppose you do until it stops.
 

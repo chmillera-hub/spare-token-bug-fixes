@@ -64,7 +64,7 @@ And Lorna had told her. She hadn't told it in years so she told about the bus. A
 
 "I was one hundred and fourteen" said Lorna. She'd stood up some when she said it.
 
-The girl had turned the box around and she'd got it up close to her face. A paper's folded up in there as thin as a moth and it opens out as big as a map and it's got print on it like ants. The girl had run her nail down it and she was moving her lips.
+The girl had turned the box around and she'd got it up close to her face. A paper's folded up in there as thin as a moth and it opens out as big as a map and it's got print on it like ants. She'd run her nail down it and she was moving her lips.
 
 "Here" she said.
 

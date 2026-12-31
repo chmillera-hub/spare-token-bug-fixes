@@ -68,7 +68,7 @@ But a boy named Jo's got nowhere to go and he's sick. They'd put him to bed in t
 
 And he takes it.
 
-Mr. Skimpole folded it right up and he never asked what it was. Mr. Skimpole had told the man where to look and the boy was gone by the morning and he was out on the road with a fever and he never got over it.
+Mr. Skimpole folded it right up and he never asked what it was. He'd told the man where to look and the boy was gone by the morning and he was out on the road with a fever and he never got over it.
 
 Esther had had it out with him later on and he had such a good answer. He said that a banknote doesn't mean anything to *him.* So how could it be a bribe?
 

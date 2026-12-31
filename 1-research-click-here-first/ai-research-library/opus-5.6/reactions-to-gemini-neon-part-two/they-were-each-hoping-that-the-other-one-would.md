@@ -24,7 +24,7 @@ She'd put her shoes on and she'd sat down on the floor.
 
 Renata had eaten the cheese.
 
-It was at about half past four. Renata had been standing in front of the icebox with her coat on and she'd just gone through it like a squirrel. Renata had got a migraine sitting up over the one eye like a bird on a wire. The kids had been home since Wednesday with something that you don't want to hear about. She'd been wearing that shirt since then as well.
+It was at about half past four. Renata had been standing in front of the icebox with her coat on and she'd just gone through it like a squirrel. She'd got a migraine sitting up over the one eye like a bird on a wire. The kids had been home since Wednesday with something that you don't want to hear about. She'd been wearing that shirt since then as well.
 
 She'd looked at the clock. She was thinking *Odette'll be getting ready. She'll have washed her hair.* She could just see her. Odette always turns up with flowers. She'd be on the bus by now with those flowers in her lap being happy. And here was Renata who couldn't even be trusted with a cheese.
 
@@ -52,7 +52,7 @@ It was the kid who did it and it was Renata's middle one.
 
 He'd got the phone and he's four. He'd wanted to look at the trains and he'd got his thumb on something and it'd rung.
 
-"Hello?" said Odette. Odette had got her one shoe on. She'd made it very bright. "Hi! I'm just heading out!"
+"Hello?" said Odette. She'd got her one shoe on. She'd made it very bright. "Hi! I'm just heading out!"
 
 "Mama ate all of the cheese" said the boy. "And she's crying in the pasta."
 
@@ -66,7 +66,7 @@ There wasn't a sound and there was only some water boiling over.
 
 "All of it" said Renata.
 
-I wasn't there and I've had it from the both of them and they do it together now with the voices. Odette says that she'd felt something let go in back of her knees. Odette had put her head down on the leg of the table. She said that it was like when you've been holding in your stomach for a photograph and the man says "Got it."
+I wasn't there and I've had it from the both of them and they do it together now with the voices. Odette says that she'd felt something let go in back of her knees. She'd put her head down on the leg of the table. She said that it was like when you've been holding in your stomach for a photograph and the man says "Got it."
 
 "I'm on the floor" said Odette. "I've got one shoe on. I've been sitting here since five o'clock trying to think of a disease."
 

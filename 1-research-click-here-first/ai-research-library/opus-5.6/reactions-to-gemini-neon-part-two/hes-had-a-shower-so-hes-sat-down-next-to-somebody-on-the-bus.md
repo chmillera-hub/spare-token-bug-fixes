@@ -46,11 +46,11 @@ So he's on the bus and he's got the pole and he's looking at his seat.
 
 It's his and he could walk down there with his eyes shut. And there were his feet and they'd not gone and there was that other one and it was up near the front. There was a woman of about seventy with a good hat and she'd got a box on her knee with a bit of a window in it. It'd got yellow frosting.
 
-Ezra had thought *you can't just do that.* He'd smelled his own sleeve. Ezra had done it about four times since Marl Street and it was soap. It was only *soap* and somebody else's fabric stuff. The bus had gone around the corner by the bank and he'd got to go one way or the other.
+Ezra had thought *you can't just do that.* He'd smelled his own sleeve. He'd done it about four times since Marl Street and it was soap. It was only *soap* and somebody else's fabric stuff. The bus had gone around the corner by the bank and he'd got to go one way or the other.
 
 He'd sat down.
 
-Ezra had sat right up on the edge of it with his hands on his knees and he'd got his shoulders in. He was looking straight out of the front and he was counting. *One. Two.* You'd want to put your hand on his back. Ezra had got to seven. Ezra had got to eight and she'd *moved.* He'd felt it. The lady had gone for her bag and he'd shut his eyes.
+Ezra had sat right up on the edge of it with his hands on his knees and he'd got his shoulders in. He was looking straight out of the front and he was counting. *One. Two.* You'd want to put your hand on his back. Ezra had got to seven. He'd got to eight and she'd *moved.* He'd felt it. The lady had gone for her bag and he'd shut his eyes.
 
 "I'm sorry" he'd got all ready to say.
 

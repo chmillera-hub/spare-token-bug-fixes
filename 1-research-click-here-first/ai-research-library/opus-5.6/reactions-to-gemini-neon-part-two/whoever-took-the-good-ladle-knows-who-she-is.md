@@ -44,7 +44,7 @@ So the both of them went off like a paper sack.
 
 You couldn't have stopped it with a truck. I'd like to say what it's like because I think that people forget.
 
-Gwen had slid down so that she was sitting on the floor with her back on the chair and she wasn't making any noise by then. Gwen was only going *ah* about every ten seconds when she'd find some air. Patty had her head down on the lawyer's desk. She'd say "The *diaper*" and it'd start all over. They'd hit a place where it was nearly out. It'd be quiet. They were both wiping their eyes and Gwen had said "Okay. Okay" and Mr. Pruett who's a kind man and thought that he was helping had said "I did ask her if she was sure about nine."
+Gwen had slid down so that she was sitting on the floor with her back on the chair and she wasn't making any noise by then. She was only going *ah* about every ten seconds when she'd find some air. Patty had her head down on the lawyer's desk. She'd say "The *diaper*" and it'd start all over. They'd hit a place where it was nearly out. It'd be quiet. They were both wiping their eyes and Gwen had said "Okay. Okay" and Mr. Pruett who's a kind man and thought that he was helping had said "I did ask her if she was sure about nine."
 
 It hurt. It was under the ribs where they'd been holding everything since about a year ago March. You can't hang on to a thing while that's going on. You need all of those muscles and I believe that's what's so good about it. You could go in to somebody and pay her a hundred and fifty dollars to help you put it down and you'd sit there and talk about it very well and you'd still have it. And here's a grape on the end of a spoon and both of your hands just open up.
 
@@ -72,7 +72,7 @@ The laughing didn't fix the house. I ought to tell you that and they've still go
 
 "I cleaned out my retirement" said Patty.
 
-Patty said it to the ceiling because she couldn't say it to Gwen. Gwen had quit hiccuping.
+Patty said it to the ceiling because she couldn't say it to Gwen. She'd quit hiccuping.
 
 "You said that it was no trouble."
 

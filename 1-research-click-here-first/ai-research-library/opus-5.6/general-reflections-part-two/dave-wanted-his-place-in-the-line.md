@@ -28,7 +28,7 @@ And when the sled had started up he'd gone at Sol-leks. Dave was trying to push 
 
 He'd got up. I don't know how. Dave had dragged himself along until they'd stopped again and he went past every one of those sleds until he'd got to his.
 
-The driver was lighting his pipe. The driver had called to the dogs and they'd started off down the trail as light as anything and they turned around and looked. The sled hadn't moved.
+The driver was lighting his pipe. He'd called to the dogs and they'd started off down the trail as light as anything and they turned around and looked. The sled hadn't moved.
 
 Dave had bitten through both of the straps and he was standing there in his place.
 

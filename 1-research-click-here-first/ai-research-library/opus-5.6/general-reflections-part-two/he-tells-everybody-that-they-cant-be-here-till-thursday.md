@@ -42,7 +42,7 @@ I had to put the book down and I'd never seen that written out before and I know
 
 I work the counter and it's the night shift at the Greyhound and I'll tell you who I thought of.
 
-Mr. Reyes picks lettuce and he picks it here and then he picks it someplace else. Mr. Reyes had been doing that for three years and he had two girls down at his mother-in-law's and he'd talk to them on Sundays. Mr. Reyes had gotten enough put by for a place with a door on it and he'd sent for them.
+Mr. Reyes picks lettuce and he picks it here and then he picks it someplace else. He'd been doing that for three years and he had two girls down at his mother-in-law's and he'd talk to them on Sundays. Mr. Reyes had gotten enough put by for a place with a door on it and he'd sent for them.
 
 "It gets in at 6.40 in the morning" I told him.
 
@@ -78,7 +78,7 @@ There was a fellow across the room writing a letter the whole time and he'd drop
 
 It got in at 6.25. I don't know what got into that driver.
 
-Mr. Reyes had been standing up since four. Mr. Reyes had quit saying anything and he had one hand flat on the door. And the big girl got down off the step and she was looking around and she was holding the little one by the hood. She looked right at him and she went by. And then she stopped with her back to him and you could see it go up her neck.
+Mr. Reyes had been standing up since four. He'd quit saying anything and he had one hand flat on the door. And the big girl got down off the step and she was looking around and she was holding the little one by the hood. She looked right at him and she went by. And then she stopped with her back to him and you could see it go up her neck.
 
 "Papi" she said and she hadn't even turned around yet. "You said that you'd be *late.*"
 

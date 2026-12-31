@@ -20,7 +20,7 @@ But he'd promised and it was because of the last time.
 
 Dana had called him up in the spring and she'd got out about a line and a half. He'd told her what to do and he told her who to call and he'd told her what to say to them. Bill was very pleased with it and he'd gone and gotten a pencil. And there'd been this quiet on the phone and she'd said "OK Dad. Thanks." She'd said it like you would to a man who'd just sold you something. And she didn't call for four months.
 
-His wife had told him. His wife had been doing a crossword. "You never let her get to the end" she'd said. His wife hadn't even looked up.
+His wife had told him. She'd been doing a crossword. "You never let her get to the end" she'd said. His wife hadn't even looked up.
 
 "I was *helping*" said Bill.
 

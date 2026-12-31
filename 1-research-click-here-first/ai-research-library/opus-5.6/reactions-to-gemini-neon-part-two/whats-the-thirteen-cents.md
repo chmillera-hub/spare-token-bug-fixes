@@ -10,7 +10,7 @@
 
 ## The question:
 
-"Is it about the increase?" said Tyler. Tyler had got a sheet for that and he'd done nine of them since breakfast.
+"Is it about the increase?" said Tyler. He'd got a sheet for that and he'd done nine of them since breakfast.
 
 "No" said Mr. Abara. "I see that you'd like some more. It's four hundred more than it was. I've lived here for twenty-two years and I know what a rich man is." Mr. Abara had put his finger down on the paper. It had some paint on it. "What I'd like to know is what's the thirteen cents."
 
@@ -72,7 +72,7 @@ Tyler was standing up and he'd got a mint in his hand.
 
 It was two million three hundred and six thousand dollars. And thirteen cents.
 
-Tyler read it. Tyler had started in to be polite and then he was only reading and he had turned the page. Tyler had got to the roof and you could see his neck go red.
+Tyler read it. He'd started in to be polite and then he was only reading and he had turned the page. Tyler had got to the roof and you could see his neck go red.
 
 "I don't" said Tyler. "I can't put this in. I can't because there's no place to put it." Tyler had looked at the screen and he looked at the nine pages. "It doesn't *know* about this."
 

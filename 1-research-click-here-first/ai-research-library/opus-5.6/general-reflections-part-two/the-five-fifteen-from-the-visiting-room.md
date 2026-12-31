@@ -68,7 +68,7 @@ You could hear it go down the bus. It was like when the heat gets turned on in a
 
 And the whole bus had groaned. "Oh honey" they'd said. "Oh they *all* say about the mattress."
 
-Mrs. Osgood hadn't opened her eyes. Mrs. Osgood had reached down in the dark and you could hear a zipper.
+Mrs. Osgood hadn't opened her eyes. She'd reached down in the dark and you could hear a zipper.
 
 "Who's cold?" said Mrs. Osgood.
 

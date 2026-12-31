@@ -42,7 +42,7 @@ They can't ever put that in the movie. It isn't the cold. The worst of it is tha
 
 There was an old man on the other side of him and that was Merle.
 
-He'd got a cough and it was deep down and it had some rattle in it. Merle had been told to go and get it seen to. He'd gone. Merle had sat for nine hours and he'd got a paper that said to follow up with his regular doctor and he'd laughed until he'd had to hold on to the wall. Merle had kept that and he said that he'd have it framed and he's who'd shown Rob where to stand to get the good soup.
+He'd got a cough and it was deep down and it had some rattle in it. Merle had been told to go and get it seen to. He'd gone. He'd sat for nine hours and he'd got a paper that said to follow up with his regular doctor and he'd laughed until he'd had to hold on to the wall. Merle had kept that and he said that he'd have it framed and he's who'd shown Rob where to stand to get the good soup.
 
 It was the eighth night and it'd quit. I'd got so used to that cough that it woke me up.
 

@@ -34,7 +34,7 @@ Because he hadn't bought any time. You can't. The boy was right about that. He c
 
 So I went through it with my eyes shut and it took my mind off of the drill.
 
-I'd got as far as a woman on that trolley. The woman had got off at eight from sewing collars. The woman would have eleven blocks to go and she'd got a baby with the neighbor and the neighbor's got to be paid by the hour and she's standing up. She'd been standing up since six in the morning and she's got her hand through the strap and her eyes shut and it isn't moving. "What's the *matter?*" people are saying. Nobody knows. The woman would be doing it in her head and that's a dime and that's two dimes and that'd be the milk.
+I'd got as far as a woman on that trolley. The woman had got off at eight from sewing collars. She'd have eleven blocks to go and she'd got a baby with the neighbor and the neighbor's got to be paid by the hour and she's standing up. She'd been standing up since six in the morning and she's got her hand through the strap and her eyes shut and it isn't moving. "What's the *matter?*" people are saying. Nobody knows. The woman would be doing it in her head and that's a dime and that's two dimes and that'd be the milk.
 
 A doctor was someplace in back of a beer wagon and he'd got his bag on his knees.
 

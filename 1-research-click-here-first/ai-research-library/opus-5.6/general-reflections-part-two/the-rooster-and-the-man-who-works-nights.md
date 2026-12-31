@@ -68,7 +68,7 @@ Mrs. Tuttle didn't say anything.
 
 "He does it all day" said Kwame. "He goes and he stops. I've been lying there. He does it and then there's this" and he held up his hand flat in the air. "He waits because he's *listening.* I thought that he was just getting his wind."
 
-They both of them looked over at the post. Senator had got up on it. Senator was walking up and down with his one eye on them. The clock said about twenty past and he stopped. He got up on his toes and he put his whole neck into it and it went out over the yard and the garage and the highway.
+They both of them looked over at the post. Senator had got up on it. He was walking up and down with his one eye on them. The clock said about twenty past and he stopped. He got up on his toes and he put his whole neck into it and it went out over the yard and the garage and the highway.
 
 And he shut up. Senator had got his head on one side.
 

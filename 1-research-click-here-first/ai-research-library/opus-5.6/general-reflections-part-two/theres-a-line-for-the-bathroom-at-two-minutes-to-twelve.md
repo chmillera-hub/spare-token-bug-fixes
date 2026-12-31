@@ -4,7 +4,7 @@
 
 *They're finding who it is that they'll be standing next to.*
 
-*Harriet's put down her glass. Harriet's going to go and see if the bathroom's free.*
+*Harriet's put down her glass. She's going to go and see if the bathroom's free.*
 
 ## Harriet's system:
 
@@ -26,7 +26,7 @@ He was leaning on the wall by the linen closet with his hands in back of him and
 
 "Oh" said Harriet. "I can wait."
 
-Harriet had got in behind him. Harriet had looked at a picture of a boat and you could hear them all laughing. And she'd heard some shoes and there was a girl with purple hair getting in behind *her* and she'd got her purse. "Is there a line?" said the girl.
+Harriet had got in behind him. She'd looked at a picture of a boat and you could hear them all laughing. And she'd heard some shoes and there was a girl with purple hair getting in behind *her* and she'd got her purse. "Is there a line?" said the girl.
 
 "It looks like it" said the man in the vest.
 

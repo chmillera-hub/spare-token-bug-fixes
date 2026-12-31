@@ -26,7 +26,7 @@ What it was is that everybody looked at somebody else because it's what you do.
 
 There were twenty-two of them. They'd each got a house. Some of the houses hadn't got any children in them and you'd have heard a clock. And every single one could think of a lady who'd be just the person for it so nobody had to say no. "I'd have thought *Mrs. White*" said Mrs. Jones. "With that back bedroom." Mrs. White had supposed that Mrs. Jones would since she'd only got the two.
 
-And the girl was standing there in the middle of them and her head was going back and forth. The girl had got her hands together. The girl thought that it was going well! The girl had never yet asked a room full of grown-up ladies for a thing and not had one of them say *Why of course.*
+And the girl was standing there in the middle of them and her head was going back and forth. The girl had got her hands together. The girl thought that it was going well! She'd never yet asked a room full of grown-up ladies for a thing and not had one of them say *Why of course.*
 
 Then the minister's wife spoke up because somebody had to. The minister's wife is a timid little person and she'd wondered if they might do it all together and they'd got quite a lot of money put by for the year. It goes to India because it always has. It's for the little boys there. And she wondered if this one year it could go to India *less.* There'd be enough to feed this one and put him to school.
 

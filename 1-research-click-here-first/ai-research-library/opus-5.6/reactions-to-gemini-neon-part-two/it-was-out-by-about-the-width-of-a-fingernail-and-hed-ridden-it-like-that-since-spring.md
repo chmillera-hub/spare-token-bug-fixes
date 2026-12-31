@@ -36,7 +36,7 @@ That's quite an ordinary business and there's a man who's got six of those lots 
 
 So it's nine miles and there's no bus after eleven. The town had had one and there was somebody who'd looked at a chart and it hadn't got enough people on it. There were only about thirty and they were all in aprons.
 
-Ansel had found the bike by some trash. Ansel's been doing it since April and he hadn't told anybody at his work because the last one who was late for a flat got sent home. When it rains he puts bags on his feet.
+Ansel had found the bike by some trash. He's been doing it since April and he hadn't told anybody at his work because the last one who was late for a flat got sent home. When it rains he puts bags on his feet.
 
 And somewhere in there he'd hit something in the dark and he'd gone right over the bars and he'd got up and he'd ridden the rest of it. It had been ticking since then and it's not much and it's one little rub for each time that it goes around and you'd hardly notice only it's nine miles. It's like pushing a drawer that sticks and you're doing it eleven thousand times and you get so as you think that it's *you.* Ansel had thought that he was just getting tired.
 

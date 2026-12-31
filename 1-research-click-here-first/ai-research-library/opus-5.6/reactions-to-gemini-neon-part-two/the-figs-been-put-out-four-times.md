@@ -36,7 +36,7 @@ I've thought about that a good deal and I've had nine addresses.
 
 There's a whole lot of people in a can and you'll get it nice in there and you've hung up the one picture and there's a letter. So you quit hanging it and you don't buy the good chair since you'd only have to carry it. You don't bother to learn the lady's name across the hall and you'll say hello to her and you keep your roots in. And somebody'll say on the radio that people in the city don't *care* about their neighborhoods. Well they've been going around in there looking for the way down.
 
-I'd like to say who it is that's got the kitchen knife and there's a man who has got four thousand of those windows. The owner doesn't mind a fig and he's never seen one. The owner's got a paper that he uses for all of them and there's a lawyer who'd put that in about the sills in 1961 because of a lady who'd dropped a geranium on somebody. The owner lives out on the island and he's got a gardener and there's an orchard there. The owner's never picked any of it and he'd tell you that it's mostly for the look.
+I'd like to say who it is that's got the kitchen knife and there's a man who has got four thousand of those windows. The owner doesn't mind a fig and he's never seen one. He's got a paper that he uses for all of them and there's a lawyer who'd put that in about the sills in 1961 because of a lady who'd dropped a geranium on somebody. The owner lives out on the island and he's got a gardener and there's an orchard there. He's never picked any of it and he'd tell you that it's mostly for the look.
 
 ## Up on the roof of the school:
 
@@ -56,7 +56,7 @@ And it *hit* him. It was wet and it was warm and it was dirt and you forget. You
 
 "Is what deep?"
 
-Mr. Saliba had got his hand in it and he had his good coat on and he'd got his arm down in that bed up over the elbow. Mr. Saliba was feeling around in there with his eyes shut and he'd got to the bottom and there was still some more.
+Mr. Saliba had got his hand in it and he had his good coat on and he'd got his arm down in that bed up over the elbow. He was feeling around in there with his eyes shut and he'd got to the bottom and there was still some more.
 
 "I've got somebody" he said.
 

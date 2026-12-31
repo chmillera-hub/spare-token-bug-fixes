@@ -4,7 +4,7 @@
 
 *He's gone through the whole of his address book with a pencil and they're all crossed out.*
 
-*He's looked over at the cat. Lyman's picked up the pen.*
+*He's looked over at the cat. He's picked up the pen.*
 
 ## The letter:
 
@@ -72,7 +72,7 @@
 
 He'd read it over with his glasses up on his head and then with them down.
 
-Lyman had thought about it for a good while and then he hadn't sent it to the people on Orchard. Lyman had got out another envelope. Lyman had had to look the number of the house up on a Christmas card from 2006.
+Lyman had thought about it for a good while and then he hadn't sent it to the people on Orchard. Lyman had got out another envelope. He'd had to look the number of the house up on a Christmas card from 2006.
 
 He licked it. Lyman had put *Tacoma* on the front in his best hand.
 

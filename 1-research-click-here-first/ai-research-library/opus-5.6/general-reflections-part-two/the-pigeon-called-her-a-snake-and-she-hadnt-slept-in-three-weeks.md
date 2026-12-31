@@ -14,7 +14,7 @@ You could go right by it because it's only two pages and I mean the part in the 
 
 Alice's eaten a bit of a mushroom and her neck's gone up like a garden hose and she can't even see her own shoulders. And she's up there swaying around over the tops of the trees and thinking how pretty when a pigeon flies straight in her face and starts flapping at her as if she was on fire.
 
-"I'm not a serpent" says Alice. Alice's very put out.
+"I'm not a serpent" says Alice. She's very put out.
 
 And here's the part that I'd never noticed and the pigeon says it again. "You are too" she says. But it isn't so loud that time. It says that there was a kind of a sob in it and the pigeon says *I've tried everything.*
 

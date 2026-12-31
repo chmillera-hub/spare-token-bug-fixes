@@ -70,7 +70,7 @@ You'd see some neighbors then. They'd be up at five in the morning with a ladder
 
 She was still stood there so I'd gone over.
 
-The mother had got a girl with her of about nine. They'd got off of the bus and they'd been told that there was picking and there wasn't any. The man on the gate was called Doyle and he was in the shade with his cap down. Doyle had got a dog and it was asleep.
+The mother had got a girl with her of about nine. They'd got off of the bus and they'd been told that there was picking and there wasn't any. The man on the gate was called Doyle and he was in the shade with his cap down. He'd got a dog and it was asleep.
 
 "What's that smell?" said the girl.
 

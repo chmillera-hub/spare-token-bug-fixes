@@ -16,7 +16,7 @@ It was for Anne and he'd seen something that nobody else had.
 
 It's in *Anne of Green Gables* and he's Matthew. Matthew's about the shyest man there ever was. He and his sister had sent off for a boy to help with the farm and they'd got sent a girl by mistake and he'd have walked through fire for her. Matthew hadn't mentioned it.
 
-Matthew had been sitting in the kitchen taking off his boots and all of her friends had been in there practicing for a play. Matthew had kept back in the dark by the wood box so that they wouldn't see him. And he'd watched them and there was something about her that wasn't like the rest. It bothered him and it took him two hours and a pipe.
+Matthew had been sitting in the kitchen taking off his boots and all of her friends had been in there practicing for a play. He'd kept back in the dark by the wood box so that they wouldn't see him. And he'd watched them and there was something about her that wasn't like the rest. It bothered him and it took him two hours and a pipe.
 
 It was her sleeves.
 

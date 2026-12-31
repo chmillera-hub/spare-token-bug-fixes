@@ -14,7 +14,7 @@
 
 They're only meant to say what was decided so there's a way that you do it.
 
-Doreen's good at it because she's had the practice. Doreen's got it so that you could leave a room with a fire in it and it'd say *the matter was discussed.* You take out all the voices. That's what they'd told her in 2003. *It's not a play Doreen.* It'd be who was there and what's the motion and who'd seconded. Dr. Marsh likes it to be on two sides because he's busy.
+Doreen's good at it because she's had the practice. She's got it so that you could leave a room with a fire in it and it'd say *the matter was discussed.* You take out all the voices. That's what they'd told her in 2003. *It's not a play Doreen.* It'd be who was there and what's the motion and who'd seconded. Dr. Marsh likes it to be on two sides because he's busy.
 
 It was the hospital board and it's of a Tuesday so there's a good carpet. There's twenty minutes for the public and you've got to have put your name down and there'd been a man about the parking because there always is. And there was Mrs. Hale.
 
@@ -52,7 +52,7 @@ Doreen had thought about how many of those she'd done and she'd got twenty-three
 
 It works every time and that's what's so neat about it. You do a thing to somebody that'd make a stone cry out. And then you say "look at the state of her." You needn't answer it! You've not got to say that it isn't so. You only look a bit sad and turn the page and it's all about her *tone.* They've been doing it since they'd had kings. It was hysterics when it was women. It was a *malady* if a slave ran off and there was a doctor who'd given it a name in Latin. It's a *difficult patient.* It's *not a good culture fit.* And you'll notice who gets to be calm. Dr. Marsh is calm because he's going home to his dinner and there's nobody ever wrote down that Dr. Marsh became *unmoved.*
 
-And I'd put money on it that if she'd kept her voice nice then it'd have been in the other box. *Mrs. Hale thanked the board.* Mrs. Hale had tried that and she'd tried it four times.
+And I'd put money on it that if she'd kept her voice nice then it'd have been in the other box. *Mrs. Hale thanked the board.* She'd tried that and she'd tried it four times.
 
 They'll say that you can't think straight when you're like that. Mrs. Hale was the only one in the whole building who'd been thinking straight and she was the only one who'd got it right on the Monday.
 

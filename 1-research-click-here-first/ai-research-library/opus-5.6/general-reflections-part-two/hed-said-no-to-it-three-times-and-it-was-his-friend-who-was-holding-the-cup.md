@@ -26,7 +26,7 @@ And Cassio says I had one and I'd had it watered down too and look at me. I'm un
 
 And he looks around because he's looking for some help. "Where are they?" says Cassio.
 
-You can feel him go because he's got nobody. Cassio isn't thirsty and I'd like for that to be put down. Cassio had never once said that he wanted it. "They're right outside the door" says the other one. "Go on and call them in." And he says all right. He says I'll do it but I don't like it.
+You can feel him go because he's got nobody. Cassio isn't thirsty and I'd like for that to be put down. He'd never once said that he wanted it. "They're right outside the door" says the other one. "Go on and call them in." And he says all right. He says I'll do it but I don't like it.
 
 That's the third one! It's *in* there! Cassio's walking over to the door with his hand out and he's still telling him no.
 

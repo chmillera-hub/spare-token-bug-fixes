@@ -58,7 +58,7 @@ The kindness is in the *cart.* You put it in the cart.
 
 Paine didn't ask for people to be better than they are. I've gotten so tired of being asked for that. There's always somebody with a very good coat on who'd like for all the rest of the world to find it in their hearts.
 
-Paine had just thought about what it would be like to be that woman in the hall. The woman had got four kids and it was a bad year and she wanted to go in there. The woman had a pot of something on. And every time that she got her hand on the door there it was.
+Paine had just thought about what it would be like to be that woman in the hall. The woman had got four kids and it was a bad year and she wanted to go in there. She had a pot of something on. And every time that she got her hand on the door there it was.
 
 So take it off of her. The box isn't much. You wouldn't believe how small it is next to what one duke was getting and he put the duke in there too by name.
 

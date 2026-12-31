@@ -10,7 +10,7 @@
 
 The funeral was in July and it was so full that there were people out on the grass.
 
-Bernard drives a school bus. Bernard had stood at the back by the coats and he'd counted eleven casseroles go by. The widow's called Imelda and she'd been held up by both arms. "Anything" they were all saying to her. "Any time. I mean it." And every one of them had meant it. He could see that and there were men in there with tears running down into their collars.
+Bernard drives a school bus. He'd stood at the back by the coats and he'd counted eleven casseroles go by. The widow's called Imelda and she'd been held up by both arms. "Anything" they were all saying to her. "Any time. I mean it." And every one of them had meant it. He could see that and there were men in there with tears running down into their collars.
 
 Bernard had looked at that and he'd thought *she'll be fine for a couple of weeks.*
 
@@ -40,7 +40,7 @@ There's a man at the top of that company whose dog died and it was on the news p
 
 ## The ninth of March:
 
-So Bernard hadn't sent any flowers. Bernard had not taken a dish. I think that one or two of them had noticed.
+So Bernard hadn't sent any flowers. He'd not taken a dish. I think that one or two of them had noticed.
 
 Bernard had wrote *Imelda* and the number and he shut the diary and hung up the tie. And then he got on with things because he'd got a bus to drive and he isn't a saint and he'd forgotten all about it. He told me that and he'd gone right through Christmas and he never gave her a thought and that's what it's for.
 

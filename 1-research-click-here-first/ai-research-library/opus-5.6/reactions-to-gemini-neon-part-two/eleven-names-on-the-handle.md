@@ -26,7 +26,7 @@ She'd been to the store first because you think that you've got to.
 
 The store was at the mall. They'd got a girl there with a little gun that you'd point at things. She'd asked Dee when she was due and she'd said "And what's your *travel system?*" Dee had said that it's the thirty-one. One was nine hundred dollars. It'd got shocks on it like a truck. She'd asked if there was one that didn't do all that and the girl had got a look and said that there's the one but it doesn't lie back all the way and that some mothers didn't feel comfortable with it because of the breathing.
 
-So Dee had stood there with her hand on it and it'd be a month's rent. Dee was thinking about the *breathing.*
+So Dee had stood there with her hand on it and it'd be a month's rent. She was thinking about the *breathing.*
 
 They do it like that because there's a list. Somebody had worked out that there's no time in your life when you're so scared and you know so little and you'd be so ashamed to get it wrong. So they'll get you right there. The list's got a warmer for the *wipes.* They'll tell you that you can't use your sister's because it's got a date on it. And it'll all be on the curb in fourteen months with a sign that says FREE because he's grown. Then somebody else's girl is standing in there with a hand on her belly and they'd like for her to buy it all over again.
 
@@ -40,7 +40,7 @@ And they give you about four days in this country if you wait tables. Then you'd
 
 He was born on a Sunday and he'd got a lot to say.
 
-I want to tell you about the third week because nobody tells you. Say it's four in the morning and he's been at it since eleven. Dee had fed him and she'd changed him and she lives by herself over a tire place. Dee was walking the floor in her socks and it's cold and she's crying as well and she'd got to where she had put him down in the middle of the bed and gone and stood out in the hall because she was scared of how her arms felt.
+I want to tell you about the third week because nobody tells you. Say it's four in the morning and he's been at it since eleven. Dee had fed him and she'd changed him and she lives by herself over a tire place. She was walking the floor in her socks and it's cold and she's crying as well and she'd got to where she had put him down in the middle of the bed and gone and stood out in the hall because she was scared of how her arms felt.
 
 She'd done right because it's what you do. You put him down and you go in the hall.
 
@@ -64,7 +64,7 @@ She slept too. It was on the hall floor with her back up against the wall and on
 
 He's walking and he'd be fourteen months.
 
-Dee had got it down the stairs herself and she'd washed it. Dee had took a toothbrush to the wheels and she'd got out crumbs from about four administrations and she didn't put any oil on it.
+Dee had got it down the stairs herself and she'd washed it. She'd took a toothbrush to the wheels and she'd got out crumbs from about four administrations and she didn't put any oil on it.
 
 And she stood there in the laundromat with a dime.
 

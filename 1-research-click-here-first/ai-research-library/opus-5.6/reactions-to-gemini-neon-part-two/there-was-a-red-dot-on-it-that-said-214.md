@@ -18,7 +18,7 @@ They never had. It'd been two years. Mr. Achterberg had worked that out for hims
 
 The boy's name was Ozzie and he'd wiped off his hands and he's there because a judge had given him sixty hours for a wall.
 
-"Those are messages" said Ozzie. Ozzie had looked at it again. "Sir. Those are all *messages.*"
+"Those are messages" said Ozzie. He'd looked at it again. "Sir. Those are all *messages.*"
 
 ## What's in a pimple:
 
@@ -38,7 +38,7 @@ Mr. Achterberg hadn't said a word. He'd got the end of his tie in his fist.
 
 He'd said it was his because he always does. "I'm a stupid old man" he said and he'd said it right out in front of everybody.
 
-Mr. Achterberg had been a watchmaker and I want you to know that. He could take a thing apart that's about as big as a lentil and tell you what year it was. Mr. Achterberg had got a drawer at home with four hundred screws in it that you'd need a glass to see. He isn't stupid at all and he'd only never had somebody tell him what the dot was for.
+Mr. Achterberg had been a watchmaker and I want you to know that. He could take a thing apart that's about as big as a lentil and tell you what year it was. He'd got a drawer at home with four hundred screws in it that you'd need a glass to see. He isn't stupid at all and he'd only never had somebody tell him what the dot was for.
 
 He couldn't be stupid because he'd *asked.* Mr. Achterberg had gone back to the store where it was from. The store in the mall's all white and there's nobody at a counter because there isn't a counter. A girl had told him that he couldn't since he'd got to make an appointment on his phone and he'd said that it was the phone that was the matter. She'd said that he could do it on the website. Mr. Achterberg had stood in there holding on to his hat. They'd got a table with a hundred of those things on it and every single one was lit up and somebody'd bumped into him and said "Sorry sir" as though he was a lamp.
 
@@ -64,7 +64,7 @@ Nobody was playing cards because they were all listening.
 
 "I'd like for this to have got there on the day that she lost the teeth."
 
-You could see Ozzie think about how to say it and he's eighteen. Ozzie had told everyone that he was only there for the hours and he'd got his whole arm up on the table around that phone.
+You could see Ozzie think about how to say it and he's eighteen. He'd told everyone that he was only there for the hours and he'd got his whole arm up on the table around that phone.
 
 "You can't do that" he said. "But it'll let you answer them. You put your finger on the one that you want and it goes right underneath. So she'd know which."
 

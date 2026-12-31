@@ -78,13 +78,13 @@ So they'd both got their faces in it.
 
 There were some more people there by then.
 
-There was the lady from opposite who'd only gone out to see to her trash. There was a man off of his shift with his lunch pail and they'd all got in through the gap. The neighbors had got around it in a ring like you'd stand around a stroller and there was rain going down their necks and nobody'd said anything about that. Mrs Pennington was there. Mrs Pennington's ninety-one and she'd got her stick and she was looking not at the radish but all along that end wall where the sun gets to it. You could see her working something out.
+There was the lady from opposite who'd only gone out to see to her trash. There was a man off of his shift with his lunch pail and they'd all got in through the gap. The neighbors had got around it in a ring like you'd stand around a stroller and there was rain going down their necks and nobody'd said anything about that. Mrs Pennington was there. She's ninety-one and she'd got her stick and she was looking not at the radish but all along that end wall where the sun gets to it. You could see her working something out.
 
 "Whose *is* it?" somebody said. He'd got to the sign.
 
 Everybody'd gone a bit quiet because the sign was a big one and it'd got the name of a company on it with a phone number.
 
-Teodora had sat up. Teodora had got mud all down the one side of her. She looked around at them and I think that she thought that it was the silliest thing that she'd ever been asked.
+Teodora had sat up. She'd got mud all down the one side of her. She looked around at them and I think that she thought that it was the silliest thing that she'd ever been asked.
 
 "He's his own" she said because she'd thought that they knew.
 

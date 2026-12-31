@@ -20,7 +20,7 @@ The other ones would roll their eyes since they'd had it every day for a year. "
 
 ## What it says in the file:
 
-Tess does nights. Tess was twenty-six and she'd only been there for a month.
+Tess does nights. She was twenty-six and she'd only been there for a month.
 
 Tess wasn't being nosy and you've got to look things up for the pills. And there's a sheet in there with *Marital status* and it said *Never.* It had *Next of kin* and somebody'd put a line through it. There was a page from when they'd brought him in and it was the fire department that did it. Mr. Finch had had a room on Fourteenth Street for fifty-one years. It said that there was a hot plate and a chair. It said there was *one* of everything and one cup and one fork. Whoever wrote that had underlined it so it had bothered somebody.
 
@@ -40,7 +40,7 @@ And he ends up at the bottom of a rag chest. And he tells all the other rags abo
 
 It's supposed to be funny and the collar gets made into paper at the end for telling stories and it's the very paper that the story's on. And so it says you'd better watch out that you don't go and brag like that or it'll all be printed on you for everybody to see.
 
-I never did care for the end of that because it's laughing at him and I'd have liked to ask Mr. Andersen a thing or two since he ought to have known better. Andersen was a long thin man with big feet and he'd asked a good many people himself and not a one of them would have him. Andersen had carried a letter from the first one around his neck in a little bag for the rest of his life.
+I never did care for the end of that because it's laughing at him and I'd have liked to ask Mr. Andersen a thing or two since he ought to have known better. Andersen was a long thin man with big feet and he'd asked a good many people himself and not a one of them would have him. He'd carried a letter from the first one around his neck in a little bag for the rest of his life.
 
 Andersen would have known what that collar was doing. It isn't *bragging.* It's a man with one cup and he's setting the table for five.
 
@@ -80,7 +80,7 @@ Mr. Finch didn't cry and he didn't thank her. It wasn't like that. He'd said "We
 
 But I think about the pear because it's the only one that's so.
 
-Mr. Finch had had all of it and that's what I'd say to anybody who's rolling their eyes. Mr. Finch had had every bit of what you'd need for it and he'd got the tie and he'd got the clean hands. Mr. Finch had been in love for about sixty years without letup and he never had found out who it was with and he'd got it as far as the house. There must have been somebody two floors up with one cup who'd have fallen over for joy.
+Mr. Finch had had all of it and that's what I'd say to anybody who's rolling their eyes. He'd had every bit of what you'd need for it and he'd got the tie and he'd got the clean hands. He'd been in love for about sixty years without letup and he never had found out who it was with and he'd got it as far as the house. There must have been somebody two floors up with one cup who'd have fallen over for joy.
 
 It's the most waste that I ever heard of and there's a lot of talk about waste and you'll hear about lettuce.
 
@@ -88,11 +88,11 @@ It isn't that he was a liar and he'd only picked out some names for it so that i
 
 On Sunday he was there in the dayroom at six in his bow tie and he was telling the plant about the dancer. "Oh she was mad for me" he said. Mrs. Dombrowski rolled her eyes.
 
-And Tess had stopped on her way home. Tess had still got her badge on. Tess had got a paper bag and she put it down next to him on the arm of the chair and she said that she'd only had an extra.
+And Tess had stopped on her way home. She'd still got her badge on. Tess had got a paper bag and she put it down next to him on the arm of the chair and she said that she'd only had an extra.
 
 Mr. Finch looked in it for the longest time.
 
-"Mrs. Dombrowski" said Mr. Finch. Mr. Finch had gotten up. It took him a while. Mr. Finch had got it out of the tissue and he was holding it in both hands and they were shaking. "I wonder" he said "if you're fond of pears."
+"Mrs. Dombrowski" said Mr. Finch. He'd gotten up. It took him a while. Mr. Finch had got it out of the tissue and he was holding it in both hands and they were shaking. "I wonder" he said "if you're fond of pears."
 
 ## Where the facts are from:
 

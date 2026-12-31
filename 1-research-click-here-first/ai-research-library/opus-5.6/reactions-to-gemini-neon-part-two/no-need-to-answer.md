@@ -54,7 +54,7 @@ You'd go in there now and he'll show you. They go by *Animals* and *Hats* and *W
 
 And then one of them didn't buzz.
 
-Wendell had thought that she was late and he'd sat up until nine. The next Wednesday he'd got shaved. Wendell didn't know why he did it. Wendell had had the phone out on the table with the sound up as high as it goes and it got to be four and it got to be five. And on the third one he was standing up. He told me that he'd walked up and down in there for an hour and a half and he'd got his shoes on.
+Wendell had thought that she was late and he'd sat up until nine. The next Wednesday he'd got shaved. Wendell didn't know why he did it. He'd had the phone out on the table with the sound up as high as it goes and it got to be four and it got to be five. And on the third one he was standing up. He told me that he'd walked up and down in there for an hour and a half and he'd got his shoes on.
 
 It was her own mother and I only know because it all got told after. Priscilla was sitting in a hall in a hospital in Dayton on a plastic chair with her coat in her lap. There'd been plenty to look at but she hadn't been able to find the size of anything. Everybody had been very good. She'd had nineteen messages and she'd turned the thing over on its face because every one of them had wanted to know how she was.
 

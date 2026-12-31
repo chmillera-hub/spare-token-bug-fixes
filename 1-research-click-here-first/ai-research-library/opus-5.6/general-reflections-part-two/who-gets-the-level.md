@@ -2,7 +2,7 @@
 
 **Emotional energy:** *They've got a room for him at the place on Orchard Street because somebody died in it. The room's nine feet by twelve. They'll let him have one chair.*
 
-*He's in his garage in his good pants. Emmett's got a roll of tape and a marker and he's putting names on things.*
+*He's in his garage in his good pants. He's got a roll of tape and a marker and he's putting names on things.*
 
 *He's holding the level. His hand's been on it for a while.*
 

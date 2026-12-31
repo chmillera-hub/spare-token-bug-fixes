@@ -24,7 +24,7 @@ And it starts to pour. Marian doesn't move and she's out there until the small h
 
 Marian went in and she wrote it down.
 
-I love her for that. Marian couldn't feel her feet. Marian had got her hair stuck to her face and she lit a candle and she sat there in her wet things and she put down every word before she could lose it. Marian wrote until she couldn't see the lines. It goes along so strong and clear and then it starts to fall to pieces right there on the page and it's half a word. It's a blot.
+I love her for that. Marian couldn't feel her feet. She'd got her hair stuck to her face and she lit a candle and she sat there in her wet things and she put down every word before she could lose it. Marian wrote until she couldn't see the lines. It goes along so strong and clear and then it starts to fall to pieces right there on the page and it's half a word. It's a blot.
 
 Marian had got a fever. It was the bad kind. Marian had gone right over on the desk with the pen in her hand.
 

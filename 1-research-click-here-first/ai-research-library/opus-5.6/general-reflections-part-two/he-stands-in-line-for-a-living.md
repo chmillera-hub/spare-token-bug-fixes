@@ -2,7 +2,7 @@
 
 **Emotional energy:** *It's five in the morning on a sidewalk in front of a big stone building with a lot of steps. It's eighteen degrees. There's a rope and there are fifty people along it in sleeping bags.*
 
-*The one at the very front's got a folding chair and a thermos. Moses's got a sign around his neck with a number on it.*
+*The one at the very front's got a folding chair and a thermos. He's got a sign around his neck with a number on it.*
 
 *He's reading a paperback by the light from the lamppost. He's been there since yesterday at noon.*
 
@@ -76,7 +76,7 @@ And Moses had shut his book and he'd put a bus ticket in it to keep the place. H
 
 The man had got one foot out of the car and he'd got a very nice shoe.
 
-Moses had walked right by him. He'd walked back along that whole line with his chair under his arm and you could hear his knees. Moses had gone by six and he'd gone by eleven and somebody'd got up on his elbow to see. The lady with the tank had thought that he was going home and she'd moved over so that he could get by.
+Moses had walked right by him. He'd walked back along that whole line with his chair under his arm and you could hear his knees. He'd gone by six and he'd gone by eleven and somebody'd got up on his elbow to see. The lady with the tank had thought that he was going home and she'd moved over so that he could get by.
 
 He'd put it over her hat. Moses had had to do it very carefully on account of the tube.
 

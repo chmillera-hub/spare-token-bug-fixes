@@ -34,7 +34,7 @@ Jess was laughing at everything about half a second early.
 
 It felt so nice and I'd like to be plain about that because I'm not proud of it. It was warm in there. There were four heads together and one of them was mine and there was that light from the refrigerator and I'd been a little bit left out myself that winter. And here I was right in the middle of it and there was a *thing* and I was in on it.
 
-I'd got my hand in the ice. And I looked out through the door and you could see Jess from there. Jess couldn't see me and she'd got her chili on her lap and she wasn't eating any. Jess was watching the kitchen.
+I'd got my hand in the ice. And I looked out through the door and you could see Jess from there. Jess couldn't see me and she'd got her chili on her lap and she wasn't eating any. She was watching the kitchen.
 
 I've known her for twenty-two years and I held her coat at graduation and I was there for Todd. *Everybody* had loved Todd. He'd known what the ferry captain was inside of ten minutes and he did a better one than the real one did. And he used to take her car keys and he told her that nobody liked her and she'd believed it because look at how they'd all lit up for him.
 
@@ -52,7 +52,7 @@ I sat down on the floor in front of him. It wasn't my place so they all looked.
 
 "The gutters. How've they got them on backward?"
 
-Neil had looked to see if I was kidding and you could tell that he'd been kidded. Neil had got a way of getting very still and I hadn't seen that because I'd been looking for something funny and I'd thought he was being stiff.
+Neil had looked to see if I was kidding and you could tell that he'd been kidded. He'd got a way of getting very still and I hadn't seen that because I'd been looking for something funny and I'd thought he was being stiff.
 
 And he told me. It's to do with which piece goes on top. If they lap it the wrong way then it'll drip at the seam and it goes right down inside of the wall for years and you'd never know. "You don't see it until the house is sick" he said. Neil used both of his hands to show me and he'd a very nice voice when he got going. "I think about it all the time" said Neil. "I'll be out walking and I'll see one and I don't know if I ought to knock."
 

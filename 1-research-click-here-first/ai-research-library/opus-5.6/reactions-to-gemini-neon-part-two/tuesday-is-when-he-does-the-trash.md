@@ -14,7 +14,7 @@ You ought to have seen that house in the first week and you'd have thought that 
 
 They'd got cars all the way down to the corner and there were three hams. Her husband's cousin had stood up in the middle of the rug with a glass in his hand and he'd had tears running down in his collar and he told Marguerite that if she ever needed anything then she'd only to pick up the phone. The cousin had said *day or night.* He'd said that he'd get on a plane and he'd meant it too because I was standing right next to him. A lady from the choir was going to have her over every Sunday and somebody was going to do the gutters.
 
-And there was this fellow named Alphonse by the refrigerator and he works at the tire place. Alphonse had known her husband from there and I don't think that he'd said one word all afternoon. Alphonse had looked miserable and he'd got a tie on that somebody had lent him.
+And there was this fellow named Alphonse by the refrigerator and he works at the tire place. He'd known her husband from there and I don't think that he'd said one word all afternoon. Alphonse had looked miserable and he'd got a tie on that somebody had lent him.
 
 
 

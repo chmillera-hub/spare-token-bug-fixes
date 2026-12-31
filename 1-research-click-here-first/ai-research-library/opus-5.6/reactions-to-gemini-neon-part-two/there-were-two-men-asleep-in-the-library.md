@@ -14,7 +14,7 @@ It was new and they'd put it up by the elevator in a frame.
 
 *Patrons may not sleep in the library* it says. *Patrons may not have more than two bags. Patrons may not have an odor that interferes with the enjoyment of others.* It's all very even. It doesn't say who and a lady from the board had stood up at the meeting and she'd said that it was for *everybody* because a rule's got to be fair. She'd looked around so that everyone could see how fair it was.
 
-And Lamar's the one who's got to do it. Lamar's worked there for seven months and he'd been handed the card with the words on it that he's supposed to say.
+And Lamar's the one who's got to do it. He's worked there for seven months and he'd been handed the card with the words on it that he's supposed to say.
 
 The one on the left was a Mr. Hollister. Mr. Hollister had got on a gray suit and there was a newspaper down over his stomach and he's on the board of the symphony. Mr. Hollister will walk over after lunch about three times a week and he has forty minutes and he snores. It's a good loud one and you can hear him in Biography.
 
@@ -74,7 +74,7 @@ It was *Moby Dick.* It was about a third of the way in. Mr. Hollister had never 
 
 Mr. Hollister sat there for some time and I don't know what he was thinking and he got red and then that went away.
 
-"Well it's a darn fool rule" said Mr. Hollister. Mr. Hollister had said it so that they could hear him in Biography. "Who's in charge of that?"
+"Well it's a darn fool rule" said Mr. Hollister. He'd said it so that they could hear him in Biography. "Who's in charge of that?"
 
 "The board sir. They meet on Thursday."
 

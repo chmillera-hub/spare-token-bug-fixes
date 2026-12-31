@@ -60,7 +60,7 @@ He was looking at Mr. Bertrand's for a good long while.
 
 "There's yours all along here. You take them off with your right. But there's somebody else's up on top. It's little. It's right in the middle of the glass on the both of them like somebody'd pushed them up on your nose for you."
 
-Mr. Bertrand didn't answer. Mr. Bertrand had gone very quiet with his face pointed at the soda machine and somebody who didn't know any better would've thought that he hadn't heard.
+Mr. Bertrand didn't answer. He'd gone very quiet with his face pointed at the soda machine and somebody who didn't know any better would've thought that he hadn't heard.
 
 "She used to do that" he said after a while. "They'd slip. I'd have my hands full. She'd do it with the one finger and she'd say 'There you are.'" He'd put his own finger up to the bridge of his nose where there wasn't anything. "It was in November. I haven't cleaned them and I didn't know why I hadn't. I thought that I was only being lazy."
 

@@ -74,7 +74,7 @@ She'd made me open it and she was standing in the hall with a dish towel over he
 
 *Dear Ellen* it said. *Okay!* And there was something else under that and it'd been squeezed in at the bottom in a much smaller hand as if somebody had thought about it for some time. *Is that all you put??? How did you DO that? I have been trying to get out of running this thing since 2017. I have got a whole drawer. Marjorie.*
 
-Ellen had slid down the wall and she was sitting on the shoes. Ellen was laughing with the towel over her whole face.
+Ellen had slid down the wall and she was sitting on the shoes. She was laughing with the towel over her whole face.
 
 Ellen had got up after a while and she'd gone in the kitchen and I heard the chair and I heard the pen. I gave it about a minute and I'd put my head in and she'd already got the stamp on.
 

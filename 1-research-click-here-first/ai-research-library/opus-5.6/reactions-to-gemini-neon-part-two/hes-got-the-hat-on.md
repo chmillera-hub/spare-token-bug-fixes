@@ -50,7 +50,7 @@ I don't mean that he gets to take it out on you. That's a whole other thing. If 
 
 They'd gone by the grain elevator. Hank had his arm on the window.
 
-Birdie had got herself a bag of sunflower seeds. Birdie was cracking them and she'd spit in a cup and she wasn't being quiet *at* him. You'd know the difference because there's a kind of quiet that's got its arms folded. She was just driving so she'd looked at some cows.
+Birdie had got herself a bag of sunflower seeds. She was cracking them and she'd spit in a cup and she wasn't being quiet *at* him. You'd know the difference because there's a kind of quiet that's got its arms folded. She was just driving so she'd looked at some cows.
 
 "There's a lot of cows" said Birdie.
 

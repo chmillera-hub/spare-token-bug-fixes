@@ -10,7 +10,7 @@
 
 ## The basket:
 
-It was Ines who started that. Ines had bought a dozen at the dollar store out of her own purse.
+It was Ines who started that. She'd bought a dozen at the dollar store out of her own purse.
 
 You get tired of watching somebody hold the electric bill out at the end of his arm. Ines would see them go like that and then like this and then they'd fold it up and they'd say that they'd do it at home. And it'd be a thing with a date on it. So she put them out there with a card that said TAKE SOME and you could keep them and you didn't have to sign so nobody had to say why.
 
@@ -20,7 +20,7 @@ I've worked next to her for nine years and she's never said that she was helping
 
 ## Mr. Bascombe:
 
-Mr. Bascombe would be about sixty-five and he had on a clean shirt buttoned up to the top. Mr. Bascombe had got a letter in his hand and it'd been opened and shut so many times that it was going at the folds.
+Mr. Bascombe would be about sixty-five and he had on a clean shirt buttoned up to the top. He'd got a letter in his hand and it'd been opened and shut so many times that it was going at the folds.
 
 "I wonder if you could tell me what that says" he said to me. "I must have left my glasses in the car."
 
@@ -34,9 +34,9 @@ He put on some red ones because I was standing there and he looked at the letter
 
 "Try the threes!" I said.
 
-I've been over that so many times and I could go right through the floor. I kept on handing him glasses because I couldn't think of anything else! Mr. Bascombe had tried four pairs. Mr. Bascombe was so polite about it and he was standing there in a pair with rhinestones on them holding that letter and there wasn't one thing the matter with his eyes.
+I've been over that so many times and I could go right through the floor. I kept on handing him glasses because I couldn't think of anything else! Mr. Bascombe had tried four pairs. He was so polite about it and he was standing there in a pair with rhinestones on them holding that letter and there wasn't one thing the matter with his eyes.
 
-It was Ines. Ines had been at the date stamp and she walked by in back of me and she said it very low as if it was about the weather.
+It was Ines. She'd been at the date stamp and she walked by in back of me and she said it very low as if it was about the weather.
 
 "Marion" she said "would you go and see to the copier?"
 
@@ -60,7 +60,7 @@ Mr. Bascombe had been carrying that around for thirteen days and he'd shown it t
 
 I'd like to say what I thought then because it's stayed with me.
 
-You think about how good he'd have to be. Mr. Bascombe had worked for thirty-eight years. Mr. Bascombe drove a *truck.* Mr. Bascombe had got all of the signs by their color. Mr. Bascombe would order what the man next to him was having. Mr. Bascombe had raised three kids and sat there with every one of their report cards and said "Well what do *you* think of it?" and they'd all thought that he was wise. Mr. Bascombe never missed one thing and he'd had to be about four times as sharp as I am to get through a Tuesday.
+You think about how good he'd have to be. Mr. Bascombe had worked for thirty-eight years. Mr. Bascombe drove a *truck.* He'd got all of the signs by their color. Mr. Bascombe would order what the man next to him was having. Mr. Bascombe had raised three kids and sat there with every one of their report cards and said "Well what do *you* think of it?" and they'd all thought that he was wise. Mr. Bascombe never missed one thing and he'd had to be about four times as sharp as I am to get through a Tuesday.
 
 And there was a teacher someplace who'd had forty-one in the room and she'd put him in the back. Mr. Bascombe was quiet and he wasn't any trouble and they'd passed him on up the line like a package and I don't think that you could find the one who did it. They were all of them just passing him on.
 

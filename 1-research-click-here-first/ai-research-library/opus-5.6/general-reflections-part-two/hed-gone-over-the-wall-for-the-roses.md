@@ -18,7 +18,7 @@ You'd do what he said since that's who paid you. The master owned the house and 
 
 But there'd been one before that.
 
-She'd said it to Ben. Ben was only the gardener and he's got a face like a boot. She was laughing and she'd got her sleeves rolled up and she says "Ben if I'm ever sick or I go away then you've got to take care of my roses."
+She'd said it to Ben. He was only the gardener and he's got a face like a boot. She was laughing and she'd got her sleeves rolled up and she says "Ben if I'm ever sick or I go away then you've got to take care of my roses."
 
 "Aye" he'd said.
 
@@ -74,7 +74,7 @@ And there's the boy in a wheelchair under the trees with a rug over his knees an
 
 "Do you know who I am?" says the boy.
 
-Old Ben looked at him. He put his hand up over his face and he'd got a hand like a root. And he said what he'd heard about the legs because he never had any manners. And that child was so angry that he threw the rug on the ground and he stood up. The boy was as white as paper and he was straight. The boy had stood up for the first time in his life to show an old man on a ladder that he was wrong.
+Old Ben looked at him. He put his hand up over his face and he'd got a hand like a root. And he said what he'd heard about the legs because he never had any manners. And that child was so angry that he threw the rug on the ground and he stood up. The boy was as white as paper and he was straight. He'd stood up for the first time in his life to show an old man on a ladder that he was wrong.
 
 And Ben Weatherstaff cried. It ran right down into all the wrinkles. "Eh the *lies* folk tell" he says.
 

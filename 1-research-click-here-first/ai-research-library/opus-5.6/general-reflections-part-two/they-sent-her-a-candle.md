@@ -74,7 +74,7 @@ It smelled so much like a beach in there that you could hardly see. The candles 
 
 "I think that it means that they can't touch it" said the girl. "If it's *more than one.*"
 
-Ramona had her shoes off. Ramona had got her feet up on a carton with a woman from Billing rubbing the one of them and she had half of a piece of cake. I'd never seen her sit down before. She'd shut her eyes.
+Ramona had her shoes off. She'd got her feet up on a carton with a woman from Billing rubbing the one of them and she had half of a piece of cake. I'd never seen her sit down before. She'd shut her eyes.
 
 Down the hall a bell went. So they'd all of them looked at the door.
 

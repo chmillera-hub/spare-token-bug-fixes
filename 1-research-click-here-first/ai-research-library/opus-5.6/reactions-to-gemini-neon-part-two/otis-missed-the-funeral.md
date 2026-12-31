@@ -14,7 +14,7 @@
 
 It'd be fourteen days since Walter died and there'd been about two hundred people at the church.
 
-You'd have thought that he was the mayor. They'd had to put folding chairs in the hall and there'd been so many flowers that you couldn't get your breath and somebody'd made a ham the size of a dog. Marge had stood by the door in her good shoes. Marge had got hugged by all of them. She'd said "Thank you" till it didn't sound like a word. They'd every one of them had hold of her by the arm and said "If there's *anything* Marge."
+You'd have thought that he was the mayor. They'd had to put folding chairs in the hall and there'd been so many flowers that you couldn't get your breath and somebody'd made a ham the size of a dog. Marge had stood by the door in her good shoes. She'd got hugged by all of them. She'd said "Thank you" till it didn't sound like a word. They'd every one of them had hold of her by the arm and said "If there's *anything* Marge."
 
 And people had noticed about Otis. You could see them looking for him. He'd known Walter since the second grade. They'd had a boat. "Well I never" her sister said. "You'd think that he could put on a tie."
 

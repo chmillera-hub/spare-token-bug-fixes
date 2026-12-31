@@ -12,11 +12,11 @@
 
 You get so tired of telling it.
 
-Hugh Whitlock's sixty-six. Hugh had worked it out once in the car that there wasn't anybody left who'd known him before he had the mustache. He'd got the mustache after his wife was gone because there was nobody to tell him not to and he'd changed towns for her treatment. There's a very pleasant bunch down at the coffee place and they'll say "and what was it that you did again?" and he'll tell them. Hugh had told them in the spring and he'd told a fellow called Ray three times that he'd lost Margaret. And Ray had been so *sorry.* He was sorry just as fresh every time and he'd put his hand on his arm and you could see that it was going in one side and falling straight out through the floor.
+Hugh Whitlock's sixty-six. He'd worked it out once in the car that there wasn't anybody left who'd known him before he had the mustache. He'd got the mustache after his wife was gone because there was nobody to tell him not to and he'd changed towns for her treatment. There's a very pleasant bunch down at the coffee place and they'll say "and what was it that you did again?" and he'll tell them. Hugh had told them in the spring and he'd told a fellow called Ray three times that he'd lost Margaret. And Ray had been so *sorry.* He was sorry just as fresh every time and he'd put his hand on his arm and you could see that it was going in one side and falling straight out through the floor.
 
-It isn't that Ray's a bad man. Ray's got the phone going and he's got his own knee and there's about nine hundred things that want him to look at them before noon.
+It isn't that Ray's a bad man. He's got the phone going and he's got his own knee and there's about nine hundred things that want him to look at them before noon.
 
-But it does something to you. Hugh had started to leave things out. Hugh had left out the Navy because it wants explaining and he'd left out that he can't stand October. Every time that he told it there was a bit less of it and it'd got quite smooth. He'd hear himself doing it in about four sentences like a card in a museum. And he'd got to where he'd wonder if it had been very interesting to begin with.
+But it does something to you. Hugh had started to leave things out. He'd left out the Navy because it wants explaining and he'd left out that he can't stand October. Every time that he told it there was a bit less of it and it'd got quite smooth. He'd hear himself doing it in about four sentences like a card in a museum. And he'd got to where he'd wonder if it had been very interesting to begin with.
 
 Nobody'd call it lonely and he was out talking to people every day of the week.
 
@@ -40,7 +40,7 @@ Hugh had never told it to a soul since then and he'd forgotten that he ever had.
 
 I've been turning it over and I don't think that it's a good memory that does it.
 
-I say that because Leo couldn't tell you where he'd put his keys. Leo's got no idea what he had for lunch. It's only that somebody'd said a thing to him once in the snow with his eyes shining and he'd *liked* it and that's all. Leo had picked it up as you'd pick up a stone and he'd put it in his pocket and he'd had it out now and then. Leo would be stuck in traffic and he'd think "I wonder if that fellow ever got the ribs on." He'd wondered it in three different houses.
+I say that because Leo couldn't tell you where he'd put his keys. He's got no idea what he had for lunch. It's only that somebody'd said a thing to him once in the snow with his eyes shining and he'd *liked* it and that's all. Leo had picked it up as you'd pick up a stone and he'd put it in his pocket and he'd had it out now and then. He'd be stuck in traffic and he'd think "I wonder if that fellow ever got the ribs on." He'd wondered it in three different houses.
 
 So there was a boat. For nineteen years there'd been a boat in somebody's head with the snow going by and it had been kept dry. And its owner had been going around all of that time thinking that it had sunk.
 
@@ -74,7 +74,7 @@ You could hear the freezers and somebody was calling for a cleanup.
 
 He hadn't told him that and he'd only said when.
 
-"Have you still got it?" said Leo because he'd waited nineteen years to ask. Leo had wiped his nose on his cuff. "The boat?"
+"Have you still got it?" said Leo because he'd waited nineteen years to ask. He'd wiped his nose on his cuff. "The boat?"
 
 "It's under a tarp" said Hugh. "It's in my nephew's barn. I think there's something living in it."
 

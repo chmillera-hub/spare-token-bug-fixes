@@ -20,7 +20,7 @@ And one of them didn't get out.
 
 "Why were *you* running?" somebody'd said to him.
 
-The player had felt awful and you could see it. The player had raised up his eyebrows like you do. And he'd tried to make it light because there were four thousand people looking in at his face.
+The player had felt awful and you could see it. He'd raised up his eyebrows like you do. And he'd tried to make it light because there were four thousand people looking in at his face.
 
 "Well I hadn't got any mana" he said. "I couldn't have helped anyway."
 

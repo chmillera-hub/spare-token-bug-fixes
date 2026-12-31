@@ -12,7 +12,7 @@
 
 It's the start of *Frankenstein* and most people skip it because there isn't any monster yet.
 
-He's an explorer. His name's Walton. Walton had made up his mind that he'd be the first man to find out what's up there at the top of the world. Walton's got the money and he's got the nerve and he'd gone without sleep to get himself toughened up for it and he's got men who'd follow him. Walton tells her about that for a page and a half. You'd think that he was talking to a newspaper.
+He's an explorer. His name's Walton. He'd made up his mind that he'd be the first man to find out what's up there at the top of the world. Walton's got the money and he's got the nerve and he'd gone without sleep to get himself toughened up for it and he's got men who'd follow him. Walton tells her about that for a page and a half. You'd think that he was talking to a newspaper.
 
 And it's as if he'd run out of breath.
 

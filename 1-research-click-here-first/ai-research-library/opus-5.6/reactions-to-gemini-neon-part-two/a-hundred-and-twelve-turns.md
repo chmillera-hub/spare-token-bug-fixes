@@ -12,7 +12,7 @@
 
 Leland looked at forms. They'd been looked at already by two other people and a machine before they ever got to him and he'd go down it and he'd press the box and then it went to a woman in Tulsa who looked at it after.
 
-Leland had been doing that for sixteen years and he slept all right. Leland had had his blood checked because he was so tired and they said that his blood was fine.
+Leland had been doing that for sixteen years and he slept all right. He'd had his blood checked because he was so tired and they said that his blood was fine.
 
 So he did a thing. I don't think he meant to. He'd gone down to the last one before lunch and he didn't press it and he'd just sat there. And after lunch he didn't press any of them and he thought *Well now I'll catch it.* Leland straightened his tie and he looked at the door.
 

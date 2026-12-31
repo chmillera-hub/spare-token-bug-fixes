@@ -42,7 +42,7 @@ You go down any street and it's all yelling at you.
 
 I'd never noticed it until then because you get so used to it. I'd started reading them on the bus. NO. That's most of them. No parking and no loitering and no public restroom. Customers only and they reserve the right. You're on camera. And the other half of them are all BUY and they've got a girl on them and there isn't one in the whole of the town that's just *talking* to you. They've got the biggest letters in the world up there and they've got lights on them all night long. And nobody's ever thought to put up anything that you'd say to a person.
 
-There's a man who owns about four hundred of those boards and he's got the whole highway and he was in the paper. That man had said that he's in the business of *attention.* That man's got it all of the way from here to the coast and he's never once in his life used it to ask if you're all right. And they'd let him! You couldn't stand out there by the road yourself with a bit of cardboard that says HUNGRY. There's a law about that. It's a *distraction.*
+There's a man who owns about four hundred of those boards and he's got the whole highway and he was in the paper. That man had said that he's in the business of *attention.* He's got it all of the way from here to the coast and he's never once in his life used it to ask if you're all right. And they'd let him! You couldn't stand out there by the road yourself with a bit of cardboard that says HUNGRY. There's a law about that. It's a *distraction.*
 
 And here was Ignatius Bell with four Es and a sucker on a stick.
 
@@ -74,7 +74,7 @@ And it was the last Monday and I'd gone in early. Ignatius was out there on the 
 
 Ignatius had been up there for such a long time. He'd got his hand in the box and he was only moving them around.
 
-"I can't think of anything" said Ignatius. Ignatius had got such a small voice for all the way up there. "I've got the entire thing and I can't think."
+"I can't think of anything" said Ignatius. He'd got such a small voice for all the way up there. "I've got the entire thing and I can't think."
 
 There was somebody next to me and it was the fellow with all of the bags. The old fellow had got his neck back.
 

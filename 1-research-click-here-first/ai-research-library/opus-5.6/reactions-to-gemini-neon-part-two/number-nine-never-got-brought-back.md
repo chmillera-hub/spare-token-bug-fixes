@@ -46,7 +46,7 @@ And he'd looked at the rest of that window then and he had looked at the one nex
 
 The window was a man's named Abelard and he'd had his shut off in October.
 
-He'd never said and he'd put his chair by the window so as to get what there was from the street. Abelard ate out of cans and he'd go to bed when it got dark like a hen. Abelard had been in the dark up there the entire fall with forty other people hollering and running their vacuums and he hadn't wanted to be any bother. And then there'd been that night when everybody's went.
+He'd never said and he'd put his chair by the window so as to get what there was from the street. Abelard ate out of cans and he'd go to bed when it got dark like a hen. He'd been in the dark up there the entire fall with forty other people hollering and running their vacuums and he hadn't wanted to be any bother. And then there'd been that night when everybody's went.
 
 I've thought about what that must've been to him and he'd heard them all out there. Abelard opened up his door and they were every one of them in the dark! It was the first time since October that he'd been the same as anybody. He'd gone down there and had some cocoa. A girl had handed him number nine.
 
@@ -78,7 +78,7 @@ He'd held it out and he'd held it out by the handle.
 
 Abelard didn't take it right away. He was looking at the number because he knew that it wasn't his.
 
-"Is it any good?" said Ferris. Ferris had pointed with his chin at the book. "I've never got through that one. What happens?"
+"Is it any good?" said Ferris. He'd pointed with his chin at the book. "I've never got through that one. What happens?"
 
 ## Where the facts are from:
 

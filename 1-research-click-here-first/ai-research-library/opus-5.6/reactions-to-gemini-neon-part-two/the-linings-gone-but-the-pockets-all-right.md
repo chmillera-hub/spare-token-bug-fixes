@@ -18,7 +18,7 @@ The lining wasn't torn. It was *worn.* It had gone to threads all down the left 
 
 "What's she carry?" said Hazel.
 
-"Oh" said Mr. Dabney. Mr. Dabney was looking at the soup. "Me."
+"Oh" said Mr. Dabney. He was looking at the soup. "Me."
 
 ## How it wore:
 
@@ -56,7 +56,7 @@ She'd got some lining out of the bin. The lining was a gray satin and it was a v
 
 "I'd cut this out" she told him "from here to here. It's not holding. And I'd put you in a new piece and you'd never know."
 
-Mr. Dabney had nodded and he put down his spoon. Mr. Dabney had nodded again and his hand had gone out and he laid it down on that worn place where it was all threads. It went right in there because it was his. I'm telling you that it *fit.* You could see where the thumb went.
+Mr. Dabney had nodded and he put down his spoon. He'd nodded again and his hand had gone out and he laid it down on that worn place where it was all threads. It went right in there because it was his. I'm telling you that it *fit.* You could see where the thumb went.
 
 He wasn't going to say anything because he's a polite man. So she'd got the shears open.
 

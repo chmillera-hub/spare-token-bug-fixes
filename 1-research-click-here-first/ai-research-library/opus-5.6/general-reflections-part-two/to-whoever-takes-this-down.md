@@ -1,6 +1,6 @@
 # To whoever takes this down
 
-**Emotional energy:** *There's plaster dust all over everything and a young couple in goggles. They've got the kitchen wall about half off. Imani's put her crowbar in behind the last board and something's slid down and it's landed on her boot.*
+**Emotional energy:** *There's plaster dust all over everything and a young couple in goggles. They've got the kitchen wall about half off. She's put her crowbar in behind the last board and something's slid down and it's landed on her boot.*
 
 *It's a tobacco can. It's got a rubber band on it that turns to crumbs when you touch it.*
 

@@ -54,7 +54,7 @@ They'd got a picture of me in the brochure and I look wonderful.
 
 ## Who gets down with the strap:
 
-I think about York. York's the one in charge of the horses and he knows better. The last man had told him. He'd said it plain. "Don't pull that mare up. She can't stand it." And York likes them. So he goes and lets their heads down as soon as nobody's looking and he's swearing at the strap.
+I think about York. He's the one in charge of the horses and he knows better. The last man had told him. He'd said it plain. "Don't pull that mare up. She can't stand it." And York likes them. So he goes and lets their heads down as soon as nobody's looking and he's swearing at the strap.
 
 But he'd do it. She says "Higher" and he says "I beg your pardon my lady" and he'd do it himself. York did it nicely because he'd got a family I suppose.
 

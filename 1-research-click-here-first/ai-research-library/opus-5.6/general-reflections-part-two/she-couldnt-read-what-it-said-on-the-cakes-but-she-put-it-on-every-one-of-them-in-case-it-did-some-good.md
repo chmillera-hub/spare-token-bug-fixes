@@ -12,7 +12,7 @@
 
 She'd learned it off her husband's mother and that's as far back as it went.
 
-It's Dolly Winthrop in *Silas Marner* and it's the winter after he was robbed. Silas had been a weaver by himself out there for fifteen years with his back to the door. People used to say that he was in with the devil. And somebody'd took all the money that he'd got and after that he used to sit. So Dolly baked. Dolly's not one of the clever ones and she's always the one who's fetched when there's a death.
+It's Dolly Winthrop in *Silas Marner* and it's the winter after he was robbed. Silas had been a weaver by himself out there for fifteen years with his back to the door. People used to say that he was in with the devil. And somebody'd took all the money that he'd got and after that he used to sit. So Dolly baked. She's not one of the clever ones and she's always the one who's fetched when there's a death.
 
 And on the top of each of those cakes there were three letters done with a fork. I and H and S. They were on the cloth on the pulpit in church so she knew that they were good ones. That's *all* that she knew. The boy could say them. Her husband had told her what they were a great many times but they slip out of her mind again she says and more's the pity. She'd gone on doing it on every loaf and every cake because it had always been done.
 

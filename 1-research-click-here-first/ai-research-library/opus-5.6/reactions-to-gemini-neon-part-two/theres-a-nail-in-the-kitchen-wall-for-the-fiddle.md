@@ -34,7 +34,7 @@ Bernadette had got down on her hands and knees because she couldn't make it out.
 
 "Well I don't know."
 
-There's an old man who lives across the road and he'd walked over to see if they wanted any help. His name's Anselm. Anselm's ninety-one and he leaned on the doorframe and he looked at the three of them down there on the floor with a flashlight.
+There's an old man who lives across the road and he'd walked over to see if they wanted any help. His name's Anselm. He's ninety-one and he leaned on the doorframe and he looked at the three of them down there on the floor with a flashlight.
 
 "That's from Saturdays" said Anselm.
 

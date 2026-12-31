@@ -30,7 +30,7 @@ There's a man called Hollis and he'd got a place out West with some snow on it. 
 
 And that fellow had called up somebody. He'd not got any idea what "leaner" was so he'd put a number on it. And he'd put a bit extra on because he was scared. She'd called the woman who runs the region and she'd got two already over her budget and she'd put theirs in with it. And *she'd* called the administrator and he'd been up all night with the state inspector so there was that. He'd gone in to see the charge nurse and he'd never raised his voice in his life and he'd *raised* it.
 
-So by the time that it'd got down to the end of the hall it was the size of a house. And there's Bernadette. Bernadette had clocked in at six and there were supposed to be three of them. "It's just you today hon" said the nurse. Bernadette had not looked at her.
+So by the time that it'd got down to the end of the hall it was the size of a house. And there's Bernadette. She'd clocked in at six and there were supposed to be three of them. "It's just you today hon" said the nurse. Bernadette had not looked at her.
 
 She'd got nineteen people to get up.
 

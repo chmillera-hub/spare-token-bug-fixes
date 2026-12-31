@@ -50,7 +50,7 @@ The sofa went up and down a bit with everybody's breathing.
 
 And they all thought about that because there wasn't an answer. There wasn't a *when.* There's a time for the game and there's a time for the truck and there's a time to be carrying something. They'd been friends for thirty-five years and they'd never once been stuck.
 
-"Are you thinking about doing anything stupid?" said Dale. Dale had gone red but he got it out. "I've got to ask. I read that you've got to ask."
+"Are you thinking about doing anything stupid?" said Dale. He'd gone red but he got it out. "I've got to ask. I read that you've got to ask."
 
 "No" said Vince. And then because he couldn't get his hand up to wipe his face he told them the rest of it. "Not so far. I think about just not being anywhere."
 

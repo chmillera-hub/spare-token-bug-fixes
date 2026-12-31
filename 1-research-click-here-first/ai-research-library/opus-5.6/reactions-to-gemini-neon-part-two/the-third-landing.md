@@ -68,7 +68,7 @@ Anton had had to put it down on the bench.
 
 He didn't do anything special. The boiler had kicked on.
 
-You think that you'd want to run upstairs and show somebody. Anton had just sat there on his stool with his hands hanging down in between his knees and he was going back over it. He'd got all of the calendars on a nail. Anton had gone and got down 2002 and he'd opened it up and there they were. *x. x. x.* It was only a man's pencil marks. He'd been thirty-eight. Anton was putting his thumb down on each one and he was thinking *Was that one of them? Was that night?*
+You think that you'd want to run upstairs and show somebody. Anton had just sat there on his stool with his hands hanging down in between his knees and he was going back over it. He'd got all of the calendars on a nail. He'd gone and got down 2002 and he'd opened it up and there they were. *x. x. x.* It was only a man's pencil marks. He'd been thirty-eight. Anton was putting his thumb down on each one and he was thinking *Was that one of them? Was that night?*
 
 He'd thought that it was a bulb.
 

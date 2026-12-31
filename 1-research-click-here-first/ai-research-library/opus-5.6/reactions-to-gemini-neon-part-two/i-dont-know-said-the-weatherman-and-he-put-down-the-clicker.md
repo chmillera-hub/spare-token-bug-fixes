@@ -46,7 +46,7 @@ And he'd put it down and it just lay there. It was as if he'd been standing in a
 
 His shoulders went and you can see it on the tape. They go down about two inches and his suit doesn't fit him any more.
 
-"Well" said Gil. Gil was talking to the camera but it was more as you'd talk to somebody at a bus stop. "Here's what I've got. It's snowing now and it's going to snow tonight. I can tell you that because I've got it in my hair." Gil had put his hand up and touched it. "I'd bring the dog in."
+"Well" said Gil. He was talking to the camera but it was more as you'd talk to somebody at a bus stop. "Here's what I've got. It's snowing now and it's going to snow tonight. I can tell you that because I've got it in my hair." Gil had put his hand up and touched it. "I'd bring the dog in."
 
 ## Who'd rather that you didn't say it:
 

@@ -64,7 +64,7 @@ Keisha was nineteen with her own place for the first time and she'd aged out of 
 
 Keisha had her hand down in back of the cushion the way that you do and there was a penny. There was a pacifier and it was so old that it had gone yellow. And there was a paper napkin folded up very small and it'd got a five dollar bill in it and two ones and some writing that she couldn't read.
 
-Keisha looked at that for a while and she wasn't stupid. Keisha had been taken back herself about six times.
+Keisha looked at that for a while and she wasn't stupid. She'd been taken back herself about six times.
 
 Keisha asked him what the whole thing would add up to and he'd said that it was only fifteen a week. Keisha said that she'd heard him. Keisha asked him what it would *add up* to. Keisha got out her phone and she did it there with her thumb with him standing there and it was nine hundred and thirty dollars.
 
@@ -72,7 +72,7 @@ Keisha asked him what the whole thing would add up to and he'd said that it was 
 
 He'd started to say something about gently.
 
-Keisha got up and she took the napkin and she took the pacifier. Keisha had stood there with her other hand on the arm of it and she patted it a couple of times as if it was a horse that she couldn't take home.
+Keisha got up and she took the napkin and she took the pacifier. She'd stood there with her other hand on the arm of it and she patted it a couple of times as if it was a horse that she couldn't take home.
 
 Keisha's got one now. It's green and it's ugly. There's a church on Dade that's got a room in the back and you go in there and you point. It didn't cost anything. An old lady carried the cushions out to the van for her because it'd been her mother's.
 

@@ -62,7 +62,7 @@ It'd got to about five and the light had gone orange on the wall.
 
 I'd got a kitchen chair in the doorway. I've started going again. I'd not brought anything. I'm no good at it yet and I'd caught myself about to say something about a mattress and I'd eaten a grape.
 
-Leon hadn't moved. Leon had got his cheek down in the pillow and one eye was on the board. You wouldn't have known that he was awake. There's a clock in there and there was a kid outside bouncing a ball off of something and it'd stop and you'd think that he'd gone in and then it'd start.
+Leon hadn't moved. He'd got his cheek down in the pillow and one eye was on the board. You wouldn't have known that he was awake. There's a clock in there and there was a kid outside bouncing a ball off of something and it'd stop and you'd think that he'd gone in and then it'd start.
 
 "It's the knight" said Leon.
 
@@ -70,7 +70,7 @@ Ferris put down his pencil.
 
 "It isn't the bishop. I've been looking at that bishop since March." It took him a good while to get that out and he'd stopped twice on the way. "It never was. I've been looking at the wrong man. If I go there then you've got to take it."
 
-Ferris had got up. Ferris had gone around to the nightstand in his socks and he'd got down with his hands on his knees and looked at it from the side. Ferris looked at it for a long time and he'd gone a bit pink.
+Ferris had got up. He'd gone around to the nightstand in his socks and he'd got down with his hands on his knees and looked at it from the side. Ferris looked at it for a long time and he'd gone a bit pink.
 
 "You son of a gun" said Ferris.
 
@@ -78,7 +78,7 @@ Ferris had got up. Ferris had gone around to the nightstand in his socks and he'
 
 He'd picked it up as if it was hot. And he'd put it where he was told. You could hear it click.
 
-There was a bit of a quiet. Leon had shut his eyes. Leon had got sweat on his lip and his whole face was as gray as the sheet and there was the most *awful* smile on it.
+There was a bit of a quiet. Leon had shut his eyes. He'd got sweat on his lip and his whole face was as gray as the sheet and there was the most *awful* smile on it.
 
 "Your move" he said.
 

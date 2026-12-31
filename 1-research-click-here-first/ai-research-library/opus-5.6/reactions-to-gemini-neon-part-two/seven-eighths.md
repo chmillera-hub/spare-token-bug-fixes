@@ -66,7 +66,7 @@ He'd said it without thinking. She was looking at him with her chin on her hand 
 
 Bo had stopped.
 
-You could see it go in. Bo was looking at that wrench and he'd got his hand out next to it and it was opening and shutting on something that wasn't there. Bo's known it since he was sixteen and he could've picked it out of a bucket in the dark and there's the three-quarter and then the next one up is an eighth more. It's always an eighth more and it's been hanging on his belt for all of that time and slapping him on the leg.
+You could see it go in. Bo was looking at that wrench and he'd got his hand out next to it and it was opening and shutting on something that wasn't there. He's known it since he was sixteen and he could've picked it out of a bucket in the dark and there's the three-quarter and then the next one up is an eighth more. It's always an eighth more and it's been hanging on his belt for all of that time and slapping him on the leg.
 
 "It's the seven-eighths" said Bo Tillman.
 

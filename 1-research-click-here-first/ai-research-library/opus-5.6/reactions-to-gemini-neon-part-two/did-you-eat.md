@@ -12,7 +12,7 @@
 
 "Did you eat?" says her father.
 
-He doesn't say hello and he never has. Her father drives a cement truck and he got to the tenth grade and nobody from either side had ever been to a place with a gate on it. Her father had worn a tie to drop her off and he'd shaken hands with the boy who was holding the door.
+He doesn't say hello and he never has. Her father drives a cement truck and he got to the tenth grade and nobody from either side had ever been to a place with a gate on it. He'd worn a tie to drop her off and he'd shaken hands with the boy who was holding the door.
 
 "I ate" says Imani.
 
@@ -40,7 +40,7 @@ Her cousin said that you could split one with somebody but it locks the both of 
 
 "It's a good school" her father would say. "They know what they're doing."
 
-They do and he's right about that and somebody up there knew that he'd pay it before he'd ask what it was for. Her father would think that it was his own fault for not knowing. Her father had figured that a place with a gate must cost what it costs because that's how you can tell that it's good. They've got a picture of a girl who looks a lot like Imani on the front of the booklet and she's laughing under a tree and it says FIRST IN HER FAMILY. And they'd turned right around and looked at her and thought *She won't know that you can say no.*
+They do and he's right about that and somebody up there knew that he'd pay it before he'd ask what it was for. Her father would think that it was his own fault for not knowing. He'd figured that a place with a gate must cost what it costs because that's how you can tell that it's good. They've got a picture of a girl who looks a lot like Imani on the front of the booklet and she's laughing under a tree and it says FIRST IN HER FAMILY. And they'd turned right around and looked at her and thought *She won't know that you can say no.*
 
 I'd like to know what you'd call that and I know what you'd call it on a street corner.
 
@@ -52,7 +52,7 @@ You'd give her your card and it'd go *beep* and it'd be green or it'd be red. An
 
 It was a Saturday when it went red on Imani.
 
-"That's funny" said Imani. Imani had laughed and she'd got the voice on. "I must've lost track! I'm not really hungry. I was just going to sit with some people."
+"That's funny" said Imani. She'd laughed and she'd got the voice on. "I must've lost track! I'm not really hungry. I was just going to sit with some people."
 
 Miss Tillie had looked at her over the top of her glasses.
 
@@ -70,7 +70,7 @@ I don't know what Miss Tillie did with her elbow. She says that the machine's ol
 
 "Well look at that" she said. It'd gone green. "Must've been a crumb on it."
 
-It was chicken and it really was. Imani had got a table in the corner by the plants. Imani ate it slowly so that nobody'd look and then she'd quit doing that and she got her head down and she ate. Imani had two rolls and she'd put one in her pocket and then she'd sat there and thought about it and she took it out and she ate that too. Somebody had put a dish of peach cobbler down by her arm. Imani had never seen who.
+It was chicken and it really was. Imani had got a table in the corner by the plants. Imani ate it slowly so that nobody'd look and then she'd quit doing that and she got her head down and she ate. She had two rolls and she'd put one in her pocket and then she'd sat there and thought about it and she took it out and she ate that too. Somebody had put a dish of peach cobbler down by her arm. Imani had never seen who.
 
 It's an awful thing how good it was and I don't want you to get all warm about it. I'd like for you to think about a sixty-eight year old woman who's got to break a machine so that a girl who's *paid* can have some chicken. There's a boy over in the engineering hall who's sleeping in the lab and there's another one who gives blood for his bus pass. They've got a food bank in the basement of the chapel now and it's got balloons on the door and they'd cut a ribbon. *Because this school takes care of its own.* They'd sold the kitchen upstairs and then they'd opened up a closet downstairs for what it did to them.
 
@@ -82,7 +82,7 @@ It rang.
 
 "Did you eat?" said her father.
 
-"Daddy" said Imani. Imani had used her own one. It was a good deal smaller. "I did tonight. I haven't been."
+"Daddy" said Imani. She'd used her own one. It was a good deal smaller. "I did tonight. I haven't been."
 
 It was so quiet that she could hear his chair.
 

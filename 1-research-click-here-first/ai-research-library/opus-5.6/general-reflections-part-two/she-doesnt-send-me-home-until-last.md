@@ -2,7 +2,7 @@
 
 **Emotional energy:** *I'd asked the boy for another one. I'd thought about it a good while first.*
 
-*It isn't the boy who shows up. It's her. Miss Abbey's in the door in her black dress and she hasn't got a glass.*
+*It isn't the boy who shows up. It's her. She's in the door in her black dress and she hasn't got a glass.*
 
 *"Captain Joey" says Miss Abbey. "You've had as much as will do you good."*
 

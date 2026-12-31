@@ -36,7 +36,7 @@ I used to think that and I'd a father who was a meter man if ever there was one.
 
 I had to go and stand in the garage.
 
-But I won't have it that this lets everybody off. I'd like to be careful because there'd be some who'd be very glad to have it. There's a man who says nothing because he's full and there's a man who says nothing because he's *empty* and he's found out that it looks the same from the front. He's had you thinking for nine years that there's a great deep lake back there. You could drop a stone in and you'd hear it hit the floor. So how d'you tell? I think that it's in what the poem says. You don't listen to it and you look at what his hands are doing. My father had been out in the dark and he'd put the gas in it. My father had done it before he asked. It was always full.
+But I won't have it that this lets everybody off. I'd like to be careful because there'd be some who'd be very glad to have it. There's a man who says nothing because he's full and there's a man who says nothing because he's *empty* and he's found out that it looks the same from the front. He's had you thinking for nine years that there's a great deep lake back there. You could drop a stone in and you'd hear it hit the floor. So how d'you tell? I think that it's in what the poem says. You don't listen to it and you look at what his hands are doing. My father had been out in the dark and he'd put the gas in it. He'd done it before he asked. It was always full.
 
 If there's never anything in the tank then it's only a man talking about gas.
 

@@ -38,7 +38,7 @@ It's not because there's any reason that you'd have to do it at ten past two. Yo
 
 It's so that you'll see her go by and be so busy being glad that you'd not ask what for.
 
-They'd had a good year and I'd know because I'd typed it. It was wrote up on the wall in the lunch room with a rocket on it. The fellow who'd picked out the nine had never met a one of them. He'd have got it down to a column. He'd got to find a bit more to give to some people who own a slice of it and who've never been in the building and there it was. It was Ginny. Ginny had got the *longest* you see. She cost the most because she had been there every day that it was open.
+They'd had a good year and I'd know because I'd typed it. It was wrote up on the wall in the lunch room with a rocket on it. The fellow who'd picked out the nine had never met a one of them. He'd have got it down to a column. He'd got to find a bit more to give to some people who own a slice of it and who've never been in the building and there it was. It was Ginny. She'd got the *longest* you see. She cost the most because she had been there every day that it was open.
 
 And she'd got till the end of the month on the insurance. It'd be thirty days and then she's got a boy with an inhaler and she'd be stood at a counter with her hand out. Ginny had got rent on the first. If you follow it down then it's got a man at the bottom of it with a paper in his hand and a pistol on his belt and her plant's out on the grass. It's nobody's fault. You'd never find him because he's got a door and he's three floors up with a rocket.
 
@@ -74,7 +74,7 @@ There was a bird going. I'd not known about Morris.
 
 "I'd wanted *you* to look" said Ginny. "That's all. I didn't mind about the rest of them. I kept on thinking that you were just about to."
 
-Ginny had turned the hose off. She'd put it down. Ginny was getting something out from the back of her pocket and I thought it was a tissue. It was a stapler. Ginny had got it held out to me on the flat of her hand and it'd got my name on the bottom of it in white-out.
+Ginny had turned the hose off. She'd put it down. She was getting something out from the back of her pocket and I thought it was a tissue. It was a stapler. Ginny had got it held out to me on the flat of her hand and it'd got my name on the bottom of it in white-out.
 
 "I took it by mistake" she said.
 

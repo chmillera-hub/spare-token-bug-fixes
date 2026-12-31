@@ -16,7 +16,7 @@ Fred's got into debt. It was a horse and then it was another horse. Fred had nee
 
 It isn't all right. The bill's due and he's got fifty of it and Caleb's going to have to find a hundred and ten pounds that he hasn't got.
 
-So he's ridden over to own up and that took some doing. Fred's had a terrible week and he's lain awake and he's thought about how he's going to look. They've always been so fond of him in that house and they'll think that he's not a gentleman. Fred's gone hot and cold about it. If you'd asked him then he'd have told you that he couldn't be any sorrier.
+So he's ridden over to own up and that took some doing. Fred's had a terrible week and he's lain awake and he's thought about how he's going to look. They've always been so fond of him in that house and they'll think that he's not a gentleman. He's gone hot and cold about it. If you'd asked him then he'd have told you that he couldn't be any sorrier.
 
 And there's Mrs Garth up to her elbows in flour and she's saying how she's only got the one pupil now. "But I've saved my little purse for Alfred" she says. "I've got ninety-two pounds. He can be apprenticed. He's just at the right age."
 

@@ -22,7 +22,7 @@ I'd thought that was so pretty and I thought that it was only pretty.
 
 Then I'd got some kids and I don't mean mine and I had my sister's two for a winter.
 
-You ought to see what's in there at half past eight and it's a mess. Teddy's six and there's a piece of a song. There's something that a man on the bus said and there's *what's a foreclosure* and he's got it wadded up with a dinosaur. Teddy had heard me on the phone. Teddy had had that in there since Tuesday and he'd been walking around on it all day like a stone in his shoe and he'd bitten somebody.
+You ought to see what's in there at half past eight and it's a mess. Teddy's six and there's a piece of a song. There's something that a man on the bus said and there's *what's a foreclosure* and he's got it wadded up with a dinosaur. Teddy had heard me on the phone. He'd had that in there since Tuesday and he'd been walking around on it all day like a stone in his shoe and he'd bitten somebody.
 
 You can't get at it while he's up because he's running and I'd ask him. "Nothing" he'd say. But there's a time after you've put out the light. It's about ten minutes. You're only sitting there and you've got your hand on his back and he's nearly gone and it'll start to float up to the top by itself.
 

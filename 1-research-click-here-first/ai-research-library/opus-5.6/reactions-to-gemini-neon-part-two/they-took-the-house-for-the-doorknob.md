@@ -32,7 +32,7 @@ That's right. It went in with the road money. Somebody in that courthouse has go
 
 I keep on thinking about the ones who did it because it was about nine people.
 
-Not a one of them had taken a house from an old man and they'd each of them tell you. The one had only mailed it. The one had only typed up the list. A fellow read out some numbers on the courthouse steps on a Tuesday with his collar up and he'd had to read forty and he was thinking about his lunch. One of them had noticed. She'd seen that it was the *whole* amount and she'd said something about it to the man over her and he'd told her that it was before his time.
+Not a one of them had taken a house from an old man and they'd each of them tell you. The one had only mailed it. He'd only typed up the list. A fellow read out some numbers on the courthouse steps on a Tuesday with his collar up and he'd had to read forty and he was thinking about his lunch. One of them had noticed. She'd seen that it was the *whole* amount and she'd said something about it to the man over her and he'd told her that it was before his time.
 
 It takes that many so that there won't be any one person who did it. You cut it up like that and pass it around until everybody's got a piece that's so small that you could swallow it with your coffee.
 

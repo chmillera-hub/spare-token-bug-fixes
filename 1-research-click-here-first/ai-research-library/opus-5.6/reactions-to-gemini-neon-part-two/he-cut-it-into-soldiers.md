@@ -12,7 +12,7 @@
 
 It was the day of the hearing and it'd be at nine and it would be about who got the boy.
 
-Renny had driven up there to her dad's the night before because it was closer. Renny hadn't slept and she'd lain in her old bed with her feet hanging off of the end of it and she went over it. *Your honor. Your honor I've got a steady job.* Renny had written it on cards. Renny had got up at four and put on the suit so that it'd be done and then she was afraid to sit down because of the creases.
+Renny had driven up there to her dad's the night before because it was closer. Renny hadn't slept and she'd lain in her old bed with her feet hanging off of the end of it and she went over it. *Your honor. Your honor I've got a steady job.* Renny had written it on cards. She'd got up at four and put on the suit so that it'd be done and then she was afraid to sit down because of the creases.
 
 Renny had only meant to go right out to the car.
 
@@ -48,7 +48,7 @@ She'd got a boiled egg there in a cup with the top off.
 
 Nobody'd cut her a soldier since she was seven and she'd had the measles.
 
-Orrin set it down in front of her and he sat down across from her with his own and he didn't say a thing about it. Orrin's got ears that go red and he'd picked up one of his and dipped it in his egg. Orrin had cut his too.
+Orrin set it down in front of her and he sat down across from her with his own and he didn't say a thing about it. He's got ears that go red and he'd picked up one of his and dipped it in his egg. Orrin had cut his too.
 
 "Eat what you want" said Orrin.
 
@@ -84,11 +84,11 @@ It was half past. She'd stood up and he went and got her coat and he held it so 
 
 She couldn't read the cards. They'd got butter on them.
 
-There was a lot of brown wood and a flag. The man with the briefcase was talking and he had a very smooth voice. Renny had felt it start up again and it was in her knees. Renny had got her hands down flat on the table so that they wouldn't do that.
+There was a lot of brown wood and a flag. The man with the briefcase was talking and he had a very smooth voice. Renny had felt it start up again and it was in her knees. She'd got her hands down flat on the table so that they wouldn't do that.
 
 And she'd smelled toast.
 
-It was on her cuff and it was only that. It was on her cuff and she'd turned her head just enough so that she could see the last row. He was there and he had on his funeral jacket. Orrin was sitting up as straight as a post with his hat on his knees and he wasn't smiling or anything. Orrin had got his ears red.
+It was on her cuff and it was only that. It was on her cuff and she'd turned her head just enough so that she could see the last row. He was there and he had on his funeral jacket. Orrin was sitting up as straight as a post with his hat on his knees and he wasn't smiling or anything. He'd got his ears red.
 
 Orrin held up one finger off of the hat. He'd made it sort of square so that it was standing at attention.
 

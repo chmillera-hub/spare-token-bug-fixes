@@ -98,7 +98,7 @@ And when they were all putting on their coats and hunting around for their keys 
 
 "It was." And he'd stopped and he'd worked his jaw. You could see that he'd got about fifty years of it all lined up in there and it couldn't get by itself in the door.
 
-Leo waited. Leo's good at it because he'd learned it from Stan.
+Leo waited. He's good at it because he'd learned it from Stan.
 
 Stan had gone on out. So down the steps he went and he'd got about as far as the gate and it'd got dark by then and there wasn't anybody out there to see him.
 

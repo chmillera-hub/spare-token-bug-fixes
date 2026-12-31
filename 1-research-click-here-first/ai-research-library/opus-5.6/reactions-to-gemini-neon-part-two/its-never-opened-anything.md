@@ -42,7 +42,7 @@ And *he'd* go by her door and he told me this himself. Mr. Osgood would be going
 
 They're changing all of the locks and the building got sold. It's to some outfit that's got four thousand doors and they've never met one of the people behind them. You won't have a key now because a key's something that you can give away. You'll have a thing on your phone and it'll know when you go out. It'll know who you had in.
 
-The new people will tell you that it's for your safety and they've got a poster. It's a picture of a man in a hood. I've lived there for nineteen years and I've never seen the man in the hood. I'll tell you who I *have* seen and I've seen two men with a list at seven in the morning. Mrs. Pham was four days behind because her check got lost and her phone just quit opening the door and that was all and nobody had to lay a hand on her. Mrs. Pham had gone down for the mail in her slippers and she'd got a pot on the stove and it was eleven degrees. She was sixty-nine and she sat on the back step and she didn't want to bother anybody. Mrs. Pham had used to have a key with some red yarn on it at the lady's on two. The key wouldn't have opened anything because they'd changed it that week.
+The new people will tell you that it's for your safety and they've got a poster. It's a picture of a man in a hood. I've lived there for nineteen years and I've never seen the man in the hood. I'll tell you who I *have* seen and I've seen two men with a list at seven in the morning. Mrs. Pham was four days behind because her check got lost and her phone just quit opening the door and that was all and nobody had to lay a hand on her. She'd gone down for the mail in her slippers and she'd got a pot on the stove and it was eleven degrees. She was sixty-nine and she sat on the back step and she didn't want to bother anybody. Mrs. Pham had used to have a key with some red yarn on it at the lady's on two. The key wouldn't have opened anything because they'd changed it that week.
 
 It suits them just fine because if I'm looking at a camera to see who's in the hall then I'm not looking at *you.* They've sold the whole building on being scared of each other and there's a monthly charge for it. And the only one who ever got in there and took everything that anybody had was the one who put up the poster.
 
@@ -76,7 +76,7 @@ He looked at the key. It was sticking out of the lock there with its blue yarn o
 
 He put the plate down and he'd gone to get a box. Mr. Osgood was dusting off the top of it with his sleeve.
 
-The fellow with the drill was standing in the hall. The fellow had got that new one in his hand with its little eye. He looked at the one door and he looked at the other and they were both of them wide open.
+The fellow with the drill was standing in the hall. He'd got that new one in his hand with its little eye. He looked at the one door and he looked at the other and they were both of them wide open.
 
 "Which one do you want me to do first?" he said.
 

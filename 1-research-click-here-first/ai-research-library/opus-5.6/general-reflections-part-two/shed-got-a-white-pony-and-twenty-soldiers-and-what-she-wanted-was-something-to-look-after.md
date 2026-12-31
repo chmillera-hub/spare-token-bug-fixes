@@ -70,7 +70,7 @@ So he let it dry in the sun and he painted it and he gave it to her. Bessie held
 
 There and that's what I'd missed and that's what she'd ridden all of that way for and she couldn't have told him.
 
-Bessie had got people who dressed her and she'd got one to do her hair and one to cut up her meat and there were twenty with axes. Everybody in the whole of that palace was there to do something *for* her and in all of her life nobody'd ever needed her to do a thing. Bessie had never been let carry a cup. And you can't tell anybody that and you couldn't say to a poor child "nobody needs me." She'd think that you'd gone off your head.
+Bessie had got people who dressed her and she'd got one to do her hair and one to cut up her meat and there were twenty with axes. Everybody in the whole of that palace was there to do something *for* her and in all of her life nobody'd ever needed her to do a thing. She'd never been let carry a cup. And you can't tell anybody that and you couldn't say to a poor child "nobody needs me." She'd think that you'd gone off your head.
 
 Claus had told her that she had everything. Bessie had got everything except one single creature who'd be worse off if she didn't get up in the morning.
 

@@ -24,7 +24,7 @@ And over in the corner by the window there was a man who'd got up to sharpen a p
 
 He does the mail and he'd been doing it for twenty-two years.
 
-Ansgar's got a cart and he's got a sweater vest and he gets in at a quarter to six because of the bus. You'd have said that he was a quiet man if you'd ever said anything about him at all. Ansgar had got a parking space for his cart that somebody had put a plant in. At the picnic they'd left him off of the list and he'd brought the ice.
+Ansgar's got a cart and he's got a sweater vest and he gets in at a quarter to six because of the bus. You'd have said that he was a quiet man if you'd ever said anything about him at all. He'd got a parking space for his cart that somebody had put a plant in. At the picnic they'd left him off of the list and he'd brought the ice.
 
 I'm the one who wrote it so I'd better say how that was.
 
@@ -62,7 +62,7 @@ But I'd seen him go by with the cart at about ten and he was *humming.*
 
 And the next morning there were two notes. I hadn't put up the second one. It was in purple. *Whoever it is that puts the good scissors back* it'd said. *I love you.* There'd been a third one by noon. It was on the copier. *To the person who always leaves it with paper in it and set back on ONE. You have saved my marriage.* It had got to be a kind of a sickness. They'd be stuck up on about everything. *Who turns my chair around so that I don't bang my knee? Who's been watering Phil's plant since Phil died?* I went in the ladies' and there was one on the mirror and I'd had to stand in there for a while.
 
-You could see them going along reading. They'd stop and they'd go red because it was them. A big sour woman named Trudy does the denials and no one's ever had a kind word out of her. She'd got up to one that was on the thermostat. *I know that somebody turns this up two degrees before Lucille gets in because of her hands.* Trudy had stood there with her back to the room. Trudy had got out a tissue and she had blown her nose like a truck.
+You could see them going along reading. They'd stop and they'd go red because it was them. A big sour woman named Trudy does the denials and no one's ever had a kind word out of her. She'd got up to one that was on the thermostat. *I know that somebody turns this up two degrees before Lucille gets in because of her hands.* Trudy had stood there with her back to the room. She'd got out a tissue and she had blown her nose like a truck.
 
 It hadn't occurred to me that it'd be all of them and that's what I'd like to tell you. I'd thought that there was *one.* I'd thought that there was the one good man with a filter and the rest of them were only a lot of people drinking it.
 

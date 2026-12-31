@@ -32,7 +32,7 @@ People go by because it's a cut-through and they use it to get from the store to
 
 He'd only nod and he'd say "Evening."
 
-He told me later on that he'd worked it out and he'd thought about who he ever talked to. It'd been on the truck mostly. He'd pull up in back of a store and there would be somebody on the dock having a smoke and they'd have about four minutes. You'd be amazed at what you can get said in four minutes if you both know that it's four. Rubin had known more about that dock man in Fairview than he did about his own brother. And then he'd retired and he had all the time that there is and he'd got a whole back yard to sit in with a fence around it. Rubin would sit out there in the evening and he'd look at the dogwood and there wasn't one soul in the world who could have gone by.
+He told me later on that he'd worked it out and he'd thought about who he ever talked to. It'd been on the truck mostly. He'd pull up in back of a store and there would be somebody on the dock having a smoke and they'd have about four minutes. You'd be amazed at what you can get said in four minutes if you both know that it's four. Rubin had known more about that dock man in Fairview than he did about his own brother. And then he'd retired and he had all the time that there is and he'd got a whole back yard to sit in with a fence around it. He'd sit out there in the evening and he'd look at the dogwood and there wasn't one soul in the world who could have gone by.
 
 "I thought that it was me that was lonely" said Rubin. "And I got to looking at it. It's the *chair.* I was lonely because it was pointed the wrong way."
 

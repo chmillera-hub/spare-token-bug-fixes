@@ -36,7 +36,7 @@ He said "I remember now. It wasn't in my pocket."
 
 "I don't know what you mean" said William.
 
-They'd all leaned in. *Where was it then?* they'd wanted to know. Where had he left it? And he had it right there. He'd remembered that he'd taken it out a while back so as to cut a strap for somebody and he'd handed it over. Silas knew who'd got it and he knew what that meant and there were a dozen men waiting for him with their hands on their knees.
+They'd all leaned in. *Where was it then?* they'd wanted to know. He'd he left it? And he had it right there. He'd remembered that he'd taken it out a while back so as to cut a strap for somebody and he'd handed it over. Silas knew who'd got it and he knew what that meant and there were a dozen men waiting for him with their hands on their knees.
 
 "I can't say anything" said Silas.
 

@@ -16,7 +16,7 @@ It was that his light had slid across it and it was a green one and there was a 
 
 Leonard had stood there. You could see that somebody'd done that up very carefully because she'd been told to. *He's got to have his seat belt.* And then a man had walked up the driveway in the night with a spare key and he'd driven the rabbit to the airport.
 
-Leonard had gone back to his booth and he sat down. Leonard had got a sandwich and he'd put it back in the paper.
+Leonard had gone back to his booth and he sat down. He'd got a sandwich and he'd put it back in the paper.
 
 ## How they get there:
 
@@ -50,9 +50,9 @@ It's the part that I can't get my head to lie down on. They *took the car becaus
 
 ## What he did:
 
-Leonard's sixty-four and he'd got a pension that had turned out not to be there. Leonard had told me that he needed that job more than any he'd ever had.
+Leonard's sixty-four and he'd got a pension that had turned out not to be there. He'd told me that he needed that job more than any he'd ever had.
 
-Leonard couldn't give anybody back a car and he hadn't got the keys and there were cameras. Leonard had thought about it. Leonard thought about just leaving the gate open and he'd lain there in the daytime with his arm over his eyes thinking about how they'd all roll out of there by themselves like horses.
+Leonard couldn't give anybody back a car and he hadn't got the keys and there were cameras. He'd thought about it. Leonard thought about just leaving the gate open and he'd lain there in the daytime with his arm over his eyes thinking about how they'd all roll out of there by themselves like horses.
 
 But there's a rule about what's *in* them. He'd asked the girl. It isn't theirs and it belongs to whoever it belongs to and they've got to let you have it if you ask. "Nobody ever does" she said. "They don't know. They don't pick up when I call because they think it's about the money."
 
@@ -60,7 +60,7 @@ But there's a rule about what's *in* them. He'd asked the girl. It isn't theirs 
 
 The girl had stopped with the little brush.
 
-The girl was twenty-two and she'd wanted to be a dental hygienist and she'd looked over at the screen and it had all of the names on it. The girl had looked at the door and she turned it around so that he could see.
+The girl was twenty-two and she'd wanted to be a dental hygienist and she'd looked over at the screen and it had all of the names on it. She'd looked at the door and she turned it around so that he could see.
 
 Leonard had done it out of his own phone and he'd sit there in the booth with a list and he'd get his voice ready. You can't call people at midnight so he'd stay on after his shift until eight in the morning.
 
@@ -70,7 +70,7 @@ Leonard had done it out of his own phone and he'd sit there in the booth with a 
 
 There's nobody gets a happy ending off of that lot and I'll tell you now.
 
-But they'd started to turn up. It'd be about nine in the morning and they'd be there at the fence with somebody's brother who'd drove them and they'd look so *ashamed.* It was as if they'd done it. And there was this old man with a flashlight in his belt and he'd have it all ready for them in a box. Leonard had wiped off the yellow helmet. Leonard had kept the cooler in his own icebox and then he'd found out that it was no good any more so he'd called up a clinic and he stood in line for two hours and got a new one.
+But they'd started to turn up. It'd be about nine in the morning and they'd be there at the fence with somebody's brother who'd drove them and they'd look so *ashamed.* It was as if they'd done it. And there was this old man with a flashlight in his belt and he'd have it all ready for them in a box. Leonard had wiped off the yellow helmet. He'd kept the cooler in his own icebox and then he'd found out that it was no good any more so he'd called up a clinic and he stood in line for two hours and got a new one.
 
 He'd say "I looked at your drums. Do you play?"
 
@@ -80,7 +80,7 @@ The green one's lady was the last and it took him five weeks. She'd moved in wit
 
 She had a little boy with her and he was about three and he'd got hold of the fence with all of his fingers.
 
-Leonard had brought it out himself. Leonard had carried it in front of him in both hands the whole way down from the booth. Leonard got right down on his bad knee there in the gravel and he'd fed it through where the gate doesn't meet.
+Leonard had brought it out himself. He'd carried it in front of him in both hands the whole way down from the booth. Leonard got right down on his bad knee there in the gravel and he'd fed it through where the gate doesn't meet.
 
 The boy had looked it over. He'd turned it around and he looked at the back and he was frowning.
 

@@ -4,7 +4,7 @@
 
 *A boy's climbed right down inside an apple barrel because there was only the one left at the bottom.*
 
-*It's dark in there and it's rocking. Jim's nearly asleep.*
+*It's dark in there and it's rocking. He's nearly asleep.*
 
 *Somebody's sat down with his back against it and he's started to talk.*
 
@@ -40,7 +40,7 @@ I was twenty and I'd got a boss who told me that I reminded him of himself. I'd 
 
 What I felt was *stupid* because that's the first thing that you feel. You go back over it all and you see your own face lapping it up. And you'd never tell anybody. You'd let on that you'd known the whole time so that nobody'd laugh.
 
-But I've got a different idea about it now. I don't think that Jim was stupid at all. Silver was an expert. Silver would have taken one look at that boy across a tavern and he'd have seen that there was a bit missing out of him and just how big it was. There'd been a man there and there wasn't one now. Silver cut the words to fit. And they *did.* They went in with a click.
+But I've got a different idea about it now. I don't think that Jim was stupid at all. Silver was an expert. He'd have taken one look at that boy across a tavern and he'd have seen that there was a bit missing out of him and just how big it was. There'd been a man there and there wasn't one now. Silver cut the words to fit. And they *did.* They went in with a click.
 
 You've got to have been really lonely for that to work on you. It was a perfectly good thing to be wanting. He'd wanted somebody to walk along the dock with and tell him what the ships were. There isn't a child alive who oughtn't to have that and it ought to have been the squire or the doctor and neither of them had thought of it. The squire and the doctor had said "be a good lad Hawkins." It was the villain who'd sat down.
 
@@ -66,7 +66,7 @@ Silver liked him. I'm nearly certain of it because he'd no need to go on being s
 
 So he'd said it to the both of them because it was a trick that worked. It was about right too. Jim was as smart as paint. Somebody had said a true thing to him for a bad reason and I wouldn't want him to throw out the thing along with the man.
 
-Jim's out of the barrel. They've sighted the island and everybody's run up forward. Jim's standing there on the deck with his legs shaking. He's going to have to go and tell them what he's heard and he's the only one on that ship who knows and he's got about a minute.
+Jim's out of the barrel. They've sighted the island and everybody's run up forward. He's standing there on the deck with his legs shaking. He's going to have to go and tell them what he's heard and he's the only one on that ship who knows and he's got about a minute.
 
 And he does think. It says so. He gets it all in order and he gets hold of the doctor by the sleeve and he picks his words so that nobody who's listening would know. It's as neat a piece of work as you could wish for in a boy of twelve.
 

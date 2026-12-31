@@ -62,7 +62,7 @@ So he couldn't say anything.
 
 And nobody'd asked him that and nobody'd ever got as far as the light because they'd been looking at the sevens. Augie had worked it out for a *week.*
 
-"There's jellyfish" he said. "They glow. The cook feeds them. He's allergic to fish but they're not really a fish." And there it went. It poured right out of him. Augie had got both of his hands going. He'd got the *bad* one going. Augie was showing where the drawers were. He had six minutes until the late bus and he'd got down to the part where they lose the anchor and Mr. Osgood had put his mop back in the bucket and let go of it.
+"There's jellyfish" he said. "They glow. The cook feeds them. He's allergic to fish but they're not really a fish." And there it went. It poured right out of him. Augie had got both of his hands going. He'd got the *bad* one going. He was showing where the drawers were. He had six minutes until the late bus and he'd got down to the part where they lose the anchor and Mr. Osgood had put his mop back in the bucket and let go of it.
 
 "You ought to get that down" said Mr. Osgood.
 

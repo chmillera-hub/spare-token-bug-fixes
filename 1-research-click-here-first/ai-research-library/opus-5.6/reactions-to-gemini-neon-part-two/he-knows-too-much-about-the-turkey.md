@@ -76,7 +76,7 @@ He was staring at it. The gold seal was stuck there on the end of her thumb. It 
 
 "I brought my own" said Tyler.
 
-"Well" said Fern. Fern was looking across the street at the other place. It was all lit up. A boy was in the window with his head down. "Which side does the lettuce go on?"
+"Well" said Fern. She was looking across the street at the other place. It was all lit up. A boy was in the window with his head down. "Which side does the lettuce go on?"
 
 He looked one way and he looked the other and he got down close to her ear.
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** *The edge of a wood in the late afternoon. Three people have just walked into it and one of them's down on the ground.*
 
-*Her name's Celia. Celia's got her back up against a tree and her shoes are a wreck.*
+*Her name's Celia. She's got her back up against a tree and her shoes are a wreck.*
 
 *There's a young fellow going by who's telling an old one about a girl.*
 
@@ -44,7 +44,7 @@ You get to where you can't follow what they're saying because it's got a kind of
 
 And you're ashamed and that's the thing that I'd forgot about until I read it. You'd be sitting there and thinking "I'll wait until she's done. It'd be rude." She's got her heart broken! And all that you've got is that you had some crackers on Tuesday. It sounds so *low.* You wouldn't bring that up in the middle of a poem.
 
-Celia did. God love her. Celia had put her hand up from down there in the leaves and she didn't say that she was a bit peckish. Celia had got a way of saying it that you couldn't walk around. And do you notice that she didn't say "You"? She says "One of you." Celia couldn't tell any more which of them it was that'd do it.
+Celia did. God love her. Celia had put her hand up from down there in the leaves and she didn't say that she was a bit peckish. She'd got a way of saying it that you couldn't walk around. And do you notice that she didn't say "You"? She says "One of you." Celia couldn't tell any more which of them it was that'd do it.
 
 I think about how many people that I've sat across from. I'd be going on and I'd got a lot on my mind. They'd be nodding at me with their arms folded over their stomachs and I'd thought "What a good listener."
 

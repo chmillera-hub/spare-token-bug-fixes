@@ -22,7 +22,7 @@ Her name's Noor and there was a dress down in the bottom of it.
 
 It was blue and it was a very good one with a collar. She'd worn it to work.
 
-Noor had used to run the front of a hotel and she was the one who you'd go to if you'd lost your ticket. Noor had got four of those dresses and there was only the one now and she hadn't looked at it and she knew what it would be like. It'd been rolled up in a ball under her boots since April. Noor had thought about it a few times like you'd think about somebody that you hadn't written to.
+Noor had used to run the front of a hotel and she was the one who you'd go to if you'd lost your ticket. She'd got four of those dresses and there was only the one now and she hadn't looked at it and she knew what it would be like. It'd been rolled up in a ball under her boots since April. Noor had thought about it a few times like you'd think about somebody that you hadn't written to.
 
 Noor had put her arm in and she got it by the hem.
 
@@ -66,7 +66,7 @@ Noor used all six and she had to go out in the hall.
 
 The man in the next room was up too. The man next door had got his door open about an inch and she'd seen him at the supper with his hat down. He'd got a bag.
 
-"Have you got a spare hanger?" said Noor. Noor had whispered it and she'd got a sweater over her arm and her hair was all standing up.
+"Have you got a spare hanger?" said Noor. She'd whispered it and she'd got a sweater over her arm and her hair was all standing up.
 
 The man next door had looked back in at his and he'd thought that it was only a door. The man next door hadn't tried it.
 
@@ -78,7 +78,7 @@ The man next door had looked back in at his and he'd thought that it was only a 
 
 You could hear it all down that hall by about seven and I've been told about it by the night man.
 
-The night man had thought it was the pipes because it was so soft. He'd hear one and he'd hear another one farther on and then there were two at the same time. The night man had been in that job for nine years at some other place where it was all lockers. They'd been about as wide as a bread box and they'd *slam.* You get to where you don't hear it because you couldn't stand to. It'd been slam slam slam like a jail.
+The night man had thought it was the pipes because it was so soft. He'd hear one and he'd hear another one farther on and then there were two at the same time. He'd been in that job for nine years at some other place where it was all lockers. They'd been about as wide as a bread box and they'd *slam.* You get to where you don't hear it because you couldn't stand to. It'd been slam slam slam like a jail.
 
 The night man had put down his paper and he was sitting there with his head on one side.
 

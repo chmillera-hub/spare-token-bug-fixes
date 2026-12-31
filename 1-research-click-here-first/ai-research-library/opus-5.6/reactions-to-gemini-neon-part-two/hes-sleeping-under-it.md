@@ -32,7 +32,7 @@ He looked at that bed like you'd look at a horse and he put his hands behind him
 
 She got down on her knees and she lifted up the blanket.
 
-Malik had got himself way back up against the wall. Malik had pulled the bear in with him and he'd got the pillow. He had his shoes on and he'd put a towel up and he'd tucked it up in the slats so that it hung down on the one side like a curtain.
+Malik had got himself way back up against the wall. He'd pulled the bear in with him and he'd got the pillow. He had his shoes on and he'd put a towel up and he'd tucked it up in the slats so that it hung down on the one side like a curtain.
 
 "Hey" said his mother.
 

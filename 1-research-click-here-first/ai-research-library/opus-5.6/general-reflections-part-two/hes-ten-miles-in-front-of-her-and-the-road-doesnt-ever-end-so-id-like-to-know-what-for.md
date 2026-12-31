@@ -46,7 +46,7 @@ They like you to look at each other and that's what the white line's for. You ke
 
 I'd like to go and see the woman because nobody ever does.
 
-She'd stopped. I'd thought that she'd got a stitch and she'd got one. She was sat on the edge of the road with her shoes off picking at a sock and she's called Ines. Ines had been told that she was behind since the first grade and they'd got a chart up with a sun on it. Everybody had got a little paper boat and hers had never left the dock.
+She'd stopped. I'd thought that she'd got a stitch and she'd got one. She was sat on the edge of the road with her shoes off picking at a sock and she's called Ines. She'd been told that she was behind since the first grade and they'd got a chart up with a sun on it. Everybody had got a little paper boat and hers had never left the dock.
 
 "Is it far?" she said to me.
 

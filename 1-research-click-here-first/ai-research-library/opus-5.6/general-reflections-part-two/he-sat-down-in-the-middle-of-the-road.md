@@ -28,7 +28,7 @@ You'd say that the dog was doing the chasing. But he hadn't got anything to chas
 
 I've been chased. It wasn't by a dog. It was by a man in an office with a vein. He'd get started from clear down at the other end of the hall and you could hear it building and by the time that it got to me I'd be halfway up the curtains. I'd talk very fast and I'd say that it wasn't my fault and here's why. My hands went. And I used to think that the vein was *him.* I thought that it'd be going whether I was there or not. It never once struck me that I was holding up the other end of it.
 
-A woman named Philomena was at the next desk and he'd run at her one time. Philomena had put down her pen. She'd turned her chair around so that she was facing him with her two hands on her knees and she looked up at him. She wasn't being brave and she wasn't being smart with him either because he'd have known and she only looked as if a man had walked up to her desk.
+A woman named Philomena was at the next desk and he'd run at her one time. She'd put down her pen. She'd turned her chair around so that she was facing him with her two hands on her knees and she looked up at him. She wasn't being brave and she wasn't being smart with him either because he'd have known and she only looked as if a man had walked up to her desk.
 
 "What do you need, Carl?" said Philomena.
 

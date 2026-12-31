@@ -6,7 +6,7 @@
 
 *There's a doctor telling her about her appendix.*
 
-*She isn't listening. Bridget's asking if anybody's got a pen.*
+*She isn't listening. She's asking if anybody's got a pen.*
 
 ## What she can't have:
 
@@ -66,7 +66,7 @@ It'd cost them somebody with a kettle on each street and that's all that it'd ta
 
 It was twenty past three and he was on the couch with his hands on his knees.
 
-Kwame had not dared to touch anything and he's Kwame and he drives a forklift and he's got no children. Kwame had been there for four years and what he knew about them was some thumping. He'd been listening so hard to hear if they were breathing that he'd got a crick in his neck.
+Kwame had not dared to touch anything and he's Kwame and he drives a forklift and he's got no children. He'd been there for four years and what he knew about them was some thumping. He'd been listening so hard to hear if they were breathing that he'd got a crick in his neck.
 
 His phone had gone. It was a picture and it was a very odd picture and it was of a bedsheet with somebody's thumb in it.
 
@@ -86,7 +86,7 @@ Finn was awake and he'd been awake the whole time.
 
 Bridget was in there for four days with the infection.
 
-There'd been a list on the landing by the first lunchtime because Kwame had a shift at two. Kwame had put it up himself and he isn't a man who asks for things but he'd got a shift at two. It was a student on the third floor who did the school run and there were some sisters in the basement who'd said that they would *love* to and there was a man called Dutch whom everybody was frightened of who'd done triangles. They'd all of them got a photograph of that sheet and they'd be standing there at the counter with it held up to the light. "It says *Wednesday*" you'd hear them say. "Does he look like it's gym?"
+There'd been a list on the landing by the first lunchtime because Kwame had a shift at two. He'd put it up himself and he isn't a man who asks for things but he'd got a shift at two. It was a student on the third floor who did the school run and there were some sisters in the basement who'd said that they would *love* to and there was a man called Dutch whom everybody was frightened of who'd done triangles. They'd all of them got a photograph of that sheet and they'd be standing there at the counter with it held up to the light. "It says *Wednesday*" you'd hear them say. "Does he look like it's gym?"
 
 Bridget had got up the stairs one at a time with her hand on her side and she'd had her keys out. She'd been going to go in and see what'd got broken.
 

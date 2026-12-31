@@ -16,7 +16,7 @@ So what you've got is an animal that's been fixed so that the whole world's a st
 
 And here's Lonnie and he'd gone by there in April and he hadn't got a thing in mind but the next corner.
 
-Major had hit that fence with everything that he had. Major was up on his back legs with his mouth going and there was spit on it. It'd have turned your knees to water. Lonnie had stood there and he was about a foot off from it. Lonnie's tall and he's got a bad hip and he'd been told to move along from three places that same night.
+Major had hit that fence with everything that he had. He was up on his back legs with his mouth going and there was spit on it. It'd have turned your knees to water. Lonnie had stood there and he was about a foot off from it. He's tall and he's got a bad hip and he'd been told to move along from three places that same night.
 
 "I know it" said Lonnie. "I know. They've got me out here too."
 
@@ -74,7 +74,7 @@ One ear was up. The left one's the one that he listens with.
 
 I'd got the key out. I'd got it in my hand so tight that it left a mark there for two days. I'm looking at it now. I don't know how long I was in that car. The gate's got a chain on it and it's about nine steps.
 
-Major had heard my door. Major had turned that great big head around and he looked at me straight through the wire with his eyes gone green.
+Major had heard my door. He'd turned that great big head around and he looked at me straight through the wire with his eyes gone green.
 
 He was making up his mind because he'd only got the two kinds.
 

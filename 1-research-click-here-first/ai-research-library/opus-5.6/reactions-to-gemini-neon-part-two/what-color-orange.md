@@ -2,7 +2,7 @@
 
 **Emotional energy:** *A small gray house on a street of small gray houses. There's a ladder up against it.*
 
-*A woman named Philippa's standing in the yard with a paint can. Philippa's seventy-one.*
+*A woman named Philippa's standing in the yard with a paint can. She's seventy-one.*
 
 *Her son's got his car door open still. He's gone sort of white around the mouth.*
 
@@ -16,7 +16,7 @@ Her husband had liked gray and he'd been dead for three years. And she'd woke up
 
 That was all. It wasn't about anything.
 
-And here was Martin and he'd got it all laid out for her. Martin was worried about the resale. He was worried about the *ladder.* He said had she thought about what the neighbors would say? He'd wondered if it might be a little bit of a grief thing. He'd read about that. He said had she been sleeping? He had his hand on her arm. Martin had got such a soft voice on that you'd have thought there was somebody asleep in the next room.
+And here was Martin and he'd got it all laid out for her. He was worried about the resale. He was worried about the *ladder.* He said had she thought about what the neighbors would say? He'd wondered if it might be a little bit of a grief thing. He'd read about that. He said had she been sleeping? He had his hand on her arm. Martin had got such a soft voice on that you'd have thought there was somebody asleep in the next room.
 
 "I just want what's best for you" said Martin.
 
@@ -64,7 +64,7 @@ But his was a hand on her arm. And hers was a hand on the *ladder.*
 
 I think that's nearly all there is to it and I've used it ever since. If you'd like to know which kind it is then see what it's holding. The one wants you to get down and the other one would like for you not to fall and you can tell by where you feel it. You'll be standing there and somebody's being so kind to you and your stomach shuts like a purse.
 
-And there's this and I'd see what happens when you say *no.* Philippa said it to Dolores the next day. Dolores had thought that she ought to do the shutters white. "No" said Philippa "I want them blue." And Dolores had said "*Blue!*" and she had to sit down on the step and laugh. "Oh I'd like to see that" she said.
+And there's this and I'd see what happens when you say *no.* Philippa said it to Dolores the next day. She'd thought that she ought to do the shutters white. "No" said Philippa "I want them blue." And Dolores had said "*Blue!*" and she had to sit down on the step and laugh. "Oh I'd like to see that" she said.
 
 She'd said no to Martin and he called his sister.
 

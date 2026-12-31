@@ -34,7 +34,7 @@ He was called Big Sy. Big Sy would be there on the Tuesday and on the Friday at 
 
 That's about right. The city had been short and there was a company with a green leaf on the side of its truck and it'd said that it could do it for less. It did it for less for the one year. So then there wasn't any Sy. They'd sold the trucks and they'd paved over the barn and there was nobody else in the whole county who had got so much as a shovel. And the price had started up and it went up like a cat up a drape.
 
-"I've got it here" said Duke. Duke had got a piece of paper. He'd pulled it out from under a noodle. "It says that Fenwick Arms got charged ninety dollars for *overflow.*"
+"I've got it here" said Duke. He'd got a piece of paper. He'd pulled it out from under a noodle. "It says that Fenwick Arms got charged ninety dollars for *overflow.*"
 
 "Overflow!" said the fat one.
 

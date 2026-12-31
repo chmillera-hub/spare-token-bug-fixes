@@ -82,7 +82,7 @@ Those people had a time after that and I couldn't tell it to you in order. Nobod
 
 Some people left and I'd better say that. Those ones got their coats and they said what a lovely evening and they went out sideways and I don't think any less of them. They might've had one that was too big to pick up in front of people and you'd get to say when.
 
-Walt was over at the side and he'd got his in his hand. Walt's got grandchildren now. He was turning it around and looking at it.
+Walt was over at the side and he'd got his in his hand. He's got grandchildren now. He was turning it around and looking at it.
 
 "What was it about?" said Barbara. She'd got down there next to him. Her stockings were ruined. "In the car. I never asked you."
 

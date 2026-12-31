@@ -12,7 +12,7 @@
 
 You'd think that it was her uncle because he'd raised her and her sisters since their folks died and he'd just been buried.
 
-It's in *Huckleberry Finn* about two thirds of the way along. Two crooks have got off of the river and they've told that whole town that they're the dead man's brothers from England. The crooks had bawled all over the coffin and they're going to take the house and the money and be gone by Thursday. And Huck's with them because he can't get loose. Huck's supposed to be their servant and he'd known the entire time.
+It's in *Huckleberry Finn* about two thirds of the way along. Two crooks have got off of the river and they've told that whole town that they're the dead man's brothers from England. The crooks had bawled all over the coffin and they're going to take the house and the money and be gone by Thursday. And Huck's with them because he can't get loose. He's supposed to be their servant and he'd known the entire time.
 
 And her name's Mary Jane. Mary Jane had handed those two a sack with six thousand dollars in it in front of everybody. She'd said "Invest it any way that you want to and don't give me a receipt." That's how she is.
 
@@ -36,7 +36,7 @@ Mary Jane had grabbed him around the neck. "Say it again" said Mary Jane. "Say i
 
 I love that boy so much right there. Because he's scared stiff and he asks her would she let him think for a minute. And he sits down and tries to work it out. Huck says to himself that anybody who gets up and tells the truth when he's in a tight spot is taking an awful chance. Huck says that he can't be sure since he's never tried it. But it does look to him like this might be one time when the truth's not only better but it's *safer.* He can't get over it. He says that he'll have to put that by and think about it some day when he's got the time because it's so strange and so irregular.
 
-Huck had lied to every soul between there and St. Petersburg. Huck was good at it and he'd had to be. Huck had lied to two men in a skiff and he'd lied to a lady with some yarn. If you're a kid with nobody then it's what you've got instead of a coat. Nobody'd ever told him the truth and been any the worse for it and nobody'd ever told him *anything.*
+Huck had lied to every soul between there and St. Petersburg. He was good at it and he'd had to be. Huck had lied to two men in a skiff and he'd lied to a lady with some yarn. If you're a kid with nobody then it's what you've got instead of a coat. Nobody'd ever told him the truth and been any the worse for it and nobody'd ever told him *anything.*
 
 And a girl cries on a trunk and it falls right out of his mouth.
 
@@ -62,7 +62,7 @@ You think about what she'd had. Mary Jane had gone down there by herself. It was
 
 And there'd been somebody.
 
-Huck was about two yards off with a sack of gold in his nightshirt and he couldn't go in to her. Huck would have been caught and he couldn't say one word. All that he could do was stand there in the dark behind a door with his heart going and be sorry for her as strong as he could.
+Huck was about two yards off with a sack of gold in his nightshirt and he couldn't go in to her. He'd have been caught and he couldn't say one word. All that he could do was stand there in the dark behind a door with his heart going and be sorry for her as strong as he could.
 
 And she'd never have known it and she'd have gone her whole life with that night in her and it'd have been the worst one that she had. And in it she'd be by herself.
 

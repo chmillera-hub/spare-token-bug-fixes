@@ -12,7 +12,7 @@
 
 She'd put one in every year since she was married. It was a cherry and then it was a cherry with almond and then she'd read something about lard.
 
-Velma had been third twice. Velma had been *mentioned.* And she could tell you what she had on for each one because she'd planned it. Velma would be up at three to do the crust and she'd have her stomach in a knot from about the Tuesday. And then you had to go and stand there in back of that rope next to Dolly Prentiss and look as if you'd only happened by.
+Velma had been third twice. She'd been *mentioned.* And she could tell you what she had on for each one because she'd planned it. Velma would be up at three to do the crust and she'd have her stomach in a knot from about the Tuesday. And then you had to go and stand there in back of that rope next to Dolly Prentiss and look as if you'd only happened by.
 
 You had to be nice about it so you'd say "Oh Dolly that's a *beautiful* lattice." And Dolly would say "Oh it's just something that I threw together."
 
@@ -38,7 +38,7 @@ There's a kind of a hum that you've got in your own head when you want something
 
 Everybody was so frightened!
 
-There was Dolly. Dolly had got a new blouse on and it still had the crease in the sleeves. Dolly was smiling and her thumbnail was going back and forth on the side of her finger so that it was raw and she'd won it six times. Velma had always thought that if you won it then that would stop. And there was that Mrs. Coyle who was so stuck up. Mrs. Coyle wasn't stuck up. She was *counting.* She was breathing in for four and out for four and you could see her lips.
+There was Dolly. She'd got a new blouse on and it still had the crease in the sleeves. Dolly was smiling and her thumbnail was going back and forth on the side of her finger so that it was raw and she'd won it six times. Velma had always thought that if you won it then that would stop. And there was that Mrs. Coyle who was so stuck up. Mrs. Coyle wasn't stuck up. She was *counting.* She was breathing in for four and out for four and you could see her lips.
 
 There was a girl there about twenty and it was her first. It was a peach and it had slid. And she was standing in front of the slid part with her elbow out so that nobody'd see it and her neck was all in blotches.
 
@@ -54,7 +54,7 @@ It's just the And it felt so much like peace. I'd stand at the back of a party w
 
 same tent and you've only found yourself a higher stool. I went around like that for about six months being very peaceful at people and it's a wonder that nobody put a pie in my face.
 
-Velma didn't do that. Velma's not made that way. It had gone right to her chest and it wasn't sorry for them exactly. It was more like when you've been in the water for a long time and you get out and you turn around and there are all the heads.
+Velma didn't do that. She's not made that way. It had gone right to her chest and it wasn't sorry for them exactly. It was more like when you've been in the water for a long time and you get out and you turn around and there are all the heads.
 
 And I don't know that she'd have got there if she hadn't had nineteen years in it. Velma knew what every thumbnail in that tent was saying.
 

@@ -66,7 +66,7 @@ She'd put down the pen.
 
 "What happened to Sunday?" she said.
 
-He didn't want to tell her so he'd got it underneath. She'd had to pull it out from under his elbow and it turned out that Sunday had been in too. Sunday had left a letter and she wasn't even applying because she'd already had her turn. She'd only said that Margot and her sister had laughed so hard over a chicken that one of them had to go and lie down in the hall and she thought that somebody ought to put that in the file.
+He didn't want to tell her so he'd got it underneath. She'd had to pull it out from under his elbow and it turned out that Sunday had been in too. She'd left a letter and she wasn't even applying because she'd already had her turn. She'd only said that Margot and her sister had laughed so hard over a chicken that one of them had to go and lie down in the hall and she thought that somebody ought to put that in the file.
 
 "That isn't relevant" said Tuesday.
 

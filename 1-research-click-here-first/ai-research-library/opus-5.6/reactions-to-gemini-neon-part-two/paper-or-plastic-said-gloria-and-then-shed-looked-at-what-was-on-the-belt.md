@@ -38,7 +38,7 @@ There were tissues and there were bandages with stars on them and there was deod
 
 I'll tell you what Gloria told me because I'm her sister.
 
-Gloria's called up everybody and she says that you can tell a wedding and you can tell a divorce. Gloria's had the hunters. And she's always done the teachers in August and they're all the same. They'll put it up there on the belt fast as if it was something to be ashamed of and they've got it in their head what they told themselves that they'd spend. And it goes by that. And you'll see them look over at the pile that's left and they'll start to put back the things that are for *them.* It'll be the hand cream because it always is.
+Gloria's called up everybody and she says that you can tell a wedding and you can tell a divorce. She's had the hunters. And she's always done the teachers in August and they're all the same. They'll put it up there on the belt fast as if it was something to be ashamed of and they've got it in their head what they told themselves that they'd spend. And it goes by that. And you'll see them look over at the pile that's left and they'll start to put back the things that are for *them.* It'll be the hand cream because it always is.
 
 "Is that all on the school?" said Gloria. She'd known better so it was only something to say.
 
@@ -70,11 +70,11 @@ The teacher had got her card out and it was one of those that's got a picture on
 
 There was a man in back of her with a case of beer and he'd been sighing.
 
-The man had quit doing it and I don't know at which beep. It might have been the socks. The man was a big fellow in a road crew vest and he'd been looking at that box with the latch on it.
+The man had quit doing it and I don't know at which beep. It might have been the socks. He was a big fellow in a road crew vest and he'd been looking at that box with the latch on it.
 
 "Hold on" he said.
 
-The man had reached over and he pushed the hand cream back up on the belt and he did it with one finger. The man had gone red as a brick.
+The man had reached over and he pushed the hand cream back up on the belt and he did it with one finger. He'd gone red as a brick.
 
 "My wife does that" he said to nobody. "She puts hers back because she thinks I don't see."
 

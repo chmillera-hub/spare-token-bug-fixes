@@ -10,7 +10,7 @@
 
 They pack lids. I won't go into it. You get a lid and then you get another lid.
 
-Emmett's on the left and a fellow named Constantine's on the right and they've been like that since the day that they put in that belt. You could've set your watch by it. Emmett would walk up at two minutes to seven and he'd say "How's it going?" and Constantine would say "Can't complain. You?" And Emmett says "Busy." Then the thing would start up and you couldn't have heard a train.
+Emmett's on the left and a fellow named Constantine's on the right and they've been like that since the day that they put in that belt. You could've set your watch by it. He'd walk up at two minutes to seven and he'd say "How's it going?" and Constantine would say "Can't complain. You?" And Emmett says "Busy." Then the thing would start up and you couldn't have heard a train.
 
 At the end of the shift he'd say "Another day" and Constantine would say "Another dollar."
 

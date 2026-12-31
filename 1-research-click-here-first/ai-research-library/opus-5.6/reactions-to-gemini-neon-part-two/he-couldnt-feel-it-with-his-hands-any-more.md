@@ -22,7 +22,7 @@ It's handy and I'll say that for it and you couldn't do that work with the hands
 
 I'd say it was about the same with all of it.
 
-Sully had had a brother who took the truck and the tools and went to Florida. They'd grown up in the one bed. Sully had had a boy who died at nineteen and he had a boss who'd shook his hand on a pension and there'd been no pension. There was a doctor who'd told him that it was only a cough and that was Maureen.
+Sully had had a brother who took the truck and the tools and went to Florida. They'd grown up in the one bed. He'd had a boy who died at nineteen and he had a boss who'd shook his hand on a pension and there'd been no pension. There was a doctor who'd told him that it was only a cough and that was Maureen.
 
 Sully never got mean and I've known some who did. They'll tell you all about it because they think that's what being smart is. "Don't ever let them see that you care" they say. There's a whole shelf of books on it and there's a fellow with big arms who gets paid to tell boys that feelings are for suckers. He's got a watch and I'd say that somebody's making a lot of money off of leather.
 
@@ -30,7 +30,7 @@ Sully only got quiet. Sully did what he'd got to do and he'd shovel your walk an
 
 Sully didn't think that he'd got anything left to do it with.
 
-Sully had made up his mind that it was all right and he was seventy-four. Sully had thought that he'd just stand by the door.
+Sully had made up his mind that it was all right and he was seventy-four. He'd thought that he'd just stand by the door.
 
 ## "I'd scratch him":
 
@@ -46,7 +46,7 @@ It was so that they'd catch and they'd snag on a blanket. Sully had held out the
 
 You'd have sat too.
 
-The nurse got him into the chair by the window and she took his cap away from him because he was wringing it. The nurse had undone the top two buttons on his shirt and he let her. Sully was so surprised. And she went over to the bed and got that baby and she'd unwrapped him. He had on a diaper and that was all and he was as red as a brick and he was hollering.
+The nurse got him into the chair by the window and she took his cap away from him because he was wringing it. She'd undone the top two buttons on his shirt and he let her. Sully was so surprised. And she went over to the bed and got that baby and she'd unwrapped him. He had on a diaper and that was all and he was as red as a brick and he was hollering.
 
 "Not the hands" said the nurse. "The hands are only to be the chair." And she'd laid him down on Sully's chest right in the open part under his chin.
 

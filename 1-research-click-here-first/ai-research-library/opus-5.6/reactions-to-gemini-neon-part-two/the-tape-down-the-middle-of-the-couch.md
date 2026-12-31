@@ -4,7 +4,7 @@
 
 *There's a piece of masking tape down the exact middle of that.*
 
-*Hollis is at the one end with a newspaper. Vern's at the other end with a newspaper.*
+*Hollis is at the one end with a newspaper. He's at the other end with a newspaper.*
 
 *Neither of them's turned a page in about a quarter of an hour.*
 

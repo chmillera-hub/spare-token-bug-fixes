@@ -66,7 +66,7 @@ Virgil had put them in a sack from the hardware store and he'd driven over there
 
 His daughter had sat down on the bottom step and she got the first one out.
 
-Virgil had stood there and he had his hands hanging down. Virgil was eight years old. You could hear the clock and he was waiting for "Class what did Virgil do?"
+Virgil had stood there and he had his hands hanging down. He was eight years old. You could hear the clock and he was waiting for "Class what did Virgil do?"
 
 His daughter had read down as far as the fish and she'd got her hand up over her eyes.
 
@@ -88,7 +88,7 @@ It was a girl.
 
 They'd got a room about as big as a closet and it's yellow. His daughter had wanted something to go up over the crib and you know what they have. You can get it at the store and it's in that curly kind of writing and it says DREAM BIG.
 
-Virgil had done the floor in there and it's those little six-sided ones. Virgil was still down on his knees with a rag when she'd got it up and he sat back on his heels to see if it was level.
+Virgil had done the floor in there and it's those little six-sided ones. He was still down on his knees with a rag when she'd got it up and he sat back on his heels to see if it was level.
 
 It was just a page off of the yellow pad and she'd put it in a frame. It still had the ring from the cup.
 

@@ -14,7 +14,7 @@
 
 Well that's a funny thing to say when you walk into somebody's house.
 
-"What do you mean?" said Rosalind. Rosalind had got up on her heels and she'd got a brush in her hand and her hair was in her mouth.
+"What do you mean?" said Rosalind. She'd got up on her heels and she'd got a brush in her hand and her hair was in her mouth.
 
 "I looked it up" said the girl. Her name's Bea. She's got a baby on the way and you could tell because the lamp was sitting on it. "I look everything up. I put in the address to see if there's bugs. And some man on there said that he'd got charged three hundred dollars for a stain in the front room that's the shape of Florida. It was in 2016."
 

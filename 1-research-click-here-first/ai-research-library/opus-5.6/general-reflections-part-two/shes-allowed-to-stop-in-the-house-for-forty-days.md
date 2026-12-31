@@ -76,7 +76,7 @@ She'd not let anybody touch that nail now for any money.
 
 ## Twenty-three:
 
-His sister had a room. His sister's room had got a pig in it at present but they could move the pig.
+His sister had a room. She's room had got a pig in it at present but they could move the pig.
 
 "You'd be no trouble" said his sister.
 

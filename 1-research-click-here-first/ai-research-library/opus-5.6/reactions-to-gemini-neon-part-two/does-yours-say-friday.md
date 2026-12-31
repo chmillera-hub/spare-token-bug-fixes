@@ -46,7 +46,7 @@ Yolanda had opened it about an inch. "What's what?"
 
 "It's on my sister's. It says *eviciton.* I sounded it out." He held it up.
 
-Yolanda looked at it and it was red. Yolanda had got her own in the pocket of her robe and she took it out and she unfolded it and there it was in the second line. They'd got the T and the I the wrong way around. It said *final eviciton notice.*
+Yolanda looked at it and it was red. She'd got her own in the pocket of her robe and she took it out and she unfolded it and there it was in the second line. They'd got the T and the I the wrong way around. It said *final eviciton notice.*
 
 And she'd stood there for a minute. Something had started to move in her that wasn't sick at all.
 

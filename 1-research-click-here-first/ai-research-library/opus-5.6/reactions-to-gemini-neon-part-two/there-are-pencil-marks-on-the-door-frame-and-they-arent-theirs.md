@@ -2,7 +2,7 @@
 
 **Emotional energy:** *An empty kitchen on a Saturday with the windows open. There's a paint roller in a tray.*
 
-*A young man called Ellis is about to do the door frame. Ellis's got to the second hinge and he's stopped.*
+*A young man called Ellis is about to do the door frame. He's got to the second hinge and he's stopped.*
 
 *It says* Tommy 7 *in pencil. It says* Tommy 8.
 
@@ -46,7 +46,7 @@ And the gentlemen on that board aren't monsters to look at. They've got a pancak
 
 So there were two people in a kitchen and they hadn't done one thing wrong.
 
-Bree said so. Bree had said it quite loudly. They'd paid for it and they'd got a paper with a seal and they'd both cried on the lawn. She'd picked a yellow. "I didn't do anything" she said and it wasn't. And she'd gone and sat out on the porch with her hand on that rail and she'd scratched at it a bit with her thumbnail and there was blue and there was green.
+Bree said so. She'd said it quite loudly. They'd paid for it and they'd got a paper with a seal and they'd both cried on the lawn. She'd picked a yellow. "I didn't do anything" she said and it wasn't. And she'd gone and sat out on the porch with her hand on that rail and she'd scratched at it a bit with her thumbnail and there was blue and there was green.
 
 I don't have an answer about that house. I've gone around and around. If they'd handed it back then it wouldn't have gone to Mrs Ostrowski because the county'd just have sold it on the next Tuesday to a man with a truck. They'd have been in one room at Bree's mother's again. You can do somebody a great wrong with perfectly clean hands if there's someone standing between the two of you who's arranged it that way. That's what he's *for.* He's so good at it that you'll each lie awake thinking about the other and neither of you will think about him.
 
@@ -58,7 +58,7 @@ Next door knew that. She was in a place out by the highway and she shared a room
 
 Ellis went on the Sunday. Bree said that she wouldn't and then she was in the car.
 
-Mrs Ostrowski was in a chair by a window and she was wearing somebody else's cardigan. Mrs Ostrowski was as polite as anything and she'd no idea who they were. Ellis had written out what he was going to say. Ellis had got the form with him and he'd put a cross where she'd have to sign and there were nineteen days left on it.
+Mrs Ostrowski was in a chair by a window and she was wearing somebody else's cardigan. She was as polite as anything and she'd no idea who they were. Ellis had written out what he was going to say. He'd got the form with him and he'd put a cross where she'd have to sign and there were nineteen days left on it.
 
 It was slow because she had to have it said to her a good few times. Mrs Ostrowski had thought that he was selling something. When she did see what it was she looked at the number and she put her finger on it.
 

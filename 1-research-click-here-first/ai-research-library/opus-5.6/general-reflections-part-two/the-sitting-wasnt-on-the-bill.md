@@ -26,7 +26,7 @@ Then she drinks it and she feels better. So it must be the bottle. What else wou
 
 I think that's one of the sadder things I know about people and I don't think that it's stopped. You get well from somebody sitting there. Then you go and thank the chalk because the chalk had a price on it.
 
-Mrs. Mawmsey would've been insulted if you'd told her that she was lonely. Mrs. Mawmsey had a husband and a shop and a houseful of kids and there were people in and out of there from morning until night. Every one of them wanted a pound of something. She'd got nobody who'd climbed those stairs because she was at the top of them. Only that one man had and she thought that he was there about her chest.
+Mrs. Mawmsey would've been insulted if you'd told her that she was lonely. She had a husband and a shop and a houseful of kids and there were people in and out of there from morning until night. Every one of them wanted a pound of something. She'd got nobody who'd climbed those stairs because she was at the top of them. Only that one man had and she thought that he was there about her chest.
 
 ## What you've got to have in your hand:
 

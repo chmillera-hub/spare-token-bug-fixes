@@ -4,7 +4,7 @@
 
 *A farmer's asked her to marry him.*
 
-*Her friend's reading it. Her friend's twenty and she's got a big house and she's very clever and she's reading it over again. She's gone sort of quiet.*
+*Her friend's reading it. She's twenty and she's got a big house and she's very clever and she's reading it over again. She's gone sort of quiet.*
 
 *"Is it a good letter?" says the girl. "Or is it too short?"*
 
@@ -36,7 +36,7 @@ So she says it. "I've made up my mind" says Harriet. "I'm going to say no. Do yo
 
 "*Perfectly* right" says Emma. "I wouldn't say a word while you were deciding. But now I'll tell you. I could never have visited you."
 
-And Harriet's gone white. Harriet had never thought of that. What an escape!
+And Harriet's gone white. She'd never thought of that. What an escape!
 
 ## I had an Emma:
 

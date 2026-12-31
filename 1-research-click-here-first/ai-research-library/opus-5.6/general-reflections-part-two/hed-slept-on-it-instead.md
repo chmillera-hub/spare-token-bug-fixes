@@ -20,7 +20,7 @@ And his mother had looked out. "There's the old washerwoman" she said. "She can 
 
 So he did and you can see him do it. Tuk had put the book down and he ran out there and he carried it.
 
-When he'd got back in it was dark. You couldn't see your hand. They hadn't got the money for a candle so there was nothing for it but to go to bed. Tuk had got an old folding cot and he lay there thinking about his towns. Tuk had put the book under his pillow because he'd heard that it was supposed to help.
+When he'd got back in it was dark. You couldn't see your hand. They hadn't got the money for a candle so there was nothing for it but to go to bed. Tuk had got an old folding cot and he lay there thinking about his towns. He'd put the book under his pillow because he'd heard that it was supposed to help.
 
 I'd like to stop it there for a second because I know that boy. I'll bet you do.
 
@@ -54,9 +54,9 @@ And the book had started to move around under his pillow.
 
 They'd every one of them got up on his bed to tell him who they were.
 
-Tuk had learned all of it and he'd gone everywhere. Tuk had seen his sister all grown up and flying.
+Tuk had learned all of it and he'd gone everywhere. He'd seen his sister all grown up and flying.
 
-And it got to be morning and he couldn't remember a thing about it. It was *gone.* Tuk had jumped up and got out the book. Tuk had only looked it over the once and he knew it and he knew the whole thing like he'd been there.
+And it got to be morning and he couldn't remember a thing about it. It was *gone.* Tuk had jumped up and got out the book. He'd only looked it over the once and he knew it and he knew the whole thing like he'd been there.
 
 And the old woman had put her head in at the door. "Thank you for yesterday" she said.
 

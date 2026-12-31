@@ -54,7 +54,7 @@ And he'd got the bowl. Mr. Tull took up the spoon and he looked at her and he wa
 
 She'd opened her mouth.
 
-I don't believe that anybody'd ever asked. Barbara thought that over and she went way back in there with it. Barbara had been peeling them since she was five. Barbara did them for her brothers and she'd done them for Harold and the boys and then it was ninety every Monday.
+I don't believe that anybody'd ever asked. Barbara thought that over and she went way back in there with it. She'd been peeling them since she was five. Barbara did them for her brothers and she'd done them for Harold and the boys and then it was ninety every Monday.
 
 "No" said Barbara. "I can't *stand* them."
 
@@ -66,7 +66,7 @@ And he laughed so that he had to hold on to the table and he'd got her laughing.
 
 Barbara had the beans. He gave her some of the ham and he'd cut the fat off because he saw her look at it.
 
-Barbara was *hungry.* It scared her. Barbara had been going home on Mondays to an egg standing up. Harold's been gone for six years and the boys are in Phoenix. Barbara had told everybody that the hall was how she gave back because it sounds so much better than what it was. And she was sitting there next to a man with a bit of ham on a fork and she thought *I'm one of them. I'm one of the ones who gets off the bus.* She had been walking in at that door for twenty-two years because she'd got no place else to be on a Monday and she had been the only one in the room who didn't know it.
+Barbara was *hungry.* It scared her. She'd been going home on Mondays to an egg standing up. Harold's been gone for six years and the boys are in Phoenix. Barbara had told everybody that the hall was how she gave back because it sounds so much better than what it was. And she was sitting there next to a man with a bit of ham on a fork and she thought *I'm one of them. I'm one of the ones who gets off the bus.* She had been walking in at that door for twenty-two years because she'd got no place else to be on a Monday and she had been the only one in the room who didn't know it.
 
 They'd all known it. Barbara found that out and there was a woman across from her with a baby who said "Everybody used to wonder who was looking after you."
 

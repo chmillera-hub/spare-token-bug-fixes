@@ -24,11 +24,11 @@ I'd sat there with a paper plate and thought "oh."
 
 "She never *laughed?*" said Bea.
 
-Bea's the third. Bea had got her shoes off. She said that she'd got a picture in her head of her mother with her back up against the refrigerator and she's got a dish towel in her mouth to stop the noise and there are tears running down. Bea would have been about five. Bea had put the cat in a bonnet and she'd have told anybody who asked that she'd had a mother who laughed all day.
+Bea's the third. She'd got her shoes off. She said that she'd got a picture in her head of her mother with her back up against the refrigerator and she's got a dish towel in her mouth to stop the noise and there are tears running down. Bea would have been about five. She'd put the cat in a bonnet and she'd have told anybody who asked that she'd had a mother who laughed all day.
 
-The eldest was looking at her as if she'd said that she'd had a giraffe. His name's Leonard. Leonard had had the *money* one. Their mother was twenty-two and there was one room and he'd been got up in the dark and told to be very quiet because there was a man at the door and they weren't in. Leonard had thought that it was a game until he'd seen her hand. What he's got is a hand flat over his mouth and it smells of soap. Leonard had left home at sixteen and he's sent a check on the first of every month for fifty years and he'd never been able to think of a thing to say to her.
+The eldest was looking at her as if she'd said that she'd had a giraffe. His name's Leonard. He'd had the *money* one. Their mother was twenty-two and there was one room and he'd been got up in the dark and told to be very quiet because there was a man at the door and they weren't in. Leonard had thought that it was a game until he'd seen her hand. What he's got is a hand flat over his mouth and it smells of soap. He'd left home at sixteen and he's sent a check on the first of every month for fifty years and he'd never been able to think of a thing to say to her.
 
-Ivor's the second and he'd had the one who was sick and there'd been a whole winter. Ivor had sat on the stairs. Nobody had told him what it was and he's never told anyone that he was there and he'd said it to a paper plate.
+Ivor's the second and he'd had the one who was sick and there'd been a whole winter. He'd sat on the stairs. Nobody had told him what it was and he's never told anyone that he was there and he'd said it to a paper plate.
 
 "When was *that?*" said Leonard.
 
@@ -36,7 +36,7 @@ Ivor's the second and he'd had the one who was sick and there'd been a whole win
 
 "They told me that it was for my *chest*" he said.
 
-And then there's Ruth and she was so much later that she'd had her all to herself. Ruth had had an old lady with a garden who used to tell her that she didn't know what she'd done to deserve such a quiet life. "She told me that she'd been terrible with you lot" said Ruth. "She used to cry about it. She said that she'd been so frightened all of the time that she'd never got a proper look at you."
+And then there's Ruth and she was so much later that she'd had her all to herself. She'd had an old lady with a garden who used to tell her that she didn't know what she'd done to deserve such a quiet life. "She told me that she'd been terrible with you lot" said Ruth. "She used to cry about it. She said that she'd been so frightened all of the time that she'd never got a proper look at you."
 
 You could hear the rain getting out of the gutter because nobody'd got anything to say.
 
@@ -46,7 +46,7 @@ You could hear the rain getting out of the gutter because nobody'd got anything 
 
 I'd say that everybody I know has got one of those. They've got a quarter and they've read it so many times that it's falling to pieces and they'll swear to you that it's the book.
 
-It isn't that he's wrong and I'd not have anybody tell Leonard that he's wrong because he was *there.* Their mother did have her hand over his mouth. It's only that it stops in the middle of a line and he's had to make up how it goes on and he was four. "She was a cold woman" he'd have put. "She couldn't wait to be rid of me." There was somebody nine feet away on the other side of the wall for the whole of his life who'd got the very next page. It says that she'd stood at the window every night that he was at Vi's. Ivor had seen it. Ivor had thought that everyone knew.
+It isn't that he's wrong and I'd not have anybody tell Leonard that he's wrong because he was *there.* Their mother did have her hand over his mouth. It's only that it stops in the middle of a line and he's had to make up how it goes on and he was four. "She was a cold woman" he'd have put. "She couldn't wait to be rid of me." There was somebody nine feet away on the other side of the wall for the whole of his life who'd got the very next page. It says that she'd stood at the window every night that he was at Vi's. Ivor had seen it. He'd thought that everyone knew.
 
 None of them had ever *asked* because each thought that he knew. They'd each thought that they'd got the same one. You'd call up at Christmas and somebody'd say "you know what she's like" and you'd say "oh I do." And there'd be two people saying that and they were talking about two women.
 
@@ -72,9 +72,9 @@ But they'd forgotten that I was there. Leonard had got his chair and he'd pulled
 
 "What you said. With the towel. Do how she went."
 
-Bea had looked around for something. She'd got a paper napkin and she stuffed it in and she'd put her back up against the wall and shut her eyes. Bea's sixty-eight and she'd gone up on her toes. It started in her shoulders and there wasn't any noise at all to begin with and then there was a kind of squeak got out.
+Bea had looked around for something. She'd got a paper napkin and she stuffed it in and she'd put her back up against the wall and shut her eyes. She's sixty-eight and she'd gone up on her toes. It started in her shoulders and there wasn't any noise at all to begin with and then there was a kind of squeak got out.
 
-Leonard was sitting on the edge of his chair. He'd got both of his hands on his knees and he was a big heavy old man with a hearing aid and his mouth was open and he'd never seen it. Leonard was looking at his little sister with a napkin in her face and there was somebody else in there. You could see him see her.
+Leonard was sitting on the edge of his chair. He'd got both of his hands on his knees and he was a big heavy old man with a hearing aid and his mouth was open and he'd never seen it. He was looking at his little sister with a napkin in her face and there was somebody else in there. You could see him see her.
 
 "What'd she *do* then?" said Leonard.
 

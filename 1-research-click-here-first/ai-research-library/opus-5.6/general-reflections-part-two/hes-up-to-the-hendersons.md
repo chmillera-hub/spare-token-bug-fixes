@@ -10,7 +10,7 @@
 
 He'd tried everything else. Otis had tried the Bible and he'd tried the paper and he tried playing her the songs because somebody'd told him that they'll always know the songs. She'd put her hands over her ears.
 
-Her name's Verna and she was the operator. The valley had only the one and this was before you could do it yourself. You'd pick it up and she'd say "Number please" and you'd say "Verna get me Joan" and she'd say "Joan's at her sister's. I'll call her over there." Verna had known where they all were. She'd known who was having a baby by who he called up and how fast he talked. Verna had sat at that board for twenty-six years with those cords going.
+Her name's Verna and she was the operator. The valley had only the one and this was before you could do it yourself. You'd pick it up and she'd say "Number please" and you'd say "Verna get me Joan" and she'd say "Joan's at her sister's. I'll call her over there." Verna had known where they all were. She'd known who was having a baby by who he called up and how fast he talked. She'd sat at that board for twenty-six years with those cords going.
 
 And she's lost it now. He'd say "lost it" and I don't know that it's lost. I think it's someplace that she can't get to. Verna doesn't know her own kids. She'd called him *sir.* He's Otis and they've been married for sixty-one years and he's the one who'd had to teach her what a spoon was.
 

@@ -60,7 +60,7 @@ There were some who did ring the bell. It wasn't many because most people only w
 
 ## Ten past six:
 
-Renata saw it on the third night. Renata had driven around by the laundromat to get the boy warm.
+Renata saw it on the third night. She'd driven around by the laundromat to get the boy warm.
 
 She'd looked at it from the car for a good long while. The nearest one was only a dishcloth and it was blowing about a bit. She'd counted five of them down the one side and she'd begun to count the other.
 

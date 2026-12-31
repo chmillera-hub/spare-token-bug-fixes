@@ -32,7 +32,7 @@ He'd put her in it like she was an egg. His name was Theo and he'd been looking 
 
 "Where the one drops back" said Theo.
 
-And she'd sat there with her knees together. She told me that she'd never been so ashamed in her life and she'd never been so happy and they were both of them going at once like two radios. Prudence had looked out the window and she'd seen herself in it with the lights going by. And she'd *looked* like somebody. Prudence had sat up and she'd got a neck.
+And she'd sat there with her knees together. She told me that she'd never been so ashamed in her life and she'd never been so happy and they were both of them going at once like two radios. Prudence had looked out the window and she'd seen herself in it with the lights going by. And she'd *looked* like somebody. She'd sat up and she'd got a neck.
 
 It's an odd thing that I'd never thought of. She hadn't got any different and she'd got on the same cardigan. It's only that somebody was looking at her as if there was something in there. And there *was.* You could feel it stand up. It'd been sitting down for so long that she'd thought it was a chair.
 
@@ -42,7 +42,7 @@ I've been through that same door myself and there was nobody with a sign.
 
 You walk out and everyone looks up. It's just for a second and there's a whole row of faces and they all lift and you'd see them see that you aren't it. And they go down again and they don't mean a thing by it and you'd put on a sort of a look like you'd got somebody meeting you a bit farther along.
 
-They've got it fixed so that there's a certain kind who's met. It isn't that they've done more and that Mrs. Langley might be worth every bit of it for all I know because I've got nothing against a goose. But Prudence had looked after eleven old people in her time right up to the end of them. Prudence had held a bowl and she'd sung to a man who bit and she was paid by the hour and they'd let her go with a card with a cartoon on it. There's no one who's ever sat on his kitchen floor and thought about *that* and got up.
+They've got it fixed so that there's a certain kind who's met. It isn't that they've done more and that Mrs. Langley might be worth every bit of it for all I know because I've got nothing against a goose. But Prudence had looked after eleven old people in her time right up to the end of them. She'd held a bowl and she'd sung to a man who bit and she was paid by the hour and they'd let her go with a card with a cartoon on it. There's no one who's ever sat on his kitchen floor and thought about *that* and got up.
 
 Well they might have and that's what'd make you wild. There might be somebody's daughter in Tulsa who thinks of her every single day. "There was this lady who sang to Dad." But there isn't any glass door for it. So nobody'd ever say "She lands at six."
 

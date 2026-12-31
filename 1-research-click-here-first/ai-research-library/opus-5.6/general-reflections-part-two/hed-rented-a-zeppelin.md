@@ -84,7 +84,7 @@ He'd looked at the woman with her forehead on the pole.
 
 So he let down the ladder.
 
-He's not a tall man. The Baron had got one of those boots with the lift in it and he'd left the other one up there. They'd made some room for him on the bench. The Baron had got his cards in his lap and he was putting them in order and then he'd be putting them in another order.
+He's not a tall man. The Baron had got one of those boots with the lift in it and he'd left the other one up there. They'd made some room for him on the bench. He'd got his cards in his lap and he was putting them in order and then he'd be putting them in another order.
 
 "I had one about the *water*" he said.
 

@@ -12,7 +12,7 @@
 
 Hank had it all worked out. It was *I'm so sorry for your loss.* You can't go wrong with that because everybody says it.
 
-Hank had said it to the mirror and he'd said it in the truck. Hank's a man who lays brick and he isn't any good with his mouth and he'd known Arthur since they were both nineteen. Hank had on a tie and it was his brother's.
+Hank had said it to the mirror and he'd said it in the truck. He's a man who lays brick and he isn't any good with his mouth and he'd known Arthur since they were both nineteen. Hank had on a tie and it was his brother's.
 
 And they got up there. It was the lady in front of him and she said "He's in a better place" and she kissed her and moved off. And there was Peg. She'd got a face on like a plate and she'd put her hand out before she'd even looked.
 
@@ -38,11 +38,11 @@ It's three seconds and it goes one way or it goes the other and you can live in 
 
 Peg was looking at him.
 
-Peg had been holding that face up since ten to two. Peg had had *better place* and she'd had *at least he didn't suffer.* Peg had had *God needed another angel* about nine times and Arthur couldn't stand choirs. She'd said thank you and she said thank you so much. There'd been about a hundred and thirty of them and I don't think that she'd felt a hand yet.
+Peg had been holding that face up since ten to two. She'd had *better place* and she'd had *at least he didn't suffer.* She'd had *God needed another angel* about nine times and Arthur couldn't stand choirs. She'd said thank you and she said thank you so much. There'd been about a hundred and thirty of them and I don't think that she'd felt a hand yet.
 
 And something went at the corner of her mouth.
 
-Peg had tried to stop it and she pressed her lips together. Peg had looked up at the ceiling and then she looked down at the rug. And her shoulders had started. I thought *oh no here it goes.* I'd got the tissues.
+Peg had tried to stop it and she pressed her lips together. She'd looked up at the ceiling and then she looked down at the rug. And her shoulders had started. I thought *oh no here it goes.* I'd got the tissues.
 
 It was a snort.
 

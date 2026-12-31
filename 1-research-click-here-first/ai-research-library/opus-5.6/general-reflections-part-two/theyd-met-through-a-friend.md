@@ -44,7 +44,7 @@ It made them squirm though and you'd see it go around the table.
 
 "Oh" somebody would say. "Oh well that's... at the *actual* funeral?" As if there was a line on the floor and they'd stepped over it. You're supposed to have got your sad days over on the one side and your happy ones on the other and never let them play together. A lady at the first of those suppers had told Bernadette that she'd have waited and she'd said it kindly. "Out of respect" she said.
 
-I'd like to know what for and I'd like to know who'd have got the respect. You'd have Ollie lying up there in the good suit with his hands folded and he'd have been the first one down those stairs if he could. Ollie had introduced everybody that he ever met to somebody else and he'd got one of the pin boys a wife. Ollie had sat a judge down with a plumber. It was what he was *for.* And he'd only got the one day left when all of his people were ever going to be in the same room.
+I'd like to know what for and I'd like to know who'd have got the respect. You'd have Ollie lying up there in the good suit with his hands folded and he'd have been the first one down those stairs if he could. He'd introduced everybody that he ever met to somebody else and he'd got one of the pin boys a wife. Ollie had sat a judge down with a plumber. It was what he was *for.* And he'd only got the one day left when all of his people were ever going to be in the same room.
 
 I think that it was his best work.
 

@@ -12,7 +12,7 @@
 
 Lyle had been outside for six years. He'd got a letter that said *successful placement* on it and somebody had taken his picture.
 
-And they'd all gone home. Lyle had listened to them go down the stairs and he heard the lady's car start. Lyle looked at the walls because there wasn't anything else and there were four of them and he'd thought about this. Lyle had thought about it under a bridge with his hands in his armpits and he was going to lie down flat and take off his boots and sleep for a week.
+And they'd all gone home. Lyle had listened to them go down the stairs and he heard the lady's car start. Lyle looked at the walls because there wasn't anything else and there were four of them and he'd thought about this. He'd thought about it under a bridge with his hands in his armpits and he was going to lie down flat and take off his boots and sleep for a week.
 
 Lyle couldn't sit down and there was no place that was the right place. Lyle tried it by the window but then he'd got the door in back of him and he'd tried it by the door. It was the *quiet.* There'd always been a truck and there'd always been Big Ray coughing and as long as you could hear Ray then you knew that nobody'd walked up on you. Lyle would listen and there was nothing. It was as if somebody had put a bowl over him.
 
@@ -52,9 +52,9 @@ Lyle looked in under the towel and there was a cushion.
 
 ## 2C:
 
-Lyle didn't go. Lyle was too ashamed so he let it be for three days.
+Lyle didn't go. He was too ashamed so he let it be for three days.
 
-But he'd got the radio on. Lyle would lie there in the tub on that cushion with the soybeans going and he'd hear her. It'd be five o'clock and there'd be a door. And then it was *stomp. Stomp. Stomp.* Juanita would go by his wall like a horse so that you couldn't mistake it. Juanita never stopped and she never knocked. Juanita would go down the hall to the trash and she'd stomp all the way back again and she only had the one little bag.
+But he'd got the radio on. Lyle would lie there in the tub on that cushion with the soybeans going and he'd hear her. It'd be five o'clock and there'd be a door. And then it was *stomp. Stomp. Stomp.* Juanita would go by his wall like a horse so that you couldn't mistake it. Juanita never stopped and she never knocked. She'd go down the hall to the trash and she'd stomp all the way back again and she only had the one little bag.
 
 Lyle found out that he was waiting for it.
 

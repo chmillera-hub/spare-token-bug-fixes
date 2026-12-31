@@ -16,7 +16,7 @@ Tobias drives a truck for a bakery and he's up at three and he'd get in the door
 
 "I don't get it" he'd say to his brother. "I didn't *do* anything."
 
-Tobias had done nineteen lockers and four hundred plums. Tobias had watched a building fall down in some country. Tobias had found out that a lady he used to know was mad at another lady. Tobias had seen a cat play the piano and then he'd seen a list of nine foods that were killing him. All of that had walked in on him one after the other without wiping its feet and he hadn't got out of the way for any of it. So it's like if you'd said that you were lying down for a nap and you'd done it in the middle of a train station.
+Tobias had done nineteen lockers and four hundred plums. He'd watched a building fall down in some country. He'd found out that a lady he used to know was mad at another lady. Tobias had seen a cat play the piano and then he'd seen a list of nine foods that were killing him. All of that had walked in on him one after the other without wiping its feet and he hadn't got out of the way for any of it. So it's like if you'd said that you were lying down for a nap and you'd done it in the middle of a train station.
 
 And the reason that you'd never notice is that it doesn't hurt while it's on. You'd only feel it when you've shut the thing off. You'd hear a kind of a ringing.
 
@@ -32,7 +32,7 @@ I'd say that this is where they've got you. If you bring in a crowd every night 
 
 It wasn't dreadful. It was only that he'd been sad for some time and nobody'd told him.
 
-His father had died in April. Tobias had taken two days. Tobias had done the lockers right through it.
+His father had died in April. Tobias had taken two days. He'd done the lockers right through it.
 
 ## Who'd like it kept noisy:
 
@@ -52,7 +52,7 @@ It had a sort of a lake at the top. And he'd got to thinking that you could put 
 
 He hadn't thought about that in forty years.
 
-It was such a plain thing. He'd forgot it because it was only a man with one suspender. His father had bought a whole basket and he'd been so pleased with himself and he'd sat right there on the running board in his good pants and he'd eaten one with the juice going down his wrist. His father had looked over at Tobias. "Well this isn't bad is it?" he'd said. "This isn't half bad."
+It was such a plain thing. He'd forgot it because it was only a man with one suspender. His father had bought a whole basket and he'd been so pleased with himself and he'd sat right there on the running board in his good pants and he'd eaten one with the juice going down his wrist. He'd looked over at Tobias. "Well this isn't bad is it?" he'd said. "This isn't half bad."
 
 And there it had been. It was up there the whole time in back of the plums waiting for somebody to shut up.
 

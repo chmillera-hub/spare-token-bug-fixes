@@ -56,7 +56,7 @@ There was one who got by. I don't know how she did it. It was about six at night
 
 She didn't yell. "I only wanted to see if you had a face" she said.
 
-He got up and he got mustard on his tie and he gave the boy his chair. It was one of those that go around and that kid went around and around in it with his tank in his lap. My boss talked to her for an hour and he was as white as that wall and he got it fixed for her. My boss was on the phone until nine and he called people *at home.*
+He got up and he got mustard on his tie and he gave the boy his chair. It was one of those that go around and that kid went around and around in it with his tank in his lap. My boss talked to her for an hour and he was as white as that wall and he got it fixed for her. He was on the phone until nine and he called people *at home.*
 
 He got it fixed for *her.* And he voted the same way in the spring. "I've got to think of the whole picture" he told me.
 

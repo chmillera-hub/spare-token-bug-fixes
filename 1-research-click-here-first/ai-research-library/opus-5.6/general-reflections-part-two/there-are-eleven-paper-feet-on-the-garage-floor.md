@@ -2,7 +2,7 @@
 
 **Emotional energy:** *There's a light on in a garage at ten at night. The car's been backed out onto the grass. There's a plastic mat on the cement with feet printed on it and there are little arrows that go from the one foot to the next.*
 
-*A big man of seventy-one is standing on number four in his socks. Vernon's got both of his arms up in front of him and there isn't anybody in them.*
+*A big man of seventy-one is standing on number four in his socks. He's got both of his arms up in front of him and there isn't anybody in them.*
 
 *"And back" says Vernon to himself. "And side. And."*
 
@@ -78,7 +78,7 @@ Seven. Eight. Nine. He'd shut his eyes and he'd got his whole big face screwed u
 
 Nobody breathed.
 
-"Marguerite" said Vernon. Vernon had said it over the top of my head. He was telling it to the door. "It's a *lean.*"
+"Marguerite" said Vernon. He'd said it over the top of my head. He was telling it to the door. "It's a *lean.*"
 
 ## Where the facts are from:
 

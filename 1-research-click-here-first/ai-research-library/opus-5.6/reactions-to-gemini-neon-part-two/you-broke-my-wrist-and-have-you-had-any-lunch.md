@@ -32,7 +32,7 @@ Mrs Osei wasn't shouting and she wasn't nice about it either and she told him th
 
 It was so quiet that you could hear the clock in the main room.
 
-I was there because the library wants somebody in on it. I'd got my eye on the grandfather. Dex had got both hands flat on the table and I could see that he wanted to say something and that he'd made up his mind that he wouldn't. Dex had gone a terrible color. His eyes were stuck on that cast as if it was pulling them.
+I was there because the library wants somebody in on it. I'd got my eye on the grandfather. Dex had got both hands flat on the table and I could see that he wanted to say something and that he'd made up his mind that he wouldn't. He'd gone a terrible color. His eyes were stuck on that cast as if it was pulling them.
 
 Mrs Osei didn't make it any smaller for him. I think that a kinder person might have. She'd have said that it was all right and it was *not* all right and he'd have known that and he'd have had it to carry by himself.
 
@@ -50,7 +50,7 @@ And then they'll look at a boy and wonder how he's got to be so shut up in himse
 
 ## The second sentence:
 
-Mrs Osei had stopped. Mrs Osei had moved her arm because it hurts her if it's too long in the one place.
+Mrs Osei had stopped. She'd moved her arm because it hurts her if it's too long in the one place.
 
 Dex had heard her take the breath.
 
@@ -60,7 +60,7 @@ Dex had looked up and he'd got his mouth a bit open. The boy looked at his grand
 
 "There's egg and there's cheese" said Mrs Osei. "I couldn't cut them properly so they're all over the place. That's your fault as well." Mrs Osei had got hold of the corner of the cloth with her good hand. "What's Dex short for?"
 
-I'd like to tell you that he'd cried and I know that you'd like it too because it would have been tidier. Dex didn't. Dex had gone on sitting there and his ears went red and then he'd got one of his hands out from under him and he took a sandwich and just held on to it.
+I'd like to tell you that he'd cried and I know that you'd like it too because it would have been tidier. Dex didn't. He'd gone on sitting there and his ears went red and then he'd got one of his hands out from under him and he took a sandwich and just held on to it.
 
 "It isn't short for anything" said Dex. "It's just Dex."
 
@@ -76,7 +76,7 @@ Mrs Osei hadn't asked if he was sorry. I'd noticed that and I'd asked her about 
 
 They'd talked for about an hour in the end.
 
-She wanted to know about the bridge and she'd asked him what it was like up there and he'd told her. Dex forgot himself for a bit and he's got a thing about how stuff falls. Dex had told her about a feather and he'd told her about a leaf and he'd got as far as *turning over with the light in it* and he stopped dead with his hand up in the air because he'd remembered.
+She wanted to know about the bridge and she'd asked him what it was like up there and he'd told her. Dex forgot himself for a bit and he's got a thing about how stuff falls. He'd told her about a feather and he'd told her about a leaf and he'd got as far as *turning over with the light in it* and he stopped dead with his hand up in the air because he'd remembered.
 
 Mrs Osei had thought it over.
 

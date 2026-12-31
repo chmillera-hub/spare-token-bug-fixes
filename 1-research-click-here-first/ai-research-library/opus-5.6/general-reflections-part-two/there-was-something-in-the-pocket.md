@@ -10,7 +10,7 @@
 
 There are two of them and there's one coat.
 
-Bettina's got the mornings at the bakery. Bettina's out at half past three and she's home by one. Lou's got the desk at the hospital laundry and she goes in at two. It's their mother's coat and it's the only one in the place that'll keep out a wind. They'd worked it out with a pencil. Some days they had eleven minutes between them. You'd hear feet on the stairs and it'd be "Here here here take it" and there'd be a sort of a hug that was mostly just the one of them getting out of it and the other one getting in.
+Bettina's got the mornings at the bakery. She's out at half past three and she's home by one. Lou's got the desk at the hospital laundry and she goes in at two. It's their mother's coat and it's the only one in the place that'll keep out a wind. They'd worked it out with a pencil. Some days they had eleven minutes between them. You'd hear feet on the stairs and it'd be "Here here here take it" and there'd be a sort of a hug that was mostly just the one of them getting out of it and the other one getting in.
 
 They live together and they hadn't sat down in the same room since the first week in November.
 
@@ -62,7 +62,7 @@ They didn't know what to do because it'd never happened and they'd got about fou
 
 You could've heard a pin. It's a funny thing to have somebody know you that well and be sitting right there. You feel like you've got your slip showing.
 
-Lou had got up to look out at the snow. She'd got the shivers and she went and took the coat down because there it was. Lou had put it on and she stuck her hand in the pocket out of habit and there wasn't any paper in there since neither one had been out.
+Lou had got up to look out at the snow. She'd got the shivers and she went and took the coat down because there it was. She'd put it on and she stuck her hand in the pocket out of habit and there wasn't any paper in there since neither one had been out.
 
 Lou stood there with her hand in it and she had her back to the room.
 

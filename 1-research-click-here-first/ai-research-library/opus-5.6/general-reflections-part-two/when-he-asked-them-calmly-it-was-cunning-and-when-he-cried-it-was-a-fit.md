@@ -22,7 +22,7 @@ And then he thinks "I'd better wait." He says that they'll have a longer talk in
 
 ## Two doors and they've both been locked:
 
-"I'm afraid that you don't quite understand" says Renfield. Renfield's very polite about it since he knows what they do if he isn't. It's got to be tonight. Renfield can't tell them why. He isn't his own master he says but the reason's a good one and it's for the sake of other people and if they could see into his heart then they'd shake his hand.
+"I'm afraid that you don't quite understand" says Renfield. He's very polite about it since he knows what they do if he isn't. It's got to be tonight. Renfield can't tell them why. He isn't his own master he says but the reason's a good one and it's for the sake of other people and if they could see into his heart then they'd shake his hand.
 
 And here's what the doctor puts down. He says that this sudden change in the way that he was arguing was only *another form of his madness.* Dr Seward thought that he'd let him go on for a while since a lunatic will always give himself away in the end.
 

@@ -10,7 +10,7 @@
 
 I'm Lucius and you'll have seen me if you ever saw it done and I'm the one who's always being woken up.
 
-I worked for Brutus. Brutus was a great man in Rome and he'd got a great deal on his mind and I'd got to carry the candle and I was about twelve. Whenever there was something going on it was in the middle of the night because that's when folks do what they'd rather not be seen at. It'd be "Lucius! Lucius I say!" and I'd go and there he would be out in the garden walking up and down. So he'd say "Go and look what day of the month it is." So I went and looked. It was the fifteenth. He gave me a face as if it had been my doing.
+I worked for Brutus. He was a great man in Rome and he'd got a great deal on his mind and I'd got to carry the candle and I was about twelve. Whenever there was something going on it was in the middle of the night because that's when folks do what they'd rather not be seen at. It'd be "Lucius! Lucius I say!" and I'd go and there he would be out in the garden walking up and down. So he'd say "Go and look what day of the month it is." So I went and looked. It was the fifteenth. He gave me a face as if it had been my doing.
 
 And there'd be a knock at the gate and there'd be six men out there with their hats pulled down so far that I couldn't see who they were. "They've got their hats down sir" I said. He went a bit white. "Let them in" he said. And I let them in and I went back and laid down on the mat because nobody'd said not to.
 
@@ -20,7 +20,7 @@ I'd like for you to know that nobody ever told me a thing. It was the biggest bu
 
 I'll tell you the one that I used to tell my own children because they like it.
 
-His wife was out in the street that morning and she was wringing her hands. His wife had found out what he was up to and I didn't know it and I only saw that she'd got no color. And she says "Lucius! Run to the Senate house! Don't stand there! Don't answer me! Go!"
+His wife was out in the street that morning and she was wringing her hands. She'd found out what he was up to and I didn't know it and I only saw that she'd got no color. And she says "Lucius! Run to the Senate house! Don't stand there! Don't answer me! Go!"
 
 So I stood there.
 

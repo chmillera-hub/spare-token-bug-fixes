@@ -46,7 +46,7 @@ So you'd wipe your eyes and you'd think about it.
 
 There's not one other person in that whole book who'd told him and that's what I'd noticed and there was a girl at the forge called Biddy and she'd tried. Biddy had been so nice about it and she'd gone all around the edge. And there was Joe. "You and me's not two figures to be together in London" he says and he'd put his hat on and gone home and he'd made out that it was his own fault.
 
-Pip could get around those because they were kind. Pip had a very good lawyer in there. If you said "Joe misses you" then he'd have said how busy he was. You can't get in at the front of a man when he's got nine reasons.
+Pip could get around those because they were kind. He had a very good lawyer in there. If you said "Joe misses you" then he'd have said how busy he was. You can't get in at the front of a man when he's got nine reasons.
 
 And this boy's got in at the side. The boy had not said that Pip was a snob and he'd not said a word about Joe. The boy had just picked the thing up and he'd put it on and he'd walked up and down in it. *Don't know yah.* It fitted him! It'd fit anybody. It's only a collar.
 
@@ -72,11 +72,11 @@ There's a kind who'd do that to a man with a limp and I've known those. He'll do
 
 That boy never did. The boy had got a job carrying another man's pants and he'd a hole in his boot. Trabb's boy would only ever pointed it *up.* He was looking at somebody who'd been in the same mud as he was a year ago and who'd got out of it with a bit of luck and who couldn't see him.
 
-I'd a friend who did that for me the year that I'd got my name on a door. I'd started to say "circle back." Gus had not said anything. He'd met me at the bar and I'd put my hand out to him and he'd took two business cards out of his top pocket and he'd bowed. Gus had wrote them himself on a cereal box. *Gus. Regional.* I was that mad with him that I'd very nearly gone home. I'd got one of them in my wallet still.
+I'd a friend who did that for me the year that I'd got my name on a door. I'd started to say "circle back." Gus had not said anything. He'd met me at the bar and I'd put my hand out to him and he'd took two business cards out of his top pocket and he'd bowed. He'd wrote them himself on a cereal box. *Gus. Regional.* I was that mad with him that I'd very nearly gone home. I'd got one of them in my wallet still.
 
 It's a love letter if you look at it. I'd not say so to his face. "I *know* you" it says. "You're Pip. You've got a funny way of walking."
 
-There's a night right near the end when Pip's gone off and got himself in the worst trouble of his life out on the marsh. Pip would very near not got out of that. It's as black as your hat out there. And they'd got to him just in time with a lamp because there was somebody who knew the way across.
+There's a night right near the end when Pip's gone off and got himself in the worst trouble of his life out on the marsh. He'd very near not got out of that. It's as black as your hat out there. And they'd got to him just in time with a lamp because there was somebody who knew the way across.
 
 And he'd opened his eyes and he's flat on his back and there's a face hung over him upside down with a cap on.
 

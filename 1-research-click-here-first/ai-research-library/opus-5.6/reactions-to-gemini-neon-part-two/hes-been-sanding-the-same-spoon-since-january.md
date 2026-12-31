@@ -42,7 +42,7 @@ He went at it and he's very careful. He'd do a place and he'd hold it up to the 
 
 Arthur looked at it. "Not quite" said Arthur.
 
-That was January and it was finished in February. It was finished in *March.* Arthur had gone from the coarse kind to the fine and then the finer and he was down to what they use on the hoods of cars. Arthur had got so that he was only just breathing on it. And you could see that it was getting thinner and you'd look over there and you could see the lamp through the bowl of it. It was as thin as a leaf by Easter and it wouldn't have held soup.
+That was January and it was finished in February. It was finished in *March.* Arthur had gone from the coarse kind to the fine and then the finer and he was down to what they use on the hoods of cars. He'd got so that he was only just breathing on it. And you could see that it was getting thinner and you'd look over there and you could see the lamp through the bowl of it. It was as thin as a leaf by Easter and it wouldn't have held soup.
 
 Everyone saw because you couldn't not. There were nine people at that table every Wednesday who watched a man sand a spoon away to nothing and I want to tell you what they did about it.
 

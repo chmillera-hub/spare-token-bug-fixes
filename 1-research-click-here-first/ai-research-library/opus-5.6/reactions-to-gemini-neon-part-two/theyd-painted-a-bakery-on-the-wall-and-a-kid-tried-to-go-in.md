@@ -26,7 +26,7 @@ The boy was about six and he'd got a dollar.
 
 He walked up to that door and he had on a coat that was his brother's. The boy stood on the painted mat and he wiped his feet. And he put his hand out for the knob.
 
-Hollis was up on the ladder. Hollis had been going to say something and he was going to laugh.
+Hollis was up on the ladder. He'd been going to say something and he was going to laugh.
 
 The boy felt all around it. The boy patted the wall and he looked up at the woman with the roll and he waited for a minute in case it was that they weren't open yet. Then he put the dollar up flat against the glass where she'd be able to see it.
 
@@ -36,7 +36,7 @@ Hollis had to say it twice. The kid took his hand away and there was some yellow
 
 "Where do you go to get it then?" he said.
 
-He'd meant the bread. And Hollis had opened up his mouth and he'd found out that he didn't know. Hollis had been there for three weeks and he'd had his lunch in the truck and there used to be a grocery on the corner and it was where he'd done the flowers.
+He'd meant the bread. And Hollis had opened up his mouth and he'd found out that he didn't know. He'd been there for three weeks and he'd had his lunch in the truck and there used to be a grocery on the corner and it was where he'd done the flowers.
 
 "I guess it's two buses" the boy told him. He wasn't mad and he was being helpful. "My mom gets it on Fridays."
 
@@ -62,7 +62,7 @@ He thought about the people in that office too and he didn't like them any bette
 
 They'd given him until Friday to finish up.
 
-Hollis didn't wreck it and he'd thought about that. Hollis had stood there on Wednesday night with a gallon of gray and he couldn't do it to her.
+Hollis didn't wreck it and he'd thought about that. He'd stood there on Wednesday night with a gallon of gray and he couldn't do it to her.
 
 So he did what they'd hired him for and he put in the people.
 
@@ -78,7 +78,7 @@ The man from the state stood there for some time and he put out one finger and h
 
 "Is somebody going to let these people in?" he said. He'd said it to Hollis because Hollis was the only one there who wasn't painted.
 
-"I don't know" said Hollis. Hollis was cleaning his brush. "There's a real one behind it. I could show you."
+"I don't know" said Hollis. He was cleaning his brush. "There's a real one behind it. I could show you."
 
 There was a car door down at the end of the block. The mayor's girl was running at them on the cobblestones with her arms full of folders.
 

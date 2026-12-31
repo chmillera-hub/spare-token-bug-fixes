@@ -82,7 +82,7 @@ I'd not mind so much if he'd *liked* the bacon.
 
 The tree goes on to a sad end and I'll not do that to you.
 
-There's a night before that though and it's not in there. I've thought about it. It'd be the Tuesday and it's as quiet as anything. The mouse's stood there in his corner with the one bit of star on and he's saying it over to himself to see where it went wrong. The mouse had got to where he couldn't tell any more if it was any good.
+There's a night before that though and it's not in there. I've thought about it. It'd be the Tuesday and it's as quiet as anything. The mouse's stood there in his corner with the one bit of star on and he's saying it over to himself to see where it went wrong. He'd got to where he couldn't tell any more if it was any good.
 
 And there's a scratching.
 

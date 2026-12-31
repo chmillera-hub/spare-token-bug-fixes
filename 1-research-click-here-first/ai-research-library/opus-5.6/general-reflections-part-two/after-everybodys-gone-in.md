@@ -22,7 +22,7 @@ And the clown's still there because nobody'd told him to go anyplace.
 
 I went back through it to see what they'd ever done for him and it's about nine dollars.
 
-Feste's in every house in the thing and he goes back and forth. Feste had sung for the duke when the duke was low and the duke had paid him for it. "There's for your pains" he said. And Feste told him that it wasn't any pains because he *liked* to sing and the duke didn't hear that. Feste had carried the letters and he'd made the lady laugh when her brother was dead and there wasn't another person in that house who dared to. Feste had sat up with the drunks and he knew who that girl was and I'm nearly sure of it because he looks at her one time and he says a thing. And he never told on her.
+Feste's in every house in the thing and he goes back and forth. He'd sung for the duke when the duke was low and the duke had paid him for it. "There's for your pains" he said. And Feste told him that it wasn't any pains because he *liked* to sing and the duke didn't hear that. He'd carried the letters and he'd made the lady laugh when her brother was dead and there wasn't another person in that house who dared to. Feste had sat up with the drunks and he knew who that girl was and I'm nearly sure of it because he looks at her one time and he says a thing. And he never told on her.
 
 There wasn't one single person in that play who got what he wanted except by way of him. And they're in there with the soup. And I've read it all the way to the end four times to see if anybody ever turns around and says "Where's Feste?"
 

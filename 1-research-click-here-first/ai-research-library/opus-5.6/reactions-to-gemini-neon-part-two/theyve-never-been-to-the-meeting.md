@@ -26,7 +26,7 @@ And there were these two people and I'd never seen either one of them before in 
 
 They don't talk a whole lot. He'll take them off of the rack and she'll open them up. You'd hear a sort of a tune in it because they've done it so long. It goes *clank* and *shoop.* So they'd go right down the row like two people making a bed.
 
-It'd started out by accident. Gus had been the janitor there and he'd retired and nobody'd took it over. So he'd turned up that first Thursday because he couldn't stand to think of it. And Ardelle used to live across the street and she'd seen a light on. Ardelle had thought it was burglars so she had walked over there in her slippers with a flashlight.
+It'd started out by accident. Gus had been the janitor there and he'd retired and nobody'd took it over. So he'd turned up that first Thursday because he couldn't stand to think of it. And Ardelle used to live across the street and she'd seen a light on. She'd thought it was burglars so she had walked over there in her slippers with a flashlight.
 
 "What are you doing?" she'd said.
 

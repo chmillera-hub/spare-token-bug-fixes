@@ -24,7 +24,7 @@ Constance had moved into a building where there was a social room and she went d
 
 There was a lady with a list. The lady with the list was very welcoming and she'd got it all arranged so that people would be with others whom they'd get along with. There was a table for the widows. There was one for the ones who'd been teachers and there was one by the door that was called *active.* The lady had looked at Constance and she'd looked at her form. "You're a widow" she said and she was pleased because there was a chair.
 
-It's perfectly true. Constance's husband died in 2011 and she'd tell you about it if you asked. Constance had sat down with five nice women and they'd asked her how long it was and that was what they talked about. The talk was the same on the Thursday and it got so that she used to stand in front of her wardrobe and take out something gray.
+It's perfectly true. Constance's husband died in 2011 and she'd tell you about it if you asked. She'd sat down with five nice women and they'd asked her how long it was and that was what they talked about. The talk was the same on the Thursday and it got so that she used to stand in front of her wardrobe and take out something gray.
 
 Constance was a welder and she'd learned it in a shipyard and there's a bridge in Oregon that's got her initials on the inside of it and she can do the splits. Constance's a Buddhist on her mother's side and she swears like a parrot and she'd once been engaged to two men in the same month by accident. She's *lonely* as well but it isn't about 2011. She's lonely for somebody who'd laugh at the thing about the two men. And nobody could have known because she'd been put in a group and the group was right.
 
@@ -56,7 +56,7 @@ I don't know what I'd do about the boxes. There's a use for them. If you're givi
 
 Constance had fixed it for herself in the end. She'd done it with a fork.
 
-It was a Thursday and there was a wobble on the widows' table and it'd been getting on everybody's nerves for a month. Somebody had folded up a napkin. Constance had put down her cup and gone underneath. Constance had got her good skirt on. They could hear her. "Who welded this?" said a voice out from under the cloth and then she'd told them exactly what sort of a person he was.
+It was a Thursday and there was a wobble on the widows' table and it'd been getting on everybody's nerves for a month. Somebody had folded up a napkin. Constance had put down her cup and gone underneath. She'd got her good skirt on. They could hear her. "Who welded this?" said a voice out from under the cloth and then she'd told them exactly what sort of a person he was.
 
 There was a silence and there were five nice women with their hands in the air.
 

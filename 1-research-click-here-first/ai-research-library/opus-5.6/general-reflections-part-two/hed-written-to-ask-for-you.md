@@ -60,7 +60,7 @@ What gets hold of me is how it's the date.
 
 Jane's looking at it. She'd be going back. *Three years.* Where was I? I was in that room up in the attic teaching some girls French. I'd been standing at the window and I'd said out loud to myself that if I'd only got one person. And it was *there.* It was in a box with some hairpins.
 
-My friend did it too and she'd got all eleven of them on the floor in a row. The one was from the week that she'd turned eight and she'd had her birthday at a place where they forgot and she hadn't liked to say. The one was in the winter that she ran. She said that she'd laid there in a bus station and that she'd made up a grandmother and she made up what she smelled like.
+My friend did it too and she'd got all eleven of them on the floor in a row. The one was from the week that she'd turned eight and she'd had her birthday at a place where they forgot and she hadn't liked to say. She was in the winter that she ran. She said that she'd laid there in a bus station and that she'd made up a grandmother and she made up what she smelled like.
 
 You can't get it back and I'd like to be able to tell you something about that and I can't. The old woman had died in 1994 and she'd had a bed made up and a cousin told my friend that. The bed had a yellow spread on it and she'd never let anybody sleep there and she used to say that somebody was expected.
 

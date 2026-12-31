@@ -62,7 +62,7 @@ And he'd turned around to the window and it was going out. It went a piece at a 
 
 He'd got on the phone. Augusto did everything that you do. A crew was on the way but they'd have to get up the hill in the ice and it'd be about two hours by hand. The machine couldn't help him. It couldn't because it was only a thing in the corner.
 
-Augusto had gone back over to the glass. He'd got the clicker in his fist and he told me that he was thinking of all of them. Augusto was thinking about that baby. He was thinking *She's all by herself down there with that porch.*
+Augusto had gone back over to the glass. He'd got the clicker in his fist and he told me that he was thinking of all of them. He was thinking about that baby. He was thinking *She's all by herself down there with that porch.*
 
 And there was one.
 

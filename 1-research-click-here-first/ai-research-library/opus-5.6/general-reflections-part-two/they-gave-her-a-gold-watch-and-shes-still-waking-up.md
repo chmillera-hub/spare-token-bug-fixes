@@ -62,11 +62,11 @@ And I'll tell you what I'd like to have asked those three gentlemen with the hat
 
 Her mother didn't tell her that she was brave and she'd said that already and it was so and it wasn't any use at three in the morning.
 
-I think she'd have worked it out after about the fourth night. Her mother was a clever woman and she'd got a good deal in the dark that she didn't tell the children about either. Her mother would have quit saying "It didn't happen."
+I think she'd have worked it out after about the fourth night. Her mother was a clever woman and she'd got a good deal in the dark that she didn't tell the children about either. She'd have quit saying "It didn't happen."
 
 "What did it look like?" she'd have said.
 
-And Bobbie would've told her. Bobbie would have gone right through it from the cherries with her teeth knocking together and she'd tell her how the trees went by. "It didn't *know*" she'd have said. "It was so *big* and it didn't know." And she could cry about that because nobody else in that whole station had thought to be sorry for the engine.
+And Bobbie would've told her. She'd have gone right through it from the cherries with her teeth knocking together and she'd tell her how the trees went by. "It didn't *know*" she'd have said. "It was so *big* and it didn't know." And she could cry about that because nobody else in that whole station had thought to be sorry for the engine.
 
 Her mother had her inside of the blanket by then and they'd got it around both of them.
 

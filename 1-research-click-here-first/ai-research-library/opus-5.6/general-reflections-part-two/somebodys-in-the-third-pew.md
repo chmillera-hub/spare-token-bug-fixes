@@ -58,7 +58,7 @@ He doesn't know it and he's in the aisle. Nobody's going to walk up to him and e
 
 Well he's got to do something. The organ's about run out.
 
-The mother had looked up. The mother had seen an old man looking at her. She'd known it right off because women do. "Oh" she said "is this your seat?" and she'd started grabbing at things. She'd got the blanket and a shoe.
+The mother had looked up. She'd seen an old man looking at her. She'd known it right off because women do. "Oh" she said "is this your seat?" and she'd started grabbing at things. She'd got the blanket and a shoe.
 
 "No" said Ellis. "No no. You stay put."
 
@@ -74,7 +74,7 @@ And the baby had got herself up on her mother's hip and then she'd wanted down a
 
 It was right in it. You could see her feel it. She'd looked down. Then she patted it with the flat of her hand like it was a dog.
 
-Ellis had the book open and he wasn't reading it and he knows that one anyhow so he didn't need it. Ellis was singing it to a boat. I was in back of them and I saw him look over and see where that hand was. He didn't stop and he only dropped out on the one word. Then he got his finger down there and he put it in the end of the dent where there was some room left.
+Ellis had the book open and he wasn't reading it and he knows that one anyhow so he didn't need it. He was singing it to a boat. I was in back of them and I saw him look over and see where that hand was. He didn't stop and he only dropped out on the one word. Then he got his finger down there and he put it in the end of the dent where there was some room left.
 
 She took hold of it. They will and they'll hang on to anything.
 

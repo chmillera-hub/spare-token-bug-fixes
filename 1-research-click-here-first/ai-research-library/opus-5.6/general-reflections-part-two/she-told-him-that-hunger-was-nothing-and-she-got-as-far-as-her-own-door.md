@@ -38,7 +38,7 @@ So she wasn't wicked and she was *full.* There wasn't anyplace in there to put a
 
 And you've got to look at what she did do because it's more than I've done some days and she answered him. She'd said "Oh lad" to him first and that's a person talking to a person. It was the second part that went wrong because it was about her and he'd got it handed to him.
 
-But he didn't know that. How could he? The boy had got a mouse and two words. The boy had picked her out of that entire street because she had a sad face and he'd thought that maybe somebody with a face like that would know and he was right too. And she'd looked straight at him and told him that it was nothing.
+But he didn't know that. How could he? The boy had got a mouse and two words. He'd picked her out of that entire street because she had a sad face and he'd thought that maybe somebody with a face like that would know and he was right too. And she'd looked straight at him and told him that it was nothing.
 
 The boy sat down where he was and he didn't try for anybody else and the boy had got his arm around the box. And he started in to call for his mother and it wasn't in English because you don't.
 

@@ -30,7 +30,7 @@ Marguerite had just driven up one night and there was a thing there. The thing w
 
 And he'd got a great big basket. It was full of *towels.*
 
-None of them were new. Some were beach ones and some were from a hotel and one had a duck on it. They'd got them warm. I don't know how he did it. The old man had got a dryer in back of there and he'd run them through and he'd hand you one. The old man would say "Here you go" and then he'd say "Milk?"
+None of them were new. Some were beach ones and some were from a hotel and one had a duck on it. They'd got them warm. I don't know how he did it. The old man had got a dryer in back of there and he'd run them through and he'd hand you one. He'd say "Here you go" and then he'd say "Milk?"
 
 So that's the whole entire program. I've seen a good many of those and they've got a name and a lady with a tablet. This hadn't got a name. It'd got a duck.
 

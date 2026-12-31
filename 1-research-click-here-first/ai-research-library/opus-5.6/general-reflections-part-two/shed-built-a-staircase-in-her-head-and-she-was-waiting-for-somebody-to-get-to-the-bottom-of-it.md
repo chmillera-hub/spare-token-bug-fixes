@@ -12,7 +12,7 @@
 
 Her name's Mrs. Sparsit and she's in *Hard Times.*
 
-Mrs. Sparsit used to be somebody and she'll tell you about it. Mrs. Sparsit had had an uncle with a title and there'd been a husband who drank it all up and now she's keeping house for a loud rich man who owns a bank. She pours his tea. He likes to have her there because he can tell people that he's got a lady who does for him. And then he'd gone and got married to a girl of twenty and Mrs. Sparsit had to move out over the shop.
+Mrs. Sparsit used to be somebody and she'll tell you about it. She'd had an uncle with a title and there'd been a husband who drank it all up and now she's keeping house for a loud rich man who owns a bank. She pours his tea. He likes to have her there because he can tell people that he's got a lady who does for him. And then he'd gone and got married to a girl of twenty and Mrs. Sparsit had to move out over the shop.
 
 So she hates that girl and she's much too refined to say so and she's so *sorry* for her. And she can see that the marriage is no good. The girl's name is Louisa and she's as cold and sad as a stone in a creek and there's a good-looking fellow from London who's started to hang around.
 
@@ -26,7 +26,7 @@ I've got a chair out there next to hers and I'd better own up to that.
 
 There was a girl I'd gone to school with. Tiffany had had the hair and she'd had a way of saying your name as if she'd found it on her shoe and I'll call her Tiffany. And about four years ago I'd heard that her husband had left and I went and looked and I only wanted to see how she was.
 
-I looked every night because there might be another one and I'd get in bed with it. Tiffany had sold the house and that's one. There was a picture and she'd put on some weight and I looked at that for a good long time. Tiffany had put up something at two in the morning about how some people aren't who you thought and I thought *ohhh* and I sat up. Tiffany had lost the job by the spring and I used to tell my sister about it. "I feel so *bad* for her" I'd say and I had my hand on my heart. And I'd be warm all over.
+I looked every night because there might be another one and I'd get in bed with it. Tiffany had sold the house and that's one. There was a picture and she'd put on some weight and I looked at that for a good long time. Tiffany had put up something at two in the morning about how some people aren't who you thought and I thought *ohhh* and I sat up. She'd lost the job by the spring and I used to tell my sister about it. "I feel so *bad* for her" I'd say and I had my hand on my heart. And I'd be warm all over.
 
 You'd never catch me saying that I wished it on her and I'd have been shocked and I was only *watching.* I'd just got in the way of listening for the next one. You'd hear it like a shoe.
 
@@ -50,7 +50,7 @@ I think that it's what you do when you've had to move out over the shop. That's 
 
 So it's the big night and she's found out where they're going to meet.
 
-Mrs. Sparsit goes out there and there's thunder. Mrs. Sparsit's in the bushes with her skirt hiked up and things are dropping down her neck and she can hear them talking and she can't get all of it because of the rain. And then Louisa's hurrying off down the path in a cloak. *She's running away with him! She's done it! She's gone right off of the last step!* And there goes Mrs. Sparsit behind her from tree to tree with her shoes squelching and she follows her to the station. Mrs. Sparsit gets on the train and she sits there in the next car with her teeth knocking together and she's *exulting.* That's the word and she's going to be there to see it.
+Mrs. Sparsit goes out there and there's thunder. She's in the bushes with her skirt hiked up and things are dropping down her neck and she can hear them talking and she can't get all of it because of the rain. And then Louisa's hurrying off down the path in a cloak. *She's running away with him! She's done it! She's gone right off of the last step!* And there goes Mrs. Sparsit behind her from tree to tree with her shoes squelching and she follows her to the station. Mrs. Sparsit gets on the train and she sits there in the next car with her teeth knocking together and she's *exulting.* That's the word and she's going to be there to see it.
 
 They pull in and she sticks out her head. And there's nobody. Mrs. Sparsit runs along the platform and she looks in the car and it's empty.
 
@@ -58,11 +58,11 @@ They pull in and she sticks out her head. And there's nobody. Mrs. Sparsit runs 
 
 I laughed out loud and I'd like for you to know where Louisa was.
 
-Louisa had gone home to her *father.* She'd got off on the other side. Louisa had walked through all of that rain and gone in to where he was sitting at his desk and he's the one who'd raised her to be like a stone. Louisa told him that she'd left the other fellow standing there and she told him everything. She'd said I don't know what's the matter with me and I don't know if I'm sorry. All that I know is that what you taught me won't save me and you've got to find something else. And she fell down on the floor.
+Louisa had gone home to her *father.* She'd got off on the other side. She'd walked through all of that rain and gone in to where he was sitting at his desk and he's the one who'd raised her to be like a stone. Louisa told him that she'd left the other fellow standing there and she told him everything. She'd said I don't know what's the matter with me and I don't know if I'm sorry. All that I know is that what you taught me won't save me and you've got to find something else. And she fell down on the floor.
 
 Louisa had been at the bottom all right. It just wasn't the same bottom. She'd got there and she'd found out that somebody could pick her up.
 
-Mrs. Sparsit had missed it because she'd only looked at the feet. Mrs. Sparsit had been watching for months and she'd never taken her eyes off of that girl and she'd had no idea what she was looking at.
+Mrs. Sparsit had missed it because she'd only looked at the feet. She'd been watching for months and she'd never taken her eyes off of that girl and she'd had no idea what she was looking at.
 
 ## Tiffany:
 
@@ -70,7 +70,7 @@ I'd put it down after that and I had a cup of tea and it got cold.
 
 I didn't look at her house or at the weight and I'd looked at that for four years and I could've drawn it for you. I went all the way back up to the top and I went one at a time like you'd do with a flashlight. And I looked at her *face.*
 
-Tiffany had been so scared and there was one that was from about a week after he'd left. Tiffany had got lipstick on and she was holding up a pie. And you could see that there wasn't anyone else in the kitchen because she was taking it herself with her arm out.
+Tiffany had been so scared and there was one that was from about a week after he'd left. She'd got lipstick on and she was holding up a pie. And you could see that there wasn't anyone else in the kitchen because she was taking it herself with her arm out.
 
 I'd put a heart on it and I remember that and I'd thought that it was a funny-looking pie.
 

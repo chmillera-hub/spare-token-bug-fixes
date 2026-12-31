@@ -24,7 +24,7 @@ People make a joke of it. You'll have seen it going around. Some fellow writes t
 
 I laughed too. And then I started to do the sum backward and I wished that I hadn't.
 
-You don't hang on to the date when it rained if you live somewhere wet. My sister gets told that she looks nice about once a week and she couldn't tell you one of them. My sister would say "oh that's kind" and it's gone in with the rest and the grass is green. If a man can tell you what the weather was like on the one day in seventeen years when a stranger said that she liked something about him then he's told you about all of the other days as well. The big man has told you about six thousand of them and he hasn't said a word about it and he's only laughing about a shirt.
+You don't hang on to the date when it rained if you live somewhere wet. My sister gets told that she looks nice about once a week and she couldn't tell you one of them. She'd say "oh that's kind" and it's gone in with the rest and the grass is green. If a man can tell you what the weather was like on the one day in seventeen years when a stranger said that she liked something about him then he's told you about all of the other days as well. The big man has told you about six thousand of them and he hasn't said a word about it and he's only laughing about a shirt.
 
 I don't think that it's vanity. He isn't a vain man and he's got a mirror in the bathroom that's about as big as a plate. It's that for a second there somebody'd *looked.* People look at him all day so that they can get around him. They look to see if he's in the way or if he's the one from the plumber's. She'd looked at him as you'd look at a garden and she'd stopped her cart to do it.
 

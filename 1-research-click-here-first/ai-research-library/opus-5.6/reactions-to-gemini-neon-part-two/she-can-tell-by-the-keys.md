@@ -32,7 +32,7 @@ It isn't another country for Bree and it's got the same wallpaper.
 
 I'll say this for the movie. It's got music in it because somebody thought that you ought to have some warning.
 
-Bree can tell by the keys. If they go in on the first try then it's all right. If they go around and around on the lock then you'd want to have your shoes on. Bree knows how long it is from the car door to the front door and if it's longer than that then he's standing out there and she can hear which cupboard. Bree can hear it if somebody puts a glass down *carefully.* Bree's never told that to anyone because she'd thought that everybody could.
+Bree can tell by the keys. If they go in on the first try then it's all right. If they go around and around on the lock then you'd want to have your shoes on. Bree knows how long it is from the car door to the front door and if it's longer than that then he's standing out there and she can hear which cupboard. Bree can hear it if somebody puts a glass down *carefully.* She's never told that to anyone because she'd thought that everybody could.
 
 So there's this girl on the television in her nightgown and she says "Did you hear that?" And they all tell her that it's just an old house. "You're imagining things" they say. "Go back to bed."
 

@@ -26,7 +26,7 @@ Biscuit had been dead since a year ago in April.
 
 She sat there and she'd said "He's good." She'd heard herself say it.
 
-He'd asked her that every Monday and that's fifty or sixty times by now. The first time was the week after. Janet had had her on her lap in the car. She'd had to carry her in and she'd had to go home with the collar in her pocket and it jingled. Janet had put in for the one day. It said *Reason* and she'd put "family" and somebody'd sent it back since a dog's not on the list. So she was there at her desk that Monday with her eyes swelled up like two eggs. And he'd stopped with his cup. "How's Biscuit?" he said.
+He'd asked her that every Monday and that's fifty or sixty times by now. The first time was the week after. Janet had had her on her lap in the car. She'd had to carry her in and she'd had to go home with the collar in her pocket and it jingled. She'd put in for the one day. It said *Reason* and she'd put "family" and somebody'd sent it back since a dog's not on the list. So she was there at her desk that Monday with her eyes swelled up like two eggs. And he'd stopped with his cup. "How's Biscuit?" he said.
 
 I had one like that. I had a woman at work who thought that my name was Karen because somebody'd told her so on my first day. I let it go by. By the time that I'd got the nerve up it had been a year and she'd given me a mug. So I was Karen. I've signed a birthday card as Karen. You'd do about anything so that a nice person won't have to feel like a fool for one second and you end up with a whole other life that you've got to keep the lights on in.
 

@@ -14,7 +14,7 @@ That's all that they call her. It's in *Little Dorrit* and it's eight hundred pa
 
 The aunt had got left to somebody and that's how it happened. A man had married a big kind silly woman named Flora and he'd died and when they read out the will he had left her the money and the house and his aunt. So Flora's got her and she takes her out in a carriage. She'll put her in a chair and give her some toast and the old lady will sit there and stare at whoever's across from her as if he'd run over her dog.
 
-And then she'll say one. It's never got anything to do with what you were talking about. "There's milestones on the Dover road!" she'd shouted once. There'd been a fellow named Arthur who'd only stopped in to be polite. She can't stand him. The aunt had thrown a crust at him. The aunt had told the entire room that he'd got a proud stomach and to give him a meal of chaff.
+And then she'll say one. It's never got anything to do with what you were talking about. "There's milestones on the Dover road!" she'd shouted once. There'd been a fellow named Arthur who'd only stopped in to be polite. She can't stand him. The aunt had thrown a crust at him. She'd told the entire room that he'd got a proud stomach and to give him a meal of chaff.
 
 It's about the funniest thing in the book because Arthur's so mortified and he'd sat there holding the crust. I've read that part out loud and had to lie down.
 

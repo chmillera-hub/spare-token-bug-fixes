@@ -74,7 +74,7 @@ Her mother had stopped with her hand on the tree and she'd had a whole speech.
 
 "He's worse" said Zadie.
 
-The old man had sat down. Isidore had got out a handkerchief and he was mopping his neck and he'd started to set them all up again and his hands shake so it takes him a while. Isidore had got the bishop in the wrong place and nobody helped him.
+The old man had sat down. Isidore had got out a handkerchief and he was mopping his neck and he'd started to set them all up again and his hands shake so it takes him a while. He'd got the bishop in the wrong place and nobody helped him.
 
 "You put that in the wrong *place*" said the girl.
 

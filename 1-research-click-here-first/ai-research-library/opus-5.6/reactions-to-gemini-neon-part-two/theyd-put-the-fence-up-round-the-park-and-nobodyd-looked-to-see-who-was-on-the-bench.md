@@ -76,7 +76,7 @@ You couldn't have missed him by then. There were nine thousand people in there a
 
 A man with a very big badge had fought his way over. "Where's your *band?*" he shouted.
 
-Mr Abiodun couldn't hear a word. Mr Abiodun had put his hand up to his ear and his sleeve had slid down. It was orange. She'd done it for him herself with her teeth.
+Mr Abiodun couldn't hear a word. He'd put his hand up to his ear and his sleeve had slid down. It was orange. She'd done it for him herself with her teeth.
 
 He looked at it and then he looked past the man's elbow because there was something hopping about under the edge of the stage.
 

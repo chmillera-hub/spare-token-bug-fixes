@@ -10,7 +10,7 @@
 
 It says HALVORSEN AND SONS and he's one of the sons. His name's Arne and he's eighty-one and his grandfather built that front room out of a barn.
 
-The Halvorsens had buried about everybody. If you died in that town then a Halvorsen would show up at your kitchen door with his hat off before the coffee was cold. The family knew who'd want the hymn and who'd walk out if there was one. When the mill burned they did eleven in one week and nobody ever got a bill for it because Arne's father had gone to school with most of them. Arne's father wrote it down in a book as *paid.* His wife asked him who by. He said "I'll think of somebody."
+The Halvorsens had buried about everybody. If you died in that town then a Halvorsen would show up at your kitchen door with his hat off before the coffee was cold. The family knew who'd want the hymn and who'd walk out if there was one. When the mill burned they did eleven in one week and nobody ever got a bill for it because Arne's father had gone to school with most of them. He's father wrote it down in a book as *paid.* His wife asked him who by. He said "I'll think of somebody."
 
 So then Arne's brother died and the roof went. A man drove up in a rental car. The man was from a company in Texas and it's got about two thousand of those. He was so nice. The man said that they'd never dream of changing a thing. Texas would keep the name and they'd keep the carpet and they'd keep *Arne.* The company only wanted to help out with the paperwork.
 

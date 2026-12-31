@@ -52,7 +52,7 @@ There were two things wrong and it was the smaller one that nearly finished him.
 
 Douglass could go without supper and he'd done it all his life. It was having it all shut up inside him. He couldn't say *I'm frightened.* He couldn't even say *guess what.* Douglass had kept the secret as long as he could he says and then he couldn't any more and he began to look at the faces. The young man had got to pick one. If he picked wrong he'd be on a boat to Baltimore and they'd sell him so far south that nobody would ever hear of him again.
 
-There was a sailor standing across the road from him outside his own front door. His name was Stuart. Stuart had been watching this young man in the red shirt who was on the opposite sidewalk doing nothing and it had struck him that he was doing nothing in a bad sort of a way. So he crossed over.
+There was a sailor standing across the road from him outside his own front door. His name was Stuart. He'd been watching this young man in the red shirt who was on the opposite sidewalk doing nothing and it had struck him that he was doing nothing in a bad sort of a way. So he crossed over.
 
 That's as much as anybody knows about it. Douglass "ventured a remark to him." Douglass never tells you what the remark was. I've tried out all kinds. It might have been about the weather. You'd want it to be something that you could pretend was about the weather if you saw his eyes change. And they did change but it was in the other direction. Stuart took him in that night and fed him and in the morning he walked him around to the house of a man called Ruggles who hid people.
 

@@ -58,7 +58,7 @@ It isn't the remembering and it's that he sat there at seven in the morning with
 
 It was in March and there were five or six of them waiting.
 
-Mr. Leon was standing there by the drawer with it open in his hand and he'd turned it around. Mr. Leon turned it back and you could see it go up his neck. Mr. Leon had written it only that week and he knew that it was his own hand and it was just marks.
+Mr. Leon was standing there by the drawer with it open in his hand and he'd turned it around. Mr. Leon turned it back and you could see it go up his neck. He'd written it only that week and he knew that it was his own hand and it was just marks.
 
 And it was so quiet and he'd got Ray in the chair with the sheet on.
 
@@ -80,7 +80,7 @@ It took him a second.
 
 "My sister died" said Walter. "I hadn't told anybody."
 
-"Well sit *down*" said Mr. Leon. Mr. Leon had got it back. It was all over his face. Mr. Leon was brushing off the second chair with the towel. "Sit down here and tell me. What was she like?"
+"Well sit *down*" said Mr. Leon. He'd got it back. It was all over his face. Mr. Leon was brushing off the second chair with the towel. "Sit down here and tell me. What was she like?"
 
 He's got somebody in there who does the heads now. Mr. Leon sits by the window with his hat on since he feels a draft.
 

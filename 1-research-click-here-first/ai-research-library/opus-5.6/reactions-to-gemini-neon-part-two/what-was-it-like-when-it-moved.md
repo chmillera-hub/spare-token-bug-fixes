@@ -40,7 +40,7 @@ Lyle was on the other side of it and I mean that he was right where Emmett used 
 
 They'd played dominoes every Thursday for thirty-one years.
 
-Lyle had heard about it at the feed store. Lyle had been getting some chain. Lyle had said "Is that right?" and he'd paid and he went and sat in the truck. Lyle had felt like somebody'd told him that Emmett had died. Lyle had felt like it was *him* who'd been left. Lyle had got pretty hot about it going home and he'd got a good speech worked up around the water tower. It'd begun with *I'd never have thought that you of all people.*
+Lyle had heard about it at the feed store. He'd been getting some chain. He'd said "Is that right?" and he'd paid and he went and sat in the truck. Lyle had felt like somebody'd told him that Emmett had died. Lyle had felt like it was *him* who'd been left. He'd got pretty hot about it going home and he'd got a good speech worked up around the water tower. It'd begun with *I'd never have thought that you of all people.*
 
 Lyle had said it to the dog and he'd said it to the dog all week. It got better every time.
 
@@ -48,7 +48,7 @@ And it was Thursday. It was four o'clock so he'd got his jacket on and he was st
 
 *If I don't go in there* he thought *then I'm right.*
 
-Lyle could have it since it was his. Lyle would be right in the kitchen and he'd be right in the truck and on Thursdays he'd be right in the evening with a can of soup. Lyle had looked all the way down it.
+Lyle could have it since it was his. He'd be right in the kitchen and he'd be right in the truck and on Thursdays he'd be right in the evening with a can of soup. Lyle had looked all the way down it.
 
 Lyle had thought about who had driven him to the city that time for the thing on his neck. He'd sat there in the hall for six hours with a hat on his knees and he hadn't asked it what it believed.
 
@@ -56,9 +56,9 @@ Lyle had thought about who had driven him to the city that time for the thing on
 
 The bell had gone on the door.
 
-Emmett didn't look up. Emmett had got his jaw stuck out and he'd been ready for it since Sunday so he'd got a speech too.
+Emmett didn't look up. He'd got his jaw stuck out and he'd been ready for it since Sunday so he'd got a speech too.
 
-Lyle hung up his jacket. Lyle had pulled out the chair and it'd made that noise that it makes and he sat. Lyle had reached over and he took the lid off of the box and he tipped them all out and they'd gone everywhere. Lyle was turning them over face down and he was swishing them around with his big hands.
+Lyle hung up his jacket. He'd pulled out the chair and it'd made that noise that it makes and he sat. Lyle had reached over and he took the lid off of the box and he tipped them all out and they'd gone everywhere. He was turning them over face down and he was swishing them around with his big hands.
 
 There were three men waiting for a haircut and there wasn't one of them who was breathing.
 
@@ -70,9 +70,9 @@ Lyle had thought about the speech and he'd had it right there. It was a beauty.
 
 "What was *what* like?"
 
-"When it moved" said Lyle. Lyle was looking at the dominoes. "I've never had one move. I'd have thought that'd be like when you go to sit down and there isn't any chair."
+"When it moved" said Lyle. He was looking at the dominoes. "I've never had one move. I'd have thought that'd be like when you go to sit down and there isn't any chair."
 
-You could see that go in and you could see it hunting around in there for a place to land. Emmett had been all set for *why.* Emmett had had a hundred of those and they'd all got a hook in them. *Why would you. How could you.* And there wasn't one single person on either side who had asked him what it was like.
+You could see that go in and you could see it hunting around in there for a place to land. Emmett had been all set for *why.* He'd had a hundred of those and they'd all got a hook in them. *Why would you. How could you.* And there wasn't one single person on either side who had asked him what it was like.
 
 His chin had started to go.
 
@@ -92,7 +92,7 @@ Somebody's clippers had started up and quit.
 
 "I've got some things to say to *you*" said Emmett.
 
-"All right" said Lyle. Lyle had got his seven drawn and he was standing them up in a row and he'd put up his hand to hide them like he's done since 1995 because Emmett will look. "Whose go is it?"
+"All right" said Lyle. He'd got his seven drawn and he was standing them up in a row and he'd put up his hand to hide them like he's done since 1995 because Emmett will look. "Whose go is it?"
 
 Emmett had wiped his nose on his cuff and he'd looked at what he'd got. It was a terrible hand.
 

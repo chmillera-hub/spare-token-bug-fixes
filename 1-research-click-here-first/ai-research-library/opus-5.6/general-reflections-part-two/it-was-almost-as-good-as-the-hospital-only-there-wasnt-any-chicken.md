@@ -30,9 +30,9 @@ Maggy had stayed for as long as she could the book says.
 
 She's got a whole system and she takes everything that there is and holds it up against that.
 
-They go to the theater one night and they're up at the top. It's all lit up and there are ladies in spangles. "Oh isn't it a heavenly place" says Maggy. Maggy's thinking it over. "It's almost as good as a hospital. Only there isn't any chicken in it."
+They go to the theater one night and they're up at the top. It's all lit up and there are ladies in spangles. "Oh isn't it a heavenly place" says Maggy. She's thinking it over. "It's almost as good as a hospital. Only there isn't any chicken in it."
 
-And they'll tell her a story. It's about a king who had everything. He had gold and he had palaces. "*Hospitals*" says Maggy. Maggy's got her arms around her knees. "Let him have hospitals. Because they're so comfortable. Hospitals with lots of chicken."
+And they'll tell her a story. It's about a king who had everything. He had gold and he had palaces. "*Hospitals*" says Maggy. She's got her arms around her knees. "Let him have hospitals. Because they're so comfortable. Hospitals with lots of chicken."
 
 I laughed and you're supposed to because it's put there for that. And I went and got in the tub and I lay there and it wasn't funny any more.
 

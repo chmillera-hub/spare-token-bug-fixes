@@ -44,7 +44,7 @@ I believe that most people do it.
 
 You'll tell one thing to the girl at work and there's another thing that you'll only say to your brother. You'll tell a stranger on a bus something that you wouldn't tell your wife. And it feels like the smart way to go about it and nobody's got enough on you to do you any harm. There's not a one of them who could make out what the story was. You feel like you've got it all put away safe.
 
-And what'll happen is that they've each got one page. It says *He took his sandwich out to the truck.* And that doesn't make any sense at all! There's nothing in front of it. So they'll write one in. Everybody does because you can't stand a blank. Dutch wrote in that he'd said something. Dutch had gone over it and he'd worked it down to a joke that he made about a fellow's necktie and he's been sorry about that necktie since George Bush was president. And the lady with the hat had written in that he didn't care for her soup.
+And what'll happen is that they've each got one page. It says *He took his sandwich out to the truck.* And that doesn't make any sense at all! There's nothing in front of it. So they'll write one in. Everybody does because you can't stand a blank. Dutch wrote in that he'd said something. He'd gone over it and he'd worked it down to a joke that he made about a fellow's necktie and he's been sorry about that necktie since George Bush was president. And the lady with the hat had written in that he didn't care for her soup.
 
 I had one of those myself. I'd had a friend stop calling me the spring that I turned forty and I'd made up a whole book about it. I had chapters. It was years before I found out that she'd lost her voice box that spring and she couldn't stand for anybody to hear.
 
@@ -72,7 +72,7 @@ The coffee was making that noise they do at the end and nobody got up to see to 
 
 "She used to make up his lunch" said Bernice. "On a Friday night. He'd told me that. She'd make him the whole week's worth and she wrote on the bags."
 
-Dutch put his plate down on the piano. Dutch had got his hand over his mouth. "They'd have a drawing on them" he said through it. "The bags did. We used to rag him about it. There'd be a horse." Dutch couldn't go on for a while because he could see the horse. "He'd have had some left" he said.
+Dutch put his plate down on the piano. He'd got his hand over his mouth. "They'd have a drawing on them" he said through it. "The bags did. We used to rag him about it. There'd be a horse." Dutch couldn't go on for a while because he could see the horse. "He'd have had some left" he said.
 
 There'd have been some of them left and that's what was in the truck.
 

@@ -4,13 +4,13 @@
 
 *A doctor she's never met has opened a folder and is reading something in it. His face changes.*
 
-*It isn't a big change. Loretta's seen it eleven times.*
+*It isn't a big change. She's seen it eleven times.*
 
 ## The word:
 
 The word is *anxious* and it was written by a man whom she met once for nine minutes.
 
-Loretta had gone to see him about a pain in her side. Loretta had been crying in the car because her sister had just been moved to a hospice and she'd wiped her face before she went in and she talked too fast. She asked the same question twice since she hadn't taken in the answer. And the doctor had looked at her and had felt that small click that everybody knows when a person makes sense to them all at once. *Ah* he thought. *She's one of those.* He typed the word and he went on to the next room.
+Loretta had gone to see him about a pain in her side. She'd been crying in the car because her sister had just been moved to a hospice and she'd wiped her face before she went in and she talked too fast. She asked the same question twice since she hadn't taken in the answer. And the doctor had looked at her and had felt that small click that everybody knows when a person makes sense to them all at once. *Ah* he thought. *She's one of those.* He typed the word and he went on to the next room.
 
 I'm not saying that he was a bad doctor. He'd noticed something and it was a real thing that he'd noticed and there was a woman in front of him who wasn't steady. If he'd stopped just there then he would have been very near to being kind.
 
@@ -50,7 +50,7 @@ Loretta had begun to do it to herself by the end and that's what a word like tha
 
 The twelfth was quite a young woman and she'd got a cold.
 
-She read down the page and Loretta watched her read it. Loretta was already getting her coat because she knew what was next. And the doctor said "it says here that you're anxious." Loretta turned the screen around. She turned it all the way around so that the two of them could see it.
+She read down the page and Loretta watched her read it. She was already getting her coat because she knew what was next. And the doctor said "it says here that you're anxious." Loretta turned the screen around. She turned it all the way around so that the two of them could see it.
 
 "Is that right?" she said.
 

@@ -52,7 +52,7 @@ Somebody who's got nothing is let to have exactly one feeling and it's got to be
 
 If she's miserable then she's asking for it. If she's cheerful then she can't be so badly off. If she's got a nice pair of earrings then there's a man who'd like to know how she paid for those. She'll be watched for it and there'll be a lady with a form who's ever so sorry and who looks at the baby's new hat. People will give you a good deal more if you'll hold still and be only the one thing.
 
-And she wouldn't. The woman was filthy and her feet hurt and she'd slept sitting up for I don't know how many nights and she loved those dresses. The woman had an *opinion* about them. She wasn't pretending. It hadn't cancelled anything and there was the bench and there were the dresses and both of them went right on being so.
+And she wouldn't. The woman was filthy and her feet hurt and she'd slept sitting up for I don't know how many nights and she loved those dresses. She had an *opinion* about them. She wasn't pretending. It hadn't cancelled anything and there was the bench and there were the dresses and both of them went right on being so.
 
 I think that's what was being shouted at. You couldn't have yelled in the ear of someone whom you'd heard say *beautiful.* You'd have got to think of her as a person who'd been to the same thing as you. The joke only works if there's nobody in there.
 

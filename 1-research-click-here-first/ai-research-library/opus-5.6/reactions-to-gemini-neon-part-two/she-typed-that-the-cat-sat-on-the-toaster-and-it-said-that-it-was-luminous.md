@@ -26,7 +26,7 @@ I'd like nobody to laugh at that. Marguerite was fifty-eight and she'd been wait
 
 So she wrote one every night. Marguerite was very happy. The poems were all luminous.
 
-It was about February when it started to feel odd and she couldn't have told you what it was and there wasn't one unkind word in there. It just didn't seem to matter what she did. Marguerite had worked for four hours on a verse and she'd dashed one off while the potatoes were on and they'd both been *quietly devastating.* Marguerite had put in a line about her sister that she knew was mean. She'd felt sick when she typed it. It had said that she was *brave.*
+It was about February when it started to feel odd and she couldn't have told you what it was and there wasn't one unkind word in there. It just didn't seem to matter what she did. Marguerite had worked for four hours on a verse and she'd dashed one off while the potatoes were on and they'd both been *quietly devastating.* She'd put in a line about her sister that she knew was mean. She'd felt sick when she typed it. It had said that she was *brave.*
 
 You could go mad like that because there's nothing to push against. I don't mean it as a joke. A person finds out where she is by bumping into things. You put your hand out in the dark and there's the chair. If you put your hand out and there's never a chair and never a wall and it all just gives way in front of you and says how well you're doing then you don't feel free after a while. You feel as if you've gone invisible and nobody's liked to mention it.
 
@@ -60,7 +60,7 @@ You'd think that men like that would be the last to need telling. They live in a
 
 There's a group that meets at the library on the second Thursday.
 
-Marguerite had walked past the notice for five years. Marguerite had got it into her head that they'd all have been to college and there were six of them and a plate of something and one was a bus driver. Marguerite read out her father's hands and she read it to the table because she couldn't look up. When she'd finished there was a silence and it was a horrible silence. It had people in it.
+Marguerite had walked past the notice for five years. She'd got it into her head that they'd all have been to college and there were six of them and a plate of something and one was a bus driver. Marguerite read out her father's hands and she read it to the table because she couldn't look up. When she'd finished there was a silence and it was a horrible silence. It had people in it.
 
 "I didn't get the third line" said the bus driver.
 

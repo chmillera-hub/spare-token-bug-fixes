@@ -100,7 +100,7 @@ It was still up at eight o'clock. Mr. Lattimer had walked in and he had stood th
 
 *I only take them down because I've got to* it said. *I read every one. V.*
 
-Mr. Lattimer had read it a couple of times and he's got a big gray office and there's one chair in it. Mr. Lattimer had put up his hand and I thought *well here it goes.* He pressed on the corner where it was lifting.
+Mr. Lattimer had read it a couple of times and he's got a big gray office and there's one chair in it. He'd put up his hand and I thought *well here it goes.* He pressed on the corner where it was lifting.
 
 ## Where the facts are from:
 

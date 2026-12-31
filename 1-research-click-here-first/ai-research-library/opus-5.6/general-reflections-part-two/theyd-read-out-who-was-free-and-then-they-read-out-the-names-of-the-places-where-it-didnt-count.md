@@ -50,7 +50,7 @@ They'll always give you the trumpet. I've noticed that. It'll be on the front an
 
 It isn't that he didn't mean it. I believe that he hated it.
 
-The president had been trying to work out how far he could reach without the whole thing falling over. If he'd gone past what he'd got the right to do then there were judges who'd have thrown out every word of it. The president had got four states that might've gone over to the other side and he'd done a sum. I can see it and I don't say that I'd have done it better. It did get there and there was another one two years on with no bracket in it at all and there's not one place left out.
+The president had been trying to work out how far he could reach without the whole thing falling over. If he'd gone past what he'd got the right to do then there were judges who'd have thrown out every word of it. He'd got four states that might've gone over to the other side and he'd done a sum. I can see it and I don't say that I'd have done it better. It did get there and there was another one two years on with no bracket in it at all and there's not one place left out.
 
 But I don't have to like the sum. And I'd like for it to be said out loud by whoever teaches it that there were eight hundred thousand people inside of that. They were the *remainder.* The people inside of it had been carried over. If you'd told one of them that it was very wise and that he'd got to think about Kentucky then I'd have wanted you to do it in that yard with your hat on straight.
 

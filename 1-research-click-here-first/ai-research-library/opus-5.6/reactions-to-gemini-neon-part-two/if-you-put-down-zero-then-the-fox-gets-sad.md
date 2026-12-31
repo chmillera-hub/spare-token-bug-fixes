@@ -34,7 +34,7 @@ So nobody can do that now. You couldn't put up a sign and say "I want nine dolla
 
 It's a tip. You don't have to. Nobody's making you.
 
-And it'll remember. Curtis knows because he'd found that out. Curtis had been good and mad in October and he'd put down zero and he'd sat there and let it cry. It had said that his sixty would be along in three to five business days. When he gave it nine he'd had it in a minute and a half. It never *said* that was why. It only said that it was so sorry and it'd got a little bandage on.
+And it'll remember. Curtis knows because he'd found that out. He'd been good and mad in October and he'd put down zero and he'd sat there and let it cry. It had said that his sixty would be along in three to five business days. When he gave it nine he'd had it in a minute and a half. It never *said* that was why. It only said that it was so sorry and it'd got a little bandage on.
 
 ## Who it's got the goods on:
 
@@ -62,7 +62,7 @@ Curtis had shown it to me and he'd got it propped against the ketchup. It was ho
 
 "It does. It's got my mother's eyes."
 
-The girl at the counter was new. She'd only been on for about four days and her name was Bree and she'd got the wrong shoes for it. Bree was filling the salts. She'd been listening since there wasn't anything else to do.
+The girl at the counter was new. She'd only been on for about four days and her name was Bree and she'd got the wrong shoes for it. She was filling the salts. She'd been listening since there wasn't anything else to do.
 
 "I've got the bear" she said.
 
@@ -78,7 +78,7 @@ Nobody was talking so it was dead quiet in there. They'd got all three of them l
 
 Bree had gone pink and she'd said that it was forty and she needed it because of the bus and a thing for her tooth.
 
-Curtis had got his apron pocket. He'd turned it out on the counter and it was mostly quarters and there was a five with some syrup on it. Curtis was pushing it over with the side of his hand. The cook had looked at that. He'd gone in the back and there was a coffee can that you could hear him shaking.
+Curtis had got his apron pocket. He'd turned it out on the counter and it was mostly quarters and there was a five with some syrup on it. He was pushing it over with the side of his hand. The cook had looked at that. He'd gone in the back and there was a coffee can that you could hear him shaking.
 
 "When do I have to pay it?" said Bree. She'd got her hands in her lap. Bree was looking at that money like it had teeth. "What do I put?"
 

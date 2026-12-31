@@ -34,7 +34,7 @@ His own sister's telling it. She said that when a cousin's wife died there were 
 
 So I'd got interested in him. And you'll find out later on what he did. A long time ago when Miss Havisham was young there was a fellow with nice boots who was going to marry her. He asked because he was after her money. Everybody could see it and they'd all said how handsome he was.
 
-And Matthew told her. Matthew was the only one and he sat her down and he said that she was putting herself too much in that man's hands. She'd got so mad that she told him to get out of the house. The fellow was right there in the room.
+And Matthew told her. She was the only one and he sat her down and he said that she was putting herself too much in that man's hands. She'd got so mad that she told him to get out of the house. The fellow was right there in the room.
 
 So he went. And then it happened just like he'd said and she stopped the clocks.
 

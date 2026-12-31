@@ -74,7 +74,7 @@ She'd turned it over. It isn't easy to do with an elbow like that but she'd got 
 
 And she didn't say anything else. Denise had only kept it there. It's heavy and it had started to shake. The whole line had gone quiet in back of him because you could tell that something was the matter with the line.
 
-Curtis had looked at that arm and you could see him look for the edge of it. Curtis had looked over at the copier.
+Curtis had looked at that arm and you could see him look for the edge of it. He'd looked over at the copier.
 
 I'd have gone. I know that I would. I'd have said "Oh well! Let me know!"
 

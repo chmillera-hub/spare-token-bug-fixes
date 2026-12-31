@@ -14,7 +14,7 @@ It was in 2007. Ray had got a flat out on the county road in the sleet and Alvin
 
 "You don't owe me a thing."
 
-Ray couldn't stand it. Ray had been raised that you pay your way. So he'd got a twenty out and he'd stuck it in Alvin's coat when he wasn't looking. Alvin found it at supper and he was so mad. Alvin drove clear back over there and he put it in Ray's mailbox.
+Ray couldn't stand it. He'd been raised that you pay your way. So he'd got a twenty out and he'd stuck it in Alvin's coat when he wasn't looking. Alvin found it at supper and he was so mad. Alvin drove clear back over there and he put it in Ray's mailbox.
 
 And it was in Alvin's lunch pail on the Monday.
 

@@ -26,7 +26,7 @@ But he got the *hanky.*
 
 I had one. His name was Mr. Haverford.
 
-Mr. Haverford would stand up when I walked into the room and he'd do it every time. If I went in and out of there forty times in a day then he was up and down like a jack in the box. Mr. Haverford would hold my coat for me and he never let me carry so much as a phone book. "Now Miss Pell" he'd say. "Let me get that." Mr. Haverford would bring me a rose on my birthday and he'd sent me home in a cab one time in the snow.
+Mr. Haverford would stand up when I walked into the room and he'd do it every time. If I went in and out of there forty times in a day then he was up and down like a jack in the box. He'd hold my coat for me and he never let me carry so much as a phone book. "Now Miss Pell" he'd say. "Let me get that." Mr. Haverford would bring me a rose on my birthday and he'd sent me home in a cab one time in the snow.
 
 I ran that office because somebody had to. He couldn't have found his own hat. And there was a young fellow named Doug who'd sat across from me and I'd taught him where everything went. I was opening the mail and I opened one that was for payroll.
 
@@ -66,7 +66,7 @@ I put my foot on it.
 
 I didn't put any weight down and I'd only set the toe of my shoe there on the lace.
 
-Mr. Haverford looked up at me and I don't think that he had ever seen my face from there. Mr. Haverford had never been *under* it.
+Mr. Haverford looked up at me and I don't think that he had ever seen my face from there. He'd never been *under* it.
 
 "Leave it" I said. "I'd like the other thing."
 

@@ -58,7 +58,7 @@ And that was all of it.
 
 ## The rest of the kitchen:
 
-Maureen had played it nine times. Maureen had got down on the floor by about the third one because there wasn't any reason to be standing up.
+Maureen had played it nine times. She'd got down on the floor by about the third one because there wasn't any reason to be standing up.
 
 You think about what was in there. If she'd typed it then what would it say? *At my mom's. Miss you!* You'd have got a heart on it and you'd be on your way. It's the same thing and it's all there. And there's not one bit of it *in* it.
 

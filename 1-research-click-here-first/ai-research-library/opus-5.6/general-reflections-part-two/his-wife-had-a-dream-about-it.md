@@ -28,7 +28,7 @@ There's a play that's about two thousand years old in the telling and four hundr
 
 I'd read it in school. Everybody had to and it's all speeches. They'd got me to learn the one about lending your ears. And I don't remember that anybody ever once said a word about Calpurnia.
 
-Calpurnia is his wife and she's in it for about five minutes. She'd dreamed that there was a statue of him and that it was running like a fountain and people were smiling at it and she'd cried out in her sleep. Calpurnia had walked right out in front of him. *You're not going out of this house today.* Calpurnia isn't a silly woman. Calpurnia had told him that she never used to hold with that kind of a thing. Calpurnia had got down on her knees! Calpurnia had said "Call it *my* fear. Tell them that it's me." Calpurnia had given him the whole thing so that he wouldn't have to have been the one who was scared.
+Calpurnia is his wife and she's in it for about five minutes. She'd dreamed that there was a statue of him and that it was running like a fountain and people were smiling at it and she'd cried out in her sleep. Calpurnia had walked right out in front of him. *You're not going out of this house today.* Calpurnia isn't a silly woman. She'd told him that she never used to hold with that kind of a thing. Calpurnia had got down on her knees! She'd said "Call it *my* fear. Tell them that it's me." Calpurnia had given him the whole thing so that he wouldn't have to have been the one who was scared.
 
 And he'd said all right and people forget that because of what's next. He had put his hand on her head and he'd said that he'd stay home if it'd make her easy and he was going to be fine and he'd got his robe off.
 

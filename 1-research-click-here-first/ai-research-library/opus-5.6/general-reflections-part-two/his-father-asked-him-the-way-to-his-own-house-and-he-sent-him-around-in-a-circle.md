@@ -28,7 +28,7 @@ I left out that it's supposed to be a scream. He turns around to the audience wh
 
 I did it in high school and I was the father. They'd put flour in my hair and I'd bump into things because I couldn't see through the flour. Everybody laughed until they were sick and I loved it and I was seventeen. I was a kid so it hadn't ever crossed my mind that you could stand there in the street with a basket and have somebody tell you that.
 
-But I noticed that there was one person who wasn't. My dad was in the third row on the aisle and it was my own dad. My dad had just gotten off of the second shift and he'd still got his work shirt on and he had a look on his face as if he'd swallowed something. So I thought that he didn't get it.
+But I noticed that there was one person who wasn't. My dad was in the third row on the aisle and it was my own dad. He'd just gotten off of the second shift and he'd still got his work shirt on and he had a look on his face as if he'd swallowed something. So I thought that he didn't get it.
 
 "It's a *joke* Dad" I told him in the car.
 

@@ -30,7 +30,7 @@ I've turned that one over a good deal and I'd like to meet the man who thought o
 
 Think about who gets to be picky. If you've got money then it's a *talent.* They'll write about you. You'd only eat the cheeks of a fish. You could send a thing back three times because it isn't speaking to you and there's a fellow in a white coat who'll apologize and you've got a gluten. But you take somebody who's got nothing and she says that her boy doesn't care for peas and all of a sudden it's about her *character.*
 
-And here's what they don't see. What's he got? They took his bed. They took his school and the dog and there's a coat but it isn't his. It isn't up to him because somebody tells him when to wake up and where to pee. Just one thing's left in the entire world that Theo gets to have the say on and it's what goes in his mouth. Theo's seven years old and he's holding on to that like a railing.
+And here's what they don't see. What's he got? They took his bed. They took his school and the dog and there's a coat but it isn't his. It isn't up to him because somebody tells him when to wake up and where to pee. Just one thing's left in the entire world that Theo gets to have the say on and it's what goes in his mouth. He's seven years old and he's holding on to that like a railing.
 
 You'd think that somebody'd *salute* him because he hasn't given up yet.
 
@@ -54,7 +54,7 @@ Theo had opened up one eye.
 
 ## The cook:
 
-Her name was Odalys. Odalys had got a bandanna on and she goes around with a rag at about that time because she likes to hear what they're saying about her.
+Her name was Odalys. She'd got a bandanna on and she goes around with a rag at about that time because she likes to hear what they're saying about her.
 
 She'd stopped and she'd looked at Theo's plate and she looked at the roll. Odalys had looked at his mother's face and she'd put her hand on the back of that chair.
 
@@ -62,7 +62,7 @@ I thought that she'd say something nice because she'd got that hand on the chair
 
 Odalys walked back out with about nine of those trays and you'd remember them. They're from a school and they're that sort of a tan color and they've got a place for everything. You've got a square and a long one and one for your milk. They've got *walls.*
 
-"I hate it when it touches" said Odalys. Odalys had said it right out loud and she was looking at the lady with the badge. "It makes me want to scream. I've had those down in the cellar for six years because they told me that they looked like a jail." She'd put one down in front of Theo with a smack. "Who else?"
+"I hate it when it touches" said Odalys. She'd said it right out loud and she was looking at the lady with the badge. "It makes me want to scream. I've had those down in the cellar for six years because they told me that they looked like a jail." She'd put one down in front of Theo with a smack. "Who else?"
 
 And it was the funniest thing and it was dead quiet. And there was a big man in a road vest and he had looked over one shoulder and then he looked over the other one. He'd put up his hand about as high as his ear.
 
@@ -72,7 +72,7 @@ And it was the funniest thing and it was dead quiet. And there was a big man in 
 
 They went in about a minute and she'd had to go down for some more. Grown people were carrying those things off with both hands like they'd been given a puppy. And it'd turned into one of those talks and you never heard such things. One woman couldn't eat a banana if she'd seen it and a fellow took the skin off of a grape because he didn't care for the squeak. They'd all been so *grateful* for so long that they hadn't told anybody one true thing about themselves since they'd walked in there and here it all was. They were hollering it down the table.
 
-Odalys had taken Mr. Bloom's roll. Odalys had taken it off of his plate and she'd put down some bread that you could have used for a pillow and she'd gone right on by as if it was nothing.
+Odalys had taken Mr. Bloom's roll. She'd taken it off of his plate and she'd put down some bread that you could have used for a pillow and she'd gone right on by as if it was nothing.
 
 Mr. Bloom had looked at it and he pushed on it with one finger and it went down and it got up again.
 
@@ -82,7 +82,7 @@ He ate the potatoes and he'd started at the one corner and he went across like h
 
 His mother hadn't taken a bite and his mother was watching him do it. I think it might have been about the first time that she had sat back in a chair since the summer. It'd got a squeak.
 
-"What about you?" said Odalys. Odalys was standing there with her rag. "What don't you like?"
+"What about you?" said Odalys. She was standing there with her rag. "What don't you like?"
 
 "Oh I like everything" said his mother right away. "It's all wonderful." And she'd stopped.
 

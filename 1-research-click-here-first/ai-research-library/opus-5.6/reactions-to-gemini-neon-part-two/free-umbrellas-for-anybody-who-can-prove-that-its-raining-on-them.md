@@ -46,7 +46,7 @@ You could hear it on the roof while he was talking. It sounded like somebody cla
 
 She's at the desk yet though they've put some glass in front of her now.
 
-Ottoline had got the man with the nose. His name was Bartholomew and he'd got there at eight. Bartholomew had got the bill and he'd got the paper from the weather office. It was for Tuesday and it was Wednesday today because that's when he'd got to the front.
+Ottoline had got the man with the nose. His name was Bartholomew and he'd got there at eight. He'd got the bill and he'd got the paper from the weather office. It was for Tuesday and it was Wednesday today because that's when he'd got to the front.
 
 "It's got to be for the day that you're wet on" she said. Ottoline's got a card that tells her what to say and she couldn't look at him.
 

@@ -80,7 +80,7 @@ I was up there until eleven.
 
 I had to go in and see about it. They'd got my file out.
 
-I said that they could look at the numbers and I'd brought my tub and I set it on the director's desk and I had her put her thumb in it. I said "That's what it is. That's the entire problem." The director had got some on her cuff. The director had about nine rules up on the wall in back of her and I noticed that every one of those had got a nail in it.
+I said that they could look at the numbers and I'd brought my tub and I set it on the director's desk and I had her put her thumb in it. I said "That's what it is. That's the entire problem." The director had got some on her cuff. She'd about nine rules up on the wall in back of her and I noticed that every one of those had got a nail in it.
 
 The director's not a bad woman and she'd turned around and looked.
 

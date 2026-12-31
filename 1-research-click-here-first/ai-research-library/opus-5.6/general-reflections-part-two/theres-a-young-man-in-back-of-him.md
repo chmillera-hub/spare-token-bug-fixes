@@ -16,7 +16,7 @@ This is a part of *Our Mutual Friend* that I'd read clear by because it's a long
 
 They lend money at that place. It's the bad kind since you'll borrow ten and owe thirty. The old man at the counter's named Riah and people hate him on sight because he's Jewish. Riah's as poor as you please and he lives up under the roof with a few boxes of flowers. He's worked there for years because somebody'd been good to him once and he'd thought that he owed it.
 
-And the one who owns it's called Fledgeby. Fledgeby's a nice young Christian gentleman who goes out to dinner and he hasn't told a soul that it's his. He'll go to a party and he'll say "Oh my dear fellow. Don't ever get in the hands of that old *Jew.* He's got no mercy." And then on Monday morning he tells the old man just who to squeeze.
+And the one who owns it's called Fledgeby. He's a nice young Christian gentleman who goes out to dinner and he hasn't told a soul that it's his. He'll go to a party and he'll say "Oh my dear fellow. Don't ever get in the hands of that old *Jew.* He's got no mercy." And then on Monday morning he tells the old man just who to squeeze.
 
 People will beg him at the counter for one more week because the rent's due. "I'd have to ask" says Riah. "I haven't got the say. I'm only a poor man and it doesn't rest with me."
 

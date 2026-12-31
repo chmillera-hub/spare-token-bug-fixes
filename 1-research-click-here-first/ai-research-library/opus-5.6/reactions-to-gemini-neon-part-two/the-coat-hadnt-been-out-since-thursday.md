@@ -26,7 +26,7 @@ You could see me getting dust on my shoulders and I'd got the same mint in there
 
 There was a woman who'd rung the wrong bell.
 
-Dot had got a box with her with some plates in it and she was after the people in 2C. Dot was one of those who talk with their whole face. "I'm so sorry" she said. "I'm Dot. I've got the breakfasts. It's down there where the shoe repair used to be and it isn't anything and it's a counter. I'm on my own with it and the fellow who does the toast hasn't turned up." She'd got a bit of a look at him by then and he'd got his robe on with a cord. It was ten o'clock in the morning. "You don't know anything about toast do you?" said Dot.
+Dot had got a box with her with some plates in it and she was after the people in 2C. She was one of those who talk with their whole face. "I'm so sorry" she said. "I'm Dot. I've got the breakfasts. It's down there where the shoe repair used to be and it isn't anything and it's a counter. I'm on my own with it and the fellow who does the toast hasn't turned up." She'd got a bit of a look at him by then and he'd got his robe on with a cord. It was ten o'clock in the morning. "You don't know anything about toast do you?" said Dot.
 
 "No" said Leonard.
 

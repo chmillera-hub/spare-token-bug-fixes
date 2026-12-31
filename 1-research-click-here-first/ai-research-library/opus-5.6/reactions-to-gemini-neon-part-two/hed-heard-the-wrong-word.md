@@ -72,7 +72,7 @@ But he'd had Leo in the dock for three days and he'd convicted him and he had go
 
 He knocked. Eddie heard that chair scrape.
 
-Leo opened it up. Leo had got the scarf in his hand and I guess that he'd been carrying it around and he's seventy-one and he hadn't shaved.
+Leo opened it up. He'd got the scarf in his hand and I guess that he'd been carrying it around and he's seventy-one and he hadn't shaved.
 
 "I heard it wrong" said Eddie. He had to say it in pieces because of the stairs. "The fan was on. I thought that you said" and he couldn't say what he'd thought. He'd gone as red as anything because it was such a small thing to have done all that with. "I got it wrong. You said a nice thing to me and I heard a lousy one and I've been telling people and I want you to know that I told people. I'll go and tell them that it wasn't so."
 

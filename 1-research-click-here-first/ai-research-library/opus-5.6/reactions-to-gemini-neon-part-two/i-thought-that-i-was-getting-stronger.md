@@ -84,7 +84,7 @@ So he'd put them down and he took the one arm out of his sleeve. He'd stopped th
 
 "How long did I use to stay?" he asked her.
 
-And Hattie had got up. Hattie had thought about saying that it's all right and she's said it for years. Hattie went over to the counter and she'd got her back to him and she was running some water that she didn't need.
+And Hattie had got up. She'd thought about saying that it's all right and she's said it for years. Hattie went over to the counter and she'd got her back to him and she was running some water that she didn't need.
 
 "To the bottom of the ninth" she said.
 

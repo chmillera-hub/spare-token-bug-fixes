@@ -12,7 +12,7 @@ He's alone and there's not a thing in the world the matter with it.
 
 I'd like for you to have a good look at him because he's going to be sitting in the same spot for this whole page. Nothing's going to happen and nobody'll bother him so that you can watch. Tobiah will have the same steps and the same sandwich. And by the end of it he's going to be somebody else altogether and I'd like to know when it was.
 
-His name's Tobiah and he's seven and he's found an ant. Tobiah's put down a crumb for it and he's moved the crumb. Tobiah's thinking about whether an ant knows that you're there or if you're just weather. It's about the best that he's felt all day because it's been *hands to yourself* and *eyes up here* since eight in the morning and now there's nobody's voice in his ears but his own. He could sit here until he's thirty.
+His name's Tobiah and he's seven and he's found an ant. He's put down a crumb for it and he's moved the crumb. Tobiah's thinking about whether an ant knows that you're there or if you're just weather. It's about the best that he's felt all day because it's been *hands to yourself* and *eyes up here* since eight in the morning and now there's nobody's voice in his ears but his own. He could sit here until he's thirty.
 
 That's what alone is when it's any good and there's a string on it. He can't feel it because there isn't any pull. But it goes off down the street and around the corner and there's somebody on the other end of it who's on her way.
 
@@ -34,7 +34,7 @@ He's working on it now and you could see his lips going.
 
 There's traffic because she's got to go around by the bridge and there was that one time when she'd got a flat and she'd been here by quarter to and she was laughing. So he'd be all right until quarter to. So he's made himself a deal. *If I count forty cars. If the next one's blue.* The next one's gray. It's all right because that one didn't count.
 
-Tobiah's got very busy and he's a little man in there running from window to window. And have you noticed that he isn't really on those steps anymore? He was before. Tobiah was all there with the sun and the crumb and he'd filled up the entire place. And now he's gone and there's only the outside of him sitting there with his eyes stuck on the corner. Tobiah's sent everything that he's got down to the end of that street to wait.
+Tobiah's got very busy and he's a little man in there running from window to window. And have you noticed that he isn't really on those steps anymore? He was before. Tobiah was all there with the sun and the crumb and he'd filled up the entire place. And now he's gone and there's only the outside of him sitting there with his eyes stuck on the corner. He's sent everything that he's got down to the end of that street to wait.
 
 It's a funny thing. He was alone and he was full of company. And there's nobody new gone away and he's got emptier and emptier.
 
@@ -42,7 +42,7 @@ It's a funny thing. He was alone and he was full of company. And there's nobody 
 
 He's quit counting.
 
-It'd be right about here if you'd ask me and it's when he moves his feet. Tobiah's took his knapsack up off of the step and he's put it on his lap and he's got his two arms around it. Tobiah's trying to be small. He'd been taking up all of the room that he liked and now he'd just as soon not be seen and he's got ashamed because that's what waiting does to a person. *He* didn't do anything. You'd think that a person who's been left would be mad and he'll get there. But it's the other thing that gets there first. Tobiah's going back over breakfast. He'd spilled. She'd said "Tobiah for the love of Pete." He'd thought that it was all right because she'd kissed him on the top of the head. But maybe it was one of those that you'd give somebody when you're thinking about something else.
+It'd be right about here if you'd ask me and it's when he moves his feet. Tobiah's took his knapsack up off of the step and he's put it on his lap and he's got his two arms around it. He's trying to be small. He'd been taking up all of the room that he liked and now he'd just as soon not be seen and he's got ashamed because that's what waiting does to a person. *He* didn't do anything. You'd think that a person who's been left would be mad and he'll get there. But it's the other thing that gets there first. Tobiah's going back over breakfast. He'd spilled. She'd said "Tobiah for the love of Pete." He'd thought that it was all right because she'd kissed him on the top of the head. But maybe it was one of those that you'd give somebody when you're thinking about something else.
 
 So that's what it is and I've worked it out. Alone's a thing that's about *where* you are. And being left is a thing that's about *what you're worth.* It isn't that there's nobody here. It's that there's somebody who isn't and he's got to have a reason for it and the only one that he can find is him.
 
@@ -62,7 +62,7 @@ Mr. Zielinski hadn't said anything for about two minutes.
 
 "I'm not doing anything" said Mr. Zielinski. "I've got the gym but it'll be there."
 
-Tobiah hadn't looked at him. Tobiah had looked at the orange.
+Tobiah hadn't looked at him. He'd looked at the orange.
 
 "I was left one time" said Mr. Zielinski. "At a gas station in Tennessee. I was about like you. There were six kids in the car and they'd got all the way to the state line before anybody counted."
 
@@ -80,15 +80,15 @@ And the boy's head had turned around.
 
 There's a car that's got around that corner on about two wheels.
 
-His mother's out of it before it's stopped. His mother's got her work shoes on and one's untied. His mother's crying already and she's running and she's saying it before she's got anywhere near him. "They wouldn't let me *go.* They wouldn't let me go baby. I'd got my coat on. I told him I've got a little boy and he said that somebody had to finish the line and he'd got my keys in the *locker*..."
+His mother's out of it before it's stopped. She's got her work shoes on and one's untied. His mother's crying already and she's running and she's saying it before she's got anywhere near him. "They wouldn't let me *go.* They wouldn't let me go baby. I'd got my coat on. I told him I've got a little boy and he said that somebody had to finish the line and he'd got my keys in the *locker*..."
 
 She's got him. His mother's got the whole of him up off of the step with the knapsack squashed in between them.
 
-He'd let her. Tobiah hadn't said a thing. Tobiah had got his chin on her shoulder and his eyes were wide open and he was looking at the place where he'd been sitting. There was a man on it with a piece of an orange.
+He'd let her. Tobiah hadn't said a thing. He'd got his chin on her shoulder and his eyes were wide open and he was looking at the place where he'd been sitting. There was a man on it with a piece of an orange.
 
 I'd like to tell you that it had all gone back. She'd got there because she'd been on her way the entire time and that string had never been cut for so much as a second. His mother had been hauling on her end like a crazy woman and there wasn't one bit of it that was so.
 
-But he'd *been* there. Tobiah had found out where it is. So you can't ever get so that you'd never heard of a place. Tobiah would be alone on some steps again next week and there'd be some sun and an ant. And he'd be all right and he'd be humming.
+But he'd *been* there. Tobiah had found out where it is. So you can't ever get so that you'd never heard of a place. He'd be alone on some steps again next week and there'd be some sun and an ant. And he'd be all right and he'd be humming.
 
 He'd only look up a little sooner.
 

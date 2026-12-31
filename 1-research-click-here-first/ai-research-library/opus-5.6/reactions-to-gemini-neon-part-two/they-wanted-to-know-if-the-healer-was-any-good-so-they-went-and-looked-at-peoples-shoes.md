@@ -68,7 +68,7 @@ She didn't say a word about him and she'd wanted to. Dorothea had got it all in 
 
 Her sister looked at her and it's a very odd thing to have somebody do. There wasn't any catch in it and so she didn't know what to do and her sister kept looking for where the bottle was.
 
-They were good thick gray ones and they were warm from being on somebody. Dorothea did it for her. Dorothea had got her foot in her lap and she could feel all of the bones.
+They were good thick gray ones and they were warm from being on somebody. Dorothea did it for her. She'd got her foot in her lap and she could feel all of the bones.
 
 "What do you want for them?" said her sister.
 

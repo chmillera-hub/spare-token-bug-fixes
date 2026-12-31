@@ -38,7 +38,7 @@ I used to feel sorry for him. I thought *the poor dope. He's got the whole thing
 
 I'd been to college and I could have told him. I had it in a notebook with arrows. And I got out of there and I went to work at a place that made parts for refrigerators and I found out what he meant.
 
-They cut everybody back to thirty hours because at thirty-two they'd have had to give you the insurance. So I went in to Doug. Doug's the foreman and he coached my kid. "It's not me" he said. He was nearly crying. "It gets sent down." I got hold of the woman who sends it down and her name was Pat and she'd just been cut herself. "It's *corporate*" she said. So I wrote to them. I got a letter from a fellow whose name was a scribble and he said that they were very sorry but that the *market* was soft. I called up a man who knows about that. My brother-in-law's cousin does stocks. "It's the shareholders" he told me and he asked me if I'd got a pension.
+They cut everybody back to thirty hours because at thirty-two they'd have had to give you the insurance. So I went in to Doug. He's the foreman and he coached my kid. "It's not me" he said. He was nearly crying. "It gets sent down." I got hold of the woman who sends it down and her name was Pat and she'd just been cut herself. "It's *corporate*" she said. So I wrote to them. I got a letter from a fellow whose name was a scribble and he said that they were very sorry but that the *market* was soft. I called up a man who knows about that. My brother-in-law's cousin does stocks. "It's the shareholders" he told me and he asked me if I'd got a pension.
 
 I did and it was about nine dollars a week. I had him look it up and it was in *there.*
 

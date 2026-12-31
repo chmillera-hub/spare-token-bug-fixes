@@ -12,7 +12,7 @@
 
 You've heard her and I'd just about promise you that.
 
-Philippine's been in two hundred and some pictures and you'd never know her on the street. Philippine's got gray hair and a cardigan and she sings alto. When they've got a girl who's very pretty and she can't scream then they'll send for Philippine. She's got nineteen different ones and there's Mouse and there's Ghost. There's the long one that goes down at the end and she calls it The Stairwell. She can do a man if he's young and she was a whole crowd once on a ship.
+Philippine's been in two hundred and some pictures and you'd never know her on the street. She's got gray hair and a cardigan and she sings alto. When they've got a girl who's very pretty and she can't scream then they'll send for Philippine. She's got nineteen different ones and there's Mouse and there's Ghost. There's the long one that goes down at the end and she calls it The Stairwell. She can do a man if he's young and she was a whole crowd once on a ship.
 
 Philippine will do it and she picks up her tea and it hasn't even got cold. So it doesn't frighten her. She says that it's like being a trumpet.
 
@@ -28,7 +28,7 @@ It was at my kitchen table and she was shelling some peas. Philippine was tellin
 
 "I turned off the water" said Philippine "because it was running."
 
-Philippine had turned off the water. She'd dried her hands. Philippine had gone out there and she'd put her sweater under his head and she'd called the people and she had given them the cross street. She'd been so good. They'd told her so. "You're doing great ma'am" the boy had said. She'd moved the car for them. Philippine had remembered his pills.
+Philippine had turned off the water. She'd dried her hands. She'd gone out there and she'd put her sweater under his head and she'd called the people and she had given them the cross street. She'd been so good. They'd told her so. "You're doing great ma'am" the boy had said. She'd moved the car for them. Philippine had remembered his pills.
 
 And that night she'd gone in there with her headphones because there was a picture that had to be done by Friday. There was a girl who'd got to find somebody in the garden.
 

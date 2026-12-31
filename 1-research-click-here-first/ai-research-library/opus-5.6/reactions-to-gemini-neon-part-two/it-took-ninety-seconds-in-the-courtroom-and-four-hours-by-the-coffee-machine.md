@@ -48,7 +48,7 @@ He got it out in the end and it was all in the wrong order. It was to do with a 
 
 "I didn't know that there was anyone upstairs" said Anton. "I thought that it was just a shop."
 
-Mr Haddo had got the paper with what he was going to say on it but he wasn't reading it because it was no use now. Mr Haddo had folded it up small.
+Mr Haddo had got the paper with what he was going to say on it but he wasn't reading it because it was no use now. He'd folded it up small.
 
 "Was it green?" he said. "With a sort of a fringe?"
 
@@ -60,7 +60,7 @@ I've thought about how you'd have put that on a sheet since there isn't a line f
 
 It'd be a lie to say that they'd made friends and there was a time in the middle when Mr Haddo was shouting and Solomon had to stand up.
 
-But by about one o'clock there were nine people around that machine and they'd got a thing sorted out and they'd done it out loud with everybody putting in. He was good with wood it turned out and there was a shutter to be made for that window so that Mrs Haddo could sleep and she'd have to say what kind. Anton would do it on the Saturdays. He'd have to go up and *meet* her. Anton had gone gray when they said that. It was the only part of it that he'd really minded and so they all knew that it was right.
+But by about one o'clock there were nine people around that machine and they'd got a thing sorted out and they'd done it out loud with everybody putting in. He was good with wood it turned out and there was a shutter to be made for that window so that Mrs Haddo could sleep and she'd have to say what kind. Anton would do it on the Saturdays. He'd have to go up and *meet* her. He'd gone gray when they said that. It was the only part of it that he'd really minded and so they all knew that it was right.
 
 The bus driver said that his cousin had a room and the woman with the bag had got her phone out about it.
 

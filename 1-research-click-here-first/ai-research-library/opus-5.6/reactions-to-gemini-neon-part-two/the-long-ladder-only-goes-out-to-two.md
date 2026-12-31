@@ -60,13 +60,13 @@ You've got to stand there and that's the whole job. You put your foot up against
 
 And if you're the one on the top then you've got your back to him so you can't see if he's there. You've got both your arms in a gutter full of black leaves and all that you've got is that it doesn't wobble.
 
-Mr. Pell was up there. Mr. Pell had gone up very stiff and he hadn't said more than about four words. "You set?" he'd said.
+Mr. Pell was up there. He'd gone up very stiff and he hadn't said more than about four words. "You set?" he'd said.
 
 "I got you" said the kid.
 
 It was only what you'd say and the kid's nineteen and he'd said it like he'd say it to anybody. But Mr. Pell had stopped there with his foot on about the ninth one and he was looking at the siding.
 
-I don't guess that he'd heard that in a while because he'd never let anybody. Mr. Pell had been the one who did the getting and his wife had been sick for two years and he'd lifted her in and out of everything. Mr. Pell had put on the funeral. Mr. Pell had done all of it with his jaw shut and people had said "You're so *strong*" and gone home.
+I don't guess that he'd heard that in a while because he'd never let anybody. Mr. Pell had been the one who did the getting and his wife had been sick for two years and he'd lifted her in and out of everything. Mr. Pell had put on the funeral. He'd done all of it with his jaw shut and people had said "You're so *strong*" and gone home.
 
 "My knee's bad" said Mr. Pell. He'd said it to the house.
 

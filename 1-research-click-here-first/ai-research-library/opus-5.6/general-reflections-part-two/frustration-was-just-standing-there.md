@@ -12,9 +12,9 @@
 
 Joan knew who he was and he's Frustration.
 
-Frustration had used to be a good deal noisier. The first week he was up and down the whole time. Frustration had had a hammer going. "What about the gutters?" he'd say. "Who's going to do the *gutters?* You said that you'd be up by Sunday! I can't get by that chair. Who put that chair there?" Frustration would be hitting things. It was exhausting but it was company of a kind because he was on her side.
+Frustration had used to be a good deal noisier. The first week he was up and down the whole time. He'd had a hammer going. "What about the gutters?" he'd say. "Who's going to do the *gutters?* You said that you'd be up by Sunday! I can't get by that chair. Who put that chair there?" Frustration would be hitting things. It was exhausting but it was company of a kind because he was on her side.
 
-Her name's Joan and she did roofs. Joan's fifty-eight and she'd stepped off of a curb.
+Her name's Joan and she did roofs. She's fifty-eight and she'd stepped off of a curb.
 
 Joan had tried to be nice about it. Somebody had told her that you ought to talk to them so she did. She'd said "I know. I understand what you're saying. I can't tell you how long it's going to be because I don't know. They don't know. It might be six weeks and it might be that they'll have to go back in."
 
@@ -30,9 +30,9 @@ There's a talk on a shelf that I go to. Somebody's got a friend who's laid up an
 
 I'd stopped on that for about a day and I kept on thinking about him standing there.
 
-You'd go through what it could be. You'd say "Are you hungry? Is it the pillow?" Joan had done all of those. Joan had tried turning on the radio and she'd told him that he could go if he wanted to. She said "There's nothing for you to do. You can go and sit in the kitchen." Frustration had only shifted his feet.
+You'd go through what it could be. You'd say "Are you hungry? Is it the pillow?" Joan had done all of those. She'd tried turning on the radio and she'd told him that he could go if he wanted to. She said "There's nothing for you to do. You can go and sit in the kitchen." Frustration had only shifted his feet.
 
-Frustration's supposed to be for something and that's what they'll tell you. Frustration's the one who turns up when there's a thing in the way. You're trying to get someplace and there's a log across the road and he'll be there with his sleeves rolled up going "Well *move* it." He's good. I'd want him on any job I had. He'll go at a jar lid until you've got a blister.
+Frustration's supposed to be for something and that's what they'll tell you. He's the one who turns up when there's a thing in the way. You're trying to get someplace and there's a log across the road and he'll be there with his sleeves rolled up going "Well *move* it." He's good. I'd want him on any job I had. He'll go at a jar lid until you've got a blister.
 
 And there wasn't any log. It was just a leg and there was nothing for him to get hold of. Frustration had gone all around it and he'd looked at it from every side and it wasn't stuck and it wasn't broken in a way that you could fix. It was only slow. Frustration hasn't got a tool for that.
 
@@ -76,7 +76,7 @@ He'd stood there and he was a good while making up his mind.
 
 And he'd reached down and got hold of the buckle. It'd been on there for so long that it'd rusted and he'd had to work at it. It let go and it slid down his legs and it hit the floor and it was *so loud.* It was loud because there was forty years of stuff in there. There was that hammer.
 
-Frustration had sat down and the whole bed went. Frustration had got his back to her and he was looking at the window with his big hands lying there turned up on his knees.
+Frustration had sat down and the whole bed went. He'd got his back to her and he was looking at the window with his big hands lying there turned up on his knees.
 
 They hadn't said a thing and you could see the dust going around in the light. There was a truck backing up someplace and neither one of them had got to go and see.
 
