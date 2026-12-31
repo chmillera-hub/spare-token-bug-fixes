@@ -1,3 +1,6 @@
+### 9:31 PM CST · <a name="my-treat-index-a"></a>[My Treat](my-treat.md#my-treat-index-b)
+A concert hall gives away the seats left at curtain time. Can somebody without money enjoy a week of looking forward to taking a father out?
+
 ### 9:29 PM CST · <a name="where-are-everybodys-shoes-index-a"></a>[Where Are Everybody’s Shoes?](where-are-everybodys-shoes.md#where-are-everybodys-shoes-index-b)
 Entering a sleeping room late costs a guest the chance to see how anybody gets ready for bed. Who pays for the missing lesson?
 
