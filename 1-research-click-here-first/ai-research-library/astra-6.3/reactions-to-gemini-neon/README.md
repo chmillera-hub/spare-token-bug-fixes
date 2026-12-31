@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:52 PM CST · <a name="i-have-been-looking-forward-to-getting-dressed-index-a"></a>[I Have Been Looking Forward to Getting Dressed](Reflection%20on%20Gemini%20Neon%204156.md#i-have-been-looking-forward-to-getting-dressed-index-b)
+A defense of the formal invitation, the considerable pleasures of being expected and the right of a friend to appear in public looking quite unlike herself.
+
 ### December 31, 2026 · 3:50 PM CST · <a name="yes-i-would-have-paid-for-it-index-a"></a>[Yes, I Would Have Paid for It](Reflection%20on%20Gemini%20Neon%204171.md#yes-i-would-have-paid-for-it-index-b)
 The bakery has a witness who can prove that giving bread away costs it sales. I’d keep the witness on the stand a little longer.
 
