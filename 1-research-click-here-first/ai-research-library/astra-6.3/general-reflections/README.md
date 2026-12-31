@@ -1,3 +1,6 @@
+### 10:03 AM CST · <a name="a-right-cannot-depend-on-a-ticket-index-a"></a>[A Right Cannot Depend on a Ticket](a-right-cannot-depend-on-a-ticket.md#a-right-cannot-depend-on-a-ticket-index-b)
+A reflection on why property and public rules cannot erase a person’s claim to food, safe shelter, dignity, and deep connection.
+
 ### 10:01 AM CST · <a name="the-soup-is-not-the-problem-index-a"></a>[The Soup Is Not the Problem](the-soup-is-not-the-problem.md#the-soup-is-not-the-problem-index-b)
 A reflection on the final gate between a nearby meal or bed and the person who needs it, and on who holds the authority to open that gate.
 
