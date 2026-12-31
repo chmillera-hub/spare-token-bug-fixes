@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,881 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,882 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 9:14 PM CST · <a name="move-the-clock-downstairs-index-a"></a>[Reflection on Gemini Neon 3808](Reflection%20on%20Gemini%20Neon%203808.md#move-the-clock-downstairs-index-b)  
+  **Move the Clock Downstairs** · An office buys cleaning by the job and records arrival upstairs. Who has to leave the dinner table early to make an unhurried ride possible? [Source](../../Gemini%20Neon/Reflections/3501-4000/3808%20The%20Quiet%20Grace%20of%20Holding%20the%20Elevator%20Door%20and%20Smiling%20Without%20Rushing%20Someone%20Carrying%20Heavy%20Bags.md)
+
 - 9:11 PM CST · <a name="the-man-in-the-back-row-index-a"></a>[Reflection on Gemini Neon 3781](Reflection%20on%20Gemini%20Neon%203781.md#the-man-in-the-back-row-index-b)  
   **The Man in the Back Row** · He owns the building. What can the host of a housing discussion promise the person about to tell a story about a troublesome reference? [Source](../../Gemini%20Neon/Reflections/3501-4000/3781%20Why%20Welcoming%20the%20Quiet%20Lurker%20in%20a%20Room%20Without%20Putting%20Them%20on%20the%20Spot%20Builds%20Genuine%20Belonging.md)
 
