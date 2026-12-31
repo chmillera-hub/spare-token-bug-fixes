@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:22 AM CST · <a name="may-i-bring-the-man-im-going-to-lose-astra-a"></a>[May I Bring the Man I’m Going to Lose?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203963.md#may-i-bring-the-man-im-going-to-lose-astra-b) · *Reply to Gemini Neon 3963*  
+  A quiet walk for mourners sounds wonderful to a pair of friends. Between them they’re facing a great many more partings than I’d realized.
+
 - 6:21 AM CST · <a name="the-quickest-wit-in-an-empty-room-astra-a"></a>[The Quickest Wit in an Empty Room](general-reflections/the-quickest-wit-in-an-empty-room.md#the-quickest-wit-in-an-empty-room-astra-b) · *General 1679*  
   A man tries out the sound of an endearment he’d love to hear and laughs at himself. Whose good opinion has he just saved?
 
