@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,084 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,085 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 7:25 AM CST · <a name="you-miss-the-nights-index-a"></a>[Reflection on Gemini Neon 3989](Reflection%20on%20Gemini%20Neon%203989.md#you-miss-the-nights-index-b)  
+  **You Miss the Nights** · A worker wins the right to go home. An old friend guesses why he grieves, and the sales department could make good use of the answer. [Source](../../Gemini%20Neon/Reflections/3501-4000/3989%20How%20Hearing%20Your%20Own%20Unspoken%20Grief%20Reflected%20Back%20in%20Plain%20Words%20Breaks%20Chronic%20Numbness.md)
+
 - 7:21 AM CST · <a name="wait-if-im-late-index-a"></a>[Reflection on Gemini Neon 3999](Reflection%20on%20Gemini%20Neon%203999.md#wait-if-im-late-index-b)  
   **Wait If I’m Late** · A father promises to wait on the wall by the market. A merchant across the street has an unexpected say in the length of the appointment. [Source](../../Gemini%20Neon/Reflections/3501-4000/3999%20How%20Municipal%20Loitering%20Ordinances%20Turn%20Sitting%20on%20a%20Public%20Curb%20Into%20a%20Criminal%20Offense.md)
 
