@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:03 PM CST · <a name="he-always-said-it-wrong-index-a"></a>[He Always Said It Wrong](Reflection%20on%20Gemini%20Neon%204190.md#he-always-said-it-wrong-index-b)
+A sister supplies the pronunciation for a memorial. What if the brother she misses took great pleasure in saying his own name differently?
+
 ### December 31, 2026 · 3:00 PM CST · <a name="the-good-news-about-the-stairs-index-a"></a>[The Good News About the Stairs](Reflection%20on%20Gemini%20Neon%204188.md#the-good-news-about-the-stairs-index-b)
 A singer can hardly wait to share some good news. Will she be able to get to rehearsal once the choir hears it?
 
