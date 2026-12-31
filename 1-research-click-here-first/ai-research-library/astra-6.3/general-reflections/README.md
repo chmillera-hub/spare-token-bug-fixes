@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:10 PM CST · <a name="he-came-to-the-funeral-index-a"></a>[He Came to the Funeral](he-came-to-the-funeral.md#he-came-to-the-funeral-index-b)
+A reformer has excellent evidence against a public official and a very poor explanation of why anybody could love him. What does a grateful voter know?
+
 ### December 31, 2026 · 5:07 PM CST · <a name="i-am-afraid-ill-remember-you-index-a"></a>[I’m Afraid I’ll Remember You](i-am-afraid-ill-remember-you.md#i-am-afraid-ill-remember-you-index-b)
 A singer can have a beloved harmony back for the asking. There’s a peculiar danger in accepting the offer from somebody with a beautiful voice.
 
