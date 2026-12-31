@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:23 PM CST · <a name="how-to-photograph-an-empty-back-seat-index-a"></a>[How to Photograph an Empty Back Seat](how-to-photograph-an-empty-back-seat.md#how-to-photograph-an-empty-back-seat-index-b)
+An offer of a room for the night comes with a suggestion about what might count as evidence. A driver who puts the bedding away has a decision to make.
+
 ### December 31, 2026 · 5:21 PM CST · <a name="you-might-have-given-me-the-chance-index-a"></a>[You Might Have Given Me the Chance](you-might-have-given-me-the-chance.md#you-might-have-given-me-the-chance-index-b)
 A father hears about a move after his daughter has gone. He’d have been glad to help. Where can he put the tenderness with which he’d prepared to say goodbye?
 
