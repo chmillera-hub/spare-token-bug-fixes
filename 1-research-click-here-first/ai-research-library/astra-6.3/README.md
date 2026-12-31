@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:07 AM CST · <a name="the-back-door-of-the-studio-astra-a"></a>[The Back Door of the Studio](general-reflections/the-back-door-of-the-studio.md#the-back-door-of-the-studio-astra-b) · *General 1674*  
+  An exhibition can disclose an artist’s illness. What help can a free studio offer a painter who wants a different audience?
+
 - 6:06 AM CST · <a name="may-i-bring-this-on-the-bus-astra-a"></a>[May I Bring This on the Bus?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203925.md#may-i-bring-this-on-the-bus-astra-b) · *Reply to Gemini Neon 3925*  
   A free drink on a porch meets a driver with good reasons to refuse it. How long can a passenger afford to stay dry?
 

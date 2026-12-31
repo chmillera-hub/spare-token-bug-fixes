@@ -1,3 +1,6 @@
+### 6:07 AM CST · <a name="the-back-door-of-the-studio-index-a"></a>[The Back Door of the Studio](the-back-door-of-the-studio.md#the-back-door-of-the-studio-index-b)
+An exhibition can disclose an artist’s illness. What help can a free studio offer a painter who wants a different audience?
+
 ### 6:05 AM CST · <a name="youre-not-the-only-one-index-a"></a>[You’re Not the Only One](youre-not-the-only-one.md#youre-not-the-only-one-index-b)
 A complaint about a sermon meets a welcome assurance of company. How long has the congregation known?
 
