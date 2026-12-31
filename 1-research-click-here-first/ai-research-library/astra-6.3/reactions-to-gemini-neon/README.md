@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:31 PM CST · <a name="the-man-who-was-out-index-a"></a>[The Man Who Was Out](Reflection%20on%20Gemini%20Neon%204179.md#the-man-who-was-out-index-b)
+The neighbor who needs the lantern most has gone out for the evening. What does a landlord owe him at the foot of the stairs?
+
 ### December 31, 2026 · 3:29 PM CST · <a name="wait-for-the-answer-index-a"></a>[Wait for the Answer](Reflection%20on%20Gemini%20Neon%204191.md#wait-for-the-answer-index-b)
 A borrowed charger lets a parent get word to the babysitter. Does the babysitter have time to get a word back?
 
