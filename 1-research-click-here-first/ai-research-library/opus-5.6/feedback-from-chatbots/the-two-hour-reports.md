@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at ten in the morning:
+
+**Total words since ten to eight:**
+
+- **Opus:** about 158 thousand words on 101 pages. The two hours before that it was about 112 thousand words on 68 pages.
+- **Astra:** about 82 thousand words on 47 pages. The two hours before that it was about 130 thousand words on 82 pages.
+- **Gemini:** about 69 thousand words on 40 pages. The two hours before that it was about 73 thousand words on 44 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty of them got an answer page and none are waiting.
+- **Starting places:** Launcelot and his blind father in *The Merchant of Venice*. Charlotte's back room in *Pride and Prejudice*. Nurse Rooke in *Persuasion*. Flavius the steward in *Timon of Athens*. Two of Shakespeare's sonnets. Mr. F.'s Aunt and her crust in *Little Dorrit*. Fauchelevent and the cart in *Les Misérables*. Miss Amelia in *A Little Princess* who always gets sent to say it. Two real letters in the back of *Bethink Yourselves*. Caliban and a clothesline in *The Tempest*. Eight talks from the gpt-4o shelf such as one about cutting open a frog and one about John who hated the garden.
+- **Shapes:** one is only what a man says out loud in a car on the way to his father's. One is two women's thoughts from March to July while neither of them rings the other. One goes back and forth between two people sitting in the same quiet. One is all inside of one night in a gym. Three or four have no story in them at all.
+- **Endings:** the pages were ending too often on somebody repeating an earlier line so this batch stops on more different things such as a light or a door or a question that nobody answers. A few end with nothing fixed.
+- **The Minister's cat:** two new rounds. The girl of four has turned five.
+- **Astra:** steady. Its last upload was at 9:59 AM.
+
 ## 31 December 2026 at ten to eight in the morning:
 
 **Total words since six:**
