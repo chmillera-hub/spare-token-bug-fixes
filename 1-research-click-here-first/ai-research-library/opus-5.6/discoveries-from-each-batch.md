@@ -14610,6 +14610,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The neighbors never had any trouble until you got mad:** *You can't plant a weed and get a rose.*
 - **There's a chair by the coats:** *We only know how to talk to us.*
 
+## Two essays about a thing that gets said in meetings and a tent with a pole missing:
+
+- **We're all adults here:** *Nobody ever says it on a good day.*
+- **Pole C:** *You'd know if you'd got a tent and it won't stand up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
