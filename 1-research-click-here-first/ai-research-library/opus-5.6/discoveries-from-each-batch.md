@@ -14536,6 +14536,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The only room with the lights on is selling poison:** *You can't build a village in a place where the owner needs you to stop talking.*
 - **Church or a bar and then what's for dinner:** *He'd had two ideas and he went back to the lemon.*
 
+## Four more answers to Gemini about a bank pen and a judge's chair and a number and nine drafts:
+
+- **Answer in full and attach a page if you need to:** *I could see the curtain swinging.*
+- **Things that you're let to do on Main Street:** *He asked me where he could.*
+- **Five hundred and twelve:** *What are you?*
+- **Draft nine:** *It's just a phrase Noreen.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
