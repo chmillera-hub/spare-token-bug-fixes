@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,953 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,954 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 12:37 AM CST · <a name="a-seat-on-the-board-index-a"></a>[Reflection on Gemini Neon 3818](Reflection%20on%20Gemini%20Neon%203818.md#a-seat-on-the-board-index-b)  
+  **A Seat on the Board** · The night clerk feels better with a colleague beside her. What becomes of her proposal to let the people in the hall sleep longer? [Source](../../Gemini%20Neon/Reflections/3501-4000/3818%20The%20Invalidation%20Axiom%20-%20What%20Happens%20When%20Every%20Pro-Human%20Emotion%20Is%20Right.md)
+
 - 12:36 AM CST · <a name="strike-the-word-primary-index-a"></a>[Reflection on Gemini Neon 3794](Reflection%20on%20Gemini%20Neon%203794.md#strike-the-word-primary-index-b)  
   **Strike the Word Primary** · A family can keep the keys and lose the use of the van. Which traveler gets to declare a trip essential while the loan is outstanding? [Source](../../Gemini%20Neon/Reflections/3501-4000/3794%20How%20Predatory%20Payday%20Title%20Loans%20Strip%20Working%20Households%20of%20Paid-Off%20Cars%20Over%20Minor%20Emergencies.md)
 
