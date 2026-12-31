@@ -1,3 +1,6 @@
+### 7:12 PM CST · <a name="the-rhyme-in-the-private-envelope-index-a"></a>[The Rhyme in the Private Envelope](the-rhyme-in-the-private-envelope.md#the-rhyme-in-the-private-envelope-index-b)
+How do you answer a terrible poem written for you by the very friend you’d most enjoy discussing it with?
+
 ### 7:09 PM CST · <a name="the-temper-of-a-reader-index-a"></a>[The Temper of a Reader](the-temper-of-a-reader.md#the-temper-of-a-reader-index-b)
 An interrupted reader snaps at a child and answers the phone beautifully. Try reversing the order of the calls.
 
