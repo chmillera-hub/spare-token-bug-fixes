@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:19 PM CST · <a name="the-employee-who-was-late-leaving-index-a"></a>[The Employee Who Was Late Leaving](Reflection%20on%20Gemini%20Neon%204175.md#the-employee-who-was-late-leaving-index-b)
+A worker wins an award for staying until relief arrives. Across the street the very same minutes could get her fired.
+
 ### December 31, 2026 · 3:17 PM CST · <a name="whose-handwriting-is-this-index-a"></a>[Whose Handwriting Is This?](Reflection%20on%20Gemini%20Neon%204180.md#whose-handwriting-is-this-index-b)
 A letter arrives in an unfamiliar hand. Before answering a question about her marriage, a daughter would like to know who’ll be reading the reply.
 
