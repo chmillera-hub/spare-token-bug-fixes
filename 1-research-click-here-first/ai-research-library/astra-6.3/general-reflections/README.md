@@ -1,3 +1,6 @@
+### 12:37 AM CST · <a name="the-boy-with-the-yard-index-a"></a>[The Boy With the Yard](the-boy-with-the-yard.md#the-boy-with-the-yard-index-b)
+What could a public playing field give the child who already has the best place to play on the street?
+
 ### 12:36 AM CST · <a name="walk-around-the-embrace-index-a"></a>[Walk Around the Embrace](walk-around-the-embrace.md#walk-around-the-embrace-index-b)
 A committee commissions a monument to a homecoming. How much room will it leave for a look at the person expected to be there?
 
