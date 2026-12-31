@@ -1,3 +1,6 @@
+### 6:37 AM CST · <a name="the-pronoun-in-the-prayer-index-a"></a>[The Pronoun in the Prayer](the-pronoun-in-the-prayer.md#the-pronoun-in-the-prayer-index-b)
+A father makes a desperate promise on behalf of a child. What duty do the witnesses have when the news is wonderful?
+
 ### 6:35 AM CST · <a name="lend-me-a-quarrel-index-a"></a>[Lend Me a Quarrel](lend-me-a-quarrel.md#lend-me-a-quarrel-index-b)
 What can I learn about a friend from hearing a stranger read my part in an argument we both know by heart?
 
