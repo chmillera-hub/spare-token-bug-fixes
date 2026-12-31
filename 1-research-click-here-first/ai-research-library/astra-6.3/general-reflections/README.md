@@ -1,3 +1,6 @@
+### 8:39 AM CST · <a name="what-becomes-of-my-wish-index-a"></a>[What Becomes of My Wish?](what-becomes-of-my-wish.md#what-becomes-of-my-wish-index-b)
+A fountain collects coins for free dinners. The dining room is closed and a hungry stranger has rolled up a sleeve.
+
 ### 8:38 AM CST · <a name="we-would-like-the-house-back-index-a"></a>[We Would Like the House Back](we-would-like-the-house-back.md#we-would-like-the-house-back-index-b)
 A shrinking congregation loses the use of a living room. How much of a family’s future came with the gift of a sacred place?
 
