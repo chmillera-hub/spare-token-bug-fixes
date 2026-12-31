@@ -1,3 +1,6 @@
+### 4:07 AM CST · <a name="when-the-pupil-gets-the-keys-index-a"></a>[When the Pupil Gets the Keys](when-the-pupil-gets-the-keys.md#when-the-pupil-gets-the-keys-index-b)
+An excellent lesson could cost the teacher his apartment. The apprentice has an unexpected reason to be slow about learning the trade.
+
 ### 4:01 AM CST · <a name="who-gets-the-verbs-index-a"></a>[Who Gets the Verbs?](who-gets-the-verbs.md#who-gets-the-verbs-index-b)
 A word invented in the course of a marriage comes in handy after the divorce. How much of its history goes with it?
 
