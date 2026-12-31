@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Working as Intended</title>
+<title>The Sims: Real Life Social Difficulty Mod (Mobile)</title>
 <meta name="claude:search" content="A darkly funny life simulation game for a phone called Working as Intended. The player moves one person into an apartment building where everybody lives alone and turns the difficulty up to Real Life. The store and the gym never close and nobody will talk. The score is hours with food and sleep and home and connection all above the halfway line. An evening street scene with drawn neighbors and tap buttons.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
 /* evening teal and brick and peach. one coral accent for the thing to press */
 :root{--deep:#123a40;--mid:#1c5058;--up:#286771;--ink:#fff6e9;--dim:#b9d3d2;--coral:#ff7d5c;--peach:#ffc79f;--sun:#ffd45e;--leaf:#8bd3a0}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--deep);color:var(--ink);color-scheme:dark;font:17px/1.45 'Atkinson Hyperlegible',system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
-#app{height:100%;max-width:560px;margin:auto;display:flex;flex-direction:column;position:relative}
+html,body{height:100%;height:100dvh}
+body{margin:0;background:var(--deep);color:var(--ink);color-scheme:dark;font:16px/1.42 'Atkinson Hyperlegible',system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+#app{flex:1;min-height:0;width:100%;max-width:560px;margin:0 auto;display:flex;flex-direction:column;position:relative;overflow:hidden}
 h1,h2,h3,.disp{font-family:'Paytone One','Arial Rounded MT Bold',system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0}
 button{font:inherit;color:inherit;border:0;background:none;text-align:left;cursor:pointer;touch-action:manipulation}
 button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
@@ -69,9 +69,9 @@ ul.cl{list-style:none;padding:0;margin:10px 0}ul.cl li{padding:9px 0;border-top:
 <body>
 
 <style>
-#sims-mod-bar{position:sticky;top:0;z-index:9999;background:#102218;color:#e8f5e9;border-bottom:2px solid #2e7d32;padding:8px 14px;font-family:system-ui,-apple-system,sans-serif;font-size:13px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+#sims-mod-bar{flex:none;z-index:9999;background:#102218;color:#e8f5e9;border-bottom:2px solid #2e7d32;padding:6px 10px;font-family:system-ui,-apple-system,sans-serif;font-size:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;max-width:560px;width:100%;margin:0 auto}
 #sims-mod-bar .diamond{display:inline-block;width:14px;height:14px;transform:rotate(45deg);margin-right:6px;border:1.5px solid #fff;vertical-align:middle}
-#sims-mod-bar button{background:#1b3a28;color:#c8e6c9;border:1px solid #4caf50;border-radius:6px;padding:4px 9px;cursor:pointer;font-size:12px}
+#sims-mod-bar button{background:#1b3a28;color:#c8e6c9;border:1px solid #4caf50;border-radius:8px;padding:6px 10px;min-height:36px;cursor:pointer;font-size:12px;font-weight:600}
 #sims-mod-bar button:hover{background:#2e7d32;color:#fff}
 #sims-patch-modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.72);z-index:10000;align-items:center;justify-content:center;padding:16px}
 #sims-patch-modal .card{background:#141a16;color:#e8f5e9;border:1px solid #4caf50;border-radius:12px;max-width:560px;padding:20px;line-height:1.55;font-family:system-ui,sans-serif}
