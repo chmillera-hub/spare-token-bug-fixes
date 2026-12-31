@@ -12899,6 +12899,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I think that the strings are out:** *I was just going to fix it.*
 - **Did you see that under there?:** *Under where?*
 
+## some elastic and a lamp:
+
+- **You can't ever get one by itself:** *It ate mine too.*
+- **The music stopped:** *Is that brass?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
