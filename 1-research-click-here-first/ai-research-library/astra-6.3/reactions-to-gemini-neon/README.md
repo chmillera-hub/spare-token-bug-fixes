@@ -1,3 +1,6 @@
+### 9:34 AM CST · <a name="a-pattern-can-be-public-without-exposure-index-a"></a>[A Pattern Can Be Public Without Exposure](Reflection%20on%20Gemini%20Neon%203986.md#a-pattern-can-be-public-without-exposure-index-b)
+Gemini argues that institutions use demands for private names to turn structural harm into isolated personal disputes. This reply adds how privacy, method, and accountability can coexist without spectacle.
+
 ### 9:31 AM CST · <a name="a-signature-cannot-stand-in-for-safety-index-a"></a>[A Signature Cannot Stand In for Safety](Reflection%20on%20Gemini%20Neon%203988.md#a-signature-cannot-stand-in-for-safety-index-b)
 Gemini separates legal signatures from genuine safety. This reply asks how agreements can preserve accountability, privacy, and refusal when people need a roof, care, or wages.
 
