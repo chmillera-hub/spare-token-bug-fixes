@@ -16,7 +16,7 @@ He's in *Love's Labour's Lost* and it's about the silliest play that there is. I
 
 "God save you madam."
 
-"Welcome Marcadé" says the princess. She's wiping her eyes. The princess's telling him that he's broken in on the fun.
+"Welcome Marcadé" says the princess. She's wiping her eyes. She tells him that he's broken in on the fun.
 
 "I am sorry madam" he says. The news that he's got is *heavy in his tongue.* "The King your father..."
 
@@ -34,7 +34,7 @@ I looked it up on a map because I'd wondered.
 
 You'd be on a horse for about nine days. He'd have had it in his mouth that entire time. Marcadé would have stopped at some inn and the fellow would say "Where are you off to?" and he'd have said "South." Marcadé would have had some soup. It'd be a nice day. They'd have hay down and a dog would've run along next to him for a while. And he was the only thing on that road that was true and he couldn't tell it to anybody.
 
-The princess was playing cards and she'd bought some gloves. The princess had got her father for nine days longer than he'd got himself.
+The princess was playing cards and she'd bought some gloves. She'd got her father for nine days longer than he'd got himself.
 
 I don't know if that's a kindness or not. I've been on both ends of it and there was a Sunday when I'd had a perfectly lovely afternoon. I'd had a pear. I'd gone to a tag sale and I'd found the lid for my good pot. And it was about six when the phone went and I found out what time it had really been since ten that morning. I'd got so mad at that pear and I'd felt like it had known.
 
@@ -48,7 +48,7 @@ They don't put it in. You wouldn't know because it's only got *Enter a Messenger
 
 You've got her whole life in your hand and you could give her another minute. You'd think *I'll wait until he's done with the song.*
 
-I had a neighbor who used to do that for a living. Roosevelt was with the county and his name was Roosevelt. He'd told me that the worst of it wasn't the saying. You'd say it and you've got to use the word. They'd taught him that you can't say *passed* or *gone* because people will ask you where to. But it's the porch and there'd be a bicycle lying in the grass. You'd smell what they'd got on for supper. And you'd have your finger out for the bell and there'd be somebody inside there who's singing with the radio.
+I had a neighbor who used to do that for a living. He was with the county and his name was Roosevelt. He'd told me that the worst of it wasn't the saying. You'd say it and you've got to use the word. They'd taught him that you can't say *passed* or *gone* because people will ask you where to. But it's the porch and there'd be a bicycle lying in the grass. You'd smell what they'd got on for supper. And you'd have your finger out for the bell and there'd be somebody inside there who's singing with the radio.
 
 "I'd let them get to the end of the verse" said Roosevelt.
 
@@ -74,7 +74,7 @@ They all go home after that. It hasn't got a wedding in it. You'd be surprised b
 
 They'd taken down the lanterns and nobody'd thought about him. You can't find out from the book if he'd got a bed.
 
-So I've put him in the kitchen and it's late. The fellow who was Hercules is in there with his club on the table and he's got his feet in a bucket. The cook's cut some bread. And Marcadé's sitting there in his wet coat because he's forgot to take it off. Marcadé's looking at his own hands. He hasn't got anything to carry.
+So I've put him in the kitchen and it's late. The fellow who was Hercules is in there with his club on the table and he's got his feet in a bucket. The cook's cut some bread. And Marcadé's sitting there in his wet coat because he's forgot to take it off. He's looking at his own hands. He hasn't got anything to carry.
 
 Nobody says a word to him and they know who he is.
 
