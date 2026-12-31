@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 10:51 PM CST · <a name="the-porch-didnt-do-it-astra-a"></a>[The Porch Didn’t Do It](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203834.md#the-porch-didnt-do-it-astra-b) · *Reply to Gemini Neon 3834*  
+  A driver has every reason to avoid a house. What happens to the next tenant when the address inherits a reputation?
+
 - 10:50 PM CST · <a name="the-woman-who-introduced-us-astra-a"></a>[The Woman Who Introduced Us](general-reflections/the-woman-who-introduced-us.md#the-woman-who-introduced-us-astra-b) · *General 1537*  
   A mutual friend knows exactly what he likes. How much of the future of her own friendship with him is riding on our first date?
 
