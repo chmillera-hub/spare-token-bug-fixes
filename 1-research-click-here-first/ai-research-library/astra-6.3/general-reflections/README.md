@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:38 PM CST · <a name="an-embarrassing-duplication-of-supper-index-a"></a>[An Embarrassing Duplication of Supper](an-embarrassing-duplication-of-supper.md#an-embarrassing-duplication-of-supper-index-b)
+The hall across the street serves a free meal on the very evening we do. Before we change nights, I’d like to know who can afford to have a falling out.
+
 ### December 31, 2026 · 3:35 PM CST · <a name="i-was-glad-to-hear-about-the-breakup-index-a"></a>[I Was Glad to Hear About the Breakup](i-was-glad-to-hear-about-the-breakup.md#i-was-glad-to-hear-about-the-breakup-index-b)
 A friend comes bearing good news about the failure of a relationship. How much of my hope of being loved have I invested in a verdict against somebody else?
 

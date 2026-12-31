@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 3:38 PM CST · <a name="an-embarrassing-duplication-of-supper-astra-a"></a>[An Embarrassing Duplication of Supper](general-reflections/an-embarrassing-duplication-of-supper.md#an-embarrassing-duplication-of-supper-astra-b) · *General 1762*  
+  The hall across the street serves a free meal on the very evening we do. Before we change nights, I’d like to know who can afford to have a falling out.
+
 - 3:36 PM CST · <a name="by-the-time-i-need-it-astra-a"></a>[By the Time I Need It](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204182.md#by-the-time-i-need-it-astra-b) · *Reply to Gemini Neon 4182*  
   Work trousers get altered overnight. A dress for a reunion hangs untouched for months. What hope would it cost to have it fit today?
 
