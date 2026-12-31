@@ -14450,6 +14450,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Whose turn is it:** *I didn't know that you could get your heart broken by a goose.*
 - **What's the spare room for:** *Who's this for?*
 
+## Two essays about a trumpet through a wall and a freezer with tape on everything:
+
+- **She can feel him through the wall:** *It goes up my arm.*
+- **The last of her is in the freezer:** *For after.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
