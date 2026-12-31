@@ -12,7 +12,7 @@ I'm new on the street so I'd thought that he was crazy.
 
 You'd have thought so too because there's nothing about it that makes sense until you know.
 
-Alonzo's called Alonzo Reed and he lives at number twelve. And the car's at number fourteen and it belongs to a fellow named Whit who I'd never seen. I'd asked about it. I'd said "Is he away?" to the lady across the road and she'd said "No he's in there." She'd nodded at a window with a sheet over it.
+He's called Alonzo Reed and he lives at number twelve. And the car's at number fourteen and it belongs to a fellow named Whit who I'd never seen. I'd asked about it. I'd said "Is he away?" to the lady across the road and she'd said "No he's in there." She'd nodded at a window with a sheet over it.
 
 So he was in there. And every Saturday at about ten this old man would walk across the grass with his bucket. Alonzo would do the roof first. He'd do the glass inside and out. Alonzo would get right down on his back on the cement and he'd do underneath of the fenders where nobody's going to look and there's no *wheel* there. He'd dry it with a proper cloth. Alonzo would say something to it now and then.
 
