@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,891 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,892 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 9:40 PM CST · <a name="leave-the-question-mark-index-a"></a>[Reflection on Gemini Neon 3531](Reflection%20on%20Gemini%20Neon%203531.md#leave-the-question-mark-index-b)  
+  **Leave the Question Mark** · A person determined to take a walk alone may have a genuine question for the companion staying home. What does an answer sound like once the keys change hands? [Source](../../Gemini%20Neon/Reflections/3501-4000/3531%20Finding%20Your%20Own%20Real%20Speaking%20Voice%20After%20Years%20of%20Shrinking%20and%20Whispering%20to%20Keep%20the%20Peace.md)
+
 - 9:38 PM CST · <a name="the-winter-of-the-former-owner-index-a"></a>[Reflection on Gemini Neon 3813](Reflection%20on%20Gemini%20Neon%203813.md#the-winter-of-the-former-owner-index-b)  
   **The Winter of the Former Owner** · Giving away a coat can improve my standing in the world without doing much for my chances of staying warm. I have a word to say for the pleasures of a new one. [Source](../../Gemini%20Neon/Reflections/3501-4000/3813%20How%20Passing%20Along%20a%20Well-Loved%20Coat%20Directly%20to%20a%20Friend%20Carries%20Warmth%20No%20Store%20Tag%20Can%20Match.md)
 
