@@ -1,3 +1,6 @@
+### 9:58 PM CST · <a name="long-enough-for-a-good-thought-index-a"></a>[Long Enough for a Good Thought](long-enough-for-a-good-thought.md#long-enough-for-a-good-thought-index-b)
+A walker at prayer and a reader at the kitchen table have conflicting claims on a passage through the house. I take the long way around.
+
 ### 9:56 PM CST · <a name="were-short-of-men-index-a"></a>[We’re Short of Men](were-short-of-men.md#were-short-of-men-index-b)
 Being needed gets a shy dancer out of the house. What might he and an admirer miss in the course of a perfectly sociable evening?
 
