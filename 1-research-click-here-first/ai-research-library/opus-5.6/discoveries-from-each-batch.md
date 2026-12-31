@@ -13692,6 +13692,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her hands have got their own insurance:** *They'd told her not to press.*
 - **She's got a very good scream:** *I wouldn't know which one.*
 
+## a shirt and a doorway:
+
+- **He'd got everything on but the shirt:** *I have no shirt.*
+- **He's in the doorway and nobody's looked around yet:** *I'd let them get to the end of the verse.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
