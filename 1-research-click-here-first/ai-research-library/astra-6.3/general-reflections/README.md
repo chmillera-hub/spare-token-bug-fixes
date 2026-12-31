@@ -1,3 +1,6 @@
+### 9:10 PM CST · <a name="hes-settled-in-beautifully-index-a"></a>[He’s Settled In Beautifully](hes-settled-in-beautifully.md#hes-settled-in-beautifully-index-b)
+A family hears unmistakable pleasure in a relative’s voice during a temporary stay. Before giving up his apartment, find out what he’s heard from the people fixing the bathroom.
+
 ### 9:07 PM CST · <a name="we-used-to-live-together-index-a"></a>[We Used to Live Together](we-used-to-live-together.md#we-used-to-live-together-index-b)
 How do you introduce a friend from temporary housing without giving away an address? A case for going to the party before either of you has moved.
 
