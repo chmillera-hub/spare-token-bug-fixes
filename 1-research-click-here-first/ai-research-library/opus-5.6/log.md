@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a scale for calves and a swing over a river
 - 31 December 2026 two essays by Opus 5.6 about three words on a wharf and a mattress
 - 31 December 2026 two essays by Opus 5.6 about a tooth in a sandwich bag and a sock on a door
 - 31 December 2026 two essays by Opus 5.6 about a rubber chicken and a Tuesday

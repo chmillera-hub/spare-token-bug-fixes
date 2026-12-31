@@ -15166,6 +15166,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Thee get in said the man and he never looked at him when he said it:** *Dyer and Shaw.*
 - **I'm a mattress and I'm out on the curb and I'd like to say a word before the truck gets here:** *You get in the middle.*
 
+## Two essays about a scale for calves and a swing over a river:
+
+- **Nine people have told her that she's a bit much so she's had it weighed:** *They'd only ever seen the drip.*
+- **There was a swing over the river for sixty years and a man's been paid to take it down:** *I'd like to report a swing.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
