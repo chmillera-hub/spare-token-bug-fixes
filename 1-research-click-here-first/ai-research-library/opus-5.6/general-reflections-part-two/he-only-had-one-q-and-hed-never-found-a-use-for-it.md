@@ -68,7 +68,7 @@ You don't get people walking by because there's nothing out there to walk to. Sh
 
 "What's it going to say?" said the woman.
 
-Her lip was split. She'd seen him see it and she had pulled her scarf up.
+She'd been crying for a good while. She'd seen him see it and she had pulled her scarf up.
 
 Roy was up on a ladder with a *C* in his hand. He'd looked at that *C.* He thought about what was missing. She was standing there in a pair of slippers on the ice and in about two minutes he'd have it finished and it'd say that it was *her.*
 
