@@ -1,3 +1,6 @@
+### 10:07 PM CST · <a name="a-promise-about-sunshine-index-a"></a>[A Promise About Sunshine](a-promise-about-sunshine.md#a-promise-about-sunshine-index-b)
+The better the temporary covering holds, the longer the trip to repair the roof can wait. What does that do to the accuracy of the news from home?
+
 ### 10:05 PM CST · <a name="the-freedom-of-the-room-index-a"></a>[The Freedom of the Room](the-freedom-of-the-room.md#the-freedom-of-the-room-index-b)
 Changing partners can be a delight. What happens when the committee privately asks a dancer to do what she was just about to do for pleasure?
 
