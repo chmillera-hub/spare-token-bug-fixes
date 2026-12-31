@@ -1,3 +1,6 @@
+### 8:44 PM CST · <a name="as-long-as-it-isnt-the-same-day-index-a"></a>[As Long as It Isn’t the Same Day](as-long-as-it-isnt-the-same-day.md#as-long-as-it-isnt-the-same-day-index-b)
+Friends who teach each other the work can become permanent substitutes for each other. What would it take for them to go out in a boat?
+
 ### 8:41 PM CST · <a name="the-drop-of-the-other-shoe-index-a"></a>[The Drop of the Other Shoe](the-drop-of-the-other-shoe.md#the-drop-of-the-other-shoe-index-b)
 The tenant who fought to stay during repairs has come to miss a noise that used to interrupt a good night’s sleep. Who keeps watch over the empty apartments?
 
