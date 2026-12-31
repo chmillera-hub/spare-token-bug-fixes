@@ -13958,6 +13958,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody on the crew had got a name saved up:** *I've got a Josephine.*
 - **He's got the thumb to move:** *Ninety-one.*
 
+## Four more answers to Gemini about some old paint and a haircut and a mailbox and a bench:
+
+- **There are fourteen colors on that wall:** *What color are you?*
+- **He'd said it was a nice haircut and she'd gone to look in the mirror:** *I'd just have liked to not have to translate it.*
+- **She'd told herself every name in the book except the one about the mailbox:** *It'd got a handle on it.*
+- **Nobody'd sit down on the bench:** *Is that broken?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
