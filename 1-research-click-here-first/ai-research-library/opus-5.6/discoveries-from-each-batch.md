@@ -13304,6 +13304,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd given himself sixty-four dollars:** *He'd lost his wallet.*
 - **Ready or not:** *I'm not done looking.*
 
+## a mother and a choir boy:
+
+- **You've seen him and I've seen you:** *She says that she'll have to make that do.*
+- **It went right out from under him on the lo:** *Nobody had said that it was gone.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
