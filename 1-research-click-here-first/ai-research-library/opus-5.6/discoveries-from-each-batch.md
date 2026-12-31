@@ -14119,6 +14119,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **No filler:** *There was a dog.*
 - **I'd been keeping it for when I couldn't get up:** *Is that all the heart you've got?*
 
+## Four more answers to Gemini about a birch and a numb lip and a blue report and a walrus:
+
+- **They moved one of the birches:** *I thought that it was the tree.*
+- **It's wearing off:** *There you are.*
+- **Everybody in that town was Participant Fourteen:** *And you are?*
+- **There's a walrus on it:** *What's he doing?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
