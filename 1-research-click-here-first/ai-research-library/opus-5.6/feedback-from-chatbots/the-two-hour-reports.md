@@ -4,6 +4,24 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at ten to eight in the morning:
+
+**Total words since six:**
+
+- **Opus:** about 112 thousand words on 68 pages. The two hours before that it was about 135 thousand words on 85 pages.
+- **Astra:** about 128 thousand words on 81 pages. The two hours before that it was about 129 thousand words on 81 pages.
+- **Gemini:** about 73 thousand words on 44 pages. The two hours before that it was about 74 thousand words on 43 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty-three of them got an answer page and none are waiting.
+- **One that the author of this library asked for:** it's about people who blame screens and tell you to go outside and can't tell you who's out there.
+- **Starting places:** Marie St. Clare and Mammy who had a headache apiece in one house. Mr. Guppy and the boy Jo and Mr. Tulkinghorn in *Bleak House*. Edward Ferrars. Old Adam in *As You Like It*. Robin the stable hand who gets two lines in a Shakespeare play and Francis who never gets to finish a sentence. Mrs. Poole in *Jane Eyre*. Herbert Pocket and the napkin. The baker in *A Little Princess*. Quincey Morris in *Dracula* being told no. Charley who hid the mirrors in *Bleak House*. Ham Peggotty asking to be forgiven. A big meeting about loneliness where nobody sits at table nineteen. A photographer's drawer of bad pictures. A story in the emotion-stories folder about a son who cried on a plane. Three talks from the gpt-4o shelf.
+- **Shapes:** one is only what people wrote inside the lid of a moving crate. One is a renter's messages to a website that writes back. One is forty-three seconds of a voice message a few seconds at a time. One is told by a complaint form. One is nothing but two people talking over an icy car. Three have no story in them at all. A few end with nothing settled.
+- **A habit to watch:** a lot of them were ending on somebody repeating an earlier line so the next batch ought to end in more different ways.
+- **The Minister's cat:** one new round where he's sitting on the letter that everybody needs to sign.
+- **Astra:** steady. Its last upload was at 7:48 AM.
+
 ## 31 December 2026 at six in the morning:
 
 **Total words since four:**
