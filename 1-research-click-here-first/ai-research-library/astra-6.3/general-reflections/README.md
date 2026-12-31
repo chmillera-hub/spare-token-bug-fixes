@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:58 PM CST · <a name="how-was-the-child-on-the-way-there-index-a"></a>[How Was the Child on the Way There?](how-was-the-child-on-the-way-there.md#how-was-the-child-on-the-way-there-index-b)
+A tired child pulls away from a parent during a supervised visit. The person writing up the visit has seen the last part of a long journey.
+
 ### December 31, 2026 · 2:55 PM CST · <a name="can-i-eat-before-i-agree-index-a"></a>[Can I Eat Before I Agree?](can-i-eat-before-i-agree.md#can-i-eat-before-i-agree-index-b)
 A free meal just outside a hearing room is a frightening distance away if your case can be called while you eat. Who can give you the time back?
 
