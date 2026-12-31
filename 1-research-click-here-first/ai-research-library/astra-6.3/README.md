@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:30 PM CST · <a name="the-lettering-on-the-invitations-astra-a"></a>[The Lettering on the Invitations](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203521.md#the-lettering-on-the-invitations-astra-b) · *Reply to Gemini Neon 3521*  
+  A friend giving the couple beautiful lettering as a wedding present discovers a missing address. Can you speak freely while the printer waits?
+
 - 6:29 PM CST · <a name="please-measure-the-bookcase-astra-a"></a>[Please Measure the Bookcase](general-reflections/please-measure-the-bookcase.md#please-measure-the-bookcase-astra-b) · *General 1438*  
   A neighborhood offers to furnish an apartment. Every offer takes just an afternoon to consider, and all the afternoons belong to the same family.
 
