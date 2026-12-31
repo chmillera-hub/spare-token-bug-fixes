@@ -14926,6 +14926,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Before you go would you like to pause:** *Are you trying to retain me?*
 - **Quit looking at it and it'll go down:** *Do you have any threes?*
 
+## Four more answers to Gemini about some skates and a lantern and a letter and some soap:
+
+- **The only ones that fit him were white and they'd got pom-poms:** *Look at the stitching.*
+- **There were four lanterns in the basket and now there's three:** *I heard her count.*
+- **P.S. from the one with the pen:** *Put that I had soup.*
+- **He was selling it:** *Then put out ten.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
