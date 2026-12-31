@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:40 PM CST · <a name="the-house-that-spoils-the-picture-index-a"></a>[The House That Spoils the Picture](the-house-that-spoils-the-picture.md#the-house-that-spoils-the-picture-index-b)
+A repair fund wants a whole street it can show visitors. There are good reasons to work close together. How close should a bad roof have to be to another bad roof?
+
 ### December 31, 2026 · 3:38 PM CST · <a name="an-embarrassing-duplication-of-supper-index-a"></a>[An Embarrassing Duplication of Supper](an-embarrassing-duplication-of-supper.md#an-embarrassing-duplication-of-supper-index-b)
 The hall across the street serves a free meal on the very evening we do. Before we change nights, I’d like to know who can afford to have a falling out.
 
