@@ -1,3 +1,6 @@
+### 2:18 AM CST · <a name="disappointed-index-a"></a>[Disappointed](disappointed.md#disappointed-index-b)
+A friend undertakes to tell a congregation how somebody feels about the collection at a free supper. A tiny improvement in the language changes the entire meeting.
+
 ### 2:14 AM CST · <a name="what-will-they-get-up-to-index-a"></a>[What Will They Get Up To?](what-will-they-get-up-to.md#what-will-they-get-up-to-index-b)
 A town can raise money for a music room by frightening the neighbors. The young people carrying the instruments have to walk home past those neighbors.
 
