@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:19 PM CST · <a name="thank-god-for-my-enemy-index-a"></a>[Thank God for My Enemy](thank-god-for-my-enemy.md#thank-god-for-my-enemy-index-b)
+The man who helped put a family out of their house has a truck. Can they take the ride, be glad of it and still tell the whole story of the eviction?
+
 ### December 31, 2026 · 5:17 PM CST · <a name="we-were-never-together-index-a"></a>[We Were Never Together](we-were-never-together.md#we-were-never-together-index-b)
 The end of a courtship can include the news that there wasn’t one. I’d like to know how a person is supposed to get through the tense of the verb.
 
