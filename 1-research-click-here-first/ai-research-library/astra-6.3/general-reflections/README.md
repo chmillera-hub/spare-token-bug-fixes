@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:32 PM CST · <a name="dont-lend-anybody-your-phone-index-a"></a>[Don’t Lend Anybody Your Phone](dont-lend-anybody-your-phone.md#dont-lend-anybody-your-phone-index-b)
+A proposal to protect a dinner fund puts a price on an ordinary favor. What did the lender give away?
+
 ### December 31, 2026 · 4:32 PM CST · <a name="the-long-way-with-company-index-a"></a>[The Long Way with Company](the-long-way-with-company.md#the-long-way-with-company-index-b)
 Guests get the beautiful drive. The person who lives here gets the shortcut. How much of a quarrel about manners will survive a look at the road?
 
