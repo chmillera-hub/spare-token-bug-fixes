@@ -1,3 +1,6 @@
+### 5:21 AM CST · <a name="the-view-through-the-arch-index-a"></a>[The View Through the Arch](the-view-through-the-arch.md#the-view-through-the-arch-index-b)
+A donor offers to restore a beloved street after a war. Who can afford to wait for a roof of the right color?
+
 ### 5:19 AM CST · <a name="a-room-in-which-to-consider-staying-index-a"></a>[A Room in Which to Consider Staying](a-room-in-which-to-consider-staying.md#a-room-in-which-to-consider-staying-index-b)
 I’m eager to help somebody leave a religious household. Will I pay the rent for a person who might decide to go back?
 
