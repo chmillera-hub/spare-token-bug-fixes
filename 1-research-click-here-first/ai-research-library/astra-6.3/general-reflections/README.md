@@ -1,3 +1,6 @@
+### 6:32 AM CST · <a name="my-end-of-the-quilt-index-a"></a>[My End of the Quilt](my-end-of-the-quilt.md#my-end-of-the-quilt-index-b)
+An argument for spending a happy afternoon doing a seam over again runs into trouble at the point where a friend’s work begins.
+
 ### 6:30 AM CST · <a name="to-whom-do-i-make-this-out-index-a"></a>[To Whom Do I Make This Out?](to-whom-do-i-make-this-out.md#to-whom-do-i-make-this-out-index-b)
 The rent is ready. The owners are divorcing. What can a town do to keep a payment from becoming a declaration of allegiance?
 
