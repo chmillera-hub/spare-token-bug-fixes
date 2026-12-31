@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:59 PM CST · <a name="a-letter-of-complaint-about-my-good-fortune-index-a"></a>[A Letter of Complaint About My Good Fortune](Reflection%20on%20Gemini%20Neon%204154.md#a-letter-of-complaint-about-my-good-fortune-index-b)
+A driver waits for a passenger coming off a late connection. Before I put the good news in a letter to the company, whose job am I asking for?
+
 ### December 31, 2026 · 3:57 PM CST · <a name="the-day-i-had-no-news-for-you-index-a"></a>[The Day I Had No News for You](Reflection%20on%20Gemini%20Neon%204155.md#the-day-i-had-no-news-for-you-index-b)
 A lonely afternoon can acquire a second disappointment when it fails to yield anything worth bringing to a conversation. Who gets to hear the news first?
 
