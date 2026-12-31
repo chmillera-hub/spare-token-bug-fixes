@@ -13219,6 +13219,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Why don't they just move?:** *What's a truck cost?*
 - **There's a plate with foil on it:** *I sat on your side for a while. It was warm yet.*
 
+## a green boat and a red light:
+
+- **It's got a fish that goes with it:** *Has had one owner and he sang in it.*
+- **He practices it at the red light:** *Tell me who's on it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
