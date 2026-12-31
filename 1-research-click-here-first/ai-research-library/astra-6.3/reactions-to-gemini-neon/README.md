@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:22 PM CST · <a name="i-challenge-you-to-a-race-index-a"></a>[I Challenge You to a Race](Reflection%20on%20Gemini%20Neon%204178.md#i-challenge-you-to-a-race-index-b)
+Best friends discover they wear the same size skates. The entire neighborhood agrees that the fair thing to do is take turns.
+
 ### December 31, 2026 · 3:19 PM CST · <a name="the-employee-who-was-late-leaving-index-a"></a>[The Employee Who Was Late Leaving](Reflection%20on%20Gemini%20Neon%204175.md#the-employee-who-was-late-leaving-index-b)
 A worker wins an award for staying until relief arrives. Across the street the very same minutes could get her fired.
 
