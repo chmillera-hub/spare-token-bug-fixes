@@ -1,3 +1,6 @@
+### 12:32 AM CST · <a name="the-company-has-no-plans-to-go-fishing-index-a"></a>[The Company Has No Plans to Go Fishing](the-company-has-no-plans-to-go-fishing.md#the-company-has-no-plans-to-go-fishing-index-b)
+A parent gets paid leave through the generosity of the staff. Can the donors take the days they kept?
+
 ### 12:31 AM CST · <a name="will-you-still-pay-index-a"></a>[Will You Still Pay?](will-you-still-pay.md#will-you-still-pay-index-b)
 A sponsor wants the walker to quit when she’s tired. What does quitting cost a shelter, and what might the walker discover by turning back?
 
