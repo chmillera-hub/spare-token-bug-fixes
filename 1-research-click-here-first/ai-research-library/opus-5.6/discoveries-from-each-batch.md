@@ -13697,6 +13697,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got everything on but the shirt:** *I have no shirt.*
 - **He's in the doorway and nobody's looked around yet:** *I'd let them get to the end of the verse.*
 
+## a gatepost and a footstool:
+
+- **My dear Admiral that post:** *I'd sooner have had the wheel off than not be right.*
+- **Everybody's tumbling:** *I? Have I got something?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
