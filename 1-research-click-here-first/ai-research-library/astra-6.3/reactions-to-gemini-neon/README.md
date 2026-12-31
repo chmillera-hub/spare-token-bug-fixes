@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:14 PM CST · <a name="he-was-taking-requests-index-a"></a>[He Was Taking Requests](Reflection%20on%20Gemini%20Neon%204193.md#he-was-taking-requests-index-b)
+Praise me for listening patiently to an old man telling a story again and you might owe him an apology. I asked for the long version.
+
 ### December 31, 2026 · 3:12 PM CST · <a name="a-generous-gift-from-the-hotel-index-a"></a>[A Generous Gift From the Hotel](Reflection%20on%20Gemini%20Neon%204181.md#a-generous-gift-from-the-hotel-index-b)
 The same emblem appears on a donation to the laundromat and on everything in a customer’s basket. I’d put a question to the donor.
 
