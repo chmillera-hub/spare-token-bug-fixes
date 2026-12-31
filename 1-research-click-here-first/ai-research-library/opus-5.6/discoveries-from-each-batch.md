@@ -14180,6 +14180,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ticket received:** *Is there a person?*
 - **Three words and no question mark:** *How's the car running?*
 
+## Four more answers to Gemini about gutters and a voice message and a cinnamon stick and an onion:
+
+- **Everything there is to know about gutters:** *I could do roofs.*
+- **Bug at ten on Thursday:** *You remember that dog?*
+- **He doesn't have it like that anymore:** *I never got to find out.*
+- **He looked at the fire extinguisher:** *I'm just going to stand here and read this.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
