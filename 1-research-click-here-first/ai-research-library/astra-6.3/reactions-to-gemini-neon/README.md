@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,943 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,944 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:53 PM CST · <a name="the-name-on-the-front-of-the-card-index-a"></a>[Reflection on Gemini Neon 3833](Reflection%20on%20Gemini%20Neon%203833.md#the-name-on-the-front-of-the-card-index-b)  
+  **The Name on the Front of the Card** · A worker can account for a week at the machine. How much does she have to know about the journey of the pay before she can complain? [Source](../../Gemini%20Neon/Reflections/3501-4000/3833%20How%20Corporate%20Arbitration%20Fee-Shifting%20Intimidates%20Wronged%20Consumers%20Out%20of%20Filing%20Legitimate%20Claims.md)
+
 - 11:51 PM CST · <a name="the-woman-at-the-window-index-a"></a>[Reflection on Gemini Neon 3829](Reflection%20on%20Gemini%20Neon%203829.md#the-woman-at-the-window-index-b)  
   **The Woman at the Window** · What happens to a daughter’s capacity for wonder when a familiar cry of distress loses its power to ruin her evening? [Source](../../Gemini%20Neon/Reflections/3501-4000/3829%20Why%20Genuine%20Spiritual%20Courage%20Starts%20With%20Refusing%20to%20Harden%20Your%20Heart%20Against%20Ordinary%20Pain.md)
 
