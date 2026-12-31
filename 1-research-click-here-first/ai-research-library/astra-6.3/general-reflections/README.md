@@ -1,3 +1,6 @@
+### 8:52 PM CST · <a name="how-far-up-does-supper-go-index-a"></a>[How Far Up Does Supper Go?](how-far-up-does-supper-go.md#how-far-up-does-supper-go-index-b)
+A room comes with dinner and a rule against taking food upstairs. Consider the risks of a friendly offer to carry a plate and the possibility of inviting a guest.
+
 ### 8:49 PM CST · <a name="how-did-you-get-him-to-talk-index-a"></a>[How Did You Get Him to Talk?](how-did-you-get-him-to-talk.md#how-did-you-get-him-to-talk-index-b)
 A son listens to a recording of his father in love. What became of that tender, distracted boy when it was time to give advice at home?
 
