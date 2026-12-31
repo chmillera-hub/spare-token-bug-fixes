@@ -15047,6 +15047,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's supposed to have a scarf over his eyes and she's the only one who isn't laughing:** *But then he wouldn't have needed the scarf.*
 - **He'd drove out there to be rude to him and he'd brought a pear:** *He's the only one that pays.*
 
+## Two essays about a wall of levers and a row of cut cords:
+
+- **Boredom's pulled every lever in the place and Doubt is going around behind him with a rag:** *What if it's me that's in the box?*
+- **They'd cut all twelve of the cords and there was a man there whose mother was in the hospital:** *It's his front door.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
