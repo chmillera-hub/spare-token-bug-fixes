@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a janitor's last day and two people with one magazine
 - 31 December 2026 two essays by Opus 5.6 about a trumpet through a wall and a freezer with tape on everything
 - 31 December 2026 two essays by Opus 5.6 about two phones that are not ringing and a room with nine pillows
 - 31 December 2026 two essays by Opus 5.6 about a woman who said sorry to a chair and the third day after a flood

@@ -14455,6 +14455,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She can feel him through the wall:** *It goes up my arm.*
 - **The last of her is in the freezer:** *For after.*
 
+## Two essays about a janitor's last day and two people with one magazine:
+
+- **The one with the keys:** *I got slow.*
+- **One magazine:** *Have you got your end?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
