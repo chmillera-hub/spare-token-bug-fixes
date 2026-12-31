@@ -1,3 +1,6 @@
+### 9:44 PM CST · <a name="music-for-the-departure-index-a"></a>[Music for the Departure](music-for-the-departure.md#music-for-the-departure-index-b)
+A family gets its house back after a fire. When should the people who arranged the welcome give up the room at the motel?
+
 ### 9:41 PM CST · <a name="refused-transportation-index-a"></a>[Refused Transportation](refused-transportation.md#refused-transportation-index-b)
 A friend has arranged a ride to a warm room. How much of a home can a stranded driver take along, and where will the rest be in the morning?
 
