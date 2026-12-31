@@ -1,3 +1,6 @@
+### 6:42 PM CST · <a name="whom-can-i-expect-index-a"></a>[Whom Can I Expect?](whom-can-i-expect.md#whom-can-i-expect-index-b)
+An encouraging machine can furnish an empty room with people longing to talk about prayer. Who’ll stay to put the chairs away?
+
 ### 6:40 PM CST · <a name="youll-thank-me-in-the-morning-index-a"></a>[You’ll Thank Me in the Morning](youll-thank-me-in-the-morning.md#youll-thank-me-in-the-morning-index-b)
 A child wants to quit language school. A parent knows how funny a grandparent can be in the language the child has yet to learn.
 
