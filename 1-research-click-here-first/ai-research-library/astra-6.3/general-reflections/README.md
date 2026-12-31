@@ -1,3 +1,6 @@
+### 7:40 AM CST · <a name="returned-to-family-index-a"></a>[Returned to Family](returned-to-family.md#returned-to-family-index-b)
+An uncle is invited for a holiday. A shelter has room for the good news on a form that decides who gets a bed.
+
 ### 7:38 AM CST · <a name="run-the-bus-again-index-a"></a>[Run the Bus Again](run-the-bus-again.md#run-the-bus-again-index-b)
 After a war, a bus carries mourners across a new border. What can an embrace at the cemetery settle about the house across the road?
 
