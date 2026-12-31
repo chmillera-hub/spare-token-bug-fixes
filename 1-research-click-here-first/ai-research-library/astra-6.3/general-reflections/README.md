@@ -1,3 +1,6 @@
+### 12:36 AM CST · <a name="when-does-she-get-to-go-index-a"></a>[When Does She Get to Go?](when-does-she-get-to-go.md#when-does-she-get-to-go-index-b)
+A young man learns the value of hard work in a laundry. Send his teacher to the office that put the laundry so far from the lift.
+
 ### 12:35 AM CST · <a name="which-brother-index-a"></a>[Which Brother?](which-brother.md#which-brother-index-b)
 A friend gets a room and an offer of kinship. Somewhere else a brother has taken a chance on a job because he can always come home.
 
