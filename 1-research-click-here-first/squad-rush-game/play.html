@@ -548,7 +548,7 @@ function upgradesTick(G, dt) {
   const mx = shieldMax(G); if (G.block < mx) G.block = Math.min(mx, G.block + mx * dt * (combo(G, 'FIELD HOSPITAL') ? 0.1 : 0.045));
   G.frzT = Math.max(0, (G.frzT || 0) - dt); if (G.comboT && (G.comboT.life -= dt) <= 0) G.comboT = null;
   if (combo(G, 'FIRE TAR')) { const dps = Math.max(4, firepower(G) * 0.05); for (const e of G.ents) if (!e.dead && e.t === 'e' && e.tar > 0) hit(G, e, dps * dt * (e.uhp ? 3 : 1)); }
-  for (const z of G.L.upKeys) if (z < cam - 1.4 && !G.gotUps.has(z) && !G.missed.has(z)) { G.missed.add(z); txt(G, G.x, cam + 2.5, 'UPGRADE MISSED', '#ff9d8a', 1); txt(G, G.x, cam + 1.2, 'ENEMIES GET TOUGHER', '#ff9d8a'); G.ev.push('missed'); harden(G); }
+  for (const z of G.L.upKeys) if (z < cam - 1.4 && !G.gotUps.has(z) && !G.missed.has(z)) { G.missed.add(z); harden(G); }
 }
 const HEROES = {
   laser: { name: 'LASER', msg: 'LASER GUNNER', c: '#ff6fe0' },
