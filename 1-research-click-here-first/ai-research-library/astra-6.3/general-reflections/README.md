@@ -1,3 +1,6 @@
+### 11:34 PM CST · <a name="the-encore-index-a"></a>[The Encore](the-encore.md#the-encore-index-b)
+A report from the lake makes a mother laugh. What sort of news will a child be eager to bring home next time?
+
 ### 11:32 PM CST · <a name="does-the-telephone-work-both-ways-index-a"></a>[Does the Telephone Work Both Ways?](does-the-telephone-work-both-ways.md#does-the-telephone-work-both-ways-index-b)
 A store manager can summon help in an instant. What can the employee at the door do with a change of heart that comes a minute later?
 
