@@ -1,3 +1,6 @@
+### 6:40 AM CST · <a name="a-drawing-of-the-family-index-a"></a>[A Drawing of the Family](a-drawing-of-the-family.md#a-drawing-of-the-family-index-b)
+The town has promised to bring every household back. The child who had to leave in the middle of an education is old enough to teach at the new school.
+
 ### 6:37 AM CST · <a name="the-pronoun-in-the-prayer-index-a"></a>[The Pronoun in the Prayer](the-pronoun-in-the-prayer.md#the-pronoun-in-the-prayer-index-b)
 A father makes a desperate promise on behalf of a child. What duty do the witnesses have when the news is wonderful?
 
