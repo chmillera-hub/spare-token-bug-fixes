@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:07 PM CST · <a name="i-am-afraid-ill-remember-you-index-a"></a>[I’m Afraid I’ll Remember You](i-am-afraid-ill-remember-you.md#i-am-afraid-ill-remember-you-index-b)
+A singer can have a beloved harmony back for the asking. There’s a peculiar danger in accepting the offer from somebody with a beautiful voice.
+
 ### December 31, 2026 · 5:05 PM CST · <a name="the-expense-of-an-empty-room-index-a"></a>[The Expense of an Empty Room](the-expense-of-an-empty-room.md#the-expense-of-an-empty-room-index-b)
 A friend keeps a room free so a worker can risk asking for a change on the job. The worker gets the change. When can the friend let the room?
 
