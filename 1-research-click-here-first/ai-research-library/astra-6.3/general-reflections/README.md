@@ -1,3 +1,6 @@
+### 11:07 PM CST · <a name="around-the-corner-from-mine-index-a"></a>[Around the Corner From Mine](around-the-corner-from-mine.md#around-the-corner-from-mine-index-b)
+A proprietor with a sincere interest in feeding the whole town develops an even keener interest in the windows of a rival establishment.
+
 ### 11:05 PM CST · <a name="no-grownups-allowed-index-a"></a>[No Grownups Allowed](no-grownups-allowed.md#no-grownups-allowed-index-b)
 The young actor wants to make somebody cry. Can a family in temporary housing get the use of a room without supplying an audience?
 
