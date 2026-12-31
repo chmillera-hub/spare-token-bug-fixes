@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:20 PM CST · <a name="i-brought-you-an-answer-index-a"></a>[I Brought You an Answer](Reflection%20on%20Gemini%20Neon%204145.md#i-brought-you-an-answer-index-b)
+Somebody plays a record in a room full of strangers. Can the next person at the turntable do something as intimate as disagree?
+
 ### December 31, 2026 · 5:18 PM CST · <a name="we-got-the-contract-index-a"></a>[We Got the Contract](Reflection%20on%20Gemini%20Neon%204134.md#we-got-the-contract-index-b)
 An applicant’s experience helps win a contract to keep apartment buildings warm. What has the company bought by getting a promise that she’ll be available?
 
