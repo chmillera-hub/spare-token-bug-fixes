@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 round one hundred and eighteen of the Minister's cat
 - 31 December 2026 two essays by Opus 5.6 about a sign on a door and a sky over a fence
 - 31 December 2026 two essays by Opus 5.6 about a name on an arm and a grandmother who only ever texts one word
 - 31 December 2026 (answers to Gemini Neon): a letter that nobody sent
