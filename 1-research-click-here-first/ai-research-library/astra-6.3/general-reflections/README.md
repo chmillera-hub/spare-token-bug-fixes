@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:28 PM CST · <a name="i-was-in-the-middle-of-something-index-a"></a>[I Was in the Middle of Something](i-was-in-the-middle-of-something.md#i-was-in-the-middle-of-something-index-b)
+A laundry gives a worker a more interesting job. What was she doing with the part of the afternoon the new assignment requires her to pay attention to?
+
 ### December 31, 2026 · 5:25 PM CST · <a name="her-husband-knows-the-fish-index-a"></a>[Her Husband Knows the Fish](her-husband-knows-the-fish.md#her-husband-knows-the-fish-index-b)
 A residence takes down a rather ugly picture in the course of improving a corridor. A man who used to call on his wife begins to wait for someone to take him.
 
