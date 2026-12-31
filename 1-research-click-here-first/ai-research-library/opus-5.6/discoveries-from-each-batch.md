@@ -14244,6 +14244,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Table nineteen is by the kitchen:** *I thought that you'd all be friends.*
 
+## thirty-one years of the half second after the smile:
+
+- **The ones that he never gave them:** *It's you. It's just after.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
