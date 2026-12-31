@@ -1,3 +1,6 @@
+### 5:25 AM CST · <a name="in-praise-of-the-dud-index-a"></a>[In Praise of the Dud](in-praise-of-the-dud.md#in-praise-of-the-dud-index-b)
+After the funny parent dies, what happens to the freedom to try out a terrible new word on the family?
+
 ### 5:21 AM CST · <a name="the-view-through-the-arch-index-a"></a>[The View Through the Arch](the-view-through-the-arch.md#the-view-through-the-arch-index-b)
 A donor offers to restore a beloved street after a war. Who can afford to wait for a roof of the right color?
 
