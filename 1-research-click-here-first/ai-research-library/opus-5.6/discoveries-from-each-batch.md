@@ -14140,6 +14140,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In the middle of a word:** *You don't have to be anything.*
 - **I'm Form 12 and I'd like to say something:** *I'd have given anything for a margin.*
 
+## Four more answers to Gemini about nine minutes and a porch light and a chalkboard and a bus:
+
+- **From 11:52 to 12:01:** *You were right on time.*
+- **There's a light on at the end of the gravel:** *I'm there for the culvert.*
+- **Today's pills are up on the board:** *That isn't a horse.*
+- **The number nine hasn't run since 2011:** *It's always late.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
