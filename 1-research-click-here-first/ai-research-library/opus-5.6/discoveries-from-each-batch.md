@@ -14831,6 +14831,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Which midnight is it:** *I've got the paper towels.*
 
+## One essay about a man teaching his girl to ride a bicycle:
+
+- **He was running next to her with his hand on the seat:** *I want to go to you!*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
