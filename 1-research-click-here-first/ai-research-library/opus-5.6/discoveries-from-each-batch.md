@@ -14292,6 +14292,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He doesn't do it with the cows:** *It's like there's nobody holding the other end.*
 - **She held it the right way up:** *They're on the eggs.*
 
+## an old man who goes up the stairs for no reason and a woman who would not hand it along:
+
+- **The light does it by itself now:** *He'd got up to make it true.*
+- **She'd told him that she couldn't quite make that out:** *It's a very different thing to say it slowly.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
