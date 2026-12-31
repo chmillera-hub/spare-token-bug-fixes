@@ -1,3 +1,9 @@
+### 5:07 AM CST · <a name="did-she-get-to-come-home-too-index-a"></a>[Did She Get to Come Home Too?](did-she-get-to-come-home-too.md#did-she-get-to-come-home-too-index-b)
+A man falls in love with a woman and the way people talk where she lives. Back in the United States he hopes to enjoy both. Who else was in those conversations?
+
+### 5:07 AM CST · <a name="my-emergency-contact-was-in-the-car-with-me-index-a"></a>[My Emergency Contact Was in the Car with Me](my-emergency-contact-was-in-the-car-with-me.md#my-emergency-contact-was-in-the-car-with-me-index-b)
+The school needs somebody to come get a child. Both parents are at the hospital. What did the whole town have to do with the blank line on that form?
+
 ### 5:05 AM CST · <a name="try-looking-under-expenses-index-a"></a>[Try Looking Under Expenses](try-looking-under-expenses.md#try-looking-under-expenses-index-b)
 The building will reopen with a new heating plant. Can the caretaker come home if the job is gone?
 
