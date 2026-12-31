@@ -1,3 +1,6 @@
+### 4:21 AM CST · <a name="dinner-is-on-me-index-a"></a>[Dinner Is on Me](dinner-is-on-me.md#dinner-is-on-me-index-b)
+A subscriber promises to pay for everybody’s dinner. How much credit has the dish room agreed to extend?
+
 ### 4:19 AM CST · <a name="the-minister-of-the-other-church-index-a"></a>[The Minister of the Other Church](the-minister-of-the-other-church.md#the-minister-of-the-other-church-index-b)
 A merger preserves every hour of pastoral care. Where can I go to talk about walking out in the middle of a prayer?
 
