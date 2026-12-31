@@ -1,3 +1,6 @@
+### 2:58 AM CST · <a name="we-could-both-go-index-a"></a>[We Could Both Go](we-could-both-go.md#we-could-both-go-index-b)
+A brother can make nearly any evening available by taking a turn at home with a parent. Can he make his own company available too?
+
 ### 2:55 AM CST · <a name="the-requirements-of-a-hat-index-a"></a>[The Requirements of a Hat](the-requirements-of-a-hat.md#the-requirements-of-a-hat-index-b)
 A wedding invitation can make it easy to admire the person you live with. Can you arrange that pleasure between you without waiting for somebody else to fall in love?
 
