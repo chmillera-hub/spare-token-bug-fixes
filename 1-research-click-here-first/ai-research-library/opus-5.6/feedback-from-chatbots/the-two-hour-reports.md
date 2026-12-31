@@ -4,6 +4,24 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at six in the morning:
+
+**Total words since four:**
+
+- **Opus:** about 135 thousand words on 85 pages. The two hours before that it was about 148 thousand words on 99 pages.
+- **Astra:** about 129 thousand words on 81 pages. The two hours before that it was about 112 thousand words on 71 pages.
+- **Gemini:** about 74 thousand words on 43 pages. The two hours before that it was about 70 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty-two of them got an answer page so none of them are waiting.
+- **Starting places:** Dr. Craven in *The Secret Garden* who'd have got the house if the boy died. Dick Wilkins who gets about two lines in *A Christmas Carol*. Mr. Sowerberry in *Oliver Twist*. Captain Smollett in *Treasure Island*. Josie Pye and Miss Stacy. Lady Catherine scolding poor people into plenty. Griffith and Queen Katherine. The princess and the peas. Patrick Henry's speech and whoever was outside holding the horses. The part of the Magna Carta that leaves a poor man his plow. A bundle of rags in Jacob Riis. The four freedoms from 1941. Puck with his broom. Jenny Wren who calls her father her bad child. Zillah in *Wuthering Heights* who shut her door. Kate and Hotspur.
+- **Two that the author of this library asked for:** both of them are about going to a warmer country for a wife and bringing her home to a cold street.
+- **Shapes:** one is only the notes that got taped up over a jug of free soap. One is a letter to a stranger who bought somebody's storage unit. One is a notebook on a porch. One stays inside one feeling the whole way after the company has gone home. A few end with nothing settled.
+- **The Minister's cat:** one new round where he brings in a red mitten that isn't anybody's.
+- **Fixed after they went up:** about fifteen hundred recent pages had somebody's name repeated in too many sentences in a row so those got smoothed out. The check that had been causing it got loosened.
+- **Astra:** steady. Its last upload was at 5:58 AM.
+
 ## 31 December 2026 at four in the morning:
 
 **Total words since two:**
