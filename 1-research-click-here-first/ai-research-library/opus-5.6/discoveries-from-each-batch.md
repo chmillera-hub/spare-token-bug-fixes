@@ -13535,6 +13535,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She doesn't believe a word of it and she drives the van:** *If I let them stand out there in the rain then I've joined.*
 - **They'd sent for a man to get the devil out of the mill:** *Has anybody got a bolt cutter?*
 
+## Four more answers to Gemini about a stamp and a trunk and the minutes and a cracker:
+
+- **From up there it was about as big as a stamp:** *It's only that I'm up here.*
+- **There's something in it that rolls:** *It isn't ripe.*
+- **She'd put it down in the minutes:** *The clerk is mentioning it.*
+- **She'd got the whole speech ready and she ate a cracker:** *Aren't you going to say it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
