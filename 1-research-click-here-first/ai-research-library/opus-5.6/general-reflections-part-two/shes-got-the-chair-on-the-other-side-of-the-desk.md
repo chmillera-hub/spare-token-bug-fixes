@@ -20,7 +20,7 @@ Yolanda had driven over there with her badge on and it was raining. She'd though
 
 He's nine and he'd done it since the fall as it turned out.
 
-They hadn't called her because of only the lip. The lip was today and there's a boy called Owen who's small and who talks a bit funny because he's got a thing with his R's. And Teddy had got the whole of the back of a bus to do it. They'd do the R's and they'd done it every day. They'd got his hat and he'd told them that he'd got a cold ear and he *had.* The other boy had believed him because it was all full of cotton. And they had thrown that hat up on the roof of the gym.
+They hadn't called her because of only the lip. The lip was today and there's a boy called Owen who's small and who talks a bit funny because he's got a thing with his R's. And Teddy had got the whole of the back of a bus to do it. They'd do the R's and they'd done it every day. They'd got his hat and he'd told them that he'd got a cold ear and he *had.* They could see that he had because it was all full of cotton. And they had thrown that hat up on the roof of the gym.
 
 Yolanda was looking at her own kid and he'd got his feet hooked around the legs of the chair and he's got a cowlick and she'd cut that hair herself on Sunday.
 
