@@ -12,11 +12,11 @@
 
 I'm only a suitcase so I couldn't tell you where I am. I can tell you what I've got though because I've had the time.
 
-I was packed by a woman and you can always tell. A man will put things in like he's filling a hole. But she'd gone all around the edges with his socks and she'd put the shoes in heel to toe with a bag on each. She'd folded that good jacket inside out so that it wouldn't crease. His wife had ironed the handkerchiefs. And I'd felt her stop. His wife had had her two hands flat on top of it all for some time and she wasn't pushing down. The wife was only standing there.
+I was packed by a woman and you can always tell. A man will put things in like he's filling a hole. But she'd gone all around the edges with his socks and she'd put the shoes in heel to toe with a bag on each. She'd folded that good jacket inside out so that it wouldn't crease. The handkerchiefs were ironed. And I'd felt her stop. She'd had her two hands flat on top of it all for some time and she wasn't pushing down. She was only standing there.
 
-His wife had put a thing in then and she'd slid it right down in between the shirts to where he wouldn't find it until he'd got there.
+She'd put a thing in then and she'd slid it right down in between the shirts to where he wouldn't find it until he'd got there.
 
-So she'd done up the belt. His wife had had to put her knee on me.
+So she'd done up the belt and she'd had to put her knee on me.
 
 I've been a good many places since and I'd got lost in one of them. I heard somebody say *Frankfurt.* There was a belt that went the one way and there was a belt that went the other and there was a boy who was fourteen hours into his day. He was looking right at me when he did it but he didn't see me because he was thinking about his feet.
 
@@ -52,7 +52,7 @@ The doctor doesn't know that it's in here and that's what I can't stand. He's ne
 
 It's only a sock and it's one of a baby's. And there's a bit of paper pinned to it in her writing and it's just got a date on it. It's for the April.
 
-The wife had wanted to tell him when he'd got there. His wife had wanted for him to be by himself in some room feeling sorry for himself and to put his hand in for a shirt.
+She'd wanted to tell him when he'd got there. She'd wanted for him to be by himself in some room feeling sorry for himself and to put his hand in for a shirt.
 
 ## Eighty-nine:
 
