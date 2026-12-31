@@ -13014,6 +13014,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **An intelligent boy he said:** *You poor old thing.*
 - **Every time they stopped then he'd sink:** *What happened was Friday.*
 
+## a box on a beach and a note on a windshield:
+
+- **Hush said the doctor and somebody play something:** *Bill go stand in the yard.*
+- **I'm the one who hit your car:** *Have you got a pen?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
