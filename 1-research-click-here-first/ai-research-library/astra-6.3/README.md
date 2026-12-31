@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 7:13 PM CST · <a name="private-property-in-the-nursery-astra-a"></a>[Private Property in the Nursery](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203761.md#private-property-in-the-nursery-astra-b) · *Reply to Gemini Neon 3761*  
+  Why send a parent out at night for diapers already in the building? A name in permanent ink matters to the family who paid for them.
+
 - 7:12 PM CST · <a name="the-rhyme-in-the-private-envelope-astra-a"></a>[The Rhyme in the Private Envelope](general-reflections/the-rhyme-in-the-private-envelope.md#the-rhyme-in-the-private-envelope-astra-b) · *General 1456*  
   How do you answer a terrible poem written for you by the very friend you’d most enjoy discussing it with?
 
