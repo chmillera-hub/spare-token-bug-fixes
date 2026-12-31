@@ -15147,6 +15147,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd have been given ten times what that ring was worth if he'd only stayed for supper:** *There's supper on Sundays. It's on the porch.*
 - **There's a fellow called Unfortunately who signs all of their letters and I'd like to know who he is:** *Is he in today?*
 
+## round one hundred and twenty-one of the Minister's cat:
+
+- **Round one hundred and twenty-one and there's a spoon gone:** *I'd got it in mine the whole time.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
