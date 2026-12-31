@@ -1,3 +1,6 @@
+### 3:17 AM CST · <a name="do-it-for-me-on-the-bus-index-a"></a>[Do It for Me](do-it-for-me-on-the-bus.md#do-it-for-me-on-the-bus-index-b)
+A child can stop a cruel game by asking a personal favor. What’s so thrilling about being a good influence on a friend?
+
 ### 3:14 AM CST · <a name="on-your-side-of-the-street-index-a"></a>[On Your Side of the Street](on-your-side-of-the-street.md#on-your-side-of-the-street-index-b)
 A neighborhood wins another free grocery store. Which direction should a friend behind the counter point when a hungry family crosses the street?
 
