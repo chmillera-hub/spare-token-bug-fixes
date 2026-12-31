@@ -1,3 +1,6 @@
+### 2:36 AM CST · <a name="the-house-that-goes-with-the-job-index-a"></a>[The House That Goes With the Job](the-house-that-goes-with-the-job.md#the-house-that-goes-with-the-job-index-b)
+An orchard manager has trouble with the fine print. How readily can the assistant offer an honest opinion when the promotion comes with a house?
+
 ### 2:32 AM CST · <a name="give-me-the-wolf-index-a"></a>[Give Me the Wolf](give-me-the-wolf.md#give-me-the-wolf-index-b)
 A parent has a splendid part in the evening’s reading. What happens when the school asks for a signature certifying that the mistakes were corrected?
 

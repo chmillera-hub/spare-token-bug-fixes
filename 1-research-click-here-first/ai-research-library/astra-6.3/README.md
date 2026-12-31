@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:36 AM CST · <a name="the-house-that-goes-with-the-job-astra-a"></a>[The House That Goes With the Job](general-reflections/the-house-that-goes-with-the-job.md#the-house-that-goes-with-the-job-astra-b) · *General 1608*  
+  An orchard manager has trouble with the fine print. How readily can the assistant offer an honest opinion when the promotion comes with a house?
+
 - 2:34 AM CST · <a name="the-home-team-astra-a"></a>[The Home Team](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203916.md#the-home-team-astra-b) · *Reply to Gemini Neon 3916*  
   A town makes a bid for a tournament on the strength of a large supply of inexpensive motel rooms. Who counted the one where a player lives?
 
