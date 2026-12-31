@@ -1,3 +1,6 @@
+### 8:32 PM CST · <a name="the-seating-arrangement-index-a"></a>[The Seating Arrangement](the-seating-arrangement.md#the-seating-arrangement-index-b)
+A host can help me meet a man who shares my interests. What has he been given to understand about my acceptance of an invitation to supper?
+
 ### 8:28 PM CST · <a name="im-an-old-audience-index-a"></a>[I’m an Old Audience](im-an-old-audience.md#im-an-old-audience-index-b)
 A bored listener knows all about getting a piano down the stairs. What would a friend discover if the listener gave up pretending to be surprised?
 
