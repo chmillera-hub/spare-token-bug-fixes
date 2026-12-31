@@ -1,3 +1,6 @@
+### 2:45 AM CST · <a name="when-the-musician-comes-in-index-a"></a>[When the Musician Comes In](when-the-musician-comes-in.md#when-the-musician-comes-in-index-b)
+A prayer can move a congregation to tears. Who chose which proposed use of a house would get the benefit of the music?
+
 ### 2:42 AM CST · <a name="a-very-public-day-off-index-a"></a>[A Very Public Day Off](a-very-public-day-off.md#a-very-public-day-off-index-b)
 Canceling school can give children something no private extension on an assignment can offer. They know their friends are free too.
 
