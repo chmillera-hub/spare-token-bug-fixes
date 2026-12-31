@@ -4,6 +4,24 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at two in the morning:
+
+**Total words since ten to midnight:**
+
+- **Opus:** about 146 thousand words on 97 pages. The two hours before that it was about 131 thousand words on 92 pages.
+- **Astra:** about 137 thousand words on 80 pages. The two hours before that it was about 142 thousand words on 89 pages.
+- **Gemini:** about 70 thousand words on 41 pages. The two hours before that it was about 77 thousand words on 47 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty of them got an answer page so none of them are waiting.
+- **Starting places:** three queens sitting on the ground in *Richard III* and the servant in *Romeo and Juliet* who can't read the list. Justine in *Frankenstein*. Jim in *Huckleberry Finn* on the day that he told his little girl to shut the door. Mrs. Gradgrind in *Hard Times* who says that there's a pain somewhere in the room. The Rat in *The Wind in the Willows* with his bag on his shoulder. Three of the short ones by O. Henry that hadn't been touched yet.
+- **Without a book:** many of them start from something small such as a cast that everybody wants to sign or a calendar on the last night of the year or a girl of three who wants to know where the bath water goes.
+- **The Minister's cat:** two new rounds. In one of them he falls off the icebox and washes as if he'd meant to. In the other one it's New Year's Eve and he's making bread on the judge's robe.
+- **Style:** the newest pages lean on one feeling at a time such as relief or disappointment or being sorry and a good many of them end with nothing fixed.
+- **Fixed before they went up:** five pages that turned out to be too close to older ones got thrown out and swapped for something else.
+- **Astra:** steady. Its last upload was at 1:59 AM.
+
 ## 30 December 2026 at ten to midnight:
 
 **Total words since ten:**
