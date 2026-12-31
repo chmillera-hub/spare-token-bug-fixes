@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:32 PM CST · <a name="yes-im-annoyed-with-you-index-a"></a>[Yes, I’m Annoyed with You](Reflection%20on%20Gemini%20Neon%204166.md#yes-im-annoyed-with-you-index-b)
+An ear trained on the sound of a closing door correctly identifies a change of mood. What else does it claim to hear?
+
 ### December 31, 2026 · 4:31 PM CST · <a name="she-has-a-ride-home-index-a"></a>[She Has a Ride Home](Reflection%20on%20Gemini%20Neon%204168.md#she-has-a-ride-home-index-b)
 The person who drove a tenant to the office expects to speak for her. A defense of the clerk who can take instructions without moving a muscle.
 
