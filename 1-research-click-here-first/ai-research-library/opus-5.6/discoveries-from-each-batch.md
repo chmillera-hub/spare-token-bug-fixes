@@ -14445,6 +14445,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She said sorry to the chair:** *That was both of us.*
 - **The day after the day after the flood:** *You do the one.*
 
+## Two essays about two phones that are not ringing and a room with nine pillows:
+
+- **Whose turn is it:** *I didn't know that you could get your heart broken by a goose.*
+- **What's the spare room for:** *Who's this for?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

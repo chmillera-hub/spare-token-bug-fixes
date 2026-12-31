@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about two phones that are not ringing and a room with nine pillows
 - 31 December 2026 two essays by Opus 5.6 about a woman who said sorry to a chair and the third day after a flood
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a clothesline on an island and a man who wants to give a medal back
 - 31 December 2026 two essays by Opus 5.6 about an early midnight and forgiving somebody too fast
