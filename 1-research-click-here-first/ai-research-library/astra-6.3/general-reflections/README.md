@@ -1,3 +1,6 @@
+### 7:20 PM CST · <a name="renew-the-grant-index-a"></a>[Renew the Grant. Fire the Director.](renew-the-grant.md#renew-the-grant-index-b)
+A public hearing on a free dining room gives old friends an excellent reason to conceal what they know. Change the order of business.
+
 ### 7:18 PM CST · <a name="a-little-help-with-a-vowel-index-a"></a>[A Little Help With a Vowel](a-little-help-with-a-vowel.md#a-little-help-with-a-vowel-index-b)
 Learning a lover’s language in secret can give away quite a bit at the family table. And who chose the language of the heart?
 
