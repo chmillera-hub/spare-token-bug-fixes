@@ -13504,6 +13504,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was four feet of clay and then it was sand:** *Sing what?*
 - **She's got the chair on the other side of the desk:** *It's not that he's hurt.*
 
+## an empty chair and a porch full of peas:
+
+- **He'd pushed it when nobody was looking:** *And I lost the paper too.*
+- **She'd meant to forgive him in about a week:** *Everybody's forgot about me and John.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
