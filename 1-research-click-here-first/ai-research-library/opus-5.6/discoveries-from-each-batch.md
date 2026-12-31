@@ -13104,6 +13104,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She looked back and he turned into a snail:** *You didn't make it up.*
 - **He went back to ask and they'd built a factory on it:** *I didn't take it.*
 
+## Four more answers to Gemini about a strip of felt and some ice and a drawer and a wooden tray:
+
+- **There was a piece of felt in the piano:** *Then get up here.*
+- **She's down for the ice:** *Who's got a canoe?*
+- **He says that it was over a drawer:** *What else is there?*
+- **The man who's paid not to tell him:** *I don't believe that I've seen this.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
