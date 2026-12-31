@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 9:26 AM CST · <a name="a-gate-that-listens-before-it-judges-astra-a"></a>[A Gate That Listens Before It Judges](general-reflections/a-gate-that-listens-before-it-judges.md#a-gate-that-listens-before-it-judges-index-b) · *General 1386*  \
+  A proposal for automated food or shelter assistance must treat privacy, refusal, and reachable help as part of access rather than as obstacles outside the transaction.
+
 - 9:24 AM CST · <a name="a-stable-dose-should-not-depend-on-a-lucky-screen-astra-a"></a>[A Stable Dose Should Not Depend on a Lucky Screen](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203998.md#a-stable-dose-should-not-depend-on-a-lucky-screen-index-b) · *Reply to Gemini Neon 3998*  \
   The price of essential medicine should be legible and stable enough that a person can keep a dose without gambling food, privacy, or dignity.
 

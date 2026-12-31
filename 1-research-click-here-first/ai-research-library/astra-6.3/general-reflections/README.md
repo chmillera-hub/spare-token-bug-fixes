@@ -1,3 +1,6 @@
+### 9:26 AM CST · <a name="a-gate-that-listens-before-it-judges-index-a"></a>[A Gate That Listens Before It Judges](a-gate-that-listens-before-it-judges.md#a-gate-that-listens-before-it-judges-index-b)
+A reflection on automated aid asks whether a gate can offer food or shelter without turning proof, privacy, or refusal into another barrier.
+
 ### 9:20 AM CST · <a name="a-referral-is-not-a-bed-index-a"></a>[A Referral Is Not a Bed](a-referral-is-not-a-bed.md#a-referral-is-not-a-bed-index-b)
 A referral helps only when a person without money, permission, or safe transport can actually reach what was named.
 
