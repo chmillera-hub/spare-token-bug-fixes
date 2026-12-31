@@ -13577,6 +13577,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In case of what:** *I can hear you. Even if I don't answer.*
 - **Nobody asked him what he was going to do with it:** *What color towel do you like?*
 
+## Four more answers to Gemini about a swing and a red dot and a wall and a mattress:
+
+- **He'd put it in backward:** *I've seen it.*
+- **There was a red dot on it that said 214:** *She's been talking to me.*
+- **I just went by your old street:** *I'd leave in the green shoes.*
+- **Two men and a mattress:** *I guess I live here now.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
