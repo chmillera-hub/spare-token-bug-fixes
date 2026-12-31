@@ -13328,6 +13328,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It started with the doors:** *I only like your hat.*
 - **He coughs at ten and she coughs at ten past:** *I say goodnight to you.*
 
+## a fiddle and three dots:
+
+- **There isn't one true note in it:** *If there's a hole in it then you can get your arm through.*
+- **There are three little dots and they've been there since midnight:** *Give her a minute.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
