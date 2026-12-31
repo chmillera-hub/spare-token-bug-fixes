@@ -14391,6 +14391,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Go out and put your hat on and come in again:** *He needs you to be glad to see him.*
 - **You save people and then you forget them:** *Need something. That's all I'd say to them.*
 
+## Two essays from the shelves about a rubber frog and a worm:
+
+- **There isn't any frog in there:** *Then everybody goes and stands there.*
+- **Would you love me if I was a worm:** *What kind?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

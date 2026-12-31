@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 from the shelves about a rubber frog and a worm
 - 31 December 2026 two essays by Opus 5.6 from the shelves about an old lady with a gander and an old man with a bell on his knee
 - 31 December 2026 (answers to Gemini Neon): a flashlight and a pickle jar and a harbor and three waters
 - 31 December 2026 (answers to Gemini Neon): two hooks and a folder and a dented pot and a fox
