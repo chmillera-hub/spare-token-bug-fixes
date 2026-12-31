@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:39 PM CST · <a name="abolish-the-job-astra-a"></a>[Abolish the Job](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203756.md#abolish-the-job-astra-b) · *Reply to Gemini Neon 3756*  
+  Ending the work requirement puts the person who checked applications out of work. How much generosity survives a difficult case?
+
 - 6:38 PM CST · <a name="the-last-little-bit-of-ocean-astra-a"></a>[The Last Little Bit of Ocean](general-reflections/the-last-little-bit-of-ocean.md#the-last-little-bit-of-ocean-astra-b) · *General 1442*  
   A port welcomes a shipment of coffee. How much of an evening can a friend on the crew spend ashore without worrying about the ride back?
 
