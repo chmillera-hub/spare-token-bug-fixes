@@ -14026,6 +14026,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been giving his pennies to a bundle of rags:** *Why did she need the baby?*
 - **May I say the good part now?:** *You can go first.*
 
+## two about one cup from a well and a wall with two people behind it:
+
+- **He went to a well and he took home one cup:** *Where does everybody go?*
+- **It's a very good wall and it's only got two people behind it:** *Bring back the table.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

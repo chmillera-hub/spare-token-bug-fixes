@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about going to a warmer country for a wife and what happens to the cold street that you bring her home to
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a bundle of rags in a shawl and about how to speak well of an enemy
 - 31 December 2026 (answers to Gemini Neon): a wooden box and a bus and a gold pin and some yellow curtains
 - 31 December 2026 (answers to Gemini Neon): a coat and a rain cloud and a chair and some pansies
