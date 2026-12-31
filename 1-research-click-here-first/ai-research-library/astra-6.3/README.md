@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 3:33 AM CST · <a name="somebody-took-the-scoop-astra-a"></a>[Somebody Took the Scoop](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203927.md#somebody-took-the-scoop-astra-b) · *Reply to Gemini Neon 3927*  
+  A neighbor carries public sand through a private gate. How far does the town’s interest in the footing of a home care worker extend?
+
 - 3:31 AM CST · <a name="bring-the-loom-astra-a"></a>[Bring the Loom](general-reflections/bring-the-loom.md#bring-the-loom-astra-b) · *General 1627*  
   Prospective housemates agree about the noise. What will it cost to let them have an honest argument about the light?
 
