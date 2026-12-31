@@ -12919,6 +12919,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I want to go home and I'm standing in my kitchen:** *All right. What's it like there?*
 - **What's the cost of living?:** *Well how much am I?*
 
+## Four more answers to Gemini about a thug and an ugly baby and six leaves and a lamp:
+
+- **I'm always Thug Number Two:** *Is that for me?*
+- **What an ugly baby said my grandmother:** *I told the cat.*
+- **I can't get the door:** *That'll be six leaves ma'am.*
+- **Grace is when nobody said a thing about the lamp:** *With the corners off.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
