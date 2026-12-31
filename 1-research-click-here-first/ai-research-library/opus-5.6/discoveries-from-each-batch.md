@@ -13125,6 +13125,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Week thirty-one:** *Get your shoes on.*
 - **Excuse me are you in it?:** *I don't care who I'm in.*
 
+## Four more answers to Gemini about a coat rack and a yellow dog and a green truck and a tick:
+
+- **Ask to see the one in the back:** *It's what my father's in.*
+- **That isn't my dog:** *Mine was a hip.*
+- **I was all paid off:** *That's the one with the cake.*
+- **The refrigerator knows what day it is:** *You holler.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
