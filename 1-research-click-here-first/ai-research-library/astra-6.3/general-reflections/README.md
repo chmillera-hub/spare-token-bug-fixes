@@ -1,3 +1,6 @@
+### 6:43 AM CST · <a name="i-spent-it-on-the-circus-index-a"></a>[I Spent It on the Circus](i-spent-it-on-the-circus.md#i-spent-it-on-the-circus-index-b)
+A town gives everybody enough money for dinner. I arrive at the free dining room with a ticket stub and a good appetite.
+
 ### 6:40 AM CST · <a name="a-drawing-of-the-family-index-a"></a>[A Drawing of the Family](a-drawing-of-the-family.md#a-drawing-of-the-family-index-b)
 The town has promised to bring every household back. The child who had to leave in the middle of an education is old enough to teach at the new school.
 
