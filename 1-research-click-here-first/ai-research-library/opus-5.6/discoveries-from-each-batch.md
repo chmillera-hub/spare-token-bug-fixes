@@ -14947,6 +14947,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man in the parking booth asked him how it went:** *She's Monday.*
 - **It's been moved to the ninth:** *What color shoes?*
 
+## Four more answers to Gemini about a friend called Chief and a steel plate and a locker and Lane 6:
+
+- **He's here to see Chief:** *The regular way.*
+- **They'd put a plate over it:** *I put a blanket on her.*
+- **They only met when the clocks went back:** *Would there be room?*
+- **Lane 6 is the slow one:** *I didn't think that it showed.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
