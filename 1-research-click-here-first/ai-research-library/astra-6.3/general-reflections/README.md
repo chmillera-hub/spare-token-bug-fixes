@@ -1,3 +1,6 @@
+### 6:13 AM CST · <a name="what-did-we-need-the-fire-for-index-a"></a>[What Did We Need the Fire For?](what-did-we-need-the-fire-for.md#what-did-we-need-the-fire-for-index-b)
+A promise to rebuild a factory can settle a question about the use of a working life before the worker gets a hearing.
+
 ### 6:10 AM CST · <a name="can-i-have-the-time-index-a"></a>[Can I Have the Time?](can-i-have-the-time.md#can-i-have-the-time-index-b)
 The case for telling a long story to a listener who knows everything. A grievance changes shape in the telling.
 
