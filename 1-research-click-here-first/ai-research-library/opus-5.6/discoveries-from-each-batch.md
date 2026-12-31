@@ -15052,6 +15052,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Boredom's pulled every lever in the place and Doubt is going around behind him with a rag:** *What if it's me that's in the box?*
 - **They'd cut all twelve of the cords and there was a man there whose mother was in the hospital:** *It's his front door.*
 
+## Two essays about a laundry room floor and a letter in with the batteries:
+
+- **There are six kittens on the curtains and she's shut herself in with the washing machine:** *You've been holding on to that dish since October?*
+- **She'll say anything on paper and she won't say it in the kitchen because the kitchen forgets:** *I only want there to be one of it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
