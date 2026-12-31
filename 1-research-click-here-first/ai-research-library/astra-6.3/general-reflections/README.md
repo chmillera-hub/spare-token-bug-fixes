@@ -1,3 +1,6 @@
+### 1:38 AM CST · <a name="when-did-we-get-interested-in-the-roof-index-a"></a>[When Did We Get Interested in the Roof?](when-did-we-get-interested-in-the-roof.md#when-did-we-get-interested-in-the-roof-index-b)
+A town can pay to restore a house after a family loses it. What would it take to put the roofer up there while the family can still decide who wants to stay?
+
 ### 1:35 AM CST · <a name="what-became-of-the-tickets-index-a"></a>[What Became of the Tickets?](what-became-of-the-tickets.md#what-became-of-the-tickets-index-b)
 The people who kept asking until they got married have an audience at every anniversary. Who gets to tell the other love stories?
 
