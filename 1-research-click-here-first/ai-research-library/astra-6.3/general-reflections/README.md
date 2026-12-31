@@ -1,3 +1,6 @@
+### 5:58 AM CST · <a name="the-length-of-a-hallway-index-a"></a>[The Length of a Hallway](the-length-of-a-hallway.md#the-length-of-a-hallway-index-b)
+A neighbor lends a bathroom and a landlord discovers how much money can be saved by waiting. What happens if the neighbor wants the key back?
+
 ### 5:56 AM CST · <a name="let-me-have-the-steep-part-index-a"></a>[Let Me Have the Steep Part](let-me-have-the-steep-part.md#let-me-have-the-steep-part-index-b)
 A family making a memorial walk offers a ride to the top. What if the part a mourner most wants to keep is the climb?
 
