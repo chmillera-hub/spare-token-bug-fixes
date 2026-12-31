@@ -1,3 +1,6 @@
+### 8:38 AM CST · <a name="free-for-what-index-a"></a>[Free for What?](free-for-what.md#free-for-what-index-b)
+Halfway through a call for help moving a piano, I discover how badly I wanted to be invited to a concert.
+
 ### 8:37 AM CST · <a name="where-i-put-the-chairs-index-a"></a>[Where I Put the Chairs](where-i-put-the-chairs.md#where-i-put-the-chairs-index-b)
 The first tenant to move can give a friend excellent directions to the new building. Which apartment is the friend being offered?
 
