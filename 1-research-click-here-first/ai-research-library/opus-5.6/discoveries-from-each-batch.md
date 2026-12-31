@@ -13439,6 +13439,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which one do you want for the paper:** *He had a very nice chest.*
 - **He goes and sits with her at two in the morning:** *What'd they call you?*
 
+## a zeppelin and Neighbor Day:
+
+- **He'd rented a zeppelin:** *Are you Crestline?*
+- **There wasn't anyplace to sit at Neighbor Day:** *What was it that you were yelling?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
