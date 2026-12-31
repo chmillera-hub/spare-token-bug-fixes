@@ -1,3 +1,6 @@
+### 7:00 AM CST · <a name="the-cost-of-a-missing-key-index-a"></a>[The Cost of a Missing Key](the-cost-of-a-missing-key.md#the-cost-of-a-missing-key-index-b)
+A maintenance worker has enough information to warn a building and too little to defend against a charge of carelessness. Who pays for those hours of doubt?
+
 ### 6:57 AM CST · <a name="the-teacher-on-the-way-to-work-index-a"></a>[The Teacher on the Way to Work](the-teacher-on-the-way-to-work.md#the-teacher-on-the-way-to-work-index-b)
 Groceries go home before class, even with people who skip the lesson. What would an empty classroom establish about the teacher?
 
