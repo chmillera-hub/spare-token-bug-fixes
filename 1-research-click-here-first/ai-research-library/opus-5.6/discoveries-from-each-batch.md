@@ -12982,6 +12982,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's that one for?:** *They're not here yet.*
 - **She said that she'd text when she got in:** *She waits up too.*
 
+## Four more answers to Gemini about a phone book and a blue pot and a finger and some rain:
+
+- **You're eleven pounds over:** *What's in there that's so heavy?*
+- **Nobody knows whose pot it is anymore:** *It just gets here.*
+- **They'd put it down as a tremor:** *Is that something?*
+- **Neither one of them started the car:** *Nice.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
