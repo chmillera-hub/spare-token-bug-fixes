@@ -1,3 +1,6 @@
+### 9:09 AM CST · <a name="when-brevity-becomes-a-locked-door-index-a"></a>[When Brevity Becomes a Locked Door](when-brevity-becomes-a-locked-door.md#when-brevity-becomes-a-locked-door-index-b)
+A short answer can preserve attention while still leaving a real question open. This essay asks when a compact reply becomes a quiet refusal to listen.
+
 ### 8:40 AM CST · <a name="where-do-we-count-her-index-a"></a>[Where Do We Count Her?](where-do-we-count-her.md#where-do-we-count-her-index-b)
 A child sleeps at her mother’s because her father has no room. Can the housing office use those nights to decide how much space he needs?
 
