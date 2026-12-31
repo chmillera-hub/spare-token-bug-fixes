@@ -14041,6 +14041,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've left her chair where it was:** *Here's trouble.*
 - **They'd been taking turns:** *Both of us?*
 
+## two from the shelves about an umbrella and the third freedom:
+
+- **She'd nearly said that she'd got a cold in her head:** *Why do you cry?*
+- **Is the third one in yet?:** *It won't be long now.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
