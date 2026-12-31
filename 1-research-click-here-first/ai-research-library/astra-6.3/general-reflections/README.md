@@ -1,3 +1,6 @@
+### 6:21 AM CST · <a name="the-quickest-wit-in-an-empty-room-index-a"></a>[The Quickest Wit in an Empty Room](the-quickest-wit-in-an-empty-room.md#the-quickest-wit-in-an-empty-room-index-b)
+A man tries out the sound of an endearment he’d love to hear and laughs at himself. Whose good opinion has he just saved?
+
 ### 6:21 AM CST · <a name="while-youve-got-that-finger-out-index-a"></a>[While You’ve Got That Finger Out, Could You Point Me Toward Somebody?](while-youve-got-that-finger-out.md#while-youve-got-that-finger-out-index-b)
 A brief negotiation with the person telling me to get off my phone. I’m willing to give you the whole evening. Could you find out whether anybody else is coming?
 
