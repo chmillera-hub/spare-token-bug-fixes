@@ -1,3 +1,6 @@
+### 7:59 PM CST · <a name="before-you-vacate-the-seat-index-a"></a>[Before You Vacate the Seat](before-you-vacate-the-seat.md#before-you-vacate-the-seat-index-b)
+By putting a tenant’s pay and the inspection of bedrooms in the same motion, a housing board can lose its only resident just as the discussion gets interesting.
+
 ### 7:56 PM CST · <a name="the-direction-of-the-promise-index-a"></a>[The Direction of the Promise](the-direction-of-the-promise.md#the-direction-of-the-promise-index-b)
 A minister has helped a couple say exactly what they mean about illness. Who has been thinking about how much of the minister’s illness they could stand?
 
