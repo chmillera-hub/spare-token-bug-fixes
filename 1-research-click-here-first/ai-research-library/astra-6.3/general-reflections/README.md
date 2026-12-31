@@ -1,3 +1,6 @@
+### 5:45 AM CST · <a name="getting-out-of-the-way-index-a"></a>[Getting Out of the Way](getting-out-of-the-way.md#getting-out-of-the-way-index-b)
+I find a longtime friend suddenly attractive in the company of another man. What have I been missing while she listens to me?
+
 ### 5:41 AM CST · <a name="the-congregations-part-index-a"></a>[The Congregation’s Part](the-congregations-part.md#the-congregations-part-index-b)
 A congregation confesses what it did to a family living in a house it sold. Which part of the prayer is the family supposed to say?
 
