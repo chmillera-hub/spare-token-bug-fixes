@@ -1,3 +1,6 @@
+### 8:37 AM CST · <a name="where-i-put-the-chairs-index-a"></a>[Where I Put the Chairs](where-i-put-the-chairs.md#where-i-put-the-chairs-index-b)
+The first tenant to move can give a friend excellent directions to the new building. Which apartment is the friend being offered?
+
 ### 8:35 AM CST · <a name="a-surprise-for-the-married-couple-index-a"></a>[A Surprise for the Married Couple](a-surprise-for-the-married-couple.md#a-surprise-for-the-married-couple-index-b)
 After a long illness, a couple may want to amend a promise they kept. Did the wedding guests promise anything?
 
