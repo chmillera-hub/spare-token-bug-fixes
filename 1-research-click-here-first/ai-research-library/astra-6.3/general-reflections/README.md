@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:05 PM CST · <a name="the-expense-of-an-empty-room-index-a"></a>[The Expense of an Empty Room](the-expense-of-an-empty-room.md#the-expense-of-an-empty-room-index-b)
+A friend keeps a room free so a worker can risk asking for a change on the job. The worker gets the change. When can the friend let the room?
+
 ### December 31, 2026 · 5:03 PM CST · <a name="thank-you-for-loving-my-mother-index-a"></a>[Thank You for Loving My Mother](thank-you-for-loving-my-mother.md#thank-you-for-loving-my-mother-index-b)
 A family wants to express its gratitude to a departing aide. I have some trouble with the part of the compliment that requires an answer about love.
 
