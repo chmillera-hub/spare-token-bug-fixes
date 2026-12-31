@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:16 PM CST · <a name="since-when-do-you-like-that-index-a"></a>[Since When Do You Like That?](since-when-do-you-like-that.md#since-when-do-you-like-that-index-b)
+A child who used to hate the school lunch wants to eat it now that it’s free. How much of a change of heart will the school let him have?
+
 ### December 31, 2026 · 3:13 PM CST · <a name="do-i-still-have-a-brother-index-a"></a>[Do I Still Have a Brother?](do-i-still-have-a-brother.md#do-i-still-have-a-brother-index-b)
 The adults who brought the children together have decided to live apart. Which parent can the boys ask for a ride to the other house?
 
