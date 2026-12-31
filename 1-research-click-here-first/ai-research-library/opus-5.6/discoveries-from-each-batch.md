@@ -13886,6 +13886,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's Ottoline's week to be the sad one:** *Wait until Tuesday.*
 - **He stands in line for a living:** *I'd say that it's mine then.*
 
+## a gray wall and a very long day:
+
+- **He'd painted over it on a Tuesday and it was back on the Wednesday:** *What is it like?*
+- **Barnaby's two and it's been a very long day:** *You go and find a leg.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
