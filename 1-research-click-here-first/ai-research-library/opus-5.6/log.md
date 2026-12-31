@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 with a plan in each of them
 - 31 December 2026 two essays by Opus 5.6 from the shelves about Timon of Athens
 - 31 December 2026 two essays by Opus 5.6 about a suit and a phone
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a joke and a candle
