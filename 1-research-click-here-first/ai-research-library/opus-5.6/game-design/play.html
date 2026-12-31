@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Working as Intended</title>
+<meta name="claude:search" content="A darkly funny life simulation game for a phone called Working as Intended. The player moves one person into an apartment building where everybody lives alone and turns the difficulty up to Real Life. The store and the gym never close and nobody will talk. The score is hours with food and sleep and home and connection all above the halfway line. An evening street scene with drawn neighbors and tap buttons.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* evening teal and brick and peach. one coral accent for the thing to press */
+:root{--deep:#123a40;--mid:#1c5058;--up:#286771;--ink:#fff6e9;--dim:#b9d3d2;--coral:#ff7d5c;--peach:#ffc79f;--sun:#ffd45e;--leaf:#8bd3a0}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--deep);color:var(--ink);color-scheme:dark;font:17px/1.45 'Atkinson Hyperlegible',system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+#app{height:100%;max-width:560px;margin:auto;display:flex;flex-direction:column;position:relative}
+h1,h2,h3,.disp{font-family:'Paytone One','Arial Rounded MT Bold',system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0}
+button{font:inherit;color:inherit;border:0;background:none;text-align:left;cursor:pointer;touch-action:manipulation}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.sg{font:700 9px 'Atkinson Hyperlegible',sans-serif;text-anchor:middle;pointer-events:none}
+.go{display:block;width:100%;min-height:54px;padding:12px 18px;border-radius:14px;background:var(--coral);color:#2b0f0a;font-weight:700;font-size:18px;text-align:center}
+.alt{background:var(--up);color:var(--ink)}
+#hud{padding:10px 14px 8px;display:grid;gap:7px;background:var(--deep)}
+#top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+#day{font-size:20px;white-space:nowrap}#top>div:last-child{white-space:nowrap}#day small{font:400 14px 'Atkinson Hyperlegible',sans-serif;color:var(--dim);margin-left:4px}
+#top button{min-height:42px;padding:6px 9px;border-radius:10px;background:var(--mid);font-size:14.5px;white-space:nowrap}
+#bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.bar b{display:flex;justify-content:space-between;font-size:13.5px;font-weight:400;color:var(--dim)}.bar b i{font-style:normal;color:var(--ink);font-weight:700}
+.trk{height:13px;border-radius:7px;background:#0a262b;position:relative;overflow:hidden}
+.trk u{position:absolute;inset:0 auto 0 0;border-radius:7px;background:var(--leaf);transition:width .7s,background .4s}.trk.low u{background:var(--coral)}
+.trk::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--ink)}
+.shake{animation:sh .5s}@keyframes sh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+#row{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--dim)}#row strong{color:var(--ink)}
+.pip{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--sun);margin-right:4px;vertical-align:-2px}.pip.off{background:#0a262b}.pip.job{background:repeating-linear-gradient(45deg,#3b6067 0 3px,#22484f 3px 6px)}
+#scene{position:relative;background:#2f6f7c;flex:none;line-height:0;max-height:46vh;overflow:hidden}#scene svg#street{width:100%;height:auto;max-height:46vh;display:block}
+.win{cursor:pointer}
+#duo{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:2%;overflow:hidden}
+#duo svg{width:48%;height:92%}#duo .bg{position:absolute;inset:0;width:100%;height:100%}
+#duo .who{position:relative;transition:opacity .3s}
+.tag{position:absolute;top:10px;padding:5px 11px;border-radius:9px;background:#0a262bd9;font-size:15px;line-height:1.2;max-width:46%}.tag.l{left:10px}.tag.r{right:10px}
+.pl{position:absolute;color:#fff;font:400 22px 'Paytone One',sans-serif;line-height:1;pointer-events:none;animation:up 1.5s forwards;text-shadow:0 2px 0 #0006}@keyframes up{to{transform:translateY(-70px);opacity:0}}
+#panel{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:12px 14px 18px;background:var(--deep)}
+#tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:10px;position:sticky;top:-12px;background:var(--deep);padding:8px 0 4px;z-index:2}
+#tabs button{min-height:44px;border-radius:11px;background:var(--mid);text-align:center;font-weight:700;font-size:15.5px;position:relative;padding:4px}
+#tabs button[aria-selected=true]{background:var(--peach);color:#33180d}
+#tabs .n{position:absolute;top:-6px;right:-2px;background:var(--coral);color:#2b0f0a;border-radius:10px;min-width:21px;font-size:13px;padding:1px 5px}
+.card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;width:100%;padding:11px 13px;border-radius:13px;background:var(--mid);margin-bottom:8px;min-height:58px;align-items:center}
+.card b{font-size:17px;line-height:1.2}.card span{grid-column:1;color:var(--dim);font-size:15px;line-height:1.3}.card em{grid-row:1/3;grid-column:2;font-style:normal;font-weight:700;font-size:15px;text-align:right;white-space:nowrap}
+.card[aria-disabled=true]{background:#17444b;color:#8fb0b1}.card[aria-disabled=true] span{color:#8fb0b1}.card[aria-disabled=true] .pip{background:#5e7f80}
+.card.face{grid-template-columns:54px minmax(0,1fr) auto}.card.face svg{grid-row:1/3;width:54px;height:54px;border-radius:10px;background:#2f6f7c}.card.face b,.card.face span{grid-column:2}.card.face em{grid-column:3}
+.card.hot{background:var(--peach);color:#33180d}.card.hot span{color:#6b3f28}.card.hot .pip{background:#c43d1f}
+#say{min-height:128px}
+.ln{margin:0 0 9px;padding:9px 13px;border-radius:13px;background:var(--mid);opacity:.55}.ln:last-child{opacity:1}.ln small{display:block;color:var(--peach);font-weight:700;font-size:14px}
+.ln.me{background:#7a3b34}.ln.me small{color:#ffd9b8}.ln.n{background:none;padding:2px 2px}.ln.chip{background:#cfe9ff;color:#0f3553}.ln.chip small{color:#1f6aa8}.ln.inbox{background:#e8e3da;color:#222;margin-left:16%}
+.opt{display:block;width:100%;padding:12px 14px;border-radius:13px;background:var(--mid);margin-bottom:8px;min-height:52px;border:2px solid var(--up)}.opt small{display:block;color:var(--dim)}
+.opt.grey{color:#9dbaba;border-style:dashed}
+#full{position:absolute;inset:0;background:var(--deep);z-index:5;overflow-y:auto;padding:22px 18px 28px}
+#full p{margin:10px 0}
+.hours{font-size:60px;color:var(--sun);line-height:1}
+ul.cl{list-style:none;padding:0;margin:10px 0}ul.cl li{padding:9px 0;border-top:1px solid var(--up)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}.grid3 div{background:var(--mid);border-radius:10px;min-height:76px;padding:8px;font-size:14px;line-height:1.2;display:flex;align-items:center;justify-content:center;text-align:center}.grid3 .hit{background:var(--coral);color:#2b0f0a;font-weight:700}
+.stars{color:var(--sun);letter-spacing:2px}.stars button{font-size:38px;padding:4px 7px;line-height:1}
+.chart{display:flex;gap:2px;align-items:flex-end;height:84px;border-bottom:2px solid var(--up);position:relative;margin:14px 0 4px}.chart i{flex:1;background:var(--coral);border-radius:3px 3px 0 0;min-height:2px}.chart i.up{background:var(--leaf)}.chart::after{content:"";position:absolute;left:0;right:0;bottom:50%;border-top:2px dashed var(--ink)}
+.pickrow{display:grid;grid-template-columns:54px minmax(0,1fr) 54px;gap:8px;align-items:center;margin:8px 0;text-align:center}.pickrow button{height:52px;border-radius:12px;background:var(--up);text-align:center;font-size:22px}
+.tick{display:flex;width:100%;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--mid);margin-bottom:6px;min-height:48px}.tick i{flex:1;height:12px;border-radius:6px;background:#0a262b;overflow:hidden}.tick i u{display:block;height:100%;background:var(--leaf);width:0;transition:width .4s}.tick.on i u{width:100%}.tick b{width:48%}
+@media (max-width:380px){.bar b{font-size:12px}#row{font-size:14px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"><div id="hud"></div><div id="scene"></div><div id="panel"></div><div id="full"><h1 style="font-size:44px">Working as Intended</h1><p>A life game with the difficulty turned up to real life.</p></div></div>
+<script>
+// ==================== engine ====================
+const E=(()=>{
+// Rules for "Working as Intended". No drawing in here and no dice in here.
+// The same choices always give the same life so a player can trust what the game shows.
+const LAST = 28, DAYS = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+const WHO = ['pip','ada','emil','juno','noor','desk','sol'];
+// Each report is a closed door the player has proof of. The list says which fixes the proof supports.
+const REPORTS = {
+  wait:['bench'], late:['bus'], breakroom:['breaks'], rent:['houses'], pantry:['kitchen'], cough:['hall'],
+  shop:['bench','board'], advice:['hall','care'], bingo:['*'], bar:['hall'], pews:['hall','bench'], app:['board'], boost:['board'], rule4:['board'],
+  gym:['bench','hall'], screen:['hall','bus'], help:['board','care'], box:['kitchen','care'], noorline:['care','kitchen'],
+  boss:['breaks','bus'], hill:['houses'], rise:['houses'], notice:['houses'], out:['houses','care'],
+  hungry:['kitchen'], renthelp:['houses','care'], couch:['board','bench'], eventually:['*'], tabled:['*']
+};
+const FIXES = {
+  bench:  {helps:['emil','juno']},  bus:   {helps:['emil','ada']},
+  hall:   {helps:['pip','juno']},   board: {helps:['juno','sol','desk']},
+  care:   {helps:['noor','pip']},   breaks:{helps:['ada','emil']},
+  houses: {helps:['desk','emil','pip']},  kitchen:{helps:['noor','ada']}
+};
+const NEED = 4, LINE = 50, SMALL = 45;
+const clamp = (v,a,b)=>Math.max(a,Math.min(b,v));
+const dow = d=>(d-1)%7, isWeekday = d=>dow(d)<5;
+
+function fresh(){
+  const n={}; WHO.forEach(w=>n[w]={met:false,ch:0,next:0,mem:[]});
+  return {v:1,day:1,pips:0,cash:100,food:60,sleep:70,conn:22,happy:0,hours:[],late:0,rent:290,owed:0,home:'own',couch:'own',buyer:0,
+    fixes:{},carry:{},reports:{},n,flags:{},idle:0,gym:0,boxDay:-9,pend:null,lineDay:-9,letterDay:0,crash:0,short:0,shy:0,
+    slept:false,log:[],phase:'day',over:false,stats:{talks:0,spent:0}};
+}
+const names = s=>WHO.filter(w=>s.n[w].ch>0).length;
+const nFix = s=>Object.keys(s.fixes).length;
+function report(s,id){ if(s.reports[id]) return false; s.reports[id]=s.day; return true; }
+// the bar cannot fill past how well the player is known. every deeper talk and every fix raises the ceiling
+const known = s=>WHO.reduce((a,w)=>a+s.n[w].ch,0);
+const ceiling = s=>Math.min(100,15+3*known(s)+3*nFix(s));
+function drops(s){ const o=s.conn; s.conn=Math.max(o,Math.min(ceiling(s),Math.max(o+7,Math.min(o+20,30)))); return s.conn-o; }
+function decay(s){ return Math.max(2,7-names(s)); }
+function dayPips(s){
+  let p=isWeekday(s.day)?2:4;
+  if(s.fixes.bus&&isWeekday(s.day)) p++;
+  if(s.slept) p++;
+  if(s.food<20) p--;
+  if(s.sleep<25) p--;
+  if(s.conn<15) p--;
+  if(s.home==='out') p--;
+  if(s.short>0) p=1;
+  return Math.max(1,p);
+}
+// opening of a day. returns a list of event ids for the screen to show in order
+function learn(s,w){ const n=s.n[w]; n.met=true; if(n.ch<1){ n.ch=1; n.next=s.day+1; drops(s); } }
+// the player answers somebody who spoke first. saying no is respected and the person stays on the street
+function answer(s,yes){ const w=s.pend; s.pend=null; if(!w) return; s.n[w].met=true; if(yes) learn(s,w); }
+function blackout(s,w){ s.flags.blackout=w||'none'; if(w) learn(s,w); }
+function piano(s,push){ s.flags.piano=push?'dry':'rain'; }
+function dawn(s){
+  const ev=[]; s.phase='day';
+  if(s.crash){ s.conn=clamp(s.conn-s.crash,0,100); s.crash=0; }
+  s.pips=dayPips(s); if(s.short>0) s.short--;
+  if(isWeekday(s.day)) s.cash+=60;
+  const f=s.flags;
+  if(s.day===1){ ev.push('arrive'); }
+  if(s.day===2){ ev.push('breakroom'); report(s,'breakroom'); }
+  if(s.day===3){ ev.push('late'); report(s,'late'); }
+  if(s.day===4){ ev.push('cough'); report(s,'cough'); }
+  if(s.day===6){ ev.push('pantry'); report(s,'pantry'); }
+  if(f.note&&!s.n.pip.met&&s.day>f.note){ s.n.pip.met=true; ev.push('noteback'); }
+  if(!s.n.pip.met&&!f.note&&(s.idle>=3&&s.day>4||s.day>=13)){ s.n.pip.met=true; ev.push('pipwrites'); }
+  const meetUp=(w,id)=>{ if(!s.n[w].met&&!s.pend){ s.pend=w; ev.push('meet:'+w+':'+id); } };
+  if(s.home==='out'&&s.day>f.outDay){ s.home='guest'; f.host=s.n.emil.ch>0?'emil':'pip'; learn(s,f.host); ev.push('takenin'); }
+  if(s.couch==='listed'&&s.day>=s.buyer){ s.couch='sold'; s.cash+=40; s.n.emil.met=true; s.conn=clamp(s.conn+3,0,100); report(s,'couch'); ev.push('pickup'); }
+  if((f.breaks||s.fixes.breaks)&&dow(s.day)===4&&s.n.ada.met===false){ s.n.ada.met=true; ev.push('adabreak'); }
+  if(s.letterDay&&s.day>=s.letterDay&&!s.n.sol.met){ s.n.sol.met=true; ev.push('letter'); }
+  if(!s.pend){
+    if((f.shifts||0)>=3) meetUp('ada','shift'); if((f.pews||0)>=2) meetUp('pip','pews');
+    if((f.takeout||0)>=4||f.boost) meetUp('emil','door'); if(f.shop>=3) meetUp('noor','line');
+    if((f.screen||0)>=5) meetUp('desk','screen'); if((f.doors||0)>=5&&f.post) meetUp('juno','reports');
+  }
+  if(s.day===8) ev.push('tip'); if(s.day===9) ev.push('nametag'); if(s.day===11) ev.push('thread');
+  if(s.day===16) ev.push('piano'); if(s.day===18) ev.push('smiley');
+  if(s.day===20) ev.push('blackout'); if(s.day===24) ev.push('car'); if(s.day===26) ev.push('chairs');
+  if(s.day===10){ ev.push('boss'); report(s,'boss'); }
+  if(s.day===28) ev.push('morning');
+  if(s.day===15){ s.rent+=20; ev.push('rise'); report(s,'rise'); }
+  if(s.food<=0){ s.food=0; f.empty=(f.empty||0)+1; if(report(s,'hungry')) ev.push('hungry');
+    if(f.empty>=4){ f.empty=0; f.bags=(f.bags||0)+1; s.food=50; ev.push('bag'); } }
+  if(s.day===22) ev.push('notes');
+  if(dow(s.day)===4) ev.push(friday(s));
+  return ev;
+}
+function friday(s){
+  if(s.home==='guest'){ const g=Math.min(s.cash,100); s.cash-=g; return 'share'; }
+  if(s.home==='out') return 'none';
+  report(s,'rent');
+  const due=s.rent+15+s.owed;
+  if(s.cash>=due){ s.cash-=due; s.owed=0; s.flags.notice=0; return 'paid'; }
+  s.owed=due-s.cash; s.cash=0;
+  if(s.flags.notice){ s.home='out'; s.flags.outDay=s.day; report(s,'out'); s.pips=Math.max(1,s.pips-1); return 'out'; }
+  s.flags.notice=s.day; report(s,'notice'); return 'notice';
+}
+// where a neighbor can be found today. null means no road to them yet
+function place(s,w){
+  const n=s.n[w], F=s.fixes, d=s.day, wk=dow(d);
+  if(d<n.next) return null;
+  const hall=F.hall&&(wk===3||wk>=5);
+  if(w==='pip') return n.met?'home':hall?'hall':null;
+  if(w==='ada') return (F.breaks&&wk<5)||(n.met&&wk===4)||(n.ch>0&&wk>=5)?'work':(F.bus==='a'&&wk<5&&n.ch>0)?'street':null;
+  if(w==='emil') return n.met?'phone':(F.bench||F.bus)?'street':(hall&&F.hall==='a')?'hall':null;
+  if(w==='juno') return F.board?'phone':hall?'hall':F.bench?'street':null;
+  if(w==='noor') return F.care?'hall':F.kitchen?'kitchen':(n.met&&wk>=5)?'shop':null;
+  if(w==='desk') return n.met?'phone':null;
+  if(w==='sol') return n.met?'phone':null;
+}
+function canTalk(s,w){ return !!place(s,w)&&s.pips>=1&&s.n[w].ch<4; }
+function talk(s,w,pick){
+  if(!canTalk(s,w)) return null;
+  const n=s.n[w]; s.pips--; s.stats.spent++; s.stats.talks++; s.idle=-1;
+  n.met=true; n.mem.push(pick||'tell'); n.ch=Math.min(3,n.ch+1)+(n.ch>=3?1:0); if(n.ch>3) n.ch=3;
+  n.next=s.day+3; const g=drops(s); return {gain:g,ch:n.ch};
+}
+const ACT = {
+  cook:   {at:'home', pips:1,cash:8},
+  takeout:{at:'home', pips:0,cash:17},
+  screen: {at:'home', pips:1,cash:0},
+  note:   {at:'home', pips:1,cash:0},
+  post:   {at:'phone',pips:0,cash:0},
+  rule:   {at:'phone',pips:0,cash:0},
+  sell:   {at:'phone',pips:0,cash:0},
+  app:    {at:'phone',pips:1,cash:0},
+  boost:  {at:'phone',pips:0,cash:30},
+  help:   {at:'phone',pips:0,cash:0},
+  breaks: {at:'phone',pips:0,cash:0},
+  line:   {at:'phone',pips:1,cash:0},
+  invite: {at:'phone',pips:0,cash:0},
+  shop:   {at:'street',pips:1,cash:0},
+  tell:   {at:'phone',pips:1,cash:0},
+  letgo:  {at:'street',pips:1,cash:0},
+  bar:    {at:'street',pips:1,cash:19},
+  pews:   {at:'street',pips:1,cash:0},
+  gym:    {at:'street',pips:1,cash:0},
+  shift:  {at:'street',pips:2,cash:0},
+  box:    {at:'street',pips:2,cash:0},
+  renthelp:{at:'phone',pips:2,cash:0},
+  supper: {at:'street',pips:1,cash:0},
+  hill:   {at:'street',pips:0,cash:0}
+};
+function why(s,id){ // null means allowed. otherwise a reason code
+  const a=ACT[id], f=s.flags, wk=dow(s.day);
+  const own=s.home!=='out';
+  const once={post:f.post,rule:!f.post||f.rule,note:f.note||s.n.pip.met,sell:s.couch!=='own'||s.home!=='own',
+    boost:!f.app||f.boost,breaks:f.breaks||s.fixes.breaks,hill:s.reports.hill,invite:!s.fixes.board||s.letterDay};
+  if(once[id]) return 'gone';
+  if(id==='renthelp'&&(!s.owed||f.renthelp)) return 'gone';
+  if(id==='cook'&&!own) return 'nokitchen';
+  if(id==='sell'&&s.day>LAST-3) return 'gone';
+  if(id==='takeout'&&f.ate===s.day) return 'ate';
+  if(id==='help'&&(f.helpDay===s.day||s.n.desk.met)) return 'tomorrow';
+  if(id==='pews'&&wk!==6) return 'sunday';
+  if(id==='supper'&&!s.fixes.kitchen) return 'gone';
+  if(id==='letgo'&&s.n.noor.met) return 'gone';
+  if(id==='box'&&s.day-s.boxDay<7) return 'week';
+  if(id==='line'&&s.day-s.lineDay<7) return 'week';
+  if(s.cash<a.cash) return 'cash';
+  if(s.pips<a.pips) return 'pips';
+  return null;
+}
+function act(s,id,pick){
+  if(why(s,id)) return null;
+  const a=ACT[id], f=s.flags, b={conn:s.conn,food:s.food,cash:s.cash,names:names(s)}; let nw=false;
+  s.pips-=a.pips; s.cash-=a.cash; s.stats.spent+=a.pips; if(a.pips) s.idle=-1;
+  const eat=v=>{s.food=clamp(s.food+v,0,100);}, con=v=>{s.conn=v>0?Math.max(s.conn,Math.min(SMALL,s.conn+v)):clamp(s.conn+v,0,100);};
+  switch(id){
+    case'cook': eat(45); break;
+    case'takeout': eat(40); f.ate=s.day; f.takeout=(f.takeout||0)+1; break;
+    case'screen': s.conn=clamp(s.conn+6,0,SMALL+6); s.crash=10; s.late+=14; f.screen=(f.screen||0)+1; nw=report(s,'screen'); break;
+    case'note': f.note=s.day; break;
+    case'post': f.post=s.day; nw=report(s,'rule4'); break;
+    case'rule': f.rule=s.day; break;
+    case'sell': s.couch='listed'; s.buyer=s.day+1; break;
+    case'app': f.app=s.day; con(-4); nw=report(s,'app'); break;
+    case'boost': f.boost=s.day; nw=report(s,'boost'); break;
+    case'help': f.help=(f.help||0)+1; f.helpDay=s.day; nw=report(s,'help'); if(f.help>=3) s.n.desk.met=true; break;
+    case'breaks': f.breaks=s.day; break;
+    case'line': con(8); s.lineDay=s.day; break;
+    case'invite': f.intent=pick||'friend'; s.letterDay=s.day+3; break;
+    case'shop': con(warmth(s)*3-(3-warmth(s))); nw=report(s,'shop'); f.shop=(f.shop||0)+1; break;
+    case'tell': f.tell=(f.tell||0)+1; con(-2); nw=report(s,'advice'); if(f.tell>=3) nw=report(s,'bingo')||nw; break;
+    case'letgo': s.n.noor.met=true; con(3); nw=report(s,'noorline'); break;
+    case'bar': nw=report(s,'bar'); break;
+    case'pews': f.quiet=true; s.late-=8; f.pews=(f.pews||0)+1; nw=report(s,'pews'); break;
+    case'gym': s.gym++; if(s.gym===3) nw=report(s,'gym'); break;
+    case'shift': s.cash+=45; s.late+=20; f.shifts=(f.shifts||0)+1; break;
+    case'box': eat(60); s.boxDay=s.day; nw=report(s,'box'); break;
+    case'supper': eat(45); con(4); s.n.noor.met=true; break;
+    case'renthelp': f.renthelp=s.day; s.owed=Math.max(0,s.owed-180); if(!s.owed) f.notice=0; nw=report(s,'renthelp'); break;
+    case'hill': nw=report(s,'hill'); break;
+  }
+  if(nw) f.doors=(f.doors||0)+1;
+  return {id,newReport:nw,before:b,after:{conn:s.conn,food:s.food,cash:s.cash}};
+}
+// how many of the three strangers in one outing will answer. it goes up when the town changes and never because the player improved
+function warmth(s){ const k=nFix(s); return k>=5?3:k>=3?2:k>=1?1:0; }
+function eventually(s){ s.flags.eventually=s.day; return report(s,'eventually'); }
+function boss(s,yes){ if(yes){ s.cash+=80; s.short=2; } else s.cash=Math.max(0,s.cash-30); s.flags.boss=yes?'yes':'no'; }
+// town meeting
+function proof(s,fx){ return Object.keys(s.reports).filter(r=>REPORTS[r].includes(fx)||REPORTS[r][0]==='*'); }
+function backers(s,fx){ return FIXES[fx].helps.filter(w=>s.n[w].ch>0); }
+function hands(s,fx,ans){ // ans: 'a' or 'b' answers the worry in the room. 'x' brushes the worry off
+  return Math.min(2,proof(s,fx).length)+Math.min(2,backers(s,fx).length)+(s.carry[fx]||0)+(ans==='x'?0:1);
+}
+function slots(s){ const k=names(s); return k>=3?2:1; }
+function propose(s,fx,ans){
+  const h=hands(s,fx,ans), last=s.day===21&&nFix(s)===0, pass=h>=NEED||last;
+  if(pass){ s.fixes[fx]=ans==='x'?'a':ans; if(fx==='houses') s.rent-=60; }
+  else { s.carry[fx]=(s.carry[fx]||0)+2; report(s,'tabled'); }
+  return {hands:h,pass,last:last&&h<NEED};
+}
+function skipMeeting(s){ s.flags.skipped=(s.flags.skipped||0)+1; if(s.day===21&&!nFix(s)){ s.fixes.bench='a'; s.flags.gift=true; return 'gift'; } return null; }
+const isMeeting = s=>[7,14,21].includes(s.day);
+// the share of Friday's rent that is covered by what the player has plus the pay that will arrive by then
+function home(s){
+  if(s.home==='out') return 0; if(s.home==='guest') return 70;
+  if(s.flags.held) return 100;
+  const left=4-dow(s.day), pay=left>0?60*left:left===0?0:300, due=s.rent+15+s.owed;
+  const p=Math.round(clamp((s.cash+pay)/due*100,0,100)); return s.flags.notice&&s.owed?Math.min(p,40):p;
+}
+const needs = s=>({food:s.food,sleep:s.sleep,home:home(s),conn:s.conn});
+// one happiness point for each hour in which all four needs sit above the line
+function happyHours(s){
+  const n=needs(s), over=(v,drop)=>v<=LINE?0:drop<=0?24:Math.min(24,(v-LINE)/drop*24);
+  return Math.floor(Math.min(over(n.food,18),over(n.sleep,0),over(n.home,0),over(n.conn,decay(s))));
+}
+function sleep(s){
+  const h=happyHours(s); s.hours.push(h); s.happy+=h;
+  s.idle++;                       // evenings in a row with nothing spent
+  s.slept=s.pips>0||!!s.flags.quiet; s.flags.quiet=false;
+  s.sleep=clamp(s.sleep+(s.pips>0?12:5)-s.late-(s.home==='out'?30:0),0,100); s.late=0;
+  s.food=clamp(s.food-18,0,100);
+  s.conn=clamp(s.conn-decay(s)-(s.home==='out'?3:0),0,100);
+  if(s.day===1) report(s,'wait');
+  s.log.push([s.day,Math.round(s.conn),s.cash,s.food]);
+  if(s.day>=LAST){ s.over=true; return; }
+  s.day++;
+}
+// the last night
+const barrier = {pip:['hall','bench','care'],ada:['breaks','bus'],emil:['bus','bench','hall'],juno:['board','hall','bench'],noor:['care','kitchen'],desk:['bench','kitchen','hall'],sol:['board']};
+function guests(s){ return WHO.filter(w=>s.n[w].ch>=3||(s.n[w].ch>=1&&barrier[w].some(f=>s.fixes[f]))); }
+// one full table can lift anybody over the line for a night so every life with a guest ends above it
+function supper(s){ const k=guests(s).length||(names(s)?1:0); s.conn=Math.max(s.conn,k?Math.min(100,54+6*k):Math.min(45,s.conn+22)); s.food=100; if(k){ s.sleep=Math.max(s.sleep,60); s.flags.held=true; } }
+function ending(s){
+  const g=guests(s), k=g.length;
+  const id=k>=6||(k>=5&&nFix(s)>=4)?'village':k>=3?'table':k>=1?'chairs':names(s)>0?'doorstep':'wall';
+  return {id,guests:g,home:s.home,fixes:Object.keys(s.fixes),names:names(s)};
+}
+const ENGINE={LAST,DAYS,WHO,REPORTS,FIXES,NEED,ACT,fresh,dawn,act,why,talk,canTalk,place,LINE,SMALL,home,known,ceiling,needs,happyHours,supper,eventually,warmth,boss,answer,blackout,piano,learn,proof,backers,hands,slots,propose,skipMeeting,isMeeting,sleep,guests,ending,names,nFix,decay,dayPips,dow,isWeekday,drops};
+
+
+return ENGINE;
+})();
+// ==================== content1 ====================
+// Every word of the game. Lines are [who, words, mood]. 'you' is the resident and 'n' is the narrator.
+const PEOPLE = {
+  pip:{name:'Pip',dark:'The cough behind the wall',job:'played the piano in the hall for thirty-one years'},
+  ada:{name:'Adaeze',dark:'The forklift driver',job:'drives the forklift on the late shift'},
+  emil:{name:'Emil',dark:'The man at the bus stop',job:'bakes bread at night'},
+  juno:{name:'Juno',dark:'The woman with the dog',job:'walks dogs and runs the neighborhood group'},
+  noor:{name:'Noor',dark:'The woman asleep in the checkout line',job:'takes care of her father'},
+  desk:{name:'Wendell',dark:'The help bubble',job:'answers the help desk'},
+  sol:{name:'Sol',dark:'The top window',job:'fixes clocks and radios'}
+};
+const Q='If you knew you would be loved just as much on a day you got nothing done then what would you do tomorrow?';
+const TALK = {
+pip:[
+ {open:[['n','The door opens about as wide as a book.'],['pip','You are the one with the kettle.','wary'],['you','You are the one with the cough.','warm'],['pip','Eleven steps to your kitchen and nine back. You carry something on the way back.','small']],
+  pick:{tell:['Tell her what the quiet is like','I leave a light on in the kitchen so there is something in the other room.'],ask:['Ask what she listens for','What do you listen for?'],sit:['Stand there a minute with her',null]},
+  re:{tell:[['pip','Oh.','soft'],['pip','I leave the radio on for that. I do not even like the fellow.','smile']],
+      ask:[['pip','The kettle. Then I know that you got home.','soft'],['you','You check that I got home?','raise'],['pip','Well somebody ought to.','small']],
+      sit:[['n','Neither of you says anything and the hall light clicks off because nobody has moved.'],['pip','That light gives up so easily.','smile']]},
+  end:[['pip','Philippa. But nobody with any sense calls me that. Pip.','warm'],['n','Four years on the other side of one wall and that is the first time you have heard her name.']]},
+ {open:[['n','She has two cups out already. She heard you lock your door.'],['pip','Thursdays there was a dance in the hall. I played for it. Thirty-one years.','warm'],['pip','Then five people around a table voted on it at eleven in the morning when everybody was at work.','sad']],
+  pick:{tell:['Tell her something you used to do','I used to sing in the car. I stopped and I could not tell you which day.'],ask:['Ask what she played last','What did you play on the last night?'],sit:['Look at her hands on the table',null]},
+  re:{tell:[['pip','That is how it goes out. No one ever tells you that this is the last one.','sad'],['pip','Sing in here. The walls are thin and I would like it.','smile']],
+      ask:[['pip','A waltz. There were two couples left and one of them was asleep.','smile'],['pip','I played it twice because I did not want to be the one who stopped.','sad']],
+      sit:[['n','Her fingers are pressing the edge of the table. Left hand. Then right. She is all the way into something.'],['pip','You can hear it can you not.','soft'],['you','Nearly.','soft']]},
+  end:[['pip','I have not been able to manage the stairs down on my own since the winter. I had not told anybody that.','small'],['you','You just did.','warm']]},
+ {open:[['pip','I am going to say this one fast.','wary'],['pip','I am afraid of falling in there and nobody knowing. I am not afraid of dying. It is the not knowing. It is somebody stepping over the mail.','sad']],
+  pick:{tell:['Tell her you have had the same thought','I have thought it too. I have thought about who would notice and I got to the mailman.'],ask:['Ask what would help tonight','What would make tonight easier?'],sit:['Put your hand flat on the wall between your rooms',null]},
+  re:{tell:[['pip','The mailman!','laugh'],['n','She laughs until it turns into the cough and then she wipes her eyes and leaves her hand there.']],
+      ask:[['pip','A knock.','soft'],['pip','That is all. At nine. On the wall. So that I know and you know.','warm']],
+      sit:[['n','She looks at your hand and then she puts hers up beside it.'],['pip','I have been six inches from you.','soft']]},
+  end:[['pip','Two knocks means all right. Three means bring the kettle.','smile'],['n','At nine that night you knock twice. You wait with your ear against the paint.'],['n','Knock knock.']]}
+],
+ada:[
+ {open:[['n','The break room at 3:40 in the morning. The vending machine hums louder than either of you.'],['you','Can I say something weird?','wary'],['ada','It is quarter to four. Everything is weird.','raise']],
+  pick:{tell:['Tell her the true thing','I am lonely in a way that has started to scare me. I go home at seven and it is so quiet that I can hear the fridge think.'],ask:['Ask about the clementines','All I know about you is clementines and that you hate the pallet jack with the bad wheel.'],sit:['Just stay at the table this time',null]},
+  re:{tell:[['n','She stops peeling. A long curl of peel hangs off her thumb.'],['ada','My husband left in March. Nobody here knows. I tell people nights pay better.','sad']],
+      ask:[['ada','That is most of me.','smile'],['you','I do not think it is.','warm'],['ada','No. My husband left in March. I tell people nights pay better.','sad']],
+      sit:[['n','You sit down across from her and do not take out your phone. She looks at your hands to see if you will.'],['ada','I like nights because then I am not in that bed when it is dark.','sad']]},
+  end:[['n','She pushes half the clementine across the table without looking at you.'],['ada','Adaeze. Since you are going to eat my fruit.','warm']]},
+ {open:[['ada','I sing on the forklift. Full voice. Nobody can hear over the motor.','smile'],['ada','Yesterday I turned it off and forgot that I was singing.','laugh']],
+  pick:{tell:['Tell her what you do when nobody can hear','I narrate. I say now we are washing the cup. Like there is a we.'],ask:['Ask what song','What was the song?'],sit:['Hum the start of something',null]},
+  re:{tell:[['ada','Now we are washing the cup.','laugh'],['ada','I am going to think of that every time I wash a cup.','soft']],
+      ask:[['ada','A wedding song. Mine. I was furious about it. It is a really good song.','raise'],['you','You should get to keep the song.','warm'],['ada','I should get to keep the song.','smile']],
+      sit:[['n','She picks it up on the second line and takes the low part and you had no idea that the break room had an echo.'],['ada','Well. There goes my reputation.','laugh']]},
+  end:[['n','The buzzer goes. She is halfway out before she turns around.'],['ada','Bring your own fruit tomorrow. I am not running a farm.','smile']]},
+ {open:[['ada','They offered me days.','raise'],['ada','I got the call and I stood in my kitchen with my phone and I had good news and I went down the whole list of names and I put the phone back.','sad']],
+  pick:{tell:['Tell her about news you never told anybody','I passed a test once and I told the bus driver. He said good for you and he meant it.'],ask:['Ask her to tell you the way she wanted to','So call me. Do it right. I am picking up.'],sit:['Raise your half of the clementine like a glass',null]},
+  re:{tell:[['ada','God bless that bus driver.','laugh'],['ada','Okay. Next one you tell me. I will be loud about it.','warm']],
+      ask:[['n','She holds a clementine up to her ear.'],['ada','I GOT DAYS.','laugh'],['you','YOU GOT DAYS!','laugh'],['n','Somebody out on the dock drops a case of tomatoes.']],
+      sit:[['n','She touches hers to it. They do not make a sound.'],['ada','To days.','warm']]},
+  end:[['ada','It is a silly thing to be this happy about.','soft'],['you','It is not one bit silly.','warm']]}
+],
+emil:[
+ {open:[['emil','The left cushion. Did it always do that?','wary'],['you','The lean? Yes. You have to sit like you are on a boat.','smile'],['emil','I like it. It is like somebody else is on the other end.','small']],
+  pick:{tell:['Tell him about the empty carpet','There are four dents in my carpet where it was. I walk around them.'],ask:['Ask how his night is','How is your night going?'],sit:['Let him find his own words',null]},
+  re:{tell:[['emil','I did not think about that. That it leaves a place.','sad'],['emil','You could visit it.','small'],['you','Visit the couch.','raise'],['emil','It would be glad to see you.','smile']],
+      ask:[['emil','I bake. So my night is everybody else asleep and me and four hundred rolls.','soft'],['emil','You are the first person to ask me that at an hour with a number in it.','smile']],
+      sit:[['n','It takes him a while. You can see that he has a whole other sentence back there.'],['emil','I almost did not write to you. You will wonder what I want.','small'],['you','I was only wondering about the cushion.','warm']]},
+  end:[['emil','I am Emil. Downstairs. I have seen you go by the window since the spring before last.','warm']]},
+ {open:[['n','His place is directly under yours. You step in and count.'],['you','Emil. You have three couches.','raise'],['emil',s=>s.couch==='sold'?'Four with yours.':'I know how it looks.','small'],['n','There are also five footstools and a lamp shaped like a goose.']],
+  pick:{tell:['Tell him you nearly listed your lamp','I nearly put my lamp up for sale last week. I love that lamp.'],ask:['Ask him about the goose','Who sold you the goose?'],sit:['Sit down on the oldest one',null]},
+  re:{tell:[['emil','For the four minutes.','soft'],['you','For the four minutes.','soft'],['n','He puts his hand over his mouth and his shoulders are shaking and it takes you a second to see that he is laughing.']],
+      ask:[['emil','A lady with a new knee. We talked about swimming. It was eleven minutes.','warm'],['emil','I do not need a goose.','small']],
+      sit:[['n','He sits on the one across. Then there are two people in a room full of places to sit.'],['emil','You are the first one to use it.','soft']]},
+  end:[['emil','When people sell something they open the door. That is all it is. I never ask for anything. I say thank you and I carry it down.','sad'],['you','Next time bring nothing down. Just knock.','warm']]},
+ {open:[['emil','There was a man on the group who frightened somebody over a footstool.','sad'],['emil','I read that and I thought they will all think that is me. So I quit asking anybody anything.','small']],
+  pick:{tell:['Tell him what you thought when he knocked',s=>s.couch==='sold'?'You carried it down three flights and you said sorry to the wall when you bumped it. That is what I know about you.':'I saw you carry a lamp up the stairs and say sorry to the wall when you bumped it. That is what I know about you.'],ask:['Ask what he would ask if he could','If you could ask one thing then what is it?'],sit:['Leave room for the rest of it',null]},
+  re:{tell:[['emil','I did say sorry to the wall.','smile'],['n','He is looking at the floor and his whole face has let go of something.']],
+      ask:[['emil','If anybody wants the end piece. Of the bread. While it is hot.','soft'],['emil','There is one every night and I eat it standing up.','sad'],['you','I want the end piece.','warm']],
+      sit:[['emil','I leave a loaf on the last seat of the bus. Every night. It is always gone in the morning.','soft'],['emil','So somebody is having breakfast with me. I just do not know who.','smile']]},
+  end:[['n','At five in the morning there is something against your door. It is wrapped in a towel and it is so hot that it has steamed up the peephole.']]}
+],
+juno:[
+ {open:[['juno','I have to ask you first. Is this about the rule?','wary'],['you',s=>s.flags.post?'It was.':'What rule?','soft'],['juno',s=>s.flags.post?'At least you say so.':'You are the first person on this street to say that to me.','raise']],
+  pick:{tell:['Tell her what you were after','I wanted somebody to talk to and I ran out of places to put it. I am not mad at anybody.'],ask:['Ask what happened before the rule','What was it like before there was a rule?'],sit:['Stay on your side of the step and let the dog decide',null]},
+  re:{tell:[['juno','You would be surprised how few people get to that second sentence.','small'],['n','The dog lies down on your foot.'],['juno','He does not do that.','raise']],
+      ask:[['juno','Loud.','sad'],['juno','I gave away a footstool. That is the whole story and I am tired of it and it is a footstool.','small']],
+      sit:[['n','The dog thinks about it. Then he sits exactly between you.'],['juno','That is him being fair.','smile']]},
+  end:[['juno','Juno. I wear these with nothing playing by the way.','small'],['n','She taps the earphones.'],['juno','They are a door.','soft']]},
+ {open:[['juno','He had the pickup time so he knew when I would be home. I said it was taken. He wrote back and said that he did not want the footstool.','sad'],['juno','Forty-one messages. I slept with a chair under the handle for a month.','sad']],
+  pick:{tell:['Tell her the rule was right','You were right to make it. I would have voted for it.'],ask:['Ask what she would have wanted','What would you have wanted there to be?'],sit:['Do not fill the gap',null]},
+  re:{tell:[['juno','Everybody who writes to me about it wants me to feel bad.','soft'],['juno','Thank you. I am going to need a second.','sad']],
+      ask:[['juno','A person whose job it is. So that when I say no it stays no and I do not have to be the wall.','raise'],['juno','And a different door for the people who are only lonely. There are so many of them. I delete them all day long.','sad']],
+      sit:[['n','She looks up the street and down the street. You have seen her do that every single day and you thought it was for the traffic.'],['juno','You did not say but not everybody is like that.','soft'],['you','You know that already.','warm']]},
+  end:[['juno','I liked that footstool.','small'],['you','I know a man who has five.','smile'],['juno','What?','laugh']]},
+ {open:[['juno','I am going to show you something and you are not going to make a face.','wary'],['n','It is a post. It is two years old and it never went up. DRAFT it says.'],['n','Would anybody like some company?']],
+  pick:{tell:['Tell her that you know it by heart',s=>s.flags.post?'That is mine. That is the same five words.':'I have had that exact sentence in my head since the day I moved in.'],ask:['Ask why she kept it','You kept it.'],sit:['Read it again',null]},
+  re:{tell:[['juno',s=>s.flags.post?'I know. I took yours down at 9:14 and I sat there.':'I take that one down about twice a week. Different people. The same five words.','sad'],['juno','I thought somebody ought to answer that. And then I made dinner.','small']],
+      ask:[['juno','It seemed rude to delete her.','soft'],['n','Her. She means herself.']],
+      sit:[['juno','You are making a face.','small'],['you','I am not.','soft'],['juno','It is all right. It is a good one.','smile']]},
+  end:[['n','She holds her thumb over the button for a while. Then she presses it.'],['juno','There. Yes. I would.','warm']]}
+],
+noor:[
+ {open:[['noor','You let me go ahead of you.','raise'],['you','You were asleep. Standing up. With a melon.','smile'],['noor','I have got it down to a science.','laugh']],
+  pick:{tell:['Tell her you have done it on the bus','I missed my own stop on Tuesday and rode it all the way around. It was the best part of the week.'],ask:['Ask who the melon is for','Who gets the melon?'],sit:['Carry one of her bags to the door',null]},
+  re:{tell:[['noor','All the way around.','soft'],['noor','Do not tell me things like that. I will do it.','smile']],
+      ask:[['noor','My father. He thinks every one is the first melon of the summer.','warm'],['noor','So it is. Every time.','soft']],
+      sit:[['noor','You do not have to do that.','wary'],['you','I have got to walk that way anyway. I live over you.','soft'],['noor','That is you? With the kettle?','raise']]},
+  end:[['noor','Noor. I have nine minutes. I always have nine minutes.','smile']]},
+ {open:[['n','Her father looks up from the dominoes and his whole face opens.'],['n','"There he is!" he says to you.'],['noor','He thinks that you are his brother. He thinks everyone is. I can tell him.','sad']],
+  pick:{tell:['Say you have missed him','I should have been here sooner.'],ask:['Ask him whose turn it is','Whose turn is it?'],sit:['Pull out the chair',null]},
+  re:{tell:[['n','"You are here now" he says. He pats the table.'],['noor','He has not seen his brother in thirty years.','sad'],['noor','He gets him back every time somebody knocks.','soft']],
+      ask:[['n','"Mine" he says. "It was yours but you took too long." He wins. He wins the next one as well.'],['noor','He cheats.','laugh'],['n','"I do" he says.']],
+      sit:[['n','He deals you in. For eleven minutes no one in that room needs anything from her.'],['noor','I sat down.','raise'],['noor','I just noticed that I sat down.','soft']]},
+  end:[['noor','People ask how he is. That is the question. How is he.','small'],['you','How are you?','warm'],['n','She opens her mouth and nothing is in there. She laughs. Then it is not laughing.']]},
+ {open:[['noor','A lady at the clinic told me to take time for myself. I said whose.','smile'],['noor','I am not tired of him. I want you to know that. I am tired of it being only me.','sad']],
+  pick:{tell:['Tell her what you would do with a free evening','I had too many of those. I would have given you nine of mine.'],ask:['Ask what she would do with two hours','Say somebody has got him from seven to nine. What do you do?'],sit:['Move the dominoes over and deal',null]},
+  re:{tell:[['noor','That is the stupidest part. Isn\'t it?','sad'],['noor','You had them upstairs and I needed them down here and there was one floor between us.','soft']],
+      ask:[['noor','I would be late for something.','smile'],['noor','I would walk so slowly. Somebody would be waiting for me and I would be late and they would be glad.','warm']],
+      sit:[['n','She shuts her eyes in the chair. "Let her sleep" her father says to you in a whisper you could hear across the road.'],['n','It is an hour and ten minutes. She wakes up with a domino stuck to her cheek.'],['noor','Who won?','smile']]},
+  end:[['noor','I would like to hear something that is not about pills.','soft'],['you',s=>s.couch==='sold'?'I sold my couch for four minutes of company.':'There is a man downstairs who owns a lamp shaped like a goose.','smile'],['noor','Start at the beginning.','laugh']]}
+],
+desk:[
+ {open:[['desk','Hi there! Thanks for reaching out! :)','chip'],['you','Are you a person?','wary'],['desk','Great question! :)','chip'],['n','The three dots go up. They go down. They go up.'],['desk','yes','small']],
+  pick:{tell:['Tell him that you wondered','I hoped so. I have been telling you the truth in there.'],ask:['Ask what it is like','How many of these do you answer?'],sit:['Wait for the dots',null]},
+  re:{tell:[['desk','I know. I read them twice. We are supposed to do ninety seconds.','sad'],['desk','I am not meant to say this. I think that I live in your building.','wary']],
+      ask:[['desk','Two hundred and forty a night. I have forty-one replies and none of them say me too.','sad'],['desk','I am not meant to say this. I think that I live in your building.','wary']],
+      sit:[['desk','ok','small'],['desk','your ticket says 4A. I can hear your kettle.','wary'],['you','WHAT','raise']]},
+  end:[['desk','Wendell. Third floor. The one with the blue light.','warm'],['desk','I have to put a smiley on the end or it flags me :)','small']]},
+ {open:[['desk','There is a ticket with eleven thousand people under it. My social bar will not fill.','sad'],['desk','I wrote the answer at the top. Working as intended. Have you tried putting yourself out there.','sad'],['desk','I wrote it on my second day. I had not been out of my apartment in a week.','small']],
+  pick:{tell:['Tell him it made you mad',s=>s.couch==='sold'?'I threw my phone at a cushion. Then I sold the cushion.':'I threw my phone at a cushion. The cushion was fine.'],ask:['Ask who told him to write that','Who picked the words?'],sit:['Tell him you are listening',null]},
+  re:{tell:[['desk','I would have too.','smile'],['desk','I have been wanting somebody to be mad at me about it.','soft']],
+      ask:[['desk','A man on a call. He said that if people hear it is broken then they ask who broke it.','raise'],['desk','He was eating a salad.','small']],
+      sit:[['n','It takes four minutes and it arrives all at once.'],['desk','When somebody writes in at three in the morning I know that they are not asking about the game.','sad']]},
+  end:[['desk','I keep the good ones in a folder. The tickets. In case any of them live near each other.','small'],['you','Wendell. That is the best idea in the building.','warm']]},
+ {open:[['desk','I wrote number forty-two.','wary'],['desk','It is not approved. I will read it to you.','small'],['desk','You are not doing it wrong. The map has no bench on it. I have been in here by myself too. Tell me about your day.','soft']],
+  pick:{tell:['Tell him about your day','Well. It started with the bus.'],ask:['Ask if he is going to send it','Are you going to send it?'],sit:['Ask him to read it again',null]},
+  re:{tell:[['n','You tell him the whole thing. The bus and the sandwich and the pigeon. He does not type anything and the clock on the call says fifty-two minutes.']],
+      ask:[['desk','To eleven thousand people?','raise'],['n','You both hear it. From above and from below at the very same time. The little whoosh.'],['desk','oh no','laugh']],
+      sit:[['n','The second time his voice does not shake.'],['desk','That is what I would have wanted somebody to say.','soft']]},
+  end:[['desk','Four hundred replies already. Nobody is complaining. They are just telling me about their day.','warm'],['n','There is no smiley on the end of it.']]}
+],
+sol:[
+ {open:[['n','It is a real envelope. Somebody has walked it down and pushed it under.'],['sol','You asked a question on the new board. I had my coat on to go to work and I sat back down.','soft'],['n',Q]],
+  pick:{tell:['Write back with your own answer first','I would sleep until the light moved. Then I would go and find out who else was up.'],ask:['Write back and ask for hers','You sat back down. What was it you thought of?'],sit:['Keep it a day and then write back',null]},
+  re:{tell:[['sol','I read that standing up in the stairwell with one arm in my coat.','smile'],['sol','I would fix the radio. Not anybody\'s. Mine. It has been in pieces for two years because I only ever fix the ones that pay.','warm']],
+      ask:[['sol','I would fix the radio. Not anybody\'s. Mine. It has been in pieces for two years because I only ever fix the ones that pay.','warm']],
+      sit:[['n','You carry it around in your pocket and it gets soft at the folds.'],['sol','I was glad it took you a day. I would have worried about a person who answered that one quickly.','smile']]},
+  end:[['sol','Sol. Top floor. If that is a no then you never have to say so. Just leave it.','warm']]},
+ {open:[['n','You meet on the stairs because it is halfway and nobody has to be the host.'],['sol','I brought the radio. It is a conversation or it is a box of screws. We will see.','smile']],
+  pick:{tell:['Tell her what you are hoping for','I would like people who notice when I am not there. I would like to be that back.'],ask:['Ask her what she is hoping for','What did you hope would be in the envelope?'],sit:['Hold the screws',null]},
+  re:{tell:[['sol','That is a big thing to say on a staircase.','soft'],['sol','I want that one too. I would have said it smaller.','warm']],
+      ask:[['sol','Somebody who was not selling anything.','smile'],['sol','And a table some day with too many people at it. I will just say that now so it is said.','soft']],
+      sit:[['n','She hands them to you one at a time and does not look to see if you will drop them.'],['sol','You are good at this.','smile'],['you','At holding screws?','raise'],['sol','At not talking when it is not needed.','warm']]},
+  end:[['n','Right at the end there is a crackle. Then a voice reading out the weather for the coast.'],['n','You have never been so pleased to hear about fog.']]},
+ {open:[['sol','I want to say something plainly because I hate guessing games.','wary'],['n','The radio is playing low. It is on the step between you.']],
+  pick:{tell:['Go first','I look for your window now when I get off the bus.'],ask:['Tell her to go ahead','Say it plainly then.'],sit:['Turn the radio down',null]},
+  re:{tell:[['sol','I leave the lamp on. I thought you ought to know that it is on purpose.','warm']],
+      ask:[['sol','I look for your window when I get in. I did not used to look at any of them.','warm']],
+      sit:[['sol','I like you. I am not in a hurry. Both of those.','warm']]},
+  end:[['n','Nobody has to decide anything on a staircase.'],['n','You both stay until the fog is off the coast.']]}
+]
+};
+// The same first talk for a life where the couch was never sold or nobody let anybody go ahead in line.
+TALK.emil[0].alt={use:s=>s.couch!=='sold',
+ open:[['n','The bus stop at twenty to nine. He moves his bag over so there is room and then he looks as if he wishes that he had not.'],['you','Is this seat somebody\'s?','soft'],['emil','You will wonder what I want.','wary'],['you','I was only wondering about the seat.','smile']],
+ pick:{tell:['Tell him about your evening','I walked down here so that the evening would have something in it.'],ask:['Ask what is in the bag','That smells unbelievable. What is that?'],sit:['Watch for the bus together',null]},
+ re:{tell:[['emil','I do that with the long way home.','soft'],['emil','I count the lit windows. Yours is the one with the kettle.','small']],
+     ask:[['emil','Rolls. I bake. So my night is everybody else asleep and me and four hundred rolls.','soft'],['n','He takes one out and tears it and holds out the bigger half.']],
+     sit:[['n','The bus is late. For once you are both a little bit glad about it.'],['emil','It is always late on Thursdays.','smile'],['you','It is Tuesday somewhere.','raise'],['emil','I do not think that is how it goes.','laugh']]},
+ end:[['emil','I am Emil. Downstairs. I have seen you go by the window since the spring before last.','warm']]};
+TALK.noor[0].alt={use:s=>!s.reports.noorline,
+ open:[['n','She is asleep. She is standing up with a plate in her hand and she is asleep.'],['noor','I was resting my eyes.','raise'],['you','You were resting your whole head.','smile'],['noor','I have got it down to a science.','laugh']],
+ pick:{tell:['Tell her you have done it on the bus','I missed my own stop on Tuesday and rode it all the way around. It was the best part of the week.'],ask:['Ask who the second plate is for','Who gets the other plate?'],sit:['Hold the plate so that she can sit',null]},
+ re:{tell:[['noor','All the way around.','soft'],['noor','Do not tell me things like that. I will do it.','smile']],
+     ask:[['noor','My father. He thinks every one is the first supper of the summer.','warm'],['noor','So it is. Every time.','soft']],
+     sit:[['noor','You do not have to do that.','wary'],['you','It is a plate. I can do a plate.','soft'],['noor','That is you. You are the one with the kettle.','raise']]},
+ end:[['noor','Noor. I have nine minutes. I always have nine minutes.','smile']]};
+const AGAIN={
+ pip:[['pip','Sit. I have been saving a thing up to tell you since Tuesday.','smile'],['n','It is about a pigeon. It is a very good one.']],
+ ada:[['n','She has brought two clementines. She does not mention it.'],['ada','Now we are peeling the clementine.','laugh']],
+ emil:[['emil','End piece?','smile'],['n','You eat it standing up at the counter. Both of you.']],
+ juno:[['n','The dog sees you from the far corner and forgets all of his training.'],['juno','He has told everyone about you.','smile']],
+ noor:[['n','"There he is!" says her father.'],['noor','You are his favorite brother.','laugh']],
+ desk:[['desk','I told the three in the morning people about the goose lamp.','smile'],['desk','They want a picture.','laugh']],
+ sol:[['n','The radio gets one station and you have both decided that you like it.'],['sol','Fog again.','smile']]
+};
+
+
+// ==================== content2 ====================
+// What the town says when the player tries things. Text may be a function of the life so far.
+const LOOK={hair:4,skin:5,shirt:5}, NAMES=['Greg','Marisol','Theo','Ines','Devon','Ruth','Kofi','Lena'];
+const TRAITS=['Friendly','Good listener','Patient','Funny','Remembers birthdays'];
+const EASY=[['6:00','You move in.'],['6:01','Seven neighbors are at your door with supper.'],['6:04','The woman next door tells the one about the duck.'],['6:10','Everyone here is your best friend.'],['6:15','There is a wedding.'],['6:16','You are in it.']];
+
+const EVENT={
+ arrive:[['n','Your boxes are in. You straighten your shirt and you wait for the neighbors.'],['n','It gets dark in the window.'],['you','Where is everybody?','small']],
+ breakroom:[['n','You get to the break room and somebody is just getting up to leave. There is a curl of clementine peel on the table and the chair is warm.'],['n','The person who writes the schedule has put every break fifteen minutes apart so that the line never stops.']],
+ late:[['n','Fifty minutes each way on the bus. The job and the ride have used up six of your eight.'],['n','The two on the left are yours. Everything that you want to have in your life has to fit in those two.']],
+ cough:[['n','It is quiet enough to hear a pipe. You have heard it every night this week.'],['n','Then it clears its throat.'],['you','That is not a pipe.','raise'],['n','There is a person on the other side of that wall and the person is awake as well.']],
+ pantry:[['n','There is a free food shelf two streets over! The sign says so.'],['n','MONDAY TO FRIDAY 10 TO 2'],['you','I am at work Monday to Friday 10 to 2.','raise'],['n','The person who picked the hours was at work then too. That was the job.']],
+ noteback:[['n','Your note is back under your own door. There is handwriting on the other side of it. It slopes.'],['n','"I thought you were a pipe as well. Knock whenever you like. I am slow so do not give up. 4B."']],
+ pipwrites:[['n','There is a paper on the mat. It is folded twice. The handwriting slopes.'],['n','"You have been very quiet in there. I am the cough. If you ever wanted to knock then I would open. 4B."']],
+ pickup:[['n','A man is at your door with a strap and a blanket. He says good evening to you and then to the couch.'],['emil','It is a good one. Somebody has been happy on this one.','warm'],['you','I have had some naps.','smile'],['n','He asks where you got it. He laughs at the answer. It is the best talk you have had in this town and it is four minutes long.'],['n','Then he picks up the couch.'],['carpet','']],
+ adabreak:[['n','They put you on together. 3:40 in the morning and there is somebody across the table and she is not getting up.']],
+ letter:[['n','Something is under your door and it is not a bill.']],
+ boss:[['n','The boss calls you in. There is a branch two hours away that is short on people for two nights.'],['n','"I thought of you first" says the boss. "You have not got any obligations."']],
+ rise:[['n','A letter from Mr. Hale who holds the papers on this building. The rent is twenty dollars more now. He writes that he is excited to share the news.'],['n','Nothing in the building is different. You check.']],
+ hungry:[['n','The refrigerator light goes on and there is only the light.'],['n','You are lightheaded on the stairs and you have to sit down on the fourth one. This is an emergency even if nobody is treating it like one.'],['n','The sign in the lobby says CALL 211 FOR FOOD. It gets you to the food box line under Street and that line always has a box in it.']],
+ bag:[['n','There is a bag on your doorknob. It is warm. There is no note.'],['n',s=>s.flags.bags>1?'It is the same knot as last time.':'Somebody has tied the handles in a knot so that it would not spill.']],
+ notes:[['n','One week left on the calendar from the town. Sunday is the last night of it.'],['n','You get out a pen. You write the same thing on every one.'],['n','"Supper on the street. Sunday. There will be a chair for you. You do not have to bring anything."'],['n',s=>names(s)?'You slide one under every door that you know. Then you do the doors that you do not know.':'You do not know anybody. So you do all of them.']],
+ tip:[['chip','Hi there! We noticed that your social bar is low! Have you tried working on yourself? :)'],['chip','It will happen when you least expect it! :)'],['you','I have been not expecting it all week.','raise'],['chip','Anyway! I have to go and see what to thaw for dinner! :)']],
+ nametag:[['n','A man is asleep in the doorway behind the store. He has on a name tag. It is from the store.'],['n','He works there. He sleeps outside of it. There are forty-one houses on the hill with nobody in them.']],
+ thread:[['n','The neighborhood group is having a fight. It has two hundred replies.'],['n','It is about whether somebody is allowed to leave a chair out by the mailboxes.'],['n','"Who is it FOR" writes one person. Nobody answers that. Fourteen people like it.']],
+ piano:[['n','They are clearing out the old hall. The piano is on the curb with a sign on it.'],['n','FREE'],['n','It has started to rain a little.']],
+ smiley:[['chip','Hi there! Thanks for reaching out! :)'],['n','You did not reach out. It is one in the morning.'],['chip','sorry. wrong window'],['chip','are you ok up there'],['n','The bubble closes itself. When you open it again the smile is back.']],
+ blackout:[['n','8:52. Every screen on the street goes off at once.'],['n','The refrigerators stop. You did not know how loud they were.'],['n','A door opens. Then another one. One by one they are standing out on the front steps with their arms folded looking up.'],['n','It is all of them. It is the first time that you have seen everybody\'s face.'],['you','...hi.','small']],
+ car:[['n','A long quiet car is going down the street at about the speed of a walk. The window slides down. It is the man from the hill.'],['n','"Is something going on down here?" he says. "I saw the notes."'],['you','Supper. Sunday.','warm'],['n','"What is it for?" he says.'],['n','He really does not know. He waits for a while and then the window goes up.']],
+ chairs:[['n','There is a chair by the mailboxes. It is a kitchen chair and one leg is taped.'],['n','By night there are three. Nobody has said a word about it in the group.']],
+ morning:[['n','Sunday. The last day on the calendar.'],['n','You look out before you have got your eyes properly open.']],
+ notice:[['n','You are short. Mr. Hale\'s office takes everything you have and there is a paper on your door before you get home.'],['n','If the rest is not there by next Friday then a judge signs a page and armed deputies put you outside. That is what the paper says when you take out the polite words.'],['n','Ask for rent help. It is under Phone and it takes the whole evening because of the forms.']],
+ out:[['n','Four deputies are in your room. They have guns on their belts. One of them is carrying your lamp.'],['n','You are standing on the grass in your socks and they put your bed down beside you. It looks so small out there.'],['n','Mr. Hale is not here. He is never here for this part. He signed for it on a Tuesday.'],['n','It is going to be thirty-four degrees tonight.'],['chip','Tip! Many people find that a budget helps! :)']],
+ takenin:s=>s.flags.host==='emil'?[['n','You wake up because somebody is standing between you and the wind.'],['emil','I have a couch. You know that I have a couch.','sad'],['n',s.couch==='sold'?'It is yours. It leans the way it always did. You are asleep before he has finished with the blanket.':'He has three. You are asleep before he has finished with the blanket.']]
+   :[['n','A window goes up on the fourth floor.'],['pip','You. The kettle. Get up here this minute.','raise'],['you','You heard them?','sad'],['pip','I have heard every single thing that has ever happened to you. I am the cough. I am Pip.','sad'],['n','She has made up the little room. There is a radio on low so that there will be something in there with you.']],
+ paid:[['n','Rent day. It goes out of your account at midnight while you are asleep and Mr. Hale is asleep and the forty-one houses are asleep.']],
+ share:[['n','You put some money on the kitchen counter for the week. It gets pushed back. You push it over again. That is how you both know that it is all right.']]
+};
+const MEET={
+ 'ada:shift':[['n','That is three extra shifts. You have stopped going home in between. Somebody puts half a clementine down in front of you.'],['ada','You look the way I feel.','small']],
+ 'pip:pews':[['n','Everybody has gone to their cars. There is one woman left at the front and she is touching the keys of the piano without pressing them.'],['pip','You get off at my stop. You are the kettle.','raise']],
+ 'emil:door':[['n','A knock. It is the man from the bus stop with a delivery bag. He has two jobs and this is the other one.'],['emil','It is you again. I hoped it was.','small']],
+ 'noor:line':[['n','"Sorry" the last one said and put the earphones in. You are standing there with your hand halfway up.'],['noor','I would have answered you. I have just got nine minutes.','warm']],
+ 'desk:screen':[['n','ARE YOU STILL WATCHING? says the screen.'],['n','You have not pressed anything. More words are arriving under it. Somebody is typing them.'],['desk','i am too','small']],
+ 'juno:reports':[['n','A message. It is from the person who runs the neighborhood group.'],['juno','You have sent in more closed doors than anybody in this town. I made a folder for you. Do you want to help me do something about them?','raise']]
+};
+const DARKSTEP={ // on the front steps with the power out
+ pip:[['pip','I have not been down here since the winter. Give me your arm.','small'],['you','You are the cough.','raise'],['pip','I am Pip. You are the kettle. Look up.','warm'],['n','There are stars. Nobody had mentioned it.']],
+ ada:[['ada','I was in the middle of a song.','laugh'],['you','That was you?','raise'],['ada','You could hear that? I am Adaeze and I am moving to another country.','laugh'],['n','She sings the rest of it. Somebody across the road knows the low part.']],
+ emil:[['emil','The ovens are off. There are four hundred rolls that are not going to make it.','sad'],['you','So bring them out.','smile'],['n','He is Emil. He goes up and down those steps nine times and by the end of it everybody on the street has got a hot roll in each hand.']],
+ juno:[['juno','I cannot see who anybody is.','small'],['you','No. Me neither.','soft'],['juno','It is sort of nice. I am Juno.','smile'],['n','She takes out the earphones and puts them in her pocket. The dog sits down on both of you.']],
+ noor:[['n','An old man has got hold of your sleeve.'],['n','"There he is!" he says.'],['noor','I am so sorry. He thinks that you are his brother. I am Noor.','sad'],['you','Tell me what I have missed.','warm'],['n','He tells you. It takes the entire eleven minutes and it is about a boat.']],
+ desk:[['desk','I do not know what to do with my hands.','small'],['you','What do you usually do with them?','smile'],['desk','I type hi there thanks for reaching out.','sad'],['n','You both stand there. You look at him and he looks at the third floor where the blue light would be.'],['desk','It is Wendell. Hi there.','warm']],
+ none:[['n','You stay up on the top step and you watch them.'],['n','Somebody laughs at something. You can see seven people deciding whether to say one more thing.']]
+};
+const LIGHTS=[['n','At 9:03 it all goes back on. Every window at once.'],['n','For a second nobody moves.'],['n','Then everybody goes in. But they go in slowly. And two of the doors stay open.']];
+
+const COUNT=(s,k)=>s.flags[k]||0;
+const DO={
+ cook:{t:'Cook something',d:'Groceries for one night',say:s=>['You eat it at the counter. It is good and there is nobody to tell.','You make too much. You always make too much.','You set out two forks. You put one back.','The window steams up and somebody has drawn a face in it. It was you. Yesterday.'][s.day%4]},
+ takeout:{t:'Order takeout',d:'No energy needed. Costs more',say:s=>['"Leave it at the door" says the app. It did not ask you.','It arrives with cutlery for four.','The bag says ENJOY YOUR EVENING in very large letters.'][s.day%3]},
+ screen:{t:'Look at the bright rectangle',d:'Feels better tonight',say:s=>['The connection bar goes up and it shakes. It has never shaken before.','Somebody in the video has eleven friends in a kitchen. You watch the whole thing.','You look up and it is ten past one.','A company in another city has a chart of how long you did that.'][COUNT(s,'screen')%4]},
+ note:{t:'Slide a note under 4B',d:'The door beside yours',say:()=>'"Hello. I live on the other side of the wall. I think that I can hear you and I hope that you are all right." You push it under before you can read it over again.'},
+ post:{t:'Post in the neighborhood group',d:'Would anybody like some company?',say:()=>'REMOVED. RULE 4: NO PERSONAL ADS. It was up for forty seconds. Right underneath there is a button that says SELL SOMETHING and it is glowing.'},
+ rule:{t:'Find out who made Rule 4',d:'See it from the other side',scene:1},
+ sell:{t:'List the couch',d:'Free pickup. They walk right up to your door',say:()=>'Four people want it in nine minutes. They can see how far away you are. There is a backup in case the first one cancels. Whoever built this thought of everything.'},
+ app:{t:'Swipe on the app',d:'Forty faces in ten minutes',say:s=>['Two of them say hey. You say hey. Then it is quiet in there too.','YOU HAVE A LIKE! It is blurred. It will be less blurred for thirty dollars.','You match with somebody who lives four hundred miles away and is only passing through.','The company writes to the people who lent it money. "They are staying longer!" it says.'][s.day%4]},
+ boost:{t:'Buy the boost',d:'Be seen by more people',say:()=>'CONGRATULATIONS! 214 more people have now not written to you.'},
+ help:{t:'Ask the help bubble',d:'Where is everybody?',say:s=>['"Hi there! This is working as intended! Have you tried putting yourself out there? :)"','"Hi there! Many people find it happens when they least expect it! :)" The dots go up again afterwards. Then they stop.','"Hi there! :)" it says. Then nothing. Then: "is it raining on your side as well"'][Math.min(2,COUNT(s,'help')-1)]},
+ breaks:{t:'Ask for the same break as her',d:'The forklift driver on Friday nights',say:()=>'The person with the schedule looks at you. "Why?" You say that you would like to eat with somebody. It is written down as a scheduling preference.'},
+ line:{t:'Call the night line',d:'A person who listens. Always works',say:()=>'A woman answers on the second ring. She does not hurry and she does not send anybody. You talk until the window is a different color.'},
+ renthelp:{t:'Ask for rent help',d:'Forms and a phone call. Takes the evening',say:()=>'It is nineteen pages. You have to prove that you are short of money by bringing papers that cost money. You do it. A woman stamps it and says "you would not believe how many."'},
+ invite:{t:'Write on the new board',d:'It stays up for three weeks',scene:1},
+ shop:{t:'Talk to people',d:'The store and the gym never close',scene:1},
+ tell:{t:'Tell somebody that you are lonely',d:'Somebody you sort of know',scene:1},
+ letgo:{t:'Let someone go ahead of you in line',d:'She is asleep on her feet',say:()=>'She opens her eyes and she looks at the space that you have made. "Really?" she says. It is one melon.'},
+ bar:{t:'Go to the bar',d:'Nineteen dollars to stand in there',say:s=>['WHAT? says the person next to you. You say it again. WHAT? You nod. They nod.','The soda is nineteen dollars too. You ask what is in it. It is soda.','You can read the whole of somebody\'s life in how they are looking at the door. You cannot ask. It is eighty-five decibels.'][s.day%3]},
+ pews:{t:'Sunday service',d:'Free and quiet',say:s=>COUNT(s,'pews')<2?'The quiet does you good and that part is real. Then everyone turns around for three seconds and shakes a hand and turns back. By ten past twelve there is nobody in the parking lot.':'You sit in the same row. The same back of the same head. You know the back of that head very well by now.'},
+ gym:{t:'Go to the gym',d:'Work on yourself',say:s=>s.gym===3?'DOING EVERYTHING RIGHT! A gold badge fills the screen. There is some confetti. Connection: +0.':['Nine people in a row are running toward the same wall.','Your arms look wonderful. You check them in the elevator. There is nobody else in the elevator.'][s.gym%2]},
+ shift:{t:'Take an extra shift',d:'Forty-five dollars',say:s=>['The bus back is empty except for a loaf of bread on the last seat.','You fold boxes. You are extremely good at boxes.','You get home and it is tomorrow.'][s.day%3]},
+ box:{t:'Stand in line for a food box',d:'Free. Takes the whole evening',say:()=>'You fill in the form that proves you need it. The woman ahead of you has got it folded in a plastic sleeve because she has to show it so often. You both look at the floor. Then she shows you which line is faster.'},
+ supper:{t:'Eat at the evening kitchen',d:'Free supper with other people',say:s=>['Somebody moves over without being asked.','There is a woman asleep with a fork in her hand. Everyone at that end is whispering.','You are asked to pass something four times. It is the most popular you have ever been.'][s.day%3]},
+ hill:{t:'Look up at the hill',d:'There is one house with all the lights on',say:()=>'Nine bathrooms. One man is asleep by a pool and money is falling on him out of the air. You try to type in whatever he typed in. THAT CODE CAN ONLY BE ENTERED AT BIRTH it says. Behind his there are forty-one more houses and all of them are dark.'}
+};
+const WHY={cash:'Not enough money',pips:'Not enough energy tonight',sunday:'Only on Sundays',week:'Once a week',tomorrow:'Try again tomorrow',ate:'You have eaten tonight',nokitchen:'You have no kitchen tonight'};
+
+const RULE=[['n','You read back through the group. Two years back. There is a photo of a footstool.'],['n','And for a minute the town lets you sit in somebody else\'s chair.'],
+ ['inbox','Is the footstool available?'],['inbox','What time will you be home?'],['inbox','Do you live by yourself?'],['inbox','I do not really want the footstool.'],['inbox','I saw your light on.'],
+ ['n','You are her now. It is a quarter past eight and he knows that you will be home.']];
+const RULEPICK={block:['Block him and shut the blinds',[['n','The messages stop. There is a new account by Thursday. Same spelling.']]],tell:['Take it to the people who run the group',[['n','There is no one who runs the group. There is a meeting about it. By the end of the meeting it is you.']]]};
+const RULEEND=[['n','So she wrote Rule 4. It was one evening\'s work and it let every woman on the street give things away in peace.'],['n','It took down your post too. Both of those are true and nobody has built the second door.']];
+
+const REP={wait:'Waited for the neighbors. Nobody knocked',late:'Six of eight hours of energy go to the job and the ride',breakroom:'Breaks are staggered so that nobody eats together',rent:'Rent costs more than the pay covers',pantry:'Free food is open only while people are at work',cough:'Four years beside a wall and no name for the cough',shop:'Said hello to three people and got the earphones',advice:'Said it out loud and got handed a saying',bingo:'Filled a whole row of things people say',bar:'Nineteen dollars and too loud to hear',pews:'Three seconds of handshakes and then the cars',app:'Forty faces and two heys',boost:'Paid thirty dollars to not be written to',rule4:'Asked for company and got removed',gym:'Did everything right for plus zero',screen:'The bar went up and then it fell further',help:'Working as intended',box:'Had to prove it to eat',noorline:'A woman asleep on her feet in line',boss:'"You have not got any obligations"',hill:'Forty-one empty houses',rise:'Twenty dollars more for the same walls',notice:'A paper on the door',out:'Four armed deputies for one bed',hungry:'Lightheaded on the stairs',couch:'A couch can find company in nine minutes',eventually:'Saw the ending that waiting leads to',tabled:'The council put it off and had to say so in writing',renthelp:'Nineteen pages to stay indoors'};
+
+const FIX={
+ bench:{t:'A bench and a lamp',d:'Somewhere on the street to sit for nothing',effect:'Emil and Juno can be found outside. A hello has somewhere to go.',
+  worry:['The man from the shops','People will sleep on it.'],a:['Put it by the bus stop so the night baker can sit','"Then someone who is that tired will have had a seat. And he will need a key next. We can talk about that too."'],b:['Put it under a lamp by the laundry so people feel safe at night','"With the light on. Where everybody can see everybody. She can sit there at ten at night with her dog."'],x:'You people do not want anyone to be happy.',won:'He looks at the drawing for a while. "My mother used to sit out" he says. He puts his hand up.'},
+ bus:{t:'A late bus',d:'The last one leaves at eleven and not nine',effect:'One more energy every weekday. Emil and Adaeze can get home.',
+  worry:['The council member with the binder','It will run half empty.'],a:['Loop it past the plant for the night shift','"Half empty at first. There are sixty people walking home from that plant along a road with no sidewalk. You have not seen them because it is dark."'],b:['Loop it past the bakery and the clinic','"The ones who are on it will be the ones who bake your breakfast. Ask them how they get home now."'],x:'You have clearly never been on a bus.',won:'"When was the last time you rode it?" somebody asks her. She writes something in the binder. She puts her hand up.'},
+ hall:{t:'Open the hall again',d:'Thursday and the weekend. Free and sober',effect:'A room with tables in it. Pip and Juno will be there.',
+  worry:['The council member who sold it','We voted to sell that building to fix a hole in the budget.'],a:['Keep it open late so that shift workers can make it','"You fixed the hole in the budget. The hole in the street is still there. Open until eleven."'],b:['Open it early with quiet seats and a ride home','"There is a woman who played in there for thirty-one years and she cannot manage the stairs at night. Seven o\'clock. And somebody drives her."'],x:'You sold it out from under us and you know it.',won:'She is quiet. "I met my husband in there" she says. It is not in the minutes. Her hand goes up.'},
+ board:{t:'A separate board for people',d:'Not beside the furniture',effect:'Your words stay up for three weeks. Somebody is paid to make a no stay a no. Juno can stop being the wall.',
+  worry:['Juno','If it is easier to find people then it is easier to find me.'],a:['Pay a person to handle the reports and start with friendship','"So nobody sees a street or a time. And when you say no there is somebody whose job it is to make that be the end of it."'],b:['Pay a person to handle reports and keep a separate page for dating','"Two pages. Nobody walks into the second one by accident. And a paid person on both so that no stays no."'],x:'One creep and the rest of us have to be lonely?',won:'She looks at you to see if you mean it. She puts up her hand and then she keeps it up a bit longer than the others.'},
+ care:{t:'Two chairs and somebody to sit',d:'For whoever you look after at home',effect:'Noor gets an evening back. Her father gets a game.',
+  worry:['The man from the insurance','What if something happens while she is out?'],a:['Do it at the hall so that he can be there too','"Something is happening now. It is happening to her. Put a table by the door and he can play dominoes and she can be in the next chair."'],b:['Send somebody to sit with him at home','"Then there will be a person with him who has slept. That is better odds than tonight."'],x:'You would rather she drops.',won:'He turns his pen around twice. "It was my wife" he says. "With her mother." His hand goes up.'},
+ breaks:{t:'Breaks at the same time',d:'So the people on a shift can eat together',effect:'Adaeze can be found any weekday.',
+  worry:['The plant manager','The line cannot stop.'],a:['One shared break for the whole floor','"It stops for eleven minutes when the pallet jack breaks and that is twice a week. Stop it once on purpose."'],b:['Let people swap so that they can match','"Then do not stop it. Just let two people who want to eat together write it down. It costs you a pencil."'],x:'You would staple us to it if you could.',won:'He eats his own lunch in his truck. Somebody says so. He laughs in spite of himself and puts his hand up.'},
+ houses:{t:'Keys for the empty houses',d:'Forty-one of them are dark',effect:'Rent goes down by sixty a week. Lights go on up the hill.',
+  worry:['The lawyer for Mr. Hale','My client paid for those houses.'],a:['Open the empty ones to people sleeping outside','"There is a man with your client\'s store on his name tag asleep in your client\'s doorway. Your client can have the house or the doorway empty. Not both."'],b:['Put a cap on the rent and tax the empty rooms','"He can keep them. He cannot keep them empty for free while four armed deputies carry beds out onto the grass at our expense."'],x:'I hope he loses everything.',won:'The lawyer closes the folder. The council does not look at him. They look at the list of the forty-one addresses that somebody is reading out loud. Hands go up.'},
+ kitchen:{t:'An evening kitchen',d:'The food shelf opens after work',effect:'Free supper for one energy and there are people at the table.',
+  worry:['The council member with the binder','How do we know that the people who eat there need it?'],a:['Nobody fills in a form. They sit down','"They will be eating. That is how you will know."'],b:['Shelves that stay open all night as well','"A person who works until midnight is hungry at midnight. Put a shelf outside with a light on it."'],x:'You have never missed a meal in your life.',won:'Somebody at the back says "I would have eaten there. All of last winter." It is her own assistant. She puts her hand up.'}
+};
+const TABLED=['"We will take it under advisement" says the chair. You ask what that means. They have to write it down. "It means no for now" it says in the minutes. Seven more people have heard about it than had this morning.','They put it off again. It is getting to be a long list of reasons and somebody in the second row is reading them out in a funny voice.'];
+const BRUSH='It goes quiet. You were right about the thing and you said it to a person. A hand that was halfway up goes down.';
+const LASTPASS='"If I have to hear about this one more time" says the chair. But she is smiling a bit. "All in favor." It is not even close.';
+const GIFT=[['n','You stay home. At ten past nine there are voices on the stairs.'],['n','It went through without you. A bench. Somebody had been saving up your closed doors off the group page and she read them all out loud.'],['n','So that was you as well.']];
+
+const EVENTUALLY=[['34','Nobody yet. "You are too picky!" everyone says.'],['41','Nobody yet. "You are trying too much!" everyone says.'],['49','You are standing in a rented kitchen with a spoon in your hand. You had thought that you were in a line. You look around for who is in front of you. There is not any line.'],['68','They find you on a Thursday. It is all very clean in there.'],['','The rent on the unit goes up five percent. It will be ready by Friday.']];
+const EVENTUALLYEND='That is the ending this town had ready for you and the only thing you had to do was wait. You are holding the button. Let go of it?';
+
+// one line a night. what can be seen from the sidewalk and nothing more than that
+const WINDOW=[null,
+ 'Eight windows are lit and there is one shadow in each. The store across the way has forty-one kinds of mustard and it is open.','The woman with the dog has walked past your door twice. The dog looked up.','Somebody under you is moving furniture at midnight. It sounds like a lot of furniture.',
+ 'The wall clears its throat at nine and again at eleven.','On the ground floor a man is laughing at the same joke. He laughs as if it is new.','The blue light on the third floor has not been off all week.',
+ 'Somebody on the top floor has got a radio in pieces on the sill.','A light goes on in the plant office. All the other lights in the plant were already on.','A woman is singing on the stairs. She stops when your door opens.',
+ 'The man at the bus stop has a warm bag in his lap and nobody beside him.','Someone has written HELLO in the dust on the hall window. It is backwards so it was from the inside.','Rent day. Every light in the building is on late.',
+ 'On the ground floor she is asleep at the table with her cheek on a domino.','The dog sat down outside your door tonight and would not be moved for some time.','Eight kettles. You can hear them go one after the other down the whole building.',
+ 'It is raining on the gym. The gym is open all night. Nine people are in there and nobody has said a word since Monday.','A loaf of bread rode the last bus all the way around by itself.','The blue light went off for a minute. Then on. Then off. You waved in case.',
+ 'Somebody has oiled the front gate.','There are fingerprints all over the glass from people who looked out.','The front step has been swept and nobody is saying who did it.',
+ 'Your handwriting is on seven doormats.','A window that has been painted shut for years is open about an inch.','There is a light on in one of the houses on the hill. It is only a man checking the locks.',
+ 'Somebody is practicing something quietly. They keep on stopping at the same place.','Four chairs by the mailboxes. One of them has a cushion tied on.','Nobody in the building is asleep. You can tell by the pipes.','' ];
+
+
+// ==================== content3 ====================
+// The last night. Every life ends here and the scene is built from what the player did.
+const has=(g,w)=>g.includes(w);
+const AWAY={ // people you know who have no way down tonight
+ pip:s=>['pip','I cannot manage the stairs tonight. I am looking right at you though. Save me the end of something.','warm'],
+ ada:s=>['n','Adaeze is on until eleven and there is no bus after nine. She has sent a clementine down with somebody. There is a face drawn on it.'],
+ emil:s=>['n','Emil is at the ovens. There is a loaf on your step with a towel around it and a note. "I am there from the waist up" it says.'],
+ juno:s=>['n','Juno looks down from behind her curtain. There is not a safe way to do this yet that somebody else is minding. She holds up the dog so that he can wave.'],
+ noor:s=>['n','Noor has nobody to sit with him tonight. Her window is open. You can hear him telling her that his brother is outside.'],
+ desk:s=>['n','The bubble on your phone says "i can see you from here. i am waving. i do not know if you can tell."'],
+ sol:s=>['n','The lamp in the top window goes off and on again. That is on purpose.']
+};
+const ARRIVE={
+ pip:(s,g)=>[['n','A door. Then one stair. Then a long wait and then another stair.'],['pip','Nobody help me. Well. Somebody help me.','smile'],['n','She gets to the bottom and she stands there with her hand on the rail and looks at the street as if somebody had given it back to her.']],
+ ada:(s,g)=>[['n','You can hear her before you see her. She has the motor off and she is singing anyway.'],['ada','I brought forty clementines. Do not ask.','laugh']],
+ emil:(s,g)=>s.couch==='sold'?[['n','Somebody is walking backwards out of the front door and saying sorry to it.'],['you','Emil. That is my couch.','raise'],['emil','You needed somewhere for them all to sit.','warm'],['n','He sets it down in the street under the lamp. It leans to the left the way it always did. He took it out of your house in four minutes and it has taken twenty-eight days for it to get back.']]
+   :[['emil','I have brought the footstools.','small'],['n','He has got all five of them up both arms.'],['emil','And the goose.','smile']],
+ juno:(s,g)=>[['n','The dog gets there first. He goes around and puts his nose on every knee as if he is counting.'],['n','Juno has walked out with no earphones in.'],['juno','It is loud out here. When did it get so loud?','smile']],
+ noor:(s,g)=>s.fixes.care==='b'?[['n','She walks up at twenty past seven. She is walking so slowly.'],['noor','Am I late?','laugh'],['you','You are really late.','laugh'],['noor','Oh good.','soft']]
+   :[['n','"There they are!" shouts an old man from the front step. "All of my brothers!"'],['noor','I am going to let him have that one.','smile'],['n','He goes around the whole table and he kisses every one of you on the forehead.']],
+ desk:(s,g)=>[['n','A man you have only ever seen as a blue light is standing by the mailboxes with a bowl in both hands.'],['desk','Hi there. Thanks for reaching out.','small'],['n','He hears himself. He starts to laugh and he has to put the bowl down.']],
+ sol:(s,g)=>[['n','Sol has got the radio under one arm.'],['sol','It gets one station. I told you that. Move over.',s.flags.intent==='date'?'warm':'smile'],...(s.flags.intent==='date'?[['n','You move over. She did not need that much room and neither of you mentions it.']]:[])]
+};
+const ANSWER={pip:'Play it badly on purpose. All the way through.',ada:'Sing with the motor off.',emil:'Sleep at night and see what everybody does with a morning.',juno:'Walk home the short way.',noor:'Be late.',desk:'Nothing. But with somebody.',sol:'Look out of the window until it got dark and then keep looking.'};
+const NAMETAG=s=>s.fixes.houses?[['n',s.fixes.houses==='a'?'A man is walking down from the hill with a chair on his shoulder. It takes you a moment. He has no name tag on tonight.':'A man is walking up from the store with a chair on his shoulder. It takes you a moment. He has no name tag on tonight.'],['n','"It is out of my kitchen" he says. He says the word kitchen again. He just wants to say it.']]
+  :[['n','The man with the name tag has stopped at the edge of the light with his bag on his back.'],['n','"Is this private?"'],['you','No.','warm'],['n','He sits. Somebody has already put a plate there. He eats with his arm around it for a minute and then he takes his arm away.']];
+const MUSIC=(s,g)=>s.flags.piano==='dry'?(has(g,'pip')?[['n','There is something under the awning with a sheet over it. You had not told her.'],['pip','You did not.','raise'],['you','It was only going to get wet.','smile'],['n','She sits down and she does not play for the longest time. Then it is a waltz. When she gets to the end of it nobody wants to be the one who stops so she plays it again.']]
+  :[['n','The piano has got its sheet off. No one out here can play. Somebody presses one key.'],['n','From a window up above somebody shouts what the next one is. Then the next one. You go up the whole tune like that and it takes twenty minutes and it is terrible and people cry.']])
+  :(has(g,'ada')?[['n','The piano swelled up in the rain and it will not open. Adaeze looks at it.'],['ada','Fine.','raise'],['n','She sings the wedding song. All of it. The street is very good for singing in. Nobody had ever tried.']]
+  :[['n','The piano swelled up in the rain and it will not open. So somebody taps a glass with a spoon. Then there are two glasses. It turns out that you can get quite a long way on two glasses.']]);
+const HILLPICK={keys:['There is a chair. Bring the keys.','He looks at the chair for a while. You can see him working out what it costs. Then he goes back up for something.'],first:['The houses first. Then the chair.','"That is not how it works" he says. "It is tonight" says somebody behind you. He is writing something down on his hand.'],none:['Say nothing and pass him a plate','He holds it. It has been a long time since anybody gave him something that he had not paid for. He does not know where to put his face.']};
+const HILL=s=>[['n','The long quiet car has stopped at the corner. The man from the hill is standing beside it. He has nine bathrooms and he has never been to this street.']];
+const HILLEND=s=>s.fixes.houses?'Behind him you can see the hill. Twelve of the forty-one have their lights on.':'Behind him the hill is dark except for one house. Everybody at the table is looking at it now and he can feel them look.';
+const MINE={this:['This.','Nobody laughs. It gets quiet in a good way.'],gone:['Go and see who is not here yet.','People look up at the building. You can see them counting windows.'],dishes:['The dishes. I like it when there are too many.','"You can do mine" says everybody.']};
+
+function finale(s,E,nm){
+ const g=E.guests(s), e=E.ending(s), known=E.WHO.filter(w=>s.n[w].ch>0&&!has(g,w)); const b=[];
+ const say=(...l)=>b.push({say:l});
+ say(['n','Ten to seven. You carry a table down to the street because somebody has to go first.'],
+   ...(s.couch!=='sold'?(g.length?[['n','Then you go back up for the couch. You get it as far as the landing and it will not turn. Then somebody has got the other end.']]:[['n','Then you go back up for the couch. You get it down four flights by yourself. You say sorry to the wall.']]):[]),
+   ['n','You sit down. A sprinkler ticks. It is seven. It is four minutes past.'],['you','Where is everybody?','small']);
+ if(e.id==='wall'){
+  say(['n','It gets to be eight. You carry the table up again. It is all right. You sat out there and the street saw somebody do it.'],['n','You sit on the floor with your back against the wall. It is nine.'],['knock',''],['n','Knock knock.'],['n','It is not a pipe. It is about six inches from the back of your head.']);
+  b.push({pick:'wall',opts:{back:['Knock back. Twice',[['n','You can hear somebody laugh. It turns into the cough.'],['pip','I am Pip!','laugh'],['n','She has to shout it through the plaster.'],['you',`I am ${nm}!`,'laugh']]],
+    name:['Say your name to the wall',[['you',`I am ${nm}.`,'soft'],['n','Nothing. Then very close.'],['pip','Pip. I have been trying to think of an excuse to do that for four years.','warm']]],
+    hand:['Put your hand flat on the wall',[['n','You leave it there. After a while it seems warmer in one place. You will never be able to prove that.'],['pip','Good night then.','soft'],['n','She says it quite clearly. She must have her face right up to it.']]],
+    bed:['Go to bed',[['n','That is allowed. You lie there. You have got your eyes open.'],['n','It is there the next night at nine as well. And the next. She is not in a hurry. She has got the time and she knows where you live.']]]}});
+  say(['n','You waited twenty-eight days for the neighbors to knock. One did.']);
+  return {beats:b,e,g,known,title:'Six inches'};
+ }
+ if(e.id==='doorstep'){
+  const w=known.includes('pip')?'pip':known[0];
+  known.forEach(k=>say(AWAY[k](s)));
+  say(['n','You look at the table. You look up at the building.'],['n','Nobody has built the road from them to you. It does not say anywhere that you cannot carry a table.'],['n','You go up. You knock with your elbow because your hands are full.'],[w,'You brought the TABLE.','laugh'],['you','You could not get to the street. So here is the street.','warm'],['n','It does not fit through the door. You have supper on both sides of it.']);
+  say(['n','You waited twenty-eight days for somebody to turn up at the door with supper. Somebody did. It was you.']);
+  return {beats:b,e,g,known,title:'Supper in a doorway'};
+ }
+ const order=['noor','desk','ada','juno','sol','pip','emil'].filter(w=>has(g,w));
+ order.forEach((w,i)=>{ b.push({arrive:w}); say(...ARRIVE[w](s,g)); });
+ if(s.couch==='sold'&&!has(g,'emil')) say(['n','There is a couch by the curb. You would know that lean anywhere. There is a note pinned to it. "It was always leaning toward somebody. E."']);
+ if(known.length) known.slice(0,3).forEach(k=>say(AWAY[k](s)));
+ b.push({arrive:'tag'}); say(...NAMETAG(s));
+ if(s.flags.bags&&has(g,'noor')) say(['n','You are watching Noor tie the handles on a bag for somebody to take home. It is a particular sort of knot.'],['you','That was you.','raise'],['noor','I do not know what you mean.','smile']);
+ if(g.length>=2){ const a=order.slice(0,4); say(['n','Somebody tears the bread and somebody reads the question off the back of an envelope.'],['n',Q],...a.map(w=>[w,ANSWER[w],w==='noor'||w==='ada'?'laugh':'soft']),['n','Then they are all looking at you.']); }
+ else say(['n','There are two chairs and too much food.'],[g[0],'If I knew that somebody would love me just as much on a day that I got nothing done. That is what I keep thinking about.','soft'],[g[0],ANSWER[g[0]],'smile'],[g[0],'What about you?','warm']);
+ b.push({pick:'mine',opts:Object.fromEntries(Object.entries(MINE).map(([k,v])=>[k,[v[0],[['you',v[0],'warm'],['n',v[1]]]]]))});
+ say(...MUSIC(s,g));
+ say(...HILL(s));
+ b.push({pick:'hill',opts:Object.fromEntries(Object.entries(HILLPICK).map(([k,v])=>[k,[v[0],[['n',v[1]]]]]))});
+ say(['n',HILLEND(s)]);
+ if(has(g,'desk')) say(['n','A bus slows down. "What is this?" the driver calls out.'],['desk','This?','raise'],['desk','This is working as intended.','laugh']);
+ else say(['n','Your phone lights up. It is the help bubble. There is no smile on it.'],['chip','hi there. i can see it from up here. this one is working as intended']);
+ const last={village:['n','You asked the window where everybody was on the first night. You look down the table. It does not have an end that you can see from here.'],table:['n','You asked the window where everybody was on the first night. They were right here. They were all in there asking the same thing.'],chairs:['n','You asked the window where everybody was on the first night. You found out where one person was. It turns out that one is a completely different number from none.']}[g.length===2&&e.id==='chairs'?'table':e.id];
+ say(last);
+ return {beats:b,e,g,known,title:{village:'The whole street',table:'The long table',chairs:g.length===1?'Two chairs':'Three chairs'}[e.id]};
+}
+const AFTER={
+ fix:{bench:'The bench has a groove in it now.',bus:'The late bus runs half empty. The half that is on it sings.',hall:'The hall is open on Thursdays. Someone has fixed the clock.',board:'The board has had one hundred and nine invitations. The paid person has said no on somebody\'s behalf eleven times and it stayed no.',care:'There is a waiting list for the two chairs. So now there are six.',breaks:'The line stops for eleven minutes at 3:40. It turns out that nothing happens.',houses:'Mr. Hale has written an angry letter. It was read out loud in the hall and he was invited to supper.',kitchen:'Nobody has ever filled in a form at the evening kitchen.'},
+ who:{pip:'Pip knocks at nine. Twice. If you are late then she knocks three times and that means bring the kettle.',ada:'Adaeze works days now. She called you about it before she called anybody.',emil:'Emil has sold the goose. The lady with the knee drove over to buy it back and stayed for lunch.',juno:'Juno changed Rule 4. It says WRONG BOARD. RIGHT IDEA. HERE IS THE LINK.',noor:'Noor was late four times this month.',desk:'Wendell\'s number forty-two is the only answer that nobody has ever marked as unhelpful.',sol:s=>s.flags.intent==='date'?'You and Sol are not in a hurry. Both of you have mentioned it several times. You have started looking at bigger tables.':'Sol fixed the radio so that it gets two stations. You both went right back to the first one.'},
+ no:{pip:'There is a cough on the other side of your wall. It has a name.',ada:'There is somebody peeling a clementine at 3:40 in the morning. You never sat down.',emil:'You never learned why the man downstairs has so much furniture.',juno:'You never found out what is playing in the earphones.',noor:'She is asleep in the checkout line right now. There is one melon.',desk:'You never asked the help bubble one more time.',sol:'There is a radio in pieces in the top window and an answer that nobody has asked for.'}
+};
+const REVIEWS=[[1,'It is not fun. I do not mean it is too tricky. I beat the one with the dragon.'],[1,'My lady is eighty. Nobody had been in for forty days. I thought the game had frozen.'],[2,'Why are there so many empty houses if my guy is asleep behind the store? You can click on them. It is the same landlord.'],[5,'I do not see what everyone is upset about. Mine started with a trust fund. You just have to make good choices.']];
+const MYREVIEW=[null,'Whoever set it up this way ought to be ashamed.','There was nothing the matter with my person. It was the map.','You can change the map. Nobody tells you that. It is not in the tutorial.','The neighbors were there the whole time. It took me a month to find the button.','I would play it again just to learn the rest of the names.'];
+
+
+// ==================== content4 ====================
+// The talk wheel. The same buttons and the same people in both games so the player feels the drop.
+const WHEEL={hi:'Say hello',joke:'Tell a joke',real:'Ask something real',friend:'Say you could use a friend'};
+const EASYTALK=[
+ {who:'juno',at:'The sidewalk',r:{hi:'HI! You are new! I love you already!',joke:'Oh that is SO funny. You are my best friend now.',real:'Nobody has ever asked me that! Move in with me!',friend:'Me too! That is settled then! What time is supper?'}},
+ {who:'emil',at:'The bus stop',r:{hi:'Sit down! Sit down! Have half of this!',joke:'HA! I am going to tell everybody that one at your birthday.',real:'My greatest fear is geese. What is yours?',friend:'I have been your friend since about four seconds ago.'}},
+ {who:'ada',at:'Your front door',r:{hi:'I made you a pie. We all made you a pie.',joke:'Stop! Stop! I cannot breathe! Marry my cousin!',real:'Love. It is love that it is all about. Pie?',friend:'You have got seven. We voted.'}}
+];
+const PLACES=[['The store','OPEN 24 HOURS. Forty kinds of cereal and one aisle that smells of oranges.'],['The gym','OPEN 24 HOURS. Nine people in a row are running toward the same wall.'],['The elevator','Eleven floors of looking at the numbers.'],['The checkout','Six machines and one person watching the machines.'],['The bus','Thirty seats and thirty bags on the seat next to them.'],['The sidewalk','Everybody is on the way to somewhere else.']];
+const GREY={hi:null,joke:'They will wonder what is wrong with you',real:'They will wonder what you want',friend:'They will tell somebody about this later'};
+const COLD={
+ hi:['"No thank you."','"I am good."','"Do I know you?"','"I have a boyfriend" says a man who is choosing a cucumber.','He points at his earphones. There is a small smile. He walks away backwards.','"Sorry I do not carry cash."','"Yep."','He looks behind him to see who you are talking to.','"I am just here for milk." You are standing in front of the milk.','"Are you filming this?"'],
+ joke:['"Okay."','"Is that a joke?" It was. "Oh."','"Ha" says somebody without any of his face.','"My ride is here." It is an elevator.','He gives you a thumbs up from behind the bananas and the thumb goes away with him.','"I do not get it." You explain it. It takes a while. Now there are two of you who wish that you had not.','"You have too much time on your hands."','"Read the room" he says. It is a parking lot.'],
+ real:['"Wow. Okay. That is a lot for a Tuesday."','"I do not really do that" he says. You ask him do what. He waves his hand at all of it.','"You should talk to somebody about that." You were. Just now.','"Are you with a church?"','"Are you selling something?"','"It is not that deep."','"Everyone is fine. You are overcomplicating it." He has been holding the same yogurt for four minutes.','"Dude. F*** off. I am doing legs."','A minus sign floats up off the top of his head. REPUTATION: INTENSE.'],
+ friend:['"That is so brave of you to say" he says. He is already in another aisle.','"Aw." There is a tilt of the head. That is the entire thing.','"Have you tried an app?"','"You just have to love yourself first."','"I have got enough friends." He says it nicely. He is counting them.','"F*** off mate." That is at least a full sentence.','"Okay so I am going to go and stand over there now."','He laughs because he thinks that it is a bit. You wait. He stops laughing. He pays and goes.','"Good luck with that!" says somebody and he truly means it and he is gone.']
+};
+// lines are written with he. a stranger drawn as a woman gets she
+const she=t=>t.replace(/\bHe\b/g,'She').replace(/\bhe\b/g,'she').replace(/\bhis\b/g,'her').replace(/\bhim\b/g,'her').replace(/\bman\b/g,'woman');
+const WARM={
+ hi:['"Hey." He takes one earphone out. He looks surprised at his own hand.','"Oh. Hi. Did you see that they put a bench in?"','"You are from the building. With the kettle. I have seen you at the thing."'],
+ joke:['He laughs. It is the wrong kind of laugh. It is a snort. He is so embarrassed and you are both so happy.','"That is terrible" says the man with the bananas. "Tell me another one."','"My dad used to tell that one" he says. He does not walk off.'],
+ real:['He puts the yogurt down. "Nobody has asked me that since my brother" he says.','"Can I think about it?" he says. "I am serious. I am here on Thursday."','"Huh" he says. Then he leans on the cart like a person who is going to be there for a minute.'],
+ friend:['"Same" says the man behind you. He says it so quietly that you have to turn around.','"Yeah" he says. "I have been going to that hall. It is a bit strange. You should go."','"What are you doing on Thursday?" You look behind you. He means you.']
+};
+// people you sort of know. each one goes three rounds and then remembers dinner
+const TELL=[
+ {who:'Your cousin',at:'On the phone',l:[['You just have not met the right people yet!',0],['But have you put yourself out there?',1],['It happens when you stop looking!',2]],exit:'Okay well I have to go and see what to thaw!'},
+ {who:'A man from work',at:'By the printer',l:[['Must be nice. All that free time.',3],['You should hit the gym. It is open all night.',4],['Everyone is lonely. You just get on with it.',5]],exit:'Anyway. Living the dream.'},
+ {who:'The person cutting your hair',at:'In the mirror',l:[['Good for you! I could never be alone.',6],['You have to love yourself first.',7],['Have you thought about getting a dog?',8]],exit:'And we are all done! That is forty-two dollars.'},
+ {who:'Somebody you went to school with',at:'In the comments',l:[['this but for real lol',3],['it is not that deep',5],['have u tried journaling',4]],exit:'SEEN 11:42'},
+ {who:'Your aunt',at:'On the phone',l:[['There are people who have it so much worse.',5],['You were always so sensitive.',7],['When I was your age I had a mortgage.',3]],exit:'Listen I have got something in the oven!'},
+ {who:'A person at a barbecue',at:'By the gate',l:[['Oh buddy.',0],['You are a catch! You will find somebody!',2],['Maybe you are giving off a vibe.',1]],exit:'I am just going to grab some ice.'}
+];
+const PUSH=['I tried that.','I tried that as well.','I am asking if you want to stay and talk for a minute.'];
+const BINGO=['You have not met the right people yet','Put yourself out there','It happens when you stop looking','Must be nice to have the time','Go to the gym','Everybody is lonely','I could never be alone','Love yourself first','Get a dog'];
+
+
+// ==================== art ====================
+// Drawing. Everything is made from shapes in code and there are no picture files.
+const el=id=>document.getElementById(id);
+const SKIN=['#f3cfb3','#dba27c','#b97a52','#8a5636','#5d3826'], HAIRC=['#2b2020','#5a3423','#8d5a2b','#c9c4bd','#a8442f'];
+const SHIRTC=['#e2574c','#3f7f86','#e9b44c','#7a5ea8','#4d7c4f'];
+const FACE={
+ pip:{skin:0,hair:'bun',hc:'#dcd8d2',shirt:'#8c5a86',old:1,glasses:1}, ada:{skin:4,hair:'wrap',hc:'#e08a3c',shirt:'#e7b63f'},
+ emil:{skin:1,hair:'crop',hc:'#6b4a35',shirt:'#f1ece2',beard:1,apron:1}, juno:{skin:2,hair:'long',hc:'#241a1c',shirt:'#5b8f7b',buds:1},
+ noor:{skin:1,hair:'scarf',hc:'#3f6f8f',shirt:'#355a73',tired:1}, desk:{skin:0,hair:'mop',hc:'#7b4b2a',shirt:'#6f8fd0',glasses:1},
+ sol:{skin:3,hair:'curls',hc:'#2a1a16',shirt:'#c5533f'}
+};
+const STR=['bun','crop','long','mop','curls','bald','wrap'];
+function stranger(k){ const hair=STR[(k*5+2)%7], w=['bun','long','wrap'].includes(hair)||(hair==='curls'&&k%2===0); return {woman:w,skin:(k*3+1)%5,hair,hc:HAIRC[(k*7+3)%5],shirt:SHIRTC[(k*2+1)%5],glasses:k%4===1,beard:!w&&k%3!==1,buds:k%2===0}; }
+function mine(p){ return {skin:p.skin,hair:['mop','long','crop','curls'][p.hair],hc:HAIRC[(p.hair+p.skin)%3],shirt:SHIRTC[p.shirt]}; }
+const shade=(h,k)=>{const n=parseInt(h.slice(1),16),f=c=>Math.max(0,Math.min(255,Math.round(c*k)));return `rgb(${f(n>>16)},${f(n>>8&255)},${f(n&255)})`};
+// a bust in a box from -60 to 60 wide and -70 to 80 tall. the moving parts carry classes so the animator can find them
+let fid=0;
+function bust(f){
+  const id='f'+(++fid), s=SKIN[f.skin], sd=shade(s,.82), h=f.hc, hd=shade(h,.78), sh=f.shirt, shd=shade(sh,.8);
+  const back={bun:`<circle cx="0" cy="-54" r="13" fill="${h}"/><path d="M-32-8Q-36-48 0-50Q36-48 32-8Z" fill="${hd}"/>`,long:`<path d="M-35 40Q-44-50 0-51Q44-50 35 40Q20 48 0 46Q-20 48-35 40Z" fill="${hd}"/>`,
+    curls:`<g fill="${hd}"><circle cx="-30" cy="-14" r="16"/><circle cx="30" cy="-14" r="16"/><circle cx="-33" cy="6" r="12"/><circle cx="33" cy="6" r="12"/></g>`,scarf:`<path d="M-37 30Q-46-54 0-55Q46-54 37 30Q46 60 30 66L-30 66Q-46 60-37 30Z" fill="${hd}"/>`,wrap:`<path d="M-34-12Q-46-58 0-66Q46-58 34-12Z" fill="${hd}"/>`}[f.hair]||'';
+  const front={bun:`<path d="M-31-10Q-30-46 0-47Q30-46 31-10Q22-32 0-33Q-22-32-31-10Z" fill="${h}"/>`,crop:`<path d="M-31-10Q-33-46 0-47Q33-46 31-10Q28-26 14-30Q-12-34-26-24Q-30-18-31-10Z" fill="${h}"/>`,
+    long:`<path d="M-32 0Q-38-47 0-48Q38-47 32 0Q30-24 8-35Q-20-28-32 0Z" fill="${h}"/>`,mop:`<path d="M-33-4Q-40-46-6-50Q38-52 33-4Q30-20 22-26Q12-18-2-27Q-14-18-24-26Q-31-18-33-4Z" fill="${h}"/>`,
+    curls:`<g fill="${h}"><circle cx="-22" cy="-34" r="13"/><circle cx="-6" cy="-42" r="14"/><circle cx="12" cy="-41" r="14"/><circle cx="26" cy="-30" r="12"/><circle cx="-31" cy="-20" r="9"/><circle cx="33" cy="-17" r="8"/></g>`,
+    scarf:`<path d="M-33 14Q-42-50 0-52Q42-50 33 14Q30-26 0-32Q-30-26-33 14Z" fill="${h}"/><path d="M-30 26Q0 54 30 26L36 60L-36 60Z" fill="${h}"/>`,wrap:`<path d="M-33-12Q-38-56 2-60Q38-54 33-12Q16-30 0-30Q-18-30-33-12Z" fill="${h}"/><path d="M-26-34Q0-46 30-26" stroke="${hd}" stroke-width="3" fill="none"/><circle cx="16" cy="-56" r="11" fill="${h}"/>`,bald:''}[f.hair]||'';
+  const eye=(x,k)=>`<g transform="translate(${x} -3)"><clipPath id="${id}${k}"><ellipse class="cl" cx="0" cy="0" rx="8" ry="6.6"/></clipPath><ellipse class="wh" rx="8" ry="6.6" fill="#fdf8f0"/><g clip-path="url(#${id}${k})"><circle class="ir" r="4.4" fill="${f.skin<2&&f.hair!=='scarf'?'#4f6b63':'#4a2f20'}"/><circle class="pu" r="2.2" fill="#161010"/><circle class="gl" cx="1.4" cy="-1.6" r="1.1" fill="#fff"/></g><path class="la" d="" stroke="#2a1c18" stroke-width="2" fill="none" stroke-linecap="round"/>${f.old||f.tired?`<path d="M-6 9Q0 12 6 9" stroke="${sd}" stroke-width="1.6" fill="none"/>`:''}</g>`;
+  return `<g class="bust" data-id="${id}"><g class="body"><path d="M-54 84Q-54 52-24 46L24 46Q54 52 54 84Z" fill="${sh}"/><path d="M20 47Q52 52 54 84L30 84Q32 60 20 47Z" fill="${shd}"/>${f.apron?`<path d="M-20 46L-18 84L18 84L20 46Z" fill="#c9d6d2"/>`:''}</g>
+  <g class="head">${back}<path d="M-13 24L-14 48Q0 58 14 48L13 24Z" fill="${sd}"/><path d="M-9 40L-2 52M9 40L2 52" stroke="${shade(s,.7)}" stroke-width="1.3" fill="none"/>
+  <ellipse cx="-31" cy="2" rx="5" ry="8" fill="${sd}"/><ellipse cx="31" cy="2" rx="5" ry="8" fill="${sd}"/>
+  <path d="M-31-10Q-31-42 0-42Q31-42 31-10Q31 18 14 31Q0 39-14 31Q-31 18-31-10Z" fill="${s}"/><path d="M14 31Q31 18 31-10Q31-30 20-37Q27-6 14 31Z" fill="${sd}" opacity=".55"/>
+  ${f.beard?`<path d="M-30 4Q-28 26-13 32Q0 39 13 32Q28 26 30 4Q24 14 12 13Q0 9-12 13Q-24 14-30 4Z" fill="${h}"/>`:''}
+  <ellipse class="ck" cx="-19" cy="13" rx="7" ry="4" fill="#e2574c" opacity="0"/><ellipse class="ck" cx="19" cy="13" rx="7" ry="4" fill="#e2574c" opacity="0"/>
+  ${eye(-13,'a')}${eye(13,'b')}<path class="b1" stroke="${f.hair==='scarf'||f.hair==='wrap'||f.hair==='bald'?'#2b2020':hd}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path class="b2" stroke="${f.hair==='scarf'||f.hair==='wrap'||f.hair==='bald'?'#2b2020':hd}" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M1 2Q5 9 1 11Q-2 12-4 10" stroke="${shade(s,.66)}" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <path class="mo" fill="#6a2326" stroke="${shade(s,.5)}" stroke-width="2" stroke-linejoin="round"/>
+  ${f.old?`<path d="M-22 17Q-18 22-19 26M22 17Q18 22 19 26M-10-30Q0-33 10-30" stroke="${sd}" stroke-width="1.5" fill="none"/>`:''}
+  ${front}${f.glasses?`<g fill="none" stroke="#3a2c33" stroke-width="2"><circle cx="-13" cy="-3" r="11"/><circle cx="13" cy="-3" r="11"/><path d="M-2-4Q0-6 2-4"/></g>`:''}${f.buds?`<g class="buds"><circle cx="-32" cy="4" r="3.6" fill="#fff"/><circle cx="32" cy="4" r="3.6" fill="#fff"/></g>`:''}</g></g>`;
+}
+// by = both brows up. bi = inner ends up which reads as sad or worried. lid = how shut the eyes are. mc = mouth curve. mo = mouth open
+const MOOD={neutral:{},warm:{by:1,bi:1,lid:.12,mc:5,ck:.12},smile:{by:2,lid:.25,mc:8,ck:.2},laugh:{by:4,lid:.72,mc:10,mo:9,ck:.28,ti:4},sad:{by:-1,bi:6,lid:.32,mc:-5,gy:2,ti:-3},
+ small:{bi:3,lid:.3,mc:-1,gy:2.4,ti:-2},soft:{by:1,bi:3,lid:.22,mc:3,ti:2},wary:{by:-1,bi:-2,lid:.3,mc:-2,gx:2},raise:{by:7,mc:0,mo:2},chip:{by:5,mc:12,mo:6,ck:.3},cold:{by:-2,bi:-3,lid:.36,mc:-3,gx:4},gone:{by:3,mc:3,gx:6,lid:.2}};
+const actors=new Map(); // node -> state
+function cast(node,o={}){ const a={n:node,c:{by:0,bi:0,lid:0,mc:0,mo:0,gx:o.gx||0,gy:0,ti:0,ck:0},t:{},base:o.gx||0,talk:0,blink:1+Math.random()*3,look:2+Math.random()*4,lx:0,q:s=>node.querySelectorAll(s)}; mood(a,'neutral'); actors.set(node,a); return a; }
+function mood(a,m,toward){ const z=MOOD[m]||{}; a.t={by:0,bi:0,lid:0,mc:1,mo:0,gx:a.base,gy:0,ti:0,ck:0,...z}; if(z.gx!==undefined) a.t.gx=z.gx*(a.base>0?-1:1); }
+const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+let lastT=0;
+function tick(t){
+  const dt=Math.min(.05,(t-lastT)/1000||.016); lastT=t;
+  for(const [n,a] of actors){ if(!n.isConnected){actors.delete(n);continue}
+    const c=a.c; for(const k in c) c[k]+=((a.t[k]||0)-c[k])*Math.min(1,dt*7);
+    a.blink-=dt; let sh=0; if(a.blink<.16){ sh=1-Math.abs(a.blink-.08)/.08; if(a.blink<0) a.blink=1.8+Math.random()*4; }
+    a.look-=dt; if(a.look<0){ a.lx=a.lx?0:(Math.random()-.5)*5; a.look=a.lx?.5+Math.random()*.7:2+Math.random()*4; }
+    a.talk=Math.max(0,a.talk-dt); const mo=c.mo+(a.talk>0&&!calm()?Math.abs(Math.sin(t/70)*Math.sin(t/113))*7:0);
+    const lid=Math.max(0,Math.min(1,c.lid+sh)), ry=Math.max(.35,6.6*(1-lid*.94));
+    a.q('.cl').forEach(e=>e.setAttribute('ry',ry)); a.q('.wh').forEach(e=>e.setAttribute('ry',ry));
+    const gx=Math.max(-5,Math.min(5,c.gx+(a.talk>0?0:a.lx))), gy=c.gy;
+    a.q('.ir').forEach(e=>{e.setAttribute('cx',gx);e.setAttribute('cy',gy)}); a.q('.pu').forEach(e=>{e.setAttribute('cx',gx);e.setAttribute('cy',gy)}); a.q('.gl').forEach(e=>{e.setAttribute('cx',gx+1.4);e.setAttribute('cy',gy-1.6)});
+    a.q('.la').forEach(e=>e.setAttribute('d',`M-8.4 0Q0 ${-ry*1.95} 8.4 0`));
+    const y=-15-c.by, i=c.bi*.75; const b1=a.q('.b1')[0],b2=a.q('.b2')[0];
+    b1.setAttribute('d',`M-22 ${y+2+i*.3}Q-14 ${y-3} -5 ${y-i+1}`); b2.setAttribute('d',`M22 ${y+2+i*.3}Q14 ${y-3} 5 ${y-i+1}`);
+    const w=8+Math.min(4,Math.abs(c.mc)*.35); a.q('.mo')[0].setAttribute('d',`M${-w} ${20-c.mc*.35}Q0 ${20+c.mc*.8} ${w} ${20-c.mc*.35}Q0 ${20+c.mc*.8+mo*1.5} ${-w} ${20-c.mc*.35}Z`);
+    a.q('.ck').forEach(e=>e.setAttribute('opacity',c.ck));
+    const br=calm()?0:Math.sin(t/900+a.lx)*.8; a.q('.head')[0].setAttribute('transform',`translate(0 ${br}) rotate(${c.ti} 0 40)`);
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+// the street. one picture that changes with the life
+const WIN={sol:[0,0],juno:[1,0],desk:[0,1],ada:[1,1],you:[0,2],pip:[1,2],emil:[0,3],noor:[1,3]}; // column and row
+const wx=c=>128+c*76, wy=r=>44+r*55;
+const rm={sol:'#7b4a3c',juno:'#3f6b5c',desk:'#3c5a96',ada:'#8a6a2c',you:'#9a5a48',pip:'#6b476b',emil:'#8f7a62',noor:'#3c637c'};
+function room(s,w,p,mode){
+  const [c,r]=WIN[w], x=wx(c), y=wy(r), known=w==='you'||s.n[w].ch>0, dark=mode==='black'||(mode==='out'&&w==='you')||(mode==='supper'&&(w==='you'||p.g.includes(w)));
+  let inn='';
+  if(dark) inn=`<rect width="60" height="42" fill="#1d2f3a"/>`;
+  else if(w==='you'){ const home=s.home==='own';
+    inn=`<rect width="60" height="42" fill="${rm.you}"/><rect y="34" width="60" height="8" fill="#7c4639"/><circle cx="50" cy="7" r="4" fill="#ffe9a8"/>`+
+    (home?(s.couch!=='sold'?`<path d="M5 20q0-6 6-6h34q6 0 6 6v18H5Z" fill="#4f8a7b"/><path d="M28 14v14" stroke="#3f7265" stroke-width="1.5"/>`:`<g fill="#5b2f26"><circle cx="8" cy="37" r="1.4"/><circle cx="34" cy="37" r="1.4"/><circle cx="12" cy="40" r="1.4"/><circle cx="30" cy="40" r="1.4"/></g>`)+`<g transform="translate(${s.couch!=='sold'?18:44} ${s.couch!=='sold'?21:19}) scale(.25)">${bust(mine(p.look))}</g>${s.couch!=='sold'?'<rect x="5" y="31" width="46" height="9" rx="3" fill="#5f9f8f"/><rect x="1" y="24" width="8" height="16" rx="4" fill="#3f7265"/><rect x="47" y="24" width="8" height="16" rx="4" fill="#3f7265"/>':''}`:`<path d="M8 30h22v6H8z" fill="#5b2f26" opacity=".5"/>`); }
+  else if(known) inn=`<rect width="60" height="42" fill="${rm[w]}"/><rect y="35" width="60" height="7" fill="#0003"/>${s.home==='guest'&&s.flags.host===w?`<g transform="translate(14 22) scale(.24)">${bust(mine(p.look))}</g>`:''}<g transform="translate(${s.home==='guest'&&s.flags.host===w?40:30} 20) scale(.28)">${bust(FACE[w])}</g><path d="M0 0h9q-1 24-6 42H0ZM60 0h-9q1 24 6 42h3Z" fill="#0004"/>`;
+  else inn=`<rect width="60" height="42" fill="${w==='desk'?'#a9c6ee':'#f7d896'}"/><g fill="#0000002e"><ellipse cx="30" cy="22" rx="8" ry="9"/><path d="M14 42q2-13 16-13t16 13Z"/></g><path d="M15 0v42M30 0v42M45 0v42" stroke="#00000014" stroke-width="4"/>`;
+  return `<g class="win" data-w="${w}" transform="translate(${x} ${y})" tabindex="0" role="button" aria-label="${w==='you'?'Your window':known?PEOPLE[w].name:PEOPLE[w].dark}"><rect x="-4" y="-4" width="68" height="52" rx="3" fill="#6d2c2b"/><svg width="60" height="42" viewBox="0 0 60 42">${inn}</svg><path d="M-4 44h68v5H-4z" fill="#d9b9a2"/>${w==='you'&&!dark?'<rect x="-4" y="-4" width="68" height="52" rx="3" fill="none" stroke="#fff3cf" stroke-width="2.4"/>':''}</g>`;
+}
+function street(s,p,mode='eve',extra=''){
+  const F=s.fixes, k=E.names(s), black=mode==='black', sup=mode==='supper', rain=s.day===16;
+  const lit=black?0:1, sky=black?['#0d1b2b','#22384c']:rain?['#50656e','#93a09b']:sup?['#2c5f78','#ffb98a']:['#2f6f7c','#f6b48f'];
+  let o=`<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient></defs><rect width="400" height="340" fill="url(#sk)"/>`;
+  if(black) for(let i=0;i<70;i++) o+=`<circle cx="${(i*97.3)%400}" cy="${(i*41.7)%190}" r="${.6+(i%3)*.5}" fill="#fff" opacity="${.5+(i%4)*.12}"/>`;
+  // the hill and its houses
+  o+=`<path d="M230 190Q300 60 400 74V200H230Z" fill="${black?'#142733':'#3f7a72'}"/><path d="M290 130Q340 90 400 92V130Z" fill="#ffffff10"/>`;
+  o+=`<g transform="translate(352 58)"><rect width="38" height="19" fill="#fff6e4"/><path d="M-4 0L19-12L42 0Z" fill="#d98f6d"/>${black?'':[3,11,19,27].map(x=>`<rect x="${x}" y="5" width="6" height="8" fill="#ffd45e"/>`).join('')}<rect x="-16" y="16" width="13" height="4" rx="2" fill="#7fd6e0"/></g>`;
+  for(let i=0;i<20;i++){ const x=296+(i%7)*14+(i/7|0)*5, y=101+(i/7|0)*17-(i%7)*1.5; const on=F.houses&&i%3!==1&&!black; o+=`<g transform="translate(${x} ${y})"><path d="M-1 0L4-4L9 0Z" fill="#274d4b"/><rect width="8" height="7" fill="#2f5a57"/><rect x="2.5" y="2" width="3" height="3" fill="${on?'#ffd45e':'#1f3f3e'}"/></g>`; }
+  // the plant
+  o+=`<path d="M8 128h52v66H8z" fill="${black?'#1b2c38':'#5d6f7a'}"/><path d="M14 128V92h9v36M32 128V100h9v28" fill="${black?'#22333f':'#6f818b'}"/>${black?'':[0,1,2,3].map(i=>`<rect x="${13+i*12}" y="138" width="8" height="5" fill="#ffe39a"/>`).join('')}`;
+  // the hall on the left
+  o+=`<path d="M4 262V196h92v66Z" fill="${F.hall?'#c98f5a':'#7f7468'}"/><path d="M0 197L50 170L100 197Z" fill="${F.hall?'#9b5b3a':'#5f574f'}"/><rect x="38" y="222" width="24" height="40" fill="${F.hall&&lit?'#ffe39a':'#3c3733'}"/>`+(F.hall?[12,72].map(x=>`<rect x="${x}" y="212" width="15" height="24" fill="${lit?'#ffe39a':'#2b2622'}"/>`).join(''):`<g stroke="#a79a88" stroke-width="5">${[12,72].map(x=>`<path d="M${x-2} 214l19 18M${x-2} 232l19-18"/>`).join('')}<path d="M36 232h28M36 250h28"/></g>`)+`<text x="50" y="192" class="sg" fill="#fff4dc">HALL</text>`;
+  if(F.care) o+=`<g transform="translate(20 244)" fill="#355a73"><path d="M0 0h10v10H0zM14 0h10v10H14z"/><path d="M0-9h10v8H0zM14-9h10v8H14z" fill="#477492"/></g>`;
+  // the store and the gym on the right. always open
+  o+=`<rect x="304" y="156" width="96" height="42" fill="${black?'#1e2d36':'#46505c'}"/>${black?'':`<rect x="309" y="172" width="86" height="19" fill="#cfeee6"/>${[0,1,2,3,4].map(i=>`<g transform="translate(${318+i*17} 178)" stroke="#33434d" stroke-width="2.4" stroke-linecap="round"><circle r="1.8" fill="#33434d" stroke="none"/><path d="M0 3v5M0 8l-3 4M0 8l3 4M0 4l4 2"/></g>`).join('')}`}<text x="352" y="168" class="sg" fill="${black?'#3a4a55':'#ff8f73'}">GYM 24/7</text>`;
+  o+=`<rect x="300" y="198" width="100" height="64" fill="${black?'#22333f':'#e9e3d2'}"/><rect x="300" y="198" width="100" height="14" fill="${black?'#2a3c48':'#d9483b'}"/><text x="350" y="209" class="sg" fill="${black?'#51636f':'#fff'}">STORE OPEN 24H</text>${black?'':`<rect x="306" y="216" width="62" height="34" fill="#fff8df"/>${[0,1,2].map(r=>[0,1,2,3,4,5,6,7].map(c=>`<rect x="${308+c*7.4}" y="${219+r*11}" width="5" height="8" fill="${['#e2574c','#e9b44c','#4d8f5d','#3f7f86','#f08a5d'][(r*3+c)%5]}"/>`).join('')).join('')}`}<rect x="374" y="218" width="20" height="44" fill="${black?'#182730':'#9fd0c8'}"/>`;
+  if(F.kitchen) o+=`<g transform="translate(306 252)"><rect width="58" height="10" fill="#8f5b3a"/><path d="M8-4h12v4H8zM30-4h12v4H30z" fill="#fff"/><path d="M14-8q3-4 0-8M36-8q3-4 0-8" stroke="#fff" stroke-width="1.6" fill="none" opacity=".8"/></g>`;
+  // the building
+  o+=`<path d="M112 262V30h176v232Z" fill="${black?'#2b1f2a':'#a8443d'}"/><path d="M270 30h18v232h-18Z" fill="#0002"/><path d="M106 22h188v10H106z" fill="${black?'#3a2a33':'#d9a58a'}"/>`;
+  for(let y=40;y<258;y+=11) o+=`<path d="M112 ${y}h176" stroke="#00000012"/>`;
+  o+=Object.keys(WIN).map(w=>room(s,w,p,mode)).join('');
+  // ground
+  o+=`<rect y="262" width="400" height="24" fill="${black?'#2b3944':'#c9b9a6'}"/><rect y="284" width="400" height="56" fill="${black?'#17222b':'#4b5560'}"/><path d="M0 312h400" stroke="${black?'#33424e':'#d8d2b8'}" stroke-width="2.4" stroke-dasharray="16 14"/>`;
+  o+=`<g transform="translate(74 0)"><path d="M0 222v44" stroke="#39434c" stroke-width="3"/><rect x="-9" y="212" width="18" height="13" rx="2" fill="${F.bus?'#ffcf52':'#8f9aa2'}"/><text x="0" y="221.500" class="sg" style="font-size:7px" fill="#2b2b2b">BUS</text></g>`;
+  if(F.bench) o+=`<g><path d="M26 266h38" stroke="#8a5530" stroke-width="5"/><path d="M26 256h38" stroke="#a46a3f" stroke-width="4"/><path d="M30 266v9M60 266v9" stroke="#39434c" stroke-width="3"/><path d="M18 276V206q0-8 9-8" stroke="#39434c" stroke-width="3" fill="none"/>${black?'':'<circle cx="28" cy="201" r="5" fill="#fff0b8"/><path d="M28 204L4 276H58Z" fill="#fff0b8" opacity=".22"/>'}</g>`;
+  if(F.board) o+=`<g transform="translate(290 238)"><rect width="0" height="0"/><path d="M-6 0v28" stroke="#5d3b26" stroke-width="3"/><rect x="-17" y="-18" width="22" height="20" fill="#e8c48f" stroke="#7a4f30" stroke-width="2"/><path d="M-13-13h7v5h-7zM-3-12h5v5h-5zM-12-5h6v4h-6z" fill="#fff"/></g>`;
+  if(F.bus&&!sup&&!black) o+=`<g transform="translate(318 266)"><rect width="74" height="34" rx="5" fill="#ffcf52"/><rect x="5" y="6" width="52" height="12" fill="#fff6d6"/><rect x="61" y="6" width="9" height="20" fill="#fff6d6"/><circle cx="16" cy="35" r="6" fill="#23292e"/><circle cx="58" cy="35" r="6" fill="#23292e"/></g>`;
+  if(s.day>=16&&s.flags.piano){ const dry=s.flags.piano==='dry'; o+=`<g transform="translate(${dry?98:242} 240)">${dry?'<path d="M-4-6h40l6 7H-8Z" fill="#d9483b"/>':''}<rect width="32" height="24" fill="${dry?'#5a3423':'#6b5a4c'}"/><rect y="11" width="32" height="5" fill="#fff"/><path d="M5 11v3M10 11v3M17 11v3M22 11v3M27 11v3" stroke="#222" stroke-width="2"/></g>`; }
+  if(s.day>=26&&!sup) o+=[0,1,2].map(i=>`<path d="M${150+i*13} 254v18M${150+i*13} 263h8v9" stroke="${['#a46a3f','#3f7f86','#e2574c'][i]}" stroke-width="3" fill="none"/>`).join('');
+  if(s.day>=9&&!F.houses&&!sup) o+=`<g transform="translate(386 262)"><path d="M-14 0q0-12 9-12t10 12Z" fill="#39505c"/><circle cx="-7" cy="-13" r="4.500" fill="#b97a52"/><rect x="-3" y="-7" width="6" height="3" fill="#fff"/></g>`;
+  if(mode==='out') o+=`<g transform="translate(150 268)"><path d="M0 0h70v12H0z" fill="#e6d6c4"/><path d="M0-10h6v24H0zM66-4h5v18h-5z" fill="#7a4f30"/><rect x="8" y="-5" width="16" height="7" rx="3" fill="#fff"/><g transform="translate(84 -4) scale(.3)">${bust(mine(p.look))}</g></g>`+(!p.dep?'':[0,1,2,3].map(i=>`<g transform="translate(${274+i*24} 252)"><path d="M-7 32V6q7-7 14 0v26Z" fill="#26323c"/><circle cy="-2" r="5.500" fill="${SKIN[i]}"/><path d="M-7-4h14l-3-5h-8Z" fill="#1b252d"/><path d="M4 17h5v7H7v-4H4Z" fill="#0d1216"/><path d="M-3 9l2 3 3-3" stroke="#e9b44c" stroke-width="2" fill="none"/></g>`).join(''));
+  if(black) o+=Object.keys(FACE).map((w,i)=>`<g transform="translate(${128+i*24} ${252}) scale(.2)">${bust(FACE[w])}</g>`).join('')+`<g transform="translate(104 262) scale(.2)">${bust(mine(p.look))}</g>`;
+  if(sup){ const g=p.seat||[]; const n=g.length+1, w=Math.max(90,n*34); const x0=200-w/2;
+    o+=(s.couch!=='sold'||g.includes('emil')||p.couchBack)?`<path d="M${x0-52} 276q0-12 8-12h32q8 0 8 12v18h-48Z" fill="#4f8a7b" transform="translate(${Math.max(0,60-x0)} 0) rotate(-4 ${x0-28} 280)"/>`:'';
+    o+=`<g transform="translate(200 ${278}) scale(.26)">${bust(mine(p.look))}</g>`;
+    g.forEach((q,i)=>{const side=i%2?1:-1, d=(Math.floor(i/2)+1)*33; o+=`<g transform="translate(${200+side*d} 278) scale(.26)">${bust(q==='tag'?{skin:2,hair:'crop',hc:'#3a2a20',shirt:'#8a8f98',beard:1}:FACE[q])}</g>`});
+    o+=`<path d="M${x0} 291h${w}v7H${x0}Z" fill="#fff4dd"/><path d="M${x0+6} 298v24M${x0+w-6} 298v24" stroke="#7a4f30" stroke-width="4"/>`; for(let i=0;i<n;i++) o+=`<ellipse cx="${x0+14+i*(w-28)/Math.max(1,n-1)}" cy="291" rx="7" ry="2.400" fill="${['#e2574c','#e9b44c','#4d8f5d','#f08a5d'][i%4]}"/>`;
+    for(let i=0;i<13;i++) o+=`<circle cx="${104+i*16}" cy="${238+Math.sin(i/12*Math.PI)*12}" r="2.600" fill="#ffe08a"/>`; }
+  if(rain&&!black) for(let i=0;i<46;i++) o+=`<path d="M${(i*53)%400} ${(i*37)%330}l-4 13" stroke="#dfe9ea" stroke-width="1.200" opacity=".5"/>`;
+  return `<svg viewBox="0 0 400 ${sup||mode==='out'?340:306}" id="street" role="img" aria-label="The street in the evening">${o}${extra}</svg>`;
+}
+
+// ==================== sound ====================
+// Small sounds made in code. Nothing loads from anywhere.
+const SND={on:true,ctx:null,n:0};
+function wake(){ if(!SND.on) return; try{ SND.ctx=SND.ctx||new (window.AudioContext||window.webkitAudioContext)(); SND.ctx.resume(); if(!SND.timer) music(); }catch(e){ SND.on=false; } }
+function note(f,t=0,d=.5,v=.05,type='sine'){ if(!SND.on||!SND.ctx) return; const c=SND.ctx,o=c.createOscillator(),g=c.createGain(),n=c.currentTime+t; o.type=type;o.frequency.value=f; g.gain.setValueAtTime(0,n);g.gain.linearRampToValueAtTime(v,n+.02);g.gain.exponentialRampToValueAtTime(.0001,n+d); o.connect(g).connect(c.destination);o.start(n);o.stop(n+d+.05); }
+function noise(t,d,v,f){ if(!SND.on||!SND.ctx) return; const c=SND.ctx,b=c.createBuffer(1,c.sampleRate*d,c.sampleRate),x=b.getChannelData(0); for(let i=0;i<x.length;i++) x[i]=(Math.random()*2-1)*Math.pow(1-i/x.length,2); const s=c.createBufferSource(),l=c.createBiquadFilter(),g=c.createGain(); s.buffer=b;l.type='lowpass';l.frequency.value=f;g.gain.value=v;s.connect(l).connect(g).connect(c.destination);s.start(c.currentTime+t); }
+const SFX={tap:()=>note(520,0,.08,.025,'triangle'),chime:()=>[784,988,1175,1568].forEach((f,i)=>note(f,i*.09,.6,.05)),no:()=>{note(196,0,.22,.05,'triangle');note(147,.12,.35,.05,'triangle')},plus:()=>{note(660,0,.2,.045);note(880,.08,.35,.045)},
+ cough:()=>{noise(0,.16,.5,420);noise(.24,.2,.42,360)},knock:()=>{noise(0,.07,.9,240);noise(.26,.07,.9,240)},pass:()=>[392,494,587,784].forEach((f,i)=>note(f,i*.12,1.1,.05)),dark:()=>{note(110,0,1.4,.09,'triangle');note(82,.2,1.8,.08,'triangle')}};
+// slow chords. low and thin when nobody is around and fuller with every name
+function music(){ const bar=()=>{ if(SND.on&&SND.ctx&&S&&!document.hidden){ const k=E.names(S), sad=S.home==='out'||S.conn<15, set=sad?[[110,165,196],[98,147,175]]:[[131,196,247,330],[147,220,262,349],[110,165,247,330],[131,175,262,392]]; const ch=set[SND.n++%set.length]; ch.forEach((f,i)=>note(f,i*.35,4.2,.013+.002*k,'triangle')); if(k>1&&SND.n%2) note(ch[1]*4,1.6,2,.008+.001*k); } SND.timer=setTimeout(bar,4300); }; bar(); }
+
+// ==================== ui ====================
+// The screen. The rules live in the engine above and this part only shows them.
+let S=null, P=null, gen=0, tab='home', busy=false;
+const KEY='working-as-intended-1';
+const save=ph=>{ if(ph) S.phase=ph; try{localStorage.setItem(KEY,JSON.stringify({S,P}))}catch(e){} };
+const load=()=>{ try{const d=JSON.parse(localStorage.getItem(KEY));return d&&d.S&&d.S.v===1&&d.P?d:null}catch(e){return null} };
+const wipe=()=>{ try{localStorage.removeItem(KEY)}catch(e){} };
+const best=h=>{ try{const b=+(localStorage.getItem(KEY+'-best')||0);if(h>b)localStorage.setItem(KEY+'-best',h);return Math.max(b,h)}catch(e){return h} };
+const names=s=>E.names(s), esc=t=>String(t).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
+const V=x=>typeof x==='function'?x(S):x;
+const DAYN=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const label=w=>S.n[w].ch>0?PEOPLE[w].name:PEOPLE[w].dark;
+const faceOf=w=>w==='you'?mine(P.look):FACE[w];
+const full=(h)=>{ const f=el('full'); if(h===null){f.style.display='none';f.innerHTML='';return} f.style.display='block'; f.innerHTML=h; f.scrollTop=0; return f; };
+const tap=(sel,root)=>new Promise(r=>{ const my=gen; (root||document).querySelectorAll(sel).forEach(b=>b.onclick=()=>{ if(my!==gen) return; SFX.tap(); r(b.dataset.v); }); });
+
+// ---------- top of the screen
+function hud(){
+  const n=E.needs(S), b=(k,t)=>`<div class="bar"><b>${t}<i>${Math.round(n[k])}</i></b><div class="trk ${n[k]<=E.LINE?'low':''}" id="b-${k}"><u style="width:${n[k]}%"></u></div></div>`;
+  const wk=E.isWeekday(S.day), work=wk?6-(S.fixes.bus?1:0):4;
+  el('hud').innerHTML=`<div id="top"><div id="day" class="disp">${DAYN[E.dow(S.day)]}<small>${S.day} of 28</small></div><div><button id="m-ev" ${S.flags.eventually?'hidden':''}>&#9654;&#9654; Wait</button> <button id="m-list">Proof ${Object.keys(S.reports).length}</button> <button id="m-menu">Menu</button></div></div>
+  <div id="bars">${b('food','Food')}${b('sleep','Sleep')}${b('home','Home')}${b('conn','Connection')}</div>
+  <div id="row"><span aria-label="${S.pips} energy left">${'<i class="pip"></i>'.repeat(S.pips)}${'<i class="pip job"></i>'.repeat(Math.max(0,Math.min(work,8-S.pips)))}<span style="margin-left:4px">energy</span></span><span><strong>$${S.cash}</strong></span><span>Happy hours <strong>${S.happy}</strong></span></div>`;
+  el('m-list').onclick=()=>{ if(!busy) proofList(); }; el('m-menu').onclick=()=>{ if(!busy) menu(); }; if(el('m-ev')) el('m-ev').onclick=()=>{ if(!busy) act(waitButton); };
+}
+let sceneMode='eve';
+function scene(mode='eve',x={}){ if(mode==='eve'&&S.home==='out') mode='out'; sceneMode=mode; el('scene').innerHTML=street(S,{...P,g:x.g||[],seat:x.seat||[],couchBack:x.couchBack,dep:x.dep},mode); el('scene').querySelectorAll('.bust').forEach(b=>{const a=cast(b); if(b.closest('.win')&&S.conn<20&&b.closest('.win').dataset.w==='you') mood(a,'sad');});
+  el('scene').querySelectorAll('.win').forEach(w=>{ w.onclick=()=>{ if(!busy&&w.dataset.w!=='you'){tab='people';evening()} }; }); }
+function pop(t,good){ const d=document.createElement('div'); d.className='pl'; d.textContent=t; d.style.left=30+Math.random()*30+'%'; d.style.top='34%'; d.style.color=good?'#b9ffcf':'#ffb39c'; el('scene').appendChild(d); setTimeout(()=>d.remove(),1500); }
+function moved(before){ const n=E.needs(S); ['food','sleep','home','conn'].forEach(k=>{ const d=Math.round(n[k]-before[k]); if(d){ if(k==='conn') pop((d>0?'+':'')+d+' connection',d>0); const x=el('b-'+k); if(x&&d<0) x.classList.add('shake'); } }); if(Math.round(n.conn-before.conn)>0) SFX.plus(); }
+
+// ---------- two faces and what they say
+let duoL=null, duoR=null;
+function duo(a,b,bg='#8a4a42',tl,tr){
+  el('scene').querySelectorAll('#duo').forEach(x=>x.remove());
+  if(!el('scene').firstChild) scene();
+  const d=document.createElement('div'); d.id='duo'; const one=(f,k)=>f?`<svg class="who" data-k="${k}" viewBox="-64 -74 128 152" preserveAspectRatio="xMidYMax meet">${bust(f)}</svg>`:'';
+  d.innerHTML=`<svg class="bg" preserveAspectRatio="none" viewBox="0 0 100 100"><rect width="100" height="100" fill="${bg}"/><path d="M0 0H100V46Q50 62 0 46Z" fill="#ffffff12"/><rect y="86" width="100" height="14" fill="#0003"/></svg>${one(a,'l')}${one(b,'r')}${tl?`<span class="tag l">${esc(tl)}</span>`:''}${tr?`<span class="tag r">${esc(tr)}</span>`:''}`;
+  el('scene').appendChild(d); const g=k=>{const n=d.querySelector(`[data-k=${k}] .bust`);return n?cast(n,{gx:k==='l'?3.2:-3.2}):null}; duoL=g('l'); duoR=g('r');
+}
+const endDuo=()=>{ el('scene').querySelectorAll('#duo').forEach(x=>x.remove()); duoL=duoR=null; };
+function lineHTML([w,t],other){ const x=esc(V(t)); if(w==='n') return `<p class="ln n">${x}</p>`; if(w==='inbox') return `<p class="ln inbox">${x}</p>`; const nm=w==='you'?P.name:w==='chip'?'Help bubble':w==='them'?other||'':label(w); return `<p class="ln ${w==='you'?'me':w==='chip'?'chip':''}"><small>${esc(nm)}</small>${x}</p>`; }
+// shows lines one at a time. a tap anywhere in the lower half goes on
+async function say(lines,o={}){
+  busy=true; const p=el('panel'); p.innerHTML=`<div id="say"></div><button class="go alt" id="next">Next</button>`; p.scrollTop=0;
+  for(const l of lines){
+    const [w,t,m]=l;
+    if(w==='carpet'){ await carpet(); p.innerHTML=`<div id="say"></div><button class="go alt" id="next">Next</button>`; continue; }
+    if(w==='knock'){ SFX.knock(); continue; }
+    if(!duoL&&!duoR&&w!=='n'&&w!=='inbox'&&o.auto!==false){ const q=lines.find(z=>PEOPLE[z[0]]); duo(mine(P.look),q?FACE[q[0]]:null,rm[q?q[0]:'you'],P.name,q?label(q[0]):''); }
+    const text=V(t); if(/cough|clears its throat/.test(text)&&w==='n') SFX.cough(); if(/knock knock/i.test(text)||/^You knock twice/.test(text)) SFX.knock();
+    const L=duoL,R=duoR;
+    if(w==='you'&&L){ mood(L,m||'neutral'); L.talk=Math.min(2.4,.5+text.length*.028); if(R) mood(R,'soft'); }
+    else if((PEOPLE[w]||w==='them')&&R){ mood(R,m||'neutral'); R.talk=Math.min(2.4,.5+text.length*.028); if(L) mood(L,m==='laugh'?'smile':m==='sad'?'soft':'neutral'); const g=el('duo')&&el('duo').querySelector('.tag.r'); if(g&&PEOPLE[w]) g.textContent=label(w); }
+    else if(w==='n'){ if(L) L.talk=0; if(R) R.talk=0; }
+    const box=el('say'); box.insertAdjacentHTML('beforeend',lineHTML(l,o.other)); while(box.children.length>4) box.firstChild.remove(); p.scrollTop=p.scrollHeight;
+    await tap('#next,#say');
+  }
+}
+async function choose(opts,o={}){ // opts: [[value, words, small, grey]]
+  const p=el('panel'); const nx=el('next'); if(nx) nx.remove(); if(!o.keep||!el('say')) p.innerHTML='<div id="say" style="min-height:0"></div>';
+  p.insertAdjacentHTML('beforeend',`<div>${opts.map(([v,t,d,g])=>`<button class="opt ${g?'grey':''}" data-v="${v}">${esc(t)}${d?`<small>${esc(d)}</small>`:''}</button>`).join('')}</div>`); p.scrollTop=p.scrollHeight; return tap('.opt',p);
+}
+async function carpet(){ // the best thing that this town knows how to do is get a couch out of a room
+  endDuo(); scene(); SFX.chime();
+  const d=document.createElement('div'); d.id='duo'; d.innerHTML=`<svg class="bg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#9a5a48"/><rect y="205" width="400" height="95" fill="#7c4639"/><rect x="286" y="48" width="70" height="80" fill="#2f6f7c" stroke="#d9b9a2" stroke-width="8"/><path d="M100 226L300 226L326 284L74 284Z" fill="#8d5648"/><g fill="#4b241d"><ellipse cx="106" cy="232" rx="6" ry="3"/><ellipse cx="293" cy="232" rx="6" ry="3"/><ellipse cx="86" cy="276" rx="7" ry="3.500"/><ellipse cx="314" cy="276" rx="7" ry="3.500"/></g><path d="M60 205v-70" stroke="#e9b44c" stroke-width="4"/><path d="M42 138l8-28h20l8 28Z" fill="#ffd45e"/></svg><svg class="who" style="width:30%;height:62%;margin-bottom:4%" viewBox="-64 -74 128 152">${bust(mine(P.look))}</svg>`;
+  el('scene').appendChild(d); const a=cast(d.querySelector('.bust'),{gx:0}); mood(a,'small'); a.t.gy=4;
+  hud(); el('panel').innerHTML=`<h2 style="font-size:26px;margin-bottom:8px">SOLD! +$40</h2><p>They found you. They could see how near you were. They asked a question and picked a time and turned up and said good evening. There was a backup. There was a button to thank them.</p><p>All of that works. It is for the couch.</p><button class="go alt" id="next">Stand there for a minute</button>`;
+  await tap('#next'); endDuo();
+}
+
+// ---------- moving in
+async function title(){
+  gen++; actors.clear(); const old=load();
+  const demo=E.fresh(); S=demo; P={name:'Greg',look:{hair:0,skin:1,shirt:0}}; el('hud').innerHTML=''; el('scene').innerHTML=''; el('panel').innerHTML='';
+  full(`<div style="margin:-22px -18px 14px;line-height:0">${street(demo,{...P,g:[]},'eve')}</div><h1 style="font-size:42px">Working as Intended</h1><p>A life game with the difficulty turned up to real life. The store is open all night. The gym is open all night. Nobody is speaking.</p><h2 style="font-size:22px;margin:18px 0 10px">How real do you want it?</h2>
+  <button class="go alt" data-v="easy" style="margin-bottom:9px">Easy</button><button class="go alt" data-v="normal" style="margin-bottom:9px">Normal</button><button class="go" data-v="real">Real life</button>${old?'<button class="go alt" data-v="resume" style="margin-top:9px">Go back to '+esc(old.P.name)+' on day '+old.S.day+'</button>':''}
+  <p style="color:var(--dim);font-size:15px;margin-top:16px">Turn the sound on if you can. There is somebody behind the wall. This is a made up town and it saves by itself on this device.</p>`);
+  el('full').querySelectorAll('.bust').forEach(b=>cast(b));
+  const v=await tap('.go',el('full')); wake();
+  if(v==='resume'){ S=old.S; P=old.P; full(null); return life(); }
+  if(v==='normal'){ full(`<h1 style="font-size:36px;margin-top:18vh">Normal is not available in your area.</h1><p>We are sorry for any inconvenience. Many people find that it helps to want something else.</p><button class="go">Back</button>`); await tap('.go',el('full')); return title(); }
+  if(v==='easy') await easy(); await makePerson(); full(null); S=E.fresh(); save('dawn'); life();
+}
+async function easy(){ // the same buttons and the same people as real life
+  full(null); S=E.fresh(); S.day=1; const all=Object.keys(FACE); all.forEach(w=>S.n[w].ch=1); hud(); el('hud').innerHTML=`<div id="top"><div id="day" class="disp">Easy<small>your first evening</small></div></div>`; scene();
+  await say([['n','6:00. You move in. You put down one box.'],['n','6:01. Seven neighbors are at your door with supper.']],{auto:false});
+  let hrt=0;
+  for(const t of EASYTALK){ duo(mine(P.look),FACE[t.who],'#d98a5a',P.name,t.at); let k=await choose(Object.entries(WHEEL).map(([v,x])=>[v,x]),{}); await say([['you',WHEEL[k]+'.','smile'],['them',t.r[k],'laugh']],{other:PEOPLE[t.who].dark}); hrt+=40; pop('+40 connection',1); SFX.plus(); }
+  endDuo(); await say([['n','6:10. Everyone here is your best friend.'],['n','6:15. There is a wedding.'],['n','6:16. You are in it.']],{auto:false});
+  SFX.pass(); full(`<h1 style="font-size:40px;margin-top:12vh">You won!</h1><p>It took sixteen minutes. All of your bars are full and they will stay that way.</p><p class="hours disp">672</p><p>happy hours out of 672.</p><button class="go">Turn it up</button>`); await tap('.go',el('full'));
+}
+async function makePerson(){
+  const L=P.look; let ni=0; const my=gen;
+  await new Promise(done=>{ const draw=()=>{ full(`<h1 style="font-size:32px">Make somebody</h1><svg viewBox="-64 -74 128 152" style="display:block;width:46%;margin:8px auto;background:#2f6f7c;border-radius:18px">${bust(mine(L))}</svg>${[['Name',NAMES[ni]],['Hair',''],['Skin',''],['Shirt','']].map(([t,v],i)=>`<div class="pickrow"><button data-i="${i}" data-d="-1" aria-label="${t} back">&#9664;</button><span class="disp" style="font-size:21px">${v||t}</span><button data-i="${i}" data-d="1" aria-label="${t} forward">&#9654;</button></div>`).join('')}<button class="go" id="mk" style="margin-top:12px">Next</button>`); cast(el('full').querySelector('.bust'),{gx:0});
+      el('full').querySelectorAll('.pickrow button').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i,d=+b.dataset.d; SFX.tap(); if(i===0) ni=(ni+d+NAMES.length)%NAMES.length; else { const k=['','hair','skin','shirt'][i]; L[k]=(L[k]+d+LOOK[k])%LOOK[k]; } draw(); }); el('mk').onclick=()=>{ if(my===gen) done(); }; }; draw(); });
+  P.name=NAMES[ni]; P.traits=[];
+  await new Promise(done=>{ const f=full(`<h1 style="font-size:30px">What is ${P.name} like?</h1><p>Give out as many points as you like.</p>${TRAITS.map((t,i)=>`<button class="tick" data-i="${i}"><b>${t}</b><i><u></u></i></button>`).join('')}<p id="tw" style="min-height:4.500em"></p><button class="go" id="mk">Give ${P.name} everything</button>`);
+    const upd=()=>{ if(P.traits.length===TRAITS.length){ el('tw').textContent=`Full marks in all of it. Remember that you did this. The game is going to suggest otherwise.`; el('mk').textContent='Move in'; } };
+    f.querySelectorAll('.tick').forEach(b=>b.onclick=()=>{ b.classList.add('on'); SFX.tap(); if(!P.traits.includes(b.dataset.i)) P.traits.push(b.dataset.i); upd(); });
+    el('mk').onclick=()=>{ if(my!==gen) return; if(P.traits.length<TRAITS.length){ f.querySelectorAll('.tick').forEach(b=>{b.classList.add('on'); if(!P.traits.includes(b.dataset.i)) P.traits.push(b.dataset.i)}); SFX.plus(); upd(); } else done(); }; });
+}
+
+// ---------- one life
+async function life(){
+  const my=gen; hud(); scene();
+  while(!S.over){
+    if(my!==gen) return;
+    if(S.phase==='dawn'){ save(); const ev=E.dawn(S); hud(); scene(S.home==='out'&&S.day>S.flags.outDay?'out':'eve'); await events(ev); if(my!==gen) return; save('day'); }
+    if(S.phase==='day'){ await evening(); if(my!==gen) return; if(E.isMeeting(S)) save('meet'); else save('night'); }
+    if(S.phase==='meet'){ await meeting(); if(my!==gen) return; save('night'); }
+    if(S.phase==='night'){ if(S.day===28) break; await night(); if(my!==gen) return; S.phase='dawn'; save(); }
+  }
+  save('night'); await lastNight(); 
+}
+async function events(ev){
+  busy=true;
+  for(const e of ev){
+    if(e==='none') continue; if(e==='paid'&&S.day>5&&S.day<26) { pop('Rent paid'); continue; }
+    if(e.startsWith('meet:')){ const id=e.slice(5), w=S.pend; await say(MEET[id]); const v=await choose([['y','Stay a minute','Costs nothing'],['x','Not tonight','They will be all right with that']],{keep:1}); if(v==='y'){ const b=E.needs(S); E.answer(S,true); await talkScene(w,0); endDuo(); hud(); moved(b); } else { E.answer(S,false); await say([['n','You say good night. It gets said back. The door is not shut any harder than usual.']]); } endDuo(); scene(); hud(); continue; }
+    if(e==='out'){ SFX.dark(); scene('out',{dep:1}); } if(e==='blackout'){ SFX.dark(); scene('black'); }
+    if(e==='cough') SFX.cough(); if(e==='letter') { await say(EVENT.letter); hud(); endDuo(); continue; }
+    const t=EVENT[e]; await say(V(t)); 
+    if(e==='boss'){ const v=await choose([['y','Go','$80 and the next two evenings are gone'],['x','Say that you do have obligations','You lose $30 of hours this week']],{keep:1}); E.boss(S,v==='y'); await say(v==='y'?[['n','The motel has a painting of a chair in it. You look at that for two nights.']]:[['n','"Like what?" says the boss. You think about the cough. "A neighbor" you say.']]); }
+    if(e==='piano'){ const v=await choose([['y','Push it under the awning','You will need a shoulder'],['x','Leave it. It is a piano','It gets rained on']],{keep:1}); E.piano(S,v==='y'); scene(); await say(v==='y'?[['n','It moves about an inch. Then it moves a lot. Somebody in a hood has got hold of the other end. They nod at you and they go.']]:[['n','You can hear the rain on the strings from upstairs. It almost sounds like somebody is about to start.']]); }
+    if(e==='blackout'){ const un=E.WHO.filter(w=>w!=='sol'&&S.n[w].ch<1), any=(un.length?un:E.WHO.filter(w=>w!=='sol')).slice(0,6); const v=await choose([...any.map(w=>[w,'Stand next to '+(S.n[w].ch?PEOPLE[w].name:PEOPLE[w].dark.replace(/^The/,'the'))]),['none','Stay up on the top step']],{keep:1}); const b=E.needs(S); 
+      if(v!=='none') duo(mine(P.look),FACE[v],'#22384c',P.name,label(v)); await say(DARKSTEP[v]); if(v!=='none') S.n[v].dark=true; E.blackout(S,v==='none'?null:v); endDuo(); hud(); moved(b); scene(); await say(LIGHTS); }
+    if(e==='takenin'){ hud(); }
+    endDuo(); hud(); if(e!=='out') scene();
+  }
+  endDuo();
+}
+const HINT={pip:'You could slide a note under 4B. It is under Home.',ada:'You could ask for the same break. It is under Phone.',emil:'He buys furniture. Nobody knows why. You have a couch.',juno:'She guards the neighborhood group. She would need a safe place to stand.',noor:'Let somebody go ahead of you at the store.',desk:'Keep on asking the help bubble if it is a person.',sol:'Has something to say and no board to say it on.'};
+function when(w){ const d0=S.day; for(let d=d0+1;d<=Math.min(28,d0+7);d++){ S.day=d; const p=E.place(S,w); S.day=d0; if(p) return d===d0+1?'Around tomorrow':'Around on '+DAYN[E.dow(d)]; } S.day=d0; return S.n[w].ch?ROAD[w]:HINT[w]; }
+const ROAD={pip:'She cannot manage the stairs tonight',ada:'A late bus or matching breaks would build a road',emil:'At the ovens',juno:'A bench or the hall or a separate board would build a road',noor:'Two chairs or an evening kitchen would build a road',desk:'Answering tickets',sol:'Fixing something'};
+const SPOT={home:'At the door',hall:'At the hall',work:'At the plant',street:'Outside',phone:'Downstairs',kitchen:'At the kitchen',shop:'At the store'};
+function cost(a){ return (a.pips?'<i class="pip"></i>'.repeat(a.pips):'')+(a.cash?(a.pips?'<br>':'')+'$'+a.cash:'')||'Free'; }
+let doneEve=null;
+function evening(){ // draws the choices. the promise ends when the player goes to sleep
+  busy=false; const talk=E.WHO.filter(w=>E.canTalk(S,w)); const T=[['people','People'],['home','Home'],['phone','Phone'],['street','Street']];
+  const card=id=>{ const y=E.why(S,id); if(y==='gone') return ''; const d=DO[id]; return `<button class="card" data-act="${id}" ${y?'aria-disabled="true"':''}><b>${d.t}</b><span>${y?WHY[y]:d.d}</span><em>${cost(E.ACT[id])}</em></button>`; };
+  let h='';
+  if(tab==='people') h=E.WHO.filter(w=>w!=='sol'||S.fixes.board).map(w=>{ const n=S.n[w],can=talk.includes(w),pl=E.place(S,w); return `<button class="card face ${can?'hot':''}" data-who="${w}" ${can?'':'aria-disabled="true"'}><svg viewBox="-64 -74 128 128">${n.ch?bust(FACE[w]):`<rect x="-64" y="-74" width="128" height="128" fill="#f7d896"/><g fill="#0003"><circle cy="-10" r="26"/><path d="M-48 60q4-40 48-40t48 40Z"/></g>`}</svg><b>${esc(label(w))}</b><span>${can?(n.ch>=3?'Sit with them again':n.ch?'There is more to say':'Somebody is there. Say something'):pl?WHY.pips:n.ch||n.met?when(w):HINT[w]}</span><em>${can?'<i class="pip"></i>':''}</em></button>`; }).join('');
+  else h=Object.keys(E.ACT).filter(k=>E.ACT[k].at===tab).map(card).join('');
+  const p=el('panel'); const top=p.dataset.tab===tab?p.scrollTop:0; p.dataset.tab=tab;
+  p.innerHTML=`<div id="tabs" role="tablist">${T.map(([k,t])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${t}${k==='people'&&talk.length?`<span class="n">${talk.length}</span>`:''}</button>`).join('')}</div>${h}<button class="go" id="bed" style="margin-top:6px">${S.day===28?'Carry the table down':E.isMeeting(S)?'Go to the town meeting':S.pips?'Go to bed early. Sleep better':'Go to bed'}</button>`;
+  p.scrollTop=top;
+  p.querySelectorAll('.bust').forEach(b=>cast(b));
+  p.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{ SFX.tap(); tab=b.dataset.t; evening(); });
+  p.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>{ if(b.getAttribute('aria-disabled')){ SFX.no(); return; } act(()=>doAct(b.dataset.act)); });
+  p.querySelectorAll('[data-who]').forEach(b=>b.onclick=()=>{ if(b.getAttribute('aria-disabled')){ SFX.no(); return; } act(()=>doTalk(b.dataset.who)); });
+  return doneEve=new Promise(r=>{ el('bed').onclick=()=>{ if(busy) return; SFX.tap(); busy=true; resolveEve(); }; if(!evening.r||evening.g!==gen){ evening.r=r; evening.g=gen; } else r2.push(r); });
+}
+const r2=[]; function resolveEve(){ const r=evening.r; evening.r=null; r&&r(); r2.splice(0).forEach(f=>f()); }
+async function act(fn){ if(busy) return; busy=true; const my=gen; wake(); await fn(); if(my!==gen) return; endDuo(); if(!E.isWeekday(S.day)||1) hud(); scene(); save('day'); evening(); }
+async function doTalk(w){ const b=E.needs(S), ch=S.n[w].ch; const pick=await talkScene(w,ch,true); E.talk(S,w,pick); hud(); moved(b); await sleepy(550); }
+const sleepy=ms=>{ const n=el('next'); if(n) n.style.visibility='hidden'; return new Promise(r=>setTimeout(r,ms)); };
+async function talkScene(w,ch){
+  duo(mine(P.look),FACE[w],rm[w],P.name,label(w));
+  if(ch>=3){ await say(AGAIN[w]); return 'again'; }
+  let t=TALK[w][ch]; if(t.alt&&t.alt.use(S)) t=t.alt;
+  await say(t.open);
+  const k=await choose(Object.entries(t.pick).map(([v,x])=>[v,x[0]]),{keep:1}); const q=t.pick[k][1];
+  await say([...(q?[['you',q,'soft']]:[]),...t.re[k]]);
+  if(ch===0&&S.n[w].ch===0){ const old=S.n[w].ch; await say(t.end.slice(0,1)); S.n[w].ch=1; hud(); if(t.end.length>1) await say(t.end.slice(1)); S.n[w].ch=old; } else await say(t.end);
+  if(ch===0) { SFX.pass(); }
+  return k;
+}
+async function doAct(id){
+  const b=E.needs(S), had=E.warmth(S);
+  if(id==='rule'){ E.act(S,id); await say(RULE,{auto:false}); const k=await choose(Object.entries(RULEPICK).map(([v,x])=>[v,x[0]]),{keep:1}); await say([...RULEPICK[k][1],...RULEEND],{auto:false}); return; }
+  if(id==='invite'){ await say([['n','The new board is separate from the furniture. Nobody can see a street or a time. Somebody is paid to read the reports.'],['n',Q],['n','That goes up with your name under it. It asks what you are hoping for so that nobody has to guess.']],{auto:false}); const k=await choose([['friend','Friends'],...(S.fixes.board==='b'?[['date','Somebody to build a life with','The separate page']]:[])],{keep:1}); E.act(S,id,k); await say([['n','It stays up for three weeks. You keep on looking to see if it has been taken down. It has not.']],{auto:false}); return; }
+  if(id==='shop'){ await strangers(had); E.act(S,id); hud(); moved(b); await sleepy(550); return; }
+  if(id==='tell'){ const n=S.flags.tell||0; await teller(n); const r=E.act(S,id); hud(); moved(b); if(S.flags.tell<=3||n%2===0) await bingo(); return; }
+  const r=E.act(S,id); hud(); moved(b); if(r.newReport||id==='app'||id==='bar') SFX.no(); if(id==='sell') SFX.chime(); if(id==='cook'||id==='takeout'||id==='box'||id==='supper') scene();
+  const chip=id==='help';
+  const t=DO[id].say(S); await say([[chip?'chip':'n',t],...(r.newReport?[['n','Written down as proof: '+REP[reportFor(id)]+'.']]:[])],{auto:false});
+  if(id==='help'&&S.flags.help===3) await say([['n','Somebody is in there. The bubble has moved into your People list.']],{auto:false});
+}
+const reportFor=id=>({post:'rule4',letgo:'noorline'}[id]||id);
+// the same four buttons that worked on everybody in easy mode
+let sk=0;
+async function strangers(warm){
+  const c=(S.flags.shop||0); await say([['n',warm?'You try again. It is the same store and you are the same person.':'You go out to where the people are. There are plenty of people.']],{auto:false});
+  for(let i=0;i<3;i++){
+    const k=c*3+i, pl=PLACES[k%PLACES.length], ok=i>=3-warm; const who=stranger(k+2); duo(mine(P.look),who,i%2?'#5f8f86':'#8f7f6a',P.name,pl[0]); mood(duoR,ok?'neutral':'gone'); 
+    const v=await choose([...Object.entries(WHEEL).map(([v,x])=>[v,x,!warm&&GREY[v]?GREY[v]:'',!warm&&!!GREY[v]]),['go','Go home']],{});
+    if(v==='go') break; const pool=(ok?WARM:COLD)[v]; const t0=pool[(k*3+c)%pool.length], t=who.woman?she(t0):t0;
+    await say([['n',pl[1]],['you',WHEEL[v]+'.',ok?'warm':'small']]);
+    mood(duoR,ok?'warm':'cold'); if(!ok) { SFX.no(); } else SFX.plus(); pop(ok?'+3':v==='hi'?'-1':v==='joke'?'-1 Reputation: odd':'-1 Reputation: intense',ok); duoR.talk=1.2;
+    await say([['them',t,ok?'warm':'cold']],{other:'A stranger'});
+    if(!ok&&duoR){ duoR.t.gx=6; const n=el('duo').querySelector('[data-k=r]'); if(n) n.style.opacity=.25; }
+  }
+  endDuo(); await say([['n',warm===0?'Three more beautifully executed goodbyes. Your person did nothing wrong. You can check. You gave them every point there was.':warm<3?'You did not say it any better than last time. The town is a bit different so the answer is a bit different.':'All three. You did not get better at this. There is somewhere for them to say yes to now.']],{auto:false});
+}
+async function teller(n){
+  const t=TELL[n%TELL.length]; duo(mine(P.look),stranger(n*3+4),'#6d7f8c',P.name,t.at); 
+  await say([['you','I have been really lonely lately.','sad']]);
+  for(let i=0;i<3;i++){ await say([['them',t.l[i][0],i%2?'smile':'warm']],{other:t.who}); S.said=S.said||[]; if(!S.said.includes(t.l[i][1])) S.said.push(t.l[i][1]);
+    const v=await choose([['p',PUSH[i]],['ok','Yeah. Thanks.','Let them off the hook']],{keep:1}); await say([['you',v==='p'?PUSH[i]:'Yeah. Thanks.',v==='p'?'raise':'small']]); if(v==='ok') break; }
+  mood(duoR,'gone'); await say([['them',t.exit,'gone']],{other:t.who}); pop('-2 connection'); SFX.no();
+}
+async function bingo(){ const h=S.said||[]; const rows=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].filter(r=>r.every(i=>h.includes(i))).length; endDuo(); full(`<h1 style="font-size:32px">Things people say</h1><p>You get a square every time somebody hands you one of these and leaves.</p><div class="grid3">${BINGO.map((t,i)=>`<div class="${h.includes(i)?'hit':''}">${t}</div>`).join('')}</div><p>${rows?`${rows} ${rows>1?'rows':'row'}! You do not win anything. It does count as proof. People laugh when it is read out at the town meeting and then they stop laughing.`:'Three in a row counts as proof at the town meeting.'}</p><button class="go">Close</button>`); if(rows) SFX.pass(); await tap('.go',el('full')); full(null); }
+async function waitButton(){
+  SFX.dark(); full(`<h1 style="font-size:34px;margin-top:8vh">&#9654;&#9654;&#9654; Eventually</h1><p>Everybody has told ${esc(P.name)} that it will happen eventually. This button goes there.</p><button class="go" data-v="y">Hold it down</button><button class="go alt" data-v="n" style="margin-top:9px">Not tonight</button>`); if(await tap('.go',el('full'))==='n'){ full(null); return; }
+  for(const [a,t] of EVENTUALLY){ full(`<div style="margin-top:12vh">${a?`<p class="hours disp">${a}</p>`:''}<p style="font-size:21px">${t}</p></div><button class="go alt">&#9654;&#9654;&#9654;</button>`); note(180-(+a||80),0,1.2,.06,'triangle'); await tap('.go',el('full')); }
+  full(`<p style="font-size:21px;margin-top:14vh">${EVENTUALLYEND}</p><button class="go">Let go</button>`); await tap('.go',el('full')); E.eventually(S); full(null);
+  await say([['n',`It is ${DAYN[E.dow(S.day)]} again. The kettle is on. You have the whole thing in front of you.`],['n','Written down as proof: '+REP.eventually+'. It counts for anything you ask the town to change.']],{auto:false});
+}
+
+// ---------- town meeting
+async function meeting(){
+  busy=true; const n=S.day/7; endDuo(); scene();
+  await say(n===1?[['n','Town meeting. Folding chairs. Anybody can stand up and ask for one thing to be changed.'],['n','Every closed door you have walked into is proof that you can hold up. Every neighbor whose name you know can stand up with you.'],['n','It takes four hands.']]:n===2?[['n','The second meeting. There are more folding chairs out than last time.']]:[['n','The last meeting before the calendar runs out. Somebody has brought a cake. It says GOOD LUCK and nobody will say to whom.']],{auto:false});
+  let k=E.slots(S), used=0;
+  while(k-->0){
+    const list=Object.keys(FIX).filter(f=>!S.fixes[f]).sort((a,b)=>E.hands(S,b,'a')-E.hands(S,a,'a'));
+    if(!list.length) break;
+    el('panel').innerHTML=`<h2 style="font-size:23px;margin:2px 0 4px">What do you ask for?</h2><p style="margin:0 0 10px;color:var(--dim)">${used?'You know enough people to ask for one more thing.':'The dots are hands you can already count on. Four is enough.'}</p>${list.map(f=>{const h=E.hands(S,f,'a'),w=E.backers(S,f).map(x=>PEOPLE[x].name);return `<button class="card" data-v="${f}"><b>${FIX[f].t}</b><span>${FIX[f].effect}${w.length?' '+w.slice(0,2).join(' and ')+' will stand up.':''}</span><em>${[0,1,2,3].map(i=>`<i class="pip ${i<h?'':'off'}" style="border-radius:50%;margin:0 0 0 3px"></i>`).join('')}</em></button>`}).join('')}<button class="go alt" data-v="none">${used?'That is all for tonight':'Stay home tonight'}</button>`; el('panel').scrollTop=0;
+    const f=await tap('[data-v]',el('panel')); if(f==='none'){ if(!used){ const g=E.skipMeeting(S); if(g) { await say(GIFT,{auto:false}); scene(); } else await say([['n','You can hear people walking there. Two of them. Then a third one who is running a bit late.']],{auto:false}); } return; }
+    used++; const x=FIX[f]; const pr=E.proof(S,f).slice(0,2);
+    if(f==='board') duo(mine(P.look),FACE.juno,'#6d5a4a',P.name,S.n.juno.ch?'Juno':'Runs the group'); else duo(mine(P.look),stranger(f.length*7+f.charCodeAt(0)),'#6d5a4a',P.name,x.worry[0].replace('The ','').replace(/^./,c=>c.toUpperCase()));
+    await say([['n',`You stand up. "${x.t}" you say.`],...pr.map(r=>['n','You hold up the proof. '+REP[r]+'.']),...E.backers(S,f).slice(0,2).map(w=>['n',PEOPLE[w].name+' stands up too. '+PEOPLE[w].name+' has never been to one of these.']),['them',x.worry[1],'wary']],{other:f==='board'?'':x.worry[0]});
+    const a=await choose([['a',x.a[0],'Answers the worry'],['b',x.b[0],'Answers the worry'],['x','"'+x.x+'"','It would feel great']],{keep:1}); const r=E.propose(S,f,a);
+    await say(a==='x'?[['you',x.x,'cold'],['n',BRUSH]]:[['n',x[a][1]],['n',x.won]]);
+    if(r.pass){ SFX.pass(); endDuo(); hud(); scene(); await say([...(r.last?[['n',LASTPASS]]:[]),['n',`${r.last?'':'Hands go up. '}It passes. ${x.effect}`]],{auto:false}); }
+    else { SFX.no(); endDuo(); await say([['n',`${r.hands} ${r.hands===1?'hand':'hands'}. It needed four.`],['n',TABLED[(S.carry[f]/2-1)%2]],['n','It starts two hands ahead if you ask for it again.']],{auto:false}); }
+  }
+}
+async function night(){
+  endDuo(); const h=E.happyHours(S), n=E.needs(S), low=Object.entries({food:'food',sleep:'sleep',home:'home',conn:'connection'}).filter(([k])=>n[k]<=E.LINE).map(x=>x[1]); const w=WINDOW[S.day];
+  E.sleep(S); hud();
+  await say([['n',w],['n',h>=24?'All four bars were over the line for the whole day. 24 happy hours.':h>0?`${h} happy ${h===1?'hour':'hours'} before a bar slid under the line.`:`0 happy hours. Under the line: ${low.join(' and ')}.${S.day===2?' You get one for every hour that all four bars are over the white mark in the middle.':''}`]],{auto:false});
+}
+
+// ---------- the last night
+async function lastNight(){
+  const my=gen; busy=true; const F=finale(S,E,P.name), wall=F.e.id==='wall'||F.e.id==='doorstep'; tab='people';
+  const g=[], pos=()=>({g:g.filter(x=>x!=='tag'),seat:g,couchBack:S.couch==='sold'&&F.e.guests.length>0&&!F.e.guests.includes('emil')&&g.length>=F.e.guests.length});
+  el('hud').innerHTML=`<div id="top"><div class="disp" id="day">Sunday<small>the last night</small></div></div>`; scene('supper',pos());
+  for(const b of F.beats){
+    if(my!==gen) return;
+    if(b.arrive){ g.push(b.arrive); endDuo(); scene('supper',pos()); SFX.plus(); if(b.arrive!=='tag'){ const w=b.arrive; duo(mine(P.look),FACE[w],'#c9785a',P.name,PEOPLE[w].name); } }
+    else if(b.say){ const who=b.say.filter(l=>PEOPLE[l[0]]).map(l=>l[0]); if(who.length>1){ for(const l of b.say){ if(PEOPLE[l[0]]) duo(mine(P.look),FACE[l[0]],'#c9785a',P.name,PEOPLE[l[0]].name); else if(l[0]==='n'&&!duoR) endDuo(); await say([l],{auto:false}); } endDuo(); } else { if(who.length&&!duoR) duo(mine(P.look),FACE[who[0]],'#c9785a',P.name,PEOPLE[who[0]].name); await say(b.say,{auto:false}); if(!b.keep) endDuo(); } }
+    else if(b.pick){ const k=await choose(Object.entries(b.opts).map(([v,x])=>[v,x[0]]),{}); const ls=b.opts[k][1]; const q=ls.find(l=>PEOPLE[l[0]]); if(q){ if(!S.n[q[0]].ch) S.n[q[0]].ch=1; duo(mine(P.look),FACE[q[0]],rm[q[0]],P.name,PEOPLE[q[0]].name); } await say(ls,{auto:false}); endDuo(); }
+  }
+  E.supper(S); E.sleep(S); SFX.pass(); credits(F);
+}
+async function credits(F){
+  const my=gen, h=S.happy, top=best(h), e=F.e, W=E.WHO.filter(w=>S.n[w].ch>0), N=E.WHO.filter(w=>!S.n[w].ch&&(w!=='sol'||1)), fx=Object.keys(S.fixes);
+  const line=S.hours.findIndex(x=>x>0)+1, all=S.log.map(l=>l[1]);
+  wipe();
+  full(`<h1 style="font-size:40px">${F.title}</h1><p class="hours disp" style="margin-top:16px">${h}</p><p style="margin-top:2px">happy hours out of 672${top>h?`. Your best life so far had ${top}`:''}.</p>
+  <div class="chart" role="img" aria-label="Connection on each of the 28 nights">${all.map(v=>`<i class="${v>50?'up':''}" style="height:${v}%"></i>`).join('')}</div><p style="font-size:15px;color:var(--dim);margin-top:4px">Connection on each night. The dashes are the line.</p>
+  <p>${h===0?'Food was in the store the whole time. The gym was open. There was never one hour with somebody in it.':line===28?'Every one of those hours is from tonight. The fridge and the pillow had been fine for weeks. It was the people.':`The first happy hour was on day ${line}. The food and the sleep were never the slow part.`}</p>
+  <h2 style="font-size:24px;margin-top:22px">Afterwards</h2><ul class="cl">${W.map(w=>`<li><b>${PEOPLE[w].name}</b><br>${V(AFTER.who[w])}</li>`).join('')}${fx.map(f=>`<li><b>${FIX[f].t}</b><br>${AFTER.fix[f]}</li>`).join('')}${S.home==='guest'?`<li><b>The bed</b><br>It is indoors. Mr. Hale has listed your old room at twenty dollars more. It has been empty for two weeks.</li>`:''}</ul>
+  ${N.length?`<h2 style="font-size:24px;margin-top:22px">Names you did not learn</h2><ul class="cl">${N.map(w=>`<li><b>${PEOPLE[w].dark}</b><br>${AFTER.no[w]}</li>`).join('')}</ul>`:''}<button class="go">Read the reviews</button>`);
+  await tap('.go',el('full')); if(my!==gen) return;
+  const st=n=>'&#9733;'.repeat(n)+'&#9734;'.repeat(5-n);
+  const mineR=[[S.reports.gym?2:3,S.reports.gym?'Got the gold badge for doing everything right. It is plus zero. I checked.':'You can buy forty-one kinds of mustard at four in the morning. You cannot buy one person to have it with.'],...(S.couch==='sold'?[[5,'The couch selling part is flawless. No notes.']]:[]),...(S.reports.out?[[1,'Four deputies for one bed. Who tested this?']]:[])];
+  await new Promise(done=>{ full(`<h1 style="font-size:32px">Reviews of Real Life</h1><ul class="cl">${REVIEWS.concat(mineR).map(([n,t])=>`<li><span class="stars">${st(n)}</span><br>${t}</li>`).join('')}</ul><h2 style="font-size:24px">Leave yours</h2><div class="stars" id="st">${[1,2,3,4,5].map(i=>`<button data-n="${i}" aria-label="${i} stars">&#9734;</button>`).join('')}</div><p id="mr" style="min-height:3em"></p><button class="go" id="fin" hidden>Post it</button>`);
+    el('st').querySelectorAll('button').forEach(b=>b.onclick=()=>{ const n=+b.dataset.n; SFX.tap(); el('st').querySelectorAll('button').forEach((x,i)=>x.innerHTML=i<n?'&#9733;':'&#9734;'); el('mr').textContent='"'+MYREVIEW[n]+'"'; el('fin').hidden=false; }); el('fin').onclick=()=>{ if(my===gen) done(); }; });
+  full(`<p style="font-size:21px;margin-top:9vh">The company wrote back.</p><p class="ln chip" style="opacity:1"><small>Help bubble</small>${S.n.desk.ch?'It is me. I read it twice. How was your day?':'Hi there! Thanks for reaching out! :)'}</p><p style="font-size:19px">${esc(P.name)} is looking right up out of the screen. They do that sometimes.</p><p style="font-size:19px">There was nothing the matter with ${esc(P.name)}. You knew that by the second day because you could see the whole street at once. You had given ${esc(P.name)} every point there was.</p><p style="font-size:19px">It is a different thing to know it about yourself. You only get to see the one window.</p><p style="font-size:19px">It is quiet where you are. Listen for a second. That might not be a pipe.</p>
+  <button class="go" data-v="again" style="margin-top:14px">Another life</button><p style="color:var(--dim);font-size:15px;margin-top:20px">If your own cupboard is empty or the rent is short then you can call 211 in the United States to ask about food and rent help. If it is four in the morning and you want a person then you can call or text 988. The website for 988 explains when they would send somebody in person so you can read that part first and decide what you want to say.</p>`);
+  await tap('.go',el('full')); title();
+}
+
+// ---------- menus
+function proofList(){ busy=true; full(`<h1 style="font-size:32px">Proof</h1><p>These are the closed doors you have walked into. You can hold them up at the town meeting on Sunday nights.</p><ul class="cl">${Object.entries(S.reports).reverse().map(([r,d])=>`<li>${REP[r]}<br><span style="color:var(--dim);font-size:15px">Day ${d}. Helps with ${E.REPORTS[r][0]==='*'?'anything':E.REPORTS[r].map(f=>FIX[f].t.toLowerCase()).join(' or ')}</span></li>`).join('')||'<li>Nothing yet.</li>'}</ul><button class="go">Close</button>`); tap('.go',el('full')).then(()=>{full(null);busy=false}); }
+function menu(){ busy=true; full(`<h1 style="font-size:32px">Menu</h1><button class="go alt" data-v="snd" style="margin:14px 0 9px">Sound is ${SND.on?'on':'off'}</button><button class="go alt" data-v="new" style="margin-bottom:9px">Start a new life</button><button class="go" data-v="x">Back to ${esc(P.name)}</button>
+  <h2 style="font-size:23px;margin-top:24px">How it works</h2><ul class="cl"><li><b>Happy hours</b><br>You get one for every hour that all four bars are over the white mark in the middle. Food and sleep and home are the easy ones.</li><li><b>Connection</b><br>Small talk can hold this bar up. It cannot lift it over the line because nobody in that talk knows your name. People you know can.</li><li><b>Energy</b><br>The job and the bus use up six of your eight on a weekday. The yellow squares are what is left.</li><li><b>Proof</b><br>Every door that shuts on you goes on a list. Nothing you try is wasted.</li><li><b>Sunday meetings</b><br>Three of them. Ask the town to change one thing. Four hands passes it.</li><li><b>Day 28</b><br>There is a supper on the street. It happens in every life.</li></ul>`);
+  tap('.go',el('full')).then(async v=>{ if(v==='snd'){ SND.on=!SND.on; if(SND.on) wake(); return menu(); } if(v==='new'){ full(`<h1 style="font-size:30px;margin-top:14vh">Leave ${esc(P.name)} here?</h1><p>This life will not be kept.</p><button class="go alt" data-v="y" style="margin-bottom:9px">Start again</button><button class="go" data-v="n">Go back</button>`); if(await tap('.go',el('full'))==='y'){ wipe(); evening.r=null; return title(); } return menu(); } full(null); busy=false; }); }
+title();
+
+</script>
+</body>
+</html>

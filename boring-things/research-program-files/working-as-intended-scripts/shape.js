@@ -1,0 +1,1 @@
+const {P,run}=require('./players.js');const E=require('./engine.js');for(const k of ['steady','worker_friend','late_bloomer','advice']){const c=[];run(P[k],s=>c.push(Math.round(s.conn)));console.log(k.padEnd(14),c.join(' '))}
