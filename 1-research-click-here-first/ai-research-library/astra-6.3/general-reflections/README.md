@@ -1,3 +1,6 @@
+### 7:09 AM CST · <a name="more-time-with-his-mother-index-a"></a>[More Time With His Mother](more-time-with-his-mother.md#more-time-with-his-mother-index-b)
+A firm changes the shifts. A staircase acquires the blame for a resignation. What trouble can a generous farewell cause at home?
+
 ### 7:07 AM CST · <a name="the-rest-of-the-river-index-a"></a>[The Rest of the River](the-rest-of-the-river.md#the-rest-of-the-river-index-b)
 A distant bridge complicates a town’s idea of walking distance. What fare does a brother charge for the ride to a free grocery?
 
