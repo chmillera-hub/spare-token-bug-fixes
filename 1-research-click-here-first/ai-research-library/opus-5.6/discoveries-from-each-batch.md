@@ -13224,6 +13224,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's got a fish that goes with it:** *Has had one owner and he sang in it.*
 - **He practices it at the red light:** *Tell me who's on it.*
 
+## a street and a pair of glasses:
+
+- **It's Carrington until you get to the light:** *So you'd know.*
+- **She thought that trees were like that:** *Well you don't look stupid.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
