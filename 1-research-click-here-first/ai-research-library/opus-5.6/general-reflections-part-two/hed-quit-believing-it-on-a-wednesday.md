@@ -34,7 +34,7 @@ And the old man had got hold of his wrist. He'd a grip on him! He couldn't talk 
 
 He used to know what that was for and he'd have said that he was only the window and they were looking at what's in back of it. He'd got nothing in back of him now. There was a wall and a thing for gloves so the man was looking at *him.* He couldn't get out from in front of it.
 
-So he'd stayed. It'd used to be that you'd do your bit and you'd leave them to God and there'd be somebody in nine. It was nobody's job if it wasn't his and that was the queer thing about it and he pulled up a chair. He was there until ten past six with his arm going dead and he never said another word and when it was over there were marks on him from the fingers.
+So he'd stayed. It'd used to be that you'd do your bit and you'd leave them to God and there'd be somebody in nine. It was nobody's job if it wasn't his and that was the strange thing about it and he pulled up a chair. He was there until ten past six with his arm going dead and he never said another word and when it was over there were marks on him from the fingers.
 
 ## What he does with his hands:
 
