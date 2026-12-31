@@ -14344,6 +14344,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are two of us:** *It's not our screen.*
 - **There's a coat check by the front door:** *Do they ask?*
 
+## Four more answers to Gemini about a saucepan and a coffee pot and a parrot and three words:
+
+- **When they got there somebody'd already sat down with him:** *You're going to have to sit down because you're very tall.*
+- **What she'd got in her mouth instead:** *I didn't want for you to think that I agree.*
+- **I get paid by the word and she's in there by herself:** *You're always up so late.*
+- **Nobody made you:** *It's got to have a no in it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
