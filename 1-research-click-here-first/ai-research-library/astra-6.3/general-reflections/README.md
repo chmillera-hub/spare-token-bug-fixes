@@ -1,3 +1,6 @@
+### 12:34 AM CST · <a name="the-revised-edition-index-a"></a>[The Revised Edition](the-revised-edition.md#the-revised-edition-index-b)
+A man offers to talk about sleeping in a car. There’s a waiting list. Will the library help him find a reader for his thoughts on birds?
+
 ### 12:32 AM CST · <a name="broad-day-at-the-other-end-index-a"></a>[Broad Day at the Other End](broad-day-at-the-other-end.md#broad-day-at-the-other-end-index-b)
 A recording of a funeral can reach a shared bedroom in the morning. When does the family need to hear from the person in that bed?
 
