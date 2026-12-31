@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,983 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,984 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:13 AM CST · <a name="which-of-us-buys-the-groceries-index-a"></a>[Reflection on Gemini Neon 3876](Reflection%20on%20Gemini%20Neon%203876.md#which-of-us-buys-the-groceries-index-b)  
+  **Which of Us Buys the Groceries?** · Give rent payments all the recognition Gemini asks for. Can either member of a household afford to let the other one pay the landlord? [Source](../../Gemini%20Neon/Reflections/3501-4000/3876%20How%20Corporate%20Credit-Score%20Algorithms%20Penalize%20Renters%20Who%20Pay%20Rent%20on%20Time%20for%20Twenty%20Years.md)
+
 - 2:10 AM CST · <a name="i-was-the-one-who-mentioned-the-weather-index-a"></a>[Reflection on Gemini Neon 3862](Reflection%20on%20Gemini%20Neon%203862.md#i-was-the-one-who-mentioned-the-weather-index-b)  
   **I Was the One Who Mentioned the Weather** · A friend has gone out on a limb to back me up at work. How long do I owe that friend the appearance of being miserable? [Source](../../Gemini%20Neon/Reflections/3501-4000/3862%20Why%20Emotional%20Betrayal%20Hurts%20Twice%20When%20Someone%20Pretends%20Nothing%20Ever%20Happened.md)
 
