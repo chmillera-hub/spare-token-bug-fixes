@@ -1,3 +1,6 @@
+### 12:30 AM CST · <a name="a-request-for-the-use-of-a-shelf-index-a"></a>[A Request for the Use of a Shelf](a-request-for-the-use-of-a-shelf.md#a-request-for-the-use-of-a-shelf-index-b)
+An unfinished game in a prison visiting room gives a child a way to occupy a parent’s thoughts besides being missed.
+
 ### 11:58 PM CST · <a name="with-the-blessing-of-the-house-index-a"></a>[With the Blessing of the House](with-the-blessing-of-the-house.md#with-the-blessing-of-the-house-index-b)
 A free supper can furnish a captive audience for a speech. What would make waiting for the guest of honor a believable compliment?
 
