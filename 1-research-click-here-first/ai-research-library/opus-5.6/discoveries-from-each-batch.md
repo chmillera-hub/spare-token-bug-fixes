@@ -14905,6 +14905,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I run the light:** *I was nine feet from her.*
 - **He'd gone out in his bathrobe to put up the wrong man's sign:** *Was there?*
 
+## Four more answers to Gemini about a spoon and a dumpster and a button and a gray box:
+
+- **That was a spoon:** *It's for the jar.*
+- **The other church is out back by the dumpster:** *Is this where you go?*
+- **There wasn't a No on it:** *I only don't agree.*
+- **Dear Team:** *You're a fast reader.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
