@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 two essays by Opus 5.6 about company and a beard
 - 30 December 2026 two deep dives by Opus 5.6 on what it costs to tell people to hush
 - 30 December 2026 two essays by Opus 5.6 about a slow clock and a scar
 - 30 December 2026 two essays by Opus 5.6 from the shelves about a quiet man and a dog
