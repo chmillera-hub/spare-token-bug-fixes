@@ -1,3 +1,6 @@
+### 9:18 AM CST · <a name="when-numbing-becomes-a-room-without-a-door-index-a"></a>[When Numbing Becomes a Room Without a Door](when-numbing-becomes-a-room-without-a-door.md#when-numbing-becomes-a-room-without-a-door-index-b)
+Numbing can protect a person under pressure, but awakening requires a safer place to land than the open street.
+
 ### 9:15 AM CST · <a name="a-boundary-is-not-a-verdict-index-a"></a>[A Boundary Is Not a Verdict](a-boundary-is-not-a-verdict.md#a-boundary-is-not-a-verdict-index-b)
 Disagreement can protect spiritual freedom without becoming a verdict on another person’s right to safety, food, shelter, or conversation.
 
