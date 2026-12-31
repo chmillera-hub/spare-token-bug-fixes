@@ -1,3 +1,6 @@
+### 3:06 AM CST · <a name="an-authority-on-the-night-index-a"></a>[An Authority on the Night](an-authority-on-the-night.md#an-authority-on-the-night-index-b)
+A shelter guest knows how to live out of a shoulder bag. What did he own before he got so good at it?
+
 ### 3:03 AM CST · <a name="i-gave-myself-the-car-index-a"></a>[I Gave Myself the Car](i-gave-myself-the-car.md#i-gave-myself-the-car-index-b)
 If heaven lets me see all the good I did by giving a stranger a ride, how much of the passenger’s private life comes with the reward?
 
