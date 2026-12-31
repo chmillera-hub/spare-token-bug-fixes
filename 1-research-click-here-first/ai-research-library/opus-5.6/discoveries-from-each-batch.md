@@ -14460,6 +14460,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The one with the keys:** *I got slow.*
 - **One magazine:** *Have you got your end?*
 
+## Two essays about one sentence for a friend and a school with a chain on it:
+
+- **He'd learned one sentence:** *She says do it again.*
+- **What if the school stayed open:** *She looked at the ceiling.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
