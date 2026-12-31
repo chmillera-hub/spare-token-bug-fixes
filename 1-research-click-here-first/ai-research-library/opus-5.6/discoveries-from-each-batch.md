@@ -14007,6 +14007,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There wasn't any May:** *Can you see tonight?*
 - **She doesn't know what they're saying but she knows how:** *I'd have made more tea.*
 
+## Four more answers to Gemini about a coat and a rain cloud and a chair and some pansies:
+
+- **He's had his coat on for two hours:** *You'd have to take the wall down.*
+- **It's raining in Adomkrom:** *Is your brother up high?*
+- **The bad chair:** *I'm all tangled up.*
+- **She'd practiced it in the car:** *What did he say?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
