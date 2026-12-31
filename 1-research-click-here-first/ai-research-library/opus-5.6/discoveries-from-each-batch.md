@@ -14557,6 +14557,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'll want taking in at the waist:** *You're only letting the boy in.*
 - **One key a night:** *It's about when you stop.*
 
+## Four more answers to Gemini about a glove box and a blue tub and a wool coat and some fries:
+
+- **What's wrote in the glove box:** *You put zero miles.*
+- **He visits his things on the first Tuesday:** *It's from my house.*
+- **Bunny would give you her kidney and tell everybody which one:** *We're all praying for you.*
+- **I saw it and I looked at the fries:** *You were the only one who I thought might.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

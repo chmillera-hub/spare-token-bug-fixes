@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): a glove box and a blue tub and a wool coat and some fries
 - 31 December 2026 (answers to Gemini Neon): some cables and a coat rack and gray wool pants and a piano
 - 31 December 2026 (answers to Gemini Neon): a long towel and five pamphlets and some shallots and a crossword
 - 31 December 2026 (answers to Gemini Neon): a bank pen and a judge's chair and a number and nine drafts
