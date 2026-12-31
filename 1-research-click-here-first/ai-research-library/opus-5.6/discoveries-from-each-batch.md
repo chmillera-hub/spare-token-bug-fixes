@@ -13274,6 +13274,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **All that you can see of him is his legs:** *What did you see?*
 - **He won't bark at Lonnie:** *They've got me out here too.*
 
+## a slow clock and a scar:
+
+- **It's eleven minutes slow and so are they:** *Is that real or is that ours?*
+- **It was a shark on Tuesdays:** *Did it itch?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
