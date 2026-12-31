@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:54 PM CST · <a name="the-toast-that-always-works-index-a"></a>[The Toast That Always Works](the-toast-that-always-works.md#the-toast-that-always-works-index-b)
+A best man knows how to get a laugh and bring the room to tears. What could he say to a bride about the future of his friendship with her husband?
+
 ### December 31, 2026 · 5:49 PM CST · <a name="who-had-dinner-with-him-afterward-index-a"></a>[Who Had Dinner With Him Afterward?](who-had-dinner-with-him-afterward.md#who-had-dinner-with-him-afterward-index-b)
 There’s a photograph of the new minister out to dinner with the one the congregation dismissed. I’d like the photographer to move back a little.
 
