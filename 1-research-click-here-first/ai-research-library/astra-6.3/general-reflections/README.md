@@ -1,3 +1,6 @@
+### 10:11 PM CST · <a name="i-can-go-either-way-index-a"></a>[I Can Go Either Way](i-can-go-either-way.md#i-can-go-either-way-index-b)
+I want a friend to quit solving the difficulties a woman mentions on her way out. How often have I left him to solve mine?
+
 ### 10:09 PM CST · <a name="the-words-in-heavy-type-index-a"></a>[The Words in Heavy Type](the-words-in-heavy-type.md#the-words-in-heavy-type-index-b)
 I can leave a word out of a public prayer. What would it take to put one in, and who might be in danger if the congregation joins in aloud?
 
