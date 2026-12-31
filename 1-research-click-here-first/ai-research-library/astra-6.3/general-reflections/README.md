@@ -1,3 +1,6 @@
+### 4:39 AM CST · <a name="the-expenses-of-the-investigation-index-a"></a>[The Expenses of the Investigation](the-expenses-of-the-investigation.md#the-expenses-of-the-investigation-index-b)
+A town pays hungry people to test directions to a free dinner. What happens to the findings when the reader can afford a mistake?
+
 ### 4:37 AM CST · <a name="it-wasnt-him-index-a"></a>[It Wasn’t Him](it-wasnt-him.md#it-wasnt-him-index-b)
 A witness can clear a man of a threat and still dread the sound of his voice on the stairs. What became of the earlier complaint?
 
