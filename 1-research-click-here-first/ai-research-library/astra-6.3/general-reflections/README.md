@@ -1,3 +1,6 @@
+### 7:35 AM CST · <a name="bring-me-a-solution-index-a"></a>[Bring Me a Solution](bring-me-a-solution.md#bring-me-a-solution-index-b)
+A husband has had months to think his way out of a job. His wife gets the evening to find out how she feels about moving.
+
 ### 7:32 AM CST · <a name="we-expect-to-be-moving-shortly-index-a"></a>[We Expect to Be Moving Shortly](we-expect-to-be-moving-shortly.md#we-expect-to-be-moving-shortly-index-b)
 A succession of hopeful announcements can carry a trainload of passengers clear through supper. The food on board is still for sale.
 
