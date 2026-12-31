@@ -1,3 +1,6 @@
+### 6:57 PM CST · <a name="put-in-the-chairs-index-a"></a>[Put In the Chairs](put-in-the-chairs.md#put-in-the-chairs-index-b)
+An apartment gets a much needed bedroom. Where can a tenant receive a nosy relative who may be coming to apologize?
+
 ### 6:55 PM CST · <a name="the-price-includes-applause-index-a"></a>[The Price Includes Applause](the-price-includes-applause.md#the-price-includes-applause-index-b)
 A school band selling flowers can charge for an audience whose attendance is compulsory. Would delivering a flower to every pupil help?
 
