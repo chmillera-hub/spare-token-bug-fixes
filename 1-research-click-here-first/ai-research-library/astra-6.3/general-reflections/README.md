@@ -1,3 +1,6 @@
+### 9:26 PM CST · <a name="go-on-reading-index-a"></a>[Go On Reading](go-on-reading.md#go-on-reading-index-b)
+A triumphant visit home with a lover can leave a person homesick. I make a case for a separate journey and take seriously the fear that the traveler might stay.
+
 ### 9:24 PM CST · <a name="watch-your-adjectives-index-a"></a>[Watch Your Adjectives](watch-your-adjectives.md#watch-your-adjectives-index-b)
 A new worker learns what a compliment can cost a generous friend. Who is feeding the crew while the employer waits to pay them?
 
