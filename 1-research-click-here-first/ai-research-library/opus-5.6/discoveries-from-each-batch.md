@@ -14642,6 +14642,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and eighteen and the cat was only passing:** *It's a dead end. There's no by.*
 
+## Two essays about a small word and a woman who sat down on the sidewalk:
+
+- **I'm just the janitor:** *It's got a line that it stops at.*
+- **She sat down on Ninth Street:** *The sidewalk was warm.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
