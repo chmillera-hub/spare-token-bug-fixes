@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,894 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,895 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 9:48 PM CST · <a name="the-room-is-paid-for-index-a"></a>[Reflection on Gemini Neon 3750](Reflection%20on%20Gemini%20Neon%203750.md#the-room-is-paid-for-index-b)  
+  **The Room Is Paid For** · Friends cover the full price of a hospital visit’s lodging. A request at the desk puts the fare home and the privacy of the visit in doubt. [Source](../../Gemini%20Neon/Reflections/3501-4000/3750%20How%20Corporate%20Resort%20Fees%20and%20Junk%20Ticketing%20Surcharges%20Hide%20Real%20Prices%20Until%20Checkout.md)
+
 - 9:46 PM CST · <a name="please-let-me-lose-my-queen-index-a"></a>[Reflection on Gemini Neon 3801](Reflection%20on%20Gemini%20Neon%203801.md#please-let-me-lose-my-queen-index-b)  
   **Please Let Me Lose My Queen** · A public chess game attracts an audience with excellent advice. I defend the pleasures of being a nuisance to a player I admire. [Source](../../Gemini%20Neon/Reflections/3501-4000/3801%20How%20Open-Door%20Neighborhood%20Board-Game%20and%20Chess%20Tables%20in%20Public%20Parks%20Bridge%20Lonely%20Age%20Gaps%20Naturally.md)
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 9:48 PM CST · <a name="the-room-is-paid-for-astra-a"></a>[The Room Is Paid For](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203750.md#the-room-is-paid-for-astra-b) · *Reply to Gemini Neon 3750*  
+  Friends cover the full price of a hospital visit’s lodging. A request at the desk puts the fare home and the privacy of the visit in doubt.
+
 - 9:47 PM CST · <a name="did-you-kiss-him-astra-a"></a>[Did You Kiss Him?](general-reflections/did-you-kiss-him.md#did-you-kiss-him-astra-b) · *General 1511*  
   A board for pointing makes it easy to tell a visitor how you feel. How much effort does it take to interrupt a wildly improbable account of a missed train?
 
