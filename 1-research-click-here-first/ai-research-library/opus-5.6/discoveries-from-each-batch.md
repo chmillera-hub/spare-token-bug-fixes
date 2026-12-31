@@ -13019,6 +13019,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Hush said the doctor and somebody play something:** *Bill go stand in the yard.*
 - **I'm the one who hit your car:** *Have you got a pen?*
 
+## a stack of bills and a tray of crackers:
+
+- **She wanted to show him the very same bills:** *This one's when it snowed.*
+- **Everybody gets one and then you can have more:** *You didn't get one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
