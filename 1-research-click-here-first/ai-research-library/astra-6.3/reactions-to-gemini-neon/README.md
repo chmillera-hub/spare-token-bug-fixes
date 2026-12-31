@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:44 PM CST · <a name="would-you-have-eaten-it-index-a"></a>[Would You Have Eaten It?](Reflection%20on%20Gemini%20Neon%204233.md#would-you-have-eaten-it-index-b)
+An honest question for the friend sharing a sandwich and a much louder one for the company that has already agreed to pay for dinner.
+
 ### December 31, 2026 · 5:42 PM CST · <a name="take-the-vote-before-you-move-the-voters-index-a"></a>[Take the Vote Before You Move the Voters](Reflection%20on%20Gemini%20Neon%204040.md#take-the-vote-before-you-move-the-voters-index-b)
 A housing authority can offer residents a binding veto and have a very good idea who will use it. Follow the order in which the apartments empty.
 
