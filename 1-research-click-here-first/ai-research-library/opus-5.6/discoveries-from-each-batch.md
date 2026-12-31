@@ -13618,6 +13618,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Barnes's gander was stole by tinkers:** *I'm glad that somebody asked.*
 - **Go down to the light and turn left at the dog:** *Where are you trying to get to?*
 
+## a muffin and a song on a bus:
+
+- **Here's me in front of a building:** *They've only learned to say it in eggs.*
+- **He'd asked the driver if she knew any songs:** *She'd do it twice.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
