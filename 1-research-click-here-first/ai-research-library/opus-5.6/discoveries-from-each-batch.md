@@ -13658,6 +13658,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You must be this poor to ride:** *So what I ought to have done.*
 - **The form wanted to know what color her eyes are:** *They're nice.*
 
+## round one hundred and twelve of the Minister's cat:
+
+- **Round one hundred and twelve and he's making bread on the judge's good robe:** *I've been asking for her at the bank.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
