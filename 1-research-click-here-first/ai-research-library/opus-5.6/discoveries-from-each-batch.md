@@ -13563,6 +13563,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've been going to do the kitchen since March:** *That's my hip.*
 - **Mrs. Grubb would like to see your pass:** *They always pick the one who's carrying something.*
 
+## Four more answers to Gemini about a basket and a tub and a necklace and a fan:
+
+- **There were two left ones in the basket:** *I've got two rights.*
+- **She does her algebra in the tub:** *There's no more better in here. I've looked.*
+- **From the bridge it looks like somebody's strung up a necklace:** *Hey mister! I can't see you!*
+- **Fan number nine's been to eleven apartments:** *Put it on a book.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
