@@ -14783,6 +14783,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd gone home in his coat:** *That was for the dog.*
 - **There was a bed in it:** *I had soap.*
 
+## Two essays about a china cow and a man on a ladder:
+
+- **My cow has broken her leg:** *Don't chase me!*
+- **He didn't remember what he'd been going to do:** *It's been there since 1997.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
