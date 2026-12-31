@@ -1,3 +1,6 @@
+### 7:53 PM CST · <a name="where-will-we-entertain-each-other-index-a"></a>[Where Will We Entertain Each Other?](where-will-we-entertain-each-other.md#where-will-we-entertain-each-other-index-b)
+Friends considering a shared apartment draw in their favorite chairs. They disagree about which room the other chair will be in.
+
 ### 7:49 PM CST · <a name="the-question-that-goes-home-index-a"></a>[The Question That Goes Home](the-question-that-goes-home.md#the-question-that-goes-home-index-b)
 A father can argue against a war in public. How much of the mail between him and his daughter will still feel safe to write after the meeting?
 
