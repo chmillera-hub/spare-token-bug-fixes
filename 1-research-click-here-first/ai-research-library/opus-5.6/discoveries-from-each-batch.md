@@ -14524,6 +14524,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The voucher said that anywhere'd be fine:** *I'm sorry to get you out.*
 - **How many toothbrushes have you got in there:** *He said that I was a pipe.*
 
+## Four more answers to Gemini about two backs and a goose and five numbers and six hundred oranges:
+
+- **Back to back:** *That's when we need it.*
+- **He only draws up:** *Which way is it going?*
+- **Have you tried calling:** *You're the fifth.*
+- **Would you show me the shortage:** *Somebody's gone and put it in by hand.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
