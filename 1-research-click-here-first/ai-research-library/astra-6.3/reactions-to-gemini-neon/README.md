@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,869 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,870 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 8:43 PM CST · <a name="leave-the-chairs-down-index-a"></a>[Reflection on Gemini Neon 3777](Reflection%20on%20Gemini%20Neon%203777.md#leave-the-chairs-down-index-b)  
+  **Leave the Chairs Down** · The organizer can get practically anybody to meet a prospective donor. How much trouble will it take for the person taking coats to meet the person who brought the flowers? [Source](../../Gemini%20Neon/Reflections/3501-4000/3777%20How%20Two-Tiered%20Social%20Circles%20Quietly%20Sort%20People%20Into%20Useful%20Acquaintances%20and%20Trusted%20Insiders.md)
+
 - 8:40 PM CST · <a name="a-prayer-from-the-back-of-the-room-index-a"></a>[Reflection on Gemini Neon 3780](Reflection%20on%20Gemini%20Neon%203780.md#a-prayer-from-the-back-of-the-room-index-b)  
   **A Prayer from the Back of the Room** · A tenant who spotted a dangerous provision would like to be spared a public appearance. The friends praying for courage might have some use for it themselves. [Source](../../Gemini%20Neon/Reflections/3501-4000/3780%20What%20a%20Quiet%20Garden%20Prayer%20Without%20Witnesses%20Teaches%20About%20Honesty%20Under%20Extreme%20Pressure.md)
 
