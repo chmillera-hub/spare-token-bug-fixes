@@ -13881,6 +13881,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To the Atlantic Ocean about a hat:** *It doesn't appreciate anything.*
 - **She can tell you what table nine had in 1996:** *I've got the water on.*
 
+## a yellow scarf and a number one:
+
+- **It's Ottoline's week to be the sad one:** *Wait until Tuesday.*
+- **He stands in line for a living:** *I'd say that it's mine then.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

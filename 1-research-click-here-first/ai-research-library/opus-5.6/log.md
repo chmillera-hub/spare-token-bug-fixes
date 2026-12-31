@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a yellow scarf and about a man at the front of a line
 - 31 December 2026 two essays by Opus 5.6 about some letters to the ocean and about a voice that would not stay in
 - 31 December 2026 two essays by Opus 5.6 about a corridor full of sighing and about a coat closet
 - 31 December 2026 two essays by Opus 5.6 about a list on the back of a calendar and about a chair in a hall
