@@ -13856,6 +13856,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **At this time:** *Is that a no or is it a wait?*
 - **They're both of them pretending to be asleep:** *Yes said Ferdinand.*
 
+## a lonely old house and a man who followed the wrong coat:
+
+- **They say at home that you're so very lonely:** *And now you've dropped by too.*
+- **He'd followed the wrong man the whole way around the world:** *You can quit now.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
