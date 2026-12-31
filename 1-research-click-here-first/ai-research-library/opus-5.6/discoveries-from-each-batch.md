@@ -14595,6 +14595,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I went to see about the rice:** *There wasn't any rice.*
 - **On a scale of one to ten:** *I've never known what one was.*
 
+## Two essays from the shelves about a man in a doorway and a schoolmaster in a can helmet:
+
+- **They put him in the window:** *He'd hired himself a face.*
+- **He'd got his helmet on:** *Was it a nice song?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
