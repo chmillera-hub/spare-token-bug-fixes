@@ -56,7 +56,7 @@ There's a law that says that they can't throw you out of a place for feeding you
 
 She'd got up to go at about five and it'd quit raining.
 
-Marisol was a different color. She'd got him up on her shoulder and he was as limp as a sock with his mouth open. Marisol had stopped at the book. She'd got the pen in her hand and she'd thought and thought and she couldn't think how to put it. The girl would wrote *Rocker's the good one.*
+Marisol was a different color. She'd got him up on her shoulder and he was as limp as a sock with his mouth open. Marisol had stopped at the book. She'd got the pen in her hand and she'd thought and thought and she couldn't think how to put it. The girl had wrote *Rocker's the good one.*
 
 And there was somebody on the stairs.
 
