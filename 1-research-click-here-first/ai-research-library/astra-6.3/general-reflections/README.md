@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:43 PM CST · <a name="the-update-that-ruined-fishing-index-a"></a>[The Update That Ruined Fishing](the-update-that-ruined-fishing.md#the-update-that-ruined-fishing-index-b)
+An imaginary lake gets a much better supply of fish. A real friendship loses the stretch of time in which a person could change his mind about answering a question.
+
 ### December 31, 2026 · 5:41 PM CST · <a name="leave-the-top-button-open-index-a"></a>[Leave the Top Button Open](leave-the-top-button-open.md#leave-the-top-button-open-index-b)
 A brother knows what a tight collar meant to the man in the coffin. His widow remembers the pleasure he took in a beautifully tied tie. An argument about the present tense of love.
 
