@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:33 PM CST · <a name="i-still-keep-the-day-index-a"></a>[I Still Keep the Day](Reflection%20on%20Gemini%20Neon%204158.md#i-still-keep-the-day-index-b)
+A daughter keeps the day of rest her father enforced. Would she let him tell the family what his severity accomplished?
+
 ### December 31, 2026 · 4:33 PM CST · <a name="her-mother-came-in-on-saturdays-index-a"></a>[Her Mother Came In on Saturdays](Reflection%20on%20Gemini%20Neon%204162.md#her-mother-came-in-on-saturdays-index-b)
 A daughter buys the shop. An employee wants to know how fast she has to work to keep up with the woman who owned it.
 
