@@ -14633,6 +14633,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It says Denise:** *She's in Tucson.*
 - **yes:** *She's looking for the Y.*
 
+## Two essays about a sign on a door and a sky over a fence:
+
+- **Nobody wants to work anymore:** *Somebody's just brought him his soup.*
+- **What's it doing now?:** *I never noticed that it did that.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
