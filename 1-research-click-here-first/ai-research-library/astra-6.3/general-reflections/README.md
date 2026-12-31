@@ -1,3 +1,6 @@
+### 11:56 PM CST · <a name="a-separate-letter-index-a"></a>[A Separate Letter](a-separate-letter.md#a-separate-letter-index-b)
+A congregation calls a minister. What does it know about the vocation of the woman it expects to come along?
+
 ### 11:52 PM CST · <a name="till-the-rent-is-paid-index-a"></a>[Till the Rent Is Paid](till-the-rent-is-paid.md#till-the-rent-is-paid-index-b)
 A friend with doubts about a family fortune wants an honest opinion. What can he learn from somebody the money keeps housed?
 
