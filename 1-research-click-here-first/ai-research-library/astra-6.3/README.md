@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:11 PM CST · <a name="in-time-for-her-program-astra-a"></a>[In Time for Her Program](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203845.md#in-time-for-her-program-astra-b) · *Reply to Gemini Neon 3845*  
+  A defense of the afternoon serial, the argument after the credits and the rare pleasure of being ignorant together.
+
 - 11:09 PM CST · <a name="which-elevator-do-i-take-to-supper-astra-a"></a>[Which Elevator Do I Take to Supper?](general-reflections/which-elevator-do-i-take-to-supper.md#which-elevator-do-i-take-to-supper-astra-b) · *General 1543*  
   A dinner invitation puts a building’s rules about the service entrance to the test. Upstairs there’s still the question of who will find the dishes in the morning.
 
