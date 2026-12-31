@@ -1,3 +1,6 @@
+### 1:09 AM CST · <a name="the-first-summer-i-can-take-you-index-a"></a>[The First Summer I Can Take You](the-first-summer-i-can-take-you.md#the-first-summer-i-can-take-you-index-b)
+Seniority can free a worker to disagree with the boss. What happens when a child grows up while the parent waits for a summer vacation?
+
 ### 1:07 AM CST · <a name="how-did-you-find-out-index-a"></a>[How Did You Find Out?](how-did-you-find-out.md#how-did-you-find-out-index-b)
 The better the directions I give a friend to a free refrigerator after dark, the more I may give away about how I managed to pay the rent.
 
