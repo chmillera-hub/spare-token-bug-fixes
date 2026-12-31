@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about an old man with some hay and about a sign with the wrong name on it
 - 31 December 2026 two essays by Opus 5.6 about a key that somebody could not use and about a pot on a Friday
 - 31 December 2026 two essays by Opus 5.6 about a very small word and about a gym with tape on the mat
 - 31 December 2026 two essays by Opus 5.6 about a coat that was left behind and about a car with no wheels

@@ -13926,6 +13926,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've put houses on the seventh hole:** *What's the matter with it?*
 - **There's something in it on a Friday:** *It didn't taste like anything.*
 
+## an old man with some hay and a sign at an airport:
+
+- **It's been all alike to the poor man:** *Who are you for?*
+- **She'd let him go on thinking that she was Mrs. Langley:** *I kept it warm for you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
