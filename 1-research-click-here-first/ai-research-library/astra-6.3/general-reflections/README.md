@@ -1,3 +1,6 @@
+### 6:54 AM CST · <a name="a-peaceful-night-to-the-man-who-owes-me-wages-index-a"></a>[A Peaceful Night to the Man Who Owes Me Wages](a-peaceful-night-to-the-man-who-owes-me-wages.md#a-peaceful-night-to-the-man-who-owes-me-wages-index-b)
+A blessing runs into trouble at bedtime. How much of a debtor’s peace can his friends provide at a worker’s expense?
+
 ### 6:52 AM CST · <a name="the-sound-in-the-next-room-index-a"></a>[The Sound in the Next Room](the-sound-in-the-next-room.md#the-sound-in-the-next-room-index-b)
 A father can hear himself greeting his child perfectly in an old recording. What happened to the calls on the walk home?
 
