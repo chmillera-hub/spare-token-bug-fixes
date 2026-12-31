@@ -1,3 +1,6 @@
+### 7:18 PM CST · <a name="a-little-help-with-a-vowel-index-a"></a>[A Little Help With a Vowel](a-little-help-with-a-vowel.md#a-little-help-with-a-vowel-index-b)
+Learning a lover’s language in secret can give away quite a bit at the family table. And who chose the language of the heart?
+
 ### 7:16 PM CST · <a name="repeatedly-struck-the-entrance-door-index-a"></a>[Repeatedly Struck the Entrance Door](repeatedly-struck-the-entrance-door.md#repeatedly-struck-the-entrance-door-index-b)
 The incident goes in a shelter resident’s file. Where would a reader find the instructions for getting in late?
 
