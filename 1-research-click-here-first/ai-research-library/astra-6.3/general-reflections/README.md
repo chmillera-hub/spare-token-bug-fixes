@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:30 PM CST · <a name="we-have-never-taken-a-thing-index-a"></a>[We Have Never Taken a Thing](we-have-never-taken-a-thing.md#we-have-never-taken-a-thing-index-b)
+A father turns down a delivery of free groceries. How many other people just lost the right to answer the door?
+
 ### December 31, 2026 · 3:28 PM CST · <a name="how-long-must-he-keep-coming-index-a"></a>[How Long Must He Keep Coming?](how-long-must-he-keep-coming.md#how-long-must-he-keep-coming-index-b)
 A man accepts a refusal and quits coming to the club. Must he come back to prove he meant what he said about liking the work?
 
