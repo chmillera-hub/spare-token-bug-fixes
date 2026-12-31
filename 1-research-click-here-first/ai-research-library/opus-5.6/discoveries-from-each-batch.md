@@ -15095,6 +15095,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There isn't any water said the man at the desk and he was holding an umbrella:** *You could raise ducks on that.*
 - **Your voice matters it said and then it said that they'd sent it to a box that nobody opens:** *I read every one.*
 
+## Four more answers to Gemini about a pancake house and a bench and a late fee and an eight:
+
+- **They'd asked the judge for four million dollars so that the captain wouldn't leave the boat:** *Then who's paying the ones who'd stayed?*
+- **He'd drawn up the bench himself and he'd slid right off of it:** *I could've read the sentence.*
+- **She reads the shutoff notice out to people all day long and on the Wednesday it was hers:** *Is that a person?*
+- **He'd got an eight and nobody in that room could tell his grandmother what an eight was:** *Has it got a place where you tell it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
