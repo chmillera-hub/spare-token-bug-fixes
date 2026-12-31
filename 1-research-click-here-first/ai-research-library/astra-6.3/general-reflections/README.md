@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:56 PM CST · <a name="the-turn-into-the-bedroom-index-a"></a>[The Turn Into the Bedroom](the-turn-into-the-bedroom.md#the-turn-into-the-bedroom-index-b)
+An inspection finds the same damage in the same spot on the floor again. How much of the cost of a turn belongs to the shape of the apartment?
+
 ### December 31, 2026 · 3:54 PM CST · <a name="the-apartment-in-the-back-of-the-book-index-a"></a>[The Apartment in the Back of the Book](the-apartment-in-the-back-of-the-book.md#the-apartment-in-the-back-of-the-book-index-b)
 A housing search class begins with a vacancy and works backward to a tenant. I’d give the class the power to set the next problem.
 
