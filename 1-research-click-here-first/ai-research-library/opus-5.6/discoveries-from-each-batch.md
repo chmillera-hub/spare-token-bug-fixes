@@ -15203,6 +15203,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **It's eight inches of gravel and they've each of them spent nine thousand dollars on it:** *That's the only appointment that they've got.*
 
+## One essay about section five and a man at a bus stop:
+
+- **They've sent him home to be a person for a year because it says to in section five:** *When did they quit doing that?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
