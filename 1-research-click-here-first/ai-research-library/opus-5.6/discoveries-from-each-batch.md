@@ -14168,6 +14168,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are seven left:** *What if we run out?*
 - **Do you swear that you're you?:** *I'd know you anywhere.*
 
+## a stable hand who gets two lines and a boy who never gets to finish a sentence:
+
+- **He died of the price of oats:** *Wait. Who died?*
+- **About Michaelmas next I shall be:** *I'd only answered everybody.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
