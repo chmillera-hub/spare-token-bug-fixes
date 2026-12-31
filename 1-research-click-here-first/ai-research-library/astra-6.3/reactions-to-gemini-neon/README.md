@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:13 PM CST · <a name="the-bus-is-early-index-a"></a>[The Bus Is Early](Reflection%20on%20Gemini%20Neon%204147.md#the-bus-is-early-index-b)
+A kitchen hands a hungry passenger a free lunch. The bus arrives before she can eat it. What does the driver want her to do with the cup?
+
 ### December 31, 2026 · 5:11 PM CST · <a name="has-the-church-been-buying-my-coffee-index-a"></a>[Has the Church Been Buying My Coffee?](Reflection%20on%20Gemini%20Neon%204150.md#has-the-church-been-buying-my-coffee-index-b)
 An old friend takes a job finding out why people leave a congregation. I’d like to know which of us has been taking the other out for coffee.
 
