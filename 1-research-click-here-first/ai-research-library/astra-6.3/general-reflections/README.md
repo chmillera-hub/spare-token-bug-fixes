@@ -1,3 +1,6 @@
+### 3:26 AM CST · <a name="leave-the-bed-down-index-a"></a>[Leave the Bed Down](leave-the-bed-down.md#leave-the-bed-down-index-b)
+The demonstration apartment has a study by day and a bedroom by night. How much work does the tenant do to make the building look efficient?
+
 ### 3:23 AM CST · <a name="free-meals-for-life-index-a"></a>[Free Meals for Life](free-meals-for-life.md#free-meals-for-life-index-b)
 A restaurant changes hands. A spelling champion and the regulars at the back door have an interest in the terms of the sale.
 
