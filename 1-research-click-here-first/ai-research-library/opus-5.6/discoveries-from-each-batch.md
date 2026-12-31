@@ -13139,6 +13139,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's on the outside of the gate:** *It's good to scald it.*
 - **They don't like a staple:** *There's more than one of her.*
 
+## Four more answers to Gemini about a purse and a potato and a double knot and a giraffe:
+
+- **Forty-one minutes and she never said a word:** *She was slower.*
+- **That's a terrible move:** *You're a menace!*
+- **He's sleeping under it:** *This side is also good.*
+- **How do you say it when you're mad?:** *I'll wait.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
