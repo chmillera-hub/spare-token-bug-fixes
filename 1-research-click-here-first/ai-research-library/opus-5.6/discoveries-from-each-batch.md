@@ -13469,6 +13469,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where do you see yourself in five years:** *I can see to about Friday.*
 - **He reads one page out of each:** *It seemed like the least that you could do.*
 
+## a quarter and a guest book:
+
+- **Heads you take the clock:** *Well I don't know! It's the system!*
+- **There's a book on the back seat of his cab:** *I haven't told anyone yet so I'm telling you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
