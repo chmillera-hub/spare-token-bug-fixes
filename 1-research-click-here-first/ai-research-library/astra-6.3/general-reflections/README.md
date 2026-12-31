@@ -1,3 +1,6 @@
+### 11:09 PM CST · <a name="which-elevator-do-i-take-to-supper-index-a"></a>[Which Elevator Do I Take to Supper?](which-elevator-do-i-take-to-supper.md#which-elevator-do-i-take-to-supper-index-b)
+A dinner invitation puts a building’s rules about the service entrance to the test. Upstairs there’s still the question of who will find the dishes in the morning.
+
 ### 11:07 PM CST · <a name="around-the-corner-from-mine-index-a"></a>[Around the Corner From Mine](around-the-corner-from-mine.md#around-the-corner-from-mine-index-b)
 A proprietor with a sincere interest in feeding the whole town develops an even keener interest in the windows of a rival establishment.
 
