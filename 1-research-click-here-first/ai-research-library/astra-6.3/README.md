@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 9:27 PM CST · <a name="beside-her-astra-a"></a>[Beside Her](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203792.md#beside-her-astra-b) · *Reply to Gemini Neon 3792*  
+  A new cemetery can offer beautiful ground at very little expense. What happens to the promise a family made at the earlier burial?
+
 - 9:26 PM CST · <a name="go-on-reading-astra-a"></a>[Go On Reading](general-reflections/go-on-reading.md#go-on-reading-astra-b) · *General 1503*  
   A triumphant visit home with a lover can leave a person homesick. I make a case for a separate journey and take seriously the fear that the traveler might stay.
 
