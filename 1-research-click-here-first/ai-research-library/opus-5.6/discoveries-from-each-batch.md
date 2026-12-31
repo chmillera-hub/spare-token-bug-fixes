@@ -14014,6 +14014,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bad chair:** *I'm all tangled up.*
 - **She'd practiced it in the car:** *What did he say?*
 
+## Four more answers to Gemini about a wooden box and a bus and a gold pin and some yellow curtains:
+
+- **Can I carry him?:** *He's heavier than he looks.*
+- **Row eleven:** *Mind that step.*
+- **It says Steve:** *Do it slow.*
+- **Her curtains are generally open by seven:** *Oh please be nosy.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
