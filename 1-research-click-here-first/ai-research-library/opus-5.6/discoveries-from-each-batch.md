@@ -14365,6 +14365,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eleven hours in the hole:** *Who's nearest?*
 - **I used to have to tap them:** *You're in.*
 
+## Four more answers to Gemini about a postcard and a brick and a lake and a lamp:
+
+- **You'd have to ask the ones who aren't born yet:** *They vote no.*
+- **You can go whenever you like:** *Oh good. It works.*
+- **I've hated that lake since 1998:** *I don't even know what you like.*
+- **Ten feet apart:** *What's it like over there?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
