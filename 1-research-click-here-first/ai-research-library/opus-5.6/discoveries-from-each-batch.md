@@ -14075,6 +14075,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got the right sort of a face for it:** *What could I do with that?*
 - **I don't like it he said and he couldn't say why:** *You've heard me very patiently.*
 
+## two from the shelves about a plow and a broom:
+
+- **King John let you keep the plow:** *I'm only asking if I could have what a serf got.*
+- **The one with the broom:** *Did you see her with that napkin?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
