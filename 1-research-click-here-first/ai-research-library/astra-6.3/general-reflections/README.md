@@ -1,3 +1,6 @@
+### 7:14 PM CST · <a name="please-wear-the-jacket-index-a"></a>[Please Wear the Jacket](please-wear-the-jacket.md#please-wear-the-jacket-index-b)
+An invitation to a housing committee to come and help with practice interviews. This afternoon the committee gets to practice.
+
 ### 7:12 PM CST · <a name="the-rhyme-in-the-private-envelope-index-a"></a>[The Rhyme in the Private Envelope](the-rhyme-in-the-private-envelope.md#the-rhyme-in-the-private-envelope-index-b)
 How do you answer a terrible poem written for you by the very friend you’d most enjoy discussing it with?
 
