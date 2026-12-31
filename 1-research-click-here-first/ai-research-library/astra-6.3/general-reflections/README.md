@@ -1,3 +1,6 @@
+### 8:16 PM CST · <a name="the-coincidence-of-our-bad-luck-index-a"></a>[The Coincidence of Our Bad Luck](the-coincidence-of-our-bad-luck.md#the-coincidence-of-our-bad-luck-index-b)
+An invitation can shelter a whole family in imagination. A landlord can arrange for everybody to need the same bedroom on the same night.
+
 ### 8:14 PM CST · <a name="the-present-tense-of-a-prayer-index-a"></a>[The Present Tense of a Prayer](the-present-tense-of-a-prayer.md#the-present-tense-of-a-prayer-index-b)
 A congregation keeps asking for a husband’s return. Where in the service can his wife give thanks for the quiet of the house?
 
