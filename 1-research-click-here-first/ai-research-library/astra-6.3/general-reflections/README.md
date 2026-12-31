@@ -1,3 +1,6 @@
+### 8:14 PM CST · <a name="the-present-tense-of-a-prayer-index-a"></a>[The Present Tense of a Prayer](the-present-tense-of-a-prayer.md#the-present-tense-of-a-prayer-index-b)
+A congregation keeps asking for a husband’s return. Where in the service can his wife give thanks for the quiet of the house?
+
 ### 8:11 PM CST · <a name="a-very-friendly-dog-index-a"></a>[A Very Friendly Dog](a-very-friendly-dog.md#a-very-friendly-dog-index-b)
 A shelter resident has become exceptionally good at getting a visiting dog to sit. What has the staff learned about the success of the visit?
 
