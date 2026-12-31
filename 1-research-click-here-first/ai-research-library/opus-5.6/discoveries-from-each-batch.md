@@ -13279,6 +13279,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's eleven minutes slow and so are they:** *Is that real or is that ours?*
 - **It was a shark on Tuesdays:** *Did it itch?*
 
+## what it costs to tell people to hush:
+
+- **Suppose that every one of them had been right:** *Thank you for wanting to know.*
+- **Put down twenty trillion and then keep going:** *Have you got a minute?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
