@@ -13084,6 +13084,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That bears on the case:** *Where do you go?*
 - **She'd been scared of her face:** *It was only sometimes.*
 
+## a shadow and a parked car:
+
+- **From the side it looks like he's only going back and forth:** *I know how to do this part.*
+- **Tired and Hungry are sitting in the car:** *Say whatever's easy.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
