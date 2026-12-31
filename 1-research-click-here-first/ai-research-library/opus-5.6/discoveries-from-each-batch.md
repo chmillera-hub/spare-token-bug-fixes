@@ -14550,6 +14550,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To whoever put the onion skins in the good bin:** *Nobody was ever asked.*
 - **I'm the one who sits there and doesn't talk:** *She'd moved the sugar.*
 
+## Four more answers to Gemini about some cables and a coat rack and gray wool pants and a piano:
+
+- **Nose to nose at a quarter to six:** *They've got to go on to somebody.*
+- **Nobody touched it till I moved it around the corner:** *He ran cold too.*
+- **They'll want taking in at the waist:** *You're only letting the boy in.*
+- **One key a night:** *It's about when you stop.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
