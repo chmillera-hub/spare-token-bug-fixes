@@ -1,3 +1,6 @@
+### 11:32 PM CST · <a name="does-the-telephone-work-both-ways-index-a"></a>[Does the Telephone Work Both Ways?](does-the-telephone-work-both-ways.md#does-the-telephone-work-both-ways-index-b)
+A store manager can summon help in an instant. What can the employee at the door do with a change of heart that comes a minute later?
+
 ### 11:29 PM CST · <a name="a-talent-among-the-directors-index-a"></a>[A Talent Among the Directors](a-talent-among-the-directors.md#a-talent-among-the-directors-index-b)
 A painter offers a picture to keep a free dining room open. Can the people organizing the auction get her a buyer of her own?
 
