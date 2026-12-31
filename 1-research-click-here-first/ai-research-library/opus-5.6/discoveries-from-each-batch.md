@@ -14210,6 +14210,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My instructions don't go to that:** *Where can I be?*
 - **The man who knew everybody:** *What did he sing?*
 
+## a man who was no trouble to anybody and the one drawer that stuck:
+
+- **You could have ate off of the floor:** *He was so good at it that nobody'd ever had a reason to knock.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
