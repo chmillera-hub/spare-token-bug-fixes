@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:51 PM CST · <a name="i-came-to-hold-the-light-index-a"></a>[I Came to Hold the Light](Reflection%20on%20Gemini%20Neon%204146.md#i-came-to-hold-the-light-index-b)
+A mechanic offers a teenager the wrench. Does the invitation to come back still hold if the answer every week is no?
+
 ### December 31, 2026 · 5:48 PM CST · <a name="put-it-where-the-pot-goes-index-a"></a>[Put It Where the Pot Goes](Reflection%20on%20Gemini%20Neon%204061.md#put-it-where-the-pot-goes-index-b)
 A borrower leaves a signed promise on an empty shelf. Who might want to read it in the middle of the night?
 
