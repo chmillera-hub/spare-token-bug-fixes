@@ -1,3 +1,6 @@
+### 2:29 AM CST · <a name="when-she-was-my-age-index-a"></a>[When She Was My Age](when-she-was-my-age.md#when-she-was-my-age-index-b)
+Look for your present age in a parent’s life. How much of a forgotten ride home from school can you explain from either end of the trip?
+
 ### 2:26 AM CST · <a name="who-is-buying-the-windows-index-a"></a>[Who’s Buying the Windows?](who-is-buying-the-windows.md#who-is-buying-the-windows-index-b)
 A town asked to turn down a weapons contract deserves a better answer than a speech about all the useful things its workers could make.
 
