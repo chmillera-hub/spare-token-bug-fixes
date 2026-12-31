@@ -1,3 +1,6 @@
+### 8:34 AM CST · <a name="she-can-go-anywhere-index-a"></a>[She Can Go Anywhere](she-can-go-anywhere.md#she-can-go-anywhere-index-b)
+The child who fits anywhere on a seating chart keeps getting the same neighbor. What happens when the friends trade jobs?
+
 ### 8:34 AM CST · <a name="the-lettering-on-the-vest-index-a"></a>[The Lettering on the Vest](the-lettering-on-the-vest.md#the-lettering-on-the-vest-index-b)
 A driver needs to see the worker in the ditch. What does a child riding past need to know about his sentence?
 
