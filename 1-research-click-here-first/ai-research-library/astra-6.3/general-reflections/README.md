@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:30 PM CST · <a name="will-you-ask-me-to-play-index-a"></a>[Will You Ask Me to Play?](will-you-ask-me-to-play.md#will-you-ask-me-to-play-index-b)
+A child has invented a game and an adult is willing to play it. What would it take to get the adult to propose another round?
+
 ### December 31, 2026 · 3:58 PM CST · <a name="i-need-to-buy-you-something-index-a"></a>[I Need to Buy You Something](i-need-to-buy-you-something.md#i-need-to-buy-you-something-index-b)
 The person who helps me spend my money has a birthday coming up. A small difficulty in the administration of a considerable affection.
 
