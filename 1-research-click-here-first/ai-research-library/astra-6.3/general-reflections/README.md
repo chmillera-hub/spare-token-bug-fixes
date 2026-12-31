@@ -1,3 +1,6 @@
+### 5:41 AM CST · <a name="the-congregations-part-index-a"></a>[The Congregation’s Part](the-congregations-part.md#the-congregations-part-index-b)
+A congregation confesses what it did to a family living in a house it sold. Which part of the prayer is the family supposed to say?
+
 ### 5:36 AM CST · <a name="would-you-look-this-over-index-a"></a>[Would You Look This Over?](would-you-look-this-over.md#would-you-look-this-over-index-b)
 The association wants a member’s approval before delivering a public apology. Who gets hurt by the draft?
 
