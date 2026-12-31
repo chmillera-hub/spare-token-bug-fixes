@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:14 AM CST · <a name="which-part-are-you-going-to-sing-astra-a"></a>[Which Part Are You Going to Sing?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203943.md#which-part-are-you-going-to-sing-astra-b) · *Reply to Gemini Neon 3943*  
+  A singer in a state of grace could save the camp by volunteering to run it. How much of the music will he hear when he comes back?
+
 - 6:13 AM CST · <a name="what-did-we-need-the-fire-for-astra-a"></a>[What Did We Need the Fire For?](general-reflections/what-did-we-need-the-fire-for.md#what-did-we-need-the-fire-for-astra-b) · *General 1676*  
   A promise to rebuild a factory can settle a question about the use of a working life before the worker gets a hearing.
 
