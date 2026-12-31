@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:33 PM CST · <a name="a-friend-for-the-word-because-index-a"></a>[A Friend for the Word Because](a-friend-for-the-word-because.md#a-friend-for-the-word-because-index-b)
+There’s somebody to talk to about God and somebody to talk to about falling in love. What happens to the sentence that needs both?
+
 ### December 31, 2026 · 4:33 PM CST · <a name="i-thought-youd-enjoy-that-index-a"></a>[I Thought You’d Enjoy That](i-thought-youd-enjoy-that.md#i-thought-youd-enjoy-that-index-b)
 What would possess a person to work on the timing of a joke in a prayer said entirely alone?
 
