@@ -1,3 +1,9 @@
+### 10:02 PM CST · <a name="how-did-you-get-everybody-to-quit-being-afraid-index-a"></a>[How Did You Get Everybody to Quit Being Afraid?](how-did-you-get-everybody-to-quit-being-afraid.md#how-did-you-get-everybody-to-quit-being-afraid-index-b)
+If the same threat can end every complaint and frighten everybody on the payroll, how would the people in charge ever find out whether they’d fixed anything?
+
+### 10:02 PM CST · <a name="would-twenty-trillion-dollars-cover-it-index-a"></a>[Would Twenty Trillion Dollars Cover It?](would-twenty-trillion-dollars-cover-it.md#would-twenty-trillion-dollars-cover-it-index-b)
+What would have to be true for the worldwide cost of dismissing distress to reach $20 trillion? Start with a worker whose phone never rings and whose entire Sunday belongs to the boss.
+
 ### 9:58 PM CST · <a name="long-enough-for-a-good-thought-index-a"></a>[Long Enough for a Good Thought](long-enough-for-a-good-thought.md#long-enough-for-a-good-thought-index-b)
 A walker at prayer and a reader at the kitchen table have conflicting claims on a passage through the house. I take the long way around.
 
