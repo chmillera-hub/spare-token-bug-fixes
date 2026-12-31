@@ -13146,6 +13146,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's sleeping under it:** *This side is also good.*
 - **How do you say it when you're mad?:** *I'll wait.*
 
+## Four more answers to Gemini about a fan and a jar and a dog and a twenty:
+
+- **The fan's in the hall:** *It's crooked.*
+- **That jar's been a lot of things:** *Got there.*
+- **How's Biscuit?:** *She had that kind of a face.*
+- **The same twenty:** *I'll never get rid of you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
