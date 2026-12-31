@@ -26,7 +26,7 @@ Jocelyn had got thirty-one in her purse. It was for the bus and it was for the k
 
 There's a psalm that's got her in it. It's the sixty-ninth and it's by somebody who's in up to his neck.
 
-The singer starts right out with that. He says that the water's got as high as his neck and he can't find any place to put his foot and he's yelled until his throat's all dried out. The singer are more people who hate him than he's got hairs on his head. And then he says the thing that had made me put the book down. The singer says that he's being made to give back what he never stole.
+The singer starts right out with that. He says that the water's got as high as his neck and he can't find any place to put his foot and he's yelled until his throat's all dried out. There are more people who hate him than he's got hairs on his head. And then he says the thing that had made me put the book down. The singer says that he's being made to give back what he never stole.
 
 It's got to be about twenty-five hundred years old. And there's a girl in back of a grocery store with a machine going.
 
