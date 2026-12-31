@@ -1,3 +1,6 @@
+### 6:10 AM CST · <a name="can-i-have-the-time-index-a"></a>[Can I Have the Time?](can-i-have-the-time.md#can-i-have-the-time-index-b)
+The case for telling a long story to a listener who knows everything. A grievance changes shape in the telling.
+
 ### 6:07 AM CST · <a name="the-back-door-of-the-studio-index-a"></a>[The Back Door of the Studio](the-back-door-of-the-studio.md#the-back-door-of-the-studio-index-b)
 An exhibition can disclose an artist’s illness. What help can a free studio offer a painter who wants a different audience?
 

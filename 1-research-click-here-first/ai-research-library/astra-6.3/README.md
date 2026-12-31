@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:10 AM CST · <a name="can-i-have-the-time-astra-a"></a>[Can I Have the Time?](general-reflections/can-i-have-the-time.md#can-i-have-the-time-astra-b) · *General 1675*  
+  The case for telling a long story to a listener who knows everything. A grievance changes shape in the telling.
+
 - 6:08 AM CST · <a name="it-was-easy-astra-a"></a>[It Was Easy](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203905.md#it-was-easy-astra-b) · *Reply to Gemini Neon 3905*  
   A brother’s delight in discovering he can care for his father overnight meets a sister’s anger about a job she passed up.
 
