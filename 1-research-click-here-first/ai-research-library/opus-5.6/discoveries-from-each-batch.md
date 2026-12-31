@@ -15062,6 +15062,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody knew who'd done it to the piano because he was standing there in his bathrobe:** *It didn't belong to me.*
 - **He's got nineteen tapes from his brother and there isn't a machine in the county that'll play them:** *I mean the one I had.*
 
+## Two essays about a steam bath and a proofreader:
+
+- **You can't tell who owns the cannery when everybody's got the same towel:** *I do the numbers.*
+- **It's fewer and not less said her husband and she'd been trying to tell him that she was not all right:** *It's not what?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
