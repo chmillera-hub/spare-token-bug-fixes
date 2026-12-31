@@ -48,7 +48,7 @@ There was never a last night. I mean that there was one but nobody'd have told y
 
 And then one day you're the one with your elbows on the table.
 
-You don't notice it because nobody ever comes and gives you... nobody ever hands it over to you. It isn't like getting the keys to something and there's only a night when it's late and you're all talking and you've got your shoes off. And you'd hear a floorboard. You'd look around and there's somebody standing there at the edge of the linoleum with one foot on top of the other one.
+You don't notice it because nobody ever hands it over to you. It isn't like getting the keys to something and there's only a night when it's late and you're all talking and you've got your shoes off. And you'd hear a floorboard. You'd look around and there's somebody standing there at the edge of the linoleum with one foot on top of the other one.
 
 I'd had that happen to me and I'd nearly fell off of my chair. It wasn't that I was surprised to see her. It's that I'd looked over my shoulder for the grown-up.
 
