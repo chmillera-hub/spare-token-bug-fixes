@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:25 PM CST · <a name="her-husband-knows-the-fish-index-a"></a>[Her Husband Knows the Fish](her-husband-knows-the-fish.md#her-husband-knows-the-fish-index-b)
+A residence takes down a rather ugly picture in the course of improving a corridor. A man who used to call on his wife begins to wait for someone to take him.
+
 ### December 31, 2026 · 5:23 PM CST · <a name="how-to-photograph-an-empty-back-seat-index-a"></a>[How to Photograph an Empty Back Seat](how-to-photograph-an-empty-back-seat.md#how-to-photograph-an-empty-back-seat-index-b)
 An offer of a room for the night comes with a suggestion about what might count as evidence. A driver who puts the bedding away has a decision to make.
 
