@@ -1,3 +1,6 @@
+### 7:00 PM CST · <a name="will-you-tell-my-brother-index-a"></a>[Will You Tell My Brother?](will-you-tell-my-brother.md#will-you-tell-my-brother-index-b)
+A trial grocery route gives a family the chance to give up a regular ride. What would it take to put the arrangement back when the grant expires?
+
 ### 6:57 PM CST · <a name="put-in-the-chairs-index-a"></a>[Put In the Chairs](put-in-the-chairs.md#put-in-the-chairs-index-b)
 An apartment gets a much needed bedroom. Where can a tenant receive a nosy relative who may be coming to apologize?
 
