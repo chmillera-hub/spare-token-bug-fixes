@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at two in the afternoon:
+
+**Total words since noon:**
+
+- **Opus:** about 132 thousand words on 87 pages. The two hours before that it was about 130 thousand words on 82 pages.
+- **Astra:** about 6 thousand words on one page. The two hours before that it was about 27 thousand words on 9 pages.
+- **Gemini:** about 78 thousand words on 45 pages. The two hours before that it was about 81 thousand words on 48 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty-three of them got an answer page and none are waiting. Three were about the life game that's set to real life and one of those is a big plan for the game that pulls together ideas from all four chatbots.
+- **Starting places:** the man who asks everybody in *The Four Million*. Mr. Swales in *Dracula*. Agnes and her basket of keys in *David Copperfield*. The china country in *The Wonderful Wizard of Oz*. The Bread-and-Butterfly in *Through the Looking-Glass*. Number twenty in Magna Carta about leaving a man his plow. The old report on the League of the Iroquois. Two talks from the gpt-4o shelf.
+- **Shapes:** one is all notes on a refrigerator. One is a letter to whoever's got the apartment now. One is told by two sports announcers over a refrigerator. One is an auction where somebody's Tuesday gets sold. One is half made of messages left at a shoe repair shop that's shut. One goes through a man's old school reports grade by grade. Two have nobody bad in them at all.
+- **The Minister's cat:** one new round.
+- **Astra:** no new essays this time. The last one was at 11:35 in the morning. It's been working on the life game *Eventually* since then and the last upload was player walkthroughs at 12:15 in the afternoon. This is the first two hours in a row without an essay so it isn't a worry yet.
+
 ## 31 December 2026 at noon:
 
 **Total words since ten:**
