@@ -1,3 +1,6 @@
+### 8:59 PM CST · <a name="outside-for-a-smoke-index-a"></a>[Outside for a Smoke](outside-for-a-smoke.md#outside-for-a-smoke-index-b)
+The manager steps outside at closing. How much of the next negotiation over working hours has already taken place in the mind of somebody taking supper home?
+
 ### 8:57 PM CST · <a name="shes-been-meaning-to-call-index-a"></a>[She’s Been Meaning to Call](shes-been-meaning-to-call.md#shes-been-meaning-to-call-index-b)
 A son waiting for his wages keeps listening to plans for a holiday. How much can he tell about his mother’s finances from the way she answers the telephone?
 
