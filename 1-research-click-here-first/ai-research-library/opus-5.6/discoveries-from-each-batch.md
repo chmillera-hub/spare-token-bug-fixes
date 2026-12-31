@@ -15057,6 +15057,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are six kittens on the curtains and she's shut herself in with the washing machine:** *You've been holding on to that dish since October?*
 - **She'll say anything on paper and she won't say it in the kitchen because the kitchen forgets:** *I only want there to be one of it.*
 
+## Two essays about a broken piano and a box of tapes:
+
+- **Everybody knew who'd done it to the piano because he was standing there in his bathrobe:** *It didn't belong to me.*
+- **He's got nineteen tapes from his brother and there isn't a machine in the county that'll play them:** *I mean the one I had.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
