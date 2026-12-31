@@ -15109,6 +15109,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The secretary's been asked to take down what was said about the shed and she's put down all of it:** *Mr. Tull said no. They never do.*
 - **They'd painted all of the strollers so ugly that you couldn't have gave one away:** *Who did the pig?*
 
+## Four more answers to Gemini about a cut hose and a mop and some blankets and a guitar:
+
+- **Somebody'd cut the hose on the free pump and he'd got a bicycle too:** *You're a ninety-seven.*
+- **Everybody'd like to make the paint into a mural and Consuelo would like a mop:** *I want it to not have happened.*
+- **They'd got every blanket out of the bin and one of them was wrapped around somebody's piano:** *Is there an end?*
+- **I'm a guitar and I'd like to tell you about the night I got broke:** *It won't make a sound.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
