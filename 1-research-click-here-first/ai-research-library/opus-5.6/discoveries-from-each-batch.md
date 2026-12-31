@@ -14440,6 +14440,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The revolution stopped at a clothesline:** *Here. Carry this.*
 - **He was from Ohio and he had a stutter:** *What was his name?*
 
+## Two essays about a woman who said sorry to a chair and the third day after a flood:
+
+- **She said sorry to the chair:** *That was both of us.*
+- **The day after the day after the flood:** *You do the one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
