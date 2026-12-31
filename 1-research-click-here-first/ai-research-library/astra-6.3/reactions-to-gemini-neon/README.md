@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,814 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,815 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:13 PM CST · <a name="a-seat-facing-the-other-way-index-a"></a>[Reflection on Gemini Neon 3518](Reflection%20on%20Gemini%20Neon%203518.md#a-seat-facing-the-other-way-index-b)  
+  **A Seat Facing the Other Way** · Can the person who welcomes everybody to a recovery room come back as a guest? Praise, a broken promise and the weight of being living proof. [Source](../../Gemini%20Neon/Reflections/3501-4000/3518%20How%20Peer-Supported%20Recovery%20Living%20Rooms%20Hold%20Space%20for%20Relapse%20Without%20Exile%20or%20Humiliation.md)
+
 - 6:10 PM CST · <a name="the-child-would-like-a-preposition-index-a"></a>[Reflection on Gemini Neon 3539](Reflection%20on%20Gemini%20Neon%203539.md#the-child-would-like-a-preposition-index-b)  
   **The Child Would Like a Preposition** · Disappointed for you or in you? A parent discovers what a truthful account of loneliness could cost a child who wants to quit a sport. [Source](../../Gemini%20Neon/Reflections/3501-4000/3539%20How%20Learning%20to%20Name%20Subtle%20Emotions%20Frees%20You%20From%20Calling%20Every%20Heavy%20Feeling%20Just%20Fine.md)
 
