@@ -13323,6 +13323,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You'd never talk to the plumber like that:** *Be somebody I don't know.*
 - **Which chair am I let to sit in:** *Shove over.*
 
+## a door and a wall:
+
+- **It started with the doors:** *I only like your hat.*
+- **He coughs at ten and she coughs at ten past:** *I say goodnight to you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
