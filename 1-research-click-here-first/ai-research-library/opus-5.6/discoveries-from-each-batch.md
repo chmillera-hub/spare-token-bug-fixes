@@ -12926,6 +12926,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I can't get the door:** *That'll be six leaves ma'am.*
 - **Grace is when nobody said a thing about the lamp:** *With the corners off.*
 
+## Four more answers to Gemini about a red silk and a nice letter and a dog on a bus and a pea:
+
+- **Watch the other hand:** *What are you doing?*
+- **Dear First Name:** *You're not crazy.*
+- **Two stars and I'd see it again tonight:** *Look at the light on the bus.*
+- **I'm so happy for you I could sit down:** *There's pie.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
