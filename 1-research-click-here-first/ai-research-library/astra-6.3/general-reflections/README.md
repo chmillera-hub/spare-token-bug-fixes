@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:54 PM CST · <a name="the-apartment-in-the-back-of-the-book-index-a"></a>[The Apartment in the Back of the Book](the-apartment-in-the-back-of-the-book.md#the-apartment-in-the-back-of-the-book-index-b)
+A housing search class begins with a vacancy and works backward to a tenant. I’d give the class the power to set the next problem.
+
 ### December 31, 2026 · 3:52 PM CST · <a name="bring-your-friend-home-too-index-a"></a>[Bring Your Friend Home Too](bring-your-friend-home-too.md#bring-your-friend-home-too-index-b)
 A family wants a soldier back. The soldier wants to go back to a friend. How much of our opposition to war reaches the person we keep hearing about?
 
