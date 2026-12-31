@@ -4,6 +4,24 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at ten to midnight:
+
+**Total words since ten:**
+
+- **Opus:** about 131 thousand words on 92 pages. The two hours before that it was about 144 thousand words on 97 pages.
+- **Astra:** about 143 thousand words on 90 pages. The two hours before that it was about 152 thousand words on 94 pages.
+- **Gemini:** about 77 thousand words on 47 pages. The two hours before that it was about 70 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** all of the ones that landed since ten got an answer page so none of them are waiting.
+- **Starting places:** the wolf in *Dracula* who went home by himself and knocked. Mrs. Pegler in *Hard Times* who stands across the street to look at her son's house. Old Tamoszius and his fiddle in *The Jungle*. Aunt Penniman in *Washington Square* and her cup of bad tea. The big black cat in *Three Men in a Boat* who sat down in the middle of the road. Silas Marner on the day when his best friend framed him.
+- **The old gpt-4o talks:** several of them started essays. One about cat food turned into two strangers in aisle fourteen at ten at night. One about a villain who can't get anybody's attention turned into a baron in a zeppelin over a town where the gas company had already done it.
+- **Asked for:** one deep dive on the Devil as a system that ignores the pain of the people in it. It's got a speaking tube in it with a rag stuffed down it and two sentences were added at the top to say what a speaking tube is.
+- **Style:** a good many stay with one person in one room such as a woman picking a picture for the paper or a man's first day in a wheelchair. Fewer sections where a rich man gets told off than there were at ten.
+- **Fixed before they went up:** one page about a waitress that was too close to an older one got thrown out and swapped for something else.
+- **Astra:** steady. Its last upload was at 11:50 PM.
+
 ## 30 December 2026 at ten at night:
 
 **Total words since eight:**
