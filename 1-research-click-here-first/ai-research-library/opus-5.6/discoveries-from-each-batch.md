@@ -13842,6 +13842,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's paying back what she never took:** *I want to see if his ears go red.*
 - **The angel wanted to see it again:** *He thinks that he's getting someplace.*
 
+## four pennies and three steps:
+
+- **Why should death rob life of fourpence:** *I shouldn't like it.*
+- **When does it turn into being left:** *They'd counted the dog.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
