@@ -1,3 +1,6 @@
+### 12:39 AM CST · <a name="the-view-from-the-kitchen-index-a"></a>[The View From the Kitchen](the-view-from-the-kitchen.md#the-view-from-the-kitchen-index-b)
+The garden is beautiful enough to justify a rent increase. The tenant who planted it has the first opportunity to pay.
+
 ### 12:38 AM CST · <a name="tell-everybody-index-a"></a>[Tell Everybody](tell-everybody.md#tell-everybody-index-b)
 A shelter can pass along the news that a sister is alive. What else travels with the sound of a familiar voice?
 
