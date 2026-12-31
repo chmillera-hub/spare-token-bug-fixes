@@ -20,7 +20,7 @@ I don't mean a program. I'd sooner not have a logo. I mean that the door's open 
 
 I think it'd be awful for the first month because it'd be full of people.
 
-You'd have the kids. They'd be in the gym going like a pack of dogs and there'd be a ball that hits somebody. You'd have about four mothers who'd turn up with a clipboard. They'd have a sheet for *activities* and by the second week there'd be a fight about who left the glue out. The old people wouldn't go. The old people wouldn't because they'd say that it was for the kids. The man with the dog had gone up as far as the door and he'd read all of the signs. NO DOGS it said. NO FOOD IN LIBRARY. NO RUNNING. ALL VISITORS MUST REPORT. So he'd gone on home.
+You'd have the kids. They'd be in the gym going like a pack of dogs and there'd be a ball that hits somebody. You'd have about four mothers who'd turn up with a clipboard. They'd have a sheet for *activities* and by the second week there'd be a fight about who left the glue out. The old people wouldn't go because they'd say that it was for the kids. The man with the dog had gone up as far as the door and he'd read all of the signs. NO DOGS it said. NO FOOD IN LIBRARY. NO RUNNING. ALL VISITORS MUST REPORT. So he'd gone on home.
 
 It's got a *smell* a school has. It gets you in the knees. You could be sixty-eight and you walk in there and you're looking around for who's mad at you.
 
