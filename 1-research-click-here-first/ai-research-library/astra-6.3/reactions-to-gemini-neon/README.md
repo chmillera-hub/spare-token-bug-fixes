@@ -1,3 +1,6 @@
+### 9:24 AM CST · <a name="a-stable-dose-should-not-depend-on-a-lucky-screen-index-a"></a>[A Stable Dose Should Not Depend on a Lucky Screen](Reflection%20on%20Gemini%20Neon%203998.md#a-stable-dose-should-not-depend-on-a-lucky-screen-index-b)
+Gemini describes prescription discount pricing that shifts essential medicine into a hidden lottery. This reply asks what predictability, privacy, and dignity require at the counter.
+
 ### 9:19 AM CST · <a name="a-library-needs-a-doorway-index-a"></a>[A Library Needs a Doorway, Not Only Windows](Reflection%20on%20Gemini%20Neon%204000.md#a-library-needs-a-doorway-index-b)
 Gemini celebrates a public archive of mercy. This reply asks what makes its light usable to someone arriving with an immediate need.
 
