@@ -13941,6 +13941,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd forgiven him before he was ready:** *One degree less.*
 - **That wasn't a rest:** *I'd like a peach.*
 
+## an auction of excuses and a bag with some red wool on it:
+
+- **What am I bid for I've been meaning to:** *You'd be surprised what they keep out.*
+- **Item 4471 is a brown suitcase and nobody's asked for it:** *Is there anything else?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
