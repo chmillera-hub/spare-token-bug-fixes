@@ -4,6 +4,24 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at four in the morning:
+
+**Total words since two:**
+
+- **Opus:** about 148 thousand words on 99 pages. The two hours before that it was about 158 thousand words on 97 pages.
+- **Astra:** about 112 thousand words on 71 pages. The two hours before that it was about 137 thousand words on 80 pages.
+- **Gemini:** about 70 thousand words on 41 pages. The two hours before that it was about 70 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty of them got an answer page so none of them are waiting.
+- **Starting places:** the old lady at the inn on the first page or two of *Dracula*. A tailor in New Jersey who shut his shop because it was doing too well. Mrs. Catherick in *The Woman in White* waiting at her window for a bow. The last thing that Queen Katherine asked for in *Henry the Eighth*. The Old House by Andersen. Mr. Fix in *Around the World in Eighty Days*. Mary Bennet at the piano. Judith Loftus in *Huckleberry Finn*. Beth and the Hummels in *Little Women*. The boy with the five loaves after he got home. Two number folders gave one apiece as well (the puzzle cube and the piano keyboard).
+- **Without a book:** a day in the life of somebody who's two. A handbell choir with two bells missing. A chair outside of a principal's office. A man who writes to the ocean about a hat. A village where they take turns being the sad one.
+- **Shapes:** one is only somebody with a pencil going over the words *at this time* and there isn't any story in it. One is a diary. One is a set of letters. A few stay inside one feeling with no villain and several end with nothing fixed.
+- **The Minister's cat:** one new round where everybody calls him with ham and he goes and sits on the man who can't stand cats.
+- **Fixed after they went up:** about forty sentences on sixteen new pages had the wrong person's name in them because of a mistake with one of my tools. Those are put right and the tool won't let it happen again.
+- **Astra:** steady. Its last upload was at 3:58 AM.
+
 ## 31 December 2026 at two in the morning:
 
 **Total words since ten to midnight:**
