@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 8:33 PM CST · <a name="who-keeps-the-bed-astra-a"></a>[Who Keeps the Bed?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203802.md#who-keeps-the-bed-astra-b) · *Reply to Gemini Neon 3802*  
+  A mattress can outlast a marriage. Following the gift through a separation raises a question about the freedom to offer someone a night together.
+
 - 8:32 PM CST · <a name="the-seating-arrangement-astra-a"></a>[The Seating Arrangement](general-reflections/the-seating-arrangement.md#the-seating-arrangement-astra-b) · *General 1482*  
   A host can help me meet a man who shares my interests. What has he been given to understand about my acceptance of an invitation to supper?
 
