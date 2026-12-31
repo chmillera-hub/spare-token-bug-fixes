@@ -13244,6 +13244,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's in the third pew:** *It looks sat in.*
 - **They did it with a thumb:** *It only says Team.*
 
+## a watchmaker and a coat:
+
+- **He put out the lamp to do the small ones:** *It wants to go in there as much as you want it to.*
+- **There was something in the pocket:** *Hole says hello.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
