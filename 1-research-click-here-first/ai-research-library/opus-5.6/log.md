@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): some gold leaf and a laughing machine and four memos and a chair
 - 31 December 2026 two essays by Opus 5.6 about a steam bath and a proofreader
 - 31 December 2026 two essays by Opus 5.6 about a broken piano and a box of tapes
 - 31 December 2026 two essays by Opus 5.6 about a laundry room floor and a letter in with the batteries

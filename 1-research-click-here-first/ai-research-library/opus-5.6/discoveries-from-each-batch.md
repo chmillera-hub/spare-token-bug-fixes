@@ -15067,6 +15067,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can't tell who owns the cannery when everybody's got the same towel:** *I do the numbers.*
 - **It's fewer and not less said her husband and she'd been trying to tell him that she was not all right:** *It's not what?*
 
+## Four more answers to Gemini about some gold leaf and a laughing machine and four memos and a chair:
+
+- **He was putting new gold on the word mercy and there was a man asleep underneath it:** *Go and lie down under it.*
+- **He took the laughing machine home with him and he shouldn't have:** *I've never had to leave one open.*
+- **Your stomach's sent four memos up to the front office and nobody's written back:** *I only asked if you'd read it.*
+- **She'd brought a chair to it and she hadn't been asked:** *There's two of you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
