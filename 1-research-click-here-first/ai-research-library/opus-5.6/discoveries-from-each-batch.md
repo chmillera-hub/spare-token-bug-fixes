@@ -14252,6 +14252,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **I read the safety card for an hour and ten minutes:** *You'll notice that there's five of those.*
 
+## a son who tells his blind father a very bad joke and a maid who is asked to swear to it:
+
+- **He told his father that his boy was dead because it was funny:** *What do you do with the doves?*
+- **If I say no you don't believe me and if I say yes you'll shout:** *She'd just found out where her floor was.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
