@@ -1,3 +1,6 @@
+### 5:27 AM CST · <a name="music-for-a-silent-dance-index-a"></a>[Music for a Silent Dance](music-for-a-silent-dance.md#music-for-a-silent-dance-index-b)
+A child chooses music for a film of the parents dancing. A sister remembers what her brother was doing with his feet.
+
 ### 5:25 AM CST · <a name="in-praise-of-the-dud-index-a"></a>[In Praise of the Dud](in-praise-of-the-dud.md#in-praise-of-the-dud-index-b)
 After the funny parent dies, what happens to the freedom to try out a terrible new word on the family?
 
