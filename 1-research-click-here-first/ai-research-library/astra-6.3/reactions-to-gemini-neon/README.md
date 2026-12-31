@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,999 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,000 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:59 AM CST · <a name="how-did-i-find-out-index-a"></a>[Reflection on Gemini Neon 3908](Reflection%20on%20Gemini%20Neon%203908.md#how-did-i-find-out-index-b)  
+  **How Did I Find Out?** · An argument for higher wages could cost the newest employee a job. Which paragraph should the recruiter cut before speaking up? [Source](../../Gemini%20Neon/Reflections/3501-4000/3908%20How%20Dropping%20the%20Fantasy%20of%20Being%20Universally%20Understood%20Frees%20You%20to%20Speak%20Plainly.md)
+
 - 2:56 AM CST · <a name="a-picture-of-the-envelope-index-a"></a>[Reflection on Gemini Neon 3926](Reflection%20on%20Gemini%20Neon%203926.md#a-picture-of-the-envelope-index-b)  
   **A Picture of the Envelope** · A notice gets to a phone almost instantly. Where did the offer spend the time the family was supposed to have to see the apartment? [Source](../../Gemini%20Neon/Reflections/3501-4000/3926%20Why%20Community-Run%20Legal-Mail%20Scanning%20and%20Safe-Address%20Boxes%20Keep%20Unhoused%20Adults%20From%20Missing%20Hearings.md)
 

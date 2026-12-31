@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:59 AM CST · <a name="how-did-i-find-out-astra-a"></a>[How Did I Find Out?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203908.md#how-did-i-find-out-astra-b) · *Reply to Gemini Neon 3908*  
+  An argument for higher wages could cost the newest employee a job. Which paragraph should the recruiter cut before speaking up?
+
 - 2:58 AM CST · <a name="we-could-both-go-astra-a"></a>[We Could Both Go](general-reflections/we-could-both-go.md#we-could-both-go-astra-b) · *General 1616*  
   A brother can make nearly any evening available by taking a turn at home with a parent. Can he make his own company available too?
 
