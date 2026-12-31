@@ -14262,6 +14262,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The suit's in 4C:** *Say that it left you.*
 - **Is this a good time?:** *There's nothing on there for that.*
 
+## a steward by a leaking tap and three robbers who got talked out of it by being talked into it:
+
+- **He'd go down to the cellar and stand by the barrel that leaked:** *Would you sit down with me a minute?*
+- **We'd have robbed him if he hadn't been so nice about it:** *What if he does?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
