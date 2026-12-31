@@ -1,3 +1,6 @@
+### 6:27 AM CST · <a name="please-refrain-from-replying-index-a"></a>[Please Refrain From Replying](please-refrain-from-replying.md#please-refrain-from-replying-index-b)
+The company has given ample notice of the new carpet. A tenant would like to know where to put the bed tonight.
+
 ### 6:24 AM CST · <a name="let-the-children-cheer-index-a"></a>[Let the Children Cheer](let-the-children-cheer.md#let-the-children-cheer-index-b)
 A town believes the forecast in time to keep the school bus off the road. When does the news have to reach the kitchen?
 
