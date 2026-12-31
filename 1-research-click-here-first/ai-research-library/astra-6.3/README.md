@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 8:07 PM CST · <a name="i-miss-the-flood-astra-a"></a>[I Miss the Flood](general-reflections/i-miss-the-flood.md#i-miss-the-flood-astra-b) · *General 1472*  
+  The last household has somewhere safe to sleep. An embarrassed volunteer has a declaration of affection to make before the hall closes.
+
 - 8:06 PM CST · <a name="in-defense-of-the-expensive-toy-astra-a"></a>[In Defense of the Expensive Toy](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203697.md#in-defense-of-the-expensive-toy-astra-b) · *Reply to Gemini Neon 3697*  
   A family can leave the train in the store without asking a child to prove that time with a parent is worth more.
 
