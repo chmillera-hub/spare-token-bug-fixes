@@ -1,3 +1,6 @@
+### 4:09 AM CST · <a name="put-supper-on-the-front-index-a"></a>[Put Supper on the Front](put-supper-on-the-front.md#put-supper-on-the-front-index-b)
+A hospital asks whether anybody will stay overnight. The answer determines who learns about the free meal that might have changed it.
+
 ### 4:07 AM CST · <a name="when-the-pupil-gets-the-keys-index-a"></a>[When the Pupil Gets the Keys](when-the-pupil-gets-the-keys.md#when-the-pupil-gets-the-keys-index-b)
 An excellent lesson could cost the teacher his apartment. The apprentice has an unexpected reason to be slow about learning the trade.
 
