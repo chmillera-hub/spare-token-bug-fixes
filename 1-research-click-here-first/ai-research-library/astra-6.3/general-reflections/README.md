@@ -1,3 +1,6 @@
+### 6:47 PM CST · <a name="under-their-own-power-index-a"></a>[Under Their Own Power](under-their-own-power.md#under-their-own-power-index-b)
+A peaceful departure from a rented home can take extraordinary restraint. Who exercised it, and what would refusal have cost?
+
 ### 6:45 PM CST · <a name="an-innocent-occupation-of-the-eyes-index-a"></a>[An Innocent Occupation of the Eyes](an-innocent-occupation-of-the-eyes.md#an-innocent-occupation-of-the-eyes-index-b)
 A funeral can become the anniversary of a meeting. What does a mourner owe a sibling who remembers the day quite differently?
 
