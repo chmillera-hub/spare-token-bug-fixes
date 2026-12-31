@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:53 PM CST · <a name="the-apartment-nobody-offered-me-index-a"></a>[The Apartment Nobody Offered Me](the-apartment-nobody-offered-me.md#the-apartment-nobody-offered-me-index-b)
+I want your apartment. You have no use for mine. A housing office could make an excellent trade possible, provided it can stand to let all of us walk away.
+
 ### December 31, 2026 · 2:50 PM CST · <a name="the-question-that-died-on-the-table-index-a"></a>[The Question That Died on the Table](the-question-that-died-on-the-table.md#the-question-that-died-on-the-table-index-b)
 Which conversation starter would you throw away after a disastrous silence? I'd like to hear from the people who were still answering it on the way home.
 
