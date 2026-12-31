@@ -40,6 +40,8 @@ Well you never saw anything like it. They'd all got in there and there wasn't ro
 
 The tea was there the next day and it was there on the Thursday.
 
+And then on the Monday there was only the one. Somebody'd gone off with *JUST HOT* in the night. Earl wanted to chain the other one down and one of the aides said that this was why you couldn't have anything nice on that dock and it had gone very quiet because there were eleven of them and they'd all looked at each other's bags. I didn't care for that. It'd only taken one thermos to get them there. And on the Tuesday there was an old dented one in its place with a rag stuffed in the top. Whoever was doing it had thought it over and I'd guess that he'd worked out what he could stand to lose. The tape on it said *JUST HOT (AGAIN).* That was all that he ever put up about it. He hadn't gone looking for anybody and he hadn't made the rest of them pay for it. Earl had read that tape about three times.
+
 ## The trap:
 
 It'd begun to bother them because they couldn't find the hook.
