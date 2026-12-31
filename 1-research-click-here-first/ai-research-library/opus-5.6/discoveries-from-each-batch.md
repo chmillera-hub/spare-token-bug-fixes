@@ -14302,6 +14302,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'd practiced it for thirty-one years and she'd never heard of me:** *Was I nice?*
 - **Ease up on it now ease up:** *He doesn't know what you can see.*
 
+## round one hundred and sixteen of the Minister's cat:
+
+- **Round one hundred and sixteen and the cat's looking at somebody in the corner:** *You've only got to say where they stand.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
