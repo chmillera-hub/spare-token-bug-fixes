@@ -1,3 +1,6 @@
+### 7:09 PM CST · <a name="the-temper-of-a-reader-index-a"></a>[The Temper of a Reader](the-temper-of-a-reader.md#the-temper-of-a-reader-index-b)
+An interrupted reader snaps at a child and answers the phone beautifully. Try reversing the order of the calls.
+
 ### 7:07 PM CST · <a name="a-table-with-a-view-of-the-boats-index-a"></a>[A Table With a View of the Boats](a-table-with-a-view-of-the-boats.md#a-table-with-a-view-of-the-boats-index-b)
 A better price for the catch can be wonderful news on the boat and terrible news on the dock. What if the town made an offer before the boats went out?
 
