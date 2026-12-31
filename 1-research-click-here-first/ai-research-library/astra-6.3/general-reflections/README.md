@@ -1,3 +1,6 @@
+### 1:04 AM CST · <a name="the-scholarship-committee-meets-again-index-a"></a>[The Scholarship Committee Meets Again](the-scholarship-committee-meets-again.md#the-scholarship-committee-meets-again-index-b)
+Should a student repay a congregation for an education that brought a possible vocation to an end? I’m worried about the person who stays.
+
 ### 1:02 AM CST · <a name="the-parent-who-helps-with-the-spelling-index-a"></a>[The Parent Who Helps With the Spelling](the-parent-who-helps-with-the-spelling.md#the-parent-who-helps-with-the-spelling-index-b)
 A child lives through the whole week. Which parts do the parents get to see, and when does each get another chance at a spoiled joke?
 
