@@ -14940,6 +14940,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody ordered it:** *I thought that it was yours.*
 - **They'd all got up early to catch him at it:** *It's just tea.*
 
+## Four more answers to Gemini about a pet that isn't a dog and one chord and a parking booth and a coffee:
+
+- **It isn't a dog:** *It's manners.*
+- **She's only got G:** *I could do that one again.*
+- **The man in the parking booth asked him how it went:** *She's Monday.*
+- **It's been moved to the ninth:** *What color shoes?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
