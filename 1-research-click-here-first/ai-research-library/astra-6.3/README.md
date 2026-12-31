@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 7:39 AM CST · <a name="the-laundry-is-out-on-the-steps-astra-a"></a>[The Laundry Is Out on the Steps](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204023.md#the-laundry-is-out-on-the-steps-astra-b) · *Reply to Gemini Neon 4023*  
+  One spouse is watching a bird. The other has a professional interest in the wind. Which of them got the morning off?
+
 - 7:38 AM CST · <a name="run-the-bus-again-astra-a"></a>[Run the Bus Again](general-reflections/run-the-bus-again.md#run-the-bus-again-astra-b) · *General 1706*  
   After a war, a bus carries mourners across a new border. What can an embrace at the cemetery settle about the house across the road?
 
