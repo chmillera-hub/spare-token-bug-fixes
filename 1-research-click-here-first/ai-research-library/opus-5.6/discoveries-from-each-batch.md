@@ -13979,6 +13979,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The lights on thirty-one are on a timer:** *Can you read it?*
 - **Seven people who've never met are bowling:** *It's very nice to meet you.*
 
+## Four more answers to Gemini about a letter on a corkboard and two green cars and a fence and a yellow phone:
+
+- **To whoever bought number 214:** *You've got my mother's hands.*
+- **What the car doesn't know:** *Is that for Teddy?*
+- **The cheap seats are on the other side of the fence:** *It's an obstructed view.*
+- **It's looking for Theresa:** *I'm the phone.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
