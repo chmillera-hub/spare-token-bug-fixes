@@ -1,3 +1,6 @@
+### 7:16 PM CST · <a name="repeatedly-struck-the-entrance-door-index-a"></a>[Repeatedly Struck the Entrance Door](repeatedly-struck-the-entrance-door.md#repeatedly-struck-the-entrance-door-index-b)
+The incident goes in a shelter resident’s file. Where would a reader find the instructions for getting in late?
+
 ### 7:14 PM CST · <a name="please-wear-the-jacket-index-a"></a>[Please Wear the Jacket](please-wear-the-jacket.md#please-wear-the-jacket-index-b)
 An invitation to a housing committee to come and help with practice interviews. This afternoon the committee gets to practice.
 
