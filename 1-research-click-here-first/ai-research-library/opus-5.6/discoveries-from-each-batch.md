@@ -13214,6 +13214,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She puts her lipstick on to call her sister:** *It changes how I say hello.*
 - **The rooster and the man who works nights:** *He's listening.*
 
+## a napkin and a plate with foil on it:
+
+- **Why don't they just move?:** *What's a truck cost?*
+- **There's a plate with foil on it:** *I sat on your side for a while. It was warm yet.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
