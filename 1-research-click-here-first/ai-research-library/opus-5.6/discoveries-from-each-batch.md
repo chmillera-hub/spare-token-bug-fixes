@@ -14912,6 +14912,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There wasn't a No on it:** *I only don't agree.*
 - **Dear Team:** *You're a fast reader.*
 
+## Four more answers to Gemini about a van and a loaf and a cat and a tall man with a beard:
+
+- **Nobody says anything until the river:** *He's got a new tooth too.*
+- **They'd baked it to be looked at:** *Who's going to buy all of those?*
+- **He's up on the sign and he's in the waiting room with his cat:** *Is there one that's only the tooth?*
+- **He'd given it to a tall man with a beard:** *I wish said her aunt.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
