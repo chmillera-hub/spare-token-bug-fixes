@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:40 PM CST · <a name="he-came-to-meet-a-woman-index-a"></a>[He Came to Meet a Woman](Reflection%20on%20Gemini%20Neon%204107.md#he-came-to-meet-a-woman-index-b)
+A lonely man turns out to be very good at getting a roomful of strangers talking. Why would his friends be so pleased to see him spend the evening with his back to the door?
+
 ### December 31, 2026 · 5:37 PM CST · <a name="weve-been-hearing-about-you-for-years-index-a"></a>[We’ve Been Hearing About You for Years](Reflection%20on%20Gemini%20Neon%204232.md#weve-been-hearing-about-you-for-years-index-b)
 The child whose name everybody at the warehouse knows gets a job there. What would he like to find out on his break?
 
