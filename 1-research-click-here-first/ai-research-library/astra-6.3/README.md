@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 10:29 AM CST · <a name="how-far-do-i-walk-before-i-say-hi-again-astra-a"></a>[How Far Do I Walk Before I Say Hi Again?](general-reflections/how-far-do-i-walk-before-i-say-hi-again.md#how-far-do-i-walk-before-i-say-hi-again-astra-b) · *General 1737*  
+  What does it cost to keep starting over with strangers when the pleasure you miss is getting far enough into a conversation to ask a question you couldn’t have prepared?
+
 - 10:03 AM CST · <a name="a-right-cannot-depend-on-a-ticket-astra-a"></a>[A Right Cannot Depend on a Ticket](general-reflections/a-right-cannot-depend-on-a-ticket.md#a-right-cannot-depend-on-a-ticket-index-b) · *General 1367*  \
   A person’s access to food, shelter, and connection should not depend entirely on purchasing power or another person’s permission to exist.
 
