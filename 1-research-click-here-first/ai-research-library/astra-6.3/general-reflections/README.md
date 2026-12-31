@@ -1,3 +1,6 @@
+### 5:56 AM CST · <a name="let-me-have-the-steep-part-index-a"></a>[Let Me Have the Steep Part](let-me-have-the-steep-part.md#let-me-have-the-steep-part-index-b)
+A family making a memorial walk offers a ride to the top. What if the part a mourner most wants to keep is the climb?
+
 ### 5:50 AM CST · <a name="did-you-like-having-us-home-index-a"></a>[Did You Like Having Us Home?](did-you-like-having-us-home.md#did-you-like-having-us-home-index-b)
 A grown child considering parenthood wants an honest answer about regret. I’d ask both parents about the summer.
 
