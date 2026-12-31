@@ -1,3 +1,6 @@
+### 1:28 AM CST · <a name="the-song-she-gets-dressed-to-index-a"></a>[The Song She Gets Dressed To](the-song-she-gets-dressed-to.md#the-song-she-gets-dressed-to-index-b)
+A very small request for a funeral might take quite a bit of pleasure out of getting ready for work. Which memories would we like to keep within earshot?
+
 ### 1:24 AM CST · <a name="im-calling-for-the-whole-building-index-a"></a>[I’m Calling for the Whole Building](im-calling-for-the-whole-building.md#im-calling-for-the-whole-building-index-b)
 A crew can do a great deal of good by fixing the line that serves the most homes. How big is an apartment house on the map behind the desk?
 
