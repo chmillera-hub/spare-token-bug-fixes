@@ -13509,6 +13509,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd pushed it when nobody was looking:** *And I lost the paper too.*
 - **She'd meant to forgive him in about a week:** *Everybody's forgot about me and John.*
 
+## a painting with a cloth on it and nine hundred blouses:
+
+- **Saint Peter's got a fish shop on Water Street:** *I couldn't get him to sit.*
+- **She'd forgotten how to pick a shirt:** *I like the bread.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
