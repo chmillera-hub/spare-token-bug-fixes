@@ -14647,6 +14647,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm just the janitor:** *It's got a line that it stops at.*
 - **She sat down on Ninth Street:** *The sidewalk was warm.*
 
+## Two essays about a man who reads the meters and a chaplain at an ice machine:
+
+- **The little wheel had quit going around:** *You're the one who shuts the gate.*
+- **He'd quit believing it on a Wednesday:** *They're asking for you in twelve.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
