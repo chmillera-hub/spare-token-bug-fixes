@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:09 PM CST · <a name="i-wouldnt-go-out-with-him-if-you-paid-me-index-a"></a>[I Wouldn’t Go Out With Him If You Paid Me](i-wouldnt-go-out-with-him-if-you-paid-me.md#i-wouldnt-go-out-with-him-if-you-paid-me-index-b)
+It can take a pretty convincing insult to get a family to quit teasing you about somebody you like. Who taught you to deliver it?
+
 ### December 31, 2026 · 3:06 PM CST · <a name="the-arrow-on-the-floor-index-a"></a>[The Arrow on the Floor](the-arrow-on-the-floor.md#the-arrow-on-the-floor-index-b)
 A pantry offers a choice of groceries. Can a shopper see both of the things she’s choosing between before she has to let either one go?
 
