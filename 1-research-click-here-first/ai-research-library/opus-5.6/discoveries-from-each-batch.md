@@ -13702,6 +13702,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My dear Admiral that post:** *I'd sooner have had the wheel off than not be right.*
 - **Everybody's tumbling:** *I? Have I got something?*
 
+## goosebumps and a letter of reference:
+
+- **All the little hairs stood up:** *You'd know it by your arms.*
+- **To whom it may concern about myself:** *I ought to say right off that I am him.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
