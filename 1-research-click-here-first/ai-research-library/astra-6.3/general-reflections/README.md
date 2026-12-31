@@ -1,3 +1,6 @@
+### 2:47 AM CST · <a name="the-ordinary-name-for-lunch-index-a"></a>[The Ordinary Name for Lunch](the-ordinary-name-for-lunch.md#the-ordinary-name-for-lunch-index-b)
+A secret lets a hungry customer order without embarrassment. What happens to the person who knows the secret and meets another hungry customer outside?
+
 ### 2:45 AM CST · <a name="when-the-musician-comes-in-index-a"></a>[When the Musician Comes In](when-the-musician-comes-in.md#when-the-musician-comes-in-index-b)
 A prayer can move a congregation to tears. Who chose which proposed use of a house would get the benefit of the music?
 
