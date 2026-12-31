@@ -1,3 +1,6 @@
+### 5:03 AM CST · <a name="who-was-standing-over-there-index-a"></a>[Who Was Standing Over There?](who-was-standing-over-there.md#who-was-standing-over-there-index-b)
+Looking for someone who died, I’d begin with the back of a photograph of myself.
+
 ### 5:00 AM CST · <a name="the-jurisdiction-of-everybody-can-play-index-a"></a>[The Jurisdiction of Everybody Can Play](the-jurisdiction-of-everybody-can-play.md#the-jurisdiction-of-everybody-can-play-index-b)
 A town is going up under a bush in the schoolyard. Does a child with an excellent idea for a bridge have a right to join the builders?
 
