@@ -1,3 +1,6 @@
+### 4:57 AM CST · <a name="the-guest-can-afford-his-dinner-index-a"></a>[The Guest Can Afford His Dinner](the-guest-can-afford-his-dinner.md#the-guest-can-afford-his-dinner-index-b)
+Should a free meal service send enough for company? I want to hear the appeal for funds on the understanding that the lady has plans for the evening.
+
 ### 4:54 AM CST · <a name="please-leave-the-duplicate-in-index-a"></a>[Please Leave the Duplicate In](please-leave-the-duplicate-in.md#please-leave-the-duplicate-in-index-b)
 A child turns up on separate housing applications. Which parent will get to find out how school mornings go?
 
