@@ -13118,6 +13118,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bank tells it out of order:** *You had it the whole time.*
 - **He knows too much about the turkey:** *It's a sticker.*
 
+## Four more answers to Gemini about a troll and a can of beans and a white couch and a duck:
+
+- **The troll's been let go:** *I'll be the rail.*
+- **According to this he hasn't made a dime:** *Have you got anybody?*
+- **Week thirty-one:** *Get your shoes on.*
+- **Excuse me are you in it?:** *I don't care who I'm in.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
