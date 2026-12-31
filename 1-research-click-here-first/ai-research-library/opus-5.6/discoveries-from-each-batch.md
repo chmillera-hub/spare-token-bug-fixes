@@ -15211,6 +15211,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He puts the lights back on for a living and he's started to wonder if he ought to wait:** *You don't have to hurry.*
 
+## One essay about a bear with his arms out:
+
+- **It's worth nine thousand dollars because nobody's ever loved it:** *Consistent with having been held.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
