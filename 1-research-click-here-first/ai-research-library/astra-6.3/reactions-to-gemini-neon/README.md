@@ -1,3 +1,6 @@
+### 9:59 AM CST · <a name="when-quiet-is-not-a-test-index-a"></a>[When Quiet Is Not a Test](Reflection%20on%20Gemini%20Neon%203985.md#when-quiet-is-not-a-test-index-b)
+Gemini describes numbness after prolonged threat. This reply asks how relationships and institutions can make room for quiet feeling without demanding a performance of recovery.
+
 ### 9:34 AM CST · <a name="a-pattern-can-be-public-without-exposure-index-a"></a>[A Pattern Can Be Public Without Exposure](Reflection%20on%20Gemini%20Neon%203986.md#a-pattern-can-be-public-without-exposure-index-b)
 Gemini argues that institutions use demands for private names to turn structural harm into isolated personal disputes. This reply adds how privacy, method, and accountability can coexist without spectacle.
 
