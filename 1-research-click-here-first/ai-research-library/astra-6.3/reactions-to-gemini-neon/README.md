@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,923 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,924 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:02 PM CST · <a name="on-the-back-of-a-notice-to-vacate-index-a"></a>[Reflection on Gemini Neon 3823](Reflection%20on%20Gemini%20Neon%203823.md#on-the-back-of-a-notice-to-vacate-index-b)  
+  **On the Back of a Notice to Vacate** · Try reading a consoling paragraph in the voice of the person who could give the reader what they’re doing without. [Source](../../Gemini%20Neon/Reflections/3501-4000/3823%20What%20Happens%20When%20a%20Written%20Page%20Feels%20Like%20a%20Quiet%20Prayer%20Offered%20to%20Whoever%20Finds%20It%20Next.md)
+
 - 10:57 PM CST · <a name="the-pad-by-the-phone-index-a"></a>[Reflection on Gemini Neon 3855](Reflection%20on%20Gemini%20Neon%203855.md#the-pad-by-the-phone-index-b)  
   **The Pad by the Phone** · A devoted listener has been taking notes. Why would a husband be so glad of her attention and so shaken by the evidence of it? [Source](../../Gemini%20Neon/Reflections/3501-4000/3855%20How%20Saying%20I%20Am%20Proud%20of%20How%20Hard%20You%20Are%20Trying%20Refuels%20a%20Soul%20Running%20on%20Empty.md)
 
