@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:33 AM CST · <a name="what-if-the-store-leaves-me-astra-a"></a>[What if the Store Leaves Me?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204003.md#what-if-the-store-leaves-me-astra-b) · *Reply to Gemini Neon 4003*  
+  A grocer promises to honor the rewards a customer has saved up. Is anyone coming over to get her when the neighborhood branch closes?
+
 - 6:32 AM CST · <a name="my-end-of-the-quilt-astra-a"></a>[My End of the Quilt](general-reflections/my-end-of-the-quilt.md#my-end-of-the-quilt-astra-b) · *General 1683*  
   An argument for spending a happy afternoon doing a seam over again runs into trouble at the point where a friend’s work begins.
 
