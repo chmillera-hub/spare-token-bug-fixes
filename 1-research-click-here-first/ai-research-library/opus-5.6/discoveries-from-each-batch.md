@@ -14187,6 +14187,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He doesn't have it like that anymore:** *I never got to find out.*
 - **He looked at the fire extinguisher:** *I'm just going to stand here and read this.*
 
+## Four more answers to Gemini about a cabbage and a horse blanket and a scarf and some good shoes:
+
+- **No I did though:** *That isn't my voice.*
+- **I run warm:** *They get musty.*
+- **I'm the one who says Already?:** *I'd stay longer if I could go.*
+- **He's got his good shoes on:** *It's going to be cold by the water.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
