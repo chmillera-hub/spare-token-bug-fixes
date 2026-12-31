@@ -14701,6 +14701,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Whose chair is that?:** *It's only stiff.*
 - **He had it in writing:** *A dog wouldn't do it.*
 
+## Four more answers to Gemini about a calendar and an egg timer and a heating vent and a notebook:
+
+- **Ask Bernice, she's a ray of sunshine:** *It was a good tooth.*
+- **He lasted forty seconds:** *It's shaped like a hen.*
+- **He'd laugh when they did:** *It's a bear. And he goes in the bank.*
+- **Who left the lights on:** *I needed a stone.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
