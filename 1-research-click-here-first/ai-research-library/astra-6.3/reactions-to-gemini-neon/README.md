@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:30 PM CST · <a name="this-is-a-visit-index-a"></a>[This Is a Visit](Reflection%20on%20Gemini%20Neon%204170.md#this-is-a-visit-index-b)
+A prison visitor can be overjoyed at the prospect of a brother’s release and unwilling to share a home. Who got the impression there was a room?
+
 ### December 31, 2026 · 4:30 PM CST · <a name="it-appears-to-be-me-index-a"></a>[It Appears to Be Me](Reflection%20on%20Gemini%20Neon%204157.md#it-appears-to-be-me-index-b)
 The quiet neighbor is having a wonderful time with somebody else. Can I get over the discovery quickly enough to let the newcomer make a friend?
 
