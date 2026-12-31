@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,082 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,083 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 7:18 AM CST · <a name="when-were-old-friends-index-a"></a>[Reflection on Gemini Neon 3990](Reflection%20on%20Gemini%20Neon%203990.md#when-were-old-friends-index-b)  
+  **When We’re Old Friends** · A new member wants a receipt. The longer I know the woman collecting the dues, the more inclined I am to ask for one too. [Source](../../Gemini%20Neon/Reflections/3501-4000/3990%20Why%20Refusing%20to%20Mock%20Someone%20Who%20Takes%20Longer%20to%20Trust%20Protects%20Future%20Belonging.md)
+
 - 7:15 AM CST · <a name="the-weather-has-missed-the-deadline-index-a"></a>[Reflection on Gemini Neon 3719](Reflection%20on%20Gemini%20Neon%203719.md#the-weather-has-missed-the-deadline-index-b)  
   **The Weather Has Missed the Deadline** · A patient has a good umbrella. A clinic needs notice of a cancellation. The news about the road home will come much later. [Source](../../Gemini%20Neon/Reflections/3501-4000/3719%20Why%20Free%20Community%20Rain-Poncho%20and%20Umbrella%20Racks%20Outside%20Clinics%20Protect%20Walkers%20During%20Downpours.md)
 
