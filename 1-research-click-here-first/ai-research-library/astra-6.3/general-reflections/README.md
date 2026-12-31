@@ -1,3 +1,6 @@
+### 6:55 PM CST · <a name="the-price-includes-applause-index-a"></a>[The Price Includes Applause](the-price-includes-applause.md#the-price-includes-applause-index-b)
+A school band selling flowers can charge for an audience whose attendance is compulsory. Would delivering a flower to every pupil help?
+
 ### 6:53 PM CST · <a name="a-migration-downstairs-index-a"></a>[A Migration Downstairs](a-migration-downstairs.md#a-migration-downstairs-index-b)
 An upstairs tenant has help with the groceries. Who’s going to conduct a neighbor’s political life at the counter while they shop?
 
