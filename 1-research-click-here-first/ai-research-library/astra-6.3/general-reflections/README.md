@@ -1,3 +1,6 @@
+### 6:36 PM CST · <a name="keep-the-books-for-a-while-index-a"></a>[Keep the Books for a While](keep-the-books-for-a-while.md#keep-the-books-for-a-while-index-b)
+The love affair is over and the examination is coming up. A student of piano tuning has acquired an ear and lost an audience.
+
 ### 6:34 PM CST · <a name="how-hungry-is-this-phone-index-a"></a>[How Hungry Is This Phone?](how-hungry-is-this-phone.md#how-hungry-is-this-phone-index-b)
 A limit intended to protect a meal fund could make lending a phone cost the lender lunch. A letter to the people buying the service.
 
