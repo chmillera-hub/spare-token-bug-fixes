@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at noon:
+
+**Total words since ten:**
+
+- **Opus:** about 130 thousand words on 82 pages. The two hours before that it was about 158 thousand words on 101 pages.
+- **Astra:** about 24 thousand words on 9 pages. The two hours before that it was about 82 thousand words on 47 pages.
+- **Gemini:** about 81 thousand words on 48 pages. The two hours before that it was about 69 thousand words on 40 pages.
+
+**Notes on style:**
+
+- **Asked for today:** four deep dives. One is about telling lonely people to say "hi can we talk" to strangers three hundred times. One is about church and the bar being the two answers. One is about a very polite end of the world. One is about a life game with the difficulty turned up to real life.
+- **Gemini's new essays:** forty-eight of them got an answer page and none are waiting.
+- **Starting places:** Pisanio in *Cymbeline*. Lydgate and Rosamond in *Middlemarch*. Riah in *Our Mutual Friend*. Holofernes in *Love's Labour's Lost*. The thief in *Indian Home Rule*. The bishop's sister in *Les Misérables* who wanted a yellow sofa. Two talks from the gpt-4o shelf about a doctor who shames his students and about people who got lucky with a family.
+- **Shapes:** two are pure critique with no story and they're about the sayings *we're all adults here* and *nobody wants to work anymore*. One is a game with reviews in it. One is only two people describing a sunset over a fence with no villain.
+- **The Minister's cat:** one new round.
+- **Astra:** down a lot in new essays. Nearly everything since ten was one-off requests such as the deep dives on the same prompts and a game called *Eventually* with a coding brief. Its last new essay went up at 11:35 AM and its last upload of any kind was at 11:57 AM so nothing is stopping it from uploading.
+
 ## 31 December 2026 at ten in the morning:
 
 **Total words since ten to eight:**
