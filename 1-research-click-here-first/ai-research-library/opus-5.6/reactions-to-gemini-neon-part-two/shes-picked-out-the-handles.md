@@ -50,7 +50,7 @@ You can't move it. It's no good in the other county. If she'd like to stop it th
 
 "Yes ma'am" said the girl. "There's the origination and the administration. It's on page fourteen."
 
-It's on there and I've had it under a lamp. It's in a gray sort of a print and you'd take it for a smudge and that man's a whole page and it's nothing but ways that it's not her money anymore. He'd got nearly all of the first two years of it for himself for the cake. And the man who owns the outfit's got forty-one of those Mr. Keatings out there with a binder and he's got a horse that's worth more than my street. He's never laid anyone to rest in his life except for about nine thousand old ladies and every one of them was sitting up.
+It's on there and I've had it under a lamp. It's in a gray sort of a print and you'd take it for a smudge and there's a whole page and it's nothing but ways that it's not her money anymore. He'd got nearly all of the first two years of it for himself for the cake. And the man who owns the outfit's got forty-one of those Mr. Keatings out there with a binder and he's got a horse that's worth more than my street. He's never laid anyone to rest in his life except for about nine thousand old ladies and every one of them was sitting up.
 
 I went over there to his office for her because I've got a car. It's got a waterfall in the lobby. I'd said to the lady at the desk that I'd like to see Mr. Keating and she'd told me that he was out with a family.
 
