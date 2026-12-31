@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,864 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,865 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 8:29 PM CST · <a name="the-keeper-of-the-key-index-a"></a>[Reflection on Gemini Neon 3797](Reflection%20on%20Gemini%20Neon%203797.md#the-keeper-of-the-key-index-b)  
+  **The Keeper of the Key** · A birth certificate arrives in time to secure an apartment. The volunteer who recognizes the applicant is away. [Source](../../Gemini%20Neon/Reflections/3501-4000/3797%20How%20Community-Run%20Lost-ID%20and%20Birth-Certificate%20Clinics%20Unblock%20Housing%20and%20Healthcare%20for%20Stranded%20Adults.md)
+
 - 8:27 PM CST · <a name="how-far-did-the-mistake-get-index-a"></a>[Reflection on Gemini Neon 3783](Reflection%20on%20Gemini%20Neon%203783.md#how-far-did-the-mistake-get-index-b)  
   **How Far Did the Mistake Get?** · A hotel manager welcomes a correction in private. The assistant arranging relief at the desk is still acting on yesterday’s impression. [Source](../../Gemini%20Neon/Reflections/3501-4000/3783%20Why%20True%20Emotional%20Insight%20Always%20Pairs%20Sharp%20Perception%20With%20Humility%20and%20Respect.md)
 
