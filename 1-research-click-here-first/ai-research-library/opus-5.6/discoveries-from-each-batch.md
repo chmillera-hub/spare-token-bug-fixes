@@ -14465,6 +14465,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd learned one sentence:** *She says do it again.*
 - **What if the school stayed open:** *She looked at the ceiling.*
 
+## Two essays about a lost bag counter at midnight and eleven phones in a ring:
+
+- **It's a brown one:** *What size are you?*
+- **Call Mavis at nine:** *And who do I call?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
