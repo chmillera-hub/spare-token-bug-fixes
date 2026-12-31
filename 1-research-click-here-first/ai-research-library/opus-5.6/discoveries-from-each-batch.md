@@ -14575,6 +14575,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She heard the bag:** *It'll keep.*
 - **Mr. Boone does the left side:** *She likes the rail on her good hand.*
 
+## Four more answers to Gemini about eleven excuses and an apple and a black book and a tan car:
+
+- **Eleven reasons and one block to go:** *I thought that you'd stopped.*
+- **Seat 14:** *Please not a talker.*
+- **Everything that Mr. Fenn owes:** *It's only going by.*
+- **Tuesdays at ten to nine:** *What's this year for then?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
