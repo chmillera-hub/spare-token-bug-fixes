@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:39 AM CST · <a name="who-is-awake-to-argue-astra-a"></a>[Who Is Awake to Argue?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204012.md#who-is-awake-to-argue-astra-b) · *Reply to Gemini Neon 4012*  
+  A worker sends a question to class and sleeps through a magnificent discussion of it. What part of an education can a recording bring back?
+
 - 6:37 AM CST · <a name="the-pronoun-in-the-prayer-astra-a"></a>[The Pronoun in the Prayer](general-reflections/the-pronoun-in-the-prayer.md#the-pronoun-in-the-prayer-astra-b) · *General 1685*  
   A father makes a desperate promise on behalf of a child. What duty do the witnesses have when the news is wonderful?
 
