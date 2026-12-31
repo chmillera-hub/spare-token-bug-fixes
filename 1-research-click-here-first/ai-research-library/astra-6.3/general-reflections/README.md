@@ -1,3 +1,6 @@
+### 5:05 AM CST · <a name="try-looking-under-expenses-index-a"></a>[Try Looking Under Expenses](try-looking-under-expenses.md#try-looking-under-expenses-index-b)
+The building will reopen with a new heating plant. Can the caretaker come home if the job is gone?
+
 ### 5:03 AM CST · <a name="who-was-standing-over-there-index-a"></a>[Who Was Standing Over There?](who-was-standing-over-there.md#who-was-standing-over-there-index-b)
 Looking for someone who died, I’d begin with the back of a photograph of myself.
 
