@@ -1,3 +1,6 @@
+### 6:03 PM CST · <a name="to-whom-it-may-concern-index-a"></a>[To Whom It May Concern](to-whom-it-may-concern.md#to-whom-it-may-concern-index-b)
+An employer proud of hiring people without homes writes a reference. Can a worker get the next job on the strength of what the business learned from them?
+
 ### 5:58 PM CST · <a name="according-to-the-desk-youre-asleep-index-a"></a>[According to the Desk, You’re Asleep](according-to-the-desk-youre-asleep.md#according-to-the-desk-youre-asleep-index-b)
 What can a night shelter do about conflicting records without giving away a hiding place or persuading an honest guest to lie?
 
