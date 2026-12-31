@@ -15161,6 +15161,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are twenty-two kids going down the hall with their cheeks blown out:** *You've got one minute. Who's got something?*
 - **There's a room on four with a salt lamp in it and nobody's ever gone in there and been glad:** *I've been wearing the other one.*
 
+## Two essays about three words on a wharf and a mattress:
+
+- **Thee get in said the man and he never looked at him when he said it:** *Dyer and Shaw.*
+- **I'm a mattress and I'm out on the curb and I'd like to say a word before the truck gets here:** *You get in the middle.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
