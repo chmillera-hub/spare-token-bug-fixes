@@ -13391,6 +13391,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The lining's gone but the pocket's all right:** *Or.*
 - **Name one thing that Benjamin Franklin did:** *This is right.*
 
+## Four more answers to Gemini about a flashlight and a nephew and a slipper and a zipper:
+
+- **Number nine never got brought back:** *I'd got to a good part.*
+- **Somebody's put who did it on page nine:** *Don't you dare!*
+- **The house was just how he'd fallen in it:** *Is that one done?*
+- **I'm only testing it:** *I'd need two people.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
