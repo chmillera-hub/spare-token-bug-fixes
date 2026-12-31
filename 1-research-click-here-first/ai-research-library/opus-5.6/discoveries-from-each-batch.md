@@ -13484,6 +13484,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a line on the form for his father:** *It's just a hole.*
 - **It was in back of the sorting machine:** *It's a little late.*
 
+## a weaver in the woods and a pudding cup:
+
+- **He said that he'd tell them everything and then he told them to get their shoes on:** *They're only ears.*
+- **There's a fourteen year old running Payroll:** *Is there any more pudding?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
