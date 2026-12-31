@@ -14773,6 +14773,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To whoever's got 3B now:** *It isn't a bill.*
 - **You're worth eleven thousand dollars:** *There's a line for a boat.*
 
+## Two essays about a letter to God and a man at a washing machine:
+
+- **To God, up there somewhere:** *I only wanted somebody to have it in writing.*
+- **She had him do it while she watched:** *I don't know what it thinks it is!*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
