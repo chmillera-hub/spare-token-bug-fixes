@@ -14600,6 +14600,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They put him in the window:** *He'd hired himself a face.*
 - **He'd got his helmet on:** *Was it a nice song?*
 
+## Two essays about a student in the fourth row and a man who signs for the packages:
+
+- **Congratulations, the patient's dead:** *She knew it on the bus.*
+- **He signs for everybody:** *If out please try No. 14. Always in.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
