@@ -14881,6 +14881,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What do you want said the old man and what he meant was come here:** *He says that he's missed you.*
 - **He'd read it off of a wall on his granddaughter's field trip:** *Whose mint?*
 
+## Two essays about a proud third husband and a man who counted the spoons:
+
+- **Mr. Badger would love for you to meet his wife's first two husbands:** *A very fine head!*
+- **He'd counted her spoons while she was out of the room:** *One. Two. Three.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
