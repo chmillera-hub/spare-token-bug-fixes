@@ -14358,6 +14358,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's left a wash in number four since Tuesday:** *Who does that?*
 - **What I'd put in the room:** *You've got to be able to see how you'd get out.*
 
+## Four more answers to Gemini about a lawn chair and an index card and a notebook and some socks:
+
+- **What does Albert do:** *There's another chair.*
+- **WANTED somebody to teach me to whistle:** *Can pay in jam.*
+- **Eleven hours in the hole:** *Who's nearest?*
+- **I used to have to tap them:** *You're in.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
