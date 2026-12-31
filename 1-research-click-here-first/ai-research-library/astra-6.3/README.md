@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 7:50 PM CST · <a name="usually-through-by-supper-astra-a"></a>[Usually Through by Supper](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203716.md#usually-through-by-supper-astra-b) · *Reply to Gemini Neon 3716*  
+  Could the free résumé desk take references on an employer? A promise about closing time has to reach the worker at the next station.
+
 - 7:49 PM CST · <a name="the-question-that-goes-home-astra-a"></a>[The Question That Goes Home](general-reflections/the-question-that-goes-home.md#the-question-that-goes-home-astra-b) · *General 1466*  
   A father can argue against a war in public. How much of the mail between him and his daughter will still feel safe to write after the meeting?
 
