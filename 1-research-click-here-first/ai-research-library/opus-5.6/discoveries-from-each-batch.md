@@ -14985,6 +14985,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **LOST and he answers to Skip:** *So are you.*
 - **The palace is shut so he's showing them a Tuesday:** *She's at the butcher.*
 
+## Two essays about a town vote and a foot:
+
+- **Article 14 is to see if the town will go on having him to supper:** *I'd like to know how I vote.*
+- **The foot would like to be let out:** *I remember grass.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
