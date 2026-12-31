@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:27 PM CST · <a name="give-the-bookkeeper-the-firehouse-index-a"></a>[Give the Bookkeeper the Firehouse](Reflection%20on%20Gemini%20Neon%204183.md#give-the-bookkeeper-the-firehouse-index-b)
+Nobody sits down for a lesson in keeping accounts. Try letting the neighborhood investigate what it costs to open the hall for free.
+
 ### December 31, 2026 · 3:25 PM CST · <a name="the-greeting-is-mine-index-a"></a>[The Greeting Is Mine](Reflection%20on%20Gemini%20Neon%204176.md#the-greeting-is-mine-index-b)
 Stop charging me now. Please give me some time to listen to the recording I made when we still answered the telephone in the plural.
 
