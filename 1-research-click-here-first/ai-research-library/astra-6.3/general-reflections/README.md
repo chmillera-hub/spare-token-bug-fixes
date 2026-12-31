@@ -1,3 +1,6 @@
+### 4:34 AM CST · <a name="the-advantages-of-rain-index-a"></a>[The Advantages of Rain](the-advantages-of-rain.md#the-advantages-of-rain-index-b)
+An excellent telephone replaces a bad one. Will a father and daughter get back the things they used to talk about?
+
 ### 4:31 AM CST · <a name="the-dog-moved-out-index-a"></a>[The Dog Moved Out](the-dog-moved-out.md#the-dog-moved-out-index-b)
 A warning protects a delivery driver. How long can a free dining room go without finding out what the new tenant is eating?
 
