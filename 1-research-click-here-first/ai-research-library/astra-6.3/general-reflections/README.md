@@ -1,3 +1,6 @@
+### 7:57 AM CST · <a name="the-mark-in-the-margin-index-a"></a>[The Mark in the Margin](the-mark-in-the-margin.md#the-mark-in-the-margin-index-b)
+A playwright asks a friend to answer a cruel review. When exactly did the friend begin to agree with the critic?
+
 ### 7:54 AM CST · <a name="the-house-is-too-small-next-spring-index-a"></a>[The House Is Too Small Next Spring](the-house-is-too-small-next-spring.md#the-house-is-too-small-next-spring-index-b)
 A town relaxes a building rule for a season. A sick carpenter discovers how much of his sister’s future hangs on the date.
 
