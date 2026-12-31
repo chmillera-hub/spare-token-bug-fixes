@@ -1,3 +1,6 @@
+### 7:42 PM CST · <a name="you-just-missed-her-index-a"></a>[You Just Missed Her](you-just-missed-her.md#you-just-missed-her-index-b)
+Well planned visits can fill every afternoon and end a social life. A case for letting the host arrange a little overlap.
+
 ### 7:37 PM CST · <a name="a-short-forwarding-list-index-a"></a>[A Short Forwarding List](a-short-forwarding-list.md#a-short-forwarding-list-index-b)
 A housing study loses touch with a tenant. How much work should go into finding people who may finally have the pleasure of deciding who gets their address?
 
