@@ -13549,6 +13549,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sign out on the highway hasn't heard:** *It said. It said.*
 - **He's got them all up on the garage door:** *If it didn't count then what did it do?*
 
+## Four more answers to Gemini about a cake and some raccoons and a hatbox and a fox:
+
+- **Ten to five on the Friday:** *What kind of a dog was it?*
+- **A meeting was held in back of Fenwick Arms:** *It's only that it hasn't been delivered.*
+- **Two hundred and forty of them in a hatbox:** *That's where I was.*
+- **If you put down zero then the fox gets sad:** *Look at that. I'm fine.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
