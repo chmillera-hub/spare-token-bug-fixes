@@ -98,7 +98,7 @@ She'd looked up at him and she'd got that blue suit on and a paper napkin with a
 
 "What would I do there?" said Mrs. Pruitt.
 
-He'd got no answer to that because there isn't one. It's a funny thing but I don't think that she'd been asking for time off and she'd only been asking what she was here for. So she'd stayed and she'd sat there at her desk with the cook's sweater around her and she'd got a line and they'd sent themselves down with a note. There was one who'd got a nosebleed and I'd swear to you that there was nothing wrong with him. He'd come => x They'd stand there on the mat and they'd look at the fern.
+He'd got no answer to that because there isn't one. It's a funny thing but I don't think that she'd been asking for time off and she'd only been asking what she was here for. So she'd stayed and she'd sat there at her desk with the cook's sweater around her and she'd got a line and they'd sent themselves down with a note. There was one who'd got a nosebleed and I'd swear to you that there was nothing wrong with him. They'd just wanted to see where she lived because now they knew that she lived. They'd stand there on the mat and they'd look at the fern.
 
 It got to be five to three. I'd got my twenty-six lined up at the door with their hats on.
 
