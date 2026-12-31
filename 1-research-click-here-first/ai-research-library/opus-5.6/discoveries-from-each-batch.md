@@ -13623,6 +13623,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Here's me in front of a building:** *They've only learned to say it in eggs.*
 - **He'd asked the driver if she knew any songs:** *She'd do it twice.*
 
+## a hometown and a gray hat:
+
+- **He'd got hot about the sidewalks:** *There was a library.*
+- **He's gone down the back stairs without his hat:** *Where's Tony?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
