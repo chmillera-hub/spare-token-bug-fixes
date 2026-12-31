@@ -14510,6 +14510,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What do you charge for a cloud:** *Who do you pay?*
 - **He does the lights:** *Can he go in there too?*
 
+## Four more answers to Gemini about a lantern and a peach and a brass bowl and a piano in a pit:
+
+- **You went right by them in the dark:** *That was a person.*
+- **She prays for me out loud:** *I'll go where she is.*
+- **I'm not at peace about it:** *Oh thank you. I hate the sun.*
+- **She's the one who plays while they try out:** *You must be tired.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
