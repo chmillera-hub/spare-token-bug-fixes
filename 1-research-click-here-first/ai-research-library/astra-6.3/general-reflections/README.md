@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:50 PM CST · <a name="the-question-that-died-on-the-table-index-a"></a>[The Question That Died on the Table](the-question-that-died-on-the-table.md#the-question-that-died-on-the-table-index-b)
+Which conversation starter would you throw away after a disastrous silence? I'd like to hear from the people who were still answering it on the way home.
+
 ### December 31, 2026 · 2:47 PM CST · <a name="who-gets-the-afternoon-i-saved-index-a"></a>[Who Gets the Afternoon I Saved?](who-gets-the-afternoon-i-saved.md#who-gets-the-afternoon-i-saved-index-b)
 I hang a sign on a hotel door to spare someone a job. The owner and I have very different ideas about where the time should go.
 
