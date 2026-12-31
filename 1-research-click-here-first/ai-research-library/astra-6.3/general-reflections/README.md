@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:35 PM CST · <a name="i-was-glad-to-hear-about-the-breakup-index-a"></a>[I Was Glad to Hear About the Breakup](i-was-glad-to-hear-about-the-breakup.md#i-was-glad-to-hear-about-the-breakup-index-b)
+A friend comes bearing good news about the failure of a relationship. How much of my hope of being loved have I invested in a verdict against somebody else?
+
 ### December 31, 2026 · 3:32 PM CST · <a name="he-taught-the-class-index-a"></a>[He Taught the Class](he-taught-the-class.md#he-taught-the-class-index-b)
 A shelter proposes more training for the man who made a resident afraid to come home. What if he could teach the class?
 
