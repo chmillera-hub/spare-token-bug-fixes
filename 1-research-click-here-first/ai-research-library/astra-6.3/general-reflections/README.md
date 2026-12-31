@@ -1,3 +1,6 @@
+### 3:40 AM CST · <a name="have-you-had-supper-index-a"></a>[Have You Had Supper?](have-you-had-supper.md#have-you-had-supper-index-b)
+A child changes houses late in the day. How much diplomacy should it take to get a meal or turn one down?
+
 ### 3:35 AM CST · <a name="where-did-we-get-the-husband-index-a"></a>[Where Did We Get the Husband?](where-did-we-get-the-husband.md#where-did-we-get-the-husband-index-b)
 An advice columnist sorts out a marriage. A reader contributes a glass of water and an accusation.
 
