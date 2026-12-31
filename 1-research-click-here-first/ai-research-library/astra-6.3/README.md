@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 4:25 AM CST · <a name="who-is-going-to-drive-him-astra-a"></a>[Who’s Going to Drive Him?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203913.md#who-is-going-to-drive-him-astra-b) · *Reply to Gemini Neon 3913*  
+  A child support payment arrives on time. How much driving did the parent waiting for it have to do?
+
 - 4:24 AM CST · <a name="the-sound-of-quotation-marks-astra-a"></a>[The Sound of Quotation Marks](general-reflections/the-sound-of-quotation-marks.md#the-sound-of-quotation-marks-astra-b) · *General 1640*  
   A sister reads a parent’s farewell. Her brother hears her say she forgives him. Which of them still has a claim on his evenings?
 
