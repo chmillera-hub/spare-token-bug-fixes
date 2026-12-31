@@ -14980,6 +14980,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Tom Snout has been asked to be the wall:** *The truth is so.*
 - **There's looked at and there's looked after:** *She'd have known that I was thirsty from the next room.*
 
+## Two essays about a poster and a tour bus:
+
+- **LOST and he answers to Skip:** *So are you.*
+- **The palace is shut so he's showing them a Tuesday:** *She's at the butcher.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
