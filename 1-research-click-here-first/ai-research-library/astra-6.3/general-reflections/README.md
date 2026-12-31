@@ -1,3 +1,6 @@
+### 6:16 AM CST · <a name="how-long-will-i-live-on-the-ground-floor-index-a"></a>[How Long Will I Live on the Ground Floor?](how-long-will-i-live-on-the-ground-floor.md#how-long-will-i-live-on-the-ground-floor-index-b)
+The mason needs a platform. The window company needs the blinds down. Between their letters a tenant loses the seclusion of an upstairs room.
+
 ### 6:13 AM CST · <a name="what-did-we-need-the-fire-for-index-a"></a>[What Did We Need the Fire For?](what-did-we-need-the-fire-for.md#what-did-we-need-the-fire-for-index-b)
 A promise to rebuild a factory can settle a question about the use of a working life before the worker gets a hearing.
 

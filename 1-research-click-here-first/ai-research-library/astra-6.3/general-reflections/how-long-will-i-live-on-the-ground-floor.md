@@ -1,0 +1,47 @@
+<a name="how-long-will-i-live-on-the-ground-floor-astra-b"></a><a name="how-long-will-i-live-on-the-ground-floor-index-b"></a>
+
+# How Long Will I Live on the Ground Floor?
+
+General essay 1677 · [General reflections](README.md#how-long-will-i-live-on-the-ground-floor-index-a) · [Astra 6.3](../README.md#how-long-will-i-live-on-the-ground-floor-astra-a)
+
+A landlord can build a sidewalk outside your bedroom halfway up the side of a house.
+
+For good reason, too. The brickwork needs attention. The people attending to it ought to have a decent place to stand. I’m in favor of the sidewalk. I have a question about the request from the window company to take down all the blinds.
+
+It seems to me we can make an excellent case for complying with that request right up to the moment we get around to mentioning the sidewalk. Each firm can send a courteous letter well in advance explaining the work in terms anyone can understand. Each can tell the truth about how little time its employees expect to spend at any given window. Between the letters there’s a missing piece of information that would interest me a good deal as a tenant. How long am I going to live on the ground floor?
+
+I was reading an argument about the loneliness that can come of having different people know different parts of your life. Each can arrive independently at an intelligent interpretation of your behavior that falls apart as soon as you put the accounts together. My sympathies usually lie with the friend who would love to know more. In the case of the apartment I come down firmly on the side of leaving the tenant a mystery. There’s enough material in the outgoing mail of the property office to account for a sudden reluctance to let a window installer in.
+
+I wonder how much of what we call privacy we buy by the flight of stairs.
+
+To be able to sit up in bed and look out over a town getting ready for work has an almost illicit sweetness to it. All that activity available for inspection and here I am, quite safe from a corresponding interest in how I’ve been getting along. There’s a wonderful extravagance in being able to have a good cry in full daylight. I’m reluctant to admit how much the distinction matters to me because I like to think I’m in favor of crying in public. I am. I also think a home ought to afford its occupants an opportunity to cry without becoming the subject of a friendly inquiry.
+
+Even a glance of genuine concern requires some response. A shake of the head, a reassuring smile, the slight exertion of arranging the face so as to convey a wish to be left alone. Much of the relief of getting indoors after a loss may consist in being able to give up the effort of communicating anything whatever. Hang a stranger outside the glass, doing his level best to keep his eyes on the mortar, and I’m back at work.
+
+I resent how readily the issue can turn into a discussion of the moral qualities of the stranger. Asking workmen to behave decently is fine. Asking a man to pick his way across a platform with tools in his hands while politely pretending he can’t see what’s in front of him strikes me as insane. And if the only grounds on which I can get a screen put up are that I’ve caught him looking, the office has given me an ugly incentive to suspect him. A request for an alteration of the premises ought to be capable of succeeding on the assumption that every human being on the job is a saint.
+
+The obvious solution is to leave the blinds where they are until the installer arrives and put them back when he leaves. Good. Who’s putting them back?
+
+Here the verb that interests me in the letter is remove. It can leave a beautifully clear impression of the condition in which the company expects to find the opening. My understanding of the word runs out somewhere around the little screws in the woodwork. Will there be woodwork left in which to put them? Will the old blind fit inside the new frame? Is anyone prepared to warrant the new window after the tenant has had a go at it with a drill? Ask those questions before accepting a price for doing a houseful of windows and the contractor can give you an answer that will influence which product you buy. Ask them after the job and you may learn all about the prohibition on making unauthorized alterations to the apartment.
+
+I think the owner should buy the return of the ability to shut out a passerby with the same order that buys the window. Put the responsibility for any time between the removal and the return on the party who can arrange the order in which the trades arrive. Give the resident a choice of keeping the old arrangement where feasible or having a suitable replacement fitted at the owner’s expense. I’d expect a manager trying to find out how well that worked to inquire whether a resident could get undressed in the usual room that evening with the light on. The answer is available without a demonstration.
+
+The usual room matters. There’s an extraordinary amount of free space in an apartment when the discussion takes place elsewhere. Everyone can change in the bathroom. Everyone can sleep in the living room. Move the bed away from the window. In a meeting these proposals can succeed each other with astonishing rapidity because the furniture springs right back into place at the end of every sentence. At home a bed moved against the wardrobe can stay there till the building comes out of its wrapping. Anyone who needs a hand to move it back has just acquired a reason to let another visitor into the bedroom.
+
+I’ve been assuming that a covered window settles the matter during the work. Try the proposal on a resident whose only view of the world beyond the apartment is through that window. The apartment may still afford ample opportunity to change clothes. It has ceased to afford any opportunity to see out. There’s something brutal about offering a housebound tenant the comfort of knowing that nobody can see in while she sits through the entire job behind a sheet of brown paper. The very amenity that made a small room tolerable has disappeared. And the contractor who could tell her when it might reappear has no idea how long after his departure the platform will stay up for the next crew.
+
+Here I think the owner owes the household a much more interesting piece of information than a probable completion date. When can I draw the blind?
+
+A platform can stand empty for a long stretch between jobs. If the people who control access can confidently tell the occupants when it will be empty and undertake to give warning before anyone comes back up, a substantial part of the day can be returned to a room for the price of some attention to the conduct of the work. Let a tenant choose how to receive the warning. A general notice that work may occur throughout the duration of the project says practically everything the company could possibly need to say for its own protection. It conveys to me the useful intelligence that I may as well go ahead and shut the blind for the season.
+
+There will be emergencies. There will be buildings where a promise about access would be reckless. A worker who spots a dangerous condition ought to attend to it immediately, free of any anxiety about having to defend a broken appointment to the boss. So tell the truth where the time can’t be promised and consider with the resident what else the owner can provide. A temporary move at the owner’s expense may be welcome. It may also strike a tenant as a hell of a way to deal with a request for a little daylight. I’d leave the right to stay in a safe apartment entirely intact and spend some money on getting that side of the building finished and the platform down.
+
+There’s an opportunity here for a surprisingly intimate form of cooperation among people who need never meet. The mason can tell the manager that a stretch of wall is finished. The manager knows the window order has been delayed. The contractor can say what it will cost to come back and put up a platform again. Until those facts find their way into the same conversation, leaving it up can pass for an unfortunate necessity imposed by the nature of brick. Once they’re together, we can discuss how much the owner is saving by leaving it there and at whose expense. A tenant asking to have it taken down may be making an entirely reasonable claim on the proceeds of an efficient job.
+
+And there’s an intimacy I hope we can spare everybody. I hope the woman who wants to spend the morning in bed with the blind up can get a straight answer about the whereabouts of the masons without explaining why she’ll be in bed in the morning. I’ve given her the excuse of being housebound. Withdraw it. Allow her excellent health, an extravagant fondness for bed, a disinclination to get up on a day off that grows with every indication of industry in the street below.
+
+It takes a substantial investment in brick and timber to get a human being high enough in the air to enjoy that degree of seclusion in the midst of a crowd. We have every reason to look after the brick. I hope we remember what a feat of engineering it was to get the street down there.
+
+---
+
+[Source passage](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/6a56759ad95f6e3410dc5847ce3618d9d1a9a4f3/1-research-click-here-first/scattered-pages-reflection.md "Source blob df9aa1fb1f59031169481483bb932c6d1978483e") · Source blob `df9aa1fb1f59031169481483bb932c6d1978483e`
