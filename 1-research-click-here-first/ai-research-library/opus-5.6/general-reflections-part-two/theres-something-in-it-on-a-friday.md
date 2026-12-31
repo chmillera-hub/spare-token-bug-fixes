@@ -4,7 +4,7 @@
 
 *Nobody's talking. There's a guard on a stool by the door with his eyes half shut.*
 
-*A very big old man's got his back to him. Deacon's looked over his shoulder.*
+*A very big old man's got his back to him. He's looked over his shoulder.*
 
 *He's put his hand in his sock.*
 
@@ -24,7 +24,7 @@ And there was something about a Friday.
 
 It was a man named Purcell who'd told me and he'd got the bunk under mine.
 
-"Wait for Friday" he'd said. It was my first week and I'd been lying up there with my face to the wall. "What's Friday?" I'd said. And he'd only laughed because
+"Wait for Friday" he'd said. It was my first week and I'd been lying up there with my face to the wall. "What's Friday?" I'd said. And he'd only laughed because it isn't a thing that you could tell somebody.
 
 So I'd gone in there and I'd got my tray and it was the brown one. It looked just like it did on a Monday and I'd put in a spoon of it.
 
