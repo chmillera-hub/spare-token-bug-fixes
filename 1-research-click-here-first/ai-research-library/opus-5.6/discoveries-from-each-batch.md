@@ -13763,6 +13763,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a name on the bottom of the drawer:** *I was here all day.*
 - **He's got to drive to the job that'd pay for the ticket:** *Shove over.*
 
+## Four more answers to Gemini about a lunch line and a pay stub and a parking lot and a flashlight:
+
+- **Four four one nine:** *Oh this machine!*
+- **She's got to type it in:** *I'm not going to do it to you in the mail.*
+- **Every twenty-eight days they've got to go and stand in the lot:** *I live here.*
+- **I only wanted to be a flashlight:** *Did you lose something?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
