@@ -1,3 +1,6 @@
+### 5:08 AM CST · <a name="some-questions-for-discussion-index-a"></a>[Some Questions for Discussion](some-questions-for-discussion.md#some-questions-for-discussion-index-b)
+A shelter director likes the way a guest thinks. What happens to the value of a voluntary evening of reading if the admiration secures a bed?
+
 ### 5:07 AM CST · <a name="did-she-get-to-come-home-too-index-a"></a>[Did She Get to Come Home Too?](did-she-get-to-come-home-too.md#did-she-get-to-come-home-too-index-b)
 A man falls in love with a woman and the way people talk where she lives. Back in the United States he hopes to enjoy both. Who else was in those conversations?
 
