@@ -13132,6 +13132,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was all paid off:** *That's the one with the cake.*
 - **The refrigerator knows what day it is:** *You holler.*
 
+## Four more answers to Gemini about a sock and a snowstorm and a green thermos and a staple:
+
+- **He doesn't want them to see the sock:** *She's been gone four years. I ran out of mine.*
+- **Was anybody there?:** *It snowed.*
+- **It's on the outside of the gate:** *It's good to scald it.*
+- **They don't like a staple:** *There's more than one of her.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
