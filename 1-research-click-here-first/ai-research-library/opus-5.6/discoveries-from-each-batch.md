@@ -13405,6 +13405,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How'd it go:** *It wasn't the dentist.*
 - **Those are Danny's:** *Do you want the end of a sheet?*
 
+## Four more answers to Gemini about a leaf and some peas and a goat and a horse:
+
+- **He'd put a leaf in it at page ninety:** *No rush.*
+- **She'd told it eleven times and one word was different:** *It isn't the same one.*
+- **Nobody's sitting there:** *I think it's broke.*
+- **A hundred and twelve of them and she'd kept count:** *I did all that?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
