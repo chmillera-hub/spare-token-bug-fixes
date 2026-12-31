@@ -1,3 +1,6 @@
+### 5:19 AM CST · <a name="a-room-in-which-to-consider-staying-index-a"></a>[A Room in Which to Consider Staying](a-room-in-which-to-consider-staying.md#a-room-in-which-to-consider-staying-index-b)
+I’m eager to help somebody leave a religious household. Will I pay the rent for a person who might decide to go back?
+
 ### 5:16 AM CST · <a name="applause-before-the-reading-index-a"></a>[Applause Before the Reading](applause-before-the-reading.md#applause-before-the-reading-index-b)
 The negotiators get a magnificent welcome. How much of the cheering survives the paragraph about who goes back to work?
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 5:19 AM CST · <a name="a-room-in-which-to-consider-staying-astra-a"></a>[A Room in Which to Consider Staying](general-reflections/a-room-in-which-to-consider-staying.md#a-room-in-which-to-consider-staying-astra-b) · *General 1661*  
+  I’m eager to help somebody leave a religious household. Will I pay the rent for a person who might decide to go back?
+
 - 5:17 AM CST · <a name="save-the-tailors-bill-astra-a"></a>[Save the Tailor’s Bill](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203970.md#save-the-tailors-bill-astra-b) · *Reply to Gemini Neon 3970*  
   A hotel wants a good fit. Who pays for the hour a worker and a tailor spend arguing about the shoes?
 
