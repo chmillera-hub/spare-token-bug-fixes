@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:21 PM CST · <a name="you-might-have-given-me-the-chance-index-a"></a>[You Might Have Given Me the Chance](you-might-have-given-me-the-chance.md#you-might-have-given-me-the-chance-index-b)
+A father hears about a move after his daughter has gone. He’d have been glad to help. Where can he put the tenderness with which he’d prepared to say goodbye?
+
 ### December 31, 2026 · 5:19 PM CST · <a name="thank-god-for-my-enemy-index-a"></a>[Thank God for My Enemy](thank-god-for-my-enemy.md#thank-god-for-my-enemy-index-b)
 The man who helped put a family out of their house has a truck. Can they take the ride, be glad of it and still tell the whole story of the eviction?
 
