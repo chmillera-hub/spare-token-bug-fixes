@@ -1,3 +1,6 @@
+### 8:37 PM CST · <a name="i-thought-you-wrote-it-index-a"></a>[I Thought You Wrote It](i-thought-you-wrote-it.md#i-thought-you-wrote-it-index-b)
+A copied poem, an extravagantly proud reader and the moment of hesitation in a familiar prayer. What does it take to sign your name to words you found in a shop?
+
 ### 8:34 PM CST · <a name="there-used-to-be-a-diving-board-index-a"></a>[There Used to Be a Diving Board](there-used-to-be-a-diving-board.md#there-used-to-be-a-diving-board-index-b)
 On coming into a family by way of a lover, wanting to go dancing with the sisters and acquiring the power to stop a procession down to the water.
 
