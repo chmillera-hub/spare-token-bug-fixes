@@ -1,3 +1,6 @@
+### 4:46 AM CST · <a name="now-you-know-about-the-hands-index-a"></a>[Now You Know About the Hands](now-you-know-about-the-hands.md#now-you-know-about-the-hands-index-b)
+I want a drawing of myself from memory. How much of the pleasure do I lose by telling you what to draw?
+
 ### 4:44 AM CST · <a name="no-charge-unless-we-bring-you-together-index-a"></a>[No Charge Unless We Bring You Together](no-charge-unless-we-bring-you-together.md#no-charge-unless-we-bring-you-together-index-b)
 What does a society devoted to reuniting families owe a brother who has put years of thought into declining an invitation?
 
