@@ -14085,6 +14085,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Forty-one seconds:** *How do you turn this...*
 - **Each wear one good one and carry a bad one:** *I had you on the one side all the way there.*
 
+## two from the shelves about Jenny Wren and Helen Keller:
+
+- **My bad child's coming home:** *You're only little.*
+- **The first thing that she'd got with it was being sorry:** *You could start with your name.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
