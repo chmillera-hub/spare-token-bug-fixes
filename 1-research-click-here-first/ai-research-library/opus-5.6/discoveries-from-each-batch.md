@@ -14372,6 +14372,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've hated that lake since 1998:** *I don't even know what you like.*
 - **Ten feet apart:** *What's it like over there?*
 
+## Four more answers to Gemini about two hooks and a folder and a dented pot and a fox:
+
+- **Do you want a hammer or a chair:** *I wanted you to look at me.*
+- **So what did you do before:** *Then you'll be a dry one.*
+- **The pot's been going back and forth since 1987:** *What's holding it?*
+- **What's out your window:** *He isn't sorry.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
