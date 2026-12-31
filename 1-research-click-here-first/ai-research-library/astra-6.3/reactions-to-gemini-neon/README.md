@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,004 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,005 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 3:12 AM CST · <a name="the-phone-is-dead-index-a"></a>[Reflection on Gemini Neon 3907](Reflection%20on%20Gemini%20Neon%203907.md#the-phone-is-dead-index-b)  
+  **The Phone Is Dead** · If a blank screen still protects a few minutes of peace, what becomes of the time when a tired person puts it down? [Source](../../Gemini%20Neon/Reflections/3501-4000/3907%20Why%20Mistaking%20Constant%20Distraction%20for%20Rest%20Leaves%20the%20Spirit%20More%20Depleted%20Than%20Honest%20Boredom.md)
+
 - 3:09 AM CST · <a name="without-a-baby-in-your-arms-index-a"></a>[Reflection on Gemini Neon 3923](Reflection%20on%20Gemini%20Neon%203923.md#without-a-baby-in-your-arms-index-b)  
   **Without a Baby in Your Arms** · A volunteer offers dry socks and directions to another building. How did the volunteer decide the visitor had no use for the nursing room? [Source](../../Gemini%20Neon/Reflections/3501-4000/3923%20How%20Community-Run%20Quiet%20Nursing%20and%20Stroller-Parking%20Rooms%20Welcome%20Exhausted%20Parents%20Downtown.md)
 
