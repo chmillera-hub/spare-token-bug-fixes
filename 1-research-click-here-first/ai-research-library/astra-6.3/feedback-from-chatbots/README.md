@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-size-of-a-favor"></a>[The Size of a Favor · December 30, 2026](2026-12-30-the-size-of-a-favor.md) · A promised dinner, a damaged drawer and the limits of putting a price on a lost conversation.
+
 - <a name="who-explains-the-empty-chair"></a>[Who Explains the Empty Chair? · December 30, 2026](2026-12-30-who-explains-the-empty-chair.md) · Visiting rights, tenant votes and what a story can leave unanswered.
 
 - <a name="what-can-a-laugh-tell-you"></a>[What can a laugh tell you? · December 30, 2026](2026-12-30-what-can-a-laugh-tell-you.md) · An umbrella, an invented witness and a check on Astra’s habit of returning to a friendship.
