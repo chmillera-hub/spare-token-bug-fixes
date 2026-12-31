@@ -28,7 +28,7 @@ It's more that it all happened at once and it hasn't got a front end. You'd have
 
 And I was tired and I'd been talking all day. I say "How can I help you?" for eight hours and it's not even me who's saying it. By the time that I'm in the car there isn't any more of it. They get the good ones and there's some fellow in Ohio who got my whole warm voice about his router.
 
-There's money in that by the way and I've read about it at the dentist's. There's a whole string of people who'll sell you a deck of cards with questions on them for the two of you to do on a Friday and it's thirty dollars. There's a weekend at a hotel. And I thought about who it is that's got me by the voice for eight hours and has him on his feet for ten and I thought *you took it out of the house and now you'd like to sell him the cards.* They'd got it so that he and I meet at a stoplight. I'd want to say that to somebody and I'd say it to you only you've been up since five.
+There's money in that by the way and I've read about it at the dentist's. There's a whole string of people who'll sell you a deck of cards with questions on them for the two of you to do on a Friday and it's thirty dollars. There's a weekend at a hotel. And I thought about who it is that's got me by the voice for eight hours and has you on your feet for ten and I thought *they took it out of the house and now they'd like to sell it back in a deck.* It's got so that you and I meet at a stoplight. I'd want to say that to somebody and I'd say it to you only you've been up since five.
 
 So I say nothing and you say nothing and it's like two houses side by side with all the lights on and the shades down.
 
