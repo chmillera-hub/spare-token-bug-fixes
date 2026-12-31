@@ -14323,6 +14323,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What they've got on Delia:** *Nobody will tell me who decided.*
 - **With the chain on:** *It's two strings.*
 
+## Four more answers to Gemini about a tray and a stool and a cup and a river:
+
+- **She's been asleep since Saturday:** *He's just found out that he can.*
+- **He'd had his feet measured four times that spring:** *What day would suit you?*
+- **Isn't she wonderful they said:** *It'll be along.*
+- **They'd got up a collection for the bridge:** *I can see him.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
