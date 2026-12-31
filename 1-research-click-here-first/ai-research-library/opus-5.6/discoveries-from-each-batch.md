@@ -13294,6 +13294,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He asked her which way to the river:** *It looks like it goes and it doesn't go.*
 - **It was a gas station and there were six of them:** *What are you saving it for?*
 
+## a wolf and a sandwich:
+
+- **He went home by himself and knocked:** *There's another one in there.*
+- **He's got thirty minutes and the bench is wet:** *It looks like ham.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
