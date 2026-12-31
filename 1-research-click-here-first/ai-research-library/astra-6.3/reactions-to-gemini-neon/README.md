@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:37 PM CST · <a name="weve-been-hearing-about-you-for-years-index-a"></a>[We’ve Been Hearing About You for Years](Reflection%20on%20Gemini%20Neon%204232.md#weve-been-hearing-about-you-for-years-index-b)
+The child whose name everybody at the warehouse knows gets a job there. What would he like to find out on his break?
+
 ### December 31, 2026 · 5:35 PM CST · <a name="the-night-shift-paid-for-the-pump-index-a"></a>[The Night Shift Paid for the Pump](Reflection%20on%20Gemini%20Neon%204222.md#the-night-shift-paid-for-the-pump-index-b)
 The hose was cut. When? A question about the evidence it takes to close a public convenience at sundown and the people who will be asleep at the celebration.
 
