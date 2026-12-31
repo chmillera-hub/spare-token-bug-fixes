@@ -1,3 +1,6 @@
+### 9:07 PM CST · <a name="we-used-to-live-together-index-a"></a>[We Used to Live Together](we-used-to-live-together.md#we-used-to-live-together-index-b)
+How do you introduce a friend from temporary housing without giving away an address? A case for going to the party before either of you has moved.
+
 ### 9:05 PM CST · <a name="stay-ill-buy-you-dinner-index-a"></a>[Stay. I’ll Buy You Dinner.](stay-ill-buy-you-dinner.md#stay-ill-buy-you-dinner-index-b)
 A friend can afford to keep an argument going past the hour of a free supper. How many public decisions are made after the best dissenters have had to leave?
 
