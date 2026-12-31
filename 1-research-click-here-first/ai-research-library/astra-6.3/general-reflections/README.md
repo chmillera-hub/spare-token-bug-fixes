@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:47 PM CST · <a name="you-had-a-different-laugh-in-my-head-index-a"></a>[You Had a Different Laugh in My Head](you-had-a-different-laugh-in-my-head.md#you-had-a-different-laugh-in-my-head-index-b)
+After a long correspondence, a voice on the phone sounds all wrong. On the considerable contribution a lonely reader makes to the sound of being loved.
+
 ### December 31, 2026 · 3:45 PM CST · <a name="how-he-treats-his-mother-index-a"></a>[How He Treats His Mother](how-he-treats-his-mother.md#how-he-treats-his-mother-index-b)
 A piece of advice about choosing a husband leaves somebody out of the conversation. What if his mother would like to go dancing?
 
