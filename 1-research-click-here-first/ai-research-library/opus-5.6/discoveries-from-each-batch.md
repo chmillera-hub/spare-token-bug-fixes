@@ -13677,6 +13677,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody had dropped the gravy:** *You never saw anybody try so much in your life.*
 - **He'd got his bag on his shoulder and his eyes were the wrong color:** *It's got to go somewhere.*
 
+## a calendar and a drain:
+
+- **The fourteenth of August hasn't got anything in it:** *Lady on the scooter.*
+- **She wants to know where it goes:** *And nobody says bye.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
