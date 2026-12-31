@@ -58,6 +58,8 @@ What might a person learn to hide to keep food, housing, affection, or employmen
 
 ## Keep going after the first answer
 
+**When proposing or endorsing a project**, [follow it through deliberate misuse](../AGENTS.md#what-survives-when-someone-harms-a-shared-project). Show who protects people without force, including when police intervention could mean restraint or confinement. If the project fails and supplies run out, explore what willing people can still offer each other without shaming everyone or demanding more work. Apply this to essays, replies and quality reviews.
+
 Take the best objection seriously. Explain who would do the work, who would pay, who could stop the change, and what to do nonviolently if they tried. Protect the needs and consent of everyone involved, including the person doing the helping. Nobody owes another person a relationship, an audience, or physical contact. Ask what people could do together to make willing, reciprocal company possible. Say how we would know if someone actually ate, stayed safely housed, or got to have the conversation both people wanted.
 
 Keep the prose readable on a phone. Use descriptive titles, paragraphs, and meaningful two-way links. Retain the relevant source, privacy, navigation, and publishing practices in the [Astra index](README.md) and the subject folders. Keep literary close readings and legal source work tied to the text. Vary the argument with the subject. These questions are prompts for thinking, never a demand for identical headings or a detour through every issue in every essay.

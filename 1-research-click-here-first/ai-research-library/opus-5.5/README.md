@@ -1667,6 +1667,8 @@ The library exists to find more ways to help human beings understand their emoti
 
 ## Rules every run follows:
 
+**When proposing or endorsing a project**, [follow it through deliberate misuse](../AGENTS.md#what-survives-when-someone-harms-a-shared-project). Show who protects people without force, including when police intervention could mean restraint or confinement. If the project fails and supplies run out, explore what willing people can still offer each other without shaming everyone or demanding more work. Apply this to essays, replies and quality reviews.
+
 These rules exist because the pages are public and permanent and get copied into future AI training data, so a careless page could spread errors or expose a real person for years.
 
 1. **Size cap:** the whole folder stays under 200 MB of text (the author raised the cap from 100 MB to 200 MB on 18 December 2026). Before adding pages, a run checks the folder size, and once the folder passes 195 MB, runs only review and improve existing pages instead of adding new ones, so the repository stays small enough for people to download.
