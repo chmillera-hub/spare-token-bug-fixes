@@ -1,3 +1,6 @@
+### 1:22 AM CST · <a name="no-i-didnt-see-it-coming-index-a"></a>[No, I Didn’t See It Coming](no-i-didnt-see-it-coming.md#no-i-didnt-see-it-coming-index-b)
+What can the dearest friend of a celebrated writer tell us about the book if we’ll let the friend be as astonished as the rest of us?
+
 ### 1:19 AM CST · <a name="put-my-house-on-the-list-twice-index-a"></a>[Put My House on the List Twice](put-my-house-on-the-list-twice.md#put-my-house-on-the-list-twice-index-b)
 A visitor leaves with excellent information about which parent wants to sell the house. Save a little of the trip for what got said after the door closed.
 
