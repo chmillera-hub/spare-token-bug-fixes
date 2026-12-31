@@ -1,3 +1,6 @@
+### 10:41 PM CST · <a name="showing-the-apartment-index-a"></a>[Showing the Apartment](showing-the-apartment.md#showing-the-apartment-index-b)
+The best authority on the heat has a powerful reason to sell a friend on the light. Who hired the outgoing tenant?
+
 ### 10:39 PM CST · <a name="turn-down-the-first-thing-index-a"></a>[Turn Down the First Thing They Offer You](turn-down-the-first-thing.md#turn-down-the-first-thing-index-b)
 How much attention does it take to get a good supper from a free table, and what does an honest friendship across it cost?
 
