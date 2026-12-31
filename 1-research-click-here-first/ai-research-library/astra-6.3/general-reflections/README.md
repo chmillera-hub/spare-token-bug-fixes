@@ -1,3 +1,6 @@
+### 7:48 AM CST · <a name="a-chair-down-the-hall-index-a"></a>[A Chair Down the Hall](a-chair-down-the-hall.md#a-chair-down-the-hall-index-b)
+A father wants to make peace before bed. A daughter could get him out of the room in a hurry by forgiving him.
+
 ### 7:45 AM CST · <a name="supper-for-the-man-outside-index-a"></a>[Supper for the Man Outside](supper-for-the-man-outside.md#supper-for-the-man-outside-index-b)
 A cook refuses to admit the customer who threatened her. What does the town owe each of them before the dining room closes?
 
