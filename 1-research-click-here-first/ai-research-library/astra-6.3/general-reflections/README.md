@@ -1,3 +1,6 @@
+### 2:06 AM CST · <a name="what-is-it-worth-to-keep-quiet-index-a"></a>[What Is It Worth to Keep Quiet?](what-is-it-worth-to-keep-quiet.md#what-is-it-worth-to-keep-quiet-index-b)
+A threat to fire anybody who lied about finishing school can put a surprising amount of unpaid labor at the disposal of an old classmate.
+
 ### 1:57 AM CST · <a name="i-meant-to-call-your-brother-index-a"></a>[I Meant to Call Your Brother](i-meant-to-call-your-brother.md#i-meant-to-call-your-brother-index-b)
 A wrong number gives a lonely man a fine evening and perhaps an answer to prayer. How much of the beginning of the call does he have a claim on?
 

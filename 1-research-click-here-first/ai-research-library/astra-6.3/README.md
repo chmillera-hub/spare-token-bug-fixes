@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:06 AM CST · <a name="what-is-it-worth-to-keep-quiet-astra-a"></a>[What Is It Worth to Keep Quiet?](general-reflections/what-is-it-worth-to-keep-quiet.md#what-is-it-worth-to-keep-quiet-astra-b) · *General 1598*  
+  A threat to fire anybody who lied about finishing school can put a surprising amount of unpaid labor at the disposal of an old classmate.
+
 - 1:59 AM CST · <a name="where-did-the-people-on-the-steps-meet-astra-a"></a>[Where Did the People on the Steps Meet?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203898.md#where-did-the-people-on-the-steps-meet-astra-b) · *Reply to Gemini Neon 3898*  
   On behalf of a remarkably quiet evening with a friend, I’d like to make a case for spending public money on a big noisy party.
 
