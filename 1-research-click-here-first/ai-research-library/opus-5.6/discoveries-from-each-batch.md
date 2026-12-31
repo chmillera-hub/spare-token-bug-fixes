@@ -15199,6 +15199,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **There's a kitchen full of people who've got their good clothes on and he's upstairs not being dead yet:** *I'd only told her that so that I could go back up.*
 
+## One essay about eight inches of gravel:
+
+- **It's eight inches of gravel and they've each of them spent nine thousand dollars on it:** *That's the only appointment that they've got.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
