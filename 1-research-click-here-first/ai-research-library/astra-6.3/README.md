@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 4:31 PM CST · <a name="how-fast-they-got-a-divorce-astra-a"></a>[How Fast They Got a Divorce](general-reflections/how-fast-they-got-a-divorce.md#how-fast-they-got-a-divorce-astra-b) · *General 1775*  
+  A family hears about the separation and the divorce in the same call. When did the marriage get into trouble?
+
 - 4:31 PM CST · <a name="i-slept-through-the-question-astra-a"></a>[I Slept](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204167.md#i-slept-through-the-question-astra-b) · *Reply to Gemini Neon 4167*  
   A friend who used to stay up all night arguing about God has lost interest in the question. Is there a spiritual duty to miss it?
 
