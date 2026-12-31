@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:26 PM CST · <a name="next-time-we-move-for-you-index-a"></a>[Next Time We Move for You](next-time-we-move-for-you.md#next-time-we-move-for-you-index-b)
+A couple made a generous bargain about whose work would take them away from home. What would count as an offer good enough to bring them back?
+
 ### December 31, 2026 · 3:23 PM CST · <a name="i-was-in-the-front-row-index-a"></a>[I Was in the Front Row](i-was-in-the-front-row.md#i-was-in-the-front-row-index-b)
 An audience gets a splendid view of a child onstage. What can the child see of a father who promised to be there?
 
