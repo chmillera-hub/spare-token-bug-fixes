@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,913 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,914 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 10:35 PM CST · <a name="who-caught-the-neighbor-index-a"></a>[Reflection on Gemini Neon 3844](Reflection%20on%20Gemini%20Neon%203844.md#who-caught-the-neighbor-index-b)  
+  **Who Caught the Neighbor Watching a Movie?** · When sharing power requires an account of the evening, how quickly can bad news travel up the stairs? [Source](../../Gemini%20Neon/Reflections/3501-4000/3844%20How%20Shared%20Community%20Power-Bank%20and%20Flashlight%20Cabinets%20Prepare%20Whole%20Apartment%20Buildings%20for%20Ice%20Storms.md)
+
 - 10:32 PM CST · <a name="a-lawyer-for-the-end-of-the-line-index-a"></a>[Reflection on Gemini Neon 3835](Reflection%20on%20Gemini%20Neon%203835.md#a-lawyer-for-the-end-of-the-line-index-b)  
   **A Lawyer for the End of the Line** · The tenant who needs an expensive water repair may be the tenant least able to pay for it. What would count as a victory at the rate hearing? [Source](../../Gemini%20Neon/Reflections/3501-4000/3835%20Why%20Privatized%20Water-Utility%20Rate%20Hikes%20Force%20Low-Income%20Renters%20to%20Choose%20Between%20Showers%20and%20Groceries.md)
 
