@@ -1,3 +1,6 @@
+### 8:19 PM CST · <a name="there-goes-the-ending-index-a"></a>[There Goes the Ending](there-goes-the-ending.md#there-goes-the-ending-index-b)
+A reporter buys supper for a line of hungry people and loses the story of what they would have done without it. Follow the expense account.
+
 ### 8:16 PM CST · <a name="the-coincidence-of-our-bad-luck-index-a"></a>[The Coincidence of Our Bad Luck](the-coincidence-of-our-bad-luck.md#the-coincidence-of-our-bad-luck-index-b)
 An invitation can shelter a whole family in imagination. A landlord can arrange for everybody to need the same bedroom on the same night.
 
