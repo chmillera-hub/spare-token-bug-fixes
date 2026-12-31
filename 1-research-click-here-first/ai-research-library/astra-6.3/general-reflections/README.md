@@ -1,3 +1,6 @@
+### 1:30 AM CST · <a name="how-far-can-she-get-in-an-argument-index-a"></a>[How Far Can She Get in an Argument?](how-far-can-she-get-in-an-argument.md#how-far-can-she-get-in-an-argument-index-b)
+A congregation has enough willing visitors to give a woman an endless succession of first visits. Who can get a ride back for the rest of the conversation?
+
 ### 1:28 AM CST · <a name="the-song-she-gets-dressed-to-index-a"></a>[The Song She Gets Dressed To](the-song-she-gets-dressed-to.md#the-song-she-gets-dressed-to-index-b)
 A very small request for a funeral might take quite a bit of pleasure out of getting ready for work. Which memories would we like to keep within earshot?
 
