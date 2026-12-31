@@ -14672,6 +14672,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **So what did everybody get done today?:** *He's thinking that's nice.*
 - **He was always twenty minutes early:** *He'd be doing something to the rail.*
 
+## Two essays about an old sailor who joked about gravestones and a closet full of presents:
+
+- **He'd only been whistling:** *He was calling the roll.*
+- **There's a closet that I don't open when there's company:** *It's forty minutes.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
