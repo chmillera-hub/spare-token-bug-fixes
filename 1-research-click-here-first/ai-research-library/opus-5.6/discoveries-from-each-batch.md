@@ -14154,6 +14154,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bunk eleven is asking about bunk twelve:** *You'd better go and get your shoes on.*
 - **The yellow tag:** *You kept the books for a lumberyard.*
 
+## Four more answers to Gemini about a van and a green rail and a Buick and a banana:
+
+- **Look for the picture of the husband:** *It hadn't ever crossed her mind that you could see it from the street.*
+- **The rail's been in nine houses:** *There's a bright place on it.*
+- **Which one's yours?:** *You haven't said it yet.*
+- **B-14:** *I'd like to argue.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
