@@ -14743,6 +14743,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a skip in it:** *Nobody had told him about Fridays.*
 - **It broke clean off:** *Good. Me neither.*
 
+## Four more answers to Gemini about a window and a blue pot and a card and six dollars:
+
+- **Window six and the other window:** *They're standing in the wind.*
+- **TUESDAY in black marker:** *I can do a stew.*
+- **She'd been practicing it on the dog:** *I hadn't got to six.*
+- **He'd counted it out on the dresser:** *You're a dime short on the tip.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
