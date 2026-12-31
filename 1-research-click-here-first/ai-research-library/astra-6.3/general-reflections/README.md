@@ -1,3 +1,6 @@
+### 5:16 AM CST · <a name="applause-before-the-reading-index-a"></a>[Applause Before the Reading](applause-before-the-reading.md#applause-before-the-reading-index-b)
+The negotiators get a magnificent welcome. How much of the cheering survives the paragraph about who goes back to work?
+
 ### 5:13 AM CST · <a name="we-gave-it-to-your-husband-index-a"></a>[We Gave It to Your Husband](we-gave-it-to-your-husband.md#we-gave-it-to-your-husband-index-b)
 A pantry has filled the family order. How much of a marriage must a woman explain before she can take something home for supper?
 
