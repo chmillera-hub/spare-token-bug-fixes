@@ -40,7 +40,7 @@ So I said to my husband that he's taken a picture of himself and hung it up and 
 
 He put his fork down and he said that you could've knocked him over with a feather. And I was pleased because I'd been working on that one while I did the beans.
 
-I'm not a learned woman but I've read the thing through a few times and I never saw where it says that you ought to go in someone's house and put her out like a lamp. I saw a good deal the other way. I saw where He'd stop the whole road because one woman had got hold of the edge of His coat and He wanted to hear what she had to say about it. He asked her. She told Him all of it. It took a while and there was somebody important waiting and He *let* him wait.
+I'm not a learned woman but I've read the thing through a few times and I never saw where it says that you ought to go in someone's house and turn her down like a lamp. I saw a good deal the other way. I saw where He'd stop the whole road because one woman had got hold of the edge of His coat and He wanted to hear what she had to say about it. He asked her. She told Him all of it. It took a while and there was somebody important waiting and He *let* him wait.
 
 That's the only thing I'd need to know about anybody. Does she talk more when he's in the room or does she talk less?
 
