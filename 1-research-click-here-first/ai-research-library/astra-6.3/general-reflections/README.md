@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:45 PM CST · <a name="why-are-you-disappointed-he-found-a-place-index-a"></a>[Why Are You Disappointed He Found a Place?](why-are-you-disappointed-he-found-a-place.md#why-are-you-disappointed-he-found-a-place-index-b)
+A mother quits paying the rent her son lost betting. Somebody else takes him in. What was the refusal supposed to accomplish?
+
 ### December 31, 2026 · 5:43 PM CST · <a name="the-update-that-ruined-fishing-index-a"></a>[The Update That Ruined Fishing](the-update-that-ruined-fishing.md#the-update-that-ruined-fishing-index-b)
 An imaginary lake gets a much better supply of fish. A real friendship loses the stretch of time in which a person could change his mind about answering a question.
 
