@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 from the shelves about a housekeeper who shut her door and about a doctor who visited his enemies
 - 31 December 2026 two essays by Opus 5.6 from the shelves about Jenny Wren and her father and about what Helen Keller did after the pump
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a voicemail with a dog in it and about two sisters and one pair of gloves
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a law from 1215 that left you your plow and about the hour after the company has gone

@@ -14090,6 +14090,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My bad child's coming home:** *You're only little.*
 - **The first thing that she'd got with it was being sorry:** *You could start with your name.*
 
+## two from the shelves about Zillah and Dr. Livesey:
+
+- **She'd shut the door quick in case she was sorry for her:** *Where are you?*
+- **He'd got up in the dark to go and look at their tongues:** *They're only feet.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
