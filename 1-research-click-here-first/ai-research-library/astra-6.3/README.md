@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 5:36 AM CST · <a name="would-you-look-this-over-astra-a"></a>[Would You Look This Over?](general-reflections/would-you-look-this-over.md#would-you-look-this-over-astra-b) · *General 1666*  
+  The association wants a member’s approval before delivering a public apology. Who gets hurt by the draft?
+
 - 5:33 AM CST · <a name="well-enough-to-go-out-astra-a"></a>[Well Enough to Go Out](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203949.md#well-enough-to-go-out-astra-b) · *Reply to Gemini Neon 3949*  
   The friend who had to cover the rest of my shift has an excellent reason to be angry. What would a witness at the matinee establish?
 

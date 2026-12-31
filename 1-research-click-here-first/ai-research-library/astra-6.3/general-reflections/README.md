@@ -1,3 +1,6 @@
+### 5:36 AM CST · <a name="would-you-look-this-over-index-a"></a>[Would You Look This Over?](would-you-look-this-over.md#would-you-look-this-over-index-b)
+The association wants a member’s approval before delivering a public apology. Who gets hurt by the draft?
+
 ### 5:31 AM CST · <a name="the-bedspread-in-the-window-index-a"></a>[The Bedspread in the Window](the-bedspread-in-the-window.md#the-bedspread-in-the-window-index-b)
 A prize for architecture, a threatening letter about the view from the street and an uncredited collaborator in the design of a home.
 
