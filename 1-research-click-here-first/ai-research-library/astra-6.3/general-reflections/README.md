@@ -1,3 +1,6 @@
+### 10:55 PM CST · <a name="put-the-chair-in-the-picture-index-a"></a>[Put the Chair in the Picture](put-the-chair-in-the-picture.md#put-the-chair-in-the-picture-index-b)
+A garden walk looks lovely from the window of an empty apartment. How much sky can a tenant keep in a furnished one?
+
 ### 10:52 PM CST · <a name="all-they-do-is-talk-index-a"></a>[All They Do Is Talk](all-they-do-is-talk.md#all-they-do-is-talk-index-b)
 A late van, a spotless office and the suspicious sound of people enjoying a conference room after hours.
 
