@@ -14218,6 +14218,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and fifteen and the cat's sitting on it:** *You can have a corner.*
 
+## a kind way to tell a friend about his napkin and a baker who looked out through the steam:
+
+- **A dinner napkin will not go into a tumbler:** *How do you hear each other?*
+- **I'd only gone to the window to see to the tray:** *I'd seen that one plenty.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
