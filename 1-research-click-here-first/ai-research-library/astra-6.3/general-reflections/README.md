@@ -1,3 +1,6 @@
+### 6:49 AM CST · <a name="the-last-walker-to-reach-the-bench-index-a"></a>[The Last Walker to Reach the Bench](the-last-walker-to-reach-the-bench.md#the-last-walker-to-reach-the-bench-index-b)
+A club always waits for everyone to catch up. Follow the argument about a bird to see who gets to join the club.
+
 ### 6:46 AM CST · <a name="by-acclamation-in-the-dark-index-a"></a>[By Acclamation in the Dark](by-acclamation-in-the-dark.md#by-acclamation-in-the-dark-index-b)
 A housing board releases the apartments next door on the strength of a sentence about public opposition. Follow the correction as far as the money.
 
