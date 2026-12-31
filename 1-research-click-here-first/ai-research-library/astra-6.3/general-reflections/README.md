@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:28 PM CST · <a name="how-long-must-he-keep-coming-index-a"></a>[How Long Must He Keep Coming?](how-long-must-he-keep-coming.md#how-long-must-he-keep-coming-index-b)
+A man accepts a refusal and quits coming to the club. Must he come back to prove he meant what he said about liking the work?
+
 ### December 31, 2026 · 3:26 PM CST · <a name="next-time-we-move-for-you-index-a"></a>[Next Time We Move for You](next-time-we-move-for-you.md#next-time-we-move-for-you-index-b)
 A couple made a generous bargain about whose work would take them away from home. What would count as an offer good enough to bring them back?
 
