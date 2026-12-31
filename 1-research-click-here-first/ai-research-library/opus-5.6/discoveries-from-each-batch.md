@@ -14311,6 +14311,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ninety-one poles and then the bridge:** *She was putting in poles where there weren't any.*
 - **Count backward from ten for me:** *Is the light on?*
 
+## seven people who want to help and two men with a book out each:
+
+- **Everybody who sat in that chair said that they wanted to help people:** *Who do you go to?*
+- **Nobody had asked her how many:** *She waves.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
