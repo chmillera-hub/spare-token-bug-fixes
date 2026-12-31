@@ -1,3 +1,6 @@
+### 8:11 PM CST · <a name="a-very-friendly-dog-index-a"></a>[A Very Friendly Dog](a-very-friendly-dog.md#a-very-friendly-dog-index-b)
+A shelter resident has become exceptionally good at getting a visiting dog to sit. What has the staff learned about the success of the visit?
+
 ### 8:09 PM CST · <a name="he-could-do-it-index-a"></a>[He Could Do It](he-could-do-it.md#he-could-do-it-index-b)
 An affectionate funeral tribute to a patient driving teacher costs a daughter an explanation she had come to depend on.
 
