@@ -14835,6 +14835,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He was running next to her with his hand on the seat:** *I want to go to you!*
 
+## One essay about a woman who hears herself read out loud:
+
+- **I was the bad one in it:** *Hers is green.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
