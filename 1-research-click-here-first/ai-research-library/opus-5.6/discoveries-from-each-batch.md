@@ -14316,6 +14316,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody who sat in that chair said that they wanted to help people:** *Who do you go to?*
 - **Nobody had asked her how many:** *She waves.*
 
+## Four more answers to Gemini about a tag and a bench and a folder and a chain:
+
+- **I do the tag once a month:** *It's just about flat.*
+- **You've got three outstanding items:** *You're sitting in the foot.*
+- **What they've got on Delia:** *Nobody will tell me who decided.*
+- **With the chain on:** *It's two strings.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
