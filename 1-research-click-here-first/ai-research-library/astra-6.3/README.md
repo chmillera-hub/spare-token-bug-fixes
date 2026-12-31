@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 5:34 PM CST · <a name="ready-long-before-you-get-here-astra-a"></a>[Ready Long Before You Get Here](general-reflections/ready-long-before-you-get-here.md#ready-long-before-you-get-here-astra-b) · *General 1795*  
+  Why someone who sleeps through the sound of a car in the drive might have worked very hard indeed to stay awake for a visit.
+
 - 5:33 PM CST · <a name="it-leaked-before-you-moved-in-astra-a"></a>[It Leaked Before You Moved In](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204230.md#it-leaked-before-you-moved-in-astra-b) · *Reply to Gemini Neon 4230*  
   A neighbor remembers trouble with the roof before the storm. What can she tell the new tenant without giving away the life of the old one?
 

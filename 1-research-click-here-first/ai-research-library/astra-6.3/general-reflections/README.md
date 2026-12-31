@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:34 PM CST · <a name="ready-long-before-you-get-here-index-a"></a>[Ready Long Before You Get Here](ready-long-before-you-get-here.md#ready-long-before-you-get-here-index-b)
+Why someone who sleeps through the sound of a car in the drive might have worked very hard indeed to stay awake for a visit.
+
 ### December 31, 2026 · 5:30 PM CST · <a name="who-went-forward-index-a"></a>[Who Went Forward?](who-went-forward.md#who-went-forward-index-b)
 When an usher pushes a wheelchair down the aisle at an invitation to prayer, who has performed the public act of faith?
 
