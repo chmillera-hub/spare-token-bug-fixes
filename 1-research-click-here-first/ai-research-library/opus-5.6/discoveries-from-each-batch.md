@@ -13972,6 +13972,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a rack in back of the motor oil:** *You've got a face haven't you?*
 - **They'd like to offer Harold three months for free:** *You've got to get to your button.*
 
+## Four more answers to Gemini about a kitchen floor and a wheelchair and a doorman and some bowling:
+
+- **Forty-one minutes on Cutler Street:** *You stayed on.*
+- **Her chair would like a password:** *Did you try zeros?*
+- **The lights on thirty-one are on a timer:** *Can you read it?*
+- **Seven people who've never met are bowling:** *It's very nice to meet you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
