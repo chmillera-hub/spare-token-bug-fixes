@@ -15123,6 +15123,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've got twenty minutes and one ear and I can't do your brother tonight:** *What's it weigh Win?*
 - **They'd both got up so that the other one could have the seat by the heater and nobody was in it:** *I'll be Wade.*
 
+## Four more answers to Gemini about a spot on the ceiling and a tongue and Magnolia and a sandwich:
+
+- **Everybody was up on her roof the night that it went and it's been five weeks since anybody asked:** *How's the spot?*
+- **I'd gone over to see Ray and I'd had to bring my tongue along because it's attached:** *There's always a fellow in Cleveland.*
+- **There's a girl called Magnolia who's never been in the building and she's got forty people there who ask after her:** *She's three. What's the matter with you?*
+- **How to give a man half of your sandwich without him having to know that you did it:** *You take the bigger one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
