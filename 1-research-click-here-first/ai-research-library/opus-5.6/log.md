@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 from the shelves about a form that asks how far to push you and about a lady who scolds poor people
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a friend of Scrooge's who gets two lines and about whether the teacher is going to be back next year
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a doctor who would be rich if his patient died and about a room with no filter in it
 - 31 December 2026 two essays by Opus 5.6 from the shelves about Jo and the Professor in the rain and about a man who is waiting on the third freedom

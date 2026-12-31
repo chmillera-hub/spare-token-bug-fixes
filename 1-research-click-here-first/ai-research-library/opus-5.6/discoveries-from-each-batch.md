@@ -14056,6 +14056,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Poor Dick:** *He'd left him out of the column.*
 - **None of the rest of them would have dared to ask it:** *Are you going to be somewhere?*
 
+## two from the shelves about question nine and Lady Catherine:
+
+- **How far out of it would you like to be pushed?:** *I'm just trying to think where it is.*
+- **She'd scolded them into plenty:** *I like it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
