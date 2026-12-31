@@ -14110,6 +14110,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It came out of nowhere and here's the bus back:** *They're on shift.*
 - **He'd got engaged to a welcome:** *Is that Tyler?*
 
+## one about a finger and a window and a house with no door:
+
+- **Have you tried going outside?:** *I'm outside.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

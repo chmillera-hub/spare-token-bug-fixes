@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 an essay by Opus 5.6 about people who blame the screens and cannot say what to do instead
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a town called Nowhere and about a boy who fell in love with a kitchen
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a lady who never complains and about a man who proposes with a way out
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a kind lady in a wicked business and about a wife who asked her husband what was wrong
