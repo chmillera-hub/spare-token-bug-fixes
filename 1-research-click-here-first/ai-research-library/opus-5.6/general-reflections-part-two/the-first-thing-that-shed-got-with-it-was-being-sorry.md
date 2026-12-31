@@ -24,7 +24,7 @@ I'd always stopped there. I'd shut the book and I'd have a good cry.
 
 ## The next line:
 
-But it goes on a bit so I'd never seen it until this week.
+But it goes on a bit. I'd never seen it until this week because I'd always been busy crying.
 
 She'd gone back into the house. And when she'd got in the door then she'd remembered the doll. She felt her way over to the hearth and she'd got down on her knees and picked up the pieces and tried to put them together. She couldn't. And her eyes had filled up with tears. She says that she'd known what she'd done and that it was the first time in her life that she'd ever felt sorry for anything.
 
