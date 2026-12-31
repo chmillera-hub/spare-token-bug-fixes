@@ -1,3 +1,6 @@
+### 4:29 AM CST · <a name="the-people-who-walked-home-index-a"></a>[The People Who Walked Home](the-people-who-walked-home.md#the-people-who-walked-home-index-b)
+A fine dancer gives it up for religious reasons. How much of the old crowd’s happiness can survive the testimony?
+
 ### 4:27 AM CST · <a name="we-didnt-know-each-other-when-we-were-free-index-a"></a>[We Didn’t Know Each Other When We Were Free](we-didnt-know-each-other-when-we-were-free.md#we-didnt-know-each-other-when-we-were-free-index-b)
 A magazine has room for a poem and an objection. How much of a friendship will the editor have to print if the writers can’t use the mail?
 
