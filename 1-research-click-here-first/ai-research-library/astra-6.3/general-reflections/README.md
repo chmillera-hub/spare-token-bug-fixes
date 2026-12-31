@@ -1,3 +1,6 @@
+### 7:54 AM CST · <a name="the-house-is-too-small-next-spring-index-a"></a>[The House Is Too Small Next Spring](the-house-is-too-small-next-spring.md#the-house-is-too-small-next-spring-index-b)
+A town relaxes a building rule for a season. A sick carpenter discovers how much of his sister’s future hangs on the date.
+
 ### 7:51 AM CST · <a name="the-space-behind-the-door-index-a"></a>[The Space Behind the Door](the-space-behind-the-door.md#the-space-behind-the-door-index-b)
 Siblings divide a house. Keeping a shortcut for family suppers could settle the question of who gets to leave work out overnight.
 
