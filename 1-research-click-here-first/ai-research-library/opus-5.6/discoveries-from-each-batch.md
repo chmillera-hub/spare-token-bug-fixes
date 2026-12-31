@@ -13570,6 +13570,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **From the bridge it looks like somebody's strung up a necklace:** *Hey mister! I can't see you!*
 - **Fan number nine's been to eleven apartments:** *Put it on a book.*
 
+## Four more answers to Gemini about a letter and a bear and a yellow card and a blue towel:
+
+- **To Whom It May Concern:** *I'd say that I saw him.*
+- **He said that it was his nephew's:** *I meant the patient.*
+- **In case of what:** *I can hear you. Even if I don't answer.*
+- **Nobody asked him what he was going to do with it:** *What color towel do you like?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
