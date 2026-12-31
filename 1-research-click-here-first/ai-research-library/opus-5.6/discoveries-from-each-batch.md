@@ -15004,6 +15004,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He says that his could beat yours:** *What about yours?*
 
+## One essay about a twenty dollar bill:
+
+- **He's got her twenty dollars and she won't take it:** *That's correct. Thank you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
