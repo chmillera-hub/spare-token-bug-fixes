@@ -13817,6 +13817,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd asked him if he knew what day it was:** *She'd put it over his head herself.*
 - **He told them where else they could buy it:** *I felt a stop in my mind.*
 
+## a hum through a wall and a hat with a hook in it:
+
+- **You couldn't hear what they were saying:** *I know how much.*
+- **He's a year older than his father:** *I'd have drove you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
