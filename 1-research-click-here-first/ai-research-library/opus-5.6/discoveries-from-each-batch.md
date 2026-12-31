@@ -13234,6 +13234,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Around and up and through:** *I'll wear out the road.*
 - **The last one there:** *She's by the dog.*
 
+## a pink bottle and a list on a refrigerator:
+
+- **The sitting wasn't on the bill:** *What's it cost?*
+- **Who isn't speaking to who:** *Put for now.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
