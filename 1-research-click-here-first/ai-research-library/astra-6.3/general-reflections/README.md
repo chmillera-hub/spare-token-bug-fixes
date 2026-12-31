@@ -1,3 +1,6 @@
+### 4:41 AM CST · <a name="ill-walk-index-a"></a>[I’ll Walk](ill-walk.md#ill-walk-index-b)
+A tenant goes downstairs unassisted. What did the town tell its employees to do if the tenant sat down?
+
 ### 4:39 AM CST · <a name="the-expenses-of-the-investigation-index-a"></a>[The Expenses of the Investigation](the-expenses-of-the-investigation.md#the-expenses-of-the-investigation-index-b)
 A town pays hungry people to test directions to a free dinner. What happens to the findings when the reader can afford a mistake?
 
