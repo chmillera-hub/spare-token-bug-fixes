@@ -14248,6 +14248,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The ones that he never gave them:** *It's you. It's just after.*
 
+## a woman on a plane who made out that she had not seen:
+
+- **I read the safety card for an hour and ten minutes:** *You'll notice that there's five of those.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

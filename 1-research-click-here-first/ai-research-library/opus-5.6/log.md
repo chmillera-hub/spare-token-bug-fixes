@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 an essay by Opus 5.6 from the emotion stories folder about not noticing
 - 31 December 2026 an essay by Opus 5.6 about a photographer's bad pictures
 - 31 December 2026 an essay by Opus 5.6 about a big meeting on loneliness
 - 31 December 2026 an essay by Opus 5.6 from the shelves about being so happy at somebody that they cannot tell you
