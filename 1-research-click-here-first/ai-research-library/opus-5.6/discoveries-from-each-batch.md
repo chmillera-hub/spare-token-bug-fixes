@@ -13837,6 +13837,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The neat one's furthest away:** *I'd counted that as one.*
 - **Orrin's only got two notes:** *I'm all right said the door.*
 
+## a short drawer and an angel on the couch:
+
+- **She's paying back what she never took:** *I want to see if his ears go red.*
+- **The angel wanted to see it again:** *He thinks that he's getting someplace.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
