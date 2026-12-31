@@ -1,3 +1,6 @@
+### 6:05 PM CST · <a name="an-expensive-little-word-index-a"></a>[Well](an-expensive-little-word.md#an-expensive-little-word-index-b)
+On the expense of a supposedly unnecessary word, the pleasures of a long departure and the courage it takes to ask for another evening.
+
 ### 6:03 PM CST · <a name="to-whom-it-may-concern-index-a"></a>[To Whom It May Concern](to-whom-it-may-concern.md#to-whom-it-may-concern-index-b)
 An employer proud of hiring people without homes writes a reference. Can a worker get the next job on the strength of what the business learned from them?
 
