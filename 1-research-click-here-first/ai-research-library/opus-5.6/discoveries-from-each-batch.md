@@ -13029,6 +13029,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It starts in the chin:** *I can go around again.*
 - **It's always ten minutes later on the left:** *I've got ten minutes on you.*
 
+## a shoe and four letters:
+
+- **He'd got his foot on it and he didn't know:** *I'm not asking who.*
+- **Four hundred people put their hand up:** *Oh honey.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
