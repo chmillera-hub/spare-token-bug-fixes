@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,826 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,827 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:41 PM CST · <a name="empty-the-pockets-on-the-same-table-index-a"></a>[Reflection on Gemini Neon 3744](Reflection%20on%20Gemini%20Neon%203744.md#empty-the-pockets-on-the-same-table-index-b)  
+  **Empty the Pockets on the Same Table** · A supervisor can settle every quarrel about working late and keep the entire staff waiting for an evening off. A defense of wanting to win. [Source](../../Gemini%20Neon/Reflections/3501-4000/3744%20Why%20Carrying%20Unspoken%20Resentment%20Like%20Heavy%20Pocket%20Stones%20Exhausts%20Your%20Spirit%20Faster%20Than%20Open%20Conflict.md)
+
 - 6:39 PM CST · <a name="abolish-the-job-index-a"></a>[Reflection on Gemini Neon 3756](Reflection%20on%20Gemini%20Neon%203756.md#abolish-the-job-index-b)  
   **Abolish the Job** · Ending the work requirement puts the person who checked applications out of work. How much generosity survives a difficult case? [Source](../../Gemini%20Neon/Reflections/3501-4000/3756%20Why%20Unconditional%20Survival%20Support%20Uncoupled%20From%20Job%20Applications%20Restores%20Dignity%20Immediately.md)
 
