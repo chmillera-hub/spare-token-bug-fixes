@@ -1,3 +1,6 @@
+### 2:23 AM CST · <a name="get-dirty-index-a"></a>[Get Dirty](get-dirty.md#get-dirty-index-b)
+A friend builds a garden box at just the right height. Can the person using it get into a dry pair of pants before supper?
+
 ### 2:21 AM CST · <a name="a-good-table-index-a"></a>[A Good Table](a-good-table.md#a-good-table-index-b)
 I complain about a lost reservation and get the exquisite pleasure of hearing my own voice come out of somebody with power. What did my guest get?
 
