@@ -1,3 +1,6 @@
+### 6:40 PM CST · <a name="youll-thank-me-in-the-morning-index-a"></a>[You’ll Thank Me in the Morning](youll-thank-me-in-the-morning.md#youll-thank-me-in-the-morning-index-b)
+A child wants to quit language school. A parent knows how funny a grandparent can be in the language the child has yet to learn.
+
 ### 6:38 PM CST · <a name="the-last-little-bit-of-ocean-index-a"></a>[The Last Little Bit of Ocean](the-last-little-bit-of-ocean.md#the-last-little-bit-of-ocean-index-b)
 A port welcomes a shipment of coffee. How much of an evening can a friend on the crew spend ashore without worrying about the ride back?
 
