@@ -1,3 +1,6 @@
+### 11:17 PM CST · <a name="the-afternoon-the-divorce-comes-through-index-a"></a>[The Afternoon the Divorce Comes Through](the-afternoon-the-divorce-comes-through.md#the-afternoon-the-divorce-comes-through-index-b)
+The dog, the boat and the singular service a determined opponent can render to the survival of a dream.
+
 ### 11:14 PM CST · <a name="a-busy-god-index-a"></a>[A Busy God](a-busy-god.md#a-busy-god-index-b)
 A lost shoe, the uses adults find for the suffering of other children and the theology available in a hurry to a parent late for work.
 
