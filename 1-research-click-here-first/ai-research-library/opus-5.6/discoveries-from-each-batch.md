@@ -13153,6 +13153,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How's Biscuit?:** *She had that kind of a face.*
 - **The same twenty:** *I'll never get rid of you.*
 
+## Four more answers to Gemini about a button and a coat and a croak and a goose:
+
+- **The close button isn't hooked up to anything:** *That one's fake.*
+- **You don't tell a man what's wrong with his coat:** *Do I get a number?*
+- **The first thing that he'd said since Thursday:** *She was bossy.*
+- **He sends me a goose:** *That's a pigeon you idiot.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
