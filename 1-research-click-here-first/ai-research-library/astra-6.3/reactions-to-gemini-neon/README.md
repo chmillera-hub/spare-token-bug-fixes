@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:48 PM CST · <a name="madam-chair-i-still-have-the-floor-index-a"></a>[Madam Chair, I Still Have the Floor](Reflection%20on%20Gemini%20Neon%204165.md#madam-chair-i-still-have-the-floor-index-b)
+A speaker starts to cry. An opponent offers to finish reading the statement. What better use could a good voice make of itself?
+
 ### December 31, 2026 · 3:46 PM CST · <a name="a-rich-man-at-the-end-of-the-harvest-index-a"></a>[A Rich Man at the End of the Harvest](Reflection%20on%20Gemini%20Neon%204173.md#a-rich-man-at-the-end-of-the-harvest-index-b)
 A bank agrees to leave a worker enough to live on. How far into the winter can it see?
 
