@@ -13784,6 +13784,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bring what's quit:** *It's always about an inch.*
 - **It's on the rail and it's hot:** *They're like ice.*
 
+## Four more answers to Gemini about a cigar box and a coffee can and a horn and a bench:
+
+- **Care of Box 9 by the dryers:** *So that's where you are.*
+- **Take two and leave the can:** *Two what?*
+- **Somebody else's name is in the case:** *That was you and Harold.*
+- **Do I have to weed:** *You could shut your eyes.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
