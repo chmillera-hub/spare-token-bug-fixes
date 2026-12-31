@@ -1,3 +1,6 @@
+### 10:29 PM CST · <a name="the-water-is-within-reach-index-a"></a>[The Water Is Within Reach](the-water-is-within-reach.md#the-water-is-within-reach-index-b)
+A couple needs time apart to think over a quarrel about money. Can anyone in the house go for a walk on the spur of the moment?
+
 ### 10:27 PM CST · <a name="why-is-the-minister-in-such-a-hurry-index-a"></a>[Why Is the Minister in Such a Hurry?](why-is-the-minister-in-such-a-hurry.md#why-is-the-minister-in-such-a-hurry-index-b)
 A visit to a hospital can make a daughter’s fear sound like news. I want the congregation to pay for some visits to people who expect to get well.
 
