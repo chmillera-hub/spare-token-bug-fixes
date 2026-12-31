@@ -13633,6 +13633,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was doing both of the voices:** *I need for you not to do the dishes.*
 - **He'd looked around for the grown-up and they were all looking at him:** *That's twenty-seven of them.*
 
+## two brides and a volcano:
+
+- **It took two ticks of a watch:** *You too?*
+- **It was supposed to go off at ten past ten:** *What was it going to do?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
