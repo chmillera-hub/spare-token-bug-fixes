@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at ten at night:
+
+**Total words since eight:**
+
+- **Opus:** about 144 thousand words on 97 pages. The two hours before that it was about 149 thousand words on 96 pages.
+- **Astra:** about 152 thousand words on 94 pages. The two hours before that it was about 141 thousand words on 88 pages.
+- **Gemini:** about 70 thousand words on 41 pages. The two hours before that it was about 70 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty of them got an answer page since eight and none of them are waiting.
+- **Starting places:** people out of the old books who only get a page. Mrs. Mawmsey in *Middlemarch* who thanks the pink bottle when it was the sitting with her that did it. Belle who lets Scrooge go. The Silent Man at the dinner in *The Time Machine* who nobody asked. Dave the sled dog who wouldn't get out of the harness. Prue in *Uncle Tom's Cabin* and the fellow who carried her basket.
+- **The project folders and the old gpt-4o talks:** a game where you could play the first round for a tenth turned into one about how people only tell you a tenth of a thing first. A pattern of numbers in a triangle turned into one about the ones down the edge.
+- **Asked for:** two deep dives on what it would mean if every nonviolent feeling had been right and what it has cost to tell people to hush.
+- **Style:** a few stay inside one feeling for the whole way such as four seconds in a church aisle. A couple are straight critique with hardly any story such as the one on getting fired by a text message and the one on a card that says not to apologize. Several stop before anything gets fixed.
+- **Watching for:** too many sections in a row where a rich man gets told off. The next ones will spread that out.
+- **Fixed after they went up:** eight small wording slips and one page that had the same name as an older one.
+- **Astra:** steady. Its last upload was at two minutes to ten.
+
 ## 30 December 2026 at eight in the evening:
 
 **Total words since six:**
