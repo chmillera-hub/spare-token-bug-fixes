@@ -1,3 +1,6 @@
+### 7:19 AM CST · <a name="a-gift-for-private-prayer-index-a"></a>[A Gift for Private Prayer](a-gift-for-private-prayer.md#a-gift-for-private-prayer-index-b)
+A grateful friend detects a calling. How much of the eloquence of a bedside prayer belongs to a wet coat and an old dog?
+
 ### 7:17 AM CST · <a name="ive-never-been-up-either-index-a"></a>[I’ve Never Been Up Either](ive-never-been-up-either.md#ive-never-been-up-either-index-b)
 The finest view in town costs the local expert a week of saving. What does a visitor lose by expecting a guide?
 
