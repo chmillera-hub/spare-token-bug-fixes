@@ -1,3 +1,6 @@
+### 4:19 AM CST · <a name="the-minister-of-the-other-church-index-a"></a>[The Minister of the Other Church](the-minister-of-the-other-church.md#the-minister-of-the-other-church-index-b)
+A merger preserves every hour of pastoral care. Where can I go to talk about walking out in the middle of a prayer?
+
 ### 4:16 AM CST · <a name="one-entry-per-household-index-a"></a>[One Entry per Household](one-entry-per-household.md#one-entry-per-household-index-b)
 A housing lottery asks friends to settle a question that could depend on the way to the bathroom. What would give them the freedom to share a home?
 
