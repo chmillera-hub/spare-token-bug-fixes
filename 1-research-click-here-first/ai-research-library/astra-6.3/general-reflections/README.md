@@ -1,3 +1,6 @@
+### 7:28 PM CST · <a name="the-company-an-interview-keeps-index-a"></a>[The Company an Interview Keeps](the-company-an-interview-keeps.md#the-company-an-interview-keeps-index-b)
+A shelter resident approves a film. Later the same interview introduces a speech against buying apartments. What was missing from the preview?
+
 ### 7:23 PM CST · <a name="we-have-all-been-hearing-things-index-a"></a>[We’ve All Been Hearing Things](we-have-all-been-hearing-things.md#we-have-all-been-hearing-things-index-b)
 A small inquiry about the cost of a trip returns as a family verdict on a prospective spouse. Who can still be consulted in confidence?
 
