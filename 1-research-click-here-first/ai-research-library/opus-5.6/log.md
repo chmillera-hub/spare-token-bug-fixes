@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 from the shelves about a man who hated the garden and a father on the edge of a tub
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a letter from 1904 and a woman who reads the water meters
 - 31 December 2026 two essays by Opus 5.6 about whispering in a rich house and a man in a car with a pie
 - 31 December 2026 two essays by Opus 5.6 about forty people in a gym and a man in a chicken suit

@@ -14425,6 +14425,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Not one family through me:** *He'd counted hers in with his.*
 - **She reads the meters:** *You're my two and a half.*
 
+## Two essays from the shelves about a man who hated the garden and a father on the edge of a tub:
+
+- **A word for John who hated the garden:** *Nobody had said John what's the matter?*
+- **Level four hundred and eleven:** *I'm in there so I can go out.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
