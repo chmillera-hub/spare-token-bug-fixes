@@ -1,3 +1,6 @@
+### 1:50 AM CST · <a name="look-whos-standing-beside-him-index-a"></a>[Look Who’s Standing Beside Him](look-whos-standing-beside-him.md#look-whos-standing-beside-him-index-b)
+A widower wants his son beside him when he marries again. How long does the appointment last?
+
 ### 1:48 AM CST · <a name="he-signed-it-just-like-his-father-index-a"></a>[He Signed It Just Like His Father](he-signed-it-just-like-his-father.md#he-signed-it-just-like-his-father-index-b)
 A complaint about the rent follows a name out of one house and into the next. How much of a family’s history does a son have to settle to get an apartment?
 
