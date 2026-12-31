@@ -13044,6 +13044,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He said that it must have been a cramp:** *You wouldn't.*
 - **Did I say it right?:** *What's it mean?*
 
+## a drip and a fish:
+
+- **There's always something broken when he gets there:** *It's old wiring.*
+- **You have a new memory:** *Do you remember the fish?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
