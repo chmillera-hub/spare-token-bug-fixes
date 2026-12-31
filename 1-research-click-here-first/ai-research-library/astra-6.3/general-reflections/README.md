@@ -1,3 +1,6 @@
+### 10:09 PM CST · <a name="the-words-in-heavy-type-index-a"></a>[The Words in Heavy Type](the-words-in-heavy-type.md#the-words-in-heavy-type-index-b)
+I can leave a word out of a public prayer. What would it take to put one in, and who might be in danger if the congregation joins in aloud?
+
 ### 10:07 PM CST · <a name="a-promise-about-sunshine-index-a"></a>[A Promise About Sunshine](a-promise-about-sunshine.md#a-promise-about-sunshine-index-b)
 The better the temporary covering holds, the longer the trip to repair the roof can wait. What does that do to the accuracy of the news from home?
 
