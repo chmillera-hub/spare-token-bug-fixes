@@ -15102,6 +15102,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She reads the shutoff notice out to people all day long and on the Wednesday it was hers:** *Is that a person?*
 - **He'd got an eight and nobody in that room could tell his grandmother what an eight was:** *Has it got a place where you tell it?*
 
+## Four more answers to Gemini about the one who took the skates and a cupboard and some minutes and a pork chop:
+
+- **I'm the one who took your skates and I got a hundred and forty dollars for them:** *You have to say what number it was.*
+- **He'd cleaned out the free cupboard every Tuesday and he was selling it for two dollars a can:** *I'd like you to know that she's there.*
+- **The secretary's been asked to take down what was said about the shed and she's put down all of it:** *Mr. Tull said no. They never do.*
+- **They'd painted all of the strollers so ugly that you couldn't have gave one away:** *Who did the pig?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

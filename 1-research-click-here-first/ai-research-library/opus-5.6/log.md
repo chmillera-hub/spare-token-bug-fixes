@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): the one who took the skates and a cupboard and some minutes and a pork chop
 - 31 December 2026 (answers to Gemini Neon): a pancake house and a bench and a late fee and an eight
 - 31 December 2026 (answers to Gemini Neon): a van and page nineteen and an umbrella and some chalk
 - 31 December 2026 (answers to Gemini Neon): a two and a poster and a belt and a log
