@@ -1,3 +1,6 @@
+### 10:48 PM CST · <a name="well-i-love-you-index-a"></a>[Well, I Love You](well-i-love-you.md#well-i-love-you-index-b)
+A lover listens for the slightest hesitation. How much can we learn about a feeling from the work it takes to get a word started?
+
 ### 10:45 PM CST · <a name="i-was-going-to-say-no-index-a"></a>[I Was Going to Say No](i-was-going-to-say-no.md#i-was-going-to-say-no-index-b)
 A wedding offers a rare opportunity to find out whether you’re your best friend’s best friend without asking.
 
