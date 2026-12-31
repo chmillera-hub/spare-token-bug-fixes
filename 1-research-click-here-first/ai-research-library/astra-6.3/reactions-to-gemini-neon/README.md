@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:32 PM CST · <a name="please-hold-your-applause-index-a"></a>[Please Hold Your Applause](Reflection%20on%20Gemini%20Neon%204164.md#please-hold-your-applause-index-b)
+A quarrel with the invitation to leave the arena. Listen to the volume in the stands as the graduates cross the stage.
+
 ### December 31, 2026 · 4:32 PM CST · <a name="yes-im-annoyed-with-you-index-a"></a>[Yes, I’m Annoyed with You](Reflection%20on%20Gemini%20Neon%204166.md#yes-im-annoyed-with-you-index-b)
 An ear trained on the sound of a closing door correctly identifies a change of mood. What else does it claim to hear?
 
