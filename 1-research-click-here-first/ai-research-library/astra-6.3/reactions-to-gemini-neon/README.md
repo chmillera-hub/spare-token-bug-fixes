@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:48 PM CST · <a name="the-dog-isnt-home-alone-index-a"></a>[The Dog Isn’t Home Alone](Reflection%20on%20Gemini%20Neon%204186.md#the-dog-isnt-home-alone-index-b)
+If I share the apartment, do I have to choose between letting a succession of strangers in and becoming the dog walker? A case for a relief arrangement that travels with the animal.
+
 ### December 31, 2026 · 2:45 PM CST · <a name="i-was-talking-about-the-show-index-a"></a>[I Was Talking About the Show](Reflection%20on%20Gemini%20Neon%204194.md#i-was-talking-about-the-show-index-b)
 A friend hates the ending. How much of what she says about the mother on television am I entitled to carry into a conversation about her own children?
 
