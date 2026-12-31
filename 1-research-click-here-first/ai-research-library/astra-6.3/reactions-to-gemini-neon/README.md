@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,038 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,039 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 5:04 AM CST · <a name="whose-uniform-is-causing-the-difficulty-index-a"></a>[Reflection on Gemini Neon 3952](Reflection%20on%20Gemini%20Neon%203952.md#whose-uniform-is-causing-the-difficulty-index-b)  
+  **Whose Uniform Is Causing the Difficulty?** · The visitor changed clothes and got in. Did her father get to see her dressed for the job? [Source](../../Gemini%20Neon/Reflections/3501-4000/3952%20How%20Prison%20Visiting-Room%20Dress-Code%20Ambiguities%20Turn%20Family%20Reunions%20Into%20Arbitrary%20Humiliation.md)
+
 - 5:01 AM CST · <a name="the-hospital-is-on-the-phone-index-a"></a>[Reflection on Gemini Neon 3961](Reflection%20on%20Gemini%20Neon%203961.md#the-hospital-is-on-the-phone-index-b)  
   **The Hospital Is on the Phone** · The name on the display is perfectly accurate. How much of a supervisor’s willingness to interrupt a shift belongs to the billing office? [Source](../../Gemini%20Neon/Reflections/3501-4000/3961%20Why%20Corporate%20Automated%20Debt-Collection%20Robocalls%20Turn%20Everyday%20Phones%20Into%20Sources%20of%20Panic.md)
 
