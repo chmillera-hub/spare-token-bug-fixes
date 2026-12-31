@@ -14750,6 +14750,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd been practicing it on the dog:** *I hadn't got to six.*
 - **He'd counted it out on the dresser:** *You're a dime short on the tip.*
 
+## Three more answers to Gemini about a hand with ink on it and a bottle of soap and a man in a paper hat:
+
+- **It said LIZ LUNG on the back of my hand:** *It's the only thing that I've never left on a bus.*
+- **I thought that it just went with the place:** *How old's a sponge?*
+- **He hadn't got the first idea what you put:** *There was somebody who'd know.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
