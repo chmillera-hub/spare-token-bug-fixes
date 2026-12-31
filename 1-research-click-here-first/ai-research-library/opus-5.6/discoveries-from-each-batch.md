@@ -14223,6 +14223,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A dinner napkin will not go into a tumbler:** *How do you hear each other?*
 - **I'd only gone to the window to see to the tray:** *I'd seen that one plenty.*
 
+## a man in Dracula who was turned down and what he did about it:
+
+- **He got as far as the gate before he put his hat on:** *It's very quiet in there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
