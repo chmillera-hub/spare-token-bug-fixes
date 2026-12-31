@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,978 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,979 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 1:54 AM CST · <a name="we-had-a-good-week-index-a"></a>[Reflection on Gemini Neon 3895](Reflection%20on%20Gemini%20Neon%203895.md#we-had-a-good-week-index-b)  
+  **We Had a Good Week** · A couple running a repair shop can answer for each other with tremendous accuracy. What can they learn on the walk home that the shop has no use for? [Source](../../Gemini%20Neon/Reflections/3501-4000/3895%20Why%20Asking%20What%20Kind%20of%20Week%20Has%20It%20Been%20Instead%20of%20How%20Are%20You%20Invites%20Honest%20Answers.md)
+
 - 1:51 AM CST · <a name="why-do-we-have-to-be-original-index-a"></a>[Reflection on Gemini Neon 3886](Reflection%20on%20Gemini%20Neon%203886.md#why-do-we-have-to-be-original-index-b)  
   **Why Do We Have to Be Original?** · The landlord saved a great deal of time by sending everybody the same letter. A defense of the tenant’s right to do likewise, right up to the question of who paid for the key. [Source](../../Gemini%20Neon/Reflections/3501-4000/3886%20How%20Open-Door%20Community%20Letter-Writing%20Tables%20Help%20Residents%20Draft%20Appeals%20Without%20Feeling%20Alone.md)
 
