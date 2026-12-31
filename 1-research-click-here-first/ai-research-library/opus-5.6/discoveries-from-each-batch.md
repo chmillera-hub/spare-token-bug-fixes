@@ -14891,6 +14891,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's got the bottle yet that he sent her for:** *You've left out the bottle.*
 - **They were talking about him through the vent:** *He walks like it.*
 
+## Four more answers to Gemini about a lunchroom light and a page of steps and a finger and a bun:
+
+- **There's a traffic light in the lunchroom and it isn't for cars:** *I put lunch.*
+- **What to do if somebody asks him how he is:** *Do not restart.*
+- **Everybody on Route 9 lifts one finger:** *I do that to cows.*
+- **You had to sit through the hymn to get the bun:** *There isn't any light.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
