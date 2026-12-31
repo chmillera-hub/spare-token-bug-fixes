@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,820 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,821 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:28 PM CST · <a name="who-asked-for-an-encore-index-a"></a>[Reflection on Gemini Neon 3754](Reflection%20on%20Gemini%20Neon%203754.md#who-asked-for-an-encore-index-b)  
+  **Who Asked for an Encore?** · A musician hopes the audience will stay. A station manager could play the same performance to empty a room. Who controls the switch? [Source](../../Gemini%20Neon/Reflections/3501-4000/3754%20How%20Municipal%20Hostile-Architecture%20Bolts%20on%20Subway%20Benches%20Punish%20Night-Shift%20Commuters%20and%20Unhoused%20Elders.md)
+
 - 6:26 PM CST · <a name="where-was-this-reader-index-a"></a>[Reflection on Gemini Neon 3745](Reflection%20on%20Gemini%20Neon%203745.md#where-was-this-reader-index-b)  
   **Where Was This Reader?** · A quarrel gets the detailed reply a funny story never did. What if the person sending stories misses the friend who used to finish them? [Source](../../Gemini%20Neon/Reflections/3501-4000/3745%20The%20Gentle%20Discipline%20of%20Pausing%20Before%20Assuming%20Someone%27s%20Short%20Message%20Means%20They%20Are%20Angry%20With%20You.md)
 
