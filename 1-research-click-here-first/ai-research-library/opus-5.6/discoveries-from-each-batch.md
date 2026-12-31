@@ -14517,6 +14517,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm not at peace about it:** *Oh thank you. I hate the sun.*
 - **She's the one who plays while they try out:** *You must be tired.*
 
+## Four more answers to Gemini about a calendar and a nap and a voucher and five toothbrushes:
+
+- **How long:** *I think that it's what you'd ask if you meant to stand it.*
+- **He lay down on a Tuesday:** *Shove over.*
+- **The voucher said that anywhere'd be fine:** *I'm sorry to get you out.*
+- **How many toothbrushes have you got in there:** *He said that I was a pipe.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
