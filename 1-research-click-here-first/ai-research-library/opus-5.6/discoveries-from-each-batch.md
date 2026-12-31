@@ -14803,6 +14803,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd declared war and nobody told me:** *I don't think I am though.*
 - **The ones who leave before the last hymn:** *There's some with a roast.*
 
+## Two essays about a phone call with announcers and an auction:
+
+- **And he's picked up the phone, folks:** *He's put it next to the pepper.*
+- **Lot nineteen is a Tuesday:** *It's had one owner.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
