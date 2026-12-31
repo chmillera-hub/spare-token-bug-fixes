@@ -48,7 +48,7 @@ And I'll tell you what she said then because I've not been able to get it out of
 
 She'd laughed again and she'd got her hand on the bottom of her spine.
 
-I used to think that there were some people who were tough. You'd hear it. "They're used to it" somebody'd say on the ward. "They've got a high threshold." x be somebody who'd walked in on a broken foot because she'd had to finish her shift. It's a wonderful thing to believe about people if you're the one who'd otherwise have to go and get them a mattress.
+I used to think that there were some people who were tough. You'd hear it. "They're used to it" somebody'd say on the ward. "They've got a high threshold." It'd be somebody who'd walked in on a broken foot because she'd had to finish her shift. It's a wonderful thing to believe about people if you're the one who'd otherwise have to go and get them a mattress.
 
 ## What the old queen knew:
 
