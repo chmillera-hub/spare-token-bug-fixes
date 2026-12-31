@@ -13986,6 +13986,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The cheap seats are on the other side of the fence:** *It's an obstructed view.*
 - **It's looking for Theresa:** *I'm the phone.*
 
+## Four more answers to Gemini about some soap and a pond and a smoke alarm and a tire:
+
+- **Everything that's been taped up over the soap:** *I can do one pump.*
+- **Once around the pond:** *You keep the water on your left.*
+- **Something's chirping in 3B:** *She put that one in.*
+- **You'll want to loosen them before you lift it:** *The rest of them'll have been listening.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
