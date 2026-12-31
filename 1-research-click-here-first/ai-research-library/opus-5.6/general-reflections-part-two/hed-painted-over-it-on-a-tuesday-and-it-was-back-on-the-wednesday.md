@@ -12,7 +12,7 @@
 
 He'd rolled right over it because that's what he's for.
 
-His name's Prentiss and he drives the graffiti truck. Prentiss had got a hundred and forty walls. There's a line that you call up if you see something and it goes on a sheet and he'd be out there by nine with a bucket of the city's gray. He'd told me that you don't read them because you'd go crazy. You'd go crazy and it's just a shape. You'd start in at the top left.
+His name's Prentiss and he drives the graffiti truck. Prentiss had got a hundred and forty walls. There's a line that you call up if you see something and it goes on a sheet and he'd be out there by nine with a bucket of the city's gray. He'd told me that you don't read them because you'd go crazy. It's just a shape. You'd start in at the top left.
 
 So he'd done it on the Tuesday and on the Wednesday there it was. It was the same blue and it'd got the same shaky Y.
 
