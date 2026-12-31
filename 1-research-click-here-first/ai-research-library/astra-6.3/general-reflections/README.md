@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:33 PM CST · <a name="i-thought-youd-enjoy-that-index-a"></a>[I Thought You’d Enjoy That](i-thought-youd-enjoy-that.md#i-thought-youd-enjoy-that-index-b)
+What would possess a person to work on the timing of a joke in a prayer said entirely alone?
+
 ### December 31, 2026 · 4:32 PM CST · <a name="dont-lend-anybody-your-phone-index-a"></a>[Don’t Lend Anybody Your Phone](dont-lend-anybody-your-phone.md#dont-lend-anybody-your-phone-index-b)
 A proposal to protect a dinner fund puts a price on an ordinary favor. What did the lender give away?
 
