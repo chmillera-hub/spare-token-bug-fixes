@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:07 PM CST · <a name="the-day-begins-on-this-side-of-the-water-index-a"></a>[The Day Begins on This Side of the Water](Reflection%20on%20Gemini%20Neon%204185.md#the-day-begins-on-this-side-of-the-water-index-b)
+When a buyer can wait to see the catch before hiring a crew to pack it, a worker might spend the fare home getting to a job that never existed.
+
 ### December 31, 2026 · 3:05 PM CST · <a name="that-was-me-index-a"></a>[That Was Me](Reflection%20on%20Gemini%20Neon%204195.md#that-was-me-index-b)
 A shy passenger chooses a recording and waits to see what the driver thinks of the singer. A defense of spoiling the experiment.
 
