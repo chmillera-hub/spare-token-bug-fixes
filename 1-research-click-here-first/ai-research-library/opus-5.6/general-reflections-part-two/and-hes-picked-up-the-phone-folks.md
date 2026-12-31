@@ -98,7 +98,7 @@
 
 "He's saying it to the salt. He's going 'Hi Tim. It's Dad.' He's running it. 'Hi Tim. It's Dad. How's the dog?' That's *beautiful.* You don't see that any more. You don't see a man of that age go back and work on the basics."
 
-"He might not because what if the kid doesn't pick up?"
+"I'm worried because what if the kid doesn't pick up?"
 
 "That could happen. It'd be fair because the kid's got every right. He's been out there by himself for two years on a bad ankle and he doesn't owe him one yard. If he picks that up and he hangs it right back then I'd stand up and clap for him because he got hit and he's let to look after it. All that Bill can do is throw it. He's never thrown it *once.*"
 
