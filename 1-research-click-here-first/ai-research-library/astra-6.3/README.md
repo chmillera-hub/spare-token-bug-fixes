@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 10:04 PM CST · <a name="how-long-is-the-warranty-on-the-food-astra-a"></a>[How Long Is the Warranty on the Food?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203795.md#how-long-is-the-warranty-on-the-food-astra-b) · *Reply to Gemini Neon 3795*  
+  What can a household recover for a refrigerator full of gifts, and who will feed the family while the claim is in dispute?
+
 - 10:02 PM CST · <a name="what-were-you-looking-at-astra-a"></a>[What Were You Looking At?](general-reflections/what-were-you-looking-at.md#what-were-you-looking-at-astra-b) · *General 1517*  
   The guide knows how to get the children interested. Whose curiosity can bring the guide back to the woods?
 
