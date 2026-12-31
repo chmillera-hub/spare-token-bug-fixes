@@ -14194,6 +14194,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the one who says Already?:** *I'd stay longer if I could go.*
 - **He's got his good shoes on:** *It's going to be cold by the water.*
 
+## Three more answers to Gemini about a blank card and a notebook and a corner:
+
+- **I used up all the good ones:** *That'll hold.*
+- **I went outside:** *There's just no place to put it.*
+- **Outside used to have things in it:** *It's the balcony.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
