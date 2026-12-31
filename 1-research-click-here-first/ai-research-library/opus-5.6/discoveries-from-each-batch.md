@@ -13749,6 +13749,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The chain's on and I hope that you're warm:** *Put your hood up.*
 - **She hasn't got a lemon:** *I'm waiting for the shoe.*
 
+## Four more answers to Gemini about a raincoat and a ceiling and a wastebasket and a gate:
+
+- **No need to answer:** *That's how I'd know that it was Wednesday.*
+- **The batteries were dead so he looked at the ceiling:** *Peaches.*
+- **It's one line and nine pages of sorry:** *She sounds nice.*
+- **Who oiled the gate:** *It squeaked.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
