@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:45 PM CST · <a name="how-he-treats-his-mother-index-a"></a>[How He Treats His Mother](how-he-treats-his-mother.md#how-he-treats-his-mother-index-b)
+A piece of advice about choosing a husband leaves somebody out of the conversation. What if his mother would like to go dancing?
+
 ### December 31, 2026 · 3:43 PM CST · <a name="tell-me-when-he-dies-index-a"></a>[Tell Me When He Dies](tell-me-when-he-dies.md#tell-me-when-he-dies-index-b)
 An estranged daughter asks her brother for a very particular kind of news. Years later, who else might need to know what he agreed to do?
 
