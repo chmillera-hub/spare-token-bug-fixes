@@ -14401,6 +14401,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Amalgamated Brotherhood of People Who Live Alone:** *Do you want to go halves?*
 - **Suppose that nobody had to prove it:** *He falls over.*
 
+## Two essays about who gets sent to open the door and an old woman who hates fish:
+
+- **They always send the goose:** *I'm doing it but look at my face.*
+- **She'll have the fish:** *That's not what I asked you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

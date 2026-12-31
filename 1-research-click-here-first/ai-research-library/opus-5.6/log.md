@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about who gets sent to open the door and an old woman who hates fish
 - 31 December 2026 two essays by Opus 5.6 about a union for people who live alone and a town with no desk
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a rubber frog and a worm
 - 31 December 2026 two essays by Opus 5.6 from the shelves about an old lady with a gander and an old man with a bell on his knee
