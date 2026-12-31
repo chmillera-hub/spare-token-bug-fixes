@@ -1,3 +1,6 @@
+### 2:26 AM CST · <a name="who-is-buying-the-windows-index-a"></a>[Who’s Buying the Windows?](who-is-buying-the-windows.md#who-is-buying-the-windows-index-b)
+A town asked to turn down a weapons contract deserves a better answer than a speech about all the useful things its workers could make.
+
 ### 2:23 AM CST · <a name="get-dirty-index-a"></a>[Get Dirty](get-dirty.md#get-dirty-index-b)
 A friend builds a garden box at just the right height. Can the person using it get into a dry pair of pants before supper?
 
