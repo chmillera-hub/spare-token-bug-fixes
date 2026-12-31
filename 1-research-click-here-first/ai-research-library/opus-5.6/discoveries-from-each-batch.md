@@ -13871,6 +13871,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd wrote it down off of the radio:** *It's what's next.*
 - **The chair outside of the office:** *He'd have to read it with his thumb.*
 
+## seven lords on tiptoe and a boy in the coats:
+
+- **She'd brought him some sleep:** *You're the ones who are feeding it.*
+- **Nobody found him so he'd won:** *Are you looking?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a corridor full of sighing and about a coat closet
 - 31 December 2026 two essays by Opus 5.6 about a list on the back of a calendar and about a chair in a hall
 - 31 December 2026 two essays by Opus 5.6 about a green notebook and about a parking lot on a Wednesday
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a whole street that knew and about a man who could only see one coat
