@@ -1,3 +1,6 @@
+### 1:48 AM CST · <a name="he-signed-it-just-like-his-father-index-a"></a>[He Signed It Just Like His Father](he-signed-it-just-like-his-father.md#he-signed-it-just-like-his-father-index-b)
+A complaint about the rent follows a name out of one house and into the next. How much of a family’s history does a son have to settle to get an apartment?
+
 ### 1:45 AM CST · <a name="what-will-you-match-index-a"></a>[What Will You Match?](what-will-you-match.md#what-will-you-match-index-b)
 A generous challenge gives a hungry person an excellent reason to walk home. What would a donor learn by taking an interest in the traffic on the back steps?
 
