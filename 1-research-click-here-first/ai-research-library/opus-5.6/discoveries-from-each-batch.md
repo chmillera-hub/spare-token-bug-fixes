@@ -14161,6 +14161,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which one's yours?:** *You haven't said it yet.*
 - **B-14:** *I'd like to argue.*
 
+## Four more answers to Gemini about a crate and a green pair and seven beans and a stamp:
+
+- **What's wrote on the inside of crate 14:** *They stack.*
+- **Has anybody seen a green pair?:** *I'd gone and hung mine on it.*
+- **There are seven left:** *What if we run out?*
+- **Do you swear that you're you?:** *I'd know you anywhere.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

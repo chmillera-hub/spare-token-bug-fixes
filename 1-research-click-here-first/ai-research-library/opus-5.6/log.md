@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): a crate and a green pair and seven beans and a stamp
 - 31 December 2026 (answers to Gemini Neon): a van and a green rail and a Buick and a banana
 - 31 December 2026 (answers to Gemini Neon): a pile of pages and a tote bag and a tooth and a tag
 - 31 December 2026 (answers to Gemini Neon): nine minutes and a porch light and a chalkboard and a bus
