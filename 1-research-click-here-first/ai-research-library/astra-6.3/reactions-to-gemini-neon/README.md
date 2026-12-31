@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,015 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,016 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 3:58 AM CST · <a name="whose-name-is-on-the-trailer-index-a"></a>[Reflection on Gemini Neon 3922](Reflection%20on%20Gemini%20Neon%203922.md#whose-name-is-on-the-trailer-index-b)  
+  **Whose Name Is on the Trailer?** · A van can leave the food warehouse with the blessing of the staff. A cyclist carrying groceries for the neighbors might need to defend the size of the load. [Source](../../Gemini%20Neon/Reflections/3501-4000/3922%20Why%20Free%20Neighborhood%20Bike-Trailer%20Lending%20Sheds%20Let%20Car-Free%20Families%20Haul%20Groceries%20With%20Ease.md)
+
 - 3:53 AM CST · <a name="can-i-have-the-bad-lamp-back-too-index-a"></a>[Reflection on Gemini Neon 3924](Reflection%20on%20Gemini%20Neon%203924.md#can-i-have-the-bad-lamp-back-too-index-b)  
   **Can I Have the Bad Lamp Back Too?** · A technician can settle the question of what’s safe to use. The family has some unfinished business with the lamp. [Source](../../Gemini%20Neon/Reflections/3501-4000/3924%20Why%20Free%20Local%20Small-Appliance%20Testing%20and%20Cord-Replacement%20Tables%20Save%20Households%20From%20Buying%20New.md)
 
