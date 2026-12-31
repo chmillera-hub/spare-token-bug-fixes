@@ -1,3 +1,6 @@
+### 1:02 AM CST · <a name="the-parent-who-helps-with-the-spelling-index-a"></a>[The Parent Who Helps With the Spelling](the-parent-who-helps-with-the-spelling.md#the-parent-who-helps-with-the-spelling-index-b)
+A child lives through the whole week. Which parts do the parents get to see, and when does each get another chance at a spoiled joke?
+
 ### 12:59 AM CST · <a name="who-stood-against-you-index-a"></a>[Who Stood Against You?](who-stood-against-you.md#who-stood-against-you-index-b)
 A seat reserved for a former shelter resident discloses a history. What happens if the guests get to choose an ordinary director instead?
 
