@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:57 PM CST · <a name="i-got-home-before-you-did-index-a"></a>[I Got Home Before You Did](Reflection%20on%20Gemini%20Neon%204237.md#i-got-home-before-you-did-index-b)
+The neighbor who always comes out to greet a traveler is away in a hospital. Can she have a little news of the street without getting another inquiry about her health?
+
 ### December 31, 2026 · 5:51 PM CST · <a name="i-came-to-hold-the-light-index-a"></a>[I Came to Hold the Light](Reflection%20on%20Gemini%20Neon%204146.md#i-came-to-hold-the-light-index-b)
 A mechanic offers a teenager the wrench. Does the invitation to come back still hold if the answer every week is no?
 
