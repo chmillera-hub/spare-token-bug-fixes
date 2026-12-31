@@ -1,3 +1,6 @@
+### 7:38 AM CST · <a name="run-the-bus-again-index-a"></a>[Run the Bus Again](run-the-bus-again.md#run-the-bus-again-index-b)
+After a war, a bus carries mourners across a new border. What can an embrace at the cemetery settle about the house across the road?
+
 ### 7:35 AM CST · <a name="bring-me-a-solution-index-a"></a>[Bring Me a Solution](bring-me-a-solution.md#bring-me-a-solution-index-b)
 A husband has had months to think his way out of a job. His wife gets the evening to find out how she feels about moving.
 
