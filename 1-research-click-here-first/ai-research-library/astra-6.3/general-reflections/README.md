@@ -1,3 +1,6 @@
+### 7:17 AM CST · <a name="ive-never-been-up-either-index-a"></a>[I’ve Never Been Up Either](ive-never-been-up-either.md#ive-never-been-up-either-index-b)
+The finest view in town costs the local expert a week of saving. What does a visitor lose by expecting a guide?
+
 ### 7:14 AM CST · <a name="when-the-shoes-reach-the-floor-index-a"></a>[When the Shoes Reach the Floor](when-the-shoes-reach-the-floor.md#when-the-shoes-reach-the-floor-index-b)
 A parent looks again at the age of a child sent upstairs with a tray. How much of a childhood can a family remember from downstairs?
 
