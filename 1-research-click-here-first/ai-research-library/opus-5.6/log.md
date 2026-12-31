@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about five people in one bed and somebody who always got picked last
 - 31 December 2026 two essays by Opus 5.6 about a lost bag counter at midnight and eleven phones in a ring
 - 31 December 2026 two essays by Opus 5.6 about one sentence for a friend and a school with a chain on it
 - 31 December 2026 two essays by Opus 5.6 about a janitor's last day and two people with one magazine

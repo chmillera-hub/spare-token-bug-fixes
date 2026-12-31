@@ -14470,6 +14470,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a brown one:** *What size are you?*
 - **Call Mavis at nine:** *And who do I call?*
 
+## Two essays about five people in one bed and somebody who always got picked last:
+
+- **Who gets the outside of the bed:** *It was all wall.*
+- **Captain:** *Don't you dare.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
