@@ -13004,6 +13004,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd remembered something that he had to do on shore:** *It'll do.*
 - **They've sent a man and it isn't about the hole:** *Could you scoot down some?*
 
+## a boy on a step and a light in the kitchen:
+
+- **He laughed so much that he had to sit down on somebody's step:** *I never had any lunch.*
+- **He's standing there with the refrigerator open:** *What would it be?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
