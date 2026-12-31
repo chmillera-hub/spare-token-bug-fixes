@@ -15020,6 +15020,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **What would I have to do said Nadia and nobody'd ever asked them that:** *You'd wear something nice.*
 
+## One essay about an old couple in a waiting room:
+
+- **They're having a row about who's got to go second:** *You carried the piano.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
