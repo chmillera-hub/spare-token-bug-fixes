@@ -14763,6 +14763,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Do you want to go to the dump:** *Did she leave you the lid?*
 - **He'd wrote my whole life and he got it wrong:** *You can't be a Count with a bucket.*
 
+## Two essays about a plow and a door:
+
+- **They couldn't take his plow:** *You've got a plow.*
+- **The little jog:** *I don't know that I trust a kindness that's got its hair combed.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
