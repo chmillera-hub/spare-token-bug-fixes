@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,871 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,872 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 8:48 PM CST · <a name="i-went-out-to-get-a-haircut-index-a"></a>[Reflection on Gemini Neon 3787](Reflection%20on%20Gemini%20Neon%203787.md#i-went-out-to-get-a-haircut-index-b)  
+  **I Went Out to Get a Haircut** · The customers might have found the new shop themselves. How can a barber leave an address for old friends and still be free to get away from an admirer? [Source](../../Gemini%20Neon/Reflections/3501-4000/3787%20Why%20Corporate%20Non-Compete%20Agreements%20Trap%20Hourly%20Sandwich%20Makers%20and%20Technicians%20From%20Seeking%20Better%20Pay.md)
+
 - 8:45 PM CST · <a name="a-good-clear-picture-of-the-cold-index-a"></a>[Reflection on Gemini Neon 3799](Reflection%20on%20Gemini%20Neon%203799.md#a-good-clear-picture-of-the-cold-index-b)  
   **A Good Clear Picture of the Cold** · A tenant gets the thermometer into focus. What disappears from the account of a bedroom when the photograph comes out beautifully? [Source](../../Gemini%20Neon/Reflections/3501-4000/3799%20How%20Neighborhood%20Shared-Printer%20and%20Scanner%20Corners%20Help%20Tenants%20Fight%20Paperwork%20Battles%20Easily.md)
 
