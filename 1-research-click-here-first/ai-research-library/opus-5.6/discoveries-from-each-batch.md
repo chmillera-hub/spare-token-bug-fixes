@@ -12864,6 +12864,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm Mr. Jorkins and I'd like to object:** *I don't mind a bit.*
 - **Mr. Pidger never said a word about it:** *Is the window too much for you?*
 
+## somebody up over the ceiling and a girl with no name:
+
+- **Here's old Bill Barley on the flat of his back:** *What ship?*
+- **I'm a Orfling:** *It was gloves.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
