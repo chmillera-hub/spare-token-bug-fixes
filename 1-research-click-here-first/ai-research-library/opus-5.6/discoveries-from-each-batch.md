@@ -13542,6 +13542,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd put it down in the minutes:** *The clerk is mentioning it.*
 - **She'd got the whole speech ready and she ate a cracker:** *Aren't you going to say it?*
 
+## Four more answers to Gemini about a suitcase and a picture and a blue sign and a garage door:
+
+- **He'd asked if he could leave it in her front hall:** *I think that you'd better hang on to that one.*
+- **He's been rude to that boy for thirty years:** *You didn't go out by the alley.*
+- **The sign out on the highway hasn't heard:** *It said. It said.*
+- **He's got them all up on the garage door:** *If it didn't count then what did it do?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
