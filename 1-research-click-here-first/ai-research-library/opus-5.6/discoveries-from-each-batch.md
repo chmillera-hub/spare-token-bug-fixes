@@ -13398,6 +13398,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The house was just how he'd fallen in it:** *Is that one done?*
 - **I'm only testing it:** *I'd need two people.*
 
+## Four more answers to Gemini about some dirt and a stool and a copy machine and some socks:
+
+- **They built the ground up to him:** *There you are.*
+- **The third stool's the one that wobbles:** *Lean.*
+- **How'd it go:** *It wasn't the dentist.*
+- **Those are Danny's:** *Do you want the end of a sheet?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
