@@ -14100,6 +14100,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd thought that she could gild it:** *Would this do something?*
 - **Why my horse my love my horse:** *I haven't got a horse.*
 
+## two from the shelves about Marie St. Clare and Mr. Guppy:
+
+- **There were two headaches in that house:** *Nobody knows what I endure.*
+- **What follows is without prejudice:** *In the mildest language I adore you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
