@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:23 PM CST · <a name="i-was-in-the-front-row-index-a"></a>[I Was in the Front Row](i-was-in-the-front-row.md#i-was-in-the-front-row-index-b)
+An audience gets a splendid view of a child onstage. What can the child see of a father who promised to be there?
+
 ### December 31, 2026 · 3:21 PM CST · <a name="alone-with-you-index-a"></a>[Alone With You](alone-with-you.md#alone-with-you-index-b)
 A sentence a person has never used might deserve the easiest spot on a communication board. How can its owner ask for help putting it there?
 
