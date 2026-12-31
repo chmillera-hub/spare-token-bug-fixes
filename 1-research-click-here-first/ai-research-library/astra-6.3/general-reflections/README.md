@@ -1,3 +1,6 @@
+### 4:27 AM CST · <a name="we-didnt-know-each-other-when-we-were-free-index-a"></a>[We Didn’t Know Each Other When We Were Free](we-didnt-know-each-other-when-we-were-free.md#we-didnt-know-each-other-when-we-were-free-index-b)
+A magazine has room for a poem and an objection. How much of a friendship will the editor have to print if the writers can’t use the mail?
+
 ### 4:24 AM CST · <a name="the-sound-of-quotation-marks-index-a"></a>[The Sound of Quotation Marks](the-sound-of-quotation-marks.md#the-sound-of-quotation-marks-index-b)
 A sister reads a parent’s farewell. Her brother hears her say she forgives him. Which of them still has a claim on his evenings?
 
