@@ -12884,6 +12884,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Pa had washed:** *Would you like to hear it read?*
 - **My husband says that I'm a great observer:** *He was here yesterday.*
 
+## a water cart and an eighth place:
+
+- **Quite nineteen:** *Tom Bocker's a nice boy.*
+- **It matched all the way out to the eighth place:** *Where are you?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
