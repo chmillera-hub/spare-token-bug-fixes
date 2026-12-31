@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:54 PM CST · <a name="i-bought-you-a-beautiful-new-copy-index-a"></a>[I Bought You a Beautiful New Copy](Reflection%20on%20Gemini%20Neon%204197.md#i-bought-you-a-beautiful-new-copy-index-b)
+The book got wet. I can afford to replace it. How much courage will it take to bring the old one back too?
+
 ### December 31, 2026 · 2:51 PM CST · <a name="the-language-of-the-third-chair-index-a"></a>[The Language of the Third Chair](Reflection%20on%20Gemini%20Neon%204192.md#the-language-of-the-third-chair-index-b)
 Two workers finally get to be funny in a language they share. Then I bring a chair over. Which part of the conversation am I entitled to understand?
 
