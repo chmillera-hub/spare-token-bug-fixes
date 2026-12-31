@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a man who asked everybody and a man with a vacuum cleaner
 - 31 December 2026 two essays by Opus 5.6 about a word that somebody said in a car and a list in a spelling book
 - 31 December 2026 two essays by Opus 5.6 about a man who reads the meters and a chaplain at an ice machine
 - 31 December 2026 two essays by Opus 5.6 about a small word and a woman who sat down on the sidewalk

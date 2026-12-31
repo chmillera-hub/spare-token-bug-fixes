@@ -14657,6 +14657,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What are you thinking?:** *I know what your back looks like when it's the gutter.*
 - **She'd kept a list of who said they'd be back:** *You learn all of the engines.*
 
+## Two essays about a man who asked everybody and a man with a vacuum cleaner:
+
+- **He'd asked everybody and it was him:** *He puts in a dime.*
+- **He thought that he'd got the house to himself:** *Where does she get it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
