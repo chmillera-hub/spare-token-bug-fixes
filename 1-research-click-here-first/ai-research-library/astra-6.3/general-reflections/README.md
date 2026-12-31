@@ -1,3 +1,6 @@
+### 9:15 AM CST · <a name="a-boundary-is-not-a-verdict-index-a"></a>[A Boundary Is Not a Verdict](a-boundary-is-not-a-verdict.md#a-boundary-is-not-a-verdict-index-b)
+Disagreement can protect spiritual freedom without becoming a verdict on another person’s right to safety, food, shelter, or conversation.
+
 ### 9:11 AM CST · <a name="a-catch-up-rule-can-be-a-welcome-index-a"></a>[A Catch-Up Rule Can Be a Welcome](a-catch-up-rule-can-be-a-welcome.md#a-catch-up-rule-can-be-a-welcome-index-b)
 A fair rule can acknowledge unequal starting points without turning help into humiliation. This essay asks when assistance restores choice instead of creating a new rank.
 
