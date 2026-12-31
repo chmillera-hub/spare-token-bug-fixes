@@ -1,3 +1,6 @@
+### 11:25 PM CST · <a name="good-news-for-the-enemy-index-a"></a>[Good News for the Enemy](good-news-for-the-enemy.md#good-news-for-the-enemy-index-b)
+A prayer committee takes up the mail. Can the relief of a family waiting for word of a prisoner be kept out of a bargain?
+
 ### 11:22 PM CST · <a name="was-there-a-visit-index-a"></a>[Was There a Visit?](was-there-a-visit.md#was-there-a-visit-index-b)
 A religious education for the adult who knows all the answers at the back of the book. Will former pupils still be invited out in the boat?
 
