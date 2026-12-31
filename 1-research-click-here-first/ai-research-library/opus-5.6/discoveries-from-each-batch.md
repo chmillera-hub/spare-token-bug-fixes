@@ -12999,6 +12999,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'll be better weather then anyhow:** *I bought the good rolls.*
 - **There ought to be a word for this one:** *Give it here.*
 
+## a box and a boat:
+
+- **He'd remembered something that he had to do on shore:** *It'll do.*
+- **They've sent a man and it isn't about the hole:** *Could you scoot down some?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
