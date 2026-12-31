@@ -15088,6 +15088,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put an armed man next to the soup and he was hungrier than anybody:** *I didn't ask you that.*
 - **She'd only got nineteen of the eighty hours that you need to be let to eat:** *Put me down for a quarter of an hour.*
 
+## Four more answers to Gemini about a van and page nineteen and an umbrella and some chalk:
+
+- **There's a rack of clothes in the back of a van outside of the prison because your shirt's the wrong blue:** *What size are you honey?*
+- **He'd signed it on the line where you put the date and so he's got thirty days to get out:** *Where would you like it?*
+- **There isn't any water said the man at the desk and he was holding an umbrella:** *You could raise ducks on that.*
+- **Your voice matters it said and then it said that they'd sent it to a box that nobody opens:** *I read every one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
