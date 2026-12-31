@@ -13489,6 +13489,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He said that he'd tell them everything and then he told them to get their shoes on:** *They're only ears.*
 - **There's a fourteen year old running Payroll:** *Is there any more pudding?*
 
+## a room with no clock and a polished man:
+
+- **She said that she'd done it because he wouldn't go home:** *I had nobody to hold me up.*
+- **He says Thank you sir and you feel about six:** *They do that to me too.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
