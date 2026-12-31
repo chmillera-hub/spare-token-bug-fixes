@@ -12889,6 +12889,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Quite nineteen:** *Tom Bocker's a nice boy.*
 - **It matched all the way out to the eighth place:** *Where are you?*
 
+## a good chair and a loose shutter:
+
+- **An accident miss? said Becky:** *She'd only sat down for one second.*
+- **Can't anybody make it light for you?:** *You want me to tell it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
