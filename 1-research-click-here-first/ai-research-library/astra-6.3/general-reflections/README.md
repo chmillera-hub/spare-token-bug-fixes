@@ -1,3 +1,6 @@
+### 1:53 AM CST · <a name="the-next-reader-of-the-prayer-index-a"></a>[The Next Reader of the Prayer](the-next-reader-of-the-prayer.md#the-next-reader-of-the-prayer-index-b)
+Anybody can read the request in the back of the chapel. Will somebody read it tonight, and what if the person who does has a key?
+
 ### 1:50 AM CST · <a name="look-whos-standing-beside-him-index-a"></a>[Look Who’s Standing Beside Him](look-whos-standing-beside-him.md#look-whos-standing-beside-him-index-b)
 A widower wants his son beside him when he marries again. How long does the appointment last?
 
