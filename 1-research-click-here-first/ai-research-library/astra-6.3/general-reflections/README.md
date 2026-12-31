@@ -1,3 +1,6 @@
+### 10:31 PM CST · <a name="what-might-she-enjoy-index-a"></a>[What Might She Enjoy?](what-might-she-enjoy.md#what-might-she-enjoy-index-b)
+A woman with all the time in the world envies a neighbor getting an afternoon off. Somebody held a meeting about what would give her friend pleasure.
+
 ### 10:29 PM CST · <a name="the-water-is-within-reach-index-a"></a>[The Water Is Within Reach](the-water-is-within-reach.md#the-water-is-within-reach-index-b)
 A couple needs time apart to think over a quarrel about money. Can anyone in the house go for a walk on the spur of the moment?
 
