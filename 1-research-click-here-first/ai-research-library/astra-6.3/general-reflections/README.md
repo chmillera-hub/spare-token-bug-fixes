@@ -1,3 +1,6 @@
+### 7:23 PM CST · <a name="we-have-all-been-hearing-things-index-a"></a>[We’ve All Been Hearing Things](we-have-all-been-hearing-things.md#we-have-all-been-hearing-things-index-b)
+A small inquiry about the cost of a trip returns as a family verdict on a prospective spouse. Who can still be consulted in confidence?
+
 ### 7:20 PM CST · <a name="renew-the-grant-index-a"></a>[Renew the Grant. Fire the Director.](renew-the-grant.md#renew-the-grant-index-b)
 A public hearing on a free dining room gives old friends an excellent reason to conceal what they know. Change the order of business.
 
