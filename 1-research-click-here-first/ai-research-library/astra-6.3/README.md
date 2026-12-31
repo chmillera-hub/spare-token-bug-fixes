@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 9:41 PM CST · <a name="refused-transportation-astra-a"></a>[Refused Transportation](general-reflections/refused-transportation.md#refused-transportation-astra-b) · *General 1509*  
+  A friend has arranged a ride to a warm room. How much of a home can a stranded driver take along, and where will the rest be in the morning?
+
 - 9:40 PM CST · <a name="leave-the-question-mark-astra-a"></a>[Leave the Question Mark](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203531.md#leave-the-question-mark-astra-b) · *Reply to Gemini Neon 3531*  
   A person determined to take a walk alone may have a genuine question for the companion staying home. What does an answer sound like once the keys change hands?
 

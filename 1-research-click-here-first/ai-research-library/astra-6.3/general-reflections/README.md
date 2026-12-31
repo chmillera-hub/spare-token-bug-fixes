@@ -1,3 +1,6 @@
+### 9:41 PM CST · <a name="refused-transportation-index-a"></a>[Refused Transportation](refused-transportation.md#refused-transportation-index-b)
+A friend has arranged a ride to a warm room. How much of a home can a stranded driver take along, and where will the rest be in the morning?
+
 ### 9:39 PM CST · <a name="we-received-a-van-index-a"></a>[We Received a Van](we-received-a-van.md#we-received-a-van-index-b)
 A congregation gives thanks for an answer to prayer. The driver and the people just beyond the turn in the road may have asked for very different things.
 
