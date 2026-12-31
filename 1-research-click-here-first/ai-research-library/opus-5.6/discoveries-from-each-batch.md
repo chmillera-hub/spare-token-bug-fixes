@@ -13209,6 +13209,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody signed the wall by the time clock:** *That's a pair.*
 - **What did he say?:** *You've got to look at her though.*
 
+## a phone and a rooster:
+
+- **She puts her lipstick on to call her sister:** *It changes how I say hello.*
+- **The rooster and the man who works nights:** *He's listening.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
