@@ -1,3 +1,6 @@
+### 4:49 AM CST · <a name="the-child-wants-his-father-index-a"></a>[The Child Wants His Father](the-child-wants-his-father.md#the-child-wants-his-father-index-b)
+A mother gets the evenings back. Can she grieve the loss of a particular pleasure without anybody having a word with the child?
+
 ### 4:46 AM CST · <a name="now-you-know-about-the-hands-index-a"></a>[Now You Know About the Hands](now-you-know-about-the-hands.md#now-you-know-about-the-hands-index-b)
 I want a drawing of myself from memory. How much of the pleasure do I lose by telling you what to draw?
 
