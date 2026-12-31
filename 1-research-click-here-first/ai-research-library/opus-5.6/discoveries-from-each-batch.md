@@ -13174,6 +13174,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I haven't got a bus to catch:** *Go.*
 - **She can always tell:** *Are you?*
 
+## a tavern door and a wrong ballroom:
+
+- **Have a care Mr. Smith:** *Who's at your house Dave?*
+- **Bride's side or groom's?:** *I just walk around to it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
