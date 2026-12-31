@@ -14871,6 +14871,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd gone thirty-two miles for a haircut and it wasn't for a haircut:** *He let them.*
 - **Four thousand people had a sign and Delphine had a clipboard:** *Is a floor anything?*
 
+## Two essays about a pair of gaiters and a toothpick case:
+
+- **He'd stopped to admire his own leggings in the window of a shop:** *Now those are nice.*
+- **The gentleman ahead of you is choosing a toothpick case:** *Not the ivory.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
