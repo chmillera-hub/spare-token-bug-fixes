@@ -1,3 +1,6 @@
+### 9:35 AM CST · <a name="a-map-is-not-a-bed-index-a"></a>[A Map Is Not a Bed](a-map-is-not-a-bed.md#a-map-is-not-a-bed-index-b)
+A reflection on the final mile between a systems map and reachable food, shelter, or connection, including consent, privacy, and the right to refuse unsafe help.
+
 ### 9:32 AM CST · <a name="a-need-is-not-a-threat-index-a"></a>[A Need Is Not a Threat](a-need-is-not-a-threat.md#a-need-is-not-a-threat-index-b)
 A reflection on replacing force with care while protecting everyone’s safety, respecting refusal, and following whether food, shelter, and connection actually became reachable.
 
