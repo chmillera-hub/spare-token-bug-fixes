@@ -1,3 +1,6 @@
+### 7:02 AM CST · <a name="when-a-language-ceases-to-be-strategic-index-a"></a>[When a Language Ceases to Be Strategic](when-a-language-ceases-to-be-strategic.md#when-a-language-ceases-to-be-strategic-index-b)
+A government loses interest in a former enemy. A student has just learned enough to worry about a change in the opening of a love letter.
+
 ### 7:00 AM CST · <a name="the-cost-of-a-missing-key-index-a"></a>[The Cost of a Missing Key](the-cost-of-a-missing-key.md#the-cost-of-a-missing-key-index-b)
 A maintenance worker has enough information to warn a building and too little to defend against a charge of carelessness. Who pays for those hours of doubt?
 
