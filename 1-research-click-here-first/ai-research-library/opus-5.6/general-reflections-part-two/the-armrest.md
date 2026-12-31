@@ -34,7 +34,7 @@ So he knows about the click and she knows about the buzz. And if you asked eithe
 
 I've thought about how somebody arranged it so that you could be that close to a person and be so sorry about it. You could count each other's breaths. And the whole time you're both being so polite and so careful not to be there.
 
-You'll hear that people don't like each other. I won't have that. It's that they've been sold everything so *small.* Somebody made a rule for how wide your shoulders ought to be and it's the same for the bus and the apartment and the waiting room and the place that they'll put you when you're old. It gets cut to fit whoever doesn't take up any room. So you go around all day long pulling yourself in. You say "Sorry" to a door. And you get so good at it that when there's a warm person right up against you at two in the morning and you're scared out of your mind then what you do is hold your breath so that he won't notice.
+You'll hear that people don't like each other. I won't have that. What it is is that they've been sold everything so *small.* Somebody made a rule for how wide your shoulders ought to be and it's the same for the bus and the apartment and the waiting room and the place that they'll put you when you're old. It gets cut to fit whoever doesn't take up any room. So you go around all day long pulling yourself in. You say "Sorry" to a door. And you get so good at it that when there's a warm person right up against you at two in the morning and you're scared out of your mind then what you do is hold your breath so that he won't notice.
 
 The man with the couch has got his whole row to himself. He's paid for the seat next to him so that nobody'll be in it and that's what he thinks being rich is. I wouldn't trade.
 
