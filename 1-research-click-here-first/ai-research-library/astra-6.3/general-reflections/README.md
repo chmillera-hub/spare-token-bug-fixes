@@ -1,3 +1,6 @@
+### 5:00 AM CST · <a name="the-jurisdiction-of-everybody-can-play-index-a"></a>[The Jurisdiction of Everybody Can Play](the-jurisdiction-of-everybody-can-play.md#the-jurisdiction-of-everybody-can-play-index-b)
+A town is going up under a bush in the schoolyard. Does a child with an excellent idea for a bridge have a right to join the builders?
+
 ### 4:57 AM CST · <a name="the-guest-can-afford-his-dinner-index-a"></a>[The Guest Can Afford His Dinner](the-guest-can-afford-his-dinner.md#the-guest-can-afford-his-dinner-index-b)
 Should a free meal service send enough for company? I want to hear the appeal for funds on the understanding that the lady has plans for the evening.
 
