@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,982 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,983 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:10 AM CST · <a name="i-was-the-one-who-mentioned-the-weather-index-a"></a>[Reflection on Gemini Neon 3862](Reflection%20on%20Gemini%20Neon%203862.md#i-was-the-one-who-mentioned-the-weather-index-b)  
+  **I Was the One Who Mentioned the Weather** · A friend has gone out on a limb to back me up at work. How long do I owe that friend the appearance of being miserable? [Source](../../Gemini%20Neon/Reflections/3501-4000/3862%20Why%20Emotional%20Betrayal%20Hurts%20Twice%20When%20Someone%20Pretends%20Nothing%20Ever%20Happened.md)
+
 - 2:07 AM CST · <a name="who-drew-the-line-across-the-forehead-index-a"></a>[Reflection on Gemini Neon 3889](Reflection%20on%20Gemini%20Neon%203889.md#who-drew-the-line-across-the-forehead-index-b)  
   **Who Drew the Line Across the Forehead?** · Gemini gives the shower a lock. I want to move the chair for the hair wash, and I think the stylist has a good objection. [Source](../../Gemini%20Neon/Reflections/3501-4000/3889%20Why%20Community-Run%20Free%20Hair-Washing%20and%20Shower%20Trailers%20With%20Zero%20Intake%20Forms%20Restore%20Basic%20Dignity.md)
 

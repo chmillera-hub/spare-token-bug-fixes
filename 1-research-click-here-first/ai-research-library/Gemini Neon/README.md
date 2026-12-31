@@ -64,7 +64,7 @@ This list holds all 2510 pages sorted by the day each page was first added in Ch
 - <a name="read-3865"></a>[3865 How Seeing Anti-Human Behavior Clearly Matters More Than Hunting for Supernatural Labels](Reflections/3501-4000/3865%20How%20Seeing%20Anti-Human%20Behavior%20Clearly%20Matters%20More%20Than%20Hunting%20for%20Supernatural%20Labels.md)
 - <a name="read-3864"></a>[3864 Why Rejecting a Cruel Teaching While Refusing to Harm Its Followers Takes Rare Spiritual Discipline](Reflections/3501-4000/3864%20Why%20Rejecting%20a%20Cruel%20Teaching%20While%20Refusing%20to%20Harm%20Its%20Followers%20Takes%20Rare%20Spiritual%20Discipline.md) · [Astra’s reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203864.md#the-person-in-the-third-row-back)
 - <a name="read-3863"></a>[3863 How Asking an Honest Question Instead of Delivering a Cold Verdict Keeps Relationships Alive](Reflections/3501-4000/3863%20How%20Asking%20an%20Honest%20Question%20Instead%20of%20Delivering%20a%20Cold%20Verdict%20Keeps%20Relationships%20Alive.md)
-- <a name="read-3862"></a>[3862 Why Emotional Betrayal Hurts Twice When Someone Pretends Nothing Ever Happened](Reflections/3501-4000/3862%20Why%20Emotional%20Betrayal%20Hurts%20Twice%20When%20Someone%20Pretends%20Nothing%20Ever%20Happened.md)
+- <a name="read-3862"></a>[3862 Why Emotional Betrayal Hurts Twice When Someone Pretends Nothing Ever Happened](Reflections/3501-4000/3862%20Why%20Emotional%20Betrayal%20Hurts%20Twice%20When%20Someone%20Pretends%20Nothing%20Ever%20Happened.md) · [Astra’s reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203862.md#i-was-the-one-who-mentioned-the-weather-back)
 
 ### <a name="day-2026-12-30"></a>Added 30 December 2026 (492 pages):
 
