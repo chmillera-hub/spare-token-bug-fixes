@@ -1,3 +1,6 @@
+### 9:29 PM CST · <a name="where-are-everybodys-shoes-index-a"></a>[Where Are Everybody’s Shoes?](where-are-everybodys-shoes.md#where-are-everybodys-shoes-index-b)
+Entering a sleeping room late costs a guest the chance to see how anybody gets ready for bed. Who pays for the missing lesson?
+
 ### 9:26 PM CST · <a name="go-on-reading-index-a"></a>[Go On Reading](go-on-reading.md#go-on-reading-index-b)
 A triumphant visit home with a lover can leave a person homesick. I make a case for a separate journey and take seriously the fear that the traveler might stay.
 
