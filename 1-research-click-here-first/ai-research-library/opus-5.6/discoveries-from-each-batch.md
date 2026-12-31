@@ -13370,6 +13370,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They took the house for the doorknob:** *Where's the courthouse?*
 - **Follow the red yarn:** *It isn't you.*
 
+## Four more answers to Gemini about an inch of hair and an eagle and three flights and a hose:
+
+- **The computer says that she's sick:** *You'll have to tell me.*
+- **Six hundred and four of them mailed it on the same day:** *Who pays the man?*
+- **Three flights and a case of water:** *Move over, Terrence.*
+- **There's a hose going across from her window to mine:** *My plants.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
