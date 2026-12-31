@@ -13333,6 +13333,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There isn't one true note in it:** *If there's a hole in it then you can get your arm through.*
 - **There are three little dots and they've been there since midnight:** *Give her a minute.*
 
+## a pair of hands and a shoebox:
+
+- **What did he say:** *Talk to me.*
+- **Raymond could do better if he tried:** *Somebody's home.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
