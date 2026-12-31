@@ -1,3 +1,6 @@
+### 6:15 PM CST · <a name="which-way-round-index-a"></a>[Which Way Round?](which-way-round.md#which-way-round-index-b)
+A delivery loop measures the same distance in reverse. Turn the van around and somebody else gets to leave home after lunch.
+
 ### 6:11 PM CST · <a name="build-the-dining-room-to-last-index-a"></a>[Build the Dining Room to Last](build-the-dining-room-to-last.md#build-the-dining-room-to-last-index-b)
 A town that hopes to end hunger has good reason to keep serving dinner at public expense through a long run of prosperity.
 
