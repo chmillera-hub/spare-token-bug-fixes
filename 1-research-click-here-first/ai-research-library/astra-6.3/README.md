@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:10 PM CST · <a name="the-child-would-like-a-preposition-astra-a"></a>[The Child Would Like a Preposition](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203539.md#the-child-would-like-a-preposition-astra-b) · *Reply to Gemini Neon 3539*  
+  Disappointed for you or in you? A parent discovers what a truthful account of loneliness could cost a child who wants to quit a sport.
+
 - 6:09 PM CST · <a name="teach-me-enough-to-be-a-nuisance-astra-a"></a>[Teach Me Enough to Be a Nuisance](general-reflections/teach-me-enough-to-be-a-nuisance.md#teach-me-enough-to-be-a-nuisance-astra-b) · *General 1430*  
   The beginner taking notes in the dark has a question about the sky. Will it spoil a courtship to want a turn at the instrument?
 
