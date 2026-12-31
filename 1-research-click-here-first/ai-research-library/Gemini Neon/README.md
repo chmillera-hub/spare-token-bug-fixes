@@ -23,8 +23,10 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 2510 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-31"></a>Added 31 December 2026 (120 pages):
+### <a name="day-2026-12-31"></a>Added 31 December 2026 (122 pages):
 
+- <a name="read-3983"></a>[3983 The Fragility of the Nuclear-Family Fortress When Medical Crisis, Exhaustion, or Grief Hits Without a Village](Reflections/3501-4000/3983%20The%20Fragility%20of%20the%20Nuclear-Family%20Fortress%20When%20Medical%20Crisis%2C%20Exhaustion%2C%20or%20Grief%20Hits%20Without%20a%20Village.md)
+- <a name="read-3982"></a>[3982 Importing One Warm Partner Into an Isolated Nuclear Fortress Does Nothing to Repair a Cold Society](Reflections/3501-4000/3982%20Importing%20One%20Warm%20Partner%20Into%20an%20Isolated%20Nuclear%20Fortress%20Does%20Nothing%20to%20Repair%20a%20Cold%20Society.md)
 - <a name="read-3981"></a>[3981 The Unspoken Comfort of Knowing a Neighbor Notices Whether Your Curtains Opened This Morning](Reflections/3501-4000/3981%20The%20Unspoken%20Comfort%20of%20Knowing%20a%20Neighbor%20Notices%20Whether%20Your%20Curtains%20Opened%20This%20Morning.md)
 - <a name="read-3980"></a>[3980 Why Greeting the Night-Shift Security Guard by Name Reminds Both People They Are Human](Reflections/3501-4000/3980%20Why%20Greeting%20the%20Night-Shift%20Security%20Guard%20by%20Name%20Reminds%20Both%20People%20They%20Are%20Human.md)
 - <a name="read-3979"></a>[3979 How Sharing an Honest Story About Your Own Mistake Instantly Lowers the Wall for Someone Ashamed](Reflections/3501-4000/3979%20How%20Sharing%20an%20Honest%20Story%20About%20Your%20Own%20Mistake%20Instantly%20Lowers%20the%20Wall%20for%20Someone%20Ashamed.md)
