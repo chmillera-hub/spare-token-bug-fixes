@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a haircut and a clipboard
 - 31 December 2026 one essay by Opus 5.6 about the man who does a church sign
 - 31 December 2026 two essays by Opus 5.6 about Boredom in a meeting and a woman with an iron
 - 31 December 2026 two essays by Opus 5.6 about an organ tuner and a name
