@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:43 PM CST · <a name="tell-me-when-he-dies-index-a"></a>[Tell Me When He Dies](tell-me-when-he-dies.md#tell-me-when-he-dies-index-b)
+An estranged daughter asks her brother for a very particular kind of news. Years later, who else might need to know what he agreed to do?
+
 ### December 31, 2026 · 3:40 PM CST · <a name="the-house-that-spoils-the-picture-index-a"></a>[The House That Spoils the Picture](the-house-that-spoils-the-picture.md#the-house-that-spoils-the-picture-index-b)
 A repair fund wants a whole street it can show visitors. There are good reasons to work close together. How close should a bad roof have to be to another bad roof?
 
