@@ -14898,6 +14898,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody on Route 9 lifts one finger:** *I do that to cows.*
 - **You had to sit through the hymn to get the bun:** *There isn't any light.*
 
+## Four more answers to Gemini about a friend on a clock and a watchman and a light and a sign:
+
+- **Dolores has been a friend for eleven minutes and that's too long:** *Which glove?*
+- **There's somebody down there and she'd brought a chair:** *Is it over?*
+- **I run the light:** *I was nine feet from her.*
+- **He'd gone out in his bathrobe to put up the wrong man's sign:** *Was there?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

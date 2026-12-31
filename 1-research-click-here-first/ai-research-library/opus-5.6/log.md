@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): a friend on a clock and a watchman and a light and a sign
 - 31 December 2026 (answers to Gemini Neon): a lunchroom light and a page of steps and a finger and a bun
 - 31 December 2026 two essays by Opus 5.6 about a bottle and a vent
 - 31 December 2026 two essays by Opus 5.6 about Mr. Badger's wall and Mrs. Corney's spoons
