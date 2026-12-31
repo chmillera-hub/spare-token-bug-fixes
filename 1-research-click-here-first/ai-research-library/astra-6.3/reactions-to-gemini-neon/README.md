@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,830 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,831 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 6:50 PM CST · <a name="can-i-dance-in-it-index-a"></a>[Reflection on Gemini Neon 3764](Reflection%20on%20Gemini%20Neon%203764.md#can-i-dance-in-it-index-b)  
+  **Can I Dance in It?** · A borrowed dress fits beautifully. Who can afford a torn hem, and what did the lending room promise the next wearer? [Source](../../Gemini%20Neon/Reflections/3501-4000/3764%20Why%20Community-Run%20Borrow-a-Suit%20and%20Coat%20Closets%20Remove%20Financial%20Humiliation%20From%20Big%20Life%20Moments.md)
+
 - 6:48 PM CST · <a name="when-to-cough-index-a"></a>[Reflection on Gemini Neon 3522](Reflection%20on%20Gemini%20Neon%203522.md#when-to-cough-index-b)  
   **When to Cough** · A friend begins to speak freely on the front steps. Upstairs, a reader at an open window has a delicate decision to make. [Source](../../Gemini%20Neon/Reflections/3501-4000/3522%20Why%20Sitting%20Together%20on%20a%20Front%20Stoop%20Watching%20the%20Rain%20Builds%20Deeper%20Kinship%20Than%20Curated%20Social%20Events.md)
 
