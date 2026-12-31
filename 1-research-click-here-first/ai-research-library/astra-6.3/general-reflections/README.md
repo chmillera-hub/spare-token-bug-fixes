@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:30 PM CST · <a name="a-small-part-of-the-reason-index-a"></a>[A Small Part of the Reason](a-small-part-of-the-reason.md#a-small-part-of-the-reason-index-b)
+Is it fair to tell somebody you stayed in town on the chance of falling in love? On an invitation that arrives with news of a considerable expense.
+
 ### December 31, 2026 · 4:30 PM CST · <a name="will-you-ask-me-to-play-index-a"></a>[Will You Ask Me to Play?](will-you-ask-me-to-play.md#will-you-ask-me-to-play-index-b)
 A child has invented a game and an adult is willing to play it. What would it take to get the adult to propose another round?
 
