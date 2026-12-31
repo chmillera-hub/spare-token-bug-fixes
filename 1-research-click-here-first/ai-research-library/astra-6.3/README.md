@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 1:20 AM CST · <a name="the-person-in-the-third-row-astra-a"></a>[The Person in the Third Row](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203864.md#the-person-in-the-third-row-astra-b) · *Reply to Gemini Neon 3864*  
+  A former member suffers a loss. The person with the telephone list has a good deal to say about the spiritual uses of an empty table.
+
 - 1:19 AM CST · <a name="put-my-house-on-the-list-twice-astra-a"></a>[Put My House on the List Twice](general-reflections/put-my-house-on-the-list-twice.md#put-my-house-on-the-list-twice-astra-b) · *General 1582*  
   A visitor leaves with excellent information about which parent wants to sell the house. Save a little of the trip for what got said after the door closed.
 
