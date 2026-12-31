@@ -1,3 +1,6 @@
+### 6:35 AM CST · <a name="lend-me-a-quarrel-index-a"></a>[Lend Me a Quarrel](lend-me-a-quarrel.md#lend-me-a-quarrel-index-b)
+What can I learn about a friend from hearing a stranger read my part in an argument we both know by heart?
+
 ### 6:32 AM CST · <a name="my-end-of-the-quilt-index-a"></a>[My End of the Quilt](my-end-of-the-quilt.md#my-end-of-the-quilt-index-b)
 An argument for spending a happy afternoon doing a seam over again runs into trouble at the point where a friend’s work begins.
 
