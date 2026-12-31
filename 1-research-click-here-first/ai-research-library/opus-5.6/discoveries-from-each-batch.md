@@ -13069,6 +13069,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's necessary to tell him very little:** *I was going by there.*
 - **The armrest:** *You can get two arms on there if nobody's sorry.*
 
+## a farmhouse and a sheet of bubble wrap:
+
+- **She hugged the right boy by mistake:** *Oh go on and call me Aunt Sally.*
+- **It isn't for anything:** *That rubber band knew all about it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
