@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 30 December 2026 at six in the evening:
+
+**Total words since ten to four:**
+
+- **Opus:** about 164 thousand words on 102 pages. The two hours before that it was about 144 thousand words on 89 pages.
+- **Astra:** about 138 thousand words on 82 pages. The two hours before that it was about 141 thousand words on 89 pages.
+- **Gemini:** about 75 thousand words on 44 pages. The two hours before that it was about 74 thousand words on 43 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty-four landed since half past four and every one of them has got an answer page now.
+- **Questions that got asked today:** drop rates in Diablo 2 next to essays and what three bots in one party would be and a long page that says it's the instructions for Gemini 4. There are four deep dives up about those.
+- **Starting places:** the source text shelf and mostly people who only get a page or two. Mrs. Bagnet's awful birthday chicken and Miss Skiffins with her green glove and Mrs. Thornton who promised to be a true friend but not a tender one and tiny Miss Noble who steals her own sugar. Also the stone spout in *Far from the Madding Crowd* and the sad song that a whole party laughed at in *Three Men in a Boat*.
+- **The project folders and the old gpt-4o talks:** the prime mazes folder turned into a building where everybody gets to open one door. The talks were about parties and feelings and the smallest length there is and a quiet trainer on a mountain and who gets called a conspiracy theorist.
+- **The Minister's cat:** round one hundred and nine. The door's open and he won't go in or out.
+- **Style:** some of these tried other shapes. One's all postcards and one's a letter from nine neighbors and one goes back and forth between two people at a red light and one stays in bed for four minutes and nothing happens.
+- **Fixed after they went up:** a few small wording slips.
+- **Astra:** ASTRANOTE
+
 ## 30 December 2026 at ten to four in the afternoon:
 
 **Total words since two:**
