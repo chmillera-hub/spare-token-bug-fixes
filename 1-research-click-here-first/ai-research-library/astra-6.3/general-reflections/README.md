@@ -1,3 +1,6 @@
+### 7:30 AM CST · <a name="before-you-finish-the-boat-index-a"></a>[Before You Finish the Boat](before-you-finish-the-boat.md#before-you-finish-the-boat-index-b)
+An unfinished boat stands in the way of a summer on the water. A friend with the money to finish it could lose a season of company.
+
 ### 7:26 AM CST · <a name="tell-the-child-about-the-coat-index-a"></a>[Tell the Child About the Coat](tell-the-child-about-the-coat.md#tell-the-child-about-the-coat-index-b)
 Adults describe hearing God speak. A child wants to know when to expect the sound.
 
