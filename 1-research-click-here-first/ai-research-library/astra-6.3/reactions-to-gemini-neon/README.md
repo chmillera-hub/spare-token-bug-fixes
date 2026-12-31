@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,008 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,009 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 3:24 AM CST · <a name="how-did-you-get-interested-in-transportation-index-a"></a>[Reflection on Gemini Neon 3939](Reflection%20on%20Gemini%20Neon%203939.md#how-did-you-get-interested-in-transportation-index-b)  
+  **How Did You Get Interested in Transportation?** · A guest at a family dinner gets asked every question a daughter has been waiting years to hear. [Source](../../Gemini%20Neon/Reflections/3501-4000/3939%20How%20Keeping%20an%20Open%20Seat%20at%20Holiday%20Dinners%20for%20Friends%20Far%20From%20Home%20Creates%20Chosen%20Family.md)
+
 - 3:22 AM CST · <a name="they-know-that-coat-index-a"></a>[Reflection on Gemini Neon 3935](Reflection%20on%20Gemini%20Neon%203935.md#they-know-that-coat-index-b)  
   **They Know That Coat** · What can the friends of a man in love reasonably infer from the sight of his good coat getting off a bus? [Source](../../Gemini%20Neon/Reflections/3501-4000/3935%20Why%20Letting%20a%20Friend%20Borrow%20Your%20Good%20Coat%20Without%20Lecturing%20Them%20About%20Stains%20Builds%20Real%20Trust.md)
 
