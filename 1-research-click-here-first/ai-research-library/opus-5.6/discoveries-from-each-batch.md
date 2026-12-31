@@ -15081,6 +15081,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a thirty percent chance of rain and she'd like to know if she can say that about her marriage:** *What's it at now?*
 - **He'd told it to a hole in the ground because he couldn't carry it one more day:** *Is that too hot?*
 
+## Four more answers to Gemini about a two and a poster and a belt and a log:
+
+- **She'd given it a two out of ten and then she'd turned it over and it had her own name on the back:** *Would you tell her that it's a two?*
+- **She'd been doing good where nobody could see it for twenty-six years and she'd like it to stop:** *I'd like to get something out of it.*
+- **They'd put an armed man next to the soup and he was hungrier than anybody:** *I didn't ask you that.*
+- **She'd only got nineteen of the eighty hours that you need to be let to eat:** *Put me down for a quarter of an hour.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
