@@ -1,3 +1,6 @@
+### 8:23 PM CST · <a name="before-you-had-time-to-be-polite-index-a"></a>[Before You Had Time to Be Polite](before-you-had-time-to-be-polite.md#before-you-had-time-to-be-polite-index-b)
+A caller trusts the look that escapes a friend at the door. How much work could have gone into the quiet of the room behind it?
+
 ### 8:21 PM CST · <a name="a-new-use-for-the-bell-index-a"></a>[A New Use for the Bell](a-new-use-for-the-bell.md#a-new-use-for-the-bell-index-b)
 The chairman has an unmistakable accent. So does the neighbor who can explain exactly why his proposed route to a free supper will leave people hungry.
 
