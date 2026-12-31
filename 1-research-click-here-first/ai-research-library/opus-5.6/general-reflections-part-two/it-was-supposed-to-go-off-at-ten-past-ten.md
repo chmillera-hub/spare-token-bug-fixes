@@ -18,7 +18,7 @@ So I had the best seat in the house and I'd watched him set up. Ignacio had carr
 
 You've got to love a boy who moves them out.
 
-And then the judges had got there with their clipboards. The judges were three of them were three of them and there was a whole crowd in back of them because everybody'll walk away from mold to see a volcano. Ignacio had said his piece about the plates and the pressure and he'd only looked at his cards twice. Ignacio had taken the cup in both of his hands. He'd said "Please stand back."
+And then the judges had got there with their clipboards. Three of them had got there and there was a whole crowd in back of them because everybody'll walk away from mold to see a volcano. Ignacio had said his piece about the plates and the pressure and he'd only looked at his cards twice. Ignacio had taken the cup in both of his hands. He'd said "Please stand back."
 
 He'd poured.
 
@@ -48,7 +48,7 @@ I'd got about five things to say all lined up and thank goodness that I didn't.
 
 "It's a beautiful mountain." It was. He'd have heard what I'd left off the end.
 
-"You know who else failed at first?" and I'd have been off about some fellow with a light bulb. People do love to tell do love to tell you about him. It's always the ones who made it. Nobody goes around to schools to say that there was a man in Ohio who'd tried it four hundred times and it never lit up once and he'd died and his wife had really thought that it was going to. I'd guess that a thousand of him had the face on.
+"You know who else failed at first?" and I'd have been off about some fellow with a light bulb. People do love to tell you about him. It's always the ones who made it. Nobody goes around to schools to say that there was a man in Ohio who'd tried it four hundred times and it never lit up once and he'd died and his wife had really thought that it was going to. I'd guess that a thousand of him had the face on.
 
 I think that people say those things because it's *they* who can't stand it. A disappointed person's got a hole in the front of him that you can see through and you'd put anything in there. You'd stuff it with a hat. But he needs that hole for a while and it's exactly the size of what he'd wanted. It's the only thing that he's got left to show for it.
 
