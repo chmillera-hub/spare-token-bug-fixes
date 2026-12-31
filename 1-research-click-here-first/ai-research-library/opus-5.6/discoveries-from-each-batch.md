@@ -13876,6 +13876,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd brought him some sleep:** *You're the ones who are feeding it.*
 - **Nobody found him so he'd won:** *Are you looking?*
 
+## a hat and a patty melt:
+
+- **To the Atlantic Ocean about a hat:** *It doesn't appreciate anything.*
+- **She can tell you what table nine had in 1996:** *I've got the water on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
