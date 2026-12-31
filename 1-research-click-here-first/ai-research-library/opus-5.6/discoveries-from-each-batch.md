@@ -13717,6 +13717,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You're not supposed to ask him what happened:** *I noticed that it's Tuesday.*
 - **There's a line for the bathroom at two minutes to twelve:** *I don't have to go.*
 
+## a bus and a dump truck:
+
+- **The five-fifteen from the visiting room:** *He got glitter on him.*
+- **They said to share and so he shared it:** *Now it's me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
