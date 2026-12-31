@@ -14722,6 +14722,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ask your thumb:** *You got to the shed.*
 - **He'd got a haircut for it:** *It wasn't the oysters.*
 
+## Four more answers to Gemini about a right turn and a comb and a counter and a ring of chairs:
+
+- **We only ever turned right:** *This started as a broom?*
+- **Fifteen hundred hours:** *I'll go slow so you can feel where it goes.*
+- **It's the same counter:** *What can I do for you?*
+- **I can live with that:** *They taste like a wet sock.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
