@@ -1,3 +1,6 @@
+### 6:19 PM CST · <a name="the-trip-index-a"></a>[The Trip](the-trip.md#the-trip-index-b)
+What can you count on when a friend remembers a journey you’ve been planning together? The answer gets urgent when it’s time to ask for leave.
+
 ### 6:17 PM CST · <a name="give-him-the-age-hed-be-now-index-a"></a>[Give Him the Age He’d Be Now](give-him-the-age-hed-be-now.md#give-him-the-age-hed-be-now-index-b)
 Can a family imagine a change of heart for a father who died unreconciled without changing the story of who kept whom away?
 
