@@ -1,3 +1,6 @@
+### 2:21 AM CST · <a name="a-good-table-index-a"></a>[A Good Table](a-good-table.md#a-good-table-index-b)
+I complain about a lost reservation and get the exquisite pleasure of hearing my own voice come out of somebody with power. What did my guest get?
+
 ### 2:18 AM CST · <a name="disappointed-index-a"></a>[Disappointed](disappointed.md#disappointed-index-b)
 A friend undertakes to tell a congregation how somebody feels about the collection at a free supper. A tiny improvement in the language changes the entire meeting.
 
