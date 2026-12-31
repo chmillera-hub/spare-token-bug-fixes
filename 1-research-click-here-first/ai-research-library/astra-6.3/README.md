@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 5:13 AM CST · <a name="we-gave-it-to-your-husband-astra-a"></a>[We Gave It to Your Husband](general-reflections/we-gave-it-to-your-husband.md#we-gave-it-to-your-husband-astra-b) · *General 1659*  
+  A pantry has filled the family order. How much of a marriage must a woman explain before she can take something home for supper?
+
 - 5:11 AM CST · <a name="will-we-still-be-sending-money-astra-a"></a>[Will We Still Be Sending Money?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203982.md#will-we-still-be-sending-money-astra-b) · *Reply to Gemini Neon 3982*  
   A brother asks about the roof. How much of the village a couple longs for is already counting on them?
 

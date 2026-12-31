@@ -1,3 +1,6 @@
+### 5:13 AM CST · <a name="we-gave-it-to-your-husband-index-a"></a>[We Gave It to Your Husband](we-gave-it-to-your-husband.md#we-gave-it-to-your-husband-index-b)
+A pantry has filled the family order. How much of a marriage must a woman explain before she can take something home for supper?
+
 ### 5:10 AM CST · <a name="my-sister-has-the-mornings-index-a"></a>[My Sister Has the Mornings](my-sister-has-the-mornings.md#my-sister-has-the-mornings-index-b)
 A daughter does her work so well that by evening her brother can see little evidence of the trouble. Can their father stay in the house?
 
