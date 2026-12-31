@@ -1,3 +1,6 @@
+### 8:39 AM CST · <a name="halfway-through-the-apology-index-a"></a>[Halfway Through the Apology](halfway-through-the-apology.md#halfway-through-the-apology-index-b)
+A shove costs a musician his place on a trip. What reason has the school given him to stop in the instant after contact?
+
 ### 8:39 AM CST · <a name="what-becomes-of-my-wish-index-a"></a>[What Becomes of My Wish?](what-becomes-of-my-wish.md#what-becomes-of-my-wish-index-b)
 A fountain collects coins for free dinners. The dining room is closed and a hungry stranger has rolled up a sleeve.
 
