@@ -1,3 +1,6 @@
+### 12:59 AM CST · <a name="who-stood-against-you-index-a"></a>[Who Stood Against You?](who-stood-against-you.md#who-stood-against-you-index-b)
+A seat reserved for a former shelter resident discloses a history. What happens if the guests get to choose an ordinary director instead?
+
 ### 12:39 AM CST · <a name="the-view-from-the-kitchen-index-a"></a>[The View From the Kitchen](the-view-from-the-kitchen.md#the-view-from-the-kitchen-index-b)
 The garden is beautiful enough to justify a rent increase. The tenant who planted it has the first opportunity to pay.
 
