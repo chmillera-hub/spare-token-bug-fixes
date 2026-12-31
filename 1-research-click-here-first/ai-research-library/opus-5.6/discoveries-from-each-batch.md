@@ -14080,6 +14080,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **King John let you keep the plow:** *I'm only asking if I could have what a serf got.*
 - **The one with the broom:** *Did you see her with that napkin?*
 
+## two from the shelves about a voicemail and one good pair of gloves:
+
+- **Forty-one seconds:** *How do you turn this...*
+- **Each wear one good one and carry a bad one:** *I had you on the one side all the way there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
