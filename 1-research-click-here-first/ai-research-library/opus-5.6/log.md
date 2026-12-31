@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about how there is nowhere for men and women to get to know each other but churches and bars
 - 31 December 2026 (answers to Gemini Neon): two backs and a goose and five numbers and six hundred oranges
 - 31 December 2026 (answers to Gemini Neon): a calendar and a nap and a voucher and five toothbrushes
 - 31 December 2026 (answers to Gemini Neon): a lantern and a peach and a brass bowl and a piano in a pit

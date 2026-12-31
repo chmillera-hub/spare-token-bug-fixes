@@ -14531,6 +14531,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Have you tried calling:** *You're the fifth.*
 - **Would you show me the shortage:** *Somebody's gone and put it in by hand.*
 
+## Two essays about how there is nowhere for men and women to get to know each other but churches and bars:
+
+- **The only room with the lights on is selling poison:** *You can't build a village in a place where the owner needs you to stop talking.*
+- **Church or a bar and then what's for dinner:** *He'd had two ideas and he went back to the lemon.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
