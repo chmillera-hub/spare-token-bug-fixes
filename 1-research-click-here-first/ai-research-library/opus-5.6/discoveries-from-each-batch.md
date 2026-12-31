@@ -14862,6 +14862,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Boredom has been asked in to talk about what he likes:** *I don't go away. I sit down.*
 - **She'd stopped believing in it in March and she'd got the ironing yet:** *I've seen where you put your hands.*
 
+## One essay about the man who does a church sign:
+
+- **He only had one Q and he'd never found a use for it:** *What would you like for it to say?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
