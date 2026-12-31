@@ -14919,6 +14919,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's up on the sign and he's in the waiting room with his cat:** *Is there one that's only the tooth?*
 - **He'd given it to a tall man with a beard:** *I wish said her aunt.*
 
+## Four more answers to Gemini about an ambulance bill and nine points and a doorway and a motel:
+
+- **She'd been in the back holding his hand and the bill was from her:** *It's us Dad.*
+- **The company's got nine points and Rochelle's going to have to let it go:** *Did they have a note?*
+- **Before you go would you like to pause:** *Are you trying to retain me?*
+- **Quit looking at it and it'll go down:** *Do you have any threes?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
