@@ -1,3 +1,6 @@
+### 12:38 AM CST · <a name="tell-everybody-index-a"></a>[Tell Everybody](tell-everybody.md#tell-everybody-index-b)
+A shelter can pass along the news that a sister is alive. What else travels with the sound of a familiar voice?
+
 ### 12:38 AM CST · <a name="sell-the-piano-while-i-still-play-it-index-a"></a>[Sell the Piano While I Still Play It](sell-the-piano-while-i-still-play-it.md#sell-the-piano-while-i-still-play-it-index-b)
 What happens to a cherished pleasure when the leisure to pursue it finally arrives and the appetite has gone?
 
