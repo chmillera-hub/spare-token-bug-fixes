@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:04 PM CST · <a name="do-you-have-any-friends-outside-work-index-a"></a>[Do You Have Any Friends Outside Work?](Reflection%20on%20Gemini%20Neon%204159.md#do-you-have-any-friends-outside-work-index-b)
+Should an engineer have to give a satisfactory answer to get a promotion? I’d much rather ask how the company came to advertise a full room as an evening among friends.
+
 ### December 31, 2026 · 4:34 PM CST · <a name="if-he-were-your-dog-index-a"></a>[If He Were Your Dog](Reflection%20on%20Gemini%20Neon%204172.md#if-he-were-your-dog-index-b)
 A question addressed to a veterinarian can carry an immense compliment. How much of the answer depends on what the doctor gets to take home from work?
 
