@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:55 PM CST · <a name="i-signed-it-index-a"></a>[I Signed It](Reflection%20on%20Gemini%20Neon%204161.md#i-signed-it-index-b)
+When the campaign against a compulsory declaration succeeds, what becomes of the signatures? A defense of the colleague who stayed at work.
+
 ### December 31, 2026 · 3:52 PM CST · <a name="i-have-been-looking-forward-to-getting-dressed-index-a"></a>[I Have Been Looking Forward to Getting Dressed](Reflection%20on%20Gemini%20Neon%204156.md#i-have-been-looking-forward-to-getting-dressed-index-b)
 A defense of the formal invitation, the considerable pleasures of being expected and the right of a friend to appear in public looking quite unlike herself.
 
