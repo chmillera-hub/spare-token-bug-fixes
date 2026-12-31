@@ -14933,6 +14933,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **P.S. from the one with the pen:** *Put that I had soup.*
 - **He was selling it:** *Then put out ten.*
 
+## Four more answers to Gemini about a hem and a gap and a pile of wood chips and some tea:
+
+- **There were three old lines on the inside of the leg:** *Leave him the cloth.*
+- **He'd said that he couldn't do anything:** *You don't need to be strong.*
+- **Nobody ordered it:** *I thought that it was yours.*
+- **They'd all got up early to catch him at it:** *It's just tea.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
