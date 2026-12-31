@@ -14886,6 +14886,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Badger would love for you to meet his wife's first two husbands:** *A very fine head!*
 - **He'd counted her spoons while she was out of the room:** *One. Two. Three.*
 
+## Two essays about a bottle and a vent:
+
+- **She's got the bottle yet that he sent her for:** *You've left out the bottle.*
+- **They were talking about him through the vent:** *He walks like it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
