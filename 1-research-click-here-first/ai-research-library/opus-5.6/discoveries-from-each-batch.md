@@ -14287,6 +14287,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd picked the room at the back:** *He sleeps till eight.*
 - **Everybody's got about half an hour:** *You're all so beautiful.*
 
+## a boy who only gets stuck with people and a mother with a sheet of paper:
+
+- **He doesn't do it with the cows:** *It's like there's nobody holding the other end.*
+- **She held it the right way up:** *They're on the eggs.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
