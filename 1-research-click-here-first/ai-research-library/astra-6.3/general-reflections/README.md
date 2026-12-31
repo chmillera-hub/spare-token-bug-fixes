@@ -1,3 +1,6 @@
+### 2:55 AM CST · <a name="the-requirements-of-a-hat-index-a"></a>[The Requirements of a Hat](the-requirements-of-a-hat.md#the-requirements-of-a-hat-index-b)
+A wedding invitation can make it easy to admire the person you live with. Can you arrange that pleasure between you without waiting for somebody else to fall in love?
+
 ### 2:53 AM CST · <a name="before-we-bought-the-bed-index-a"></a>[Before We Bought the Bed](before-we-bought-the-bed.md#before-we-bought-the-bed-index-b)
 A congregation could buy a house for people sleeping outside if everybody gave the same increase. Who gets to call it spare money?
 
