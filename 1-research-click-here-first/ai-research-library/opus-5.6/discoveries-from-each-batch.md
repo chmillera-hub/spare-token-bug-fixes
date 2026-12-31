@@ -15037,6 +15037,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He'd had it all on at the same time since about a quarter past ten:** *I just had it all at once.*
 
+## Two essays about a man who was told to go bowling and a border that got sold:
+
+- **He'd told her everything and she said that he might like to try bowling:** *What were you picking from?*
+- **There were nineteen of them knitting and somebody'd sold it by Thursday:** *Well they didn't get that.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
