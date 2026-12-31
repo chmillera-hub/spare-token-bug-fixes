@@ -14990,6 +14990,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Article 14 is to see if the town will go on having him to supper:** *I'd like to know how I vote.*
 - **The foot would like to be let out:** *I remember grass.*
 
+## Two essays about a tub and a bench:
+
+- **There's a tub handy said the woman who was steering:** *What a bit of luck!*
+- **He's the best listener in the park and he hasn't heard a word:** *What's YOURS?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
