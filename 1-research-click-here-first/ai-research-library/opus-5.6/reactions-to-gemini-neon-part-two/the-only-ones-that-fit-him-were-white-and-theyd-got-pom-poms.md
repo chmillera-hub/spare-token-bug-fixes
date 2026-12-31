@@ -46,6 +46,8 @@ I've got a sister-in-law who's on the board of something and she'd walked by the
 
 She said that people will take them. And they do. There was a pair went home with a boy last winter and it was all that he got for his birthday and he's put them back this year because they don't go on him. So that's how that goes.
 
+There was a worse one. Somebody'd gone through it in February with a knife and cut every lace in the box. There was a man who wanted to sit up there at night in his truck and catch him and I'd asked him what he was going to do then. He didn't know. He'd got as far as the catching. So a few of the mothers had sat on that bench with a bag of old shoelaces and the kids did the threading and it took all of a Sunday. They'd wrote on the lid *We've got more string.* If he'd done it again then I expect that they'd have run out. You can't go on forever. I asked my sister-in-law if she'd want for the one with the knife to be the one who decides for the other sixty and she'd said well no when you put it like that.
+
 They'd charge you eighteen dollars at the rink downtown and another six to stand in somebody else's wet boots. It's got a bank's name on it and that used to be a pond too. It'd belonged to everybody and they'd put up a wall around it and a man to hold out his hand and they'll tell you that it's *Access* and there's a night in March when it's half price if you fill out a thing. You don't ever have to keep out a man like that. You'd just have to let him do the sum because he can do sums.
 
 So I'm for the box. But I'd sat there that day and I'd seen that a box doesn't fix it all by itself. It was wide open and it was free. And he'd shut the lid on his own hand.

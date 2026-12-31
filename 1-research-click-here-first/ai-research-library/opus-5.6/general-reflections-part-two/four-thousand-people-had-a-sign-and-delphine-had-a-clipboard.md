@@ -64,6 +64,10 @@ He turned his head because he was having some trouble with his face. He had both
 
 Her pen had about gone dry because she'd got sixty-one names. It isn't much out of four thousand. She'd got nineteen couches and a camper and there was a dentist who'd do teeth after hours. She'd got a lady of eighty who could mind any number of children so long as they weren't biters. There was a boy who had put down *I can cook for 30 but I need somebody to eat with on Sundays.*
 
+A man with a kid on his shoulders had asked her the one that she'd been waiting for. "What if he's no good?" he said. "What if I let somebody in and he cleans me out or he scares my wife?" And she'd told him that he might. It's happened. She had a fellow on her own couch one time who went off with her radio and her good coat. So there's a line on the back of the sheet. You get to meet him first with somebody else there. Two other people have got to know where he's stopping. You can say no without a reason and you can say *not any more* on the first night and then it's the list's job to find him the next place and not yours and he's not put out in the road for it. If somebody's scaring people then he goes to where there's a grown man or two who don't mind him and no kids. "It isn't safe" said Delphine. "I'm not going to tell you that it's safe. I'm telling you what'd happen when it goes wrong so that you'll not have to be a saint."
+
+He'd thought about it. He put down *garage.*
+
 There were a good many who'd said that they'd think about it and there'd been a few who had got mad. "That's what the *government's* for" said a man in very good boots. She'd told him that she thought so too and that she'd been marching for it since before he was born. "And where are you sleeping until they get around to it?" she asked him.
 
 Nobody had put her on the news and they'd had the pig.

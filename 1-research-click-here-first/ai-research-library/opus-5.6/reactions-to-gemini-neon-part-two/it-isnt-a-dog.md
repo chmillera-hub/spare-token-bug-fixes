@@ -18,6 +18,8 @@ I'm Noreen and I do the list.
 
 We'd thought it up two winters ago because of Mrs. Ito. She'd had a pain and she'd sat there with it for a day and a half because there wasn't anybody for Biscuit. So we'd said never again and there's a sheet in everybody's cupboard that says who to call and what he eats. We've done eleven dogs and a cat that bites. People love it and they'd fight you for the mornings. You get to know everybody and you've got a nice warm somebody who's glad to see you.
 
+It hasn't all been biscuits. There was a time last winter when somebody's ring wasn't in the dish where it lived and there'd been three people in that week with the key. You could feel the whole list go cold. There was some talk about cameras and there was some talk about who'd been out of work. So what we did was the dull thing. We told all nine of them the same words on the same day and we said that if it turned up in the dish then nobody'd ask. And from then on you put your rings in a drawer and you go in by twos if you'd like to and you can take your name or your key off of that list any time and nobody's to want to know why. It never did turn up. She's got her name on there yet because she'd sooner have the mornings than the ring. I wouldn't have blamed her if she'd gone the other way.
+
 And then it was Mr. Vance.
 
 I'd gone up there with his key. I'd got him down on the sheet as *1 pet. Linda.* I'd got a pocket full of biscuits.
