@@ -15137,6 +15137,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd said he'd bring her a pickle on the Tuesday and it's the only thing that anybody's ever brought:** *I'm here on Tuesday.*
 - **Everyone on the street knew where she'd been and only the one of them said welcome home:** *You were trying to get everybody out.*
 
+## Two essays about a senator with two hearts and a man in a borrowed coat:
+
+- **He'd voted for it on the Tuesday and on the Wednesday she was asleep in his kitchen:** *Is that for Roy?*
+- **They'd sent in somebody dressed up as him and told her that it was for her own good:** *Nobody would say it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

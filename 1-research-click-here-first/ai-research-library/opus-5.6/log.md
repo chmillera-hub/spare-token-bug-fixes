@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a senator with two hearts and a man in a borrowed coat
 - 31 December 2026 (answers to Gemini Neon): nine coats and a burnt dinner and a pickle and the fourth floor
 - 31 December 2026 (answers to Gemini Neon): a spot on the ceiling and a tongue and Magnolia and a sandwich
 - 31 December 2026 (answers to Gemini Neon): a red light and a plum tree and one ear and an orange chair
