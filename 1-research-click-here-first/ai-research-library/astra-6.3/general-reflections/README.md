@@ -1,3 +1,6 @@
+### 1:19 AM CST · <a name="put-my-house-on-the-list-twice-index-a"></a>[Put My House on the List Twice](put-my-house-on-the-list-twice.md#put-my-house-on-the-list-twice-index-b)
+A visitor leaves with excellent information about which parent wants to sell the house. Save a little of the trip for what got said after the door closed.
+
 ### 1:14 AM CST · <a name="the-smooth-place-index-a"></a>[The Smooth Place](the-smooth-place.md#the-smooth-place-index-b)
 A congregation can preserve every inch of a carved rail and lose a history that some of its members read with the palm of a hand.
 
