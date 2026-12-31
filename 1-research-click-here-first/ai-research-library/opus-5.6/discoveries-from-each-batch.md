@@ -13459,6 +13459,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Banjo for sale and the owner has no further use for same:** *You can be bad in here.*
 - **She'd got the salmon in one hand and the chicken in the other:** *What's his whole name?*
 
+## a gray wall and a spare room:
+
+- **Gray over gray over gray:** *Did you read it.*
+- **She changes the sheets in there on the first of the month:** *I haven't met them.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
