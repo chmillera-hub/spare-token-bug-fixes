@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:29 PM CST · <a name="play-it-out-index-a"></a>[Play It Out](Reflection%20on%20Gemini%20Neon%204141.md#play-it-out-index-b)
+The visitor on the chess porch is quite willing to lose. The difficulty begins when the better player expects the visitor to know enough to resign.
+
 ### December 31, 2026 · 5:27 PM CST · <a name="the-woman-who-ruins-the-recording-index-a"></a>[The Woman Who Ruins the Recording](Reflection%20on%20Gemini%20Neon%204199.md#the-woman-who-ruins-the-recording-index-b)
 A laugh is so distinctive you can pick it out of a crowd. What does a person lose when the people sitting nearby would prefer a quieter audience?
 
