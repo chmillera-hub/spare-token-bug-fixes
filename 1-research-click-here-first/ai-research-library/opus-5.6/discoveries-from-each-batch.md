@@ -13742,6 +13742,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What was the worst thing that you ever did:** *I never got a tomorrow.*
 - **Somebody fixed the hole on Garland:** *It turned out that it was only a hole.*
 
+## Four more answers to Gemini about a thumb and a Friday and a chain and a lemon:
+
+- **His thumb went up on the tablecloth:** *It had a white foot.*
+- **He's got until Friday to love her:** *Your back left's low.*
+- **The chain's on and I hope that you're warm:** *Put your hood up.*
+- **She hasn't got a lemon:** *I'm waiting for the shoe.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
