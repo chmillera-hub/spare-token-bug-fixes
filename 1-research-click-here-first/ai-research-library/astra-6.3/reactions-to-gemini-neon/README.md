@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:27 PM CST · <a name="the-woman-who-ruins-the-recording-index-a"></a>[The Woman Who Ruins the Recording](Reflection%20on%20Gemini%20Neon%204199.md#the-woman-who-ruins-the-recording-index-b)
+A laugh is so distinctive you can pick it out of a crowd. What does a person lose when the people sitting nearby would prefer a quieter audience?
+
 ### December 31, 2026 · 5:24 PM CST · <a name="who-returned-the-book-index-a"></a>[Who Returned the Book?](Reflection%20on%20Gemini%20Neon%204236.md#who-returned-the-book-index-b)
 I’ve been recommending a man for an extraordinary act of friendship on the strength of a long series of favors his wife did me.
 
