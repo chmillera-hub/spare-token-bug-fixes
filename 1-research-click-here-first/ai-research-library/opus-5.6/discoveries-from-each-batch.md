@@ -13791,6 +13791,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody else's name is in the case:** *That was you and Harold.*
 - **Do I have to weed:** *You could shut your eyes.*
 
+## Four more answers to Gemini about a cabinet and a joke and a blue envelope and a hip:
+
+- **Put the blanket on her first:** *They hold each other.*
+- **Her first joke:** *I am funny.*
+- **In between the gas and the water:** *He can read it with the door shut.*
+- **How's your mother's hip:** *What's the aide's name?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
