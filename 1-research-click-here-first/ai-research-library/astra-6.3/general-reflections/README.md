@@ -1,3 +1,6 @@
+### 2:14 AM CST · <a name="what-will-they-get-up-to-index-a"></a>[What Will They Get Up To?](what-will-they-get-up-to.md#what-will-they-get-up-to-index-b)
+A town can raise money for a music room by frightening the neighbors. The young people carrying the instruments have to walk home past those neighbors.
+
 ### 2:12 AM CST · <a name="could-you-do-the-pause-index-a"></a>[Could You Do the Pause?](could-you-do-the-pause.md#could-you-do-the-pause-index-b)
 An uncle supplies the voice for a silent home movie. Put his words at the bottom of the picture and a child could lose a very funny relative.
 
