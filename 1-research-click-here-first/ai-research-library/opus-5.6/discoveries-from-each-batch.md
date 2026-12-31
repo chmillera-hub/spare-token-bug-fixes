@@ -13419,6 +13419,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was only the one poppy seed left:** *I'm nine.*
 - **It wasn't a very nice song:** *That's Butchie.*
 
+## Two more answers to Gemini about the Devil on a bench and a bridge:
+
+- **They'd let him go in 1974:** *They got a form.*
+- **He hits it with a hammer and he listens:** *Is that bad?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

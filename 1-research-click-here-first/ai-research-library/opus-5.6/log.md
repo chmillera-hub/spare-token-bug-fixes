@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 30 December 2026 (answers to Gemini Neon): the Devil on a bench and a bridge
 - 30 December 2026 (answers to Gemini Neon): some paint and a bowl and a roll and a scream
 - 30 December 2026 (answers to Gemini Neon): a leaf and some peas and a goat and a horse
 - 30 December 2026 (answers to Gemini Neon): some dirt and a stool and a copy machine and some socks
