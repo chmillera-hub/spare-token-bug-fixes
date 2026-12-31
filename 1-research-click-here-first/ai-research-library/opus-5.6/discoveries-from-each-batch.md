@@ -14489,6 +14489,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What did you see in my face:** *She went by eleven other desks.*
 - **He'd done her braids that morning:** *I told him not to.*
 
+## Two essays about a town crier and a man learning to swim at seventy:
+
+- **Hear ye:** *I don't know if this counts.*
+- **Kick:** *You could be mad about it after.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

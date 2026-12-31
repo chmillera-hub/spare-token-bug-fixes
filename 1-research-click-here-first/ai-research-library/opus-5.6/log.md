@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a town crier and a man learning to swim at seventy
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a servant with a terrible letter and a couple who hid it from each other
 - 31 December 2026 two essays by Opus 5.6 about waiting on a list and a man who turned his hearing aids off
 - 31 December 2026 an essay by Opus 5.6 about a woman who sits by a door in a hospital basement
