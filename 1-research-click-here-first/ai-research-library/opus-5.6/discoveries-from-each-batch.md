@@ -13812,6 +13812,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got four thousand bread clips:** *It's got a little mouth.*
 - **She's got to jiggle it:** *It's the Six.*
 
+## an old lady in a door and a tailor with a stone in his shoe:
+
+- **She'd asked him if he knew what day it was:** *She'd put it over his head herself.*
+- **He told them where else they could buy it:** *I felt a stop in my mind.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
