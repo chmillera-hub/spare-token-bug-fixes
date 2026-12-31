@@ -15012,6 +15012,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He's wearing the sweater again:** *The wool hasn't changed.*
 
+## One essay about sweeping up on New Year's Day:
+
+- **Some of the confetti's got writing on it:** *I would like to be asked to something.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
