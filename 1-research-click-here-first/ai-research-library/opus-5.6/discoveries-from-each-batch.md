@@ -15171,6 +15171,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nine people have told her that she's a bit much so she's had it weighed:** *They'd only ever seen the drip.*
 - **There was a swing over the river for sixty years and a man's been paid to take it down:** *I'd like to report a swing.*
 
+## Two essays about a quarter of a turn and a sky in the mail:
+
+- **He shuts the water off for a living and he's been putting it back on:** *Are you fixing it?*
+- **You asked me what the sky's like and I've been outside for three days trying to tell you:** *Do the stripes again.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
