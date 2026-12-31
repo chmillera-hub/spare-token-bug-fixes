@@ -13613,6 +13613,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was in between the lost cat and the yard sale:** *I'm not either.*
 - **He's out there sweeping in front of nothing:** *There's a sidewalk.*
 
+## a gander and a bench in a bus station:
+
+- **Barnes's gander was stole by tinkers:** *I'm glad that somebody asked.*
+- **Go down to the light and turn left at the dog:** *Where are you trying to get to?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
