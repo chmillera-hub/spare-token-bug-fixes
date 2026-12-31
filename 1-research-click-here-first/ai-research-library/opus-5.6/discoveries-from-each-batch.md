@@ -13204,6 +13204,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's going to order it himself:** *Not even with your face.*
 - **Between the third floor and the lobby:** *You can't get on. It's a wedding.*
 
+## a green wall and a rolling chair:
+
+- **Everybody signed the wall by the time clock:** *That's a pair.*
+- **What did he say?:** *You've got to look at her though.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
