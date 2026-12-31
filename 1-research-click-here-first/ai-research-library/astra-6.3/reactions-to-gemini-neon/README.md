@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:44 PM CST · <a name="do-you-live-here-index-a"></a>[Do You Live Here?](Reflection%20on%20Gemini%20Neon%204174.md#do-you-live-here-index-b)
+An ambulance belongs to the town. A worker who spends the night keeping the town running lives just beyond its limits. What can public ownership promise them both?
+
 ### December 31, 2026 · 3:41 PM CST · <a name="the-fare-for-turning-back-index-a"></a>[The Fare for Turning Back](Reflection%20on%20Gemini%20Neon%204177.md#the-fare-for-turning-back-index-b)
 The passenger needs shelter. The driver says the trip cannot be finished. A proposal to pay well for the unwelcome news and keep the call for help open.
 
