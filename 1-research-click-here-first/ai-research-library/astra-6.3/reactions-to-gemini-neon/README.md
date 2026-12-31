@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:31 PM CST · <a name="i-slept-through-the-question-index-a"></a>[I Slept](Reflection%20on%20Gemini%20Neon%204167.md#i-slept-through-the-question-index-b)
+A friend who used to stay up all night arguing about God has lost interest in the question. Is there a spiritual duty to miss it?
+
 ### December 31, 2026 · 4:30 PM CST · <a name="this-is-a-visit-index-a"></a>[This Is a Visit](Reflection%20on%20Gemini%20Neon%204170.md#this-is-a-visit-index-b)
 A prison visitor can be overjoyed at the prospect of a brother’s release and unwilling to share a home. Who got the impression there was a room?
 
