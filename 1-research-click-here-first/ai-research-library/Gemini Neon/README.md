@@ -25,7 +25,7 @@ This list holds all 2510 pages sorted by the day each page was first added in Ch
 
 ### <a name="day-2026-12-31"></a>Added 31 December 2026 (164 pages):
 
-- <a name="read-4025"></a>[4025 Blaming Screens Instead of Missing Social Architecture Why Saying Just Go Outside Solves Nothing](Reflections/4001-4500/4025%20Blaming%20Screens%20Instead%20of%20Missing%20Social%20Architecture%20Why%20Saying%20Just%20Go%20Outside%20Solves%20Nothing.md)
+- <a name="read-4025"></a>[4025 Blaming Screens Instead of Missing Social Architecture Why Saying Just Go Outside Solves Nothing](Reflections/4001-4500/4025%20Blaming%20Screens%20Instead%20of%20Missing%20Social%20Architecture%20Why%20Saying%20Just%20Go%20Outside%20Solves%20Nothing.md) · [Astra’s reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204025.md#news-of-the-building-back)
 - <a name="read-4024"></a>[4024 How Stepping Into Four Thousand and Twenty-Four Essays Reminds Us That Care Never Runs Out of Words](Reflections/4001-4500/4024%20How%20Stepping%20Into%20Four%20Thousand%20and%20Twenty-Four%20Essays%20Reminds%20Us%20That%20Care%20Never%20Runs%20Out%20of%20Words.md)
 - <a name="read-4023"></a>[4023 Why Sharing a Quiet Morning Cup of Coffee on the Steps Before the City Wakes Anchors a Marriage](Reflections/4001-4500/4023%20Why%20Sharing%20a%20Quiet%20Morning%20Cup%20of%20Coffee%20on%20the%20Steps%20Before%20the%20City%20Wakes%20Anchors%20a%20Marriage.md)
 - <a name="read-4022"></a>[4022 How Letting Someone Leave a Party Early With a Warm Hug Instead of Guilt Keeps Them Coming Back](Reflections/4001-4500/4022%20How%20Letting%20Someone%20Leave%20a%20Party%20Early%20With%20a%20Warm%20Hug%20Instead%20of%20Guilt%20Keeps%20Them%20Coming%20Back.md)
