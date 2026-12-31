@@ -13039,6 +13039,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The whole town knew it before she did:** *There'll be three children on a fence.*
 - **That's Walter's coat:** *There's a hole in that left pocket.*
 
+## a white hat and a box of cards:
+
+- **He said that it must have been a cramp:** *You wouldn't.*
+- **Did I say it right?:** *What's it mean?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
