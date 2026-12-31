@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:35 PM CST · <a name="the-night-shift-paid-for-the-pump-index-a"></a>[The Night Shift Paid for the Pump](Reflection%20on%20Gemini%20Neon%204222.md#the-night-shift-paid-for-the-pump-index-b)
+The hose was cut. When? A question about the evidence it takes to close a public convenience at sundown and the people who will be asleep at the celebration.
+
 ### December 31, 2026 · 5:33 PM CST · <a name="it-leaked-before-you-moved-in-index-a"></a>[It Leaked Before You Moved In](Reflection%20on%20Gemini%20Neon%204230.md#it-leaked-before-you-moved-in-index-b)
 A neighbor remembers trouble with the roof before the storm. What can she tell the new tenant without giving away the life of the old one?
 
