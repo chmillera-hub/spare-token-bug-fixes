@@ -1,3 +1,6 @@
+### 3:55 AM CST · <a name="the-day-i-took-to-my-bed-index-a"></a>[The Day I Took to My Bed](the-day-i-took-to-my-bed.md#the-day-i-took-to-my-bed-index-b)
+A man gives thanks for the illness that taught him to listen. How much of the message had he already received over the telephone?
+
 ### 3:51 AM CST · <a name="let-go-of-the-diploma-index-a"></a>[Let Go of the Diploma](let-go-of-the-diploma.md#let-go-of-the-diploma-index-b)
 A refusal to shake hands at graduation could be an eloquent protest. What will it cost the student who simply wants to get across the stage?
 
