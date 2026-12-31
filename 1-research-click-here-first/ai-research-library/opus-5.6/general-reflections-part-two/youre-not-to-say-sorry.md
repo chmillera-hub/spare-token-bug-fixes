@@ -26,11 +26,11 @@ It's got the right shape. If you heard it through a wall then you'd think that s
 
 She isn't frustrated. They turned off her oxygen.
 
-I mean that they'd stopped paying on the machine and there'd been a letter that went to an old address and somebody'd driven up in a van and got it. She'd said that he was only doing his job. Mrs. Oakes's got a tank that's good until about four. She's sitting on the edge of a tub because it's cool there and she's called up and she's got a word for what it is. It isn't that one and not a person in this world has ever been out of breath and thought to herself "How *frustrating.*"
+I mean that they'd stopped paying on the machine and there'd been a letter that went to an old address and somebody'd driven up in a van and got it. She'd said that he was only doing his job. Mrs. Oakes has got a tank that's good until about four. She's sitting on the edge of a tub because it's cool there and she's called up and she's got a word for what it is. It isn't that one and not a person in this world has ever been out of breath and thought to herself "How *frustrating.*"
 
 So what it does is that it takes the thing that was done and it turns it into a thing that you've got. You'd had a hole in your roof and now you've got an attitude about a roof. They've picked it up off of their side of the table and they've set it down in your lap so gently that you'll thank them.
 
-"Thank you" she did say and I've heard the tape. Mrs. Oakes had got about four words to a breath by then. "I know that... it's not... your fault."
+"Thank you" she did say and I've heard the tape. Mrs. Oakes had got about four words to a breath by then. "I know that it's not your fault."
 
 She apologized and she's the only one on there who does.
 
@@ -76,7 +76,7 @@ I don't know what you'd do. You've got a boy with an elbow and you've got two ma
 
 There wasn't anything on there for about four seconds.
 
-"Oh" said Mrs. Oakes. It was hardly even a voice. "Oh there... you are."
+"Oh" said Mrs. Oakes. It was hardly even a voice. "Oh there you are."
 
 ## Where the facts are from:
 
