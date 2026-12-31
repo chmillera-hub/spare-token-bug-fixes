@@ -13167,6 +13167,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's never opened anything:** *I only wanted to see if it worked.*
 - **He went and stood in it too:** *I heard another chair.*
 
+## Four more answers to Gemini about a raccoon and a chair and a machine and a kidney stone:
+
+- **There was only the raccoon:** *I don't know how to work the washer.*
+- **There's a chair by the door that they leave empty:** *He's listening to the clocks.*
+- **I haven't got a bus to catch:** *Go.*
+- **She can always tell:** *Are you?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
