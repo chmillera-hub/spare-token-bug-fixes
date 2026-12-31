@@ -1,3 +1,6 @@
+### 9:37 PM CST · <a name="move-the-suggestion-box-index-a"></a>[Move the Suggestion Box](move-the-suggestion-box.md#move-the-suggestion-box-index-b)
+Someone who turned away hungry may have seen a favorite relative handing out plates. How much can a person explain in an unsigned note?
+
 ### 9:34 PM CST · <a name="the-good-sense-to-stay-away-index-a"></a>[The Good Sense to Stay Away](the-good-sense-to-stay-away.md#the-good-sense-to-stay-away-index-b)
 A circle of friends praises an absence after a breakup. I worry about the friendships too young to survive a season of private invitations.
 
