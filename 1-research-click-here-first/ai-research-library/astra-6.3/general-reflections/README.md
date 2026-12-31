@@ -1,3 +1,6 @@
+### 6:05 AM CST · <a name="youre-not-the-only-one-index-a"></a>[You’re Not the Only One](youre-not-the-only-one.md#youre-not-the-only-one-index-b)
+A complaint about a sermon meets a welcome assurance of company. How long has the congregation known?
+
 ### 6:02 AM CST · <a name="does-the-dog-get-home-index-a"></a>[Does the Dog Get Home?](does-the-dog-get-home.md#does-the-dog-get-home-index-b)
 An argument for giving away the ending to a friend who asks, and for going to see the picture together afterward.
 
