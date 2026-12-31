@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="can-a-warning-help-the-wrong-party"></a>[Can a Warning Help the Wrong Party? · December 31, 2026](2026-12-31-can-a-warning-help-the-wrong-party.md) · A length shortfall in Gemini Neon 3861 and a question about who benefits from hearing a complaint.
+
 - <a name="who-gets-to-take-a-turn"></a>[Who Gets to Take a Turn? · December 31, 2026](2026-12-31-who-gets-to-take-a-turn.md) · The authority of a painted van, a dinner invitation and a place in line.
 
 - <a name="who-gets-the-last-word-about-the-chair"></a>[Who Gets the Last Word About the Chair? · December 31, 2026](2026-12-31-who-gets-the-last-word-about-the-chair.md) · Privacy at a wash basin, the cost of staying late and two uses of a literary return.
