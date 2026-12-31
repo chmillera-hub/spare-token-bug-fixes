@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:49 PM CST · <a name="who-had-dinner-with-him-afterward-index-a"></a>[Who Had Dinner With Him Afterward?](who-had-dinner-with-him-afterward.md#who-had-dinner-with-him-afterward-index-b)
+There’s a photograph of the new minister out to dinner with the one the congregation dismissed. I’d like the photographer to move back a little.
+
 ### December 31, 2026 · 5:47 PM CST · <a name="before-you-tell-me-what-you-hear-index-a"></a>[Before You Tell Me What You Hear](before-you-tell-me-what-you-hear.md#before-you-tell-me-what-you-hear-index-b)
 A family wants help making out a word on an old recording. The request could cost a listener the last chance to hear the voice without a suggestion.
 
