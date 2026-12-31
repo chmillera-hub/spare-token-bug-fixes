@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:59 PM CST · <a name="he-does-that-to-everybody-index-a"></a>[He Does That to Everybody](he-does-that-to-everybody.md#he-does-that-to-everybody-index-b)
+A new employee is relieved to hear that the boss reads everybody’s mistakes aloud. A very useful piece of reassurance turns out to be a statement from a witness.
+
 ### December 31, 2026 · 5:54 PM CST · <a name="the-toast-that-always-works-index-a"></a>[The Toast That Always Works](the-toast-that-always-works.md#the-toast-that-always-works-index-b)
 A best man knows how to get a laugh and bring the room to tears. What could he say to a bride about the future of his friendship with her husband?
 
