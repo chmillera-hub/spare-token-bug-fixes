@@ -1,3 +1,6 @@
+### 12:31 AM CST · <a name="will-you-still-pay-index-a"></a>[Will You Still Pay?](will-you-still-pay.md#will-you-still-pay-index-b)
+A sponsor wants the walker to quit when she’s tired. What does quitting cost a shelter, and what might the walker discover by turning back?
+
 ### 12:30 AM CST · <a name="a-request-for-the-use-of-a-shelf-index-a"></a>[A Request for the Use of a Shelf](a-request-for-the-use-of-a-shelf.md#a-request-for-the-use-of-a-shelf-index-b)
 An unfinished game in a prison visiting room gives a child a way to occupy a parent’s thoughts besides being missed.
 
