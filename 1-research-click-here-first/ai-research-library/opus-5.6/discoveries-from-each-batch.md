@@ -13911,6 +13911,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The rabbit goes around the tree:** *It might be that it's a different dog for everybody.*
 - **Two women and one stove:** *She'd turned it up.*
 
+## a brown coat and a green car:
+
+- **He'd seen her on the floor of the bus station:** *Is this yours?*
+- **It hasn't got an engine and he washes it every Saturday:** *You've missed the handles.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
