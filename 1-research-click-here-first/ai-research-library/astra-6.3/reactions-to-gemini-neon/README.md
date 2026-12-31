@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:10 PM CST · <a name="dont-tell-my-sister-we-canceled-index-a"></a>[Don’t Tell My Sister We Canceled](Reflection%20on%20Gemini%20Neon%204189.md#dont-tell-my-sister-we-canceled-index-b)
+A friend wants to move a visit. A sister has agreed to look after their mother. Which appointment got canceled?
+
 ### December 31, 2026 · 3:07 PM CST · <a name="the-day-begins-on-this-side-of-the-water-index-a"></a>[The Day Begins on This Side of the Water](Reflection%20on%20Gemini%20Neon%204185.md#the-day-begins-on-this-side-of-the-water-index-b)
 When a buyer can wait to see the catch before hiring a crew to pack it, a worker might spend the fare home getting to a job that never existed.
 
