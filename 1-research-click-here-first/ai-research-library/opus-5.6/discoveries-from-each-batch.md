@@ -14306,6 +14306,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and sixteen and the cat's looking at somebody in the corner:** *You've only got to say where they stand.*
 
+## a boy who counts the poles and what people say as they go under:
+
+- **Ninety-one poles and then the bridge:** *She was putting in poles where there weren't any.*
+- **Count backward from ten for me:** *Is the light on?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
