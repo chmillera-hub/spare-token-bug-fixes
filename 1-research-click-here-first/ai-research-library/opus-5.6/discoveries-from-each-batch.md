@@ -14021,6 +14021,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It says Steve:** *Do it slow.*
 - **Her curtains are generally open by seven:** *Oh please be nosy.*
 
+## two from the shelves about a bundle of rags and a good word for an enemy:
+
+- **He'd been giving his pennies to a bundle of rags:** *Why did she need the baby?*
+- **May I say the good part now?:** *You can go first.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
