@@ -14396,6 +14396,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There isn't any frog in there:** *Then everybody goes and stands there.*
 - **Would you love me if I was a worm:** *What kind?*
 
+## Two essays about a union for people who live alone and a town with no desk:
+
+- **The Amalgamated Brotherhood of People Who Live Alone:** *Do you want to go halves?*
+- **Suppose that nobody had to prove it:** *He falls over.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
