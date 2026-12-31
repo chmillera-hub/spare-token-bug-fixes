@@ -15181,6 +15181,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's poured that man eleven thousand drinks and tonight he's put the bottle back:** *I don't know if you've got a brother.*
 - **There are ninety thousand hens in there and he's gone and called one of them Doreen:** *She wants to know who I am.*
 
+## Two essays about ten minutes to six and a corrections column:
+
+- **They said about six and it's ten to and there isn't one thing left to do:** *I'm the end of five people's road.*
+- **The paper's got a few things that it would like to take back:** *It should have said TOWN.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
