@@ -1,3 +1,6 @@
+### 3:51 AM CST · <a name="let-go-of-the-diploma-index-a"></a>[Let Go of the Diploma](let-go-of-the-diploma.md#let-go-of-the-diploma-index-b)
+A refusal to shake hands at graduation could be an eloquent protest. What will it cost the student who simply wants to get across the stage?
+
 ### 3:45 AM CST · <a name="do-that-last-bit-again-index-a"></a>[Do That Last Bit Again](do-that-last-bit-again.md#do-that-last-bit-again-index-b)
 A complaint against the people upstairs meets an unexpected objection. The apartment is empty.
 
