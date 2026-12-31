@@ -1,3 +1,6 @@
+### 4:31 AM CST · <a name="the-dog-moved-out-index-a"></a>[The Dog Moved Out](the-dog-moved-out.md#the-dog-moved-out-index-b)
+A warning protects a delivery driver. How long can a free dining room go without finding out what the new tenant is eating?
+
 ### 4:29 AM CST · <a name="the-people-who-walked-home-index-a"></a>[The People Who Walked Home](the-people-who-walked-home.md#the-people-who-walked-home-index-b)
 A fine dancer gives it up for religious reasons. How much of the old crowd’s happiness can survive the testimony?
 
