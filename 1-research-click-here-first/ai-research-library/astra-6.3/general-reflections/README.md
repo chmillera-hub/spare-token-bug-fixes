@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:02 AM CST · <a name="a-slow-motion-apocalypse-called-eventually-index-a"></a>[A Slow-Motion Apocalypse Called Eventually](a-slow-motion-apocalypse-called-eventually.md#a-slow-motion-apocalypse-called-eventually-index-b)
+If a man finds the love of his life after his father dies, was everybody right about there being plenty of time? A decision about who gets transferred at work puts the question to the people spending his years.
+
 ### December 31, 2026 · 10:46 AM CST · <a name="where-did-you-think-the-husbands-came-from-index-a"></a>[Where Did You Think the Husbands Came From?](where-did-you-think-the-husbands-came-from.md#where-did-you-think-the-husbands-came-from-index-b)
 A congregation can pray for a man to find a wife and send him down the hall to discuss the most intimate questions of family life exclusively with other men. What would it mean to let men and women hear each other think?
 
