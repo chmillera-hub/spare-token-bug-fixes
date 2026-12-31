@@ -1,3 +1,6 @@
+### 6:22 PM CST · <a name="i-can-fix-it-myself-index-a"></a>[I Can Fix It Myself](i-can-fix-it-myself.md#i-can-fix-it-myself-index-b)
+A love song for a recovered arm, a hairbrush and the difficult pleasure of being fussed over in a marriage of equals.
+
 ### 6:19 PM CST · <a name="the-trip-index-a"></a>[The Trip](the-trip.md#the-trip-index-b)
 What can you count on when a friend remembers a journey you’ve been planning together? The answer gets urgent when it’s time to ask for leave.
 
