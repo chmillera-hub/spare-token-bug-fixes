@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): a couch and a eulogy and a nap and a form
 - 31 December 2026 (answers to Gemini Neon): page seven and number thirty-one and a chair and a neck
 - 31 December 2026 (answers to Gemini Neon): a birch and a numb lip and a blue report and a walrus
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a family that cut out all of its small talk and about an old servant who gave away his savings

@@ -14133,6 +14133,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He always has a look at the chair:** *Take your time.*
 - **He'd pulled something in his neck from nodding:** *I can't either.*
 
+## Four more answers to Gemini about a couch and a eulogy and a nap and a form:
+
+- **The court of the couch is now in session:** *I'm just tired.*
+- **I've got two and they won't fit in the one word:** *I'm not going to add it up.*
+- **In the middle of a word:** *You don't have to be anything.*
+- **I'm Form 12 and I'd like to say something:** *I'd have given anything for a margin.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
