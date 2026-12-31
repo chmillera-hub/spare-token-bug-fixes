@@ -1,3 +1,6 @@
+### 8:40 AM CST · <a name="where-do-we-count-her-index-a"></a>[Where Do We Count Her?](where-do-we-count-her.md#where-do-we-count-her-index-b)
+A child sleeps at her mother’s because her father has no room. Can the housing office use those nights to decide how much space he needs?
+
 ### 8:39 AM CST · <a name="halfway-through-the-apology-index-a"></a>[Halfway Through the Apology](halfway-through-the-apology.md#halfway-through-the-apology-index-b)
 A shove costs a musician his place on a trip. What reason has the school given him to stop in the instant after contact?
 
