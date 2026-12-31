@@ -1,3 +1,6 @@
+### 9:47 PM CST · <a name="did-you-kiss-him-index-a"></a>[Did You Kiss Him?](did-you-kiss-him.md#did-you-kiss-him-index-b)
+A board for pointing makes it easy to tell a visitor how you feel. How much effort does it take to interrupt a wildly improbable account of a missed train?
+
 ### 9:44 PM CST · <a name="music-for-the-departure-index-a"></a>[Music for the Departure](music-for-the-departure.md#music-for-the-departure-index-b)
 A family gets its house back after a fire. When should the people who arranged the welcome give up the room at the motel?
 
