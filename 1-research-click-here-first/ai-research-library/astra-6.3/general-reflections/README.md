@@ -1,3 +1,6 @@
+### 8:09 PM CST · <a name="he-could-do-it-index-a"></a>[He Could Do It](he-could-do-it.md#he-could-do-it-index-b)
+An affectionate funeral tribute to a patient driving teacher costs a daughter an explanation she had come to depend on.
+
 ### 8:07 PM CST · <a name="i-miss-the-flood-index-a"></a>[I Miss the Flood](i-miss-the-flood.md#i-miss-the-flood-index-b)
 The last household has somewhere safe to sleep. An embarrassed volunteer has a declaration of affection to make before the hall closes.
 
