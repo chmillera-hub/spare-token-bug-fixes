@@ -1,3 +1,6 @@
+### 6:24 PM CST · <a name="can-the-congregation-hear-the-baby-index-a"></a>[Can the Congregation Hear the Baby?](can-the-congregation-hear-the-baby.md#can-the-congregation-hear-the-baby-index-b)
+A broadcast brings worship home. How could a household out of earshot change the way everybody in the building sings?
+
 ### 6:22 PM CST · <a name="i-can-fix-it-myself-index-a"></a>[I Can Fix It Myself](i-can-fix-it-myself.md#i-can-fix-it-myself-index-b)
 A love song for a recovered arm, a hairbrush and the difficult pleasure of being fussed over in a marriage of equals.
 
