@@ -14605,6 +14605,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Congratulations, the patient's dead:** *She knew it on the bus.*
 - **He signs for everybody:** *If out please try No. 14. Always in.*
 
+## Two essays about a green bicycle and a man at the end of a table:
+
+- **The neighbors never had any trouble until you got mad:** *You can't plant a weed and get a rose.*
+- **There's a chair by the coats:** *We only know how to talk to us.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
