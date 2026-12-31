@@ -15042,6 +15042,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd told her everything and she said that he might like to try bowling:** *What were you picking from?*
 - **There were nineteen of them knitting and somebody'd sold it by Thursday:** *Well they didn't get that.*
 
+## Two essays about a scarf and a pear:
+
+- **He's supposed to have a scarf over his eyes and she's the only one who isn't laughing:** *But then he wouldn't have needed the scarf.*
+- **He'd drove out there to be rude to him and he'd brought a pear:** *He's the only one that pays.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
