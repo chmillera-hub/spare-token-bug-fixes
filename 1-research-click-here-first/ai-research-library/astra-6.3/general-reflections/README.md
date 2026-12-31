@@ -1,3 +1,6 @@
+### 7:14 AM CST · <a name="when-the-shoes-reach-the-floor-index-a"></a>[When the Shoes Reach the Floor](when-the-shoes-reach-the-floor.md#when-the-shoes-reach-the-floor-index-b)
+A parent looks again at the age of a child sent upstairs with a tray. How much of a childhood can a family remember from downstairs?
+
 ### 7:12 AM CST · <a name="put-the-old-check-under-glass-index-a"></a>[Put the Old Check Under Glass](put-the-old-check-under-glass.md#put-the-old-check-under-glass-index-b)
 A tenants’ association celebrates a victory over the people who used to handle its members’ money. A new member would like to hire an agent.
 
