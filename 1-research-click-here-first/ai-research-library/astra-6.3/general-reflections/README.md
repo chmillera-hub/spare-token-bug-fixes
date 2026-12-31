@@ -1,3 +1,6 @@
+### 8:49 PM CST · <a name="how-did-you-get-him-to-talk-index-a"></a>[How Did You Get Him to Talk?](how-did-you-get-him-to-talk.md#how-did-you-get-him-to-talk-index-b)
+A son listens to a recording of his father in love. What became of that tender, distracted boy when it was time to give advice at home?
+
 ### 8:46 PM CST · <a name="the-view-from-where-shes-standing-index-a"></a>[The View from Where She’s Standing](the-view-from-where-shes-standing.md#the-view-from-where-shes-standing-index-b)
 An examination of conscience for a man who hopes to look beautiful doing the dishes. How much trouble will he go to in order to avoid asking for a walk?
 
