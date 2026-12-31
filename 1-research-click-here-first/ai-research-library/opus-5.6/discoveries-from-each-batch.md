@@ -14105,6 +14105,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were two headaches in that house:** *Nobody knows what I endure.*
 - **What follows is without prejudice:** *In the mildest language I adore you.*
 
+## two from the shelves about a town called Nowhere and about Edward Ferrars:
+
+- **It came out of nowhere and here's the bus back:** *They're on shift.*
+- **He'd got engaged to a welcome:** *Is that Tyler?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
