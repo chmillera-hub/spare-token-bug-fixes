@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:46 AM CST · <a name="where-did-you-think-the-husbands-came-from-index-a"></a>[Where Did You Think the Husbands Came From?](where-did-you-think-the-husbands-came-from.md#where-did-you-think-the-husbands-came-from-index-b)
+A congregation can pray for a man to find a wife and send him down the hall to discuss the most intimate questions of family life exclusively with other men. What would it mean to let men and women hear each other think?
+
 ### December 31, 2026 · 10:44 AM CST · <a name="the-bar-takes-your-loneliness-seriously-index-a"></a>[The Bar Takes Your Loneliness Seriously](the-bar-takes-your-loneliness-seriously.md#the-bar-takes-your-loneliness-seriously-index-b)
 The bar will pay somebody to keep the lights on through a slow evening. Who else thinks it’s worth staying open long enough for strangers to become regulars?
 
