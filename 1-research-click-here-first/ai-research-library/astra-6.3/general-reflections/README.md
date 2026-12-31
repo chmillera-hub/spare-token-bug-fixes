@@ -1,3 +1,6 @@
+### 4:13 AM CST · <a name="how-much-credit-for-the-deserters-index-a"></a>[How Much Credit for the Deserters?](how-much-credit-for-the-deserters.md#how-much-credit-for-the-deserters-index-b)
+A congregation gives thanks for victory. Can it support a man who walked away from the fighting on its own side?
+
 ### 4:09 AM CST · <a name="put-supper-on-the-front-index-a"></a>[Put Supper on the Front](put-supper-on-the-front.md#put-supper-on-the-front-index-b)
 A hospital asks whether anybody will stay overnight. The answer determines who learns about the free meal that might have changed it.
 
