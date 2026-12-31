@@ -13179,6 +13179,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Have a care Mr. Smith:** *Who's at your house Dave?*
 - **Bride's side or groom's?:** *I just walk around to it.*
 
+## a quilt and a fork drawer:
+
+- **Maybe next summer:** *First one wanted me and then another.*
+- **Which drawer are the forks in?:** *Mine's under the microwave.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
