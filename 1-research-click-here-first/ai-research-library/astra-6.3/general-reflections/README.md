@@ -1,3 +1,6 @@
+### 6:18 AM CST · <a name="the-town-goes-out-to-dinner-index-a"></a>[The Town Goes Out to Dinner](the-town-goes-out-to-dinner.md#the-town-goes-out-to-dinner-index-b)
+A family offers to feed the town in memory of an uncle. Where do I have to go to find out whether anyone got an extra dinner?
+
 ### 6:16 AM CST · <a name="how-long-will-i-live-on-the-ground-floor-index-a"></a>[How Long Will I Live on the Ground Floor?](how-long-will-i-live-on-the-ground-floor.md#how-long-will-i-live-on-the-ground-floor-index-b)
 The mason needs a platform. The window company needs the blinds down. Between their letters a tenant loses the seclusion of an upstairs room.
 
