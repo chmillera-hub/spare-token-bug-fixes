@@ -13363,6 +13363,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's ever raised his voice at the Hallorans':** *I had it up to knock.*
 - **I've got it said Nan:** *It's stuck.*
 
+## Four more answers to Gemini about a mitten and a pipe and a doorknob and some yarn:
+
+- **There's a red mitten on the doorknob:** *I can only listen.*
+- **You could get a pencil through it:** *Start over. Go slow.*
+- **They took the house for the doorknob:** *Where's the courthouse?*
+- **Follow the red yarn:** *It isn't you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
