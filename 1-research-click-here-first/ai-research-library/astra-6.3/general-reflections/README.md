@@ -1,3 +1,6 @@
+### 1:55 AM CST · <a name="a-loan-to-the-comparison-group-index-a"></a>[A Loan to the Comparison Group](a-loan-to-the-comparison-group.md#a-loan-to-the-comparison-group-index-b)
+A town draws lots for housing money. What sort of decision about a friend’s bed has the winner just been asked to make?
+
 ### 1:53 AM CST · <a name="the-next-reader-of-the-prayer-index-a"></a>[The Next Reader of the Prayer](the-next-reader-of-the-prayer.md#the-next-reader-of-the-prayer-index-b)
 Anybody can read the request in the back of the chapel. Will somebody read it tonight, and what if the person who does has a key?
 
