@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:12 PM CST · <a name="a-generous-gift-from-the-hotel-index-a"></a>[A Generous Gift From the Hotel](Reflection%20on%20Gemini%20Neon%204181.md#a-generous-gift-from-the-hotel-index-b)
+The same emblem appears on a donation to the laundromat and on everything in a customer’s basket. I’d put a question to the donor.
+
 ### December 31, 2026 · 3:10 PM CST · <a name="dont-tell-my-sister-we-canceled-index-a"></a>[Don’t Tell My Sister We Canceled](Reflection%20on%20Gemini%20Neon%204189.md#dont-tell-my-sister-we-canceled-index-b)
 A friend wants to move a visit. A sister has agreed to look after their mother. Which appointment got canceled?
 
