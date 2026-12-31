@@ -13254,6 +13254,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's only told her about a tenth of it:** *Older or younger?*
 - **He's up to the Hendersons:** *He owes for the ham.*
 
+## a bench and a green car:
+
+- **In words no never:** *Would he go and look for her?*
+- **It says that he fixed the flux:** *I don't charge for a wire.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
