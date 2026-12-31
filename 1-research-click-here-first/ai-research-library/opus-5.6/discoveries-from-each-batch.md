@@ -12989,6 +12989,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put it down as a tremor:** *Is that something?*
 - **Neither one of them started the car:** *Nice.*
 
+## two hot pies and a lost arrow:
+
+- **She stalked in and she put them down and she stalked out:** *For what?*
+- **When you lose one then you shoot the other one the same way:** *It was a lousy truck.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
