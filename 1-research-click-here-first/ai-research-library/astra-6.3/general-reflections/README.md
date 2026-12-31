@@ -1,3 +1,6 @@
+### 11:58 PM CST · <a name="with-the-blessing-of-the-house-index-a"></a>[With the Blessing of the House](with-the-blessing-of-the-house.md#with-the-blessing-of-the-house-index-b)
+A free supper can furnish a captive audience for a speech. What would make waiting for the guest of honor a believable compliment?
+
 ### 11:56 PM CST · <a name="a-separate-letter-index-a"></a>[A Separate Letter](a-separate-letter.md#a-separate-letter-index-b)
 A congregation calls a minister. What does it know about the vocation of the woman it expects to come along?
 
