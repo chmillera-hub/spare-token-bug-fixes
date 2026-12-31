@@ -1,3 +1,6 @@
+### 9:56 PM CST · <a name="were-short-of-men-index-a"></a>[We’re Short of Men](were-short-of-men.md#were-short-of-men-index-b)
+Being needed gets a shy dancer out of the house. What might he and an admirer miss in the course of a perfectly sociable evening?
+
 ### 9:53 PM CST · <a name="a-question-from-the-back-index-a"></a>[A Question from the Back](a-question-from-the-back.md#a-question-from-the-back-index-b)
 A promise of candor between spouses reaches a friend considering leaving home. What can be offered in confidence when a spare room belongs to both partners?
 
