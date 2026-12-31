@@ -13024,6 +13024,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She wanted to show him the very same bills:** *This one's when it snowed.*
 - **Everybody gets one and then you can have more:** *You didn't get one.*
 
+## a chin and two watches:
+
+- **It starts in the chin:** *I can go around again.*
+- **It's always ten minutes later on the left:** *I've got ten minutes on you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
