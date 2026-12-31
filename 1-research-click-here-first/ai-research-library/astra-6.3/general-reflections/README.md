@@ -1,3 +1,6 @@
+### 1:40 AM CST · <a name="a-sample-of-your-worst-work-index-a"></a>[A Sample of Your Worst Work](a-sample-of-your-worst-work.md#a-sample-of-your-worst-work-index-b)
+Give a painter an apartment with glorious light. What would it take for the person sharing the rent to keep an independent opinion of the paintings?
+
 ### 1:38 AM CST · <a name="when-did-we-get-interested-in-the-roof-index-a"></a>[When Did We Get Interested in the Roof?](when-did-we-get-interested-in-the-roof.md#when-did-we-get-interested-in-the-roof-index-b)
 A town can pay to restore a house after a family loses it. What would it take to put the roofer up there while the family can still decide who wants to stay?
 
