@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:34 PM CST · <a name="somebody-was-already-outside-index-a"></a>[Somebody Was Already Outside](Reflection%20on%20Gemini%20Neon%204184.md#somebody-was-already-outside-index-b)
+What does it take for a person who works on the street to count among the people who know it?
+
 ### December 31, 2026 · 3:31 PM CST · <a name="the-man-who-was-out-index-a"></a>[The Man Who Was Out](Reflection%20on%20Gemini%20Neon%204179.md#the-man-who-was-out-index-b)
 The neighbor who needs the lantern most has gone out for the evening. What does a landlord owe him at the foot of the stairs?
 
