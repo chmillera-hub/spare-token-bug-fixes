@@ -1,3 +1,6 @@
+### 9:05 PM CST · <a name="stay-ill-buy-you-dinner-index-a"></a>[Stay. I’ll Buy You Dinner.](stay-ill-buy-you-dinner.md#stay-ill-buy-you-dinner-index-b)
+A friend can afford to keep an argument going past the hour of a free supper. How many public decisions are made after the best dissenters have had to leave?
+
 ### 9:02 PM CST · <a name="i-miss-being-company-index-a"></a>[I Miss Being Company](i-miss-being-company.md#i-miss-being-company-index-b)
 A standing invitation can keep a friendship alive through a long stretch of caring for a parent. What happened to the pleasure of being expected on a particular evening?
 
