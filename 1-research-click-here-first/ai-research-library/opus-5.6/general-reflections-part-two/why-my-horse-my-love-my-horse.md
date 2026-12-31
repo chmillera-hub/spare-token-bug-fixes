@@ -54,7 +54,7 @@ I didn't know that. I knew that he was talking in his sleep. He was saying "I ca
 
 I'd got it all worked out by the second week and I'd smelled the lake on him. I had seen the lunch box because the sandwich was in it yet.
 
-There was a day when I drove out there. I'd parked up behind the bait shop so that he wouldn't see. He was sitting in that truck with his tie on. He'd got both of his hands on the wheel at ten and two because he's always been a careful driver and he was looking at the water. He was there until ten past four. Then he'd fixed his face in the mirror and he'd driven home to me.
+There was a day when I drove out there. I'd parked up behind the bait shop so that he wouldn't see. He was sitting in that truck with his mill coat on. He'd got both of his hands on the wheel at ten and two because he's always been a careful driver and he was looking at the water. He was there until ten past four. Then he'd fixed his face in the mirror and he'd driven home to me.
 
 "How was work?" I said.
 
