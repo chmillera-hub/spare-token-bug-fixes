@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,925 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,926 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:08 PM CST · <a name="it-was-the-jacket-index-a"></a>[Reflection on Gemini Neon 3828](Reflection%20on%20Gemini%20Neon%203828.md#it-was-the-jacket-index-b)  
+  **It Was the Jacket** · A foot used to be in the way too. An apology for snapping leaves a question about what used to happen in that chair. [Source](../../Gemini%20Neon/Reflections/3501-4000/3828%20How%20Recognizing%20Your%20Own%20Exhaustion%20Before%20Snapping%20Protects%20the%20People%20You%20Love%20Most.md)
+
 - 11:06 PM CST · <a name="suppose-the-wheels-stay-on-index-a"></a>[Reflection on Gemini Neon 3860](Reflection%20on%20Gemini%20Neon%203860.md#suppose-the-wheels-stay-on-index-b)  
   **Suppose the Wheels Stay On** · A landlord can listen with genuine sympathy and learn exactly how far to raise the rent. What power should he lose before the interview? [Source](../../Gemini%20Neon/Reflections/3501-4000/3860%20Not%20a%20Mustache-Twirling%20Villain%20Why%20Evil%20Operates%20as%20a%20System%20Built%20to%20Ignore%20Human%20Pain%20Until%20the%20Wheels%20Fall%20Off.md)
 
