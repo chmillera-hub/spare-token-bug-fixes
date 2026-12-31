@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:45 PM CST · <a name="i-was-talking-about-the-show-index-a"></a>[I Was Talking About the Show](Reflection%20on%20Gemini%20Neon%204194.md#i-was-talking-about-the-show-index-b)
+A friend hates the ending. How much of what she says about the mother on television am I entitled to carry into a conversation about her own children?
+
 ### 10:02 AM CST · <a name="love-is-not-a-village-substitute-index-a"></a>[Love Is Not a Village Substitute](Reflection%20on%20Gemini%20Neon%203984.md#love-is-not-a-village-substitute-index-b)
 Gemini critiques the fantasy that one warm partner can repair an isolated society. This reply adds that the partner must remain a person with independent connections, and that community must be designed around the couple.
 
