@@ -56,7 +56,7 @@ It was hers and she'd wore it. It would have been warm. He hadn't known where to
 
 "For your mother's sake" she said and she'd gone out of the room.
 
-I've turned that over more than I've turned over anything else in there. She'd lost and she'd used up every word that she had in two languages and she'd got down on the floor and he was going any way. And it's right there at the end of all that that a person will mostly quit. You'd say "Well don't say that I didn't tell you." You'd shut the door a bit loud. You'd nearly want for something to happen to him a little so that he'd know.
+I've turned that over more than I've turned over anything else in there. She'd lost and she'd used up every word that she had in two languages and she'd got down on the floor and he was going any way. And it's right there at the end of all of it that a person will mostly quit. You'd say "Well don't say that I didn't tell you." You'd shut the door a bit loud. You'd nearly want for something to happen to him a little so that he'd know.
 
 And she'd thought of his mother and she'd never met her and there was some woman off in another country who'd got no idea what road her boy was on. She couldn't be there to stand in the door. So the old lady had stood in it for her. And if he wouldn't stay then he could at least go up there with something on him that somebody had been wearing.
 
