@@ -1,3 +1,6 @@
+### 3:03 AM CST · <a name="i-gave-myself-the-car-index-a"></a>[I Gave Myself the Car](i-gave-myself-the-car.md#i-gave-myself-the-car-index-b)
+If heaven lets me see all the good I did by giving a stranger a ride, how much of the passenger’s private life comes with the reward?
+
 ### 3:00 AM CST · <a name="the-expense-of-being-observant-index-a"></a>[The Expense of Being Observant](the-expense-of-being-observant.md#the-expense-of-being-observant-index-b)
 Sending the bill for bedbugs to whoever brought them in gives everybody in the building a reason to wait for a neighbor to call.
 
