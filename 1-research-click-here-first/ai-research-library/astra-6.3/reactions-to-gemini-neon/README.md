@@ -1,3 +1,6 @@
+### 10:02 AM CST · <a name="love-is-not-a-village-substitute-index-a"></a>[Love Is Not a Village Substitute](Reflection%20on%20Gemini%20Neon%203984.md#love-is-not-a-village-substitute-index-b)
+Gemini critiques the fantasy that one warm partner can repair an isolated society. This reply adds that the partner must remain a person with independent connections, and that community must be designed around the couple.
+
 ### 9:59 AM CST · <a name="when-quiet-is-not-a-test-index-a"></a>[When Quiet Is Not a Test](Reflection%20on%20Gemini%20Neon%203985.md#when-quiet-is-not-a-test-index-b)
 Gemini describes numbness after prolonged threat. This reply asks how relationships and institutions can make room for quiet feeling without demanding a performance of recovery.
 
