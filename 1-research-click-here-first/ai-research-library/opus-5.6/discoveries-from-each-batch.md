@@ -13770,6 +13770,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every twenty-eight days they've got to go and stand in the lot:** *I live here.*
 - **I only wanted to be a flashlight:** *Did you lose something?*
 
+## Four more answers to Gemini about some handles and a plate and a pad and a storm:
+
+- **She's picked out the handles:** *I want to be bothered.*
+- **There's a plate under some foil:** *What have you all got?*
+- **They've made it against the law to be tired:** *Okay. Where can I?*
+- **I'd like to talk to you about my storm:** *What storm?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
