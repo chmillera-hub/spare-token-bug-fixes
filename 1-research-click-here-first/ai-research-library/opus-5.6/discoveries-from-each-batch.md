@@ -13089,6 +13089,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **From the side it looks like he's only going back and forth:** *I know how to do this part.*
 - **Tired and Hungry are sitting in the car:** *Say whatever's easy.*
 
+## a garage and an airport gate:
+
+- **Who gets the level:** *Take your shoes off.*
+- **The lady at gate nine:** *What couch?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
