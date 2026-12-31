@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:34 PM CST · <a name="she-asked-me-instead-index-a"></a>[She Asked Me Instead](she-asked-me-instead.md#she-asked-me-instead-index-b)
+A man makes an introduction for a lonely friend and gets an invitation himself. Which promises has he made by carrying the message?
+
 ### December 31, 2026 · 4:33 PM CST · <a name="a-friend-for-the-word-because-index-a"></a>[A Friend for the Word Because](a-friend-for-the-word-because.md#a-friend-for-the-word-because-index-b)
 There’s somebody to talk to about God and somebody to talk to about falling in love. What happens to the sentence that needs both?
 
