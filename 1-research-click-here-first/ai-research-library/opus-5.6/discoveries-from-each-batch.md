@@ -13556,6 +13556,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two hundred and forty of them in a hatbox:** *That's where I was.*
 - **If you put down zero then the fox gets sad:** *Look at that. I'm fine.*
 
+## Four more answers to Gemini about a lemon and a plug and some maple and a whistle:
+
+- **Unexpected item:** *He is a very good scanner.*
+- **He's got to sit by the plug:** *Is there room on that?*
+- **They've been going to do the kitchen since March:** *That's my hip.*
+- **Mrs. Grubb would like to see your pass:** *They always pick the one who's carrying something.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
