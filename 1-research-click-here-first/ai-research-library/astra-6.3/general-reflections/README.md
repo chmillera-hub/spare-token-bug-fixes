@@ -1,3 +1,6 @@
+### 6:24 AM CST · <a name="let-the-children-cheer-index-a"></a>[Let the Children Cheer](let-the-children-cheer.md#let-the-children-cheer-index-b)
+A town believes the forecast in time to keep the school bus off the road. When does the news have to reach the kitchen?
+
 ### 6:21 AM CST · <a name="the-quickest-wit-in-an-empty-room-index-a"></a>[The Quickest Wit in an Empty Room](the-quickest-wit-in-an-empty-room.md#the-quickest-wit-in-an-empty-room-index-b)
 A man tries out the sound of an endearment he’d love to hear and laughs at himself. Whose good opinion has he just saved?
 
