@@ -1,3 +1,6 @@
+### 11:37 PM CST · <a name="i-voted-for-it-index-a"></a>[I Voted for It](i-voted-for-it.md#i-voted-for-it-index-b)
+A smile on the way out of a union hall, a right to go home on time and an argument about who gets the work when we leave.
+
 ### 11:34 PM CST · <a name="the-encore-index-a"></a>[The Encore](the-encore.md#the-encore-index-b)
 A report from the lake makes a mother laugh. What sort of news will a child be eager to bring home next time?
 
