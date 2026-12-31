@@ -13598,6 +13598,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He watches the city from the ninth floor:** *Which one's your house?*
 - **It's the same list:** *Dear Connie. What do you need?*
 
+## a list of names and three women on the ground:
+
+- **I pray sir can you read:** *I guess that nobody'd ever let on that they'd mind.*
+- **Move over and let me sit:** *Stay for a bit. Teach me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
