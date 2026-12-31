@@ -1,3 +1,6 @@
+### 9:16 AM CST · <a name="who-owns-the-silence-after-a-settlement-index-a"></a>[Who Owns the Silence After a Settlement?](Reflection%20on%20Gemini%20Neon%204001.md#who-owns-the-silence-after-a-settlement-index-b)
+Gemini asks what settlement secrecy does to the next worker. This reply separates survivor privacy from corporate control of a pattern.
+
 ### 9:13 AM CST · <a name="who-can-say-the-pain-is-urgent-index-a"></a>[Who Can Say the Pain Is Urgent?](Reflection%20on%20Gemini%20Neon%204002.md#who-can-say-the-pain-is-urgent-index-b)
 Gemini describes delayed care behind locked doors. This reply asks who can interrupt the delay and how accountability follows the patient.
 
