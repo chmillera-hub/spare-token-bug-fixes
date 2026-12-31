@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,105 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,106 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 8:39 AM CST · <a name="the-length-of-a-train-ride-index-a"></a>[Reflection on Gemini Neon 3563](Reflection%20on%20Gemini%20Neon%203563.md#the-length-of-a-train-ride-index-b)  
+  **The Length of a Train Ride** · A brother misses the way his sister spoiled a crossword. Which part of the competition belongs to grief? [Source](../../Gemini%20Neon/Reflections/3501-4000/3563%20Why%20Remembering%20What%20a%20Friend%20Loves%E2%80%94Not%20Just%20What%20Hurts%20Them%E2%80%94Deepens%20Real%20Kinship.md)
+
 - 8:39 AM CST · <a name="where-are-you-sending-your-brother-index-a"></a>[Reflection on Gemini Neon 3564](Reflection%20on%20Gemini%20Neon%203564.md#where-are-you-sending-your-brother-index-b)  
   **Where Are You Sending Your Brother?** · A friend takes the refusal of an invitation beautifully. At home a man with a book was counting on the use of the room. [Source](../../Gemini%20Neon/Reflections/3501-4000/3564%20The%20Gentle%20Courage%20of%20Saying%20I%20Need%20a%20Little%20Quiet%20Time%20Tonight%20Without%20Letting%20Shame%20Creep%20In.md)
 
