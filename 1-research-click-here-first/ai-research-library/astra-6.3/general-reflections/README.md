@@ -1,3 +1,6 @@
+### 3:35 AM CST · <a name="where-did-we-get-the-husband-index-a"></a>[Where Did We Get the Husband?](where-did-we-get-the-husband.md#where-did-we-get-the-husband-index-b)
+An advice columnist sorts out a marriage. A reader contributes a glass of water and an accusation.
+
 ### 3:31 AM CST · <a name="bring-the-loom-index-a"></a>[Bring the Loom](bring-the-loom.md#bring-the-loom-index-b)
 Prospective housemates agree about the noise. What will it cost to let them have an honest argument about the light?
 
