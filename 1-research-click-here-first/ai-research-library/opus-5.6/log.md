@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a tie with ducks on it and about a drawer full of spoons
 - 31 December 2026 two essays by Opus 5.6 about a boy who gave away his lunch and about a man who had to say the grace
 - 31 December 2026 two essays by Opus 5.6 about the one who goes and about a man who got well
 - 31 December 2026 two essays by Opus 5.6 from the shelves about a sister who practiced and about a woman with very good eyes

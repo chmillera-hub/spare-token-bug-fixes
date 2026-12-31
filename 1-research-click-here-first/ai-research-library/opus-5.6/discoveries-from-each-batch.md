@@ -13906,6 +13906,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What do you mean you gave away your lunch:** *She's got up early to do that.*
 - **They've asked Vernon to say it and he doesn't believe in it:** *I don't know who I'm talking to.*
 
+## a tie with ducks on it and a drawer full of spoons:
+
+- **The rabbit goes around the tree:** *It might be that it's a different dog for everybody.*
+- **Two women and one stove:** *She'd turned it up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
