@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:33 PM CST · <a name="the-hand-that-doesnt-shake-index-a"></a>[The Hand That Doesn’t Shake](Reflection%20on%20Gemini%20Neon%204163.md#the-hand-that-doesnt-shake-index-b)
+A tradesman can refuse to sign for work he didn’t see without a moment’s hesitation. Has practice finally cost him the credit for courage?
+
 ### December 31, 2026 · 4:32 PM CST · <a name="please-hold-your-applause-index-a"></a>[Please Hold Your Applause](Reflection%20on%20Gemini%20Neon%204164.md#please-hold-your-applause-index-b)
 A quarrel with the invitation to leave the arena. Listen to the volume in the stands as the graduates cross the stage.
 
