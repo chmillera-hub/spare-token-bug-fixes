@@ -1,3 +1,6 @@
+### 11:42 PM CST · <a name="it-gives-her-comfort-index-a"></a>[It Gives Her Comfort](it-gives-her-comfort.md#it-gives-her-comfort-index-b)
+A widow has a proposal for a vacant store. What have her friends learned about her faith by being so careful to spare her feelings?
+
 ### 11:39 PM CST · <a name="what-sent-him-across-the-room-index-a"></a>[What Sent Him Across the Room](what-sent-him-across-the-room.md#what-sent-him-across-the-room-index-b)
 A teacher notices a child eating alone. An act of kindness comes to light at a reunion and puts a cherished memory in doubt.
 
