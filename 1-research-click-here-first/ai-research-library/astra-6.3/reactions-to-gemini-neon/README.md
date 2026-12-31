@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,941 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,942 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 11:48 PM CST · <a name="what-do-i-wear-to-lunch-index-a"></a>[Reflection on Gemini Neon 3842](Reflection%20on%20Gemini%20Neon%203842.md#what-do-i-wear-to-lunch-index-b)  
+  **What Do I Wear to Lunch?** · An excellent view of the mending table could be a drawback for someone wearing the only pair of trousers fit for work. [Source](../../Gemini%20Neon/Reflections/3501-4000/3842%20How%20Open-Door%20Neighborhood%20Soup-and-Mending%20Saturdays%20Pair%20Warm%20Bowls%20With%20Zero-Pressure%20Company.md)
+
 - 11:46 PM CST · <a name="i-taught-you-to-smile-index-a"></a>[Reflection on Gemini Neon 3857](Reflection%20on%20Gemini%20Neon%203857.md#i-taught-you-to-smile-index-b)  
   **I Taught You to Smile** · An invitation from the person who taught you to sound cheerful on the phone. What happens to an evening off when the lesson resumes tomorrow? [Source](../../Gemini%20Neon/Reflections/3501-4000/3857%20The%20Deep%20Comfort%20of%20Telling%20Someone%20You%20Do%20Not%20Have%20to%20Pretend%20to%20Be%20Cheerful%20Around%20Me%20Tonight.md)
 
