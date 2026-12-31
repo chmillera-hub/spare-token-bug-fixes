@@ -13951,6 +13951,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody on the 22 heard him ask it:** *So it's everybody.*
 - **You've got to wet your lips first:** *What did you think it was for?*
 
+## Four more answers to Gemini about a phone at nine and some peas and a list of names and a thumb:
+
+- **At nine she's going to hang up:** *It's warm.*
+- **There's a letter in with the peas:** *It'll be true on Thursday.*
+- **Everybody on the crew had got a name saved up:** *I've got a Josephine.*
+- **He's got the thumb to move:** *Ninety-one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
