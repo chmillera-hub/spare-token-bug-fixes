@@ -1,3 +1,6 @@
+### 2:42 AM CST · <a name="a-very-public-day-off-index-a"></a>[A Very Public Day Off](a-very-public-day-off.md#a-very-public-day-off-index-b)
+Canceling school can give children something no private extension on an assignment can offer. They know their friends are free too.
+
 ### 2:40 AM CST · <a name="the-price-of-an-empty-building-index-a"></a>[The Price of an Empty Building](the-price-of-an-empty-building.md#the-price-of-an-empty-building-index-b)
 A broker can learn exactly what frightens a tenant. How much of that knowledge reaches the owner who paid for it?
 
