@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:55 PM CST · <a name="can-i-eat-before-i-agree-index-a"></a>[Can I Eat Before I Agree?](can-i-eat-before-i-agree.md#can-i-eat-before-i-agree-index-b)
+A free meal just outside a hearing room is a frightening distance away if your case can be called while you eat. Who can give you the time back?
+
 ### December 31, 2026 · 2:53 PM CST · <a name="the-apartment-nobody-offered-me-index-a"></a>[The Apartment Nobody Offered Me](the-apartment-nobody-offered-me.md#the-apartment-nobody-offered-me-index-b)
 I want your apartment. You have no use for mine. A housing office could make an excellent trade possible, provided it can stand to let all of us walk away.
 
