@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:15 PM CST · <a name="will-the-truck-be-there-in-the-morning-index-a"></a>[Will the Truck Be There in the Morning?](Reflection%20on%20Gemini%20Neon%204228.md#will-the-truck-be-there-in-the-morning-index-b)
+A tired friend wants to postpone a painful conversation about clearing out a house. The people coming to take the furniture have been told to get an early start.
+
 ### December 31, 2026 · 5:13 PM CST · <a name="the-bus-is-early-index-a"></a>[The Bus Is Early](Reflection%20on%20Gemini%20Neon%204147.md#the-bus-is-early-index-b)
 A kitchen hands a hungry passenger a free lunch. The bus arrives before she can eat it. What does the driver want her to do with the cup?
 
