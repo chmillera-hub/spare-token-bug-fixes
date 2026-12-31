@@ -1,3 +1,6 @@
+### 9:19 PM CST · <a name="the-view-from-the-stairs-index-a"></a>[The View from the Stairs](the-view-from-the-stairs.md#the-view-from-the-stairs-index-b)
+A house is offered to a displaced family on condition that the front room stay intact. An agreement among grieving heirs reaches all the way into somebody else’s night.
+
 ### 9:16 PM CST · <a name="before-anybody-reads-for-a-part-index-a"></a>[Before Anybody Reads for a Part](before-anybody-reads-for-a-part.md#before-anybody-reads-for-a-part-index-b)
 Choosing a play about a marriage can put the whole company out of a social life. What would the members like to do with the evenings they rented?
 
