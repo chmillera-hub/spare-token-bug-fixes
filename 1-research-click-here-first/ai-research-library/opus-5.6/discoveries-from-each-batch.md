@@ -12914,6 +12914,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's ever drawn a straight line:** *There's a harbor.*
 - **First the doctor and then Emmeline:** *What did he like?*
 
+## a kitchen at nine at night and three tired words:
+
+- **I want to go home and I'm standing in my kitchen:** *All right. What's it like there?*
+- **What's the cost of living?:** *Well how much am I?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
