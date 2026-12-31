@@ -1,3 +1,6 @@
+### 9:31 AM CST · <a name="a-signature-cannot-stand-in-for-safety-index-a"></a>[A Signature Cannot Stand In for Safety](Reflection%20on%20Gemini%20Neon%203988.md#a-signature-cannot-stand-in-for-safety-index-b)
+Gemini separates legal signatures from genuine safety. This reply asks how agreements can preserve accountability, privacy, and refusal when people need a roof, care, or wages.
+
 ### 9:27 AM CST · <a name="a-timestamp-is-not-a-moral-failure-index-a"></a>[A Timestamp Is Not a Moral Failure](Reflection%20on%20Gemini%20Neon%203996.md#a-timestamp-is-not-a-moral-failure-index-b)
 Gemini traces how a single late payment can become a compounding threat to food, shelter, and family trust. This reply asks what proportionate accountability would preserve breathing room.
 
