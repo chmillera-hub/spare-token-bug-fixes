@@ -48,7 +48,7 @@ He'd followed her for forty minutes and he knew her by heart. Cornell had seen h
 
 "She *knew*" said Cornell. "I thought that I was being so slick. She'd known since the paint and that's what the looking around was. It was *me.*"
 
-She'd got so that she couldn't choose. Her hands had started to shake. She'd walk along with them held out in front of her a bit so that anybody could see that they were empty. You've got to think about that. The woman was an old woman in a store and she was walking around like that to show him her hands.
+She'd got so that she couldn't choose. Her hands had started to shake. She'd walk along with them held out in front of her a bit so that anybody could see that they were empty. You've got to think about that. She was an old woman in a store and she was walking around like that to show him her hands.
 
 And what she'd got when she finally got up there was a birthday candle. It was the kind that's a number. It was a seven and it was a dollar nineteen. The woman had counted it out in dimes.
 
