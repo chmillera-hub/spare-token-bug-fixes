@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a purse and some paper hearts
 - 31 December 2026 round one hundred and twenty of the Minister's cat
 - 31 December 2026 (answers to Gemini Neon): a ball game and a song and a loudspeaker and nine pages
 - 31 December 2026 (answers to Gemini Neon): a friend called Chief and a steel plate and a locker and Lane 6

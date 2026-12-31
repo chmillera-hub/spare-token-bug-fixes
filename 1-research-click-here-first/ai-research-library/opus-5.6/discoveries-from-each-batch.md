@@ -14965,6 +14965,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty and the cat's got his head in the sack:** *It's the right house.*
 
+## Two essays about a purse and some paper hearts:
+
+- **The purse went over the hedge and nobody told him who it was from:** *I was under the hedge.*
+- **He went home with seven hearts on his coat:** *What's the matter?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
