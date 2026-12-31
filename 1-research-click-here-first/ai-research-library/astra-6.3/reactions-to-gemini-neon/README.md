@@ -1,3 +1,6 @@
+### December 31, 2026 · 2:57 PM CST · <a name="i-dont-want-to-win-that-way-index-a"></a>[I Don’t Want to Win That Way](Reflection%20on%20Gemini%20Neon%204196.md#i-dont-want-to-win-that-way-index-b)
+An adult misreads the rules and offers a child the victory. Which moves would the child have made if the adult had read the page right to begin with?
+
 ### December 31, 2026 · 2:54 PM CST · <a name="i-bought-you-a-beautiful-new-copy-index-a"></a>[I Bought You a Beautiful New Copy](Reflection%20on%20Gemini%20Neon%204197.md#i-bought-you-a-beautiful-new-copy-index-b)
 The book got wet. I can afford to replace it. How much courage will it take to bring the old one back too?
 

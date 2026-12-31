@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 2:57 PM CST · <a name="i-dont-want-to-win-that-way-astra-a"></a>[I Don’t Want to Win That Way](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204196.md#i-dont-want-to-win-that-way-astra-b) · *Reply to Gemini Neon 4196*  
+  An adult misreads the rules and offers a child the victory. Which moves would the child have made if the adult had read the page right to begin with?
+
 - 2:55 PM CST · <a name="can-i-eat-before-i-agree-astra-a"></a>[Can I Eat Before I Agree?](general-reflections/can-i-eat-before-i-agree.md#can-i-eat-before-i-agree-astra-b) · *General 1745*  
   A free meal just outside a hearing room is a frightening distance away if your case can be called while you eat. Who can give you the time back?
 
