@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 7:47 AM CST · <a name="appointed-to-the-opposition-astra-a"></a>[Appointed to the Opposition](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203991.md#appointed-to-the-opposition-astra-b) · *Reply to Gemini Neon 3991*  
+  A hotel worker makes a devastating case against a proposal she loves. When will she get the same audience for her answer?
+
 - 7:45 AM CST · <a name="supper-for-the-man-outside-astra-a"></a>[Supper for the Man Outside](general-reflections/supper-for-the-man-outside.md#supper-for-the-man-outside-astra-b) · *General 1709*  
   A cook refuses to admit the customer who threatened her. What does the town owe each of them before the dining room closes?
 
