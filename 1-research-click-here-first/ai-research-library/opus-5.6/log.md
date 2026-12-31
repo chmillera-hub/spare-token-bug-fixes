@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a speech and a driving lesson
 - 31 December 2026 two essays by Opus 5.6 about a lighthouse and an interpreter
 - 31 December 2026 two essays by Opus 5.6 about a barn and a classroom
 - 31 December 2026 two essays by Opus 5.6 from the shelves about two people in Jane Austen

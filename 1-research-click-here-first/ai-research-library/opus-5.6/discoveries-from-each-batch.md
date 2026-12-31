@@ -14297,6 +14297,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The light does it by itself now:** *He'd got up to make it true.*
 - **She'd told him that she couldn't quite make that out:** *It's a very different thing to say it slowly.*
 
+## a man who went to see his third grade teacher and a father in the other seat:
+
+- **I'd practiced it for thirty-one years and she'd never heard of me:** *Was I nice?*
+- **Ease up on it now ease up:** *He doesn't know what you can see.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
