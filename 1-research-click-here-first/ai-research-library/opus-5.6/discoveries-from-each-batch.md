@@ -14070,6 +14070,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They only ever ask how you slept if you've got twenty mattresses:** *I'd have to lie down on a bicycle.*
 - **This is Mrs. Pruitt in the office:** *Sorry about your egg.*
 
+## two from the shelves about Mr. Sowerberry and Captain Smollett:
+
+- **He'd got the right sort of a face for it:** *What could I do with that?*
+- **I don't like it he said and he couldn't say why:** *You've heard me very patiently.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
