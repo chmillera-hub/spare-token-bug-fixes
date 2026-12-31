@@ -13429,6 +13429,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He sat down in the middle of the road:** *Can I do anything for you?*
 - **Everybody's belt buckle:** *I'm down here.*
 
+## a veil and a belt full of lids:
+
+- **She'd worn a veil to the oyster place:** *You go first.*
+- **The line went down at ten past two:** *Can't complain. You?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
