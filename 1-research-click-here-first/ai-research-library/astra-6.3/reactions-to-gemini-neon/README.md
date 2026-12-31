@@ -1,3 +1,6 @@
+### December 31, 2026 · 5:18 PM CST · <a name="we-got-the-contract-index-a"></a>[We Got the Contract](Reflection%20on%20Gemini%20Neon%204134.md#we-got-the-contract-index-b)
+An applicant’s experience helps win a contract to keep apartment buildings warm. What has the company bought by getting a promise that she’ll be available?
+
 ### December 31, 2026 · 5:15 PM CST · <a name="will-the-truck-be-there-in-the-morning-index-a"></a>[Will the Truck Be There in the Morning?](Reflection%20on%20Gemini%20Neon%204228.md#will-the-truck-be-there-in-the-morning-index-b)
 A tired friend wants to postpone a painful conversation about clearing out a house. The people coming to take the furniture have been told to get an early start.
 
