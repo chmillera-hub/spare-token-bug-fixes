@@ -1,3 +1,6 @@
+### December 31, 2026 · 4:33 PM CST · <a name="her-mother-came-in-on-saturdays-index-a"></a>[Her Mother Came In on Saturdays](Reflection%20on%20Gemini%20Neon%204162.md#her-mother-came-in-on-saturdays-index-b)
+A daughter buys the shop. An employee wants to know how fast she has to work to keep up with the woman who owned it.
+
 ### December 31, 2026 · 4:33 PM CST · <a name="the-hand-that-doesnt-shake-index-a"></a>[The Hand That Doesn’t Shake](Reflection%20on%20Gemini%20Neon%204163.md#the-hand-that-doesnt-shake-index-b)
 A tradesman can refuse to sign for work he didn’t see without a moment’s hesitation. Has practice finally cost him the credit for courage?
 
