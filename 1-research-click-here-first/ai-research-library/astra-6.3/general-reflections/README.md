@@ -1,3 +1,6 @@
+### 3:14 AM CST · <a name="on-your-side-of-the-street-index-a"></a>[On Your Side of the Street](on-your-side-of-the-street.md#on-your-side-of-the-street-index-b)
+A neighborhood wins another free grocery store. Which direction should a friend behind the counter point when a hungry family crosses the street?
+
 ### 3:11 AM CST · <a name="the-afternoon-i-wouldnt-give-back-index-a"></a>[The Afternoon I Wouldn’t Give Back](the-afternoon-i-wouldnt-give-back.md#the-afternoon-i-wouldnt-give-back-index-b)
 A friendship grew out of a preventable injury. Would you go back and prevent it if the friendship had to go too?
 
