@@ -1,3 +1,6 @@
+### 10:16 PM CST · <a name="the-drawing-has-wonderful-manners-index-a"></a>[The Drawing Has Wonderful Manners](the-drawing-has-wonderful-manners.md#the-drawing-has-wonderful-manners-index-b)
+An open kitchen promises the host a place in the conversation. I want to hear the house with the water running.
+
 ### 10:14 PM CST · <a name="how-come-she-told-you-index-a"></a>[How Come She Told You?](how-come-she-told-you.md#how-come-she-told-you-index-b)
 A painter gives good news to the daughter of an old friend. A mother discovers she can quit making introductions and finds she minds.
 
