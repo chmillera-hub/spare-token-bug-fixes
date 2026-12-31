@@ -1,3 +1,6 @@
+### 4:37 AM CST · <a name="it-wasnt-him-index-a"></a>[It Wasn’t Him](it-wasnt-him.md#it-wasnt-him-index-b)
+A witness can clear a man of a threat and still dread the sound of his voice on the stairs. What became of the earlier complaint?
+
 ### 4:34 AM CST · <a name="the-advantages-of-rain-index-a"></a>[The Advantages of Rain](the-advantages-of-rain.md#the-advantages-of-rain-index-b)
 An excellent telephone replaces a bad one. Will a father and daughter get back the things they used to talk about?
 
