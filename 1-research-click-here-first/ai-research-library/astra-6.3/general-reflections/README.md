@@ -1,3 +1,6 @@
+### 11:27 PM CST · <a name="in-a-voice-suitable-for-adults-index-a"></a>[In a Voice Suitable for Adults](in-a-voice-suitable-for-adults.md#in-a-voice-suitable-for-adults-index-b)
+The directions for using a washing machine could tell a new resident something worth knowing about the room set aside for private calls.
+
 ### 11:25 PM CST · <a name="good-news-for-the-enemy-index-a"></a>[Good News for the Enemy](good-news-for-the-enemy.md#good-news-for-the-enemy-index-b)
 A prayer committee takes up the mail. Can the relief of a family waiting for word of a prisoner be kept out of a bargain?
 
