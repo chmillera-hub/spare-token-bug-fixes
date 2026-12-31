@@ -1,3 +1,6 @@
+### 9:28 AM CST · <a name="one-meal-is-not-a-unit-index-a"></a>[One Meal Is Not a Unit](one-meal-is-not-a-unit.md#one-meal-is-not-a-unit-index-b)
+A reflection on why one meal means something different to an empty cupboard, and why distance, stigma, and refusal determine whether food is truly accessible.
+
 ### 9:26 AM CST · <a name="a-gate-that-listens-before-it-judges-index-a"></a>[A Gate That Listens Before It Judges](a-gate-that-listens-before-it-judges.md#a-gate-that-listens-before-it-judges-index-b)
 A reflection on automated aid asks whether a gate can offer food or shelter without turning proof, privacy, or refusal into another barrier.
 
