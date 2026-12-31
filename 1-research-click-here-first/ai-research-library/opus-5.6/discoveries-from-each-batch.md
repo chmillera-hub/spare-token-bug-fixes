@@ -14386,6 +14386,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Weather fine wish you were here:** *They don't agree.*
 - **They didn't like each other:** *There isn't any ball.*
 
+## Two essays from the shelves about an old lady with a gander and an old man with a bell on his knee:
+
+- **Go out and put your hat on and come in again:** *He needs you to be glad to see him.*
+- **You save people and then you forget them:** *Need something. That's all I'd say to them.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
