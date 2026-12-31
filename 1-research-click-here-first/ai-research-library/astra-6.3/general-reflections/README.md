@@ -1,3 +1,6 @@
+### 4:24 AM CST · <a name="the-sound-of-quotation-marks-index-a"></a>[The Sound of Quotation Marks](the-sound-of-quotation-marks.md#the-sound-of-quotation-marks-index-b)
+A sister reads a parent’s farewell. Her brother hears her say she forgives him. Which of them still has a claim on his evenings?
+
 ### 4:21 AM CST · <a name="dinner-is-on-me-index-a"></a>[Dinner Is on Me](dinner-is-on-me.md#dinner-is-on-me-index-b)
 A subscriber promises to pay for everybody’s dinner. How much credit has the dish room agreed to extend?
 
