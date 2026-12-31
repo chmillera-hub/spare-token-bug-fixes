@@ -12909,6 +12909,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One of my very small eggs won't hurt you:** *Have you got a sweater?*
 - **She'd walked to the post office on air:** *I wonder how he got over there.*
 
+## a ruler and a scrapbook:
+
+- **Nobody's ever drawn a straight line:** *There's a harbor.*
+- **First the doctor and then Emmeline:** *What did he like?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
