@@ -1,3 +1,6 @@
+### 1:57 AM CST · <a name="i-meant-to-call-your-brother-index-a"></a>[I Meant to Call Your Brother](i-meant-to-call-your-brother.md#i-meant-to-call-your-brother-index-b)
+A wrong number gives a lonely man a fine evening and perhaps an answer to prayer. How much of the beginning of the call does he have a claim on?
+
 ### 1:55 AM CST · <a name="a-loan-to-the-comparison-group-index-a"></a>[A Loan to the Comparison Group](a-loan-to-the-comparison-group.md#a-loan-to-the-comparison-group-index-b)
 A town draws lots for housing money. What sort of decision about a friend’s bed has the winner just been asked to make?
 
