@@ -15195,6 +15195,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Embarrassment's made him go past that shop four times and now he'd like to go in:** *You never said.*
 
+## One essay about two kitchens and who was listening to the ceiling:
+
+- **There's a kitchen full of people who've got their good clothes on and he's upstairs not being dead yet:** *I'd only told her that so that I could go back up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
