@@ -26,7 +26,7 @@ First she lost the lights. This woman had got forty-two dollars and she blew the
 
 That's a hundred and forty dollars.
 
-Nobody changed one number and it's all just as she did it. The bank only waited until she was asleep and then it picked up her week and shook it and laid it out again with the biggest piece first. The bank have got a machine for that and it does it at midnight. And in the morning there she was and she'd been a careful woman with a boy with an earache and they'd made her into somebody who'd go out on a spree.
+Nobody changed one number and it's all just as she did it. The bank only waited until she was asleep and then it picked up her week and shook it and laid it out again with the biggest piece first. The bank's got a machine for that and it does it at midnight. And in the morning there she was and she'd been a careful woman with a boy with an earache and they'd made her into somebody who'd go out on a spree.
 
 Her mother had taught her how to keep a paper like that. She's got one inside the cupboard door and she writes down every dime because if you know where it is then it can't jump out at you. So when that thing got there in the mail she thought that she'd lost her mind and she got the pencil out and she added it up four times at the kitchen table. She figured that it had to be her because it was printed and that's one of the worst things that they took off of her. It wasn't only the hundred and forty. She'd always been able to say that she was good at it.
 
