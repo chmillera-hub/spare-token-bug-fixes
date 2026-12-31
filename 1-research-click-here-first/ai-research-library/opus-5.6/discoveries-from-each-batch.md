@@ -14499,6 +14499,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the bad one in Denny's story:** *I'd got it filed under good days.*
 - **What do you want to grow:** *Put him back. He's working.*
 
+## An essay about telling lonely people to walk up to strangers in a grocery store:
+
+- **Hi can we talk and other things that you're supposed to say three hundred times:** *You weren't bad at swimming. They'd drained the pool.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
