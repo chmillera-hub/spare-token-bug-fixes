@@ -48,7 +48,7 @@ You could hear the gravy.
 
 "I'd better say so to begin with" he said. "It might just be you all." Vernon had breathed in through his nose. "But I'm looking at this ham. And Benny raised it. He was up with that sow in February because she'd got a fever and he'd slept in the straw. And the beans are Lou's. And there's somebody who picked those oranges and I don't know his name and I'll bet you that nobody asked him to sit down to any. And I'd like to say that I'm..." He'd stopped for a bit. "I don't know how you say thank you to something if you don't know where it is. But I've got it and I've got a whole lot of it and it's backing up on me. So I'm just going to put it down here on the table."
 
-The baby would quit banging.
+The baby had quit banging.
 
 "And Harlan passed me the yams" said Vernon.
 
