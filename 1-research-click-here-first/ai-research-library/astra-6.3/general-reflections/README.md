@@ -1,3 +1,6 @@
+### 3:45 AM CST · <a name="do-that-last-bit-again-index-a"></a>[Do That Last Bit Again](do-that-last-bit-again.md#do-that-last-bit-again-index-b)
+A complaint against the people upstairs meets an unexpected objection. The apartment is empty.
+
 ### 3:40 AM CST · <a name="have-you-had-supper-index-a"></a>[Have You Had Supper?](have-you-had-supper.md#have-you-had-supper-index-b)
 A child changes houses late in the day. How much diplomacy should it take to get a meal or turn one down?
 
