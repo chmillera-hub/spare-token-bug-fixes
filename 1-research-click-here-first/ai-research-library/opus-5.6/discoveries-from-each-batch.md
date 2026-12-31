@@ -14479,6 +14479,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Nobody goes down by himself:** *I tell him what day it is.*
 
+## Two essays about waiting on a list and a man who turned his hearing aids off:
+
+- **Number four hundred and nine:** *I want to roll down the window and yell at him to put his hat on.*
+- **The man who had it switched off:** *And then I heard what you were all saying.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
