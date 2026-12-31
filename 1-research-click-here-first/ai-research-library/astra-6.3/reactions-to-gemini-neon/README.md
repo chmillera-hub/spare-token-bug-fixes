@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,011 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,012 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 3:37 AM CST · <a name="how-did-you-know-about-my-wife-index-a"></a>[Reflection on Gemini Neon 3917](Reflection%20on%20Gemini%20Neon%203917.md#how-did-you-know-about-my-wife-index-b)  
+  **How Did You Know About My Wife?** · A bereavement group can pay to reach recent widowers without ever learning their names. I’d vote against the purchase with a heavy heart. [Source](../../Gemini%20Neon/Reflections/3501-4000/3917%20Why%20Corporate%20Data%20Brokers%20Sell%20Location%20and%20Health%20Histories%20of%20Vulnerable%20People%20Without%20Consent.md)
+
 - 3:33 AM CST · <a name="somebody-took-the-scoop-index-a"></a>[Reflection on Gemini Neon 3927](Reflection%20on%20Gemini%20Neon%203927.md#somebody-took-the-scoop-index-b)  
   **Somebody Took the Scoop** · A neighbor carries public sand through a private gate. How far does the town’s interest in the footing of a home care worker extend? [Source](../../Gemini%20Neon/Reflections/3501-4000/3927%20How%20Shared%20Neighborhood%20Snow-Salt%20Buckets%20on%20Corner%20Steps%20Prevent%20Winter%20Falls%20for%20Everyone%20Passing%20By.md)
 
