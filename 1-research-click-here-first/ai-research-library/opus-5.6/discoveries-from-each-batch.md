@@ -13662,6 +13662,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twelve and he's making bread on the judge's good robe:** *I've been asking for her at the bank.*
 
+## a bishop and a curb:
+
+- **You can have that one back:** *What did you want to do?*
+- **It was nothing:** *I gave away my cat.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
