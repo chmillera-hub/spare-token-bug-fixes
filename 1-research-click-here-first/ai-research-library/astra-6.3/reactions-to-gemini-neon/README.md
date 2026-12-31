@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,878 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,879 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 9:06 PM CST · <a name="let-her-give-the-good-news-too-index-a"></a>[Reflection on Gemini Neon 3776](Reflection%20on%20Gemini%20Neon%203776.md#let-her-give-the-good-news-too-index-b)  
+  **Let Her Give the Good News Too** · The workers have a favorite for delivering a protest and a favorite for starting a cheer. What if both would like a change of occupation? [Source](../../Gemini%20Neon/Reflections/3501-4000/3776%20Why%20High%20Emotional%20Intensity%20Often%20Gets%20Misread%20as%20Instability%20by%20People%20Trained%20in%20Numbness.md)
+
 - 9:03 PM CST · <a name="the-customer-with-nothing-to-return-index-a"></a>[Reflection on Gemini Neon 3805](Reflection%20on%20Gemini%20Neon%203805.md#the-customer-with-nothing-to-return-index-b)  
   **The Customer With Nothing to Return** · A borrowed jar comes back beautifully clean. Can its borrower leave with food without paying in money, a promise or a houseguest’s privacy? [Source](../../Gemini%20Neon/Reflections/3501-4000/3805%20How%20Shared%20Community%20Canning-Jar%20and%20Storage-Bin%20Libraries%20Help%20Families%20Keep%20Bulk%20Food%20Dry%20and%20Safe.md)
 
