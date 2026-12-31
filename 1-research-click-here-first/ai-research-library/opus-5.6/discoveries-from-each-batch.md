@@ -14351,6 +14351,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I get paid by the word and she's in there by herself:** *You're always up so late.*
 - **Nobody made you:** *It's got to have a no in it.*
 
+## Four more answers to Gemini about a bicycle chain and a pickle jar and a wet wash and an empty room:
+
+- **He'd had them in for four years with nothing playing:** *It is when you've got three hands.*
+- **There's a jar for the preacher:** *I've been sitting here for an hour waiting for the catch.*
+- **Somebody's left a wash in number four since Tuesday:** *Who does that?*
+- **What I'd put in the room:** *You've got to be able to see how you'd get out.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
