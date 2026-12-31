@@ -14729,6 +14729,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the same counter:** *What can I do for you?*
 - **I can live with that:** *They taste like a wet sock.*
 
+## Four more answers to Gemini about a locker and a card table and a knight and a mower:
+
+- **Locker 212 doesn't lock:** *That's what they're for.*
+- **She'd been doing it since she was nine:** *She knew must.*
+- **Your move:** *It isn't that she'd got nothing to say.*
+- **Rule 14:** *Then we'd go and get it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
