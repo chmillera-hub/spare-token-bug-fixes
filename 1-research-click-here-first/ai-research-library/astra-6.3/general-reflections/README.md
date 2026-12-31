@@ -1,3 +1,6 @@
+### 9:34 PM CST · <a name="the-good-sense-to-stay-away-index-a"></a>[The Good Sense to Stay Away](the-good-sense-to-stay-away.md#the-good-sense-to-stay-away-index-b)
+A circle of friends praises an absence after a breakup. I worry about the friendships too young to survive a season of private invitations.
+
 ### 9:31 PM CST · <a name="my-treat-index-a"></a>[My Treat](my-treat.md#my-treat-index-b)
 A concert hall gives away the seats left at curtain time. Can somebody without money enjoy a week of looking forward to taking a father out?
 
