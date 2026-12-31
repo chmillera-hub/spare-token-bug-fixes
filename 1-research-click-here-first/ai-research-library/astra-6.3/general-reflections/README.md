@@ -1,3 +1,6 @@
+### 6:45 PM CST · <a name="an-innocent-occupation-of-the-eyes-index-a"></a>[An Innocent Occupation of the Eyes](an-innocent-occupation-of-the-eyes.md#an-innocent-occupation-of-the-eyes-index-b)
+A funeral can become the anniversary of a meeting. What does a mourner owe a sibling who remembers the day quite differently?
+
 ### 6:42 PM CST · <a name="whom-can-i-expect-index-a"></a>[Whom Can I Expect?](whom-can-i-expect.md#whom-can-i-expect-index-b)
 An encouraging machine can furnish an empty room with people longing to talk about prayer. Who’ll stay to put the chairs away?
 
