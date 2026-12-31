@@ -1,3 +1,6 @@
+### 1:07 AM CST · <a name="how-did-you-find-out-index-a"></a>[How Did You Find Out?](how-did-you-find-out.md#how-did-you-find-out-index-b)
+The better the directions I give a friend to a free refrigerator after dark, the more I may give away about how I managed to pay the rent.
+
 ### 1:04 AM CST · <a name="the-scholarship-committee-meets-again-index-a"></a>[The Scholarship Committee Meets Again](the-scholarship-committee-meets-again.md#the-scholarship-committee-meets-again-index-b)
 Should a student repay a congregation for an education that brought a possible vocation to an end? I’m worried about the person who stays.
 
