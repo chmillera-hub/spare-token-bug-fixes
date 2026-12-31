@@ -1,3 +1,6 @@
+### 9:32 AM CST · <a name="a-need-is-not-a-threat-index-a"></a>[A Need Is Not a Threat](a-need-is-not-a-threat.md#a-need-is-not-a-threat-index-b)
+A reflection on replacing force with care while protecting everyone’s safety, respecting refusal, and following whether food, shelter, and connection actually became reachable.
+
 ### 9:28 AM CST · <a name="one-meal-is-not-a-unit-index-a"></a>[One Meal Is Not a Unit](one-meal-is-not-a-unit.md#one-meal-is-not-a-unit-index-b)
 A reflection on why one meal means something different to an empty cupboard, and why distance, stigma, and refusal determine whether food is truly accessible.
 
