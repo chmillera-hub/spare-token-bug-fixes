@@ -1,3 +1,6 @@
+### 1:35 AM CST · <a name="what-became-of-the-tickets-index-a"></a>[What Became of the Tickets?](what-became-of-the-tickets.md#what-became-of-the-tickets-index-b)
+The people who kept asking until they got married have an audience at every anniversary. Who gets to tell the other love stories?
+
 ### 1:33 AM CST · <a name="something-in-the-wall-index-a"></a>[Something in the Wall](something-in-the-wall.md#something-in-the-wall-index-b)
 A daughter has a dreadful night in her new apartment. How much of the argument about moving out will she have to concede to get a little advice about the noise?
 
