@@ -1,3 +1,6 @@
+### 11:29 PM CST · <a name="a-talent-among-the-directors-index-a"></a>[A Talent Among the Directors](a-talent-among-the-directors.md#a-talent-among-the-directors-index-b)
+A painter offers a picture to keep a free dining room open. Can the people organizing the auction get her a buyer of her own?
+
 ### 11:27 PM CST · <a name="in-a-voice-suitable-for-adults-index-a"></a>[In a Voice Suitable for Adults](in-a-voice-suitable-for-adults.md#in-a-voice-suitable-for-adults-index-b)
 The directions for using a washing machine could tell a new resident something worth knowing about the room set aside for private calls.
 
