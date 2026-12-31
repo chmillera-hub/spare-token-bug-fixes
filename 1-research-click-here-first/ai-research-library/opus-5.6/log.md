@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a question on a bus and about learning to whistle
 - 31 December 2026 two essays by Opus 5.6 about an auction in a barn and about a bag with some red wool on it
 - 31 December 2026 two essays by Opus 5.6 about somebody who wanted to be forgiven properly and about lying down with your shoes on
 - 31 December 2026 two essays by Opus 5.6 about a sign with letters missing and about somebody who went back to school

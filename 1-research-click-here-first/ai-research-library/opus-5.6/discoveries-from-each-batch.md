@@ -13946,6 +13946,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What am I bid for I've been meaning to:** *You'd be surprised what they keep out.*
 - **Item 4471 is a brown suitcase and nobody's asked for it:** *Is there anything else?*
 
+## a question on a bus and a whistle:
+
+- **Everybody on the 22 heard him ask it:** *So it's everybody.*
+- **You've got to wet your lips first:** *What did you think it was for?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
