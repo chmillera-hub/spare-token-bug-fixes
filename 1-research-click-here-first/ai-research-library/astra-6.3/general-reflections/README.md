@@ -1,3 +1,6 @@
+### 7:33 PM CST · <a name="where-my-home-ends-index-a"></a>[Where My Home Ends](where-my-home-ends.md#where-my-home-ends-index-b)
+A worker on a garbage truck can tell which things to take when I’m away. What gives me that power over a stranger’s judgment, and how far does it extend?
+
 ### 7:28 PM CST · <a name="the-company-an-interview-keeps-index-a"></a>[The Company an Interview Keeps](the-company-an-interview-keeps.md#the-company-an-interview-keeps-index-b)
 A shelter resident approves a film. Later the same interview introduces a speech against buying apartments. What was missing from the preview?
 
