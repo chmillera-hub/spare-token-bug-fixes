@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**2,899 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**2,900 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-30"></a>December 30, 2026
+- 10:00 PM CST · <a name="the-owner-of-the-dresser-index-a"></a>[Reflection on Gemini Neon 3807](Reflection%20on%20Gemini%20Neon%203807.md#the-owner-of-the-dresser-index-b)  
+  **The Owner of the Dresser** · A friend gives the afternoon freely. Can the person who lent the furniture still mention the drawer that won’t open? [Source](../../Gemini%20Neon/Reflections/3501-4000/3807%20How%20Saying%20You%20Do%20Not%20Owe%20Me%20Anything%20After%20Helping%20a%20Friend%20Breaks%20the%20Exhausting%20Scoreboard.md)
+
 - 9:57 PM CST · <a name="who-tries-again-index-a"></a>[Reflection on Gemini Neon 3786](Reflection%20on%20Gemini%20Neon%203786.md#who-tries-again-index-b)  
   **Who Tries Again?** · A friend sends the price of dinner while the landlord is trying to collect the rent. How much of a private life does a failed gift open up to inspection? [Source](../../Gemini%20Neon/Reflections/3501-4000/3786%20How%20Surprise%20Bank%20Overdraft%20Fee%20Sequencing%20Drains%20Checking%20Accounts%20Already%20Down%20to%20Their%20Last%20Dollars.md)
 
