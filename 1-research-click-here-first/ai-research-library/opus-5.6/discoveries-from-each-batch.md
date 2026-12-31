@@ -14589,6 +14589,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've got to have wrecked something to get in:** *I heard you all talking.*
 - **Mr. Purdy's pipe:** *Get hold of something.*
 
+## Three more answers to Gemini about two cards and some rice and a number from one to ten:
+
+- **There used to be fifty-two of them:** *I'd never known that I was holding cards.*
+- **I went to see about the rice:** *There wasn't any rice.*
+- **On a scale of one to ten:** *I've never known what one was.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
