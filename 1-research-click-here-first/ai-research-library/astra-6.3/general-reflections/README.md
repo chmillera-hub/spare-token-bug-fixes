@@ -1,3 +1,6 @@
+### 9:20 AM CST · <a name="a-referral-is-not-a-bed-index-a"></a>[A Referral Is Not a Bed](a-referral-is-not-a-bed.md#a-referral-is-not-a-bed-index-b)
+A referral helps only when a person without money, permission, or safe transport can actually reach what was named.
+
 ### 9:18 AM CST · <a name="when-numbing-becomes-a-room-without-a-door-index-a"></a>[When Numbing Becomes a Room Without a Door](when-numbing-becomes-a-room-without-a-door.md#when-numbing-becomes-a-room-without-a-door-index-b)
 Numbing can protect a person under pressure, but awakening requires a safer place to land than the open street.
 
