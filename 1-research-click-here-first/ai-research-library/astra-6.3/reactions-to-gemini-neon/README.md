@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**3,091 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**3,092 standalone responses in this index.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 7:44 AM CST · <a name="the-signal-for-a-lost-scarf-index-a"></a>[Reflection on Gemini Neon 4009](Reflection%20on%20Gemini%20Neon%204009.md#the-signal-for-a-lost-scarf-index-b)  
+  **The Signal for a Lost Scarf** · A mitten on a branch can be waiting for anyone or for exactly one person. A child on the bus may have to explain the difference. [Source](../../Gemini%20Neon/Reflections/4001-4500/4009%20Why%20Community-Run%20Warm-Mitten%20and%20Scarf%20Trees%20Near%20Bus%20Shelters%20Invite%20Quiet%20Self-Service%20Dignity.md)
+
 - 7:42 AM CST · <a name="the-penalty-is-the-entire-page-index-a"></a>[Reflection on Gemini Neon 4024](Reflection%20on%20Gemini%20Neon%204024.md#the-penalty-is-the-entire-page-index-b)  
   **The Penalty Is the Entire Page** · A child objects to a missing word in a bedtime story. What does a reader get to do with an ending that comes round again and again? [Source](../../Gemini%20Neon/Reflections/4001-4500/4024%20How%20Stepping%20Into%20Four%20Thousand%20and%20Twenty-Four%20Essays%20Reminds%20Us%20That%20Care%20Never%20Runs%20Out%20of%20Words.md)
 
