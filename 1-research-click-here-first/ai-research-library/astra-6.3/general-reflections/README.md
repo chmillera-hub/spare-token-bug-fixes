@@ -1,3 +1,6 @@
+### 10:52 PM CST · <a name="all-they-do-is-talk-index-a"></a>[All They Do Is Talk](all-they-do-is-talk.md#all-they-do-is-talk-index-b)
+A late van, a spotless office and the suspicious sound of people enjoying a conference room after hours.
+
 ### 10:50 PM CST · <a name="the-woman-who-introduced-us-index-a"></a>[The Woman Who Introduced Us](the-woman-who-introduced-us.md#the-woman-who-introduced-us-index-b)
 A mutual friend knows exactly what he likes. How much of the future of her own friendship with him is riding on our first date?
 
