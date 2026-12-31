@@ -13194,6 +13194,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Hold it where I'm looking:** *What if I went on the other side?*
 - **It isn't you. It's the door.:** *He's been counting.*
 
+## a basket and a snowman:
+
+- **I'll carry your basket a piece:** *It dried up.*
+- **They got the shoulders right:** *What's he need?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
