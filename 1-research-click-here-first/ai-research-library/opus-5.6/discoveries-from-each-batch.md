@@ -13608,6 +13608,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It gets to be one o'clock twice:** *You haven't said it yet.*
 - **If you'll follow me into the kitchen:** *Who had to do that?*
 
+## a yellow bulletin and a broom on Dock Street:
+
+- **It was in between the lost cat and the yard sale:** *I'm not either.*
+- **He's out there sweeping in front of nothing:** *There's a sidewalk.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
