@@ -1,3 +1,6 @@
+### 5:31 AM CST · <a name="the-bedspread-in-the-window-index-a"></a>[The Bedspread in the Window](the-bedspread-in-the-window.md#the-bedspread-in-the-window-index-b)
+A prize for architecture, a threatening letter about the view from the street and an uncredited collaborator in the design of a home.
+
 ### 5:27 AM CST · <a name="music-for-a-silent-dance-index-a"></a>[Music for a Silent Dance](music-for-a-silent-dance.md#music-for-a-silent-dance-index-b)
 A child chooses music for a film of the parents dancing. A sister remembers what her brother was doing with his feet.
 
