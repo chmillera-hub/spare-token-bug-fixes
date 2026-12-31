@@ -1,6 +1,6 @@
 # It took two ticks of a watch
 
-**Emotional energy:** *There's an open bus going up the avenue with a man on it yelling through a horn about which rich fellow lives in which house. Two girls are on are two girls on the top who've never laid eyes on each other. One's got a blue ribbon under her chin. The other's got a tan jacket on and grapes on her hat.*
+**Emotional energy:** *There's an open bus going up the avenue with a man on it yelling through a horn about which rich fellow lives in which house. Two girls are on the top of it who've never laid eyes on each other. One's got a blue ribbon under her chin. The other's got a tan jacket on and grapes on her hat.*
 
 *The one with the grapes turns around.*
 
@@ -14,7 +14,7 @@ Hattie's from Missouri. She's been married for two weeks to a big nice fellow na
 
 Then there's a man in the street with his hand up and it's the police. They're looking for a burglar and somebody'd seen him get on.
 
-The burglar's sitting right there's sitting right there and he's the fellow with the girl with the grapes. She's got hold of his sleeve and she's said one word to him and he's over the side of that bus like a cat off a shelf. So the police climb up and they look all around and there's James. He's the same size and he's got the same jaw.
+The burglar's sitting right there because he's the fellow with the girl with the grapes. She's got hold of his sleeve and she's said one word to him and he's over the side of that bus like a cat off a shelf. So the police climb up and they look all around and there's James. He's the same size and he's got the same jaw.
 
 James isn't worried because he's got letters in his pocket and he's thinking about what a good story it'd make at home. "My name's James Williams" he tells them.
 
@@ -24,7 +24,7 @@ And his own wife looks at him with her eyes shining. She says "Go with them quie
 
 James had a bad hour. He'd got so mad at the whole world that he told them that he was the burglar and he'd like for that to be put in the record. He'd ended up with a black eye.
 
-Hattie had got her uncle had got her uncle to go down there and get him. He'd only got the one eye to look at her with and he'd said a little stiffly that he'd be glad to hear about it.
+Hattie had got her uncle to go down there and get him. He'd only got the one eye to look at her with and he'd said a little stiffly that he'd be glad to hear about it.
 
 "I was so happy with you" said Hattie "that I didn't dare to refuse it to somebody else. Jim they were only married this *morning.*"
 
@@ -56,7 +56,7 @@ I'd guess that it's why the very happy and the very sad will find each other in 
 
 I want to tell you about the other time that I've seen it because it wasn't about being happy.
 
-It was one of those restaurants with the big plastic menus. I saw a table by was a table by the window and there was a man at it who was talking. He'd got a nice voice and he never raised it and there was a woman with him and she was looking at her fork.
+It was one of those restaurants with the big plastic menus. There was a table by the window and there was a man at it who was talking. He'd got a nice voice and he never raised it and there was a woman with him and she was looking at her fork.
 
 I'd seen them and I'd seen them like you see a lamp. I'd thought *she's tired.*
 
