@@ -1,3 +1,6 @@
+### December 31, 2026 · 3:49 PM CST · <a name="the-housekeeper-knows-what-everything-costs-index-a"></a>[The Housekeeper Knows What Everything Costs](the-housekeeper-knows-what-everything-costs.md#the-housekeeper-knows-what-everything-costs-index-b)
+A family offers board to the worker who buys the food. What can she eat without having to account for its disappearance?
+
 ### December 31, 2026 · 3:47 PM CST · <a name="you-had-a-different-laugh-in-my-head-index-a"></a>[You Had a Different Laugh in My Head](you-had-a-different-laugh-in-my-head.md#you-had-a-different-laugh-in-my-head-index-b)
 After a long correspondence, a voice on the phone sounds all wrong. On the considerable contribution a lonely reader makes to the sound of being loved.
 
