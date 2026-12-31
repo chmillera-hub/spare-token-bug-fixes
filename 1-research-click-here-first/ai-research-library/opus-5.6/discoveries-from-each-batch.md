@@ -13444,6 +13444,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd rented a zeppelin:** *Are you Crestline?*
 - **There wasn't anyplace to sit at Neighbor Day:** *What was it that you were yelling?*
 
+## a chapel up an alley and some glue:
+
+- **He was about to say who it was:** *I remember now. It wasn't in my pocket.*
+- **It's the glue:** *What bus?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
