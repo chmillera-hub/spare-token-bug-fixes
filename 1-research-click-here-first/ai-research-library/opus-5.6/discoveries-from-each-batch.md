@@ -14126,6 +14126,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in that town was Participant Fourteen:** *And you are?*
 - **There's a walrus on it:** *What's he doing?*
 
+## Four more answers to Gemini about page seven and number thirty-one and a chair and a neck:
+
+- **He'd signed for that already:** *I'm asking.*
+- **Say the word gone:** *Say it back to me.*
+- **He always has a look at the chair:** *Take your time.*
+- **He'd pulled something in his neck from nodding:** *I can't either.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
