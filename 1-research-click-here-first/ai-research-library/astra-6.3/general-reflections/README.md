@@ -1,3 +1,6 @@
+### 8:57 PM CST · <a name="shes-been-meaning-to-call-index-a"></a>[She’s Been Meaning to Call](shes-been-meaning-to-call.md#shes-been-meaning-to-call-index-b)
+A son waiting for his wages keeps listening to plans for a holiday. How much can he tell about his mother’s finances from the way she answers the telephone?
+
 ### 8:55 PM CST · <a name="it-opens-right-to-the-place-index-a"></a>[It Opens Right to the Place](it-opens-right-to-the-place.md#it-opens-right-to-the-place-index-b)
 A dedication can wear out the binding of an otherwise unread book. On being delighted by a scholar and leaving a friend hungry for an argument.
 
