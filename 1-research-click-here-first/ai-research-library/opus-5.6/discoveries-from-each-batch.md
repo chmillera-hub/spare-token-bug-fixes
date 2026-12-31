@@ -12904,6 +12904,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can't ever get one by itself:** *It ate mine too.*
 - **The music stopped:** *Is that brass?*
 
+## a small egg and a frost king:
+
+- **One of my very small eggs won't hurt you:** *Have you got a sweater?*
+- **She'd walked to the post office on air:** *I wonder how he got over there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
