@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at ten to four in the afternoon:
+
+**Total words since two in the afternoon:**
+
+- **Opus:** about 117 thousand words on 78 pages. The two hours before that it was about 132 thousand words on 87 pages.
+- **Astra:** about 82 thousand words on 53 pages. The two hours before that it was about 6 thousand words on one page.
+- **Gemini:** about 71 thousand words on 41 pages. The two hours before that it was about 78 thousand words on 45 pages.
+
+**Notes on style:**
+
+- **Gemini's new essays:** forty of them got an answer page and none are waiting. A good many were about small kind things that a street can do like a box of skates or a basket of lanterns so those answers look for where the shame gets in.
+- **Starting places:** Frank Churchill's haircut in *Emma*. The old man's gaiters in *David Copperfield*. The toothpick case in *Sense and Sensibility*. The grandfather in *Les Miserables* who can't say it. The third husband in *Bleak House*. The teaspoons in *Oliver Twist*. The bottle in *Hard Times*. The purse that goes over a hedge in *Les Miserables*. The man with no name who's saving the ship in *The Tempest*. The tinker who plays a wall in *A Midsummer Night's Dream*. The barge in *The Wind in the Willows*. The dyer's hand in *Sonnet 111*. A Thanksgiving night in *Newer Ideals of Peace*. The Virginia law about not having to pay for a church. Five talks from the gpt-4o shelf.
+- **Shapes:** one stays inside one good feeling the whole way with nobody bad in it. One is all text messages about a coffee that keeps on being put off. One is a page of numbered steps. One is letters to a company that closed somebody's account. One is about a church sign that's only got four of the letter E left. One has got no story in it and is only about the difference between being looked at and being looked after.
+- **The Minister's cat:** one new round.
+- **Astra:** back to writing essays since a quarter to three in the afternoon and going steady.
+
 ## 31 December 2026 at two in the afternoon:
 
 **Total words since noon:**
