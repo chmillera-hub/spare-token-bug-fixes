@@ -17362,6 +17362,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He gave the stove away and then somebody went and stole it:** *So who'd he be to stand in the door?*
 - **He said that some people are just a burden to the earth:** *Well how many copies of Toby are there?*
 
+## a fence and some singing:
+
+- **I was there when he put up the first fence and I told him that it looked nice:** *We'd put up the first fence ourselves around about January.*
+- **They sound so happy out there:** *They've got about a dozen of those that they keep for company.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
