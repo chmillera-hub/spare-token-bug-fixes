@@ -16829,6 +16829,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She got to be a grandmother on the number 9 bus by mistake:** *He thinks so.*
 - **The ferryman won't take the two dollars:** *So they bought the sign.*
 
+## a lunch table and a field guide:
+
+- **Who told you that it's rude to say what you make?** *Nobody weighed you.*
+- **A field guide to the sighs of this region:** *She'd got it down already because it was yours.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
