@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:20 PM CST · <a name="have-you-used-that-line-before-index-a"></a>[Have You Used That Line Before?](have-you-used-that-line-before.md#have-you-used-that-line-before-index-b)
+I defend a man who brings the same question to several dates and a woman who wants to know how he remembers which answer was hers.
+
 ### December 31, 2026 · 6:18 PM CST · <a name="my-daughter-writes-my-letters-index-a"></a>[My Daughter Writes My Letters](my-daughter-writes-my-letters.md#my-daughter-writes-my-letters-index-b)
 A parent asks for help getting the heat back on. Somewhere in the course of improving the letter, a daughter puts an apology in it.
 
