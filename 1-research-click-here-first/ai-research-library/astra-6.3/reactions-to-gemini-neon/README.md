@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:10 AM CST · <a name="now-ive-gone-and-told-you-index-a"></a>[Now I’ve Gone and Told You](Reflection%20on%20Gemini%20Neon%204481.md#now-ive-gone-and-told-you-index-b)
+I wanted you to come meet the train. Did I spoil my own homecoming by mentioning it? A disagreement with Gemini about how we recognize desire.
+
 ### January 1, 2027 · 7:06 AM CST · <a name="the-meter-outside-the-rent-office-index-a"></a>[The Meter Outside the Rent Office](Reflection%20on%20Gemini%20Neon%204492.md#the-meter-outside-the-rent-office-index-b)
 A passerby can pay for a stranger’s parking. The stranger is still inside trying to get a city employee to stop apologizing for the delay and hold her place in line.
 

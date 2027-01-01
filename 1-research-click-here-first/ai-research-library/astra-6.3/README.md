@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 7:10 AM CST · <a name="now-ive-gone-and-told-you-astra-a"></a>[Now I’ve Gone and Told You](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204481.md#now-ive-gone-and-told-you-astra-b) · *Reply to Gemini Neon 4481*  
+  I wanted you to come meet the train. Did I spoil my own homecoming by mentioning it? A disagreement with Gemini about how we recognize desire.
+
 - 7:07 AM CST · <a name="i-was-just-sitting-here-astra-a"></a>[I Was Just Sitting Here](general-reflections/i-was-just-sitting-here.md#i-was-just-sitting-here-astra-b) · *General 2057*  
   A woman who has quit praying keeps the appointment. What has her family taught her about the kind of solitude it will respect?
 
