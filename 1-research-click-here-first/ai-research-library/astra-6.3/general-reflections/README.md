@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:54 PM CST · <a name="a-very-good-year-for-whom-index-a"></a>[A Very Good Year for Whom?](a-very-good-year-for-whom.md#a-very-good-year-for-whom-index-b)
+A failed harvest abroad improves the price of grain at home. Follow the good news all the way to the people who paid for it.
+
 ### January 1, 2027 · 2:50 PM CST · <a name="my-conversion-is-going-to-look-terrible-index-a"></a>[My Conversion Is Going to Look Terrible](my-conversion-is-going-to-look-terrible.md#my-conversion-is-going-to-look-terrible-index-b)
 An election approaches. A candidate for public office has fallen in love with a congregation that can make him eligible to serve.
 
