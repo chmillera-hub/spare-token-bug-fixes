@@ -17008,6 +17008,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A scavenger hunt for grown-ups:** *Have you got anything broken?*
 - **The woman who knows when everyone's birthday is:** *Nobody ever wonders if the lights are tired.*
 
+## a phone on a nightstand and a thermos:
+
+- **Your feedback matters to us:** *You haven't got a button for the one hook.*
+- **A nun and an atheist are stuck at gate B7:** *I wouldn't say that to a dog.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
