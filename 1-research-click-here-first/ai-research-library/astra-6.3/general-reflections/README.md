@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:40 PM CST · <a name="half-a-resignation-index-a"></a>[Half a Resignation](half-a-resignation.md#half-a-resignation-index-b)
+The worker who quit is ready to talk about how the plant gets people to stay late. The worker going back in the morning would like a word with him first.
+
 ### January 1, 2027 · 12:36 PM CST · <a name="my-wife-is-my-severest-critic-index-a"></a>[My Wife Is My Severest Critic](my-wife-is-my-severest-critic.md#my-wife-is-my-severest-critic-index-b)
 A preacher credits his wife for keeping him out of trouble in the pulpit. I’d love to hear the sermon she couldn’t talk him out of preaching.
 
