@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:04 AM CST · <a name="does-the-ride-come-with-the-apartment-index-a"></a>[Does the Ride Come With the Apartment?](Reflection%20on%20Gemini%20Neon%204556.md#does-the-ride-come-with-the-apartment-index-b)
+A leasing agent shows off the neighbors’ offers. By the time a tenant discovers who promised her a ride, she’s paid for the move.
+
 ### January 1, 2027 · 9:57 AM CST · <a name="we-wont-stay-long-index-a"></a>[We Won’t Stay Long](Reflection%20on%20Gemini%20Neon%204070.md#we-wont-stay-long-index-b)
 A family spares a bereaved host the strain of a big holiday gathering. By evening she’s had to open the door to the whole family, separately.
 
