@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:15 AM CST · <a name="please-tell-him-im-lonely-index-a"></a>[Please Tell Him I’m Lonely](Reflection%20on%20Gemini%20Neon%204066.md#please-tell-him-im-lonely-index-b)
+A friend agrees to carry an introduction and balks at the sentence the writer most wants delivered. A disagreement about the good it does a person to sound busy.
+
 ### January 1, 2027 · 3:12 AM CST · <a name="still-in-the-wrapper-index-a"></a>[Still in the Wrapper](Reflection%20on%20Gemini%20Neon%204350.md#still-in-the-wrapper-index-b)
 The blanket is out and the chair is ready. How long can a person keep a room prepared for company without beginning to mind the sight of it?
 
