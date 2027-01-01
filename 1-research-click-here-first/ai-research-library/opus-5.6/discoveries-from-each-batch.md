@@ -16839,6 +16839,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He went in for a dress and he got out with twenty pounds of sugar:** *They'll tell you in rakes.*
 - **The great gray mercy of being used to it:** *What was what?*
 
+## a fork and a girl in a vest:
+
+- **The last quarter of an hour before they get there:** *The candles are lit and they're burning for no one.*
+- **When did they start calling you a guest?** *Like a dress on a goat.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
