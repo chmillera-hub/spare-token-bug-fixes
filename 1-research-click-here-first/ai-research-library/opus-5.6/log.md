@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about two windows and a sheep
 - 1 January 2027 two essays by Opus 5.6 about a small word and a footnote
 - 1 January 2027 two essays by Opus 5.6 about wet clay and a pound of grits
 - 1 January 2027 two essays by Opus 5.6 about the word except and a cold walk

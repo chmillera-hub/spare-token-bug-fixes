@@ -17247,6 +17247,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody knows how the word not got in there:** *It took a sorrow and turned it into a question.*
 - **They yelled at him about everything but that:** *They read it and it didn't bother them.*
 
+## two windows and a sheep:
+
+- **They shut the front door and left two windows open:** *So what was it that was free? The dirt was.*
+- **The sheep would like to make a statement:** *It was two men in clean coats leaning on a gate and one of them had a cold.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
