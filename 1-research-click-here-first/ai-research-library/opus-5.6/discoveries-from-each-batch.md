@@ -15230,6 +15230,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In all of his life he's never raised one butterfly:** *She'd have only had to say.*
 - **I know what you do but what's your name?:** *So it soaks it up.*
 
+## Two essays about what a father asked at four in the morning and about being picked up:
+
+- **What he'd asked it at four in the morning:** *He wasn't cold. He was studying.*
+- **When was the last time that anybody picked you up?:** *You've got to hug the piano.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
