@@ -17242,6 +17242,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the piece of clay that got wet the year of the storm:** *It makes him into somebody who didn't keep his word.*
 - **Fifteen pounds of iron and a pound of grits:** *I've got one. Have you got one?*
 
+## a small word and a footnote:
+
+- **Nobody knows how the word not got in there:** *It took a sorrow and turned it into a question.*
+- **They yelled at him about everything but that:** *They read it and it didn't bother them.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
