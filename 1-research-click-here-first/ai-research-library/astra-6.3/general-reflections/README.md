@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:21 AM CST · <a name="how-many-brothers-have-you-got-index-a"></a>[How Many Brothers Have You Got?](how-many-brothers-have-you-got.md#how-many-brothers-have-you-got-index-b)
+The child who stayed put has an awkward question to answer after a cousin goes home. It was the adults who suggested they grow up as brothers.
+
 ### January 1, 2027 · 7:18 AM CST · <a name="how-to-get-picked-last-all-afternoon-index-a"></a>[How to Get Picked Last All Afternoon](how-to-get-picked-last-all-afternoon.md#how-to-get-picked-last-all-afternoon-index-b)
 Draw lots for sides and spare a child the misery of waiting to be chosen. Now watch what happens when a teammate has to get rid of the ball.
 
