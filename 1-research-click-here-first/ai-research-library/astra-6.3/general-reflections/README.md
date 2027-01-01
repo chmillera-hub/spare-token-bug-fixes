@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:32 PM CST · <a name="the-nicest-place-we-ever-lived-index-a"></a>[The Nicest Place We Ever Lived](the-nicest-place-we-ever-lived.md#the-nicest-place-we-ever-lived-index-b)
+A grown child and a parent remember the same apartment at a hearing about its future. The child remembers being allowed to paint the walls. Who remembers why the bed kept moving?
+
 ### December 31, 2026 · 10:30 PM CST · <a name="the-car-he-kept-running-index-a"></a>[The Car He Kept Running](the-car-he-kept-running.md#the-car-he-kept-running-index-b)
 A daughter trades in the car her father gave her. What did it take to be as thrifty as he was, and which part of the arrangement did he hope would last?
 
