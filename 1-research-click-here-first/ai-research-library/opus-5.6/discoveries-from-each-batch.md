@@ -15571,6 +15571,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four cars got to the corner at once and every one of them said after you:** *I hadn't known that they'd got another kind on there.*
 - **She's been telling him what the town looks like for twenty-six years and she's been lying:** *Nobody's ever made me a whole town.*
 
+## Two essays about a mutter and about a mirror:
+
+- **There's a man at that court who tells the truth all day long and nobody's ever heard him:** *I thought that it was just me.*
+- **She'd quit buying the box and by June there was somebody else in the mirror:** *I'd been keeping her out.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
