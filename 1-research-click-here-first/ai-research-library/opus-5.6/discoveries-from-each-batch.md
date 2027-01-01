@@ -15947,6 +15947,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He counted how many times he said I'm good and it was forty-four by Tuesday:** *He said it was a present.*
 - **The good dishes have been in there since 1977 waiting on somebody good enough:** *It's the* egg *one.*
 
+## a thumb and a wastebasket:
+
+- **She's been holding Mr. Lindqvist's hand since four and it's her own mother's birthday:** *Not the top. He doesn't like the top.*
+- **There were seventeen of them in the wastebasket and they all started out Dear Nell:** *I thought of you because*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
