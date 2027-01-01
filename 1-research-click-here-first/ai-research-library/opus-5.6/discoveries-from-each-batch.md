@@ -17222,6 +17222,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Twin number two:** *You're how tall you are compared.*
 - **A number that you know by heart:** *You called up a kitchen.*
 
+## a strip of paint and a potato:
+
+- **How to live next to somebody you'll never like:** *I'd want to pick who I can't stand.*
+- **The mother who let him fail the spelling test:** *Have you got a color for that?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
