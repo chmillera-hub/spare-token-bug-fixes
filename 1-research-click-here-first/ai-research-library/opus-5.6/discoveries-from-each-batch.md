@@ -17475,6 +17475,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Let him break the lamp:** *He's got a television.*
 - **The glass man's notebook for the week after:** *You can be angry and look out of it.*
 
+## two essays about the worst afternoon and the day after it:
+
+- **Attention shoppers would everybody please leave by the bakery:** *We're up to soup.*
+- **It's the day after and he's really done it and he's sitting right over there:** *She couldn't see how two would help.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
