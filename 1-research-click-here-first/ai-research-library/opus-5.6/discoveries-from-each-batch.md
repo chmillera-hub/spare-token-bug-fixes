@@ -16894,6 +16894,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The ex-wife would like to say a few words:** *I think I've got about a third of it coming.*
 - **To whom it may concern: I'm writing about my friend Nadine:** *She'd seen that my trash cans weren't out.*
 
+## a green dress and a closed umbrella:
+
+- **Nobody at the reunion can place her so she's taken the microphone:** *It was all hall.*
+- **Welcome to the tour: nothing ever happened on this street:** *It doesn't have a plaque because it had got to be somebody.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
