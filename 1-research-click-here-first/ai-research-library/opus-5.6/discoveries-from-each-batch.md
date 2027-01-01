@@ -15541,6 +15541,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The boy next door's been learning the drums since the fourth of March:** *Now go on.*
 - **The woman who does the wake-up calls never gets to hear how it went:** *Then I'd start there.*
 
+## Two essays about an eye test and about a vote:
+
+- **Better one said the eye doctor or better two:** *They're about the same.*
+- **They've had forty thousand votes in for the hippo:** *Other what?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
