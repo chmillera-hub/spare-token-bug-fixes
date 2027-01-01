@@ -15700,6 +15700,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd sent him to check on her and she's been checking on him since he was four:** *Now you.*
 - **It's twenty to midnight and he doesn't know her name:** *There you go hon.*
 
+## Two essays about a doorbell and about a coat:
+
+- **The loud one's gone across an ocean in the winter because she'd guessed that somebody was sad:** *You needn't think you can buy me off.*
+- **The king's washed up with nothing on him and there's a man on the beach with pancakes:** *He was blue.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
