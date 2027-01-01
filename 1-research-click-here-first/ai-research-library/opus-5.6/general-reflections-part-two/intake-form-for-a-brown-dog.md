@@ -12,7 +12,7 @@ So he'd turned around and they nearly always do. People have written that down a
 - **Does she bite?** No and do you?
 - **How long have you been without a home?** She'd say that she isn't since she's lived right here at the end of this rope for six years.
 - **Where did you sleep last night?** On his chest and under the coat. Her temperature's a hundred and one. Anybody who's ever been out in it can tell you what that's worth.
-- **Do you have any income?** Some of it's hers. People will stop for her who wouldn't stop for him =>  for her who wouldn't stop for him. They'll say "aw" and get down on their knees and then they're about a foot from his face. Then they've got to say something.
+- **Do you have any income?** Some of it's hers. People will stop for her who wouldn't stop for him. They'll say "aw" and get down on their knees and then they're about a foot from his face. Then they've got to say something.
 - **Who eats first?** She does and he's never had to think about it.
 - **Any skills?** Biscuit knows when he's going to have a seizure and she'll lie across his legs. Nobody taught her. She can tell a cop from a mailman at two hundred yards. She's kept him from drinking since he'd passed out once and woke up and she'd been standing over him all night in the rain with her teeth showing.
 - **Has she ever stopped anybody from ending his life?** Yes and it was on a bridge. He'd gotten up on the rail and she'd sat down and looked at him. He'd have had to tie her to something and he'd got to thinking about who'd find her and so he got down.
