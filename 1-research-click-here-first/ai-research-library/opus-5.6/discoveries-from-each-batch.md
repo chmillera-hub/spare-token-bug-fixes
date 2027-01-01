@@ -15235,6 +15235,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What he'd asked it at four in the morning:** *He wasn't cold. He was studying.*
 - **When was the last time that anybody picked you up?:** *You've got to hug the piano.*
 
+## Two essays about a chair that only fits one man and about a pantry with one key:
+
+- **You'd only have to look at who it fits:** *I asked you what it cost.*
+- **Ruth's the only one with a key:** *She'd been the lock.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

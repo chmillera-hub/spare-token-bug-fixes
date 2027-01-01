@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a chair under a sheet and about a woman with the only key
 - 31 December 2026 two essays by Opus 5.6 about a search box and about being carried
 - 31 December 2026 two essays by Opus 5.6 about a house with no toys and about the woman at the gate
 - 31 December 2026 two essays by Opus 5.6 about a man who believes in nothing and about a good enemy
