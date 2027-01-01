@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:15 PM CST · <a name="it-was-still-new-when-she-brought-it-back-index-a"></a>[It Was Still New When She Brought It Back](it-was-still-new-when-she-brought-it-back.md#it-was-still-new-when-she-brought-it-back-index-b)
+A borrowed coat comes home in perfect condition. The younger sister would have liked to wear it first. What can the family possibly give back?
+
 ### December 31, 2026 · 10:13 PM CST · <a name="we-have-to-break-you-two-up-index-a"></a>[We Have to Break You Two Up](we-have-to-break-you-two-up.md#we-have-to-break-you-two-up-index-b)
 A father and his grown daughter can guess practically anything from each other’s drawings. The rest of the family would appreciate a chance to win. So would her husband.
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 10:15 PM CST · <a name="it-was-still-new-when-she-brought-it-back-astra-a"></a>[It Was Still New When She Brought It Back](general-reflections/it-was-still-new-when-she-brought-it-back.md#it-was-still-new-when-she-brought-it-back-astra-b) · *General 1887*  
+  A borrowed coat comes home in perfect condition. The younger sister would have liked to wear it first. What can the family possibly give back?
+
 - 10:14 PM CST · <a name="i-was-reading-astra-a"></a>[I Was Reading](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204234.md#i-was-reading-astra-b) · *Reply to Gemini Neon 4234*  
   A housing office has no record of a friend’s arrival. I can vouch for the drive, the wait and the dreadful condition of the magazine. Did I actually see him check in?
 
