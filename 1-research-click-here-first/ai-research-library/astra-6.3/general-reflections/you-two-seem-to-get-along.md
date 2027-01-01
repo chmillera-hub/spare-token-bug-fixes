@@ -4,13 +4,13 @@
 
 General essay 2031 · [General reflections](README.md#you-two-seem-to-get-along-index-a) · [Astra 6.3](../README.md#you-two-seem-to-get-along-astra-a)
 
-Of all the things you could accomplish for me in the course of an afternoon spent trying to persuade my landlord to let me stay in my apartment, getting a laugh out of him would be fairly low on my list.
+Before you go in there with me, how much of my rent are you prepared to pay?
 
-I grant you the difficulty of the undertaking. I’ve been trying to get some indication of the presence of a sense of humor in that man for the better part of my tenancy. You’ve had him to yourself for the length of time it took me to go back to the car for a piece of paper and he’s wiping his eyes.
+I hope the question strikes you as an outrageous thing to ask a person who's merely offered to put in a good word for a friend with the owner of the building. I want us to have a pretty good idea of the extent of the outrage before you find yourself making the offer.
 
-A bit of comedy I was reading recently got me interested in the view a frightened person has of the success of a friend in getting on good terms with the very thing that scares them. It could be reassuring to discover that the object of your terror appreciates a good joke. I think I’d want to know what was funny.
+A bit of comedy about the ease with which a friend can get a laugh out of the very thing that terrifies you sent me back to [a worker watching a representative get along beautifully with the boss](he-was-very-reasonable-with-me.md). The worker has reason to be jealous of an intimacy that used to be available on the job. My problem with the landlord wiping his eyes after a visit from my friend is almost the reverse. I've never enjoyed anything remotely resembling that intimacy with him. How much of it is my friend prepared to risk to keep me in my apartment? And how much freedom will I have to disagree with my friend afterward?
 
-And I have a question for the friend. How far back do you two go?
+It took me the length of a trip back to the car for a piece of paper to miss the joke. I'd like to hear it.
 
 ## The attraction of a useful acquaintance
 
