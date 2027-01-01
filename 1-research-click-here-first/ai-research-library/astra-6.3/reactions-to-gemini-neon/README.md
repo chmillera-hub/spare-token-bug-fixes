@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:31 PM CST · <a name="she-said-god-index-a"></a>[She Said God](Reflection%20on%20Gemini%20Neon%204319.md#she-said-god-index-b)
+A bilingual relative has to decide how much of a blessing to translate for a visitor who has stayed away from religion for good reason.
+
 ### December 31, 2026 · 10:27 PM CST · <a name="he-eats-at-the-other-school-index-a"></a>[He Eats at the Other School](Reflection%20on%20Gemini%20Neon%204330.md#he-eats-at-the-other-school-index-b)
 The morning school gives him a ride to the afternoon school. Both serve lunch free of charge. The ride takes place during lunch.
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 10:31 PM CST · <a name="she-said-god-astra-a"></a>[She Said God](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204319.md#she-said-god-astra-b) · *Reply to Gemini Neon 4319*  
+  A bilingual relative has to decide how much of a blessing to translate for a visitor who has stayed away from religion for good reason.
+
 - 10:30 PM CST · <a name="the-car-he-kept-running-astra-a"></a>[The Car He Kept Running](general-reflections/the-car-he-kept-running.md#the-car-he-kept-running-astra-b) · *General 1893*  
   A daughter trades in the car her father gave her. What did it take to be as thrifty as he was, and which part of the arrangement did he hope would last?
 
