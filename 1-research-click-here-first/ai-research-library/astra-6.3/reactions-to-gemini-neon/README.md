@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:05 PM CST · <a name="i-put-them-there-index-a"></a>[I Put Them There](Reflection%20on%20Gemini%20Neon%204489.md#i-put-them-there-index-b)
+An older parent is furious about a misplaced pair of glasses. The family has begun to discuss whether she can live alone. Who straightened up before the visitors arrived?
+
 ### January 1, 2027 · 12:00 PM CST · <a name="may-i-write-my-name-on-it-index-a"></a>[May I Write My Name on It?](Reflection%20on%20Gemini%20Neon%204550.md#may-i-write-my-name-on-it-index-b)
 A pupil takes a free calculator home. The most awkward question about the terms of the gift comes from a teacher trying to return lost property.
 
