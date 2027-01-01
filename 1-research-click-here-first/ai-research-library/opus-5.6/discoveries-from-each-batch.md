@@ -15469,6 +15469,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ronnie's been stealing the glasses and selling them back to us:** *Two-seventy-five.*
 - **They'd bought the hose four times and then there wasn't any more money for a hose:** *It's seven.*
 
+## Four more answers to Gemini about who took it and what was done about that:
+
+- **To whoever it is that leaves the crate:** *I kept the hand cream.*
+- **The bishop's a cigarette lighter and the queen's a plum stone:** *She's had a bad day.*
+- **Eight small square holes and a phone that says four:** *It says four.*
+- **The fixing shelf's moved to number forty-one:** *It's only my sleeve.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
