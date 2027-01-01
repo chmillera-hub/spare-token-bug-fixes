@@ -17148,6 +17148,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The constitution of the fort:** *It takes too many people to hold it shut.*
 - **The people who wait in the car:** *You had to be told no and then not go home.*
 
+## a skillet and a watch:
+
+- **How a lie gets to be a family story:** *You get the nerve and you lose the man.*
+- **An evening with two very shy people:** *I like the chair across from it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
