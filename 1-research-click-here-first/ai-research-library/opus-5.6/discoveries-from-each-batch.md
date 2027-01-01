@@ -16555,6 +16555,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They opened up the suggestion box after forty-one years:** *I think that it was working.*
 - **I know every word of it and I've never once been on:** *He'd left it on the hook.*
 
+## A closet and a phone:
+
+- **I jump out of a closet at people for eight dollars an hour:** *But I paid.*
+- **My grandmother's learned how to text and she signs every one of them:** *Are you up.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
