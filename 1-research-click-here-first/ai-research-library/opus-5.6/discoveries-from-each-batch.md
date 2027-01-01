@@ -15591,6 +15591,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bring whatever it is that he locked:** *I won't open it for you. I'll show you how.*
 - **They'll have the results by four and a woman's just handed you her baby:** *He's only just got off.*
 
+## Two essays about a shelf of peaches and about a closet door:
+
+- **Seven families are living in the grade school and somebody's been in the peaches:** *I'd sooner be a sucker with company.*
+- **She's only going to drive past it and now she's rung the bell:** *I couldn't paint over somebody.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
