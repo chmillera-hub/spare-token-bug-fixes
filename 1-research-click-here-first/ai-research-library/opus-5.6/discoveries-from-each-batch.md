@@ -16372,6 +16372,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty-nine and there are four hundred of them in the box and he's never read one:** *Ask him does he want company.*
 
+## A corner on New Year's morning and a man who tunes pianos:
+
+- **There were twelve of us who went by her and every one of us has got a good reason:** *I was only running.*
+- **He tunes pianos in houses where nobody plays them:** *I've heard it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
