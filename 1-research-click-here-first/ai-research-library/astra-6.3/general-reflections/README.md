@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:57 PM CST · <a name="old-enough-to-understand-index-a"></a>[Old Enough to Understand](old-enough-to-understand.md#old-enough-to-understand-index-b)
+A son reaches the age his father was when he sent him back to apologize. There’s another age in the family that bears looking into.
+
 ### December 31, 2026 · 11:55 PM CST · <a name="the-good-fortune-to-get-out-index-a"></a>[The Good Fortune to Get Out](the-good-fortune-to-get-out.md#the-good-fortune-to-get-out-index-b)
 A scholarship pays for a young woman to leave town. Her brother still lives there. Who wrote the part of the introduction that congratulates her on getting out?
 
