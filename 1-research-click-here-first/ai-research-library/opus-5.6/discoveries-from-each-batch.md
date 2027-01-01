@@ -15952,6 +15952,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's been holding Mr. Lindqvist's hand since four and it's her own mother's birthday:** *Not the top. He doesn't like the top.*
 - **There were seventeen of them in the wastebasket and they all started out Dear Nell:** *I thought of you because*
 
+## a drawer and a tune:
+
+- **His father left him forty-one doors and a drawer full of letters:** *Are you the kazoo?*
+- **Somebody had to write the music that you hear while you wait:** *I thought that she'd look out of the window.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
