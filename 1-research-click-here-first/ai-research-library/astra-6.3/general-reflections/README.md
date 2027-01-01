@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:09 PM CST · <a name="a-very-funny-account-of-being-hit-index-a"></a>[A Very Funny Account of Being Hit](a-very-funny-account-of-being-hit.md#a-very-funny-account-of-being-hit-index-b)
+A worker telling a story about a customer gets a glorious laugh at his own expense. What kind of witness will a friend who enjoyed the performance make?
+
 ### December 31, 2026 · 9:06 PM CST · <a name="the-view-from-the-last-table-index-a"></a>[The View From the Last Table](the-view-from-the-last-table.md#the-view-from-the-last-table-index-b)
 At a free dinner the line can move as fast as the slowest eater can be persuaded to chew. What does the dining room make a considerate guest do to a stranger?
 
