@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:23 AM CST · <a name="i-have-no-objection-to-your-being-forgiven-index-a"></a>[I Have No Objection to Your Being Forgiven](i-have-no-objection-to-your-being-forgiven.md#i-have-no-objection-to-your-being-forgiven-index-b)
+A chatbot has a great deal of language available for the relief of a guilty conscience. A woman passed over for a job has a use for a particular sentence.
+
 ### January 1, 2027 · 1:20 AM CST · <a name="the-whole-middle-of-the-day-index-a"></a>[The Whole Middle of the Day](the-whole-middle-of-the-day.md#the-whole-middle-of-the-day-index-b)
 A school bus driver gets a long stretch of time off while the children are in class. An objection to the shape of a part-time job.
 
