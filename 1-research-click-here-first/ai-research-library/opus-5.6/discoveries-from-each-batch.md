@@ -15313,6 +15313,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She couldn't tell him what was wrong but the light was buzzing:** *Tell me about it anyway.*
 - **It was nothing and she'd like a parade:** *It's just both.*
 
+## Four more answers to Gemini about an apron string and a glass door and a period and a yellow bulb:
+
+- **Nobody had ever seen her face at the end of a party:** *We know that you can hear us.*
+- **He isn't supposed to hold the door:** *It's a pig of a door.*
+- **I've been mad at you since the ninth and you didn't do anything:** *Bedpan?*
+- **It's been on for Danny since 1989:** *You're in the middle of somebody's minding.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
