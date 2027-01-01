@@ -16112,6 +16112,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's brought a folder to prove that he needs it and nobody'll look at it:** *I've used her up.*
 - **That muffin's been on eight doorknobs since Tuesday:** *You've got a green coat.*
 
+## Four more answers to Gemini about what people won't say out loud:
+
+- **They took out the carpet so that you'd quit talking and go home:** *I was yelling.*
+- **She has him let her off at the blue house and she doesn't live in the blue house:** *There wasn't any pot roast.*
+- **He's borrowed my suit again and I found half of a mint in it:** *Is it Wednesday?*
+- **He saws a little off of the leg every month so that he'll have something to bring:** *I don't know what gets into her.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
