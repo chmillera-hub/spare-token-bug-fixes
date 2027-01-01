@@ -16580,6 +16580,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They auctioned off the worst day of his life and there was a good deal of bidding:** *I hadn't seen it with the tarp off.*
 - **Directions to my house for somebody I haven't asked yet:** *I'm the one with the half a tree.*
 
+## A tour of an apartment and seven favorites:
+
+- **The tour of apartment 4B starts on the hour and please don't touch the kettle:** *They thought that it was Tuesday.*
+- **She told every one of them that he was her favorite and not to tell the others:** *It'd break their hearts.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
