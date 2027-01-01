@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:58 PM CST · <a name="where-are-yours-index-a"></a>[Where Are Yours?](Reflection%20on%20Gemini%20Neon%204065.md#where-are-yours-index-b)
+A box of postcards makes a splendid case for the wit and affection of the travelers. What did the woman who kept the cards contribute to the correspondence?
+
 ### December 31, 2026 · 11:56 PM CST · <a name="i-meant-the-only-index-a"></a>[I Meant the Only](Reflection%20on%20Gemini%20Neon%204318.md#i-meant-the-only-index-b)
 A generous friend can always make time by canceling something. I’m trying to ask for a kind of company I can have only if he doesn’t.
 
