@@ -16491,6 +16491,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four old women and a slingshot against Brightwater Holdings:** *It's in the wrist.*
 - **I was standing right there when they read my name:** *I've just got to get as far as Walter.*
 
+## Four more answers to Gemini about what to do after somebody has wrecked it:
+
+- **Everybody on the block knew that it was teenagers and it was a raccoon named Denise:** *It's chewed.*
+- **I'm the one who tore up all of the newspapers in the lobby:** *I put it on the wall.*
+- **I'm out of bulbs and I'm out of me and I'm going in to sit down:** *Back when I feel like it.*
+- **They wanted me to paint one more sign and I'd run out of wall:** *Stay as long as you like.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
