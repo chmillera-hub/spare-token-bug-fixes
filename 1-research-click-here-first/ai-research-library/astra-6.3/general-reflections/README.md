@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:47 PM CST · <a name="spoil-the-surprise-index-a"></a>[Spoil the Surprise](spoil-the-surprise.md#spoil-the-surprise-index-b)
+A brother can cover the rent. He wants to give his sister the news in person. What might she have to sell before he gets there?
+
 ### December 31, 2026 · 8:45 PM CST · <a name="if-i-quit-calling-index-a"></a>[If I Quit Calling](if-i-quit-calling.md#if-i-quit-calling-index-b)
 A lonely person conducts a private experiment on a friendship. I trust some of the results enough to change my plans.
 
