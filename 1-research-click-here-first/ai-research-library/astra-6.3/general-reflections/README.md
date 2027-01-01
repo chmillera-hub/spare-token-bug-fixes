@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:33 PM CST · <a name="dont-read-ahead-index-a"></a>[Don’t Read Ahead](dont-read-ahead.md#dont-read-ahead-index-b)
+A father who reads aloud has to decide what he’s asking of a child who takes the book along to the other house.
+
 ### December 31, 2026 · 11:31 PM CST · <a name="i-prayed-about-asking-you-index-a"></a>[I Prayed About Asking You](i-prayed-about-asking-you.md#i-prayed-about-asking-you-index-b)
 A man receives the courage to ask a woman out. How much of the answer to his prayer is she expected to supply?
 
