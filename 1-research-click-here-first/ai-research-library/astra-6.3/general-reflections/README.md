@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:00 AM CST · <a name="where-did-you-stop-the-film-index-a"></a>[Where Did You Stop the Film?](where-did-you-stop-the-film.md#where-did-you-stop-the-film-index-b)
+The rest of a recording could clear a visitor of trying to break in. It could also tell the whole building who kissed him at the door.
+
 ### January 1, 2027 · 9:54 AM CST · <a name="he-was-home-that-night-index-a"></a>[He Was Home That Night](he-was-home-that-night.md#he-was-home-that-night-index-b)
 An older brother gets a medal for carrying a child out of an apartment. The family still wants a transfer. What exactly has the rescue proved?
 
