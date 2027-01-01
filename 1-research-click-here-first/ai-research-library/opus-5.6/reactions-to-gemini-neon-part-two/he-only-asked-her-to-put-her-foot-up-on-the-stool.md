@@ -28,13 +28,13 @@ You don't get that now. You go along a wall and you get a box down and if you ca
 
 "Are you?" he said. "When was that?"
 
-He'd pulled over the stool and he had sat down on the low end of it. Mr. Sorrell had got that metal thing with the slides. And he'd held out his hand with the palm up and she didn't know what he wanted. So he wanted her foot.
+He'd pulled over the stool and he had sat down on the low end of it. Mr. Sorrell had got that metal thing with the slides. And he'd held out his hand with the palm up and she didn't know what he wanted. What he wanted was her foot.
 
 So she'd put it up there. Gwen had had a hole in the stocking and she'd said "Oh I'm sorry about that" and he said that he'd got one just like it. He undid the strap for her and he did it without looking because he'd done about a hundred thousand of those. And he took her by the heel and he'd had warm hands. He set it down on the cold metal and then he'd pressed down with his thumb just there in back of the toes to see where the bone was.
 
 "You've been on these" said Mr. Sorrell.
 
-So that's all and he was only talking about her feet.
+That was all. He was only talking about her feet.
 
 And she'd opened her mouth to say that she had and something else got out.
 
@@ -46,7 +46,7 @@ Mr. Sorrell hadn't let go of her foot.
 
 He didn't say "There there." He didn't ask her what it was. He'd had a look up at her face the once and then he'd looked back down and he stayed where he was on the low end with her heel in his hand like you'd hold a bird. He wasn't in any kind of a hurry so he'd got nothing to tell her and he'd just gone on sitting there at the bottom of it.
 
-I've asked her why there and she'd had a whole church. She'd had a counselor from the hospital with a very soft chair and a box of tissues pulled up ready and a clock that she'd thought Gwen couldn't see. She'd had eleven people who loved her say "You can let go you know" and you could see that they were scared to death that she'd do it. That was the matter with it. So they'd all wanted something and they'd wanted her to be all right or else they'd wanted to be the one that she wasn't all right with.
+I've asked her why there and she'd had a whole church. She'd had a counselor from the hospital with a very soft chair and a box of tissues pulled up ready and a clock that she'd thought Gwen couldn't see. She'd had eleven people who loved her say "You can let go you know" and you could see that they were scared to death that she'd do it. That was the matter with it. Everybody had wanted something and they'd wanted her to be all right or else they'd wanted to be the one that she wasn't all right with.
 
 Mr. Sorrell only wanted to know what size she was.
 
