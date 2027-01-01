@@ -15536,6 +15536,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He bowled a strike and then he turned around:** *There's a chair.*
 - **Oh it was nothing said Marguerite and she'd gotten a whole bus out of a river:** *Go back.*
 
+## Two essays about a boy with some drums and about a switchboard:
+
+- **The boy next door's been learning the drums since the fourth of March:** *Now go on.*
+- **The woman who does the wake-up calls never gets to hear how it went:** *Then I'd start there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
