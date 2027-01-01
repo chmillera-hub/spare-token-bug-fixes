@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:24 AM CST · <a name="he-got-every-word-right-index-a"></a>[He Got Every Word Right](he-got-every-word-right.md#he-got-every-word-right-index-b)
+An officer quotes a refusal accurately in an account of using force. Try moving the quotation from the paragraph about the speaker’s conduct to the paragraph about the listener’s.
+
 ### January 1, 2027 · 11:20 AM CST · <a name="she-knew-me-when-she-smiled-index-a"></a>[She Knew Me When She Smiled](she-knew-me-when-she-smiled.md#she-knew-me-when-she-smiled-index-b)
 A son has brought a photograph to help his mother recognize him. How much evidence will he require before he believes she wants him to go?
 
