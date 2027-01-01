@@ -1,0 +1,55 @@
+== 1 how much load one column of 10 circles holds before it folds
+steering strength   0 folds at load 18.4 (middle of 20 runs; range 18.2 to 18.5)
+steering strength  20 folds at load 28.5 (middle of 20 runs; range 27.2 to 29.6)
+steering strength  50 folds at load 38.4 (middle of 20 runs; range 35.8 to 43.9)
+steering strength 100 folds at load 50.2 (middle of 20 runs; range 39.4 to 57.9)
+steering strength 150 folds at load 56.7 (middle of 20 runs; range 49.4 to 62.6)
+== 2 plain sand: 16 wide and about 10 deep with a load of 60
+  circles 171 touching 171 half the force in 42 | drop untouched ones: 171 left sank 0.000 | careful removal: 156 left sank 0.636
+  circles 165 touching 164 half the force in 51 | drop untouched ones: 164 left sank 0.000 | careful removal: 154 left sank 0.623
+  circles 169 touching 162 half the force in 43 | drop untouched ones: 162 left sank -0.000 | careful removal: 157 left sank 0.479
+  circles 170 touching 168 half the force in 46 | drop untouched ones: 168 left sank 0.000 | careful removal: 156 left sank 0.373
+  circles 166 touching 165 half the force in 43 | drop untouched ones: 165 left sank 0.000 | careful removal: 151 left sank 0.544
+  circles 166 touching 163 half the force in 42 | drop untouched ones: 163 left sank 0.000 | careful removal: 157 left sank 0.560
+  circles 169 touching 169 half the force in 48 | drop untouched ones: 169 left sank 0.000 | careful removal: 162 left sank 0.536
+  circles 171 touching 171 half the force in 48 | drop untouched ones: 171 left sank 0.000 | careful removal: 162 left sank 0.346
+  circles 171 touching 169 half the force in 46 | drop untouched ones: 169 left sank 0.000 | careful removal: 164 left sank 0.377
+  circles 176 touching 174 half the force in 47 | drop untouched ones: 174 left sank 0.000 | careful removal: 165 left sank 0.439
+average circles 169.4 touching 167.6 half the force in 45.6 | drop untouched: 167.6 left sank -0.000 | careful removal: 158.4 left sank 0.491
+== 3 smart circles: load 60 then 120 then 40 then a narrow foot on the left then on the right
+each circle decides alone (slow and careful)   score  23.0 | foot held up 100.0% of the time | touching  93.8 | carrying  86.1 | collapsed in 0 of 24 runs
+each circle decides alone (eager)              score   9.8 | foot held up  39.7% of the time | touching  92.7 | carrying  70.7 | collapsed in 23 of 24 runs
+everyone stays                                 score  21.0 | foot held up 100.0% of the time | touching 101.7 | carrying  96.4 | collapsed in 0 of 24 runs
+leave but never return                         score  27.1 | foot held up  39.7% of the time | touching  41.5 | carrying  38.3 | collapsed in 24 of 24 runs
+columns leave without waiting for each other   score  42.8 | foot held up  89.1% of the time | touching  62.7 | carrying  56.8 | collapsed in 6 of 24 runs
+full rule but slow to notice the foot          score  39.3 | foot held up  77.6% of the time | touching  46.1 | carrying  43.5 | collapsed in 21 of 24 runs
+leave and return but drift when idle           score  40.0 | foot held up  93.7% of the time | touching  54.4 | carrying  47.2 | collapsed in 7 of 24 runs
+leave and return without steering              score   2.3 | foot held up   6.7% of the time | touching  66.6 | carrying  29.1 | collapsed in 24 of 24 runs
+full rule: leave return steer and stay ready   score  51.1 | foot held up  97.2% of the time | touching  43.9 | carrying  41.9 | collapsed in 3 of 24 runs
+== 4 how eager to leave (chance per decision)
+chance 0.0002                                  score  23.5 | foot held up 100.0% of the time | touching  90.5 | carrying  85.9 | collapsed in 0 of 24 runs
+chance 0.0005                                  score  24.9 | foot held up 100.0% of the time | touching  85.3 | carrying  80.7 | collapsed in 0 of 24 runs
+chance 0.0010                                  score  29.8 | foot held up 100.0% of the time | touching  73.6 | carrying  69.7 | collapsed in 0 of 24 runs
+chance 0.0020                                  score  38.1 | foot held up 100.0% of the time | touching  61.6 | carrying  58.4 | collapsed in 0 of 24 runs
+chance 0.0050                                  score  44.3 | foot held up  98.7% of the time | touching  51.4 | carrying  48.3 | collapsed in 1 of 24 runs
+chance 0.0100                                  score  49.2 | foot held up  98.7% of the time | touching  46.7 | carrying  43.9 | collapsed in 1 of 24 runs
+chance 0.0500                                  score  49.7 | foot held up  98.9% of the time | touching  45.9 | carrying  43.4 | collapsed in 1 of 24 runs
+chance 1.0000                                  score  14.9 | foot held up  61.2% of the time | touching  93.8 | carrying  73.7 | collapsed in 16 of 24 runs
+== 5 circles deleted from the support at time 6 with a steady load of 60
+deleted 0                                      score  61.5 | foot held up 100.0% of the time | touching  38.3 | carrying  37.7 | collapsed in 0 of 24 runs
+deleted 1                                      score  70.6 | foot held up 100.0% of the time | touching  36.7 | carrying  36.0 | collapsed in 0 of 24 runs
+deleted 2                                      score  54.3 | foot held up 100.0% of the time | touching  47.2 | carrying  45.4 | collapsed in 0 of 24 runs
+deleted 4                                      score  45.5 | foot held up 100.0% of the time | touching  57.9 | carrying  51.7 | collapsed in 0 of 24 runs
+== 6 evolving the rule
+round  0 best 47.7 average 35.2 | leave 15.7 call 45.4 chance 0.756 hear 4.8 join 0.11 quiet 1.30
+round  1 best 51.9 average 38.7 | leave 18.1 call 29.3 chance 0.066 hear 6.9 join 0.64 quiet 0.14
+round  2 best 54.4 average 42.7 | leave 14.7 call 36.9 chance 0.076 hear 5.8 join 0.31 quiet 0.30
+round  3 best 55.8 average 45.2 | leave 15.5 call 44.7 chance 0.021 hear 6.5 join 0.12 quiet 0.04
+round  4 best 55.8 average 48.0 | leave 19.0 call 36.9 chance 0.107 hear 5.1 join 1.00 quiet 0.18
+round  5 best 59.6 average 50.6 | leave 18.5 call 40.3 chance 0.125 hear 2.8 join 1.00 quiet 0.20
+round  6 best 62.1 average 53.2 | leave 22.1 call 38.7 chance 0.244 hear 6.0 join 0.91 quiet 0.29
+round  7 best 64.8 average 54.7 | leave 25.3 call 32.7 chance 0.027 hear 4.1 join 1.00 quiet 0.11
+round  8 best 64.3 average 52.0 | leave 20.4 call 33.1 chance 0.068 hear 3.5 join 1.00 quiet 0.20
+average of the top 6: leave 20.6 call 36.1 chance 0.065 hear 4.5 join 0.70 quiet 0.30
+hand-tuned rule on fresh runs                  score  51.1 | foot held up  97.4% of the time | touching  44.2 | carrying  42.3 | collapsed in 5 of 60 runs
+evolved rule on fresh runs                     score  59.1 | foot held up 100.0% of the time | touching  50.0 | carrying  47.1 | collapsed in 0 of 60 runs

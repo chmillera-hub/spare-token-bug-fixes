@@ -125,7 +125,7 @@ Three fixed wires that never touch each other need 24 discs and already satisfy 
 
 - The posts call for wires and the basic growing method was written by hand. Only the five settings of the rule evolved.
 - A growing end knows where the other end is. Real grains would need some signal such as a smell or a light to know that.
-- The world has no weight or friction so these chains carry a signal and not the force of a foot.
+- The world has no weight or friction so these chains carry a signal and not the force of a foot. The page [foot-support-circles.md](foot-support-circles.md) tests chains that carry a foot.
 - The math discs and the moving discs were tested separately.
 
 ## Questions worth trying next

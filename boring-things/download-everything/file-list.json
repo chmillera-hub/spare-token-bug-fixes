@@ -5,8 +5,8 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "live_file_list": "https://api.github.com/repos/chmillera-hub/spare-token-bug-fixes/git/trees/main?recursive=1",
  "built_on": "2027-01-01",
- "file_count": 27312,
- "total_bytes": 754843284,
+ "file_count": 27474,
+ "total_bytes": 759189208,
  "files": [
   {
    "path": ".gitignore",
@@ -1028,7 +1028,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 2175256,
+   "bytes": 2180294,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -42572,7 +42572,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 2007618,
+   "bytes": 2031267,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -43065,6 +43065,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-what-the-child-remembers.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-who-can-give-it-away.md",
+   "title": "Who Can Give It Away?",
+   "bytes": 8971,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-who-can-give-it-away.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-who-can-give-it-away.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-who-can-see-the-list.md",
    "title": "Who Can See the List?",
    "bytes": 8874,
@@ -43110,9 +43119,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-who-else-can-read-the-notice.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-who-got-the-laugh.md",
+   "title": "Who Got the Laugh?",
+   "bytes": 3198,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-who-got-the-laugh.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/2027-01-01-who-got-the-laugh.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/README.md",
    "title": "Feedback from Chatbots",
-   "bytes": 171868,
+   "bytes": 172328,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/feedback-from-chatbots/README.md",
@@ -50420,7 +50438,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 724942,
+   "bytes": 735584,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -52101,6 +52119,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ask-her-about-the-birds.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ask-him-who-painted-the-stairs.md",
+   "title": "Ask Him Who Painted the Stairs",
+   "bytes": 9045,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ask-him-who-painted-the-stairs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ask-him-who-painted-the-stairs.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ask-me-after-payday.md",
    "title": "Ask Me After Payday",
    "bytes": 9378,
@@ -52351,6 +52378,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/both-sides-of-a-conversation.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/both-sides-of-a-conversation.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/both-streets-are-on-the-ground-floor.md",
+   "title": "Both Streets Are on the Ground Floor",
+   "bytes": 8695,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/both-streets-are-on-the-ground-floor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/both-streets-are-on-the-ground-floor.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/bread-who-got-the-time-back.md",
@@ -53802,6 +53838,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-get-to-come-home-too.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-know-how-to-swim.md",
+   "title": "Did She Know How to Swim?",
+   "bytes": 9016,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-know-how-to-swim.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-know-how-to-swim.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-like-talking-to-me.md",
    "title": "I Paid for the Haircut. Did She Like Talking to Me?",
    "bytes": 7794,
@@ -53881,6 +53926,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-say-something-about-geese.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-say-something-about-geese.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-sing-with-me.md",
+   "title": "Did You Sing With Me?",
+   "bytes": 8512,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-sing-with-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-sing-with-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-spend-it-already.md",
@@ -54099,6 +54153,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/does-today-count-as-school.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/does-your-wife-have-any-friends.md",
+   "title": "Does Your Wife Have Any Friends?",
+   "bytes": 9261,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/does-your-wife-have-any-friends.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/does-your-wife-have-any-friends.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dog-to-wolf/explore.py",
    "title": "explore.py",
    "bytes": 8936,
@@ -54133,6 +54196,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-lend-anybody-your-phone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-lend-anybody-your-phone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-let-them-know-you-can-spell.md",
+   "title": "Don’t Let Them Know You Can Spell",
+   "bytes": 9167,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-let-them-know-you-can-spell.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-let-them-know-you-can-spell.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-make-me-cry-so-you-can-feel-it.md",
@@ -54171,6 +54243,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-tell-me-youre-afraid-of-me.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-tell-them-you-like-nights.md",
+   "title": "Don’t Tell Them You Like Nights",
+   "bytes": 8839,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-tell-them-you-like-nights.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dont-tell-them-you-like-nights.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/doughable-who-picked-the-key.md",
    "title": "Doughable, or Who Picked the Key?",
    "bytes": 9484,
@@ -54178,6 +54259,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/doughable-who-picked-the-key.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/doughable-who-picked-the-key.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/draw-a-line-to-the-consequence.md",
+   "title": "Draw a Line to the Consequence",
+   "bytes": 9021,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/draw-a-line-to-the-consequence.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/draw-a-line-to-the-consequence.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/draw-the-judge-with-long-arms.md",
@@ -54700,6 +54790,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/good-news-for-the-enemy.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/good-news-for-the-enemy.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/half-a-resignation.md",
+   "title": "Half a Resignation",
+   "bytes": 8932,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/half-a-resignation.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/half-a-resignation.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/half-of-what-the-bed-is-worth.md",
@@ -56961,6 +57060,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-like-you-and-i-am-bored-out-of-my-mind.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-liked-it-better-when-you-were-out-of-work.md",
+   "title": "I Liked It Better When You Were Out of Work",
+   "bytes": 9362,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-liked-it-better-when-you-were-out-of-work.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-liked-it-better-when-you-were-out-of-work.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md",
    "title": "I Love Them, Too",
    "bytes": 25273,
@@ -57292,6 +57400,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-prayed-about-asking-you.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-prayed-about-asking-you.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-prayed-for-the-wind-to-turn.md",
+   "title": "I Prayed for the Wind to Turn",
+   "bytes": 8264,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-prayed-for-the-wind-to-turn.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-prayed-for-the-wind-to-turn.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-promised-id-keep-the-family-together.md",
@@ -58041,6 +58158,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-praying-when-we-lost.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-right-when-i-got-home.md",
+   "title": "I Was Right When I Got Home",
+   "bytes": 9133,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-right-when-i-got-home.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-right-when-i-got-home.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-signing-the-form.md",
    "title": "I Was Signing the Form While You Were Holding Her Hand",
    "bytes": 6635,
@@ -58111,6 +58237,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-went-along-so-the-van-would-go.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-went-along-so-the-van-would-go.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-went-back-to-answer-my-own-question.md",
+   "title": "I Went Back to Answer My Own Question",
+   "bytes": 9266,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-went-back-to-answer-my-own-question.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-went-back-to-answer-my-own-question.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-i-could-see-you-be-good-at-your-job.md",
@@ -58968,6 +59103,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/it-wasnt-him.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/its-still-light-here.md",
+   "title": "It’s Still Light Here",
+   "bytes": 8625,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/its-still-light-here.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/its-still-light-here.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ive-already-asked-everybody-i-can-ask.md",
    "title": "I’ve Already Asked Everybody I Can Ask",
    "bytes": 9125,
@@ -59634,6 +59778,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-goal-is-independent-living.md",
+   "title": "My Goal Is Independent Living",
+   "bytes": 9129,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-goal-is-independent-living.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-goal-is-independent-living.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-half-of-the-feud.md",
    "title": "Who Gave You My Half of the Feud?",
    "bytes": 7435,
@@ -59704,6 +59857,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-treat.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-treat.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-wife-is-my-severest-critic.md",
+   "title": "My Wife Is My Severest Critic",
+   "bytes": 9199,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-wife-is-my-severest-critic.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-wife-is-my-severest-critic.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/name-off-the-envelope.md",
@@ -62334,6 +62496,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thank-god-for-my-enemy.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thank-god-he-missed.md",
+   "title": "Thank God He Missed",
+   "bytes": 8848,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thank-god-he-missed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thank-god-he-missed.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thank-god-it-happened-again.md",
    "title": "Thank God It Happened Again",
    "bytes": 9185,
@@ -63360,6 +63531,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-fast-ends-after-the-dining-room-closes.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-fastest-carrier-we-ever-had.md",
+   "title": "The Fastest Carrier We Ever Had",
+   "bytes": 8559,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-fastest-carrier-we-ever-had.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-fastest-carrier-we-ever-had.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-fastest-i-can-go.md",
    "title": "The Fastest I Can Go Is a Terrible Fucking Thing to Tell My Boss",
    "bytes": 13597,
@@ -64062,6 +64242,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-has-no-lines.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-was-counting-on-the-tears.md",
+   "title": "The Landlord Was Counting on the Tears",
+   "bytes": 8798,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-was-counting-on-the-tears.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-was-counting-on-the-tears.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-would-like-to-thank-all-six-mothers.md",
    "title": "The Landlord Would Like to Thank All Six Mothers",
    "bytes": 12479,
@@ -64294,6 +64483,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-lock-i-want-changed-right-now.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-lock-i-want-changed-right-now.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-long-way-around-the-couch.md",
+   "title": "The Long Way Around the Couch",
+   "bytes": 9187,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-long-way-around-the-couch.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-long-way-around-the-couch.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-long-way-with-company.md",
@@ -66870,6 +67068,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-meet-halfway.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-never-wrote-to-each-other.md",
+   "title": "We Never Wrote to Each Other",
+   "bytes": 8654,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-never-wrote-to-each-other.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-never-wrote-to-each-other.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-received-a-van.md",
    "title": "We Received a Van",
    "bytes": 9081,
@@ -66951,6 +67158,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-would-like-the-house-back.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-wouldnt-tease-you-if-we-didnt-like-you.md",
+   "title": "We Wouldn’t Tease You if We Didn’t Like You",
+   "bytes": 8897,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-wouldnt-tease-you-if-we-didnt-like-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-wouldnt-tease-you-if-we-didnt-like-you.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/well-i-love-you.md",
    "title": "Well, I Love You",
    "bytes": 8965,
@@ -66976,6 +67192,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/weve-been-having-breakfast-together-for-years.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/weve-been-having-breakfast-together-for-years.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/weve-decided-to-stay-together.md",
+   "title": "We’ve Decided to Stay Together",
+   "bytes": 8940,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/weve-decided-to-stay-together.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/weve-decided-to-stay-together.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-a-correspondent-keeps.md",
@@ -67338,6 +67563,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-got-me-through-the-side-door.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-happened-to-yours.md",
+   "title": "What Happened to Yours?",
+   "bytes": 8904,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-happened-to-yours.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-happened-to-yours.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-happens-to-a-shirt.md",
    "title": "What Happens to a Shirt",
    "bytes": 9314,
@@ -67696,6 +67930,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-was-their-argument.md",
+   "title": "What Was Their Argument?",
+   "bytes": 9104,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-was-their-argument.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-was-their-argument.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-we-still-owe-on-the-meetinghouse.md",
@@ -68301,6 +68544,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-do-we-park-the-driver.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-do-you-sleep-when-you-go.md",
+   "title": "Where Do You Sleep When You Go?",
+   "bytes": 9077,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-do-you-sleep-when-you-go.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-do-you-sleep-when-you-go.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-do-you-want-me-to-start-the-recording.md",
    "title": "Where Do You Want Me to Start the Recording?",
    "bytes": 8640,
@@ -68578,6 +68830,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-is-god-willing.md",
+   "title": "Which Part Is God Willing?",
+   "bytes": 8931,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-is-god-willing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-is-god-willing.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-calling-first-is-lonely.md",
@@ -69750,6 +70011,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-do-i-need-christmas-to-tell-you-i-miss-you.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-i-was-up-to-write-it.md",
+   "title": "Why I Was Up to Write It",
+   "bytes": 8661,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-i-was-up-to-write-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-i-was-up-to-write-it.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-the-child-in-the-collection-department.md",
    "title": "Why the Hell Is the Child in the Collection Department?",
    "bytes": 10435,
@@ -69829,6 +70099,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-call-me-when-youre-through.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-call-me-when-youre-through.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-give-us-your-blessing.md",
+   "title": "Will You Give Us Your Blessing?",
+   "bytes": 8996,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-give-us-your-blessing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-give-us-your-blessing.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-read-one-page-with-me-and-stop.md",
@@ -70191,6 +70470,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-go.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-have-my-turn.md",
+   "title": "You Can Have My Turn",
+   "bytes": 8456,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-have-my-turn.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-have-my-turn.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-have-the-last-word-if-i-can-have-my-coat.md",
    "title": "You Can Have the Last Word If I Can Have My Coat",
    "bytes": 8604,
@@ -70243,6 +70531,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-take-us-off-the-prayer-list.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-take-us-off-the-prayer-list.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-cant-buy-my-vote-for-a-dinner.md",
+   "title": "You Can’t Buy My Vote for a Dinner",
+   "bytes": 9031,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-cant-buy-my-vote-for-a-dinner.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-cant-buy-my-vote-for-a-dinner.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-corrected-it-in-the-other-room.md",
@@ -71318,7 +71615,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon",
-   "bytes": 1795664,
+   "bytes": 1806811,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
@@ -95256,6 +95553,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204044.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4045.md",
+   "title": "I Already Have a Therapist. I’m Angry With You.",
+   "bytes": 10015,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204045.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204045.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4046.md",
    "title": "The Cook Has Quit",
    "bytes": 8939,
@@ -95389,6 +95695,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204061.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204061.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4062.md",
+   "title": "I’m Sorry You Had a Hard Evening",
+   "bytes": 9022,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204062.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204062.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4063.md",
@@ -95733,6 +96048,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204100.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4101.md",
+   "title": "I Can Go to the Store Now",
+   "bytes": 9072,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204101.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204101.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4102.md",
    "title": "Straight Up to the Campaign Office",
    "bytes": 9077,
@@ -95767,6 +96091,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204105.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204105.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4106.md",
+   "title": "The Book You Brought to the Clinic",
+   "bytes": 9090,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204106.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204106.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4107.md",
@@ -95875,6 +96208,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204120.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204120.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4121.md",
+   "title": "Oh, We Talk About Him All the Time",
+   "bytes": 8928,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204121.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204121.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4122.md",
@@ -97047,6 +97389,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204251.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4252.md",
+   "title": "He Will Gladly Write the Letter",
+   "bytes": 9609,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204252.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204252.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4253.md",
    "title": "The Car Was Due Back at Supper",
    "bytes": 9285,
@@ -97776,6 +98127,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204332.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4333.md",
+   "title": "You Can Hear the Other Bed",
+   "bytes": 9387,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204333.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204333.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4334.md",
    "title": "She Moved Out This Morning",
    "bytes": 9225,
@@ -97794,6 +98154,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204336.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4339.md",
+   "title": "Who Wrote My Apartment Number?",
+   "bytes": 9411,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204339.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204339.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 434.md",
    "title": "Reflection on Gemini Neon 434",
    "bytes": 7845,
@@ -97801,6 +98170,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20434.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20434.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4340.md",
+   "title": "How Hard Are You Curling Your Toes?",
+   "bytes": 9818,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204340.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204340.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4342.md",
@@ -98037,6 +98415,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204366.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4367.md",
+   "title": "I Haven’t Missed Him in a Long Time",
+   "bytes": 9088,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204367.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204367.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4368.md",
    "title": "May I Have the Original?",
    "bytes": 9026,
@@ -98143,6 +98530,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204381.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204381.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4382.md",
+   "title": "Which Corner Is Mine to Offer?",
+   "bytes": 9000,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204382.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204382.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4383.md",
@@ -98280,6 +98676,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20440.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4400.md",
+   "title": "Nobody Will Ever Love Me Again",
+   "bytes": 8992,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204400.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204400.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4401.md",
    "title": "But My Hand Was Up",
    "bytes": 9608,
@@ -98305,6 +98710,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204403.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204403.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4404.md",
+   "title": "When I Ask You to Stay",
+   "bytes": 9089,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204404.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204404.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4405.md",
@@ -98397,6 +98811,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204414.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4415.md",
+   "title": "The Last Baby Born Here",
+   "bytes": 9270,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204415.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204415.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4416.md",
    "title": "Did You Get the Money?",
    "bytes": 9378,
@@ -98478,6 +98901,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204432.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4435.md",
+   "title": "Am I Quiet Enough to Come In?",
+   "bytes": 9396,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204435.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204435.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4438.md",
+   "title": "You Are the Reason I Keep Coming Back",
+   "bytes": 9193,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204438.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204438.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4439.md",
    "title": "He Hasn’t Earned the Name",
    "bytes": 8873,
@@ -98523,6 +98964,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204443.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4446.md",
+   "title": "And That Is Why You Must Never",
+   "bytes": 9229,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204446.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204446.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4449.md",
    "title": "Everybody Called Her Grandma",
    "bytes": 9458,
@@ -98557,6 +99007,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204451.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204451.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4452.md",
+   "title": "In the Minute After I Sign",
+   "bytes": 9230,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204452.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204452.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4454.md",
@@ -98640,6 +99099,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204467.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4469.md",
+   "title": "Hand-Me-Ups",
+   "bytes": 8648,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204469.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204469.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 447.md",
    "title": "Reflection on Gemini Neon 447",
    "bytes": 8098,
@@ -98685,6 +99153,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204475.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4477.md",
+   "title": "I’ll Stand for a While",
+   "bytes": 9006,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204477.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204477.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4478.md",
    "title": "What Did You Tell Them About Me?",
    "bytes": 9329,
@@ -98692,6 +99169,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204478.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204478.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4479.md",
+   "title": "It Was Funny When You Said It",
+   "bytes": 8974,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204479.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204479.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 448.md",
@@ -98730,6 +99216,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204484.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4485.md",
+   "title": "After All I Said in Your Defense",
+   "bytes": 8974,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204485.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204485.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4487.md",
    "title": "Could You Be Less Specific?",
    "bytes": 9105,
@@ -98746,6 +99241,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204488.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204488.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4489.md",
+   "title": "I Put Them There",
+   "bytes": 8686,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204489.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204489.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 449.md",
@@ -98800,6 +99304,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204497.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204497.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4498.md",
+   "title": "Where Did You Park Your Groceries?",
+   "bytes": 9261,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204498.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204498.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4499.md",
@@ -98883,6 +99396,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20453.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4531.md",
+   "title": "He Could Have Started This Morning",
+   "bytes": 9558,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204531.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204531.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4535.md",
+   "title": "Are You Coming With Us?",
+   "bytes": 9287,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204535.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204535.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4536.md",
    "title": "Did You Get What I Left You?",
    "bytes": 9841,
@@ -98892,6 +99423,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204536.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4537.md",
+   "title": "Please Don’t Erase That Night",
+   "bytes": 9349,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204537.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204537.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 454.md",
    "title": "Reflection on Gemini Neon 454",
    "bytes": 8159,
@@ -98899,6 +99439,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20454.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20454.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4541.md",
+   "title": "How Do I Ask You to Read a Heresy?",
+   "bytes": 8955,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204541.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204541.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4542.md",
@@ -98926,6 +99475,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20455.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20455.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4550.md",
+   "title": "May I Write My Name on It?",
+   "bytes": 9187,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204550.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204550.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4551.md",
+   "title": "How Long Can I Stand Here?",
+   "bytes": 8803,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204551.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204551.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4553.md",
@@ -98962,6 +99529,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204557.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204557.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 4558.md",
+   "title": "You Should See the Place She Keeps for Herself",
+   "bytes": 9171,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204558.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204558.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 456.md",
@@ -112664,7 +113240,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 53326,
+   "bytes": 52239,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -112808,7 +113384,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 1300091,
+   "bytes": 1309319,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -113573,7 +114149,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/feedback-from-chatbots/the-two-hour-reports.md",
    "title": "The two-hour reports to the author",
-   "bytes": 230135,
+   "bytes": 232853,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/feedback-from-chatbots/the-two-hour-reports.md",
@@ -113663,7 +114239,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/README.md",
    "title": "More general reflections by Opus 5.6:",
-   "bytes": 2964417,
+   "bytes": 3018702,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/README.md",
@@ -113850,6 +114426,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-goose-has-been-following-mr-hollis-around-since-the-funeral-and-hes-told-her-things-that-he-never-told-his-wife.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-grown-man-at-the-shallow-end.md",
+   "title": "A grown man at the shallow end",
+   "bytes": 7124,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-grown-man-at-the-shallow-end.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-grown-man-at-the-shallow-end.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-guest-list-of-everybody-ive-ever-been.md",
+   "title": "A guest list of everybody I've ever been",
+   "bytes": 8319,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-guest-list-of-everybody-ive-ever-been.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-guest-list-of-everybody-ive-ever-been.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-hand-had-wrote-on-the-wall-at-his-party-and-he-couldnt-read-it.md",
    "title": "A hand had wrote on the wall at his party and he couldn't read it",
    "bytes": 7787,
@@ -113929,6 +114523,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-letter-from-the-bottom-step-to-whoever-keeps-on-saying-that-people-should-climb.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-letter-from-the-bottom-step-to-whoever-keeps-on-saying-that-people-should-climb.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-letter-from-the-school-to-a-boy-who-isnt-a-boy-anymore.md",
+   "title": "A letter from the school to a boy who isn't a boy anymore",
+   "bytes": 8335,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-letter-from-the-school-to-a-boy-who-isnt-a-boy-anymore.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-letter-from-the-school-to-a-boy-who-isnt-a-boy-anymore.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-letter-from-the-town-to-everybody-who-left-it.md",
@@ -114129,6 +114732,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-note-for-whoevers-got-my-father-tonight.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-number-that-you-know-by-heart.md",
+   "title": "A number that you know by heart",
+   "bytes": 7159,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-number-that-you-know-by-heart.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-number-that-you-know-by-heart.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-nun-and-an-atheist-are-stuck-at-gate-b7.md",
+   "title": "A nun and an atheist are stuck at gate B7",
+   "bytes": 9170,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-nun-and-an-atheist-are-stuck-at-gate-b7.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-nun-and-an-atheist-are-stuck-at-gate-b7.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-paper-airplane.md",
    "title": "You can't steer it after you've let go",
    "bytes": 6836,
@@ -114163,6 +114784,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-pleasure-to-have-in-class-it-said-on-all-twelve-of-them-and-not-one-of-those-people-could-tell-you-her-name.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-pleasure-to-have-in-class-it-said-on-all-twelve-of-them-and-not-one-of-those-people-could-tell-you-her-name.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-pretty-long-list-of-things-that-arent-your-fault.md",
+   "title": "A pretty long list of things that aren't your fault",
+   "bytes": 7447,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-pretty-long-list-of-things-that-arent-your-fault.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-pretty-long-list-of-things-that-arent-your-fault.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-proof-that-nobodys-self-made-and-it-only-uses-toast.md",
@@ -114208,6 +114838,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-sailors-teaching-etienne-how-to-do-his-daughters-hair.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-sailors-teaching-etienne-how-to-do-his-daughters-hair.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-scavenger-hunt-for-grown-ups.md",
+   "title": "A scavenger hunt for grown-ups",
+   "bytes": 8017,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-scavenger-hunt-for-grown-ups.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-scavenger-hunt-for-grown-ups.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-short-dictionary-of-things-people-say-when-they-mean-i-love-you.md",
@@ -114309,6 +114948,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-sulk-is-a-request-with-the-label-torn-off.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-talk-for-the-new-fellow-about-the-customers.md",
+   "title": "A talk for the new fellow about the customers",
+   "bytes": 7378,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-talk-for-the-new-fellow-about-the-customers.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-talk-for-the-new-fellow-about-the-customers.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-thief-had-got-in-and-there-wasnt-anything-to-take-so-he-gave-him-his-clothes.md",
    "title": "A thief had got in and there wasn't anything to take so he gave him his clothes",
    "bytes": 7450,
@@ -114379,6 +115027,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-window-was-a-luxury-once-and-so-was-a-door.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-window-was-a-luxury-once-and-so-was-a-door.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-winters-letter-to-the-people-on-ash-street.md",
+   "title": "A winter's letter to the people on Ash Street",
+   "bytes": 7032,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-winters-letter-to-the-people-on-ash-street.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-winters-letter-to-the-people-on-ash-street.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/a-woman-on-food-stamps-has-had-her-nails-done-and-everybody-in-lines-an-accountant.md",
@@ -114606,6 +115263,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-anchor-doesnt-hold-you-by-being-heavy.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-atlas-of-the-places-where-people-cry.md",
+   "title": "An atlas of the places where people cry",
+   "bytes": 7839,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-atlas-of-the-places-where-people-cry.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-atlas-of-the-places-where-people-cry.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-evening-with-two-very-shy-people.md",
+   "title": "An evening with two very shy people",
+   "bytes": 7406,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-evening-with-two-very-shy-people.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-evening-with-two-very-shy-people.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-idol-is-something-that-never-says-thank-you.md",
    "title": "An idol is something that never says that it's had enough",
    "bytes": 6815,
@@ -114640,6 +115315,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-old-lady-said-that-she-liked-his-shirt-in-2009-and-hes-got-it-yet.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-old-lady-said-that-she-liked-his-shirt-in-2009-and-hes-got-it-yet.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-old-ladys-guide-to-getting-arrested.md",
+   "title": "An old lady's guide to getting arrested",
+   "bytes": 7653,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-old-ladys-guide-to-getting-arrested.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-old-ladys-guide-to-getting-arrested.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/an-old-man-got-shipwrecked-and-he-started-to-plan-what-hed-do-with-the-place.md",
@@ -116350,6 +117034,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/directions-to-my-house-for-somebody-i-havent-asked-yet.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/directions-to-my-house-for-somebody-i-havent-asked-yet.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/directions-to-my-house-if-youve-never-been-asked-to-one.md",
+   "title": "Directions to my house if you've never been asked to one",
+   "bytes": 7408,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/directions-to-my-house-if-youve-never-been-asked-to-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/directions-to-my-house-if-youve-never-been-asked-to-one.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/dispatch-and-all-units-and-one-casserole.md",
@@ -118791,6 +119484,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/fourteen-hundred-girls-put-on-their-hats.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/fourteen-people-and-one-phone.md",
+   "title": "Fourteen people and one phone",
+   "bytes": 7223,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/fourteen-people-and-one-phone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/fourteen-people-and-one-phone.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/free-and-nobody-to-tell-it-to.md",
    "title": "Free and nobody to tell it to",
    "bytes": 8101,
@@ -118816,6 +119518,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/free-umbrellas-and-the-man-who-sold-them-back.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/free-umbrellas-and-the-man-who-sold-them-back.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/free.md",
+   "title": "Free",
+   "bytes": 7278,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/free.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/free.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/from-the-first-of-june-everybodyd-got-to-have-it-on-the-front-of-their-shirt.md",
@@ -119059,6 +119770,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/going-up-says-wardell.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/going-up-says-wardell.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/good-at-it.md",
+   "title": "Good at it",
+   "bytes": 7394,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/good-at-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/good-at-it.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/good-m-m-m-m.md",
@@ -125541,6 +126261,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-one-number-in-his-phone-and-thats-how-he-runs-the-place.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-so-much-potential.md",
+   "title": "He's got so much potential",
+   "bytes": 7457,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-so-much-potential.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-so-much-potential.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-the-best-attendance-in-the-whole-gym-and-hes-never-lifted-anything.md",
    "title": "He's got the best attendance in the whole gym and he's never lifted anything",
    "bytes": 7499,
@@ -125593,6 +126322,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-to-have-two-people-who-can-say-that-it-was-him.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-to-have-two-people-who-can-say-that-it-was-him.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-to-hit-bottom-first.md",
+   "title": "He's got to hit bottom first",
+   "bytes": 7788,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-to-hit-bottom-first.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-to-hit-bottom-first.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hes-got-to-make-eighteen-shillings-before-hes-made-a-penny.md",
@@ -126693,6 +127431,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/hour-nine-hundred-and-shes-asleep-on-her-feet-and-so-is-he.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-a-lie-gets-to-be-a-family-story.md",
+   "title": "How a lie gets to be a family story",
+   "bytes": 7066,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-a-lie-gets-to-be-a-family-story.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-a-lie-gets-to-be-a-family-story.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-are-we-today-they-shout-at-her-and-she-built-the-bridge.md",
    "title": "How are we today they shout at her and she built the bridge",
    "bytes": 8022,
@@ -126891,6 +127638,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-poor-can-you-get-and-still-be-a-person-said-neville-and-hes-six.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-small-a-word-please-gets.md",
+   "title": "How small a word please gets",
+   "bytes": 6947,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-small-a-word-please-gets.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-small-a-word-please-gets.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-ten-people-walk-into-the-bosss-office.md",
    "title": "How ten people walk into the boss's office",
    "bytes": 7803,
@@ -126898,6 +127654,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-ten-people-walk-into-the-bosss-office.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-ten-people-walk-into-the-bosss-office.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-they-divide-the-paper.md",
+   "title": "How they divide the paper",
+   "bytes": 7721,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-they-divide-the-paper.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-they-divide-the-paper.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-to-be-wrong-in-front-of-people.md",
@@ -127035,6 +127800,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-to-use-your-new-grandfather-by-the-baby.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-to-walk-back-in-after-ten-years.md",
+   "title": "How to walk back in after ten years",
+   "bytes": 7718,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-to-walk-back-in-after-ten-years.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-to-walk-back-in-after-ten-years.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-would-you-know-if-it-was-getting-safe-enough-to-have-a-village-here.md",
    "title": "How would you know if it was getting safe enough to have a village here",
    "bytes": 9672,
@@ -127042,6 +127816,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-would-you-know-if-it-was-getting-safe-enough-to-have-a-village-here.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-would-you-know-if-it-was-getting-safe-enough-to-have-a-village-here.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-you-found-out-that-you-were-poor.md",
+   "title": "How you found out that you were poor",
+   "bytes": 7429,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-you-found-out-that-you-were-poor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/how-you-found-out-that-you-were-poor.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/however-you-break-it-the-pieces-have-mostly-got-four-sides.md",
@@ -127359,6 +128142,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-forgave-you-on-a-tuesday-and-it-was-too-soon.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-forgive-you-she-said-and-everybody-turned-around.md",
+   "title": "I forgive you she said and everybody turned around",
+   "bytes": 7422,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-forgive-you-she-said-and-everybody-turned-around.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-forgive-you-she-said-and-everybody-turned-around.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-found-out-that-my-daughter-was-getting-married-from-the-man-who-does-the-flowers.md",
    "title": "I found out that my daughter was getting married from the man who does the flowers",
    "bytes": 7803,
@@ -127519,6 +128311,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-jump-out-of-a-closet-at-people-for-eight-dollars-an-hour.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-jump-out-of-a-closet-at-people-for-eight-dollars-an-hour.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-just-say-what-i-think.md",
+   "title": "I just say what I think",
+   "bytes": 7329,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-just-say-what-i-think.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-just-say-what-i-think.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/i-know-every-word-of-it-and-ive-never-once-been-on.md",
@@ -128430,6 +129231,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/ignatz-is-asking-the-goat-for-a-raise.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/ill-carry-that-for-you.md",
+   "title": "I'll carry that for you",
+   "bytes": 7381,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/ill-carry-that-for-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/ill-carry-that-for-you.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/ill-carry-your-basket-a-piece.md",
    "title": "I'll carry your basket a piece",
    "bytes": 6909,
@@ -128995,6 +129805,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/in-fallow-bend-the-richest-man-has-got-to-eat-at-a-different-house-every-night.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/in-fallow-bend-the-richest-man-has-got-to-eat-at-a-different-house-every-night.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/in-favor-of-complaining.md",
+   "title": "In favor of complaining",
+   "bytes": 7701,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/in-favor-of-complaining.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/in-favor-of-complaining.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/in-hollin-county-the-bankers-got-to-sleep-there-first.md",
@@ -130545,6 +131364,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-all-one-piece-of-string.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-all-right-to-be-angry-at-me-said-the-floor.md",
+   "title": "It's all right to be angry at me said the floor",
+   "bytes": 7171,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-all-right-to-be-angry-at-me-said-the-floor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-all-right-to-be-angry-at-me-said-the-floor.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-always-down-there-in-the-ps.md",
    "title": "It's always down there in the P.S.",
    "bytes": 7902,
@@ -131137,6 +131965,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-so-much-easier-to-forgive-him-now-that-he-cant-walk-in-for-supper.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-so-much-easier-to-forgive-him-now-that-he-cant-walk-in-for-supper.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-so-much-easier-to-love-everybody.md",
+   "title": "It's so much easier to love everybody",
+   "bytes": 6966,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-so-much-easier-to-love-everybody.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-so-much-easier-to-love-everybody.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md",
@@ -131985,6 +132822,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/lets-get-together-sometime-she-said-and-hes-got-it-wrote-down-on-the-calendar-under-sometime.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/letters-between-two-towns-about-a-bell.md",
+   "title": "Letters between two towns about a bell",
+   "bytes": 7572,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/letters-between-two-towns-about-a-bell.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/letters-between-two-towns-about-a-bell.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/level-four-hundred-and-eleven.md",
    "title": "Level four hundred and eleven",
    "bytes": 7238,
@@ -132235,6 +133081,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/ludmila-knows-where-the-whole-citys-going-at-three-in-the-morning.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/ludmila-knows-where-the-whole-citys-going-at-three-in-the-morning.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/lunch.md",
+   "title": "Lunch",
+   "bytes": 7751,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/lunch.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/lunch.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/lyles-wearing-his-name-badge-to-the-movies.md",
@@ -132793,6 +133648,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/mr-preston-ault-has-rented-himself-a-neighbor-and-shes-asked-for-it-in-writing.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/mr-preston-ault-has-rented-himself-a-neighbor-and-shes-asked-for-it-in-writing.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/mr-prines-been-asked-to-talk-at-career-day-and-hes-never-had-one.md",
+   "title": "Mr. Prine's been asked to talk at Career Day and he's never had one",
+   "bytes": 7858,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/mr-prines-been-asked-to-talk-at-career-day-and-hes-never-had-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/mr-prines-been-asked-to-talk-at-career-day-and-hes-never-had-one.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/mr-twemlows-been-a-table-for-nine-hundred-pages-and-tonight-hes-got-something-to-say.md",
@@ -133659,6 +134523,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-could-stand-him-and-five-of-them-were-crying-because-his-eyelid-moved.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-drops-by-anymore.md",
+   "title": "Nobody drops by anymore",
+   "bytes": 6912,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-drops-by-anymore.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-drops-by-anymore.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-ever-asked-the-old-man.md",
    "title": "Nobody ever asked the old man",
    "bytes": 8253,
@@ -133747,6 +134620,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-has-ever-had-your-ordinary-life-before.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-has-ever-had-your-ordinary-life-before.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-in-particular.md",
+   "title": "Nobody in particular",
+   "bytes": 7512,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-in-particular.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-in-particular.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/nobody-in-that-room-can-tell-whose-coat-it-was.md",
@@ -134836,6 +135718,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/one-minute-of-silence-and-heres-what-everybody-was-thinking.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/one-minute-of-silence-and-heres-what-everybody-was-thinking.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/one-mother-writes-to-another-one.md",
+   "title": "One mother writes to another one",
+   "bytes": 7050,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/one-mother-writes-to-another-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/one-mother-writes-to-another-one.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/one-night-a-year-everybody-in-orrville-has-to-sleep-in-somebody-elses-house.md",
@@ -135934,6 +136825,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/sals-address-book-has-got-a-line-through-everybody-except-for-one-and-he-cant-stand-the-man.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/sals-address-book-has-got-a-line-through-everybody-except-for-one-and-he-cant-stand-the-man.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/save-me-the-last-bite.md",
+   "title": "Save me the last bite",
+   "bytes": 7167,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/save-me-the-last-bite.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/save-me-the-last-bite.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/say-that-its-the-moon.md",
@@ -139392,6 +140292,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/shes-knitting-it-so-that-theyll-know-whose-he-is-if-he-washes-up.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/shes-known-since-tuesday.md",
+   "title": "She's known since Tuesday",
+   "bytes": 7862,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/shes-known-since-tuesday.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/shes-known-since-tuesday.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/shes-learning-the-word-for-elbow-because-theyve-taken-the-next-town-over.md",
    "title": "She's learning the word for elbow because they've taken the next town over",
    "bytes": 8360,
@@ -139932,6 +140841,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/sixty-piano-keys-and-the-chord-that-never-gets-to-sit-down.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/small-claims-court-for-hurt-feelings.md",
+   "title": "Small claims court for hurt feelings",
+   "bytes": 8554,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/small-claims-court-for-hurt-feelings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/small-claims-court-for-hurt-feelings.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/so-a-leafs-no-good-at-it.md",
    "title": "So a leaf's no good at it",
    "bytes": 7679,
@@ -140128,6 +141046,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/somebody-else-has-got-the-picture.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/somebody-else-has-got-the-picture.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/somebody-else-is-doing-the-dishes.md",
+   "title": "Somebody else is doing the dishes",
+   "bytes": 7148,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/somebody-else-is-doing-the-dishes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/somebody-else-is-doing-the-dishes.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/somebody-else-is-driving.md",
@@ -141381,6 +142308,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/that-hurt-and-im-still-sitting-here.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/that-joke-that-theyve-both-heard-nine-thousand-times.md",
+   "title": "That joke that they've both heard nine thousand times",
+   "bytes": 7220,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/that-joke-that-theyve-both-heard-nine-thousand-times.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/that-joke-that-theyve-both-heard-nine-thousand-times.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/that-looks-heavy-he-said-and-she-put-down-the-box-and-told-him-about-her-mother.md",
    "title": "\"That looks heavy\" he said and she put down the box and told him about her mother",
    "bytes": 7276,
@@ -141543,6 +142479,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-actor-was-crying-his-eyes-out-over-somebody-whod-been-dead-for-two-thousand-years.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-adjusters-had-a-dream.md",
+   "title": "The adjuster's had a dream",
+   "bytes": 8016,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-adjusters-had-a-dream.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-adjusters-had-a-dream.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-air-was-full-of-them.md",
    "title": "The air was full of them",
    "bytes": 7674,
@@ -141676,6 +142621,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-banks-shut-on-monday-for-a-man-whom-theyd-have-foreclosed-on.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-banks-shut-on-monday-for-a-man-whom-theyd-have-foreclosed-on.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-barefoot-inspector.md",
+   "title": "The barefoot inspector",
+   "bytes": 7970,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-barefoot-inspector.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-barefoot-inspector.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-bathtubs-never-been-so-clean-and-she-still-hasnt-said-it.md",
@@ -141948,6 +142902,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-boy-said-it-and-everybody-heard-him-and-the-king-walked-on.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-boy-who-says-sorry-to-the-chair.md",
+   "title": "The boy who says sorry to the chair",
+   "bytes": 7171,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-boy-who-says-sorry-to-the-chair.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-boy-who-says-sorry-to-the-chair.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-boy-who-used-to-hold-her-head-under-the-tap-has-asked-her-for-a-dollar.md",
    "title": "The boy who used to hold her head under the tap has asked her for a dollar",
    "bytes": 6478,
@@ -142155,6 +143118,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-cats-had-gone-first-and-there-were-all-the-folks-in-the-village-saying-that-it-was-only-the-cats.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chair-at-the-barbers-that-nobodyll-sit-in.md",
+   "title": "The chair at the barber's that nobody'll sit in",
+   "bytes": 7508,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chair-at-the-barbers-that-nobodyll-sit-in.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chair-at-the-barbers-that-nobodyll-sit-in.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chair-by-the-window-in-the-visiting-room.md",
+   "title": "The chair by the window in the visiting room",
+   "bytes": 7356,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chair-by-the-window-in-the-visiting-room.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chair-by-the-window-in-the-visiting-room.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chair-outside-of-the-office.md",
    "title": "The chair outside of the office",
    "bytes": 7500,
@@ -142189,6 +143170,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chaplains-quit-believing-and-nobody-on-the-fourth-floor-has-asked-him-about-it.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chaplains-quit-believing-and-nobody-on-the-fourth-floor-has-asked-him-about-it.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chief-executives-mother.md",
+   "title": "The chief executive's mother",
+   "bytes": 8716,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chief-executives-mother.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-chief-executives-mother.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-children-had-been-down-in-the-river-mud-up-to-their-knees-and-hed-asked-them-what-they-did-for-fun.md",
@@ -142326,6 +143316,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-computer-says-that-he-died-in-march-and-hes-standing-right-there.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-constitution-of-the-fort.md",
+   "title": "The constitution of the fort",
+   "bytes": 7359,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-constitution-of-the-fort.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-constitution-of-the-fort.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-counts-been-paying-for-everybodys-groceries-and-hes-getting-very-cross-about-the-noodles.md",
    "title": "The Count's been paying for everybody's groceries and he's getting very cross about the noodles",
    "bytes": 7047,
@@ -142387,6 +143386,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-day-after-the-day-after-the-flood.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-day-after-the-day-after-the-flood.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-day-she-found-out-that-her-grandmother-had-been-somebody.md",
+   "title": "The day she found out that her grandmother had been somebody",
+   "bytes": 7342,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-day-she-found-out-that-her-grandmother-had-been-somebody.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-day-she-found-out-that-her-grandmother-had-been-somebody.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-day-that-nobody-could-fib.md",
+   "title": "The day that nobody could fib",
+   "bytes": 8126,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-day-that-nobody-could-fib.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-day-that-nobody-could-fib.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-devil-said-that-hed-only-lose-if-he-ever-wanted-something-to-stay.md",
@@ -142702,6 +143719,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-fawn-let-her-walk-along-with-both-arms-around-its-neck-until-it-remembered-what-she-was.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-fawn-let-her-walk-along-with-both-arms-around-its-neck-until-it-remembered-what-she-was.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-fellow-who-was-paid-to-clap.md",
+   "title": "The fellow who was paid to clap",
+   "bytes": 8129,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-fellow-who-was-paid-to-clap.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-fellow-who-was-paid-to-clap.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-fenwicks-have-got-a-whistle.md",
@@ -143289,6 +144315,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-janitor-had-got-the-throne-of-god-in-a-rented-garage-and-it-was-all-done-in-tinfoil.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-joy-of-somebody-calling-it-off.md",
+   "title": "The joy of somebody calling it off",
+   "bytes": 7163,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-joy-of-somebody-calling-it-off.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-joy-of-somebody-calling-it-off.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-judge-is-seventy-six-and-hes-got-a-list-of-his-own-and-hes-going-to-see-them.md",
    "title": "The judge is seventy-six and he's got a list of his own and he's going to see them",
    "bytes": 8222,
@@ -143323,6 +144358,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-judges-girl-wants-to-know-where-it-goes-when-there-isnt-any.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-judges-girl-wants-to-know-where-it-goes-when-there-isnt-any.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-kid-in-the-back-who-never-gives-you-any-trouble.md",
+   "title": "The kid in the back who never gives you any trouble",
+   "bytes": 7797,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-kid-in-the-back-who-never-gives-you-any-trouble.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-kid-in-the-back-who-never-gives-you-any-trouble.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-kids-are-thirty-one-and-twenty-eight-and-their-parents-still-meet-halfway-on-the-second-friday.md",
@@ -143613,6 +144657,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-one-out-has-got-to-turn-off-the-machine.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-one-picked-up.md",
+   "title": "The last one picked up",
+   "bytes": 7696,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-one-picked-up.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-one-picked-up.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-one-there.md",
    "title": "The last one there",
    "bytes": 6944,
@@ -143665,6 +144718,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-question-on-the-application-was-whod-notice.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-question-on-the-application-was-whod-notice.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-shift-at-the-piano-factory.md",
+   "title": "The last shift at the piano factory",
+   "bytes": 7743,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-shift-at-the-piano-factory.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-shift-at-the-piano-factory.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-last-thing-on-the-list-was-something-that-he-couldnt-read.md",
@@ -143764,6 +144826,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-lights-are-on-at-miss-philomenas-at-ten-to-five.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-lights-are-on-at-miss-philomenas-at-ten-to-five.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-lights-are-out-in-the-whole-building.md",
+   "title": "The lights are out in the whole building",
+   "bytes": 8663,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-lights-are-out-in-the-whole-building.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-lights-are-out-in-the-whole-building.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-lights-had-gone-out-and-it-turned-out-that-there-were-forty-one-of-them-living-there.md",
@@ -144099,6 +145170,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-man-who-sold-the-course-had-never-done-the-thing-and-hed-got-a-very-nice-kitchen.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-man-whos-paid-to-say-that-it-was-nobodys-fault.md",
+   "title": "The man who's paid to say that it was nobody's fault",
+   "bytes": 7513,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-man-whos-paid-to-say-that-it-was-nobodys-fault.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-man-whos-paid-to-say-that-it-was-nobodys-fault.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-man-with-the-meter-says-that-its-seventy-one-decibels-and-somebodys-just-been-tagged.md",
    "title": "The man with the meter says that it's seventy-one decibels and somebody's just been tagged",
    "bytes": 8027,
@@ -144133,6 +145213,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-mat-says-welcome.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-mat-says-welcome.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-mayor-answers-her-own-phone.md",
+   "title": "The mayor answers her own phone",
+   "bytes": 7852,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-mayor-answers-her-own-phone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-mayor-answers-her-own-phone.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-mayor-asked-everybody-not-to-drop-anything-until-theyd-finished-with-the-violin.md",
@@ -145071,6 +146160,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-people-who-sleep-here-are-going-to-ask-you-a-few-questions.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-people-who-wait-in-the-car.md",
+   "title": "The people who wait in the car",
+   "bytes": 7286,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-people-who-wait-in-the-car.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-people-who-wait-in-the-car.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-philosopher-and-the-plumber-are-up-to-their-knees-and-only-one-of-thems-asked-where-the-valve-is.md",
    "title": "The philosopher and the plumber are up to their knees and only one of them's asked where the valve is",
    "bytes": 6541,
@@ -145863,6 +146961,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-ten-minutes-after-the-doctors-gone-out.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-ten-year-reunion-of-everybody-who-got-let-go-that-day.md",
+   "title": "The ten-year reunion of everybody who got let go that day",
+   "bytes": 8373,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-ten-year-reunion-of-everybody-who-got-let-go-that-day.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-ten-year-reunion-of-everybody-who-got-let-go-that-day.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-thermostat-at-41-pruitt-street.md",
    "title": "The thermostat at 41 Pruitt Street",
    "bytes": 8566,
@@ -146052,6 +147159,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-truck-takes-the-couch-and-leaves-the-people.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-two-fellows-who-carry-the-couch.md",
+   "title": "The two fellows who carry the couch",
+   "bytes": 7854,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-two-fellows-who-carry-the-couch.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-two-fellows-who-carry-the-couch.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-two-of-them-couldnt-work-out-who-was-supposed-to-go-in-first.md",
    "title": "The two of them couldn't work out who was supposed to go in first",
    "bytes": 7827,
@@ -146187,6 +147303,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-waves-hadnt-heard-that-he-was-a-king.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-way-that-power-laughs.md",
+   "title": "The way that power laughs",
+   "bytes": 7566,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-way-that-power-laughs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-way-that-power-laughs.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-weather-report-for-the-insides-of-a-town-of-nine-thousand.md",
    "title": "The weather report for the insides of a town of nine thousand",
    "bytes": 7018,
@@ -146302,6 +147427,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-woman-who-does-the-wake-up-calls-never-gets-to-hear-how-it-went.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-woman-who-does-the-wake-up-calls-never-gets-to-hear-how-it-went.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-woman-who-knows-when-everyones-birthday-is.md",
+   "title": "The woman who knows when everyone's birthday is",
+   "bytes": 7831,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-woman-who-knows-when-everyones-birthday-is.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-woman-who-knows-when-everyones-birthday-is.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-woman-who-paints-the-line-down-the-middle-of-the-road.md",
+   "title": "The woman who paints the line down the middle of the road",
+   "bytes": 7481,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-woman-who-paints-the-line-down-the-middle-of-the-road.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-woman-who-paints-the-line-down-the-middle-of-the-road.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-women-made-a-rule-that-all-of-the-men-couldnt-be-on-the-same-bridge.md",
@@ -149740,6 +150883,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/they-all-want-to-know-why-i-havent-got-a-camera-on-my-door.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/they-all-want-to-know-why-i-havent-got-a-camera-on-my-door.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/they-all-went-quiet-when-she-walked-in.md",
+   "title": "They all went quiet when she walked in",
+   "bytes": 7517,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/they-all-went-quiet-when-she-walked-in.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/they-all-went-quiet-when-she-walked-in.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/they-always-put-the-salt-and-the-pepper-in-different-groups.md",
@@ -154125,6 +155277,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/theyve-used-up-the-word-sorry-and-i-needed-it-on-tuesday.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/things-i-never-said-to-my-wife-out-loud-by-walter-pruitt.md",
+   "title": "Things I never said to my wife out loud by Walter Pruitt",
+   "bytes": 7144,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/things-i-never-said-to-my-wife-out-loud-by-walter-pruitt.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/things-i-never-said-to-my-wife-out-loud-by-walter-pruitt.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/things-ive-found-in-the-books.md",
    "title": "Things I've found in the books",
    "bytes": 8300,
@@ -154575,6 +155736,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-atlantic-ocean-about-a-hat.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-car-that-ive-got-to-let-go-of.md",
+   "title": "To the car that I've got to let go of",
+   "bytes": 7204,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-car-that-ive-got-to-let-go-of.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-car-that-ive-got-to-let-go-of.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-lady-who-gave-me-her-seat-on-the-22.md",
+   "title": "To the lady who gave me her seat on the 22",
+   "bytes": 7776,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-lady-who-gave-me-her-seat-on-the-22.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-lady-who-gave-me-her-seat-on-the-22.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-man-whos-been-going-around-being-me.md",
+   "title": "To the man who's been going around being me",
+   "bytes": 7916,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-man-whos-been-going-around-being-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-man-whos-been-going-around-being-me.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-the-man-whos-just-put-his-kids-bag-out-on-the-porch.md",
    "title": "To the man who's just put his kid's bag out on the porch",
    "bytes": 7730,
@@ -154600,6 +155788,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-whoever-buys-this-house-some-things-that-the-inspector-wont-tell-you.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-whoever-buys-this-house-some-things-that-the-inspector-wont-tell-you.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-whoever-digs-this-up.md",
+   "title": "To whoever digs this up",
+   "bytes": 7974,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-whoever-digs-this-up.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-whoever-digs-this-up.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/to-whoever-gets-4c-after-me.md",
@@ -154852,6 +156049,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/twenty-seven-takes-the-long-way.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/twenty-seven-takes-the-long-way.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/twin-number-two.md",
+   "title": "Twin number two",
+   "bytes": 7487,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/twin-number-two.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/twin-number-two.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/two-angels-are-out-in-back-on-their-break.md",
@@ -155493,6 +156699,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-a-room-does-to-somebody-who-is-only-there-today.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-a-uniform-does-to-whoevers-in-it.md",
+   "title": "What a uniform does to whoever's in it",
+   "bytes": 7407,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-a-uniform-does-to-whoevers-in-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-a-uniform-does-to-whoevers-in-it.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-a-week-would-look-like-if-somebodyd-built-it-around-supper.md",
    "title": "What a week would look like if somebody'd built it around supper",
    "bytes": 8561,
@@ -155655,6 +156870,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-did-you-see-in-my-face.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-do-you-call-her.md",
+   "title": "What do you call her",
+   "bytes": 7680,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-do-you-call-her.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-do-you-call-her.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-do-you-mean-you-gave-away-your-lunch.md",
    "title": "What do you mean you gave away your lunch",
    "bytes": 7424,
@@ -155788,6 +157012,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-happened-to-the-other-two-points.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-happened-to-the-other-two-points.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-happens-to-a-word-after-a-companys-had-it.md",
+   "title": "What happens to a word after a company's had it",
+   "bytes": 6997,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-happens-to-a-word-after-a-companys-had-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-happens-to-a-word-after-a-companys-had-it.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-he-got-for-his-grandfathers-medals.md",
@@ -155979,6 +157212,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-resentment-does-with-the-dishes.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-rich-people-do-with-an-old-door.md",
+   "title": "What rich people do with an old door",
+   "bytes": 7803,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-rich-people-do-with-an-old-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-rich-people-do-with-an-old-door.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-should-they-do-with-the-umbrella-men.md",
    "title": "What should they do with the umbrella men?",
    "bytes": 6230,
@@ -156013,6 +157255,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-the-crossing-guard-said-when-they-gave-her-the-plaque.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-the-crossing-guard-said-when-they-gave-her-the-plaque.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-the-fellow-under-the-hood-thinks-is-wrong-with-it.md",
+   "title": "What the fellow under the hood thinks is wrong with it",
+   "bytes": 7654,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-the-fellow-under-the-hood-thinks-is-wrong-with-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-the-fellow-under-the-hood-thinks-is-wrong-with-it.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-the-mirror-in-the-bus-station-has-seen-since-1971.md",
@@ -156132,6 +157383,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-to-say-to-a-kid-who-asks-why-that-mans-sleeping-on-the-ground.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-to-say-to-somebody-in-the-next-bed.md",
+   "title": "What to say to somebody in the next bed",
+   "bytes": 7754,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-to-say-to-somebody-in-the-next-bed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-to-say-to-somebody-in-the-next-bed.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-two-people-are-pulling-on-over-the-dishes-used-to-hold-the-wings-together.md",
    "title": "What two people are pulling on over the dishes used to hold the wings together",
    "bytes": 6769,
@@ -156213,6 +157473,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-you-can-tell-about-a-parade-from-behind-it-with-a-broom.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-you-do-with-your-hand-when-you-laugh.md",
+   "title": "What you do with your hand when you laugh",
+   "bytes": 7872,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-you-do-with-your-hand-when-you-laugh.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-you-do-with-your-hand-when-you-laugh.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/what-you-get-for-being-good-at-it.md",
    "title": "What you get for being good at it",
    "bytes": 7074,
@@ -156258,6 +157527,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-an-emperor-when-theres-nobody-in.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-in-the-school-nurses-drawer.md",
+   "title": "What's in the school nurse's drawer",
+   "bytes": 7815,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-in-the-school-nurses-drawer.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-in-the-school-nurses-drawer.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-it-doing-now.md",
    "title": "What's it doing now?",
    "bytes": 7403,
@@ -156301,6 +157579,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-the-use-of-one-says-somebody-whos-never-been-the-one.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-the-use-of-one-says-somebody-whos-never-been-the-one.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-your-dream.md",
+   "title": "What's your dream",
+   "bytes": 7380,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-your-dream.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whats-your-dream.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-a-partys-ill.md",
@@ -156420,6 +157707,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-nobody-could-see-his-own-feet-it-was-the-blind-who-took-people-home.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-somebody-knocks.md",
+   "title": "When somebody knocks",
+   "bytes": 7605,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-somebody-knocks.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-somebody-knocks.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-the-fogs-down-somebody-goes-and-rings-the-bell-and-she-doesnt-stop-for-supper.md",
    "title": "When the fog's down somebody goes and rings the bell and she doesn't stop for supper",
    "bytes": 6665,
@@ -156499,6 +157795,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-you-visit-her-shell-think-that-youre-somebody-and-heres-how-to-be-him.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-you-visit-her-shell-think-that-youre-somebody-and-heres-how-to-be-him.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-youve-got-nothing-to-say-to-your-oldest-friend.md",
+   "title": "When you've got nothing to say to your oldest friend",
+   "bytes": 7689,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-youve-got-nothing-to-say-to-your-oldest-friend.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/when-youve-got-nothing-to-say-to-your-oldest-friend.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/whens-the-last-time-that-anybody-asked-to-see-whats-in-your-pocket.md",
@@ -156672,6 +157977,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/which-one-do-you-want-for-the-paper.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/which-one-of-us-had-it-worse.md",
+   "title": "Which one of us had it worse",
+   "bytes": 7293,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/which-one-of-us-had-it-worse.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/which-one-of-us-had-it-worse.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/which-one-was-the-oak.md",
    "title": "Which one was the oak",
    "bytes": 8047,
@@ -156744,6 +158058,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-gets-the-outside-of-the-bed.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-gets-to-be-eccentric.md",
+   "title": "Who gets to be eccentric",
+   "bytes": 7807,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-gets-to-be-eccentric.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-gets-to-be-eccentric.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-gets-to-use-the-word-sacrifice.md",
    "title": "Who gets to use the word sacrifice?",
    "bytes": 6755,
@@ -156814,6 +158137,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-told-you-that-its-rude-to-say-what-you-make.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-told-you-that-its-rude-to-say-what-you-make.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-told-you-that-money-doesnt-buy-happiness.md",
+   "title": "Who told you that money doesn't buy happiness",
+   "bytes": 8077,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-told-you-that-money-doesnt-buy-happiness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-told-you-that-money-doesnt-buy-happiness.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/who-was-it-that-robbed-you-said-the-lad-and-the-man-with-his-hand-in-the-lads-pocket-told-him.md",
@@ -157165,6 +158497,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/why-would-anybody-make-a-world.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/why-would-anybody-make-a-world.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/why-you-cant-throw-it-out.md",
+   "title": "Why you can't throw it out",
+   "bytes": 7193,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/why-you-cant-throw-it-out.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/why-you-cant-throw-it-out.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/wilbur-wants-to-climb-back-down.md",
@@ -157543,6 +158884,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-stand-there-for-three-minutes.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-stand-there-for-three-minutes.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-tell-a-town-by-its-bathrooms.md",
+   "title": "You can tell a town by its bathrooms",
+   "bytes": 7333,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-tell-a-town-by-its-bathrooms.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-tell-a-town-by-its-bathrooms.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md",
@@ -158013,6 +159363,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-told-me-something-in-1998-that-ive-lived-by-ever-since-and-you-say-that-it-wasnt-you.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-told-them-and-nobody-said-anything.md",
+   "title": "You told them and nobody said anything",
+   "bytes": 7470,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-told-them-and-nobody-said-anything.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-told-them-and-nobody-said-anything.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-used-to-be-able-to-order-a-house-out-of-the-same-book-as-your-underwear.md",
    "title": "You used to be able to order a house out of the same book as your underwear",
    "bytes": 7003,
@@ -158209,6 +159568,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/your-driver-tonight-has-had-his-hands-inside-of-a-chest.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/your-driver-tonight-has-had-his-hands-inside-of-a-chest.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/your-feedback-matters-to-us.md",
+   "title": "Your feedback matters to us",
+   "bytes": 7459,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/your-feedback-matters-to-us.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/your-feedback-matters-to-us.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/your-first-ninety-days-in-a-town-where-nobody-knows-that-youre-there.md",
@@ -158479,6 +159847,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-been-in-everybodys-house-tonight-and-you-cant-get-out-of-the-car-at-yours.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-been-in-everybodys-house-tonight-and-you-cant-get-out-of-the-car-at-yours.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-been-leaving-yourself-notes.md",
+   "title": "You've been leaving yourself notes",
+   "bytes": 7219,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-been-leaving-yourself-notes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-been-leaving-yourself-notes.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-changed-she-said.md",
+   "title": "You've changed she said",
+   "bytes": 7148,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-changed-she-said.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-changed-she-said.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/youve-changed.md",
@@ -167537,7 +168923,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/lists-by-day/2027-01-01.md",
    "title": "Pages that were added on 1 January 2027:",
-   "bytes": 352172,
+   "bytes": 411197,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/lists-by-day/2027-01-01.md",
@@ -167555,7 +168941,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 532526,
+   "bytes": 536126,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -216317,7 +217703,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/README.md",
    "title": "The Minister's cat with one chatbot in every seat:",
-   "bytes": 76993,
+   "bytes": 77740,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/README.md",
@@ -216925,6 +218311,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/round-one-hundred-and-thirty-one-and-the-milk-ladys-got-a-note-from-harold.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/round-one-hundred-and-thirty-one-and-the-milk-ladys-got-a-note-from-harold.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/round-one-hundred-and-thirty-three-and-carver-streets-been-marked-vacant.md",
+   "title": "Round one hundred and thirty-three and Carver Street's been marked vacant",
+   "bytes": 11325,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/round-one-hundred-and-thirty-three-and-carver-streets-been-marked-vacant.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/round-one-hundred-and-thirty-three-and-carver-streets-been-marked-vacant.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/round-one-hundred-and-thirty-two-and-mr-craggs-asked-for-the-purpose-in-writing.md",
@@ -220106,7 +221501,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/README.md",
    "title": "Data experiments",
-   "bytes": 6940,
+   "bytes": 7309,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/README.md",
@@ -220176,6 +221571,42 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md"
   },
   {
+   "path": "1-research-click-here-first/data-experiments/foot-on-plain-sand.png",
+   "title": "foot-on-plain-sand.png",
+   "bytes": 44660,
+   "type": "png",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/foot-on-plain-sand.png",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/foot-on-plain-sand.png"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/foot-support-circles.md",
+   "title": "Circles that hold up a foot with as few helpers as possible",
+   "bytes": 7250,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/foot-support-circles.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/foot-support-circles.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/foot-support.gif",
+   "title": "foot-support.gif",
+   "bytes": 2757565,
+   "type": "gif",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/foot-support.gif",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/foot-support.gif"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/foot-support.png",
+   "title": "foot-support.png",
+   "bytes": 65011,
+   "type": "png",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/foot-support.png",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/foot-support.png"
+  },
+  {
    "path": "1-research-click-here-first/data-experiments/hidden-pathways.md",
    "title": "Hidden pathways behind the webs of constants and operations",
    "bytes": 13333,
@@ -220205,7 +221636,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/moving-disc-networks.md",
    "title": "Moving disc networks: temporary wires made by touching",
-   "bytes": 9195,
+   "bytes": 9287,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/moving-disc-networks.md",
@@ -239960,7 +241391,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 35603,
+   "bytes": 35867,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -240739,6 +242170,33 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/tests.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/tests.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/foot_support.cpp",
+   "title": "foot_support.cpp",
+   "bytes": 14443,
+   "type": "cpp",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/foot_support.cpp",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/foot_support.cpp"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/foot_support_output.txt",
+   "title": "foot_support_output.txt",
+   "bytes": 6749,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/foot_support_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/foot_support_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/foot_support_pictures.py",
+   "title": "foot_support_pictures.py",
+   "bytes": 2300,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/foot_support_pictures.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/foot_support_pictures.py"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/letter_shift.py",
