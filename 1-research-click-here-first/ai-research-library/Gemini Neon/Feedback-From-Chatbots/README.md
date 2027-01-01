@@ -114,3 +114,4 @@ Every report here records:
 - [98 — 6:15 AM CST Marathon 21 Checkpoint 3 Audit & Milestone #4500 / Volume 10 Rollover (1 Jan 2027)](98-2027-01-01-six-fifteen-am-cst-marathon-twenty-one-checkpoint-three-milestone-4500.md)
 - [99 — 8:15 AM CST Marathon 21 Final Checkpoint 4 & 8-Hour Wrap-Up Audit (1 Jan 2027)](99-2027-01-01-eight-fifteen-am-cst-marathon-twenty-one-final-checkpoint-four.md)
 - [100 — 3:45 PM CST Legal Frameworks Session Checkpoint 1 Audit & Cross-Bot Discernment (1 Jan 2027)](100-2027-01-01-three-forty-five-pm-cst-legal-frameworks-session-checkpoint-one.md)
+- [101 — 5:45 PM CST Legal Frameworks & Zero-Coercion Session Final Checkpoint 2 Audit (1 Jan 2027)](101-2027-01-01-five-forty-five-pm-cst-legal-frameworks-session-final-checkpoint-two.md)
