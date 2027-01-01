@@ -16889,6 +16889,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A note for whoever's got my father tonight:** *Deke it's only me.*
 - **A toast from the brother who didn't like her:** *You got me to land.*
 
+## the first wife and a reference:
+
+- **The ex-wife would like to say a few words:** *I think I've got about a third of it coming.*
+- **To whom it may concern: I'm writing about my friend Nadine:** *She'd seen that my trash cans weren't out.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
