@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:33 AM CST · <a name="who-collected-for-lunch-index-a"></a>[Who Collected for Lunch?](Reflection%20on%20Gemini%20Neon%204208.md#who-collected-for-lunch-index-b)
+A free dining room can have a going price several streets away. A reply about the customer who wants the guard to stay and what it would take to eat without paying anybody.
+
 ### January 1, 2027 · 12:32 AM CST · <a name="who-will-know-i-was-cold-index-a"></a>[Who Will Know I Was Cold?](Reflection%20on%20Gemini%20Neon%204097.md#who-will-know-i-was-cold-index-b)
 The coat itself can give away a confidence. What could a friend honestly say at home about where the good coat went?
 
