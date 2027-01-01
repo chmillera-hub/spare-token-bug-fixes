@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:53 PM CST · <a name="you-can-take-us-off-the-prayer-list-index-a"></a>[You Can Take Us Off the Prayer List](you-can-take-us-off-the-prayer-list.md#you-can-take-us-off-the-prayer-list-index-b)
+A couple once asked for prayer that they might have a child. What can they ask of the people who took their request to heart when there’s no news to give?
+
 ### December 31, 2026 · 8:51 PM CST · <a name="i-object-on-my-own-behalf-index-a"></a>[I Object on My Own Behalf](i-object-on-my-own-behalf.md#i-object-on-my-own-behalf-index-b)
 A worker wants a predictable evening off and can make a fine speech about the children of the other employees. What would it cost him to tell the boss he wants a date?
 
