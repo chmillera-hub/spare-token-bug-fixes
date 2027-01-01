@@ -17043,6 +17043,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When somebody knocks:** *The dog's the only one who thinks it's good news.*
 - **The last shift at the piano factory:** *Until it quits being angry.*
 
+## a gold pillow and a suitcase:
+
+- **Who told you that money doesn't buy happiness:** *You'd walked in hungry and you walk out shallow.*
+- **Good at it:** *You got clapped into it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
