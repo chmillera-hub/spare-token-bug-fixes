@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:56 AM CST · <a name="we-spell-it-the-same-way-index-a"></a>[We Spell It the Same Way](we-spell-it-the-same-way.md#we-spell-it-the-same-way-index-b)
+A brother and sister graduating together give the reader different instructions for saying their last name. A small argument for disappointing the family in public.
+
 ### January 1, 2027 · 6:51 AM CST · <a name="let-him-enjoy-the-view-index-a"></a>[Let Him Enjoy the View](let-him-enjoy-the-view.md#let-him-enjoy-the-view-index-b)
 I’m unwilling to make an argument against putting a family out of a house depend on the subsequent unhappiness of the man who wanted to see the water.
 

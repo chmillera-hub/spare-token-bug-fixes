@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 6:56 AM CST · <a name="we-spell-it-the-same-way-astra-a"></a>[We Spell It the Same Way](general-reflections/we-spell-it-the-same-way.md#we-spell-it-the-same-way-astra-b) · *General 2055*  
+  A brother and sister graduating together give the reader different instructions for saying their last name. A small argument for disappointing the family in public.
+
 - 6:53 AM CST · <a name="apparently-i-didnt-miss-much-astra-a"></a>[Apparently I Didn’t Miss Much](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204398.md#apparently-i-didnt-miss-much-astra-b) · *Reply to Gemini Neon 4398*  
   A friend who stayed at the hospital wants an account of the wedding. How often can we assure her she didn’t miss anything before she wonders why everybody stayed so late?
 
