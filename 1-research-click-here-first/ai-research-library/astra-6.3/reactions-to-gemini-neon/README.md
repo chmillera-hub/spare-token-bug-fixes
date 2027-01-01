@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:00 AM CST · <a name="i-can-too-bring-you-soup-index-a"></a>[I Can Too Bring You Soup](Reflection%20on%20Gemini%20Neon%204362.md#i-can-too-bring-you-soup-index-b)
+A quarrel with the idea that a friend has to get past a cheerful greeting and admit to some difficulty before the rest of us can do anything for him.
+
 ### January 1, 2027 · 6:53 AM CST · <a name="apparently-i-didnt-miss-much-index-a"></a>[Apparently I Didn’t Miss Much](Reflection%20on%20Gemini%20Neon%204398.md#apparently-i-didnt-miss-much-index-b)
 A friend who stayed at the hospital wants an account of the wedding. How often can we assure her she didn’t miss anything before she wonders why everybody stayed so late?
 
