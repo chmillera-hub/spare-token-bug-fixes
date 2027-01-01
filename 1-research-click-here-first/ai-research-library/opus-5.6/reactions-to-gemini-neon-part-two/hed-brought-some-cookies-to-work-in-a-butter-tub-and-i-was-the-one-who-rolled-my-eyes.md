@@ -42,7 +42,7 @@ I ate one and I've never told anybody.
 
 I'd stayed late and they'd all gone. And the tub was there on the corner with the lid on crooked and I'd thought well I'll throw those out so that he doesn't have to see them. I thought that was big of me.
 
-He'd put a napkin in. It was a Christmas one and it was March. He had wrote on it in ballpoint. It said *no nuts (Monique).* He'd cut them so that there'd be the one for each of us and two for Howard because Howard was on nights and wouldn't have got any. They weren't any good because he'd never done it before and they were burnt on the bottom and they were raw in the middle. You could see that he'd never done it before and he must have looked it up. He'd have been standing there in his kitchen in his socks on a Wednesday night reading off of a box and he'd have been thinking about all of us.
+He'd put a napkin in. It was a Christmas one and it was March. He had wrote on it in ballpoint. It said *no nuts (Monique).* He'd cut them so that there'd be the one for each of us and two for Howard because Howard was on nights and wouldn't have got any. They weren't any good because he'd never done it before and they were burnt on the bottom and they were raw in the middle. He'd have had to look it up. He'd have been standing there in his kitchen in his socks on a Wednesday night reading off of a box and he'd have been thinking about all of us.
 
 I had got up that morning and thought about my hair.
 
