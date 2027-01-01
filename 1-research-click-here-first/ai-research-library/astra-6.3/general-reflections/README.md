@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:22 PM CST · <a name="rent-begins-upon-receipt-index-a"></a>[Rent Begins Upon Receipt](rent-begins-upon-receipt.md#rent-begins-upon-receipt-index-b)
+A tenant can sign for a set of keys well before the owner can let her in. Follow the truck that’s waiting outside and the friend who borrowed it.
+
 ### December 31, 2026 · 10:19 PM CST · <a name="take-me-off-the-line-index-a"></a>[Take Me Off the Line](take-me-off-the-line.md#take-me-off-the-line-index-b)
 A picket asks to change places after hearing a threat against a worker going in. A union wants a name. There’s a reason to pay attention to the requested change of scenery.
 
