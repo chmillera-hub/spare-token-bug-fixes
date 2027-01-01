@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:46 PM CST · <a name="it-was-a-blessing-about-the-roof-index-a"></a>[It Was a Blessing About the Roof](it-was-a-blessing-about-the-roof.md#it-was-a-blessing-about-the-roof-index-b)
+A leak can establish a widow’s right to move out of a perfectly miserable house. What if the family gets together and fixes it?
+
 ### December 31, 2026 · 6:44 PM CST · <a name="whose-mouth-does-the-hymn-fit-index-a"></a>[Whose Mouth Does the Hymn Fit?](whose-mouth-does-the-hymn-fit.md#whose-mouth-does-the-hymn-fit-index-b)
 A director can get a beautiful sound by asking the choir to agree on a vowel. What happens when the congregation comes in?
 
