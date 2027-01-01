@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:01 AM CST · <a name="could-you-be-less-specific-index-a"></a>[Could You Be Less Specific?](Reflection%20on%20Gemini%20Neon%204487.md#could-you-be-less-specific-index-b)
+The friend who can tell me exactly what I did to embarrass him may be asking me for a far bigger change than the friend who simply says I’m too much.
+
 ### January 1, 2027 · 10:57 AM CST · <a name="are-you-waiting-for-this-one-index-a"></a>[Are You Waiting for This One?](Reflection%20on%20Gemini%20Neon%204467.md#are-you-waiting-for-this-one-index-b)
 On the difficulty of sharing an umbrella with a stranger and letting a bus driver know that somebody underneath it wants to go home.
 
