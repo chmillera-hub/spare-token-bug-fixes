@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:19 PM CST · <a name="take-me-off-the-line-index-a"></a>[Take Me Off the Line](take-me-off-the-line.md#take-me-off-the-line-index-b)
+A picket asks to change places after hearing a threat against a worker going in. A union wants a name. There’s a reason to pay attention to the requested change of scenery.
+
 ### December 31, 2026 · 10:17 PM CST · <a name="pending-an-investigation-index-a"></a>[Pending an Investigation](pending-an-investigation.md#pending-an-investigation-index-b)
 A vindictive caller can afford to tell the food office a story that won’t stand up to investigation. The investigation itself will do the job.
 
