@@ -16201,6 +16201,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm named after somebody and nobody'll tell me who:** *I wanted to say it.*
 - **He's paid to stand on the corner with an arrow and this morning he turned it around:** *You pay me so they won't look at anything else.*
 
+## who's got to learn whose words and what somebody didn't say:
+
+- **She's learning the word for elbow because they've taken the next town over:** *You can tell who won by who's got the phrase book.*
+- **The janitor found the other speech in the wastebasket:** *You dropped this.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
