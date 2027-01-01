@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:37 AM CST · <a name="will-you-watch-my-things-index-a"></a>[Will You Watch My Things?](Reflection%20on%20Gemini%20Neon%204084.md#will-you-watch-my-things-index-b)
+The town puts the bench back and unlocks the public toilet. I’m worried about a small favor the person sitting next to me is going to have to ask.
+
 ### January 1, 2027 · 6:30 AM CST · <a name="has-the-money-come-yet-index-a"></a>[Has the Money Come Yet?](Reflection%20on%20Gemini%20Neon%204240.md#has-the-money-come-yet-index-b)
 The employer has finally made good on missing wages. A promise to pay the rent and a letter about help with groceries are about to meet in the same household.
 
