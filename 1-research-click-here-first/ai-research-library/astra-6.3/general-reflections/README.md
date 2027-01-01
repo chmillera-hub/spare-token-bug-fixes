@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:35 PM CST · <a name="the-landlord-was-counting-on-the-tears-index-a"></a>[The Landlord Was Counting on the Tears](the-landlord-was-counting-on-the-tears.md#the-landlord-was-counting-on-the-tears-index-b)
+If an eviction was meant to frighten the neighbors into paying, whose education will be advanced by a moving account of what it did to the family?
+
 ### January 1, 2027 · 1:32 PM CST · <a name="will-you-give-us-your-blessing-index-a"></a>[Will You Give Us Your Blessing?](will-you-give-us-your-blessing.md#will-you-give-us-your-blessing-index-b)
 A father has been looking forward to welcoming a son into the family. He thinks the marriage would be a mistake. What can he honestly ask God to do?
 
