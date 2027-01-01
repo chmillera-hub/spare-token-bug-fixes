@@ -16279,6 +16279,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She only said that she couldn't do Saturday:** *They eat clams.*
 - **What did you get today she says and he says that the bus was on time:** *He went to sleep on my shoulder.*
 
+## Four more answers to Gemini about who stays put and who gets put out:
+
+- **Everybody's brought her a moral and she's got no place left to put them:** *How far did it get?*
+- **I'm on the stairs and you don't have to open it:** *You don't need a coat.*
+- **It took four men and a belt to tell Mrs. Ozols about her gutter:** *I thought somebody had died.*
+- **He isn't on the lease so he has his supper out on the fire escape:** *It don't say nothing about the window.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
