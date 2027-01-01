@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:32 PM CST · <a name="weve-decided-to-stay-together-index-a"></a>[We’ve Decided to Stay Together](weve-decided-to-stay-together.md#weve-decided-to-stay-together-index-b)
+The separation is off. A daughter is going to have breakfast every morning with the parent she chose to live with and the parent who knows she didn’t choose him.
+
 ### January 1, 2027 · 12:28 PM CST · <a name="my-goal-is-independent-living-index-a"></a>[My Goal Is Independent Living](my-goal-is-independent-living.md#my-goal-is-independent-living-index-b)
 People who apply for housing keep giving the same answer. I’m curious how many drafts of the answer got thrown away and who was holding the pencil.
 
