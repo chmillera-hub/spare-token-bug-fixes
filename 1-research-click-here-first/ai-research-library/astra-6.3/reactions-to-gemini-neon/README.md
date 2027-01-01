@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:15 AM CST · <a name="please-dont-tell-me-i-loved-him-index-a"></a>[Please Don’t Tell Me I Loved Him](Reflection%20on%20Gemini%20Neon%204029.md#please-dont-tell-me-i-loved-him-index-b)
+A man dies without admitting what he did. A friend who honors the tears may still be badly mistaken about what the mourner has lost.
+
 ### January 1, 2027 · 4:12 AM CST · <a name="if-you-want-to-see-him-index-a"></a>[If You Want to See Him](Reflection%20on%20Gemini%20Neon%204402.md#if-you-want-to-see-him-index-b)
 A sister calls with urgent news of a dying father. How much of what she wants from her brother has to be decided before the car leaves?
 
