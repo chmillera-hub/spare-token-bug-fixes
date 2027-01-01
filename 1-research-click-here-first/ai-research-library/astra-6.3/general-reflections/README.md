@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:58 AM CST · <a name="hell-listen-to-you-index-a"></a>[He’ll Listen to You](hell-listen-to-you.md#hell-listen-to-you-index-b)
+A father takes criticism from his daughter and flies into a rage at her brother. Whose idea was it to give her this much say in the family?
+
 ### January 1, 2027 · 7:55 AM CST · <a name="bring-a-friend-and-meet-some-people-index-a"></a>[Bring a Friend and Meet Some People](bring-a-friend-and-meet-some-people.md#bring-a-friend-and-meet-some-people-index-b)
 A trip advertised as a way to make friends gets expensive for anybody who hasn’t already made one. What kind of intimacy does the advertised fare assume?
 
