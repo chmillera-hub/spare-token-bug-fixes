@@ -17202,6 +17202,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've been leaving yourself notes:** *You were funny last night.*
 - **The chair at the barber's that nobody'll sit in:** *He didn't give it. He had a haircut due.*
 
+## a curtain and a radiator:
+
+- **What to say to somebody in the next bed:** *Well I don't think much of this hotel.*
+- **The kid in the back who never gives you any trouble:** *You can't see her from there.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
