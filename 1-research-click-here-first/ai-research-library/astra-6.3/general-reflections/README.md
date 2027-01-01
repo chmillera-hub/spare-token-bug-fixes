@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:30 PM CST · <a name="his-wife-answers-the-phone-index-a"></a>[His Wife Answers the Phone](his-wife-answers-the-phone.md#his-wife-answers-the-phone-index-b)
+A heating firm would like to hire an experienced dispatcher. They’ve been taking instructions from the applicant for years. The difficulty is proving she’s worked anywhere.
+
 ### January 1, 2027 · 3:14 PM CST · <a name="i-have-some-advice-about-your-advice-index-a"></a>[I Have Some Advice About Your Advice](i-have-some-advice-about-your-advice.md#i-have-some-advice-about-your-advice-index-b)
 The person receiving a lecture on how to take criticism has just made a specific suggestion about improving the lecture. I’d like to see a demonstration.
 
