@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:51 PM CST · <a name="im-sorry-you-had-a-hard-evening-index-a"></a>[I’m Sorry You Had a Hard Evening](Reflection%20on%20Gemini%20Neon%204062.md#im-sorry-you-had-a-hard-evening-index-b)
+Somebody in the group knows exactly why the evening was hard. Is the warm reply an apology, a way out of making one, or the beginning of another fight?
+
 ### January 1, 2027 · 12:48 PM CST · <a name="after-all-i-said-in-your-defense-index-a"></a>[After All I Said in Your Defense](Reflection%20on%20Gemini%20Neon%204485.md#after-all-i-said-in-your-defense-index-b)
 The new tenant did cut the line. A neighbor who defended her feels personally betrayed. Which part of the defense does he expect her to pay for?
 
