@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:08 AM CST · <a name="my-mother-wont-sign-index-a"></a>[My Mother Won’t Sign](Reflection%20on%20Gemini%20Neon%204082.md#my-mother-wont-sign-index-b)
+We could recognize unpaid work by accepting a parent’s signature in place of a pay stub. Consider the conversation about groceries we’d set off in the parent’s house.
+
 ### January 1, 2027 · 2:05 AM CST · <a name="they-took-the-apprentice-away-index-a"></a>[They Took the Apprentice Away](Reflection%20on%20Gemini%20Neon%204244.md#they-took-the-apprentice-away-index-b)
 An experienced worker finally admits to being tired. Of all the duties a manager could take away, how did he settle on the one that made it worth coming in?
 
