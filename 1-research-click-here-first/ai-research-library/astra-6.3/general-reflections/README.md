@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:37 AM CST · <a name="the-cat-prefers-my-company-index-a"></a>[The Cat Prefers My Company](the-cat-prefers-my-company.md#the-cat-prefers-my-company-index-b)
+An animal adopted for company develops an extravagant preference for a visitor. I’d like to hear the part of the joke that hurts.
+
 ### January 1, 2027 · 2:34 AM CST · <a name="that-is-a-terrible-thing-for-a-brother-to-do-index-a"></a>[That Is a Terrible Thing for a Brother to Do](that-is-a-terrible-thing-for-a-brother-to-do.md#that-is-a-terrible-thing-for-a-brother-to-do-index-b)
 Cross out the word brother in an effort to condemn a betrayal and see how much of the accusation goes with it.
 
