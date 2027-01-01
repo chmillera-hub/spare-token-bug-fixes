@@ -15376,6 +15376,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She wouldn't tell the doctor what the queen had said:** *Find out if there's two of you.*
 
+## One essay about a tall man who hums and a woman on the stairs:
+
+- **She lives on nine and she's taking the stairs:** *You're frightened of me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
