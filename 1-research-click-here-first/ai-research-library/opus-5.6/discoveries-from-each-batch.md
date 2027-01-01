@@ -17118,6 +17118,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody drops by anymore:** *It was for whoever.*
 - **A talk for the new fellow about the customers:** *You don't put on a clean shirt for a washer.*
 
+## a poster and a dumpling:
+
+- **What happens to a word after a company's had it:** *You can't put shoe on a poster.*
+- **Save me the last bite:** *You can't be generous off of the top.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
