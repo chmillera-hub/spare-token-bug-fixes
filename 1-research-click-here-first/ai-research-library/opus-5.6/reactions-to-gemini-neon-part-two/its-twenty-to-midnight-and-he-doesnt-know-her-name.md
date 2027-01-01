@@ -24,13 +24,13 @@ So he'd got a clean sheet of paper and he'd thought that it'd take five minutes.
 
 It had been a rotten year and he went at it from the front.
 
-January was the shutting of the shop. Warren had had a card from the owner with a snowman on it. He wasn't going to thank *him.* The phone call about Ruth was in there and so was the hospital and there'd been a doctor but he'd mostly looked at his screen. Some nurses had all been so nice and he couldn't have told you one from the other. He'd got the lawyer after that and he couldn't remember any of the summer because he'd been lying down. Warren had been lying down.
+January was the shutting of the shop. Warren had had a card from the owner with a snowman on it. He wasn't going to thank *him.* The phone call about Ruth was in there and so was the hospital and there'd been a doctor but he'd mostly looked at his screen. Some nurses had all been so nice and he couldn't have told you one from the other. He'd got the lawyer after that and he couldn't remember any of the summer because he'd been lying down.
 
 He had got his finger on the calendar. Warren had turned over the pages and there wasn't much on there but the trash days.
 
 And it had begun to scare him. The clock said ten past eleven. He'd thought *there's got to be one.* You can't go around the whole sun and not have had one person. Warren had looked at that *Dear.* He could hear them through the wall and somebody'd said that it was going to be the best year *ever.*
 
-And he'd shut his eyes and put his head down on his arm and it was just there. Warren had never have found it if he'd been looking.
+And he'd shut his eyes and put his head down on his arm and it was just there. He'd never have found it if he'd been looking.
 
 What he'd seen was a green coat.
 
