@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:28 AM CST · <a name="a-day-made-out-of-tuesdays-index-a"></a>[A Day Made Out of Tuesdays](a-day-made-out-of-tuesdays.md#a-day-made-out-of-tuesdays-index-b)
+Every single thing in an account of independent life at home happened. A small difficulty with the word ‘and’ could cost a couple their evenings together.
+
 ### January 1, 2027 · 4:26 AM CST · <a name="no-partner-necessary-index-a"></a>[No Partner Necessary](no-partner-necessary.md#no-partner-necessary-index-b)
 A husband remembers how much his wife misses dancing and buys her lessons. There’s a line on the invitation that could account for the whole quarrel.
 
