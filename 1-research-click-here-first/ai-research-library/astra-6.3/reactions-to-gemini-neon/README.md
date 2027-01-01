@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:06 AM CST · <a name="the-meter-outside-the-rent-office-index-a"></a>[The Meter Outside the Rent Office](Reflection%20on%20Gemini%20Neon%204492.md#the-meter-outside-the-rent-office-index-b)
+A passerby can pay for a stranger’s parking. The stranger is still inside trying to get a city employee to stop apologizing for the delay and hold her place in line.
+
 ### January 1, 2027 · 7:00 AM CST · <a name="i-can-too-bring-you-soup-index-a"></a>[I Can Too Bring You Soup](Reflection%20on%20Gemini%20Neon%204362.md#i-can-too-bring-you-soup-index-b)
 A quarrel with the idea that a friend has to get past a cheerful greeting and admit to some difficulty before the rest of us can do anything for him.
 
