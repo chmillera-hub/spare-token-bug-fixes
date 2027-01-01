@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:38 PM CST · <a name="if-you-hear-of-anything-index-a"></a>[If You Hear of Anything](if-you-hear-of-anything.md#if-you-hear-of-anything-index-b)
+The plant closes. Friends promise to pass along news of work. How much time can I take to apply before I let you know?
+
 ### December 31, 2026 · 6:36 PM CST · <a name="a-prayer-for-the-reader-index-a"></a>[A Prayer for the Reader](a-prayer-for-the-reader.md#a-prayer-for-the-reader-index-b)
 A woman losing her sight asks her son to read her favorite prayers aloud. How far can he go with the one about bringing him back to the faith?
 
