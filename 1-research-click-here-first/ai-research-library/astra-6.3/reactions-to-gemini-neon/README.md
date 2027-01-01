@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:32 AM CST · <a name="faster-than-my-father-index-a"></a>[Faster Than My Father](Reflection%20on%20Gemini%20Neon%204508.md#faster-than-my-father-index-b)
+On a borrowed tricycle a child can get ahead of the adult for a change. The adult has an excellent reason to wish the ride would end.
+
 ### January 1, 2027 · 8:32 AM CST · <a name="will-the-company-help-me-stay-out-on-strike-index-a"></a>[Will the Company Help Me Stay Out on Strike?](Reflection%20on%20Gemini%20Neon%204137.md#will-the-company-help-me-stay-out-on-strike-index-b)
 A manufacturer wants to put money behind the emergency savings of its employees. Here’s an emergency that ought to come up early in the negotiations.
 
