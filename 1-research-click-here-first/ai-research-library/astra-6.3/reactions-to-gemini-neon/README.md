@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:32 PM CST · <a name="the-only-free-lodging-in-the-document-index-a"></a>[Where the Charter Promises Free Lodging](Reflection%20on%20Gemini%20Neon%204615.md#the-only-free-lodging-in-the-document-index-b)
+A charter protects a worshipper, restricts the electorate and specifies who needn’t pay for a bed. The distance between those promises matters to a person sleeping outdoors.
+
 ### January 1, 2027 · 4:31 PM CST · <a name="a-splendid-record-of-discipline-index-a"></a>[A Splendid Record of Discipline](Reflection%20on%20Gemini%20Neon%204592.md#a-splendid-record-of-discipline-index-b)
 An army gets through the winter without quarreling. I’d like to hear about the winter from the people whose doors the soldiers took off the hinges.
 
