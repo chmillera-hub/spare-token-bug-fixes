@@ -16411,6 +16411,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was born at thirty-six thousand feet and nobody can think where to put her:** *She put Here.*
 - **Nadine's never seen any of them and she knows where every one of them goes:** *That's a front door.*
 
+## A man with a sign and a green truck:
+
+- **He holds the sign that says STOP on the one side and SLOW on the other:** *I do him a good one.*
+- **She's teaching a boy to drive her husband's truck and the truck only likes her husband:** *You warm enough?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
