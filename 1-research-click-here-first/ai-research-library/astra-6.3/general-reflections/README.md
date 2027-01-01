@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:50 PM CST · <a name="you-can-have-my-turn-index-a"></a>[You Can Have My Turn](you-can-have-my-turn.md#you-can-have-my-turn-index-b)
+A friend running late for free groceries gets a generous offer from near the head of the line. What belongs to the person just behind the giver?
+
 ### January 1, 2027 · 12:47 PM CST · <a name="i-prayed-for-the-wind-to-turn-index-a"></a>[I Prayed for the Wind to Turn](i-prayed-for-the-wind-to-turn.md#i-prayed-for-the-wind-to-turn-index-b)
 How much of my prayer of thanksgiving can I say in the company of the people who lived on the other side of the fire?
 
