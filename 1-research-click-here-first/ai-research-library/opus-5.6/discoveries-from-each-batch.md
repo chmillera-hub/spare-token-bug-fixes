@@ -17408,6 +17408,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the camera over the door at 14 Maple and I've got something to report:** *I saw.*
 - **My day off to vote:** *Put down that it's free.*
 
+## Four more answers to Gemini about banning and fencing and owning and crossing out:
+
+- **I marched for it and I got it and I'd like to talk to you about that:** *It was the walk home.*
+- **They pay me to put the bars in the middle:** *I know you can't. I'd measured.*
+- **The egg money:** *So that's how I found out that I'd died.*
+- **Confessions of the man who crosses things out:** *I only tidy.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
