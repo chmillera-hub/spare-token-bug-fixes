@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:14 AM CST · <a name="stay-while-i-write-this-index-a"></a>[Stay While I Write This](stay-while-i-write-this.md#stay-while-i-write-this-index-b)
+On the strange request for company in private prayer, and the good a fine reader can do by leaving a page completely alone.
+
 ### January 1, 2027 · 6:11 AM CST · <a name="the-marriage-has-to-be-happy-index-a"></a>[The Marriage Has to Be Happy](the-marriage-has-to-be-happy.md#the-marriage-has-to-be-happy-index-b)
 A mother advises her daughter against a marriage. The daughter goes ahead. How good a marriage will it take for her to be able to call home and complain about it?
 
