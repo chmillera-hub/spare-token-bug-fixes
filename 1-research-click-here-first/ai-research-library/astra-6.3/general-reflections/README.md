@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:20 PM CST · <a name="the-bell-on-his-side-of-the-bed-index-a"></a>[The Bell on His Side of the Bed](the-bell-on-his-side-of-the-bed.md#the-bell-on-his-side-of-the-bed-index-b)
+A philosopher imagines tools that anticipate a master’s wishes. A couple trying to get through the night would settle for a bell and a little freedom to misunderstand each other.
+
 ### January 1, 2027 · 2:17 PM CST · <a name="a-very-old-family-debt-index-a"></a>[A Very Old Family Debt](a-very-old-family-debt.md#a-very-old-family-debt-index-b)
 A family can trace a beautiful object through generations and lose track of a debt almost immediately. I’d ask the person writing the family history to explain the difference.
 
