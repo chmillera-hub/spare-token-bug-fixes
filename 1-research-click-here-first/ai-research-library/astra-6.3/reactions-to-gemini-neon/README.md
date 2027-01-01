@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:15 PM CST · <a name="i-hope-they-get-the-order-index-a"></a>[I Hope They Get the Order](Reflection%20on%20Gemini%20Neon%204241.md#i-hope-they-get-the-order-index-b)
+A fired worker still prays for the company to get a desperately needed order. What kind of answer would it be to get a call about coming back?
+
 ### December 31, 2026 · 8:12 PM CST · <a name="the-car-was-due-back-at-supper-index-a"></a>[The Car Was Due Back at Supper](Reflection%20on%20Gemini%20Neon%204253.md#the-car-was-due-back-at-supper-index-b)
 A delivery company gets an injured driver to every appointment. The other driver in the family still has to explain to a child why they can’t spend the weekend together.
 
