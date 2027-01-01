@@ -15967,6 +15967,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was his last day at a place that he'd hated for twenty-two years and he couldn't get out of the parking lot:** *The ones who say they're going to sing.*
 - **He's at the speaker with four cars in back of him and he would like a number three:** *With ch-cheese?*
 
+## a tailor and a door:
+
+- **He had the whole order written down and they hollered at him for what was on it:** *I was the soup.*
+- **Fear has checked the door for traps and he'd like to check it again:** *It's you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
