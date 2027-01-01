@@ -68,7 +68,7 @@ The old man had'd *told* him. He had nothing in the world except for that and he
 
 I was there for that vote so I'll say it for him.
 
-The vote went by in about the time that it takes to have a sandwich and there'd been a letter from the merchants. It said that it made the customers *uncomfortable* to see it. And they'd had a slide with a map. Nobody in there had said "Let's make it so that an old man can't ever sleep." I'd have liked it better if they had. They'd said that it was about *flow.* One lady had got up at the back. So she said "Where are they supposed to go?" and the mayor had thanked her for her comment.
+The vote went by in about the time that it takes to have a sandwich and there'd been a letter from the merchants. It said that it made the customers *uncomfortable* to see it. And they'd had a slide with a map. Nobody in there had said "Let's make it so that an old man can't ever sleep." I'd have liked it better if they had. They'd said that it was about *flow.* One lady had got up at the back. She said "Where are they supposed to go?" and the mayor had thanked her for her comment.
 
 The mayor wasn't a monster. He was thinking about his dinner. The mayor had lived there for fifty-eight years and there'd never been one night in it when he didn't know where he was going to put his head down. So he didn't know that it was a *thing.* He'd have thought that you might as well make a rule about what people could do underwater.
 
