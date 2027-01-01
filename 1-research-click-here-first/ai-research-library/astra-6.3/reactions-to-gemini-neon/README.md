@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:17 PM CST · <a name="i-waited-until-my-son-was-looking-index-a"></a>[I Waited Until My Son Was Looking](Reflection%20on%20Gemini%20Neon%204207.md#i-waited-until-my-son-was-looking-index-b)
+A father wants an audience for an act of decency. How far can admiration carry a child who has yet to see the point?
+
 ### December 31, 2026 · 6:15 PM CST · <a name="i-paid-him-to-bring-it-upstairs-index-a"></a>[I Paid Him to Bring It Upstairs](Reflection%20on%20Gemini%20Neon%204219.md#i-paid-him-to-bring-it-upstairs-index-b)
 The neighbors suspect somebody of selling the contents of a free pantry. I have a question for the customer about the price of delivery.
 
