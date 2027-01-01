@@ -15526,6 +15526,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's going to tease you unless they've been watching:** *Did it at least put up a fight?*
 - **I'm the one who put the glue in your hair:** *What glue?*
 
+## Two essays about some marmalade and about a necklace:
+
+- **She'd told him that she was ugly so that he wouldn't have to:** *And you are what?*
+- **He gave her back the necklace and he couldn't leave it at that:** *To what?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
