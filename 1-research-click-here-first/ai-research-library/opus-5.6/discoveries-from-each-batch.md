@@ -16665,6 +16665,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's ten past three in the morning and the lines are open for anybody who can't forgive:** *So it's a receipt.*
 - **She isn't going to Thanksgiving and she's said so in one sentence:** *They all know what happened.*
 
+## A turtle and last year's number:
+
+- **The Church of the Turtle had two members and one commandment:** *You have to take your shoes off.*
+- **How to be wrong in front of people:** *I had them the whole time.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
