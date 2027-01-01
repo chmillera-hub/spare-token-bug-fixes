@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:49 PM CST · <a name="im-expecting-a-very-funny-letter-index-a"></a>[I’m Expecting a Very Funny Letter](Reflection%20on%20Gemini%20Neon%204578.md#im-expecting-a-very-funny-letter-index-b)
+Bad wrists and a departing bus make a fine case for going home. How much sympathy can a volunteer get for being eager to have a good time?
+
 ### January 1, 2027 · 2:45 PM CST · <a name="you-have-to-let-me-fix-it-index-a"></a>[You Have to Let Me Fix It](Reflection%20on%20Gemini%20Neon%204563.md#you-have-to-let-me-fix-it-index-b)
 The old code gets around to rebuilding the fallen house. I have a question about the right of the builder to come back in.
 
