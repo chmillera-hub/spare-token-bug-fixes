@@ -16585,6 +16585,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The tour of apartment 4B starts on the hour and please don't touch the kettle:** *They thought that it was Tuesday.*
 - **She told every one of them that he was her favorite and not to tell the others:** *It'd break their hearts.*
 
+## A minute of silence and a car in the snow:
+
+- **One minute of silence and here's what everybody was thinking:** *Thirty-one men she says to herself. And four pounds.*
+- **Three of us pushed a car out of the snow and then we never saw each other again:** *There isn't any you.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
