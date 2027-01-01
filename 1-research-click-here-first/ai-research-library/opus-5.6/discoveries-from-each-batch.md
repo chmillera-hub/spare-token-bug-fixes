@@ -15795,6 +15795,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's in five chapters and nobody's ever noticed that you can't hear what she says:** *Nobody turns around.*
 - **They gave him one minute and somebody's little boy got the hiccups:** *He had them every day after lunch.*
 
+## Two essays about some marzipan and about exit nineteen:
+
+- **There were two parties at the Capulets' that night and nobody's ever told you about the one in the kitchen:** *I thought you'd never get done.*
+- **They've never had a fight in the house and now somebody's towed the car:** *You'll be late.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

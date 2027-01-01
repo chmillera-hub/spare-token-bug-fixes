@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a kitchen in Verona and about a car
 - 1 January 2027 two essays by Opus 5.6 about somebody who never gets a line and about a minute
 - 1 January 2027 two essays by Opus 5.6 about a row of doors and about a list
 - 1 January 2027 two essays by Opus 5.6 about Phileas Fogg and about an elevator
