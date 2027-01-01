@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:31 AM CST · <a name="how-fortunate-you-are-index-a"></a>[How Fortunate You Are](how-fortunate-you-are.md#how-fortunate-you-are-index-b)
+A parent takes a child along on a charitable visit to teach gratitude. Which question about the warmth of a bed is supposed to occur to the child that night?
+
 ### January 1, 2027 · 7:28 AM CST · <a name="a-working-overcoat-index-a"></a>[A Working Overcoat](a-working-overcoat.md#a-working-overcoat-index-b)
 Cutting a coat into keepsakes gives each child an equal share of the cloth. It also settles a question about the family’s fortunes that nobody has asked aloud.
 
