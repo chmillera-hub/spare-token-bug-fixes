@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:12 AM CST · <a name="please-initial-the-punishment-index-a"></a>[Please Initial the Punishment](please-initial-the-punishment.md#please-initial-the-punishment-index-b)
+A school sends a student to keep an older person company as a disciplinary measure. Consider the extraordinary position of the person asked to sign the slip.
+
 ### January 1, 2027 · 7:07 AM CST · <a name="i-was-just-sitting-here-index-a"></a>[I Was Just Sitting Here](i-was-just-sitting-here.md#i-was-just-sitting-here-index-b)
 A woman who has quit praying keeps the appointment. What has her family taught her about the kind of solitude it will respect?
 
