@@ -17018,6 +17018,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The two fellows who carry the couch:** *You've been taking the corners wide.*
 - **An atlas of the places where people cry:** *The main industry's looking for a napkin.*
 
+## a steel box and a chair with a bad leg:
+
+- **To whoever digs this up:** *We always said that there wasn't.*
+- **The boy who says sorry to the chair:** *He'd set it up himself.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
