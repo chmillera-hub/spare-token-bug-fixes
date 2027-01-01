@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:51 AM CST · <a name="let-him-enjoy-the-view-index-a"></a>[Let Him Enjoy the View](let-him-enjoy-the-view.md#let-him-enjoy-the-view-index-b)
+I’m unwilling to make an argument against putting a family out of a house depend on the subsequent unhappiness of the man who wanted to see the water.
+
 ### January 1, 2027 · 6:45 AM CST · <a name="who-are-you-going-to-see-next-index-a"></a>[Who Are You Going to See Next?](who-are-you-going-to-see-next.md#who-are-you-going-to-see-next-index-b)
 On the disappointment of being the first stop for the carolers when the person you’ve been missing is the last.
 
