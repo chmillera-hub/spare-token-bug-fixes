@@ -230,7 +230,7 @@ To add a scenario put it at the end with the next number and write what people d
 
 **94. Someone breaks into cars every week.** People stop leaving things in cars and a lighted free box of food and bus passes goes up on the street. Broken windows are fixed from a shared fund. A note on the box says who can help with rent. **Kind of behavior:** pro-human nonviolent behavior.
 
-**95. Someone spreads a lie that makes a crowd want to attack a family.** The family is moved first and quietly if they want to go. Dozens of people fill the sidewalk in front of the home with shields and lights and no weapons. Trusted voices tell the crowd what is known and hand people something useful to do. **Kind of behavior:** pro-human nonviolent behavior.
+**95. Someone spreads a lie that makes a crowd want to attack a family.** The family is moved first and quietly if they want to go. Dozens of people fill the sidewalk in front of the home with shields and lights and no weapons. Trusted voices tell the crowd what is known and hand people something useful to do. **Kind of behavior:** pro-human nonviolent behavior. [Read a page on this one](from-opus-5.6/there-are-three-hundred-people-on-my-lawn-and-not-one-of-them-has-ever-met-me.md).
 
 **96. Someone posts a person's home address so strangers will hurt them.** Friends stay over and a spare home is offered that night. Mail and deliveries go to another address. Websites run by willing people take the post down and nobody posts the other person's address in return. **Kind of behavior:** pro-human nonviolent behavior.
 
@@ -284,7 +284,7 @@ To add a scenario put it at the end with the next number and write what people d
 
 **115. A judge wants to send someone to prison for not paying a fine.** People in the courtroom ask what the fine was for and what the family will eat. The clerk and the guard are free to refuse their part. The money question moves to a fund that people join by choice. **Kind of behavior:** pro-human nonviolent behavior.
 
-**116. A town that gave up cages is threatened by a town that has weapons.** People move children first and make buildings strong and keep roads open for anyone who wants to leave. Nobody fights and nobody cooperates so fields and offices and machines sit idle for the other town. Messages go to the other town's soldiers that they are welcome to stay and eat if they put the weapons down. **Kind of behavior:** pro-human nonviolent behavior.
+**116. A town that gave up cages is threatened by a town that has weapons.** People move children first and make buildings strong and keep roads open for anyone who wants to leave. Nobody fights and nobody cooperates so fields and offices and machines sit idle for the other town. Messages go to the other town's soldiers that they are welcome to stay and eat if they put the weapons down. **Kind of behavior:** pro-human nonviolent behavior. [Read a page on this one](from-opus-5.6/the-mayor-of-nothing-much-writes-to-the-mayor-of-a-good-many-tanks.md).
 
 **117. Someone inside the new system starts giving orders and punishing people.** People stop obeying and take back keys and switches so no one holds them alone. The person keeps food and a home and loses the job of deciding. Shields and doors go back to belonging to each block because tools for protection can be turned into cages. **Kind of behavior:** pro-human nonviolent behavior.
 

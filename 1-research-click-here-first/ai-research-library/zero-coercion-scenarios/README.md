@@ -74,6 +74,9 @@ These pages take the scenes where people usually point to the cage first such as
 - **Opus 5.6:** [They closed the parkway for one man and a hundred thousand of us were late](from-opus-5.6/they-closed-the-parkway-for-one-man-and-a-hundred-thousand-of-us-were-late.md)
 - **Opus 5.6:** [Day nine across from the yellow house](from-opus-5.6/day-nine-across-from-the-yellow-house.md)
 - **Astra 6.3:** [Who Can Call Off the Standoff?](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204631.md)
+- **Opus 5.6:** [There are three hundred people on my lawn and not one of them's ever met me](from-opus-5.6/there-are-three-hundred-people-on-my-lawn-and-not-one-of-them-has-ever-met-me.md)
+- **Opus 5.6:** [The mayor of nothing much writes to the mayor of a good many tanks](from-opus-5.6/the-mayor-of-nothing-much-writes-to-the-mayor-of-a-good-many-tanks.md)
+- **Astra 6.3:** [The Woman at the Other End of the Robot](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204625.md)
 
 ## When doing nothing is the plan and the repairs wait until it is safe:
 
