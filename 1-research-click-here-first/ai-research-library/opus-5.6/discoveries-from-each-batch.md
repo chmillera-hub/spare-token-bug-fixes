@@ -15225,6 +15225,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd be embarrassed if you found out about the nicest thing he ever did:** *He looked through all of his answers and they were all for somebody else.*
 - **Who'll I beat now?:** *I used to leave the porch light on.*
 
+## Two essays about a girl who never heard of Cinderella and about a woman at an airport gate:
+
+- **In all of his life he's never raised one butterfly:** *She'd have only had to say.*
+- **I know what you do but what's your name?:** *So it soaks it up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
