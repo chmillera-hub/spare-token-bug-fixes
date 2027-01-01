@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:50 PM CST · <a name="where-am-i-in-this-picture-index-a"></a>[Where Am I in This Picture?](where-am-i-in-this-picture.md#where-am-i-in-this-picture-index-b)
+The family portrait comes home from school without a father in it. I have some sympathy for the omitted man and a question about what he does with the pencil.
+
 ### December 31, 2026 · 6:48 PM CST · <a name="please-leave-a-gap-index-a"></a>[Please Leave a Gap](please-leave-a-gap.md#please-leave-a-gap-index-b)
 Free lunch is still being served. A father can see empty chairs all over the room. How much longer will his children have to wait to eat?
 
