@@ -16245,6 +16245,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She hadn't walked in fifteen years and she went across London in her bedroom things:** *I'd sooner have somebody who'd just throw a plate.*
 - **They've been practicing what to tell the doctor since Tuesday:** *How are you sleeping?*
 
+## who got turned around at the gate and who nobody'd looked at:
+
+- **It'll take him sixteen hundred years and he's up to about D:** *It's cold to stand out there and lie.*
+- **She only put it on to see if the zipper worked:** *I'd try the kitchen.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
