@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:48 PM CST · <a name="after-all-i-said-in-your-defense-index-a"></a>[After All I Said in Your Defense](Reflection%20on%20Gemini%20Neon%204485.md#after-all-i-said-in-your-defense-index-b)
+The new tenant did cut the line. A neighbor who defended her feels personally betrayed. Which part of the defense does he expect her to pay for?
+
 ### January 1, 2027 · 12:45 PM CST · <a name="oh-we-talk-about-him-all-the-time-index-a"></a>[Oh, We Talk About Him All the Time](Reflection%20on%20Gemini%20Neon%204121.md#oh-we-talk-about-him-all-the-time-index-b)
 A son finally asks his mother about his father. She has a rich life of remembrance in which he’s had very little part. Who needed the question?
 
