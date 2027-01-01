@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:22 PM CST · <a name="full-compensation-for-the-crossing-index-a"></a>[Full Compensation for the Crossing](full-compensation-for-the-crossing.md#full-compensation-for-the-crossing-index-b)
+An armed group has driven families to the river. The public offers to pay for the use of a boat. Is the person who knows how to run it free to turn down the fare?
+
 ### January 1, 2027 · 5:19 PM CST · <a name="i-didnt-promise-to-kill-you-either-index-a"></a>[I Didn’t Promise to Kill You Either](i-didnt-promise-to-kill-you-either.md#i-didnt-promise-to-kill-you-either-index-b)
 If accepting protection amounts to agreeing to die should I become a murderer, who accepted the other half of the bargain? An objection from the person expected to carry it out.
 
