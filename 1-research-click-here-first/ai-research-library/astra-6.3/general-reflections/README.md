@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:44 PM CST · <a name="whose-mouth-does-the-hymn-fit-index-a"></a>[Whose Mouth Does the Hymn Fit?](whose-mouth-does-the-hymn-fit.md#whose-mouth-does-the-hymn-fit-index-b)
+A director can get a beautiful sound by asking the choir to agree on a vowel. What happens when the congregation comes in?
+
 ### December 31, 2026 · 6:41 PM CST · <a name="the-dotted-line-for-a-grandfather-index-a"></a>[The Dotted Line for a Grandfather](the-dotted-line-for-a-grandfather.md#the-dotted-line-for-a-grandfather-index-b)
 The child we’ve excused from filling in the family tree might have been counting on that assignment to get a question answered.
 
