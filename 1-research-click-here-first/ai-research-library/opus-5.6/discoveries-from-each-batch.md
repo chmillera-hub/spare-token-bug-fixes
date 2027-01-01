@@ -15730,6 +15730,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They let him out of the poorhouse for his birthday and he got his tea on the windowsill:** *What he couldn't stand was the arm.*
 - **Aunt Lou's parrot has been saying good night to somebody called Walt and nobody in the family's ever heard of him:** *Mind the step.*
 
+## Two essays about thirty-four cents and about one square:
+
+- **She'd got eight hens on the back stairs and they were the only thing in Chicago that she was winning:** *It wasn't this week's.*
+- **There's one plot left next to Harold and both of the Mrs. Harolds have turned up to claim it:** *I was waiting for him to ask me why.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
