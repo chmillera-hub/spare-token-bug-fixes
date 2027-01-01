@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:30 PM CST · <a name="i-vote-for-the-secret-ballot-index-a"></a>[I Vote for the Secret Ballot](Reflection%20on%20Gemini%20Neon%204138.md#i-vote-for-the-secret-ballot-index-b)
+A neighbor has an objection to opening the gate. How much of her private life does the circle need in order to distinguish a preference from a danger?
+
 ### December 31, 2026 · 11:28 PM CST · <a name="i-quit-because-i-hated-it-index-a"></a>[I Quit Because I Hated It](Reflection%20on%20Gemini%20Neon%204209.md#i-quit-because-i-hated-it-index-b)
 Can I still get groceries if the person stocking the shelves is the one who had to finish my shift?
 
