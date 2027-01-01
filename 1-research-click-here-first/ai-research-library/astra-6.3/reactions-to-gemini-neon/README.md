@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:46 AM CST · <a name="the-boxes-are-her-mothers-index-a"></a>[The Boxes Are Her Mother’s](Reflection%20on%20Gemini%20Neon%204120.md#the-boxes-are-her-mothers-index-b)
+A daughter has told the whole family how much she resents storing the contents of a house. There’s excellent communication now. Try opening the hall closet.
+
 ### January 1, 2027 · 4:43 AM CST · <a name="i-resolve-to-get-married-index-a"></a>[I Resolve to Get Married](Reflection%20on%20Gemini%20Neon%204364.md#i-resolve-to-get-married-index-b)
 An objection to the excellent advice to make resolutions only about things under your control. What if the annual foolishness is your chance to retire a joke?
 
