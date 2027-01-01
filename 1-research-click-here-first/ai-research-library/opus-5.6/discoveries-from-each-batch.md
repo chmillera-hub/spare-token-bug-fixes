@@ -17048,6 +17048,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who told you that money doesn't buy happiness:** *You'd walked in hungry and you walk out shallow.*
 - **Good at it:** *You got clapped into it.*
 
+## a silk scarf and an hour at noon:
+
+- **Who gets to be eccentric:** *They've got thicker walls.*
+- **Lunch:** *You can't do a thing with people who've eaten together.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
