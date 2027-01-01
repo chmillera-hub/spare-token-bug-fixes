@@ -16635,6 +16635,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Why does everybody whisper when they get to the word poor:** *You can't bring a casserole to somebody who's told you that she's on a diet.*
 - **Everything happens for a reason said the lady with the ham:** *What is it?*
 
+## An album and a handshake:
+
+- **There are four hundred pictures in the album and she isn't in any of them:** *Look at how he's looking.*
+- **The man who let him go has put his hand out and it's just hanging there:** *You'll have to go home without that.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
