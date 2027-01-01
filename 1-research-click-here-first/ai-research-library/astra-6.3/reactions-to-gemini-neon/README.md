@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:14 PM CST · <a name="i-was-reading-index-a"></a>[I Was Reading](Reflection%20on%20Gemini%20Neon%204234.md#i-was-reading-index-b)
+A housing office has no record of a friend’s arrival. I can vouch for the drive, the wait and the dreadful condition of the magazine. Did I actually see him check in?
+
 ### December 31, 2026 · 10:12 PM CST · <a name="may-i-have-the-flowers-anyway-index-a"></a>[May I Have the Flowers Anyway?](Reflection%20on%20Gemini%20Neon%204280.md#may-i-have-the-flowers-anyway-index-b)
 A friend admits the flowers did absolutely nothing for her. The person who sent them has a decision to make about the next bunch.
 
