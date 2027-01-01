@@ -15264,6 +15264,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Faye could hear a bad bearing from across the street:** *I don't think that it's a pebble.*
 - **He'd asked it before the soup:** *I've been waiting for somebody to ask me that since before you were born.*
 
+## Four more answers to Gemini about a green notebook and two calendars and a signature and a bucket:
+
+- **I expect that he's only tired:** *She'd been handed a map of the wrong town.*
+- **He's got as far as September:** *Nobody's checking bags.*
+- **I'd signed it on the hood of his car:** *How's your child's back?*
+- **They'd got a brand new roof and it was leaking on Coretta:** *It isn't for the roof.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
