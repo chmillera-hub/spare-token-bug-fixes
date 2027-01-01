@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:32 AM CST · <a name="could-you-go-through-again-index-a"></a>[Could You Go Through Again?](could-you-go-through-again.md#could-you-go-through-again-index-b)
+A photographer arrives late at a food distribution. The woman who helps get the picture could use a witness at the door next time.
+
 ### January 1, 2027 · 1:29 AM CST · <a name="a-letter-putting-my-son-out-index-a"></a>[A Letter Putting My Son Out](a-letter-putting-my-son-out.md#a-letter-putting-my-son-out-index-b)
 A father has to convince a stranger that his son is about to lose his bed. What sort of letter will do the job without breaking a promise?
 
