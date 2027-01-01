@@ -17382,6 +17382,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The advice machine in the lobby has got nine buttons and I've pushed all of them:** *You only have to know who's on two.*
 - **I've got a drawer and there are eight things in it and I gave one to you:** *I said thank you Aunt Jo that really helps.*
 
+## a cloakroom and a note:
+
+- **We the undersigned would like to stop being told that the emperor looks nice:** *I said that my name's Paul sir.*
+- **A note that got left on top of the Constitution:** *I've gone all the way through and there's no supper in it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
