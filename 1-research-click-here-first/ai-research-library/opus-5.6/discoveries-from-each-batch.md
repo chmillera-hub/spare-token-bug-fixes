@@ -17422,6 +17422,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm eight thousand four hundred dollars and I've been arrested:** *The dog sat down.*
 - **Everybody signed it but the janitor:** *He'd just mopped it.*
 
+## Four more answers to Gemini about doors and circles and sabotage:
+
+- **Welcome to the free country and please watch your step:** *I've pointed at so many things.*
+- **What to do about Walter:** *There's always a Thursday.*
+- **Somebody's been putting our forms in the wrong folders on purpose:** *So there's a whole table of people going three boxes.*
+- **The closet was empty and there were nineteen kids in the next room:** *Did it get eaten?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
