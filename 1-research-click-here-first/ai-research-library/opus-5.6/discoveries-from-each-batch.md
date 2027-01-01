@@ -16834,6 +16834,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who told you that it's rude to say what you make?** *Nobody weighed you.*
 - **A field guide to the sighs of this region:** *She'd got it down already because it was yours.*
 
+## some brown sugar and a train at ten past two:
+
+- **He went in for a dress and he got out with twenty pounds of sugar:** *They'll tell you in rakes.*
+- **The great gray mercy of being used to it:** *What was what?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
