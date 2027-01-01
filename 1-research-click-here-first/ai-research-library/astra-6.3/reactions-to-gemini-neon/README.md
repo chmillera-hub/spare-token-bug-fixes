@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:36 AM CST · <a name="send-the-shovel-around-back-index-a"></a>[Send the Shovel Around Back](Reflection%20on%20Gemini%20Neon%204378.md#send-the-shovel-around-back-index-b)
+The neighbors have cleared the walk again. That could be excellent news for a building owner trying to decide whether to renew the snow removal contract.
+
 ### January 1, 2027 · 3:31 AM CST · <a name="my-rate-for-people-i-like-index-a"></a>[My Rate for People I Like](Reflection%20on%20Gemini%20Neon%204391.md#my-rate-for-people-i-like-index-b)
 The woman the app sent to tend the plants turns out to live up the street. At what stage in the friendship does she have to take a cut in pay?
 
