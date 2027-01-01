@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:39 AM CST · <a name="turn-the-box-over-index-a"></a>[Turn the Box Over](Reflection%20on%20Gemini%20Neon%204459.md#turn-the-box-over-index-b)
+Who gets to learn where a neighbor used to live? The decision to give away a perfectly good mailing envelope begins well before it reaches the common shelf.
+
 ### January 1, 2027 · 10:34 AM CST · <a name="the-money-came-as-usual-index-a"></a>[The Money Came as Usual](Reflection%20on%20Gemini%20Neon%204483.md#the-money-came-as-usual-index-b)
 A son sends money for food. His sister brings the groceries. Their mother has an unpleasant choice of explanations for the increasing ease with which she can carry the bag.
 
