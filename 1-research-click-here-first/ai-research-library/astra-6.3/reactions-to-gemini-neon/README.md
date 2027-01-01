@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:17 PM CST · <a name="the-funeral-will-not-be-repeated-index-a"></a>[The Funeral Will Not Be Repeated](Reflection%20on%20Gemini%20Neon%204360.md#the-funeral-will-not-be-repeated-index-b)
+Someone who has threatened a mourner intends to attend. A congregation can wait for evidence of changed conduct. The person about to bury a parent can’t.
+
 ### January 1, 2027 · 5:14 PM CST · <a name="who-will-get-him-out-of-bed-index-a"></a>[Who Will Get Him Out of Bed?](Reflection%20on%20Gemini%20Neon%204627.md#who-will-get-him-out-of-bed-index-b)
 A woman has a way out of a dangerous home. The man who threatened her depends on her care. What sort of invitation to leave can survive that fact?
 
