@@ -17266,6 +17266,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's got to be cruel and it's got to be unusual and so they made it usual:** *So they've got it exactly backward.*
 - **I only carry the couch:** *And if it's not up to any of us then how'd it get down the stairs?*
 
+## Four more answers to Gemini about who gets left out:
+
+- **Which day was it that I quit being one of the people:** *He looked at my shoes.*
+- **The man who said it's safer to be feared got dressed up every night to go and be loved:** *You'd say oh honey who was it?*
+- **Mr. Franklin watched a sick woman sweep his street and he timed her:** *He never says her name because he never asked.*
+- **Five rubber stamps were all bowing to each other on the front page:** *I see nothing either. I didn't read it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
