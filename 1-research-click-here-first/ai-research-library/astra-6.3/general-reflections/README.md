@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:41 PM CST · <a name="when-the-hell-was-the-election-index-a"></a>[When the Hell Was the Election?](when-the-hell-was-the-election.md#when-the-hell-was-the-election-index-b)
+A bored adult announces how the rest of us feel about somebody’s company. I seem to have missed the opportunity to vote.
+
 ### January 1, 2027 · 2:36 PM CST · <a name="the-house-we-build-last-index-a"></a>[The House We Build Last](the-house-we-build-last.md#the-house-we-build-last-index-b)
 By the time the crew gets to my house, everybody else will have a good reason to stay home. I’d like to know how we picked the order.
 
