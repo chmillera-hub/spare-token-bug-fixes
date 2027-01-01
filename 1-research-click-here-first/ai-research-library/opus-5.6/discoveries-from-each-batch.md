@@ -16744,6 +16744,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-one and the milk lady's got a note from Harold:** *She'll say that it's a waste. Don't mind her she has two helpings.*
 
+## a lid and a mirror:
+
+- **Two words that people put over you like a lid:** *Nothing's ever bad enough to be let alone.*
+- **What the mirror in the bus station has seen since 1971:** *He tries a smile and it's too much so he takes some down.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
