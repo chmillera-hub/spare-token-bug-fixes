@@ -34,7 +34,7 @@ Somebody put up the star where the teacher was supposed to go because it's a goo
 
 I'd like to say a word about those as well.
 
-Every town's got one and she gets asked back to talk. "I was sitting right where you are!" she says. She believed in herself and she'd never say a thing to you that wasn't so. But I've noticed that there's never anybody up there who believed in herself just the same and it didn't work out. You'd want to hear from her. You'd need about nine thousand chairs up on that stage. Every one of them would of them worked till midnight for years and never quit and it went to somebody else by a hair or the money ran out or there was a baby or she'd walked in on the wrong day.
+Every town's got one and she gets asked back to talk. "I was sitting right where you are!" she says. She believed in herself and she'd never say a thing to you that wasn't so. But I've noticed that there's never anybody up there who believed in herself just the same and it didn't work out. You'd want to hear from her. You'd need about nine thousand chairs up on that stage. Every one of them worked till midnight for years and never quit and it went to somebody else by a hair or the money ran out or there was a baby or she'd walked in on the wrong day.
 
 I don't hear them asking for a medal. I'd only think that it might be a kindness to two hundred kids on a floor if one of them got up and said "I wanted it with my whole heart and I didn't get it and here's what I had for lunch. I've got a friend named Bill. I'm all right."
 
