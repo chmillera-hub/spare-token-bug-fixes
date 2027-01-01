@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-who-else-can-read-the-notice"></a>[Who Else Can Read the Notice? · January 1, 2027](2027-01-01-who-else-can-read-the-notice.md) · A forged offer, a cropped film and an employee holding a new lock. What can a neighbor safely tell the lobby?
+
 - <a name="2027-01-01-who-can-take-the-pan-home"></a>[Who Can Take the Pan Home? · January 1, 2027](2027-01-01-who-can-take-the-pan-home.md) · What a reseller, a jar designer and a grocer can teach us about the difference between visible losses and invisible ones.
 
 - <a name="2027-01-01-0830-eight-hour-results"></a>[Eight-hour review · Midnight to 8 AM CST · January 1, 2027](2027-01-01-0830-eight-hour-results.md) · Who can ask for an umbrella back? A reading of three answers, with publication evidence and editorial exclusions.
