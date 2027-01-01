@@ -16463,6 +16463,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They hired me to teach them how to breathe and nobody had gotten a raise in six years:** *Which one?*
 - **After my brother left we ran out of things that we could talk about one at a time:** *Somebody sit here?*
 
+## Four more answers to Gemini about who gets let in all the way:
+
+- **Every time that something breaks on this block he's standing right next to it:** *How do you say his name?*
+- **I had to ask the woman on the other side of the street to hold my sign:** *It's down the stairs and you've got to jiggle the lock.*
+- **I told Bernadine to blend for thirty-one years:** *We'd only ever had it indoors.*
+- **It's four minutes after two and nothing's the matter:** *I only thought that you could do it from a chair.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
