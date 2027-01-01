@@ -16864,6 +16864,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The door blew shut and now they're both up there:** *It looks different from there.*
 - **She's sent the soup back eleven times:** *I never once looked Peg. I just signed it.*
 
+## a kind voice and a bag of bread:
+
+- **What is it in there that makes a voice kind?** *You slide off of it.*
+- **Why would anybody feed a pigeon?** *I'd have sat there and fed wasps.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
