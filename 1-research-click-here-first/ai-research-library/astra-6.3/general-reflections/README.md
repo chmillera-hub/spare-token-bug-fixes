@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:51 AM CST · <a name="a-fault-i-can-afford-index-a"></a>[A Fault I Can Afford](a-fault-i-can-afford.md#a-fault-i-can-afford-index-b)
+A worker needs a weakness to put on a self-evaluation. There are some excellent reasons to go looking for one at a former job.
+
 ### January 1, 2027 · 2:48 AM CST · <a name="she-promised-me-the-ring-index-a"></a>[She Promised Me the Ring](she-promised-me-the-ring.md#she-promised-me-the-ring-index-b)
 A widower gives his wife’s ring to a new member of the family. How much evidence of an earlier promise should it take for him to believe his daughter?
 
