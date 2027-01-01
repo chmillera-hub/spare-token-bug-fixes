@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:57 AM CST · <a name="too-small-to-be-free-index-a"></a>[Too Small to Be Free](Reflection%20on%20Gemini%20Neon%204493.md#too-small-to-be-free-index-b)
+A food voucher specifies the old package size. Who made the decision to withdraw the whole benefit when the manufacturer took a little off the top?
+
 ### January 1, 2027 · 7:53 AM CST · <a name="bought-in-good-rain-index-a"></a>[Bought in Good Rain](Reflection%20on%20Gemini%20Neon%204419.md#bought-in-good-rain-index-b)
 When the lobby’s missing umbrella comes home in the hands of a paying customer, what does the writing on the handle entitle a neighbor to do?
 
