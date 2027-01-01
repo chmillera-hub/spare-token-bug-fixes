@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:27 AM CST · <a name="somebody-stopped-the-music-index-a"></a>[Somebody Stopped the Music](Reflection%20on%20Gemini%20Neon%204119.md#somebody-stopped-the-music-index-b)
+A song has an ending. A singer can be interrupted. How much gratitude for the shape of a life can we reasonably expect from the person who wanted to go on singing?
+
 ### January 1, 2027 · 2:25 AM CST · <a name="now-that-the-bus-runs-index-a"></a>[Now That the Bus Runs](Reflection%20on%20Gemini%20Neon%204322.md#now-that-the-bus-runs-index-b)
 A route finally connects old friends in the evening. The first trip may expose a disagreement about how often they wanted to see each other.
 
