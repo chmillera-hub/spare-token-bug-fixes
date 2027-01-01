@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:30 AM CST · <a name="is-he-going-to-be-there-index-a"></a>[Is He Going to Be There?](is-he-going-to-be-there.md#is-he-going-to-be-there-index-b)
+A guest asks about the company before accepting an invitation. How did a host come to require an accusation in exchange for an answer?
+
 ### January 1, 2027 · 12:30 AM CST · <a name="ill-tell-her-in-the-morning-index-a"></a>[I’ll Tell Her in the Morning](ill-tell-her-in-the-morning.md#ill-tell-her-in-the-morning-index-b)
 A man decides to tell his wife he hates the business they run together. By breakfast he’s looking forward to work. What did he learn in his sleep?
 
