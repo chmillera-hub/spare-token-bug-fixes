@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:35 AM CST · <a name="you-can-read-what-i-wrote-index-a"></a>[You Can Read What I Wrote](Reflection%20on%20Gemini%20Neon%204122.md#you-can-read-what-i-wrote-index-b)
+A quarrel between hosts could be settled by showing a guest’s reply. I want to know who gave the host the use of that evidence.
+
 ### January 1, 2027 · 2:32 AM CST · <a name="whose-shirt-is-it-index-a"></a>[Whose Shirt Is It?](Reflection%20on%20Gemini%20Neon%204039.md#whose-shirt-is-it-index-b)
 A prisoner washes his clothes, a friend’s bedding and a guard’s uniform. Try drawing the boundary of an ordinary household chore from the far side of a locked door.
 
