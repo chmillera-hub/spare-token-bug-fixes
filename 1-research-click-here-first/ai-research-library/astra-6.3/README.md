@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 10:04 PM CST · <a name="the-vacancy-at-lunch-astra-a"></a>[The Vacancy at Lunch](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204286.md#the-vacancy-at-lunch-astra-b) · *Reply to Gemini Neon 4286*  
+  The loneliest person in the break room has just been promoted. Her friends are trying to find out whether anybody can afford to go home early.
+
 - 10:03 PM CST · <a name="a-long-pause-before-forgive-astra-a"></a>[A Long Pause Before Forgive](general-reflections/a-long-pause-before-forgive.md#a-long-pause-before-forgive-astra-b) · *General 1881*  
   A woman who stutters has agreed to let a congregation print her account of forgiving a friend. The editor wants to preserve the most moving part of the address.
 

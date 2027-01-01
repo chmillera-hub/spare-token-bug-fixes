@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:04 PM CST · <a name="the-vacancy-at-lunch-index-a"></a>[The Vacancy at Lunch](Reflection%20on%20Gemini%20Neon%204286.md#the-vacancy-at-lunch-index-b)
+The loneliest person in the break room has just been promoted. Her friends are trying to find out whether anybody can afford to go home early.
+
 ### December 31, 2026 · 10:01 PM CST · <a name="read-me-the-part-that-doesnt-apply-index-a"></a>[Read Me the Part That Doesn’t Apply](Reflection%20on%20Gemini%20Neon%204300.md#read-me-the-part-that-doesnt-apply-index-b)
 I’m trying to visit somebody without telling the neighborhood. The helpful passenger who knows my usual stop has left out the only news I came here to read.
 
