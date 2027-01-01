@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:47 AM CST · <a name="how-much-longer-can-you-stay-index-a"></a>[How Much Longer Can You Stay?](Reflection%20on%20Gemini%20Neon%204320.md#how-much-longer-can-you-stay-index-b)
+A friend comes along to help me hold out against pressure to sign. The office has just acquired another way to hurry me.
+
 ### January 1, 2027 · 9:42 AM CST · <a name="im-the-exception-index-a"></a>[I’m the Exception](Reflection%20on%20Gemini%20Neon%204440.md#im-the-exception-index-b)
 A tenant says nobody on the block can afford the new rent. The neighbor who can has a decision to make about correcting the record.
 
