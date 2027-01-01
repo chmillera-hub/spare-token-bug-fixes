@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:45 AM CST · <a name="could-you-change-before-you-come-index-a"></a>[Could You Change Before You Come?](could-you-change-before-you-come.md#could-you-change-before-you-come-index-b)
+A child wants a parent at a school concert and dreads the smell of the coat that will be coming too. How does the employer get a say in the quarrel?
+
 ### January 1, 2027 · 9:41 AM CST · <a name="a-test-of-character-with-wheels-index-a"></a>[A Test of Character With Wheels](a-test-of-character-with-wheels.md#a-test-of-character-with-wheels-index-b)
 Before we use the return of a shopping cart to judge a stranger, try predicting where the cart will be when the customer gets back to the car.
 
