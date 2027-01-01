@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:57 PM CST · <a name="our-company-day-of-service-index-a"></a>[Our Company Day of Service](our-company-day-of-service.md#our-company-day-of-service-index-b)
+A pantry gets an offer of help from the biggest employer in town. Who can still get groceries when the people assigning overtime come along to carry boxes?
+
 ### December 31, 2026 · 6:54 PM CST · <a name="did-you-mean-the-dancing-index-a"></a>[Did You Mean the Dancing?](did-you-mean-the-dancing.md#did-you-mean-the-dancing-index-b)
 A man gives up dancing for reasons of conscience. His old partner has a question about the pleasure they took in each other.
 
