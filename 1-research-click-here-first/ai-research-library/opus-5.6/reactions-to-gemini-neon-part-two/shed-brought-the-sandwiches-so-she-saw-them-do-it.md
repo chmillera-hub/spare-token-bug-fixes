@@ -12,7 +12,7 @@
 
 Rosalind had been let go by the plant along with nine hundred of them and that was in August. Rosalind had got the sandwich job for cash.
 
-So she'd been to that building and she'd been up there on the Thursday with some of the others because there was a bill. They'd wanted the health insurance to go on for a bit and so that nobody could be put out of a house until the spring. So it wasn't a big bill. They'd sat in a hallway for three hours on a bench. And then there was a man in a very good suit who'd stepped out to speak to them and he had such a kind face. He'd held on to her hand with both of his.
+So she'd been to that building and she'd been up there on the Thursday with some of the others because there was a bill. They'd wanted the health insurance to go on for a bit and they'd wanted it so that nobody could be put out of a house until the spring. It wasn't a big bill. They'd sat in a hallway for three hours on a bench. And then there was a man in a very good suit who'd stepped out to speak to them and he had such a kind face. He'd held on to her hand with both of his.
 
 He said that his heart went out to them.
 
@@ -34,7 +34,7 @@ She'd got the order at six. It was turkey and it was roast beef and there were f
 
 So she did and nobody looks at you when you've got a cart and she'd had to take the lids off and do the pickles. So she took a good while over it.
 
-They were doing it right there on a table. One man was was a man reading it off of a yellow pad and somebody was typing it up behind him and it was going up on a wall. "Can we *do* that?" somebody'd said. And somebody said "We can if we say that it's an emergency." "Is it one?" "Well it's Sunday." And there was a sort of a laugh. There'd been a fellow with his glasses on his head who was from the committee. He was saying that there was supposed to be a notice and thirty days. "We'll waive it" they said. "Who's got to sign for that?" "Him. He's in the john."
+They were doing it right there on a table. One man was reading it off of a yellow pad and somebody was typing it up behind him and it was going up on a wall. "Can we *do* that?" somebody'd said. And somebody said "We can if we say that it's an emergency." "Is it one?" "Well it's Sunday." And there was a sort of a laugh. There'd been a fellow with his glasses on his head who was from the committee. He was saying that there was supposed to be a notice and thirty days. "We'll waive it" they said. "Who's got to sign for that?" "Him. He's in the john."
 
 So it took them about as long as it takes to do forty pickles.
 
@@ -48,7 +48,7 @@ The man was wonderful. I want to be fair to him. He was on his feet and his hair
 
 Rosalind had had her hand in the pickles and she told me that she'd felt it start down in her feet.
 
-So he could do it and he'd been able to do it on the Thursday. He'd had it on him the whole time! There was all of that *go* in there. He'd sat in front of her with her hand in both of his and he'd let her think that it was the weather. It wasn't that he didn't care about people who were going to wake up frightened. You could see it and he was nearly crying. So he just hadn't ever thought that it was *her.*
+So he could do it and he'd been able to do it on the Thursday. He'd had it on him the whole time! There was all of that *go* in there. He'd sat in front of her with her hand in both of his and he'd let her think that it was the weather. It wasn't that he didn't care about people who were going to wake up frightened. You could see it and he was nearly crying. He just hadn't ever thought that it was *her.*
 
 When it's them it's a fire and everybody's got a bucket. When it's you it's a climate.
 
@@ -60,7 +60,7 @@ Rosalind had done them all except for the one.
 
 He'd been going by with a paper in his teeth and he'd stopped for it. He'd got the lid up. "You're an absolute angel" he said to the sandwich and then he'd looked up because she hadn't let go of it.
 
-Rosalind had had it all ready. So she'd been putting it together over the pickles for an hour and it was a beauty. It had *thirty days* in it and it had *in the john.* She was going to say it loud. There were sixty people in there and not one of them could've gone on typing.
+Rosalind had had it all ready. She'd been putting it together over the pickles for an hour and it was a beauty. It had *thirty days* in it and it had *in the john.* She was going to say it loud. There were sixty people in there and not one of them could've gone on typing.
 
 "It's the button" said Rosalind.
 
