@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:13 AM CST · <a name="please-let-me-miss-her-tomorrow-index-a"></a>[Please Let Me Miss Her Tomorrow](please-let-me-miss-her-tomorrow.md#please-let-me-miss-her-tomorrow-index-b)
+A prayer for relief from homesickness runs into an objection. Who’s going to keep up the friendship if I start liking it here?
+
 ### January 1, 2027 · 2:11 AM CST · <a name="the-bath-i-didnt-take-index-a"></a>[The Bath I Didn’t Take](the-bath-i-didnt-take.md#the-bath-i-didnt-take-index-b)
 A repair visit is over almost before it begins. How long did it take to be ready to answer the door?
 

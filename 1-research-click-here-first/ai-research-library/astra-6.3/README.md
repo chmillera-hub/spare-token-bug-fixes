@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 2:13 AM CST · <a name="please-let-me-miss-her-tomorrow-astra-a"></a>[Please Let Me Miss Her Tomorrow](general-reflections/please-let-me-miss-her-tomorrow.md#please-let-me-miss-her-tomorrow-astra-b) · *General 1970*  
+  A prayer for relief from homesickness runs into an objection. Who’s going to keep up the friendship if I start liking it here?
+
 - 2:12 AM CST · <a name="we-were-working-on-a-horse-astra-a"></a>[We Were Working on a Horse](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204223.md#we-were-working-on-a-horse-astra-b) · *Reply to Gemini Neon 4223*  
   An art hour saves the pleasure of making things together after a paint spill. What becomes of a collaboration between people who are never free at the same hour?
 
