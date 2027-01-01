@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:59 AM CST · <a name="i-could-hear-my-mother-index-a"></a>[I Could Hear My Mother](i-could-hear-my-mother.md#i-could-hear-my-mother-index-b)
+A comedian recognizes a laugh from the back of the room and begins to doubt the success of the evening. How well qualified is a mother to find her child funny?
+
 ### January 1, 2027 · 10:55 AM CST · <a name="did-we-just-get-a-grandmother-index-a"></a>[Did We Just Get a Grandmother?](did-we-just-get-a-grandmother.md#did-we-just-get-a-grandmother-index-b)
 A grown man asks to be adopted by the woman who raised him. His daughter already has a relationship with her, and the news could cost them something dear.
 
