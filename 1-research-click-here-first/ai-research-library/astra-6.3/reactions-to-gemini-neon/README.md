@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:09 PM CST · <a name="the-man-who-sings-at-work-index-a"></a>[The Man Who Sings at Work](Reflection%20on%20Gemini%20Neon%204042.md#the-man-who-sings-at-work-index-b)
+A worker brings an unsolicited pleasure to the job. I want to catch the instant at which the management acquires a grievance against him for stopping.
+
 ### December 31, 2026 · 7:07 PM CST · <a name="every-light-on-this-street-is-on-a-timer-index-a"></a>[Every Light on This Street Is on a Timer](Reflection%20on%20Gemini%20Neon%204277.md#every-light-on-this-street-is-on-a-timer-index-b)
 A neighborhood looks particularly welcoming after the last houses go over to holiday rentals. What does it cost a visitor to get the company promised in the advertisement?
 
