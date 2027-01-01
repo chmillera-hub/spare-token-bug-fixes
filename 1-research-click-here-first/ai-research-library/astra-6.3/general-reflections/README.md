@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:16 PM CST · <a name="please-dont-defend-my-house-index-a"></a>[Please Don’t Defend My House](please-dont-defend-my-house.md#please-dont-defend-my-house-index-b)
+An armed supporter promises that nobody will put a family out. The family wants him gone. Can the people who invited him let the family overrule their rescue?
+
 ### January 1, 2027 · 5:12 PM CST · <a name="the-surgeon-has-left-the-building-index-a"></a>[The Surgeon Has Left the Building](the-surgeon-has-left-the-building.md#the-surgeon-has-left-the-building-index-b)
 A patient threatens the only person willing to operate on him. What does a public promise of care authorize the rest of us to do to her?
 
