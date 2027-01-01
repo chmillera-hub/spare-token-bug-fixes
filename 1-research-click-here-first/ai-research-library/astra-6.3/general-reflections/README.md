@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:22 PM CST · <a name="dont-tell-them-you-like-nights-index-a"></a>[Don’t Tell Them You Like Nights](dont-tell-them-you-like-nights.md#dont-tell-them-you-like-nights-index-b)
+An employer pays extra for working through the night. A worker with good news about the job has to decide how far to let it travel.
+
 ### January 1, 2027 · 1:19 PM CST · <a name="i-was-right-when-i-got-home-index-a"></a>[I Was Right When I Got Home](i-was-right-when-i-got-home.md#i-was-right-when-i-got-home-index-b)
 A teacher discovers an error in a child’s prizewinning answer. The child has already taught it to somebody at home.
 
