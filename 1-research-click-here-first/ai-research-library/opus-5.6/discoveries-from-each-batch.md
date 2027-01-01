@@ -17441,6 +17441,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What happens to the one who says no?:** *The word's must.*
 - **I don't have to fix your oven:** *No one said that you have to Gerald.*
 
+## Four more answers to Gemini about things that get wrecked and things that got started:
+
+- **The Smudge:** *It's a spoon with opinions.*
+- **The almanac of the bench outside the garden:** *She gets the noon one.*
+- **How we got to be the best flatball team in the city:** *Nobody's tall in flatball.*
+- **A letter to my brother about the bucket club:** *Did you think that you thought of it?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
