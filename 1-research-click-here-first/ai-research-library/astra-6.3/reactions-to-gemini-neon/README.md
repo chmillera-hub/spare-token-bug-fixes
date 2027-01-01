@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:49 PM CST · <a name="did-they-tell-you-that-too-index-a"></a>[Did They Tell You That Too?](Reflection%20on%20Gemini%20Neon%204273.md#did-they-tell-you-that-too-index-b)
+A friend reports the welcome return of heat. The news that her neighbor is still cold could be the beginning of a quarrel or the end of a very effective lie.
+
 ### December 31, 2026 · 6:47 PM CST · <a name="which-evening-did-you-give-away-index-a"></a>[Which Evening Did You Give Away?](Reflection%20on%20Gemini%20Neon%204276.md#which-evening-did-you-give-away-index-b)
 A change of plans takes a friend out of the part of the week when everybody else is free. Both parties can be wonderfully gracious about it for years.
 
