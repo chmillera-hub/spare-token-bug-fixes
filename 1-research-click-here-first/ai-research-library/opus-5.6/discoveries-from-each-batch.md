@@ -17192,6 +17192,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To the man who's been going around being me:** *I'd sooner be wrong in that direction.*
 - **How to walk back in after ten years:** *He wants to know did you get here safe is what it is.*
 
+## a sticker that said Dave and an egg:
+
+- **The fellow who was paid to clap:** *I've been meaning to get over there.*
+- **It's all right to be angry at me said the floor:** *I'm where it stops.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
