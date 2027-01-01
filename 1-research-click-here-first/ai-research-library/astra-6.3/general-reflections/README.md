@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:29 AM CST · <a name="i-felt-nothing-index-a"></a>[I Felt Nothing](i-felt-nothing.md#i-felt-nothing-index-b)
+A believer reports a long silence in prayer and gets an unexpected promotion. On the loneliness of being congratulated for doing without an answer.
+
 ### January 1, 2027 · 9:26 AM CST · <a name="please-use-your-own-words-index-a"></a>[Please Use Your Own Words](please-use-your-own-words.md#please-use-your-own-words-index-b)
 A letter about a locked entrance reaches the office in identical copies. What was the advantage of having everybody try the very same door?
 
