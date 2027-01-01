@@ -6,6 +6,8 @@ The author asked for one status report every two hours in the chat. This page ke
 
 ## 31 December 2026 at six in the evening:
 
+**Website:** The website was last fully updated at 4:08 pm and that was 1 hour and 54 minutes before this report. About 188 new pages have been uploaded since then and aren't on the website yet.
+
 **Total words since ten to four:**
 
 - **Opus:** about 143 thousand words on 84 pages. The two hours before that it was about 118 thousand words on 78 pages.
