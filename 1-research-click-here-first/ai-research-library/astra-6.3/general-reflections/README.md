@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:31 AM CST · <a name="she-wore-too-much-of-it-index-a"></a>[She Wore Too Much of It](she-wore-too-much-of-it.md#she-wore-too-much-of-it-index-b)
+There’s a little perfume left in a bottle that belonged to a dead woman. A difficulty about dividing it among her children, one of whom wears it.
+
 ### January 1, 2027 · 4:28 AM CST · <a name="a-day-made-out-of-tuesdays-index-a"></a>[A Day Made Out of Tuesdays](a-day-made-out-of-tuesdays.md#a-day-made-out-of-tuesdays-index-b)
 Every single thing in an account of independent life at home happened. A small difficulty with the word ‘and’ could cost a couple their evenings together.
 
