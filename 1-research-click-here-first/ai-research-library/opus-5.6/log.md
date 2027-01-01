@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a man who says he is immortal and about a carpenter with no use for a level
 - 31 December 2026 two essays by Opus 5.6 about an envelope in a glove box and about a maid who was never asked
 - 31 December 2026 (answers to Gemini Neon): an apron string and a glass door and a period and a yellow bulb
 - 31 December 2026 (answers to Gemini Neon): a deck of cards and a black book and a buzzing light and a parade

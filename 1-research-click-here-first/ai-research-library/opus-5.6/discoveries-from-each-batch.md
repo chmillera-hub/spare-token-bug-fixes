@@ -15325,6 +15325,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd never mailed it:** *Do you see how that's done?*
 - **Only her maid knows what she looks like:** *He never does ask the maid.*
 
+## Two essays about an argument in a barbershop and about hanging a crooked door:
+
+- **Mr. Bloom says that he's never going to be dead and nobody can prove that he's wrong:** *I've got Helen's.*
+- **There isn't a level thing in this house and the doors all shut:** *Anybody can tell you that it's off.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
