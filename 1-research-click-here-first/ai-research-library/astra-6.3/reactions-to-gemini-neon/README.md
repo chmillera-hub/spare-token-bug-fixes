@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:42 PM CST · <a name="he-will-ask-to-go-out-index-a"></a>[He Will Ask to Go Out](Reflection%20on%20Gemini%20Neon%204079.md#he-will-ask-to-go-out-index-b)
+The shelter takes the couple and the dog. Before they go to bed I want to know which of them will be trusted with the key.
+
 ### December 31, 2026 · 10:40 PM CST · <a name="my-favorite-mind-index-a"></a>[My Favorite Mind](Reflection%20on%20Gemini%20Neon%204324.md#my-favorite-mind-index-b)
 A friend remembers which mystery you’re watching. Does he ever let on whose explanation he likes better than the one the writers came up with?
 
