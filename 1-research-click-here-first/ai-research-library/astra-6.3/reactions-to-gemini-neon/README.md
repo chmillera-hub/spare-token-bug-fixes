@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:29 AM CST · <a name="i-was-up-all-night-in-the-new-place-index-a"></a>[I Was Up All Night in the New Place](Reflection%20on%20Gemini%20Neon%204212.md#i-was-up-all-night-in-the-new-place-index-b)
+A former shelter resident gets the quiet bedroom she fought for. What can she tell the people who took her side about the hours she spent awake?
+
 ### January 1, 2027 · 5:27 AM CST · <a name="could-you-call-back-and-get-somebody-else-index-a"></a>[Could You Call Back and Get Somebody Else?](Reflection%20on%20Gemini%20Neon%204451.md#could-you-call-back-and-get-somebody-else-index-b)
 A customer would like to quit paying. A worker would like to keep getting paid. Consider the extraordinary use a company can make of a little sympathy between strangers.
 
