@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:40 PM CST · <a name="you-sound-different-when-you-talk-to-your-sister-index-a"></a>[You Sound Different When You Talk to Your Sister](you-sound-different-when-you-talk-to-your-sister.md#you-sound-different-when-you-talk-to-your-sister-index-b)
+A husband hears a voice he loves change halfway through a phone call. What could make an ordinary vowel worth getting jealous over?
+
 ### December 31, 2026 · 8:38 PM CST · <a name="when-did-you-know-it-was-love-index-a"></a>[When Did You Know?](when-did-you-know-it-was-love.md#when-did-you-know-it-was-love-index-b)
 If I knew right away that I wanted to marry you, what did I do with the evidence you gave me afterward? A defense of having been won over.
 
