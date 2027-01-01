@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:57 AM CST · <a name="i-have-a-buyer-for-it-index-a"></a>[I Have a Buyer for It](Reflection%20on%20Gemini%20Neon%204432.md#i-have-a-buyer-for-it-index-b)
+A sewing machine gets a splendid amount of use next door. The owner has an urgent reason for wanting it back that she’d rather keep to herself.
+
 ### January 1, 2027 · 5:54 AM CST · <a name="he-hasnt-earned-the-name-index-a"></a>[He Hasn’t Earned the Name](Reflection%20on%20Gemini%20Neon%204439.md#he-hasnt-earned-the-name-index-b)
 A family would like to reserve the word father for the man who did the work. An objection from the person who went without.
 
