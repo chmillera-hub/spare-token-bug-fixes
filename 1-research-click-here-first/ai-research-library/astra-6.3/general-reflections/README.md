@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:03 AM CST · <a name="who-taught-you-the-flowers-index-a"></a>[Who Taught You the Flowers?](who-taught-you-the-flowers.md#who-taught-you-the-flowers-index-b)
+The difficult bit of a family history may be giving credit for a perfectly lovely afternoon. How much standing in the family goes with the credit?
+
 ### January 1, 2027 · 12:35 AM CST · <a name="what-the-warden-understands-index-a"></a>[What the Warden Understands](what-the-warden-understands.md#what-the-warden-understands-index-b)
 A sister explains how much her brother looks forward to her visits. What if the person hearing the appeal is looking for a punishment that will work?
 
