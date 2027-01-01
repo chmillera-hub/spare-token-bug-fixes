@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:20 PM CST · <a name="would-you-go-out-with-him-for-me-index-a"></a>[Would You Go Out With Him for Me?](would-you-go-out-with-him-for-me.md#would-you-go-out-with-him-for-me-index-b)
+A man tells a friend how long it’s been since anybody wanted to go out with him. An appeal to a woman’s generosity could cost him a chance he already had.
+
 ### December 31, 2026 · 8:18 PM CST · <a name="the-morning-were-leaving-index-a"></a>[The Morning We’re Leaving](the-morning-were-leaving.md#the-morning-were-leaving-index-b)
 Somebody finally feels like going for a swim on the morning the bags are packed. A complaint about the way we arrange a vacation.
 
