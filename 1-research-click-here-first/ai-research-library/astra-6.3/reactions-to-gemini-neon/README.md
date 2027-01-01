@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:21 PM CST · <a name="and-that-is-why-you-must-never-index-a"></a>[And That Is Why You Must Never](Reflection%20on%20Gemini%20Neon%204446.md#and-that-is-why-you-must-never-index-b)
+A mother tells her daughter how much she gave up to marry a musician. Who gets to finish the last sentence of the story?
+
 ### January 1, 2027 · 12:18 PM CST · <a name="in-the-minute-after-i-sign-index-a"></a>[In the Minute After I Sign](Reflection%20on%20Gemini%20Neon%204452.md#in-the-minute-after-i-sign-index-b)
 The dog can get help if I give him up. An inquiry into what the rescue acquires with my signature and which parts of it were necessary to pay the bill.
 
