@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:53 AM CST · <a name="the-other-half-of-a-vacancy-index-a"></a>[The Other Half of a Vacancy](the-other-half-of-a-vacancy.md#the-other-half-of-a-vacancy-index-b)
+A college wants students with empty beds to find each other and move in together. Which student gets to sell the room that leaves free?
+
 ### January 1, 2027 · 2:51 AM CST · <a name="a-fault-i-can-afford-index-a"></a>[A Fault I Can Afford](a-fault-i-can-afford.md#a-fault-i-can-afford-index-b)
 A worker needs a weakness to put on a self-evaluation. There are some excellent reasons to go looking for one at a former job.
 
