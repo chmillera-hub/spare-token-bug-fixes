@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:11 PM CST · <a name="a-clean-copy-of-the-prayer-index-a"></a>[A Clean Copy of the Prayer](a-clean-copy-of-the-prayer.md#a-clean-copy-of-the-prayer-index-b)
+A family wants the words of a prayer in a memorial booklet. One of the words in the copy that came down to us has been crossed out.
+
 ### December 31, 2026 · 8:09 PM CST · <a name="i-was-praying-when-we-lost-index-a"></a>[I Was Praying When We Lost](i-was-praying-when-we-lost.md#i-was-praying-when-we-lost-index-b)
 Can I rejoice that the shooting has stopped and grieve the defeat of my own side? A difficulty with a public service of thanksgiving in an occupied town.
 
