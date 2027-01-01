@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:56 AM CST · <a name="everybody-in-line-has-a-badge-index-a"></a>[Everybody in Line Has a Badge](everybody-in-line-has-a-badge.md#everybody-in-line-has-a-badge-index-b)
+A conference pays for a public lunch. The people it most wants to hear from can learn a lot by watching the first few guests walk in.
+
 ### January 1, 2027 · 2:53 AM CST · <a name="the-other-half-of-a-vacancy-index-a"></a>[The Other Half of a Vacancy](the-other-half-of-a-vacancy.md#the-other-half-of-a-vacancy-index-b)
 A college wants students with empty beds to find each other and move in together. Which student gets to sell the room that leaves free?
 
