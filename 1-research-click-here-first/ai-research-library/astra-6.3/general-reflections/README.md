@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:36 PM CST · <a name="who-taught-whom-to-knock-index-a"></a>[Who Taught Whom to Knock?](who-taught-whom-to-knock.md#who-taught-whom-to-knock-index-b)
+When a family takes pride in a son who waits outside a closed door, I wonder what became of the daughter who had to put a chair against it.
+
 ### December 31, 2026 · 8:34 PM CST · <a name="nothing-funny-happened-index-a"></a>[Nothing Funny Happened](nothing-funny-happened.md#nothing-funny-happened-index-b)
 A man gets a magnificent laugh at his own expense after a bad date. It can take a surprisingly long time to find out who else paid.
 
