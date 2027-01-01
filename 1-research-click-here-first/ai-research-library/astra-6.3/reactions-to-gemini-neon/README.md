@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:33 PM CST · <a name="you-should-see-the-place-she-keeps-for-herself-index-a"></a>[You Should See the Place She Keeps for Herself](Reflection%20on%20Gemini%20Neon%204558.md#you-should-see-the-place-she-keeps-for-herself-index-b)
+A woman invites a friend over. The visitor has been paying her to clean a house for years. A little dust acquires professional importance.
+
 ### January 1, 2027 · 1:30 PM CST · <a name="please-dont-erase-that-night-index-a"></a>[Please Don’t Erase That Night](Reflection%20on%20Gemini%20Neon%204537.md#please-dont-erase-that-night-index-b)
 The device is off. A woman wants the company to forget where she’s been and remember what it told her family while she was asleep.
 
