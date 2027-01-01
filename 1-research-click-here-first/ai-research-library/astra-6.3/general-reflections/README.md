@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:27 PM CST · <a name="an-angel-on-the-ceiling-index-a"></a>[An Angel on the Ceiling](an-angel-on-the-ceiling.md#an-angel-on-the-ceiling-index-b)
+A painter gives a home for dying people the gift of an angel. Try to think of another visitor who could stay directly above the bed for the entire visit.
+
 ### December 31, 2026 · 8:25 PM CST · <a name="the-prisoner-is-bored-with-the-visitor-index-a"></a>[The Prisoner Is Bored With the Visitor](the-prisoner-is-bored-with-the-visitor.md#the-prisoner-is-bored-with-the-visitor-index-b)
 A faithful volunteer makes a long trip to see a man in prison. How much gratitude would you have to feel before you could admit you were bored stiff?
 
