@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:25 PM CST · <a name="what-was-their-argument-index-a"></a>[What Was Their Argument?](what-was-their-argument.md#what-was-their-argument-index-b)
+A preacher comes home from a difficult meeting with a story about the danger he was in. His listeners have a question about the noise.
+
 ### January 1, 2027 · 1:22 PM CST · <a name="dont-tell-them-you-like-nights-index-a"></a>[Don’t Tell Them You Like Nights](dont-tell-them-you-like-nights.md#dont-tell-them-you-like-nights-index-b)
 An employer pays extra for working through the night. A worker with good news about the job has to decide how far to let it travel.
 
