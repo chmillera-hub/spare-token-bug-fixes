@@ -15354,6 +15354,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The coat had been to school twice before she ever got there:** *There were two other hands in it.*
 - **The bit before the too:** *Don't help.*
 
+## Two essays about shoulders and about a birthday supper:
+
+- **He'd only thought that he was there to put a flag up:** *Is it getting lighter?*
+- **I'm only being honest said Denny:** *That's one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
