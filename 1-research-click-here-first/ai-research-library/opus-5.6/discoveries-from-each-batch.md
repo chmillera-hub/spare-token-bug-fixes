@@ -17273,6 +17273,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Franklin watched a sick woman sweep his street and he timed her:** *He never says her name because he never asked.*
 - **Five rubber stamps were all bowing to each other on the front page:** *I see nothing either. I didn't read it.*
 
+## Four more answers to Gemini about what people do without a law:
+
+- **One hour went by and then two and nobody on the beach went home:** *So why were they standing there?*
+- **What they did with thirty strings of shells:** *You only need something to put in people's hands.*
+- **They asked him what his punishment ought to be and he said dinner:** *Why isn't dinner one of them?*
+- **He had bread and they had the alphabet:** *One's got his finger on the page and he's talking with his mouth full.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
