@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a housekeeper and about two night cleaners
 - 31 December 2026 two essays by Opus 5.6 about a waitress and about a hearing aid
 - 31 December 2026 two essays by Opus 5.6 about a widow and her hens and about two widows
 - 31 December 2026 two essays by Opus 5.6 about an old man at a windowsill and about a parrot
