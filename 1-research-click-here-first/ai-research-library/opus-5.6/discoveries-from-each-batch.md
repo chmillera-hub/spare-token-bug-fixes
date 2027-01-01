@@ -16421,6 +16421,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's been putting a pocket in the hospital gowns and nobody'll say who:** *Did you get one?*
 - **She puts nickels in other people's meters and it turns out that there's a law:** *Well then you'll make your thirty.*
 
+## A window with one candle and a fight over a check:
+
+- **I saw him through his window and I went home and told it for a laugh:** *Did you knock?*
+- **They've been fighting over the check since 1974:** *I'll get the next one.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
