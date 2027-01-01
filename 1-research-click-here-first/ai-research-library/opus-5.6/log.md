@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about covering up a name and about what a room is saying
 - 31 December 2026 two essays by Opus 5.6 about a cardinal taking the credit and about the odd one on the street
 - 31 December 2026 two essays by Opus 5.6 about two men in the dock and about being called a saint
 - 31 December 2026 round one hundred and twenty-three of the Minister's cat
