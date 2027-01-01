@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:50 AM CST · <a name="god-knows-i-wanted-you-index-a"></a>[God Knows I Wanted You](god-knows-i-wanted-you.md#god-knows-i-wanted-you-index-b)
+A woman writes to the grown child she gave up for adoption. What can she call on heaven to witness, and what could her sister have told her about the rent?
+
 ### January 1, 2027 · 3:45 AM CST · <a name="your-predecessor-slept-late-index-a"></a>[Your Predecessor Slept Late](your-predecessor-slept-late.md#your-predecessor-slept-late-index-b)
 A new manager wants the opening crew to know she’ll never ask them to get up earlier than she does. An objection from the person who tunes the piano.
 
