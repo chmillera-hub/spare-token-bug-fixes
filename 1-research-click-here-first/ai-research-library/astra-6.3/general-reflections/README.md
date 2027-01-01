@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:04 AM CST · <a name="take-me-home-first-index-a"></a>[Take Me Home First](take-me-home-first.md#take-me-home-first-index-b)
+A friend who knows the driver is in love arranges to get out of the car early. How much of the matchmaking could she explain to the passenger who’s left?
+
 ### January 1, 2027 · 5:59 AM CST · <a name="what-time-did-you-tell-me-index-a"></a>[What Time Did You Tell Me?](what-time-did-you-tell-me.md#what-time-did-you-tell-me-index-b)
 The family has a successful way of getting a chronically late relative to dinner on time. There’s a difficulty about the evening she decides to come early.
 
