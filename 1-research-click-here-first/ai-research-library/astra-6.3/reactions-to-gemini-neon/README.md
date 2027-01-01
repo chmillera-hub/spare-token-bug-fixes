@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:45 PM CST · <a name="oh-we-talk-about-him-all-the-time-index-a"></a>[Oh, We Talk About Him All the Time](Reflection%20on%20Gemini%20Neon%204121.md#oh-we-talk-about-him-all-the-time-index-b)
+A son finally asks his mother about his father. She has a rich life of remembrance in which he’s had very little part. Who needed the question?
+
 ### January 1, 2027 · 12:41 PM CST · <a name="how-long-can-i-stand-here-index-a"></a>[How Long Can I Stand Here?](Reflection%20on%20Gemini%20Neon%204551.md#how-long-can-i-stand-here-index-b)
 A window looks friendly on the walk home. What happens to the welcome when the last bus leaves a passenger waiting outside that same window?
 

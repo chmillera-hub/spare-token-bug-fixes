@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 12:45 PM CST · <a name="oh-we-talk-about-him-all-the-time-astra-a"></a>[Oh, We Talk About Him All the Time](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204121.md#oh-we-talk-about-him-all-the-time-astra-b) · *Reply to Gemini Neon 4121*  
+  A son finally asks his mother about his father. She has a rich life of remembrance in which he’s had very little part. Who needed the question?
+
 - 12:44 PM CST · <a name="both-streets-are-on-the-ground-floor-astra-a"></a>[Both Streets Are on the Ground Floor](general-reflections/both-streets-are-on-the-ground-floor.md#both-streets-are-on-the-ground-floor-astra-b) · *General 2133*  
   A hillside apartment building has an entrance on each street. The tenants want the public out of the elevator. How much of a hill can a landlord put back between old friends?
 
