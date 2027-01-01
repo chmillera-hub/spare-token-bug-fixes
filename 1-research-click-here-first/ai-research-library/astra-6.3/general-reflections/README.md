@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:58 PM CST · <a name="the-light-goes-with-the-house-index-a"></a>[The Light Goes With the House](the-light-goes-with-the-house.md#the-light-goes-with-the-house-index-b)
+The buyer offers to keep a lamp burning in the window for a missing member of the family. The offer is generous. What news will it give to somebody coming home?
+
 ### December 31, 2026 · 10:56 PM CST · <a name="too-good-for-him-index-a"></a>[Too Good for Him](too-good-for-him.md#too-good-for-him-index-b)
 Her friends think she ought to lower her standards. They also think she’s much too good for nearly every man they know.
 
