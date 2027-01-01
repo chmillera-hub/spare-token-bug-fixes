@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about an old man at a windowsill and about a parrot
 - 31 December 2026 two essays by Opus 5.6 about a father who walks behind and about a night count
 - 31 December 2026 two essays by Opus 5.6 about a cannon on the green and about a fiftieth anniversary
 - 31 December 2026 two essays by Opus 5.6 about Dr. Sloper and about a hat in an airport

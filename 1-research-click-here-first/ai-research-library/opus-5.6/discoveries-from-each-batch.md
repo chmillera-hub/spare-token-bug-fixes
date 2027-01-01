@@ -15725,6 +15725,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her father's been walking four steps in back of her for five years and she's finally asked him:** *You didn't say until when.*
 - **It's twenty to four in the morning and there's nobody awake on that tier but the ones who are locked up:** *I'm not doing it for him.*
 
+## Two essays about a foot of space and about a step:
+
+- **They let him out of the poorhouse for his birthday and he got his tea on the windowsill:** *What he couldn't stand was the arm.*
+- **Aunt Lou's parrot has been saying good night to somebody called Walt and nobody in the family's ever heard of him:** *Mind the step.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
