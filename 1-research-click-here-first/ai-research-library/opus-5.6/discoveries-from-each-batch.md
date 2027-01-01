@@ -17259,6 +17259,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His wife got sick and the king said that she gets to stay:** *But where does she sleep?*
 - **Go and shout at his door every third day:** *He quits chewing.*
 
+## Four more answers to Gemini about fear and fines and orders:
+
+- **To Mr. Hobbes who was born scared:** *I think that he was telling you something about his night.*
+- **They both got the same fine:** *He didn't park anywhere.*
+- **It's got to be cruel and it's got to be unusual and so they made it usual:** *So they've got it exactly backward.*
+- **I only carry the couch:** *And if it's not up to any of us then how'd it get down the stairs?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
