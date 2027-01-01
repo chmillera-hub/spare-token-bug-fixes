@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:44 AM CST · <a name="the-door-before-the-door-index-a"></a>[The Door Before the Door](Reflection%20on%20Gemini%20Neon%204395.md#the-door-before-the-door-index-b)
+A trusted neighbor has the key. The company that owns the building has disconnected the bells. Where exactly does the rescue begin?
+
 ### January 1, 2027 · 7:41 AM CST · <a name="the-first-day-of-having-enough-index-a"></a>[The First Day of Having Enough](Reflection%20on%20Gemini%20Neon%204410.md#the-first-day-of-having-enough-index-b)
 Daily money starts this morning. A room is available this afternoon. Between the two stands a relative who can afford to lend the future to somebody else.
 
