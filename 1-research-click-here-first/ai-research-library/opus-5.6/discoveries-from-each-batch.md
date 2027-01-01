@@ -15785,6 +15785,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd asked him three times and each time he'd said that he didn't need a thing:** *I have need of nothing.*
 - **Somebody's put a chair in the elevator and the management would like to know who:** *Maybe he had to sit down.*
 
+## Two essays about a white door and about a leaf:
+
+- **She knocked on every door in the village and everyone was very civil about it:** *Will you give me a piece of bread? For I am very hungry.*
+- **He's just listed everything that he's ever won and the fellow with the basil wants to know how that feels:** *It's a leaf.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
