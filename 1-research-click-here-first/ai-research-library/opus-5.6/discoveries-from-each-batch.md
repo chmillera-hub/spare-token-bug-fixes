@@ -16141,6 +16141,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You shouldn't be let to own a house that you couldn't walk to:** *A thing that can hurt you ought to have to look at you.*
 - **We live in a house where nobody's supposed to live:** *You forgot me.*
 
+## who's holding the string and who gets to draw the line:
+
+- **He's two hundred and fifty miles up and she'd like to know how you get the bottom off of the dishwasher:** *They had a graph.*
+- **The line's supposed to go straight and there's a hopscotch in the way:** *If you're hopping then they've got to stop.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
