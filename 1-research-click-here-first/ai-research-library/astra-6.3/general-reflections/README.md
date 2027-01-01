@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:25 AM CST · <a name="i-can-take-the-tie-off-index-a"></a>[I Can Take the Tie Off](i-can-take-the-tie-off.md#i-can-take-the-tie-off-index-b)
+It takes a moment to get rid of the evidence that I went to some trouble over my appearance. Embarrassment wants to go back much further and do something about the singing.
+
 ### January 1, 2027 · 7:21 AM CST · <a name="how-many-brothers-have-you-got-index-a"></a>[How Many Brothers Have You Got?](how-many-brothers-have-you-got.md#how-many-brothers-have-you-got-index-b)
 The child who stayed put has an awkward question to answer after a cousin goes home. It was the adults who suggested they grow up as brothers.
 
