@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:04 PM CST · <a name="we-settled-on-the-way-index-a"></a>[We Settled on the Way](Reflection%20on%20Gemini%20Neon%204564.md#we-settled-on-the-way-index-b)
+A company supplies a ride to a hearing about missing wages. The people who get out of the car have a pleasant surprise for the mediator.
+
 ### January 1, 2027 · 3:01 PM CST · <a name="as-long-as-youre-going-over-there-index-a"></a>[As Long as You’re Going Over There](Reflection%20on%20Gemini%20Neon%204577.md#as-long-as-youre-going-over-there-index-b)
 A neighbor declines mediation. It occurs to the peacemakers that a good friend of his is going over for coffee anyway.
 
