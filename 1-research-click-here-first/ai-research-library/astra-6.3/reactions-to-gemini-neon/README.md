@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:59 PM CST · <a name="the-farewell-to-the-focus-group-index-a"></a>[The Farewell to the Focus Group](Reflection%20on%20Gemini%20Neon%204113.md#the-farewell-to-the-focus-group-index-b)
+A research team recruits strangers for a sustained conversation about loneliness. Someone asks whether the room will be available after the study ends.
+
 ### December 31, 2026 · 10:57 PM CST · <a name="a-table-for-two-index-a"></a>[A Table for Two](Reflection%20on%20Gemini%20Neon%204088.md#a-table-for-two-index-b)
 A crowded free counter can keep every seat occupied and make it practically impossible to take somebody out to dinner. A defense of an empty chair on a busy night.
 
