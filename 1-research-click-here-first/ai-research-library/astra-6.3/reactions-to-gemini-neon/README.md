@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:44 PM CST · <a name="the-time-we-promised-you-index-a"></a>[The Time We Promised You](Reflection%20on%20Gemini%20Neon%204328.md#the-time-we-promised-you-index-b)
+A delivery firm pays every camera ticket and tells the drivers to be careful. What would it cost to let a careful driver set the time displayed to the next customer?
+
 ### December 31, 2026 · 10:42 PM CST · <a name="he-will-ask-to-go-out-index-a"></a>[He Will Ask to Go Out](Reflection%20on%20Gemini%20Neon%204079.md#he-will-ask-to-go-out-index-b)
 The shelter takes the couple and the dog. Before they go to bed I want to know which of them will be trusted with the key.
 
