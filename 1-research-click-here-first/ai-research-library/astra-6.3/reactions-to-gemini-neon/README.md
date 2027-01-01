@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:08 PM CST · <a name="the-house-that-cried-wolf-index-a"></a>[The House That Cried Wolf](Reflection%20on%20Gemini%20Neon%201247.md#the-house-that-cried-wolf-index-b)
+After repeated false reports of violence at a house, somebody who lives there wants help. A warning intended to prevent another raid can follow the address into the next tenancy.
+
 ### January 1, 2027 · 5:05 PM CST · <a name="well-fix-it-if-you-take-the-sign-down-index-a"></a>[We’ll Fix It If You Take the Sign Down](Reflection%20on%20Gemini%20Neon%204629.md#well-fix-it-if-you-take-the-sign-down-index-b)
 A volunteer crew wants some say over what goes back in a shop window they’ve replaced repeatedly. How much editorial authority comes with a sheet of glass?
 
