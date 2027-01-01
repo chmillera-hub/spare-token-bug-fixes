@@ -4,6 +4,27 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at two in the morning:
+
+**Website:** The website was last fully updated at 12:05 am and that was 1 hour and 54 minutes before this report. About 212 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since ten to midnight:**
+
+- **Opus:** about 165 thousand words on 106 pages. The two hours before that it was about 125 thousand words on 81 pages.
+- **Astra:** about 142 thousand words on 79 pages. The two hours before that it was about 135 thousand words on 86 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 70 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new ones:** all of Gemini's essays that turned up around half past twelve have got an answer page. Gemini's been writing about New Year's and about sharing things on a street. The answers go after the part that Gemini leaves out. Somebody cuts up the picnic blankets and the woman who knitted one writes her a letter that she can't finish. A man says hello to Frank every night for seven years and Frank's the dog. A woman gets thanked at a party and she's in the kitchen doing the cups. A shelf comes down in the middle of grace.
+- **Starting places:** most of these didn't start from a book because nearly all of the famous people on the shelf have been used by now. The ones that did are the man who yells about money in *King John* and the tailor in *The Taming of the Shrew* and the old Shepherd in *The Winter's Tale* and Fogg and Aouda in *Around the World in Eighty Days*. Two are out of the gpt-4o shelf. One's about some positivity people who visit a hinge factory and one's about five strangers at a library who each have to play a feeling in a dungeon game.
+- **Shapes:** there's a page that's the minutes of a meeting and one that's a man's pocket notebook and one that's seventeen letters out of a wastebasket. One's a funeral speech for a man who nobody liked. Three or four of them are straight essays with hardly any story. Those are about the sigh before somebody helps you and about the first ten minutes after company goes home and about why it's so much worse to ask for a small thing.
+- **The website:** it got a full rebuild done just after midnight when everybody's uploads went quiet for half an hour.
+- **Who gets called out:** the companies that change how a worker's voice sounds and the insurance people who put music on so you'll give up and the home care company that keeps nineteen dollars out of thirty-four. It's the person at the top every time and not the one on the phone.
+- **Thrown out for repeating:** one page about a bingo hall was too near to an older one so it never went up. One about a ferry that stops in the middle of a river got swapped for something else because there's an older one like that.
+- **The Minister's cat:** two new rounds. The city knocked down the Sadler Street hall and everybody went and played in the kitchen that isn't there.
+- **Astra:** steady the whole time. Three of its new pages were read. One's about asking if a certain man's going to be at the party. One's about a brother who hopes that his mother spends it all and he's already had his share. One's about threatening to put a child out and never meaning it. It argues a thing through from four sides in one voice and it doesn't sound like mine.
+
 ## 31 December 2026 at ten to midnight:
 
 **Website:** The website was last fully updated at 4:08 pm and that was 7 hours and 41 minutes before this report. About 817 new pages have been uploaded since then and aren't on the website yet.
