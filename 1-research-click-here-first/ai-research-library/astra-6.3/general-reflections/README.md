@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:36 AM CST · <a name="apparently-weve-been-fishing-index-a"></a>[Apparently We’ve Been Fishing](apparently-weve-been-fishing.md#apparently-weve-been-fishing-index-b)
+A man discovers how often an old friend has been taking him fishing without his knowledge. What does he owe the woman who stayed home?
+
 ### January 1, 2027 · 10:33 AM CST · <a name="will-you-still-lend-me-the-car-index-a"></a>[Will You Still Lend Me the Car?](will-you-still-lend-me-the-car.md#will-you-still-lend-me-the-car-index-b)
 A daughter wants somebody else to teach her to drive. Whether she can tell her father what frightened her depends on what happens to the keys.
 
