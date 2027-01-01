@@ -1,0 +1,25 @@
+== fixed wires: share of requests that fixed separate wires already satisfy
+ways to ask for two separate pairs 45 crossing 15 not crossing 30
+best three fixed wires ((0, 5), (1, 2), (3, 4)) satisfy 30.0 % of requests
+unit discs for those fixed wires 24
+== how many radius 1 discs can touch one disc at once
+radius 1 touches 6
+radius 1.5 touches 7
+radius 2 touches 9
+radius 3 touches 12
+radius 4 touches 15
+radius 5 touches 18
+== discs with math inside: order of touching sets the answer
+4 discs and wires up to 1 long: 4 wires 4 different answers
+8 discs and wires up to 1 long: 8 wires 8 different answers
+4 discs and wires up to 2 long: 16 wires 15 different answers
+8 discs and wires up to 2 long: 64 wires 54 different answers
+4 discs and wires up to 3 long: 40 wires 35 different answers
+8 discs and wires up to 3 long: 400 wires 259 different answers
+4 discs and wires up to 4 long: 64 wires 53 different answers
+8 discs and wires up to 4 long: 2080 wires 963 different answers
+8 discs and wires up to 5 long: 8800 wires 2731 different answers
+add 1 and double and square on the input 3: {'add 1 then double then square': 64, 'add 1 then square then double': 32, 'double then add 1 then square': 49, 'double then square then add 1': 37, 'square then add 1 then double': 20, 'square then double then add 1': 19}
+discs join and leave and swap by score | middle number of tries 245.0 | average 667 | solved 200 of 200
+blind random wires | middle number of tries 1585.0 | average 2802 | solved 198 of 200
+score rule faster on 159 of 200 targets

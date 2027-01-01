@@ -1,0 +1,96 @@
+== 1 deciding rules (60 equal discs)
+random wandering                             clean   0.0% (+-0.0) linked   0.0% shorted   0.0% requests met   0.0% first link   0.0 used  0.0 ever  0.0 served twice+  0.0
+everyone rushes to every opening             clean  67.9% (+-1.0) linked  67.9% shorted   0.0% requests met  95.4% first link 103.1 used 16.4 ever 56.1 served twice+ 45.0
+nearest two go and the rest ignore           clean  68.6% (+-0.7) linked  68.6% shorted   0.0% requests met  99.5% first link 120.6 used 16.9 ever 51.3 served twice+ 43.9
+nearest two go and the rest keep away        clean  68.3% (+-0.6) linked  68.3% shorted   0.0% requests met  99.6% first link 124.3 used 17.4 ever 50.7 served twice+ 43.9
+evolved rule (see part 9)                    clean  86.0% (+-0.3) linked  86.0% shorted   0.0% requests met 100.0% first link  55.5 used 19.3 ever 53.5 served twice+ 45.8
+== 2 how many wait in line
+line 1                                       clean  80.3% (+-0.4) linked  80.8% shorted   0.5% requests met 100.0% first link  76.5 used 19.1 ever 49.8 served twice+ 44.0
+line 2                                       clean  55.7% (+-0.9) linked  55.7% shorted   0.0% requests met  92.6% first link 155.5 used 15.4 ever 50.1 served twice+ 42.8
+line 3                                       clean  69.9% (+-0.9) linked  69.9% shorted   0.0% requests met  98.8% first link 113.3 used 17.2 ever 51.3 served twice+ 43.8
+line 5                                       clean  83.8% (+-0.3) linked  83.8% shorted   0.0% requests met 100.0% first link  62.8 used 19.5 ever 52.8 served twice+ 45.1
+line 10                                      clean  82.9% (+-0.7) linked  82.9% shorted   0.0% requests met  99.6% first link  65.9 used 17.8 ever 55.6 served twice+ 45.4
+line 20                                      clean  80.9% (+-0.8) linked  80.9% shorted   0.0% requests met  98.5% first link  71.2 used 17.9 ever 56.9 served twice+ 47.7
+line 60                                      clean  77.0% (+-1.0) linked  77.0% shorted   0.0% requests met  93.9% first link  71.0 used 17.2 ever 55.9 served twice+ 44.9
+== 3 hearing distance
+hear 3                                       clean   1.1% (+-0.5) linked   1.1% shorted   0.0% requests met   1.2% first link  46.5 used  5.2 ever 14.8 served twice+ 10.5
+hear 5                                       clean  30.9% (+-1.4) linked  30.9% shorted   0.0% requests met  41.4% first link  97.0 used 13.6 ever 43.5 served twice+ 33.0
+hear 8                                       clean  83.8% (+-0.5) linked  83.8% shorted   0.0% requests met  98.5% first link  58.7 used 19.2 ever 52.9 served twice+ 44.8
+hear 12                                      clean  86.4% (+-0.2) linked  86.4% shorted   0.0% requests met 100.0% first link  53.2 used 19.2 ever 53.7 served twice+ 45.2
+hear 16                                      clean  86.0% (+-0.3) linked  86.0% shorted   0.0% requests met 100.0% first link  55.3 used 19.3 ever 53.5 served twice+ 45.7
+hear 24                                      clean  86.0% (+-0.3) linked  86.0% shorted   0.0% requests met 100.0% first link  55.5 used 19.3 ever 53.5 served twice+ 45.8
+hear 40                                      clean  86.0% (+-0.3) linked  86.0% shorted   0.0% requests met 100.0% first link  55.5 used 19.3 ever 53.5 served twice+ 45.8
+== 4 number of discs
+discs 10                                     clean   3.1% (+-0.6) linked   3.1% shorted   0.0% requests met   3.6% first link  62.5 used  8.4 ever 10.0 served twice+ 10.0
+discs 20                                     clean  36.7% (+-1.7) linked  36.7% shorted   0.0% requests met  45.4% first link  75.3 used 15.0 ever 20.0 served twice+ 20.0
+discs 30                                     clean  75.2% (+-0.8) linked  75.2% shorted   0.0% requests met  94.9% first link  82.0 used 18.5 ever 30.0 served twice+ 29.9
+discs 40                                     clean  84.9% (+-0.3) linked  84.9% shorted   0.0% requests met 100.0% first link  59.6 used 19.2 ever 39.6 served twice+ 38.1
+discs 60                                     clean  86.0% (+-0.3) linked  86.0% shorted   0.0% requests met 100.0% first link  55.5 used 19.3 ever 53.5 served twice+ 45.8
+discs 90                                     clean  86.7% (+-0.3) linked  86.7% shorted   0.0% requests met 100.0% first link  52.6 used 19.3 ever 68.0 served twice+ 50.7
+discs 130                                    clean  87.5% (+-0.3) linked  87.5% shorted   0.0% requests met 100.0% first link  49.4 used 18.6 ever 80.5 served twice+ 49.1
+== 4b crowding and keeping away
+130 evolved rule                             clean  87.5% (+-0.3) linked  87.5% shorted   0.0% requests met 100.0% first link  49.4 used 18.6 ever 80.5 served twice+ 49.1
+130 evolved rule plus keep away              clean  86.2% (+-0.2) linked  86.2% shorted   0.0% requests met 100.0% first link  53.0 used 18.6 ever 76.0 served twice+ 48.3
+130 everyone rushes                          clean  79.2% (+-0.8) linked  79.6% shorted   0.3% requests met  97.2% first link  62.9 used 16.4 ever 87.6 served twice+ 44.0
+250 evolved rule                             clean  69.7% (+-1.4) linked  90.5% shorted  20.8% requests met 100.0% first link  29.4 used 18.4 ever 98.6 served twice+ 46.1
+250 evolved rule plus keep away              clean  87.1% (+-0.3) linked  87.6% shorted   0.5% requests met 100.0% first link  43.1 used 18.8 ever 97.6 served twice+ 46.7
+250 everyone rushes                          clean  49.6% (+-1.8) linked  86.6% shorted  37.0% requests met  99.3% first link  33.1 used 15.1 ever 108.1 served twice+ 36.0
+== 5 sizes with equal total material (area of 60 unit discs)
+60 radius 1                                  clean  86.0% (+-0.3) linked  86.0% shorted   0.0% requests met 100.0% first link  55.5 used 19.3 ever 53.5 served twice+ 45.8
+27 radius 1.5                                clean  83.7% (+-0.5) linked  83.7% shorted   0.0% requests met  99.8% first link  62.4 used 12.3 ever 26.6 served twice+ 25.4
+15 radius 2                                  clean  70.2% (+-1.0) linked  70.2% shorted   0.0% requests met  88.6% first link  80.6 used  8.5 ever 15.0 served twice+ 14.8
+28 radius 1 + 8 radius 2                     clean  86.6% (+-0.3) linked  86.6% shorted   0.0% requests met 100.0% first link  52.3 used 16.2 ever 35.6 served twice+ 33.8
+107 radius 0.75                              clean  86.3% (+-0.2) linked  86.3% shorted   0.0% requests met 100.0% first link  54.2 used 26.0 ever 83.7 served twice+ 64.8
+   scarce material (area of 24 unit discs)
+24 radius 1                                  clean  58.8% (+-1.2) linked  58.8% shorted   0.0% requests met  77.3% first link  93.1 used 16.9 ever 24.0 served twice+ 24.0
+6 radius 2                                   clean  14.8% (+-1.1) linked  14.8% shorted   0.0% requests met  17.8% first link  67.3 used  4.8 ever  6.0 served twice+  6.0
+12 radius 1 + 3 radius 2                     clean  36.1% (+-1.5) linked  36.1% shorted   0.0% requests met  46.0% first link  83.4 used 11.9 ever 15.0 served twice+ 15.0
+43 radius 0.75                               clean  80.1% (+-0.4) linked  80.1% shorted   0.0% requests met  99.5% first link  76.5 used 24.6 ever 43.0 served twice+ 42.7
+== 6 damage: discs in the wires removed at step 200 (one request set of 400 steps)
+removed 0: clean at step 199 99.7%  200 99.7%  210 99.9% 220 99.9% 240 99.9% 280 100.0% 399 100.0%
+removed 1: clean at step 199 99.7%  200 57.1%  210 76.1% 220 86.9% 240 96.9% 280 98.9% 399 100.0%
+removed 3: clean at step 199 99.7%  200 21.1%  210 42.9% 220 59.6% 240 82.9% 280 96.7% 399 100.0%
+removed 6: clean at step 199 99.7%  200 3.5%  210 14.4% 220 25.8% 240 55.6% 280 89.4% 399 99.9%
+== 7 moving posts: follow pull off and on
+drift 0.01 follow off                        clean  64.4% (+-2.5) linked  69.0% shorted   4.6% requests met 100.0% first link  87.8 used 15.6 ever 40.7 served twice+ 35.5
+drift 0.01 follow on                         clean  80.7% (+-2.1) linked  87.1% shorted   6.5% requests met 100.0% first link  65.7 used 21.2 ever 31.6 served twice+ 19.5
+drift 0.03 follow off                        clean  34.4% (+-1.9) linked  44.5% shorted  10.1% requests met  99.2% first link 126.0 used  9.2 ever 47.8 served twice+ 43.5
+drift 0.03 follow on                         clean  40.0% (+-2.0) linked  49.9% shorted   9.9% requests met 100.0% first link 101.2 used 11.1 ever 48.5 served twice+ 43.6
+drift 0.06 follow off                        clean  20.7% (+-1.2) linked  27.6% shorted   7.0% requests met  99.2% first link 146.3 used  5.8 ever 51.0 served twice+ 47.3
+drift 0.06 follow on                         clean  20.8% (+-1.4) linked  27.7% shorted   6.8% requests met  99.2% first link 144.4 used  5.2 ever 50.6 served twice+ 46.5
+drift 0.10 follow off                        clean  14.8% (+-1.1) linked  19.1% shorted   4.3% requests met 100.0% first link 167.6 used  3.5 ever 53.5 served twice+ 48.7
+drift 0.10 follow on                         clean  15.3% (+-0.9) linked  20.3% shorted   4.9% requests met  99.2% first link 146.5 used  2.8 ever 51.8 served twice+ 45.6
+== 8 crossing requests flat and in 3D
+flat not crossing                            clean  86.0% (+-0.3) linked  86.0% shorted   0.0% requests met 100.0% first link  55.5 used 19.3 ever 53.5 served twice+ 45.8
+flat crossing                                clean   1.0% (+-0.1) linked  74.7% shorted  73.7% requests met  99.0% first link  93.5 used 24.1 ever 57.7 served twice+ 53.3
+3D crossing                                  clean   2.0% (+-0.3) linked   2.1% shorted   0.1% requests met   9.7% first link 291.2 used  7.6 ever 56.1 served twice+ 28.5
+== 9 evolving the rule (score only)
+gen  0 best 82.9% average 55.7% | hear 43.7 line 8 keep 4.9 wiggle 0.016 patience 65
+gen  5 best 86.1% average 82.0% | hear 39.9 line 7 keep 0.9 wiggle 0.008 patience 139
+gen 10 best 87.9% average 82.8% | hear 34.0 line 6 keep 0.0 wiggle 0.000 patience 136
+gen 15 best 87.4% average 83.5% | hear 42.5 line 6 keep 0.0 wiggle 0.000 patience 118
+gen 20 best 87.4% average 84.4% | hear 45.0 line 7 keep 0.1 wiggle 0.004 patience 93
+gen 25 best 86.7% average 83.0% | hear 44.8 line 7 keep 0.0 wiggle 0.000 patience 138
+gen 30 best 87.5% average 83.5% | hear 43.3 line 6 keep 0.3 wiggle 0.000 patience 109
+average of top 8: hear 44.3 line 6.7 keep 0.2 wiggle 0.005 patience 118
+hand-written rule on fresh runs              clean  68.0% (+-0.3) linked  68.0% shorted   0.0% requests met  99.5% first link 124.7 used 17.4 ever 50.8 served twice+ 44.1
+evolved rule on fresh runs                   clean  86.5% (+-0.1) linked  86.5% shorted   0.0% requests met 100.0% first link  52.6 used 19.2 ever 53.2 served twice+ 45.2
+== 10 why the flat rule struggles in 3D (crossing requests and 90 discs)
+3D line 1 wiggle 0.005 keep 0                clean  69.0% (+-0.5) linked  69.0% shorted   0.0% requests met 100.0% first link 123.9 used 26.0 ever 61.6 served twice+ 57.1
+3D line 1 wiggle 0.005 keep 3                clean  66.7% (+-0.4) linked  66.7% shorted   0.0% requests met 100.0% first link 133.2 used 25.7 ever 59.8 served twice+ 55.8
+3D line 1 wiggle 0.080 keep 0                clean  60.4% (+-0.5) linked  60.4% shorted   0.0% requests met 100.0% first link 158.5 used 24.9 ever 65.4 served twice+ 58.3
+3D line 1 wiggle 0.080 keep 3                clean  60.0% (+-0.5) linked  60.0% shorted   0.0% requests met 100.0% first link 160.1 used 25.0 ever 61.2 served twice+ 55.4
+3D line 1 wiggle 0.160 keep 0                clean  52.0% (+-0.7) linked  52.0% shorted   0.0% requests met  99.8% first link 191.6 used 23.9 ever 69.0 served twice+ 58.1
+3D line 1 wiggle 0.160 keep 3                clean  48.3% (+-0.7) linked  48.3% shorted   0.0% requests met 100.0% first link 207.0 used 23.4 ever 66.2 served twice+ 57.5
+3D line 2 wiggle 0.005 keep 0                clean  23.6% (+-1.3) linked  23.6% shorted   0.0% requests met  52.6% first link 213.8 used 15.8 ever 58.8 served twice+ 47.7
+3D line 2 wiggle 0.005 keep 3                clean  34.4% (+-1.3) linked  34.4% shorted   0.0% requests met  72.0% first link 204.5 used 19.4 ever 63.2 served twice+ 55.7
+3D line 2 wiggle 0.080 keep 0                clean  24.0% (+-1.2) linked  24.0% shorted   0.0% requests met  60.9% first link 233.4 used 16.1 ever 65.6 served twice+ 54.0
+3D line 2 wiggle 0.080 keep 3                clean  33.8% (+-1.1) linked  33.8% shorted   0.0% requests met  78.2% first link 222.5 used 19.1 ever 65.8 served twice+ 57.7
+3D line 2 wiggle 0.160 keep 0                clean  25.3% (+-0.9) linked  25.3% shorted   0.0% requests met  75.0% first link 258.7 used 17.2 ever 70.5 served twice+ 59.0
+3D line 2 wiggle 0.160 keep 3                clean  32.3% (+-1.0) linked  32.3% shorted   0.0% requests met  82.9% first link 240.2 used 19.1 ever 68.4 served twice+ 58.4
+3D line 7 wiggle 0.005 keep 0                clean   2.0% (+-0.3) linked   2.1% shorted   0.1% requests met   9.7% first link 291.2 used  7.6 ever 56.1 served twice+ 28.5
+3D line 7 wiggle 0.005 keep 3                clean   4.4% (+-0.7) linked   4.4% shorted   0.0% requests met  15.1% first link 250.6 used  8.3 ever 61.1 served twice+ 30.9
+3D line 7 wiggle 0.080 keep 0                clean   2.3% (+-0.4) linked   2.3% shorted   0.0% requests met   9.9% first link 282.0 used  7.6 ever 60.4 served twice+ 30.0
+3D line 7 wiggle 0.080 keep 3                clean   2.7% (+-0.3) linked   2.7% shorted   0.0% requests met  14.9% first link 293.4 used  8.4 ever 64.8 served twice+ 34.0
+3D line 7 wiggle 0.160 keep 0                clean   2.4% (+-0.2) linked   2.4% shorted   0.0% requests met  15.1% first link 306.5 used  8.6 ever 67.3 served twice+ 36.3
+3D line 7 wiggle 0.160 keep 3                clean   3.1% (+-0.3) linked   3.1% shorted   0.0% requests met  21.0% first link 309.2 used  9.5 ever 69.7 served twice+ 40.1
