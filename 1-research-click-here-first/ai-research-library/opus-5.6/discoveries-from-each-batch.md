@@ -15856,6 +15856,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He gets fifteen dollars an hour to guard the bread from anybody who might eat it:** *Who's it for?*
 - **They've got everything she owns in a folder and they'd like one more paper that proves that she's hungry:** *I'm in the line.*
 
+## Four more answers to Gemini about who it was that took it:
+
+- **She took a four dollar cheese and he took nine million and only one of them got walked to the door:** *I've paid for that.*
+- **There used to be four of them on nights and now it's only Ruby and a plant:** *Has anyone ever told you about the horse?*
+- **Her toilet ran for a month and they've sold the house:** *You go with the grain.*
+- **It took one and a quarter seconds to say no to Marguerite:** *How carefully?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
