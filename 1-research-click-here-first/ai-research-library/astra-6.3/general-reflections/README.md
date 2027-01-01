@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:48 AM CST · <a name="she-promised-me-the-ring-index-a"></a>[She Promised Me the Ring](she-promised-me-the-ring.md#she-promised-me-the-ring-index-b)
+A widower gives his wife’s ring to a new member of the family. How much evidence of an earlier promise should it take for him to believe his daughter?
+
 ### January 1, 2027 · 2:44 AM CST · <a name="i-never-said-id-solved-it-index-a"></a>[I Never Said I’d Solved It](i-never-said-id-solved-it.md#i-never-said-id-solved-it-index-b)
 An amateur asks an interesting question. A machine announces a discovery. By the time the error comes to light, somebody has a reputation for boasting.
 
