@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:16 PM CST · <a name="walking-distance-index-a"></a>[Walking Distance](Reflection%20on%20Gemini%20Neon%204290.md#walking-distance-index-b)
+An applicant for a night desk job lives just across the street. Why does the lodging house need to know whether she can drive, and who has the keys when the plumbing goes?
+
 ### December 31, 2026 · 9:14 PM CST · <a name="what-color-were-they-index-a"></a>[What Color Were They?](Reflection%20on%20Gemini%20Neon%204282.md#what-color-were-they-index-b)
 A sister sends flowers. How much of a shared afternoon will come back to her brother at the sight of a particular shade of blue? I’m prepared to defend the suspense.
 
