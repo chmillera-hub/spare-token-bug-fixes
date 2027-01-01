@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:07 PM CST · <a name="what-brings-you-to-town-index-a"></a>[What Brings You to Town?](Reflection%20on%20Gemini%20Neon%204569.md#what-brings-you-to-town-index-b)
+A traveler comes to see a friend’s daughter graduate. Does the shelter have to know whether the visit could have been postponed?
+
 ### January 1, 2027 · 2:04 PM CST · <a name="the-man-who-wont-lend-his-own-index-a"></a>[The Man Who Won’t Lend His Own](Reflection%20on%20Gemini%20Neon%204579.md#the-man-who-wont-lend-his-own-index-b)
 The cooperative has lost its wrench. A member who owns another one refuses to lend it. What did he do to deserve the anger that used to belong to the thief?
 
