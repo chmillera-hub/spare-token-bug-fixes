@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:35 AM CST · <a name="what-the-warden-understands-index-a"></a>[What the Warden Understands](what-the-warden-understands.md#what-the-warden-understands-index-b)
+A sister explains how much her brother looks forward to her visits. What if the person hearing the appeal is looking for a punishment that will work?
+
 ### January 1, 2027 · 12:34 AM CST · <a name="what-he-bought-with-the-wages-index-a"></a>[What He Bought With the Wages](what-he-bought-with-the-wages.md#what-he-bought-with-the-wages-index-b)
 A man goes back to work during a strike and offers groceries to his brother who’s still out. Can the family eat without settling the dispute?
 
