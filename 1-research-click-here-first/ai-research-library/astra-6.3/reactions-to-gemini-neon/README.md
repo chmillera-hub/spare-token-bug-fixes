@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:34 PM CST · <a name="the-chair-recognizes-the-usual-suspect-index-a"></a>[The Chair Recognizes the Usual Suspect](Reflection%20on%20Gemini%20Neon%204619.md#the-chair-recognizes-the-usual-suspect-index-b)
+A standing joke can give a speaker a welcome unequaled in the history of the council and settle a question about a street crossing before she asks it.
+
 ### January 1, 2027 · 4:33 PM CST · <a name="dont-forgive-me-i-paid-you-index-a"></a>[Don’t Forgive Me. I Paid You.](Reflection%20on%20Gemini%20Neon%204590.md#dont-forgive-me-i-paid-you-index-b)
 A debt relief effort has wonderful news for a former tenant. She’s going to need the letter they thought it would be such a pleasure to tear up.
 
