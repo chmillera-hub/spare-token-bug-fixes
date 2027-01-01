@@ -16759,6 +16759,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The answer was no and forty thousand people were looking at it:** *She got down on the ground with me.*
 - **To whoever gets 4C after me:** *It's not your fault that it was mine.*
 
+## a brick wall and a cold chapel:
+
+- **Two captains and a wall:** *She's just heard what she goes for.*
+- **Father Dunne hasn't believed a word of it since the boiler went:** *It was on the end of her own arm.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
