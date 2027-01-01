@@ -17448,6 +17448,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How we got to be the best flatball team in the city:** *Nobody's tall in flatball.*
 - **A letter to my brother about the bucket club:** *Did you think that you thought of it?*
 
+## Four more answers to Gemini about listening and sharing and feeling it:
+
+- **I went in to get out of the rain and nobody said anything for an hour:** *It's been raining since September.*
+- **We couldn't decide about the house so we passed it across the table:** *They sent us what it weighed.*
+- **An ant answers her mail:** *They keep getting told that it's an appendix.*
+- **The last car on the number twelve line has something to say:** *Fourteen people were holding that envelope.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
