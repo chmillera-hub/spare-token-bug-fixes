@@ -16215,6 +16215,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty-eight and everybody's got to say what they were trying to get up on:** *Subject got up on it.*
 
+## who you get up out of your chair for:
+
+- **They'd got Grandpa stuck in the Apple Blossom parade and people were throwing him candy:** *He ran the scale.*
+- **There are five people at the gate at six in the morning and each one of them's got a clean shirt:** *I saw the creases.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

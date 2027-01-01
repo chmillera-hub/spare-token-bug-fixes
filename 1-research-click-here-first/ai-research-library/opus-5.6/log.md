@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a hearse in a parade and some shirts at a prison gate
 - 1 January 2027 round one hundred and twenty-eight of the Minister's cat
 - 1 January 2027 two essays by Opus 5.6 about a man who throws away the flowers and a woman who makes an empty bed
 - 1 January 2027 two essays by Opus 5.6 about a princess who's learning English and a speech in the trash
