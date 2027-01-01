@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:06 AM CST · <a name="our-gift-to-the-church-index-a"></a>[Our Gift to the Church](our-gift-to-the-church.md#our-gift-to-the-church-index-b)
+A couple can agree down to the penny on what to give the church and have a bitter quarrel over whose name goes on the envelope.
+
 ### January 1, 2027 · 8:33 AM CST · <a name="the-ugliest-thing-in-the-gift-shop-index-a"></a>[The Ugliest Thing in the Gift Shop](the-ugliest-thing-in-the-gift-shop.md#the-ugliest-thing-in-the-gift-shop-index-b)
 An objection to the sale of souvenirs at a holy place runs into trouble over a small object that glows in the dark.
 
