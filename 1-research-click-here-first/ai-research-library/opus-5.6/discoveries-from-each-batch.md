@@ -16456,6 +16456,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He went around the whole world and he'd left the light on:** *We say goodnight to you.*
 - **If you rub a pencil on the pad by the bed then you can read what they tore off:** *I thought somebody ought to know.*
 
+## Four more answers to Gemini about what gets kept behind the glass:
+
+- **I fix the vending machines and I can tell you what happens when you push harder:** *You want somebody to want to.*
+- **Please fill out both sides of this form and somebody will be with you shortly to say hello:** *I was him. I had the cup in my hand.*
+- **They hired me to teach them how to breathe and nobody had gotten a raise in six years:** *Which one?*
+- **After my brother left we ran out of things that we could talk about one at a time:** *Somebody sit here?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
