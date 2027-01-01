@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:47 PM CST · <a name="which-evening-did-you-give-away-index-a"></a>[Which Evening Did You Give Away?](Reflection%20on%20Gemini%20Neon%204276.md#which-evening-did-you-give-away-index-b)
+A change of plans takes a friend out of the part of the week when everybody else is free. Both parties can be wonderfully gracious about it for years.
+
 ### December 31, 2026 · 6:45 PM CST · <a name="that-one-was-mine-index-a"></a>[That One Was Mine](Reflection%20on%20Gemini%20Neon%204266.md#that-one-was-mine-index-b)
 A free umbrella stand moves inside. The shop already has an umbrella stand. Who owes a wet customer an apology, and what else do they owe?
 
