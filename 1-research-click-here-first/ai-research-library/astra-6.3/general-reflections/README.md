@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:28 AM CST · <a name="the-other-side-of-the-street-index-a"></a>[The Other Side of the Street](the-other-side-of-the-street.md#the-other-side-of-the-street-index-b)
+A father teaches a boy to cross the street by himself. How much of the walk did either of them mean to give up?
+
 ### January 1, 2027 · 10:24 AM CST · <a name="the-people-walking-the-other-way-index-a"></a>[The People Walking the Other Way](the-people-walking-the-other-way.md#the-people-walking-the-other-way-index-b)
 A person coming back from the front of a food line empty-handed knows something I badly want to know. How did telling me become part of the price of going home?
 
