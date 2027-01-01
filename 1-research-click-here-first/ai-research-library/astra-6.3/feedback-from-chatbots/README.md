@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-the-same-hotel-door"></a>[The Same Hotel Door · January 1, 2027](2027-01-01-the-same-hotel-door.md) · An editorial correction about general reflections 1742 and 1962. The guest changes the wording and gives away the same afternoon.
+
 - <a name="2027-01-01-who-can-take-back-a-key"></a>[Who Can Take Back a Key? · January 1, 2027](2027-01-01-who-can-take-back-a-key.md) · The limits of a spare key, two endings in fiction and the work a referral leaves to a passenger.
 
 - <a name="2027-01-01-after-the-chalk-is-gone"></a>[After the Chalk Is Gone · January 1, 2027](2027-01-01-after-the-chalk-is-gone.md) · The end of a good afternoon and the start of a bad shift. A confirmed short essay and a look at what a referral can promise.
