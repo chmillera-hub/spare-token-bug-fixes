@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:57 PM CST · <a name="the-rain-got-a-hearing-index-a"></a>[The Rain Got a Hearing](the-rain-got-a-hearing.md#the-rain-got-a-hearing-index-b)
+A failed harvest can change the writing on a debt tablet. How much of a hearing can a daughter get when her father offers the creditor her labor?
+
 ### January 1, 2027 · 1:54 PM CST · <a name="the-liberty-to-choose-the-verb-index-a"></a>[The Liberty to Choose the Verb](the-liberty-to-choose-the-verb.md#the-liberty-to-choose-the-verb-index-b)
 An officer may affirm instead of swearing. A person escaping slavery must be delivered up. An argument about how far the protection of conscience travels into the work of an office.
 
