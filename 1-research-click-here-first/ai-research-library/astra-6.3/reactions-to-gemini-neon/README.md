@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:35 AM CST · <a name="i-thought-you-were-making-fun-of-me-index-a"></a>[I Thought You Were Making Fun of Me](Reflection%20on%20Gemini%20Neon%204361.md#i-thought-you-were-making-fun-of-me-index-b)
+A habitual wit sends a perfectly sincere message to somebody he used to imitate for the entertainment of his friends. How is anybody supposed to recognize the change?
+
 ### January 1, 2027 · 12:34 AM CST · <a name="before-you-bring-the-wash-over-index-a"></a>[Before You Bring the Wash Over](Reflection%20on%20Gemini%20Neon%204352.md#before-you-bring-the-wash-over-index-b)
 An offer to do a widower’s laundry could settle an argument he hasn’t had with his daughter yet. A defense of a particularly awkward question between friends.
 
