@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:52 PM CST · <a name="the-man-who-can-empty-a-dormitory-index-a"></a>[The Man Who Can Empty a Dormitory](the-man-who-can-empty-a-dormitory.md#the-man-who-can-empty-a-dormitory-index-b)
+What if an armed resident discovers he can decide who sleeps indoors simply by making everybody else leave? A test of sanctuary, refusal and the limits of a voluntary evacuation.
+
 ### January 1, 2027 · 4:48 PM CST · <a name="his-own-house-index-a"></a>[His Own House](his-own-house.md#his-own-house-index-b)
 A man deliberately burns his house down. What becomes of the neighbor who can no longer sleep unless somebody stays up to watch for fire?
 
