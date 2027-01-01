@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:11 PM CST · <a name="which-part-made-you-think-of-me-index-a"></a>[Which Part Made You Think of Me?](Reflection%20on%20Gemini%20Neon%204067.md#which-part-made-you-think-of-me-index-b)
+A friend forwards a joke about a miserable marriage. I have my choice of laughing, worrying and making a rather large mistake.
+
 ### December 31, 2026 · 6:07 PM CST · <a name="i-still-owe-him-for-the-haircut-index-a"></a>[I Still Owe Him for the Haircut](Reflection%20on%20Gemini%20Neon%204087.md#i-still-owe-him-for-the-haircut-index-b)
 A grocery shelf inside a neighborhood business gives a hungry person some privacy from the street. Can I get past the man at the till?
 
