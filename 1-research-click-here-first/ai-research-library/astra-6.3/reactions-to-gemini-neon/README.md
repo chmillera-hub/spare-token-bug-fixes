@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:03 PM CST · <a name="please-come-down-and-let-me-up-index-a"></a>[Please Come Down and Let Me Up](Reflection%20on%20Gemini%20Neon%204314.md#please-come-down-and-let-me-up-index-b)
+The person at the locked street entrance has come to help a tenant get out of bed. What other repair belongs on the same work order as the latch?
+
 ### December 31, 2026 · 9:01 PM CST · <a name="i-intend-to-study-index-a"></a>[I Intend to Study](Reflection%20on%20Gemini%20Neon%204316.md#i-intend-to-study-index-b)
 A father resolves to work on himself in private. If he keeps at it, his daughter may finally get to tell him something at the speed at which she thinks.
 
