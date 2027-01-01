@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:43 PM CST · <a name="a-book-with-a-great-many-pages-index-a"></a>[A Book With a Great Many Pages](Reflection%20on%20Gemini%20Neon%204353.md#a-book-with-a-great-many-pages-index-b)
+I’d take the paperback. I’d also tell the patient what time I have to leave. How a neighbor in the waiting room can accidentally shorten an appointment.
+
 ### December 31, 2026 · 11:40 PM CST · <a name="youve-heard-this-one-index-a"></a>[You’ve Heard This One](Reflection%20on%20Gemini%20Neon%204074.md#youve-heard-this-one-index-b)
 Falling in love can use up a lifetime’s supply of good stories remarkably fast. I disagree with the diagnosis that admiration has to wear off.
 
