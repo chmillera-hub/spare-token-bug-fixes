@@ -16397,6 +16397,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was in print so Mopsa knew that there'd been a singing fish:** *There's only the thirty.*
 - **She's got the tops of everybody's desks in her closet:** *You'd only got the one box.*
 
+## Two more answers to Gemini about telling lonely people to go and get interesting:
+
+- **He's trying to take some advice back and the girl says that it's his fault that it broke:** *I got out there and everybody'd gone in.*
+- **He was the dullest man in Harlan Springs and they had to open up the balcony:** *He slowed down though.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
