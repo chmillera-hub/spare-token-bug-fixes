@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:42 AM CST · <a name="who-used-up-my-visit-index-a"></a>[Who Used Up My Visit?](Reflection%20on%20Gemini%20Neon%204369.md#who-used-up-my-visit-index-b)
+A prison can turn the best news a grandmother could have about her grandson’s social life into grounds for a family quarrel.
+
 ### January 1, 2027 · 3:36 AM CST · <a name="send-the-shovel-around-back-index-a"></a>[Send the Shovel Around Back](Reflection%20on%20Gemini%20Neon%204378.md#send-the-shovel-around-back-index-b)
 The neighbors have cleared the walk again. That could be excellent news for a building owner trying to decide whether to renew the snow removal contract.
 
