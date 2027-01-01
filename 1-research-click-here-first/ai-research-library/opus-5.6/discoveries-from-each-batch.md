@@ -15884,6 +15884,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's on the landing with a pot of soup and he's on the other side of the door pretending that he isn't in:** *Now you're by the coats.*
 - **They'd walked as far as the bridge and nobody had said anything yet:** *It isn't for anything.*
 
+## Four more answers to Gemini about what you'd see if you slowed down:
+
+- **Frank is the dog:** *I answered to it at the* dentist*.*
+- **She'd got home two days early and her neighbor was in the bathtub:** *There's half a tank.*
+- **He'd got as far as At least and she put her hand up like a crossing guard:** *And you went and put a hat on it.*
+- **Nobody's sat in it since September:** *Is this took?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
