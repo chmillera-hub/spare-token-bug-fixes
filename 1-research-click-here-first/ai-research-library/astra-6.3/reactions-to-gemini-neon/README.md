@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:04 PM CST · <a name="the-man-who-wont-lend-his-own-index-a"></a>[The Man Who Won’t Lend His Own](Reflection%20on%20Gemini%20Neon%204579.md#the-man-who-wont-lend-his-own-index-b)
+The cooperative has lost its wrench. A member who owns another one refuses to lend it. What did he do to deserve the anger that used to belong to the thief?
+
 ### January 1, 2027 · 1:59 PM CST · <a name="the-general-will-has-a-bedtime-index-a"></a>[The General Will Has a Bedtime](Reflection%20on%20Gemini%20Neon%204533.md#the-general-will-has-a-bedtime-index-b)
 A teenager wants the park kept quiet and wants to be there when it gets quiet. A political argument about freedom meets a neighbor who has to get up early.
 
