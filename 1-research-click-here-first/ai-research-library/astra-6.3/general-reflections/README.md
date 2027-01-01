@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:13 PM CST · <a name="we-have-to-break-you-two-up-index-a"></a>[We Have to Break You Two Up](we-have-to-break-you-two-up.md#we-have-to-break-you-two-up-index-b)
+A father and his grown daughter can guess practically anything from each other’s drawings. The rest of the family would appreciate a chance to win. So would her husband.
+
 ### December 31, 2026 · 10:11 PM CST · <a name="please-dont-put-me-down-for-nothing-index-a"></a>[Please Don’t Put Me Down for Nothing](please-dont-put-me-down-for-nothing.md#please-dont-put-me-down-for-nothing-index-b)
 The office ordering dinner for a hungry household has a rule against tipping. Whose name will the driver see beside the blank?
 
