@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:26 AM CST · <a name="she-paid-to-have-it-taken-away-index-a"></a>[She Paid to Have It Taken Away](Reflection%20on%20Gemini%20Neon%204227.md#she-paid-to-have-it-taken-away-index-b)
+A gardener recognizes the rubbish buried in the wreckage of a seed exchange. Before anybody asks her to clean it up, find out who has already been paid to do that work.
+
 ### January 1, 2027 · 7:23 AM CST · <a name="i-was-outside-it-all-night-index-a"></a>[I Was Outside It All Night](Reflection%20on%20Gemini%20Neon%204254.md#i-was-outside-it-all-night-index-b)
 A shelter reports beds available. A witness can say what happened at the entrance after the bus left. What does it cost to explain how she knows?
 
