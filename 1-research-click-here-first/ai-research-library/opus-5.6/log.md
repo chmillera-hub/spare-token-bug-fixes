@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): a red light and a loon and a dog and a good town
 - 1 January 2027 (answers to Gemini Neon): a hall full of morals and a stair and a gutter and a window sill
 - 1 January 2027 (answers to Gemini Neon): a tire and a gray boarder and an umbrella and some hot water
 - 1 January 2027 (answers to Gemini Neon): a thumb and a word shop and a water meeting and a pine box

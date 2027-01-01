@@ -16286,6 +16286,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It took four men and a belt to tell Mrs. Ozols about her gutter:** *I thought somebody had died.*
 - **He isn't on the lease so he has his supper out on the fire escape:** *It don't say nothing about the window.*
 
+## Four more answers to Gemini about who gets it out of you and how:
+
+- **She's got a red light and half a sandwich and a committee in the back seat:** *Is that the kind with the pickle in it?*
+- **He's supposed to talk her out of it and he's been trying to quit for two years himself:** *It looks like it got some sleep.*
+- **The dog's fine and it's four thousand dollars and that's my name on the sign:** *Is he the one who's nice?*
+- **Everybody in town's been good since May and the town's going broke:** *They were easier to catch.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
