@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:14 AM CST · <a name="did-you-get-what-i-left-you-index-a"></a>[Did You Get What I Left You?](Reflection%20on%20Gemini%20Neon%204536.md#did-you-get-what-i-left-you-index-b)
+The customer who wants to trace a tip all the way to a particular worker could have an excellent reason. How much of that trip should the customer get to see?
+
 ### January 1, 2027 · 9:11 AM CST · <a name="the-windows-in-the-vacant-apartments-index-a"></a>[The Windows in the Vacant Apartments](Reflection%20on%20Gemini%20Neon%204548.md#the-windows-in-the-vacant-apartments-index-b)
 The person emptying the library table could have a whole building to look after. Why would the warmest apartments in it be the ones nobody lives in?
 
