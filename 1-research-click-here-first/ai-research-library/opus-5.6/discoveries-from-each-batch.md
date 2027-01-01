@@ -16084,6 +16084,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a card trick and the card is Tuesday:** *They want you looking at you.*
 - **He's got a fever of a hundred and three and it's going to cost her a point and a half:** *I gave you that one anyhow.*
 
+## Four more answers to Gemini about who gets the bill:
+
+- **He'd have been all paid up on that taillight in a year and that was four years ago:** *I've never had one get done.*
+- **The last baby in the county's turning one and everybody's been asked:** *She isn't* done*.*
+- **The trash has got a valet and nobody'd told Hector:** *It's your ancillary.*
+- **They got the two letters mixed up and everybody got the other one's:** *I'm the* mountain*.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

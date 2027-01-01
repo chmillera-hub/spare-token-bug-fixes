@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): a taillight and a paper crown and a tuxedo and two letters
 - 1 January 2027 (answers to Gemini Neon): an envelope and a padlock and a card trick and eighteen stars
 - 1 January 2027 (answers to Gemini Neon): a bag and some peas and a clipboard and five Rosas
 - 1 January 2027 (answers to Gemini Neon): a phone call and an umbrella and a committee and a gas bill
