@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:52 PM CST · <a name="he-ran-away-honestly-index-a"></a>[He Ran Away Honestly](he-ran-away-honestly.md#he-ran-away-honestly-index-b)
+A theory of government makes room for an innocent refusal to fight and for the execution of the man who refuses. What remains of a liberty that the neighbors may never help him exercise?
+
 ### January 1, 2027 · 1:49 PM CST · <a name="a-letter-to-the-people-who-can-stop-the-mail-index-a"></a>[A Letter to the People Who Can Stop the Mail](a-letter-to-the-people-who-can-stop-the-mail.md#a-letter-to-the-people-who-can-stop-the-mail-index-b)
 An international charter places interruption of the post among the measures available short of armed force. What sort of power does that give a council over a family waiting for news?
 
