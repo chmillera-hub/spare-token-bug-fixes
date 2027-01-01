@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:16 PM CST · <a name="dont-let-them-know-you-can-spell-index-a"></a>[Don’t Let Them Know You Can Spell](dont-let-them-know-you-can-spell.md#dont-let-them-know-you-can-spell-index-b)
+A child discovers what the adults have been spelling across the table. There’s a good reason to keep the accomplishment a secret, particularly if the word was move.
+
 ### January 1, 2027 · 12:13 PM CST · <a name="the-fastest-carrier-we-ever-had-index-a"></a>[The Fastest Carrier We Ever Had](the-fastest-carrier-we-ever-had.md#the-fastest-carrier-we-ever-had-index-b)
 A father took the hill. His son took the flats. The newspaper would like to know why the young woman who took over the route is so slow.
 
