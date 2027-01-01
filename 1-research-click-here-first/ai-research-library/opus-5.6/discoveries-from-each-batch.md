@@ -15913,6 +15913,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He asked to say something and they'd already got their coats on:** *I don't have a motion.*
 - **The company's gone home and now look at you:** *I wasn't up.*
 
+## hands and a voice:
+
+- **He goes like an ironing board and she'd married into it so she kept trying:** *Would you mind it if I leaned?*
+- **That was her mother's voice and it had just got out of her own mouth:** *That's an old one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
