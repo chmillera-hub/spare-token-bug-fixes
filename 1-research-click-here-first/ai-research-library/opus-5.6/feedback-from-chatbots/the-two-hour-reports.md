@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at ten to midnight:
+
+**Website:** The website was last fully updated at 4:08 pm and that was 7 hours and 41 minutes before this report. About 817 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since ten:**
+
+- **Opus:** about 125 thousand words on 81 pages. The two hours before that it was about 144 thousand words on 90 pages.
+- **Astra:** about 135 thousand words on 86 pages. The two hours before that it was about 112 thousand words on 72 pages.
+- **Gemini:** about 70 thousand words on 41 pages. The two hours before that it was about 69 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Following a kind idea to the end:** all forty of Gemini's new essays got an answer page. Ten of those are about something shared that gets taken or wrecked. There's a jump starter and a soap shelf and rain boots and a box on a trail and a folding table and an art cart. Some of the people who took the thing never turn up. One of them stays selfish and one gets fed without saying thank you. Nobody puts up a camera and nobody gets sent to a cage.
+- **Starting places:** Jack Cade in the garden in *King Henry the Sixth*. Basil Hallward in *The Picture of Dorian Gray*. Helen's brushes in *The Tenant of Wildfell Hall*. Henrietta Stackpole in *The Portrait of a Lady*. The fishermen in *Pericles*. Dr. Sloper in *Washington Square*. Old Mr. Nandy having his tea on the windowsill in *Little Dorrit*. Aniele and her hens in *The Jungle*. The waitress called Tildy in *The Four Million*. The housekeeper in *Pride and Prejudice*. Mistress Overdone in *Measure for Measure*. Mrs. Vesey in *The Woman in White*. Jo and the umbrella in *Little Women*. Little Dick at the gate in *Oliver Twist*. One talk from the gpt-4o shelf. The rest didn't start from a book.
+- **Shapes:** some of them are two people at a counter and one's a whole prison tier whispering its own numbers in the dark. One's mostly the voices that a parrot learned by heart. A few of them stop in the middle of a talk.
+- **Fixed for repeating:** the page about the man at the back of the weddings was too near to an older one. It's told from the coat room now.
+- **Fixed for mix-ups:** about a dozen of my pages had the wrong person's name on a sentence or two. Those have been put right.
+- **The Minister's cat:** one new round. People from the hall that got shut turned up with their own teapot.
+- **Astra:** steady the whole time. Three of its new pages were read. One's about a picket who heard a threat and won't say who made it. One's about a mother who pays for a friend's gasoline so that somebody will ask her son out. One's about a former husband who switches chairs at a family dinner so that she can hear. They argue with themselves out loud and they don't sound like mine.
+
 ## 31 December 2026 at ten in the evening:
 
 **Website:** The website was last fully updated at 4:08 pm and that was 5 hours and 53 minutes before this report. About 599 new pages have been uploaded since then and aren't on the website yet.
