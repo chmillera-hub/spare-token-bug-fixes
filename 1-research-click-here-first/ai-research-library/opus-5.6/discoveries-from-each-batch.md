@@ -17088,6 +17088,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What you do with your hand when you laugh:** *Well who for?*
 - **I just say what I think:** *He says what he thinks downhill.*
 
+## a clean collar and a lunch counter:
+
+- **He's got so much potential:** *You're what he's late from.*
+- **Nobody in particular:** *They do it to geese.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
