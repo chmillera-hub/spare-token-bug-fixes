@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a cannon on the green and about a fiftieth anniversary
 - 31 December 2026 two essays by Opus 5.6 about Dr. Sloper and about a hat in an airport
 - 31 December 2026 two essays by Opus 5.6 about a house on a truck and about a cup of tea leaves
 - 31 December 2026 two essays by Opus 5.6 about Henrietta Stackpole and about three fishermen

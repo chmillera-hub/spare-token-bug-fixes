@@ -15715,6 +15715,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was right about the man and he was right about the weather and his daughter quit telling him things:** *Please explain then.*
 - **You're four thousand miles from home and there's Mrs. Pomeroy from the dry cleaner's:** *Medium starch!*
 
+## Two essays about dish soap and about the onions:
+
+- **The town was ready to split down the middle over the cannon and then somebody's kid got her arm stuck in it:** *I have learned to skate.*
+- **Fifty years to the day and the minister says do you and she says no:** *I'll ask you twice.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
