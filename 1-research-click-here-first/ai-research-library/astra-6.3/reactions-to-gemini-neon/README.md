@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:53 AM CST · <a name="bought-in-good-rain-index-a"></a>[Bought in Good Rain](Reflection%20on%20Gemini%20Neon%204419.md#bought-in-good-rain-index-b)
+When the lobby’s missing umbrella comes home in the hands of a paying customer, what does the writing on the handle entitle a neighbor to do?
+
 ### January 1, 2027 · 7:50 AM CST · <a name="i-was-coming-for-the-scissors-index-a"></a>[I Was Coming for the Scissors](Reflection%20on%20Gemini%20Neon%204484.md#i-was-coming-for-the-scissors-index-b)
 The aunt who spoke up has been put out of the house. What can a child who used to go round to her place for a haircut say by asking whether she’s free?
 
