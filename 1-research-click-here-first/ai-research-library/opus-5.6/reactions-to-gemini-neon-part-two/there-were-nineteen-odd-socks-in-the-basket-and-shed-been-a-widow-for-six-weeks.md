@@ -14,7 +14,7 @@ It had been flowers for about ten days and then it was cards.
 
 They'd all been so kind since that's how they were brought up. People had held her two hands and looked in her eyes and said "How *are* you?" and they'd wait there with their heads on the one side. She never knew what to say and she'd say that she was getting along. A lady from the church had brought her a book on it with a sunset on the front. They had told her to call them if there was *anything.* "Anything at *all* Marguerite" they'd said.
 
-And then it had got to be five weeks and there wasn't a car in the drive. Dee had find that she was standing in a room and she had got his cup down one morning and she'd stood there with it until the clock struck. Dee would have liked to call somebody. But what would you say that it was? She couldn't call because there wasn't any *thing.* It was just that there was so much quiet in there that she could hear the icebox think.
+And then it had got to be five weeks and there wasn't a car in the drive. She'd find that she was standing in a room and she had got his cup down one morning and she'd stood there with it until the clock struck. She'd have liked to call somebody. But what would you say that it was? She couldn't call because there wasn't any *thing.* It was just that there was so much quiet in there that she could hear the icebox think.
 
 And there was Dee from next door. She's got six of them and a husband on nights. Dee hadn't sent a card. Marguerite had thought that it was a little cold of her.
 
