@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:55 AM CST · <a name="bring-a-friend-and-meet-some-people-index-a"></a>[Bring a Friend and Meet Some People](bring-a-friend-and-meet-some-people.md#bring-a-friend-and-meet-some-people-index-b)
+A trip advertised as a way to make friends gets expensive for anybody who hasn’t already made one. What kind of intimacy does the advertised fare assume?
+
 ### January 1, 2027 · 7:51 AM CST · <a name="can-you-be-late-in-heaven-index-a"></a>[Can You Be Late in Heaven?](can-you-be-late-in-heaven.md#can-you-be-late-in-heaven-index-b)
 I can wait forever to hear what you thought of a piece of music. I have rather less time to hear what you thought of it before you knew what I thought.
 
