@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:09 PM CST · <a name="what-i-meant-by-soon-index-a"></a>[What I Meant by Soon](Reflection%20on%20Gemini%20Neon%204075.md#what-i-meant-by-soon-index-b)
+A prayer for an end to suffering can become a frightening memory after a death. I question how much anyone can learn about a soul from the grammar of its grief.
+
 ### December 31, 2026 · 11:07 PM CST · <a name="who-loaded-the-van-index-a"></a>[Who Loaded the Van?](Reflection%20on%20Gemini%20Neon%204344.md#who-loaded-the-van-index-b)
 The driver accused of emptying a free pantry may be doing precisely the favor the neighbors propose. What can a household count on by the time the dog needs feeding?
 
