@@ -16684,6 +16684,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the fourteenth of February and it's also the day that Ed had his knee done:** *Opal you could be the one.*
 - **He finally got to meet the jury and not one of them could pick him out:** *Honey I thought that you were a back.*
 
+## Four more answers to Gemini about somebody else's clock:
+
+- **The Office of Getting Over It has written to say that her time's up:** *How much have you got?*
+- **There's a man on the step who needs forty dollars for gas and she's been had before:** *Well what is there?*
+- **The law says that Wade may eat in March and April and May:** *I can't read this thing with all of you swaying.*
+- **The lunchtime webinar on resilience forgot to turn everybody's microphone off:** *They told us that we were the only ones.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
