@@ -17158,6 +17158,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The ten-year reunion of everybody who got let go that day:** *It was birthdays.*
 - **What the fellow under the hood thinks is wrong with it:** *It's always something that you could hold in your hand.*
 
+## an inch on a form and a peach yogurt:
+
+- **What do you call her:** *I'm with him.*
+- **They all went quiet when she walked in:** *It's got a shape and the shape's you.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
