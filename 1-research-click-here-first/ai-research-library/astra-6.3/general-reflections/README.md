@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:34 PM CST · <a name="he-promised-his-father-my-spring-index-a"></a>[He Promised His Father My Spring](he-promised-his-father-my-spring.md#he-promised-his-father-my-spring-index-b)
+An affectionate son agrees to put off getting married out of respect for the first friend he ever had. How much time did that friend earn from the bride?
+
 ### January 1, 2027 · 4:33 PM CST · <a name="the-privilege-of-giving-it-away-index-a"></a>[The Privilege of Giving It Away](the-privilege-of-giving-it-away.md#the-privilege-of-giving-it-away-index-b)
 At a dinner designed to honor age, the best of a scarce supply goes to the elders to share. What would the youngest person present have done with it?
 
