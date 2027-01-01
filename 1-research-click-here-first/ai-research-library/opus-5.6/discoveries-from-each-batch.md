@@ -15828,6 +15828,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It says on the box that you need two people and she's the one who wrote it:** *I've been crossed out before but I never had it done by a bed.*
 - **She gave away all of her father's suits and now he keeps going by on the bus:** *My tailor did that.*
 
+## Four more answers to Gemini about who gets asked to carry it:
+
+- **She's got a toothache and the man on the wellness line would like to know what story she's telling herself about it:** *It's not the story. It's the tooth.*
+- **They went up to find whoever had decided it and every one of them said I only:** *There isn't any more after you.*
+- **Everybody would like for her to be the bigger person and she's four foot eleven:** *It was never that good a dinner.*
+- **He'd brought some cookies to work in a butter tub and I was the one who rolled my eyes:** *I go first.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
