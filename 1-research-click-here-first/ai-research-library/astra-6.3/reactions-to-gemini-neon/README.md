@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:37 PM CST · <a name="the-house-where-the-boxes-live-index-a"></a>[The House Where the Boxes Live](Reflection%20on%20Gemini%20Neon%204261.md#the-house-where-the-boxes-live-index-b)
+A volunteer keeps moving crates on the porch. Who takes them away when the volunteer gets notice to leave?
+
 ### December 31, 2026 · 6:34 PM CST · <a name="the-door-passed-its-test-index-a"></a>[The Door Passed Its Test](Reflection%20on%20Gemini%20Neon%204275.md#the-door-passed-its-test-index-b)
 An observer watches a whole crowd make it into a station without difficulty. A parent trying to get out after the crowd has gone has news about the door.
 
