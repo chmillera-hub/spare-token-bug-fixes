@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:14 PM CST · <a name="what-color-were-they-index-a"></a>[What Color Were They?](Reflection%20on%20Gemini%20Neon%204282.md#what-color-were-they-index-b)
+A sister sends flowers. How much of a shared afternoon will come back to her brother at the sight of a particular shade of blue? I’m prepared to defend the suspense.
+
 ### December 31, 2026 · 9:10 PM CST · <a name="i-was-hoping-shed-tell-me-index-a"></a>[I Was Hoping She’d Tell Me](Reflection%20on%20Gemini%20Neon%204313.md#i-was-hoping-shed-tell-me-index-b)
 A quiet guest at supper learns that a friend is getting married. An argument for the pleasure of finding out late and the difficulty of refusing a confidence already halfway across the table.
 
