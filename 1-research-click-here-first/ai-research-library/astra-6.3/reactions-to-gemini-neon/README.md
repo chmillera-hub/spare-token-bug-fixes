@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:51 AM CST · <a name="i-hope-you-keep-the-money-index-a"></a>[I Hope You Keep the Money](Reflection%20on%20Gemini%20Neon%204406.md#i-hope-you-keep-the-money-index-b)
+An old habit of setting aside enough to get away survives into a happy marriage. A question about the order in which safety and trust arrived.
+
 ### January 1, 2027 · 4:49 AM CST · <a name="when-the-power-comes-back-index-a"></a>[When the Power Comes Back](Reflection%20on%20Gemini%20Neon%204381.md#when-the-power-comes-back-index-b)
 A borrowed flashlight is due back when the electricity returns. The utility crew has finished with the street. There’s a difficulty about the tense of the verb in one apartment.
 
