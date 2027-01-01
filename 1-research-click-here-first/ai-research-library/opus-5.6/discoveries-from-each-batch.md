@@ -15977,6 +15977,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The night man at the museum has been having it out with a portrait:** *I felt like I'd caught him.*
 - **A boy wants to know what his grandfather was like when he was bad:** *Not* funny *bad.*
 
+## a rug and some jars:
+
+- **He'd give you a kidney and he can't ask you to hold the other end of a rug:** *It's always* something *with you.*
+- **The silence comes in two sizes and the small one's twelve dollars:** *Then it'd be out.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
