@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:42 PM CST · <a name="the-tour-proves-it-index-a"></a>[The Tour Proves It](Reflection%20on%20Gemini%20Neon%204575.md#the-tour-proves-it-index-b)
+A visitor gets past the door that a hungry person says was closed. Which of them has proved what about the other?
+
 ### January 1, 2027 · 2:38 PM CST · <a name="why-mother-asks-about-work-index-a"></a>[Why Mother Asks About Work](Reflection%20on%20Gemini%20Neon%204561.md#why-mother-asks-about-work-index-b)
 A signature that gets an adult child into an apartment can give a perfectly affectionate question the force of an inquiry into solvency.
 
