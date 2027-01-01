@@ -15987,6 +15987,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Now where did I put the scissors she says and there's nobody in there:** *Did you look in the bathroom?*
 - **He pulls in at ten to six and he doesn't get out of the car:** *I don't get a car.*
 
+## yellow and gray:
+
+- **Everybody had told her that she was too much and then she went to work for Mrs. Bascombe:** *HOW YELLOW?*
+- **There are tennis balls on it and he'd sooner go on his behind:** *It's a good* frame*.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
