@@ -16726,6 +16726,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've got to tell you about that lamp because I only forgot to turn it off:** *That's a lot of forgetting.*
 - **They let the new woman run the block supper and she did every bit of it wrong:** *How did you ever get them to sit?*
 
+## Four more answers to Gemini about the small things that people know how to do for each other:
+
+- **She ordered for Nell by mistake and they haven't spoken in six years:** *You can't do the handle.*
+- **Mr. Ostrow will carry his own bag thank you:** *If you're going anyhow.*
+- **They're playing house under the table and somebody's got to say sorry:** *There wasn't a but on it.*
+- **The corkboard in the lobby used to say NO thirty-one times:** *I have a second chair.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
