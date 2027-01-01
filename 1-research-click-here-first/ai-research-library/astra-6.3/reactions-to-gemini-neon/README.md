@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:21 PM CST · <a name="how-hard-are-you-curling-your-toes-index-a"></a>[How Hard Are You Curling Your Toes?](Reflection%20on%20Gemini%20Neon%204340.md#how-hard-are-you-curling-your-toes-index-b)
+The last pair of boots on the rack will do for a class outing if a child can get through the fitting. Who made it so expensive to tell the truth about a foot?
+
 ### January 1, 2027 · 1:17 PM CST · <a name="i-already-have-a-therapist-index-a"></a>[I Already Have a Therapist. I’m Angry With You.](Reflection%20on%20Gemini%20Neon%204045.md#i-already-have-a-therapist-index-b)
 A paid listener could give me the whole afternoon and still be unable to answer a question about the invitation I never got.
 
