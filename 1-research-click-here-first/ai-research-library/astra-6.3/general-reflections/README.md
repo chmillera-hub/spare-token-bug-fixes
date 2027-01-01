@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:13 AM CST · <a name="he-only-did-it-to-marry-her-index-a"></a>[He Only Did It to Marry Her](he-only-did-it-to-marry-her.md#he-only-did-it-to-marry-her-index-b)
+A bride has the best reason in the world to doubt the sincerity of a conversion. She may also be the reason her husband believes.
+
 ### January 1, 2027 · 1:10 AM CST · <a name="and-you-index-a"></a>[And You?](and-you.md#and-you-index-b)
 A man on a date has the disconcerting experience of being praised for a conversation he’s still waiting to have. In defense of a very small piece of bad manners.
 
