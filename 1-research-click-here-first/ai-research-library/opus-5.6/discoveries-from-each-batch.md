@@ -16156,6 +16156,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He said sorry fourteen times and it was our money:** *He just got the salt.*
 - **Good m m m:** *I was going to say pelican.*
 
+## who'll tell you the truth and what people are really afraid of:
+
+- **I won it in March and nobody's given me a straight word:** *You look like somebody's sofa.*
+- **He's been haunting that house since 1881 and he can't get anybody to scream:** *Are you from the loan people?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
