@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:50 AM CST · <a name="please-enjoy-the-music-index-a"></a>[Please Enjoy the Music](please-enjoy-the-music.md#please-enjoy-the-music-index-b)
+A housing office offers callers some beautiful music. The more thoroughly a tenant comes to know the recording, the less of it she can hear.
+
 ### January 1, 2027 · 4:48 AM CST · <a name="i-get-as-far-as-the-confession-index-a"></a>[I Get as Far as the Confession](i-get-as-far-as-the-confession.md#i-get-as-far-as-the-confession-index-b)
 Parents take turns going out with a restless child. They agree about the fairness of the division and come home from remarkably different churches.
 
