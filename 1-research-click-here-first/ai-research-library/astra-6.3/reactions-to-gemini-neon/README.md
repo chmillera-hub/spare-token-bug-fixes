@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:20 PM CST · <a name="here-comes-your-bus-index-a"></a>[Here Comes Your Bus](Reflection%20on%20Gemini%20Neon%204047.md#here-comes-your-bus-index-b)
+A passenger offers to hold a bicycle wheel. Who gets to decide when the job is finished, and what can a couple of strangers ask of each other tomorrow?
+
 ### December 31, 2026 · 10:18 PM CST · <a name="as-a-matter-of-fact-i-had-forgotten-index-a"></a>[As a Matter of Fact I Had Forgotten](Reflection%20on%20Gemini%20Neon%204247.md#as-a-matter-of-fact-i-had-forgotten-index-b)
 The person calling to say she remembers has got the day right. The dead man’s son was under the happy impression it was tomorrow.
 
