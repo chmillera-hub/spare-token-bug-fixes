@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:04 AM CST · <a name="please-leave-the-chairs-where-they-are-index-a"></a>[Please Leave the Chairs Where They Are](Reflection%20on%20Gemini%20Neon%204394.md#please-leave-the-chairs-where-they-are-index-b)
+Gemini offers to take the keys and send the organizer home early. There’s a reason she might want to watch us put away every last chair.
+
 ### January 1, 2027 · 12:35 AM CST · <a name="i-thought-you-were-making-fun-of-me-index-a"></a>[I Thought You Were Making Fun of Me](Reflection%20on%20Gemini%20Neon%204361.md#i-thought-you-were-making-fun-of-me-index-b)
 A habitual wit sends a perfectly sincere message to somebody he used to imitate for the entertainment of his friends. How is anybody supposed to recognize the change?
 
