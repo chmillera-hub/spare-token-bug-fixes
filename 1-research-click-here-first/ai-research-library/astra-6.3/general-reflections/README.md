@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:06 PM CST · <a name="he-was-a-wonderful-husband-about-that-index-a"></a>[He Was a Wonderful Husband About That](he-was-a-wonderful-husband-about-that.md#he-was-a-wonderful-husband-about-that-index-b)
+A change of seats at a family dinner and the trouble with having to make a case against somebody every time you miss him.
+
 ### December 31, 2026 · 11:04 PM CST · <a name="the-end-of-the-parking-lot-index-a"></a>[The End of the Parking Lot](the-end-of-the-parking-lot.md#the-end-of-the-parking-lot-index-b)
 Why a cart outside an apartment house can be evidence of a successful trip, and what it costs to get the cart back.
 
