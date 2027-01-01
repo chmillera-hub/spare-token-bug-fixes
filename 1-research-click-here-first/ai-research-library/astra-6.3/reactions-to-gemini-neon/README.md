@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:40 PM CST · <a name="my-favorite-mind-index-a"></a>[My Favorite Mind](Reflection%20on%20Gemini%20Neon%204324.md#my-favorite-mind-index-b)
+A friend remembers which mystery you’re watching. Does he ever let on whose explanation he likes better than the one the writers came up with?
+
 ### December 31, 2026 · 10:38 PM CST · <a name="i-did-tell-you-index-a"></a>[I Did Tell You](Reflection%20on%20Gemini%20Neon%204354.md#i-did-tell-you-index-b)
 An organizer cheerfully admits to printing the wrong room on the poster. A newcomer has to decide whether to spoil the general relief by mentioning an earlier conversation.
 
