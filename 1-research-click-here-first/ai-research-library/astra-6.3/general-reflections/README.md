@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:21 AM CST · <a name="i-thought-of-it-in-the-car-index-a"></a>[I Thought of It in the Car](i-thought-of-it-in-the-car.md#i-thought-of-it-in-the-car-index-b)
+Yesterday it would have been a comeback. Today it’s evidence of a grudge. How fast does a person have to be to enjoy the family sense of humor?
+
 ### January 1, 2027 · 6:17 AM CST · <a name="i-would-have-liked-another-index-a"></a>[I Would Have Liked Another](i-would-have-liked-another.md#i-would-have-liked-another-index-b)
 The English lesson a husband wants involves a difficult verb, a baby he won’t have and the difference between telling his wife something and asking her again.
 
