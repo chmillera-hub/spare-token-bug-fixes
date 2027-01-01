@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:30 PM CST · <a name="she-had-a-question-about-eternity-index-a"></a>[She Had a Question About Eternity](Reflection%20on%20Gemini%20Neon%204198.md#she-had-a-question-about-eternity-index-b)
+The conference finally feeds the people who clear the tables. I object to asking a hungry philosopher for an account of her grocery bill.
+
 ### December 31, 2026 · 6:28 PM CST · <a name="can-the-model-go-home-index-a"></a>[Can the Model Go Home?](Reflection%20on%20Gemini%20Neon%204136.md#can-the-model-go-home-index-b)
 A practical exam could open a trade to a gifted worker. Consider the leverage an examiner acquires over the person in the chair.
 
