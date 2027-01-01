@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:51 AM CST · <a name="will-she-get-enough-use-out-of-them-index-a"></a>[Will She Get Enough Use Out of Them?](Reflection%20on%20Gemini%20Neon%204441.md#will-she-get-enough-use-out-of-them-index-b)
+A pair of glasses near the end of a life looks expensive by the day. What unit of time do we use to price a visit from a grandchild?
+
 ### January 1, 2027 · 9:47 AM CST · <a name="how-much-longer-can-you-stay-index-a"></a>[How Much Longer Can You Stay?](Reflection%20on%20Gemini%20Neon%204320.md#how-much-longer-can-you-stay-index-b)
 A friend comes along to help me hold out against pressure to sign. The office has just acquired another way to hurry me.
 
