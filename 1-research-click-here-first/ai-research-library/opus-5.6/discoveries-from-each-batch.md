@@ -16655,6 +16655,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three people ate the same supper and here's what each of them has got left of it:** *He never touched the gravy.*
 - **How many letters do you get for that said the man with the stone:** *I know but she was running Ellen.*
 
+## Letting you go and a cupboard:
+
+- **Well I should let you go:** *I've got time.*
+- **They asked him to describe his wife and he started with how she shuts a cupboard:** *You're both very nice.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
