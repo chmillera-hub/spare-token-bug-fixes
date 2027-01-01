@@ -16032,6 +16032,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Keisha's had ten houses and she's very good at leaving so she's giving a talk on it:** *No thank you Biscuit.*
 - **They used to clap for them at seven every night and then one night they didn't:** *I'd have traded you the whole street for a gown.*
 
+## a small brown fish and a high shelf:
+
+- **Doubt's gone fishing for a compliment and he's throwing them all back:** *You'd hold the door for a* goat*.*
+- **Could you get that down for me they say and he's been getting it down since he was twelve:** *They're always so* glad *to see me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
