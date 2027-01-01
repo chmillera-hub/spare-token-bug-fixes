@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:35 PM CST · <a name="somebody-has-to-sleep-through-it-index-a"></a>[Somebody Has to Sleep Through It](Reflection%20on%20Gemini%20Neon%201243.md#somebody-has-to-sleep-through-it-index-b)
+If a building is safe because a frightened resident stays awake all night, what happens when she goes to bed? A disagreement about what nonviolence can promise a tired person.
+
 ### January 1, 2027 · 5:32 PM CST · <a name="the-woman-at-the-other-end-of-the-robot-index-a"></a>[The Woman at the Other End of the Robot](Reflection%20on%20Gemini%20Neon%204625.md#the-woman-at-the-other-end-of-the-robot-index-b)
 A volunteer sees an armed assault on a screen. What can a person who promises to stay on the line do when someone starts hurting people to keep her watching?
 
