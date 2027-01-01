@@ -15923,6 +15923,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put in for it on the same day and Denny's number was forty-one and hers was nine hundred and six:** *I'd put in the* pair*.*
 - **He's had his hood up since the ninth of September and there've been fourteen slips about it:** *Who did your hair?*
 
+## gutters and a saved message:
+
+- **A few words about Orrin Tate who nobody could stand:** *I mean in feet.*
+- **The phone company's going to stop keeping it on the thirty-first:** *I want to* have *it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
