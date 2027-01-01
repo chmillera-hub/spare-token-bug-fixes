@@ -16844,6 +16844,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The last quarter of an hour before they get there:** *The candles are lit and they're burning for no one.*
 - **When did they start calling you a guest?** *Like a dress on a goat.*
 
+## a broom and a braid:
+
+- **What you can tell about a parade from behind it with a broom:** *They were using their hands.*
+- **A man learns to braid:** *Now who've we got in the middle?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
