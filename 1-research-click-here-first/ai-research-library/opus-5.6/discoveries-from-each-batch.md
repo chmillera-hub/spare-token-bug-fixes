@@ -16939,6 +16939,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The notes on the vending machine on the fourth floor:** *I got so that I'd save things up to tell you.*
 - **An oath for anybody who wants to run things:** *Somebody in the room who can look at the knots.*
 
+## round one hundred and thirty-two of the Minister's cat:
+
+- **Round one hundred and thirty-two and Mr. Cragg's asked for the purpose in writing:** *I'd say 'Well they uncurl.'*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
