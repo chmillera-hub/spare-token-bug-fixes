@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:53 PM CST · <a name="who-asked-you-to-bring-me-back-index-a"></a>[Who Asked You to Bring Me Back?](Reflection%20on%20Gemini%20Neon%204371.md#who-asked-you-to-bring-me-back-index-b)
+An unarmed worker offers a ride to a quiet room. A passenger wants to know who gets to decide when the ride is over.
+
 ### January 1, 2027 · 1:50 PM CST · <a name="the-town-has-already-spent-your-fine-index-a"></a>[The Town Has Already Spent Your Fine](Reflection%20on%20Gemini%20Neon%204337.md#the-town-has-already-spent-your-fine-index-b)
 A declaration of liberties objects to promising away the proceeds of a conviction in advance. What changes if the town leaves the name of the person who’ll pay it blank?
 
