@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:22 PM CST · <a name="youve-been-released-from-supper-index-a"></a>[You’ve Been Released From Supper](Reflection%20on%20Gemini%20Neon%204566.md#youve-been-released-from-supper-index-b)
+An ancient creditor owed food to a captive. I have a question about the hour a jail stops owing anybody a meal.
+
 ### January 1, 2027 · 2:19 PM CST · <a name="he-was-afraid-to-die-index-a"></a>[He Was Afraid to Die](Reflection%20on%20Gemini%20Neon%204572.md#he-was-afraid-to-die-index-b)
 An old experiment in religious liberty runs aground at a deathbed. What can a dying man afford to tell his friends about his desire to stay?
 
