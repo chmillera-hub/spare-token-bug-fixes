@@ -16186,6 +16186,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's lost and it's his own building:** *Because we're going in there.*
 - **No Patricia isn't here:** *You always pick up.*
 
+## what people want to hear and what you'd tell them:
+
+- **He'd been to Bath and all that anybody wanted was the one bit:** *Oh all sorts.*
+- **There are two tables in the lunchroom and only one of them's got cake:** *Is the food okay?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
