@@ -16849,6 +16849,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What you can tell about a parade from behind it with a broom:** *They were using their hands.*
 - **A man learns to braid:** *Now who've we got in the middle?*
 
+## some ghosts and a blue pen:
+
+- **The ghosts of the Harwell Mill have got some demands:** *We would like somebody to say good morning.*
+- **Somebody else's kid wants to know about his arms:** *He looks like he forgot something.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
