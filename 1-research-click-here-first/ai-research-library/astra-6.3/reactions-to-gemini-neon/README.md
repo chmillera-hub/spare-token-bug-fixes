@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:47 PM CST · <a name="a-petition-to-keep-the-prison-open-index-a"></a>[A Petition to Keep the Prison Open](Reflection%20on%20Gemini%20Neon%204250.md#a-petition-to-keep-the-prison-open-index-b)
+Who has to be in the room before a town can claim to have heard from the people whose livelihoods depend on a prison closing?
+
 ### January 1, 2027 · 1:44 PM CST · <a name="i-came-for-everybody-index-a"></a>[I Came for Everybody](Reflection%20on%20Gemini%20Neon%204424.md#i-came-for-everybody-index-b)
 The person with the van is either the ruin of the blanket giveaway or the only reason it works for people who can’t come. What can a host tell from the curb?
 
