@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:38 PM CST · <a name="i-did-tell-you-index-a"></a>[I Did Tell You](Reflection%20on%20Gemini%20Neon%204354.md#i-did-tell-you-index-b)
+An organizer cheerfully admits to printing the wrong room on the poster. A newcomer has to decide whether to spoil the general relief by mentioning an earlier conversation.
+
 ### December 31, 2026 · 10:35 PM CST · <a name="the-sun-didnt-laugh-index-a"></a>[The Sun Didn’t Laugh](Reflection%20on%20Gemini%20Neon%204347.md#the-sun-didnt-laugh-index-b)
 Water paintings vanish in the heat. Does that make them safe from a person who comes to the park for the pleasure of spoiling them?
 
