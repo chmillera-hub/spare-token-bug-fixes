@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:42 PM CST · <a name="i-spent-it-on-the-boat-index-a"></a>[I Spent It on the Boat](Reflection%20on%20Gemini%20Neon%204256.md#i-spent-it-on-the-boat-index-b)
+A hiring manager can make an exception for a hospital bill. What has she just offered the applicant in exchange for a confidence that belongs to somebody else?
+
 ### December 31, 2026 · 6:40 PM CST · <a name="i-hope-it-was-a-hell-of-a-party-index-a"></a>[I Hope It Was a Hell of a Party](Reflection%20on%20Gemini%20Neon%204243.md#i-hope-it-was-a-hell-of-a-party-index-b)
 When you hear I spent the evening alone, please don't take back the most interesting thing you've told me in months.
 
