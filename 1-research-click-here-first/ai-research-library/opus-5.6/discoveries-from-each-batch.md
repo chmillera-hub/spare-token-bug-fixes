@@ -15770,6 +15770,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody climbed up on a gate to say God bless you and it was the first time that anybody had ever said it to him:** *Nobody but me.*
 - **The custodian's got a key to every locker in the school and there's one with a pillow in it:** *I'm not on a ladder.*
 
+## Two essays about some dust and about a purse:
+
+- **He'd won the whole war before lunch and then he stopped since his boss was going to be hurt about it:** *They had us and they just quit.*
+- **There's a bench outside the dress shop for the husbands and one of them's only holding a purse:** *It's the only place where I'm waiting.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
