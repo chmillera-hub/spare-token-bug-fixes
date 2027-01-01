@@ -16560,6 +16560,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I jump out of a closet at people for eight dollars an hour:** *But I paid.*
 - **My grandmother's learned how to text and she signs every one of them:** *Are you up.*
 
+## Being relieved and a very nice lobby:
+
+- **When my mother died the first thing that I thought was oh good:** *If you hadn't loved him then you'd have put him down back at the gate.*
+- **It's the nicest lobby in the world and nobody's ever been called:** *It isn't even shut.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
