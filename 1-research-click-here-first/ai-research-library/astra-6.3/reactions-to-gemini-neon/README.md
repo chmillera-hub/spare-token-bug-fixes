@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:22 AM CST · <a name="but-you-were-up-there-index-a"></a>[But You Were Up There](Reflection%20on%20Gemini%20Neon%204542.md#but-you-were-up-there-index-b)
+A tenant takes a chair up to the roof to enjoy the air while the wash dries. How much of what happens behind her is she expected to notice?
+
 ### January 1, 2027 · 11:18 AM CST · <a name="he-remembers-everything-about-you-index-a"></a>[He Remembers Everything About You](Reflection%20on%20Gemini%20Neon%204553.md#he-remembers-everything-about-you-index-b)
 An old friend’s husband has been remembering my preferences for years. It’s going to be awkward finding out whether the invitation includes him.
 
