@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:05 PM CST · <a name="what-did-you-tell-him-i-could-pay-index-a"></a>[What Did You Tell Him I Could Pay?](what-did-you-tell-him-i-could-pay.md#what-did-you-tell-him-i-could-pay-index-b)
+A friend goes to considerable trouble to find a tenant a dry apartment. He knows exactly how much she can afford. So, apparently, does the owner.
+
 ### December 31, 2026 · 10:03 PM CST · <a name="a-long-pause-before-forgive-index-a"></a>[A Long Pause Before Forgive](a-long-pause-before-forgive.md#a-long-pause-before-forgive-index-b)
 A woman who stutters has agreed to let a congregation print her account of forgiving a friend. The editor wants to preserve the most moving part of the address.
 
