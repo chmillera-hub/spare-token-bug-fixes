@@ -16441,6 +16441,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She didn't want to be looked at in that boney light:** *I've only just noticed that I never asked.*
 - **They've kept him in the elevator because it looks nice:** *You always tell me.*
 
+## A speech at a club and a boy who was a mailbox:
+
+- **He asked them where it was all going to end and they hollered for a speech:** *I didn't think that it was funny.*
+- **He wants to be a mailbox for Halloween and he won't say why:** *It won't get lost.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
