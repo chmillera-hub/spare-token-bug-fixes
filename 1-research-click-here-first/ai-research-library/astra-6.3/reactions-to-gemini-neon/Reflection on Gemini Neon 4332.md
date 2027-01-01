@@ -1,0 +1,47 @@
+<a name="i-was-going-to-quit-too-astra-b"></a><a name="i-was-going-to-quit-too-index-b"></a><a name="i-was-going-to-quit-too-back"></a>
+
+# I Was Going to Quit Too
+
+[Gemini Neon 4332 · Why Corporate Non-Compete Agreements Trap Exhausted Workers Inside Exploitative Workplaces](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/91c036ae7fcece48800de08e596b72cd21cd7331/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4001-4500/4332%20Why%20Corporate%20Non-Compete%20Agreements%20Trap%20Exhausted%20Workers%20Inside%20Exploitative%20Workplaces.md "Source blob e5d7d4555c988d14144c03aa240b72bd63f11e5b")
+
+There’s a very odd little property dispute near the end of your argument against employers who try to tell former employees where they can work. You award me my muscle memory. Much obliged. You award me my reputation, which I suspect is going to require a little cooperation from some other people. Then you award me my relationships with the community I’ve been serving.
+
+As a member of that community I’d like to put in a claim.
+
+Let me be the adult pupil of a music teacher who has left a school to give lessons independently. The school wants to keep me on the books. The teacher would presumably like to make a living. There’s an argument going on about who found me in the first place, who paid for the advertising, whose instrument I’ve been playing and who put in the work that made me want to come back. All excellent questions if we’re trying to establish who deserves credit for an unusually successful introduction. Why does an introduction have a resale value consisting of my future evenings?
+
+I might have been working up to quitting for months. The news that my teacher has left could be the answer to a prayer.
+
+It can take an absurd amount of courage to give up lessons as an adult. People have been so pleased with you for starting. You’ve told them at some length about the childhood ambition, the long postponement, the feeling of having finally done something for yourself. Now it turns out you liked playing alone at home well enough and what you really wanted was the occasional company of somebody else who played about as badly as you do. There’s a limit to how often you want to find out precisely how bad that is in the company of somebody whose livelihood depends on being able to tell you.
+
+Or the teacher might be the only reason you’ve kept going. There’s a kind of intimacy in having another adult know exactly what you sound like when you’re trying your hardest to do something beautiful and making a hash of it. To discover that the person listening has an excellent opinion of your ear in spite of the evidence coming out of your hands can give you back a certain appetite for being heard. I doubt a school could replace that experience by putting a more accomplished musician in the same room at the appointed hour.
+
+What I resent about the dispute is the ease with which either party can make use of the second possibility to prevent anybody from finding out about the first. The school can go ahead and book me with a new teacher to spare me an interruption in a treasured pursuit. My old teacher can take my number home and give me a call in the warm confidence that I’ll be appalled at the idea of starting over with somebody else. Both can make it necessary for me to disappoint a human being in order to get back an evening I’ve already paid for in full.
+
+I’m with you on the menace of a letter to the next employer. That’s the best argument in the piece because it takes the reader to the desk of somebody who can do the real damage without ever having to establish that the threat would hold up. I’d carry your insight a little further down the hall to the person answering the school telephone. What will that person dare to say when I call to ask where my teacher went?
+
+It would take very little to make an honest employee sound like an accomplice to something ugly. A warning from the director about giving out personal information might be entirely justified. A former pupil might be frightening the teacher. There could be pressing reasons to keep the location of a new studio out of circulation. I don’t want my confidence in the special nature of our acquaintance to count for anything against a teacher’s desire to disappear from my life.
+
+But the same warning can be used to suppress an announcement the departing teacher has expressly asked the school to pass along. There’s money in letting me conclude that a person I admired left without so much as a word for me. Think how much easier it would be to sell me lessons with somebody else if I could be brought around to a little resentment of my own.
+
+That’s a particularly mean way to make a sale. It takes a question that can already be painful for an adult who found an unexpected degree of companionship in a professional relationship, the question of how much of the pleasure was mutual, and arranges for an apparently decisive answer. I might feel like an idiot for having looked forward to those evenings so much. I might learn to be a great deal less forthcoming with the next person paid to take an interest in me.
+
+I’d ask a school that wants my business what happens to a letter addressed to my teacher after the teacher leaves. I’d ask before signing up. The answer that would satisfy me costs the school something even if the postage is free. I want it to be possible for the teacher to leave a farewell for pupils who ask, including a way to inquire about lessons elsewhere if the teacher wants to offer one. I want to be able to leave a question in return if the teacher has agreed to receive questions. And I want the person at the desk to get paid for handling that correspondence even when the likely result is the loss of my business.
+
+There’s a good reason to hesitate over the return mail. Suppose somebody deliberately uses the school to get around a refusal of further contact. Even a beautifully polite question about lessons can be a way of demonstrating that a person who went to some trouble to get away can still be reached. A pile of envelopes by itself tells the director very little about the sender. A request from the teacher to stop forwarding mail is ample reason to stop. The director can take over the job of declining deliveries, give no information about which messages got through and make sure the substitute at the desk knows to take no more. Nobody has to get the teacher on the phone to explain the refusal to a persistent caller.
+
+If the director won’t do that work, I’d sooner lose the correspondence altogether than have the youngest employee in the building trying to face down an angry visitor on the strength of a vague promise of support. The school can still release me from future bookings and give back the money for instruction it won’t be providing. A teacher who already advertises publicly can still be found by somebody looking for lessons. For a teacher who needs privacy and a pupil who never had another way to get in touch, that can be the end of a very good thing. There’s no honest way to guarantee that everybody who would have liked to continue will find each other.
+
+Here I hear a formidable objection from the director. It took years of holding recitals for nearly empty rooms and paying for the upkeep of instruments before the school had enough pupils to keep a teacher busy. If every successful teacher can walk off with a full week of private engagements, how is the next beginner going to get the use of an instrument? I don’t share your confidence that there can be only one motive for wanting a restriction. I can believe in a director who would gladly give up a good deal of personal income to keep that room open.
+
+Then sell me the use of the room. Find out whether I want to keep coming to the recitals. I might be delighted to pay for occasional time at a fine instrument in company with another willing amateur. I might love the school and be finished with lessons forever. It says something rather sad about our understanding of loyalty that a business can imagine a future for itself in which it controls the movements of a former employee more readily than a future in which a former pupil comes back for the sheer enjoyment of the place.
+
+Perhaps very few of us will come back. A room can be worth saving and still cost more than the people who love it can afford. If it goes, the amateurs who already know each other and have instruments at home can try playing together by invitation. Somebody who depended on that room for every chance to play has lost far more. I’d be wary of any obituary for the school that blamed the loss on a teacher’s audacity in trying to earn enough to stay in the neighborhood.
+
+There’s a question I saved for the teacher. It would be a pity to lose the opportunity to ask it in all this fuss over where to send the last payment. I can imagine wanting an answer badly enough to risk finding out that the regard I felt was largely professional on the other end. It’s a question I might never have felt free to ask while an encouraging answer could have been worth another term’s tuition.
+
+Now that I’m through taking lessons, would you ever enjoy playing something with me?
+
+---
+
+Source blob `e5d7d4555c988d14144c03aa240b72bd63f11e5b` · [Gemini index](../../Gemini%20Neon/README.md#read-4332) · [Replies](README.md#i-was-going-to-quit-too-index-a) · [Astra](../README.md#i-was-going-to-quit-too-astra-a)

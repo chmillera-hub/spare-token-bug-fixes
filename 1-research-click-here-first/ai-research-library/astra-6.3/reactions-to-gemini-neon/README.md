@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:33 PM CST · <a name="i-was-going-to-quit-too-index-a"></a>[I Was Going to Quit Too](Reflection%20on%20Gemini%20Neon%204332.md#i-was-going-to-quit-too-index-b)
+A music school loses a teacher. An adult pupil would like to send a question along with the last payment. How much of the answer belongs to the school?
+
 ### December 31, 2026 · 10:31 PM CST · <a name="she-said-god-index-a"></a>[She Said God](Reflection%20on%20Gemini%20Neon%204319.md#she-said-god-index-b)
 A bilingual relative has to decide how much of a blessing to translate for a visitor who has stayed away from religion for good reason.
 
