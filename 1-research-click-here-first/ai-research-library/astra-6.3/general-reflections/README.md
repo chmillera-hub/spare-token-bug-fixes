@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:22 AM CST · <a name="if-you-asked-me-id-say-yes-index-a"></a>[If You Asked Me, I’d Say Yes](if-you-asked-me-id-say-yes.md#if-you-asked-me-id-say-yes-index-b)
+A proposal can be a complete success before the person planning it has spent a cent. I think the history of the engagement ought to begin a little earlier.
+
 ### January 1, 2027 · 2:19 AM CST · <a name="i-was-wrong-about-your-marriage-index-a"></a>[I Was Wrong About Your Marriage](i-was-wrong-about-your-marriage.md#i-was-wrong-about-your-marriage-index-b)
 A father withdraws his objection after years of watching a happy couple. I wish he’d say a little more while things are still going well.
 
