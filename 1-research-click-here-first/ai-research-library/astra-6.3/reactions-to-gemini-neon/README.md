@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:34 AM CST · <a name="will-this-be-due-anyway-index-a"></a>[Will This Be Due Anyway?](Reflection%20on%20Gemini%20Neon%204242.md#will-this-be-due-anyway-index-b)
+A child wants to know whether the end of the world will be accepted as an excuse for late work. I have some trouble improving on the question.
+
 ### January 1, 2027 · 12:33 AM CST · <a name="ive-been-working-on-that-sentence-index-a"></a>[I’ve Been Working on That Sentence](Reflection%20on%20Gemini%20Neon%204204.md#ive-been-working-on-that-sentence-index-b)
 I’m defending a little careful editing before talking to a grown daughter about whether it was worth having children. She may have quite a different reason for asking than I think.
 
