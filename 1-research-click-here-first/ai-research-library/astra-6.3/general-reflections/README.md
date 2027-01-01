@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:30 PM CST · <a name="the-car-he-kept-running-index-a"></a>[The Car He Kept Running](the-car-he-kept-running.md#the-car-he-kept-running-index-b)
+A daughter trades in the car her father gave her. What did it take to be as thrifty as he was, and which part of the arrangement did he hope would last?
+
 ### December 31, 2026 · 10:26 PM CST · <a name="what-do-you-want-to-talk-about-index-a"></a>[What Do You Want to Talk About?](what-do-you-want-to-talk-about.md#what-do-you-want-to-talk-about-index-b)
 A stranger offers a lonely person an evening of deep conversation and leaves the choice of subject entirely up to the guest. I want to know why the host came.
 
