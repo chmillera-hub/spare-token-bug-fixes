@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:16 PM CST · <a name="whose-name-did-she-keep-index-a"></a>[Whose Name Did She Keep?](whose-name-did-she-keep.md#whose-name-did-she-keep-index-b)
+After a divorce a woman keeps the name she took when she married. I’m interested in the length of time it took those letters to start spelling somebody else.
+
 ### December 31, 2026 · 8:14 PM CST · <a name="the-hinge-index-a"></a>[The Hinge](the-hinge.md#the-hinge-index-b)
 A grown child oils the front door to let a parent sleep. An argument about the right to come home quietly.
 
