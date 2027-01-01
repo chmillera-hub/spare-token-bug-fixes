@@ -15240,6 +15240,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You'd only have to look at who it fits:** *I asked you what it cost.*
 - **Ruth's the only one with a key:** *She'd been the lock.*
 
+## Two essays about falling asleep to voices and about being glad that your friend cancelled:
+
+- **They're still up:** *You'd been kept in mind without being looked at.*
+- **Oh no that's such a shame:** *They'd been booking each other like a band.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
