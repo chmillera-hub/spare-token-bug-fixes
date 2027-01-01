@@ -16426,6 +16426,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I saw him through his window and I went home and told it for a laugh:** *Did you knock?*
 - **They've been fighting over the check since 1974:** *I'll get the next one.*
 
+## Some bed curtains and a horse:
+
+- **I took his bed curtains down calls and all and I'd do it again:** *Which was your day?*
+- **We all told the same lie about Grandpa and then somebody looked him up:** *Did they get out?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
