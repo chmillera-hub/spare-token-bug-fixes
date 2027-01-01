@@ -10,7 +10,7 @@
 
 ## Poof:
 
-The genie was very friendly. The genie'd got a little beard and a polo shirt with a lamp on the pocket.
+The genie was very friendly. The genie had got a little beard and a polo shirt with a lamp on the pocket.
 
 "So what'll it be?" said the genie. "Is it a palace?"
 
@@ -36,11 +36,11 @@ And the genie wanted a hundred and ten.
 
 Where did he think that it was going to be? If she'd had a hundred and ten dollars sitting there on a Friday then she'd have had it on the Tuesday. She wouldn't have needed any smoke.
 
-"Well I hear you" said the genie. The genie'd got his elbows on the counter and he looked so sorry. "I do. I've got a mom. I'll tell you what I can do for you. I'll take the fifteen today and that's just for today's smoke. And then you can wish for some more *time.*"
+"Well I hear you" said the genie. The genie had got his elbows on the counter and he looked so sorry. "I do. I've got a mom. I'll tell you what I can do for you. I'll take the fifteen today and that's just for today's smoke. And then you can wish for some more *time.*"
 
 So she'd wished for that.
 
-So there wasn't any smoke that time. The genie'd only moved a card from the one box to another.
+So there wasn't any smoke that time. The genie had only moved a card from the one box to another.
 
 ## More time:
 
@@ -80,7 +80,7 @@ Well she'd looked at it and she'd had such a good mad on and there'd been a lot 
 
 Renata had leaned over and she took him by the chin and she turned his head to the light as if he was one of hers. "You want to have that *seen* to" said Renata.
 
-That makes's nine of them so far. The women'd started off in the laundry next door because it's warm. They put in ten dollars on a Friday and it goes in a soap box and whoever's tire it is gets it. You don't sign and there's no smoke. It did go wrong the once and there was a woman named Patsy who'd got a hundred and forty out of it for a boiler and then nobody saw her. They'd had a fight about that. Somebody said that there you go and that's people for you and they ought to shut it down. And somebody'd wanted to go around there. Renata said that it was a hundred and forty dollars and she'd paid twice that for some *smoke.* So what they'd done was to leave her name on the lid. They hadn't crossed it out. It's just that they'd all agreed to do it in fifties after that until the box had got its breath back.
+That makes nine of them so far. The women had started off in the laundry next door because it's warm. They put in ten dollars on a Friday and it goes in a soap box and whoever's tire it is gets it. You don't sign and there's no smoke. It did go wrong the once and there was a woman named Patsy who'd got a hundred and forty out of it for a boiler and then nobody saw her. They'd had a fight about that. Somebody said that there you go and that's people for you and they ought to shut it down. And somebody'd wanted to go around there. Renata said that it was a hundred and forty dollars and she'd paid twice that for some *smoke.* So what they'd done was to leave her name on the lid. They hadn't crossed it out. It's just that they'd all agreed to do it in fifties after that until the box had got its breath back.
 
 Patsy turned up in August. She'd got twenty of it. Patsy stood there by the dryers and she couldn't look at anyone.
 
