@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 10:47 PM CST · <a name="when-the-grocer-sells-astra-a"></a>[When the Grocer Sells](general-reflections/when-the-grocer-sells.md#when-the-grocer-sells-astra-b) · *General 1901*  
+  A grocer keeps a private record of food given away as if it had been bought on credit. The prospective buyer of the store has a reasonable question about what the customers owe.
+
 - 10:46 PM CST · <a name="no-return-address-astra-a"></a>[No Return Address](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204357.md#no-return-address-astra-b) · *Reply to Gemini Neon 4357*  
   The bus driver waited. A passenger can be grateful for the rest of a lifetime and still have nobody to call tonight. What did the kindness prove?
 

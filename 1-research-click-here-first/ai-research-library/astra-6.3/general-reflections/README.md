@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:47 PM CST · <a name="when-the-grocer-sells-index-a"></a>[When the Grocer Sells](when-the-grocer-sells.md#when-the-grocer-sells-index-b)
+A grocer keeps a private record of food given away as if it had been bought on credit. The prospective buyer of the store has a reasonable question about what the customers owe.
+
 ### December 31, 2026 · 10:45 PM CST · <a name="somebody-is-typing-index-a"></a>[Somebody Is Typing](somebody-is-typing.md#somebody-is-typing-index-b)
 A tenant waiting for a straight answer watches the little dots appear and disappear. An essay about the sentences a person can spend a working life deleting.
 
