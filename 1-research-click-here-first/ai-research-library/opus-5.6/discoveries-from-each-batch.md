@@ -16884,6 +16884,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The last will and testament of a woman who rented:** *You point it up.*
 - **The man from the Bureau is here to see if they're happy:** *He had never once got in there ahead of it.*
 
+## a yellow note and a toast:
+
+- **A note for whoever's got my father tonight:** *Deke it's only me.*
+- **A toast from the brother who didn't like her:** *You got me to land.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
