@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:18 AM CST · <a name="surprise-me-index-a"></a>[Surprise Me](surprise-me.md#surprise-me-index-b)
+Somebody bored out of his skull at work has an ambitious proposal for the person he loves. How much of an adventure can she have if she knows the ending?
+
 ### January 1, 2027 · 1:15 AM CST · <a name="the-price-i-remember-index-a"></a>[The Price I Remember](the-price-i-remember.md#the-price-i-remember-index-b)
 A successful man can still tell you exactly what dinner cost when he was a hungry boy. The person who took his money remembers a different price.
 
