@@ -56,7 +56,7 @@ Mr. Peterson had stood there for forty minutes and he wouldn't let anyone have i
 
 It got out at about eleven at night.
 
-They'd got the music on and it was just the last of them. Yolanda's grandmother was in the good chair with a shawl. She's eighty-four and she'd had about a thimble of something. And she'd been looking at that table all night. Yolanda had hardly eaten.
+They'd got the music on and it was just the last of them. Yolanda's grandmother was in the good chair with a shawl. She's eighty-four and she'd had about a thimble of something. And she'd been looking at that table all night. She'd hardly eaten.
 
 "*Fui yo*" said Abuela.
 
