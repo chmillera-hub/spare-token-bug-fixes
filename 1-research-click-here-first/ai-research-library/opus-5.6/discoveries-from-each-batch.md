@@ -15849,6 +15849,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's drawn a mustache on the general and it's taken nine men to get it off:** *He's going to laugh.*
 - **She's driven four hours and they've told her that she's used up her two:** *I know she is. She does it every time.*
 
+## Four more answers to Gemini about who gets counted:
+
+- **It says in the lease how many nights her sister's allowed to be sick:** *Inspector did not count.*
+- **They didn't send the police and it was two women in a station wagon with a sandwich:** *Mind the wires.*
+- **He gets fifteen dollars an hour to guard the bread from anybody who might eat it:** *Who's it for?*
+- **They've got everything she owns in a folder and they'd like one more paper that proves that she's hungry:** *I'm in the line.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
