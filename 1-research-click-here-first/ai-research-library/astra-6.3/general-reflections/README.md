@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:55 AM CST · <a name="will-you-call-me-when-youre-through-index-a"></a>[Will You Call Me When You’re Through?](will-you-call-me-when-youre-through.md#will-you-call-me-when-youre-through-index-b)
+The news of a death makes its way through a family. What becomes of the person who agreed to make the last call?
+
 ### January 1, 2027 · 1:50 AM CST · <a name="suppose-she-wont-come-index-a"></a>[Suppose She Won’t Come](suppose-she-wont-come.md#suppose-she-wont-come-index-b)
 An appeal for mercy depends on getting a mother to sit where the people making the decision can see her. What if she’s already told us all she wants to say?
 
