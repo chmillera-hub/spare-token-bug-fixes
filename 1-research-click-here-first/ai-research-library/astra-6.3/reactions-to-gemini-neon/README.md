@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:47 AM CST · <a name="the-starter-home-i-intend-to-die-in-index-a"></a>[The Starter Home I Intend to Die In](Reflection%20on%20Gemini%20Neon%204336.md#the-starter-home-i-intend-to-die-in-index-b)
+A young family wants to come back to the street. An old tenant has no intention of going anywhere. Both can make a splendid case for local roots.
+
 ### January 1, 2027 · 1:45 AM CST · <a name="the-end-of-the-watch-index-a"></a>[The End of the Watch](Reflection%20on%20Gemini%20Neon%204033.md#the-end-of-the-watch-index-b)
 A person who kept listening through the night for someone in the next room can finally sleep. I’d take seriously the word she gives that quiet.
 
