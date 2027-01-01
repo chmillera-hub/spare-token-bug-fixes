@@ -17227,6 +17227,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How to live next to somebody you'll never like:** *I'd want to pick who I can't stand.*
 - **The mother who let him fail the spelling test:** *Have you got a color for that?*
 
+## a light pole and an index card:
+
+- **A field report on human beings by the crow on Third Street:** *Who's chasing them?*
+- **The mother of the bride's been asked to say a few words:** *There's a man on a boat in your kitchen.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
