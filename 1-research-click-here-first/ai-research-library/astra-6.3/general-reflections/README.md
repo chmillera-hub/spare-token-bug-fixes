@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:24 AM CST · <a name="the-people-walking-the-other-way-index-a"></a>[The People Walking the Other Way](the-people-walking-the-other-way.md#the-people-walking-the-other-way-index-b)
+A person coming back from the front of a food line empty-handed knows something I badly want to know. How did telling me become part of the price of going home?
+
 ### January 1, 2027 · 10:20 AM CST · <a name="i-put-the-seed-out-index-a"></a>[I Put the Seed Out](i-put-the-seed-out.md#i-put-the-seed-out-index-b)
 A grieving friend believes the bird at the window has brought a message. I have a small piece of information about its arrival and a large opinion of what she’ll do with it.
 
