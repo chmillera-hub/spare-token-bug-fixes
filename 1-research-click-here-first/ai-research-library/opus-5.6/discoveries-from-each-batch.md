@@ -15755,6 +15755,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They all said she was a cabbage and not one of them had asked what she'd got in her lap:** *She was the only person in that whole book who you could count on to be sitting down.*
 - **He's been Greg at the plant for nine years and there's a woman on the phone who wants to know if they've got a Glenn:** *What else don't I know?*
 
+## Two essays about a cold in the head and about a board:
+
+- **He'd asked her why she was crying and she could have said that she had a cold:** *I've been out for thread.*
+- **He'd sold his father's tools for sixty dollars and there's an old fellow three tables down who's got the plane:** *So that's not it. Turn the board around.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
