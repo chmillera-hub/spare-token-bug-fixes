@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:40 PM CST · <a name="will-you-come-back-and-get-me-index-a"></a>[Will You Come Back and Get Me?](Reflection%20on%20Gemini%20Neon%204217.md#will-you-come-back-and-get-me-index-b)
+A court considers the chances of a parent returning. Downstairs in the free childcare room, a child would like to hear the prediction too.
+
 ### January 1, 2027 · 1:37 PM CST · <a name="the-last-baby-born-here-index-a"></a>[The Last Baby Born Here](Reflection%20on%20Gemini%20Neon%204415.md#the-last-baby-born-here-index-b)
 Before accepting a decline in births at a local hospital as evidence of what families want, I’d like to hear what the hospital told them when they called.
 
