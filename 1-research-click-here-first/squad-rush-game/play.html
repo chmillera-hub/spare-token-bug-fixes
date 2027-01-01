@@ -456,11 +456,12 @@ const LEVELS = [
 
 // ---- basic mobs that fill every quiet stretch ----
 // one row per stage: [share of the squad's fire one basic mob soaks up, HP multiplier for the hordes and champions, extra soldiers at the start, extra mobs in each group]
-const TUNE = [[0.045, 0.31, 0, 0, 0, 2.2, 2.6], [0.045, 9, 0, 0, 0, 2.2, 2.2], [0.045, 1.17, 0, 0, 0], [0.045, 1.18, 0, 0, 0], [0.045, 2.9, 0, 1, 0, 2.2, 2], [0.045, 1.78, 0, 0, 0], [0.045, 1.5, 0, 0, 0, 2.2], [0.045, 0.95, 0, 0, 0, 0, 2], [0.045, 6.31, 0, 0, 0], [0.045, 0.43, 9, 0, 0], [0.045, 9.55, 0, 0, 0, 2.2], [0.045, 3.2, 0, 0, 0, 2.2, 2.4], [0.055, 5.65, 0, 2, 0], [0.045, 2.28, 0, 0, 0], [0.045, 5.4, 0, 0, 0], [0.045, 6.1, 0, 1, 0, 2.2], [0.045, 2.3, 0, 0, 0, 2.2], [0.045, 3.75, 0, 0, 0, 2.2], [0.045, 6.1, 4, 0, 0, 2.2], [0.045, 3.17, 0, 0, 0]];
-const PAR = [35, 62, 100, 170, 880, 180, 54, 120, 250, 390, 600, 410, 730, 150, 110, 240, 100, 1500, 2900, 1100];                // survivors needed for three stars
+const TUNE = [[0.045, 1.09, 0, 0], [0.045, 3.7, 0, 0], [0.045, 2.03, 0, 0], [0.045, 8.6, 0, 0], [0.045, 8.66, 0, 1], [0.045, 3.5, 0, 0], [0.045, 2.6, 0, 0], [0.045, 2.8, 0, 0], [0.045, 5.7, 0, 0], [0.045, 1.95, 9, 0], [0.045, 16.54, 0, 0], [0.045, 5, 0, 0], [0.055, 4.5, 0, 2], [0.045, 2.9, 0, 0], [0.045, 3.12, 0, 0], [0.045, 6.1, 0, 1], [0.045, 12, 0, 0], [0.045, 10.87, 0, 0], [0.045, 30.27, 4, 0], [0.045, 1.96, 0, 0]];
+const PAR = [40, 60, 150, 350, 1500, 110, 50, 120, 200, 460, 1500, 560, 700, 290, 300, 280, 120, 3000, 3500, 1250];                // survivors needed for three stars
 // basic mob toughness and group size by place on the road (13 even points from start to end). fixed so the squad's upgrades never change an enemy
 const ROAD = [[9, 9, 12, 18, 27, 34, 41, 53, 66, 79, 93, 107, 118], [18, 18, 23, 33, 49, 65, 79, 90, 92, 97, 129, 171, 218], [15, 18, 22, 35, 49, 75, 90, 96, 121, 173, 248, 282, 282], [24, 33, 44, 74, 96, 125, 132, 142, 197, 279, 368, 378, 378], [30, 41, 55, 75, 76, 107, 155, 222, 421, 818, 1588, 1670, 1670], [36, 43, 58, 96, 132, 165, 165, 192, 227, 317, 386, 469, 483], [45, 53, 70, 95, 123, 145, 173, 181, 234, 287, 353, 353, 353], [36, 47, 64, 94, 108, 121, 124, 143, 186, 243, 280, 288, 295], [42, 54, 70, 108, 148, 193, 200, 227, 255, 368, 489, 630, 630], [54, 59, 65, 80, 94, 107, 164, 347, 733, 1050, 1050, 1310, 1635], [45, 76, 135, 241, 303, 374, 527, 761, 1170, 1574, 1738, 1738, 1738], [60, 98, 160, 286, 313, 357, 410, 506, 598, 707, 775, 849, 849], [72, 175, 302, 459, 703, 1137, 1535, 1686, 2175, 2781, 3601, 3753, 3800], [66, 76, 114, 170, 224, 279, 349, 426, 441, 478, 524, 554, 561], [60, 68, 82, 121, 175, 240, 287, 384, 620, 1014, 1404, 1605, 1697], [90, 131, 191, 324, 376, 437, 466, 498, 613, 708, 818, 818, 818], [75, 95, 150, 236, 294, 294, 314, 335, 357, 360, 363, 366, 366], [75, 105, 169, 274, 388, 483, 659, 941, 1804, 3478, 5413, 6127, 6309], [102, 182, 352, 639, 880, 1002, 1304, 1576, 2416, 3211, 4219, 4368, 4368], [75, 91, 129, 236, 360, 520, 645, 1006, 1518, 2086, 3306, 4977, 7424]];
-function roadAt(G, z) { const c = ROAD[G.idx], t = clamp(z / G.L.end * 12, 0, 12), i = Math.min(11, Math.floor(t)); return c[i] * Math.pow(c[i + 1] / c[i], t - i); }
+function roadIdx(idx, f) { const c = ROAD[idx], t = clamp(f * 12, 0, 12), i = Math.min(11, Math.floor(t)); return c[i] * Math.pow(c[i + 1] / c[i], t - i); }
+function roadAt(G, z) { return roadIdx(G.idx, z / G.L.end); }
 const PEP_STEP = 5;                                     // look at the road in slices this long
 function firepower(G) { return G.n * 3 * G.rate * G.atk; }
 function pepOne(G, x, z, o) { const g = { t: 'e', kind: 'grunt', x: clamp(x, -4.5, 4.5), z, hp: 3, max: 3, r: 0.24, hw: 0.36, spd: 3, dmg: 1, off: rnd(-0.45, 0.45), pep: 1 }; if (G.idx === 19 && Math.random() < 0.4) g.look = 'skel'; Object.assign(g, o); G.ents.push(g); }
@@ -525,10 +526,10 @@ function dressLevel(L, idx) {
   for (const [z, i, u] of SWAP[idx]) { const row = L.ents.filter(e => Math.abs(e.z - z) < 0.01 && ((e.t === 'gate' && !e.belt) || (e.t === 'barrel' && !(e.rw && (e.rw.chain || e.rw.boom))))).sort((a, b) => a.x0 - b.x0), e = row[i]; if (!e) continue; if (e.t === 'gate') { e.op = u; e.val = 1; } else e.rw = { up: u }; }
   for (const [z, ...gs] of EXTRA[idx] || []) for (const [x, op, val] of gs) L.gate(z, x, 1.35, op, val, { row: z });
   // the first levels carry as many things to dodge as the later ones
-  if (idx === 0) { L.saw(44, -0.5, 2.4, 1.5); L.spike(88, -3.2, 1.3); L.shooter(1.8, 92, 40, 'aim', 1); }
-  if (idx === 1) { L.spike(50, 2.6, 1.3); L.saw(118, 0, 2.8, 1.6); }
-  if (idx === 2) { L.saw(56, 0, 2.6, 1.6); L.spike(150, 0, 1.3); }
-  if (idx === 3) { L.saw(82, 0, 2.8, 1.6); L.shooter(3.4, 150, 60, 'aim', 2); L.spike(222, 0, 1.3); }
+  if (idx === 0) { L.saw(66, -0.5, 2.4, 1.5); L.spike(88, -3.2, 1.3); L.shooter(1.8, 92, 40, 'aim', 1); }
+  if (idx === 1) { L.spike(110, 2.6, 1.3); L.saw(120, 0, 2.8, 1.6); }
+  if (idx === 2) { L.saw(170, 0, 2.6, 1.6); L.spike(150, 0, 1.3); }
+  if (idx === 3) { L.saw(232, 0, 2.8, 1.6); L.shooter(3.4, 150, 60, 'aim', 2); L.spike(222, 0, 1.3); }
   if (idx === 17) for (const e of L.ents) if (e.kind === 'fort') { e.every = 1.2; e.lv = 1.2 * TUNE[17][1]; }
   if (idx === 12) { L.mob(192, 0, 9.4, 8, 160, 7, 2.5); L.mob(262, 0, 9.4, 12, 420, 8, 2.5); }
   if (idx === 2) for (const e of L.ents) if (e.op === 'mul') e.val = 2;
@@ -565,12 +566,30 @@ const HEROES = {
   rocket: { name: 'ROCKET', msg: 'ROCKETEER', c: '#5fe08a' },
   frost: { name: 'FROST', msg: 'FROST MAGE  ENEMIES SLOWED', c: '#7fd8ff' },
   tesla: { name: 'TESLA', msg: 'TESLA COIL  CHAIN LIGHTNING', c: '#fff27a' } };
-function lastStretch(L, k, z) { if (!k) return 1; const u = L.upKeys, a = u[Math.max(0, u.length - 2)], b = u[u.length - 1]; return z <= a ? 1 : z < b ? 1 + (Math.sqrt(k) - 1) : k; }
+// difficulty by place on the road: gentle until the second upgrade is behind the squad, a steady climb to the last upgrade and a tougher final stretch
+function shapeLevel(L, idx) {
+  const wall = { 1: L.end + 16, 4: L.end + 16, 8: L.end + 16, 9: 262, 11: L.end + 16 }[idx], units = ROAD[idx][12] * 0.5;
+  if (wall) L.mob(wall, 0, 9.4, 10, Math.round(units), 8, 2.5);                 // one last crowd where the road used to end quietly
+  const u = L.upKeys, late = TUNE[idx][1], a = Math.min(u[1] + 8, L.end * 0.42), b = Math.max(u[u.length - 1], a + 40), open = Math.min(0.45, late * 0.7);
+  const level = z => z <= a ? open : z < b ? open * Math.pow(late / open, Math.pow((z - a) / (b - a), idx === 0 || idx === 3 ? 2.2 : 1)) : late * (1 + 0.6 * Math.min(1, (z - b) / 25));
+  for (let i = L.ents.length - 1, k = 0; i >= 0; i--) { const e = L.ents[i]; if (e.t === 'e' && e.kind === 'grunt' && !e.pep && e.z < a && k++ % 5 < 2) L.ents.splice(i, 1); }   // smaller groups at the start
+  for (const e of L.ents) {
+    if (e.t === 'e' && !e.pep) {
+      if (e.kind === 'shooter') { if (e.z < a) { e.hp = e.max = Math.ceil(e.max * 0.6); e.dmg = 1; } continue; }
+      if (e.kind === 'portal') { if (e.z < a) { e.hp = e.max = Math.ceil(e.max * 0.5); e.every *= 1.5; } continue; }
+      const m0 = level(e.z), m = e.kind === 'grunt' ? Math.pow(m0, 0.7) * 0.8 : e.kind === 'mob' ? Math.pow(m0, m0 > 1 ? 0.8 : 1) : e.kind === 'fort' ? m0 * 1.5 : m0;
+      e.hp = e.max = Math.max(1, e.uhp ? Math.max(1, Math.round(e.max / e.uhp * m)) * e.uhp : Math.round(e.hp * m));
+    } else if (e.t === 'barrel' || e.t === 'cage' || e.t === 'tower' || (e.t === 'gate' && e.lockMax)) {       // things to shoot open never need more than a couple of seconds from a normal squad
+      const cap = Math.max(12, Math.round(ROAD[idx][0] * Math.pow(roadIdx(idx, e.z / L.end) / ROAD[idx][0], 0.9) * (e.z < a ? 1.3 : e.z < L.end * 0.5 ? 2 : 3) / 5) * 5);
+      if (e.t === 'gate') { if (e.lockMax > cap) e.lock = e.lockMax = cap; } else if (e.max > cap) e.hp = e.max = cap;
+    }
+  }
+}
 function newGame(idx) {
   const L = LevelBuilder(); LEVELS[idx].build(L); dressLevel(L, idx); const tn = TUNE[idx]; L.start += tn[2]; L.par = PAR[idx];
   const small = L.ents.filter(e => e.t === 'e' && e.kind === 'grunt' && !e.pep), room = Math.max(0, 760 - L.ents.length);   // bigger hordes made of weaker mobs
   for (let i = 0; i < small.length && i < room * 2.2; i++) if (i % 5 < 2) L.ents.push(Object.assign({}, small[i], { x: clamp(small[i].x + rnd(-0.6, 0.6), -4.6, 4.6), z: small[i].z + rnd(-1.5, 1.5), off: rnd(-1.8, 1.8) }));
-  for (const e of L.ents) if (e.t === 'e' && !e.pep && e.kind !== 'shooter' && e.kind !== 'portal') { const t = Math.pow(Math.min(1, e.z / (L.end * 0.6)), tn[5] || 1), m0 = 0.55 + (tn[1] - 0.55) * t, m = (e.kind === 'grunt' ? Math.pow(m0, 0.6) * 0.8 : e.kind === 'mob' ? Math.pow(m0, m0 > 1 ? (tn[5] ? 0.95 : 0.65) : 1) : e.kind === 'fort' ? m0 * 2 : m0) * lastStretch(L, tn[6], e.z); e.hp = Math.max(1, e.uhp ? Math.round(e.max / e.uhp * m) * e.uhp : Math.round(e.hp * m)); e.max = e.hp; }
+  shapeLevel(L, idx);
   const G = { idx, L, name: LEVELS[idx].name, hint: LEVELS[idx].hint, ents: L.ents, spawners: L.spawners,
     n: L.start, x: 0, camZ: 0, t: 0, rate: 1, atk: 1, expl: 0, allies: 0, allyAcc: 0, heroes: { laser: 0, flame: 0, blade: 0, rocket: 0, frost: 0, tesla: 0 }, blades: [], rockets: [], bladeT: 1, rocketT: 1, hero: false, bullets: [], eb: [], fireAcc: 0,
     state: 'play', fx: [], kills: 0, shake: 0, hurt: 0, ev: [], endT: 0, invT: 0, zaps: [], mort: [], teslaT: 0.5, danger: 0, up: {}, combos: [], gotUps: new Set(), missed: new Set(), block: 0, band: L.start < 8 ? 26 : 16, soak: tn[0], crowd: tn[3], th: LEVELS[idx].th };
@@ -773,7 +792,7 @@ function step(G, dt, targetX) {
     if (e.t === 'e') {
       if (e.warp) e.warp = Math.max(0, e.warp - dt);
       if (!e.active && (d < 62 || atEnd)) e.active = true;
-      if (e.pep === 1 && d < 50) { e.pep = 2; e.hp = e.max = Math.max(1.5, roadAt(G, e.z) * G.soak * rnd(0.8, 1.2)); }
+      if (e.pep === 1 && d < 50) { e.pep = 2; e.hp = e.max = Math.max(1.5, roadAt(G, e.z) * G.soak * (e.z < G.L.upKeys[1] ? 0.6 : 1) * rnd(0.8, 1.2)); }
       const K = e.kind;
       if (e.active) {
         let spd = e.spd; if (atEnd && K === 'shooter' && d > 0) spd = 3; if (d < 34) spd *= slow; if (e.tar > 0) { e.tar -= dt; spd *= K === 'boss' || K === 'fort' ? 0.85 : 0.55; } if (G.frzT > 0 && K !== 'boss' && K !== 'fort') spd *= 0.2;
