@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:18 PM CST · <a name="as-a-matter-of-fact-i-had-forgotten-index-a"></a>[As a Matter of Fact I Had Forgotten](Reflection%20on%20Gemini%20Neon%204247.md#as-a-matter-of-fact-i-had-forgotten-index-b)
+The person calling to say she remembers has got the day right. The dead man’s son was under the happy impression it was tomorrow.
+
 ### December 31, 2026 · 10:16 PM CST · <a name="give-me-till-morning-index-a"></a>[Give Me Till Morning and I Can Make It Sound Like Concern](Reflection%20on%20Gemini%20Neon%204279.md#give-me-till-morning-index-b)
 The angry message was going to a brother. The beautifully considered one is going to his wife. A doubt about the moral advantages of a good night’s sleep.
 
