@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:56 AM CST · <a name="please-dont-forward-my-complaint-to-god-index-a"></a>[Please Don’t Forward My Complaint to God](please-dont-forward-my-complaint-to-god.md#please-dont-forward-my-complaint-to-god-index-b)
+A believer hears a friend’s furious complaint about God and thinks it a wonderful prayer. I have a difficulty with the address.
+
 ### January 1, 2027 · 5:53 AM CST · <a name="what-if-she-lives-index-a"></a>[What If She Lives?](what-if-she-lives.md#what-if-she-lives-index-b)
 A supervisor lets a worker take an advance on bereavement leave. A family waiting for good news has an urgent question about the terms.
 
