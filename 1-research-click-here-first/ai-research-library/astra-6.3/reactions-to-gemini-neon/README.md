@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:30 PM CST · <a name="please-dont-erase-that-night-index-a"></a>[Please Don’t Erase That Night](Reflection%20on%20Gemini%20Neon%204537.md#please-dont-erase-that-night-index-b)
+The device is off. A woman wants the company to forget where she’s been and remember what it told her family while she was asleep.
+
 ### January 1, 2027 · 1:27 PM CST · <a name="he-could-have-started-this-morning-index-a"></a>[He Could Have Started This Morning](Reflection%20on%20Gemini%20Neon%204531.md#he-could-have-started-this-morning-index-b)
 There’s an opening on the crew unloading food. The man who turned it down has come to eat. So has the worker who stayed late to finish the unloading.
 
