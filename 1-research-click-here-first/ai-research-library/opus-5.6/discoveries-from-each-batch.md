@@ -15364,6 +15364,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The nurse lived in that house too:** *I was scared about my room.*
 - **Is this the line?:** *You're after me.*
 
+## One essay about a hand with the palm up:
+
+- **May I?:** *He'd always look at it first.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
