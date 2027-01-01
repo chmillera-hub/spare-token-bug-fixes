@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:30 AM CST · <a name="who-gets-to-turn-the-rope-index-a"></a>[Who Gets to Turn the Rope?](Reflection%20on%20Gemini%20Neon%204307.md#who-gets-to-turn-the-rope-index-b)
+A porch basket saves the play equipment. A child who knows how to turn a rope has some reason to miss the broken box.
+
 ### December 31, 2026 · 11:58 PM CST · <a name="where-are-yours-index-a"></a>[Where Are Yours?](Reflection%20on%20Gemini%20Neon%204065.md#where-are-yours-index-b)
 A box of postcards makes a splendid case for the wit and affection of the travelers. What did the woman who kept the cards contribute to the correspondence?
 
