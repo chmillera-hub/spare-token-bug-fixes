@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:54 AM CST · <a name="he-was-home-that-night-index-a"></a>[He Was Home That Night](he-was-home-that-night.md#he-was-home-that-night-index-b)
+An older brother gets a medal for carrying a child out of an apartment. The family still wants a transfer. What exactly has the rescue proved?
+
 ### January 1, 2027 · 9:49 AM CST · <a name="i-nominate-my-sister-index-a"></a>[I Nominate My Sister](i-nominate-my-sister.md#i-nominate-my-sister-index-b)
 What does a restaurant buy with a free dinner when it asks the public to name a deserving family? A sister has to decide how badly she wants to win.
 
