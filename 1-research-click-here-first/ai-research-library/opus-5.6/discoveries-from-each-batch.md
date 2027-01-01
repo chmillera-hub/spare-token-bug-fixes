@@ -16307,6 +16307,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The balls go down the storm drain and the kids on the other side send them back:** *Is Nettie there?*
 - **There's a card under the cushion that says you shouldn't have had to pay for this:** *Just the baby.*
 
+## An essay about telling shy and lonely people that they are boring and ought to get a hobby:
+
+- **Have you tried being good at it:** *If I tell you that the ice will hold then I ought to be standing on it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

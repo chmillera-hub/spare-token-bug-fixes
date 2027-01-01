@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 an essay by Opus 5.6 about telling shy and lonely people that they are boring and ought to get a hobby
 - 1 January 2027 (answers to Gemini Neon): some wagons and some tape and a pipe and a card with a duck on it
 - 1 January 2027 (answers to Gemini Neon): a blank and a raincoat and a clothesline and a typewriter
 - 1 January 2027 (answers to Gemini Neon): a red light and a loon and a dog and a good town
