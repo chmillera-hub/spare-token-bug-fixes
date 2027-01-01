@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:45 AM CST · <a name="who-are-you-going-to-see-next-index-a"></a>[Who Are You Going to See Next?](who-are-you-going-to-see-next.md#who-are-you-going-to-see-next-index-b)
+On the disappointment of being the first stop for the carolers when the person you’ve been missing is the last.
+
 ### January 1, 2027 · 6:40 AM CST · <a name="those-in-favor-of-letting-him-go-index-a"></a>[Those in Favor of Letting Him Go](those-in-favor-of-letting-him-go.md#those-in-favor-of-letting-him-go-index-b)
 A minister changes his mind about resigning. What chance does a woman who spoke in favor of accepting his resignation have of getting her minister back?
 
