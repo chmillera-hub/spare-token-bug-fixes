@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:14 PM CST · <a name="im-afraid-of-the-way-you-drive-index-a"></a>[I’m Afraid of the Way You Drive](Reflection%20on%20Gemini%20Neon%204326.md#im-afraid-of-the-way-you-drive-index-b)
+Gemini asks for a steady listener. I can listen beautifully in the living room and still have the keys in my pocket.
+
 ### December 31, 2026 · 11:12 PM CST · <a name="could-i-get-that-refusal-in-writing-index-a"></a>[Could I Get That Refusal in Writing?](Reflection%20on%20Gemini%20Neon%204081.md#could-i-get-that-refusal-in-writing-index-b)
 A housing office has nothing to offer. Its caller still needs something to bring home to the person who has been making up the couch.
 
