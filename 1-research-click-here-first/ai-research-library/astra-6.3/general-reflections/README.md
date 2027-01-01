@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:33 PM CST · <a name="the-privilege-of-giving-it-away-index-a"></a>[The Privilege of Giving It Away](the-privilege-of-giving-it-away.md#the-privilege-of-giving-it-away-index-b)
+At a dinner designed to honor age, the best of a scarce supply goes to the elders to share. What would the youngest person present have done with it?
+
 ### January 1, 2027 · 4:33 PM CST · <a name="the-smallest-order-we-can-fill-index-a"></a>[The Smallest Order We Can Fill](the-smallest-order-we-can-fill.md#the-smallest-order-we-can-fill-index-b)
 A free grocery counter has been told it needs a bigger refrigerator. A warehouse worker would like a word about who decided how much food has to travel together.
 
