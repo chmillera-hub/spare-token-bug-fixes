@@ -26,7 +26,7 @@ It said *If a player is caught then he must sit down.*
 
 "Well that's that" said somebody. She's called Bea and she'd brought the coffee.
 
-People talked. I don't need to go through it since it's the same talk. One fellow had said that it was teenagers and another one said it was always going to be. A woman is on the parks board and she'd sent a note around by nine and she said how *sad* she was. Bea said that it showed that the neighborhood just wasn't ready for an amenity. I'd like to know what it is that you do to get ready. That board's got a golf course. Somebody'd driven a cart into the pond there on the Fourth of July and they'd fished it out and bought a new one and nobody'd had to have a meeting to see if golfers were *ready.*
+People talked. I don't need to go through it since it's the same talk. One fellow had said that it was teenagers and another one said it was always going to be. A woman is on the parks board and she'd sent a note around by nine and she said how *sad* she was. The woman said that it showed that the neighborhood just wasn't ready for an amenity. I'd like to know what it is that you do to get ready. That board's got a golf course. Somebody'd driven a cart into the pond there on the Fourth of July and they'd fished it out and bought a new one and nobody'd had to have a meeting to see if golfers were *ready.*
 
 And there were two kids squatting down by the towels. The bigger one had picked up the shoe.
 
@@ -56,7 +56,7 @@ The thing takes about three hours. I've never been able to find out how you'd wi
 
 It's called *Whose Go Is It.*
 
-You can't buy one and there was somebody who'd wanted to. He'd been through on his bicycle and he'd got one of those beards and he told Ellis that you could *scale* that. Ellis said that you could put it in a box. And Ellis had just looked at him because you'd have to run over it with a storm first and then you'd have to have that tree.
+You can't buy one and there was somebody who'd wanted to. He'd been through on his bicycle and he'd got one of those beards and he told Ellis that you could *scale* that. He said that you could put it in a box. And Ellis had just looked at him because you'd have to run over it with a storm first and then you'd have to have that tree.
 
 I've seen people who only knew each other to nod at and they'd be forty minutes in with one of them being the clown. There was a man who drives the recycling and he'd stopped for a go and the truck was sitting there at the curb with its lights on until somebody's wife leaned on the horn. He'd been telling a girl of nine what it was that he was afraid of. It was *geese.* She'd told him that he could go on by.
 
@@ -66,7 +66,7 @@ And it got tipped over again in the spring. I'd better say. They'd made a fresh 
 
 They'd gone down there with their coffee and stood around. You could see them start to get that look. It was going to be the towels again and the whole business. Bottle caps had gone clear out in the road.
 
-And one of the dominoes men had got down on his hands and knees. Ellis's about eighty. He'd put his ear to the ground and he was squinting along the grass with the one eye.
+And one of the dominoes men had got down on his hands and knees. He's about eighty. He'd put his ear to the ground and he was squinting along the grass with the one eye.
 
 "All *right*" he said. "He's moved the tree."
 
