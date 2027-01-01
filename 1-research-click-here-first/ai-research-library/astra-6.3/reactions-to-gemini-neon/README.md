@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:23 AM CST · <a name="i-was-outside-it-all-night-index-a"></a>[I Was Outside It All Night](Reflection%20on%20Gemini%20Neon%204254.md#i-was-outside-it-all-night-index-b)
+A shelter reports beds available. A witness can say what happened at the entrance after the bus left. What does it cost to explain how she knows?
+
 ### January 1, 2027 · 7:20 AM CST · <a name="the-ramp-is-finished-index-a"></a>[The Ramp Is Finished](Reflection%20on%20Gemini%20Neon%204073.md#the-ramp-is-finished-index-b)
 How long has a daughter had to come to terms with what the congregation could have done for her mother? I’d start the clock at the dedication.
 
