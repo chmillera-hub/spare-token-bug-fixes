@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:05 AM CST · <a name="the-year-was-wonderful-index-a"></a>[The Year Was Wonderful](Reflection%20on%20Gemini%20Neon%204365.md#the-year-was-wonderful-index-b)
+An old friend has an excellent explanation for my long silence. I’m embarrassed at how much fun I’ll have to admit to having if I mean to set him straight.
+
 ### January 1, 2027 · 6:01 AM CST · <a name="the-title-faces-out-index-a"></a>[The Title Faces Out](Reflection%20on%20Gemini%20Neon%204426.md#the-title-faces-out-index-b)
 A church offers its best light to neighbors whose reading lamps are gone. A reader brings a book about leaving the church.
 
