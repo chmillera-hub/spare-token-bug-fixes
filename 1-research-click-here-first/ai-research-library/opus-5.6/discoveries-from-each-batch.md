@@ -17455,6 +17455,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **An ant answers her mail:** *They keep getting told that it's an appendix.*
 - **The last car on the number twelve line has something to say:** *Fourteen people were holding that envelope.*
 
+## two essays about keeping people safe with no cages and no weapons:
+
+- **He's burned his own house down and now he's running at your front door:** *Love can use a bullhorn.*
+- **If there isn't a way out of it then you've built a cage:** *You close the doors around the people.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
