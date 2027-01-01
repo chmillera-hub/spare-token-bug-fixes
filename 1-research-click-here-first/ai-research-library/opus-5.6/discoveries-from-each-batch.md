@@ -16993,6 +16993,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The night clerk's log at the Starlite:** *He said where he'd be.*
 - **Things I've found in the books:** *If you're reading this then hi.*
 
+## the back of an envelope and the front of one:
+
+- **A guest list of everybody I've ever been:** *I've got the car.*
+- **A letter from the school to a boy who isn't a boy anymore:** *He asked me where the dark goes when I put on the light.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
