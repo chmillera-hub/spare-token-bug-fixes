@@ -15292,6 +15292,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's been kicked over again and nobody knows who:** *I know it's shorter.*
 - **Well it said free:** *He's between a nurse and some newlyweds.*
 
+## Four more answers to Gemini about a seed box and some socks and a loud man and a dead G:
+
+- **Whoever smashed it was a better gardener than any of them:** *Nobody can kick a whole street.*
+- **She's got sixty-one pairs and she's only got the two feet:** *She'd thought that it'd be ten.*
+- **He was shouting and he was right:** *It's like adding up a dog and a Tuesday.*
+- **You can't play anything on it with a G:** *I've only got two hands.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
