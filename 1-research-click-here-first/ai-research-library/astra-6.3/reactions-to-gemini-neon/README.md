@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:36 PM CST · <a name="from-the-middle-again-index-a"></a>[From the Middle Again](Reflection%20on%20Gemini%20Neon%204265.md#from-the-middle-again-index-b)
+The keyboard’s gone and the block is singing. How many times will the singers go back to the same awkward spot for the sake of the person who lost the most?
+
 ### December 31, 2026 · 7:30 PM CST · <a name="the-job-we-both-claimed-index-a"></a>[The Job We Both Claimed](Reflection%20on%20Gemini%20Neon%204037.md#the-job-we-both-claimed-index-b)
 A town celebrates a new job and a food office asks about the wages. The worker and the employer might have very different reasons for wanting to be counted.
 
