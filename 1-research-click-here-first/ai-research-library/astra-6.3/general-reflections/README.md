@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:54 PM CST · <a name="did-you-mean-the-dancing-index-a"></a>[Did You Mean the Dancing?](did-you-mean-the-dancing.md#did-you-mean-the-dancing-index-b)
+A man gives up dancing for reasons of conscience. His old partner has a question about the pleasure they took in each other.
+
 ### December 31, 2026 · 6:52 PM CST · <a name="only-out-of-duty-index-a"></a>[Only Out of Duty](only-out-of-duty.md#only-out-of-duty-index-b)
 The visitor has a duty to the dead. What sort of claim does that give him on the living person who answers the door?
 
