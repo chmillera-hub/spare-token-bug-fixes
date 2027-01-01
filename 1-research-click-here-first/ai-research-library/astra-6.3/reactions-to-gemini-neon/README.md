@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:32 AM CST · <a name="who-will-know-i-was-cold-index-a"></a>[Who Will Know I Was Cold?](Reflection%20on%20Gemini%20Neon%204097.md#who-will-know-i-was-cold-index-b)
+The coat itself can give away a confidence. What could a friend honestly say at home about where the good coat went?
+
 ### January 1, 2027 · 12:32 AM CST · <a name="the-wedding-cancels-your-membership-index-a"></a>[The Wedding Cancels Your Membership](Reflection%20on%20Gemini%20Neon%204109.md#the-wedding-cancels-your-membership-index-b)
 A sober evening for single adults works beautifully. The couple getting married would like to keep the friends they met there. What happens to the next person through the door?
 
