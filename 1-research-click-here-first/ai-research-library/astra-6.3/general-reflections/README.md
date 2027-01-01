@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:09 AM CST · <a name="the-building-is-available-for-viewing-index-a"></a>[The Building Is Available for Viewing](the-building-is-available-for-viewing.md#the-building-is-available-for-viewing-index-b)
+The guests have gone on a lovely outing. People interested in building another shelter can have a good look around. What do they learn about the distance between the beds?
+
 ### January 1, 2027 · 2:07 AM CST · <a name="the-longest-name-on-the-ballot-index-a"></a>[The Longest Name on the Ballot](the-longest-name-on-the-ballot.md#the-longest-name-on-the-ballot-index-b)
 A private reading lesson before a union election. Can I ask you to teach me to recognize your opponent’s name?
 
