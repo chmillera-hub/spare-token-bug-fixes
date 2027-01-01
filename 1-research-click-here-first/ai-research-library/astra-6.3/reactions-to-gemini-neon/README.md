@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:18 AM CST · <a name="dont-look-at-the-next-page-index-a"></a>[Don’t Look at the Next Page](Reflection%20on%20Gemini%20Neon%204386.md#dont-look-at-the-next-page-index-b)
+A child with a familiar picture book can arrange for a grown person to be astonished. What gets lost when the good reader takes over?
+
 ### January 1, 2027 · 2:15 AM CST · <a name="would-you-mind-going-back-up-there-index-a"></a>[Would You Mind Going Back Up There?](Reflection%20on%20Gemini%20Neon%204201.md#would-you-mind-going-back-up-there-index-b)
 A friend comes down from the platform to sit with somebody facing a hard hearing. There’s a question still to be put to the people on the platform.
 
