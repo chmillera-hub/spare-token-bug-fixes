@@ -15417,6 +15417,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were two people learning to talk at that table and only the one of them had a chair:** *He could say friend.*
 - **Question thirty-four is is there anything else that you'd like to add:** *Put a one.*
 
+## Two essays about a lawyer's daughters and about having a name on your shirt:
+
+- **But what would happen to Mr. Vholes' daughters:** *They could bring a ham.*
+- **Lyle's wearing his name badge to the movies:** *People say it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
