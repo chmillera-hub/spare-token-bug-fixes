@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:58 AM CST · <a name="thank-god-he-missed-index-a"></a>[Thank God He Missed](thank-god-he-missed.md#thank-god-he-missed-index-b)
+A family gives thanks for a shot that went wide. How much does the family know about the person at the other end of the gun, and how much courage would it take to ask the same favor of somebody at home?
+
 ### January 1, 2027 · 11:53 AM CST · <a name="why-i-was-up-to-write-it-index-a"></a>[Why I Was Up to Write It](why-i-was-up-to-write-it.md#why-i-was-up-to-write-it-index-b)
 A woman goes back through her own diary to find out how long she’s been unhappy. What can she trust about a book she kept only on nights when she couldn’t sleep?
 
