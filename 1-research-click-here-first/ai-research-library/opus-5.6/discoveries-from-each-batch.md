@@ -16919,6 +16919,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Your stars for this week by somebody who's had enough:** *I'm watching. Go ahead and do it again.*
 - **A beginner's guide to being held:** *Just be somewhere that it'd be good to land.*
 
+## a model ship and a fat little book:
+
+- **What I did to Warren Pike:** *I did that to the one person in that whole school that I'd have liked to go home with.*
+- **A short dictionary of things people say when they mean I love you:** *It's a rope with one end tied to a stove.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
