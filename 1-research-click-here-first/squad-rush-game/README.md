@@ -23,8 +23,8 @@ A squad of blue soldiers runs up a road and shoots without any button while a th
 - Turrets and giants and champions and portals and big golems drop a small random bonus such as soldiers or faster fire or a freeze or an air strike. The squad collects the bonus by running over the bonus. Bosses and the fortress drop nothing.
 - Enemies never walk on a conveyor belt so a squad that camps on the belt shoots at nothing and gets swarmed from the side.
 - Yellow cages hold special units: a Laser Gunner and a Flamethrower and a Blade Thrower whose blade bounces off the road walls and a Rocketeer and a Frost Mage who slows enemies.
-- Stages 1 to 10 each add one trick such as barrels with prizes and gates that rise when shot and saws and giants and a boss with about 12500 HP.
-- Stages 11 to 20 each have a landscape and a trick such as domino lines that fall flat into bonus tiles and yellow pillars that crush the enemies under the falling pillar and golems that split into smaller golems and portals that keep sending out enemies and a red fortress that sends out crowds and a Bone King boss with about 144000 HP.
+- Stages 1 to 10 each add one trick such as barrels with prizes and gates that rise when shot and saws and giants and a boss with about 21500 HP.
+- Stages 11 to 20 each have a landscape and a trick such as domino lines that fall flat into bonus tiles and yellow pillars that crush the enemies under the falling pillar and golems that split into smaller golems and portals that keep sending out enemies and a red fortress that sends out crowds and a Bone King boss with about 254000 HP.
 - A yellow cage in some of the later stages holds a Tesla Coil whose lightning jumps from enemy to enemy.
 - The INVULNERABLE bonus sits before some of the biggest fights and keeps every soldier in the squad safe for 7 seconds.
 - Every stage from 1 to 10 has turrets of three kinds: an orange turret fires straight down the road and a purple turret marked x3 fires a fan of three shells and a red turret marked AIM fires at the spot where the squad stood at the moment of firing.
@@ -34,13 +34,13 @@ A squad of blue soldiers runs up a road and shoots without any button while a th
 
 ## What was tested and what was not
 
-The stages are set so that collecting almost every upgrade usually wins no matter which upgrades the player picks and skipping upgrades usually loses. A scripted player that looks about two seconds ahead ran every stage at least 20 times in each of these three ways:
+The first stages are as tough as the last stages on purpose so a player learns right away to collect the upgrades and dodge the saws and spikes and turrets. Collecting almost every upgrade gives a fair chance to win no matter which upgrades the player picks and skipping upgrades usually loses. A careful scripted player that looks about two seconds ahead ran every stage 16 times in each of these three ways:
 
-- The scripted player picked any good upgrade at random and won about 65 percent of the runs. Every stage sat between 50 and 80 percent.
-- One upgrade spot was taken away and the scripted player won about 35 percent of the runs.
-- Two upgrade spots were taken away and the scripted player won about 8 percent of the runs.
+- The scripted player picked any good upgrade at random and won about 49 percent of the runs. Stages 1 to 10 averaged about 46 percent and stages 11 to 20 averaged about 52 percent. Stage 1 was the toughest at about 25 percent.
+- One upgrade spot was taken away and the scripted player won about 23 percent of the runs.
+- Two upgrade spots were taken away and the scripted player won about 7 percent of the runs.
 
-The scripted player also tried to favor only soldiers or only weapons or only allies. The soldier plan and the weapon plan won some runs on every stage and the ally plan won some runs on every stage except stage 16. A real thumb slips more than the scripted player so a person will probably win less often than these numbers say.
+A person can plan farther ahead than the scripted player so a person may win more often than these numbers say.
 
 The same scripted player measured quiet time which means any stretch longer than about half a second where no bullet hits anything. Quiet time used to fill as much as 45 percent of a stage. Quiet time now stays under 3 percent in every stage except the first stage which sits near 4 percent.
 
