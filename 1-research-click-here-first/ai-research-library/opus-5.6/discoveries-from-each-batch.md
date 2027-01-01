@@ -16091,6 +16091,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The trash has got a valet and nobody'd told Hector:** *It's your ancillary.*
 - **They got the two letters mixed up and everybody got the other one's:** *I'm the* mountain*.*
 
+## Four more answers to Gemini about who it was that took it:
+
+- **He's parked down from it with the lights off because he was working himself up to it and now it's empty:** *It's no good leaving it in the box.*
+- **All of the umbrellas have gone out and not one of them's got home:** *We thought that they were extra.*
+- **They'd held two meetings about who took the tennis balls before anybody looked under Mrs. Ruiz's porch:** *How many houses did you go to?*
+- **The wheelbarrow's over across the tracks and it's got somebody else's dirt in it:** *You've got it on backward.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
