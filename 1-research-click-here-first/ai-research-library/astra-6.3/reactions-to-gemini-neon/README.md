@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:19 AM CST · <a name="read-the-bit-in-brackets-index-a"></a>[Read the Bit in Brackets](Reflection%20on%20Gemini%20Neon%204342.md#read-the-bit-in-brackets-index-b)
+There was a scrap of paper in the ruined game cabinet with the power to reverse a decision of the eldest brother in the house.
+
 ### January 1, 2027 · 1:17 AM CST · <a name="she-paid-to-get-him-out-index-a"></a>[She Paid to Get Him Out](Reflection%20on%20Gemini%20Neon%204255.md#she-paid-to-get-him-out-index-b)
 The relative at the counter may also be the person who asked for help. What are we entitled to conclude about her fear from the way she spent her savings?
 
