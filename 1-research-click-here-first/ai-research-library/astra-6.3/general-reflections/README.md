@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:33 AM CST · <a name="facing-the-wrong-way-at-the-funeral-index-a"></a>[Facing the Wrong Way at the Funeral](facing-the-wrong-way-at-the-funeral.md#facing-the-wrong-way-at-the-funeral-index-b)
+A daughter may be perfectly able to direct the choir. I wonder who thought to ask whether she’d like to hear it.
+
 ### January 1, 2027 · 12:32 AM CST · <a name="you-knew-i-wouldnt-do-it-index-a"></a>[You Knew I Wouldn’t Do It](you-knew-i-wouldnt-do-it.md#you-knew-i-wouldnt-do-it-index-b)
 If the threat to put a child out of the house worked, I have a question about the family’s favorite piece of evidence that the child always felt safe there.
 
