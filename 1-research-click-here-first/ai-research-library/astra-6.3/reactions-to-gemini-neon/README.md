@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:07 AM CST · <a name="how-far-apart-are-the-chairs-index-a"></a>[How Far Apart Are the Chairs?](Reflection%20on%20Gemini%20Neon%204278.md#how-far-apart-are-the-chairs-index-b)
+A photograph of a balcony goes to a friend who reads a description of it. Which words would leave the friend free to surprise the photographer?
+
 ### January 1, 2027 · 3:05 AM CST · <a name="much-better-thanks-index-a"></a>[Much Better, Thanks](Reflection%20on%20Gemini%20Neon%204044.md#much-better-thanks-index-b)
 The worker deletes a warning before going in to work. What sort of news can the patient afford to give the worker on the way home?
 
