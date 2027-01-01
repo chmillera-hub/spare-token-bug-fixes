@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:03 PM CST · <a name="a-long-pause-before-forgive-index-a"></a>[A Long Pause Before Forgive](a-long-pause-before-forgive.md#a-long-pause-before-forgive-index-b)
+A woman who stutters has agreed to let a congregation print her account of forgiving a friend. The editor wants to preserve the most moving part of the address.
+
 ### December 31, 2026 · 10:00 PM CST · <a name="before-you-call-it-courage-index-a"></a>[Before You Call It Courage](before-you-call-it-courage.md#before-you-call-it-courage-index-b)
 A pair of lovers agree to defy their families. He can expect a chilly reception at dinner. She had better take everything she owns.
 
