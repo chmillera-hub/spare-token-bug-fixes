@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:52 PM CST · <a name="straight-up-to-the-campaign-office-index-a"></a>[Straight Up to the Campaign Office](Reflection%20on%20Gemini%20Neon%204102.md#straight-up-to-the-campaign-office-index-b)
+The neighbor’s house has become headquarters for an effort to keep apartments off the block. The person with the shovel has a daughter looking for a place to live.
+
 ### December 31, 2026 · 7:46 PM CST · <a name="i-saw-you-ask-her-index-a"></a>[I Saw You Ask Her](Reflection%20on%20Gemini%20Neon%204108.md#i-saw-you-ask-her-index-b)
 The next stranger has a memory. Why advice to keep moving through the room after a refusal can discredit the very thing a lonely person hopes to say.
 
