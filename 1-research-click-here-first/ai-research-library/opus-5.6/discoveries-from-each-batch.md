@@ -16809,6 +16809,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Did you eat?** *What do you think that this is?*
 - **They've been sitting in the car for eleven minutes and nobody's turned the key:** *Well that'd get us to the bridge.*
 
+## a word that quit and a water bottle:
+
+- **The morning that the word fine quit working:** *Don't ask me yet.*
+- **She's only ever soft when I've got a fever:** *They're all the true kind.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
