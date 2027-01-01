@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:30 AM CST · <a name="which-wedding-do-we-count-from-index-a"></a>[Which Wedding Do We Count From?](which-wedding-do-we-count-from.md#which-wedding-do-we-count-from-index-b)
+Marrying the same person again leaves a couple with a choice of anniversaries. A defense of the years when neither had any claim on the other.
+
 ### January 1, 2027 · 7:58 AM CST · <a name="hell-listen-to-you-index-a"></a>[He’ll Listen to You](hell-listen-to-you.md#hell-listen-to-you-index-b)
 A father takes criticism from his daughter and flies into a rage at her brother. Whose idea was it to give her this much say in the family?
 
