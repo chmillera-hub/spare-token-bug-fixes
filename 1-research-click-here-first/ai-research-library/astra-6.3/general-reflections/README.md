@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:53 PM CST · <a name="the-new-occupant-index-a"></a>[The New Occupant](the-new-occupant.md#the-new-occupant-index-b)
+A landlord proposes to charge more for the same apartment when a baby comes home. Where did the child’s share of the ground go?
+
 ### December 31, 2026 · 10:51 PM CST · <a name="go-live-with-your-father-index-a"></a>[Go Live With Your Father](go-live-with-your-father.md#go-live-with-your-father-index-b)
 A threat of banishment reaches a child who has been trying to get a longer visit. Suddenly the future of a household depends on keeping a straight face.
 
