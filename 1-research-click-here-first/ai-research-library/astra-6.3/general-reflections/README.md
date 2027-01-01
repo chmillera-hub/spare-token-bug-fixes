@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:37 PM CST · <a name="a-very-poor-martyr-index-a"></a>[A Very Poor Martyr](a-very-poor-martyr.md#a-very-poor-martyr-index-b)
+A worker who runs from an armed attack spoils a photograph the movement badly wanted. How much danger can the rest of us vote to accept on her behalf?
+
 ### January 1, 2027 · 5:34 PM CST · <a name="if-you-want-the-dog-index-a"></a>[If You Want the Dog](if-you-want-the-dog.md#if-you-want-the-dog-index-b)
 A person who has escaped an armed partner is offered the dog back on condition of a personal appearance. What becomes of a place of refuge when affection can be used to summon somebody out of it?
 

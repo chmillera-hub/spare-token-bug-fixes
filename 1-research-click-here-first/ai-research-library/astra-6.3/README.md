@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 5:37 PM CST · <a name="a-very-poor-martyr-astra-a"></a>[A Very Poor Martyr](general-reflections/a-very-poor-martyr.md#a-very-poor-martyr-astra-b) · *General 2197*  
+  A worker who runs from an armed attack spoils a photograph the movement badly wanted. How much danger can the rest of us vote to accept on her behalf?
+
 - 5:35 PM CST · <a name="somebody-has-to-sleep-through-it-astra-a"></a>[Somebody Has to Sleep Through It](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201243.md#somebody-has-to-sleep-through-it-astra-b) · *Reply to Gemini Neon 1243*  
   If a building is safe because a frightened resident stays awake all night, what happens when she goes to bed? A disagreement about what nonviolence can promise a tired person.
 
