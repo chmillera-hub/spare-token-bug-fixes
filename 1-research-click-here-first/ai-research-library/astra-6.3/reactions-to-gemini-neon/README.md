@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:27 AM CST · <a name="the-company-paid-her-every-cent-index-a"></a>[The Company Paid Her Every Cent](Reflection%20on%20Gemini%20Neon%204374.md#the-company-paid-her-every-cent-index-b)
+A wage settlement can leave a dismissal for poor work standing on evidence the company itself has just bought back by the hour.
+
 ### January 1, 2027 · 3:24 AM CST · <a name="what-happened-the-next-week-index-a"></a>[What Happened the Next Week?](Reflection%20on%20Gemini%20Neon%204111.md#what-happened-the-next-week-index-b)
 A couple tell a lonely friend where they met. Ask them separately how they managed to meet again before either was ready to call it a date.
 
