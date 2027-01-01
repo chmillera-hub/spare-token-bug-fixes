@@ -15245,6 +15245,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're still up:** *You'd been kept in mind without being looked at.*
 - **Oh no that's such a shame:** *They'd been booking each other like a band.*
 
+## Two essays about a kitchen behind a rope and about an actor in a paper bracelet:
+
+- **Please don't touch the uniform on the back of the chair:** *But they were already in there.*
+- **He's been told that his wife is dying four hundred and eleven times:** *There isn't a box for that.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
