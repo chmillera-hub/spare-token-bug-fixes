@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:30 AM CST · <a name="a-vote-to-keep-you-for-supper-index-a"></a>[A Vote to Keep You for Supper](Reflection%20on%20Gemini%20Neon%204363.md#a-vote-to-keep-you-for-supper-index-b)
+Regulars at a free dining room can give eloquent testimony about the value of eating together. Should they get to stop the kitchen from serving food to go?
+
 ### January 1, 2027 · 7:26 AM CST · <a name="she-paid-to-have-it-taken-away-index-a"></a>[She Paid to Have It Taken Away](Reflection%20on%20Gemini%20Neon%204227.md#she-paid-to-have-it-taken-away-index-b)
 A gardener recognizes the rubbish buried in the wreckage of a seed exchange. Before anybody asks her to clean it up, find out who has already been paid to do that work.
 
