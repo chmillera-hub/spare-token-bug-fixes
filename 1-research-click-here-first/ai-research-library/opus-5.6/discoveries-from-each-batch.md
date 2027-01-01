@@ -17292,6 +17292,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the first of January they'd all be standing in the yard:** *And what do you tell them when they ask you what tomorrow is?*
 - **He said that he'd let everybody go when the loom could run by itself:** *Did everybody get to go home?*
 
+## a tour and a list of complaints:
+
+- **The devil took the preacher on a tour:** *They've been too polite to say from where.*
+- **It's the longest complaint letter that anybody ever got away with:** *Somebody said don't forget about the chairs.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
