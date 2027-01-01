@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:13 AM CST · <a name="you-ought-to-start-a-church-index-a"></a>[You Ought to Start a Church](you-ought-to-start-a-church.md#you-ought-to-start-a-church-index-b)
+A dissenter makes a case for praying for the people being shot at. Her friends discover she has a gift for preaching. Where would they like her to exercise it?
+
 ### January 1, 2027 · 10:10 AM CST · <a name="the-girl-who-sleeps-in-my-bed-index-a"></a>[The Girl Who Sleeps in My Bed](the-girl-who-sleeps-in-my-bed.md#the-girl-who-sleeps-in-my-bed-index-b)
 Two stepsisters have the same address on alternate weekends. An invitation to a birthday raises a question about how well they know each other.
 
