@@ -20,7 +20,7 @@ And on the Thursday at about a quarter to seven it was Dunphy and he's twenty-fo
 
 "Evidence" said Dunphy.
 
-I took the lid off and you've got to. The pot had lentils in it and there was carrot in it and some sort of green and it had got a bay leaf going around on the top. So it went right up into my glasses.
+I took the lid off and you've got to. The pot had lentils in it and there was carrot in it and some sort of green and it had got a bay leaf going around on the top. The steam went right up into my glasses.
 
 ## What it was evidence of:
 
@@ -28,7 +28,7 @@ There's a park over by the bus station and they'd had a folding table. There'd b
 
 I hadn't known that and I'm down here. It was voted in on the same night that they'd done the lights for the shopping street and it's got a very long name with *Safe* in it. You can have a birthday in that park and you could have two hundred people and a pig. But if it's for somebody who needs it then you've got to have a permit and it's four hundred and fifty dollars and you've got to have a kitchen with a steel sink and you ask for it thirty days ahead of when they're hungry.
 
-The police'd gone down there with two cars and they'd got their lights on. Dunphy told me. He hadn't wanted to and it was all running out of him and he'd been told to write up the one with the ladle and she's seventy. So she'd asked him if he had eaten.
+The police had gone down there with two cars and they'd got their lights on. Dunphy told me. He hadn't wanted to and it was all running out of him and he'd been told to write up the one with the ladle and she's seventy. She'd asked him if he had eaten.
 
 "What did you say?" I said.
 
