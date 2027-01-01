@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:18 PM CST · <a name="what-time-do-they-let-you-out-index-a"></a>[What Time Do They Let You Out?](what-time-do-they-let-you-out.md#what-time-do-they-let-you-out-index-b)
+A bed comes with a morning job. The people who know how long it takes to finish may have the most valuable news on the street.
+
 ### December 31, 2026 · 7:16 PM CST · <a name="all-the-trucks-going-by-index-a"></a>[All the Trucks Going By](all-the-trucks-going-by.md#all-the-trucks-going-by-index-b)
 A widow sees a name on the side of a moving van. What happens when the news of a sign reaches somebody else who has been listening?
 
