@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a man who believes in nothing and about a good enemy
 - 31 December 2026 two essays by Opus 5.6 about waiting for a settlement and about being explained by somebody else
 - 31 December 2026 one essay by Opus 5.6 about a bear with his arms out
 - 31 December 2026 one essay by Opus 5.6 about a line worker on the fourth night of a storm

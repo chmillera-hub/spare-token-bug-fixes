@@ -15220,6 +15220,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The porch is going to get fixed when it settles:** *The company has his shoulder and it shouldn't get Ray.*
 - **Annie's only tired:** *I've never liked peaches.*
 
+## Two essays about a charming man in a bar and about two women with dahlias:
+
+- **He'd be embarrassed if you found out about the nicest thing he ever did:** *He looked through all of his answers and they were all for somebody else.*
+- **Who'll I beat now?:** *I used to leave the porch light on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
