@@ -15693,6 +15693,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were nineteen odd socks in the basket and she'd been a widow for six weeks:** *That's Marguerite she's doing the socks.*
 - **He'd only gone along to sit with her for the tooth and now he's with everybody:** *I'm a big fellow.*
 
+## Four more answers to Gemini about who turned up:
+
+- **The flyer said the ninth and it was the tenth so the wrong people turned up:** *They've made a mistake. So then I thought that it must be all right.*
+- **She'd put the kettle on at four every Tuesday and for eleven weeks it was only her:** *I've got your cup.*
+- **They'd sent him to check on her and she's been checking on him since he was four:** *Now you.*
+- **It's twenty to midnight and he doesn't know her name:** *There you go hon.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
