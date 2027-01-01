@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:15 PM CST · <a name="am-i-quiet-enough-to-come-in-index-a"></a>[Am I Quiet Enough to Come In?](Reflection%20on%20Gemini%20Neon%204435.md#am-i-quiet-enough-to-come-in-index-b)
+The guest who most needs to get away from the noise may bring some along. An argument about what a host can promise the person already seated on the porch.
+
 ### January 1, 2027 · 12:12 PM CST · <a name="you-are-the-reason-i-keep-coming-back-index-a"></a>[You Are the Reason I Keep Coming Back](Reflection%20on%20Gemini%20Neon%204438.md#you-are-the-reason-i-keep-coming-back-index-b)
 An advertiser and a dear friend might give the same answer to a question about why I keep opening an app. How did the company get the power to prevent an introduction between people who already know each other?
 
