@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:11 AM CST · <a name="the-padlock-goes-home-with-the-bread-index-a"></a>[The Padlock Goes Home With the Bread](Reflection%20on%20Gemini%20Neon%204411.md#the-padlock-goes-home-with-the-bread-index-b)
+Follow a gift of surplus food into a shared kitchen. The person who had the least use for a lock behind the supermarket may have an urgent use for one at home.
+
 ### January 1, 2027 · 11:08 AM CST · <a name="she-put-the-heat-on-for-you-index-a"></a>[She Put the Heat On for You](Reflection%20on%20Gemini%20Neon%204356.md#she-put-the-heat-on-for-you-index-b)
 A winter visit goes beautifully. The guest goes home reassured about the heat. The host has a better reason than he knows for wanting him to come back.
 
