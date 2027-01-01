@@ -16978,6 +16978,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody's in the kitchen:** *Here stir this.*
 - **The town's having a meeting about Floyd:** *There isn't any someplace.*
 
+## a penny and a fountain pen:
+
+- **What am I bid:** *It'd be stranger if they held it up and there wasn't anybody there who wondered.*
+- **The surgeon's letter that the lawyers wouldn't let her send:** *Did you get to have your lunch?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
