@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a coat with two sisters in it and about two seconds on the phone
 - 31 December 2026 two essays by Opus 5.6 about a jury that was told what it had said and about a freezer bag
 - 31 December 2026 two essays by Opus 5.6 about ten minutes of talk a day and about being the villain in somebody else's book
 - 31 December 2026 two essays by Opus 5.6 about a secretary who writes the sympathy letters and about two words at a front door

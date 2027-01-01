@@ -15349,6 +15349,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **So say you all:** *If he could have spoken.*
 - **CHILI DO NOT EAT (WALT):** *Well I didn't.*
 
+## Two essays about a hand-me-down coat and about waiting for somebody to say it back:
+
+- **The coat had been to school twice before she ever got there:** *There were two other hands in it.*
+- **The bit before the too:** *Don't help.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
