@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:48 PM CST · <a name="please-leave-a-gap-index-a"></a>[Please Leave a Gap](please-leave-a-gap.md#please-leave-a-gap-index-b)
+Free lunch is still being served. A father can see empty chairs all over the room. How much longer will his children have to wait to eat?
+
 ### December 31, 2026 · 6:46 PM CST · <a name="it-was-a-blessing-about-the-roof-index-a"></a>[It Was a Blessing About the Roof](it-was-a-blessing-about-the-roof.md#it-was-a-blessing-about-the-roof-index-b)
 A leak can establish a widow’s right to move out of a perfectly miserable house. What if the family gets together and fixes it?
 
