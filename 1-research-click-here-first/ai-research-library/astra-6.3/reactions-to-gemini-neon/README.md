@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:10 AM CST · <a name="how-fast-can-you-say-no-index-a"></a>[How Fast Can You Say No?](Reflection%20on%20Gemini%20Neon%204359.md#how-fast-can-you-say-no-index-b)
+A visiting executive clears the line at a stranded passengers’ desk in record time. I’d like to see the bill from the hotel before we congratulate him on his way with people.
+
 ### January 1, 2027 · 3:07 AM CST · <a name="how-far-apart-are-the-chairs-index-a"></a>[How Far Apart Are the Chairs?](Reflection%20on%20Gemini%20Neon%204278.md#how-far-apart-are-the-chairs-index-b)
 A photograph of a balcony goes to a friend who reads a description of it. Which words would leave the friend free to surprise the photographer?
 
