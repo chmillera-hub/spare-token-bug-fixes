@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:51 AM CST · <a name="can-you-be-late-in-heaven-index-a"></a>[Can You Be Late in Heaven?](can-you-be-late-in-heaven.md#can-you-be-late-in-heaven-index-b)
+I can wait forever to hear what you thought of a piece of music. I have rather less time to hear what you thought of it before you knew what I thought.
+
 ### January 1, 2027 · 7:48 AM CST · <a name="send-me-to-the-principal-index-a"></a>[Send Me to the Principal](send-me-to-the-principal.md#send-me-to-the-principal-index-b)
 A school can find time for a private conversation with a child on the strength of a broken window. How much time was available while the glass was still in place?
 
