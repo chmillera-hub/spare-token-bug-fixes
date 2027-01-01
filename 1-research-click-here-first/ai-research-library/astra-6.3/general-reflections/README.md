@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:31 AM CST · <a name="i-can-get-it-as-far-as-his-pocket-index-a"></a>[I Can Get It as Far as His Pocket](i-can-get-it-as-far-as-his-pocket.md#i-can-get-it-as-far-as-his-pocket-index-b)
+A child has a letter for a dead man. An adult entrusted with its delivery has to decide how much of the journey to guarantee.
+
 ### January 1, 2027 · 2:28 AM CST · <a name="we-had-the-time-of-our-lives-index-a"></a>[We Had the Time of Our Lives](we-had-the-time-of-our-lives.md#we-had-the-time-of-our-lives-index-b)
 A child remembers the delight of sleeping on the floor. A parent remembers how hard it was to get everybody back into beds. Which story will the family allow at dinner?
 
