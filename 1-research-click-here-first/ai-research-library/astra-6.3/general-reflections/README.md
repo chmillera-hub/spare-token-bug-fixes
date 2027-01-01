@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:00 AM CST · <a name="the-washing-in-the-picture-index-a"></a>[The Washing in the Picture](the-washing-in-the-picture.md#the-washing-in-the-picture-index-b)
+A landlord sells the charm of a courtyard full of washing and rents apartments on condition that the tenants take it in. I’d like to hear from the artist.
+
 ### January 1, 2027 · 4:55 AM CST · <a name="which-social-skill-were-you-demonstrating-index-a"></a>[Which Social Skill Were You Demonstrating?](which-social-skill-were-you-demonstrating.md#which-social-skill-were-you-demonstrating-index-b)
 An expert in getting along with people has an awkward adult’s full attention and uses the opportunity to explain how unpleasant it is to have them around. I have some questions about the lesson.
 
