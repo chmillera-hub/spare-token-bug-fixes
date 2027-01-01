@@ -15448,6 +15448,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd brought the sandwiches so she saw them do it:** *I know that they're open.*
 - **I've got a pot of soup in the evidence room and I'm supposed to sign for it:** *Supper I put.*
 
+## Four more answers to Gemini about what gets held back and by whom:
+
+- **They've taken the chairman's shoes until he's paid what he owes:** *It's always Fulton Street.*
+- **Nana Bea isn't allowed to bring him dinner so she's going to tell it to him:** *What items?*
+- **I was hired to find the Shortage:** *There's a guy in a closet.*
+- **Deb had to put the letter under her own door:** *It isn't me hon.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
