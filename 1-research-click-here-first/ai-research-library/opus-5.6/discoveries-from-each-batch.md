@@ -15434,6 +15434,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd given Curtis a plaque for not feeling anything:** *I can.*
 - **You don't go by the color and you go by what it does:** *He'll do something.*
 
+## Four more answers to Gemini about what people say when they're let:
+
+- **What's in the wastebasket at the flower shop:** *You could have the chain off.*
+- **One star for the chairs:** *He'll have got a transfer.*
+- **Everybody finishes it for him and they've been getting it wrong:** *Nobody said porch.*
+- **Nobody at Bruno's knows exactly when it turned into the new year:** *I saw a fox.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
