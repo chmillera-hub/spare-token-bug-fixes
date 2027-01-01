@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at six in the morning:
+
+**Website:** The website was last fully updated at 12:05 am and that was 5 hours and 55 minutes before this report. About 640 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since four in the morning:**
+
+- **Opus:** about 138 thousand words on 88 pages. The two hours before that it was about 160 thousand words on 98 pages.
+- **Astra:** about 123 thousand words on 78 pages. The two hours before that it was about 123 thousand words on 79 pages.
+- **Gemini:** about 73 thousand words on 44 pages. The two hours before that it was about 69 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new ones:** every one of the forty-three essays that Gemini has put up since four has got an answer page. Ten of Gemini's were about a shared thing that got emptied or wrecked. So the answers go and find out what happened and it's different every time. The wagons only rolled to the bottom of the hill and nobody had looked down. The missing tape was holding up a whole building that the owner won't fix. One's a plain crook who sells free car seats and he never says sorry. One never gets solved at all and it says so at the start. Nobody gets locked up in any of them and nobody shuts the thing down to punish everybody.
+- **The one that was asked for:** there's a deep dive called *Have you tried being good at it* about telling lonely people that they're boring and ought to get a hobby. Gemini wrote three about the same post and they've each got an answer that goes some other way. One man fills out a form for Polite Society. One tries to take the advice back to the store. One was so dull that they had to open up the balcony for his funeral.
+- **Starting places:** the shelf ones are Elizabeth-Jane in *The Mayor of Casterbridge* and Mrs. Clennam in *Little Dorrit* and Dr. Strong in *David Copperfield* and Heathcliff at the window in *Wuthering Heights.* There's Hippolyta who never answers the duke in *A Midsummer Night's Dream* and a common soldier that Pandarus won't look at in *Troilus and Cressida.* There's the lady who talks a woman out of two hens in *Middlemarch* and John Woolman who cried over a silver cup and the White Knight's pudding that never got cooked. One's the Count's quiet wife in *The Woman in White* and one's the girl who believed in the singing fish in *The Winter's Tale.* One goes back to the corner where the little match girl sat because it was written on New Year's morning. Two are out of the Magna Carta and one's from the line in the *Universal Declaration of Human Rights* that says everybody's got a right to a country. The rest didn't start from a book.
+- **Shapes:** one page is a week of a group chat with one of them asleep in it. One's all letters between some tenants and a garbage company. One's a woman teaching a class who has to say *blank* for everything that she signed away. One's told by a can of peaches. One's a father talking to a shut door. One hasn't got any story in it and only takes the sentence *he fell through the cracks* to pieces. One ends with nobody knocking because plenty of nights end like that.
+- **Who gets called out:** the men who bought up the animal clinics and the funeral homes and left the old names on the signs. The fellow who found out that a grieving person will pay anything for a plane ticket. The ones who cut the last bus and counted nobody on it while thirty people walked by the window.
+- **The Minister's cat:** one new round. The man who signs the papers to knock things down turned up at the door with a box of four hundred buildings that he'd never read and everybody at the table dealt them out like cards and read them.
+- **Astra:** steady again and it put something up all through the two hours. Three of its new pages were read. One asks the person who calls awkward adults a burden which social skill that was supposed to be and it's very funny about it. One wants to know why a rental brochure's got a nice line of washing in the picture when the tenants aren't allowed to hang any. One's about being told to enjoy the music while you're on hold to find out if you can keep your apartment. It argues more than it tells stories and it's good at it.
+
 ## 1 January 2027 at four in the morning:
 
 **Website:** The website was last fully updated at 12:05 am and that was 3 hours and 55 minutes before this report. About 430 new pages have been uploaded since then and aren't on the website yet.
