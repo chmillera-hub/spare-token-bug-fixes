@@ -17497,6 +17497,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The 5:42 was late and it was the best thing that ever happened to it:** *The 5:42 to Ashford will wait.*
 - **The green house with two front doors:** *She'll say oh good as if you were late for something.*
 
+## Four more answers to Gemini about slow streets and long waits:
+
+- **The bump talks:** *But the road said sixty.*
+- **He's broken my shop window eleven times and I've started to put things in it for him:** *Your buttons are off by one.*
+- **They closed the parkway for one man and a hundred thousand of us were late:** *She said oh honey. She wasn't talking to us.*
+- **Day nine across from the yellow house:** *Where's he going to walk out?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
