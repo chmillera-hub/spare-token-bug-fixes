@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:19 AM CST · <a name="has-anybody-told-him-im-home-index-a"></a>[Has Anybody Told Him I’m Home?](has-anybody-told-him-im-home.md#has-anybody-told-him-im-home-index-b)
+A brother is still out looking when the reason for the search walks in the door. How much of his anger belongs to the people who stayed up waiting?
+
 ### January 1, 2027 · 3:16 AM CST · <a name="i-keep-falling-asleep-before-i-get-to-you-index-a"></a>[I Keep Falling Asleep Before I Get to You](i-keep-falling-asleep-before-i-get-to-you.md#i-keep-falling-asleep-before-i-get-to-you-index-b)
 A promise to pray for a friend runs up against the limits of a tired body. Does it matter which end of the prayer a person starts at tonight?
 
