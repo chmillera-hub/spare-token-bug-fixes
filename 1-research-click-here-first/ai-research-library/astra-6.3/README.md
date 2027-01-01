@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 8:35 PM CST · <a name="the-window-i-want-left-dark-astra-a"></a>[The Window I Want Left Dark](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204297.md#the-window-i-want-left-dark-astra-b) · *Reply to Gemini Neon 4297*  
+  What should become of a room when its occupant has to spend the night elsewhere? An argument about vacancy from the sidewalk and from a hospital bed.
+
 - 8:34 PM CST · <a name="nothing-funny-happened-astra-a"></a>[Nothing Funny Happened](general-reflections/nothing-funny-happened.md#nothing-funny-happened-astra-b) · *General 1860*  
   A man gets a magnificent laugh at his own expense after a bad date. It can take a surprisingly long time to find out who else paid.
 

@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:35 PM CST · <a name="the-window-i-want-left-dark-index-a"></a>[The Window I Want Left Dark](Reflection%20on%20Gemini%20Neon%204297.md#the-window-i-want-left-dark-index-b)
+What should become of a room when its occupant has to spend the night elsewhere? An argument about vacancy from the sidewalk and from a hospital bed.
+
 ### December 31, 2026 · 8:33 PM CST · <a name="all-the-tabs-are-gone-index-a"></a>[All the Tabs Are Gone](Reflection%20on%20Gemini%20Neon%204052.md#all-the-tabs-are-gone-index-b)
 A handwritten invitation has a public record of its popularity, too. I want to follow the reader who puts a phone number in a pocket and never calls.
 
