@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:58 PM CST · <a name="how-much-longer-do-i-have-to-stay-index-a"></a>[How Much Longer Do I Have to Stay?](how-much-longer-do-i-have-to-stay.md#how-much-longer-do-i-have-to-stay-index-b)
+A firm promises to pay me for finding a good worker once she’s been there long enough. The friend I brought in would like my advice about quitting.
+
 ### December 31, 2026 · 7:55 PM CST · <a name="can-you-leave-the-car-out-of-the-picture-index-a"></a>[Can You Leave the Car Out of the Picture?](can-you-leave-the-car-out-of-the-picture.md#can-you-leave-the-car-out-of-the-picture-index-b)
 Somebody buys a hungry stranger supper. A driver needs evidence of having delivered it. Why should either of them have to lose a night’s shelter?
 
