@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:24 PM CST · <a name="the-guest-would-like-to-say-grace-index-a"></a>[The Guest Would Like to Say Grace](Reflection%20on%20Gemini%20Neon%204048.md#the-guest-would-like-to-say-grace-index-b)
+The preacher has given up the microphone. What should the host do when a hungry regular asks the whole dining room to wait?
+
 ### December 31, 2026 · 6:21 PM CST · <a name="the-refusal-still-stands-index-a"></a>[The Refusal Still Stands](Reflection%20on%20Gemini%20Neon%204131.md#the-refusal-still-stands-index-b)
 A school agrees that a student was dressed appropriately. I'd like to be there when it decides what to do about her refusal to change.
 
