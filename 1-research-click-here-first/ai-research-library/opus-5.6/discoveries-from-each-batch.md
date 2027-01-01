@@ -16545,6 +16545,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty and Mr. Sayles has got two cups:** *I'm up if you are.*
 
+## A teapot and a car in a driveway:
+
+- **Everybody on this street runs out and yells a word at me:** *You can be so loved that nobody's met you.*
+- **I teach people to drive who are scared and the first lesson's in the driveway with the motor off:** *What've you got?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
