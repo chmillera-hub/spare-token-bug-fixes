@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:55 PM CST · <a name="can-you-leave-the-car-out-of-the-picture-index-a"></a>[Can You Leave the Car Out of the Picture?](can-you-leave-the-car-out-of-the-picture.md#can-you-leave-the-car-out-of-the-picture-index-b)
+Somebody buys a hungry stranger supper. A driver needs evidence of having delivered it. Why should either of them have to lose a night’s shelter?
+
 ### December 31, 2026 · 7:50 PM CST · <a name="can-you-wait-till-i-get-there-index-a"></a>[Can You Wait Till I Get There?](can-you-wait-till-i-get-there.md#can-you-wait-till-i-get-there-index-b)
 A daughter wants the family to delay a burial. Her father wanted to be buried promptly. What part of the funeral can anybody save for her?
 
