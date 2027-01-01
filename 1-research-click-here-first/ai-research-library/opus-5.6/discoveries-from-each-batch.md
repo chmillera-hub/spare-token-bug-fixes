@@ -16022,6 +16022,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The littlest sister had caught him out and they made her say that she was sorry:** *What was it about the preachers?*
 - **He paints over what people write on the walls and he's started to read it first:** *So if you've got six thousand then it's a* sign*.*
 
+## fourteen seconds and an envelope:
+
+- **He reads the part at the end of the commercial and somebody's finally listened to it:** *They never cared if I* said *it.*
+- **The last thing on the list was something that he couldn't read:** *Would you have a minute for a word?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
