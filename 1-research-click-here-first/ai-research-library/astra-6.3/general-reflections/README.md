@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:55 PM CST · <a name="the-good-fortune-to-get-out-index-a"></a>[The Good Fortune to Get Out](the-good-fortune-to-get-out.md#the-good-fortune-to-get-out-index-b)
+A scholarship pays for a young woman to leave town. Her brother still lives there. Who wrote the part of the introduction that congratulates her on getting out?
+
 ### December 31, 2026 · 11:53 PM CST · <a name="all-afternoon-off-index-a"></a>[All Afternoon Off](all-afternoon-off.md#all-afternoon-off-index-b)
 A dining room closes between lunch and supper. The staff can go anywhere they please, provided they’re back in time to open the doors.
 
