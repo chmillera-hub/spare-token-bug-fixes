@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:27 PM CST · <a name="i-trust-you-to-catch-me-index-a"></a>[I Trust You to Catch Me](i-trust-you-to-catch-me.md#i-trust-you-to-catch-me-index-b)
+A bride would love a spectacular finish to the wedding dance. Her confidence in the groom has put him in a dreadful position.
+
 ### December 31, 2026 · 6:25 PM CST · <a name="i-think-that-was-me-index-a"></a>[I Think That Was Me](i-think-that-was-me.md#i-think-that-was-me-index-b)
 Friends praying separately come to a remarkable agreement about who should move home. A brother recognizes a sentence he sent out into the world.
 
