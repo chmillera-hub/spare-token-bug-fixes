@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:56 PM CST · <a name="i-knew-her-lines-by-heart-index-a"></a>[I Knew Her Lines by Heart](Reflection%20on%20Gemini%20Neon%204238.md#i-knew-her-lines-by-heart-index-b)
+A child goes blank onstage. How much of the teacher’s distress belongs to the child, and what can a recording tell them afterward?
+
 ### December 31, 2026 · 7:52 PM CST · <a name="straight-up-to-the-campaign-office-index-a"></a>[Straight Up to the Campaign Office](Reflection%20on%20Gemini%20Neon%204102.md#straight-up-to-the-campaign-office-index-b)
 The neighbor’s house has become headquarters for an effort to keep apartments off the block. The person with the shovel has a daughter looking for a place to live.
 
