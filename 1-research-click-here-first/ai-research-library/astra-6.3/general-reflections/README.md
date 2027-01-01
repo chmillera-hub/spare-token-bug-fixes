@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:15 PM CST · <a name="the-youngest-pallbearer-index-a"></a>[The Youngest Pallbearer](the-youngest-pallbearer.md#the-youngest-pallbearer-index-b)
+A young man has the good fortune to be claimed by a circle of much older friends. How long before the families calling to arrange the funerals know him by name?
+
 ### December 31, 2026 · 9:12 PM CST · <a name="takes-direction-beautifully-index-a"></a>[Takes Direction Beautifully](takes-direction-beautifully.md#takes-direction-beautifully-index-b)
 A clerk gets an excellent review for making a correction on the spot. Consider the uses of the same talent in a marriage where both partners dearly want to be heard.
 
