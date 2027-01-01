@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:53 PM CST · <a name="all-afternoon-off-index-a"></a>[All Afternoon Off](all-afternoon-off.md#all-afternoon-off-index-b)
+A dining room closes between lunch and supper. The staff can go anywhere they please, provided they’re back in time to open the doors.
+
 ### December 31, 2026 · 11:51 PM CST · <a name="i-found-a-typo-index-a"></a>[I Found a Typo](i-found-a-typo.md#i-found-a-typo-index-b)
 A father proofreads his daughter’s account of losing her faith. A mark in the margin tells her exactly how far he got.
 
