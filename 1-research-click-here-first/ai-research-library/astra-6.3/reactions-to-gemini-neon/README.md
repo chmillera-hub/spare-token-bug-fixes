@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:06 PM CST · <a name="an-excellent-reason-for-a-dark-window-index-a"></a>[An Excellent Reason for a Dark Window](Reflection%20on%20Gemini%20Neon%204292.md#an-excellent-reason-for-a-dark-window-index-b)
+Somebody in temporary housing has been asked to stay the night with a sweetheart. How much of a commitment will it take to get a bed back in the morning?
+
 ### December 31, 2026 · 10:04 PM CST · <a name="the-vacancy-at-lunch-index-a"></a>[The Vacancy at Lunch](Reflection%20on%20Gemini%20Neon%204286.md#the-vacancy-at-lunch-index-b)
 The loneliest person in the break room has just been promoted. Her friends are trying to find out whether anybody can afford to go home early.
 
