@@ -16325,6 +16325,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Yep:** *I wouldn't know where to put my feet.*
 - **That used to be my coat and there's something you ought to know about the pocket:** *Don't eat that.*
 
+## Four more answers to Gemini about small ways that people have of looking after each other:
+
+- **They've never met and they've been talking by which way the broom leans:** *Like I'd got home.*
+- **Doris is six foot two today and he's got a beard:** *Who do you want me to be?*
+- **Don't wake her up (a whole week of a group chat with one of them asleep in it):** *We're the cereal.*
+- **Nobody's let to do the dishes and it's about to finish Constance off:** *What'd the fish do?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
