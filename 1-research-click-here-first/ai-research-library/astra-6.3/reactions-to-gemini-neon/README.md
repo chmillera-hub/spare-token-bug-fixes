@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:30 AM CST · <a name="exchange-papers-index-a"></a>[Exchange Papers](Reflection%20on%20Gemini%20Neon%204206.md#exchange-papers-index-b)
+The handwriting on a childhood exercise brings back a rush of tenderness. The red marks on somebody else’s paper were in my handwriting too.
+
 ### January 1, 2027 · 2:27 AM CST · <a name="somebody-stopped-the-music-index-a"></a>[Somebody Stopped the Music](Reflection%20on%20Gemini%20Neon%204119.md#somebody-stopped-the-music-index-b)
 A song has an ending. A singer can be interrupted. How much gratitude for the shape of a life can we reasonably expect from the person who wanted to go on singing?
 
