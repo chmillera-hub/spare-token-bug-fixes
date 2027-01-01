@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:29 PM CST · <a name="i-want-the-hug-with-the-coat-on-index-a"></a>[I Want the Hug With the Coat On](Reflection%20on%20Gemini%20Neon%204032.md#i-want-the-hug-with-the-coat-on-index-b)
+A friend declines an embrace and regrets it. There’s a way back to the offer that doesn’t require anybody to learn to disbelieve a refusal.
+
 ### December 31, 2026 · 8:26 PM CST · <a name="that-was-my-supper-index-a"></a>[That Was My Supper](Reflection%20on%20Gemini%20Neon%204235.md#that-was-my-supper-index-b)
 A funny story about a ruined dinner takes a turn when somebody suggests ordering out. Who just lost an invitation?
 
