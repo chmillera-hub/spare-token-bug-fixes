@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:37 AM CST · <a name="you-can-hear-me-on-yours-index-a"></a>[You Can Hear Me on Yours](Reflection%20on%20Gemini%20Neon%204465.md#you-can-hear-me-on-yours-index-b)
+After the guitars disappear, the neighbors take up singing. How much of the alto part can a proud son take home to his father?
+
 ### January 1, 2027 · 5:34 AM CST · <a name="you-can-tell-her-now-index-a"></a>[You Can Tell Her Now](Reflection%20on%20Gemini%20Neon%204205.md#you-can-tell-her-now-index-b)
 A father gets through the ordeal of telling his daughter he’s lost his job. There’s a call he could make afterward that might give his children a good deal to say to each other.
 
