@@ -16007,6 +16007,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've got until noon and there's four of them and a truck that says it's for pianos:** *What do you love?*
 - **He's gone back to the town where he was the bully and he's got a list:** *I know that muscle.*
 
+## a washer and a crust:
+
+- **They're having words about who's going to go first and neither one of them will give an inch:** *I can be the both.*
+- **You said that you didn't like the crust and that was in March:** *He doesn't like soup.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
