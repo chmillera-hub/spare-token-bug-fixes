@@ -15972,6 +15972,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He had the whole order written down and they hollered at him for what was on it:** *I was the soup.*
 - **Fear has checked the door for traps and he'd like to check it again:** *It's you.*
 
+## a portrait and a rowboat:
+
+- **The night man at the museum has been having it out with a portrait:** *I felt like I'd caught him.*
+- **A boy wants to know what his grandfather was like when he was bad:** *Not* funny *bad.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
