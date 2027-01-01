@@ -16498,6 +16498,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm out of bulbs and I'm out of me and I'm going in to sit down:** *Back when I feel like it.*
 - **They wanted me to paint one more sign and I'd run out of wall:** *Stay as long as you like.*
 
+## Four more answers to Gemini about somebody who took it and somebody who did not:
+
+- **There's a man who sells our skillets on the highway and I've got a theory about soup:** *There's always going to be a ladle.*
+- **I was only eating a sandwich:** *I thought well I'm anyone.*
+- **The letters that got taped to the pole at the Ninth Street stop:** *We've been writing to the wrong You.*
+- **I took the red tricycle and I know whose it was:** *I've got your B.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
