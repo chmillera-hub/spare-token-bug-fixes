@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:16 PM CST · <a name="all-the-trucks-going-by-index-a"></a>[All the Trucks Going By](all-the-trucks-going-by.md#all-the-trucks-going-by-index-b)
+A widow sees a name on the side of a moving van. What happens when the news of a sign reaches somebody else who has been listening?
+
 ### December 31, 2026 · 7:12 PM CST · <a name="i-miss-the-smell-of-your-coat-index-a"></a>[I Miss the Smell of Your Coat](i-miss-the-smell-of-your-coat.md#i-miss-the-smell-of-your-coat-index-b)
 A person gives up smoking. A friend discovers an embarrassing attachment to the smell of a homecoming. Which parts of a shared pleasure can they take with them?
 
