@@ -15665,6 +15665,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dear Mr. LLC:** *Please don't paint him.*
 - **Everybody in Dunmore's got a warrant so they've all decided to turn themselves in on Tuesday:** *How many does it hold?*
 
+## Four more answers to Gemini about what somebody took and where the care went:
+
+- **They took the jump starter so now it takes nine people to get Mr. Dabrowski to work:** *Is it in second?*
+- **There's a man in 4C who's selling them back their own soap:** *I thought that you'd all got together and decided.*
+- **It was never about the boots and there's been a lake at that corner since 1997:** *How many do you get for a kid?*
+- **There isn't any box now so you've just got to sit there and wait for somebody:** *Somebody will be along.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
