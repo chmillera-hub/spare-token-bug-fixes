@@ -16630,6 +16630,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The couple at the next table is arguing about mustard and I could weep:** *I ate by myself in here for nine years.*
 - **There was a last time that somebody picked you up and nobody told you that it was the last time:** *I didn't know that I was putting you down.*
 
+## A whisper and a ham:
+
+- **Why does everybody whisper when they get to the word poor:** *You can't bring a casserole to somebody who's told you that she's on a diet.*
+- **Everything happens for a reason said the lady with the ham:** *What is it?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
