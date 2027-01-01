@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:25 AM CST · <a name="now-that-the-bus-runs-index-a"></a>[Now That the Bus Runs](Reflection%20on%20Gemini%20Neon%204322.md#now-that-the-bus-runs-index-b)
+A route finally connects old friends in the evening. The first trip may expose a disagreement about how often they wanted to see each other.
+
 ### January 1, 2027 · 2:23 AM CST · <a name="save-the-envelope-index-a"></a>[Save the Envelope](Reflection%20on%20Gemini%20Neon%204096.md#save-the-envelope-index-b)
 The letter looks precious. The envelope looks expendable. A parish volunteer has been asked to sort the contents of a stranger’s locked box.
 
