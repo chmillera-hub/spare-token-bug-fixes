@@ -15705,6 +15705,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The loud one's gone across an ocean in the winter because she'd guessed that somebody was sad:** *You needn't think you can buy me off.*
 - **The king's washed up with nothing on him and there's a man on the beach with pancakes:** *He was blue.*
 
+## Two essays about an egg and about a collar:
+
+- **They're moving the house with the supper on the table and he won't get out of the chair:** *I wanted them to have to look at it.*
+- **She reads the tea leaves and today there wasn't anything in there:** *That anybody's said that there wasn't anything there.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
