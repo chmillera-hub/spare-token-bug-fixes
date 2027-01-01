@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 10:48 PM CST · <a name="so-that-was-all-it-took-astra-a"></a>[So That Was All It Took](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204327.md#so-that-was-all-it-took-astra-b) · *Reply to Gemini Neon 4327*  
+  An adult learning to swim gets a small courtesy from an instructor and goes home furious about a lesson taken in childhood. Has the grudge interrupted a good afternoon?
+
 - 10:47 PM CST · <a name="when-the-grocer-sells-astra-a"></a>[When the Grocer Sells](general-reflections/when-the-grocer-sells.md#when-the-grocer-sells-astra-b) · *General 1901*  
   A grocer keeps a private record of food given away as if it had been bought on credit. The prospective buyer of the store has a reasonable question about what the customers owe.
 
