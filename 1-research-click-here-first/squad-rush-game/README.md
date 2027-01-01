@@ -15,16 +15,16 @@ Both addresses run the same version of the game because the author shared the cl
 A squad of blue soldiers runs up a road and shoots without any button while a thumb drags the squad left and right. The game copies the style of the lane shooter commercials that show up between mobile games.
 
 - Blue number gates add soldiers and red enemies remove a soldier with each touch.
-- Large groups of weak basic mobs fill the road in all twenty stages so the squad's bullets keep hitting something. Each basic mob gets a little tougher as the squad gets stronger so late groups do not melt on sight.
+- Large groups of weak basic mobs fill the road in all twenty stages so the squad's bullets keep hitting something. Basic mobs get tougher farther up the road.
 - Each row of bonus gates gives the squad one pick and any good pick is worth about the same because every weapon upgrade also brings extra soldiers.
 - Eight special upgrades sit among the gates and barrels. PIERCE sends bullets through enemies and SPREAD fires extra bullets to both sides and CRIT makes some shots hit six times harder and MEDIC keeps adding soldiers and BOUNTY recruits soldiers for kills and SHIELD blocks hits and TAR slows enemies and MAGNET grabs bonuses from farther away and doubles the drops.
 - Four pairs of upgrades make a secret combo with an extra power. The start card says when a stage holds a pair but does not say which pair.
-- Every missed upgrade makes all the enemies ahead tougher and a counter at the top of the screen shows how many upgrades the squad has collected.
+- Enemy strength is fixed for each stage and each place on the road. A missed upgrade never changes an enemy so the whole cost of a missed upgrade is a weaker squad. A counter at the top of the screen shows how many upgrades the squad has collected.
 - Turrets and giants and champions and portals and big golems drop a small random bonus such as soldiers or faster fire or a freeze or an air strike. The squad collects the bonus by running over the bonus. Bosses and the fortress drop nothing.
 - Enemies never walk on a conveyor belt so a squad that camps on the belt shoots at nothing and gets swarmed from the side.
 - Yellow cages hold special units: a Laser Gunner and a Flamethrower and a Blade Thrower whose blade bounces off the road walls and a Rocketeer and a Frost Mage who slows enemies.
-- Stages 1 to 10 each add one trick such as barrels with prizes and gates that rise when shot and saws and giants and a boss with about 30000 HP.
-- Stages 11 to 20 each have a landscape and a trick such as domino lines that fall flat into bonus tiles and yellow pillars that crush the enemies under the falling pillar and golems that split into smaller golems and portals that keep sending out enemies and a red fortress that sends out crowds and a Bone King boss with about 126000 HP.
+- Stages 1 to 10 each add one trick such as barrels with prizes and gates that rise when shot and saws and giants and a boss with about 12500 HP.
+- Stages 11 to 20 each have a landscape and a trick such as domino lines that fall flat into bonus tiles and yellow pillars that crush the enemies under the falling pillar and golems that split into smaller golems and portals that keep sending out enemies and a red fortress that sends out crowds and a Bone King boss with about 144000 HP.
 - A yellow cage in some of the later stages holds a Tesla Coil whose lightning jumps from enemy to enemy.
 - The INVULNERABLE bonus sits before some of the biggest fights and keeps every soldier in the squad safe for 7 seconds.
 - Every stage from 1 to 10 has turrets of three kinds: an orange turret fires straight down the road and a purple turret marked x3 fires a fan of three shells and a red turret marked AIM fires at the spot where the squad stood at the moment of firing.
@@ -34,13 +34,13 @@ A squad of blue soldiers runs up a road and shoots without any button while a th
 
 ## What was tested and what was not
 
-The stages are set so that collecting almost every upgrade usually wins no matter which upgrades the player picks and skipping upgrades usually loses. A scripted player that looks about two seconds ahead ran every stage 20 times in each of these three ways:
+The stages are set so that collecting almost every upgrade usually wins no matter which upgrades the player picks and skipping upgrades usually loses. A scripted player that looks about two seconds ahead ran every stage at least 20 times in each of these three ways:
 
-- The scripted player picked any good upgrade at random and won about 71 percent of the runs. The easiest stages sat near 85 percent and the toughest stage (stage 10) sat at 45 percent.
-- One upgrade spot was taken away and the scripted player won about 29 percent of the runs.
-- Two upgrade spots were taken away and the scripted player won about 7 percent of the runs.
+- The scripted player picked any good upgrade at random and won about 65 percent of the runs. Every stage sat between 50 and 80 percent.
+- One upgrade spot was taken away and the scripted player won about 35 percent of the runs.
+- Two upgrade spots were taken away and the scripted player won about 8 percent of the runs.
 
-The scripted player also tried to favor only soldiers or only weapons or only allies and each of those three plans can win every stage. A real thumb slips more than the scripted player so a person will probably win less often than these numbers say.
+The scripted player also tried to favor only soldiers or only weapons or only allies. The soldier plan and the weapon plan won some runs on every stage and the ally plan won some runs on every stage except stage 16. A real thumb slips more than the scripted player so a person will probably win less often than these numbers say.
 
 The same scripted player measured quiet time which means any stretch longer than about half a second where no bullet hits anything. Quiet time used to fill as much as 45 percent of a stage. Quiet time now stays under 3 percent in every stage except the first stage which sits near 4 percent.
 

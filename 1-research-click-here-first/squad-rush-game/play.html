@@ -36,7 +36,7 @@ h1{font-size:46px;margin:6px 0 0;letter-spacing:1px;font-weight:400;color:#fff;t
 <div id="ui">
   <div id="hud" hidden><button id="bSnd" aria-label="Sound">🔊</button><button id="bRetry" aria-label="Restart">↻</button><button id="bMenu" aria-label="Levels">☰</button></div>
   <div id="menu" class="ov"><h1>SQUAD RUSH</h1><p class="sub">Drag a thumb left and right to steer the blue squad. The squad shoots without any button. Each row of bonuses gives the squad one pick so choose soldiers or weapons or special units.</p><div id="grid"></div></div>
-  <div id="intro" class="ov" hidden><div id="iStage"></div><div id="iName"></div><p id="iText"></p><p id="iMore" class="sub"></p><button class="btn go">Start</button><p class="sub">Every upgrade you miss makes the enemies ahead tougher. Big enemies and turrets drop a small bonus to walk over. The stage waits until you tap.</p></div>
+  <div id="intro" class="ov" hidden><div id="iStage"></div><div id="iName"></div><p id="iText"></p><p id="iMore" class="sub"></p><button class="btn go">Start</button><p class="sub">Big enemies and turrets drop a small bonus to walk over. The stage waits until you tap.</p></div>
   <div id="result" class="ov" hidden><div id="rTitle"></div><div id="rStars"></div><p id="rText"></p><button id="rNext" class="btn go">Next Stage</button><button id="rRetry" class="btn">Retry</button><button id="rMenu" class="btn alt">Stages</button></div>
 </div></div>
 <script>
@@ -456,8 +456,11 @@ const LEVELS = [
 
 // ---- basic mobs that fill every quiet stretch ----
 // one row per stage: [share of the squad's fire one basic mob soaks up, HP multiplier for the hordes and champions, extra soldiers at the start, extra mobs in each group]
-const TUNE = [[0.045, 0.9, 0, 0, 1.08], [0.045, 2.74, 0, 0, 1.08], [0.045, 1.09, 0, 0, 1.08], [0.045, 0.68, 0, 0, 1.08], [0.045, 3.95, 0, 1, 1.5, 2.2], [0.045, 1.05, 0, 0, 1.12], [0.045, 0.92, 0, 0, 1.12], [0.045, 1.3, 0, 0, 1.08], [0.045, 4.0, 0, 0, 1.08], [0.045, 0.6, 8, 0, 1.08], [0.045, 5.81, 0, 0, 1.08], [0.045, 7.41, 0, 0, 1.2], [0.055, 7.46, 0, 2, 1.08], [0.045, 1.96, 0, 0, 1.25], [0.045, 4.29, 0, 0, 1.08], [0.045, 5.4, 0, 1, 1.35], [0.045, 1.81, 0, 0, 1.08], [0.045, 4.28, 0, 0, 1.4, 2.2], [0.045, 6.94, 4, 0, 1.6, 2.2], [0.045, 1.58, 0, 0, 1.25]];
-const PAR = [45, 70, 150, 120, 800, 120, 90, 80, 190, 440, 600, 330, 420, 190, 350, 230, 140, 1200, 2500, 850];                // survivors needed for three stars
+const TUNE = [[0.045, 0.9, 0, 0, 0], [0.045, 3.4, 0, 0, 0], [0.045, 0.79, 0, 0, 0], [0.045, 0.68, 0, 0, 0], [0.045, 1.7, 0, 1, 0, 2.2], [0.045, 1.35, 0, 0, 0], [0.045, 0.97, 0, 0, 0], [0.045, 1.03, 0, 0, 0], [0.045, 3.9, 0, 0, 0], [0.045, 0.25, 9, 0, 0], [0.045, 3.78, 0, 0, 0, 2.2], [0.045, 2.5, 0, 0, 0], [0.055, 3.74, 0, 2, 0], [0.045, 1.96, 0, 0, 0], [0.045, 2.38, 0, 0, 0], [0.045, 4.3, 0, 1, 0], [0.045, 1.22, 0, 0, 0], [0.045, 2.7, 0, 0, 0, 2.2], [0.045, 3.84, 4, 0, 0, 2.2], [0.045, 1.8, 0, 0, 0]];
+const PAR = [45, 60, 120, 120, 550, 150, 75, 65, 190, 380, 450, 300, 600, 150, 300, 200, 190, 1200, 2000, 800];                // survivors needed for three stars
+// basic mob toughness and group size by place on the road (13 even points from start to end). fixed so the squad's upgrades never change an enemy
+const ROAD = [[9, 9, 12, 18, 27, 34, 41, 53, 66, 79, 93, 107, 118], [18, 18, 23, 33, 49, 65, 79, 90, 92, 97, 129, 171, 218], [15, 18, 22, 35, 49, 75, 90, 96, 121, 173, 248, 282, 282], [24, 33, 44, 74, 96, 125, 132, 142, 197, 279, 368, 378, 378], [30, 41, 55, 75, 76, 107, 155, 222, 421, 818, 1588, 1670, 1670], [36, 43, 58, 96, 132, 165, 165, 192, 227, 317, 386, 469, 483], [45, 53, 70, 95, 123, 145, 173, 181, 234, 287, 353, 353, 353], [36, 47, 64, 94, 108, 121, 124, 143, 186, 243, 280, 288, 295], [42, 54, 70, 108, 148, 193, 200, 227, 255, 368, 489, 630, 630], [54, 59, 65, 80, 94, 107, 164, 347, 733, 1050, 1050, 1310, 1635], [45, 76, 135, 241, 303, 374, 527, 761, 1170, 1574, 1738, 1738, 1738], [60, 98, 160, 286, 313, 357, 410, 506, 598, 707, 775, 849, 849], [72, 175, 302, 459, 703, 1137, 1535, 1686, 2175, 2781, 3601, 3753, 3800], [66, 76, 114, 170, 224, 279, 349, 426, 441, 478, 524, 554, 561], [60, 68, 82, 121, 175, 240, 287, 384, 620, 1014, 1404, 1605, 1697], [90, 131, 191, 324, 376, 437, 466, 498, 613, 708, 818, 818, 818], [75, 95, 150, 236, 294, 294, 314, 335, 357, 360, 363, 366, 366], [75, 105, 169, 274, 388, 483, 659, 941, 1804, 3478, 5413, 6127, 6309], [102, 182, 352, 639, 880, 1002, 1304, 1576, 2416, 3211, 4219, 4368, 4368], [75, 91, 129, 236, 360, 520, 645, 1006, 1518, 2086, 3306, 4977, 7424]];
+function roadAt(G, z) { const c = ROAD[G.idx], t = clamp(z / G.L.end * 12, 0, 12), i = Math.min(11, Math.floor(t)); return c[i] * Math.pow(c[i + 1] / c[i], t - i); }
 const PEP_STEP = 5;                                     // look at the road in slices this long
 function firepower(G) { return G.n * 3 * G.rate * G.atk; }
 function pepOne(G, x, z, o) { const g = { t: 'e', kind: 'grunt', x: clamp(x, -4.5, 4.5), z, hp: 3, max: 3, r: 0.24, hw: 0.36, spd: 3, dmg: 1, off: rnd(-0.45, 0.45), pep: 1 }; if (G.idx === 19 && Math.random() < 0.4) g.look = 'skel'; Object.assign(g, o); G.ents.push(g); }
@@ -466,7 +469,7 @@ function pepper(G, dt) {
   while (G.band < cam + VIEW && G.band < last) {        // the slice at the far edge of the view gets a few mobs when nobody else stands there
     const z = G.band; G.band += PEP_STEP; let near = 0, wall = false;
     for (const e of G.ents) { if (e.dead) continue; const d = Math.abs(e.z - z); if (e.t === 'e' && d < 4) near += e.uhp ? 9 : e.kind === 'grunt' ? 1 : 2; if ((e.t === 'barrel' || e.t === 'cage' || e.lock > 0) && d < 3) wall = true; }
-    const want = G.n < 8 ? 2 : G.n < 20 ? 3 : ((G.bandN = (G.bandN || 0) + 1) % 2 === 0 ? 5 : 4) + Math.floor(G.crowd * Math.min(1, z / (G.L.end * 0.6)) + 0.01); if (near >= want) continue;
+    const road = roadAt(G, z), want = road < 24 ? 2 : road < 60 ? 3 : ((G.bandN = (G.bandN || 0) + 1) % 2 === 0 ? 5 : 4) + Math.floor(G.crowd * Math.min(1, z / (G.L.end * 0.6)) + 0.01); if (near >= want) continue;
     const c = rnd(-3.4, 3.4); for (let i = near; i < want - (wall ? 1 : 0); i++) pepOne(G, c + rnd(-1.1, 1.1), z + rnd(-2.2, 2.2));
   }
   G.quietT = (G.quietT || 0) + dt;                      // seconds since a bullet last hit anything
@@ -548,7 +551,7 @@ function upgradesTick(G, dt) {
   const mx = shieldMax(G); if (G.block < mx) G.block = Math.min(mx, G.block + mx * dt * (combo(G, 'FIELD HOSPITAL') ? 0.1 : 0.045));
   G.frzT = Math.max(0, (G.frzT || 0) - dt); if (G.comboT && (G.comboT.life -= dt) <= 0) G.comboT = null;
   if (combo(G, 'FIRE TAR')) { const dps = Math.max(4, firepower(G) * 0.05); for (const e of G.ents) if (!e.dead && e.t === 'e' && e.tar > 0) hit(G, e, dps * dt * (e.uhp ? 3 : 1)); }
-  for (const z of G.L.upKeys) if (z < cam - 1.4 && !G.gotUps.has(z) && !G.missed.has(z)) { G.missed.add(z); harden(G); }
+  for (const z of G.L.upKeys) if (z < cam - 1.4 && !G.gotUps.has(z) && !G.missed.has(z)) { G.missed.add(z); }
 }
 const HEROES = {
   laser: { name: 'LASER', msg: 'LASER GUNNER', c: '#ff6fe0' },
@@ -577,9 +580,7 @@ function lose(G, k, x, gate) { if (k <= 0 || G.state !== 'play') return; if (G.i
 function bleed(G, k, x) { if (k <= 0 || G.state !== 'play') return; if (G.invT > 0) { if (Math.random() < 0.3) G.fx.push({ k: 'spark', x, z: G.camZ + 0.6, life: 0.3 }); return; } if (G.block >= 1) { const b = Math.min(k, Math.floor(G.block)); G.block -= b; k -= b; if (k <= 0) return; } k = Math.min(k, G.n); G.n -= k; G.hurt = 0.18; G.shake = Math.min(0.7, G.shake + 0.08);
   if (G.bleedT && G.bleedT.life > 0.55) { G.bleedT.v += k; G.bleedT.s = '-' + G.bleedT.v; G.bleedT.life = 1; G.bleedT.x = x; } else { G.bleedT = { k: 'txt', x, z: G.camZ + 1, s: '-' + k, v: k, c: '#ff5a5a', life: 1, big: 1 }; G.fx.push(G.bleedT); } if (Math.random() < 0.3) G.ev.push('hurt'); }
 function units(e) { return Math.ceil(Math.max(0, e.hp) / e.uhp - 1e-9); }
-function harden(G) { const k = TUNE[G.idx][4] || 1.08; G.rage = (G.rage || 1) * k; for (const e of G.ents) if (!e.dead && e.t === 'e' && e.pep !== 1) { if (e.uhp) { const a = Math.round(e.max / e.uhp * k) * e.uhp; e.hp = Math.max(1, e.hp * a / e.max); e.max = a; } else { e.hp *= k; e.max *= k; } } }
 function spawnFoe(G, what, x, z, lv = 1) {
-  lv *= G.rage || 1;
   x = clamp(x, -4.6, 4.6);
   if (what === 'champ') G.ents.push({ t: 'e', kind: 'champ', x, z, hp: 260 * lv, max: 260 * lv, r: 0.8, hw: 0.95, spd: 2.4, dmg: 18, off: 0, st: 0, active: true, warp: 0.4, sent: 1 });
   else if (what === 'mob') { const n = Math.round(36 * lv); G.ents.push({ t: 'e', kind: 'mob', x, z, zb: z + 3, hw: 2.4, dep: 3, hp: n * 7, max: n * 7, uhp: 7, r: 0.5, spd: 3.2, dmg: 0, off: 0, active: true }); }
@@ -766,7 +767,7 @@ function step(G, dt, targetX) {
     if (e.t === 'e') {
       if (e.warp) e.warp = Math.max(0, e.warp - dt);
       if (!e.active && (d < 62 || atEnd)) e.active = true;
-      if (e.pep === 1 && d < 50) { e.pep = 2; e.hp = e.max = Math.max(1.5, firepower(G) * G.soak * (G.rage || 1) * rnd(0.8, 1.2)); }   // toughness follows the squad so a basic mob never melts before anyone sees it
+      if (e.pep === 1 && d < 50) { e.pep = 2; e.hp = e.max = Math.max(1.5, roadAt(G, e.z) * G.soak * rnd(0.8, 1.2)); }
       const K = e.kind;
       if (e.active) {
         let spd = e.spd; if (atEnd && K === 'shooter' && d > 0) spd = 3; if (d < 34) spd *= slow; if (e.tar > 0) { e.tar -= dt; spd *= K === 'boss' || K === 'fort' ? 0.85 : 0.55; } if (G.frzT > 0 && K !== 'boss' && K !== 'fort') spd *= 0.2;
@@ -780,7 +781,7 @@ function step(G, dt, targetX) {
         else if (K === 'portal' || K === 'fort') {   // a portal or a fortress gate sends out enemies until the squad destroys it
           if (d < 58 && e.cap > 0) { e.cd -= dt; if (e.cd <= 0) { e.cd = e.every; e.cap--; e.n = (e.n || 0) + 1; const w = Array.isArray(e.what) ? e.what[e.n % e.what.length] : e.what, cnt = K === 'fort' ? (w === 'grunt' ? 5 : 1) : 1;
               for (let i = 0; i < cnt; i++) spawnFoe(G, w, (K === 'fort' && w !== 'grunt' ? rnd(-2.2, 2.2) : e.x + rnd(-e.hw * 0.6, e.hw * 0.6)), e.z - (K === 'fort' ? 2.4 : 0.7), e.lv || 1); G.fx.push({ k: 'warp', x: e.x, z: e.z, life: 0.45, big: K === 'fort' }); G.ev.push(K === 'fort' ? 'roar' : 'warp'); } }
-          if (K === 'fort' && d < 50) { e.acd = (e.acd == null ? 1.5 : e.acd) - dt; if (e.acd <= 0) { e.acd = 2.3; for (const ax of [-3.7, -1.3, 1.3, 3.7]) G.eb.push({ x: ax, z: e.z - 1, vx: clamp((sx - ax) / Math.max(0.3, (e.z - cam) / 17), -5, 5), dmg: 3 + Math.ceil(G.n * 0.03), arrow: 1 }); G.ev.push('tshot'); } }
+          if (K === 'fort' && d < 50) { e.acd = (e.acd == null ? 1.5 : e.acd) - dt; if (e.acd <= 0) { e.acd = 2.3; for (const ax of [-3.7, -1.3, 1.3, 3.7]) G.eb.push({ x: ax, z: e.z - 1, vx: clamp((sx - ax) / Math.max(0.3, (e.z - cam) / 17), -5, 5), dmg: 18, arrow: 1 }); G.ev.push('tshot'); } }
         }
         else {
           e.z -= spd * dt;
@@ -1841,7 +1842,7 @@ function step(G, dt, targetX) {
   function finish() { const won = G.state === 'won'; if (won) { save.stars[G.idx] = Math.max(save.stars[G.idx] || 0, G.stars); persist(); }
     $('rTitle').textContent = won ? 'VICTORY' : 'DEFEATED'; $('rTitle').className = won ? 'win' : 'lose';
     $('rStars').innerHTML = won ? '★'.repeat(G.stars) + '<i>' + '★'.repeat(3 - G.stars) + '</i>' : '';
-    $('rText').textContent = won ? `${G.n} soldiers survived and the squad collected ${G.gotUps.size} of ${G.L.upKeys.length} upgrades. Three stars need ${G.L.par} survivors.` : (G.slam ? 'The boss crushed the whole squad with a single slam. Melt the boss HP before the boss reaches the squad.' : `The squad ran out of soldiers with ${G.gotUps.size} of ${G.gotUps.size + G.missed.size} upgrades collected. ` + (G.missed.size ? 'Any mix of upgrades can win but every missed upgrade makes the enemies ahead tougher.' : G.hint));
+    $('rText').textContent = won ? `${G.n} soldiers survived and the squad collected ${G.gotUps.size} of ${G.L.upKeys.length} upgrades. Three stars need ${G.L.par} survivors.` : (G.slam ? 'The boss crushed the whole squad with a single slam. Melt the boss HP before the boss reaches the squad.' : `The squad ran out of soldiers with ${G.gotUps.size} of ${G.gotUps.size + G.missed.size} upgrades collected. ` + (G.missed.size ? 'Any mix of upgrades can win but a missed upgrade hurts.' : G.hint));
     $('rNext').hidden = !(won && G.idx < LEVELS.length - 1); $('rRetry').textContent = won ? 'Replay' : 'Retry'; $('result').hidden = false; }
   $('rNext').onclick = () => start(G.idx + 1); $('rRetry').onclick = () => start(G.idx); $('rMenu').onclick = showMenu;
   $('bMenu').onclick = showMenu; $('bRetry').onclick = () => start(G.idx);
