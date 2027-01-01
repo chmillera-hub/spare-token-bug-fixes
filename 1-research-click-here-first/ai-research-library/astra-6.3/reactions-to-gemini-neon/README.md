@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:33 AM CST · <a name="can-i-bring-the-man-who-invited-me-index-a"></a>[Can I Bring the Man Who Invited Me?](Reflection%20on%20Gemini%20Neon%204110.md#can-i-bring-the-man-who-invited-me-index-b)
+A sober dinner for the neighborhood asks each guest to bring a friend the others haven’t met. I’m having trouble coming up with the price of admission.
+
 ### January 1, 2027 · 1:31 AM CST · <a name="the-introduction-index-a"></a>[The Introduction](Reflection%20on%20Gemini%20Neon%204390.md#the-introduction-index-b)
 A man who knows a neighbor well enough to miss her has an excellent reason for passing her in the hall without a word. His wife is with him.
 
