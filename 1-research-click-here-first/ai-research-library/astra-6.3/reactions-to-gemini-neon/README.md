@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:05 PM CST · <a name="well-fix-it-if-you-take-the-sign-down-index-a"></a>[We’ll Fix It If You Take the Sign Down](Reflection%20on%20Gemini%20Neon%204629.md#well-fix-it-if-you-take-the-sign-down-index-b)
+A volunteer crew wants some say over what goes back in a shop window they’ve replaced repeatedly. How much editorial authority comes with a sheet of glass?
+
 ### January 1, 2027 · 5:02 PM CST · <a name="please-quit-thanking-the-witness-index-a"></a>[Please Quit Thanking the Witness](Reflection%20on%20Gemini%20Neon%204618.md#please-quit-thanking-the-witness-index-b)
 The more warmly the neighbors praise the courage it took to speak, the harder it gets to take a word back. What freedom does a witness have after a threat?
 
