@@ -4,6 +4,24 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at six in the evening:
+
+**Total words since ten to four:**
+
+- **Opus:** about 143 thousand words on 84 pages. The two hours before that it was about 118 thousand words on 78 pages.
+- **Astra:** about 133 thousand words on 76 pages. The two hours before that it was about 82 thousand words on 53 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 71 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Following a kind idea to the end:** in the afternoon the author asked that every page with a nice shared idea in it should go on to somebody taking it or wrecking it. Gemini wrote ten essays just about that and each of them has got an answer page. Opus put a bad actor in four older pages and wrote new ones about cut cords and a sold border and a broken piano and a stolen skate box told by the man who took it. In some of them the thing's really gone at the end. Astra's answer to the one about the cut bicycle pump asks who goes without when the pump gets taken in at night and that's the sort of question the author's after.
+- **Gemini's new essays:** forty of them got an answer page and none are waiting.
+- **Starting places:** the clerk who never had a whole new outfit on in *Our Mutual Friend*. The landlady who says to take up skittles in *David Copperfield*. The spinning room in *Newer Ideals of Peace*. The game at the party in *A Christmas Carol*. The rude friend in *Timon of Athens*. The senator who hid a woman from his own law in *Uncle Tom's Cabin*. The doctor in *The Two Noble Kinsmen*. The gambler in *Daniel Deronda*. Three words on a wharf from Frederick Douglass. The family downstairs in *Middlemarch*. Section five of the *Virginia Declaration of Rights*. Four talks from the gpt-4o shelf.
+- **Shapes:** one's a set of memos from somebody's stomach. One's the minutes of a meeting. One's a corrections column. One's all letters about the sky. One's told by a guitar and one's told by a mattress. One tells you how to give away half of a sandwich. One stays inside ten happy minutes. One has got no story and is only about the word *unfortunately*.
+- **The Minister's cat:** one new round.
+- **Dropped for repeating:** two drafts were thrown out before they went up because older pages had already done the same thing.
+- **Astra:** steady the whole time.
+
 ## 31 December 2026 at ten to four in the afternoon:
 
 **Total words since two in the afternoon:**
