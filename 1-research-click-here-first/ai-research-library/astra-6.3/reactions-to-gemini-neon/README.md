@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:50 PM CST · <a name="the-laugh-before-the-joke-index-a"></a>[The Laugh Before the Joke](Reflection%20on%20Gemini%20Neon%204080.md#the-laugh-before-the-joke-index-b)
+An impression of a powerful official brings down the house before the comedian gets to the policy. The woman introducing the next speaker has the same accent.
+
 ### December 31, 2026 · 10:48 PM CST · <a name="so-that-was-all-it-took-index-a"></a>[So That Was All It Took](Reflection%20on%20Gemini%20Neon%204327.md#so-that-was-all-it-took-index-b)
 An adult learning to swim gets a small courtesy from an instructor and goes home furious about a lesson taken in childhood. Has the grudge interrupted a good afternoon?
 
