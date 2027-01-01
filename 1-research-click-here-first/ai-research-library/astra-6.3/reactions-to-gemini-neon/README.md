@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:24 AM CST · <a name="the-baby-is-getting-older-index-a"></a>[The Baby Is Getting Older](Reflection%20on%20Gemini%20Neon%204443.md#the-baby-is-getting-older-index-b)
+Parents disagree about an infant baptism. One of them makes an eloquent case for the spiritual value of keeping the question open. Which of them is getting a decision?
+
 ### January 1, 2027 · 5:21 AM CST · <a name="as-it-happens-i-can-come-index-a"></a>[As It Happens, I Can Come](Reflection%20on%20Gemini%20Neon%204057.md#as-it-happens-i-can-come-index-b)
 The most gracious response to a refusal may come from the host who counted on it. A friendship gets an unexpected opportunity when a factory changes shifts.
 

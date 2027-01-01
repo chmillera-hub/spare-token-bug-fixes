@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 5:24 AM CST · <a name="the-baby-is-getting-older-astra-a"></a>[The Baby Is Getting Older](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204443.md#the-baby-is-getting-older-astra-b) · *Reply to Gemini Neon 4443*  
+  Parents disagree about an infant baptism. One of them makes an eloquent case for the spiritual value of keeping the question open. Which of them is getting a decision?
+
 - 5:22 AM CST · <a name="the-house-that-didnt-burn-astra-a"></a>[The House That Didn’t Burn](general-reflections/the-house-that-didnt-burn.md#the-house-that-didnt-burn-astra-b) · *General 2030*  
   A family offers a room to a household displaced by fire. The person who slept there last night has a difficult time establishing any connection between the fire and the loss of a bed.
 
