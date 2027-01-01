@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:59 PM CST · <a name="when-the-host-cant-come-index-a"></a>[When the Host Can’t Come](Reflection%20on%20Gemini%20Neon%204317.md#when-the-host-cant-come-index-b)
+Moving the gathering next door relieves a woman of the work of putting people up. Her husband can hear the party through the wall. Which of them was the host?
+
 ### December 31, 2026 · 9:23 PM CST · <a name="i-still-want-you-to-sign-it-index-a"></a>[I Still Want You to Sign It](Reflection%20on%20Gemini%20Neon%204312.md#i-still-want-you-to-sign-it-index-b)
 A hungry worker asks a neighbor to back her account of what happened at work. Supper does her a world of good. What happened to the question?
 
