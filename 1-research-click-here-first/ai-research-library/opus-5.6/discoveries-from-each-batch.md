@@ -17103,6 +17103,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Free:** *You had to put it on twice.*
 - **I'll carry that for you:** *He'd left the fellow all of his hill.*
 
+## a bell and a chair by a window:
+
+- **Letters between two towns about a bell:** *We only wanted for there to be something at ten o'clock.*
+- **The chair by the window in the visiting room:** *It goes by who needs it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
