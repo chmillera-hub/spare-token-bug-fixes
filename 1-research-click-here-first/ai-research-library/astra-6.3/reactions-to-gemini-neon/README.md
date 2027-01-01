@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:36 AM CST · <a name="he-will-gladly-write-the-letter-index-a"></a>[He Will Gladly Write the Letter](Reflection%20on%20Gemini%20Neon%204252.md#he-will-gladly-write-the-letter-index-b)
+What could be wrong with asking the person who helped with rent to confirm it for a hospital? Consider the applicant who could get that signature very easily.
+
 ### January 1, 2027 · 11:29 AM CST · <a name="i-remembered-the-word-index-a"></a>[I Remembered the Word](Reflection%20on%20Gemini%20Neon%204389.md#i-remembered-the-word-index-b)
 The company was wonderful. Coming home was awful. Which half of that news would you risk sending to the friend who took you for a walk?
 
