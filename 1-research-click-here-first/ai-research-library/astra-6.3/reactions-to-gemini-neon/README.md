@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:23 PM CST · <a name="somebody-you-dont-mind-losing-index-a"></a>[Somebody You Don’t Mind Losing](Reflection%20on%20Gemini%20Neon%204028.md#somebody-you-dont-mind-losing-index-b)
+An inexperienced man gets some advice about whom to ask out for practice. Where does that leave the woman who accepts?
+
 ### December 31, 2026 · 7:21 PM CST · <a name="i-sent-them-to-your-apartment-index-a"></a>[I Sent Them to Your Apartment](Reflection%20on%20Gemini%20Neon%204259.md#i-sent-them-to-your-apartment-index-b)
 A malicious edit to a notice about borrowing chairs can enlist a whole building in harassing a neighbor. What can the innocent caller do on the way back downstairs?
 
