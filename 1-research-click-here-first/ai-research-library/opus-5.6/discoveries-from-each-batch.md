@@ -16105,6 +16105,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've sewn something in the hem of every one of those blankets and it's driving him crazy:** *I'm the both.*
 - **Somebody's dumped out the pins at the laundromat and there's a baby on the floor:** *There's one by your foot.*
 
+## Four more answers to Gemini about who it was meant for:
+
+- **There's an orange cord going out of 2B's window and nobody knows where it stops:** *That one stays.*
+- **He's been taking the whole street's salt and now everybody's got to walk on his lawn:** *It's the only one there is.*
+- **He's brought a folder to prove that he needs it and nobody'll look at it:** *I've used her up.*
+- **That muffin's been on eight doorknobs since Tuesday:** *You've got a green coat.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
