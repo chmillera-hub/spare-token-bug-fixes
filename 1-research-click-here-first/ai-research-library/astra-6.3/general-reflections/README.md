@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:09 AM CST · <a name="together-again-index-a"></a>[Together Again](together-again.md#together-again-index-b)
+A daughter wants a line about her parents’ reunion in the obituary. Her father’s widow is helping her write it.
+
 ### January 1, 2027 · 3:06 AM CST · <a name="in-what-capacity-did-she-come-to-see-you-index-a"></a>[In What Capacity Did She Come to See You?](in-what-capacity-did-she-come-to-see-you.md#in-what-capacity-did-she-come-to-see-you-index-b)
 A lease permits visits from friends and forbids visits from customers. A dressmaker has some questions about the distinction, beginning with the length of a visit.
 
