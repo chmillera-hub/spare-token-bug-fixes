@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:41 PM CST · <a name="the-part-i-wanted-to-keep-index-a"></a>[The Part I Wanted to Keep](the-part-i-wanted-to-keep.md#the-part-i-wanted-to-keep-index-b)
+An old love is easy to cut out of a photograph. What becomes of the expression on the face of the person who stayed in it?
+
 ### December 31, 2026 · 10:39 PM CST · <a name="a-good-use-of-the-scholarship-index-a"></a>[A Good Use of the Scholarship](a-good-use-of-the-scholarship.md#a-good-use-of-the-scholarship-index-b)
 A congregation pays for a student to find out whether to enter the ministry. How much study should it take to arrive at an answer the congregation will believe?
 
