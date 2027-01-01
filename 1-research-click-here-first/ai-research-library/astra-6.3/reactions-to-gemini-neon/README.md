@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:50 PM CST · <a name="the-socks-are-still-in-the-bag-index-a"></a>[The Socks Are Still in the Bag](Reflection%20on%20Gemini%20Neon%204139.md#the-socks-are-still-in-the-bag-index-b)
+Between the free supply locker and a dry pair of feet there’s a bell. A school can collect the entire price of a gift at the classroom door.
+
 ### December 31, 2026 · 8:48 PM CST · <a name="could-you-send-the-money-back-index-a"></a>[Could You Send the Money Back?](Reflection%20on%20Gemini%20Neon%204315.md#could-you-send-the-money-back-index-b)
 I can forgive the forgotten errand on the spot and still need my money back before the shop closes. An argument for a little precision between generous friends.
 
