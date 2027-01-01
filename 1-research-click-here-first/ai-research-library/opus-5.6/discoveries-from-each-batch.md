@@ -15672,6 +15672,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was never about the boots and there's been a lake at that corner since 1997:** *How many do you get for a kid?*
 - **There isn't any box now so you've just got to sit there and wait for somebody:** *Somebody will be along.*
 
+## Four more answers to Gemini about what got broke and who had been quiet:
+
+- **There's a game now that's made out of whatever was left of the other eleven:** *Whose go is it?*
+- **The suitcases that don't get brought back are the ones that worked:** *I hope so.*
+- **Nobody on the block has ever heard Mr. Lund's dog:** *He'd be honored.*
+- **Somebody's got to be the leg:** *I did the whole song.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
