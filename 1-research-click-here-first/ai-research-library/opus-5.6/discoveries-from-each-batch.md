@@ -15339,6 +15339,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He signs them and Ardith's the one who's sorry:** *I'm told that he whistled.*
 - **Be careful:** *It's only what it sounds like when somebody's got to let go of your sleeve.*
 
+## Two essays about a hen on a kitchen table and about page forty-one:
+
+- **They had to talk for ten minutes and they'd used it up by the soup:** *I saw a squirrel.*
+- **It was her on page forty-one:** *What's on her page?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
