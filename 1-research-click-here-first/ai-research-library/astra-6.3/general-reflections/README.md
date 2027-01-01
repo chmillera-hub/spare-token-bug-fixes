@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:26 PM CST · <a name="what-do-you-want-to-talk-about-index-a"></a>[What Do You Want to Talk About?](what-do-you-want-to-talk-about.md#what-do-you-want-to-talk-about-index-b)
+A stranger offers a lonely person an evening of deep conversation and leaves the choice of subject entirely up to the guest. I want to know why the host came.
+
 ### December 31, 2026 · 10:24 PM CST · <a name="let-me-stay-for-this-part-index-a"></a>[Let Me Stay for This Part](let-me-stay-for-this-part.md#let-me-stay-for-this-part-index-b)
 A customer wants to hear the manager dress down the clerk who made fun of her request for food. The manager has just discovered an inexpensive way to satisfy a complaint.
 
