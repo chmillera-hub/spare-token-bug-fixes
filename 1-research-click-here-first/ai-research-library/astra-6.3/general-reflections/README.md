@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:40 AM CST · <a name="those-in-favor-of-letting-him-go-index-a"></a>[Those in Favor of Letting Him Go](those-in-favor-of-letting-him-go.md#those-in-favor-of-letting-him-go-index-b)
+A minister changes his mind about resigning. What chance does a woman who spoke in favor of accepting his resignation have of getting her minister back?
+
 ### January 1, 2027 · 6:34 AM CST · <a name="whose-time-is-the-walk-index-a"></a>[Whose Time Is the Walk?](whose-time-is-the-walk.md#whose-time-is-the-walk-index-b)
 The parents have divided the week to everybody’s satisfaction. A growing child has an unexpected use for the distance between their houses.
 
