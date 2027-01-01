@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:44 PM CST · <a name="please-break-the-window-again-index-a"></a>[Please Break the Window Again](please-break-the-window-again.md#please-break-the-window-again-index-b)
+The neighbor has put his own window in the opening an armed visitor smashed. The emergency is over, according to the repair office. Where does the neighbor sleep?
+
 ### January 1, 2027 · 5:41 PM CST · <a name="the-sea-is-still-there-index-a"></a>[The Sea Is Still There](the-sea-is-still-there.md#the-sea-is-still-there-index-b)
 A ship asks to come into harbor after its crew has attacked people who came to help. An experiment about leaving a harmful partner runs into trouble at the water’s edge.
 
