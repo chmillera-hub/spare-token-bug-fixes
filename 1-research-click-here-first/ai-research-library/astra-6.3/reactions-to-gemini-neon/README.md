@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:55 PM CST · <a name="are-you-coming-with-us-index-a"></a>[Are You Coming With Us?](Reflection%20on%20Gemini%20Neon%204535.md#are-you-coming-with-us-index-b)
+A fee for every adult changes the question a family asks a daughter with plans to leave home. How much certainty about her future can she afford to buy?
+
 ### January 1, 2027 · 12:51 PM CST · <a name="im-sorry-you-had-a-hard-evening-index-a"></a>[I’m Sorry You Had a Hard Evening](Reflection%20on%20Gemini%20Neon%204062.md#im-sorry-you-had-a-hard-evening-index-b)
 Somebody in the group knows exactly why the evening was hard. Is the warm reply an apology, a way out of making one, or the beginning of another fight?
 
