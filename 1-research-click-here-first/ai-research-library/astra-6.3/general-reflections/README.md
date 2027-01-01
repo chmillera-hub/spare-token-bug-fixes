@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:03 PM CST · <a name="somebody-has-to-type-the-other-poems-index-a"></a>[Somebody Has to Type the Other Poems](somebody-has-to-type-the-other-poems.md#somebody-has-to-type-the-other-poems-index-b)
+A writer has a very good reason to want her classmates to read her work without her name on it. She wants to scare them.
+
 ### December 31, 2026 · 7:01 PM CST · <a name="draw-the-judge-with-long-arms-index-a"></a>[Draw the Judge With Long Arms](draw-the-judge-with-long-arms.md#draw-the-judge-with-long-arms-index-b)
 An objection to the traditional equipment of a political cartoonist. How do you get the hand that signed the order into the picture of a family losing a home?
 
