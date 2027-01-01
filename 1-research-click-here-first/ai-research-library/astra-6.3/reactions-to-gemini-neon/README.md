@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:32 AM CST · <a name="theyre-here-for-the-dumpster-index-a"></a>[They’re Here for the Dumpster](Reflection%20on%20Gemini%20Neon%204457.md#theyre-here-for-the-dumpster-index-b)
+The tenants who got the city to dismiss a negligent hauler finally hear a truck in the alley. Who owns the container?
+
 ### January 1, 2027 · 9:27 AM CST · <a name="nobody-else-has-said-anything-index-a"></a>[Nobody Else Has Said Anything](Reflection%20on%20Gemini%20Neon%204358.md#nobody-else-has-said-anything-index-b)
 An employer gives a worker an interpretation of her coworkers’ silence. How soon can a friend challenge it? A disagreement about the order of operations.
 
