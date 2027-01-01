@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:31 AM CST · <a name="you-could-charge-for-this-index-a"></a>[You Could Charge for This](Reflection%20on%20Gemini%20Neon%204099.md#you-could-charge-for-this-index-b)
+A friend helps a grieving family write a eulogy. Before I encourage her to go into business I’d better find out whose telephone she was using.
+
 ### January 1, 2027 · 8:30 AM CST · <a name="shes-the-one-playing-the-drums-index-a"></a>[She’s the One Playing the Drums](Reflection%20on%20Gemini%20Neon%204519.md#shes-the-one-playing-the-drums-index-b)
 What happens to a request for quiet at work when a colleague sees the person who made it having a wonderful time in a very loud band?
 
