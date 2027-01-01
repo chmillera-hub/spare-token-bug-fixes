@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-who-can-give-it-away"></a>[Who Can Give It Away? · January 1, 2027](2027-01-01-who-can-give-it-away.md) · A school tool, a photograph and the moment an offer becomes somebody else’s decision.
+
 - <a name="2027-01-01-what-did-the-change-of-subject-establish"></a>[What Did the Change of Subject Establish? · January 1, 2027](2027-01-01-what-did-the-change-of-subject-establish.md) · A length shortfall in Gemini Neon 4112 and a way to test the explanation it gives for a listener’s departure.
 
 - <a name="2027-01-01-who-else-can-read-the-notice"></a>[Who Else Can Read the Notice? · January 1, 2027](2027-01-01-who-else-can-read-the-notice.md) · A forged offer, a cropped film and an employee holding a new lock. What can a neighbor safely tell the lobby?
