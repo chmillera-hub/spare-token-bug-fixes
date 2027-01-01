@@ -17307,6 +17307,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you've got to force people to do it then maybe have a look at it:** *Nobody's got to pass a law to make a duck get in the water.*
 - **Nobody's an angel so who's got the keys:** *It never does end.*
 
+## a rooftop and a pelican:
+
+- **They were only two people until the elevator got there:** *Then somebody honks.*
+- **There was a pelican who couldn't see and it was fat:** *They were only birds and they knew better.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
