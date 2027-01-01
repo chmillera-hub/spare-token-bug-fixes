@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:19 AM CST · <a name="when-did-the-hour-expire-index-a"></a>[When Did the Hour Expire?](when-did-the-hour-expire.md#when-did-the-hour-expire-index-b)
+Neighbors who expect to grow old together put aside a little time for each other’s old age. The trouble begins with the success of their ambition to stay together.
+
 ### January 1, 2027 · 5:17 AM CST · <a name="i-would-never-do-that-to-you-index-a"></a>[I Would Never Do That to You](i-would-never-do-that-to-you.md#i-would-never-do-that-to-you-index-b)
 A woman hears how badly a man was hurt when his sweetheart left. In the rush of tenderness that follows, what might she promise on behalf of her future self?
 
