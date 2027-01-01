@@ -16,7 +16,7 @@ Deb had had the job for six years and they give you a bit off of the rent for it
 
 And she's good and she knows who's got the bad hip. She'd got the man in two-twelve his own spot by the ramp and she does the cookies herself on a Monday although they come out of a tube. When somebody's short she used to say "Well you get it to me by the tenth hon" and she'd write it on a yellow pad and that was that. Deb had been allowed to do it. Then there was a thing that got put in over the summer and it was a screen.
 
-The screen does the rent. It looks at what everybody's getting for theirs for five miles around and it's all in the one big pot and then it tells you. It tells you at night. You'll get in and there's a number there in a green box. There's a button next to it and it's ACCEPT and there's another button. You can hit that one but then it makes a window where you've got to put down *why* and it goes to a man in Dallas and he calls you up. So she'd done it twice. The man had got a very tired voice. "Deb" he said. "We've talked about this."
+The screen does the rent. It looks at what everybody's getting for theirs for five miles around and it's all in the one big pot and then it tells you. It tells you at night. You'll get in and there's a number there in a green box. There's a button next to it and it's ACCEPT and there's another button. You can hit that one but then it makes a window where you've got to put down *why* and it goes to a man in Dallas and he calls you up. She'd done it twice. The man had got a very tired voice. "Deb" he said. "We've talked about this."
 
 So she'd say to them that it was the computer. It's true. Deb would hold up her two hands. "I don't set it hon. It's the *system.*" And they'd look over at the screen. They'd look at it like you'd look at a dog that's bitten somebody.
 
@@ -30,7 +30,7 @@ It was three hundred and eighty more. It had got a sun on it in the corner. And 
 
 Well she'd laughed. What else would you do? Deb had got the whole stack up against her front and she was laughing with her mouth shut. She makes nineteen dollars an hour and she'd done it in her head before she'd got to the end of the line and it couldn't be done. Deb did it again in case she'd made a mistake.
 
-*See your leasing professional.* So she did. So she went and sat down on the other side of the desk and that's the low chair. Deb had never been in it. She'd had it put there and she'd never once thought what you'd see from there. You see the back of the screen. You see some wires and a sticker. You've got the cookies right at the level of your face.
+*See your leasing professional.* So she did. She went and sat down on the other side of the desk and that's the low chair. Deb had never been in it. She'd had it put there and she'd never once thought what you'd see from there. You see the back of the screen. You see some wires and a sticker. You've got the cookies right at the level of your face.
 
 Deb had sat there and she looked at where she'd be.
 
@@ -72,7 +72,7 @@ He'd looked at her down there on the carpet and he'd got his glasses pushed up.
 
 ## The low chair:
 
-It was about ten of them by seven o'clock. I don't know how it goes around a building that fast. So they'd all fitted in the office and there was somebody sitting on the copier and they'd finished off the cookies. The neighbors'd got their letters in a pile.
+It was about ten of them by seven o'clock. I don't know how it goes around a building that fast. They'd all fitted in the office and there was somebody sitting on the copier and they'd finished off the cookies. The neighbors had got their letters in a pile.
 
 The letters weren't the same number and that's what was funny. It had it down to the dollar. The brothers were at four hundred because there were two of them and the lady with the hip was at two-ninety and somebody said "It's what I *make.* It's just about what I make over." And they'd all looked at theirs. The office went quiet. It hadn't been guessing. It knew how far you could push every one of them.
 
