@@ -15903,6 +15903,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The minutes of a visit from the positivity people as taken down by Lorna at the front desk:** *You could put down that you don't know.*
 - **He yelled about money for twenty lines and then he said well nobody's ever offered me any:** *She's in a Buick.*
 
+## a sigh and half of a photograph:
+
+- **The sigh goes in before the help does:** *You were just standing where the pipe is.*
+- **Lot two hundred and six was half of a photograph:** *And then what?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
