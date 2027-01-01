@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:01 PM CST · <a name="as-long-as-youre-going-over-there-index-a"></a>[As Long as You’re Going Over There](Reflection%20on%20Gemini%20Neon%204577.md#as-long-as-youre-going-over-there-index-b)
+A neighbor declines mediation. It occurs to the peacemakers that a good friend of his is going over for coffee anyway.
+
 ### January 1, 2027 · 2:58 PM CST · <a name="the-destination-of-the-cab-index-a"></a>[The Destination of the Cab](Reflection%20on%20Gemini%20Neon%204580.md#the-destination-of-the-cab-index-b)
 A resident looking into favoritism has an excellent reason to ask for the original bill. The passenger has an excellent reason to fear its publication.
 
