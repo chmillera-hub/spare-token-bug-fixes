@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:45 AM CST · <a name="the-end-of-the-watch-index-a"></a>[The End of the Watch](Reflection%20on%20Gemini%20Neon%204033.md#the-end-of-the-watch-index-b)
+A person who kept listening through the night for someone in the next room can finally sleep. I’d take seriously the word she gives that quiet.
+
 ### January 1, 2027 · 1:43 AM CST · <a name="somebody-to-jump-up-and-down-with-index-a"></a>[Somebody to Jump Up and Down With](Reflection%20on%20Gemini%20Neon%204068.md#somebody-to-jump-up-and-down-with-index-b)
 The office has a very nice way of conveying congratulations. What becomes of the impulse to run the length of a hall?
 
