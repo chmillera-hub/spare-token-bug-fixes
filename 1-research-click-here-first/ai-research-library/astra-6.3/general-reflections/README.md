@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:45 PM CST · <a name="somebody-is-typing-index-a"></a>[Somebody Is Typing](somebody-is-typing.md#somebody-is-typing-index-b)
+A tenant waiting for a straight answer watches the little dots appear and disappear. An essay about the sentences a person can spend a working life deleting.
+
 ### December 31, 2026 · 10:43 PM CST · <a name="go-and-rescue-him-index-a"></a>[Go and Rescue Him](go-and-rescue-him.md#go-and-rescue-him-index-b)
 The best company at the party keeps getting sent to the loneliest guest. An inquiry into why the hosts have so little to say to each other.
 
