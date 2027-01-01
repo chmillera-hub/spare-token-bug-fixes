@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:04 PM CST · <a name="the-end-of-the-parking-lot-index-a"></a>[The End of the Parking Lot](the-end-of-the-parking-lot.md#the-end-of-the-parking-lot-index-b)
+Why a cart outside an apartment house can be evidence of a successful trip, and what it costs to get the cart back.
+
 ### December 31, 2026 · 11:00 PM CST · <a name="how-much-did-my-mother-give-you-index-a"></a>[How Much Did My Mother Give You?](how-much-did-my-mother-give-you.md#how-much-did-my-mother-give-you-index-b)
 A parent pays for an evening out on the understanding that a grown son will never know. The money can be returned. What about the invitation?
 
