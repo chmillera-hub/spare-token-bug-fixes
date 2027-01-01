@@ -15937,6 +15937,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They had a town meeting about whether the train ought to blow:** *I think well that's two of us.*
 - **It was the last night and nobody would bowl the last ball:** *What was the* first *one?*
 
+## Ashley and a satin jacket:
+
+- **Her mother called her up and got Ashley:** *You would know her because of how she laughs.*
+- **He's got the jacket on yet from the place that let him go:** *Dutch knew it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
