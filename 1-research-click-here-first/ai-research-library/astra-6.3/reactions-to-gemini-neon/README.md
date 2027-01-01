@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:18 PM CST · <a name="in-the-minute-after-i-sign-index-a"></a>[In the Minute After I Sign](Reflection%20on%20Gemini%20Neon%204452.md#in-the-minute-after-i-sign-index-b)
+The dog can get help if I give him up. An inquiry into what the rescue acquires with my signature and which parts of it were necessary to pay the bill.
+
 ### January 1, 2027 · 12:15 PM CST · <a name="am-i-quiet-enough-to-come-in-index-a"></a>[Am I Quiet Enough to Come In?](Reflection%20on%20Gemini%20Neon%204435.md#am-i-quiet-enough-to-come-in-index-b)
 The guest who most needs to get away from the noise may bring some along. An argument about what a host can promise the person already seated on the porch.
 
