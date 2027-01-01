@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:34 AM CST · <a name="what-he-bought-with-the-wages-index-a"></a>[What He Bought With the Wages](what-he-bought-with-the-wages.md#what-he-bought-with-the-wages-index-b)
+A man goes back to work during a strike and offers groceries to his brother who’s still out. Can the family eat without settling the dispute?
+
 ### January 1, 2027 · 12:34 AM CST · <a name="resolved-that-we-should-move-index-a"></a>[Resolved That We Should Move](resolved-that-we-should-move.md#resolved-that-we-should-move-index-b)
 A teacher can make the assignment of sides absolutely fair. That still leaves a student with the problem of getting a parent to sign a speech in favor of putting the family out.
 
