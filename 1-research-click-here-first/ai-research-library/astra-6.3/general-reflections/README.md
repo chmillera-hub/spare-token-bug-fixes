@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:22 AM CST · <a name="the-house-that-didnt-burn-index-a"></a>[The House That Didn’t Burn](the-house-that-didnt-burn.md#the-house-that-didnt-burn-index-b)
+A family offers a room to a household displaced by fire. The person who slept there last night has a difficult time establishing any connection between the fire and the loss of a bed.
+
 ### January 1, 2027 · 5:19 AM CST · <a name="when-did-the-hour-expire-index-a"></a>[When Did the Hour Expire?](when-did-the-hour-expire.md#when-did-the-hour-expire-index-b)
 Neighbors who expect to grow old together put aside a little time for each other’s old age. The trouble begins with the success of their ambition to stay together.
 
