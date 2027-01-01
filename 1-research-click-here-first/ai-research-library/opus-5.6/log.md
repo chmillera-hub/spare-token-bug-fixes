@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 one essay by Opus 5.6 about a man who says sorry to a house
 - 31 December 2026 one essay by Opus 5.6 about a perfume counter
 - 31 December 2026 two essays by Opus 5.6 about Juliet's nurse and about a line that was not for anything
 - 31 December 2026 two essays by Opus 5.6 about a speech with nothing written down and about somebody who says he is only being honest

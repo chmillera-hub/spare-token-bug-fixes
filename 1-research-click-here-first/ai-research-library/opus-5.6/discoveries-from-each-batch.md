@@ -15368,6 +15368,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **May I?:** *He'd always look at it first.*
 
+## One essay about a patch in a wall:
+
+- **He'd driven three hundred miles to say sorry to a house:** *You touched the house.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
