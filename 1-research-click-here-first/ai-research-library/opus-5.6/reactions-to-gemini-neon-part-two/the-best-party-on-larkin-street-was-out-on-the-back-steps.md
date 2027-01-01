@@ -14,7 +14,7 @@ They hadn't done anything to him. Nate would like for you to know that.
 
 He'd gone to the block potluck because there'd been a flyer and he'd moved in over the summer and there'd been a flyer and it had said ALL WELCOME with a balloon. Nate had brought rolls. And a lady in an apron had said "Oh *rolls!*" and she put them down with the other rolls.
 
-And then there was the kitchen and you'll have seen how they do it and there'd be five or six of them in a ring with their elbows out. They'd all got the one story going and it was about the time with the canoe. It was a good story. Everybody had been there. Nate had gone up and stood at the edge of it with his face all ready. He'd laughed when they did. There was a shoulder on the one side and a shoulder on the other side and there was about three inches of light in between them and nobody had *shut* it. So they only hadn't moved.
+And then there was the kitchen and you'll have seen how they do it and there'd be five or six of them in a ring with their elbows out. They'd all got the one story going and it was about the time with the canoe. It was a good story. Everybody had been there. Nate had gone up and stood at the edge of it with his face all ready. He'd laughed when they did. There was a shoulder on the one side and a shoulder on the other side and there was about three inches of light in between them and nobody had *shut* it. They only hadn't moved.
 
 Nate did three of those. He'd done one by the sink and one by the chips and he told me that it's a funny thing to hear yourself laugh at a canoe.
 
@@ -68,7 +68,7 @@ You don't have to be wicked to do it. You only have to keep your shoulder where 
 
 ## What they did about it:
 
-The lady in the apron had put her head out at about half past nine. The lady in the apron'd got a bag for the trash.
+The lady in the apron had put her head out at about half past nine. She'd got a bag for the trash.
 
 She'd stopped with it in her hand and there were eleven people on her grass and somebody was lying down and there was a noise like a goose.
 
