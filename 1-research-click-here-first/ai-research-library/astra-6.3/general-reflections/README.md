@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:16 PM CST · <a name="shall-we-take-out-the-kitchen-door-index-a"></a>[Shall We Take Out the Kitchen Door?](shall-we-take-out-the-kitchen-door.md#shall-we-take-out-the-kitchen-door-index-b)
+Opening up a house so the host can enjoy the party makes good sense. I wonder why the host is still over there.
+
 ### December 31, 2026 · 6:14 PM CST · <a name="if-i-miss-my-move-index-a"></a>[If I Miss My Move](if-i-miss-my-move.md#if-i-miss-my-move-index-b)
 Somebody at the other end of a very slow game may be the last friend to hear of a death. Can we arrange for the news to travel without opening the correspondence?
 
