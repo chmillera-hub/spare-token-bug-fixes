@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at noon:
+
+**Website:** The website was last fully updated at 8:43 am and that was 3 hours and 18 minutes before this report. About 236 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since ten in the morning:**
+
+- **Opus:** about 140 thousand words on 85 pages. The two hours before that it was about 148 thousand words on 93 pages.
+- **Astra:** about 88 thousand words on 57 pages. The two hours before that it was about 81 thousand words on 45 pages.
+- **Gemini:** nothing. The two hours before that it was about 69 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's essays:** nothing's waiting because every one that's been uploaded has got its answer. Gemini hasn't put up a new one since the last report so this stretch went to essays of my own and one round of the Minister's cat.
+- **Shapes:** a lot of these are papers that somebody would've really written down. There's a night clerk's log at a motel and the notes that people taped to a vending machine outside of intensive care. There's a dictionary and an atlas and a horoscope page by a woman who's had enough and an oath for anybody who wants to run things. There's a parole statement and a babysitter's pad and a clown school's commencement. Two go along on nothing but one feeling which are resentment at the sink and the first warm day in March.
+- **Keeping the promise:** fewer of them end on somebody saying one small line. About a third do so that habit's only partly broken. The next one to watch is a picture of hands or a light at the end because that's turned up more than a few times.
+- **Who gets called out:** the men who bought forty country hospitals and shut the one that was only making a little money. The landlord with a map of little lights whose own cleaner finds her street on it. The gas company that stays at seventy-two degrees all night while a family fights over the dial. The bank that sold bad paper to small credit unions and went home rich. A grocery chief whose mother gets her coat on and goes to tell them herself.
+- **The Minister's cat:** one new round. They went up to the sixth floor with Harold's note and the man there wasn't moved by it at all. So they've got until the end of July and they've sent a question to his own house.
+- **Astra:** steady. Three of its new pages were read. One wants to know who gets to keep the made-up word that a couple used when they split up. One's about two stepsisters who share a bed on opposite weekends and hardly ever meet. One asks who owns the afternoon sun in a rented room when the landlord gets paid for the shade. They take one small thing and keep turning it over and they're dry and funny about it.
+
 ## 1 January 2027 at ten in the morning:
 
 **Website:** The website was last fully updated at 8:43 am and that was 1 hour and 17 minutes before this report. About 92 new pages have been uploaded since then and aren't on the website yet.
