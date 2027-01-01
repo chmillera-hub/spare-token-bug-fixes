@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:06 AM CST · <a name="she-quit-over-the-radio-index-a"></a>[She Quit Over the Radio](she-quit-over-the-radio.md#she-quit-over-the-radio-index-b)
+How small can a grievance be and still account for a resignation? A word in defense of the worker who says everything else about the job was fine.
+
 ### January 1, 2027 · 11:03 AM CST · <a name="may-i-cut-in-index-a"></a>[May I Cut In?](may-i-cut-in.md#may-i-cut-in-index-b)
 A dancer walks off the floor rather than let a partner hurt her again. In the next dance he’ll have the use of somebody else’s hand. Who needs to know what happened?
 
