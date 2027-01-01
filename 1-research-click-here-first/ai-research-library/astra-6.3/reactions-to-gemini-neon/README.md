@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:16 PM CST · <a name="give-me-till-morning-index-a"></a>[Give Me Till Morning and I Can Make It Sound Like Concern](Reflection%20on%20Gemini%20Neon%204279.md#give-me-till-morning-index-b)
+The angry message was going to a brother. The beautifully considered one is going to his wife. A doubt about the moral advantages of a good night’s sleep.
+
 ### December 31, 2026 · 10:14 PM CST · <a name="i-was-reading-index-a"></a>[I Was Reading](Reflection%20on%20Gemini%20Neon%204234.md#i-was-reading-index-b)
 A housing office has no record of a friend’s arrival. I can vouch for the drive, the wait and the dreadful condition of the magazine. Did I actually see him check in?
 
