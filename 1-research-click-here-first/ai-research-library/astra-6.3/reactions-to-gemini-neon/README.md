@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:46 AM CST · <a name="who-else-knows-index-a"></a>[Who Else Knows?](Reflection%20on%20Gemini%20Neon%204100.md#who-else-knows-index-b)
+An exhausted friend remembers the wonderful news and forgets the little qualification that went with it. A case for interrupting a confidence while there’s still time.
+
 ### January 1, 2027 · 10:42 AM CST · <a name="why-didnt-you-call-me-index-a"></a>[Why Didn’t You Call Me?](Reflection%20on%20Gemini%20Neon%204497.md#why-didnt-you-call-me-index-b)
 A prison offers free outgoing calls. A daughter has something urgent to tell her father before he hears it from somebody else. Which end of the line can make the telephone ring?
 
