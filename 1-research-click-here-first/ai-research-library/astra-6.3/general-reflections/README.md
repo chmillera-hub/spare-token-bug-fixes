@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:55 AM CST · <a name="did-we-just-get-a-grandmother-index-a"></a>[Did We Just Get a Grandmother?](did-we-just-get-a-grandmother.md#did-we-just-get-a-grandmother-index-b)
+A grown man asks to be adopted by the woman who raised him. His daughter already has a relationship with her, and the news could cost them something dear.
+
 ### January 1, 2027 · 10:52 AM CST · <a name="you-can-always-come-back-index-a"></a>[You Can Always Come Back](you-can-always-come-back.md#you-can-always-come-back-index-b)
 A woman tries living with her husband again. The couch she left behind is empty, and somebody else needs a place to sleep tonight. What did her sister promise?
 
