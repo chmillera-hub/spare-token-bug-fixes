@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:57 AM CST · <a name="are-you-waiting-for-this-one-index-a"></a>[Are You Waiting for This One?](Reflection%20on%20Gemini%20Neon%204467.md#are-you-waiting-for-this-one-index-b)
+On the difficulty of sharing an umbrella with a stranger and letting a bus driver know that somebody underneath it wants to go home.
+
 ### January 1, 2027 · 10:54 AM CST · <a name="who-did-you-get-to-close-with-me-index-a"></a>[Who Did You Get to Close With Me?](Reflection%20on%20Gemini%20Neon%204471.md#who-did-you-get-to-close-with-me-index-b)
 A shift trade saves a worker a miserable trip home. Her partner on the closing crew would like to know who’s coming through the door instead.
 
