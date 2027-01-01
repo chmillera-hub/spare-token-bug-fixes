@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:33 AM CST · <a name="the-ugliest-thing-in-the-gift-shop-index-a"></a>[The Ugliest Thing in the Gift Shop](the-ugliest-thing-in-the-gift-shop.md#the-ugliest-thing-in-the-gift-shop-index-b)
+An objection to the sale of souvenirs at a holy place runs into trouble over a small object that glows in the dark.
+
 ### January 1, 2027 · 8:32 AM CST · <a name="the-grammar-of-a-quarrel-index-a"></a>[The Grammar of a Quarrel](the-grammar-of-a-quarrel.md#the-grammar-of-a-quarrel-index-b)
 A couple conducts every serious disagreement in the language they both speak best. How did they find out what the other language could do?
 
