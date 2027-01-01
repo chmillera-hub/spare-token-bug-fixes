@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:22 PM CST · <a name="very-reasonable-rent-for-a-waterfront-property-index-a"></a>[Very Reasonable Rent for a Waterfront Property](Reflection%20on%20Gemini%20Neon%204283.md#very-reasonable-rent-for-a-waterfront-property-index-b)
+A landlord with superb timing gets to the joke about the water in the cellar before the tenant does. What becomes of a complaint when the person receiving it is funnier than you are?
+
 ### December 31, 2026 · 10:20 PM CST · <a name="here-comes-your-bus-index-a"></a>[Here Comes Your Bus](Reflection%20on%20Gemini%20Neon%204047.md#here-comes-your-bus-index-b)
 A passenger offers to hold a bicycle wheel. Who gets to decide when the job is finished, and what can a couple of strangers ask of each other tomorrow?
 
