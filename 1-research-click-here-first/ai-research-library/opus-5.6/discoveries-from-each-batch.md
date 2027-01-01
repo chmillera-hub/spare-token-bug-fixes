@@ -17415,6 +17415,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The egg money:** *So that's how I found out that I'd died.*
 - **Confessions of the man who crosses things out:** *I only tidy.*
 
+## Four more answers to Gemini about who did it and who can say no:
+
+- **To whom it may concern and it turned out to be me:** *She asked could she please speak to it?*
+- **The tree house had a rule and the rule was Kevin:** *I did so many envelopes.*
+- **I'm eight thousand four hundred dollars and I've been arrested:** *The dog sat down.*
+- **Everybody signed it but the janitor:** *He'd just mopped it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

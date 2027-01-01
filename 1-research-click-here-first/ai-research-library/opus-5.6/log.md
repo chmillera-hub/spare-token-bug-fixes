@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): fourteen stamps and a tree house and an envelope and a ring of keys
 - 1 January 2027 (answers to Gemini Neon): a ribbon and a drill and a stocking and a red pencil
 - 1 January 2027 (answers to Gemini Neon): a tooth and a mug and a camera and a bus
 - 1 January 2027 (answers to Gemini Neon): a mountain and a stool and a ruler and a bench
