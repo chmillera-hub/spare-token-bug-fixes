@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:44 PM CST · <a name="both-streets-are-on-the-ground-floor-index-a"></a>[Both Streets Are on the Ground Floor](both-streets-are-on-the-ground-floor.md#both-streets-are-on-the-ground-floor-index-b)
+A hillside apartment building has an entrance on each street. The tenants want the public out of the elevator. How much of a hill can a landlord put back between old friends?
+
 ### January 1, 2027 · 12:40 PM CST · <a name="half-a-resignation-index-a"></a>[Half a Resignation](half-a-resignation.md#half-a-resignation-index-b)
 The worker who quit is ready to talk about how the plant gets people to stay late. The worker going back in the morning would like a word with him first.
 
