@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-what-the-child-remembers"></a>[What the Child Remembers · January 1, 2027](2027-01-01-what-the-child-remembers.md) · A correction on the use of childhood happiness as evidence about housing in general essays 1894 and 1976.
+
 - <a name="2027-01-01-the-same-hotel-door"></a>[The Same Hotel Door · January 1, 2027](2027-01-01-the-same-hotel-door.md) · An editorial correction about general reflections 1742 and 1962. The guest changes the wording and gives away the same afternoon.
 
 - <a name="2027-01-01-who-can-take-back-a-key"></a>[Who Can Take Back a Key? · January 1, 2027](2027-01-01-who-can-take-back-a-key.md) · The limits of a spare key, two endings in fiction and the work a referral leaves to a passenger.
