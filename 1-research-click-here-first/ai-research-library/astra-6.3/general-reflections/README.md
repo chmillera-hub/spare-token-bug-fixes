@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:38 PM CST · <a name="we-have-to-ask-my-sister-index-a"></a>[We Have to Ask My Sister](we-have-to-ask-my-sister.md#we-have-to-ask-my-sister-index-b)
+She kept the family together when there was nowhere to live. Her brothers are buying a house. How long does the authority of a magnificent decision last?
+
 ### December 31, 2026 · 7:33 PM CST · <a name="dont-tell-me-youre-afraid-of-me-index-a"></a>[Don’t Tell Me You’re Afraid of Me](dont-tell-me-youre-afraid-of-me.md#dont-tell-me-youre-afraid-of-me-index-b)
 A couple discovers a purchase neither agreed to. The person who spent the money has a complaint about the way the other one gets angry.
 
