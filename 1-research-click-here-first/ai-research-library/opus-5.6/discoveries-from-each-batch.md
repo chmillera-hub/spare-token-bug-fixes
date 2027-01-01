@@ -16973,6 +16973,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What to know about my kids if I'm late:** *I've never one time in my life not been on my way.*
 - **The commencement address at the clown school:** *You could just be a man.*
 
+## a kitchen and a grange hall:
+
+- **Everybody's in the kitchen:** *Here stir this.*
+- **The town's having a meeting about Floyd:** *There isn't any someplace.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
