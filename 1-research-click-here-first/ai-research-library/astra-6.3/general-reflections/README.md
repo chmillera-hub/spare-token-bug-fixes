@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:34 AM CST · <a name="im-the-one-who-said-it-index-a"></a>[I’m the One Who Said It](im-the-one-who-said-it.md#im-the-one-who-said-it-index-b)
+A hope about a father’s last hours travels all the way around a family. It comes home with the authority of an eyewitness.
+
 ### January 1, 2027 · 3:28 AM CST · <a name="i-was-fishing-index-a"></a>[I Was Fishing](i-was-fishing.md#i-was-fishing-index-b)
 Do you still talk to anyone who’s dead? I can be hungry for your answer and have a very good reason for wanting you to ask me the same question.
 
