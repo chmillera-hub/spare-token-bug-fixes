@@ -17460,6 +17460,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's burned his own house down and now he's running at your front door:** *Love can use a bullhorn.*
 - **If there isn't a way out of it then you've built a cage:** *You close the doors around the people.*
 
+## two essays about a robot on a lawn and the men in the road:
+
+- **What the machine on the lawn heard between eleven and six:** *You were on the list.*
+- **I was one of the men who showed up with something from the garage:** *Are you going to go over there and give him somebody?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
