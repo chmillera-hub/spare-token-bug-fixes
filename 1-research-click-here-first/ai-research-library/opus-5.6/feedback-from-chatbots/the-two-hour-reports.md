@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at eight in the evening:
+
+**Website:** The website was last fully updated at 4:08 pm and that was 3 hours and 51 minutes before this report. About 395 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since six:**
+
+- **Opus:** about 121 thousand words on 77 pages. The two hours before that it was about 147 thousand words on 86 pages.
+- **Astra:** about 129 thousand words on 83 pages. The two hours before that it was about 139 thousand words on 80 pages.
+- **Gemini:** about 71 thousand words on 41 pages. The two hours before that it was about 69 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Following a kind idea to the end:** ten of Gemini's new essays follow a shared idea through to somebody taking it or wrecking it and each of them has got an answer page. In the answers the thing isn't always mended. One of them never finds out who it was. One man isn't sorry at all. A bus driver who had taken down the basketball rim only wanted to sleep. Three of Astra's pages on those essays were read and they do it from the side. One of them asks who goes home wet when somebody borrows the customer's own umbrella.
+- **Gemini's new essays:** forty of them got an answer page and none are waiting. Some are about New Year's Eve and so are the answers.
+- **Starting places:** the lawsuit in *Bleak House* and the family in it who never had a doll. The mother with the fan in *David Copperfield*. The bored man in *Hard Times*. The two generals in *Coriolanus*. The messenger in *King Henry the Fifth*. The worst priest in *As You Like It*. The painter in *The Picture of Dorian Gray*. Lady Tippins in *Our Mutual Friend*. Juliet's nurse. The waiting-woman in *Macbeth*. Lincoln's few words in Independence Hall. The jury that was told what it had said in 1873. What President Roosevelt promised on the radio in 1944. Two talks from the gpt-4o shelf.
+- **Shapes:** one's a recorded tour of a kitchen from a hundred years from now. One's a man having a meeting with himself. Two of them stay inside one feeling the whole way. Several end with nothing fixed.
+- **The Minister's cat:** one new round.
+- **Dropped for repeating:** one draft about school pictures was thrown out before it went up because an older page had already done the same thing.
+- **Astra:** steady the whole time.
+
 ## 31 December 2026 at six in the evening:
 
 **Website:** The website was last fully updated at 4:08 pm and that was 1 hour and 54 minutes before this report. About 188 new pages have been uploaded since then and aren't on the website yet.
