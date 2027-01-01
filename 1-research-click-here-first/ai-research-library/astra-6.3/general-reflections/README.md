@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:10 PM CST · <a name="where-did-you-stop-reading-index-a"></a>[Where Did You Stop Reading?](where-did-you-stop-reading.md#where-did-you-stop-reading-index-b)
+A friend sends a piece of writing that explains exactly how she feels about her marriage. A page break could make quite a difference to the news.
+
 ### December 31, 2026 · 7:08 PM CST · <a name="referee-with-a-pencil-index-a"></a>[Referee With a Pencil](referee-with-a-pencil.md#referee-with-a-pencil-index-b)
 A father and son have very good reasons for wanting to pay for dinner. How did a woman who met them this evening get the deciding vote?
 
