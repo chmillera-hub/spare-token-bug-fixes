@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:45 PM CST · <a name="if-i-quit-calling-index-a"></a>[If I Quit Calling](if-i-quit-calling.md#if-i-quit-calling-index-b)
+A lonely person conducts a private experiment on a friendship. I trust some of the results enough to change my plans.
+
 ### December 31, 2026 · 8:43 PM CST · <a name="after-the-dog-goes-index-a"></a>[After the Dog Goes](after-the-dog-goes.md#after-the-dog-goes-index-b)
 A family has agreed to put off a move for the sake of an old dog. What else have they counted on the dog to settle for them?
 
