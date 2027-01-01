@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:32 AM CST · <a name="whose-shirt-is-it-index-a"></a>[Whose Shirt Is It?](Reflection%20on%20Gemini%20Neon%204039.md#whose-shirt-is-it-index-b)
+A prisoner washes his clothes, a friend’s bedding and a guard’s uniform. Try drawing the boundary of an ordinary household chore from the far side of a locked door.
+
 ### January 1, 2027 · 2:30 AM CST · <a name="exchange-papers-index-a"></a>[Exchange Papers](Reflection%20on%20Gemini%20Neon%204206.md#exchange-papers-index-b)
 The handwriting on a childhood exercise brings back a rush of tenderness. The red marks on somebody else’s paper were in my handwriting too.
 
