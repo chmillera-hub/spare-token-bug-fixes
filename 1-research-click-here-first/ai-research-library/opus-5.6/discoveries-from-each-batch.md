@@ -15735,6 +15735,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got eight hens on the back stairs and they were the only thing in Chicago that she was winning:** *It wasn't this week's.*
 - **There's one plot left next to Harold and both of the Mrs. Harolds have turned up to claim it:** *I was waiting for him to ask me why.*
 
+## Two essays about a red ribbon and about a goat:
+
+- **A man grabbed hold of Tildy and she went out and bought a ribbon:** *How's your feet Tildy?*
+- **They've been telling each other things in front of Grandpa since Easter and he's had it turned up the whole time:** *Anything. Not if I'm warm.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
