@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:53 AM CST · <a name="what-if-she-lives-index-a"></a>[What If She Lives?](what-if-she-lives.md#what-if-she-lives-index-b)
+A supervisor lets a worker take an advance on bereavement leave. A family waiting for good news has an urgent question about the terms.
+
 ### January 1, 2027 · 5:50 AM CST · <a name="ill-go-to-the-early-service-index-a"></a>[I’ll Go to the Early Service](ill-go-to-the-early-service.md#ill-go-to-the-early-service-index-b)
 After a betrayal in a congregation, the person who did it offers to worship at a different hour. What would make that promise useful to somebody who wants no further contact?
 
