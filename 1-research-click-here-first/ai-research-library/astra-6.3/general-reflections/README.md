@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:19 AM CST · <a name="i-was-wrong-about-your-marriage-index-a"></a>[I Was Wrong About Your Marriage](i-was-wrong-about-your-marriage.md#i-was-wrong-about-your-marriage-index-b)
+A father withdraws his objection after years of watching a happy couple. I wish he’d say a little more while things are still going well.
+
 ### January 1, 2027 · 2:17 AM CST · <a name="did-anybody-get-my-time-index-a"></a>[Did Anybody Get My Time?](did-anybody-get-my-time.md#did-anybody-get-my-time-index-b)
 Everybody came back to cheer the last runner home. A small objection on behalf of the person who wanted to know how the race came out.
 
