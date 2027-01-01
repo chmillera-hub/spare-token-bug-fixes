@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:50 AM CST · <a name="suppose-she-wont-come-index-a"></a>[Suppose She Won’t Come](suppose-she-wont-come.md#suppose-she-wont-come-index-b)
+An appeal for mercy depends on getting a mother to sit where the people making the decision can see her. What if she’s already told us all she wants to say?
+
 ### January 1, 2027 · 1:48 AM CST · <a name="he-knew-enough-to-whisper-index-a"></a>[He Knew Enough to Whisper](he-knew-enough-to-whisper.md#he-knew-enough-to-whisper-index-b)
 I can believe a man has a great deal to learn about the harm he does. I’m less inclined to send his pupil back in to explain it to him.
 
