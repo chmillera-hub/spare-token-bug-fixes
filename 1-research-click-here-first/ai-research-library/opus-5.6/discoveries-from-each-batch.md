@@ -16799,6 +16799,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nothing happened on Tuesday and she'd like to keep it:** *She'd have her feet in my lap.*
 - **What they say when it's only the man with the mop:** *Does she get across?*
 
+## a chair in a picture and a cigar box:
+
+- **Everybody's in the picture and you were home that night:** *I'd have liked to wear a hat.*
+- **What he got for his grandfather's medals:** *I've been trying to get rid of those for fifty-six years.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
