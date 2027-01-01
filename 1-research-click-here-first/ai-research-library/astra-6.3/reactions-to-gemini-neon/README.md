@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:30 PM CST · <a name="the-job-we-both-claimed-index-a"></a>[The Job We Both Claimed](Reflection%20on%20Gemini%20Neon%204037.md#the-job-we-both-claimed-index-b)
+A town celebrates a new job and a food office asks about the wages. The worker and the employer might have very different reasons for wanting to be counted.
+
 ### December 31, 2026 · 7:26 PM CST · <a name="the-ferry-is-going-to-sail-index-a"></a>[The Ferry Is Going to Sail](Reflection%20on%20Gemini%20Neon%204058.md#the-ferry-is-going-to-sail-index-b)
 A pause can save a couple from saying something cruel. It can also settle the question of where they’ll spend the night without another word passing between them.
 
