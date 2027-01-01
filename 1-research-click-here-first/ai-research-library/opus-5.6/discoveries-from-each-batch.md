@@ -16899,6 +16899,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody at the reunion can place her so she's taken the microphone:** *It was all hall.*
 - **Welcome to the tour: nothing ever happened on this street:** *It doesn't have a plaque because it had got to be somebody.*
 
+## a hundred years and a snowplow:
+
+- **The newspaper's here to ask Mrs. Tibbets what her secret is:** *She'd thought that it was clean.*
+- **Plow six to plow nine:** *I give them a flash. With the yellow.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
