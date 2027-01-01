@@ -16436,6 +16436,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He said that I never told him so I've made a list of when I did:** *I did tell you.*
 - **They've used up the word sorry and I needed it on Tuesday:** *You about said it.*
 
+## A boney light and a man in an elevator:
+
+- **She didn't want to be looked at in that boney light:** *I've only just noticed that I never asked.*
+- **They've kept him in the elevator because it looks nice:** *You always tell me.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
