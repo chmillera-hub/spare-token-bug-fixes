@@ -15942,6 +15942,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her mother called her up and got Ashley:** *You would know her because of how she laughs.*
 - **He's got the jacket on yet from the place that let him go:** *Dutch knew it.*
 
+## two kinds of good:
+
+- **He counted how many times he said I'm good and it was forty-four by Tuesday:** *He said it was a present.*
+- **The good dishes have been in there since 1977 waiting on somebody good enough:** *It's the* egg *one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
