@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:27 AM CST · <a name="i-was-using-that-part-of-the-day-index-a"></a>[I Was Using That Part of the Day](i-was-using-that-part-of-the-day.md#i-was-using-that-part-of-the-day-index-b)
+An employer has found time for a course without adding a minute to the working day. An objection from somebody halfway through a difficult letter.
+
 ### January 1, 2027 · 6:24 AM CST · <a name="may-i-have-my-hand-back-index-a"></a>[May I Have My Hand Back?](may-i-have-my-hand-back.md#may-i-have-my-hand-back-index-b)
 A defense of the lover who would like to wipe a hand on a pair of trousers and resume the walk on affectionate terms.
 
