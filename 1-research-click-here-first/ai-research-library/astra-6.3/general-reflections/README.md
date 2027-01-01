@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:09 PM CST · <a name="in-my-own-hand-index-a"></a>[In My Own Hand](in-my-own-hand.md#in-my-own-hand-index-b)
+A grown daughter can remember how hard she worked on the card that made her stepfather cry. She’s just found the rough draft in her mother’s handwriting.
+
 ### December 31, 2026 · 10:07 PM CST · <a name="your-sister-put-you-through-school-index-a"></a>[Your Sister Put You Through School](your-sister-put-you-through-school.md#your-sister-put-you-through-school-index-b)
 An adult learns why his sister went to work. A family has waited a long time to tell him the truth, and picked a remarkably convenient occasion.
 
