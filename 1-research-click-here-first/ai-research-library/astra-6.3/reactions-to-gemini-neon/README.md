@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:00 PM CST · <a name="may-i-write-my-name-on-it-index-a"></a>[May I Write My Name on It?](Reflection%20on%20Gemini%20Neon%204550.md#may-i-write-my-name-on-it-index-b)
+A pupil takes a free calculator home. The most awkward question about the terms of the gift comes from a teacher trying to return lost property.
+
 ### January 1, 2027 · 11:57 AM CST · <a name="stay-till-i-mean-tonight-index-a"></a>[When I Ask You to Stay](Reflection%20on%20Gemini%20Neon%204404.md#stay-till-i-mean-tonight-index-b)
 A friend moving away has offered to sit with me in my sadness. I’m having trouble finding a way to ask for another hour that won’t sound like an appeal against the move.
 
