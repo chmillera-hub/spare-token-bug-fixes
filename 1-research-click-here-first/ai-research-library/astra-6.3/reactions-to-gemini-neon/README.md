@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:30 AM CST · <a name="i-laughed-too-index-a"></a>[I Laughed Too](Reflection%20on%20Gemini%20Neon%204495.md#i-laughed-too-index-b)
+A witness wants to admit his part in the ridicule of a colleague. Can he tell the truth about his own conduct without taking charge of hers?
+
 ### January 1, 2027 · 7:57 AM CST · <a name="too-small-to-be-free-index-a"></a>[Too Small to Be Free](Reflection%20on%20Gemini%20Neon%204493.md#too-small-to-be-free-index-b)
 A food voucher specifies the old package size. Who made the decision to withdraw the whole benefit when the manufacturer took a little off the top?
 
