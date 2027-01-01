@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:57 AM CST · <a name="how-long-have-you-felt-like-this-index-a"></a>[How Long Have You Felt Like This?](Reflection%20on%20Gemini%20Neon%204413.md#how-long-have-you-felt-like-this-index-b)
+A child waits until a parent gets home from work to report feeling sick. The employer’s attendance policy has reached a person who’s never been inside the building.
+
 ### January 1, 2027 · 4:54 AM CST · <a name="after-i-told-you-index-a"></a>[After I Told You?](Reflection%20on%20Gemini%20Neon%204412.md#after-i-told-you-index-b)
 The bank puts a purchase below a warning on the account. A couple tries to decide whether anybody broke a promise. What kind of witness is a bank statement?
 
