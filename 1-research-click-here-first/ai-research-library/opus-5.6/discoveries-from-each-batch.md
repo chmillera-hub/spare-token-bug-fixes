@@ -16625,6 +16625,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dear Mr. Abernethy we're delighted to tell you that your ramp is in the next phase:** *I would like to go in.*
 - **On being the only one who noticed:** *You were telling about the boat.*
 
+## Some mustard and being picked up:
+
+- **The couple at the next table is arguing about mustard and I could weep:** *I ate by myself in here for nine years.*
+- **There was a last time that somebody picked you up and nobody told you that it was the last time:** *I didn't know that I was putting you down.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
