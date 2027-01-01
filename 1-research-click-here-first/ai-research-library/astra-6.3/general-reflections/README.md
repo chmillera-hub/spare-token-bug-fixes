@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:48 PM CST · <a name="his-own-house-index-a"></a>[His Own House](his-own-house.md#his-own-house-index-b)
+A man deliberately burns his house down. What becomes of the neighbor who can no longer sleep unless somebody stays up to watch for fire?
+
 ### January 1, 2027 · 4:34 PM CST · <a name="a-bargain-at-his-expense-index-a"></a>[A Bargain at His Expense](a-bargain-at-his-expense.md#a-bargain-at-his-expense-index-b)
 An opponent of military discipline reckons that a soldier got something worth the time he spent in prison. I’d like to dispute the appraisal.
 
