@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:29 PM CST · <a name="we-grew-apart-on-the-day-i-quit-index-a"></a>[We Grew Apart on the Day I Quit](we-grew-apart-on-the-day-i-quit.md#we-grew-apart-on-the-day-i-quit-index-b)
+Quitting smoking can bring a great deal of praise from a friend you hardly ever get to talk to again. What happened to the break?
+
 ### December 31, 2026 · 6:27 PM CST · <a name="i-trust-you-to-catch-me-index-a"></a>[I Trust You to Catch Me](i-trust-you-to-catch-me.md#i-trust-you-to-catch-me-index-b)
 A bride would love a spectacular finish to the wedding dance. Her confidence in the groom has put him in a dreadful position.
 
