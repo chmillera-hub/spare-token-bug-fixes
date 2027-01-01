@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:17 AM CST · <a name="the-man-who-sold-the-afternoon-index-a"></a>[The Man Who Sold the Afternoon](the-man-who-sold-the-afternoon.md#the-man-who-sold-the-afternoon-index-b)
+A builder pays the owner next door to drop an objection. The shadow will fall across a rented room. I’m interested in what the builder has already admitted about the value of light.
+
 ### January 1, 2027 · 10:13 AM CST · <a name="you-ought-to-start-a-church-index-a"></a>[You Ought to Start a Church](you-ought-to-start-a-church.md#you-ought-to-start-a-church-index-b)
 A dissenter makes a case for praying for the people being shot at. Her friends discover she has a gift for preaching. Where would they like her to exercise it?
 
