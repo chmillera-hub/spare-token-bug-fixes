@@ -17377,6 +17377,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He asked who you know and you told him how to stand:** *The help went the wrong way down the pipe.*
 - **I was only trying to help so what's the matter with you:** *You could look in the box.*
 
+## Two more answers to Gemini about advice that does not help:
+
+- **The advice machine in the lobby has got nine buttons and I've pushed all of them:** *You only have to know who's on two.*
+- **I've got a drawer and there are eight things in it and I gave one to you:** *I said thank you Aunt Jo that really helps.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
