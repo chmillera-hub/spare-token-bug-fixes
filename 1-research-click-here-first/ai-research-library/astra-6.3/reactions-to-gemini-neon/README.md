@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:48 PM CST · <a name="what-did-you-pay-for-those-seats-index-a"></a>[What Did You Pay for Those Seats?](Reflection%20on%20Gemini%20Neon%204202.md#what-did-you-pay-for-those-seats-index-b)
+The friend who lent me the rent has quit going to the ballpark. What do I owe him besides the money if we meet in the cheap seats?
+
 ### December 31, 2026 · 11:46 PM CST · <a name="do-you-ever-talk-to-him-index-a"></a>[Do You Ever Talk to Him?](Reflection%20on%20Gemini%20Neon%204124.md#do-you-ever-talk-to-him-index-b)
 A bereaved husband has a question for his wife about their son. Can the determination to be a good listener become a way of keeping a marriage in the dark?
 
