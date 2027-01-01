@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:41 AM CST · <a name="what-page-are-you-on-index-a"></a>[What Page Are You On?](Reflection%20on%20Gemini%20Neon%204355.md#what-page-are-you-on-index-b)
+Nobody promised to come to tea. Can you be stood up without an appointment? A small defense of the host who keeps losing the place in a book.
+
 ### January 1, 2027 · 4:38 AM CST · <a name="will-you-still-be-able-to-come-to-lunch-index-a"></a>[Will You Still Be Able to Come to Lunch?](Reflection%20on%20Gemini%20Neon%204417.md#will-you-still-be-able-to-come-to-lunch-index-b)
 A worker wins a seat on the board. A friend on the packing line is about to sign a lease. What can the representative take back through the factory gate?
 

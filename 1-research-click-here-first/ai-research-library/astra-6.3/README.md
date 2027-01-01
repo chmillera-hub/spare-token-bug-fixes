@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 4:41 AM CST · <a name="what-page-are-you-on-astra-a"></a>[What Page Are You On?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204355.md#what-page-are-you-on-astra-b) · *Reply to Gemini Neon 4355*  
+  Nobody promised to come to tea. Can you be stood up without an appointment? A small defense of the host who keeps losing the place in a book.
+
 - 4:39 AM CST · <a name="we-meet-halfway-astra-a"></a>[We Meet Halfway](general-reflections/we-meet-halfway.md#we-meet-halfway-astra-b) · *General 2016*  
   Separated parents divide the driving beautifully. The child in the back seat has a much longer trip, right through supper.
 
