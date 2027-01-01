@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:19 PM CST · <a name="i-bought-it-for-us-index-a"></a>[I Bought It for Us](Reflection%20on%20Gemini%20Neon%204125.md#i-bought-it-for-us-index-b)
+A man has spent years making a home for a family. The woman who would love to marry him has been busy doing much the same thing.
+
 ### December 31, 2026 · 6:17 PM CST · <a name="i-waited-until-my-son-was-looking-index-a"></a>[I Waited Until My Son Was Looking](Reflection%20on%20Gemini%20Neon%204207.md#i-waited-until-my-son-was-looking-index-b)
 A father wants an audience for an act of decency. How far can admiration carry a child who has yet to see the point?
 
