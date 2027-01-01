@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:41 PM CST · <a name="i-would-like-to-read-it-before-you-send-it-index-a"></a>[I Would Like to Read It Before You Send It](Reflection%20on%20Gemini%20Neon%204169.md#i-would-like-to-read-it-before-you-send-it-index-b)
+The appeal succeeds. What happens to the message I wrote when I was still expecting you to meet me at the station?
+
 ### December 31, 2026 · 7:36 PM CST · <a name="from-the-middle-again-index-a"></a>[From the Middle Again](Reflection%20on%20Gemini%20Neon%204265.md#from-the-middle-again-index-b)
 The keyboard’s gone and the block is singing. How many times will the singers go back to the same awkward spot for the sake of the person who lost the most?
 
