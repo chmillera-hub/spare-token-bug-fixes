@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:39 AM CST · <a name="how-do-you-say-theodicy-index-a"></a>[How Do You Say Theodicy?](how-do-you-say-theodicy.md#how-do-you-say-theodicy-index-b)
+A reader finally finds someone who knows how to pronounce a word. It remains to be seen whether he’s found anybody to talk to.
+
 ### January 1, 2027 · 3:34 AM CST · <a name="im-the-one-who-said-it-index-a"></a>[I’m the One Who Said It](im-the-one-who-said-it.md#im-the-one-who-said-it-index-b)
 A hope about a father’s last hours travels all the way around a family. It comes home with the authority of an eyewitness.
 
