@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:26 AM CST · <a name="no-record-of-the-sale-index-a"></a>[No Record of the Sale](no-record-of-the-sale.md#no-record-of-the-sale-index-b)
+A grocer discovers an error and refunds everybody who paid too much. What did the person who couldn’t pay lose?
+
 ### January 1, 2027 · 2:24 AM CST · <a name="your-father-sends-his-love-index-a"></a>[Your Father Sends His Love](your-father-sends-his-love.md#your-father-sends-his-love-index-b)
 A woman can conduct an entire correspondence in a postscript. What preparations have the other parties made for her retirement?
 
