@@ -17167,6 +17167,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-three and Carver Street's been marked vacant:** *If anybody answers then it's a no.*
 
+## a map and a blue coat:
+
+- **Directions to my house if you've never been asked to one:** *It isn't for anything.*
+- **An old lady's guide to getting arrested:** *It's only that I've found somewhere better to sit.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
