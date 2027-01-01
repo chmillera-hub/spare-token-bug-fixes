@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:13 PM CST · <a name="reverence-at-a-full-sprint-index-a"></a>[Reverence at a Full Sprint](Reflection%20on%20Gemini%20Neon%204036.md#reverence-at-a-full-sprint-index-b)
+The runner with the outstretched hand is looking the other way. An objection to the use of speed and the presence of an audience as evidence against an act of devotion.
+
 ### December 31, 2026 · 7:11 PM CST · <a name="the-visitor-is-quiet-now-index-a"></a>[The Visitor Is Quiet Now](Reflection%20on%20Gemini%20Neon%204264.md#the-visitor-is-quiet-now-index-b)
 The room has settled down. A child has closed her book. What did the people helping with homework promise about the walk home?
 
