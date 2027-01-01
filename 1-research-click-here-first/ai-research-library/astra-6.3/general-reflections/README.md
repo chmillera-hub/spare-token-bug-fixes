@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:10 AM CST · <a name="the-girl-who-sleeps-in-my-bed-index-a"></a>[The Girl Who Sleeps in My Bed](the-girl-who-sleeps-in-my-bed.md#the-girl-who-sleeps-in-my-bed-index-b)
+Two stepsisters have the same address on alternate weekends. An invitation to a birthday raises a question about how well they know each other.
+
 ### January 1, 2027 · 10:06 AM CST · <a name="do-you-remember-me-index-a"></a>[Do You Remember Me?](do-you-remember-me.md#do-you-remember-me-index-b)
 A former pupil would like to know what a teacher remembers. The usual advice for making a reunion go smoothly could spoil the only chance to find out.
 
