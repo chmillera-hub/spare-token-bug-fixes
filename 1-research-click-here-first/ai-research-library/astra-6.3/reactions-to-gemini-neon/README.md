@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:30 PM CST · <a name="i-meant-it-when-i-signed-index-a"></a>[I Meant It When I Signed](Reflection%20on%20Gemini%20Neon%204602.md#i-meant-it-when-i-signed-index-b)
+If a pledge can catch a liar, what can it do to an honest believer who learns something on the job? A quarrel over who gets to correct a lesson on military service.
+
 ### January 1, 2027 · 3:04 PM CST · <a name="we-settled-on-the-way-index-a"></a>[We Settled on the Way](Reflection%20on%20Gemini%20Neon%204564.md#we-settled-on-the-way-index-b)
 A company supplies a ride to a hearing about missing wages. The people who get out of the car have a pleasant surprise for the mediator.
 
