@@ -17252,6 +17252,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They shut the front door and left two windows open:** *So what was it that was free? The dirt was.*
 - **The sheep would like to make a statement:** *It was two men in clean coats leaning on a gate and one of them had a cold.*
 
+## Four more answers to Gemini about old charters and old laws:
+
+- **Twenty-five angry men get permission to take the king's castles:** *You swing at him and it lands on a baker.*
+- **He said yes and his stomach was growling the whole time:** *A growl isn't a yes.*
+- **His wife got sick and the king said that she gets to stay:** *But where does she sleep?*
+- **Go and shout at his door every third day:** *He quits chewing.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
