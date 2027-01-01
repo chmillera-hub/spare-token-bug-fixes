@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:14 PM CST · <a name="the-hinge-index-a"></a>[The Hinge](the-hinge.md#the-hinge-index-b)
+A grown child oils the front door to let a parent sleep. An argument about the right to come home quietly.
+
 ### December 31, 2026 · 8:11 PM CST · <a name="a-clean-copy-of-the-prayer-index-a"></a>[A Clean Copy of the Prayer](a-clean-copy-of-the-prayer.md#a-clean-copy-of-the-prayer-index-b)
 A family wants the words of a prayer in a memorial booklet. One of the words in the copy that came down to us has been crossed out.
 
