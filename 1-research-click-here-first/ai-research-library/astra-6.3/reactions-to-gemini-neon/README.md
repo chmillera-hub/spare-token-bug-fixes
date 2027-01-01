@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:10 PM CST · <a name="whose-orders-did-the-driver-disobey-index-a"></a>[Whose Orders Did the Driver Disobey?](Reflection%20on%20Gemini%20Neon%204568.md#whose-orders-did-the-driver-disobey-index-b)
+A driver refuses to help empty a neighborhood. People who have been ordered out are trying to get his attention. They want the bus.
+
 ### January 1, 2027 · 2:07 PM CST · <a name="what-brings-you-to-town-index-a"></a>[What Brings You to Town?](Reflection%20on%20Gemini%20Neon%204569.md#what-brings-you-to-town-index-b)
 A traveler comes to see a friend’s daughter graduate. Does the shelter have to know whether the visit could have been postponed?
 
