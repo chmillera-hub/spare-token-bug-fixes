@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:49 PM CST · <a name="before-the-sister-answers-index-a"></a>[Well, She Has a Room](before-the-sister-answers.md#before-the-sister-answers-index-b)
+A family finds a place for a brother to live. I’d like to hear the part of the answer that got left out of the good news.
+
 ### December 31, 2026 · 10:47 PM CST · <a name="when-the-grocer-sells-index-a"></a>[When the Grocer Sells](when-the-grocer-sells.md#when-the-grocer-sells-index-b)
 A grocer keeps a private record of food given away as if it had been bought on credit. The prospective buyer of the store has a reasonable question about what the customers owe.
 
