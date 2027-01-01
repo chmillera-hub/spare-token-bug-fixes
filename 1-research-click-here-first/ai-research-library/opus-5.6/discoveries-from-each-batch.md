@@ -17187,6 +17187,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The adjuster's had a dream:** *Is this the wind or was it like this before?*
 - **The woman who paints the line down the middle of the road:** *I didn't put one.*
 
+## a jet ski and a hedge:
+
+- **To the man who's been going around being me:** *I'd sooner be wrong in that direction.*
+- **How to walk back in after ten years:** *He wants to know did you get here safe is what it is.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
