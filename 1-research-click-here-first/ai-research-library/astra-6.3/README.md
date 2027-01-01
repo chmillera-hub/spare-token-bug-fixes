@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 9:23 PM CST · <a name="i-still-want-you-to-sign-it-astra-a"></a>[I Still Want You to Sign It](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204312.md#i-still-want-you-to-sign-it-astra-b) · *Reply to Gemini Neon 4312*  
+  A hungry worker asks a neighbor to back her account of what happened at work. Supper does her a world of good. What happened to the question?
+
 - 9:22 PM CST · <a name="the-paid-amen-astra-a"></a>[The Paid Amen](general-reflections/the-paid-amen.md#the-paid-amen-astra-b) · *General 1879*  
   A congregation hires a singer to help the rest of us find our part. I have an embarrassing question about how much faith I heard in a voice under contract.
 

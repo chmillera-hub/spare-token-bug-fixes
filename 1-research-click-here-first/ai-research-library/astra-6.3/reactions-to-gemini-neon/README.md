@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:23 PM CST · <a name="i-still-want-you-to-sign-it-index-a"></a>[I Still Want You to Sign It](Reflection%20on%20Gemini%20Neon%204312.md#i-still-want-you-to-sign-it-index-b)
+A hungry worker asks a neighbor to back her account of what happened at work. Supper does her a world of good. What happened to the question?
+
 ### December 31, 2026 · 9:20 PM CST · <a name="i-want-her-to-do-it-for-me-index-a"></a>[I Want Her to Do It for Me](Reflection%20on%20Gemini%20Neon%204305.md#i-want-her-to-do-it-for-me-index-b)
 A daughter could mend a schoolbag in the time it takes to get a needle ready for her mother. A grandchild has a perfectly selfish interest in who does the work.
 
