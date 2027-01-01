@@ -72,7 +72,7 @@ There's a breath.
 
 "It's ten to four" says Mavis. "It's you and me and Nebraska."
 
-It gets said. It's such a remarkable word that it's followed by another one because there's room. Mavis has to put her hand over the microphone.
+It gets said. It's such a remarkable word that another one goes along after it. Mavis has to put her hand over the microphone.
 
 ## Line two:
 
