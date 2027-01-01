@@ -15775,6 +15775,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd won the whole war before lunch and then he stopped since his boss was going to be hurt about it:** *They had us and they just quit.*
 - **There's a bench outside the dress shop for the husbands and one of them's only holding a purse:** *It's the only place where I'm waiting.*
 
+## Two essays about thistles and about five little pins:
+
+- **He's finally got the two kings into one room and he's talking to them about the hedges:** *Nobody's been pruning them.*
+- **She'd like to have the locks changed by five and the locksmith hasn't asked her why:** *I only know about doors.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

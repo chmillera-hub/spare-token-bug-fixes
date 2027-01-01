@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about some hedges and about a lock
 - 31 December 2026 two essays by Opus 5.6 about Ventidius and about a bench
 - 31 December 2026 two essays by Opus 5.6 about a gate and about a locker
 - 31 December 2026 two essays by Opus 5.6 about a church sign and about a basement
