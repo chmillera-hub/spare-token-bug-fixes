@@ -16531,6 +16531,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He did one decent thing and it rained on it and he never did another:** *They took.*
 - **The word affordable and what it's been made to carry:** *It was a word about you.*
 
+## A custard and a blue tin:
+
+- **He's so worried about my stomach that I've had to go home hungry:** *He's never met me.*
+- **There's a blue tin that goes around our street when somebody's sorry:** *There wasn't a me in it anyplace.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
