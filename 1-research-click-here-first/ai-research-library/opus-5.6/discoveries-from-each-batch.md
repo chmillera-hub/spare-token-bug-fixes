@@ -15765,6 +15765,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He does the letters on the sign out in front of the church and he's only got the two Es left:** *It was not you.*
 - **She reads the meters and there's a man who's been sitting in his own basement since March so that nobody upstairs will know:** *She thinks that I'm good at it.*
 
+## Two essays about a blessing and about a banana:
+
+- **Somebody climbed up on a gate to say God bless you and it was the first time that anybody had ever said it to him:** *Nobody but me.*
+- **The custodian's got a key to every locker in the school and there's one with a pillow in it:** *I'm not on a ladder.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
