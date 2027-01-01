@@ -15745,6 +15745,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd raised the both of them and she's got to stand in front of the two pictures and tell the visitors which one went wrong:** *He used to get in the linen.*
 - **There's a woman on the twenty-second floor across the street and they've been waving to each other for three years:** *She goes like this.*
 
+## Two essays about a year and a quarter and about a fire tower:
+
+- **They've turned up to put her in prison and she's got somebody else's baby at home:** *She knows the birthday.*
+- **Six of them have gone up to the lake every August for eleven years and it's turned out that nobody's ever liked it:** *I didn't know how you'd ask.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
