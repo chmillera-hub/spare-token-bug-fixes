@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:30 AM CST · <a name="ill-tell-her-in-the-morning-index-a"></a>[I’ll Tell Her in the Morning](ill-tell-her-in-the-morning.md#ill-tell-her-in-the-morning-index-b)
+A man decides to tell his wife he hates the business they run together. By breakfast he’s looking forward to work. What did he learn in his sleep?
+
 ### December 31, 2026 · 11:59 PM CST · <a name="stay-out-of-my-store-index-a"></a>[Stay Out of My Store](stay-out-of-my-store.md#stay-out-of-my-store-index-b)
 A shopkeeper lets a hungry child go on condition the child never comes back. How far does the mercy of the decision extend along the road home?
 
