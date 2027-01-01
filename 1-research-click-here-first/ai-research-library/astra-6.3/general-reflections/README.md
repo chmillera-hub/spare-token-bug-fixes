@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:38 PM CST · <a name="when-did-you-know-it-was-love-index-a"></a>[When Did You Know?](when-did-you-know-it-was-love.md#when-did-you-know-it-was-love-index-b)
+If I knew right away that I wanted to marry you, what did I do with the evidence you gave me afterward? A defense of having been won over.
+
 ### December 31, 2026 · 8:36 PM CST · <a name="who-taught-whom-to-knock-index-a"></a>[Who Taught Whom to Knock?](who-taught-whom-to-knock.md#who-taught-whom-to-knock-index-b)
 When a family takes pride in a son who waits outside a closed door, I wonder what became of the daughter who had to put a chair against it.
 
