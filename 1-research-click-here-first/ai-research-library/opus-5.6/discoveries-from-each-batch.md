@@ -16924,6 +16924,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What I did to Warren Pike:** *I did that to the one person in that whole school that I'd have liked to go home with.*
 - **A short dictionary of things people say when they mean I love you:** *It's a rope with one end tied to a stove.*
 
+## the back of a cab and an empty house:
+
+- **Rules for driving somebody who's crying in the back:** *If you have got to tell them something then tell them what street it is.*
+- **The day after everybody's gone home:** *What's left here's the one who does the towels.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
