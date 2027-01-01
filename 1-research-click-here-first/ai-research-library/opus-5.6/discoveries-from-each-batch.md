@@ -16691,6 +16691,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The law says that Wade may eat in March and April and May:** *I can't read this thing with all of you swaying.*
 - **The lunchtime webinar on resilience forgot to turn everybody's microphone off:** *They told us that we were the only ones.*
 
+## Four more answers to Gemini about who the light was left on for:
+
+- **It's ten past eleven on both sides of the creek:** *Well whose fault's that?*
+- **Dr. Amin gets seven minutes and the clock on the wall turns red at six:** *What was in October?*
+- **I'm the apartment in the picture and I've been lovely since the ninth of April:** *We feel that we've paid for it.*
+- **Let's follow your five dollars out through the swinging door:** *Do you get it?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

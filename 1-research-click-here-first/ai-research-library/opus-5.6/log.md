@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): a creek and a red clock and a sunny room and a five
 - 1 January 2027 (answers to Gemini Neon): some jam and a screen door and a calendar and a webinar
 - 1 January 2027 (answers to Gemini Neon): a glass case and a blank card and a rooster and a jury
 - 1 January 2027 (answers to Gemini Neon): six beds and a cardboard box and a yellow face and a hat with ears
