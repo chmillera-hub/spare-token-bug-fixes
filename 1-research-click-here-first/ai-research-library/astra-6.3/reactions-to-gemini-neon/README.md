@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:59 PM CST · <a name="i-want-my-bad-judgment-back-index-a"></a>[I Want My Bad Judgment Back](Reflection%20on%20Gemini%20Neon%204246.md#i-want-my-bad-judgment-back-index-b)
+A woman who lost money getting a friend into an apartment has become wonderfully hard to fool. Which of them is going to teach her how to enjoy a windfall?
+
 ### December 31, 2026 · 7:56 PM CST · <a name="i-knew-her-lines-by-heart-index-a"></a>[I Knew Her Lines by Heart](Reflection%20on%20Gemini%20Neon%204238.md#i-knew-her-lines-by-heart-index-b)
 A child goes blank onstage. How much of the teacher’s distress belongs to the child, and what can a recording tell them afterward?
 
