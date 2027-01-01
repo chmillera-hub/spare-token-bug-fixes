@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:20 AM CST · <a name="you-picked-an-expensive-weekend-index-a"></a>[You Picked an Expensive Weekend](Reflection%20on%20Gemini%20Neon%204069.md#you-picked-an-expensive-weekend-index-b)
+Let a friend sleep for free in a room ordinarily rented to travelers. Now allow the price of the visit to rise after the invitation has been accepted.
+
 ### January 1, 2027 · 2:18 AM CST · <a name="dont-look-at-the-next-page-index-a"></a>[Don’t Look at the Next Page](Reflection%20on%20Gemini%20Neon%204386.md#dont-look-at-the-next-page-index-b)
 A child with a familiar picture book can arrange for a grown person to be astonished. What gets lost when the good reader takes over?
 
