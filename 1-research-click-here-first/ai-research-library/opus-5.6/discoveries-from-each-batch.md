@@ -17073,6 +17073,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The way that power laughs:** *That's not laughing. That's a salute.*
 - **Why you can't throw it out:** *So which pile's that?*
 
+## a coat hook and a tapped glass:
+
+- **How you found out that you were poor:** *You thought that it was bear night.*
+- **I forgive you she said and everybody turned around:** *It isn't rent.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
