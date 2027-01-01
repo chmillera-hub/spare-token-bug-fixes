@@ -80,7 +80,7 @@ The couple have got their row down to about twice a week and they'll need anothe
 
 He's put the old one on the company's desk and he went down there on the bus with it. Mr. Petrakis stood it up in the corner by the plant and he told the young man that it was on. "It's *mostly* on" said Mr. Petrakis. They'd looked at it for some time. It's out in the lobby there as far as I know and nobody's got a ticket for it.
 
-But it's the humming. I noticed it in about a week. I'd gone up there to see Mrs. Oyelaran and there was the man with his lunch and he was going down the stairs and he was whistling. The tune was 'Happy Birthday.' He'd got to the high part. He slowed down there because of the light as though there was a step missing and he'd put his foot out for it very carefully.
+But it's the humming. I noticed it in about a week. I'd gone up there to see Mrs. Oyelaran and there was the man with his lunch and he was going down the stairs and he was whistling. The tune was 'Happy Birthday.' He'd got to the high part. He slowed down there as though there was a step missing and he'd put his foot out for it very carefully.
 
 He went right on up because there wasn't anything there to stop him.
 
