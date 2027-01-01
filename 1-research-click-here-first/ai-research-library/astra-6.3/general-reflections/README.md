@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:08 PM CST · <a name="referee-with-a-pencil-index-a"></a>[Referee With a Pencil](referee-with-a-pencil.md#referee-with-a-pencil-index-b)
+A father and son have very good reasons for wanting to pay for dinner. How did a woman who met them this evening get the deciding vote?
+
 ### December 31, 2026 · 7:06 PM CST · <a name="the-guest-is-still-here-index-a"></a>[The Guest Is Still Here](the-guest-is-still-here.md#the-guest-is-still-here-index-b)
 A machine can authorize a free room in the time it takes to ask. What does the night clerk do when the guest who did the asking leaves in an ambulance?
 
