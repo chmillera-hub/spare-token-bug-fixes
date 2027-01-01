@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:07 AM CST · <a name="ill-love-you-anyway-index-a"></a>[I’ll Love You Anyway](ill-love-you-anyway.md#ill-love-you-anyway-index-b)
+A woman considering a drastic haircut wants to know what her husband thinks. He assures her of the permanence of his love. She has a small objection to the last word.
+
 ### January 1, 2027 · 6:04 AM CST · <a name="take-me-home-first-index-a"></a>[Take Me Home First](take-me-home-first.md#take-me-home-first-index-b)
 A friend who knows the driver is in love arranges to get out of the car early. How much of the matchmaking could she explain to the passenger who’s left?
 
