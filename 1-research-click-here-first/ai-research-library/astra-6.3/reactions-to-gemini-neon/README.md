@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:05 PM CST · <a name="which-corner-is-mine-to-offer-index-a"></a>[Which Corner Is Mine to Offer?](Reflection%20on%20Gemini%20Neon%204382.md#which-corner-is-mine-to-offer-index-b)
+After the picnic blankets are destroyed, a generous neighbor offers a stranger a corner of a quilt. The stranger has a date.
+
 ### January 1, 2027 · 1:01 PM CST · <a name="ill-stand-for-a-while-index-a"></a>[I’ll Stand for a While](Reflection%20on%20Gemini%20Neon%204477.md#ill-stand-for-a-while-index-b)
 An argument for letting a fat guest have an honest opinion of a folding chair, including an opinion quite different from the one the host formed at a glance.
 
