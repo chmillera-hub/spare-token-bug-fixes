@@ -74,7 +74,7 @@ Nobody ever does. It's only on there because somebody upstairs had been to a cou
 
 Winnie put her hands on the keys.
 
-"I'd like to add that I planted a pear tree" he said. "It's going on thirty years ago. The thing never did a thing for all that time and we used to joke about it. And it had pears on it this fall. I counted them and it was sixteen." He'd stopped for a minute. "I didn't know who you'd tell about that."
+"I'd like to add that I planted a pear tree" he said. "It's going on thirty years ago. That tree never did a thing for all that time and we used to joke about it. And it had pears on it this fall. I counted them and it was sixteen." He'd stopped for a minute. "I didn't know who you'd tell about that."
 
 Winnie had got as far as *planted a pear.*
 
