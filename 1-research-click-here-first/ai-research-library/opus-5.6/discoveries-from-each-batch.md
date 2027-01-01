@@ -16819,6 +16819,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He took them off of a grave because it was her birthday:** *From a lady. She had a lot.*
 - **Uncle Desmond has never once brought the right thing:** *If she knew what holds it up.*
 
+## a terrible dog and a square with five sides:
+
+- **They'd all complained about that dog and now they're standing in the hall:** *I know about the noise. It won't be any more.*
+- **All twenty-six of them got the same answer wrong:** *We were doing it by who's left.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

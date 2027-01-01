@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a terrible dog and a square with five sides
 - 1 January 2027 two essays by Opus 5.6 about a mop bucket of flowers and a stapler
 - 1 January 2027 two essays by Opus 5.6 about a word that quit and a water bottle
 - 1 January 2027 two essays by Opus 5.6 about three words and a parked car
