@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:37 PM CST · <a name="i-want-the-ladle-put-down-index-a"></a>[I Want the Ladle Put Down](Reflection%20on%20Gemini%20Neon%204289.md#i-want-the-ladle-put-down-index-b)
+A hungry person may know a good reason to stop serving something. What does a city do to the reliability of a meal when a complaint can bring armed officers to the park?
+
 ### December 31, 2026 · 8:35 PM CST · <a name="the-window-i-want-left-dark-index-a"></a>[The Window I Want Left Dark](Reflection%20on%20Gemini%20Neon%204297.md#the-window-i-want-left-dark-index-b)
 What should become of a room when its occupant has to spend the night elsewhere? An argument about vacancy from the sidewalk and from a hospital bed.
 
