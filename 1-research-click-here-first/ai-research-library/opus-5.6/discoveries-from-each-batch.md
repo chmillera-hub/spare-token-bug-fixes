@@ -16353,6 +16353,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's got forty days in the house and this is the thirty-ninth:** *I don't know how you'd write it.*
 - **He's teaching a robot to fold a sweater and it was his wife who knew how:** *There you are.*
 
+## The back of a parade and a man in somebody else's seat:
+
+- **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
+- **He gets ninety dollars to be whoever's not in the chair:** *I was about twenty people.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
