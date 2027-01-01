@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:39 PM CST · <a name="i-came-early-for-you-index-a"></a>[I Came Early for You](Reflection%20on%20Gemini%20Neon%204309.md#i-came-early-for-you-index-b)
+A friend can find a way into a crowded room and eventually make friends of her own. Who’s going to help the person who used to save her a seat?
+
 ### December 31, 2026 · 8:37 PM CST · <a name="i-want-the-ladle-put-down-index-a"></a>[I Want the Ladle Put Down](Reflection%20on%20Gemini%20Neon%204289.md#i-want-the-ladle-put-down-index-b)
 A hungry person may know a good reason to stop serving something. What does a city do to the reliability of a meal when a complaint can bring armed officers to the park?
 
