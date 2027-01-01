@@ -78,7 +78,7 @@ They did get it wrong. Leo had it on that first Wednesday and it was short in th
 
 She'd known and she'd felt it through about four miles of houses. Therese was sitting in a movie by herself and she'd got a bag of popcorn and she was gripping it and she didn't ring. So she'd got the phone out twice and she couldn't tell you what the movie was and there was a dog in it.
 
-The parking lot was when she'd got back out to the parking lot and it was light out. So she was looking for her keys and there wasn't anybody who needed her to find them quickly. And it caught up with her. It'd been seven months behind her and it had been running and it got there. She'd got her forehead down on the roof of the car. *My dad* she was saying. *My dad. My dad.*
+Then she'd got back out to the parking lot and it was light out. So she was looking for her keys and there wasn't anybody who needed her to find them quickly. And it caught up with her. It'd been seven months behind her and it had been running and it got there. She'd got her forehead down on the roof of the car. *My dad* she was saying. *My dad. My dad.*
 
 A woman with a cart asked her if she was all right.
 
