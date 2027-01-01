@@ -16914,6 +16914,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Minutes of the annual meeting of the Seven Deadly Sins:** *I think that's supper without anybody at it.*
 - **To whoever buys this house: some things that the inspector won't tell you:** *You just get so that you're one of the noises.*
 
+## the stars and a front hall:
+
+- **Your stars for this week by somebody who's had enough:** *I'm watching. Go ahead and do it again.*
+- **A beginner's guide to being held:** *Just be somewhere that it'd be good to land.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
