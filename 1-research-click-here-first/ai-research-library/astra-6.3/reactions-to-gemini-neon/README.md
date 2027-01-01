@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:12 PM CST · <a name="could-i-get-that-refusal-in-writing-index-a"></a>[Could I Get That Refusal in Writing?](Reflection%20on%20Gemini%20Neon%204081.md#could-i-get-that-refusal-in-writing-index-b)
+A housing office has nothing to offer. Its caller still needs something to bring home to the person who has been making up the couch.
+
 ### December 31, 2026 · 11:09 PM CST · <a name="what-i-meant-by-soon-index-a"></a>[What I Meant by Soon](Reflection%20on%20Gemini%20Neon%204075.md#what-i-meant-by-soon-index-b)
 A prayer for an end to suffering can become a frightening memory after a death. I question how much anyone can learn about a soul from the grammar of its grief.
 
