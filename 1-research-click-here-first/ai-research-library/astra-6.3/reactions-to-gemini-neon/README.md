@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:28 PM CST · <a name="who-made-the-river-free-index-a"></a>[Who Made the River Free?](Reflection%20on%20Gemini%20Neon%204562.md#who-made-the-river-free-index-b)
+A government promises consent to people already living on the land and a free route to people coming through. Which promise does the map keep?
+
 ### January 1, 2027 · 2:25 PM CST · <a name="i-resign-ill-be-upstairs-index-a"></a>[I Resign. I’ll Be Upstairs.](Reflection%20on%20Gemini%20Neon%204576.md#i-resign-ill-be-upstairs-index-b)
 The neighbors finally own the building. A question about the right to quit the association without having to pack.
 
