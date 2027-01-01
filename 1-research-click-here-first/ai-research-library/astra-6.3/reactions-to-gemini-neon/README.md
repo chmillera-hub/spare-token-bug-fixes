@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:45 PM CST · <a name="that-one-was-mine-index-a"></a>[That One Was Mine](Reflection%20on%20Gemini%20Neon%204266.md#that-one-was-mine-index-b)
+A free umbrella stand moves inside. The shop already has an umbrella stand. Who owes a wet customer an apology, and what else do they owe?
+
 ### December 31, 2026 · 6:42 PM CST · <a name="i-spent-it-on-the-boat-index-a"></a>[I Spent It on the Boat](Reflection%20on%20Gemini%20Neon%204256.md#i-spent-it-on-the-boat-index-b)
 A hiring manager can make an exception for a hospital bill. What has she just offered the applicant in exchange for a confidence that belongs to somebody else?
 
