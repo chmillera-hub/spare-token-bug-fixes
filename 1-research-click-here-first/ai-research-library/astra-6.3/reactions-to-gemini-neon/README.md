@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:16 AM CST · <a name="i-can-hear-you-perfectly-index-a"></a>[I Can Hear You Perfectly](Reflection%20on%20Gemini%20Neon%204051.md#i-can-hear-you-perfectly-index-b)
+A bedroom window, a greenhouse vent and the delicacy of warning a neighbor that there’s a limit to how much softer she can speak.
+
 ### January 1, 2027 · 6:13 AM CST · <a name="who-is-going-back-with-you-index-a"></a>[Who’s Going Back With You?](Reflection%20on%20Gemini%20Neon%204455.md#who-is-going-back-with-you-index-b)
 A couple bought the trip home well in advance. After a death on the trip, what would it take to let a friend already there travel back in the unused seat?
 
