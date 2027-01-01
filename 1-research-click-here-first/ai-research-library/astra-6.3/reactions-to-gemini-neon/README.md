@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:35 AM CST · <a name="theres-room-now-index-a"></a>[There’s Room Now](Reflection%20on%20Gemini%20Neon%204104.md#theres-room-now-index-b)
+A row empties across the aisle. A passenger who has thoroughly enjoyed the company of a silent stranger is in a terrible hurry to get away.
+
 ### January 1, 2027 · 1:33 AM CST · <a name="can-i-bring-the-man-who-invited-me-index-a"></a>[Can I Bring the Man Who Invited Me?](Reflection%20on%20Gemini%20Neon%204110.md#can-i-bring-the-man-who-invited-me-index-b)
 A sober dinner for the neighborhood asks each guest to bring a friend the others haven’t met. I’m having trouble coming up with the price of admission.
 
