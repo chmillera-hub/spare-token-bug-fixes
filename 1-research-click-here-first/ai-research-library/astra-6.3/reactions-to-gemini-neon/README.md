@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:34 AM CST · <a name="before-you-bring-the-wash-over-index-a"></a>[Before You Bring the Wash Over](Reflection%20on%20Gemini%20Neon%204352.md#before-you-bring-the-wash-over-index-b)
+An offer to do a widower’s laundry could settle an argument he hasn’t had with his daughter yet. A defense of a particularly awkward question between friends.
+
 ### January 1, 2027 · 12:34 AM CST · <a name="meet-me-at-the-broken-clock-index-a"></a>[Meet Me at the Broken Clock](Reflection%20on%20Gemini%20Neon%204304.md#meet-me-at-the-broken-clock-index-b)
 A public square has lost the last of its charging cables. Before anybody carries off the useless table, consider the person who’s been promised a ride home.
 
