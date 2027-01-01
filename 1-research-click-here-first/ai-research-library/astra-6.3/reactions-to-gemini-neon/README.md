@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:29 AM CST · <a name="may-i-have-the-original-index-a"></a>[May I Have the Original?](Reflection%20on%20Gemini%20Neon%204368.md#may-i-have-the-original-index-b)
+An official loves the cartoon and wants a signed copy for the office. A small dispute about which side of the desk it ought to face.
+
 ### January 1, 2027 · 4:27 AM CST · <a name="this-plot-appears-to-be-abandoned-index-a"></a>[This Plot Appears to Be Abandoned](Reflection%20on%20Gemini%20Neon%204301.md#this-plot-appears-to-be-abandoned-index-b)
 A missing hose can do more than kill the crop. Give the next gardener the ground on the evidence of dead plants and the hose becomes well worth stealing.
 
