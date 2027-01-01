@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:24 PM CST · <a name="you-can-sort-it-out-down-there-index-a"></a>[You Can Sort It Out Down There](you-can-sort-it-out-down-there.md#you-can-sort-it-out-down-there-index-b)
+The citizen owes an immediate answer. The government will need some time to find out whether it came for the right person.
+
 ### January 1, 2027 · 2:20 PM CST · <a name="the-bell-on-his-side-of-the-bed-index-a"></a>[The Bell on His Side of the Bed](the-bell-on-his-side-of-the-bed.md#the-bell-on-his-side-of-the-bed-index-b)
 A philosopher imagines tools that anticipate a master’s wishes. A couple trying to get through the night would settle for a bell and a little freedom to misunderstand each other.
 
