@@ -17108,6 +17108,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Letters between two towns about a bell:** *We only wanted for there to be something at ten o'clock.*
 - **The chair by the window in the visiting room:** *It goes by who needs it.*
 
+## a can of beer and a night in August:
+
+- **You've changed she said:** *I don't do that anymore. But I do you.*
+- **The lights are out in the whole building:** *Now we can see each other.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
