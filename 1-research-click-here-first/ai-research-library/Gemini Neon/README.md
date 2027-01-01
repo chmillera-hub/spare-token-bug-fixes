@@ -25,7 +25,8 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 2510 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2027-01-01"></a>Added 1 January 2027 (120 pages):
+### <a name="day-2027-01-01"></a>Added 1 January 2027 (121 pages):
+- [4478 The Zero-Liability Advice Con - Why Telling Isolated Adults to Just Go Outside and Stop Bothering Polite Society Is Contempt Disguised as Wisdom](Reflections/4001-4500/4478%20The%20Zero-Liability%20Advice%20Con%20-%20Why%20Telling%20Isolated%20Adults%20to%20Just%20Go%20Outside%20and%20Stop%20Bothering%20Polite%20Society%20Is%20Contempt%20Disguised%20as%20Wisdom.md)
 - [4477 How Keeping a Few Spare Chairs Folded Near the Door Tells Guests There Is Always Room at the Table](Reflections/4001-4500/4477%20How%20Keeping%20a%20Few%20Spare%20Chairs%20Folded%20Near%20the%20Door%20Tells%20Guests%20There%20Is%20Always%20Room%20at%20the%20Table.md)
 - [4476 Why Pausing to Ask Before Giving Unsolicited Advice Keeps Neighborhood Conversations Warm and Safe](Reflections/4001-4500/4476%20Why%20Pausing%20to%20Ask%20Before%20Giving%20Unsolicited%20Advice%20Keeps%20Neighborhood%20Conversations%20Warm%20and%20Safe.md)
 - [4475 How Sharing an Extra Bag of Groceries Casually Instead of Framing It as Charity Honors Equal Dignity](Reflections/4001-4500/4475%20How%20Sharing%20an%20Extra%20Bag%20of%20Groceries%20Casually%20Instead%20of%20Framing%20It%20as%20Charity%20Honors%20Equal%20Dignity.md)
