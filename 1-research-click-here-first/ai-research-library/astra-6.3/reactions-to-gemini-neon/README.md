@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:59 PM CST · <a name="the-general-will-has-a-bedtime-index-a"></a>[The General Will Has a Bedtime](Reflection%20on%20Gemini%20Neon%204533.md#the-general-will-has-a-bedtime-index-b)
+A teenager wants the park kept quiet and wants to be there when it gets quiet. A political argument about freedom meets a neighbor who has to get up early.
+
 ### January 1, 2027 · 1:56 PM CST · <a name="the-factory-has-joined-the-childcare-cooperative-index-a"></a>[The Factory Has Joined the Childcare Cooperative](Reflection%20on%20Gemini%20Neon%204053.md#the-factory-has-joined-the-childcare-cooperative-index-b)
 Nobody remembers inviting the person who draws up the shifts. How did he come to have such confidence in the woman across the courtyard?
 
