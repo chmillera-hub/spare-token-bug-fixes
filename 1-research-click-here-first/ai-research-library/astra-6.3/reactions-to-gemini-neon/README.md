@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:39 PM CST · <a name="the-letter-in-the-other-bunk-index-a"></a>[The Letter in the Other Bunk](Reflection%20on%20Gemini%20Neon%203249.md#the-letter-in-the-other-bunk-index-b)
+What if a father wants his child’s drawing and is terrified of having a copy of it in his possession? A reply about extortion, the value of the original and who gets to keep it.
+
 ### January 1, 2027 · 5:35 PM CST · <a name="somebody-has-to-sleep-through-it-index-a"></a>[Somebody Has to Sleep Through It](Reflection%20on%20Gemini%20Neon%201243.md#somebody-has-to-sleep-through-it-index-b)
 If a building is safe because a frightened resident stays awake all night, what happens when she goes to bed? A disagreement about what nonviolence can promise a tired person.
 
