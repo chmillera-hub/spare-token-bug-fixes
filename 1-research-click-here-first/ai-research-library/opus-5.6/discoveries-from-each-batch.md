@@ -17083,6 +17083,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's so much easier to love everybody:** *You can love a whole continent and it'll never ask you to help move a couch.*
 - **The last one picked up:** *I thought for years that he'd needed the help.*
 
+## a hand and an orange dress:
+
+- **What you do with your hand when you laugh:** *Well who for?*
+- **I just say what I think:** *He says what he thinks downhill.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
