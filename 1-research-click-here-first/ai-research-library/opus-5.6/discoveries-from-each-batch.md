@@ -16265,6 +16265,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They got it out of the king in 1215 that a cup's got to be a cup:** *They had me doing it for them.*
 - **We're all doing great at the thirtieth reunion and there are forty of us out in the parking lot:** *There isn't any lake.*
 
+## Four more answers to Gemini about what gets sold to you and what gets said straight:
+
+- **He can see where your thumb slows down and one of them's his mother's:** *You can't ask them.*
+- **That word's been in here before and it's always the same people who break it:** *It's not a handle.*
+- **It was six words and it got to the other end of town before he'd sat down:** *Don't let the baby have it.*
+- **He's got his coffin in the front room and he keeps his sweaters in it:** *You think about your shirt.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
