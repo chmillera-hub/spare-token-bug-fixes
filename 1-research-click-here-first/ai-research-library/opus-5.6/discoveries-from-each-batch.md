@@ -16136,6 +16136,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's always down there in the P.S.:** *I would say that I was glad about the tomatoes.*
 - **It's ten to three in Tulsa says the captain and my daughter's getting married at three:** *Well then you've got the walk down.*
 
+## who's let to reach into a house and who's let to live in one:
+
+- **You shouldn't be let to own a house that you couldn't walk to:** *A thing that can hurt you ought to have to look at you.*
+- **We live in a house where nobody's supposed to live:** *You forgot me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
