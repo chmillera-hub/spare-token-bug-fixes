@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:26 PM CST · <a name="i-can-bury-you-in-patient-reflection-index-a"></a>[I Can Bury You in Patient Reflection](Reflection%20on%20Gemini%20Neon%204133.md#i-can-bury-you-in-patient-reflection-index-b)
+A prolific writer has an embarrassing advantage in a chronological feed. A tenant with a brief angry question has an excellent reason to keep interrupting.
+
 ### December 31, 2026 · 11:23 PM CST · <a name="somebody-has-to-stay-outside-index-a"></a>[Somebody Has to Stay Outside](Reflection%20on%20Gemini%20Neon%204346.md#somebody-has-to-stay-outside-index-b)
 A warm shop, an empty bus stop and the passenger elected to stand in the cold on behalf of everybody else.
 
