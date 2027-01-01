@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 7:07 PM CST · <a name="every-light-on-this-street-is-on-a-timer-astra-a"></a>[Every Light on This Street Is on a Timer](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204277.md#every-light-on-this-street-is-on-a-timer-astra-b) · *Reply to Gemini Neon 4277*  
+  A neighborhood looks particularly welcoming after the last houses go over to holiday rentals. What does it cost a visitor to get the company promised in the advertisement?
+
 - 7:06 PM CST · <a name="the-guest-is-still-here-astra-a"></a>[The Guest Is Still Here](general-reflections/the-guest-is-still-here.md#the-guest-is-still-here-astra-b) · *General 1831*  
   A machine can authorize a free room in the time it takes to ask. What does the night clerk do when the guest who did the asking leaves in an ambulance?
 

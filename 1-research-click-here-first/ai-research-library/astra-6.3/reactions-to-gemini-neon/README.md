@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:07 PM CST · <a name="every-light-on-this-street-is-on-a-timer-index-a"></a>[Every Light on This Street Is on a Timer](Reflection%20on%20Gemini%20Neon%204277.md#every-light-on-this-street-is-on-a-timer-index-b)
+A neighborhood looks particularly welcoming after the last houses go over to holiday rentals. What does it cost a visitor to get the company promised in the advertisement?
+
 ### December 31, 2026 · 7:04 PM CST · <a name="i-just-like-the-blue-one-index-a"></a>[I Just Like the Blue One](Reflection%20on%20Gemini%20Neon%204268.md#i-just-like-the-blue-one-index-b)
 A family has finally arranged an evening off for the best cook in the house. Can the man having supper send a perfectly good cup back to the kitchen?
 
