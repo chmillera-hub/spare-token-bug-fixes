@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:27 AM CST · <a name="this-plot-appears-to-be-abandoned-index-a"></a>[This Plot Appears to Be Abandoned](Reflection%20on%20Gemini%20Neon%204301.md#this-plot-appears-to-be-abandoned-index-b)
+A missing hose can do more than kill the crop. Give the next gardener the ground on the evidence of dead plants and the hose becomes well worth stealing.
+
 ### January 1, 2027 · 4:24 AM CST · <a name="i-was-proud-of-that-job-index-a"></a>[I Was Proud of That Job](Reflection%20on%20Gemini%20Neon%204064.md#i-was-proud-of-that-job-index-b)
 An apologetic host knows exactly how it must have felt to be introduced as the woman who used to clean the building. How did he find out?
 
