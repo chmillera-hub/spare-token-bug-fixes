@@ -15982,6 +15982,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd give you a kidney and he can't ask you to hold the other end of a rug:** *It's always* something *with you.*
 - **The silence comes in two sizes and the small one's twelve dollars:** *Then it'd be out.*
 
+## the scissors and ten minutes:
+
+- **Now where did I put the scissors she says and there's nobody in there:** *Did you look in the bathroom?*
+- **He pulls in at ten to six and he doesn't get out of the car:** *I don't get a car.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
