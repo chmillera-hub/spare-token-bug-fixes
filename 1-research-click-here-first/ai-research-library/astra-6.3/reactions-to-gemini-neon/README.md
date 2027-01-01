@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:31 AM CST · <a name="leave-my-rent-out-of-it-index-a"></a>[Leave My Rent Out of It](Reflection%20on%20Gemini%20Neon%204293.md#leave-my-rent-out-of-it-index-b)
+The tenant paying the least has the information the building needs most. How much of the rent campaign can proceed without her letter?
+
 ### January 1, 2027 · 12:31 AM CST · <a name="what-the-owner-never-interrupts-index-a"></a>[What the Owner Never Interrupts](Reflection%20on%20Gemini%20Neon%204281.md#what-the-owner-never-interrupts-index-b)
 A foreman can be the soul of courtesy on a tour of the plant. Before deciding what that proves about his temper, I’d like to know what happens to the line when the owner wants a word.
 
