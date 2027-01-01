@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:44 AM CST · <a name="what-did-you-get-for-the-cup-index-a"></a>[What Did You Get for the Cup?](what-did-you-get-for-the-cup.md#what-did-you-get-for-the-cup-index-b)
+Would I sell the communion silver to keep a household in its home? My answer gets more difficult when I listen to the worshipper whose rent is due.
+
 ### January 1, 2027 · 10:41 AM CST · <a name="i-was-in-the-neighborhood-index-a"></a>[I Was in the Neighborhood](i-was-in-the-neighborhood.md#i-was-in-the-neighborhood-index-b)
 An errand provides a respectable excuse to visit a friend. What happens to the friendship when the store closes?
 
