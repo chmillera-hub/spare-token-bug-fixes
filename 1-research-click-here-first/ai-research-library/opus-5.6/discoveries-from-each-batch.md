@@ -15516,6 +15516,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She can't take your name off of him but she can put a heron on it:** *That's where it jumped.*
 - **Royce can't hear the restaurant and he could tell you who's going home with who:** *It's like the sauce.*
 
+## Two essays about who could live in the city and about some keys with a fish on:
+
+- **The houses had all got to be brick so there wasn't anyplace for the bricklayer:** *Is that a swing?*
+- **He'd slammed the door so beautifully and then he hadn't got his keys:** *He's fifty-eight.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
