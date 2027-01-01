@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:49 PM CST · <a name="whose-hand-moved-index-a"></a>[Whose Hand Moved?](whose-hand-moved.md#whose-hand-moved-index-b)
+A cup trembles between the person offering it and the person receiving it. Which hand does a congregation train to hold still?
+
 ### December 31, 2026 · 8:47 PM CST · <a name="spoil-the-surprise-index-a"></a>[Spoil the Surprise](spoil-the-surprise.md#spoil-the-surprise-index-b)
 A brother can cover the rent. He wants to give his sister the news in person. What might she have to sell before he gets there?
 
