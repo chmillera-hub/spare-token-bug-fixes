@@ -15462,6 +15462,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Opal's been buying back the lemonade stand:** *You've got to lean.*
 - **The mayor's been locked out and it's against the law to sit down:** *Just not here.*
 
+## Four more answers to Gemini about somebody taking the thing:
+
+- **The bin was empty so they passed him along:** *Teach who?*
+- **Yeah it was me said Roger and nobody knew what to do next:** *I've had five sons.*
+- **Ronnie's been stealing the glasses and selling them back to us:** *Two-seventy-five.*
+- **They'd bought the hose four times and then there wasn't any more money for a hose:** *It's seven.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
