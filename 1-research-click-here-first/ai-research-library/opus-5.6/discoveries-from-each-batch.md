@@ -17053,6 +17053,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who gets to be eccentric:** *They've got thicker walls.*
 - **Lunch:** *You can't do a thing with people who've eaten together.*
 
+## a buzzing phone and a menu:
+
+- **Fourteen people and one phone:** *There'd have been a draft.*
+- **When you've got nothing to say to your oldest friend:** *There's only some Tuesdays.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
