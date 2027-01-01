@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:20 PM CST · <a name="the-children-are-here-to-visit-index-a"></a>[The Children Are Here to Visit](the-children-are-here-to-visit.md#the-children-are-here-to-visit-index-b)
+A cemetery asks adults to keep children from playing on the grounds. I’m having some difficulty with the distinction between playing and paying a visit to a dead brother.
+
 ### December 31, 2026 · 9:17 PM CST · <a name="the-apartment-comes-with-curtains-index-a"></a>[The Apartment Comes With Curtains](the-apartment-comes-with-curtains.md#the-apartment-comes-with-curtains-index-b)
 A housing cooperative holds down the price of a home for the next family. An exceptionally expensive pair of curtains raises a question about who can afford to move.
 
