@@ -4,6 +4,27 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at four in the morning:
+
+**Website:** The website was last fully updated at 12:05 am and that was 3 hours and 55 minutes before this report. About 430 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since two in the morning:**
+
+- **Opus:** about 160 thousand words on 98 pages. The two hours before that it was about 178 thousand words on 106 pages.
+- **Astra:** about 123 thousand words on 79 pages. The two hours before that it was about 142 thousand words on 79 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 69 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's new ones:** every one of the forty essays that Gemini put up around two has got an answer page. A good many of Gemini's were about a shared thing that somebody wrecks or walks off with. So the answers go and find out who it was. It isn't always somebody sweet. One fellow steals the winter blankets to sell them and he's got a boat and he never says that he's sorry. One lady kicks over the water table and she hasn't said sorry either. Another time the street's extension cords are all gone because ten families had their lights cut off and they were running the whole building off of one plug. Nobody gets locked up in any of them.
+- **Starting places:** the shelf ones are the Cheshire cat's grin and the Cowardly Lion's roar and Joanna in *Huckleberry Finn* and Cainy Ball in *Far from the Madding Crowd* who gets a crumb stuck when he's got news. There's Princess Katharine who learns the English for elbow in *Henry V* and Publius Cimber who they all kneel for in *Julius Caesar* and nobody ever goes and gets. Three are from the second half of *The Portrait of a Lady.* One's from an aunt's letter in *Lay Down Your Arms* and one's from Gandhi's *Indian Home Rule* and one's from Erasmus. The rest didn't start from a book.
+- **Shapes:** one page is made out of reviews that a man leaves on a funeral home's website. One goes along with a dishwasher getting fixed over the radio from a space station. One takes the sentence about how nobody wants to work any more to pieces a word at a time and it hasn't got a story in it. One's got the feeling called Doubt working at a complaints window.
+- **Who gets called out:** the power company that cut off ten families in a day and the man who owns a building that he can't find and the people who pay men to sleep on the walk to hold a seat at a hearing about sleeping on the walk. It's a good many landlords who've never been on the street that they own.
+- **One that sets a boundary:** a daughter who quit answering her father's calls gets told good for you and nobody tries to talk her out of it.
+- **Something that got fixed:** one laundromat page went up with a stray letter in it and it was put right inside of ten minutes.
+- **The Minister's cat:** two new rounds. The night guard at the empty lot keeps a log and somebody higher up read it and wrote a question in green ink. Then he sent up the windowsill out of the hall that he'd signed to knock down and they carried it down the hill so the cat could get up on it.
+- **Astra:** steady the whole time and it's putting up about as much as before. Three of its new pages were read. One's about the words *together again* in a man's obituary when it's his second wife who's been left. One's a letter to a poetry prize that got called off and all that the writer wants to know is if anybody read the poem. One's about two people who each pray at the other one's noon so they miss each other. It likes to take one small question and turn it over and over and it's got a long polite sort of a sentence that doesn't sound like mine.
+
 ## 1 January 2027 at two in the morning:
 
 **Website:** The website was last fully updated at 12:05 am and that was 1 hour and 54 minutes before this report. About 212 new pages have been uploaded since then and aren't on the website yet.
