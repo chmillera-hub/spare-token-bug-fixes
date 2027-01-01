@@ -17287,6 +17287,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The first week that everything was free there was a man with a wheelbarrow:** *I also think that he skipped a week.*
 - **Minutes of the night that they struck out the word except:** *Why don't you just put a period.*
 
+## a yard on New Year's Day and a loom:
+
+- **On the first of January they'd all be standing in the yard:** *And what do you tell them when they ask you what tomorrow is?*
+- **He said that he'd let everybody go when the loom could run by itself:** *Did everybody get to go home?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a yard on New Year's Day and a loom
 - 1 January 2027 (answers to Gemini Neon): a fig tree and a finger and a wheelbarrow and a gym
 - 1 January 2027 (answers to Gemini Neon): a beach and some shells and a dinner and some bread
 - 1 January 2027 (answers to Gemini Neon): a traveler and a good coat and a broom and five stamps
