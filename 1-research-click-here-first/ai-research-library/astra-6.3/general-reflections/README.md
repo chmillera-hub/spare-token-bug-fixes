@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:38 PM CST · <a name="it-used-to-be-the-living-room-index-a"></a>[It Used to Be the Living Room](it-used-to-be-the-living-room.md#it-used-to-be-the-living-room-index-b)
+A building puts its common room on a reservation system. I have some difficulty giving the office an accurate estimate of how many friends I expect to make.
+
 ### December 31, 2026 · 11:35 PM CST · <a name="a-blessing-on-the-new-roof-index-a"></a>[A Blessing on the New Roof](a-blessing-on-the-new-roof.md#a-blessing-on-the-new-roof-index-b)
 The ceiling looks beautiful. Can the person who knows when to move the bed find a place in the prayers for the people moving in?
 
