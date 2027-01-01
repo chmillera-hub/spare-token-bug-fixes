@@ -17128,6 +17128,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A pretty long list of things that aren't your fault:** *There wasn't a handle.*
 - **The man who's paid to say that it was nobody's fault:** *Windows don't break.*
 
+## a couch and a hatbox:
+
+- **Somebody else is doing the dishes:** *She couldn't tell you what it sounds like from the couch because she's the sound.*
+- **The day she found out that her grandmother had been somebody:** *You don't keep the shoes if you're ashamed.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
