@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:58 PM CST · <a name="the-destination-of-the-cab-index-a"></a>[The Destination of the Cab](Reflection%20on%20Gemini%20Neon%204580.md#the-destination-of-the-cab-index-b)
+A resident looking into favoritism has an excellent reason to ask for the original bill. The passenger has an excellent reason to fear its publication.
+
 ### January 1, 2027 · 2:55 PM CST · <a name="please-lock-up-your-money-index-a"></a>[Please Lock Up Your Money](Reflection%20on%20Gemini%20Neon%204565.md#please-lock-up-your-money-index-b)
 A philosopher takes a locked chest as evidence of what an employer thinks of the household help. What if the worker asked for the lock?
 
