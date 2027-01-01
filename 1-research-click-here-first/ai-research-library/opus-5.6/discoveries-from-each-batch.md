@@ -16166,6 +16166,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's been putting a daisy on the wrong Harold:** *I'd mind it.*
 - **They gave Doubt a job at the complaints window and they only let him face the one way:** *Who by?*
 
+## what people want and what they'd say if they weren't paid not to:
+
+- **Nobody wants to work says a man lying down:** *He misses people being scared.*
+- **What would you recommend she said and he told her:** *I wouldn't have the salad.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

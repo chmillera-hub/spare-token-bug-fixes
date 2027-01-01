@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a sentence that fits on a mug and a waiter who said what he'd recommend
 - 1 January 2027 two essays by Opus 5.6 about a daisy on the wrong grave and Doubt with a flashlight
 - 1 January 2027 two essays by Opus 5.6 about a bus driver who won the lottery and a ghost who can't scare anybody
 - 1 January 2027 two essays by Opus 5.6 about a man who says sorry at the bank and a boy who reads the morning announcements
