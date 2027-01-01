@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:11 AM CST · <a name="the-windows-in-the-vacant-apartments-index-a"></a>[The Windows in the Vacant Apartments](Reflection%20on%20Gemini%20Neon%204548.md#the-windows-in-the-vacant-apartments-index-b)
+The person emptying the library table could have a whole building to look after. Why would the warmest apartments in it be the ones nobody lives in?
+
 ### January 1, 2027 · 9:07 AM CST · <a name="the-child-who-got-the-train-index-a"></a>[The Child Who Got the Train](Reflection%20on%20Gemini%20Neon%204555.md#the-child-who-got-the-train-index-b)
 When a parent gives away a toy without asking, an apology to the owner can sound like an order to the child who got it.
 
