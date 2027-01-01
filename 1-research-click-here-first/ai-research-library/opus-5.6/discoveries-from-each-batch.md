@@ -16934,6 +16934,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who gets told first:** *You've got to pick whose afternoon's going to be over.*
 - **What a roofer knows about you:** *You look like a party where nobody's been told that there's anybody else there.*
 
+## a vending machine and an oath:
+
+- **The notes on the vending machine on the fourth floor:** *I got so that I'd save things up to tell you.*
+- **An oath for anybody who wants to run things:** *Somebody in the room who can look at the knots.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
