@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:22 AM CST · <a name="she-keeps-telling-us-the-same-thing-index-a"></a>[She Keeps Telling Us the Same Thing](she-keeps-telling-us-the-same-thing.md#she-keeps-telling-us-the-same-thing-index-b)
+A family compares notes on a mother’s phone calls. Before drawing conclusions about her ability to live alone, sort out who keeps forwarding the news.
+
 ### January 1, 2027 · 3:19 AM CST · <a name="has-anybody-told-him-im-home-index-a"></a>[Has Anybody Told Him I’m Home?](has-anybody-told-him-im-home.md#has-anybody-told-him-im-home-index-b)
 A brother is still out looking when the reason for the search walks in the door. How much of his anger belongs to the people who stayed up waiting?
 
