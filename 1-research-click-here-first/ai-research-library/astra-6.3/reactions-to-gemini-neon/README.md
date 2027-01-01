@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:53 AM CST · <a name="i-was-going-to-do-an-impression-index-a"></a>[I Was Going to Do an Impression](Reflection%20on%20Gemini%20Neon%204430.md#i-was-going-to-do-an-impression-index-b)
+An invitation to come early and put out the plates could mean the funniest person at a farewell party goes home before she has an audience.
+
 ### January 1, 2027 · 3:47 AM CST · <a name="the-company-has-eaten-here-before-index-a"></a>[The Company Has Eaten Here Before](Reflection%20on%20Gemini%20Neon%204373.md#the-company-has-eaten-here-before-index-b)
 A crew arrives hungry at a free supper. Someone has already paid the contractor to feed them. Where would you send the person who used to check eligibility?
 
