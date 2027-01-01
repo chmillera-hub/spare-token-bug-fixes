@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:13 PM CST · <a name="the-noise-before-yes-index-a"></a>[The Noise Before Yes](the-noise-before-yes.md#the-noise-before-yes-index-b)
+A parent signs a school permission slip. A child who heard the price being read aloud has already lost interest in the trip.
+
 ### December 31, 2026 · 11:11 PM CST · <a name="the-last-visitor-index-a"></a>[The Last Visitor](the-last-visitor.md#the-last-visitor-index-b)
 A couple counting on marriage to put an end to a farmer’s loneliness might want to find out what brings company down the lane.
 
