@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:20 PM CST · <a name="i-want-her-to-do-it-for-me-index-a"></a>[I Want Her to Do It for Me](Reflection%20on%20Gemini%20Neon%204305.md#i-want-her-to-do-it-for-me-index-b)
+A daughter could mend a schoolbag in the time it takes to get a needle ready for her mother. A grandchild has a perfectly selfish interest in who does the work.
+
 ### December 31, 2026 · 9:18 PM CST · <a name="i-was-going-to-ask-for-more-index-a"></a>[I Was Going to Ask for More](Reflection%20on%20Gemini%20Neon%204287.md#i-was-going-to-ask-for-more-index-b)
 The news that she got the job brings an applicant to tears. A grateful employer might have just learned something expensive about the way she means to negotiate.
 
