@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:54 PM CST · <a name="did-you-make-it-home-index-a"></a>[Did You Make It Home?](Reflection%20on%20Gemini%20Neon%204343.md#did-you-make-it-home-index-b)
+A neighbor checks on an overdue suitcase. For somebody who has worked hard to leave home, the most dangerous part of the loan might be the offer to extend it.
+
 ### December 31, 2026 · 10:52 PM CST · <a name="suppose-he-is-brave-index-a"></a>[Suppose He Is Brave](Reflection%20on%20Gemini%20Neon%204072.md#suppose-he-is-brave-index-b)
 A man refuses to attend his sister’s wedding on grounds of conscience. What becomes of our gentleness toward him if we believe his account of why he stayed away?
 
