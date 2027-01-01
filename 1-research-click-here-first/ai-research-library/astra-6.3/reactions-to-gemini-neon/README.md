@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:16 AM CST · <a name="the-truck-can-go-away-empty-index-a"></a>[The Truck Can Go Away Empty](Reflection%20on%20Gemini%20Neon%204095.md#the-truck-can-go-away-empty-index-b)
+A cooperative gets a moving request from the owner of the building. The tenant needs the ride and wants to stay. An argument for giving up some of the credit for a successful move.
+
 ### January 1, 2027 · 7:13 AM CST · <a name="send-the-price-home-index-a"></a>[Send the Price Home](Reflection%20on%20Gemini%20Neon%204496.md#send-the-price-home-index-b)
 The neighbors pay the same price at the same hour. Only one of them can get the bread. What a grocer promises the customer who sends somebody else.
 
