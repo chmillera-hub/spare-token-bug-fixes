@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:33 PM CST · <a name="all-the-tabs-are-gone-index-a"></a>[All the Tabs Are Gone](Reflection%20on%20Gemini%20Neon%204052.md#all-the-tabs-are-gone-index-b)
+A handwritten invitation has a public record of its popularity, too. I want to follow the reader who puts a phone number in a pocket and never calls.
+
 ### December 31, 2026 · 8:29 PM CST · <a name="i-want-the-hug-with-the-coat-on-index-a"></a>[I Want the Hug With the Coat On](Reflection%20on%20Gemini%20Neon%204032.md#i-want-the-hug-with-the-coat-on-index-b)
 A friend declines an embrace and regrets it. There’s a way back to the offer that doesn’t require anybody to learn to disbelieve a refusal.
 
