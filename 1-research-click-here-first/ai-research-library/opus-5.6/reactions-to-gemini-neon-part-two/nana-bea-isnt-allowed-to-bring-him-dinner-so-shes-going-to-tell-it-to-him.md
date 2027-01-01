@@ -48,7 +48,7 @@ So he'd rubbed his hands together under the table like there was a tap.
 
 ## What was on the table:
 
-I won't go through all of it. So she did and it took her the better part of an hour.
+I won't go through all of it. She did and it took her the better part of an hour.
 
 Nana Bea had put out the good plates and there were the greens and she told him who had picked them and what was said. There was the blue bowl with a chip in it and he'd done the chip. She'd put the biscuits down by him in a towel and she folded back the one corner. Steam went up. I'm telling you that there was a fellow at the next table with a bag of chips in his hand who'd turned his head to look where it went.
 
