@@ -16017,6 +16017,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The cat had gone home and the grin was on till nine:** *You've got to feed a cat.*
 - **He found out that if you roar then nobody gets close enough to see you shaking:** *You could quit yelling and hold my hat.*
 
+## a kitchen table and an underpass:
+
+- **The littlest sister had caught him out and they made her say that she was sorry:** *What was it about the preachers?*
+- **He paints over what people write on the walls and he's started to read it first:** *So if you've got six thousand then it's a* sign*.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
