@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:28 AM CST · <a name="a-working-overcoat-index-a"></a>[A Working Overcoat](a-working-overcoat.md#a-working-overcoat-index-b)
+Cutting a coat into keepsakes gives each child an equal share of the cloth. It also settles a question about the family’s fortunes that nobody has asked aloud.
+
 ### January 1, 2027 · 7:25 AM CST · <a name="i-can-take-the-tie-off-index-a"></a>[I Can Take the Tie Off](i-can-take-the-tie-off.md#i-can-take-the-tie-off-index-b)
 It takes a moment to get rid of the evidence that I went to some trouble over my appearance. Embarrassment wants to go back much further and do something about the singing.
 
