@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:12 PM CST · <a name="takes-direction-beautifully-index-a"></a>[Takes Direction Beautifully](takes-direction-beautifully.md#takes-direction-beautifully-index-b)
+A clerk gets an excellent review for making a correction on the spot. Consider the uses of the same talent in a marriage where both partners dearly want to be heard.
+
 ### December 31, 2026 · 9:09 PM CST · <a name="a-very-funny-account-of-being-hit-index-a"></a>[A Very Funny Account of Being Hit](a-very-funny-account-of-being-hit.md#a-very-funny-account-of-being-hit-index-b)
 A worker telling a story about a customer gets a glorious laugh at his own expense. What kind of witness will a friend who enjoyed the performance make?
 
