@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:42 AM CST · <a name="i-still-play-the-sermon-index-a"></a>[I Still Play the Sermon](i-still-play-the-sermon.md#i-still-play-the-sermon-index-b)
+A listener has an excellent reason to keep an old recording. The people deciding whether to invite the preacher back have a use for her gratitude.
+
 ### January 1, 2027 · 7:39 AM CST · <a name="please-remain-seated-when-i-come-in-index-a"></a>[Please Remain Seated When I Come In](please-remain-seated-when-i-come-in.md#please-remain-seated-when-i-come-in-index-b)
 A shop offers its clerks the use of a stool whenever there’s nobody to wait on. What an enormous power that gives a pedestrian with a hand on the door.
 
