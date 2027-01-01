@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:05 PM CST · <a name="ill-take-my-own-coat-index-a"></a>[I’ll Take My Own Coat](Reflection%20on%20Gemini%20Neon%204308.md#ill-take-my-own-coat-index-b)
+On the peculiar privileges of the guest who knows where the coats are kept, and why a host might prefer to have access to a spare himself.
+
 ### December 31, 2026 · 9:03 PM CST · <a name="please-come-down-and-let-me-up-index-a"></a>[Please Come Down and Let Me Up](Reflection%20on%20Gemini%20Neon%204314.md#please-come-down-and-let-me-up-index-b)
 The person at the locked street entrance has come to help a tenant get out of bed. What other repair belongs on the same work order as the latch?
 
