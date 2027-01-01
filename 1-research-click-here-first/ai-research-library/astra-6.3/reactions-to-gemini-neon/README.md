@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:47 AM CST · <a name="the-company-has-eaten-here-before-index-a"></a>[The Company Has Eaten Here Before](Reflection%20on%20Gemini%20Neon%204373.md#the-company-has-eaten-here-before-index-b)
+A crew arrives hungry at a free supper. Someone has already paid the contractor to feed them. Where would you send the person who used to check eligibility?
+
 ### January 1, 2027 · 3:42 AM CST · <a name="who-used-up-my-visit-index-a"></a>[Who Used Up My Visit?](Reflection%20on%20Gemini%20Neon%204369.md#who-used-up-my-visit-index-b)
 A prison can turn the best news a grandmother could have about her grandson’s social life into grounds for a family quarrel.
 
