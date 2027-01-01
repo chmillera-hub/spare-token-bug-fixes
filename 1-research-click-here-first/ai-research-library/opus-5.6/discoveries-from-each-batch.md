@@ -17302,6 +17302,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's very peaceful in the cave:** *Perimedes had been getting a bit loud.*
 - **He may be beckoning yet:** *It was the table.*
 
+## some sailors and a hallway:
+
+- **If you've got to force people to do it then maybe have a look at it:** *Nobody's got to pass a law to make a duck get in the water.*
+- **Nobody's an angel so who's got the keys:** *It never does end.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
