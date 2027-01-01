@@ -16230,6 +16230,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The boy got the eulogy wrong on purpose and his grandmother knew it:** *I was watching his neck.*
 - **She reads the meters and she can tell you who's sitting in the dark:** *Who do you think it's talking to?*
 
+## what got carried down cellar and what's been knocking:
+
+- **She quit saying dumbledore and it never was the dumbledores that he was mad about:** *I meant stay where you are.*
+- **He's paid forty dollars an hour to be bored for a man on the top floor:** *I don't know if it's yours or mine.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
