@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about being glad and being proud
 - 1 January 2027 two essays by Opus 5.6 about a window that says other and the third stair
 - 1 January 2027 two essays by Opus 5.6 about an empty house and a parking lot
 - 1 January 2027 two essays by Opus 5.6 about good news and forty umbrellas

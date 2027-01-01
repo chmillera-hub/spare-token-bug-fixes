@@ -16779,6 +16779,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Window Nine will hear any complaint whatever and can't do a thing about it:** *And what else?*
 - **She's taping the house before they sell it:** *He was warning us about himself.*
 
+## being glad and being proud:
+
+- **The first thing that she felt was her own shoulders:** *It doesn't mean that you didn't like music.*
+- **It leans and he can't quit going in to look at it:** *It's got your thumb in it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
