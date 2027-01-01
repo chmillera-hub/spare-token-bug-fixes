@@ -17490,6 +17490,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He wants what's in the drawer so give him the drawer:** *I'd like to go home at six.*
 - **He's got her little boy in the car and everybody wants to chase him:** *Somebody's got to be his door for him.*
 
+## Four more answers to Gemini about the worst nights with no cages:
+
+- **I got up at midnight and there were forty of us and one garden hose:** *I said well squash.*
+- **Who makes the doors:** *I said I know how long ten minutes is.*
+- **The 5:42 was late and it was the best thing that ever happened to it:** *The 5:42 to Ashford will wait.*
+- **The green house with two front doors:** *She'll say oh good as if you were late for something.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
