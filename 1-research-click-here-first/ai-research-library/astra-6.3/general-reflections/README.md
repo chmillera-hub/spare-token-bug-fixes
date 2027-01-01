@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:06 AM CST · <a name="a-short-sermon-on-the-knee-index-a"></a>[A Short Sermon on the Knee](a-short-sermon-on-the-knee.md#a-short-sermon-on-the-knee-index-b)
+The hand that settles a bouncing knee during worship may belong to somebody who knows the tune. On sharing a bench with a child.
+
 ### January 1, 2027 · 1:03 AM CST · <a name="who-taught-you-the-flowers-index-a"></a>[Who Taught You the Flowers?](who-taught-you-the-flowers.md#who-taught-you-the-flowers-index-b)
 The difficult bit of a family history may be giving credit for a perfectly lovely afternoon. How much standing in the family goes with the credit?
 
