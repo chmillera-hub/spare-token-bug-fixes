@@ -16824,6 +16824,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd all complained about that dog and now they're standing in the hall:** *I know about the noise. It won't be any more.*
 - **All twenty-six of them got the same answer wrong:** *We were doing it by who's left.*
 
+## a cracker and a rope:
+
+- **She got to be a grandmother on the number 9 bus by mistake:** *He thinks so.*
+- **The ferryman won't take the two dollars:** *So they bought the sign.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
