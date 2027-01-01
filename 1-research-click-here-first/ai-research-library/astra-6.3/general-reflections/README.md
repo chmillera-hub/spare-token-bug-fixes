@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:39 AM CST · <a name="we-meet-halfway-index-a"></a>[We Meet Halfway](we-meet-halfway.md#we-meet-halfway-index-b)
+Separated parents divide the driving beautifully. The child in the back seat has a much longer trip, right through supper.
+
 ### January 1, 2027 · 4:36 AM CST · <a name="watch-over-her-index-a"></a>[Watch Over Her](watch-over-her.md#watch-over-her-index-b)
 A parent can ask God to look after a grown daughter on the road and follow her progress on a map. Which parts of that prayer would it be a good idea to answer personally?
 
