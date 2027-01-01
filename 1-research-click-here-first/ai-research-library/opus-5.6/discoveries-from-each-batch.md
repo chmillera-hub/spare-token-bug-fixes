@@ -15250,6 +15250,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Please don't touch the uniform on the back of the chair:** *But they were already in there.*
 - **He's been told that his wife is dying four hundred and eleven times:** *There isn't a box for that.*
 
+## Four more answers to Gemini about a stomach and a wall and a paper bag and two pots of coffee:
+
+- **Gil's stomach goes off every Thursday at two:** *He did four that day out of sixty.*
+- **He'd always have me put it on the inside:** *You only want a mason.*
+- **Opal's been checking to see if it's here yet:** *It isn't a comment.*
+- **They'd asked for guidance and Bernice was holding the coffee:** *It was in Israel.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
