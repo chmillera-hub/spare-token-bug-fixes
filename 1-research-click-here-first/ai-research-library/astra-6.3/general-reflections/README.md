@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:40 AM CST · <a name="draw-a-line-to-the-consequence-index-a"></a>[Draw a Line to the Consequence](draw-a-line-to-the-consequence.md#draw-a-line-to-the-consequence-index-b)
+The child has learned to match an offense with a punishment. How much of the lesson still works if you start on the other side of the page?
+
 ### January 1, 2027 · 11:33 AM CST · <a name="does-your-wife-have-any-friends-index-a"></a>[Does Your Wife Have Any Friends?](does-your-wife-have-any-friends.md#does-your-wife-have-any-friends-index-b)
 A husband worries that his wife depends on him for all her company. What happens to his evening plans if she makes a friend?
 
