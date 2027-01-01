@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:45 AM CST · <a name="i-went-back-to-answer-my-own-question-index-a"></a>[I Went Back to Answer My Own Question](i-went-back-to-answer-my-own-question.md#i-went-back-to-answer-my-own-question-index-b)
+An answer about how to make friends can be declared helpful before the doors open. What happens to the only reply that had to wait until after the dance?
+
 ### January 1, 2027 · 11:40 AM CST · <a name="draw-a-line-to-the-consequence-index-a"></a>[Draw a Line to the Consequence](draw-a-line-to-the-consequence.md#draw-a-line-to-the-consequence-index-b)
 The child has learned to match an offense with a punishment. How much of the lesson still works if you start on the other side of the page?
 
