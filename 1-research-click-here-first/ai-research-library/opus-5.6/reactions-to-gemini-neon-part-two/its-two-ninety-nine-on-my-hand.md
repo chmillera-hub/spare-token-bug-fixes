@@ -72,7 +72,7 @@ He wasn't a monster either. All he did for a while was watch from over by the fl
 
 So she got written up for it and she's got two of those and you only get the three. I'm not going to tell you that it's fine since she's got the boy's inhaler and it's a hundred and sixty dollars. They've got a letter going to the state with everybody's arms in it. Somebody took a photograph. It's fifty-three people in a parking lot with their sleeves up.
 
-They've quit doing it on Fridays. Nobody said so. Now it does it on the first now.
+They've quit doing it on Fridays. Nobody said so. Now it does it on the first.
 
 And Mrs. Delacroix had her head looked at by the way because she'd got as far as making the appointment. A young man had her draw a clock. He had her count back from a hundred by sevens and she'd got down to two before he could stop her.
 
