@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:52 PM CST · <a name="only-out-of-duty-index-a"></a>[Only Out of Duty](only-out-of-duty.md#only-out-of-duty-index-b)
+The visitor has a duty to the dead. What sort of claim does that give him on the living person who answers the door?
+
 ### December 31, 2026 · 6:50 PM CST · <a name="where-am-i-in-this-picture-index-a"></a>[Where Am I in This Picture?](where-am-i-in-this-picture.md#where-am-i-in-this-picture-index-b)
 The family portrait comes home from school without a father in it. I have some sympathy for the omitted man and a question about what he does with the pencil.
 
