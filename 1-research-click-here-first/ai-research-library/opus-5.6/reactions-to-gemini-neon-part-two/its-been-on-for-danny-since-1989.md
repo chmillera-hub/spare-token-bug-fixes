@@ -52,7 +52,7 @@ Mrs. Kowalik had a fall in February and they kept her for eight days.
 
 Blessing had got as far as the lumber yard and she looked up the hill. She stopped walking and she told me that she'd felt it in her stomach before she knew what it was. Without it that was just a street and it was like somebody had taken out a tooth. So she'd got her keys back out and she nearly ran.
 
-She'd thought about it all through the next day when she ought to have been asleep. And at ten past three she walked up there and there was somebody standing in the road. The man who throws the papers was there and he'd got his van door open. So he was looking at the house.
+She'd thought about it all through the next day when she ought to have been asleep. And at ten past three she walked up there and there was somebody standing in the road. The man who throws the papers had got his van door open and he was looking at the house.
 
 "Is she all right?" he said.
 
