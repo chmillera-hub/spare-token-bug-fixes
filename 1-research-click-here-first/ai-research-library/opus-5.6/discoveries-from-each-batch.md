@@ -16300,6 +16300,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They cut the last bus so now there are thirty people walking the 47:** *It always stops at Garfield.*
 - **The people at 212 Poplar have sent the garbage company a bill:** *It should of been done years ago.*
 
+## Four more answers to Gemini about when the free thing's gone:
+
+- **Nobody stole the wagons and they're all at the bottom of the hill:** *What've we got left?*
+- **Somebody in 3C's been holding the whole building together with the tape:** *I want to see.*
+- **The balls go down the storm drain and the kids on the other side send them back:** *Is Nettie there?*
+- **There's a card under the cushion that says you shouldn't have had to pay for this:** *Just the baby.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
