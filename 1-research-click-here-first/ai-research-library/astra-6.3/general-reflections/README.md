@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:30 PM CST · <a name="we-won-will-you-take-my-name-off-index-a"></a>[We Won. Will You Take My Name Off?](we-won-will-you-take-my-name-off.md#we-won-will-you-take-my-name-off-index-b)
+A tenant wants the good news of a victory over a landlord harder to find. The people who helped win it have an excellent reason to keep the story in circulation.
+
 ### December 31, 2026 · 8:27 PM CST · <a name="an-angel-on-the-ceiling-index-a"></a>[An Angel on the Ceiling](an-angel-on-the-ceiling.md#an-angel-on-the-ceiling-index-b)
 A painter gives a home for dying people the gift of an angel. Try to think of another visitor who could stay directly above the bed for the entire visit.
 
