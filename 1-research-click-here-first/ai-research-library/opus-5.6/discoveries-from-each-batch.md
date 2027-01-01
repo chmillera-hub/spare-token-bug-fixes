@@ -17504,6 +17504,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They closed the parkway for one man and a hundred thousand of us were late:** *She said oh honey. She wasn't talking to us.*
 - **Day nine across from the yellow house:** *Where's he going to walk out?*
 
+## two essays from the new end of the scenario list:
+
+- **The one that you can't walk away from is at thirty thousand feet:** *Get in it with him and tell him when it's over.*
+- **He's been told to fire and he's looking at a woman with a casserole:** *Those were for you.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
