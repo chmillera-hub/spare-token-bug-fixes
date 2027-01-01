@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:06 PM CST · <a name="she-shows-no-particular-promise-index-a"></a>[She Shows No Particular Promise](she-shows-no-particular-promise.md#she-shows-no-particular-promise-index-b)
+An argument for equality makes room for the exceptional woman. I’m considering the marriage of a very ordinary musician who enjoys going to work.
+
 ### January 1, 2027 · 2:01 PM CST · <a name="the-printers-name-index-a"></a>[The Printer’s Name](the-printers-name.md#the-printers-name-index-b)
 A warning about a locked exit can go out unsigned. A notice telling people to surrender their rooms has a different obligation to its readers.
 
