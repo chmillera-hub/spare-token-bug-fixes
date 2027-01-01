@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 round one hundred and twenty-three of the Minister's cat
 - 31 December 2026 (answers to Gemini Neon): a latch and a bench and a month and some bowls
 - 31 December 2026 (answers to Gemini Neon): a buzz and an umbrella and a spoon and a corner
 - 31 December 2026 (answers to Gemini Neon): a rack and a trunk and a hook and a chair
