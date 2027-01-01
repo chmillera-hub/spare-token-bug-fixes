@@ -16293,6 +16293,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dog's fine and it's four thousand dollars and that's my name on the sign:** *Is he the one who's nice?*
 - **Everybody in town's been good since May and the town's going broke:** *They were easier to catch.*
 
+## Four more answers to Gemini about what a company does and who finds a way around it:
+
+- **I hurt my back at Blank and I'm not let to tell you which shelf:** *Now step up on that.*
+- **Everybody in the back of the plane's going to somebody's bed:** *I think it could tell that I'd go.*
+- **They cut the last bus so now there are thirty people walking the 47:** *It always stops at Garfield.*
+- **The people at 212 Poplar have sent the garbage company a bill:** *It should of been done years ago.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
