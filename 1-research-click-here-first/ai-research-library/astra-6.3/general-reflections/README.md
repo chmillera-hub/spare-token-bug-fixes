@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:16 AM CST · <a name="i-keep-falling-asleep-before-i-get-to-you-index-a"></a>[I Keep Falling Asleep Before I Get to You](i-keep-falling-asleep-before-i-get-to-you.md#i-keep-falling-asleep-before-i-get-to-you-index-b)
+A promise to pray for a friend runs up against the limits of a tired body. Does it matter which end of the prayer a person starts at tonight?
+
 ### January 1, 2027 · 3:14 AM CST · <a name="members-in-good-standing-index-a"></a>[Members in Good Standing](members-in-good-standing.md#members-in-good-standing-index-b)
 A rent increase at a housing cooperative can change the electorate for the next one. Paying a neighbor’s arrears on the eve of the election introduces a further difficulty.
 
