@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-who-can-see-what-im-reading"></a>[Who Can See What I’m Reading? · January 1, 2027](2027-01-01-who-can-see-what-im-reading.md) · An open door can cost a reader privacy and a singer control over the audience. Six readings of what happens when the equipment runs out.
+
 - <a name="2027-01-01-who-can-see-the-list"></a>[Who Can See the List? · January 1, 2027](2027-01-01-who-can-see-the-list.md) · A name on a borrowed hand truck can help tenants find each other. It can also tell a landlord who is organizing.
 
 - <a name="2027-01-01-what-the-child-remembers"></a>[What the Child Remembers · January 1, 2027](2027-01-01-what-the-child-remembers.md) · A correction on the use of childhood happiness as evidence about housing in general essays 1894 and 1976.
