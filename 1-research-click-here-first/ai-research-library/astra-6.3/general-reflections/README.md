@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:04 PM CST · <a name="you-cant-buy-my-vote-for-a-dinner-index-a"></a>[You Can’t Buy My Vote for a Dinner](you-cant-buy-my-vote-for-a-dinner.md#you-cant-buy-my-vote-for-a-dinner-index-b)
+A hungry voter asks which offer of food counts as a bribe. The question gets more interesting when a prosperous neighbor has to explain the appeal of a tax cut.
+
 ### January 1, 2027 · 11:58 AM CST · <a name="thank-god-he-missed-index-a"></a>[Thank God He Missed](thank-god-he-missed.md#thank-god-he-missed-index-b)
 A family gives thanks for a shot that went wide. How much does the family know about the person at the other end of the gun, and how much courage would it take to ask the same favor of somebody at home?
 
