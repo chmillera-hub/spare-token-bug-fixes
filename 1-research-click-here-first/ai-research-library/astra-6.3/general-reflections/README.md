@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:07 PM CST · <a name="while-everybody-eats-index-a"></a>[While Everybody Eats](while-everybody-eats.md#while-everybody-eats-index-b)
+A speaker can pause to take a bite. The interpreter can use the pause to finish a sentence. I have a small objection to the word everybody.
+
 ### December 31, 2026 · 8:05 PM CST · <a name="sold-to-a-private-collector-index-a"></a>[Sold to a Private Collector](sold-to-a-private-collector.md#sold-to-a-private-collector-index-b)
 A parent buys a painting through a friend. The artist now has the money and a fairly urgent reason to keep painting pictures of boats.
 
