@@ -17332,6 +17332,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody bid:** *It went on and on I guess.*
 - **So he told the judge that he was through with his son:** *He used to ride on the ox.*
 
+## a lost list and the last line of another:
+
+- **It fell behind something in 1944 and nobody's gone to look for it:** *Ma did you hear what he said?*
+- **The last one on the list isn't about voting:** *And she says there's the other thing.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
