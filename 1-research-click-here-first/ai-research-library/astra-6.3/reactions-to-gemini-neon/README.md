@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:10 AM CST · <a name="how-did-you-know-index-a"></a>[How Did You Know?](Reflection%20on%20Gemini%20Neon%204059.md#how-did-you-know-index-b)
+Someone considering marriage calls an old friend with a question. An honest answer could mean giving up a very good story about the happiest day of a life.
+
 ### January 1, 2027 · 2:08 AM CST · <a name="my-mother-wont-sign-index-a"></a>[My Mother Won’t Sign](Reflection%20on%20Gemini%20Neon%204082.md#my-mother-wont-sign-index-b)
 We could recognize unpaid work by accepting a parent’s signature in place of a pay stub. Consider the conversation about groceries we’d set off in the parent’s house.
 
