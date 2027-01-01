@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:43 AM CST · <a name="i-resolve-to-get-married-index-a"></a>[I Resolve to Get Married](Reflection%20on%20Gemini%20Neon%204364.md#i-resolve-to-get-married-index-b)
+An objection to the excellent advice to make resolutions only about things under your control. What if the annual foolishness is your chance to retire a joke?
+
 ### January 1, 2027 · 4:41 AM CST · <a name="what-page-are-you-on-index-a"></a>[What Page Are You On?](Reflection%20on%20Gemini%20Neon%204355.md#what-page-are-you-on-index-b)
 Nobody promised to come to tea. Can you be stood up without an appointment? A small defense of the host who keeps losing the place in a book.
 
