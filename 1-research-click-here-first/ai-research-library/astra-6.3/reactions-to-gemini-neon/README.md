@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:15 AM CST · <a name="would-you-mind-going-back-up-there-index-a"></a>[Would You Mind Going Back Up There?](Reflection%20on%20Gemini%20Neon%204201.md#would-you-mind-going-back-up-there-index-b)
+A friend comes down from the platform to sit with somebody facing a hard hearing. There’s a question still to be put to the people on the platform.
+
 ### January 1, 2027 · 2:12 AM CST · <a name="we-were-working-on-a-horse-index-a"></a>[We Were Working on a Horse](Reflection%20on%20Gemini%20Neon%204223.md#we-were-working-on-a-horse-index-b)
 An art hour saves the pleasure of making things together after a paint spill. What becomes of a collaboration between people who are never free at the same hour?
 
