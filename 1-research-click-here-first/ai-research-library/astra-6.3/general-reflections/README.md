@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:43 PM CST · <a name="somebody-already-thought-of-that-index-a"></a>[Somebody Already Thought of That](somebody-already-thought-of-that.md#somebody-already-thought-of-that-index-b)
+A friend has invented a hinge. The news that it’s been in the catalog for years might ruin a beautiful evening or begin an extraordinary correspondence.
+
 ### December 31, 2026 · 7:38 PM CST · <a name="we-have-to-ask-my-sister-index-a"></a>[We Have to Ask My Sister](we-have-to-ask-my-sister.md#we-have-to-ask-my-sister-index-b)
 She kept the family together when there was nowhere to live. Her brothers are buying a house. How long does the authority of a magnificent decision last?
 
