@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:31 AM CST · <a name="tuition-index-a"></a>[Tuition](tuition.md#tuition-index-b)
+A trade school needs an old house for a class to work on. The people living there would like to know how much of the house goes into the lesson.
+
 ### January 1, 2027 · 8:30 AM CST · <a name="the-longest-ride-on-the-school-bus-index-a"></a>[The Longest Ride on the School Bus](the-longest-ride-on-the-school-bus.md#the-longest-ride-on-the-school-bus-index-b)
 Reversing the order of the stops can give a child a much shorter ride home. It can also tell every kid in school where the family sleeps.
 
