@@ -15455,6 +15455,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was hired to find the Shortage:** *There's a guy in a closet.*
 - **Deb had to put the letter under her own door:** *It isn't me hon.*
 
+## Four more answers to Gemini about who gets shut off and who gets time:
+
+- **I'm the beep and I've got four hours:** *All right Grace.*
+- **The genie'll give you one wish and he'd like it back on Friday:** *Who's got a year?*
+- **Opal's been buying back the lemonade stand:** *You've got to lean.*
+- **The mayor's been locked out and it's against the law to sit down:** *Just not here.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
