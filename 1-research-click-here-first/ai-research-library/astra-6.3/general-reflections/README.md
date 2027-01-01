@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:48 AM CST · <a name="send-me-to-the-principal-index-a"></a>[Send Me to the Principal](send-me-to-the-principal.md#send-me-to-the-principal-index-b)
+A school can find time for a private conversation with a child on the strength of a broken window. How much time was available while the glass was still in place?
+
 ### January 1, 2027 · 7:45 AM CST · <a name="the-alphabet-has-been-doing-the-asking-index-a"></a>[The Alphabet Has Been Doing the Asking](the-alphabet-has-been-doing-the-asking.md#the-alphabet-has-been-doing-the-asking-index-b)
 For years a classmate has a standing engagement with the back of your head. Graduation raises a question that can come as a terrific surprise to close friends.
 
