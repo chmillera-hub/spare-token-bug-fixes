@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:17 PM CST · <a name="the-apartment-comes-with-curtains-index-a"></a>[The Apartment Comes With Curtains](the-apartment-comes-with-curtains.md#the-apartment-comes-with-curtains-index-b)
+A housing cooperative holds down the price of a home for the next family. An exceptionally expensive pair of curtains raises a question about who can afford to move.
+
 ### December 31, 2026 · 9:15 PM CST · <a name="the-youngest-pallbearer-index-a"></a>[The Youngest Pallbearer](the-youngest-pallbearer.md#the-youngest-pallbearer-index-b)
 A young man has the good fortune to be claimed by a circle of much older friends. How long before the families calling to arrange the funerals know him by name?
 
