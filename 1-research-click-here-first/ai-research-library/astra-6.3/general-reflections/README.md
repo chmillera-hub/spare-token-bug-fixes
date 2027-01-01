@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:20 PM CST · <a name="i-told-you-what-i-make-index-a"></a>[I Told You What I Make](i-told-you-what-i-make.md#i-told-you-what-i-make-index-b)
+The wages of the new hire are confidential. How did the boss get to hear what both of us make, and what happens to the pleasure I take in teaching you the trade?
+
 ### December 31, 2026 · 7:18 PM CST · <a name="what-time-do-they-let-you-out-index-a"></a>[What Time Do They Let You Out?](what-time-do-they-let-you-out.md#what-time-do-they-let-you-out-index-b)
 A bed comes with a morning job. The people who know how long it takes to finish may have the most valuable news on the street.
 
