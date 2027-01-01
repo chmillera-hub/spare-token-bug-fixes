@@ -16859,6 +16859,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What it's like to carry one around:** *You'd forgotten that there was a basement.*
 - **They're working out which of them ought to go first:** *You'd have forty pairs.*
 
+## a roof and a pot of soup:
+
+- **The door blew shut and now they're both up there:** *It looks different from there.*
+- **She's sent the soup back eleven times:** *I never once looked Peg. I just signed it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
