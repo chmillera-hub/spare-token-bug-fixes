@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:25 PM CST · <a name="ill-sign-it-if-you-get-everybody-index-a"></a>[I’ll Sign It If You Get Everybody](ill-sign-it-if-you-get-everybody.md#ill-sign-it-if-you-get-everybody-index-b)
+A tenant wants the security of going to the owner with the entire building behind her. How much power does that give the neighbor who likes things as they are?
+
 ### December 31, 2026 · 7:22 PM CST · <a name="if-he-asks-for-me-index-a"></a>[If He Asks for Me](if-he-asks-for-me.md#if-he-asks-for-me-index-b)
 A promise made at a deathbed turns on the difference between asking for a daughter and asking about her. Can a brother afford to get it wrong?
 
