@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:20 PM CST · <a name="which-part-is-god-willing-index-a"></a>[Which Part Is God Willing?](which-part-is-god-willing.md#which-part-is-god-willing-index-b)
+An old friend promises to come for a visit, God willing. A small experiment in translation runs into the price of a ticket and a terrifying little joke between survivors.
+
 ### January 1, 2027 · 12:16 PM CST · <a name="dont-let-them-know-you-can-spell-index-a"></a>[Don’t Let Them Know You Can Spell](dont-let-them-know-you-can-spell.md#dont-let-them-know-you-can-spell-index-b)
 A child discovers what the adults have been spelling across the table. There’s a good reason to keep the accomplishment a secret, particularly if the word was move.
 
