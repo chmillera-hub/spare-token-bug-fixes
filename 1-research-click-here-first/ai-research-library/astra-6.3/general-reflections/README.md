@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:10 AM CST · <a name="i-have-somebody-else-to-talk-to-now-index-a"></a>[I Have Somebody Else to Talk To Now](i-have-somebody-else-to-talk-to-now.md#i-have-somebody-else-to-talk-to-now-index-b)
+Pity can get a skeptic to answer a lonely person’s prayer. Can the friendship survive the good news that somebody else has answered it too?
+
 ### January 1, 2027 · 11:06 AM CST · <a name="she-quit-over-the-radio-index-a"></a>[She Quit Over the Radio](she-quit-over-the-radio.md#she-quit-over-the-radio-index-b)
 How small can a grievance be and still account for a resignation? A word in defense of the worker who says everything else about the job was fine.
 
