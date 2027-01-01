@@ -16953,6 +16953,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A letter from the town to everybody who left it:** *There's nothing wrong with my dirt.*
 - **The genie's tired and he'd like to ask you something first:** *I can only give you a clear table.*
 
+## a loud plate and a canoe:
+
+- **What resentment does with the dishes:** *That's the one that you lent.*
+- **They've all known each other since they were nine and you're the new one:** *You were in another town being nine by yourself.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
