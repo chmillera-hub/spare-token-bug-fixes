@@ -15501,6 +15501,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty-three and somebody's been in the jar:** *Then they'll have four dollars.*
 
+## Two essays about a handkerchief and about praise:
+
+- **One of them had a white handkerchief so he got seven years and the other one got fourteen:** *I'd call it two coats.*
+- **They're always so grateful to the ones who didn't get a life:** *It isn't for anybody.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
