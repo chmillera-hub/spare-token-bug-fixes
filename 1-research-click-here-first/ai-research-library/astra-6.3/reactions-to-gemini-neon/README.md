@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:26 PM CST · <a name="the-ferry-is-going-to-sail-index-a"></a>[The Ferry Is Going to Sail](Reflection%20on%20Gemini%20Neon%204058.md#the-ferry-is-going-to-sail-index-b)
+A pause can save a couple from saying something cruel. It can also settle the question of where they’ll spend the night without another word passing between them.
+
 ### December 31, 2026 · 7:23 PM CST · <a name="somebody-you-dont-mind-losing-index-a"></a>[Somebody You Don’t Mind Losing](Reflection%20on%20Gemini%20Neon%204028.md#somebody-you-dont-mind-losing-index-b)
 An inexperienced man gets some advice about whom to ask out for practice. Where does that leave the woman who accepts?
 
