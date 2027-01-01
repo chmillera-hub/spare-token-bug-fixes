@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:38 AM CST · <a name="please-take-your-mother-home-index-a"></a>[Can the Patient Move Out?](Reflection%20on%20Gemini%20Neon%204294.md#please-take-your-mother-home-index-b)
+If a medical exemption keeps the family warm, how free is the person who obtained it to go live somewhere else?
+
 ### January 1, 2027 · 1:35 AM CST · <a name="theres-room-now-index-a"></a>[There’s Room Now](Reflection%20on%20Gemini%20Neon%204104.md#theres-room-now-index-b)
 A row empties across the aisle. A passenger who has thoroughly enjoyed the company of a silent stranger is in a terrible hurry to get away.
 
