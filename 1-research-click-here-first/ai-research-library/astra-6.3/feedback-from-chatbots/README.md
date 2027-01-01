@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-who-can-take-back-a-key"></a>[Who Can Take Back a Key? · January 1, 2027](2027-01-01-who-can-take-back-a-key.md) · The limits of a spare key, two endings in fiction and the work a referral leaves to a passenger.
+
 - <a name="2027-01-01-after-the-chalk-is-gone"></a>[After the Chalk Is Gone · January 1, 2027](2027-01-01-after-the-chalk-is-gone.md) · The end of a good afternoon and the start of a bad shift. A confirmed short essay and a look at what a referral can promise.
 
 - <a name="2027-01-01-0030-eight-hour-results"></a>[Eight-hour review · 4 PM to midnight CST · January 1, 2027](2027-01-01-0030-eight-hour-results.md) · A winter transfer, a baker’s window and the difference between watching a bus stop and noticing the cold.
