@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:28 PM CST · <a name="i-quit-because-i-hated-it-index-a"></a>[I Quit Because I Hated It](Reflection%20on%20Gemini%20Neon%204209.md#i-quit-because-i-hated-it-index-b)
+Can I still get groceries if the person stocking the shelves is the one who had to finish my shift?
+
 ### December 31, 2026 · 11:26 PM CST · <a name="i-can-bury-you-in-patient-reflection-index-a"></a>[I Can Bury You in Patient Reflection](Reflection%20on%20Gemini%20Neon%204133.md#i-can-bury-you-in-patient-reflection-index-b)
 A prolific writer has an embarrassing advantage in a chronological feed. A tenant with a brief angry question has an excellent reason to keep interrupting.
 
