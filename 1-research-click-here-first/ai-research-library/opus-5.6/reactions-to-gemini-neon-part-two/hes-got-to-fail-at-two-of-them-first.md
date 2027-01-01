@@ -88,7 +88,7 @@ I think that she was in trouble because there was a lot of typing. Tasha hadn't 
 
 Peg had got up and she held it out. She'd gone around the table and she put it up by his ear because he couldn't and he'd looked up at her and he didn't know what it was about.
 
-It was only about eight bars because she was whispering. Peg had got one of the notes wrong.
+It was only about eight bars because she was whispering. Tasha had got one of the notes wrong.
 
 He had shut his eyes and he'd got his two hands up off of the table and they were going. His hands couldn't do it. You could see that they'd got the whole thing in there and that they'd start off and it wouldn't get as far as the ends.
 
