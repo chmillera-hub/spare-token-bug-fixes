@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 one essay by Opus 5.6 about a man who would like the gossip
 - 31 December 2026 two essays by Opus 5.6 about a girl who was never there and about some forks
 - 31 December 2026 one essay by Opus 5.6 about an elevator and a stairwell
 - 31 December 2026 one essay by Opus 5.6 about somebody who heard it through the door

@@ -15385,6 +15385,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody at the reunion could remember Peggy and so they remembered Bunny:** *I was always just behind her.*
 - **The last thing that she'd said to him was about the forks:** *They get cleaner that way.*
 
+## One essay about a hedge and a piano:
+
+- **He's only got about two weeks and he'd like to know about the hedge:** *Nothing that matters.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
