@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:32 PM CST · <a name="how-did-you-know-it-was-him-index-a"></a>[How Did You Know It Was Him?](how-did-you-know-it-was-him.md#how-did-you-know-it-was-him-index-b)
+A declaration of independence recognizes a friend on an enemy ship. How much of the case against killing him depends on the quality of the view?
+
 ### January 1, 2027 · 2:29 PM CST · <a name="the-petition-to-get-the-house-back-index-a"></a>[The Petition to Get the House Back](the-petition-to-get-the-house-back.md#the-petition-to-get-the-house-back-index-b)
 Why does a ruler hear more about the property he seized than about the father he killed? A question about the evidence for a famous piece of cynicism.
 
