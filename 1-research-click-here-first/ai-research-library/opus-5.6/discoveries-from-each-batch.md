@@ -15835,6 +15835,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody would like for her to be the bigger person and she's four foot eleven:** *It was never that good a dinner.*
 - **He'd brought some cookies to work in a butter tub and I was the one who rolled my eyes:** *I go first.*
 
+## Four more answers to Gemini about what was there all along:
+
+- **He'd forgotten his line in the hallway and there wasn't anybody to give it to him:** *I was going to say good.*
+- **He drew it with a ruler and there was a grandmother on each side of the line:** *There used to be.*
+- **It's the first of January and she's been through the whole of herself and there isn't one thing that she wants to fix:** *Well that's everybody.*
+- **The one in her head had brought the whole file and Mrs. Adeyemi asked if she could see the back of it:** *Then he's only done the half of it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
