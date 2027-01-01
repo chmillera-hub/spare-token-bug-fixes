@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:34 PM CST · <a name="he-could-have-had-anybody-index-a"></a>[He Could Have Had Anybody](he-could-have-had-anybody.md#he-could-have-had-anybody-index-b)
+An extravagant compliment to a husband acquires a missing word. I want to hear his wife tell the story, especially if she enjoys that part.
+
 ### December 31, 2026 · 10:32 PM CST · <a name="the-nicest-place-we-ever-lived-index-a"></a>[The Nicest Place We Ever Lived](the-nicest-place-we-ever-lived.md#the-nicest-place-we-ever-lived-index-b)
 A grown child and a parent remember the same apartment at a hearing about its future. The child remembers being allowed to paint the walls. Who remembers why the bed kept moving?
 
