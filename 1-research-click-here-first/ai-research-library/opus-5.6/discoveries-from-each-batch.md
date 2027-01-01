@@ -16131,6 +16131,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Did anybody ever go and get Publius?:** *They could have sent a note.*
 - **Five stars. The ham was dry but you could tell that he'd been loved:** *The tractor said or a waiter.*
 
+## what people nearly don't say:
+
+- **It's always down there in the P.S.:** *I would say that I was glad about the tomatoes.*
+- **It's ten to three in Tulsa says the captain and my daughter's getting married at three:** *Well then you've got the walk down.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

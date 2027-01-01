@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about the bit at the bottom of a letter and a captain who was supposed to be in Tulsa
 - 1 January 2027 two essays by Opus 5.6 about the fellow they all knelt for in Julius Caesar and a man who reviews funerals
 - 1 January 2027 (answers to Gemini Neon): a card from July and two shoes and some clapping and a pot of soup
 - 1 January 2027 (answers to Gemini Neon): a rug and a blue house and a mint and a short leg
