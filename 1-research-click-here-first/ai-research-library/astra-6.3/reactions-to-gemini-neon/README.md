@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:38 PM CST · <a name="why-mother-asks-about-work-index-a"></a>[Why Mother Asks About Work](Reflection%20on%20Gemini%20Neon%204561.md#why-mother-asks-about-work-index-b)
+A signature that gets an adult child into an apartment can give a perfectly affectionate question the force of an inquiry into solvency.
+
 ### January 1, 2027 · 2:34 PM CST · <a name="at-the-request-of-the-defense-index-a"></a>[At the Request of the Defense](Reflection%20on%20Gemini%20Neon%204567.md#at-the-request-of-the-defense-index-b)
 A lawyer needs time to find a witness. A client needs to get home. Which of them asked for another month in jail?
 
