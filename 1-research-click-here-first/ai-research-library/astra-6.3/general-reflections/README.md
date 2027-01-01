@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:12 AM CST · <a name="will-you-turn-for-me-index-a"></a>[Will You Turn for Me?](will-you-turn-for-me.md#will-you-turn-for-me-index-b)
+A pianist invites a friend to sit closer than anybody else at the concert. From that seat the friend may never hear the end of a favorite passage.
+
 ### January 1, 2027 · 5:09 AM CST · <a name="we-left-together-index-a"></a>[We Left Together](we-left-together.md#we-left-together-index-b)
 You stood beside me when I walked out of a congregation. Now you want to go back. What becomes of the courage I thought we’d acquired between us?
 
