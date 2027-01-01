@@ -16904,6 +16904,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The newspaper's here to ask Mrs. Tibbets what her secret is:** *She'd thought that it was clean.*
 - **Plow six to plow nine:** *I give them a flash. With the yellow.*
 
+## a penlight and a letter to somebody he had never met:
+
+- **The one who's quitting talks to the ones who've just started:** *You didn't go bad. They left you on.*
+- **A letter to my body now that we're both home from the hospital:** *Look at him go.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
