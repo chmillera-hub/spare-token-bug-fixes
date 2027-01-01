@@ -17342,6 +17342,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody who's alive now is going to swallow it but the kids might:** *I was never any good at school.*
 - **They're very fine candlesticks and nobody's ever asked us where we got them:** *Well what are you going to say?*
 
+## a dropped paper and a chair:
+
+- **Nobody ever did say whose paper it was:** *He'd left his in his other coat.*
+- **He said don't let those two in the same room:** *They let you finish.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
