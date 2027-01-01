@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:35 AM CST · <a name="i-havent-asked-anybody-yet-index-a"></a>[I Haven’t Asked Anybody Yet](Reflection%20on%20Gemini%20Neon%204151.md#i-havent-asked-anybody-yet-index-b)
+A friend offers to ask around about work. There’s a piece of news the job seeker might need before anybody else gets up in the morning.
+
 ### January 1, 2027 · 9:32 AM CST · <a name="theyre-here-for-the-dumpster-index-a"></a>[They’re Here for the Dumpster](Reflection%20on%20Gemini%20Neon%204457.md#theyre-here-for-the-dumpster-index-b)
 The tenants who got the city to dismiss a negligent hauler finally hear a truck in the alley. Who owns the container?
 
