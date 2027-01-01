@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:20 AM CST · <a name="i-put-the-seed-out-index-a"></a>[I Put the Seed Out](i-put-the-seed-out.md#i-put-the-seed-out-index-b)
+A grieving friend believes the bird at the window has brought a message. I have a small piece of information about its arrival and a large opinion of what she’ll do with it.
+
 ### January 1, 2027 · 10:17 AM CST · <a name="the-man-who-sold-the-afternoon-index-a"></a>[The Man Who Sold the Afternoon](the-man-who-sold-the-afternoon.md#the-man-who-sold-the-afternoon-index-b)
 A builder pays the owner next door to drop an objection. The shadow will fall across a rented room. I’m interested in what the builder has already admitted about the value of light.
 
