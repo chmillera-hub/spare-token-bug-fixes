@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:42 AM CST · <a name="im-the-exception-index-a"></a>[I’m the Exception](Reflection%20on%20Gemini%20Neon%204440.md#im-the-exception-index-b)
+A tenant says nobody on the block can afford the new rent. The neighbor who can has a decision to make about correcting the record.
+
 ### January 1, 2027 · 9:39 AM CST · <a name="what-did-you-tell-them-about-me-index-a"></a>[What Did You Tell Them About Me?](Reflection%20on%20Gemini%20Neon%204478.md#what-did-you-tell-them-about-me-index-b)
 A friend takes responsibility for an introduction. How much does a lonely guest need to know about the advance preparations for a wonderfully warm reception?
 
