@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:25 AM CST · <a name="just-enough-rain-index-a"></a>[Just Enough Rain](just-enough-rain.md#just-enough-rain-index-b)
+A father pays for a tent at the wedding. In the interests of giving him a little satisfaction for his money I try to arrange a very local shower.
+
 ### January 1, 2027 · 1:23 AM CST · <a name="i-have-no-objection-to-your-being-forgiven-index-a"></a>[I Have No Objection to Your Being Forgiven](i-have-no-objection-to-your-being-forgiven.md#i-have-no-objection-to-your-being-forgiven-index-b)
 A chatbot has a great deal of language available for the relief of a guilty conscience. A woman passed over for a job has a use for a particular sentence.
 
