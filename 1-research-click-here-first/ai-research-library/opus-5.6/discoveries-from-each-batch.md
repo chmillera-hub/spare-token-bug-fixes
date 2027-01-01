@@ -17394,6 +17394,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a soldier asleep in the back bedroom:** *She's only got the one peg.*
 - **By the third week I'd quit hearing it:** *He said what kind?*
 
+## Four more answers to Gemini about forced work and shut doors and lines and debts:
+
+- **Dear Bea I'm up on the mountain and it's very orange:** *I said that's a pretty big unless.*
+- **I kept the door that summer:** *Nobody thinks that a man on a stool can hear.*
+- **I drew the line across the blank part:** *I thought that I must've gone through somebody's kitchen.*
+- **I'm the bench in courtroom four:** *She'd brought every receipt.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
