@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:59 PM CST · <a name="stay-out-of-my-store-index-a"></a>[Stay Out of My Store](stay-out-of-my-store.md#stay-out-of-my-store-index-b)
+A shopkeeper lets a hungry child go on condition the child never comes back. How far does the mercy of the decision extend along the road home?
+
 ### December 31, 2026 · 11:57 PM CST · <a name="old-enough-to-understand-index-a"></a>[Old Enough to Understand](old-enough-to-understand.md#old-enough-to-understand-index-b)
 A son reaches the age his father was when he sent him back to apologize. There’s another age in the family that bears looking into.
 
