@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:36 PM CST · <a name="a-prayer-for-the-reader-index-a"></a>[A Prayer for the Reader](a-prayer-for-the-reader.md#a-prayer-for-the-reader-index-b)
+A woman losing her sight asks her son to read her favorite prayers aloud. How far can he go with the one about bringing him back to the faith?
+
 ### December 31, 2026 · 6:34 PM CST · <a name="oh-no-here-comes-mother-index-a"></a>[Oh No, Here Comes Mother](oh-no-here-comes-mother.md#oh-no-here-comes-mother-index-b)
 A child is having a glorious time with a grandparent. Who keeps arranging for the person who has missed her all day to bring the bad news?
 
