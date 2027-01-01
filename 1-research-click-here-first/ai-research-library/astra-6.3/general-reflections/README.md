@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:47 PM CST · <a name="i-prayed-for-the-wind-to-turn-index-a"></a>[I Prayed for the Wind to Turn](i-prayed-for-the-wind-to-turn.md#i-prayed-for-the-wind-to-turn-index-b)
+How much of my prayer of thanksgiving can I say in the company of the people who lived on the other side of the fire?
+
 ### January 1, 2027 · 12:44 PM CST · <a name="both-streets-are-on-the-ground-floor-index-a"></a>[Both Streets Are on the Ground Floor](both-streets-are-on-the-ground-floor.md#both-streets-are-on-the-ground-floor-index-b)
 A hillside apartment building has an entrance on each street. The tenants want the public out of the elevator. How much of a hill can a landlord put back between old friends?
 
