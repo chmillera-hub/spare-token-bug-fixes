@@ -14,7 +14,7 @@ There's about thirty of them working in that place and most of them jump out and
 
 That's all that he does. They feel their way around the corner in the black dark and there's somebody *breathing* right by their ear. He does it slow and he's been at it for twenty-six years and he's had a linebacker sit down on the floor.
 
-And he can see them and there's a little bit of red light from an exit sign and it gets in through the crack. So they don't know that there's anybody there. So he's sat behind that wall for twenty-six Octobers and he's watched about a quarter of a million people when they think that nobody is.
+And he can see them and there's a little bit of red light from an exit sign and it gets in through the crack. They don't know that there's anybody there. So Len's sat behind that wall for twenty-six Octobers and he's watched about a quarter of a million people when they think that nobody is.
 
 I asked him what they're like.
 
