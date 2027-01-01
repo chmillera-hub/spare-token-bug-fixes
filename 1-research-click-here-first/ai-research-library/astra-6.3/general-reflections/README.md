@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:41 PM CST · <a name="the-sea-is-still-there-index-a"></a>[The Sea Is Still There](the-sea-is-still-there.md#the-sea-is-still-there-index-b)
+A ship asks to come into harbor after its crew has attacked people who came to help. An experiment about leaving a harmful partner runs into trouble at the water’s edge.
+
 ### January 1, 2027 · 5:37 PM CST · <a name="a-very-poor-martyr-index-a"></a>[A Very Poor Martyr](a-very-poor-martyr.md#a-very-poor-martyr-index-b)
 A worker who runs from an armed attack spoils a photograph the movement badly wanted. How much danger can the rest of us vote to accept on her behalf?
 
