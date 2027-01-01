@@ -15393,6 +15393,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **There's one coat left on the hooks:** *His stomach doesn't believe it.*
 
+## Two essays about a tie in a parking garage and about a fountain:
+
+- **Dale's been leaving for work at ten past seven since October:** *Well you had to eat.*
+- **It was only the one Saturday and it's the first thing that turns up:** *I'd like to know what happened next.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
