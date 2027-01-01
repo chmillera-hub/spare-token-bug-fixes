@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:22 AM CST · <a name="you-would-have-loved-anybody-index-a"></a>[You Would Have Loved Anybody](you-would-have-loved-anybody.md#you-would-have-loved-anybody-index-b)
+A man admits he’s never been in love before. His sweetheart has a terrible suspicion about how he chose her. What evidence could possibly satisfy her?
+
 ### January 1, 2027 · 9:19 AM CST · <a name="before-you-excuse-yourself-index-a"></a>[Before You Excuse Yourself](before-you-excuse-yourself.md#before-you-excuse-yourself-index-b)
 A committee member’s sister is asking to be paid for caring for their mother. There’s a compelling reason to hear from him before he leaves the room.
 
