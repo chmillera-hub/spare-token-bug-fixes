@@ -16344,6 +16344,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He said what's the matter my love and she hasn't answered him yet:** *Your horse would stand over you so that you'd have some shade.*
 - **Her funeral had three people in it and his had sixty cars and they got to the corner at the same time:** *I used to find my chair pushed in.*
 
+## An answer to Gemini about telling lonely people that they're a bother:
+
+- **He put in for Polite Society and they wanted to see his hobbies:** *I saw a fox.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
