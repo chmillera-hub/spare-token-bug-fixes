@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:34 PM CST · <a name="if-you-want-the-dog-index-a"></a>[If You Want the Dog](if-you-want-the-dog.md#if-you-want-the-dog-index-b)
+A person who has escaped an armed partner is offered the dog back on condition of a personal appearance. What becomes of a place of refuge when affection can be used to summon somebody out of it?
+
 ### January 1, 2027 · 5:30 PM CST · <a name="will-you-pay-me-if-i-come-alone-index-a"></a>[Will You Pay Me if I Come Alone?](will-you-pay-me-if-i-come-alone.md#will-you-pay-me-if-i-come-alone-index-b)
 The money to set a soldier up in civilian life is available as soon as he brings his commander in with him. What exactly are we buying?
 
