@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:44 AM CST · <a name="i-never-said-id-solved-it-index-a"></a>[I Never Said I’d Solved It](i-never-said-id-solved-it.md#i-never-said-id-solved-it-index-b)
+An amateur asks an interesting question. A machine announces a discovery. By the time the error comes to light, somebody has a reputation for boasting.
+
 ### January 1, 2027 · 2:42 AM CST · <a name="i-would-appreciate-a-rejection-index-a"></a>[I Would Appreciate a Rejection](i-would-appreciate-a-rejection.md#i-would-appreciate-a-rejection-index-b)
 A poetry prize disappears. The entry money comes back. The writer would still like to know how far the poem got.
 
