@@ -17347,6 +17347,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody ever did say whose paper it was:** *He'd left his in his other coat.*
 - **He said don't let those two in the same room:** *They let you finish.*
 
+## a handshake and a hand that nobody can see:
+
+- **They locked him up for shaking hands:** *Somebody saw.*
+- **You ought to see this hand that they're always telling me about:** *Does he want to swap?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
