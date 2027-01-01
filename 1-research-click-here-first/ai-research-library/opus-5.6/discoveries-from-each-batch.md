@@ -17197,6 +17197,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The fellow who was paid to clap:** *I've been meaning to get over there.*
 - **It's all right to be angry at me said the floor:** *I'm where it stops.*
 
+## a yellow square and a clean towel:
+
+- **You've been leaving yourself notes:** *You were funny last night.*
+- **The chair at the barber's that nobody'll sit in:** *He didn't give it. He had a haircut due.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
