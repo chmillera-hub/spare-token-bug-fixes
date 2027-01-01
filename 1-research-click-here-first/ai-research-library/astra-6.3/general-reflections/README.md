@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:25 PM CST · <a name="the-warning-that-never-came-index-a"></a>[The Warning That Never Came](the-warning-that-never-came.md#the-warning-that-never-came-index-b)
+Someone declines to help make an arrest and goes home. What might the person about to be taken have wanted him to do on the way?
+
 ### January 1, 2027 · 5:22 PM CST · <a name="full-compensation-for-the-crossing-index-a"></a>[Full Compensation for the Crossing](full-compensation-for-the-crossing.md#full-compensation-for-the-crossing-index-b)
 An armed group has driven families to the river. The public offers to pay for the use of a boat. Is the person who knows how to run it free to turn down the fare?
 
