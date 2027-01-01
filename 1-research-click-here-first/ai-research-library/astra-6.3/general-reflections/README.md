@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:46 PM CST · <a name="what-did-you-think-his-hands-were-doing-index-a"></a>[What Did You Think His Hands Were Doing?](what-did-you-think-his-hands-were-doing.md#what-did-you-think-his-hands-were-doing-index-b)
+A reformer sees how a fine can take bread away from innocent people. His alternative gives the public temporary possession of the offender’s labor. Follow those hands home.
+
 ### January 1, 2027 · 1:41 PM CST · <a name="would-you-mind-being-her-for-a-minute-index-a"></a>[Would You Mind Being Her for a Minute?](would-you-mind-being-her-for-a-minute.md#would-you-mind-being-her-for-a-minute-index-b)
 A friend agrees to help a man practice asking a woman out. Halfway through the rehearsal she discovers she’d like to answer for herself.
 
