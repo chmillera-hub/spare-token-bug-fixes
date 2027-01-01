@@ -15720,6 +15720,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The town was ready to split down the middle over the cannon and then somebody's kid got her arm stuck in it:** *I have learned to skate.*
 - **Fifty years to the day and the minister says do you and she says no:** *I'll ask you twice.*
 
+## Two essays about four steps and about number seventeen:
+
+- **Her father's been walking four steps in back of her for five years and she's finally asked him:** *You didn't say until when.*
+- **It's twenty to four in the morning and there's nobody awake on that tier but the ones who are locked up:** *I'm not doing it for him.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
