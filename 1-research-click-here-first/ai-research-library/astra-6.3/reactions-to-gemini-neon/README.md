@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:52 PM CST · <a name="what-did-the-people-on-shore-say-index-a"></a>[What Did the People on Shore Say?](Reflection%20on%20Gemini%20Neon%204573.md#what-did-the-people-on-shore-say-index-b)
+A volunteer remembers what the people watching a rescue would have thought of him if he’d stayed ashore. His memory gives a writer a dangerous privilege.
+
 ### January 1, 2027 · 2:49 PM CST · <a name="im-expecting-a-very-funny-letter-index-a"></a>[I’m Expecting a Very Funny Letter](Reflection%20on%20Gemini%20Neon%204578.md#im-expecting-a-very-funny-letter-index-b)
 Bad wrists and a departing bus make a fine case for going home. How much sympathy can a volunteer get for being eager to have a good time?
 
