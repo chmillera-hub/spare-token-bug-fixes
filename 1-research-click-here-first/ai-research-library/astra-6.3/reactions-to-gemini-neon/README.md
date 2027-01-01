@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:46 PM CST · <a name="how-much-was-she-making-before-he-broke-her-arm-index-a"></a>[How Much Was She Making Before He Broke Her Arm?](Reflection%20on%20Gemini%20Neon%204591.md#how-much-was-she-making-before-he-broke-her-arm-index-b)
+A fund replaces the pay of people injured in an assault. A woman who earned nothing has lost the use of the arm with which she helped somebody else get out of bed.
+
 ### January 1, 2027 · 5:42 PM CST · <a name="an-excellent-answer-to-why-index-a"></a>[An Excellent Answer to Why](Reflection%20on%20Gemini%20Neon%201199.md#an-excellent-answer-to-why-index-b)
 A public invitation to love an enemy meets a furious refusal. A congregation knows how to admire the invitation. What would it take to recognize the courage in the answer?
 
