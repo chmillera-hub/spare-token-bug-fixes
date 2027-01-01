@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:02 PM CST · <a name="all-my-friends-agree-index-a"></a>[All My Friends Agree](all-my-friends-agree.md#all-my-friends-agree-index-b)
+A wife takes a private worry to people she trusts and brings home a unanimous verdict. I have a question for the friends about where they got their information.
+
 ### December 31, 2026 · 8:56 PM CST · <a name="i-can-hear-you-in-here-index-a"></a>[I Can Hear You in Here](i-can-hear-you-in-here.md#i-can-hear-you-in-here-index-b)
 A visitor draws the curtain around a bed and begins a confidence. I’m interested in the moral predicament of the person in the other bed.
 
