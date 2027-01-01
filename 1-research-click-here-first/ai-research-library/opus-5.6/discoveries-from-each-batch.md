@@ -16794,6 +16794,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three sisters and one good coat:** *It fits everybody.*
 - **Forty chairs for Walter:** *I guess that they thought that it was the board.*
 
+## a plain Tuesday and a man with a mop:
+
+- **Nothing happened on Tuesday and she'd like to keep it:** *She'd have her feet in my lap.*
+- **What they say when it's only the man with the mop:** *Does she get across?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
