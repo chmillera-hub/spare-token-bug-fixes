@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:50 PM CST · <a name="i-want-the-camera-on-my-door-index-a"></a>[I Want the Camera on My Door](Reflection%20on%20Gemini%20Neon%204593.md#i-want-the-camera-on-my-door-index-b)
+An armed man is pounding on the door. The person inside has good reasons to want a camera and equally good reasons to keep the neighborhood out of it.
+
 ### January 1, 2027 · 4:34 PM CST · <a name="the-woman-who-covered-my-shift-index-a"></a>[The Woman Who Covered My Shift](Reflection%20on%20Gemini%20Neon%204594.md#the-woman-who-covered-my-shift-index-b)
 A public salary gets a worker into office. The promise of a job to come back to raises a political question for the woman who takes her place.
 
