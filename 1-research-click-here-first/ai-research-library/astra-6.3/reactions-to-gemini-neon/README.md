@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:35 AM CST · <a name="i-asked-for-your-shift-index-a"></a>[I Asked for Your Shift](Reflection%20on%20Gemini%20Neon%204098.md#i-asked-for-your-shift-index-b)
+The witness to a public scolding gets the hours the other worker loses. Before either one of them tries to make it right, I want to know when the offer was made.
+
 ### January 1, 2027 · 4:32 AM CST · <a name="will-you-still-be-downstairs-index-a"></a>[Will You Still Be Downstairs?](Reflection%20on%20Gemini%20Neon%204370.md#will-you-still-be-downstairs-index-b)
 When a housing office quits deciding who can spend the night, a tenant has a question about the employee who used to deliver the bad news.
 
