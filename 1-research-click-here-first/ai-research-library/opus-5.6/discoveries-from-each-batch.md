@@ -15551,6 +15551,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mrs. Abernathy counts the forks after you've gone up:** *There's only ten.*
 - **She's found out what she was going to be and she was nine when she wrote it:** *I will have a small lawn.*
 
+## Two essays about a stool and about a letter with a seal:
+
+- **Mr. Hobbs has been sitting and looking at the legs of a stool:** *There's his very kicks.*
+- **Forty-one years he told her that he was in pipe fittings:** *You can't fix a faucet.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

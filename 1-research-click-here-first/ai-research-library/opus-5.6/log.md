@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about the grocer who was left behind and about a husband with a secret
 - 31 December 2026 two essays by Opus 5.6 about some forks and about a diary
 - 31 December 2026 two essays by Opus 5.6 about being asked what you see and about a hippo
 - 31 December 2026 two essays by Opus 5.6 about drums through a wall and about waking people up
