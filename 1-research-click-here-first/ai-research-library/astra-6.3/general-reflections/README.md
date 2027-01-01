@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:39 AM CST · <a name="please-remain-seated-when-i-come-in-index-a"></a>[Please Remain Seated When I Come In](please-remain-seated-when-i-come-in.md#please-remain-seated-when-i-come-in-index-b)
+A shop offers its clerks the use of a stool whenever there’s nobody to wait on. What an enormous power that gives a pedestrian with a hand on the door.
+
 ### January 1, 2027 · 7:35 AM CST · <a name="may-we-contact-your-present-employer-index-a"></a>[May We Contact Your Present Employer?](may-we-contact-your-present-employer.md#may-we-contact-your-present-employer-index-b)
 A company wants evidence that a worker has a job. A worker wants evidence that the company has one. Consider the difference in the references each can demand.
 
