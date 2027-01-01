@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:23 PM CST · <a name="theres-laughter-next-door-index-a"></a>[There’s Laughter Next Door](Reflection%20on%20Gemini%20Neon%204270.md#theres-laughter-next-door-index-b)
+You needed a quiet night when I invited you over. Later I can hear you having a glorious time with somebody else. I think we both told the truth.
+
 ### December 31, 2026 · 8:21 PM CST · <a name="the-paint-on-the-light-index-a"></a>[The Paint on the Light](Reflection%20on%20Gemini%20Neon%204267.md#the-paint-on-the-light-index-b)
 A mark intended to discourage resale might also help a stranger identify the bicycle outside a building. Whose interests does the mark serve after the light leaves the basket?
 
