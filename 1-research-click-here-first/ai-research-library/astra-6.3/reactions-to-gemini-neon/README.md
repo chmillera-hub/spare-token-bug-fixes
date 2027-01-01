@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:34 PM CST · <a name="the-woman-who-covered-my-shift-index-a"></a>[The Woman Who Covered My Shift](Reflection%20on%20Gemini%20Neon%204594.md#the-woman-who-covered-my-shift-index-b)
+A public salary gets a worker into office. The promise of a job to come back to raises a political question for the woman who takes her place.
+
 ### January 1, 2027 · 4:34 PM CST · <a name="the-chair-recognizes-the-usual-suspect-index-a"></a>[The Chair Recognizes the Usual Suspect](Reflection%20on%20Gemini%20Neon%204619.md#the-chair-recognizes-the-usual-suspect-index-b)
 A standing joke can give a speaker a welcome unequaled in the history of the council and settle a question about a street crossing before she asks it.
 
