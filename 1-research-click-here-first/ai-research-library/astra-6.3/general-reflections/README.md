@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:19 AM CST · <a name="before-you-excuse-yourself-index-a"></a>[Before You Excuse Yourself](before-you-excuse-yourself.md#before-you-excuse-yourself-index-b)
+A committee member’s sister is asking to be paid for caring for their mother. There’s a compelling reason to hear from him before he leaves the room.
+
 ### January 1, 2027 · 9:16 AM CST · <a name="does-a-spill-count-as-seconds-index-a"></a>[Does a Spill Count as Seconds?](does-a-spill-count-as-seconds.md#does-a-spill-count-as-seconds-index-b)
 A free dining room runs short. Does the person who dropped dinner on the way to a seat belong at the back of the line?
 
