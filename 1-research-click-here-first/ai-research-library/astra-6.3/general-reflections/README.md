@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:50 AM CST · <a name="ill-go-to-the-early-service-index-a"></a>[I’ll Go to the Early Service](ill-go-to-the-early-service.md#ill-go-to-the-early-service-index-b)
+After a betrayal in a congregation, the person who did it offers to worship at a different hour. What would make that promise useful to somebody who wants no further contact?
+
 ### January 1, 2027 · 5:47 AM CST · <a name="you-sound-like-yourself-again-index-a"></a>[You Sound Like Yourself Again](you-sound-like-yourself-again.md#you-sound-like-yourself-again-index-b)
 There’s a compliment waiting for a woman who loses her new accent over the course of a visit home. What will her brother hear when she calls to say she got back safely?
 
