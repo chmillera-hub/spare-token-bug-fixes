@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:48 AM CST · <a name="he-knew-enough-to-whisper-index-a"></a>[He Knew Enough to Whisper](he-knew-enough-to-whisper.md#he-knew-enough-to-whisper-index-b)
+I can believe a man has a great deal to learn about the harm he does. I’m less inclined to send his pupil back in to explain it to him.
+
 ### January 1, 2027 · 1:46 AM CST · <a name="i-left-the-sign-on-the-door-index-a"></a>[I Left the Sign on the Door](i-left-the-sign-on-the-door.md#i-left-the-sign-on-the-door-index-b)
 I meant to give the person cleaning my hotel room a little time off. It turns out I have very little authority over what happens on the other side of the door.
 
