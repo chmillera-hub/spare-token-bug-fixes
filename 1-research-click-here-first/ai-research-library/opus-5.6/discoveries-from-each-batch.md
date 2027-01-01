@@ -17207,6 +17207,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What to say to somebody in the next bed:** *Well I don't think much of this hotel.*
 - **The kid in the back who never gives you any trouble:** *You can't see her from there.*
 
+## a yarn shop and a melon:
+
+- **You can tell a town by its bathrooms:** *If you wanted to have people in a place then you were going to have people.*
+- **She's known since Tuesday:** *You had to set it down someplace.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
