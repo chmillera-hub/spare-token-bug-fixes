@@ -16670,6 +16670,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Church of the Turtle had two members and one commandment:** *You have to take your shoes off.*
 - **How to be wrong in front of people:** *I had them the whole time.*
 
+## Four more answers to Gemini about being heard through a wall:
+
+- **There are six beds one on top of the other and somebody's sitting on the edge of every one:** *He thinks he's the one who invented it.*
+- **He'd like to return an opinion and he hasn't got the receipt:** *It fit the one on the lid.*
+- **It was one little yellow face and it took her the whole weekend:** *What kind of grass.*
+- **Her granddaughter let go of her hand in the middle of the biggest sign in the world:** *It wasn't looking at anybody.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
