@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:11 AM CST · <a name="you-win-index-a"></a>[You Win](you-win.md#you-win-index-b)
+A private wager on what a friend will say comes to light halfway through his answer. There’s a reason to ask who supplied the question.
+
 ### January 1, 2027 · 3:09 AM CST · <a name="together-again-index-a"></a>[Together Again](together-again.md#together-again-index-b)
 A daughter wants a line about her parents’ reunion in the obituary. Her father’s widow is helping her write it.
 
