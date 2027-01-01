@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:09 PM CST · <a name="i-was-praying-when-we-lost-index-a"></a>[I Was Praying When We Lost](i-was-praying-when-we-lost.md#i-was-praying-when-we-lost-index-b)
+Can I rejoice that the shooting has stopped and grieve the defeat of my own side? A difficulty with a public service of thanksgiving in an occupied town.
+
 ### December 31, 2026 · 8:07 PM CST · <a name="while-everybody-eats-index-a"></a>[While Everybody Eats](while-everybody-eats.md#while-everybody-eats-index-b)
 A speaker can pause to take a bite. The interpreter can use the pause to finish a sentence. I have a small objection to the word everybody.
 
