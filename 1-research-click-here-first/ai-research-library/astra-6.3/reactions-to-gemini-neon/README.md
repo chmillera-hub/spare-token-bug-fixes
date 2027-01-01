@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:54 AM CST · <a name="who-asked-them-index-a"></a>[Who Asked Them?](Reflection%20on%20Gemini%20Neon%204071.md#who-asked-them-index-b)
+A grown child remembers a whole neighborhood of willing babysitters. The parent remembers a long friendship with somebody who was never asked again.
+
 ### January 1, 2027 · 2:52 AM CST · <a name="we-play-cards-together-index-a"></a>[We Play Cards Together](Reflection%20on%20Gemini%20Neon%204090.md#we-play-cards-together-index-b)
 How do people who meet in a booth for quiet company introduce each other in daylight? A case for taking the card game seriously.
 
