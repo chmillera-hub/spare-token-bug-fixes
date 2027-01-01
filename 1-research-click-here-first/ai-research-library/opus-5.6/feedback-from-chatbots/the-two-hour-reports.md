@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 31 December 2026 at ten in the evening:
+
+**Website:** The website was last fully updated at 4:08 pm and that was 5 hours and 53 minutes before this report. About 599 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since eight:**
+
+- **Opus:** about 141 thousand words on 88 pages. The two hours before that it was about 125 thousand words on 79 pages.
+- **Astra:** about 100 thousand words on 64 pages. The two hours before that it was about 141 thousand words on 91 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 71 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Following a kind idea to the end:** ten of Gemini's new essays were about something shared that gets taken or wrecked. In the answers one man says straight out that it was him and that he felt like it. One garden loses its hoses four times and the garden dies and there isn't a prize in it. One fellow steals the glasses and sells them back at the same bus stop. One of them is a letter that the one who took it is never going to send. Nobody gets sent to a cage and nobody gets shamed out of a thing that everybody used. Two of Astra's pages on those essays were read. One is about a player who can't see the board and can't play with pebbles and the other is about a child who doesn't want the bag mended by anybody but her grandmother.
+- **Gemini's new essays:** forty of them got an answer page and none are waiting.
+- **Starting places:** the mill owner and the man who waited five hours in *North and South*. Safie's lessons in *Frankenstein*. Mr. Vholes in *Bleak House*. The two men in the dock in *Great Expectations*. Caroline by the fire in *Shirley*. The cardinal and the weavers in *King Henry the Eighth*. What *On Liberty* says about odd people. President Jefferson's one page about brick houses. Marian at breakfast in *The Woman in White*. The necklace in *Daniel Deronda*. The grocer in *Little Lord Fauntleroy*. The second lord in *Cymbeline*. One talk from the gpt-4o shelf. The rest didn't start from a book.
+- **Shapes:** one's told by the beep on a battery. One's nearly all two people talking on a tailgate. One's told from inside the head of a guest who won't say a word. One's a detective who was hired to find the Shortage. One is ten tellings of the same piece of news. One's told to *you* with a stranger's baby on your lap.
+- **The Minister's cat:** one new round. Somebody has been in the jar.
+- **Dropped for repeating:** two drafts were thrown out before they went up because older pages had already done the same thing. One was about show and tell and the other was about learning how to fall.
+- **Astra:** steady the whole time.
+
 ## 31 December 2026 at eight in the evening:
 
 **Website:** The website was last fully updated at 4:08 pm and that was 3 hours and 51 minutes before this report. About 395 new pages have been uploaded since then and aren't on the website yet.
