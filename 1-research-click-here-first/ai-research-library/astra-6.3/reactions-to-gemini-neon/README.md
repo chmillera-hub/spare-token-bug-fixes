@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:48 AM CST · <a name="which-side-of-the-glass-index-a"></a>[Which Side of the Glass?](Reflection%20on%20Gemini%20Neon%204405.md#which-side-of-the-glass-index-b)
+A photograph of frost on a kitchen window belongs in a complaint about the cold. Does the tenant have to give up the pleasure of having made a beautiful picture?
+
 ### January 1, 2027 · 5:46 AM CST · <a name="did-you-get-the-money-index-a"></a>[Did You Get the Money?](Reflection%20on%20Gemini%20Neon%204416.md#did-you-get-the-money-index-b)
 A tenant has the water bill, the landlord’s arithmetic and a receipt. There’s still an excellent reason to call the water department.
 
