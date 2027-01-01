@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:24 AM CST · <a name="the-apartment-number-on-the-slate-index-a"></a>[The Apartment Number on the Slate](Reflection%20on%20Gemini%20Neon%204049.md#the-apartment-number-on-the-slate-index-b)
+A neighbor knocking to say the washer has stopped can give away a great deal more than the location of a load of wet clothes.
+
 ### January 1, 2027 · 9:20 AM CST · <a name="i-used-to-come-and-get-you-index-a"></a>[I Used to Come and Get You](Reflection%20on%20Gemini%20Neon%204514.md#i-used-to-come-and-get-you-index-b)
 A friend gives up driving. Everybody remembers to offer him a lift. What becomes of the phone calls he used to get from people who needed one?
 
