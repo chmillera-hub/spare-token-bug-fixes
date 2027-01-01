@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:57 AM CST · <a name="we-wont-stay-long-index-a"></a>[We Won’t Stay Long](Reflection%20on%20Gemini%20Neon%204070.md#we-wont-stay-long-index-b)
+A family spares a bereaved host the strain of a big holiday gathering. By evening she’s had to open the door to the whole family, separately.
+
 ### January 1, 2027 · 9:51 AM CST · <a name="will-she-get-enough-use-out-of-them-index-a"></a>[Will She Get Enough Use Out of Them?](Reflection%20on%20Gemini%20Neon%204441.md#will-she-get-enough-use-out-of-them-index-b)
 A pair of glasses near the end of a life looks expensive by the day. What unit of time do we use to price a visit from a grandchild?
 
