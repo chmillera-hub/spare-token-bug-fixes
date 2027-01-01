@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:06 AM CST · <a name="she-kept-his-letters-index-a"></a>[She Kept His Letters](she-kept-his-letters.md#she-kept-his-letters-index-b)
+A family remembers a wonderfully articulate man and the quiet woman who loved him. There’s a difficulty with the evidence. Whose desk did they empty?
+
 ### January 1, 2027 · 5:00 AM CST · <a name="the-washing-in-the-picture-index-a"></a>[The Washing in the Picture](the-washing-in-the-picture.md#the-washing-in-the-picture-index-b)
 A landlord sells the charm of a courtyard full of washing and rents apartments on condition that the tenants take it in. I’d like to hear from the artist.
 
