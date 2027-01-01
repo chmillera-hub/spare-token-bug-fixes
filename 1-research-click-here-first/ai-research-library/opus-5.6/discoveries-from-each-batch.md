@@ -16948,6 +16948,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Oh you shouldn't have:** *They'd have you with nothing in your hands.*
 - **He was a spy for thirty years and now he's got to go to a potluck:** *Nobody's going to take it from you.*
 
+## a water tower and a lamp:
+
+- **A letter from the town to everybody who left it:** *There's nothing wrong with my dirt.*
+- **The genie's tired and he'd like to ask you something first:** *I can only give you a clear table.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
