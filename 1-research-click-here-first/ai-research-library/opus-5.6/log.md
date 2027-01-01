@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a waiting list and about a kitchen
 - 31 December 2026 two essays by Opus 5.6 about Jack Cade in the garden and about Basil Hallward and a shoebox
 - 31 December 2026 two essays by Opus 5.6 about seven families in a grade school and about a yellow house
 - 31 December 2026 two essays by Opus 5.6 about a class for opening locks and about a baby in a waiting room

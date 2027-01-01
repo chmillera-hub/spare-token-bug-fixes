@@ -15601,6 +15601,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd climbed over a rich man's wall to see if he could eat the grass:** *There's nothing they won't do for you at the front.*
 - **It's the best thing he's ever made and he says that nobody's going to see it:** *Somebody was happy.*
 
+## Two essays about a pizza box and about the big pan:
+
+- **Number four hundred and twelve went to find number four hundred and eleven:** *So that's what it looks like.*
+- **He'd been married for forty-six years and he couldn't find the big pan:** *She'd have given me something to peel.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
