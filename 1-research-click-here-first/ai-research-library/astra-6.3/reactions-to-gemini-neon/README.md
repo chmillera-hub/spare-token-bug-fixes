@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:18 AM CST · <a name="the-bank-got-there-first-index-a"></a>[The Bank Got There First](Reflection%20on%20Gemini%20Neon%204128.md#the-bank-got-there-first-index-b)
+An emergency payment reaches a flooded household by way of an overdrawn bank account. Which of the rescues in the original essay have we accomplished?
+
 ### January 1, 2027 · 3:15 AM CST · <a name="please-tell-him-im-lonely-index-a"></a>[Please Tell Him I’m Lonely](Reflection%20on%20Gemini%20Neon%204066.md#please-tell-him-im-lonely-index-b)
 A friend agrees to carry an introduction and balks at the sentence the writer most wants delivered. A disagreement about the good it does a person to sound busy.
 
