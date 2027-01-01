@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:13 AM CST · <a name="you-feel-that-the-stairs-are-narrow-index-a"></a>[You Feel That the Stairs Are Narrow](you-feel-that-the-stairs-are-narrow.md#you-feel-that-the-stairs-are-narrow-index-b)
+Somewhere between a tenant’s objection to a move and a beautiful account of her anxiety, a piano has gone missing.
+
 ### January 1, 2027 · 4:11 AM CST · <a name="before-he-counts-it-again-index-a"></a>[Before He Counts It Again](before-he-counts-it-again.md#before-he-counts-it-again-index-b)
 A mother replaces the money she took from her son’s savings for groceries. He still has an appointment with his grandfather to find out how he went wrong in the addition.
 
