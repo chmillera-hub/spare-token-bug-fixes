@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:41 AM CST · <a name="am-i-still-mad-at-your-brother-index-a"></a>[Am I Still Mad at Your Brother?](am-i-still-mad-at-your-brother.md#am-i-still-mad-at-your-brother-index-b)
+We can laugh about a friend getting left out of the reconciliation. I’d like to know what she’s supposed to do with the anger we were so glad to have company in.
+
 ### January 1, 2027 · 1:39 AM CST · <a name="the-day-we-met-according-to-you-index-a"></a>[The Day We Met, According to You](the-day-we-met-according-to-you.md#the-day-we-met-according-to-you-index-b)
 A friend gets a laugh by admitting why she came over to talk. I wonder what happens to the good news the other friend has been carrying around for years.
 
