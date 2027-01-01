@@ -17237,6 +17237,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Look what's hiding behind the word except:** *A stomach has never once asked to see the judgment.*
 - **You walk over to his house and tell him:** *Who's going to do what he says?*
 
+## wet clay and a pound of grits:
+
+- **I'm the piece of clay that got wet the year of the storm:** *It makes him into somebody who didn't keep his word.*
+- **Fifteen pounds of iron and a pound of grits:** *I've got one. Have you got one?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
