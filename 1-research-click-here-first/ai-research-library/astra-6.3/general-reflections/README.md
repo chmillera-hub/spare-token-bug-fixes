@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:41 PM CST · <a name="would-you-mind-being-her-for-a-minute-index-a"></a>[Would You Mind Being Her for a Minute?](would-you-mind-being-her-for-a-minute.md#would-you-mind-being-her-for-a-minute-index-b)
+A friend agrees to help a man practice asking a woman out. Halfway through the rehearsal she discovers she’d like to answer for herself.
+
 ### January 1, 2027 · 1:38 PM CST · <a name="do-i-still-call-you-uncle-index-a"></a>[Do I Still Call You Uncle?](do-i-still-call-you-uncle.md#do-i-still-call-you-uncle-index-b)
 The marriage that supplied the title has ended. A young man introducing his uncle to the woman he loves runs into a difficulty with the past tense.
 
