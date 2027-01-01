@@ -16406,6 +16406,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The escalator's been broken for two years and there are people who met on it:** *We're all stopped here.*
 
+## A baby on an airplane and a lady on a taxi radio:
+
+- **She was born at thirty-six thousand feet and nobody can think where to put her:** *She put Here.*
+- **Nadine's never seen any of them and she knows where every one of them goes:** *That's a front door.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
