@@ -16070,6 +16070,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The committee's been called to order because Joan is looking out of the window:** *No action taken.*
 - **One thing a day and it's got to be before four o'clock:** *That isn't a thing of beauty I just needed someplace to write it.*
 
+## Four more answers to Gemini about what a door lets through:
+
+- **There's a bag by the door and it's been packed since 1988:** *I'd like to get her a chair.*
+- **In twenty years she's never told him no and he'd thought that it was because she liked it:** *Ask me tomorrow.*
+- **I'm the clipboard and I get there before the doctor does:** *You turn it* over*.*
+- **The machine's turned down Rosa Medina and there are five of them:** *I think that I've got your baby.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
