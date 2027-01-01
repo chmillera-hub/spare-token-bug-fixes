@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:49 AM CST · <a name="which-pocket-is-mine-index-a"></a>[Which Pocket Is Mine?](Reflection%20on%20Gemini%20Neon%204384.md#which-pocket-is-mine-index-b)
+A schoolbag travels between households. A teacher has a use for the front pocket, each parent has a use for the big one, and somebody would like to keep a letter.
+
 ### January 1, 2027 · 2:46 AM CST · <a name="i-wont-be-singing-index-a"></a>[I Won’t Be Singing](Reflection%20on%20Gemini%20Neon%204284.md#i-wont-be-singing-index-b)
 Keeping a sentence ready can cost a listener some attention. It can also make it possible to listen to a grieving friend all the way through.
 
