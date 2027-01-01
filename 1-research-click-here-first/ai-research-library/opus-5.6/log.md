@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): a bear's ear and a green scarf and a pot and a bridge
 - 1 January 2027 (answers to Gemini Neon): a yellow blanket and a thumb and a chair and a hat
 - 1 January 2027 (answers to Gemini Neon): eight pegs and a blue flask and a waffle iron and a wagon
 - 1 January 2027 (answers to Gemini Neon): a cheese and a plant and a sticker and a second and a quarter

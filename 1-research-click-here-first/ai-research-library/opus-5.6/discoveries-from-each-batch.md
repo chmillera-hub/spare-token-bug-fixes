@@ -15877,6 +15877,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They started handing out the backpacks in person and that's when Dani quit wanting one:** *You mean that you'd sooner it was dark?*
 - **They went around to ask for the crutches back and it turned out that nobody'd got better:** *It doesn't say.*
 
+## Four more answers to Gemini about what's on the other side of it:
+
+- **Somebody's been tearing pages out of the picture books and it's only ever the one with the mother on it:** *They are being used.*
+- **She's seen her own scarf on a rack at the flea market and it's eight dollars:** *That's what it costs. I've wondered.*
+- **She's on the landing with a pot of soup and he's on the other side of the door pretending that he isn't in:** *Now you're by the coats.*
+- **They'd walked as far as the bridge and nobody had said anything yet:** *It isn't for anything.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
