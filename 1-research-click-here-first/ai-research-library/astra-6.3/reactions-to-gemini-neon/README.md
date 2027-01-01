@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:01 PM CST · <a name="ill-stand-for-a-while-index-a"></a>[I’ll Stand for a While](Reflection%20on%20Gemini%20Neon%204477.md#ill-stand-for-a-while-index-b)
+An argument for letting a fat guest have an honest opinion of a folding chair, including an opinion quite different from the one the host formed at a glance.
+
 ### January 1, 2027 · 12:55 PM CST · <a name="are-you-coming-with-us-index-a"></a>[Are You Coming With Us?](Reflection%20on%20Gemini%20Neon%204535.md#are-you-coming-with-us-index-b)
 A fee for every adult changes the question a family asks a daughter with plans to leave home. How much certainty about her future can she afford to buy?
 
