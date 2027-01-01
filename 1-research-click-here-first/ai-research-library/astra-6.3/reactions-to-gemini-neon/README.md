@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:10 AM CST · <a name="please-dont-give-him-my-business-index-a"></a>[Please Don’t Give Him My Business](Reflection%20on%20Gemini%20Neon%204450.md#please-dont-give-him-my-business-index-b)
+Can you boycott a restaurant when somebody else is buying your dinner? I think the answer changes while the buyer is walking across the street.
+
 ### January 1, 2027 · 6:05 AM CST · <a name="the-year-was-wonderful-index-a"></a>[The Year Was Wonderful](Reflection%20on%20Gemini%20Neon%204365.md#the-year-was-wonderful-index-b)
 An old friend has an excellent explanation for my long silence. I’m embarrassed at how much fun I’ll have to admit to having if I mean to set him straight.
 
