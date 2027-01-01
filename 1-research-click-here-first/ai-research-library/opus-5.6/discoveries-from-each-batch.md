@@ -16650,6 +16650,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The speaker got sick so they've asked the man who mows the football field:** *There's a whole wall of us.*
 - **It's the first night and nobody's told them how the light works:** *I think that it's just a person.*
 
+## A pot roast and four squares:
+
+- **Three people ate the same supper and here's what each of them has got left of it:** *He never touched the gravy.*
+- **How many letters do you get for that said the man with the stone:** *I know but she was running Ellen.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
