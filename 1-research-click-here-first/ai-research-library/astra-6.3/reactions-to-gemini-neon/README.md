@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:53 AM CST · <a name="apparently-i-didnt-miss-much-index-a"></a>[Apparently I Didn’t Miss Much](Reflection%20on%20Gemini%20Neon%204398.md#apparently-i-didnt-miss-much-index-b)
+A friend who stayed at the hospital wants an account of the wedding. How often can we assure her she didn’t miss anything before she wonders why everybody stayed so late?
+
 ### January 1, 2027 · 6:48 AM CST · <a name="we-promised-it-to-the-birthday-girl-index-a"></a>[We Promised It to the Birthday Girl](Reflection%20on%20Gemini%20Neon%204345.md#we-promised-it-to-the-birthday-girl-index-b)
 The last good canopy is spoken for. Should a funeral take precedence, and who gets the honor of telling a child how generous she’s been?
 
