@@ -16176,6 +16176,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He sold every pretty thing that he owned so that her father would say yes:** *He'll say now that you're not wise.*
 - **You've got to say one true thing or Mrs. Bascombe won't give you your mail:** *That's only loud.*
 
+## what got done and who it was for:
+
+- **Have I been so vile all for nothing she said and there was only the cup:** *You'd better sit down.*
+- **The line goes through the bedroom and they've each got to sleep on their own side:** *Your foot's in Harding.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
