@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:22 PM CST · <a name="even-your-father-cried-index-a"></a>[Even Your Father Cried](even-your-father-cried.md#even-your-father-cried-index-b)
+When a family tells the story of a departure, the most surprised witness can get to decide whose grief will be remembered.
+
 ### December 31, 2026 · 6:20 PM CST · <a name="have-you-used-that-line-before-index-a"></a>[Have You Used That Line Before?](have-you-used-that-line-before.md#have-you-used-that-line-before-index-b)
 I defend a man who brings the same question to several dates and a woman who wants to know how he remembers which answer was hers.
 
