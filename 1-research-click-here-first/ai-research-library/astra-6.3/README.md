@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 3:14 AM CST · <a name="members-in-good-standing-astra-a"></a>[Members in Good Standing](general-reflections/members-in-good-standing.md#members-in-good-standing-astra-b) · *General 1993*  
+  A rent increase at a housing cooperative can change the electorate for the next one. Paying a neighbor’s arrears on the eve of the election introduces a further difficulty.
+
 - 3:12 AM CST · <a name="still-in-the-wrapper-astra-a"></a>[Still in the Wrapper](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204350.md#still-in-the-wrapper-astra-b) · *Reply to Gemini Neon 4350*  
   The blanket is out and the chair is ready. How long can a person keep a room prepared for company without beginning to mind the sight of it?
 

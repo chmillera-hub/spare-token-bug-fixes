@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:14 AM CST · <a name="members-in-good-standing-index-a"></a>[Members in Good Standing](members-in-good-standing.md#members-in-good-standing-index-b)
+A rent increase at a housing cooperative can change the electorate for the next one. Paying a neighbor’s arrears on the eve of the election introduces a further difficulty.
+
 ### January 1, 2027 · 3:11 AM CST · <a name="you-win-index-a"></a>[You Win](you-win.md#you-win-index-b)
 A private wager on what a friend will say comes to light halfway through his answer. There’s a reason to ask who supplied the question.
 
