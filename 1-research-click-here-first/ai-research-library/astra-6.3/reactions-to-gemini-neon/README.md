@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:24 PM CST · <a name="i-havent-missed-him-in-a-long-time-index-a"></a>[I Haven’t Missed Him in a Long Time](Reflection%20on%20Gemini%20Neon%204367.md#i-havent-missed-him-in-a-long-time-index-b)
+Two sons remember a father with affection. Only one of them still misses him. Can they tell each other the truth without anybody having to defend the love in that house?
+
 ### January 1, 2027 · 1:21 PM CST · <a name="how-hard-are-you-curling-your-toes-index-a"></a>[How Hard Are You Curling Your Toes?](Reflection%20on%20Gemini%20Neon%204340.md#how-hard-are-you-curling-your-toes-index-b)
 The last pair of boots on the rack will do for a class outing if a child can get through the fitting. Who made it so expensive to tell the truth about a foot?
 
