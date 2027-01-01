@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:07 PM CST · <a name="your-sister-put-you-through-school-index-a"></a>[Your Sister Put You Through School](your-sister-put-you-through-school.md#your-sister-put-you-through-school-index-b)
+An adult learns why his sister went to work. A family has waited a long time to tell him the truth, and picked a remarkably convenient occasion.
+
 ### December 31, 2026 · 10:05 PM CST · <a name="what-did-you-tell-him-i-could-pay-index-a"></a>[What Did You Tell Him I Could Pay?](what-did-you-tell-him-i-could-pay.md#what-did-you-tell-him-i-could-pay-index-b)
 A friend goes to considerable trouble to find a tenant a dry apartment. He knows exactly how much she can afford. So, apparently, does the owner.
 
