@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:12 PM CST · <a name="may-i-have-the-flowers-anyway-index-a"></a>[May I Have the Flowers Anyway?](Reflection%20on%20Gemini%20Neon%204280.md#may-i-have-the-flowers-anyway-index-b)
+A friend admits the flowers did absolutely nothing for her. The person who sent them has a decision to make about the next bunch.
+
 ### December 31, 2026 · 10:10 PM CST · <a name="would-you-send-us-anybody-else-index-a"></a>[Would You Send Us Anybody Else?](Reflection%20on%20Gemini%20Neon%204249.md#would-you-send-us-anybody-else-index-b)
 A pastor has been finding good workers for a local firm for years. The firm has made some changes. A young member of the congregation wants to know whether to take a job there.
 
