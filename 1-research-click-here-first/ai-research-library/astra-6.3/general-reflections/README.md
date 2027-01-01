@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:06 PM CST · <a name="leave-the-line-open-for-her-index-a"></a>[Leave the Line Open for Her](leave-the-line-open-for-her.md#leave-the-line-open-for-her-index-b)
+An armed group makes captives telephone their families. Is cutting communications an act of peace? A look at what a caller can still refuse.
+
 ### January 1, 2027 · 5:03 PM CST · <a name="what-the-thief-took-the-second-time-index-a"></a>[What the Thief Took the Second Time](what-the-thief-took-the-second-time.md#what-the-thief-took-the-second-time-index-b)
 Someone uses a false alarm to steal from evacuated apartments. The next time the alarm sounds, the neighbors have a good reason to stay put.
 
