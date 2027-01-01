@@ -16565,6 +16565,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When my mother died the first thing that I thought was oh good:** *If you hadn't loved him then you'd have put him down back at the gate.*
 - **It's the nicest lobby in the world and nobody's ever been called:** *It isn't even shut.*
 
+## A stairwell and a bucket in a cemetery:
+
+- **That's above my pay grade:** *He was the last one who saw her face.*
+- **I do the grass out here and I read them the paper:** *He likes the cows.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
