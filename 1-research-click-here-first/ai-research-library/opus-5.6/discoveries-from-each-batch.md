@@ -17172,6 +17172,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Directions to my house if you've never been asked to one:** *It isn't for anything.*
 - **An old lady's guide to getting arrested:** *It's only that I've found somewhere better to sit.*
 
+## thirty-one jobs and a gold sticker:
+
+- **Mr. Prine's been asked to talk at Career Day and he's never had one:** *Somebody that Sister Clarence saved the end for.*
+- **The barefoot inspector:** *It hasn't got any help in it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
