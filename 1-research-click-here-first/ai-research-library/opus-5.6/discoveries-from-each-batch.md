@@ -15506,6 +15506,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One of them had a white handkerchief so he got seven years and the other one got fourteen:** *I'd call it two coats.*
 - **They're always so grateful to the ones who didn't get a life:** *It isn't for anybody.*
 
+## Two essays about a letter with good news in it and about a colander:
+
+- **Let it be noised about that it was our idea to quit hurting you:** *What taxes?*
+- **Every street used to have one:** *Are they all right?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
