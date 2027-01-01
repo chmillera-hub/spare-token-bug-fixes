@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:47 PM CST · <a name="after-the-minute-of-silence-index-a"></a>[After the Minute of Silence](after-the-minute-of-silence.md#after-the-minute-of-silence-index-b)
+A board mourns the death of a formidable opponent of its plans for prison visits. The chair has enough votes now.
+
 ### January 1, 2027 · 2:44 PM CST · <a name="sleeping-distance-index-a"></a>[Sleeping Distance](sleeping-distance.md#sleeping-distance-index-b)
 A hospital can afford free rooms for families if it buys the boardinghouse next door. Somebody ought to find out why the people upstairs rented there.
 
