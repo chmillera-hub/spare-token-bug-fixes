@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:29 PM CST · <a name="where-do-you-sleep-when-you-go-index-a"></a>[Where Do You Sleep When You Go?](where-do-you-sleep-when-you-go.md#where-do-you-sleep-when-you-go-index-b)
+The parents move in and out after a separation so their child can stay put. A question about a bed puts the success of the arrangement in doubt.
+
 ### January 1, 2027 · 1:25 PM CST · <a name="what-was-their-argument-index-a"></a>[What Was Their Argument?](what-was-their-argument.md#what-was-their-argument-index-b)
 A preacher comes home from a difficult meeting with a story about the danger he was in. His listeners have a question about the noise.
 
