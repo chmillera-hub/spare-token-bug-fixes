@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:11 PM CST · <a name="please-dont-put-me-down-for-nothing-index-a"></a>[Please Don’t Put Me Down for Nothing](please-dont-put-me-down-for-nothing.md#please-dont-put-me-down-for-nothing-index-b)
+The office ordering dinner for a hungry household has a rule against tipping. Whose name will the driver see beside the blank?
+
 ### December 31, 2026 · 10:09 PM CST · <a name="in-my-own-hand-index-a"></a>[In My Own Hand](in-my-own-hand.md#in-my-own-hand-index-b)
 A grown daughter can remember how hard she worked on the card that made her stepfather cry. She’s just found the rough draft in her mother’s handwriting.
 
