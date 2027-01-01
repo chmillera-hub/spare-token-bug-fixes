@@ -52,13 +52,13 @@ She'd thought about that.
 
 "I can" she said.
 
-She'd got out of there with her tights around her knees. She'd walked up to him and she'd got ahold of his two legs and she shook him and she put her whole back in it. He was just standing there because he'd got a towel in his hand. "I'm *shaking* you" she was yelling. "I'm shaking you! Look! I'm doing it!" And she'd got her face turned up and she was laughing and there was a tooth out.
+She'd run out of there with one sock on. She'd walked up to him and she'd got ahold of his two legs and she shook him and she put her whole back in it. He was just standing there because he'd got a towel in his hand. "I'm *shaking* you" she was yelling. "I'm shaking you! Look! I'm doing it!" And she'd got her face turned up and she was laughing and there was a tooth out.
 
 Something had moved and it was a long way down. It was about as much as a phone going in somebody else's apartment.
 
 Have you ever been out too long in the snow with no gloves? It doesn't hurt you because there's nobody in them. You could be out there all day with two hands like wood and it's when you get in. You hold them out to the stove and for a minute it's lovely and then it starts and you'd scream. There's nothing the matter! They're getting *better.* It's just that every bit of it that you hadn't felt is out there waiting in a line.
 
-Curtis got down on the floor of the hall because he had to. He thought that he was having a heart attack and he'd got his arm around her and he was saying "It's all right it's all right." All that he could see was the shoe. He'd put that man's shoe in a bag and it was wet and he'd tied the lace so that it wouldn't trail. It had been there for two years. And it was Ron and Dee and the kid with the stammer. He'd read him out as if he was a stop because it was quicker. All forty of them went by one after another.
+Curtis got down on the floor of the hall because he had to. He thought that he was having a heart attack and he'd got his arm around her and he was saying "It's all right it's all right." All that he could see was the shoe. He'd put that man's shoe in a bag and it was wet and he'd tied the lace so that it wouldn't trail. It had been in there ever since. And it was Ron and Dee and the kid with the stammer. He'd read him out as if he was a stop because it was quicker. All forty of them went by one after another.
 
 "Did I break it?" said his daughter.
 
