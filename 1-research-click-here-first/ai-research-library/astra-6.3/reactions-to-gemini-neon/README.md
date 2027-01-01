@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:54 AM CST · <a name="who-did-you-get-to-close-with-me-index-a"></a>[Who Did You Get to Close With Me?](Reflection%20on%20Gemini%20Neon%204471.md#who-did-you-get-to-close-with-me-index-b)
+A shift trade saves a worker a miserable trip home. Her partner on the closing crew would like to know who’s coming through the door instead.
+
 ### January 1, 2027 · 10:50 AM CST · <a name="the-apartment-in-between-index-a"></a>[The Apartment in Between](Reflection%20on%20Gemini%20Neon%204288.md#the-apartment-in-between-index-b)
 A layoff comes after a tenant gives notice and before the new landlord calls to verify employment. Freezing evictions could leave everyone involved free to proceed exactly as planned.
 
