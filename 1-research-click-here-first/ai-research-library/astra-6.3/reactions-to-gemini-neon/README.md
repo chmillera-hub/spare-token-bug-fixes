@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:11 PM CST · <a name="theres-somebody-in-the-car-index-a"></a>[There’s Somebody in the Car](Reflection%20on%20Gemini%20Neon%204628.md#theres-somebody-in-the-car-index-b)
+A driver threatens a crowd with a vehicle. Where does a protective street end and a weapon aimed at the passengers begin?
+
 ### January 1, 2027 · 5:08 PM CST · <a name="the-house-that-cried-wolf-index-a"></a>[The House That Cried Wolf](Reflection%20on%20Gemini%20Neon%201247.md#the-house-that-cried-wolf-index-b)
 After repeated false reports of violence at a house, somebody who lives there wants help. A warning intended to prevent another raid can follow the address into the next tenancy.
 
