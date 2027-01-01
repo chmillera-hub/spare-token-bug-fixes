@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:34 PM CST · <a name="nothing-funny-happened-index-a"></a>[Nothing Funny Happened](nothing-funny-happened.md#nothing-funny-happened-index-b)
+A man gets a magnificent laugh at his own expense after a bad date. It can take a surprisingly long time to find out who else paid.
+
 ### December 31, 2026 · 8:30 PM CST · <a name="we-won-will-you-take-my-name-off-index-a"></a>[We Won. Will You Take My Name Off?](we-won-will-you-take-my-name-off.md#we-won-will-you-take-my-name-off-index-b)
 A tenant wants the good news of a victory over a landlord harder to find. The people who helped win it have an excellent reason to keep the story in circulation.
 
