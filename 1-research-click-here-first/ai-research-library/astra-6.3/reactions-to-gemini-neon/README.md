@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:00 AM CST · <a name="when-do-you-pay-the-meter-reader-index-a"></a>[When Do You Pay the Meter Reader?](Reflection%20on%20Gemini%20Neon%204216.md#when-do-you-pay-the-meter-reader-index-b)
+Let the electric company be the employer holding the wages its own collections office wants by closing time. There’s a tempting way to settle up that I’d fight.
+
 ### January 1, 2027 · 2:57 AM CST · <a name="he-hasnt-said-it-yet-index-a"></a>[He Hasn’t Said It Yet](Reflection%20on%20Gemini%20Neon%204203.md#he-hasnt-said-it-yet-index-b)
 A couple quarrel over the captions on a comedy. Could loneliness be a fairly exact description of what’s happening between the beginning of a sentence and the end?
 
