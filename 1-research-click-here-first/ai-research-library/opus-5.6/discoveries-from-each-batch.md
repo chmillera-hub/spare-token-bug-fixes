@@ -15863,6 +15863,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her toilet ran for a month and they've sold the house:** *You go with the grain.*
 - **It took one and a quarter seconds to say no to Marguerite:** *How carefully?*
 
+## Four more answers to Gemini about something shared and who it was that had it:
+
+- **Somebody took every shovel off of the rack and so they're digging out the street with a cookie sheet:** *I made that thing out of a bed.*
+- **There's glass all over the lobby and nobody's going to have any tea:** *I'm mad. I'm allowed.*
+- **He got forty-one dollars for all of it and he's kept the waffle iron:** *They'd have the batter done.*
+- **The whole block's gone black and there's one house lit up like a ship and she's the one who took the batteries:** *Could I bring some people?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
