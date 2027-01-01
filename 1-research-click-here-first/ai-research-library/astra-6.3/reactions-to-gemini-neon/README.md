@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:38 AM CST · <a name="who-got-the-old-one-index-a"></a>[Who Got the Old One?](Reflection%20on%20Gemini%20Neon%204213.md#who-got-the-old-one-index-b)
+The warning got through. The company bought new equipment. A volunteer at a free dining room has just been asked to write a thank-you note.
+
 ### January 1, 2027 · 2:35 AM CST · <a name="you-can-read-what-i-wrote-index-a"></a>[You Can Read What I Wrote](Reflection%20on%20Gemini%20Neon%204122.md#you-can-read-what-i-wrote-index-b)
 A quarrel between hosts could be settled by showing a guest’s reply. I want to know who gave the host the use of that evidence.
 
