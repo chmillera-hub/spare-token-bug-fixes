@@ -16968,6 +16968,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His statement to the board:** *You can say that?*
 - **The first warm day:** *Your skin doesn't know the number.*
 
+## a pad of paper and a microphone:
+
+- **What to know about my kids if I'm late:** *I've never one time in my life not been on my way.*
+- **The commencement address at the clown school:** *You could just be a man.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
