@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:30 AM CST · <a name="the-longest-ride-on-the-school-bus-index-a"></a>[The Longest Ride on the School Bus](the-longest-ride-on-the-school-bus.md#the-longest-ride-on-the-school-bus-index-b)
+Reversing the order of the stops can give a child a much shorter ride home. It can also tell every kid in school where the family sleeps.
+
 ### January 1, 2027 · 8:30 AM CST · <a name="which-wedding-do-we-count-from-index-a"></a>[Which Wedding Do We Count From?](which-wedding-do-we-count-from.md#which-wedding-do-we-count-from-index-b)
 Marrying the same person again leaves a couple with a choice of anniversaries. A defense of the years when neither had any claim on the other.
 
