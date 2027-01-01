@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:20 AM CST · <a name="i-sold-your-dinner-index-a"></a>[I Sold Your Dinner](Reflection%20on%20Gemini%20Neon%204148.md#i-sold-your-dinner-index-b)
+A friend brings food to a house in mourning. The person who eats it paid for supper in advance. Has anybody taken advantage of anybody else?
+
 ### January 1, 2027 · 3:18 AM CST · <a name="the-bank-got-there-first-index-a"></a>[The Bank Got There First](Reflection%20on%20Gemini%20Neon%204128.md#the-bank-got-there-first-index-b)
 An emergency payment reaches a flooded household by way of an overdrawn bank account. Which of the rescues in the original essay have we accomplished?
 
