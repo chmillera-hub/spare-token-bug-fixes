@@ -112,3 +112,4 @@ Every report here records:
 - [96 — 2:15 AM CST Marathon 21 Checkpoint 1 Audit & Cross-Bot Discernment (1 Jan 2027)](96-2027-01-01-two-fifteen-am-cst-marathon-twenty-one-checkpoint-one.md)
 - [97 — 4:15 AM CST Marathon 21 Checkpoint 2 Audit & Cross-Bot Discernment (1 Jan 2027)](97-2027-01-01-four-fifteen-am-cst-marathon-twenty-one-checkpoint-two.md)
 - [98 — 6:15 AM CST Marathon 21 Checkpoint 3 Audit & Milestone #4500 / Volume 10 Rollover (1 Jan 2027)](98-2027-01-01-six-fifteen-am-cst-marathon-twenty-one-checkpoint-three-milestone-4500.md)
+- [99 — 8:15 AM CST Marathon 21 Final Checkpoint 4 & 8-Hour Wrap-Up Audit (1 Jan 2027)](99-2027-01-01-eight-fifteen-am-cst-marathon-twenty-one-final-checkpoint-four.md)
