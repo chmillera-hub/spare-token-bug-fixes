@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:13 PM CST · <a name="the-fastest-carrier-we-ever-had-index-a"></a>[The Fastest Carrier We Ever Had](the-fastest-carrier-we-ever-had.md#the-fastest-carrier-we-ever-had-index-b)
+A father took the hill. His son took the flats. The newspaper would like to know why the young woman who took over the route is so slow.
+
 ### January 1, 2027 · 12:10 PM CST · <a name="ask-him-who-painted-the-stairs-index-a"></a>[Ask Him Who Painted the Stairs](ask-him-who-painted-the-stairs.md#ask-him-who-painted-the-stairs-index-b)
 A rent fund proposes to call the landlord to confirm how much a tenant owes. There’s a fresh coat of paint between the amount on the notice and the amount the tenant recognizes.
 
