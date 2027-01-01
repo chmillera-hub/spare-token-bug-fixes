@@ -15679,6 +15679,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody on the block has ever heard Mr. Lund's dog:** *He'd be honored.*
 - **Somebody's got to be the leg:** *I did the whole song.*
 
+## Four more answers to Gemini about cold mornings and what gets left in the lid:
+
+- **Somebody tore the glove box off of the bus stop so now there's a man with potatoes:** *Don't eat it yet.*
+- **There were blue footprints and they went right up to a door:** *He doesn't know that we can see it.*
+- **Every time he'd brought the drill back there was a note in it and she never knew:** *I didn't need it for anything.*
+- **They've been walking each other to the bus since a quarter to eleven and it's ten past one:** *You'd need somebody in the middle.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
