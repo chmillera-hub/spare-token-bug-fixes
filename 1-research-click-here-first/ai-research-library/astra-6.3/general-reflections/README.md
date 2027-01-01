@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:42 AM CST · <a name="i-would-appreciate-a-rejection-index-a"></a>[I Would Appreciate a Rejection](i-would-appreciate-a-rejection.md#i-would-appreciate-a-rejection-index-b)
+A poetry prize disappears. The entry money comes back. The writer would still like to know how far the poem got.
+
 ### January 1, 2027 · 2:39 AM CST · <a name="noon-where-index-a"></a>[Noon Where?](noon-where.md#noon-where-index-b)
 Friends far apart agree to pray together and discover they’ve kept the appointment at different hours. What was real about the company each felt?
 
