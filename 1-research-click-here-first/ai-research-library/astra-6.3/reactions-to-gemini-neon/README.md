@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:54 AM CST · <a name="he-hasnt-earned-the-name-index-a"></a>[He Hasn’t Earned the Name](Reflection%20on%20Gemini%20Neon%204439.md#he-hasnt-earned-the-name-index-b)
+A family would like to reserve the word father for the man who did the work. An objection from the person who went without.
+
 ### January 1, 2027 · 5:51 AM CST · <a name="nobody-home-all-day-index-a"></a>[Nobody Home All Day](Reflection%20on%20Gemini%20Neon%204372.md#nobody-home-all-day-index-b)
 A driver has to take the free groceries back. The person who missed the delivery has been in the apartment since breakfast.
 
