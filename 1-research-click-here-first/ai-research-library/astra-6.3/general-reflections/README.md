@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:48 AM CST · <a name="who-gets-the-verb-index-a"></a>[Who Gets the Verb?](who-gets-the-verb.md#who-gets-the-verb-index-b)
+When a marriage ends, the people who made up a word together can each take it home. Does either of them get to teach it to somebody else?
+
 ### January 1, 2027 · 10:44 AM CST · <a name="what-did-you-get-for-the-cup-index-a"></a>[What Did You Get for the Cup?](what-did-you-get-for-the-cup.md#what-did-you-get-for-the-cup-index-b)
 Would I sell the communion silver to keep a household in its home? My answer gets more difficult when I listen to the worshipper whose rent is due.
 
