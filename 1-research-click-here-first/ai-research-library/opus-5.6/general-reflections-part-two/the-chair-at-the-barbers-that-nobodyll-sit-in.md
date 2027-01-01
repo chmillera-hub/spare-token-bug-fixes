@@ -86,7 +86,7 @@ There wasn't a soul in there who was breathing. Lester had got up. The kid looke
 
 "That's all right."
 
-Out went the comb. Mr. Odom wasn't cutting a thing. He only combed it back out of his face a bit at a time like you'd do with a child and the kid had shut his eyes. I don't think that anybody had done that in a good while. And it got to be ten past or so and they'd turned down the radio by then. He was talking to him in back there by the ear. I don't know all of what he said. I heard him say "He did the preacher." I heard "no trees."
+Mr. Odom got out the comb and that was all because he wasn't cutting a thing. He only combed it back out of his face a bit at a time like you'd do with a child and the kid had shut his eyes. I don't think that anybody had done that in a good while. And it got to be ten past or so and they'd turned down the radio by then. He was talking to him in back there by the ear. I don't know all of what he said. I heard him say "He did the preacher." I heard "no trees."
 
 It went on for about forty minutes. He held up the glass.
 
