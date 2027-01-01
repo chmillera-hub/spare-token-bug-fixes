@@ -16181,6 +16181,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Have I been so vile all for nothing she said and there was only the cup:** *You'd better sit down.*
 - **The line goes through the bedroom and they've each got to sleep on their own side:** *Your foot's in Harding.*
 
+## going around in back and keeping somebody's door shut for her:
+
+- **He's lost and it's his own building:** *Because we're going in there.*
+- **No Patricia isn't here:** *You always pick up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
