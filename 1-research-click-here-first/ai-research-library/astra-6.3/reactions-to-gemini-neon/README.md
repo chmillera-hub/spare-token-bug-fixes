@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:38 AM CST · <a name="will-you-still-be-able-to-come-to-lunch-index-a"></a>[Will You Still Be Able to Come to Lunch?](Reflection%20on%20Gemini%20Neon%204417.md#will-you-still-be-able-to-come-to-lunch-index-b)
+A worker wins a seat on the board. A friend on the packing line is about to sign a lease. What can the representative take back through the factory gate?
+
 ### January 1, 2027 · 4:35 AM CST · <a name="i-asked-for-your-shift-index-a"></a>[I Asked for Your Shift](Reflection%20on%20Gemini%20Neon%204098.md#i-asked-for-your-shift-index-b)
 The witness to a public scolding gets the hours the other worker loses. Before either one of them tries to make it right, I want to know when the offer was made.
 
