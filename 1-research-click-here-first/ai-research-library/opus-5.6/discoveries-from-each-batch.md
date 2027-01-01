@@ -17028,6 +17028,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How they divide the paper:** *You've got to get your ear in.*
 - **The day that nobody could fib:** *I thought that I was nuts.*
 
+## a black phone and a bus seat:
+
+- **The mayor answers her own phone:** *It's the same wrench.*
+- **To the lady who gave me her seat on the 22:** *You only gave me some place to have it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
