@@ -74,7 +74,7 @@ He'd looked at her and he'd looked around her. You could see about the first two
 
 "I can wait" she said. "I've brought a thermos."
 
-He'd called the chief. And the chief had got as far as the corner in his car and he couldn't get through because of the people and he'd had to get out and walk. They'd all said good morning to him and he'd got it from every single one. I think that's what had undone him. Dwayne had gone by them with his hat on and his face got redder and redder and it was *good morning Ron* and *how's your knee* and it went on like that for a quarter of a mile. He'd had his hand on about half of those heads.
+He'd called the chief. And the chief had got as far as the corner in his car and he couldn't get through because of the people and he'd had to get out and walk. They'd all said good morning to him and he'd got it from every single one. I think that's what had undone him. Ron had gone by them with his hat on and his face got redder and redder and it was *good morning Ron* and *how's your knee* and it went on like that for a quarter of a mile. He'd had his hand on about half of those heads.
 
 And about the middle of it he'd stopped and it was in front of a fellow he'd played ball with.
 
@@ -90,11 +90,11 @@ I'd better tell you that the mayor was on the news and he'd said that nobody was
 
 It may all creep back and that fellow with the slide's got other towns.
 
-But it was a funny thing about that morning. Cheryl told me. Not a soul went home. They'd been let go and the door was locked and they'd just stood there in the street with their sandwiches and they were all looking at each other. You'd have thought that somebody had put the lights on. And there was Ackerman. Dwayne had lived across from her for eleven years and he'd always go in when she went out and she'd thought that he didn't like her.
+But it was a funny thing about that morning. Cheryl told me. Not a soul went home. They'd been let go and the door was locked and they'd just stood there in the street with their sandwiches and they were all looking at each other. You'd have thought that somebody had put the lights on. And there was Ackerman. He'd lived across from her for eleven years and he'd always go in when she went out and she'd thought that he didn't like her.
 
 "What'd they get *you* for?" said Cheryl.
 
-"Parking" said Ackerman. Dwayne had got his hat in his hands. "I thought that you knew."
+"Parking" said Ackerman. He'd got his hat in his hands. "I thought that you knew."
 
 ## Where the facts are from:
 
