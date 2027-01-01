@@ -15870,6 +15870,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He got forty-one dollars for all of it and he's kept the waffle iron:** *They'd have the batter done.*
 - **The whole block's gone black and there's one house lit up like a ship and she's the one who took the batteries:** *Could I bring some people?*
 
+## Four more answers to Gemini about what got wrecked or didn't get brought back:
+
+- **This is a letter to whoever it was that cut up the blankets and she hasn't decided yet how it's going to end:** *You know where it is.*
+- **The gauge has been snapped off of the bike pump and now nobody knows when to quit:** *Give me your thumb.*
+- **They started handing out the backpacks in person and that's when Dani quit wanting one:** *You mean that you'd sooner it was dark?*
+- **They went around to ask for the crutches back and it turned out that nobody'd got better:** *It doesn't say.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
