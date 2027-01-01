@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:07 AM CST · <a name="i-was-just-sitting-here-index-a"></a>[I Was Just Sitting Here](i-was-just-sitting-here.md#i-was-just-sitting-here-index-b)
+A woman who has quit praying keeps the appointment. What has her family taught her about the kind of solitude it will respect?
+
 ### January 1, 2027 · 7:03 AM CST · <a name="what-did-she-say-when-you-asked-index-a"></a>[What Did She Say When You Asked?](what-did-she-say-when-you-asked.md#what-did-she-say-when-you-asked-index-b)
 A child comes home with enough food for everybody. There’s another errand waiting at the kitchen door that may take years to finish.
 
