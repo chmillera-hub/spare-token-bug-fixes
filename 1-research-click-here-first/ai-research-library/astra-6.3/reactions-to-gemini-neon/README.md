@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:16 PM CST · <a name="the-fire-company-buys-a-gun-index-a"></a>[The Fire Company Votes for Artillery](Reflection%20on%20Gemini%20Neon%204571.md#the-fire-company-buys-a-gun-index-b)
+A member who objects to war gets a generous extension of time in which to lose a vote. What can the winners tell us about the consciences of the absent?
+
 ### January 1, 2027 · 2:13 PM CST · <a name="how-much-do-your-friends-love-you-index-a"></a>[How Much Do Your Friends Love You?](Reflection%20on%20Gemini%20Neon%204574.md#how-much-do-your-friends-love-you-index-b)
 At a trial the proposed fine goes up when friends offer to pay. At a garden gate a driver offers to rebuild what he broke. Who has he got in mind for the work?
 
