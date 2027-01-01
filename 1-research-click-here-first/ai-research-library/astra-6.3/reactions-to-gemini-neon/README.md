@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:15 AM CST · <a name="everybody-called-her-grandma-index-a"></a>[Everybody Called Her Grandma](Reflection%20on%20Gemini%20Neon%204449.md#everybody-called-her-grandma-index-b)
+Neighbors want to testify to the hospitality of a tenant facing eviction. The landlord wants to establish that a particular young man was her guest. What exactly did the neighbors see?
+
 ### January 1, 2027 · 11:11 AM CST · <a name="the-padlock-goes-home-with-the-bread-index-a"></a>[The Padlock Goes Home With the Bread](Reflection%20on%20Gemini%20Neon%204411.md#the-padlock-goes-home-with-the-bread-index-b)
 Follow a gift of surplus food into a shared kitchen. The person who had the least use for a lock behind the supermarket may have an urgent use for one at home.
 
