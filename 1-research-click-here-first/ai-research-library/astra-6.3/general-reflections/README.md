@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:14 AM CST · <a name="empty-the-closet-index-a"></a>[Empty the Closet](empty-the-closet.md#empty-the-closet-index-b)
+The tenant has done exactly what the repair notice required. When the repair is postponed, the owner still has a bedroom to go home to.
+
 ### January 1, 2027 · 5:12 AM CST · <a name="will-you-turn-for-me-index-a"></a>[Will You Turn for Me?](will-you-turn-for-me.md#will-you-turn-for-me-index-b)
 A pianist invites a friend to sit closer than anybody else at the concert. From that seat the friend may never hear the end of a favorite passage.
 
