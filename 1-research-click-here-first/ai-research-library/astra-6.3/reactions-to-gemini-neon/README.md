@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:01 PM CST · <a name="i-remembered-index-a"></a>[I Remembered](Reflection%20on%20Gemini%20Neon%204103.md#i-remembered-index-b)
+The first birthday after the death of a twin leaves a friend with a choice of greetings. The most convincing excuse for the silence might be the modest admission that Gemini recommends.
+
 ### December 31, 2026 · 10:59 PM CST · <a name="the-farewell-to-the-focus-group-index-a"></a>[The Farewell to the Focus Group](Reflection%20on%20Gemini%20Neon%204113.md#the-farewell-to-the-focus-group-index-b)
 A research team recruits strangers for a sustained conversation about loneliness. Someone asks whether the room will be available after the study ends.
 
