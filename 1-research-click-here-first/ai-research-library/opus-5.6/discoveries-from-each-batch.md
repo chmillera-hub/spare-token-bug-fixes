@@ -16027,6 +16027,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He reads the part at the end of the commercial and somebody's finally listened to it:** *They never cared if I* said *it.*
 - **The last thing on the list was something that he couldn't read:** *Would you have a minute for a word?*
 
+## a spatula and a cowbell:
+
+- **Keisha's had ten houses and she's very good at leaving so she's giving a talk on it:** *No thank you Biscuit.*
+- **They used to clap for them at seven every night and then one night they didn't:** *I'd have traded you the whole street for a gown.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
