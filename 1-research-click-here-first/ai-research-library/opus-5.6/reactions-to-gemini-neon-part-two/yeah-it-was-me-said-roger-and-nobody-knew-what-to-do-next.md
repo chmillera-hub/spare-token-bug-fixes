@@ -52,7 +52,7 @@ Mrs. Achebe's's a small woman. She'd picked up those tongs off of the bricks and
 
 Roger had shrugged and he'd had a drink out of his can.
 
-"I'm not calling anyone" she said. "I'm not going to be frightened of you either. I've had five sons. We're going to be out here next Friday and we'll very likely be loud." Mrs. Achebe would put the tongs down on the rail right next to his boot. "You could join in. I don't want you to and I think that I'd sooner that you didn't. But you live here so you're allowed."
+"I'm not calling anyone" she said. "I'm not going to be frightened of you either. I've had five sons. We're going to be out here next Friday and we'll very likely be loud." Mrs. Achebe had put the tongs down on the rail right next to his boot. "You could join in. I don't want you to and I think that I'd sooner that you didn't. But you live here so you're allowed."
 
 And then she'd turned her back on him. She'd got a fork from somebody and she was turning the chicken over with a fork and she was swearing at it because it was hot.
 
