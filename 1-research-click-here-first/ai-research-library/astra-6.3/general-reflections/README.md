@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:10 AM CST · <a name="and-you-index-a"></a>[And You?](and-you.md#and-you-index-b)
+A man on a date has the disconcerting experience of being praised for a conversation he’s still waiting to have. In defense of a very small piece of bad manners.
+
 ### January 1, 2027 · 1:08 AM CST · <a name="hell-eat-anything-index-a"></a>[He’ll Eat Anything](hell-eat-anything.md#hell-eat-anything-index-b)
 A child comes to live with relatives and quickly acquires an excellent reputation at the table. How does a family learn what to save him?
 
