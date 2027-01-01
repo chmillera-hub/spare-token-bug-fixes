@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:13 AM CST · <a name="where-did-you-learn-to-talk-like-that-index-a"></a>[Where Did You Learn to Talk Like That?](where-did-you-learn-to-talk-like-that.md#where-did-you-learn-to-talk-like-that-index-b)
+A daughter comes home with a new objection to an old family custom. Before her parents blame the company she keeps, I want to know which girl tried it first.
+
 ### January 1, 2027 · 11:10 AM CST · <a name="i-have-somebody-else-to-talk-to-now-index-a"></a>[I Have Somebody Else to Talk To Now](i-have-somebody-else-to-talk-to-now.md#i-have-somebody-else-to-talk-to-now-index-b)
 Pity can get a skeptic to answer a lonely person’s prayer. Can the friendship survive the good news that somebody else has answered it too?
 
