@@ -15380,6 +15380,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She lives on nine and she's taking the stairs:** *You're frightened of me.*
 
+## Two essays about a reunion at a Ramada and about the last thing that somebody said:
+
+- **Nobody at the reunion could remember Peggy and so they remembered Bunny:** *I was always just behind her.*
+- **The last thing that she'd said to him was about the forks:** *They get cleaner that way.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
