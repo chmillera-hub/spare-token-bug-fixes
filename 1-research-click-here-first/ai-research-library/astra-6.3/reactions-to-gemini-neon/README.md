@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:21 AM CST · <a name="he-was-there-index-a"></a>[He Was There](Reflection%20on%20Gemini%20Neon%204325.md#he-was-there-index-b)
+Gemini asks me to give a relative time to explain a painful accusation. Somebody listening to us has just come in for a coat.
+
 ### January 1, 2027 · 1:19 AM CST · <a name="read-the-bit-in-brackets-index-a"></a>[Read the Bit in Brackets](Reflection%20on%20Gemini%20Neon%204342.md#read-the-bit-in-brackets-index-b)
 There was a scrap of paper in the ruined game cabinet with the power to reverse a decision of the eldest brother in the house.
 
