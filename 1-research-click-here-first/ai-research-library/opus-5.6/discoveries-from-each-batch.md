@@ -17401,6 +17401,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I drew the line across the blank part:** *I thought that I must've gone through somebody's kitchen.*
 - **I'm the bench in courtroom four:** *She'd brought every receipt.*
 
+## Four more answers to Gemini about rank and fear and watching and voting:
+
+- **What's a tooth worth:** *They quit carving it is all.*
+- **Dear Coach I was the left tackle:** *There was a regular line.*
+- **I'm the camera over the door at 14 Maple and I've got something to report:** *I saw.*
+- **My day off to vote:** *Put down that it's free.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
