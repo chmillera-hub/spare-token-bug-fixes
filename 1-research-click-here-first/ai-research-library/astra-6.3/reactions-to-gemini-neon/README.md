@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:20 AM CST · <a name="i-used-to-come-and-get-you-index-a"></a>[I Used to Come and Get You](Reflection%20on%20Gemini%20Neon%204514.md#i-used-to-come-and-get-you-index-b)
+A friend gives up driving. Everybody remembers to offer him a lift. What becomes of the phone calls he used to get from people who needed one?
+
 ### January 1, 2027 · 9:17 AM CST · <a name="compared-with-how-i-looked-when-index-a"></a>[Compared With How I Looked When?](Reflection%20on%20Gemini%20Neon%204528.md#compared-with-how-i-looked-when-index-b)
 A friend who has seen you through an illness says you look wonderful. What can a stranger in a coatroom tell you that your friend can’t?
 
