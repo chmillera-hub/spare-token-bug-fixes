@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:25 PM CST · <a name="i-feel-disrespected-index-a"></a>[I Feel Disrespected](i-feel-disrespected.md#i-feel-disrespected-index-b)
+A father learns to speak about his feelings. His daughter would like to know whether she’s still in trouble.
+
 ### December 31, 2026 · 11:22 PM CST · <a name="above-the-table-index-a"></a>[Above the Table](above-the-table.md#above-the-table-index-b)
 A couple can develop an astonishingly efficient means of interrupting each other in company. I’d like to hear the interruption.
 
