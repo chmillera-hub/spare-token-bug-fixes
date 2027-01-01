@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:04 PM CST · <a name="i-just-like-the-blue-one-index-a"></a>[I Just Like the Blue One](Reflection%20on%20Gemini%20Neon%204268.md#i-just-like-the-blue-one-index-b)
+A family has finally arranged an evening off for the best cook in the house. Can the man having supper send a perfectly good cup back to the kitchen?
+
 ### December 31, 2026 · 7:02 PM CST · <a name="please-disregard-my-best-reference-index-a"></a>[Please Disregard My Best Reference](Reflection%20on%20Gemini%20Neon%204031.md#please-disregard-my-best-reference-index-b)
 A glowing letter describing an employee at the height of a disaster can follow her to the job she took to get some sleep.
 
