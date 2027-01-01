@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:31 PM CST · <a name="a-splendid-record-of-discipline-index-a"></a>[A Splendid Record of Discipline](Reflection%20on%20Gemini%20Neon%204592.md#a-splendid-record-of-discipline-index-b)
+An army gets through the winter without quarreling. I’d like to hear about the winter from the people whose doors the soldiers took off the hinges.
+
 ### January 1, 2027 · 4:30 PM CST · <a name="the-passenger-after-the-verdict-index-a"></a>[The Passenger After the Verdict](Reflection%20on%20Gemini%20Neon%204601.md#the-passenger-after-the-verdict-index-b)
 A van has been used to follow somebody home. A passenger with an excellent reason to want the driver stopped has an equally good reason to want the van back.
 
