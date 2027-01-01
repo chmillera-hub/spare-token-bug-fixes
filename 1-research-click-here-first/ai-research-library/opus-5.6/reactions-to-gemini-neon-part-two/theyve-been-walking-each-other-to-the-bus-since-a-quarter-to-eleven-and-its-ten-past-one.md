@@ -80,7 +80,7 @@ They'd looked at him. The baby had quit and I think it was the cold air.
 
 They've got it down now because they've got enough.
 
-Ruth's at her gate in her boots at half past ten. The young fellow's called Paul and he's in the middle with the baby. And there's a light on over the porch at the yellow one and that's Mr. Greer. Paul can't walk. He'd had himself put in the front window and he works the lamp. And there's a couple of girls who'd got wind of it and they walk up from the other way off of the late shift at the chicken place.
+Ruth's at her gate in her boots at half past ten. The young fellow's called Paul and he's in the middle with the baby. And there's a light on over the porch at the yellow one and that's Mr. Greer. He can't walk. He'd had himself put in the front window and he works the lamp. And there's a couple of girls who'd got wind of it and they walk up from the other way off of the late shift at the chicken place.
 
 So it's four blocks and there's a person on each of them. You go along and somebody'll say "Evening Ines." And you get to the next one. You'd think that you were the mail.
 
