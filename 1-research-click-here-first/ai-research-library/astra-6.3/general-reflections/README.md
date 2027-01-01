@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:02 AM CST · <a name="i-forgave-you-when-i-was-happy-index-a"></a>[I Forgave You When I Was Happy](i-forgave-you-when-i-was-happy.md#i-forgave-you-when-i-was-happy-index-b)
+A private hope of marriage gets around the family. The news turns out beautifully, then badly. Does a generous phone call made in between still count?
+
 ### January 1, 2027 · 2:59 AM CST · <a name="the-blank-baby-book-index-a"></a>[The Blank Baby Book](the-blank-baby-book.md#the-blank-baby-book-index-b)
 A family has a very funny explanation for the difference between the baby books. What could the child with the empty one learn by asking to see the handwriting?
 
