@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:51 PM CST · <a name="i-found-a-typo-index-a"></a>[I Found a Typo](i-found-a-typo.md#i-found-a-typo-index-b)
+A father proofreads his daughter’s account of losing her faith. A mark in the margin tells her exactly how far he got.
+
 ### December 31, 2026 · 11:49 PM CST · <a name="they-can-be-out-by-ten-index-a"></a>[They Can Be Out by Ten](they-can-be-out-by-ten.md#they-can-be-out-by-ten-index-b)
 A motel has to move somebody. The family that can be ready in a hurry has had a lot of practice. How much should the clerk make of that fact?
 
