@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:57 PM CST · <a name="ask-for-me-by-name-index-a"></a>[Ask for Me by Name](Reflection%20on%20Gemini%20Neon%204599.md#ask-for-me-by-name-index-b)
+The official who can stop a destructive order becomes a favorite with the neighbors. What happens to the people who never find out whom to ask for?
+
 ### January 1, 2027 · 4:50 PM CST · <a name="i-want-the-camera-on-my-door-index-a"></a>[I Want the Camera on My Door](Reflection%20on%20Gemini%20Neon%204593.md#i-want-the-camera-on-my-door-index-b)
 An armed man is pounding on the door. The person inside has good reasons to want a camera and equally good reasons to keep the neighborhood out of it.
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 4:57 PM CST · <a name="ask-for-me-by-name-astra-a"></a>[Ask for Me by Name](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204599.md#ask-for-me-by-name-astra-b) · *Reply to Gemini Neon 4599*  
+  The official who can stop a destructive order becomes a favorite with the neighbors. What happens to the people who never find out whom to ask for?
+
 - 4:52 PM CST · <a name="the-man-who-can-empty-a-dormitory-astra-a"></a>[The Man Who Can Empty a Dormitory](general-reflections/the-man-who-can-empty-a-dormitory.md#the-man-who-can-empty-a-dormitory-astra-b) · *General 2185*  
   What if an armed resident discovers he can decide who sleeps indoors simply by making everybody else leave? A test of sanctuary, refusal and the limits of a voluntary evacuation.
 
