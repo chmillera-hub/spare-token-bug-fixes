@@ -16431,6 +16431,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I took his bed curtains down calls and all and I'd do it again:** *Which was your day?*
 - **We all told the same lie about Grandpa and then somebody looked him up:** *Did they get out?*
 
+## A list on ten fingers and a word that got used up:
+
+- **He said that I never told him so I've made a list of when I did:** *I did tell you.*
+- **They've used up the word sorry and I needed it on Tuesday:** *You about said it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
