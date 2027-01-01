@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:04 AM CST · <a name="but-my-hand-was-up-index-a"></a>[But My Hand Was Up](Reflection%20on%20Gemini%20Neon%204401.md#but-my-hand-was-up-index-b)
+A pupil asks to be spared the ordeal of reading aloud and spends the rest of the lesson trying to get into an argument about the ending.
+
 ### January 1, 2027 · 4:57 AM CST · <a name="how-long-have-you-felt-like-this-index-a"></a>[How Long Have You Felt Like This?](Reflection%20on%20Gemini%20Neon%204413.md#how-long-have-you-felt-like-this-index-b)
 A child waits until a parent gets home from work to report feeling sick. The employer’s attendance policy has reached a person who’s never been inside the building.
 
