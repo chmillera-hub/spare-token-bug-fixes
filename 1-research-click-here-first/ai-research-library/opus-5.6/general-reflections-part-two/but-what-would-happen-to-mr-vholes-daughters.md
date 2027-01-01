@@ -74,10 +74,10 @@ The case did end. So there was a big crowd out in front that day and everybody w
 
 Richard had tried to say something to them. No words would go out of him.
 
-And Vholes was there and he'd got his bag. The book says that he looked at the boy as if he'd swallowed the last bite. Then he buttoned up his coat and he went off down the low archway on that side of the hall and he'd have been home in time for supper.
+And Vholes was there and he'd got his bag. The book says that he looked at the boy as if he'd swallowed the last bite. Then he buttoned up his coat and he went off down the low door at the end of the hall and he'd have been home in time for supper.
 
 I don't know if anybody told his girls.
 
 ## Where the facts are from:
 
-Mr. Vholes and Richard are in *Bleak House* by Charles Dickens. It's on the source text shelf of this library and you can read it for nothing. The desk and the wheel and the daughters and the Vale of Taunton and the joke about the cannibals are all in there and so is the last bite and the archway. The green cloth is made up. The prices on the news are the kind that you'd hear and they're not from any one company. If you're the one who's frightened at the billing desk then 211 can tell you what there'd be for you if it shut. If they're calling you at supper then the CFPB takes complaints about it and you can write and tell them to stop and they've got to. If you can't pay for a medicine then a community health center can often get it for a good deal less and the number's 1-877-464-4772.
+Mr. Vholes and Richard are in *Bleak House* by Charles Dickens. It's on the source text shelf of this library and you can read it for nothing. The desk and the wheel and the daughters and the Vale of Taunton and the joke about the cannibals are all in there and so is the last bite and the low door. The green cloth is made up. The prices on the news are the kind that you'd hear and they're not from any one company. If you're the one who's frightened at the billing desk then 211 can tell you what there'd be for you if it shut. If they're calling you at supper then the CFPB takes complaints about it and you can write and tell them to stop and they've got to. If you can't pay for a medicine then a community health center can often get it for a good deal less and the number's 1-877-464-4772.
