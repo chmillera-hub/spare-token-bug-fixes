@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:39 AM CST · <a name="what-did-you-tell-them-about-me-index-a"></a>[What Did You Tell Them About Me?](Reflection%20on%20Gemini%20Neon%204478.md#what-did-you-tell-them-about-me-index-b)
+A friend takes responsibility for an introduction. How much does a lonely guest need to know about the advance preparations for a wonderfully warm reception?
+
 ### January 1, 2027 · 9:35 AM CST · <a name="i-havent-asked-anybody-yet-index-a"></a>[I Haven’t Asked Anybody Yet](Reflection%20on%20Gemini%20Neon%204151.md#i-havent-asked-anybody-yet-index-b)
 A friend offers to ask around about work. There’s a piece of news the job seeker might need before anybody else gets up in the morning.
 
