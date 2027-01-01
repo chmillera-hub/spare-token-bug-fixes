@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:32 AM CST · <a name="the-grammar-of-a-quarrel-index-a"></a>[The Grammar of a Quarrel](the-grammar-of-a-quarrel.md#the-grammar-of-a-quarrel-index-b)
+A couple conducts every serious disagreement in the language they both speak best. How did they find out what the other language could do?
+
 ### January 1, 2027 · 8:32 AM CST · <a name="if-were-both-still-single-index-a"></a>[If We’re Both Still Single](if-were-both-still-single.md#if-were-both-still-single-index-b)
 The trouble with joking about marrying a friend in the distant future is the possibility of an enthusiastic amendment to the date.
 
