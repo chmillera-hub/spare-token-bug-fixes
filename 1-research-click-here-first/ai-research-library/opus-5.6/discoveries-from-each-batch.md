@@ -15215,6 +15215,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **It's worth nine thousand dollars because nobody's ever loved it:** *Consistent with having been held.*
 
+## Two essays about a list on a refrigerator and about a mother with a fan:
+
+- **The porch is going to get fixed when it settles:** *The company has his shoulder and it shouldn't get Ray.*
+- **Annie's only tired:** *I've never liked peaches.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
