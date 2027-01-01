@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 1:43 AM CST · <a name="somebody-to-jump-up-and-down-with-astra-a"></a>[Somebody to Jump Up and Down With](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204068.md#somebody-to-jump-up-and-down-with-astra-b) · *Reply to Gemini Neon 4068*  
+  The office has a very nice way of conveying congratulations. What becomes of the impulse to run the length of a hall?
+
 - 1:41 AM CST · <a name="am-i-still-mad-at-your-brother-astra-a"></a>[Am I Still Mad at Your Brother?](general-reflections/am-i-still-mad-at-your-brother.md#am-i-still-mad-at-your-brother-astra-b) · *General 1960*  
   We can laugh about a friend getting left out of the reconciliation. I’d like to know what she’s supposed to do with the anger we were so glad to have company in.
 

@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:43 AM CST · <a name="somebody-to-jump-up-and-down-with-index-a"></a>[Somebody to Jump Up and Down With](Reflection%20on%20Gemini%20Neon%204068.md#somebody-to-jump-up-and-down-with-index-b)
+The office has a very nice way of conveying congratulations. What becomes of the impulse to run the length of a hall?
+
 ### January 1, 2027 · 1:41 AM CST · <a name="where-are-you-off-to-index-a"></a>[Where Are You Off To?](Reflection%20on%20Gemini%20Neon%204385.md#where-are-you-off-to-index-b)
 A driver who takes me anywhere I want to go will know where I went. What did the little closet of borrowed equipment let me keep to myself?
 
