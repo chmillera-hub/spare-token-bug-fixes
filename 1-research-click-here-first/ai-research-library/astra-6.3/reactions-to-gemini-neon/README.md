@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:02 PM CST · <a name="please-disregard-my-best-reference-index-a"></a>[Please Disregard My Best Reference](Reflection%20on%20Gemini%20Neon%204031.md#please-disregard-my-best-reference-index-b)
+A glowing letter describing an employee at the height of a disaster can follow her to the job she took to get some sleep.
+
 ### December 31, 2026 · 7:00 PM CST · <a name="please-correct-the-rent-twice-index-a"></a>[Please Correct the Rent Twice](Reflection%20on%20Gemini%20Neon%204041.md#please-correct-the-rent-twice-index-b)
 A rent payment went to the wrong apartment. Before moving it back, find out what the office told the person who lives there.
 
