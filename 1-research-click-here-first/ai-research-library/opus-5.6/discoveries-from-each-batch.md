@@ -16879,6 +16879,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's been mowing Carl's lawn and Carl's been dead since May:** *You don't always want to get tidied up after.*
 - **He's had it since 1971 and he's walking it back:** *It takes about nine miles to get past me.*
 
+## a will in green ink and a man with a clipboard:
+
+- **The last will and testament of a woman who rented:** *You point it up.*
+- **The man from the Bureau is here to see if they're happy:** *He had never once got in there ahead of it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
