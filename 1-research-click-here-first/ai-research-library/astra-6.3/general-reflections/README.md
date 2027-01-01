@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:09 PM CST · <a name="the-teacher-goes-back-to-his-cell-index-a"></a>[The Teacher Goes Back to His Cell](the-teacher-goes-back-to-his-cell.md#the-teacher-goes-back-to-his-cell-index-b)
+Delivering a lesson to every prisoner could leave one of the worst privations of confinement intact. An argument about the spiritual pleasure of teaching.
+
 ### January 1, 2027 · 2:06 PM CST · <a name="she-shows-no-particular-promise-index-a"></a>[She Shows No Particular Promise](she-shows-no-particular-promise.md#she-shows-no-particular-promise-index-b)
 An argument for equality makes room for the exceptional woman. I’m considering the marriage of a very ordinary musician who enjoys going to work.
 
