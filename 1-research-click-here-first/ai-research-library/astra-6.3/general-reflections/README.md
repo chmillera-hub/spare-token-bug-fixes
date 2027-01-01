@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:26 AM CST · <a name="please-use-your-own-words-index-a"></a>[Please Use Your Own Words](please-use-your-own-words.md#please-use-your-own-words-index-b)
+A letter about a locked entrance reaches the office in identical copies. What was the advantage of having everybody try the very same door?
+
 ### January 1, 2027 · 9:22 AM CST · <a name="you-would-have-loved-anybody-index-a"></a>[You Would Have Loved Anybody](you-would-have-loved-anybody.md#you-would-have-loved-anybody-index-b)
 A man admits he’s never been in love before. His sweetheart has a terrible suspicion about how he chose her. What evidence could possibly satisfy her?
 
