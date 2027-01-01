@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:13 PM CST · <a name="when-the-visit-ends-the-engagement-index-a"></a>[When the Visit Ends the Engagement](Reflection%20on%20Gemini%20Neon%204210.md#when-the-visit-ends-the-engagement-index-b)
+If a prison calls a visit successful when it steadies a man, where can the woman he loves go to tell him the truth?
+
 ### December 31, 2026 · 6:11 PM CST · <a name="which-part-made-you-think-of-me-index-a"></a>[Which Part Made You Think of Me?](Reflection%20on%20Gemini%20Neon%204067.md#which-part-made-you-think-of-me-index-b)
 A friend forwards a joke about a miserable marriage. I have my choice of laughing, worrying and making a rather large mistake.
 
