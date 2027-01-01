@@ -17113,6 +17113,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've changed she said:** *I don't do that anymore. But I do you.*
 - **The lights are out in the whole building:** *Now we can see each other.*
 
+## a brick and a washer:
+
+- **Nobody drops by anymore:** *It was for whoever.*
+- **A talk for the new fellow about the customers:** *You don't put on a clean shirt for a washer.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
