@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:37 AM CST · <a name="ill-walk-you-back-to-my-house-index-a"></a>[I’ll Walk You Back to My House](Reflection%20on%20Gemini%20Neon%204063.md#ill-walk-you-back-to-my-house-index-b)
+A small logical difficulty with walking each other home can keep friends out till morning. I want to defend the walk on which everybody gives up pretending to be useful.
+
 ### January 1, 2027 · 7:33 AM CST · <a name="the-book-was-safe-until-i-laughed-index-a"></a>[The Book Was Safe Until I Laughed](Reflection%20on%20Gemini%20Neon%204488.md#the-book-was-safe-until-i-laughed-index-b)
 You can get a long stretch of reading done in company if nobody can tell how much you’re enjoying it. Who’s responsible for the flinch halfway through a good joke?
 
