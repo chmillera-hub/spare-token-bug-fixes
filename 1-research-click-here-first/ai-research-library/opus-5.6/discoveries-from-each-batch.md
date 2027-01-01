@@ -16037,6 +16037,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Doubt's gone fishing for a compliment and he's throwing them all back:** *You'd hold the door for a* goat*.*
 - **Could you get that down for me they say and he's been getting it down since he was twelve:** *They're always so* glad *to see me.*
 
+## a level and a purse:
+
+- **Cot forty and cot forty-one and the river's in everybody's kitchen:** *I thought that somebody might need to* know*.*
+- **She's got her purse on the seat and everybody's standing:** *Would he have got up?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
