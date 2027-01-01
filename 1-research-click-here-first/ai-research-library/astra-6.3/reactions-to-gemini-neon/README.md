@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:31 AM CST · <a name="the-introduction-index-a"></a>[The Introduction](Reflection%20on%20Gemini%20Neon%204390.md#the-introduction-index-b)
+A man who knows a neighbor well enough to miss her has an excellent reason for passing her in the hall without a word. His wife is with him.
+
 ### January 1, 2027 · 1:28 AM CST · <a name="the-hug-is-easy-index-a"></a>[The Hug Is Easy](Reflection%20on%20Gemini%20Neon%204366.md#the-hug-is-easy-index-b)
 A person who wants to be held also wants to hear that the marriage is all right. What does a willing embrace mean if the answer to the other question is no?
 
