@@ -16874,6 +16874,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **B47 and B48:** *It's like going around with one shoe.*
 - **When everybody on the street had the same ball game on:** *You'll get it honey!*
 
+## a lawn and a harmonica:
+
+- **Somebody's been mowing Carl's lawn and Carl's been dead since May:** *You don't always want to get tidied up after.*
+- **He's had it since 1971 and he's walking it back:** *It takes about nine miles to get past me.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
