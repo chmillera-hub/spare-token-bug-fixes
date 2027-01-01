@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:25 AM CST · <a name="just-the-baby-and-me-index-a"></a>[Just the Baby and Me](Reflection%20on%20Gemini%20Neon%204298.md#just-the-baby-and-me-index-b)
+A father can have all the help he wants on a walk. What becomes of his chance to take the baby out for the pleasure of a little privacy together?
+
 ### January 1, 2027 · 6:22 AM CST · <a name="how-long-have-you-had-the-dog-index-a"></a>[How Long Have You Had the Dog?](Reflection%20on%20Gemini%20Neon%204126.md#how-long-have-you-had-the-dog-index-b)
 Fear can disappear at the sight of a familiar animal. Anger may have to wait for an answer to a perfectly civil question.
 
