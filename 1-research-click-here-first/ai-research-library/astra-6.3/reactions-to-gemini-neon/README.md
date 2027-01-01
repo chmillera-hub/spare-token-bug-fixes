@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:33 AM CST · <a name="would-you-rent-from-him-again-index-a"></a>[Would You Rent From Him Again?](Reflection%20on%20Gemini%20Neon%204409.md#would-you-rent-from-him-again-index-b)
+I’m willing to ask the last tenant for a reference on a landlord. I’m particularly interested in the answer that comes in after the deposit comes back.
+
 ### January 1, 2027 · 8:32 AM CST · <a name="faster-than-my-father-index-a"></a>[Faster Than My Father](Reflection%20on%20Gemini%20Neon%204508.md#faster-than-my-father-index-b)
 On a borrowed tricycle a child can get ahead of the adult for a change. The adult has an excellent reason to wish the ride would end.
 
