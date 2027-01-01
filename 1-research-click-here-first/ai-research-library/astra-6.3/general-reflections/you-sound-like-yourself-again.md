@@ -50,11 +50,17 @@ Because there's an outside chance that the sister has been looking forward to it
 
 I think he could tell her the truth about what he's listening for. He wants to know whether she can still get a kick out of the way he talks without finding anything the matter with it. That's a pretty delicate distinction to ask a person to make in the course of laughing her head off. It could take them a while to get it sorted out.
 
-Something I hope they'll have occasion to discuss is an achievement readily available to the two of them on the telephone and almost impossible in the presence of the rest of the family. They can get to talking about some perfectly contemporary difficulty with the children and in the course of puzzling it out together come up with an expression neither of them has heard before. He starts it. She improves on it. By the time they hang up they can barely stand to hear it.
+What I'd most like them to get sorted out is the question of who got the job next. In the time since she went home to practice on her brother she may have risen considerably in the estimation of the people who hired her. She may be answering the telephone now when somebody calls to ask about an opening.
 
-Let him try it out on the people at home. Let her get a little mileage out of it at work. It might survive the trip in either direction. It might require so much explanation that each of them will have to get back on the phone to the only other person on earth who can appreciate it.
+That old exercise could be a thing of almost diabolical convenience to her. She can pick out in the course of a brief inquiry about the hours a sound that once took her a whole evening to get her brother to catch. She could even do the applicant a little favor and pass along the trick of getting rid of it before the interview.
 
-I like their chances of knowing each other by ear well into old age if they keep having to call each other up for the sheer satisfaction of using a word that will never take either of them a day further back than last week.
+I think there might be some satisfaction for both of them in the brother getting a call for help with that particular temptation. He's in a position to remind her how much of what a caller says can get past you while you're listening so hard for a sound you promised somebody you'd stop.
+
+What did the applicant want to know about the hours?
+
+Go back and answer her. Give her the appointment. And if the old objection comes up at the office, the woman they learned to trust with the telephone can give them her professional opinion of the difficulty of making out what the caller was saying.
+
+Under the circumstances I think it would be a piece of exquisite justice if they had to ask her to repeat herself.
 
 ---
 
