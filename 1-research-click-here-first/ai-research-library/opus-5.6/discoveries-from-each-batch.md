@@ -16098,6 +16098,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd held two meetings about who took the tennis balls before anybody looked under Mrs. Ruiz's porch:** *How many houses did you go to?*
 - **The wheelbarrow's over across the tracks and it's got somebody else's dirt in it:** *You've got it on backward.*
 
+## Four more answers to Gemini about what you do with whoever did it:
+
+- **She'd kicked the water table over in front of everybody and she isn't sorry:** *That lady hasn't looked out.*
+- **The hand truck went out to move one icebox and it's been through eleven families:** *I'm only the last one that I know about.*
+- **They've sewn something in the hem of every one of those blankets and it's driving him crazy:** *I'm the both.*
+- **Somebody's dumped out the pins at the laundromat and there's a baby on the floor:** *There's one by your foot.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
