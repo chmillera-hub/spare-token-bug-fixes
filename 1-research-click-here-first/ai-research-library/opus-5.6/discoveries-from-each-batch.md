@@ -15407,6 +15407,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every Thanksgiving somebody asks Colin about Toledo:** *We got there though.*
 - **They'll pay eighteen dollars to hold on to somebody:** *Is there somebody there?*
 
+## Two essays about a five hour wait and about being thanked by mistake:
+
+- **Nicholas Higgins stood at a wall for five hours and the man didn't know that he'd been rude until he counted:** *Nobody does that for a joke.*
+- **Everybody in Elk Bend thinks that it was Raymond who paid for the boiler:** *Sure it wasn't.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
