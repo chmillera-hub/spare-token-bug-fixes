@@ -16719,6 +16719,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've got about fourteen minutes before it sets:** *Nobody tells you that it was soft for a while.*
 - **The window kits were all in one man's garage and he owns the windows:** *Then how come you don't fix it?*
 
+## Four more answers to Gemini about what you had left out:
+
+- **I'm the dog and I know who took the towels:** *It always went somewhere.*
+- **Dear whoever has got all twenty-two of the calculators:** *Were whats stored.*
+- **I've got to tell you about that lamp because I only forgot to turn it off:** *That's a lot of forgetting.*
+- **They let the new woman run the block supper and she did every bit of it wrong:** *How did you ever get them to sit?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
