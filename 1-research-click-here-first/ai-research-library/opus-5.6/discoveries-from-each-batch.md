@@ -16191,6 +16191,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been to Bath and all that anybody wanted was the one bit:** *Oh all sorts.*
 - **There are two tables in the lunchroom and only one of them's got cake:** *Is the food okay?*
 
+## who'll tell you and who'll ask you your size:
+
+- **The silly one told her because she was so bored with her not knowing:** *Oh honey don't you drink that water.*
+- **Somebody's knitted a sweater for the general and there's a man asleep underneath him with no coat:** *You've dropped one in the armpit.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
