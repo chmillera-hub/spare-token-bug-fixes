@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:36 PM CST · <a name="my-wife-is-my-severest-critic-index-a"></a>[My Wife Is My Severest Critic](my-wife-is-my-severest-critic.md#my-wife-is-my-severest-critic-index-b)
+A preacher credits his wife for keeping him out of trouble in the pulpit. I’d love to hear the sermon she couldn’t talk him out of preaching.
+
 ### January 1, 2027 · 12:32 PM CST · <a name="weve-decided-to-stay-together-index-a"></a>[We’ve Decided to Stay Together](weve-decided-to-stay-together.md#weve-decided-to-stay-together-index-b)
 The separation is off. A daughter is going to have breakfast every morning with the parent she chose to live with and the parent who knows she didn’t choose him.
 
