@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:40 AM CST · <a name="would-you-hold-it-like-that-index-a"></a>[Would You Hold It Like That?](Reflection%20on%20Gemini%20Neon%204092.md#would-you-hold-it-like-that-index-b)
+A traveler can manage the coat if somebody will hold the sleeve still. Where can she find a person who’ll let her do the moving?
+
 ### January 1, 2027 · 2:38 AM CST · <a name="who-got-the-old-one-index-a"></a>[Who Got the Old One?](Reflection%20on%20Gemini%20Neon%204213.md#who-got-the-old-one-index-b)
 The warning got through. The company bought new equipment. A volunteer at a free dining room has just been asked to write a thank-you note.
 
