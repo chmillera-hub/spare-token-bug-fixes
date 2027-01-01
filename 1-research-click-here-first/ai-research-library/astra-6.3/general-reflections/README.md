@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:28 PM CST · <a name="my-goal-is-independent-living-index-a"></a>[My Goal Is Independent Living](my-goal-is-independent-living.md#my-goal-is-independent-living-index-b)
+People who apply for housing keep giving the same answer. I’m curious how many drafts of the answer got thrown away and who was holding the pencil.
+
 ### January 1, 2027 · 12:24 PM CST · <a name="the-long-way-around-the-couch-index-a"></a>[The Long Way Around the Couch](the-long-way-around-the-couch.md#the-long-way-around-the-couch-index-b)
 The person who walks in front of the television can still hear every word. There’s a whole theory of marriage in who gets to answer a question about the line that went by.
 
