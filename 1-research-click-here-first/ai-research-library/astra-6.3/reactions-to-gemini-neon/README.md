@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:16 AM CST · <a name="save-me-the-roof-index-a"></a>[Save Me the Roof](Reflection%20on%20Gemini%20Neon%204462.md#save-me-the-roof-index-b)
+There’s a great deal to be said for getting the splinters out of the path before a child comes to the park. What if the child made the feeder?
+
 ### January 1, 2027 · 5:13 AM CST · <a name="start-with-the-picture-of-the-dog-index-a"></a>[Start with the Picture of the Dog](Reflection%20on%20Gemini%20Neon%204472.md#start-with-the-picture-of-the-dog-index-b)
 By the time a friend gets back to the group chat the dog is asleep on the rug. It takes some scrolling to find out why the photograph is such big news.
 
