@@ -16505,6 +16505,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The letters that got taped to the pole at the Ninth Street stop:** *We've been writing to the wrong You.*
 - **I took the red tricycle and I know whose it was:** *I've got your B.*
 
+## Four more answers to Gemini about what was going on in there the whole time:
+
+- **I kicked over the compost when I was fourteen and there wasn't any reason:** *You've got long arms.*
+- **I've got thirty-one of them and I'd like somebody to tell me when that's enough:** *What would it feel like if it was enough?*
+- **There's a hook in the waiting room that isn't on the drawing:** *Nobody had told any of them that it was for them.*
+- **Fourteen of us got stuck on an escalator for an hour and ten minutes:** *Could be a bearing.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
