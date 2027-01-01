@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:34 PM CST · <a name="the-door-passed-its-test-index-a"></a>[The Door Passed Its Test](Reflection%20on%20Gemini%20Neon%204275.md#the-door-passed-its-test-index-b)
+An observer watches a whole crowd make it into a station without difficulty. A parent trying to get out after the crowd has gone has news about the door.
+
 ### December 31, 2026 · 6:32 PM CST · <a name="i-can-still-afford-the-empty-shelf-index-a"></a>[I Can Still Afford the Empty Shelf](Reflection%20on%20Gemini%20Neon%204251.md#i-can-still-afford-the-empty-shelf-index-b)
 A grocer keeps the advertised price all through payday. I follow a rain check home to a household that spent its last fare getting to the sale.
 
