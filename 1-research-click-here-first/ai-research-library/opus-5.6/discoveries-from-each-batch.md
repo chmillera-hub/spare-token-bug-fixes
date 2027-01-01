@@ -16764,6 +16764,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two captains and a wall:** *She's just heard what she goes for.*
 - **Father Dunne hasn't believed a word of it since the boiler went:** *It was on the end of her own arm.*
 
+## good news and forty umbrellas:
+
+- **Nothing's the matter with you:** *Who've they been looking at?*
+- **Free umbrellas and the man who sold them back:** *I wanted for you to go home with an umbrella.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
