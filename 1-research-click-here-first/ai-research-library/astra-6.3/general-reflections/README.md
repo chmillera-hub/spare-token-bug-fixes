@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:33 AM CST · <a name="will-you-still-lend-me-the-car-index-a"></a>[Will You Still Lend Me the Car?](will-you-still-lend-me-the-car.md#will-you-still-lend-me-the-car-index-b)
+A daughter wants somebody else to teach her to drive. Whether she can tell her father what frightened her depends on what happens to the keys.
+
 ### January 1, 2027 · 10:28 AM CST · <a name="the-other-side-of-the-street-index-a"></a>[The Other Side of the Street](the-other-side-of-the-street.md#the-other-side-of-the-street-index-b)
 A father teaches a boy to cross the street by himself. How much of the walk did either of them mean to give up?
 
