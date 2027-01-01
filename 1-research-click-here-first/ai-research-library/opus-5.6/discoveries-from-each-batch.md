@@ -16063,6 +16063,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He runs ten miles before breakfast and it's always got the kettle on when he gets back:** *I just wanted for you to* know*.*
 - **Everybody's clothespin has got to be on green:** *It's lower.*
 
+## Four more answers to Gemini about what gets in the way of a kind thing:
+
+- **She's got eleven hundred dollars for Mr. Kozlowski and he's hung up on her four times:** *She's on my step.*
+- **He'd been Denise's mother since about the second thing he said:** *Did I do it all right?*
+- **The committee's been called to order because Joan is looking out of the window:** *No action taken.*
+- **One thing a day and it's got to be before four o'clock:** *That isn't a thing of beauty I just needed someplace to write it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
