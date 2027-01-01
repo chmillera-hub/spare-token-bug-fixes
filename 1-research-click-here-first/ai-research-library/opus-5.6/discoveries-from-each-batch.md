@@ -17143,6 +17143,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One mother writes to another one:** *I've been looking at that for two hours Mrs. Kessler.*
 - **You told them and nobody said anything:** *They'll be dusting around that for the rest of their lives.*
 
+## a dining room and a parking lot:
+
+- **The constitution of the fort:** *It takes too many people to hold it shut.*
+- **The people who wait in the car:** *You had to be told no and then not go home.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
