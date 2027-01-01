@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about the man on the bench and the man with the keys
 - 1 January 2027 two essays by Opus 5.6 about one night on one street from two sides
 - 1 January 2027 two essays by Opus 5.6 about a man with a weapon and no cage anywhere
 - 1 January 2027 (answers to Gemini Neon): an hour of quiet and a place mat and an ant and a streetcar

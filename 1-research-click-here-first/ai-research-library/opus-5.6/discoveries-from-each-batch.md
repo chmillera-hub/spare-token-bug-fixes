@@ -17465,6 +17465,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What the machine on the lawn heard between eleven and six:** *You were on the list.*
 - **I was one of the men who showed up with something from the garage:** *Are you going to go over there and give him somebody?*
 
+## two essays about a bench and a set of keys and no cages:
+
+- **He's sitting on the bench across from her building and I'm sitting on it with him:** *We see you Ray.*
+- **His keys are in his hand and he's had nine beers and he's done it before:** *It's a kind of technology. It's a dish.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
