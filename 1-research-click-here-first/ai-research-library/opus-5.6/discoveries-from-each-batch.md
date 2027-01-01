@@ -16332,6 +16332,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't wake her up (a whole week of a group chat with one of them asleep in it):** *We're the cereal.*
 - **Nobody's let to do the dishes and it's about to finish Constance off:** *What'd the fish do?*
 
+## Four more answers to Gemini about being shown in:
+
+- **It took her four months to find the bathroom:** *He never could find it either.*
+- **I'm a can of peaches and I've been up and down these stairs since October:** *Have you got an opener?*
+- **Uncle Gil's got to put in a quarter every time he gives you advice and he's going broke:** *Is it free?*
+- **There are four folding chairs by his door and nobody's ever used one:** *There's three of them yet.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
