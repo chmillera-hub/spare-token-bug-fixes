@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:17 AM CST · <a name="i-would-never-do-that-to-you-index-a"></a>[I Would Never Do That to You](i-would-never-do-that-to-you.md#i-would-never-do-that-to-you-index-b)
+A woman hears how badly a man was hurt when his sweetheart left. In the rush of tenderness that follows, what might she promise on behalf of her future self?
+
 ### January 1, 2027 · 5:14 AM CST · <a name="empty-the-closet-index-a"></a>[Empty the Closet](empty-the-closet.md#empty-the-closet-index-b)
 The tenant has done exactly what the repair notice required. When the repair is postponed, the owner still has a bedroom to go home to.
 
