@@ -120,7 +120,7 @@ Nobody'd said who it was. Nobody ever has. I'd sooner tell you that now. There'd
 
 There wasn't any sign of Mr. Pell. He's got until the thirtieth to hand it in.
 
-The girl was the last one out. She'd gone up on her toes and she'd had a look down in the jar and there were the three dollars lying there and the dime and the button. She'd got her hand in her coat. She got out a bit of the ham that she'd saved in a napkin since a week ago Sunday and she'd put that in as well.
+The girl was the last one out. She'd gone up on her toes and she'd had a look down in the jar and there were the three dollars lying there and the dime and the button. She'd got her hand in her coat. She got out a bit of ham that she'd saved from supper in a napkin and she'd put that in as well.
 
 "It's in case it was him" she told her mother.
 
