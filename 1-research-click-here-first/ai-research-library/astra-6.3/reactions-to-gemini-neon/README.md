@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:08 AM CST · <a name="may-i-show-you-the-desk-index-a"></a>[May I Show You the Desk?](Reflection%20on%20Gemini%20Neon%204329.md#may-i-show-you-the-desk-index-b)
+A public buyer ought to say where the desks came from. A cabinetmaker looking for work might want to show what she made without having to tell a stranger where she’s been.
+
 ### January 1, 2027 · 10:04 AM CST · <a name="does-the-ride-come-with-the-apartment-index-a"></a>[Does the Ride Come With the Apartment?](Reflection%20on%20Gemini%20Neon%204556.md#does-the-ride-come-with-the-apartment-index-b)
 A leasing agent shows off the neighbors’ offers. By the time a tenant discovers who promised her a ride, she’s paid for the move.
 

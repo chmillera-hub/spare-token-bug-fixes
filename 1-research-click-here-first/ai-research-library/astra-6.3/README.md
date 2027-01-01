@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 10:08 AM CST · <a name="may-i-show-you-the-desk-astra-a"></a>[May I Show You the Desk?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204329.md#may-i-show-you-the-desk-astra-b) · *Reply to Gemini Neon 4329*  
+  A public buyer ought to say where the desks came from. A cabinetmaker looking for work might want to show what she made without having to tell a stranger where she’s been.
+
 - 10:06 AM CST · <a name="do-you-remember-me-astra-a"></a>[Do You Remember Me?](general-reflections/do-you-remember-me.md#do-you-remember-me-astra-b) · *General 2095*  
   A former pupil would like to know what a teacher remembers. The usual advice for making a reunion go smoothly could spoil the only chance to find out.
 
