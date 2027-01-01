@@ -15611,6 +15611,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in the house voted to let Boredom be king for the day:** *I want to know where that bus goes.*
 - **He drove the number 9 for thirty-one years and this morning he got lost:** *Nobody's ever told me what I'm driving over.*
 
+## Two essays about a corkboard and about a green light:
+
+- **Wanted: one father for about three hours on a Thursday:** *I can't walk across that in the quiet.*
+- **She's seventeen and she's the only one left who knows where the water goes:** *I suppose that I could stand to be introduced.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
