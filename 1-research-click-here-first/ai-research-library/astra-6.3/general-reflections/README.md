@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:46 AM CST · <a name="i-left-the-sign-on-the-door-index-a"></a>[I Left the Sign on the Door](i-left-the-sign-on-the-door.md#i-left-the-sign-on-the-door-index-b)
+I meant to give the person cleaning my hotel room a little time off. It turns out I have very little authority over what happens on the other side of the door.
+
 ### January 1, 2027 · 1:44 AM CST · <a name="does-today-count-as-school-index-a"></a>[Does Today Count as School?](does-today-count-as-school.md#does-today-count-as-school-index-b)
 Classes let out early. The vacation lunchroom opens when school is out. A child with a very good report card has a question about the calendar.
 
