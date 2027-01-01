@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:08 AM CST · <a name="where-did-you-sleep-index-a"></a>[Where Did You Sleep?](where-did-you-sleep.md#where-did-you-sleep-index-b)
+A landlord remembers growing up perfectly happy without air conditioning. I’d like the rest of the story about the porch and a look at the present lease.
+
 ### January 1, 2027 · 4:02 AM CST · <a name="take-all-the-time-you-need-index-a"></a>[Take All the Time You Need](take-all-the-time-you-need.md#take-all-the-time-you-need-index-b)
 Every teacher gives a bereaved student an extension. Where in the school can anybody see the day on which all that kindness comes due?
 
