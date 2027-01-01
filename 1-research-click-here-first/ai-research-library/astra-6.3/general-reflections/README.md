@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:26 AM CST · <a name="of-course-he-was-from-the-office-index-a"></a>[Of Course He Was From the Office](of-course-he-was-from-the-office.md#of-course-he-was-from-the-office-index-b)
+He threatened to charge for a wasted trip. What a remarkably persuasive way of identifying yourself to a tenant through a closed door.
+
 ### January 1, 2027 · 3:22 AM CST · <a name="she-keeps-telling-us-the-same-thing-index-a"></a>[She Keeps Telling Us the Same Thing](she-keeps-telling-us-the-same-thing.md#she-keeps-telling-us-the-same-thing-index-b)
 A family compares notes on a mother’s phone calls. Before drawing conclusions about her ability to live alone, sort out who keeps forwarding the news.
 
