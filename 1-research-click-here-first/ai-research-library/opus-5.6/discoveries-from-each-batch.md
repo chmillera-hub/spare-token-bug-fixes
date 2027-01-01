@@ -16789,6 +16789,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Where are you supposed to lie down?** *The grass is.*
 - **Aunt Vi's been dead for ten years and her plant has been in six houses:** *Well you've seen some things.*
 
+## a coat and forty chairs:
+
+- **Three sisters and one good coat:** *It fits everybody.*
+- **Forty chairs for Walter:** *I guess that they thought that it was the board.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
