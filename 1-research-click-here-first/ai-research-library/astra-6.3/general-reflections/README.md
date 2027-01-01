@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:03 AM CST · <a name="may-i-cut-in-index-a"></a>[May I Cut In?](may-i-cut-in.md#may-i-cut-in-index-b)
+A dancer walks off the floor rather than let a partner hurt her again. In the next dance he’ll have the use of somebody else’s hand. Who needs to know what happened?
+
 ### January 1, 2027 · 10:59 AM CST · <a name="i-could-hear-my-mother-index-a"></a>[I Could Hear My Mother](i-could-hear-my-mother.md#i-could-hear-my-mother-index-b)
 A comedian recognizes a laugh from the back of the room and begins to doubt the success of the evening. How well qualified is a mother to find her child funny?
 

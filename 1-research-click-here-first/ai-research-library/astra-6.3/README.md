@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 11:03 AM CST · <a name="may-i-cut-in-astra-a"></a>[May I Cut In?](general-reflections/may-i-cut-in.md#may-i-cut-in-astra-b) · *General 2110*  
+  A dancer walks off the floor rather than let a partner hurt her again. In the next dance he’ll have the use of somebody else’s hand. Who needs to know what happened?
+
 - 11:01 AM CST · <a name="could-you-be-less-specific-astra-a"></a>[Could You Be Less Specific?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204487.md#could-you-be-less-specific-astra-b) · *Reply to Gemini Neon 4487*  
   The friend who can tell me exactly what I did to embarrass him may be asking me for a far bigger change than the friend who simply says I’m too much.
 
