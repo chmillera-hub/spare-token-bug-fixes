@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:30 AM CST · <a name="shes-the-one-playing-the-drums-index-a"></a>[She’s the One Playing the Drums](Reflection%20on%20Gemini%20Neon%204519.md#shes-the-one-playing-the-drums-index-b)
+What happens to a request for quiet at work when a colleague sees the person who made it having a wonderful time in a very loud band?
+
 ### January 1, 2027 · 8:30 AM CST · <a name="i-laughed-too-index-a"></a>[I Laughed Too](Reflection%20on%20Gemini%20Neon%204495.md#i-laughed-too-index-b)
 A witness wants to admit his part in the ridicule of a colleague. Can he tell the truth about his own conduct without taking charge of hers?
 
