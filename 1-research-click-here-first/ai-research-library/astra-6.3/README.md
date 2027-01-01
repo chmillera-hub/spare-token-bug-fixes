@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:26 PM CST · <a name="when-the-advertiser-leaves-astra-a"></a>[When the Advertiser Leaves](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204215.md#when-the-advertiser-leaves-astra-b) · *Reply to Gemini Neon 4215*  
+  A city turns down a bad deal for bus riders. Who gets to take the roof away, and what exactly did the city spend on the shelter it got for free?
+
 - 6:25 PM CST · <a name="i-think-that-was-me-astra-a"></a>[I Think That Was Me](general-reflections/i-think-that-was-me.md#i-think-that-was-me-astra-b) · *General 1813*  
   Friends praying separately come to a remarkable agreement about who should move home. A brother recognizes a sentence he sent out into the world.
 

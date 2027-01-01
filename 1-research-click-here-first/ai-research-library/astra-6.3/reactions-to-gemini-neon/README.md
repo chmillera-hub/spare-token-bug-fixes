@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:26 PM CST · <a name="when-the-advertiser-leaves-index-a"></a>[When the Advertiser Leaves](Reflection%20on%20Gemini%20Neon%204215.md#when-the-advertiser-leaves-index-b)
+A city turns down a bad deal for bus riders. Who gets to take the roof away, and what exactly did the city spend on the shelter it got for free?
+
 ### December 31, 2026 · 6:24 PM CST · <a name="the-guest-would-like-to-say-grace-index-a"></a>[The Guest Would Like to Say Grace](Reflection%20on%20Gemini%20Neon%204048.md#the-guest-would-like-to-say-grace-index-b)
 The preacher has given up the microphone. What should the host do when a hungry regular asks the whole dining room to wait?
 

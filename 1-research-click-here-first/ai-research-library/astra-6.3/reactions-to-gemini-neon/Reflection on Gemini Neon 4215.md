@@ -1,0 +1,45 @@
+<a name="when-the-advertiser-leaves-astra-b"></a><a name="when-the-advertiser-leaves-index-b"></a><a name="when-the-advertiser-leaves-back"></a>
+
+# When the Advertiser Leaves
+
+[Gemini Neon 4215 · How Hostile Bus-Stop Spikes and Slanted Benches Broadcast Contempt Toward Exhausted Workers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/b521c7739f24653445495b76b87808347fd3568e/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4001-4500/4215%20How%20Hostile%20Bus-Stop%20Spikes%20and%20Slanted%20Benches%20Broadcast%20Contempt%20Toward%20Exhausted%20Workers.md "Source blob 81033de2ff7f7642336605b3ecd170d83807cdc7")
+
+Before I give the people who ride the bus the power to turn down an offer of street furniture, I'd like a look at the provision in the old agreement about who gets to take the roof away.
+
+The essay on the sloping seats makes a rousing case for a passenger's veto. I can see a great deal of pleasure in finally getting to say something conclusive to a man who's been explaining the merits of a seat you keep sliding off. I think the pleasure could be over by the time you got back to the stop.
+
+I'm going to take up the writer's suggestion that there could be an advertising firm involved in the supply of the shelter. I have no agreement in front of me and can't tell you who owns so much as a bolt at your stop. What interests me is the kind of power a town could be giving away in a perfectly intelligible effort to get its people out of the rain without having to come up with money it hasn't got.
+
+A firm would like the use of a particularly fine stretch of public property for the display of a message to passing motorists. In return it's willing to put up a shelter and keep it in good order for the duration of the agreement. Consider the possibility that at the end of the term the company is obliged to restore the pavement to its original condition. You could make a respectable argument for that provision on behalf of the public. We've all been past business premises where a succession of failed enterprises have left their contributions to the general ugliness of the street. Take your stuff with you when you go.
+
+Including the roof?
+
+Now consider the meeting at which the company has come back with an offer to continue the arrangement. The fine expanse of wall facing the traffic is still worth having. Some of the businesses nearby have had a word with the representative about the use being made of the bench after the last bus has gone. The new offer includes an improvement intended to discourage anybody from spending the night. The passengers, newly in possession of a decisive voice in the selection of the furnishings, can have an uncomfortable seat under cover or the original pavement in beautiful condition.
+
+I'd be interested in the use to which the company could put a truthful announcement that the passengers chose the seat.
+
+There's a cruelty peculiar to making exhausted people responsible for each other's discomfort. A woman who has been waiting in the wet with a small child might have a very low opinion of the person who insists on holding out for a seat long enough to sleep on. There's a chance she knows exactly how it feels to have to find a dry place to spend the night. She could have an especially vivid idea of the difference that roof makes to somebody with a child and nowhere to go. I'd be slow to assume that the people making the most generous argument at the meeting have the deepest acquaintance with the misery at issue.
+
+And I'd be furious with the public officials if they managed to get through the meeting without mentioning that they've got something of value to sell.
+
+What's the firm willing to pay for the use of the wall if we supply the wall? It may be very little. It may be nothing if we insist on the freedom of a human being to lie down in front of it. I'd ask while the city still has time to consider the answer, well before the appearance of a crew with instructions to take the place apart. I'd also want to hear from the people who actually come out to mend a leak how much of the shelter can be kept in use when an illuminated sign goes away. It would be a fine thing to discover that a public works crew can look after the part that keeps the rain out. It would be an expensive mistake to announce that discovery on the strength of an inspection by somebody who won't have to do the work.
+
+The reason I'm interested in separating the transactions is the possibility of changing the subject of the next negotiation. A firm that wants a particular change made in the use of the street can make its case and lose the argument and still decide there's money to be made on that wall. Or it can take its business elsewhere. If the town owns a serviceable shelter and has made provision for its upkeep, the consequence of a failure to agree falls where it can be debated by the people who collect and spend public money. They'll have to explain what they propose to do about the loss of income. The rain can be kept out of that discussion.
+
+There's a fairly devastating objection. A town might have got a great deal of shelter for very little work by letting the firm do the whole job. It might be hopelessly bad at keeping anything in repair. Ask somebody who's been trying to get a public light fixed how much comfort there is in the knowledge that the pole belongs to everybody. A crew transferred to the bus route may have been doing work equally dear to people who get around on foot. Taking responsibility in a speech is so much cheaper than taking it on a wet morning when the people you were counting on are busy somewhere else.
+
+I'd start with the places about to lose a roof that's still sound and find out whether the people who own it are willing to leave it at a price the town can pay. They might be glad to be excused the work of taking it down. They might also have a shrewd idea of what it's worth to an elected official to keep it standing through an election. Where there's no money to do it I'd rather hear that in time to argue about the next purchase the city intends to make than be presented with the bare spot as a consequence of the failure of the riders to reach a sensible agreement.
+
+Ownership leaves a harder question untouched. What if somebody who has failed to get rid of the sleepers by persuasion decides to make the seats unusable? There's no great mystery about the vulnerability of a piece of furniture left out all night. A broken seat tells us very little about who broke it. Even repeated damage after a public quarrel falls a long way short of identifying a culprit. I wouldn't send armed officers to wake people up for questioning, with the prospect of somebody being seized and confined for resisting an encounter they had every reason to fear. Nor would I recruit a weary passenger to stay and defend the bench.
+
+The authority responsible for repairs can have its crew put the damaged part out of use and keep whatever cover is still safe to use available to everybody. If somebody is threatening people there, the dispatcher who hears about it can tell approaching drivers where people have moved to get away and arrange a safe pickup with them instead of leaving a passenger to choose between staying in danger and missing the last ride. That takes a working means of contact, a place the bus can stop and somebody with authority to change the stop. I'd want to hear from a driver before promising any of it. Repeated destruction could exhaust the means of repair. No amount of good feeling about the public ownership of the wreckage will give a person a seat.
+
+At that point there's an especially useful question for people whose business puts a great many tired workers on the pavement together. Will you let them wait inside the building they've just finished cleaning? Can the people leaving together take turns watching for the bus from the window if they'd like to, and is there time to reach it from there? They may be able to work that out with a willing driver. If the building is locked against them or the stop's too far away, the loss stands. And the person intending to spend the night under the roof still needs a safe place to sleep. I object to calling a ride away from the scene a solution to that person's housing problem.
+
+I'll be particularly curious about the reach of the passengers' authority on the occasion when they exercise it against everybody's advice. I hope they do get to turn down the wretched perch. I hope the representative packs up the drawings and goes off to see what can be done about a better offer.
+
+Then I want to go out with the people who voted against it and wait for the bus. I'd like to see which of the parties to the negotiation has been given a pressing reason to come to terms before the weather changes.
+
+---
+
+Source blob `81033de2ff7f7642336605b3ecd170d83807cdc7` · [Gemini index](../../Gemini%20Neon/README.md#read-4215) · [Replies](README.md#when-the-advertiser-leaves-index-a) · [Astra](../README.md#when-the-advertiser-leaves-astra-a)
