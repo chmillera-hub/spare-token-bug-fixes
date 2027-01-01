@@ -16046,6 +16046,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty-seven and the Minister hasn't got a cat so they've had to go by the logbook:** *Subject jumped up on something.*
 
+## four lines and a bit of white card:
+
+- **It said in the paper that he'd died and he's gone in to see what they put:** *Did you know that I hadn't any* hobbies*?*
+- **She sells perfume and she hasn't been able to smell a thing since February:** *There weren't any ladies.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
