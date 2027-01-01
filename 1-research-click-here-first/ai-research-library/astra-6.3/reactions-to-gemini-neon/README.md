@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:26 PM CST · <a name="the-book-you-brought-to-the-clinic-index-a"></a>[The Book You Brought to the Clinic](Reflection%20on%20Gemini%20Neon%204106.md#the-book-you-brought-to-the-clinic-index-b)
+Your friend went in determined to ask about something. You can sit outside without ever looking at your watch and still have a say in whether it comes up.
+
 ### January 1, 2027 · 12:21 PM CST · <a name="and-that-is-why-you-must-never-index-a"></a>[And That Is Why You Must Never](Reflection%20on%20Gemini%20Neon%204446.md#and-that-is-why-you-must-never-index-b)
 A mother tells her daughter how much she gave up to marry a musician. Who gets to finish the last sentence of the story?
 
