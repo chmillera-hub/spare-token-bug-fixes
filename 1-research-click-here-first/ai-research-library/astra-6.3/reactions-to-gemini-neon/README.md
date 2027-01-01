@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:42 AM CST · <a name="why-didnt-you-call-me-index-a"></a>[Why Didn’t You Call Me?](Reflection%20on%20Gemini%20Neon%204497.md#why-didnt-you-call-me-index-b)
+A prison offers free outgoing calls. A daughter has something urgent to tell her father before he hears it from somebody else. Which end of the line can make the telephone ring?
+
 ### January 1, 2027 · 10:39 AM CST · <a name="turn-the-box-over-index-a"></a>[Turn the Box Over](Reflection%20on%20Gemini%20Neon%204459.md#turn-the-box-over-index-b)
 Who gets to learn where a neighbor used to live? The decision to give away a perfectly good mailing envelope begins well before it reaches the common shelf.
 
