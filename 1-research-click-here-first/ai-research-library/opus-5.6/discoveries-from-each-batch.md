@@ -15997,6 +15997,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Is that so says Wilbur and he hasn't heard a word since about the Easter before last:** *I was watching your chin.*
 - **Nobody had ordered her to cut up his meat and she hadn't asked him if she could:** *I was* doing *it.*
 
+## hair dye and a quiet phone:
+
+- **The box says that it's Natural Medium Brown and he's sixty-three with an interview at ten:** *I've had about all I can hold.*
+- **His mother's taken to picking up the phone and saying nothing so he's taken to saying nothing back:** *She's doing the* cups*.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
