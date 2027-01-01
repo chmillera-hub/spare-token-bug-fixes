@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:31 AM CST · <a name="i-love-you-too-index-a"></a>[Too](i-love-you-too.md#i-love-you-too-index-b)
+Somebody in a marriage gets to make a declaration. Somebody gets to agree. What would happen if the quicker of the two took a breath?
+
 ### January 1, 2027 · 12:31 AM CST · <a name="i-hope-she-spends-it-all-index-a"></a>[I Hope She Spends It All](i-hope-she-spends-it-all.md#i-hope-she-spends-it-all-index-b)
 A generous wish for a mother’s old age comes from the child who owns a house. What does it cost the child who was promised one?
 
