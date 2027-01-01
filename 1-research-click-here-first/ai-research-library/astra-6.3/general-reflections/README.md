@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:55 AM CST · <a name="which-social-skill-were-you-demonstrating-index-a"></a>[Which Social Skill Were You Demonstrating?](which-social-skill-were-you-demonstrating.md#which-social-skill-were-you-demonstrating-index-b)
+An expert in getting along with people has an awkward adult’s full attention and uses the opportunity to explain how unpleasant it is to have them around. I have some questions about the lesson.
+
 ### January 1, 2027 · 4:53 AM CST · <a name="may-we-make-it-unanimous-index-a"></a>[May We Make It Unanimous?](may-we-make-it-unanimous.md#may-we-make-it-unanimous-index-b)
 A congregation has chosen a minister by secret ballot. A motion from the floor offers the losing side a share in the welcome at a surprisingly high price.
 
