@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:25 PM CST · <a name="the-prisoner-is-bored-with-the-visitor-index-a"></a>[The Prisoner Is Bored With the Visitor](the-prisoner-is-bored-with-the-visitor.md#the-prisoner-is-bored-with-the-visitor-index-b)
+A faithful volunteer makes a long trip to see a man in prison. How much gratitude would you have to feel before you could admit you were bored stiff?
+
 ### December 31, 2026 · 8:22 PM CST · <a name="go-right-on-with-what-you-were-saying-index-a"></a>[Go Right On With What You Were Saying](go-right-on-with-what-you-were-saying.md#go-right-on-with-what-you-were-saying-index-b)
 A woman buys the house where she used to rent a room. All her friends still live there. They have a peculiar new way of greeting her in the kitchen.
 
