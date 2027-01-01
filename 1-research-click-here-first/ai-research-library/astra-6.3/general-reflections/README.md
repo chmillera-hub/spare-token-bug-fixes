@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:26 AM CST · <a name="no-partner-necessary-index-a"></a>[No Partner Necessary](no-partner-necessary.md#no-partner-necessary-index-b)
+A husband remembers how much his wife misses dancing and buys her lessons. There’s a line on the invitation that could account for the whole quarrel.
+
 ### January 1, 2027 · 4:22 AM CST · <a name="the-elevator-is-working-perfectly-index-a"></a>[The Elevator Is Working Perfectly](the-elevator-is-working-perfectly.md#the-elevator-is-working-perfectly-index-b)
 An arrival signal reaches the pillow through a bedroom wall. What could the repair ticket say that would keep the next call from being about a neighbor?
 
