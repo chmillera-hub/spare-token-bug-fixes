@@ -52,7 +52,7 @@ She was standing there in the middle of it and nobody had said a thing to her.
 
 I'd had it in my head to because I was scared and I'd got as far as looking up. She was about forty and she had on one of those smocks from the nursing home and her hair was half down. She was as white as the machines and she'd hung up on whoever it was. And she wasn't crying. She was looking at every one of those people on their hands and knees with their behinds up in the air and I've never seen anybody look so much like they'd want to be let to go through a wall.
 
-x I thought *well you ought to be ashamed.* I thought there's a baby and I had a good deal of it ready and I've got a mouth on me when I'm scared.
+And it went through my head. I thought *well you ought to be ashamed.* I thought there's a baby and I had a good deal of it ready and I've got a mouth on me when I'm scared.
 
 But I'd got my face about four inches off of the floor and I could see her feet. I noticed because she'd got on those white shoes and there was a place on the one where the side had gone and she had it sewn up. It was very neat and she'd done it with the thread out of that same basket. It's a sort of a funny blue.
 
