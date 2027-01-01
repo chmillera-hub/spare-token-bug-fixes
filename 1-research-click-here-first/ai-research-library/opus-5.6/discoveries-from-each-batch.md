@@ -17098,6 +17098,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What a uniform does to whoever's in it:** *It's shirts talking to shirts.*
 - **That joke that they've both heard nine thousand times:** *Nobody's ever been able to sell them a thing.*
 
+## a sign in a window and four flights of stairs:
+
+- **Free:** *You had to put it on twice.*
+- **I'll carry that for you:** *He'd left the fellow all of his hill.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
