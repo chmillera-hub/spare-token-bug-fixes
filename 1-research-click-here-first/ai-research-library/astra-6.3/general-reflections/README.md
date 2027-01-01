@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:01 PM CST · <a name="the-printers-name-index-a"></a>[The Printer’s Name](the-printers-name.md#the-printers-name-index-b)
+A warning about a locked exit can go out unsigned. A notice telling people to surrender their rooms has a different obligation to its readers.
+
 ### January 1, 2027 · 1:57 PM CST · <a name="the-rain-got-a-hearing-index-a"></a>[The Rain Got a Hearing](the-rain-got-a-hearing.md#the-rain-got-a-hearing-index-b)
 A failed harvest can change the writing on a debt tablet. How much of a hearing can a daughter get when her father offers the creditor her labor?
 
