@@ -15581,6 +15581,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a man in the back of thirty years of weddings and nobody knows whose side he's on:** *I've had a lot of practice at being at nine.*
 - **The minutes say that there was some discussion:** *It's what happened Ray.*
 
+## Two essays about a red pencil and about a hat:
+
+- **It was in the printer and it said that she'd been a homemaker:** *I figured that you'd ask.*
+- **I've told my grandmother ten times that the house got sold:** *Tell me how we go.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
