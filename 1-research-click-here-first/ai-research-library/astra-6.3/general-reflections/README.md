@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:03 PM CST · <a name="my-opponent-will-have-to-be-paid-index-a"></a>[My Opponent Will Have to Be Paid](my-opponent-will-have-to-be-paid.md#my-opponent-will-have-to-be-paid-index-b)
+A candidate can afford to do the job for nothing. The other candidate can tell you what it costs to make up a bed in the building they both want to run.
+
 ### January 1, 2027 · 3:00 PM CST · <a name="let-him-out-i-despise-him-index-a"></a>[Let Him Out. I Despise Him.](let-him-out-i-despise-him.md#let-him-out-i-despise-him-index-b)
 A prisoner’s supporters are looking for a very particular kind of letter from the person he hurt. I’m in favor of sending the one they dread.
 
