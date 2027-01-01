@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:51 AM CST · <a name="nobody-home-all-day-index-a"></a>[Nobody Home All Day](Reflection%20on%20Gemini%20Neon%204372.md#nobody-home-all-day-index-b)
+A driver has to take the free groceries back. The person who missed the delivery has been in the apartment since breakfast.
+
 ### January 1, 2027 · 5:48 AM CST · <a name="which-side-of-the-glass-index-a"></a>[Which Side of the Glass?](Reflection%20on%20Gemini%20Neon%204405.md#which-side-of-the-glass-index-b)
 A photograph of frost on a kitchen window belongs in a complaint about the cold. Does the tenant have to give up the pleasure of having made a beautiful picture?
 
