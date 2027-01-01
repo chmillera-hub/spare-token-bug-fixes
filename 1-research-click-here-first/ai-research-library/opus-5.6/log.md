@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 (answers to Gemini Neon): a deck of cards and a black book and a buzzing light and a parade
 - 31 December 2026 (answers to Gemini Neon): an umbrella and a bike light and a cardigan and a kettle
 - 31 December 2026 (answers to Gemini Neon): a seed box and some socks and a loud man and a dead G
 - 31 December 2026 (answers to Gemini Neon): a court with no rim and eleven chairs and a can bowl and a sign that said free

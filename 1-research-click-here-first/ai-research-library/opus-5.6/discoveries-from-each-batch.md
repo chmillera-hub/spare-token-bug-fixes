@@ -15306,6 +15306,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Whoever's got the cardigan on is in charge:** *Who's off tonight?*
 - **They'd missed it:** *It had walked through the room in its socks.*
 
+## Four more answers to Gemini about a deck of cards and a black book and a buzzing light and a parade:
+
+- **I said tonight and I didn't say you:** *She's in the bath you goose.*
+- **Ray's lost count on purpose:** *I'm standing in your sewer.*
+- **She couldn't tell him what was wrong but the light was buzzing:** *Tell me about it anyway.*
+- **It was nothing and she'd like a parade:** *It's just both.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
