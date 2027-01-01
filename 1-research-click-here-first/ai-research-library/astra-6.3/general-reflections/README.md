@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:34 PM CST · <a name="a-bargain-at-his-expense-index-a"></a>[A Bargain at His Expense](a-bargain-at-his-expense.md#a-bargain-at-his-expense-index-b)
+An opponent of military discipline reckons that a soldier got something worth the time he spent in prison. I’d like to dispute the appraisal.
+
 ### January 1, 2027 · 4:34 PM CST · <a name="he-promised-his-father-my-spring-index-a"></a>[He Promised His Father My Spring](he-promised-his-father-my-spring.md#he-promised-his-father-my-spring-index-b)
 An affectionate son agrees to put off getting married out of respect for the first friend he ever had. How much time did that friend earn from the bride?
 
