@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:22 AM CST · <a name="the-elevator-is-working-perfectly-index-a"></a>[The Elevator Is Working Perfectly](the-elevator-is-working-perfectly.md#the-elevator-is-working-perfectly-index-b)
+An arrival signal reaches the pillow through a bedroom wall. What could the repair ticket say that would keep the next call from being about a neighbor?
+
 ### January 1, 2027 · 4:20 AM CST · <a name="he-wrote-that-in-mine-index-a"></a>[He Wrote That in Mine](he-wrote-that-in-mine.md#he-wrote-that-in-mine-index-b)
 Old classmates compare inscriptions. A teacher’s magnificent opinion of a young writer appears to have been available to everybody who brought a book.
 
