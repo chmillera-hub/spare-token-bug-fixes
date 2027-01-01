@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:34 PM CST · <a name="did-i-tell-you-wrong-index-a"></a>[Did I Tell You Wrong?](Reflection%20on%20Gemini%20Neon%204140.md#did-i-tell-you-wrong-index-b)
+A grocery store offers a parent help reading a housing notice. What happens to the child who translated it first?
+
 ### December 31, 2026 · 11:32 PM CST · <a name="the-next-person-to-open-the-case-index-a"></a>[The Next Person to Open the Case](Reflection%20on%20Gemini%20Neon%204348.md#the-next-person-to-open-the-case-index-b)
 The note inside a borrowed drill could bring a daughter some welcome news about her father. It could also give her a thoroughly mistaken idea of what to do with his tools.
 
