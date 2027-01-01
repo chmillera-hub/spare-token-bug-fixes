@@ -16550,6 +16550,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody on this street runs out and yells a word at me:** *You can be so loved that nobody's met you.*
 - **I teach people to drive who are scared and the first lesson's in the driveway with the motor off:** *What've you got?*
 
+## A suggestion box and an understudy:
+
+- **They opened up the suggestion box after forty-one years:** *I think that it was working.*
+- **I know every word of it and I've never once been on:** *He'd left it on the hook.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
