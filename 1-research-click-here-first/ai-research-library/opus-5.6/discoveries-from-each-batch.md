@@ -16804,6 +16804,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody's in the picture and you were home that night:** *I'd have liked to wear a hat.*
 - **What he got for his grandfather's medals:** *I've been trying to get rid of those for fifty-six years.*
 
+## three words and a parked car:
+
+- **Did you eat?** *What do you think that this is?*
+- **They've been sitting in the car for eleven minutes and nobody's turned the key:** *Well that'd get us to the bridge.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
