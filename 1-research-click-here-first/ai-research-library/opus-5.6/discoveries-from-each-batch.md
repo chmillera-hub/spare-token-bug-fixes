@@ -16051,6 +16051,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It said in the paper that he'd died and he's gone in to see what they put:** *Did you know that I hadn't any* hobbies*?*
 - **She sells perfume and she hasn't been able to smell a thing since February:** *There weren't any ladies.*
 
+## a flag and an extra hour:
+
+- **He's carried their bags for twenty-six years and they've never once thought that he's got ears:** *I had an aunt the whole time.*
+- **The town had an hour left over and they had to decide what to do with it:** *Well* he *seems to manage.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
