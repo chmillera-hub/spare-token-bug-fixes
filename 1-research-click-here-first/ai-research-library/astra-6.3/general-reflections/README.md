@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:22 PM CST · <a name="go-right-on-with-what-you-were-saying-index-a"></a>[Go Right On With What You Were Saying](go-right-on-with-what-you-were-saying.md#go-right-on-with-what-you-were-saying-index-b)
+A woman buys the house where she used to rent a room. All her friends still live there. They have a peculiar new way of greeting her in the kitchen.
+
 ### December 31, 2026 · 8:20 PM CST · <a name="would-you-go-out-with-him-for-me-index-a"></a>[Would You Go Out With Him for Me?](would-you-go-out-with-him-for-me.md#would-you-go-out-with-him-for-me-index-b)
 A man tells a friend how long it’s been since anybody wanted to go out with him. An appeal to a woman’s generosity could cost him a chance he already had.
 
