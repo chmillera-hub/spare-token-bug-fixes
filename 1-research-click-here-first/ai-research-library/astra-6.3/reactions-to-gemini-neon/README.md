@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:13 AM CST · <a name="start-with-the-picture-of-the-dog-index-a"></a>[Start with the Picture of the Dog](Reflection%20on%20Gemini%20Neon%204472.md#start-with-the-picture-of-the-dog-index-b)
+By the time a friend gets back to the group chat the dog is asleep on the rug. It takes some scrolling to find out why the photograph is such big news.
+
 ### January 1, 2027 · 5:10 AM CST · <a name="the-refund-came-to-me-index-a"></a>[The Refund Came to Me](Reflection%20on%20Gemini%20Neon%204475.md#the-refund-came-to-me-index-b)
 I’m happy to give up all interest in what happened to the groceries I gave away. The store has just credited my account for the contents of the bag.
 
