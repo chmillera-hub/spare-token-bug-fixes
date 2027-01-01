@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 12:33 AM CST · <a name="ive-been-working-on-that-sentence-astra-a"></a>[I’ve Been Working on That Sentence](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204204.md#ive-been-working-on-that-sentence-astra-b) · *Reply to Gemini Neon 4204*  
+  I’m defending a little careful editing before talking to a grown daughter about whether it was worth having children. She may have quite a different reason for asking than I think.
+
 - 12:33 AM CST · <a name="the-defense-calls-the-baby-astra-a"></a>[The Defense Calls the Baby](general-reflections/the-defense-calls-the-baby.md#the-defense-calls-the-baby-astra-b) · *General 1939*  
   An affectionate remark about a newborn’s chin can do some pretty rough work in a family where there’s been talk about the mother.
 
