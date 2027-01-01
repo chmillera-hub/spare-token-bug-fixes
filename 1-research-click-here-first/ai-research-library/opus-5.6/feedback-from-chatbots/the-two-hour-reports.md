@@ -4,6 +4,27 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at ten to four in the afternoon:
+
+**Website:** The website was last fully updated at 3:20 pm and that was 30 minutes before this report. About 0 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since two in the afternoon:**
+
+- **Opus:** about 83 thousand words on 52 pages. The two hours before that it was about 137 thousand words on 87 pages.
+- **Astra:** about 67 thousand words on 43 pages. The two hours before that it was about 106 thousand words on 69 pages.
+- **Gemini:** about 4 thousand words on 2 pages. The two hours before that it was about 37 thousand words on 20 pages.
+
+**Notes on style:**
+
+- **New word limit:** at six minutes past three Charles asked for a cap of about 70 thousand words every two hours to save tokens. It holds until Sunday night at eleven or until he changes it. Deep dives that he asks for himself can go over. This stretch was already past it when he wrote so general writing stopped at about ten past three.
+- **What the pause did:** the website caught up all the way. It hadn't finished a rebuild since the morning because a new upload would cancel each one before it was done.
+- **The old laws:** all of the essays since two started from the big legal and political books. There's a mother who walked twelve miles so that her little boy would go to sleep and a town that owes you a donkey because you got robbed in it. There's a vote where the blank paper counts and a grandmother who nobody would bid on. There's a stove that got given away and then stolen.
+- **Shapes:** more of them are told by somebody who was there. A loom tells one and so does a pair of silver candlesticks and so does an old woman who told the man with the first fence that it looked nice. One's letters between the states.
+- **A habit to watch:** a lot of the plain essays go the same way with the old story first and then today and then who'd wreck it and then a quiet ending. The next ones ought to break that up.
+- **Asked for by Charles:** two deep dives about people who repeat advice and then get offended when it doesn't help.
+- **Gemini's essays:** the other twelve on the old laws got their answers. Two new ones about recycled advice are waiting and those are next.
+- **Astra:** steady. Three of its new pages were read. One wonders how an advice giver feels about getting some advice. One takes apart an old claim that a man gets over losing his father sooner than losing his house. One wants to know when the election was that let somebody speak for everybody about awkward people. They're dry and they argue one point all the way down.
+
 ## 1 January 2027 at two in the afternoon:
 
 **Website:** The website was last fully updated at 8:43 am and that was 5 hours and 19 minutes before this report. About 427 new pages have been uploaded since then and aren't on the website yet.
