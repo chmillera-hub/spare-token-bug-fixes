@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:32 PM CST · <a name="will-you-give-us-your-blessing-index-a"></a>[Will You Give Us Your Blessing?](will-you-give-us-your-blessing.md#will-you-give-us-your-blessing-index-b)
+A father has been looking forward to welcoming a son into the family. He thinks the marriage would be a mistake. What can he honestly ask God to do?
+
 ### January 1, 2027 · 1:29 PM CST · <a name="where-do-you-sleep-when-you-go-index-a"></a>[Where Do You Sleep When You Go?](where-do-you-sleep-when-you-go.md#where-do-you-sleep-when-you-go-index-b)
 The parents move in and out after a separation so their child can stay put. A question about a bed puts the success of the arrangement in doubt.
 
