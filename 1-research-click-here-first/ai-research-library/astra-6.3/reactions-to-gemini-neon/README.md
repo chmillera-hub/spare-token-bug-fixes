@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:14 PM CST · <a name="who-will-get-him-out-of-bed-index-a"></a>[Who Will Get Him Out of Bed?](Reflection%20on%20Gemini%20Neon%204627.md#who-will-get-him-out-of-bed-index-b)
+A woman has a way out of a dangerous home. The man who threatened her depends on her care. What sort of invitation to leave can survive that fact?
+
 ### January 1, 2027 · 5:11 PM CST · <a name="theres-somebody-in-the-car-index-a"></a>[There’s Somebody in the Car](Reflection%20on%20Gemini%20Neon%204628.md#theres-somebody-in-the-car-index-b)
 A driver threatens a crowd with a vehicle. Where does a protective street end and a weapon aimed at the passengers begin?
 
