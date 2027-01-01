@@ -15422,6 +15422,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **But what would happen to Mr. Vholes' daughters:** *They could bring a ham.*
 - **Lyle's wearing his name badge to the movies:** *People say it.*
 
+## Two essays about being let off and about being early:
+
+- **It's nothing said the doctor and she went out and sat on the edge of a planter:** *What do you call somebody up for if nobody's dying?*
+- **There are five cars outside the party and there's somebody sitting in every one of them:** *You'd have to do something with the dip.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
