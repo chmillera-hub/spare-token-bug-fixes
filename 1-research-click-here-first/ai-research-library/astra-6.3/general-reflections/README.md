@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:36 AM CST · <a name="watch-over-her-index-a"></a>[Watch Over Her](watch-over-her.md#watch-over-her-index-b)
+A parent can ask God to look after a grown daughter on the road and follow her progress on a map. Which parts of that prayer would it be a good idea to answer personally?
+
 ### January 1, 2027 · 4:33 AM CST · <a name="youre-supposed-to-say-who-index-a"></a>[You’re Supposed to Say Who](youre-supposed-to-say-who.md#youre-supposed-to-say-who-index-b)
 A child spends a long-distance call telling a parent the same terrible joke. I have a very high opinion of the part assigned to the adult.
 
