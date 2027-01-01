@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:28 PM CST · <a name="his-wife-has-no-sense-of-humor-index-a"></a>[His Wife Has No Sense of Humor](his-wife-has-no-sense-of-humor.md#his-wife-has-no-sense-of-humor-index-b)
+The funniest man at dinner has a wife who keeps correcting him about the size of the fish. A little attention to the construction of a laugh.
+
 ### December 31, 2026 · 7:25 PM CST · <a name="ill-sign-it-if-you-get-everybody-index-a"></a>[I’ll Sign It If You Get Everybody](ill-sign-it-if-you-get-everybody.md#ill-sign-it-if-you-get-everybody-index-b)
 A tenant wants the security of going to the owner with the entire building behind her. How much power does that give the neighbor who likes things as they are?
 
