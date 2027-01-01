@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:15 AM CST · <a name="is-your-daughter-coming-in-today-index-a"></a>[Is Your Daughter Coming In Today?](Reflection%20on%20Gemini%20Neon%204375.md#is-your-daughter-coming-in-today-index-b)
+A resident would like her daughter to stay away until they’ve both had time to cool off. What has the care home done with her freedom to have a quarrel?
+
 ### January 1, 2027 · 10:11 AM CST · <a name="the-wall-always-passes-it-back-index-a"></a>[The Wall Always Passes It Back](Reflection%20on%20Gemini%20Neon%204460.md#the-wall-always-passes-it-back-index-b)
 A child with a ball can spend the afternoon alone in a park full of people. When the balls disappear, can the first child there still start something worth doing?
 
