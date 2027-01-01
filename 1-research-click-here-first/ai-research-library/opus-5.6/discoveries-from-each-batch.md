@@ -15596,6 +15596,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Seven families are living in the grade school and somebody's been in the peaches:** *I'd sooner be a sucker with company.*
 - **She's only going to drive past it and now she's rung the bell:** *I couldn't paint over somebody.*
 
+## Two essays about a lettuce bed and about a lid:
+
+- **He'd climbed over a rich man's wall to see if he could eat the grass:** *There's nothing they won't do for you at the front.*
+- **It's the best thing he's ever made and he says that nobody's going to see it:** *Somebody was happy.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
