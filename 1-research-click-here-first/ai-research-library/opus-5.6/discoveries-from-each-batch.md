@@ -15780,6 +15780,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's finally got the two kings into one room and he's talking to them about the hedges:** *Nobody's been pruning them.*
 - **She'd like to have the locks changed by five and the locksmith hasn't asked her why:** *I only know about doors.*
 
+## Two essays about a cupboard and about a yellow chair:
+
+- **She'd asked him three times and each time he'd said that he didn't need a thing:** *I have need of nothing.*
+- **Somebody's put a chair in the elevator and the management would like to know who:** *Maybe he had to sit down.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
