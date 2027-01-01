@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:33 AM CST · <a name="the-book-was-safe-until-i-laughed-index-a"></a>[The Book Was Safe Until I Laughed](Reflection%20on%20Gemini%20Neon%204488.md#the-book-was-safe-until-i-laughed-index-b)
+You can get a long stretch of reading done in company if nobody can tell how much you’re enjoying it. Who’s responsible for the flinch halfway through a good joke?
+
 ### January 1, 2027 · 7:30 AM CST · <a name="a-vote-to-keep-you-for-supper-index-a"></a>[A Vote to Keep You for Supper](Reflection%20on%20Gemini%20Neon%204363.md#a-vote-to-keep-you-for-supper-index-b)
 Regulars at a free dining room can give eloquent testimony about the value of eating together. Should they get to stop the kitchen from serving food to go?
 
