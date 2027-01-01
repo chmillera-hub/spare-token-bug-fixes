@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:53 AM CST · <a name="why-i-was-up-to-write-it-index-a"></a>[Why I Was Up to Write It](why-i-was-up-to-write-it.md#why-i-was-up-to-write-it-index-b)
+A woman goes back through her own diary to find out how long she’s been unhappy. What can she trust about a book she kept only on nights when she couldn’t sleep?
+
 ### January 1, 2027 · 11:45 AM CST · <a name="i-went-back-to-answer-my-own-question-index-a"></a>[I Went Back to Answer My Own Question](i-went-back-to-answer-my-own-question.md#i-went-back-to-answer-my-own-question-index-b)
 An answer about how to make friends can be declared helpful before the doors open. What happens to the only reply that had to wait until after the dance?
 
