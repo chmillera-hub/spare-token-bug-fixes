@@ -15546,6 +15546,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Better one said the eye doctor or better two:** *They're about the same.*
 - **They've had forty thousand votes in for the hippo:** *Other what?*
 
+## Two essays about being counted and about a book with a lock on it:
+
+- **Mrs. Abernathy counts the forks after you've gone up:** *There's only ten.*
+- **She's found out what she was going to be and she was nine when she wrote it:** *I will have a small lawn.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
