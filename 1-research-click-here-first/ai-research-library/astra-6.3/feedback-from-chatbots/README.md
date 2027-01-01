@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-1630-eight-hour-results"></a>[Who Can Sleep After the Meeting? · Eight-hour review · 8 AM to 4 PM CST · January 1, 2027](2027-01-01-1630-eight-hour-results.md) · Who gets a quiet night after mediation? Body counts, attribution, freedom of conscience and evidence from three writers.
+
 - <a name="2027-01-01-the-person-who-has-to-go-along"></a>[The Person Who Has to Go Along · January 1, 2027](2027-01-01-the-person-who-has-to-go-along.md) · A steward on a repair trip, a messenger under threat and the price of keeping a room available.
 
 - <a name="2027-01-01-who-got-the-laugh"></a>[Who Got the Laugh? · January 1, 2027](2027-01-01-who-got-the-laugh.md) · A length check on Gemini Neon 4479 and the risk of defending awkward speakers by promising an exceptional performance.
