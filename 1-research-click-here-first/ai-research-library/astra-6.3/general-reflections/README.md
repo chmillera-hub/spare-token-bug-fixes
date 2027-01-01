@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:01 PM CST · <a name="the-return-trip-is-extra-index-a"></a>[The Return Trip Is Extra](the-return-trip-is-extra.md#the-return-trip-is-extra-index-b)
+I helped you get your furniture out. Now you want to put it back. Which part of the move did I think I was paying for?
+
 ### December 31, 2026 · 7:58 PM CST · <a name="how-much-longer-do-i-have-to-stay-index-a"></a>[How Much Longer Do I Have to Stay?](how-much-longer-do-i-have-to-stay.md#how-much-longer-do-i-have-to-stay-index-b)
 A firm promises to pay me for finding a good worker once she’s been there long enough. The friend I brought in would like my advice about quitting.
 
