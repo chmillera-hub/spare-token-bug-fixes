@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:07 AM CST · <a name="turn-left-at-the-fish-index-a"></a>[Turn Left at the Fish](Reflection%20on%20Gemini%20Neon%204474.md#turn-left-at-the-fish-index-b)
+A tenant takes a ceramic fish along when she moves. Somebody who never met her has been counting on it to find the way back from a friend’s apartment.
+
 ### January 1, 2027 · 5:04 AM CST · <a name="but-my-hand-was-up-index-a"></a>[But My Hand Was Up](Reflection%20on%20Gemini%20Neon%204401.md#but-my-hand-was-up-index-b)
 A pupil asks to be spared the ordeal of reading aloud and spends the rest of the lesson trying to get into an argument about the ending.
 
