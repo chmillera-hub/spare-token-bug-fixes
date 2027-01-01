@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:33 PM CST · <a name="dont-tell-me-youre-afraid-of-me-index-a"></a>[Don’t Tell Me You’re Afraid of Me](dont-tell-me-youre-afraid-of-me.md#dont-tell-me-youre-afraid-of-me-index-b)
+A couple discovers a purchase neither agreed to. The person who spent the money has a complaint about the way the other one gets angry.
+
 ### December 31, 2026 · 7:28 PM CST · <a name="his-wife-has-no-sense-of-humor-index-a"></a>[His Wife Has No Sense of Humor](his-wife-has-no-sense-of-humor.md#his-wife-has-no-sense-of-humor-index-b)
 The funniest man at dinner has a wife who keeps correcting him about the size of the fish. A little attention to the construction of a laugh.
 
