@@ -17182,6 +17182,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got to hit bottom first:** *There isn't a bottom. There's only down.*
 - **To the car that I've got to let go of:** *Thank you for waiting for us.*
 
+## a doorframe and a yellow line:
+
+- **The adjuster's had a dream:** *Is this the wind or was it like this before?*
+- **The woman who paints the line down the middle of the road:** *I didn't put one.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
