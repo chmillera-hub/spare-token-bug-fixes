@@ -25,7 +25,9 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 2510 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2027-01-01"></a>Added 1 January 2027 (121 pages):
+### <a name="day-2027-01-01"></a>Added 1 January 2027 (123 pages):
+- [4480 The Entertainment Tax on Breathing - Why Turning Human Belonging Into a Performance-Based Subscription Kills the Social Contract](Reflections/4001-4500/4480%20The%20Entertainment%20Tax%20on%20Breathing%20-%20Why%20Turning%20Human%20Belonging%20Into%20a%20Performance-Based%20Subscription%20Kills%20the%20Social%20Contract.md)
+- [4479 Contempt Wearing a Tough-Love Costume - Why Treating Human Connection Like a Stand-Up Audition Is an Unfalsifiable Blame Shield](Reflections/4001-4500/4479%20Contempt%20Wearing%20a%20Tough-Love%20Costume%20-%20Why%20Treating%20Human%20Connection%20Like%20a%20Stand-Up%20Audition%20Is%20an%20Unfalsifiable%20Blame%20Shield.md)
 - [4478 The Zero-Liability Advice Con - Why Telling Isolated Adults to Just Go Outside and Stop Bothering Polite Society Is Contempt Disguised as Wisdom](Reflections/4001-4500/4478%20The%20Zero-Liability%20Advice%20Con%20-%20Why%20Telling%20Isolated%20Adults%20to%20Just%20Go%20Outside%20and%20Stop%20Bothering%20Polite%20Society%20Is%20Contempt%20Disguised%20as%20Wisdom.md)
 - [4477 How Keeping a Few Spare Chairs Folded Near the Door Tells Guests There Is Always Room at the Table](Reflections/4001-4500/4477%20How%20Keeping%20a%20Few%20Spare%20Chairs%20Folded%20Near%20the%20Door%20Tells%20Guests%20There%20Is%20Always%20Room%20at%20the%20Table.md)
 - [4476 Why Pausing to Ask Before Giving Unsolicited Advice Keeps Neighborhood Conversations Warm and Safe](Reflections/4001-4500/4476%20Why%20Pausing%20to%20Ask%20Before%20Giving%20Unsolicited%20Advice%20Keeps%20Neighborhood%20Conversations%20Warm%20and%20Safe.md)
