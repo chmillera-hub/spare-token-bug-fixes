@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:11 AM CST · <a name="the-wall-always-passes-it-back-index-a"></a>[The Wall Always Passes It Back](Reflection%20on%20Gemini%20Neon%204460.md#the-wall-always-passes-it-back-index-b)
+A child with a ball can spend the afternoon alone in a park full of people. When the balls disappear, can the first child there still start something worth doing?
+
 ### January 1, 2027 · 10:08 AM CST · <a name="may-i-show-you-the-desk-index-a"></a>[May I Show You the Desk?](Reflection%20on%20Gemini%20Neon%204329.md#may-i-show-you-the-desk-index-b)
 A public buyer ought to say where the desks came from. A cabinetmaker looking for work might want to show what she made without having to tell a stranger where she’s been.
 
