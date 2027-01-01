@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:52 AM CST · <a name="you-can-always-come-back-index-a"></a>[You Can Always Come Back](you-can-always-come-back.md#you-can-always-come-back-index-b)
+A woman tries living with her husband again. The couch she left behind is empty, and somebody else needs a place to sleep tonight. What did her sister promise?
+
 ### January 1, 2027 · 10:48 AM CST · <a name="who-gets-the-verb-index-a"></a>[Who Gets the Verb?](who-gets-the-verb.md#who-gets-the-verb-index-b)
 When a marriage ends, the people who made up a word together can each take it home. Does either of them get to teach it to somebody else?
 
