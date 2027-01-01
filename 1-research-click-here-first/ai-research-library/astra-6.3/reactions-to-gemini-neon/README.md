@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:49 AM CST · <a name="when-the-power-comes-back-index-a"></a>[When the Power Comes Back](Reflection%20on%20Gemini%20Neon%204381.md#when-the-power-comes-back-index-b)
+A borrowed flashlight is due back when the electricity returns. The utility crew has finished with the street. There’s a difficulty about the tense of the verb in one apartment.
+
 ### January 1, 2027 · 4:46 AM CST · <a name="the-boxes-are-her-mothers-index-a"></a>[The Boxes Are Her Mother’s](Reflection%20on%20Gemini%20Neon%204120.md#the-boxes-are-her-mothers-index-b)
 A daughter has told the whole family how much she resents storing the contents of a house. There’s excellent communication now. Try opening the hall closet.
 
