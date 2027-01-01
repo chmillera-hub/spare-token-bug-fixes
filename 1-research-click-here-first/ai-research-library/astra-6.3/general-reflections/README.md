@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:06 AM CST · <a name="do-you-remember-me-index-a"></a>[Do You Remember Me?](do-you-remember-me.md#do-you-remember-me-index-b)
+A former pupil would like to know what a teacher remembers. The usual advice for making a reunion go smoothly could spoil the only chance to find out.
+
 ### January 1, 2027 · 10:00 AM CST · <a name="where-did-you-stop-the-film-index-a"></a>[Where Did You Stop the Film?](where-did-you-stop-the-film.md#where-did-you-stop-the-film-index-b)
 The rest of a recording could clear a visitor of trying to break in. It could also tell the whole building who kissed him at the door.
 
