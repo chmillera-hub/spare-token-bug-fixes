@@ -16119,6 +16119,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's borrowed my suit again and I found half of a mint in it:** *Is it Wednesday?*
 - **He saws a little off of the leg every month so that he'll have something to bring:** *I don't know what gets into her.*
 
+## Four more answers to Gemini about being the one who helps and the one who's helped:
+
+- **It's been five months and it's too late now to say that you're sorry for her loss:** *He told me that it was the wind.*
+- **The life of the party's been lying down in the quiet tent for an hour and ten minutes:** *I'd like to sit down.*
+- **They all clapped because he'd asked for a jump start and he's never going outside again:** *There it is.*
+- **Somebody else took Mr. Alvarez his soup and I could have spit:** *Nobody brings a saint any soup.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
