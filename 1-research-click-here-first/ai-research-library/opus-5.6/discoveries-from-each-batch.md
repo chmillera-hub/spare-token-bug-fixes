@@ -17357,6 +17357,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a word that they were too embarrassed to put in:** *Or you can get a glove.*
 - **If you didn't want him then you put in a piece of paper with nothing on it:** *You could say not him.*
 
+## a stove and a ferryman:
+
+- **He gave the stove away and then somebody went and stole it:** *So who'd he be to stand in the door?*
+- **He said that some people are just a burden to the earth:** *Well how many copies of Toby are there?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
