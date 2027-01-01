@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:15 PM CST · <a name="the-man-in-evening-dress-index-a"></a>[The Man in Evening Dress](the-man-in-evening-dress.md#the-man-in-evening-dress-index-b)
+A charity dinner buys the appearance of abundance. Where can a hungry banquet server put down the tray and eat?
+
 ### December 31, 2026 · 11:13 PM CST · <a name="the-noise-before-yes-index-a"></a>[The Noise Before Yes](the-noise-before-yes.md#the-noise-before-yes-index-b)
 A parent signs a school permission slip. A child who heard the price being read aloud has already lost interest in the trip.
 
