@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:36 PM CST · <a name="the-house-we-build-last-index-a"></a>[The House We Build Last](the-house-we-build-last.md#the-house-we-build-last-index-b)
+By the time the crew gets to my house, everybody else will have a good reason to stay home. I’d like to know how we picked the order.
+
 ### January 1, 2027 · 2:32 PM CST · <a name="how-did-you-know-it-was-him-index-a"></a>[How Did You Know It Was Him?](how-did-you-know-it-was-him.md#how-did-you-know-it-was-him-index-b)
 A declaration of independence recognizes a friend on an enemy ship. How much of the case against killing him depends on the quality of the view?
 
