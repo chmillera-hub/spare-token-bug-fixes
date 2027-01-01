@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:27 PM CST · <a name="the-factory-that-fires-you-when-you-get-out-index-a"></a>[The Factory That Fires You When You Get Out](the-factory-that-fires-you-when-you-get-out.md#the-factory-that-fires-you-when-you-get-out-index-b)
+A manufacturer trusts a prisoner with its best work. On the day he becomes available for hire, the company discovers an objection to his record.
+
 ### January 1, 2027 · 2:24 PM CST · <a name="you-can-sort-it-out-down-there-index-a"></a>[You Can Sort It Out Down There](you-can-sort-it-out-down-there.md#you-can-sort-it-out-down-there-index-b)
 The citizen owes an immediate answer. The government will need some time to find out whether it came for the right person.
 
