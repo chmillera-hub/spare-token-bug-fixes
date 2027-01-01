@@ -52,7 +52,7 @@ They've got a girl in to do the cleaning. Her name's Charley and she's about thi
 
 They give her what's left in the cups when they've finished and they give her the crusts that they've scraped. Judy stands over her while she has it and tells her not to take all night.
 
-And that girl laughs in the book and she's got friends and she's got a little brother she calls by a pet name and he thinks the sun rises out of her apron. When somebody's finally kind to her she claps her hands and there are tears running down her face. Everything has been taken off of her that you can take and nobody's ever told *her* that a story's a waste of money.
+And that girl laughs in the book and she's got a little brother named Tom and he thinks the sun rises out of her apron. When somebody's finally kind to her she claps her hands and there are tears running down her face. Everything has been taken off of her that you can take and nobody's ever told *her* that a story's a waste of money.
 
 So I don't believe it when they say that it's being poor that flattens people. The Smallweeds are rich and they've got the drawer. It's the sitting on it that did that.
 
