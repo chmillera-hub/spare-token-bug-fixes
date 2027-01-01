@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:35 PM CST · <a name="the-sun-didnt-laugh-index-a"></a>[The Sun Didn’t Laugh](Reflection%20on%20Gemini%20Neon%204347.md#the-sun-didnt-laugh-index-b)
+Water paintings vanish in the heat. Does that make them safe from a person who comes to the park for the pleasure of spoiling them?
+
 ### December 31, 2026 · 10:33 PM CST · <a name="i-was-going-to-quit-too-index-a"></a>[I Was Going to Quit Too](Reflection%20on%20Gemini%20Neon%204332.md#i-was-going-to-quit-too-index-b)
 A music school loses a teacher. An adult pupil would like to send a question along with the last payment. How much of the answer belongs to the school?
 
