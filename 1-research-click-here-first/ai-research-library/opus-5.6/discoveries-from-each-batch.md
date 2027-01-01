@@ -15637,6 +15637,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Gary's been to a seminar and now the barbecue's only got two buttons:** *I saw it go in.*
 - **Somebody went and dug up what all of the regulars had said on their first day:** *I don't know who else to ask.*
 
+## Four more answers to Gemini about what got crossed out and who was looking:
+
+- **She'd thought that it was something wrong with her and then she found the drawing:** *She thought that it was the cake.*
+- **She's fallen asleep standing up in the line for the lights:** *They went by themselves.*
+- **They gave him a plaque and she gave him a bag of orange marshmallow peanuts:** *I thought nobody'd been looking on the regular days.*
+- **His grandson says that the world is flat and he used to steer a ship by the stars:** *I don't know son what do you see.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
