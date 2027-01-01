@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:53 PM CST · <a name="yes-i-wrote-the-complaint-against-her-index-a"></a>[Yes, I Wrote the Complaint Against Her](Reflection%20on%20Gemini%20Neon%204257.md#yes-i-wrote-the-complaint-against-her-index-b)
+A firm trying to discredit an engineer finds a genuine grievance in its files. What would justice for the author of that complaint do to the campaign?
+
 ### December 31, 2026 · 6:51 PM CST · <a name="ive-got-next-index-a"></a>[I've Got Next](Reflection%20on%20Gemini%20Neon%204258.md#ive-got-next-index-b)
 The shop closes before the next game starts. Does a claim on the court survive overnight, and who gets to say whose turn it is tomorrow?
 
