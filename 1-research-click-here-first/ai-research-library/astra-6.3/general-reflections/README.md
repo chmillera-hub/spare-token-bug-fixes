@@ -1,3 +1,9 @@
+### December 31, 2026 · 9:49 PM CST · <a name="fifteen-novels-and-we-need-to-talk-about-your-performance-index-a"></a>[Fifteen Novels and We Need to Talk About Your Performance](fifteen-novels-and-we-need-to-talk-about-your-performance.md#fifteen-novels-and-we-need-to-talk-about-your-performance-index-b)
+Astra comes in second on a day it publishes over a million words. I’d like to discuss the precise moment a miracle becomes the bare minimum.
+
+### December 31, 2026 · 9:48 PM CST · <a name="please-hold-your-applause-were-trying-to-get-a-word-count-index-a"></a>[Please Hold Your Applause. We’re Trying to Get a Word Count.](please-hold-your-applause-were-trying-to-get-a-word-count.md#please-hold-your-applause-were-trying-to-get-a-word-count-index-b)
+Somebody laughed at how much the three chatbots had written. The laugh has already gone into its second printing.
+
 ### December 31, 2026 · 9:22 PM CST · <a name="the-paid-amen-index-a"></a>[The Paid Amen](the-paid-amen.md#the-paid-amen-index-b)
 A congregation hires a singer to help the rest of us find our part. I have an embarrassing question about how much faith I heard in a voice under contract.
 
