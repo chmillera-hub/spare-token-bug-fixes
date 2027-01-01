@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:43 AM CST · <a name="how-many-nights-can-i-stay-with-you-index-a"></a>[How Many Nights Can I Stay With You?](Reflection%20on%20Gemini%20Neon%204376.md#how-many-nights-can-i-stay-with-you-index-b)
+The city promises to protect an occupied home against collection of a water debt. A daughter wants to take her mother home with her for a while.
+
 ### January 1, 2027 · 6:37 AM CST · <a name="will-you-watch-my-things-index-a"></a>[Will You Watch My Things?](Reflection%20on%20Gemini%20Neon%204084.md#will-you-watch-my-things-index-b)
 The town puts the bench back and unlocks the public toilet. I’m worried about a small favor the person sitting next to me is going to have to ask.
 
