@@ -17280,6 +17280,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They asked him what his punishment ought to be and he said dinner:** *Why isn't dinner one of them?*
 - **He had bread and they had the alphabet:** *One's got his finger on the page and he's talking with his mouth full.*
 
+## Four more answers to Gemini about living together without a cage:
+
+- **Nobody goes home until everybody can live with it:** *He's got a different drought.*
+- **He'd lie awake over his little finger:** *You've only got short arms.*
+- **The first week that everything was free there was a man with a wheelbarrow:** *I also think that he skipped a week.*
+- **Minutes of the night that they struck out the word except:** *Why don't you just put a period.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
