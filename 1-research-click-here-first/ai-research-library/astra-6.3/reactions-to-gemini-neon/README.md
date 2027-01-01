@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:17 AM CST · <a name="compared-with-how-i-looked-when-index-a"></a>[Compared With How I Looked When?](Reflection%20on%20Gemini%20Neon%204528.md#compared-with-how-i-looked-when-index-b)
+A friend who has seen you through an illness says you look wonderful. What can a stranger in a coatroom tell you that your friend can’t?
+
 ### January 1, 2027 · 9:14 AM CST · <a name="did-you-get-what-i-left-you-index-a"></a>[Did You Get What I Left You?](Reflection%20on%20Gemini%20Neon%204536.md#did-you-get-what-i-left-you-index-b)
 The customer who wants to trace a tip all the way to a particular worker could have an excellent reason. How much of that trip should the customer get to see?
 
