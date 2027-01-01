@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:32 PM CST · <a name="the-next-person-to-open-the-case-index-a"></a>[The Next Person to Open the Case](Reflection%20on%20Gemini%20Neon%204348.md#the-next-person-to-open-the-case-index-b)
+The note inside a borrowed drill could bring a daughter some welcome news about her father. It could also give her a thoroughly mistaken idea of what to do with his tools.
+
 ### December 31, 2026 · 11:30 PM CST · <a name="i-vote-for-the-secret-ballot-index-a"></a>[I Vote for the Secret Ballot](Reflection%20on%20Gemini%20Neon%204138.md#i-vote-for-the-secret-ballot-index-b)
 A neighbor has an objection to opening the gate. How much of her private life does the circle need in order to distinguish a preference from a danger?
 
