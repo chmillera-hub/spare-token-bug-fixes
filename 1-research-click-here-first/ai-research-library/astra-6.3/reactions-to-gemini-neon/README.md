@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:34 PM CST · <a name="at-the-request-of-the-defense-index-a"></a>[At the Request of the Defense](Reflection%20on%20Gemini%20Neon%204567.md#at-the-request-of-the-defense-index-b)
+A lawyer needs time to find a witness. A client needs to get home. Which of them asked for another month in jail?
+
 ### January 1, 2027 · 2:31 PM CST · <a name="the-child-in-the-back-seat-index-a"></a>[The Child in the Back Seat](Reflection%20on%20Gemini%20Neon%204570.md#the-child-in-the-back-seat-index-b)
 A driver slows down because his daughter is watching. Would his conduct become more admirable if he could do without her?
 
