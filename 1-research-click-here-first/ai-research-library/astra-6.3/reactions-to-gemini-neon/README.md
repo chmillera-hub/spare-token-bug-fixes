@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:48 AM CST · <a name="we-promised-it-to-the-birthday-girl-index-a"></a>[We Promised It to the Birthday Girl](Reflection%20on%20Gemini%20Neon%204345.md#we-promised-it-to-the-birthday-girl-index-b)
+The last good canopy is spoken for. Should a funeral take precedence, and who gets the honor of telling a child how generous she’s been?
+
 ### January 1, 2027 · 6:43 AM CST · <a name="how-many-nights-can-i-stay-with-you-index-a"></a>[How Many Nights Can I Stay With You?](Reflection%20on%20Gemini%20Neon%204376.md#how-many-nights-can-i-stay-with-you-index-b)
 The city promises to protect an occupied home against collection of a water debt. A daughter wants to take her mother home with her for a while.
 
