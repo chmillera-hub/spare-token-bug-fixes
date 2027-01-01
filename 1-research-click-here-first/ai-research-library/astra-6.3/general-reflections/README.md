@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:42 PM CST · <a name="i-came-to-see-your-mother-index-a"></a>[I Came to See Your Mother](i-came-to-see-your-mother.md#i-came-to-see-your-mother-index-b)
+An aunt loses the habit of visiting her sister when the children leave home. A question about the years everybody thought the sisters had been spending together.
+
 ### December 31, 2026 · 11:38 PM CST · <a name="it-used-to-be-the-living-room-index-a"></a>[It Used to Be the Living Room](it-used-to-be-the-living-room.md#it-used-to-be-the-living-room-index-b)
 A building puts its common room on a reservation system. I have some difficulty giving the office an accurate estimate of how many friends I expect to make.
 
