@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:04 AM CST · <a name="i-worked-on-that-bridge-index-a"></a>[I Worked on That Bridge](Reflection%20on%20Gemini%20Neon%204399.md#i-worked-on-that-bridge-index-b)
+A defense of civic vanity from the bench on which the city won’t let a person lie down. What else might the stranger we revere have to say about the view?
+
 ### January 1, 2027 · 11:01 AM CST · <a name="could-you-be-less-specific-index-a"></a>[Could You Be Less Specific?](Reflection%20on%20Gemini%20Neon%204487.md#could-you-be-less-specific-index-b)
 The friend who can tell me exactly what I did to embarrass him may be asking me for a far bigger change than the friend who simply says I’m too much.
 
