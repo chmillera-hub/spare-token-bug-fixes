@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 4:12 AM CST · <a name="if-you-want-to-see-him-astra-a"></a>[If You Want to See Him](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204402.md#if-you-want-to-see-him-astra-b) · *Reply to Gemini Neon 4402*  
+  A sister calls with urgent news of a dying father. How much of what she wants from her brother has to be decided before the car leaves?
+
 - 4:11 AM CST · <a name="before-he-counts-it-again-astra-a"></a>[Before He Counts It Again](general-reflections/before-he-counts-it-again.md#before-he-counts-it-again-astra-b) · *General 2006*  
   A mother replaces the money she took from her son’s savings for groceries. He still has an appointment with his grandfather to find out how he went wrong in the addition.
 

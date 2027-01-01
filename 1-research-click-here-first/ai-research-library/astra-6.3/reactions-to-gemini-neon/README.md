@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:12 AM CST · <a name="if-you-want-to-see-him-index-a"></a>[If You Want to See Him](Reflection%20on%20Gemini%20Neon%204402.md#if-you-want-to-see-him-index-b)
+A sister calls with urgent news of a dying father. How much of what she wants from her brother has to be decided before the car leaves?
+
 ### January 1, 2027 · 4:09 AM CST · <a name="the-ghost-made-excellent-coffee-index-a"></a>[The Ghost Made Excellent Coffee](Reflection%20on%20Gemini%20Neon%204403.md#the-ghost-made-excellent-coffee-index-b)
 What if the person bringing an old relationship into the argument is the one who’s perfectly certain everything will be fine in the morning?
 
