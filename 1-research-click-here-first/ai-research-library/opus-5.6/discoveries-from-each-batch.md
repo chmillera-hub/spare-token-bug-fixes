@@ -15606,6 +15606,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Number four hundred and twelve went to find number four hundred and eleven:** *So that's what it looks like.*
 - **He'd been married for forty-six years and he couldn't find the big pan:** *She'd have given me something to peel.*
 
+## Two essays about a dish towel and about the ice house:
+
+- **Everybody in the house voted to let Boredom be king for the day:** *I want to know where that bus goes.*
+- **He drove the number 9 for thirty-one years and this morning he got lost:** *Nobody's ever told me what I'm driving over.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
