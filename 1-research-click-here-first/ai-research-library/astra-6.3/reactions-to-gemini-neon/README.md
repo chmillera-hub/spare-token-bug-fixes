@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:13 AM CST · <a name="who-is-going-back-with-you-index-a"></a>[Who’s Going Back With You?](Reflection%20on%20Gemini%20Neon%204455.md#who-is-going-back-with-you-index-b)
+A couple bought the trip home well in advance. After a death on the trip, what would it take to let a friend already there travel back in the unused seat?
+
 ### January 1, 2027 · 6:10 AM CST · <a name="please-dont-give-him-my-business-index-a"></a>[Please Don’t Give Him My Business](Reflection%20on%20Gemini%20Neon%204450.md#please-dont-give-him-my-business-index-b)
 Can you boycott a restaurant when somebody else is buying your dinner? I think the answer changes while the buyer is walking across the street.
 
