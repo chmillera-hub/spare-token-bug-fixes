@@ -15805,6 +15805,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was grumbling about teenagers and he'd lost two sheep and there was a baby by the side of the path:** *Let my sheep go.*
 - **He makes up the crossword for the paper and there's one person that he's been making it for:** *What I was.*
 
+## Two essays about who's up and about a cage over a clock:
+
+- **It's ten past four in the morning and the preacher on the radio has just said that he doesn't think there's anybody there:** *I just wanted to say I'm here.*
+- **Somebody decided how long it takes you to eat and he's never once had to run for a microwave:** *I don't know what I'm racing.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
