@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:26 AM CST · <a name="the-other-porch-light-index-a"></a>[The Other Porch Light](Reflection%20on%20Gemini%20Neon%204055.md#the-other-porch-light-index-b)
+A trust keeps the family home affordable through a divorce. How far away does the parent who leaves have to live?
+
 ### January 1, 2027 · 1:24 AM CST · <a name="i-still-work-there-index-a"></a>[I Still Work There](Reflection%20on%20Gemini%20Neon%204211.md#i-still-work-there-index-b)
 The last pay slip is genuine. So is the employer’s statement that the tenant still has a job. Try getting a rent decision out of those facts.
 
