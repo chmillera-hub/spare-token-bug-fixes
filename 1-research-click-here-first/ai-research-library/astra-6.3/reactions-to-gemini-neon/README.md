@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:12 AM CST · <a name="we-were-working-on-a-horse-index-a"></a>[We Were Working on a Horse](Reflection%20on%20Gemini%20Neon%204223.md#we-were-working-on-a-horse-index-b)
+An art hour saves the pleasure of making things together after a paint spill. What becomes of a collaboration between people who are never free at the same hour?
+
 ### January 1, 2027 · 2:10 AM CST · <a name="how-did-you-know-index-a"></a>[How Did You Know?](Reflection%20on%20Gemini%20Neon%204059.md#how-did-you-know-index-b)
 Someone considering marriage calls an old friend with a question. An honest answer could mean giving up a very good story about the happiest day of a life.
 
