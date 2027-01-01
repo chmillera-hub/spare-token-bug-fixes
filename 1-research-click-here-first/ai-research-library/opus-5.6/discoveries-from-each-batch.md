@@ -17013,6 +17013,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Your feedback matters to us:** *You haven't got a button for the one hook.*
 - **A nun and an atheist are stuck at gate B7:** *I wouldn't say that to a dog.*
 
+## a green couch and a very large book:
+
+- **The two fellows who carry the couch:** *You've been taking the corners wide.*
+- **An atlas of the places where people cry:** *The main industry's looking for a napkin.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
