@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:59 PM CST · <a name="she-has-an-instinct-about-men-index-a"></a>[She Has an Instinct About Men](she-has-an-instinct-about-men.md#she-has-an-instinct-about-men-index-b)
+A mother has her doubts about a prospective son-in-law. I object to the extraordinary compliment by which the family contrives to keep her reasoning to itself.
+
 ### December 31, 2026 · 6:57 PM CST · <a name="our-company-day-of-service-index-a"></a>[Our Company Day of Service](our-company-day-of-service.md#our-company-day-of-service-index-b)
 A pantry gets an offer of help from the biggest employer in town. Who can still get groceries when the people assigning overtime come along to carry boxes?
 
