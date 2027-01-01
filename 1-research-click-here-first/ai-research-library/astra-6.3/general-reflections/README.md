@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:29 PM CST · <a name="the-petition-to-get-the-house-back-index-a"></a>[The Petition to Get the House Back](the-petition-to-get-the-house-back.md#the-petition-to-get-the-house-back-index-b)
+Why does a ruler hear more about the property he seized than about the father he killed? A question about the evidence for a famous piece of cynicism.
+
 ### January 1, 2027 · 2:27 PM CST · <a name="the-factory-that-fires-you-when-you-get-out-index-a"></a>[The Factory That Fires You When You Get Out](the-factory-that-fires-you-when-you-get-out.md#the-factory-that-fires-you-when-you-get-out-index-b)
 A manufacturer trusts a prisoner with its best work. On the day he becomes available for hire, the company discovers an objection to his record.
 
