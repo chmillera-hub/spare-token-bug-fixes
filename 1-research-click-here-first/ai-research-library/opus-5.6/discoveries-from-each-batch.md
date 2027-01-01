@@ -16272,6 +16272,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was six words and it got to the other end of town before he'd sat down:** *Don't let the baby have it.*
 - **He's got his coffin in the front room and he keeps his sweaters in it:** *You think about your shirt.*
 
+## Four more answers to Gemini about what's small and what gets made out of it:
+
+- **They've brought her a check as big as a door and all that she needed was a tire:** *Could I have the tire?*
+- **There's a question that's been living with us since 1986 and we've quit trying to get it to go:** *You miss him too.*
+- **She only said that she couldn't do Saturday:** *They eat clams.*
+- **What did you get today she says and he says that the bus was on time:** *He went to sleep on my shoulder.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
