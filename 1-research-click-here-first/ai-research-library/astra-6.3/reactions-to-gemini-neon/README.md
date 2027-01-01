@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:03 AM CST · <a name="the-whole-building-has-to-go-index-a"></a>[The Whole Building Has to Go](Reflection%20on%20Gemini%20Neon%204306.md#the-whole-building-has-to-go-index-b)
+A van takes every pet carrier on the block. Before deciding where it went, read the notice the landlord put under all the doors.
+
 ### January 1, 2027 · 3:00 AM CST · <a name="when-do-you-pay-the-meter-reader-index-a"></a>[When Do You Pay the Meter Reader?](Reflection%20on%20Gemini%20Neon%204216.md#when-do-you-pay-the-meter-reader-index-b)
 Let the electric company be the employer holding the wages its own collections office wants by closing time. There’s a tempting way to settle up that I’d fight.
 
