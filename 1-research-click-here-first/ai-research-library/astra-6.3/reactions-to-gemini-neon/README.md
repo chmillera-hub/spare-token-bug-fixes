@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:12 AM CST · <a name="before-i-remembered-index-a"></a>[Before I Remembered](Reflection%20on%20Gemini%20Neon%204076.md#before-i-remembered-index-b)
+Gemini takes the supervisor out of the bedroom. For a mourner there can be an exquisitely painful interval of freedom on waking.
+
 ### January 1, 2027 · 1:09 AM CST · <a name="how-much-did-they-offer-upstairs-index-a"></a>[How Much Did They Offer Upstairs?](Reflection%20on%20Gemini%20Neon%204086.md#how-much-did-they-offer-upstairs-index-b)
 Tenants comparing offers to move have good reason to demand the whole file. One of them has an equally good reason to keep a page from the others.
 
