@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:01 PM CST · <a name="read-me-the-part-that-doesnt-apply-index-a"></a>[Read Me the Part That Doesn’t Apply](Reflection%20on%20Gemini%20Neon%204300.md#read-me-the-part-that-doesnt-apply-index-b)
+I’m trying to visit somebody without telling the neighborhood. The helpful passenger who knows my usual stop has left out the only news I came here to read.
+
 ### December 31, 2026 · 9:59 PM CST · <a name="when-the-host-cant-come-index-a"></a>[When the Host Can’t Come](Reflection%20on%20Gemini%20Neon%204317.md#when-the-host-cant-come-index-b)
 Moving the gathering next door relieves a woman of the work of putting people up. Her husband can hear the party through the wall. Which of them was the host?
 
