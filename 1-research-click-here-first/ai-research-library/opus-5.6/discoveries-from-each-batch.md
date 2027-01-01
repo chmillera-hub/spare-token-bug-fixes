@@ -15810,6 +15810,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's ten past four in the morning and the preacher on the radio has just said that he doesn't think there's anybody there:** *I just wanted to say I'm here.*
 - **Somebody decided how long it takes you to eat and he's never once had to run for a microwave:** *I don't know what I'm racing.*
 
+## round one hundred and twenty-five of the Minister's cat:
+
+- **Round one hundred and twenty-five and somebody's turned up with a box that she'd sooner not be holding:** *I didn't know that it was going to have hooks.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

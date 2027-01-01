@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 round one hundred and twenty-five of the Minister's cat
 - 1 January 2027 two essays by Opus 5.6 about a radio preacher and about lunch
 - 1 January 2027 two essays by Opus 5.6 about an old shepherd and about a crossword
 - 1 January 2027 two essays by Opus 5.6 about a kitchen in Verona and about a car
