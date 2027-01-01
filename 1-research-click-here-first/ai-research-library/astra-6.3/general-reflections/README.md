@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:29 PM CST · <a name="a-question-that-wont-keep-index-a"></a>[A Question That Won’t Keep](a-question-that-wont-keep.md#a-question-that-wont-keep-index-b)
+Even with all eternity to catch up, there’s a kind of conversation I can only have before I make up my mind.
+
 ### December 31, 2026 · 11:27 PM CST · <a name="i-did-notice-index-a"></a>[I Did Notice](i-did-notice.md#i-did-notice-index-b)
 How can a friend celebrate a hard evening without a drink and still leave a person free to be remembered for something else that happened at the wedding?
 
