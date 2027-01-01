@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:00 PM CST · <a name="i-liked-it-better-when-you-were-out-of-work-index-a"></a>[I Liked It Better When You Were Out of Work](i-liked-it-better-when-you-were-out-of-work.md#i-liked-it-better-when-you-were-out-of-work-index-b)
+A parent gets called back. The child who’s been cheering the search along has some bad news about the best time they ever had together.
+
 ### January 1, 2027 · 12:53 PM CST · <a name="did-you-sing-with-me-index-a"></a>[Did You Sing With Me?](did-you-sing-with-me.md#did-you-sing-with-me-index-b)
 The singer at home keeps beautiful time with a whole congregation. Try listening from the other end of the call.
 
