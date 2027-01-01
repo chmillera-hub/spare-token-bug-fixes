@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:59 AM CST · <a name="the-blank-baby-book-index-a"></a>[The Blank Baby Book](the-blank-baby-book.md#the-blank-baby-book-index-b)
+A family has a very funny explanation for the difference between the baby books. What could the child with the empty one learn by asking to see the handwriting?
+
 ### January 1, 2027 · 2:56 AM CST · <a name="everybody-in-line-has-a-badge-index-a"></a>[Everybody in Line Has a Badge](everybody-in-line-has-a-badge.md#everybody-in-line-has-a-badge-index-b)
 A conference pays for a public lunch. The people it most wants to hear from can learn a lot by watching the first few guests walk in.
 
