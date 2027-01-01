@@ -16640,6 +16640,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are four hundred pictures in the album and she isn't in any of them:** *Look at how he's looking.*
 - **The man who let him go has put his hand out and it's just hanging there:** *You'll have to go home without that.*
 
+## A whistle and chapter four:
+
+- **The mill's been shut since 1998 and the whistle goes off anyhow:** *Nobody's late.*
+- **She's written a book and I'm the one in chapter four:** *I'm in this.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
