@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:30 PM CST · <a name="will-you-pay-me-if-i-come-alone-index-a"></a>[Will You Pay Me if I Come Alone?](will-you-pay-me-if-i-come-alone.md#will-you-pay-me-if-i-come-alone-index-b)
+The money to set a soldier up in civilian life is available as soon as he brings his commander in with him. What exactly are we buying?
+
 ### January 1, 2027 · 5:25 PM CST · <a name="the-warning-that-never-came-index-a"></a>[The Warning That Never Came](the-warning-that-never-came.md#the-warning-that-never-came-index-b)
 Someone declines to help make an arrest and goes home. What might the person about to be taken have wanted him to do on the way?
 
