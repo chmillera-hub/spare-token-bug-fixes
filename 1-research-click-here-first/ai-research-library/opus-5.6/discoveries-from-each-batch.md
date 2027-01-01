@@ -16769,6 +16769,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nothing's the matter with you:** *Who've they been looking at?*
 - **Free umbrellas and the man who sold them back:** *I wanted for you to go home with an umbrella.*
 
+## an empty house and a parking lot:
+
+- **The fourth house is sixty-eight degrees and nobody's in it:** *There are fourteen beds here and nobody in them. Please advise.*
+- **Why Dale hit him on the arm:** *It was love with a gate in it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
