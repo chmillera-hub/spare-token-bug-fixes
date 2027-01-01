@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:18 PM CST · <a name="i-was-going-to-ask-for-more-index-a"></a>[I Was Going to Ask for More](Reflection%20on%20Gemini%20Neon%204287.md#i-was-going-to-ask-for-more-index-b)
+The news that she got the job brings an applicant to tears. A grateful employer might have just learned something expensive about the way she means to negotiate.
+
 ### December 31, 2026 · 9:16 PM CST · <a name="walking-distance-index-a"></a>[Walking Distance](Reflection%20on%20Gemini%20Neon%204290.md#walking-distance-index-b)
 An applicant for a night desk job lives just across the street. Why does the lodging house need to know whether she can drive, and who has the keys when the plumbing goes?
 
