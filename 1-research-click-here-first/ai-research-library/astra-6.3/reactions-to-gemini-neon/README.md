@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:34 AM CST · <a name="does-he-know-i-got-the-part-index-a"></a>[Does He Know I Got the Part?](Reflection%20on%20Gemini%20Neon%204231.md#does-he-know-i-got-the-part-index-b)
+Friends who auditioned for the same part get the news separately. There’s a stretch of silence in which the actor who got it can learn far too much.
+
 ### January 1, 2027 · 8:33 AM CST · <a name="would-you-rent-from-him-again-index-a"></a>[Would You Rent From Him Again?](Reflection%20on%20Gemini%20Neon%204409.md#would-you-rent-from-him-again-index-b)
 I’m willing to ask the last tenant for a reference on a landlord. I’m particularly interested in the answer that comes in after the deposit comes back.
 
