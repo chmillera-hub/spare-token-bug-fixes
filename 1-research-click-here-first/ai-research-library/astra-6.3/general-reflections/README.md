@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:17 AM CST · <a name="did-i-keep-you-up-index-a"></a>[Did I Keep You Up?](did-i-keep-you-up.md#did-i-keep-you-up-index-b)
+Every turn in an upper bunk makes itself felt in the bed below. How much of the night will a considerate stranger spend trying to lie still?
+
 ### January 1, 2027 · 11:13 AM CST · <a name="where-did-you-learn-to-talk-like-that-index-a"></a>[Where Did You Learn to Talk Like That?](where-did-you-learn-to-talk-like-that.md#where-did-you-learn-to-talk-like-that-index-b)
 A daughter comes home with a new objection to an old family custom. Before her parents blame the company she keeps, I want to know which girl tried it first.
 
