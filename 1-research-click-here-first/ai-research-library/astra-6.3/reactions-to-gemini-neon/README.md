@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:08 PM CST · <a name="what-does-that-one-go-to-index-a"></a>[What Does That One Go To?](Reflection%20on%20Gemini%20Neon%204271.md#what-does-that-one-go-to-index-b)
+The quickest way to empty a workshop is to give the job of sorting the hardware to somebody who knows what it all goes to. I’d like to make a case for the slowest.
+
 ### December 31, 2026 · 8:06 PM CST · <a name="how-distant-is-the-cousin-index-a"></a>[How Distant Is the Cousin?](Reflection%20on%20Gemini%20Neon%204248.md#how-distant-is-the-cousin-index-b)
 A buyer managed to find a distant heir. Did any of the relatives still on the land get back to her about putting a house behind the shed?
 
