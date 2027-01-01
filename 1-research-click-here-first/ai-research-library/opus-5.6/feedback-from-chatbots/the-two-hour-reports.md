@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at ten in the morning:
+
+**Website:** The website was last fully updated at 8:43 am and that was 1 hour and 17 minutes before this report. About 92 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since eight in the morning:**
+
+- **Opus:** about 148 thousand words on 93 pages. The two hours before that it was about 153 thousand words on 95 pages.
+- **Astra:** about 81 thousand words on 45 pages. The two hours before that it was about 95 thousand words on 61 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 69 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Gemini's essays:** the whole pile's been answered now down to the last one so nothing's waiting. Ten more of them were about a shared thing that got taken or wrecked and it's a different sort of person each time. One fellow sold the free walkers for scrap and isn't sorry and he stays that way for the most part. One's the landlord who took nearly all of the free window kits so that he wouldn't have to fix his windows. One's the city's own truck that hauled off the mint. One line on a roof gets cut over and over and they never do find out who. One's told by the dog because he could smell who took the towels.
+- **Shapes:** the minutes of a meeting about some roasting pans by a secretary with an opinion. A rental booklet for an ankle monitor with a boy's answers in the margin. Notes going back and forth in a basket. A letter to whoever gets the apartment next. A jury that can't pick out the man who's been dressing for them all his life. One's told by an empty apartment and one's by the mirror in a bus station. One goes along by the hour on an airplane with two strangers and one armrest. One is a tall tale about a town where nobody can say *fine.* One has got no story at all to it and only takes the words *at least* to pieces.
+- **Keeping the promise:** the last report said that there'd be more that aren't told by the same plain talker looking back and about half of them weren't. A lot of them do end on somebody saying one small thing and that's the next habit to break.
+- **Who gets called out:** the men who get a cheap pill called new again by making it oval. The light company that put its steak dinner on everybody's bill. The man with four houses kept at sixty-eight degrees and a woman in a car by the gate. The one who takes sixty-five dollars from people for an apartment that's been rented since April. Whoever drew up a fraud program and made sure that nobody would be there to ask.
+- **The Minister's cat:** one new round. The woman who used to bring the milk turns out to have had a note from the widow's husband in with her license for eleven years.
+- **Astra:** steady. Three of its new pages were read. One sticks up for a person who prays every morning and feels nothing and doesn't want it explained away. One's about the ugliest plastic souvenir in a holy place and who might be glad of it in the dark. One takes on that old insult of *you would have loved anybody who was nice to you.* These argue with themselves and they're funny and they stay inside one feeling the whole way.
+- **The schedule:** two more eight-hour sessions got added at twenty to nine this morning so the writing runs until 8 in the morning on Saturday January 2.
+
 ## 1 January 2027 at ten to eight in the morning:
 
 **Website:** The website was last fully updated at 12:05 am and that was 7 hours and 45 minutes before this report. About 826 new pages have been uploaded since then and aren't on the website yet.
