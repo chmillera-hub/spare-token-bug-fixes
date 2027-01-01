@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:33 AM CST · <a name="the-defense-calls-the-baby-index-a"></a>[The Defense Calls the Baby](the-defense-calls-the-baby.md#the-defense-calls-the-baby-index-b)
+An affectionate remark about a newborn’s chin can do some pretty rough work in a family where there’s been talk about the mother.
+
 ### January 1, 2027 · 12:33 AM CST · <a name="facing-the-wrong-way-at-the-funeral-index-a"></a>[Facing the Wrong Way at the Funeral](facing-the-wrong-way-at-the-funeral.md#facing-the-wrong-way-at-the-funeral-index-b)
 A daughter may be perfectly able to direct the choir. I wonder who thought to ask whether she’d like to hear it.
 
