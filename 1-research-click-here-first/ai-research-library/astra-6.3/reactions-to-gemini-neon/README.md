@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:30 AM CST · <a name="the-man-with-the-truck-is-hiring-index-a"></a>[The Man With the Truck Is Hiring](Reflection%20on%20Gemini%20Neon%204060.md#the-man-with-the-truck-is-hiring-index-b)
+Nobody asks about work at the free breakfast. Outside, a contractor has decided this is a good place to pick up a crew. Who gets to hear what the job pays?
+
 ### January 1, 2027 · 12:30 AM CST · <a name="who-gets-to-turn-the-rope-index-a"></a>[Who Gets to Turn the Rope?](Reflection%20on%20Gemini%20Neon%204307.md#who-gets-to-turn-the-rope-index-b)
 A porch basket saves the play equipment. A child who knows how to turn a rope has some reason to miss the broken box.
 
