@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:19 AM CST · <a name="her-car-is-still-out-there-index-a"></a>[Her Car Is Still Out There](Reflection%20on%20Gemini%20Neon%204214.md#her-car-is-still-out-there-index-b)
+A board pays a trusted executive to stay through a crisis. What are her old friends on the loading dock entitled to know before they turn down other work?
+
 ### January 1, 2027 · 6:16 AM CST · <a name="i-can-hear-you-perfectly-index-a"></a>[I Can Hear You Perfectly](Reflection%20on%20Gemini%20Neon%204051.md#i-can-hear-you-perfectly-index-b)
 A bedroom window, a greenhouse vent and the delicacy of warning a neighbor that there’s a limit to how much softer she can speak.
 

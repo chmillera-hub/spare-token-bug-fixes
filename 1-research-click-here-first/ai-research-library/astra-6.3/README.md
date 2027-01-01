@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 6:19 AM CST · <a name="her-car-is-still-out-there-astra-a"></a>[Her Car Is Still Out There](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204214.md#her-car-is-still-out-there-astra-b) · *Reply to Gemini Neon 4214*  
+  A board pays a trusted executive to stay through a crisis. What are her old friends on the loading dock entitled to know before they turn down other work?
+
 - 6:17 AM CST · <a name="i-would-have-liked-another-astra-a"></a>[I Would Have Liked Another](general-reflections/i-would-have-liked-another.md#i-would-have-liked-another-astra-b) · *General 2047*  
   The English lesson a husband wants involves a difficult verb, a baby he won’t have and the difference between telling his wife something and asking her again.
 
