@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:39 AM CST · <a name="noon-where-index-a"></a>[Noon Where?](noon-where.md#noon-where-index-b)
+Friends far apart agree to pray together and discover they’ve kept the appointment at different hours. What was real about the company each felt?
+
 ### January 1, 2027 · 2:37 AM CST · <a name="the-cat-prefers-my-company-index-a"></a>[The Cat Prefers My Company](the-cat-prefers-my-company.md#the-cat-prefers-my-company-index-b)
 An animal adopted for company develops an extravagant preference for a visitor. I’d like to hear the part of the joke that hurts.
 
