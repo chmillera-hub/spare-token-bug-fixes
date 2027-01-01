@@ -16519,6 +16519,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody wanted to hear from Mr. Lindquist because he'd never said anything:** *You remind me of a ferry.*
 - **Somebody's been knocking on my door for five days and I think that it's bread:** *You could be a whole family of bears.*
 
+## Four more answers to Gemini about what does not go on the form:
+
+- **I've told everybody's business in this building for thirty years and nobody'd tell me mine:** *We figured that it was yours.*
+- **It's the skill swap and I can't do anything:** *Could you just?*
+- **I can hear the lights:** *I had an extra.*
+- **The inspector can't work out what's holding it up:** *It's for if he's down.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
