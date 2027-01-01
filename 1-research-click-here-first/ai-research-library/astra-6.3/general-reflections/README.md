@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:33 AM CST · <a name="youre-supposed-to-say-who-index-a"></a>[You’re Supposed to Say Who](youre-supposed-to-say-who.md#youre-supposed-to-say-who-index-b)
+A child spends a long-distance call telling a parent the same terrible joke. I have a very high opinion of the part assigned to the adult.
+
 ### January 1, 2027 · 4:31 AM CST · <a name="she-wore-too-much-of-it-index-a"></a>[She Wore Too Much of It](she-wore-too-much-of-it.md#she-wore-too-much-of-it-index-b)
 There’s a little perfume left in a bottle that belonged to a dead woman. A difficulty about dividing it among her children, one of whom wears it.
 
