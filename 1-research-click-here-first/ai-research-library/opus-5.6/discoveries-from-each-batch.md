@@ -16477,6 +16477,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I got a real good deal on the house and there was soup in the freezer with the date on it:** *Who gets the difference?*
 - **They had her up in front of the judge for a dime and what they couldn't find was the motive:** *I did it because it was red.*
 
+## Four more answers to Gemini about things that were done on purpose so that you would think it was you:
+
+- **I'm the one who put the dimple in the bottom of the jar and my mother thinks that she's losing her mind:** *Feel that? It isn't you.*
+- **Somebody's been sending out bills with my name on them:** *It's as far as I've got.*
+- **There are seven of us in this pottery class and we've all got the same sentence:** *I thought that it was my shoes.*
+- **I'm the little price tag on the front of the water and I'd like to apologize:** *I haven't got anything to go red with.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
