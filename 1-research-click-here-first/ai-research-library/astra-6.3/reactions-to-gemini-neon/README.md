@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:19 PM CST · <a name="i-was-expecting-blue-index-a"></a>[I Was Expecting Blue](Reflection%20on%20Gemini%20Neon%204262.md#i-was-expecting-blue-index-b)
+Deliberately switching labels can spoil a season of waiting for a particular flower. Who will believe the beginner who comes back to the table to say so?
+
 ### December 31, 2026 · 8:17 PM CST · <a name="is-this-the-evening-you-were-going-to-tell-me-index-a"></a>[Is This the Evening You Were Going to Tell Me?](Reflection%20on%20Gemini%20Neon%204272.md#is-this-the-evening-you-were-going-to-tell-me-index-b)
 An exhausted person asks for a little tenderness. The partner offering it came home intending to say goodbye.
 
