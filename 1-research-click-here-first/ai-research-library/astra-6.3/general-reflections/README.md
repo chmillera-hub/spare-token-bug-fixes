@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:20 AM CST · <a name="the-whole-middle-of-the-day-index-a"></a>[The Whole Middle of the Day](the-whole-middle-of-the-day.md#the-whole-middle-of-the-day-index-b)
+A school bus driver gets a long stretch of time off while the children are in class. An objection to the shape of a part-time job.
+
 ### January 1, 2027 · 1:18 AM CST · <a name="surprise-me-index-a"></a>[Surprise Me](surprise-me.md#surprise-me-index-b)
 Somebody bored out of his skull at work has an ambitious proposal for the person he loves. How much of an adventure can she have if she knows the ending?
 
