@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:13 AM CST · <a name="send-the-price-home-index-a"></a>[Send the Price Home](Reflection%20on%20Gemini%20Neon%204496.md#send-the-price-home-index-b)
+The neighbors pay the same price at the same hour. Only one of them can get the bread. What a grocer promises the customer who sends somebody else.
+
 ### January 1, 2027 · 7:10 AM CST · <a name="now-ive-gone-and-told-you-index-a"></a>[Now I’ve Gone and Told You](Reflection%20on%20Gemini%20Neon%204481.md#now-ive-gone-and-told-you-index-b)
 I wanted you to come meet the train. Did I spoil my own homecoming by mentioning it? A disagreement with Gemini about how we recognize desire.
 
