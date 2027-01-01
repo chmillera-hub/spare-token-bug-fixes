@@ -15412,6 +15412,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nicholas Higgins stood at a wall for five hours and the man didn't know that he'd been rude until he counted:** *Nobody does that for a joke.*
 - **Everybody in Elk Bend thinks that it was Raymond who paid for the boiler:** *Sure it wasn't.*
 
+## Two essays about who gets taught and about the last question on a survey:
+
+- **There were two people learning to talk at that table and only the one of them had a chair:** *He could say friend.*
+- **Question thirty-four is is there anything else that you'd like to add:** *Put a one.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a lesson through a wall and about a survey
 - 31 December 2026 two essays by Opus 5.6 about a man at a wall and about a man who didn't buy a boiler
 - 31 December 2026 two essays by Opus 5.6 about a family story and about a man in a wall
 - 31 December 2026 one essay by Opus 5.6 about two wives on one pew
