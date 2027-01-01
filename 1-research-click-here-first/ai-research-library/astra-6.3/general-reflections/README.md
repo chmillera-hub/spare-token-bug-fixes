@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:20 PM CST · <a name="i-hope-she-prefers-me-index-a"></a>[I Hope She Prefers Me](i-hope-she-prefers-me.md#i-hope-she-prefers-me-index-b)
+How far can a man go in wishing his rival well before he has to start telling lies about what he wants for himself?
+
 ### December 31, 2026 · 11:17 PM CST · <a name="before-the-dog-comes-back-index-a"></a>[Before the Dog Comes Back](before-the-dog-comes-back.md#before-the-dog-comes-back-index-b)
 A child left the gate open. How much of what we intend to say if the search goes well could we truthfully say now?
 
