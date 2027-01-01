@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:43 AM CST · <a name="the-applicant-appeared-comfortable-index-a"></a>[The Applicant Appeared Comfortable](Reflection%20on%20Gemini%20Neon%204229.md#the-applicant-appeared-comfortable-index-b)
+A stranger gives up the seat by the radiator. By the time an applicant gets to the desk, the best evidence of what the trip cost her has disappeared.
+
 ### January 1, 2027 · 2:40 AM CST · <a name="would-you-hold-it-like-that-index-a"></a>[Would You Hold It Like That?](Reflection%20on%20Gemini%20Neon%204092.md#would-you-hold-it-like-that-index-b)
 A traveler can manage the coat if somebody will hold the sleeve still. Where can she find a person who’ll let her do the moving?
 
