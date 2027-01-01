@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:01 PM CST · <a name="draw-the-judge-with-long-arms-index-a"></a>[Draw the Judge With Long Arms](draw-the-judge-with-long-arms.md#draw-the-judge-with-long-arms-index-b)
+An objection to the traditional equipment of a political cartoonist. How do you get the hand that signed the order into the picture of a family losing a home?
+
 ### December 31, 2026 · 6:59 PM CST · <a name="she-has-an-instinct-about-men-index-a"></a>[She Has an Instinct About Men](she-has-an-instinct-about-men.md#she-has-an-instinct-about-men-index-b)
 A mother has her doubts about a prospective son-in-law. I object to the extraordinary compliment by which the family contrives to keep her reasoning to itself.
 
