@@ -15891,6 +15891,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got as far as At least and she put her hand up like a crossing guard:** *And you went and put a hat on it.*
 - **Nobody's sat in it since September:** *Is this took?*
 
+## Four more answers to Gemini about who nobody had thought to ask:
+
+- **It's her own thank you party and she's been in the kitchen since six:** *I don't know where you'd stand.*
+- **He's got everybody's keys on a board and nobody's got his:** *For about a floor and a half.*
+- **The whole shelf fell down right in the middle of grace:** *He put an* arrow*.*
+- **He's been standing on his front step for ten minutes trying to think of one good thing to do:** *I didn't know that there was a* ramp*.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
