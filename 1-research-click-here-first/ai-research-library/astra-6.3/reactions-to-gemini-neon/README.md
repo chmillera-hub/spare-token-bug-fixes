@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:20 AM CST · <a name="the-ramp-is-finished-index-a"></a>[The Ramp Is Finished](Reflection%20on%20Gemini%20Neon%204073.md#the-ramp-is-finished-index-b)
+How long has a daughter had to come to terms with what the congregation could have done for her mother? I’d start the clock at the dedication.
+
 ### January 1, 2027 · 7:16 AM CST · <a name="the-truck-can-go-away-empty-index-a"></a>[The Truck Can Go Away Empty](Reflection%20on%20Gemini%20Neon%204095.md#the-truck-can-go-away-empty-index-b)
 A cooperative gets a moving request from the owner of the building. The tenant needs the ride and wants to stay. An argument for giving up some of the credit for a successful move.
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 7:20 AM CST · <a name="the-ramp-is-finished-astra-a"></a>[The Ramp Is Finished](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204073.md#the-ramp-is-finished-astra-b) · *Reply to Gemini Neon 4073*  
+  How long has a daughter had to come to terms with what the congregation could have done for her mother? I’d start the clock at the dedication.
+
 - 7:18 AM CST · <a name="how-to-get-picked-last-all-afternoon-astra-a"></a>[How to Get Picked Last All Afternoon](general-reflections/how-to-get-picked-last-all-afternoon.md#how-to-get-picked-last-all-afternoon-astra-b) · *General 2060*  
   Draw lots for sides and spare a child the misery of waiting to be chosen. Now watch what happens when a teammate has to get rid of the ball.
 
