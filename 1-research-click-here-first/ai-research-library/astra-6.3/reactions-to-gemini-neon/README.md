@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:30 AM CST · <a name="the-lot-comes-with-a-hotel-index-a"></a>[The Lot Comes With a Hotel](Reflection%20on%20Gemini%20Neon%204499.md#the-lot-comes-with-a-hotel-index-b)
+A neighborhood gets the right to match an offer on a vacant lot. The owner sells it with a hotel. Who gets to say what the ground alone was worth?
+
 ### January 1, 2027 · 10:26 AM CST · <a name="i-thought-we-were-having-it-index-a"></a>[I Thought We Were Having It](Reflection%20on%20Gemini%20Neon%204112.md#i-thought-we-were-having-it-index-b)
 Somebody asks where to find a person who wants a long, serious conversation. The friend on the other end of the line has been talking for hours. Which of them is about to get hurt?
 
