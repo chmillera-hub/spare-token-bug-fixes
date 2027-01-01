@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:10 PM CST · <a name="would-you-send-us-anybody-else-index-a"></a>[Would You Send Us Anybody Else?](Reflection%20on%20Gemini%20Neon%204249.md#would-you-send-us-anybody-else-index-b)
+A pastor has been finding good workers for a local firm for years. The firm has made some changes. A young member of the congregation wants to know whether to take a job there.
+
 ### December 31, 2026 · 10:08 PM CST · <a name="im-glad-its-quiet-index-a"></a>[I’m Glad It’s Quiet](Reflection%20on%20Gemini%20Neon%204225.md#im-glad-its-quiet-index-b)
 A neighbor had asked the musicians to stop. Then somebody smashed the guitar. What would it take to give an honest answer to a very friendly question about the singing?
 
