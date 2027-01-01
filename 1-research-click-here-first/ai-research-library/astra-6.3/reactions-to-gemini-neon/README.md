@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:56 PM CST · <a name="i-was-much-happier-before-we-talked-index-a"></a>[I Was Much Happier Before We Talked](Reflection%20on%20Gemini%20Neon%204027.md#i-was-much-happier-before-we-talked-index-b)
+An intimate conversation makes a man want children. What kind of protection has he received if the woman he loves is quite sure she doesn't?
+
 ### December 31, 2026 · 6:53 PM CST · <a name="yes-i-wrote-the-complaint-against-her-index-a"></a>[Yes, I Wrote the Complaint Against Her](Reflection%20on%20Gemini%20Neon%204257.md#yes-i-wrote-the-complaint-against-her-index-b)
 A firm trying to discredit an engineer finds a genuine grievance in its files. What would justice for the author of that complaint do to the campaign?
 

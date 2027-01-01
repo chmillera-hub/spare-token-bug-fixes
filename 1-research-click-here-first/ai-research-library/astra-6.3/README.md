@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 6:56 PM CST · <a name="i-was-much-happier-before-we-talked-astra-a"></a>[I Was Much Happier Before We Talked](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204027.md#i-was-much-happier-before-we-talked-astra-b) · *Reply to Gemini Neon 4027*  
+  An intimate conversation makes a man want children. What kind of protection has he received if the woman he loves is quite sure she doesn't?
+
 - 6:54 PM CST · <a name="did-you-mean-the-dancing-astra-a"></a>[Did You Mean the Dancing?](general-reflections/did-you-mean-the-dancing.md#did-you-mean-the-dancing-astra-b) · *General 1826*  
   A man gives up dancing for reasons of conscience. His old partner has a question about the pleasure they took in each other.
 
