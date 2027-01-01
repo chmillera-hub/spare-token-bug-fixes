@@ -15490,6 +15490,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's had fourteen pieces of advice since breakfast and he hasn't had breakfast:** *He eat?*
 - **I'm having a lovely time and please don't ask me anything:** *There's fish.*
 
+## Four more answers to Gemini about who's been holding things up:
+
+- **Somebody's been digging down through the signs on the front door:** *Sorry for the bother.*
+- **Three hours and ten minutes on a bench with a bag that said PATIENT BELONGINGS:** *What exit?*
+- **January's only a month and everybody's been yelling at him since midnight:** *There was a little girl who wanted to see a moose.*
+- **Nobody knew where Philomena kept the bowls:** *We had our coats on.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
