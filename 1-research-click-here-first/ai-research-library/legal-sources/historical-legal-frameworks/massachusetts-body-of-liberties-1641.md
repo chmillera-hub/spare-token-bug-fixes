@@ -1,83 +1,1091 @@
 # The Massachusetts Body of Liberties (1641)
 
-**Status:** Public domain (primary historical legal text)  
-**Source:** https://avalon.law.yale.edu/17th_century/mass01.asp
+**Status:** Public domain (primary historical legal text, drafted by Nathaniel Ward and adopted by the Massachusetts General Court, December 1641)  
+**Source:** https://history.hanover.edu/texts/masslib.html
 
-2000 -
+The Massachusetts Body of Liberties
 
-The Charter of New England : 1620
+(1641)
 
-JAMES, by the Grace of God, King of England, Scotland, France and Ireland, Defender of the Faith, &c. to all whom these Presents shall come, Greeting, Whereas, upon the humble Petition of divers of our well disposed Subjects, that intended to make several Plantations in the Parts of America, between the Degrees of thirty-ffoure and ffourty-five; We according to our princely Inclination, favouring much their worthy Disposition, in Hope thereby to advance the in Largement of Christian Religion, to the Glory of God Almighty, as also by that Meanes to streatch out the Bounds of our Dominions, and to replenish those Deserts with People governed by Lawes and Magistrates, for the peaceable Commerce of all, that in time to come shall have occasion to traffique into those Territoryes, granted unto Sir Thomas Gates, Sir George Somers, Knights, Thomas Hanson, and Raleigh Gilbert, Esquires, and of their Associates, for the more speedy Accomplishment thereof, by our Letters-Pattent, bearing Date the Tenth Day of Aprill, in the Fourth Year of our Reign of England, France and Ireland, and of Scotland the ffourtieth, free Liberty to divide themselves into two several Collonyes; the one called the first Collonye, to be undertaken and advanced by certain Knights, Gentlemen, and Merchants, in and about our Cyty of London; the other called the Second Collonye, to be undertaken and advanced by certaine Knights, Gentlemen, and Merchants, and their associates, in and about our Citties of Bristol, Exon, and our Towne of Plymouth, and other Places, as in and by our said Letters-Pattents, amongst other Things more att large it doth and may appears. And whereas, since that Time, upon the humble Petition of the said Adventurers and Planters of the said first Collonye, We have been graciously pleased to make them one distinct and entire Body by themselves, giving unto them their distinct Lymitts and Bounds, and have upon their like humble Request, granted unto them divers Liberties, Priveliges, Enlargements, and Immunityes, as in and by our severall Letters-Patents it doth and may more at large appears. Now forasmuch as We have been in like Manner humbly petitioned unto by our trusty and well beloved Servant, Sir fferdinando Gorges, Knight, Captain of our ffort and Island by Plymouth, and by certain the principal Knights and Gentlemen Adventurers of the said Second Collonye, and by divers other Persons of Quality, who now intend to be their Associates, divers of which have been at great and extraordinary Charge, and sustained many Losses in seeking and discovering a Place fitt and convenient to lay the Foundation of a hopeful Plantation, and have divers Years past by God's Assistance, and their own endeavours, taken actual Possession of the Continent hereafter mentioned, in our Name and to our Use, as Sovereign Lord thereof, and have settled already some of our People in Places agreeable to their Desires in those Parts, and in Confidence of prosperous Success therein, by the Continuance of God's Devine Blessing, and our Royall Permission, have resolved in a more plentifull and effectual Manner to prosecute the same, and to that Purpose and Intent have desired of Us, for their better Encouragement and Satisfaction herein, and that they may avoide all Confusion, Questions, or Differences between themselves, and those of the said first Collonye, We would likewise be graciously pleased to make certaine Adventurers, intending to erect and. establish fishery, Trade, and Plantacion, within the Territoryes, Precincts, and Lymitts of the said second Colony, and their Successors, one several distinct and entire Body, and to grant unto them, such Estate, Liberties, Priveliges, Enlargements, and Immunityes there, as in these our Letters-Pattents hereafter particularly expressed and declared. And for asmuch as We have been certainly given to understand by divers of our good Subjects, that have for these many Years past frequented those Coasts and Territoryes, between the Degrees of Fourty and Fourty-Eight, that there is noe other the Subjects of any Christian King or State, by any Authority from their Soveraignes, Lords, or Princes, actually in Possession of any of the said Lands or Precincts, whereby any Right, Claim, Interest, or Title, may, might, or ought by that Meanes accrue, belong, or appertaine unto them, or any of them. And also for that We have been further given certainly to knowe, that within these late Yeares there hath by God's Visitation reigned a wonderfull Plague, together with many horrible Slaugthers, and Murthers, committed amoungst the Sauages and brutish People there, heertofore inhabiting, in a Manner to the utter Destruction, Deuastacion, and Depopulacion of that whole Territorye, so that there is not left for many Leagues together in a Manner, any that doe claime or challenge any Kind of Interests therein, nor any other Superiour Lord or Souveraigne to make Claime "hereunto, whereby We in our Judgment are persuaded and satisfied that the appointed Time is come in which Almighty God in his great Goodness and Bountie towards Us and our People, hath thought fitt and determined, that those large and goodly Territoryes, deserted as it were by their naturall Inhabitants, should be possessed and enjoyed by such of our Subjects and People as heertofore have and hereafter shall by his Mercie and Favour, and by his Powerfull Arme, be directed and conducted thither. In Contemplacion and serious Consideracion whereof, Wee have thougt it fitt according to our Kingly Duty, soe much as in Us lyeth, to second and followe God's sacred Will, rendering reverend Thanks to his Divine Majestie for his gracious favour in laying open and revealing the same unto us, before any other Christian Prince or State, by which Meanes without Offence, and as We trust to his Glory, Wee may with Boldness goe on to the settling of soe hopefull a Work, which tendeth to the reducing and Conversion of such Sauages as remaine wandering in Desolacion and Distress, to Civil Societie and Christian Religion, to the Inlargement of our own Dominions, and the Aduancement of the Fortunes of such of our good Subjects as shall willingly intresse themselves in the said Imployment, to whom We cannot but give singular Commendations for their soe worthy Intention and Enterprize; Wee therefore, of our especiall Grace, mere Motion, and certaine Knowledge, by the Aduice of the Lords and others of our Priuy Councell have for Us, our Heyrs and Successors, graunted, ordained, and established, and in and by these Presents, Do for Us, our Heirs and Successors, grant, ordaine and establish, that all that Circuit, Continent, Precincts, and Limitts in America, lying and being in Breadth from Fourty Degrees of Northerly Latitude, from the Equnoctiall Line, to Fourty-eight Degrees of the said Northerly Latitude, and in length by all the Breadth aforesaid throughout the Maine Land, from Sea to Sea, with all the Seas, Rivers, Islands, Creekes, Inletts, Ports, and Havens, within the Degrees, Precincts and Limitts of the said Latitude and Longitude, shall be the Limitts; and Bounds, and Precints of the second Collony: And to the End that the said Territoryes may forever hereafter be more particularly and certainly known and distinguished, our Will and Pleasure is, that the sa.ne shall from henceforth be nominated, termed, and called by the Name of New-England, in America; and by that Name of New-England in America, the said Circuit, Precinct, Limitt, Continent, Islands, and Places in America, aforesaid, We do by these Presents, for Us, our Heyrs and Successors, name, call, erect, found and establish, and by that Name to have Continuance for ever.
+This digital version of a leaflet in Old South Leaflets is
+part of the Hanover Historical
+Texts Project.
 
-And for the better Plantacion, ruling, and governing of the aforesaid New-England, in America, We will, ordaine, constitute, assigne, limits and appoint, and for Us, our Heyrs and Successors, Wee, by the Advice of the Lords and others of the said priuie Councill, do by these Presents ordaine, constitute, limett, and appoint, that from henceforth, there shall be for ever hereafter, in our Towne of Plymouth, in the County of Devon, one Body politicque and corporate, which shall have perpetuall Succession, which shall consist of the Number of fourtie Persons, and no more, which shall be, and shall be called and knowne by the Name the Councill established at Plymouth, in the County of Devon for the planting, ruling, ordering, and governing of New-England, in America; and for that Purpose Wee have, at and by the Nomination and Request of the said Petitioners, granted, ordained, established, and confirmed; and by these Presents, for Us, our Heyres and Successors, doe grant, ordaine, establish, and confirme, our right trusty and right well beloved Cosins and Councillors Lodovick, Duke of Lenox, Lord Steward of our Houshold, George Lord Marquess Buckingham, our High Admiral of England, James Marquess Hamilton, William Earle of Pembrocke, Lord Chamberlaine of our Houshold, Thomas Earl of Arundel, and our right trusty and right well beloved Cosin, William Earl of hathe, and right trusty and right well beloved Cosin and Councellor, Henry Earle of Southampton, and our right trusty and right well beloved Cousins, William Earle of Salisbury, and Robert Earle of Warwick, and our right trusty and right well beloved John Viscount Haddington, and our right trusty and well beloved Councellor Edward Lord Zouch, Lord Warden of our Cincque Ports, and our trusty and well beloved Edmond Lord Sheffield, Edward Lord Gorges, and our well beloved Sir Edward Seymour, Knight and Barronett, Sir Robert Manselle, Sir Edward Zouch, our Knight Marshall, Sir Dudley Diggs, Sir Thomas Roe, Sir fferdinando Gorges, Sir Francis Popham, Sir John Brook, Sir Thomas Gates, Sir Richard Hawkins, Sir Richard Edgcombe, Sir Allen Apsley, Sir Warwick Hale, Sir Richard Catchmay, Sir John Bourchier, Sir Nathaniel Rich, Sir Edward Giles, Sir Giles Mompesson, and Sir Thomas Wroth, Knights; and our well beloved Matthew Sutcliffe, Dean of Exeter, Robert Heath, Esq; Recorder of our Cittie of London, Henry Bourchier, John Drake, Rawleigh Gilbert, George Chudley, Thomas Hamon, and John Argall, Esquires, to be and in and by these Presents; We do appoint them to be the first modern and present Councill established at Plymouth, in the County of Devon, for the planting, ruling, ordering, and governing of New-England, in America; and that they, and the Suruiuours of them, and such as the Suruluours and Suruinor of them shall, from tyme to tyme elect, and chuse, to make up the aforesaid Number of fourtie Persons, when, and as often as any of them, or any of their Successors shall happen to decease, or to be removed from being of the said Councill, shall be in, and by these Presents, incorporated to have a perpetual Succession for ever, in Deed, Fact, and Name, and shall be one Bodye corporate and politicque; and that those, and such said Persons, and their Successors, and such as shall be elected and chosen to succeed them as aforesaid, shall be, and by these Presents are, and be incorporated, named, and called by the Name of the Councill established at Plymouth, in the County of Devon, for the planting, ruling, and governing of New-England, in America; and them the said Duke of Lenox, Marquess Buckingham, Marquess Hamilton, Earle of Pembroke, Earle of Arundell, Earle of hathe, Earle of Southampton, Earle of Salisbury, Earle of Warwick, Viscount Haddington, Lord Zouch, Lord Sheffleld, Lord Gorges, Sir Edward Seymour, Sir Robert Mansell, Sir Edward Zouch, Sir Dudley Diggs, Sir Thomas Roe, Sir fferdinando Gorges, Sir ffrancis Popham, Sir John Brooks, Sir Thomas Gates, Sir Richard Hawkins, Sir Richard Edgcombe, Sir Allen Apsley, Sir Warwick Heale, Sir Richard Catchmay, Sir John Bourchier, Sir Nathaniell Rich, Sir Edward Giles, Sir Giles Mompesson, Sir Thomas Wroth, Knights; Matthew Suttcliffe, Robert Heath, Henry Bourchier, John Drake, Rawleigh Gilbert, George Chudley, Thomas Haymon, and John Argall, Esqrs. and their successors, one Body corporate and politick, in Deed and Name, by the Name of the Councell established att Plymouth, in the County of Devon for the planting, ruling, and governing of New-England, in America. Wee do by these Presents, for Us, our Heyres and Successors, really and fully incorporate, erect, ordaine. name, constitute, and establish, and that by the same Name of the said Councill, they and their Successors for ever hereafter be incorporated, named, and called, and shall by the same Name have perpetual Succession. And further, Wee do hereby for Us, our Heires and Successors, grant unto the said Councill established aft Plymouth, that they and their Successors, by the same Name, be and shall be, and shall continue Persons able and capable in the Law, from time to time, and shall by that Name, of Councill aforesaid, have full Power and Authority, and lawful Capacity and Habilily, as well to purchase, take, hold, receive, enjoy, and to have, and their Successors for ever, any Manors, Lands, Tenements, Rents, Royalties, Privileges, Immunities, Reversions, Annuities, Hereditaments, Goods, and Chattles whatsoever, of or from Us, our Heirs, and Successors, and of or from any other Person or Persons whatsoever, as well in and within this our Realme, of England, as in and within any other Place or Places whatsoever or wheresoever; and the same Manors, Lands, Tenements, and Hereditaments, Goods or Chattles, or any of them, by the same Name to alien and sell, or to do, execute, ordaine and performe all other Matters and Things whatsoever to the said Incorporation and Plantation concerning and-belonging.
+It was scanned by Monica Banas in August, 1996, and it was last
+modified March 8, 2012.
 
-And further, our Will and Pleasure is, that the said Councill, for the time being, and their Successors, shall have full Power and lawful authority, by the Name aforesaid, to sue, and be sued; implead, and to be impleaded; answer, and to be answered, unto all Manner of Courts and Places that now are, or hereafter shall be, within this our Realme and elsewhere, as well temporal as spiritual, in all Manner of Suits and Matters whatsoever, and of what Nature or Kinde soever such Suite or Action be or shall be. And our Will and Pleasure is, that the said flourty Persons, or the greater Number of them, shall and may, from time to time, and at any time hereafter, at their owne Will and Pleasure, according to the Laws, Ordinances, and Orders of or by them, or by the greater Part of them, hereafter in Manner and forme in these Presents mentioned, to be agreed upon, to elect and choose amongst themselves one of the said dourty Persons for the Time being, to be President of the said Councill, which President soe elected and chosen, Wee will, shall continue and be President of the said Councill for so long a Time as by the Orders of the said Councill, from time to time to be made, as hereafter is mentioned, shall be thought fitt, and no longer; unto which President, or in his Absence, to any such Person as by the Order of the said Councill shall be thereunto appointed, Wee do give Authority to give Order for the warning of the said Council, and summoning the Company to their Meetings. And our Will and Pleasure is, that from time to time, when and so often as any of the Councill shall happen to decease, or to be removed from being of the said Councell, that then, and so often, the Survivors of them the said Councill, and no other, or the greater Number of them, who then shall be from time to time left and remaininge, and who shall, or the greater Number of which that shall be assembled at a public Court or Meeting to be held for the said Company, shall elect and choose one or more other Person or Persons to be of the said Councill, and which from time to time shall be of the said Councill, so that the Number of Bounty Persons of the said Councill may from time to time be supplied: Provided always that as well the Persons herein named to be of the said Councill, as every other Councellor hereafter to be elected, shall be prevented Lord Chancellor of England, or to the Lord High Treasurer of England, or to the Lord Chamberlaine of the Household of Us, our Heires and Successors for the Time being, to take his and their Oath and Oathes of a Councellor and Councellors to Us, our Heirs and Successors, for the said Company and Collonye in New-England.
+See Old South Leaflets (Boston: Directors of the Old South
+Work, n.d. [c. 1900]), 7: 261-280.
 
-And further, Wee will and grant by these Presents, for Us, our Heires and Successors, unto the said Councill and their Successors, that they and their Successors shall have and enjoy for ever a Common Seale, to be engraver according to their Discretions; and that it shall be lawfull for them to appoint whatever Seale or Seales, they shall think most meete and necessary, either for their Use, as they are one united Body incorporate here, or for the publick of their Gouvernour and Ministers of New-England aforesaid, whereby the Incorporation may or shall scale any Manner of Instrument touching the same Corporation, and the Manors, Lands, Tenements, Rents, Reversions, Annuities, Hereditaments, Goods, Chattles, Affaires, and any other Things belonging unto, or in any wise appertaininge, touching, or concerning the said Councill and their Successors, or concerning the said Corporation and plantation in and by these our Letters-Patents as aforesaid founded, erected, and established.
+For the original editor's notes, see Editorial
+Note on "The Body of Liberties" and Editorial Note on the History of the
+Manuscript below.
 
-And Wee do further by these Presents, for Us, our Heires and Successors, grant unto the said Councill and their Successors, that it shall and may be lawfull to and for the said Councill, and their Successors for the Time being, in their discretions, from time to time to admits such and so many Person and Persons to be made free and enabled to trade traffick unto, within, and in New-England aforesaid, and unto every Part and Parcell thereof, or to have, possess, or enjoy, any Lands or Hereditaments in New-England aforesaid, as they shall think fitt, according to the Laws, Orders, Constitutions, and Ordinances, by the said Councill and their Successors from time to time to be made and established by Virtue of, and according to the true Intent of these Presents, and under such Conditions, Reservations, and agreements as the said Councill shall set downe, order and direct, and not otherwise. And further, of our especiall Grace, certaine Knowlege, and mere Motion, for Us, our Heires and Successors, Wee do by these Presents give and grant full Power and Authority to the said Councill and their Successors, that the said Councill for the Time being, or the greater Part of them, shall and may, from time to time, nominate, make, constitute, ordaine, and confirms by such Name or Names, Style or Styles, as to them shall seeme Good; and likewise to revoke, discharge, change, and alter, as well all and singular, Governors, Officers, and Ministers, which hereafter-shall be by them thought fill and needful to be made or used, as well to attend the Business of the said Company here, as for the Government of the said Collony and Plantation, and also to make, ordaine, and establish all Manner of Orders, Laws, Directions, Instructions, Forms, and Ceremonies of Government and Magistracy fitt and necessary for and concerning the Government of the said Collony and Plantation, so always as the same be not contrary to the Laws and Statutes of this our Realme of England, and the same att all Times hereafter to abrogate, revoke, or change, not only within the Precincts of the said Collony, but also upon the Seas in going and coming to and from the said Collony, as they in their good Discretions shall thinke to be fittest for the good of the Adenturers and Inhabitants there.
+THE LIBERTIES OF THE MASSACHUSETS COLLONIE IN NEW ENGLAND, 1641.
 
-And Wee do further of our especiall Grace, certaine Knowledge, and mere Motion, grant, declare, and ordain, that such principall Governor, as from time to time shall be authorized and appointed in Manner and Forme in these Presents heretofore expressed, shall haue full Power and Authority to use and exercise marshall Laws in Cases of Rebellion, Insurrection and Mutiny in as large and ample Manner as our Lieutenants in our Counties within our Realme of England have or ought to have by Force of their Commission of Lieutenancy. And for as much as it shall be necessary for all our lovinge Subjects as shall inhabit within the said Precincts of New-England aforesaid, to determine to live together in the Feare and true Worship of Allmighty God, Christian Peace, and civil Quietness, each with other, whereby every one may with more Safety, Pleasure, and Profist, enjoye that whereunto they shall attaine with great Pain and Perill, Wee, for Us, our Heires and Successors, are likewise pleased and contented, and by these Presents do give and grant unto the said Council and their Successors, and to such Governors, Officers, and Ministers, as shall be by the said Councill constituted and appointed according to the Natures and Limitts of their Offices and Places respectively, that they shall and may, from time to time for ever heerafter, within the said Precincts of New-England, or in the Way by the Seas thither, and from thence have full and absolute Power and Authority to correct, punish, pardon, governe, and rule all such the Subjects of Us, our Heires and Successors, as shall from time to time adventure themselves in any Voyage thither, or that shall aft any Time heerafter inhabit in the Precincts or Territories of the said Collony as aforesaid, according to such Laws, Orders, Ordinances, Directions, and Instructions as by the said Councill aforesaid shall be established; and in Defect thereof, in Cases of Necessity, according to the good Discretions of the said Governors and Officers respectively, as well in Cases capital and criminal, as civill, both marine and others, so allways as the said Statutes, Ordinances, and Proceedings, as near as conveniently may be, agreeable to the Laws, Statutes, Government and Policie of this our Realme of England. And furthermore, if any Person or Persons,-Adventurers or Planters of the said Collony, or any other, aft any Time or Times heereafter, shall transport any Moneys, Goods, or Merchandizes, out of any of our Kingdoms, with a Pretence or Purpose to land, sell, or otherwise dispose of the same within the Limitts and Bounds of the said Collony, and yet nevertheless being att Sea, or after he hath landed within any Part of the said Collony shall carry the same into any other fforaigne Country with a Purpose there to sell and dispose thereof, that then all the Goods and Chattles of the said Person or Persons so offending and transported, together with the Ship or Vessell wherein such Transportation was made, shall be forfeited to Us, our Heires and Successors.
+[Page 261] The free fruition of such liberties
+Immunities and priveledges as humanitie, Civilitie, and
+Christianitie call for as due to every man in his place and
+proportion without impeachment and Infringement hath ever bene and
+ever will be the tranquillitie and Stabilitie of Churches and
+Commonwealths. And the deniall or deprivall thereof, the
+disturbance if not the ruine of both.
 
-And Wee do further of our especial Grace, certaine Knowledge, and meere Motion for Us, our Heirs and Successors for and in Respect of the Considerations aforesaid, and for divers other good Causes and Considerations, us thereunto especially moving, and by the Advice of the Lords and Others of our said Privy Councill have absolutely giuen, granted, and confirmed, and do by these Presents absolutely give, grant, and confirm unto the said Councill, called the Counceil established att Plymouth in the County of Devon for the planting, ruling, and governing of New-England in America, and unto their Successors for ever, all the aforesaid Lands and Grounds, Continent, Precinct, Place, Places and Territoryes, viz, the aforesaid Part of America, lying, and being in Breadth from ffourty Degrees of Northerly Latitude from the Equinoctiall Line, to ffourty-eight Degrees of the said Northerly Latitude inclusively, and in Length of, and within all the Breadth aforesaid, throughout the Maine Land from Sea to Sea, together also, with the Firme Lands, Soyles, Grounds Havens, Ports, Rivers, Waters, Fishings, Mines, and Mineralls, as well Royall Mines of Gold and Silver, as other Mine and Mineralls, precious Stones, Quarries, and all, and singular other Comodities, Jurisdictions, Royalties, Priveliges, Franchises, and Preheminences, both within the same Tract of Land upon the Maine, and also within the said Islands and Seas adjoining: Provided always, that the said Islands, or any of the Premises herein before mentioned, and by these Presents intended and meant to be granted, be not actually possessed or inhabited by any other Christian Prince or Estate, nor he within the Bounds, Limitts, or Territoryes, of that Southern Collony Heretofore by us granted to be planted by diverse of our loving Subjects in the South Parts, to have and to hold, possess and enjoy, all, and singular, the aforesaid Continent, Lands, Territoryes, Islands, Hereditaments and Precincts, Sea Waters, Fishings, with all, and all Manner their Commodities, Royalties, Liberties, Preheminences and Profitts, that shall arise from thence, with all and singular. their Appertenances, and every Part and Parcell thereof, and of them, to and unto the said Councell and their Successors and Assignes for ever, to the sole only and proper Use, Benefit and Behooffe of them the said Council and their Successors and Assignes for ever, to be holden of Us, our Heires, and Successors, as of our Manor of East-Greenwich, in our County of Kent, in free and common Soccage and not in in Capite, nor by Knight's Service; yielding and paying therefore to Us, our Heires, our Successors, the fifth Part, of the Ores of Gold and Silver, which from time to time, and aft all times hereafter, shall happen to be found, gotten, had, and obtained, in or within any the said Lands, Limitts, Territoryes, and Precincts, or in or within any Part or Parcell thereof, for, or in Respect of all, and all Manner of Dutys, Demands, and Services whatsoever, to be done, made, or paid to Us, our Heires, and Successors.
+We hould it therefore our dutie and safetie whilst we are about
+the further establishing of this Government to collect and
+expresse all such freedomes as for present we foresee may concerne
+us, and our posteritie after us, And to ratify them with our
+sollemne consent.
 
-And Wee do further of our especiall Grace, certaine Knowledge and meere Motion, for Us, and our Heires, and Successors, give and grant to the said Councell, and their Successors for ever by these Presents, that it shall be lawfull and free for them and their Assignes, att all and every time and times hereafter, out of our Realmes or Dominions whatsoever, to take, load, carry, and transport in, and into their Voyages, and for, and towards the said Plantation in New-England, all such and so many of our loveing Subjects, or any other Strangers that will become our loving Subjects, and live under our Allegiance, as shall willingly accompany them in the said Voyages and Plantation, with Shipping, Armour, Weapons, Ordinances, Munition, Shott, Victuals, and all Manner of Cloathing, Implements, Furniture, Beasts, Cattle, Horses, Mares, and all other Things necessary for the said Plantation, and for their Use and Defence, and for Trade with the People there, and in passing and returning to and fro, without paving or yielding, any Custom or Subsidie either inwards or outwards, to Us, our Heires, or Successors, for the same, for the Space of seven Years, from the Day of the Date of these Presents, provided, that none of the said Persons be such as shall be hereafter by special Name restrained by Us, our Heire, or Successors.
+Wee doe therefore this day religiously and unanimously decree
+and confirme these following Rites, liberties and priveledges
+concerneing our Churches, and Civill State to be respectively
+impartiallie and inviolably enjoyed and observed throughout our
+Jurisdiction for ever.
 
-And for their further Encouragement, of our especial Grace and Favor, Wee do by these Presents for Us, our Heires, and Successors, yield and grant, to and with the said Councill and their Successors, and every of them, their Factors and Assignes, that they and every of them, shall be free and quits from all Subsidies and Customes in NewEngland for the Space of seven Years, and from all Taxes and Impositions for the Space of twenty and one Yeares, upon all Goods and Merchandizes aft any time or times hereafter, either upon Importation thither, or Exportation from thence into our Realme of England, or into any our Dominions by the said Councill and their Successors their Deputies, Factors, and Assignes, or any of them, except only the five Pounds per Cent. due for Custome upon all such Goods and Merchandizes, as shall be brot and imported into our Realme of England, or any other of our Dominions, according to the ancient Trade of Marchants; which five Pounds per Cent. only being paid, it shall be thenceforth lawful and free for the said Adventurers, the same Goods and Merchandize to export and carry out of our said Dominions into fforraigne Parts, without any Custom, Tax, or other Duty to be paid to Us, our Heires, or Successors, or to any other Officers or Ministers of Us, our Heires, or Successors; provided, that the said Goods and Merchandizes be shipped out within thirteene Months after theire first Landing within any Part of those Dominions.
+1. No mans life shall be taken away, no mans honour or good name
+shall be stayned, no mans person shall be arested, restrayned,
+banished, dismembred, nor any wayes punished, no man shall be
+deprived of his wife or children, no mans goods or estaite shall
+be taken away from him, nor any way indammaged under colour of law
+or Countenance of Authoritie, unlesse it be by vertue or equitie
+of some expresse law of the Country waranting the same,
+established by a generall Court and sufficiently published, or in
+case of the defect of a law in any parteculer case by the word of
+God. And in Capitall cases, or in cases concerning [Page 262]
+dismembring or banishment according to that word to be judged by
+the Generall Court.
 
-And further our Will and Pleasure is, and Wee do by these Presents charge, comand, warrant, and authorize the said Councill, and their Successors, or the major Part of them, which shall be present and assembled for that Purpose, shall from time to time under their comon Seale, distribute, convey, assigne, and sett over, such particular Portions of Lands, Tenements, and Hereditaments, as are by these Presents, formerly granted unto each our loveing Subjects, naturally borne or Denisons, or others, as well Adventurers as Planters, as by the said Company upon a Comission of Survey and. Distribution, executed and returned for that Purpose, shall be named, appointed, and allowed, wherein our Will and Pleasure is, that Respect be had as well to the Proportion of the Adventurers, as to the special Service, Hazard, Exploit, or Meritt of any Person so to be recompensed, advanced, or rewarded, and wee do also, for Us, our Heires, and Successors, grant to the said Councell and their Successors and to all and every such Governours, other Officers, or Ministers, as by the said Councill shall be appointed to have Power and Authority of Government and Command in and over the said Collony and Plantation, that they and every of them, shall, and lawfully may, from time to time, and aft all Times hereafter for ever, for their severall Defence and Safety, encounter, expulse, repel, and resist by Force of Arms, as well by Sea as by Land, and all Ways and Meanes whatsoever, all such Person and Persons, as without the speciall Licence of the said Councell and their Successors, or the greater Part of them, shall attempt to inhabitt within the said severall Precincts and Limitts of the said Collony and Plantation. And also all, and every such Person or Persons whatsoever, as shall enterprise or attempt att any time hereafter Destruction, Invasion, Detriment, or Annovance to the said Collony and Plantation; and that it shall be lawfull for the said Councill, and their Successors, and every of them, from Time to Time, and att all Times heereafter, and they shall have full Power and Authority, to take and surprize by all Ways and Means whatsoever, all and every such Person and Persons whatsoever, with their Ships, Goods, and other Furniture, trafficking in any Harbour, Creeke, or Place, within the Limitts and Precintes of the said Collony and Plantations, and not being allowed by the said Councill to be adventurers or Planters of the said Collony. And of our further Royall Favor, Wee have granted, and for Us, our Heires, and Successors, Wee do grant unto the said Councill and their Successors, that the said Territoryes, Lands, Rivers, and Places aforesaid, or any of them, shall not be visited, frequented, or traded unto, by any other of our Subjects, or the Subjects of Us, our Heires, or Successors, either from any the Ports and Havens belonging or appertayning, or which shall belong or appertayne unto Us, our Heires, or Successors, or to any forraigne State, Prince, or Pottentate whatsoever: And therefore, Wee do hereby for Us, our Heires, and Successors, charge, command, prohibit and forbid all the Subjects of Us, our Heires, and Successors, of what Degree and Quality soever, they be, that none of them, directly, or indirectly, presume to vissitt, frequent, trade, or adventure to traffick into, or from the said Territoryes, Lands, Rivers, and Places aforesaid, or any of them other than the said Councill and their Successors, Factors, Deputys, and Assignes, unless it be with the License and Consent of the said Councill and Company first had and obtained in Writing, under the comon Seal, upon Pain of our Indignation and Imprisonment of their Bodys during the Pleasure of Us, our Heires or Successors, and the Forfeiture and Loss both of theire Ships and Goods, wheresoever they shall be found either within any of our Kingdomes or Dominions, or any other Place or Places out of our Dominions.
+2. Every person within this Jurisdiction, whether Inhabitant or
+forreiner shall enjoy the same justice and law, that is generall
+for the plantation, which we constitute and execute one towards
+another without partialitie or delay.
 
-And for the better effecting of our said Pleasure heerein Wee do heereby for Us, our Heires and Successors, give and grant full Power and Authority unto the said Councill, and their Successors for the time being, that they by themselves, their Factors, Deputyes, or Assignes, shall and may from time to time, and at all times heereafter, attach, arrest, take, and seize all and all Manner of Ship and Ships, Goods, Wares, and Merchandizes whatsoever, which shall be bro't from or carried to the Places before mentioned, or any of them, contrary to our Will and Pleasure, before in these Presents expressed. The Moyety or one halfe of all which Forfeitures Wee do hereby for Us, our Heires and Successors, give and grant unto the said Councill, and their Successors to their own proper Use without Accompt, and the other Moyety, or halfe Part thereof, Wee will shall be and remaine to the Use of Us, our Heires and Successors. And we likewise have condiscended and granted, and by these Presents, for Us, our Heires and Successors, do condiscend, and grant to and with the said Councill and their Successors, that Wee, our Heires or Successors, shall not or will not give and grant any Lybertye, License, or Authority to any Person or Persons whatsoever, to saile, trade, or trafficke unto the aforesaid parts of New-England, without the good Will and Likinge of the said Councill, or the greater Part of them for the Time Hinge, let any their Courts to be assembled. And Wee do for us, our Heires and Successors, give and grant unto the said Councill, and their Successors, that whensoever, or so often as any Custome or Subsidie shall growe due or payable unto Us, our Heires or Successors, according to the Limitation and Appointment aforesaid by Reason of any Goods, Wares, Merchandizes, to be shipped out, or any Returne to be made of any Goods, Wares, or Merchandizes, unto or from New-England, or any the Lands Territoryes aforesaid, that then so often, and in such Case the ffarmers, Customers, and Officers of our Customes of England and Ireland, and every of them, for the Time being, upon Request made unto them by the said Councill, their Successors, Factors, or Assignes, and upon convenient Security to be given in that Behalfe, shall give and allowe unto the said Councill and their Successors, and to all Person and Persons free of the said Company as aforesaid, six Months Time for the Payment of the one halfe of all such Custome and Subsidie, as shall be due, and payable unto Us, our Heires and Successors for the same, for which these our Letterspattent, or the Duplicate, or the Enrolrnent thereof, shall be Onto our said Officers a sufficient Warrant and Discharge. Nevertheless, our Will and Pleasure is, that if any of the said Goods, Wares, and Merchandizes, which be, or shall be, aft any Time heereafter, ended and exported out of any of our Realmes aforesaid, and shall be shipped with a Purpose not to be carried to New-England aforesaid, that then such Payment, Duty, Custome, Imposition, or Forfieture, shall be paid and belong to Us, our Heires and Successors, for the said Goods, Wares, and Merchandices, so fraudulently sought to be transported, as if this our Grant had not been made nor granted: And Wee do for Us, our Heires and Successors, give and grant unto the said Councill and theire Successors for ever, by these Presents, that the said President of the said Company, or his Deputy for the Time being, or any two others of the said Councill, for the said Collony in New-England, for the Time beinge, shall and may, and aft all Times heereafter, and from time to time, have full Power and Authority, to minister and give the Oath and Oaths of Allegiance and Supremacy, or either of them, to all and every Person and Persons, which shall aft any Time and Times heereafter, goe or pass to the said Collony in New-England. And further, that it shall be likewise-be lawful for the said President, or his Deputy for the Time being, or any two others of the said Councill for the said Collony of New-England for the Time being, from time to time, and aft all Times heerafter, to minister such a formal Oath, as by their Discretion shall be reasonably devised, as well unto any Person and Persons imployed or to be imployed in, for, or touching the said Plantation, for their honest, faithfull, and just Discharge of their Service, in all such Matters as shall be committed unto them for the Good and Benefist of the said Company, Collony, and Plantation, as also unto such other Person or Persons, as the said President or his Deputy, with two others of the said Councill, shall thinke meete for the Examination or clearing of the Truth in any Cause whatsoever, concerning the said Plantation, or any Business from thence proceeding, or "hereunto belonging.
+3. No man shall be urged to take any oath or subscribe any
+articles, covenants or remonstrance, of a publique and Civill
+nature, but such as the Generall Court hath considered, allowed
+and required.
 
-And to the End that now lewd or ill-disposed Persons, Saylors, Soldiers, Artificers, Labourers, Husbandmen, or others, which shall receive Wages, Apparel, or other Entertainment from the said Councill, or contract and agree with the said Councill to goe, and to serve, and to be imployed, in the said Plantation, in the Collony in NewEngland, do afterwards withdraw, hide, and conceale themselves, or refuse to go thither, after they have been so entertained and agreed withall; and that no Persons which shall be sent and imployed in the said Plantation, of the said Collony in New-England, upon the Charge of the said Councill, doe misbehave themselves by mutinous Seditions, or other notorious Misdemeanors, or which shall be imployed, or sent abroad by the Governour of New England or his Deputy, with any Shipp or Pinnace, for Provision for the said Collony, or for some Discovery, or other Business or Affaires concerninge the same, doe from thence either treacherously come back againe, or returne into the Realme of Englande by Stealth, or without Licence of the Governour of the said Collonv in New-England for the Time being, or be sent hither as Misdoers or Oflendors; and that none of those Persons after theire Returne from thence, being questioned by the said Councill heere, for such their Misdemeanors and Offences, do, by insolent and contemptuous Carriage in the Presence of the said Councill shew little Respect and Reverence, either to the Place or Authority in which we have placed and appointed them and others, for the clearing of their Lewdness and Misdemeanors committed in New-England, divulge vile and scandalous Reports of the Country of New-England, or of the Government or Estate of the said Plantation and Collonv, to bring the said Voyages and Plantation into Disgrace and Contempt, by Meanes whereof, not only the Adventurers and Planters already engaged in the said Plantation may be exceedingly abused and hindered, and a great number of our loveing and well-disposed Subjects, otherways well affected and inclined to joine and adventure in so noble a Christian and worthy Action may be discouraged from the same, but also the Enterprize itself may be overthrowne, which cannot miscarry without some Dishonour to Us and our Kingdome: Wee, therefore, for preventing so great and enormous Abuses and Misdemeanors, Do, by these Presents for Us, our Heires, and Successors, give and grant unto the said President or his Deputy, or such other Person or Persons, as by the Orders of the said Councill shall be appointed by Warrant under his or their Hand or Hands, to send for, or cause to-be apprehended, all and every such Person and Persons, who shall be noted, or accused, or found at any time or times hereafter to offend or misbehave themselves in any the Affaires before mentioned and expressed; and upon the Examination of any such Offender or Offenders, and just Proofe made by Oathe taken before the said Councill, of any such notorious Misdemeanours by them comitted as aforesaid, and also upon any insolent, contemptuous, or irreverent Carriage or Misbehaviour, to or against the said Councill, to be shewed or used by any such Person or Persons so called, convened, and appearing before them as aforesaid, that in all such Cases, our said Councill, or any two or more of them for the Time being, shall and may have full Power and Authority, either heere to bind them over with good Sureties for their good Behaviour, and further therein to proceed, to all Intents and Purposes as it is used in other like Cases within our Realme of England, or else at their Discretions to remand and send back the said offenders, or any of them, to the said Collony of New-England, there to be proceeded against and punished as the Governour's Deputy or Councill there for the Time being, shall think meete, or otherwise according to such Laws and Ordinances as are, and shall be, in Use there, for the well ordering and good Government of the said Collony.
+4. No man shall be punished for not appearing at or before any
+Civill Assembly, Court, Councell, Magistrate, or Officer, nor for
+the omission of any office or service, if he shall be necessarily
+hindred by any apparent Act or providence of God, which he could
+neither foresee nor avoid. Provided that this law shall not
+prejudice any person of his just cost or damage, in any civill
+action.
 
-And our Will and Pleasure is, and Wee do hereby declare to all Christian Kings, Princes, and States, that if any Person or Persons which shall hereafter be of the said Collony or Plantation, or any other by License or Appointment of the said Councill, or their Successors, or otherwise, shall at any time or times heereafter, rob or spoil, by Sea or by Land, or do any Hurt, Violence, or unlawfull Hostillity to any of the Subjects of Us, our Heires, or Successors, or any of the Subjects of any King, Prince, Ruler, or Governour, or State, being then in League and Amity with Us, our Heires and Successors, and that upon such Injury, or upon just Complaint of such Prince, Ruler, Governour, or State, or their Subjects, Wee, our Heires, or Successors shall make open Proclamation within any of the Ports of our Realme of England commodious for that Purpose, that the Person or Persons having committed any such Robbery or Spoile, shall within the Term limited by such a Proclamation, make full Restitution or Satisfaction of all such Injuries done, so as the said Princes or other, so complaining, may hold themselves fully satisfied and contented. And if that the said Person or Persons having committed such Robery or Spoile, shall not make or cause to be made Satisfaction accordingly within such Terme so to be limited, that then it shall be lawful for Us, our Heires, and Successors, to put the said Person or Persons our of our Allegiance and Protection; and that it shall be lawful and free for all Princes to prosecute with Hostillity the said Offenders and every of them, their, and every of their Procurers, Aidors, Abettors, and Comforters in that Behalfe. Also, Wee do for Us, our Heires, and Successors, declare by these Presents, that all and every the Persons, beinge our Subjects, which shall goe and inhabitt within the said Collony and Plantation, and every of their Children and Posterity, which shall happen to be born within the Limitts thereof, shall have and enjoy all Liberties, and ffranchizes, and Immunities of free Denizens and naturall Subjects within any of our other Dominions, to all Intents and Purposes, as if they had been abidinge and born within this our Kingdome of England, or any other our Dominions.
+5. No man shall be compelled to any publique worke or service
+unlesse the presse be grounded upon some act of the generall
+Court, and have reasonable allowance therefore.
 
-And lastly, because the principall Effect which we can desire or expect of this Action, is the Conversion and Reduction of the People in those Parts unto the true Worship of God and Christian Religion, in which Respect, Wee would be loath that any Person should be permitted to pass that Wee suspected to affect the Superstition of the Chh of Rome, Wee do hereby declare that it is our Will and Pleasure that none be permitted to pass, in any Voyage from time to time to be made into the said Country, but such as shall first have taken the Oathe of Supremacy; for which Purpose, Wee do by these Presents give full Power and Authority to the President of the said Councill, to tender and exhibit the said Oath to all such Persons as shall at any time be sent and imployed in the said Voyage. And Wee also for us, our Heires and Successors, do covenant and grant to and with the Councill, and their Successors, by these Presents, that if the Councill for the time being, and their Successors, or any of them, shall at any time or times heereafter, upon any Doubt which they shall conceive concerning the Strength or Validity in Law of this our present Grant, or be desirous to have the same renewed and confirmed by Us, our Heires and Successors, with Amendment of such Imperfections and Defects as shall appear fitt and necessary to the said Councill, or their Successors, to be reformed and amended on the Behalfe of Us, our Heires and Successors, and for the furthering of the Plantation and Government, or the Increase, continuing, and flourishing thereof, that then, upon the humble Petition of the said Councill for the time being, and their Successors, to us, our Heires and Successors, Wee, our Heires and Successors, shall and will forthwith make and pass under the Great Seall of England, to the said Councill and theire Successors, such further and better Assurance, of all and singular the Lands, Grounds, Royalties, Privileges, and Premisses aforesaid granted, or intended to be granted, according to our true Intent and Meaneing in these our Letters-patents, signified, declared, or mentioned, as by the learned Councill of Us, our Heires, and Successors, and of the said Company and theire Successors shall, in that Behalfe, be reasonably devised or advised. And further our Will and Pleasure is, that in all Questions and Doubts, that shall arise upon any Difficulty of Instruction or Interpretation of any Thing contained in these our Letters-pattents, the same shall be taken and Interpreted in most ample and beneficial Manner, for the said Council and theire Successors, and every Member thereof. And Wee do further for Us, our Heires and Successors, charge and comand all and singular Admirals, Vice-Admirals, Generals, Commanders, Captaines, Justices of Peace, Majors, Sheriffs, Bailiffs Constables, Customers, Comptrollers, Waiters, Searchers, and all the Officers of Us, our Heires and Successors, whatsoever to be from time to time, and att all times heereafter, in all Things aiding, helping, and assisting unto the said Councill, and their Successors, and unto every of them, upon Request and Requests by them to be made, in all Matters and Things, for the furtherance and Accomplishment of all or any the Matters and Things by Us, in and by these our Letters-pattents, given, granted, and provided, or by Us meant or intended to be given, granted, and provided, as they our said Officers, and the Officers of Us, our Heires and Successors, do tender our Pleasure, and will avoid the contrary att their Perills. And Wee also do by these Presents, ratifye and confirm unto the said Councill and their Successors, all Priveliges, Franchises, Liberties, Immunities granted in our said former Letters-patents, and not in these our Letters-patents revoked, altered, changed or abridged, altho' Expressed, Mentioned, &c.
+6. No man shall be pressed in person to any office, worke,
+warres or other publique service, that is necessarily and
+suffitiently exempted by any naturall or personall impediment, as
+by want of yeares, greatnes of age, defect of minde, fayling of
+sences, or impotencie of Lymbes.
 
-In Witness, &c.
+7. No man shall be compelled to goe out of the limits of this
+plantation upon any offensive warres which this Comonwealth or any
+of our freinds or confederats shall volentarily undertake. But
+onely upon such vindictive and defensive warres in our owne
+behalfe or the behalfe of our freinds and confederats as shall be
+enterprized by the Counsell and consent of a Court generall, or by
+authority derived from the same.
 
-Witnes our selfe at Westminster, the Third Day of November, in the Eighteenth Yeare of our Reign over England, &c.
+8. No mans Cattel or goods of what kinde soever shall be pressed
+or taken for any publique use or service, unlesse it be by warrant
+grounded upon some act of the generall Court, nor without such
+reasonable prices and hire as the ordinarie rates of the Countrie
+do afford. And if his Cattle or goods shall perish or suffer
+damage in such service, the owner shall be suffitiently
+recompenced.
 
-Par Breve de Privato Sigillo, &c.
+9. No monopolies shall be granted or allowed amongst us, but of
+such new Inventions that are profitable to the Countrie, and that
+for a short time.
 
-Source:
+[Page 263]
 
-The Federal and State Constitutions Colonial Charters, and Other Organic Laws of the States, Territories, and Colonies Now or Heretofore Forming the United States of America
+10. All our lands and heritages shall be free from all fines and
+licenses upon Alienations, and from all hariotts, wardships,
+Liveries, Primer-seisins, yeare day and wast, Escheates, and
+forfeitures, upon the deaths of parents or Ancestors, be they
+naturall, casuall or Juditiall.
 
-Compiled and Edited Under the Act of Congress of June 30, 1906 by Francis Newton Thorpe
+11. All persons which are of the age of 21 yeares, and of right
+understanding and meamories, whether excommunicate or condemned
+shall have full power and libertie to make there wills and
+testaments, and other lawfull alienations of theire lands and
+estates.
 
-Washington, DC : Government Printing Office, 1909.
+12. Every man whether Inhabitant or fforreiner, free or not free
+shall have libertie to come to any publique Court, Councel, or
+Towne meeting, and either by speech or writeing to move any
+lawfull, seasonable, and materiall question, or to present any
+necessary motion, complaint, petition, Bill or information,
+whereof that meeting hath proper cognizance, so it be done in
+convenient time, due order, and respective manner.
 
-Colonial Charters Page
+13. No man shall be rated here for any estaite or revenue he
+hath in England, or in any forreine partes till it be transported
+hither.
 
-Document
-Collections
-Ancient
-4000bce - 399
-Medieval
-400 - 1399
-15th Century
-1400 - 1499
-16th Century
-1500 - 1599
-17th Century
-1600 - 1699
-18th Century
-1700 - 1799
-19th Century
-1800 - 1899
-20th Century
-1900 - 1999
-21st Century
-2000 -
+14. Any Conveyance or Alienation of land or other estaite what
+so ever, made by any woman that is married, any childe under age,
+Ideott or distracted person, shall be good if it be passed and
+ratified by the consent of a generall Court.
 
-Avalon Statement of Purpose
+15. All Covenous or fraudulent Alienations or Conveyances of
+lands, tenements, or any heriditaments, shall be of no validitie
+to defeate any man from due debts or legacies, or from any just
+title, clame or possession, of that which is so fraudulently
+conveyed.
 
-Accessibility at Yale
+16. Every Inhabitant that is an howse holder shall have free
+fishing and fowling in any great ponds and Bayes, Coves and
+Rivers, so farre as the sea ebbes and flowes within the presincts
+of the towne where they dwell, unlesse the free men of the same
+Towne or the Generall Court have otherwise appropriated them,
+provided that this shall not be extended to give leave to any man
+to come upon others proprietie without there leave.
 
-Contact Us
-Yale Law Library
-University Library
-Search Morris
-Search Orbis
+17. Every man of or within this Jurisdiction shall have free
+libertie, notwithstanding any Civill power to remove both
+himselfe, and his familie at their pleasure out of the same,
+provided there be no legall impediment to the contrarie.
+
+[Page 264]
+
+Rites Rules and Liberties concerning Juditiall
+proceedings.
+
+18. No mans person shall be restrained or imprisoned by any
+authority whatsoever, before the law hath sentenced him thereto,
+if he can put in sufficient securitie, bayle or mainprise, for his
+appearance, and good behaviour in the meane time, unlesse it be in
+Crimes Capitall, and Contempts in open Court, and in such cases
+where some expresse act of Court doth allow it.
+
+19. If in a general Court any miscariage shall be amongst the
+Assistants when they are by themselves that may deserve an
+Admonition or fine under 20 sh. it shall be examined and sentenced
+amongst themselves, If amongst the Deputies when they are by
+themselves, it shall be examined and sentenced amongst themselves,
+If it be when the whole Court is togeather, it shall be judged by
+the whole Court, and not severallie as before.
+
+20. If any which are to sit as Judges in any other Court shall
+demeane themselves offensively in the Court, The rest of the
+Judges present shall have power to censure him for it, if the
+cause be of a high nature it shall be presented to and censured at
+the next superior Court.
+
+21. In all cases where the first summons are not served six
+dayes before the Court, and the cause breifly specified in the
+warrant, where appearance is to be made by the partie summoned, it
+shall be at his libertie whether he will appeare or no, except all
+cases that are to be handled in Courts suddainly called, upon
+extraordinary occasions, In all cases where there appeares present
+and urgent cause any assistant or officer apointed shal have power
+to make out attaichments for the first summons.
+
+22. No man in any suit or action against an other shall falsely
+pretend great debts or damages to vex his adversary, if it shall
+appeare any doth so, The Court shall have power to set a
+reasonable fine on his head.
+
+23. No man shall be adjudged to pay for detaining any debt from
+any Creditor above eight pounds in the hundred for one yeare, And
+not above that rate proportionable for all somes what so ever,
+neither shall this be a coulour or countenance to allow any usurie
+amongst us contrarie to the law of god.
+
+24. In all Trespasses or damages done to any man or men, If it
+can be proved to be done by the meere default of him or them to
+whome the trespasse is done, It shall be judged no trespasse, nor
+any damage given for it.
+
+25. No Summons pleading Judgement, or any kinde of proceeding [Page
+
+265] in Court or course of Justice shall be abated, arested
+or reversed upon any kinde of cercumstantiall errors or mistakes,
+If the person and cause be rightly understood and intended by the
+Court.
+
+26. Every man that findeth himselfe unfit to plead his owne
+cause in any Court shall have Libertie to imploy any man against
+whom the Court doth not except, to helpe him, Provided he give him
+noe fee or reward for his paines. This shall not exempt the partie
+him selfe from Answering such Questions in person as the Court
+shall thinke meete to demand of him.
+
+27. If any plantife shall give into any Court a declaration of
+his cause in writeing, The defendant shall also have libertie and
+time to give in his answer in writeing, And so in all further
+proceedings betwene partie and partie, So it doth not further
+hinder the dispach of Justice then the Court shall be willing
+unto.
+
+28. The plantife in all Actions brought in any Court shall have
+libertie to withdraw his Action, or to be nonsuited before the
+Jurie hath given in their verdict, in which case he shall alwaies
+pay full cost and chardges to the defendant, and may afterwards
+renew his suite at an other Court if he please.
+
+29. In all actions at law it shall be the libertie of the
+plantife and defendant by mutual consent to choose whether they
+will be tryed by the Bensh or by a Jurie, unlesse it be where the
+law upon just reason hath otherwise determined. The like libertie
+shall be granted to all persons in Criminall cases.
+
+30. It shall be in the libertie both of plantife and defendant,
+and likewise every delinquent (to be judged by a Jurie) to
+challenge any of the Jurors. And if his challenge be found just
+and reasonable by the Bench, or the rest of the Jurie, as the
+challenger shall choose it shall be allowed him, and tales de
+cercumstantibus impaneled in their room.
+
+31. In all cases where evidences is so obscure or defective that
+the Jurie cannot clearely and safely give a positive verdict,
+whether it be a grand or petit Jurie, It shall have libertie to
+give a non Liquit, or a spetiall verdict, in which last, that is
+in a spetiall verdict, the Judgement of the cause shall be left to
+the Court, And all Jurors shall have libertie in matters of fact
+if they cannot finde the maine issue, yet to finde and present in
+their verdict so much as they can, If the Bench and Jurors shall
+so suffer at any time about their verdict that either of them
+cannot proceede with peace of conscience the case shall be
+referred to the Generall Court, who shall take the question from
+both and determine it.
+
+[Page 266]
+
+32. Every man shall have libertie to replevy his Cattell or
+goods impounded, distreined, seised, or extended, unlesse it be
+upon execution after Judgement, and in paiment of fines. Provided
+he puts in good securitie to prosecute his replevin, And to
+satisfie such demands as his Adversary shall recover against him
+in Law.
+
+33. No mans person shall be arrested, or imprisoned upon
+execution or judgment for any debt or fine, If the law can finde
+competent meanes of satisfaction otherwise from his estaite, and
+if not his person may be arrested and imprisoned where he shall be
+kept at his owne charge, not the plantife's till satisfaction be
+made, unlesse the Court that had cognizance of the cause or some
+superior Court shall otherwise provide.
+
+34. If any man shall be proved and Judged a commen Barrator
+vexing others with unjust frequent and endlesse suites, It shall
+be in the power of Courts both to denie him the benefit of the
+law, and to punish him for his Barratry.
+
+35. No mans corne nor hay that is in the feild or upon the Cart,
+nor his garden stuffe, nor any thing subject to present decay,
+shall be taken in any distresse, unles he that takes it doth
+presently bestow it where it may not be imbesled nor suffer spoile
+or decay, or give securitie to satisfie the worth thereof if it
+comes to any harme.
+
+36. It shall be in the libertie of every man cast condemned or
+sentenced in any cause in any Inferior Court, to make their
+appeale to the Court of Assistants, provided they tender their
+appeale and put in securitie to prosecute it, before the Court be
+ended wherein they were condemned, And within six dayes next
+ensuing put in good securitie before some Assistant to satisfie
+what his Adversarie shall recover against him; And if the cause be
+of a Criminall nature for his good behaviour, and appearance, And
+everie man shall have libertie to complaine to the Generall Court
+of any Injustice done him in any Court of Assistants or other.
+
+37. In all cases where it appeares to the Court that the
+plantife hath wilingly and witingly done wronge to the defendant
+in commenceing and prosecuting an action or complaint against him,
+They shall have power to impose upon him a proportionable fine to
+the use of the defendant or accused person, for his false
+complaint or clamor.
+
+38. Everie man shall have libertie to Record in the publique
+Rolles of any Court any Testimony given upon oath in the same
+Court, or before two Assistants, or any deede or evidence legally
+[Page 267] confirmed there to remaine in perpetuam rei
+memoriam, that is for perpetuall memoriall or evidence upon
+occasion.
+
+39. In all actions both reall and personall betweene partie and
+partie, the Court shall have power to respite execution for a
+convenient time, when in their prudence they see just cause so to
+doe.
+
+40. No Conveyance, Deede, or promise whatsoever shall be of
+validitie, If it be gotten by Illegal violence, imprisonment,
+threatening, or any kinde of forcible compulsion called Dures.
+
+41. Everie man that is to Answere for any criminall cause,
+whether he be in prison or under bayle, his cause shall be heard
+and determined at the next Court that hath proper Cognizance
+thereof, And may be done without prejudice of Justice.
+
+42. No man shall be twise sentenced by Civill Justice for one
+and the same Crime, offence, or Trespasse.
+
+43. No man shall be beaten with above 40 stripes, nor shall any
+true gentleman, nor any man equall to a gentleman be punished with
+whipping, unles his crime be very shamefull, and his course of
+life vitious and profligate.
+
+44. No man condemned to dye shall be put to death within fower
+dayes next after his condemnation, unles the Court see spetiall
+cause to the contrary, or in case of martiall law, nor shall the
+body of any man so put to death be unburied 12 howers unlesse it
+be in case of Anatomie.
+
+45. No man shall be forced by Torture to confesse any Crime
+against himselfe nor any other unlesse it be in some Capitall
+case, where he is first fullie convicted by cleare and suffitient
+evidence to be guilty, After which if the cause be of that nature,
+That it is very apparent there be other conspiratours, or
+confederates with him, Then he may be tortured, yet not with such
+Tortures as be Barbarous and inhumane.
+
+46. For bodilie punishments we allow amongst us none that are
+inhumane Barbarous or cruel.
+
+47. No man shall be put to death without the testimony of two or
+three witnesses or that which is equivalent thereunto.
+
+48. Every Inhabitant of the Countrie shall have free libertie to
+search and veewe any Rooles, Records, or Regesters of any Court or
+office except the Councell, And to have a transcript or
+exemplification thereof written examined, and signed by the hand
+of the officer of the office paying the appointed fees therefore.
+
+49. No free man shall be compelled to serve upon Juries above
+two Courts in a yeare, except grand Jurie men, who shall hould two
+Courts together at the least.
+
+[Page 268] 50. All Jurors shall be chosen continuallie
+by the freemen of the Towne where they dwell.
+
+51. All Associates selected at any time to Assist the Assistants
+in Inferior Courts, shall be nominated by the Townes belonging to
+that Court, by orderly agreement amonge themselves.
+
+52. Children, Idiots, Distracted persons, and all that are
+strangers, or new comers to our plantation, shall have such
+allowances and dispensations in any cause whether Criminal or
+other as religion and reason require.
+
+53. The age of discretion for passing away of lands or such
+kinde of herediments, or for giveing, of votes, verdicts or
+Sentence in any Civill Courts or causes, shall be one and twentie
+yeares.
+
+54. Whensoever any thing is to be put to vote, any sentence to
+be pronounced, or any other matter to be proposed, or read in any
+Court or Assembly, If the president or moderator thereof shall
+refuse to performe it, the Major parte of the members of that
+Court or Assembly shall have power to appoint any other meete man
+of them to do it, And if there be just cause to punish him that
+should and would not.
+
+55. In all suites or Actions in any Court, the plaintife shall
+have libertie to make all the titles and claims to that he sues
+for he can. And the Defendant shall have libertie to plead all the
+pleas he can in answere to them, and the Court shall judge
+according to the intire evidence of all.
+
+56. If any man shall behave himselfe offensively at any Towne
+meeting, the rest of the freemen then present, shall have power to
+sentence him for his offence. So be it the mulct or penaltie
+exceede not twentie shilings.
+
+57. Whensoever any person shall come to any very suddaine
+untimely and unnaturall death, Some assistant, or the Constables
+of that Towne shall forthwith sumon a Jury of twelve free men to
+inquire of the cause and manner of their death, and shall present
+a true verdict thereof to some neere Assistant, or the next Court
+to be helde for that Towne upon their oath.
+
+Liberties more peculiarlie concerning the free men.
+
+58. Civill Authoritie hath power and libertie to see the peace,
+ordinances and Rules of Christ observed in every church according
+to his word. so it be done in a Civill and not in an
+Ecclesiastical way.
+
+59. Civill Authoritie hath power and libertie to deale with any
+[Page 269] Church member in a way of Civill Justice,
+notwithstanding any Church relation, office or interest.
+
+60. No church censure shall degrade or depose any man from any
+Civill dignitie, office, or Authoritie he shall have in the
+Commonwealth.
+
+61. No Magestrate, Juror, Officer, or other man shall be bound
+to informe present or reveale any private crim or offence, wherein
+there is no perill or danger to this plantation or any member
+thereof, when any necessarie tye of conscience binds him to
+secresie grounded upon the word of god, unlesse it be in case of
+testimony lawfully required.
+
+62. Any Shire or Towne shall have libertie to choose their
+Deputies whom and where they please for the Generall Court. So be
+it they be free men, and have taken there oath of fealtie, and
+Inhabiting in this Jurisdiction.
+
+63. No Governor, Deputy Governor, Assistant, Associate, or grand
+Jury man at any Court, nor any Deputie for the Generall Court,
+shall at any time beare his owne chardges at any Court, but their
+necessary expences shall be defrayed either by the Towne or Shire
+on whose service they are, or by the Country in generall.
+
+64. Everie Action betweene partie and partie, and proceedings
+against delinquents in Criminall causes shall be briefly and
+destinctly entered on the Rolles of every Court by the Recorder
+thereof. That such actions be not afterwards brought againe to the
+vexation of any man.
+
+65. No custome or prescription shall ever prevaile amongst us in
+any morall cause, our meaneing is maintaine anythinge that can be
+proved to be morrallie sinfull by the word of god.
+
+66. The Freemen of every Towneship shall have power to make such
+by laws and constitutions as may concerne the wellfare of their
+Towne, provided they be not of a Criminall, but onely of a
+prudential nature, And that their penalties exceede not 20 sh. for
+one offence. And that they be not repugnant to the publique laws
+and orders of the Countrie. And if any Inhabitant shall neglect or
+refuse to observe them, they shall have power to levy the
+appointed penalties by distresse.
+
+67. It is the constant libertie of the free men of this
+plantation to choose yearly at the Court of Election out of the
+freemen all the General officers of this Jurisdiction. If they
+please to dischardge them at the day of Election by way of vote.
+They may do it without shewing cause. But if at any other generall
+Court, we hould it due justice, that the reasons thereof be
+alleadged and [Page 270] proved. By Generall officers we
+meane, our Governor, Deputy Governor, Assistants, Treasurer,
+Generall of our warres. And our Admirall at Sea, and such as are
+or hereafter may be of the like generall nature.
+
+68. It is the libertie of the freemen to choose such deputies
+for the Generall Court out of themselves, either in their owne
+Townes or elsewhere as they judge fitest. And because we cannot
+foresee what varietie and weight of occasions may fall into future
+consideration, And what counsells we may stand in neede of, we
+decree. That the Deputies (to attend the Generall Court in the
+behalfe of the Countrie) shall not any time be stated or inacted,
+but from Court to Court, or at the most but for one yeare, that
+the Countrie may have an Annuall libertie to do in that case what
+is most behoofefull for the best welfaire thereof.
+
+69. No Generall Court shall be desolved or adjourned without the
+consent of the Major parte thereof.
+
+70. All Freemen called to give any advise, vote, verdict, or
+sentence in any Court, Counsell, or Civill Assembly, shall have
+full freedome to doe it according to their true Judgements and
+Consciences, So it be done orderly and inofensively for the
+manner.
+
+71. The Governor shall have a casting voice whensoever an Equi
+vote shall fall out in the Court of Assistants, or generall
+assembly, So shall the presedent or moderator have in all Civill
+Courts or Assemblies.
+
+72. The Governor and Deputy Governor Joyntly consenting or any
+three Assistants concurring in consent shall have power out of
+Court to reprive a condemned malefactour, till the next quarter or
+generall Court. The generall Court onely shall have power to
+pardon a condemned malefactor.
+
+73. The Generall Court hath libertie and Authoritie to send out
+any member of this Comanwealth of what qualitie, condition or
+office whatsoever into forreine parts about any publique message
+or Negotiation. Provided the partie sent be acquainted with the
+affaire he goeth about, and be willing to undertake the service.
+
+74. The freemen of every Towne or Towneship, shall have full
+power to choose yearly or for lesse time out of themselves a
+convenient number of fitt men to order the planting or prudentiall
+occasions of that Towne, according to Instructions given them in
+writeing, Provided nothing be done by them contrary to the
+publique laws and orders of the Countrie, provided also the number
+of such select persons be not above nine.
+
+75. It is and shall be the libertie of any member or members of
+[Page 271] any Court Councell or Civill Assembly in cases
+of makeing or executing any order or law, that properlie concerne
+religion, or any cause capitall, or warres, or Subscription to any
+publique Articles or Remonstrance, in case they cannot in
+Judgement and conscience consent to that way the Major vote or
+suffrage goes, to make their contra Remonstrance or protestation
+in speech or writeing, and upon request to have their dissent
+recorded in the Rolles of that Court. So it be done Christianlie
+and respectively for the manner. And their dissent onely be
+entered without the reasons thereof, for the avoiding of
+tediousnes.
+
+76. Whensoever any Jurie of trialls or Jurours are not cleare in
+their Judgments or consciences conserneing any cause wherein they
+are to give their verdict, They shall have libertie in open Court
+to advise with any man they thinke fitt to resolve or direct them,
+before they give in their verdict.
+
+77. In all cases wherein any freeman is to give his vote, be it
+in point of Election, makeing constitutions and orders or passing
+sentence in any case of Judicature or the like, if he cannot see
+reason to give it positively one way or an other, he shall have
+libertie to be silent, and not pressed to a determined vote.
+
+78. The Generall or publique Treasure or any parte thereof shall
+never be exspended but by the appointment of a Generall Court, nor
+any Shire Treasure, but by the appointment of the freemen thereof,
+nor any Towne Treasurie but by the freemen of that Township.
+
+Liberties of Women.
+
+79. If any man at his death shall not leave his wife a competent
+portion of his estaite, upon just complaint made to the Generall
+Court she shall be relieved.
+
+80. Everie marryed woeman shall be free from bodilie correction
+or stripes by her husband, unlesse it be in his owne defence upon
+her assalt. If there be any just cause of correction complaint
+shall be made to Authoritie assembled in some Court, from which
+onely she shall receive it.
+
+Liberties of Children.
+
+81. When parents dye intestate, the Elder sonne shall have a
+doble portion of his whole estate reall and personall, unlesse the
+Generall Court upon just cause alleadged shall judge otherwise.
+
+[Page 272]
+
+82. When parents dye intestate haveing noe heires males of their
+bodies their Daughters shall inherit as Copartners, unles the
+Generall Court upon just reason shall judge otherwise.
+
+83. If any parents shall wilfullie and unreasonably deny any
+childe timely or convenient mariage, or shall exercise any
+unnaturall severitie towards them, such childeren shall have free
+libertie to complaine to Authoritie for redresse.
+
+84. No Orphan dureing their minoritie which was not committed to
+tuition or service by the parents in their life time, shall
+afterwards be absolutely disposed of by any kindred, freind,
+Executor, Towneship, or Church, nor by themselves without the
+consent of some Court, wherein two Assistants at least shall be
+present.
+
+Liberties of Servants.
+
+85. If any servants shall flee from the Tiranny and crueltie of
+their masters to the howse of any freeman of the same Towne, they
+shall be there protected and susteyned till due order be taken for
+their relife. Provided due notice thereof be speedily given to
+their maisters from whom they fled. And the next Assistant or
+Constable where the partie flying is harboured.
+
+86. No servant shall be put of for above a yeare to any other
+neither in the life time of their maister nor after their death by
+their Executors or Administrators unlesse it be by consent of
+Authoritie assembled in some Court or two Assistants.
+
+87. If any man smite out the eye or tooth of his man-servant, or
+maid servant, or otherwise mayme or much disfigure him, unlesse it
+be by meere casualtie, he shall let them goe free from his
+service. And shall have such further recompense as the Court shall
+allow him.
+
+88. Servants that have served deligentlie and faithfully to the
+benefitt of their maisters seaven yeares, shall not be sent away
+emptie. And if any have bene unfaithfull, negligent or
+unprofitable in their service, notwithstanding the good usage of
+their maisters, they shall not be dismissed till they have made
+satisfaction according to the Judgement of Authoritie.
+
+Liberties of Forreiners and Strangers.
+
+89. If any people of other Nations professing the true Christian
+Religion shall flee to us from the Tiranny or oppression of their
+persecutors, or from famyne, warres, or the like necessary and [Page
+
+273] compulsarie cause, They shall be entertayned and
+succoured amongst us, according to that power and prudence, god
+shall give us.
+
+90. If any ships or other vessels, be it freind or enemy, shall
+suffer shipwrack upon our Coast, there shall be no violence or
+wrong offerred to their persons or goods. But their persons shall
+be harboured, and relieved, and their goods preserved in safety
+till Authoritie may be certified thereof, and shall take further
+order therein.
+
+91. There shall never be any bond slaverie, villinage or
+Captivitie amongst us unles it be lawfull Captives taken in just
+warres, and such strangers as willingly selle themselves or are
+sold to us. And these shall have all the liberties and Christian
+usages which the law of god established in Israell concerning such
+persons doeth morally require. This exempts none from servitude
+who shall be Judged thereto by Authoritie.
+
+Off the Bruite Creature.
+
+92. No man shall exercise any Tirranny or Crueltie towards any
+bruite Creature which are usuallie kept for man's use.
+
+93. If any man shall have occasion to leade or drive Cattel from
+place to place that is far of, so that they be weary, or hungry,
+or fall sick, or lambe, It shall be lawful to rest or refresh
+them, for competant time, in any open place that is not Corne,
+meadow, or inclosed for some peculiar use.
+
+94. Capitall Laws.
+
+1.
+
+(Deut. 13. 6, 10. Deut. 17. 2, 6. Ex. 22.20)
+
+If any man after legall conviction shall have or worship any other
+god, but the lord god, he shall be put to death.
+
+2.
+
+(Ex. 22. 18. Lev. 20. 27. Dut. 18. 10.)
+
+If any man or woeman be a witch, (that is hath or consulteth with
+a familiar spirit,) They shall be put to death.
+
+3.
+
+(Lev. 24. 15,16.)
+
+If any person shall Blaspheme the name of god, the father, Sonne
+or Holie Ghost, with direct, expresse, presumptuous or high handed
+blasphemie, or shall curse god in the like manner, he shall be put
+to death.
+
+[Page 274]
+
+4.
+
+(Ex. 21. 12. Numb. 35. 13, 14, 30, 31.)
+
+If any person committ any wilfull murther, which is manslaughter,
+committed upon premeditated malice, hatred, or Crueltie, not in a
+mans necessarie and just defence, nor by meere casualtie against
+his will, he shall be put to death.
+
+5.
+
+(Numb. 25, 20, 21. Lev. 24. 17)
+
+If any person slayeth an other suddaienly in his anger or Crueltie
+of passion, he shall be put to death.
+
+6.
+
+(Ex. 21. 14.)
+
+If any person shall slay an other through guile, either by
+poysoning or other such divelish practice, he shall be put to
+death.
+
+7.
+
+(Lev. 20. 15,16.)
+
+If any man or woeman shall lye with any beaste or bruite creature
+by Carnall Copulation, They shall surely be put to death. And the
+beast shall be slaine, and buried and not eaten.
+
+8.
+
+(Lev. 20. 13.)
+
+If any man lyeth with mankinde as he lyeth with a woeman, both of
+them have committed abhomination, they both shall surely be put to
+death.
+
+9.
+
+Lev. 20. 19. and 18, 20. Dut. 22. 23, 24.)
+
+If any person committeth Adultery with a maried or espoused wife,
+the Adulterer and Adulteresse shall surely be put to death.
+
+10.
+
+(Ex. 21. 16.)
+
+If any man stealeth a man or mankinde, he shall surely be put to
+death.
+
+11.
+
+(Deut. 19. 16, 18, 19.)
+
+If any man rise up by false witnes, wittingly and of purpose to
+take away any mans life, he shall be put to death.
+
+12.
+
+If any man shall conspire and attempt any invasion,
+insurrection, or publique rebellion against our commonwealth, or
+shall [Page 275] indeavour to surprize any Towne or
+Townes, fort or forts therein, or shall treacherously and
+perfediouslie attempt the alteration and subversion of our frame
+of politie or Government fundamentallie, he shall be put to death.
+
+95. A Declaration of the Liberties the Lord Jesus hath
+given to the Churches.
+
+1.
+
+All the people of god within this Jurisdiction who are not in a
+church way, and be orthodox in Judgement, and not scandalous in
+life, shall have full libertie to gather themselves into a Church
+Estaite. Provided they doe it in a Christian way, with due
+observation of the rules of Christ revealed in his word.
+
+2.
+
+Every Church hath full libertie to exercise all the ordinances
+of god, according to the rules of scripture.
+
+3.
+
+Every Church hath free libertie of Election and ordination of
+all their officers from time to time, provided they be able, pious
+and orthodox.
+
+4.
+
+Every Church hath free libertie of Admission, Recommendation,
+Dismission, and Expulsion, or deposall of their officers, and
+members, upon due cause, with free exercise of the Discipline and
+Censures of Christ according to the rules of his word.
+
+5.
+
+No Injunctions are to be put upon any Church, Church officers or
+member in point of Doctrine, worship or Discipline, whether for
+substance or cercumstance besides the Institutions of the lord.
+
+6.
+
+Every Church of Christ hath freedome to celebrate dayes of
+fasting and prayer, and of thanksgiveing according to the word of
+god.
+
+[Page 276]
+
+7.
+
+The Elders of Churches have free libertie to meete monthly,
+Quarterly, or otherwise, in convenient numbers and places, for
+conferences, and consultations about Christian and Church
+questions and occasions.
+
+8.
+
+All Churches have libertie to deale with any of their members in
+a church way that are in the hand of Justice. So it be not to
+retard or hinder the course thereof.
+
+9.
+
+Every Church hath libertie to deale with any magestrate, Deputie
+of Court or other officer what soe ever that is a member in a
+church way in case of apparent and just offence given in their
+places, so it be done with due observance and respect.
+
+10.
+
+Wee allowe private meetings for edification in religion amongst
+Christians of all sortes of people. So it be without just offence
+for number, time, place, and other cercumstances.
+
+11.
+
+For the preventing and removeing of errour and offence that may
+grow and spread in any of the Churches in this Jurisdiction, And
+for the preserveing of trueith and peace in the severall churches
+within themselves, and for the maintenance and exercise of
+brotherly communion, amongst all the churches in the Countrie, It
+is allowed and ratified, by the Authoritie of this Generall Court
+as a lawfull libertie of the Churches of Christ. That once in
+every month of the yeare (when the season will beare it) It shall
+be lawfull for the minesters and Elders, of the Churches neere
+adjoyneing together, with any other of the breetheren with the
+consent of the churches to assemble by course in each severall
+Church one after an other. To the intent after the preaching of
+the word by such a minister as shall be requested thereto by the
+Elders of the church where the Assembly is held, The rest of the
+day may be spent in publique Christian Conference about the
+discussing and resolveing of any such doubts and cases of
+conscience concerning matter of doctrine or worship or government
+of the church as shall be propounded by any of the Breetheren [Page
+
+277] of that church, will leave also to any other Brother to
+propound his objections or answeres for further satisfaction
+according to the word of god. Provided that the whole action be
+guided and moderated by the Elders of the Church where the
+Assemblie is helde, or by such others as they shall appoint. And
+that no thing be concluded and imposed by way of Authoritie from
+one or more churches upon an other, but onely by way of Brotherly
+conference and consultations. That the trueth may be searched out
+to the satisfying of every mans conscience in the sight of god
+according his worde. And because such an Assembly and the worke
+thereof can not be duely attended to if other lectures be held in
+the same weeke. It is therefore agreed with the consent of the
+Churches. That in that weeke when such an Assembly is held, All
+the lectures in all the neighbouring Churches for that weeke shall
+be forborne. That so the publique service of Christ in this more
+solemne Assembly may be transacted with greater deligence and
+attention.
+
+96. Howsoever these above specified rites, freedomes Immunities,
+Authorites and priveledges, both Civill and Ecclesiastical are
+expressed onely under the name and title of Liberties, and not in
+the exact forme of Laws or Statutes, yet we do with one consent
+fullie Authorise, and earnestly intreate all that are and shall be
+in Authoritie to consider them as laws, and not to faile to
+inflict condigne and proportionable punishments upon every man
+impartiallie, that shall infringe or violate any of them.
+
+97. Wee likewise give full power and libertie to any person that
+shall at any time be denyed or deprived of any of them, to
+commence and prosecute their suite, Complaint or action against
+any man that shall so doe in any Court that hath proper Cognizance
+or judicature thereof.
+
+98. Lastly because our dutie and desire is to do nothing
+suddainlie which fundamentally concerne us, we decree that these
+rites and liberties, shall be Audably read and deliberately
+weighed at every Generall Court that shall be held, within three
+yeares next insueing, And such of them as shall not be altered or
+repealed they shall stand so ratified, That no man shall infringe
+them without due punishment.
+
+And if any Generall Court within these next thre yeares shall
+faile or forget to reade and consider them as abovesaid. The
+Governor and Deputy Governor for the time being, and every
+Assistant present at such Courts, shall forfeite 20sh. a man, and
+everie Deputie 10sh. a man for each neglect, which shall be paid [Page
+
+278] out of their proper estate, and not by the Country or
+the Townes which choose them, and whensoever there shall arise any
+question in any Court amonge the Assistants and Associates thereof
+about the explanation of these Rites and liberties, The Generall
+Court onely shall have power to interprett them.
+
+[Editorial Note on "The Body of Liberties"]
+
+[Page 278] In the first year
+that Deputies from the towns took their place in the General
+Court, "John Winthrop and Richard Bellingham, Esq. [March 4,
+1635] were desired by the Court to take a view of all orders
+already made and to inform the next General Court which of them
+they judged meet to he altered, abbreviated, repealed,
+corrected, enlarged, or explained, &c. (Mass. Rec., I. 137.)
+The General Court came together May 6, and the business
+remaining undone, the Governor [Haynes], Deputy Governor
+[Bellingham], John Winthrop, and Thomas Dudley, Esq., were
+deputed by the Court to make a draft of such laws as they should
+judge needful for the well-ordering of this plantation, and to
+present the same to the Court." (Ibid., 147; comp. Winthrop, I.
+160.)
+A year passed. Another General Court
+assembled; and "the Governor [Vane], Deputy-Governor [Winthrop],
+Thomas Dudley, John Haynes, Richard Bellingham, Esq., Mr.
+Cotton, Mr. Peter, and Mr. Shepard were entreated [May 25, 1636]
+to make a draft of laws agreeable to the word of God, which
+might be the fundamentals of this Commonwealth, and to present
+the same to the next General Court." (Mass. Rec., I. 174.)
+Provisionally "the Magistrates and their associates" were to
+"proceed in the Courts to hear and determine all causes
+according to the laws now established; and where there is no
+law, then as near the law of God as they can. The public
+attention was distracted by the Pequot war and the Antinomian
+controversy. Haynes was just going away; the young Governor had
+already enough upon his hands; and others of the commission had
+no heart for the business. Cotton held a ready pen, and loved a
+various activity. At the time appointed he was all prepared, and
+"did present a copy of Moses his judicials, compiled in an exact
+method, which were taken into further consideration till the
+next General Court." (Winthrop, I. 202.) It was probably easy
+for the quietists to persuade the Court that it would be
+scarcely decorous for them to act when one only of their
+committee had given his advice.
+
+Two years had followed since their
+last action, and the freemen, . . . patient, but tenacious of
+their purpose, tried the virtue of a more formal method (March
+12, 1638), and "ordered that the freemen of every town (or some
+part thereof chosen by the rest) within this jurisdiction shall
+assemble together in their several towns, and collect the heads
+of such necessary and fundamental laws as may he suitable to the
+times and places where God by his providence hath cast us, and
+the heads of such laws to deliver in writing to the Governor for
+the time being before the 5th day of the 4th month, called June,
+next, to the intent that the same Governor, together with the
+rest of the Standing Council, and Richard Bellingham, Esq., Mr.
+Bulkley, Mr. Phillips, Mr. Peter, and Mr. Shepard, elders of
+several churches, Mr. Nathaniel Ward, Mr. William Spencer, and
+Mr. William Hathorne, or the major part of them, may, upon the
+survey of such heads of laws, make a compendious abridgment of
+the same by the [Page 279] General Court in autumn next,
+adding yet to the same or detracting therefrom what in their
+wisdoms shall seem meet, so that, the whole work being perfected
+to the best of their skill, it may be presented to the General
+Court for confirmation or rejection, as the Court shall
+adjudge."
+
+Fifteen months came and went, but
+"most of the magistrates and some of the elders were not forward
+in the matter" (Winthrop, I. 322); and the General Court. . .
+was fain to order (June 6, 1639) "that the Marshal shall give
+notice to the Committee about the body of laws, to send unto the
+next General Court such drafts of laws as they had prepared, for
+the Court to take order about them what to settle." (Mass. Rec.,
+I. 262.)
+
+Still the coveted object did but
+mock their hopes with the show of having been approached. The
+tactics of delay were inexhaustible. Some "drafts of laws"
+indeed came in (two only, as far as we know,---Cotton's and
+Ward's); but the best that their friends could get done for them
+was an order (November 5, 1639) that "the Governor [Winthrop],
+Deputy-Governor [Dudley], Treasurer [Bellingham], and Mr.
+Stoughton, or any three of them; with two or more of the
+Deputies of Boston, Charlestown, or Roxbury, shall peruse all
+those models which have been, or shall be, further presented to
+this Court, or themselves, concerning a form of government and
+laws to be established, and shall draw them up into one body
+(altering, adding, or omitting what they shall think fit), and
+shall take order that the same shall be copied out and sent to
+the several towns, that the elders of the churches and the
+freemen may consider of them against the next General Court."
+(Ibid., 279.) And the case must have seemed to be getting
+well-nigh desperate, when, six months later yet (May 13, 1640),
+in consideration that "a breviate of laws was formerly sent
+forth to be considered by the elders of the churches and other
+freemen of this Commonwealth," it was "desired that they would
+endeavor to ripen their thoughts and counsels about the same by
+the General Court in the next eighth month." (Ibid., 292.) "The
+next eighth month" accomplished no more than its predecessors.
+The Court met, but the question was kept out of notice.
+
+It came to be differently treated,
+when, on the one hand, from several years' experience, the
+characteristics of a useful jurisprudence had at length
+disclosed themselves, and, on the other, Parliament was crowding
+on the King, and in Massachusetts the fear of impending
+hostility from England was dying away. There had probably grown
+up a sincere disposition among the guides of public action to
+meet the popular wish for a legal code, when (June 2, 1641), in
+the place of an interminable consultation of the towns, the
+service of a learned lawyer was enlisted, and "the Governor
+[Bellingham] was appointed to peruse all the laws, and take
+notice of what may be fit to be repealed, what to be rectified,
+what to stand, and make return to the next General Court."
+(Ibid., 320.) And when, sufficient time having been allowed for
+this examination, "the Governor and Mr. Hathorne were desired
+[October 7] to speak to Mr. Ward for a copy of the Liberties and
+of the Capital Laws to be transcribed and sent to the several
+towns" (Ibid., 341), the order may be held to indicate a general
+desire in high quarters that the Deputies might next come
+together prepared for definitive action in favor of his code.
+The session of the General Court which adopted this vote was
+continued by adjournments more than two months. And that the
+project of a Statute-Book, and of Ward's in particular, was
+still gaining favor, may be inferred from the passage of an
+order (December 10) by which "Mr. Deputy Endicott, Mr. Downing,
+[Page 280] and Mr. Hathorne are authorized to get
+nineteen copies of the laws, liberties, and the forms of oaths
+transcribed and subscribed by their several hands, and none to
+be authentic but such as they subscribe, and to be paid for by
+the constable of each town, ten shillings apiece for each copy,
+and to be prepared within six weeks." (Ibid., 344.) At length,
+in a session which "continued three weeks" (in December), the
+General Court "established the hundred laws which were called
+The Body of Liberties. They . . . had been revised and altered
+by the Court, and sent forth into every town to be further
+considered of, and now again in this Court they were revised,
+amended, and presented." (Winthrop, II. 55.)
+
+---Palfrey
+
+[Editorial Note on the History of the
+Manuscript]
+
+A MS. copy of "The Body of Liberties" of the Massachusetts Colony,
+the first code of laws established in New England, and therefore in
+a very real sense our "Magna Charta," was discovered in the Boston
+Athenaeum by Francis C. Gray, and published in the Collections of
+the Massachusetts Historical Society, Third Series, vol. viii., in
+1843; and the student should read Gray's valuable essay on the Early
+Laws of Massachusetts accompanying it. He shows the absurdity of
+prevalent notions that the first Massachusetts code was deduced
+almost literally from the Books of Moses. On the contrary, the code
+evinces not only the fathers' "acknowledged love of liberty," but a
+noteworthy degree of "practical good sense in legislation and
+liberality of sentiment." The code was far in advance of the time.
+In 1889 William H. Whitmore printed the MS. discovered by Mr.
+Gray in facsimlie in the introduction to his reprint of the
+"Colonial Laws of the Massachusetts Colony," and again with his
+"Bibliographical Sketch" of those laws, which is worthy of careful
+study.
+
+A significant defence of the early Massachusetts laws, prepared
+by a committee including Winthrop, Dudley, and Bellingham, was
+embodied in a declaration of the General Court in 1646 concerning
+a remonstrance of Robert Child, Thomas Fowle, Samuel Maverick, and
+others against certain features of this legislation. This
+Declaration, which includes parallels between "The Body of
+Liberties" and Magna Charta and the Common Law of England, is
+printed in Hutchinson's "Original Papers relative to
+Massachusetts," 1760, pp. 196-218, following the remonstrance.
+There is much concerning this in Winthrop's History (vol. ii.),
+the section covering 1646. See Barry's History of Mass., i. 275,
+Palfrey, etc.
+
+Nathaniel Ward, the compiler of "The Body of Liberties," was
+born about 1578 at Haverhill in England, and was the son of Rev.
+John Ward, an eminent Puritan minister. He was graduated at
+Emmanuel College, Cambridge, in 1603, studied law, and became a
+barrister. Travelling extensively on the Continent, he met at
+Heidelberg the celebrated writer, David Pareus, who induced him to
+enter the ministry. He served as a clergyman for a time at Elbing
+in Prussia, then returning to England, lecturing in London, and
+then settling in Essex, where he became a Puritan leader, and in
+1631 was brought before Laud. In 1634 he came to New England, and
+became the colleague of Rev. Thomas Parker at Ipswich. After two
+years, owing to feeble health, he resigned his pastorate, but
+continued to reside at Ipswich. Here he compiled "The Body of
+Liberties," which was adopted by the General Court of
+Massachusetts in December, 1641. In 1646 he published "The simple
+Cobbler of Agawam," which at once became so famous. See the review
+of it and of Ward's general work by Professor Moses Coit Tyler in
+his "History of American Literature"; also by Rev. T. Franklin
+Waters in his edition of "The Simple Cobbler." Returning to
+England in 1647, Ward became minister of the church at Shenfield
+in Essex, where he remained until his death in 1652. His sermon
+before the House of Commons in 1647 and various writings relating
+to the conflicts of that stormy time in England were published.
+Probably few of his associates in New England had legal abilities
+and training superior to his. "I have read almost all the common
+Law of England," he says in his "simple Cobbler"; and this was
+clearly the main source of the Massachusetts "Body of Liberties."
+In the defence of the Massachusetts laws by the authorized
+committee of the colony in 1646, referred to above, these laws are
+compared only with Magna Charta and the Common Law of England.
+
+Hanover Historical Texts Project
+
+Return to Hanover College Department of History
