@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:28 PM CST · <a name="the-interpreter-votes-against-the-war-index-a"></a>[The Interpreter Votes Against the War](Reflection%20on%20Gemini%20Neon%204600.md#the-interpreter-votes-against-the-war-index-b)
+A unanimous vote to lift a siege leaves an interpreter deciding whether to tell hungry people where to assemble. Who can contradict the announcement in a language they understand?
+
 ### January 1, 2027 · 5:24 PM CST · <a name="she-was-on-the-train-when-the-doors-closed-index-a"></a>[She Was on the Train When the Doors Closed](Reflection%20on%20Gemini%20Neon%204626.md#she-was-on-the-train-when-the-doors-closed-index-b)
 A train carries a passenger away from an armed threat and from the person traveling with her. How can they find each other without making everybody who fled easy to find?
 
