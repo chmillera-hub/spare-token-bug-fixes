@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:15 AM CST · <a name="the-price-i-remember-index-a"></a>[The Price I Remember](the-price-i-remember.md#the-price-i-remember-index-b)
+A successful man can still tell you exactly what dinner cost when he was a hungry boy. The person who took his money remembers a different price.
+
 ### January 1, 2027 · 1:13 AM CST · <a name="he-only-did-it-to-marry-her-index-a"></a>[He Only Did It to Marry Her](he-only-did-it-to-marry-her.md#he-only-did-it-to-marry-her-index-b)
 A bride has the best reason in the world to doubt the sincerity of a conversion. She may also be the reason her husband believes.
 
