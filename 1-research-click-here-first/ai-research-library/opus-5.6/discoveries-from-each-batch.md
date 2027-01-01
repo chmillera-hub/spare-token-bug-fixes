@@ -17078,6 +17078,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How you found out that you were poor:** *You thought that it was bear night.*
 - **I forgive you she said and everybody turned around:** *It isn't rent.*
 
+## a leaf blower and some front steps:
+
+- **It's so much easier to love everybody:** *You can love a whole continent and it'll never ask you to help move a couch.*
+- **The last one picked up:** *I thought for years that he'd needed the help.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
