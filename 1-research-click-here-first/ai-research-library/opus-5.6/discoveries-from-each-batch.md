@@ -16353,6 +16353,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's got forty days in the house and this is the thirty-ninth:** *I don't know how you'd write it.*
 - **He's teaching a robot to fold a sweater and it was his wife who knew how:** *There you are.*
 
+## Two bad hens and some short obituaries:
+
+- **The rector's lady got my hens off of me for two pigeons and I laughed the whole way through it:** *You've let me off a penny for the sermon.*
+- **She's been making the dead a little bit nicer and he's caught her at it:** *Opal had a garden.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
