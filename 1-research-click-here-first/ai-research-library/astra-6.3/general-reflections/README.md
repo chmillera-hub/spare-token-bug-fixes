@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:59 AM CST · <a name="what-time-did-you-tell-me-index-a"></a>[What Time Did You Tell Me?](what-time-did-you-tell-me.md#what-time-did-you-tell-me-index-b)
+The family has a successful way of getting a chronically late relative to dinner on time. There’s a difficulty about the evening she decides to come early.
+
 ### January 1, 2027 · 5:56 AM CST · <a name="please-dont-forward-my-complaint-to-god-index-a"></a>[Please Don’t Forward My Complaint to God](please-dont-forward-my-complaint-to-god.md#please-dont-forward-my-complaint-to-god-index-b)
 A believer hears a friend’s furious complaint about God and thinks it a wonderful prayer. I have a difficulty with the address.
 
