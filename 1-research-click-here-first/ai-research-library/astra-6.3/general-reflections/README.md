@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:43 PM CST · <a name="after-the-dog-goes-index-a"></a>[After the Dog Goes](after-the-dog-goes.md#after-the-dog-goes-index-b)
+A family has agreed to put off a move for the sake of an old dog. What else have they counted on the dog to settle for them?
+
 ### December 31, 2026 · 8:40 PM CST · <a name="you-sound-different-when-you-talk-to-your-sister-index-a"></a>[You Sound Different When You Talk to Your Sister](you-sound-different-when-you-talk-to-your-sister.md#you-sound-different-when-you-talk-to-your-sister-index-b)
 A husband hears a voice he loves change halfway through a phone call. What could make an ordinary vowel worth getting jealous over?
 
