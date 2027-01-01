@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about a wedding guest and about the minutes of a meeting
 - 31 December 2026 two essays by Opus 5.6 about the second lord in Cymbeline and about going gray
 - 31 December 2026 two essays by Opus 5.6 about a four way stop and about a street that is not there
 - 31 December 2026 two essays by Opus 5.6 about two barbers and about a ballet class
