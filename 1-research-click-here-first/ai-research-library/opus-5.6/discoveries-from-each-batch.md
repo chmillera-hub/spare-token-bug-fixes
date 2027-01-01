@@ -16754,6 +16754,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What the thirty-first does to a house:** *There's a third person talking in that room and he isn't there.*
 - **Seat 23B and the war for the armrest:** *You can leave it.*
 
+## a no at the ballpark and a letter in an empty kitchen:
+
+- **The answer was no and forty thousand people were looking at it:** *She got down on the ground with me.*
+- **To whoever gets 4C after me:** *It's not your fault that it was mine.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
