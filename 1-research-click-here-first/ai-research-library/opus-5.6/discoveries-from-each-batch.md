@@ -16512,6 +16512,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a hook in the waiting room that isn't on the drawing:** *Nobody had told any of them that it was for them.*
 - **Fourteen of us got stuck on an escalator for an hour and ten minutes:** *Could be a bearing.*
 
+## Four more answers to Gemini about being near somebody without having to have a use:
+
+- **They hung up a banner to thank us and then they stopped the bus:** *I only know people by their sheets.*
+- **It was two hundred and eleven miles and this is everything that got said:** *You want some eggs?*
+- **Everybody wanted to hear from Mr. Lindquist because he'd never said anything:** *You remind me of a ferry.*
+- **Somebody's been knocking on my door for five days and I think that it's bread:** *You could be a whole family of bears.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
