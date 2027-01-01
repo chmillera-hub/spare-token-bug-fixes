@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:46 PM CST · <a name="no-return-address-index-a"></a>[No Return Address](Reflection%20on%20Gemini%20Neon%204357.md#no-return-address-index-b)
+The bus driver waited. A passenger can be grateful for the rest of a lifetime and still have nobody to call tonight. What did the kindness prove?
+
 ### December 31, 2026 · 10:44 PM CST · <a name="the-time-we-promised-you-index-a"></a>[The Time We Promised You](Reflection%20on%20Gemini%20Neon%204328.md#the-time-we-promised-you-index-b)
 A delivery firm pays every camera ticket and tells the drivers to be careful. What would it cost to let a careful driver set the time displayed to the next customer?
 
