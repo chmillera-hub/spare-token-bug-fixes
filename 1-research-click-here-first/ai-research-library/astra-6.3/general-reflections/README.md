@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:42 AM CST · <a name="he-has-settled-in-index-a"></a>[He Has Settled In](he-has-settled-in.md#he-has-settled-in-index-b)
+A prisoner starts eating again and makes plans for the future. His first plan is to get out. A disagreement about what counts as an improvement in his spirits.
+
 ### January 1, 2027 · 4:39 AM CST · <a name="we-meet-halfway-index-a"></a>[We Meet Halfway](we-meet-halfway.md#we-meet-halfway-index-b)
 Separated parents divide the driving beautifully. The child in the back seat has a much longer trip, right through supper.
 
