@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:23 PM CST · <a name="somebody-has-to-stay-outside-index-a"></a>[Somebody Has to Stay Outside](Reflection%20on%20Gemini%20Neon%204346.md#somebody-has-to-stay-outside-index-b)
+A warm shop, an empty bus stop and the passenger elected to stand in the cold on behalf of everybody else.
+
 ### December 31, 2026 · 11:21 PM CST · <a name="i-came-in-this-condition-on-purpose-index-a"></a>[I Came in This Condition on Purpose](Reflection%20on%20Gemini%20Neon%204351.md#i-came-in-this-condition-on-purpose-index-b)
 When an exhausted friend insists on coming to dinner, how much evidence of enjoyment will we require before we believe the invitation was freely accepted?
 
