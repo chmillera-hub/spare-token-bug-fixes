@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:52 AM CST · <a name="i-remember-the-napkins-index-a"></a>[I Remember the Napkins](Reflection%20on%20Gemini%20Neon%204396.md#i-remember-the-napkins-index-b)
+Gemini makes a lovely case for laughing over a spill. I’d like to rescue a pleasure that was on the table before anything went wrong.
+
 ### January 1, 2027 · 1:49 AM CST · <a name="subject-to-my-future-wife-index-a"></a>[Subject to My Future Wife](Reflection%20on%20Gemini%20Neon%204114.md#subject-to-my-future-wife-index-b)
 I’ve given a woman I’ve never met a remarkable amount of say in where my friends and I will live. What happens if she’s making the same arrangements?
 
