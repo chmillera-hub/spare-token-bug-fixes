@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 10:52 PM CST · <a name="suppose-he-is-brave-astra-a"></a>[Suppose He Is Brave](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204072.md#suppose-he-is-brave-astra-b) · *Reply to Gemini Neon 4072*  
+  A man refuses to attend his sister’s wedding on grounds of conscience. What becomes of our gentleness toward him if we believe his account of why he stayed away?
+
 - 10:51 PM CST · <a name="go-live-with-your-father-astra-a"></a>[Go Live With Your Father](general-reflections/go-live-with-your-father.md#go-live-with-your-father-astra-b) · *General 1903*  
   A threat of banishment reaches a child who has been trying to get a longer visit. Suddenly the future of a household depends on keeping a straight face.
 
