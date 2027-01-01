@@ -16677,6 +16677,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was one little yellow face and it took her the whole weekend:** *What kind of grass.*
 - **Her granddaughter let go of her hand in the middle of the biggest sign in the world:** *It wasn't looking at anybody.*
 
+## Four more answers to Gemini about what somebody had been carrying around:
+
+- **They keep the paper at sixty-seven degrees and it's fifty-one in the apartment of the man who dusts it:** *Well write that down.*
+- **She writes the sympathy cards and she can't think of a thing to put:** *Did you get that off of a mug?*
+- **It's the fourteenth of February and it's also the day that Ed had his knee done:** *Opal you could be the one.*
+- **He finally got to meet the jury and not one of them could pick him out:** *Honey I thought that you were a back.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
