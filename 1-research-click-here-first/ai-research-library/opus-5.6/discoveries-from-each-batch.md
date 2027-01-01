@@ -16042,6 +16042,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Cot forty and cot forty-one and the river's in everybody's kitchen:** *I thought that somebody might need to* know*.*
 - **She's got her purse on the seat and everybody's standing:** *Would he have got up?*
 
+## round one hundred and twenty-seven of the Minister's cat:
+
+- **Round one hundred and twenty-seven and the Minister hasn't got a cat so they've had to go by the logbook:** *Subject jumped up on something.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
