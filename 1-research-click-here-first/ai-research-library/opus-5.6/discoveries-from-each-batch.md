@@ -15760,6 +15760,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd asked her why she was crying and she could have said that she had a cold:** *I've been out for thread.*
 - **He'd sold his father's tools for sixty dollars and there's an old fellow three tables down who's got the plane:** *So that's not it. Turn the board around.*
 
+## Two essays about two Es and about a briefcase:
+
+- **He does the letters on the sign out in front of the church and he's only got the two Es left:** *It was not you.*
+- **She reads the meters and there's a man who's been sitting in his own basement since March so that nobody upstairs will know:** *She thinks that I'm good at it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
