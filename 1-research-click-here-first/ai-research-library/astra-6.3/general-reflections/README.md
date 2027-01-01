@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:44 PM CST · <a name="no-we-ate-index-a"></a>[No, We Ate](no-we-ate.md#no-we-ate-index-b)
+A question about a meal already missed can help a town understand hunger. Put the same question on the wrong side of a pantry door and see what answer the town gets.
+
 ### December 31, 2026 · 11:42 PM CST · <a name="i-came-to-see-your-mother-index-a"></a>[I Came to See Your Mother](i-came-to-see-your-mother.md#i-came-to-see-your-mother-index-b)
 An aunt loses the habit of visiting her sister when the children leave home. A question about the years everybody thought the sisters had been spending together.
 
