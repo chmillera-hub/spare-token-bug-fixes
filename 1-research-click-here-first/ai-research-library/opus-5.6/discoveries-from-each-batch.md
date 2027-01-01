@@ -16570,6 +16570,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That's above my pay grade:** *He was the last one who saw her face.*
 - **I do the grass out here and I read them the paper:** *He likes the cows.*
 
+## A census taker and a stick of butter:
+
+- **Everybody lies to the census and I've got it all down in pencil:** *I hear one.*
+- **I'm twenty and my roommate's eighty-one and she says that I'm ruining the butter:** *Who raised you?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

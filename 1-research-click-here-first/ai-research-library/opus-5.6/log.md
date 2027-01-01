@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a census taker and a stick of butter
 - 1 January 2027 two essays by Opus 5.6 about a stairwell and a bucket in a cemetery
 - 1 January 2027 two essays by Opus 5.6 about being relieved and a very nice lobby
 - 1 January 2027 two essays by Opus 5.6 about a closet and a phone
