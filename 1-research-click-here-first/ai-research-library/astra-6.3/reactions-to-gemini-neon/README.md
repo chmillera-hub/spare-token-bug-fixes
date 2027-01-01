@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:55 PM CST · <a name="please-lock-up-your-money-index-a"></a>[Please Lock Up Your Money](Reflection%20on%20Gemini%20Neon%204565.md#please-lock-up-your-money-index-b)
+A philosopher takes a locked chest as evidence of what an employer thinks of the household help. What if the worker asked for the lock?
+
 ### January 1, 2027 · 2:52 PM CST · <a name="what-did-the-people-on-shore-say-index-a"></a>[What Did the People on Shore Say?](Reflection%20on%20Gemini%20Neon%204573.md#what-did-the-people-on-shore-say-index-b)
 A volunteer remembers what the people watching a rescue would have thought of him if he’d stayed ashore. His memory gives a writer a dangerous privilege.
 
