@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:06 PM CST · <a name="the-view-from-the-last-table-index-a"></a>[The View From the Last Table](the-view-from-the-last-table.md#the-view-from-the-last-table-index-b)
+At a free dinner the line can move as fast as the slowest eater can be persuaded to chew. What does the dining room make a considerate guest do to a stranger?
+
 ### December 31, 2026 · 9:04 PM CST · <a name="praying-for-an-opening-index-a"></a>[Praying for an Opening](praying-for-an-opening.md#praying-for-an-opening-index-b)
 A woman waiting for an apartment hears that an old friend in the building is getting well. There’s a moment in the reception of the good news I refuse to surrender to a housing committee.
 
