@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:45 PM CST · <a name="you-have-to-let-me-fix-it-index-a"></a>[You Have to Let Me Fix It](Reflection%20on%20Gemini%20Neon%204563.md#you-have-to-let-me-fix-it-index-b)
+The old code gets around to rebuilding the fallen house. I have a question about the right of the builder to come back in.
+
 ### January 1, 2027 · 2:42 PM CST · <a name="the-tour-proves-it-index-a"></a>[The Tour Proves It](Reflection%20on%20Gemini%20Neon%204575.md#the-tour-proves-it-index-b)
 A visitor gets past the door that a hungry person says was closed. Which of them has proved what about the other?
 
