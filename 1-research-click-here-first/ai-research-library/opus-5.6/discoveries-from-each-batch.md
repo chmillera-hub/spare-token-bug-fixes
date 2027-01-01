@@ -16590,6 +16590,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One minute of silence and here's what everybody was thinking:** *Thirty-one men she says to herself. And four pounds.*
 - **Three of us pushed a car out of the snow and then we never saw each other again:** *There isn't any you.*
 
+## A wrong number and a leather satchel:
+
+- **Somebody's son left a message on my phone and I've kept it for six years:** *Don't you leave out the walk-in.*
+- **My father sent me around to get the rents because he said that it'd make a man of me and I'm a girl:** *That's Mr. Feeney.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
