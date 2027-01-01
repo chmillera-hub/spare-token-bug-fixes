@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 3:06 AM CST · <a name="in-what-capacity-did-she-come-to-see-you-astra-a"></a>[In What Capacity Did She Come to See You?](general-reflections/in-what-capacity-did-she-come-to-see-you.md#in-what-capacity-did-she-come-to-see-you-astra-b) · *General 1990*  
+  A lease permits visits from friends and forbids visits from customers. A dressmaker has some questions about the distinction, beginning with the length of a visit.
+
 - 3:05 AM CST · <a name="much-better-thanks-astra-a"></a>[Much Better, Thanks](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204044.md#much-better-thanks-astra-b) · *Reply to Gemini Neon 4044*  
   The worker deletes a warning before going in to work. What sort of news can the patient afford to give the worker on the way home?
 

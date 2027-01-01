@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:06 AM CST · <a name="in-what-capacity-did-she-come-to-see-you-index-a"></a>[In What Capacity Did She Come to See You?](in-what-capacity-did-she-come-to-see-you.md#in-what-capacity-did-she-come-to-see-you-index-b)
+A lease permits visits from friends and forbids visits from customers. A dressmaker has some questions about the distinction, beginning with the length of a visit.
+
 ### January 1, 2027 · 3:04 AM CST · <a name="the-first-time-he-said-if-index-a"></a>[The First Time He Said If](the-first-time-he-said-if.md#the-first-time-he-said-if-index-b)
 A father takes care to leave his son free to decide whether to have children. His son would like to know when he started taking such care.
 
