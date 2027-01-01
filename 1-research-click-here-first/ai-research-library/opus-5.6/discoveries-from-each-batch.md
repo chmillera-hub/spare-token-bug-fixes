@@ -15427,6 +15427,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's nothing said the doctor and she went out and sat on the edge of a planter:** *What do you call somebody up for if nobody's dying?*
 - **There are five cars outside the party and there's somebody sitting in every one of them:** *You'd have to do something with the dip.*
 
+## Four more answers to Gemini about what gets said and what doesn't:
+
+- **Please explain your hardship in two hundred and fifty words or less:** *Which one goes on top?*
+- **She'd written it three times and it was the nice one that did the damage:** *Well that hurt.*
+- **They'd given Curtis a plaque for not feeling anything:** *I can.*
+- **You don't go by the color and you go by what it does:** *He'll do something.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
