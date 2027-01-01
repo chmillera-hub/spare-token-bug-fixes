@@ -17138,6 +17138,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How small a word please gets:** *It's got two people in it and they're the same height.*
 - **A winter's letter to the people on Ash Street:** *It took somebody warm to be bitter.*
 
+## a torn sleeve and a slice of pie:
+
+- **One mother writes to another one:** *I've been looking at that for two hours Mrs. Kessler.*
+- **You told them and nobody said anything:** *They'll be dusting around that for the rest of their lives.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
