@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:11 AM CST · <a name="before-he-counts-it-again-index-a"></a>[Before He Counts It Again](before-he-counts-it-again.md#before-he-counts-it-again-index-b)
+A mother replaces the money she took from her son’s savings for groceries. He still has an appointment with his grandfather to find out how he went wrong in the addition.
+
 ### January 1, 2027 · 4:08 AM CST · <a name="where-did-you-sleep-index-a"></a>[Where Did You Sleep?](where-did-you-sleep.md#where-did-you-sleep-index-b)
 A landlord remembers growing up perfectly happy without air conditioning. I’d like the rest of the story about the porch and a look at the present lease.
 
