@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:41 AM CST · <a name="a-test-of-character-with-wheels-index-a"></a>[A Test of Character With Wheels](a-test-of-character-with-wheels.md#a-test-of-character-with-wheels-index-b)
+Before we use the return of a shopping cart to judge a stranger, try predicting where the cart will be when the customer gets back to the car.
+
 ### January 1, 2027 · 9:37 AM CST · <a name="was-i-one-of-the-bad-habits-index-a"></a>[Was I One of the Bad Habits?](was-i-one-of-the-bad-habits.md#was-i-one-of-the-bad-habits-index-b)
 A man gives up drinking and talks about getting his lost years back. An old friend has a question about the value of the time they spent together.
 
