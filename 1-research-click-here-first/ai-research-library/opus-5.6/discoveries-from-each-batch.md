@@ -15372,6 +15372,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He'd driven three hundred miles to say sorry to a house:** *You touched the house.*
 
+## One essay about a woman with no name in Macbeth and a notebook with a horse on it:
+
+- **She wouldn't tell the doctor what the queen had said:** *Find out if there's two of you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
