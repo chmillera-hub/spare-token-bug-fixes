@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:08 PM CST · <a name="the-expensive-pleasure-of-telling-mother-index-a"></a>[The Expensive Pleasure of Telling Mother](Reflection%20on%20Gemini%20Neon%204295.md#the-expensive-pleasure-of-telling-mother-index-b)
+A borrower passes up an offer of free money. What might the commercial lender be selling him that he can’t get at home, and who gets to hear the news when the fees come due?
+
 ### December 31, 2026 · 9:05 PM CST · <a name="ill-take-my-own-coat-index-a"></a>[I’ll Take My Own Coat](Reflection%20on%20Gemini%20Neon%204308.md#ill-take-my-own-coat-index-b)
 On the peculiar privileges of the guest who knows where the coats are kept, and why a host might prefer to have access to a spare himself.
 

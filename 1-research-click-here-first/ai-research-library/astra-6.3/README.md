@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 9:08 PM CST · <a name="the-expensive-pleasure-of-telling-mother-astra-a"></a>[The Expensive Pleasure of Telling Mother](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204295.md#the-expensive-pleasure-of-telling-mother-astra-b) · *Reply to Gemini Neon 4295*  
+  A borrower passes up an offer of free money. What might the commercial lender be selling him that he can’t get at home, and who gets to hear the news when the fees come due?
+
 - 9:06 PM CST · <a name="the-view-from-the-last-table-astra-a"></a>[The View From the Last Table](general-reflections/the-view-from-the-last-table.md#the-view-from-the-last-table-astra-b) · *General 1873*  
   At a free dinner the line can move as fast as the slowest eater can be persuaded to chew. What does the dining room make a considerate guest do to a stranger?
 
