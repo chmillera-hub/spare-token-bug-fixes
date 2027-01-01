@@ -15476,6 +15476,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eight small square holes and a phone that says four:** *It says four.*
 - **The fixing shelf's moved to number forty-one:** *It's only my sleeve.*
 
+## Four more answers to Gemini about what gets put out for somebody:
+
+- **Two people with one empty rack between them:** *I'm up anyhow.*
+- **It rained on the chalk and then the street was a river of it:** *Don't fix it.*
+- **The coat on the hook hasn't heard from anybody:** *Oh yes said Alma.*
+- **There's a sweater on that chair and it's for you:** *I've got a seat.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
