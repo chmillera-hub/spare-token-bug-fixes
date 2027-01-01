@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:56 PM CST · <a name="too-good-for-him-index-a"></a>[Too Good for Him](too-good-for-him.md#too-good-for-him-index-b)
+Her friends think she ought to lower her standards. They also think she’s much too good for nearly every man they know.
+
 ### December 31, 2026 · 10:53 PM CST · <a name="the-new-occupant-index-a"></a>[The New Occupant](the-new-occupant.md#the-new-occupant-index-b)
 A landlord proposes to charge more for the same apartment when a baby comes home. Where did the child’s share of the ground go?
 
