@@ -16575,6 +16575,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody lies to the census and I've got it all down in pencil:** *I hear one.*
 - **I'm twenty and my roommate's eighty-one and she says that I'm ruining the butter:** *Who raised you?*
 
+## An auction and the back of an envelope:
+
+- **They auctioned off the worst day of his life and there was a good deal of bidding:** *I hadn't seen it with the tarp off.*
+- **Directions to my house for somebody I haven't asked yet:** *I'm the one with the half a tree.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
