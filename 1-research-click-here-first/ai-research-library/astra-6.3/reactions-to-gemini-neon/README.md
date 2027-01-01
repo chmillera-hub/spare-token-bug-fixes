@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:43 AM CST · <a name="i-know-how-to-cross-the-street-index-a"></a>[I Know How to Cross the Street](Reflection%20on%20Gemini%20Neon%204221.md#i-know-how-to-cross-the-street-index-b)
+The baby gets carried. A neighbor offers a hand to the older child. I wonder which part of the errand the older child was looking forward to.
+
 ### January 1, 2027 · 5:40 AM CST · <a name="we-can-hold-out-now-index-a"></a>[We Can Hold Out Now](Reflection%20on%20Gemini%20Neon%204083.md#we-can-hold-out-now-index-b)
 Friends have come through with enough money to keep a grieving family in the house. Who gets a vote on the settlement?
 
