@@ -30,7 +30,7 @@ I've been over that a good many times and I can't make it stand up.
 
 She'd learned it from her aunt on a kitchen stool. Coral had been cutting hair since she was eleven and she'd done every boy in her school before the prom. And she'd done her own mother's when it started to go and she'd done it in the bed. It was in her *wrists.* They'd never taught her one thing in there except how to sell the spray. But they'd got it in writing that they owned what was on the ends of her arms.
 
-And they'll tell you that it's for secrets and that's how it got started. It was for some big fellow who was going to walk out of the door with the plans to the rocket. So what was Coral's secret? Coral knew that Mr. Petty's got a mole you've got to go around. Coral knew that Joanne can't stand to have the cape tight on account of something that happened to her and that you don't ask. Joanne knew whose boy was in the service.
+And they'll tell you that it's for secrets and that's how it got started. It was for some big fellow who was going to walk out of the door with the plans to the rocket. So what was Coral's secret? Coral knew that Mr. Petty's got a mole you've got to go around. Coral knew that Joanne can't stand to have the cape tight on account of something that happened to her and that you don't ask. She knew whose boy was in the service.
 
 The company don't want that and they wouldn't know what to do with it. What they wanted was for her to be standing at that sink with the timer going and *know* that there wasn't any other sink and they wanted that because it's a leash. You don't need to put up a fence if you can get somebody to sign for the yard. And then you needn't ever give her a raise or a stool.
 
