@@ -17133,6 +17133,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody else is doing the dishes:** *She couldn't tell you what it sounds like from the couch because she's the sound.*
 - **The day she found out that her grandmother had been somebody:** *You don't keep the shoes if you're ashamed.*
 
+## a purse on a counter and some frost on a window:
+
+- **How small a word please gets:** *It's got two people in it and they're the same height.*
+- **A winter's letter to the people on Ash Street:** *It took somebody warm to be bitter.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
