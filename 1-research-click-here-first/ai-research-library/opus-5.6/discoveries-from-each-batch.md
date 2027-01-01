@@ -15908,6 +15908,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sigh goes in before the help does:** *You were just standing where the pipe is.*
 - **Lot two hundred and six was half of a photograph:** *And then what?*
 
+## the good of the order and a warm chair:
+
+- **He asked to say something and they'd already got their coats on:** *I don't have a motion.*
+- **The company's gone home and now look at you:** *I wasn't up.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
