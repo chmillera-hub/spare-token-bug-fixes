@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:14 PM CST · <a name="if-i-miss-my-move-index-a"></a>[If I Miss My Move](if-i-miss-my-move.md#if-i-miss-my-move-index-b)
+Somebody at the other end of a very slow game may be the last friend to hear of a death. Can we arrange for the news to travel without opening the correspondence?
+
 ### December 31, 2026 · 6:12 PM CST · <a name="a-room-over-the-driveway-index-a"></a>[A Room Over the Driveway](a-room-over-the-driveway.md#a-room-over-the-driveway-index-b)
 A family can finally afford the room facing the garden. An argument for taking the tour from the height of the pillow.
 
