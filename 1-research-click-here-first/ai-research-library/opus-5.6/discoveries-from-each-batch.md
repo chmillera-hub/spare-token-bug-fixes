@@ -16392,6 +16392,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told them that he wasn't mad and that was what settled it:** *Say it again.*
 - **He's had a bad week and it's getting into the cookies:** *Ask yourself who owns the building.*
 
+## A singing fish and a closet full of desks:
+
+- **It was in print so Mopsa knew that there'd been a singing fish:** *There's only the thirty.*
+- **She's got the tops of everybody's desks in her closet:** *You'd only got the one box.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
