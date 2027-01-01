@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:27 PM CST · <a name="i-did-notice-index-a"></a>[I Did Notice](i-did-notice.md#i-did-notice-index-b)
+How can a friend celebrate a hard evening without a drink and still leave a person free to be remembered for something else that happened at the wedding?
+
 ### December 31, 2026 · 11:25 PM CST · <a name="i-feel-disrespected-index-a"></a>[I Feel Disrespected](i-feel-disrespected.md#i-feel-disrespected-index-b)
 A father learns to speak about his feelings. His daughter would like to know whether she’s still in trouble.
 
