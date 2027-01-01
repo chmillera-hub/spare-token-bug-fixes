@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:53 PM CST · <a name="did-you-sing-with-me-index-a"></a>[Did You Sing With Me?](did-you-sing-with-me.md#did-you-sing-with-me-index-b)
+The singer at home keeps beautiful time with a whole congregation. Try listening from the other end of the call.
+
 ### January 1, 2027 · 12:50 PM CST · <a name="you-can-have-my-turn-index-a"></a>[You Can Have My Turn](you-can-have-my-turn.md#you-can-have-my-turn-index-b)
 A friend running late for free groceries gets a generous offer from near the head of the line. What belongs to the person just behind the giver?
 
