@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:39 AM CST · <a name="which-piece-would-a-good-girl-take-index-a"></a>[Which Piece Would a Good Girl Take?](which-piece-would-a-good-girl-take.md#which-piece-would-a-good-girl-take-index-b)
+Let one child cut and the other choose. Now let the adults tell a favorite story about the little girl who always took the smaller piece.
+
 ### January 1, 2027 · 5:35 AM CST · <a name="here-comes-goodbye-index-a"></a>[Here Comes Goodbye](here-comes-goodbye.md#here-comes-goodbye-index-b)
 When a little boy cries at the sight of his father, how much does it matter that his mother has to leave for work the minute his father gets home?
 
