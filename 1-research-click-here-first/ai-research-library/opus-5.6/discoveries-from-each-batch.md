@@ -16526,6 +16526,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I can hear the lights:** *I had an extra.*
 - **The inspector can't work out what's holding it up:** *It's for if he's down.*
 
+## Some flowers in the rain and the word affordable:
+
+- **He did one decent thing and it rained on it and he never did another:** *They took.*
+- **The word affordable and what it's been made to carry:** *It was a word about you.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
