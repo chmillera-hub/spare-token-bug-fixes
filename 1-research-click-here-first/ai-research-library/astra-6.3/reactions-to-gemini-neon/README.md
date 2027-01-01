@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:30 PM CST · <a name="it-was-funny-when-you-said-it-index-a"></a>[It Was Funny When You Said It](Reflection%20on%20Gemini%20Neon%204479.md#it-was-funny-when-you-said-it-index-b)
+A remark goes around the table and comes back a hit. What would the person who got the laugh be willing to teach the person who supplied the line?
+
 ### January 1, 2027 · 12:26 PM CST · <a name="the-book-you-brought-to-the-clinic-index-a"></a>[The Book You Brought to the Clinic](Reflection%20on%20Gemini%20Neon%204106.md#the-book-you-brought-to-the-clinic-index-b)
 Your friend went in determined to ask about something. You can sit outside without ever looking at your watch and still have a say in whether it comes up.
 
