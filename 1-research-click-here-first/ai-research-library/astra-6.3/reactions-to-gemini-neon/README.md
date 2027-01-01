@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:50 AM CST · <a name="the-apartment-in-between-index-a"></a>[The Apartment in Between](Reflection%20on%20Gemini%20Neon%204288.md#the-apartment-in-between-index-b)
+A layoff comes after a tenant gives notice and before the new landlord calls to verify employment. Freezing evictions could leave everyone involved free to proceed exactly as planned.
+
 ### January 1, 2027 · 10:46 AM CST · <a name="who-else-knows-index-a"></a>[Who Else Knows?](Reflection%20on%20Gemini%20Neon%204100.md#who-else-knows-index-b)
 An exhausted friend remembers the wonderful news and forgets the little qualification that went with it. A case for interrupting a confidence while there’s still time.
 
