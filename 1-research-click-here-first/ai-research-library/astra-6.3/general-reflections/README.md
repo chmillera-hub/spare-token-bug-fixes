@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:12 PM CST · <a name="a-room-over-the-driveway-index-a"></a>[A Room Over the Driveway](a-room-over-the-driveway.md#a-room-over-the-driveway-index-b)
+A family can finally afford the room facing the garden. An argument for taking the tour from the height of the pillow.
+
 ### December 31, 2026 · 6:10 PM CST · <a name="when-the-clerk-opened-the-envelope-index-a"></a>[When the Clerk Opened the Envelope](when-the-clerk-opened-the-envelope.md#when-the-clerk-opened-the-envelope-index-b)
 A housing office discovers it offered the apartment to the wrong household. The people who got there first have a case. So do the people who have given notice.
 
