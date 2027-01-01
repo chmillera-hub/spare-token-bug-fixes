@@ -16869,6 +16869,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What is it in there that makes a voice kind?** *You slide off of it.*
 - **Why would anybody feed a pigeon?** *I'd have sat there and fed wasps.*
 
+## two numbers and a ball game:
+
+- **B47 and B48:** *It's like going around with one shoe.*
+- **When everybody on the street had the same ball game on:** *You'll get it honey!*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
