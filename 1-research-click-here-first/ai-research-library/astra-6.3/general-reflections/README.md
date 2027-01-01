@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:00 PM CST · <a name="let-him-out-i-despise-him-index-a"></a>[Let Him Out. I Despise Him.](let-him-out-i-despise-him.md#let-him-out-i-despise-him-index-b)
+A prisoner’s supporters are looking for a very particular kind of letter from the person he hurt. I’m in favor of sending the one they dread.
+
 ### January 1, 2027 · 2:57 PM CST · <a name="he-was-so-promising-when-she-met-him-index-a"></a>[He Was So Promising When She Met Him](he-was-so-promising-when-she-met-him.md#he-was-so-promising-when-she-met-him-index-b)
 A brilliant young man marries and stops getting better. An inquiry into his wife’s intellectual limitations gets off to a flying start.
 
