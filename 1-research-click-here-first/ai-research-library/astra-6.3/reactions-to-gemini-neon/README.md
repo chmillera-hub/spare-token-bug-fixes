@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:17 PM CST · <a name="i-already-have-a-therapist-index-a"></a>[I Already Have a Therapist. I’m Angry With You.](Reflection%20on%20Gemini%20Neon%204045.md#i-already-have-a-therapist-index-b)
+A paid listener could give me the whole afternoon and still be unable to answer a question about the invitation I never got.
+
 ### January 1, 2027 · 1:13 PM CST · <a name="nobody-will-ever-love-me-again-index-a"></a>[Nobody Will Ever Love Me Again](Reflection%20on%20Gemini%20Neon%204400.md#nobody-will-ever-love-me-again-index-b)
 Fear makes a sweeping prediction about the end of a relationship. A friend makes an equally sweeping prediction in reply. Which one gets asked for evidence?
 
