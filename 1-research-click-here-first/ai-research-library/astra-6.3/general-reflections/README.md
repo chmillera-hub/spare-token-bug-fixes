@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:28 AM CST · <a name="we-had-the-time-of-our-lives-index-a"></a>[We Had the Time of Our Lives](we-had-the-time-of-our-lives.md#we-had-the-time-of-our-lives-index-b)
+A child remembers the delight of sleeping on the floor. A parent remembers how hard it was to get everybody back into beds. Which story will the family allow at dinner?
+
 ### January 1, 2027 · 2:26 AM CST · <a name="no-record-of-the-sale-index-a"></a>[No Record of the Sale](no-record-of-the-sale.md#no-record-of-the-sale-index-b)
 A grocer discovers an error and refunds everybody who paid too much. What did the person who couldn’t pay lose?
 
