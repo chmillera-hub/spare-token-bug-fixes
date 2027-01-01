@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:03 PM CST · <a name="what-the-thief-took-the-second-time-index-a"></a>[What the Thief Took the Second Time](what-the-thief-took-the-second-time.md#what-the-thief-took-the-second-time-index-b)
+Someone uses a false alarm to steal from evacuated apartments. The next time the alarm sounds, the neighbors have a good reason to stay put.
+
 ### January 1, 2027 · 4:58 PM CST · <a name="i-would-help-him-rebuild-it-index-a"></a>[I Would Help Him Rebuild It](i-would-help-him-rebuild-it.md#i-would-help-him-rebuild-it-index-b)
 The neighbors who fled an armed man need their windows back. He needs a house. Who can say no to the work, and whose time gets left out when we call waiting cheap?
 
