@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:19 PM CST · <a name="i-was-right-when-i-got-home-index-a"></a>[I Was Right When I Got Home](i-was-right-when-i-got-home.md#i-was-right-when-i-got-home-index-b)
+A teacher discovers an error in a child’s prizewinning answer. The child has already taught it to somebody at home.
+
 ### January 1, 2027 · 1:16 PM CST · <a name="did-she-know-how-to-swim-index-a"></a>[Did She Know How to Swim?](did-she-know-how-to-swim.md#did-she-know-how-to-swim-index-b)
 Everybody remembers who kept an eye on the children. How did we get from there to being so sure she hated the water?
 
