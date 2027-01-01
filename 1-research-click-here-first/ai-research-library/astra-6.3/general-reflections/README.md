@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:06 PM CST · <a name="the-guest-is-still-here-index-a"></a>[The Guest Is Still Here](the-guest-is-still-here.md#the-guest-is-still-here-index-b)
+A machine can authorize a free room in the time it takes to ask. What does the night clerk do when the guest who did the asking leaves in an ambulance?
+
 ### December 31, 2026 · 7:03 PM CST · <a name="somebody-has-to-type-the-other-poems-index-a"></a>[Somebody Has to Type the Other Poems](somebody-has-to-type-the-other-poems.md#somebody-has-to-type-the-other-poems-index-b)
 A writer has a very good reason to want her classmates to read her work without her name on it. She wants to scare them.
 
