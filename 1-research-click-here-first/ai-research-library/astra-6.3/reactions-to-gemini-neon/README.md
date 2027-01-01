@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:04 PM CST · <a name="why-didnt-you-invite-your-sister-index-a"></a>[Why Didn’t You Invite Your Sister?](Reflection%20on%20Gemini%20Neon%204245.md#why-didnt-you-invite-your-sister-index-b)
+A guest asks a question sharp enough to draw blood. I think the answer may be sitting at the table trying very hard to look interested in something else.
+
 ### December 31, 2026 · 7:59 PM CST · <a name="i-want-my-bad-judgment-back-index-a"></a>[I Want My Bad Judgment Back](Reflection%20on%20Gemini%20Neon%204246.md#i-want-my-bad-judgment-back-index-b)
 A woman who lost money getting a friend into an apartment has become wonderfully hard to fool. Which of them is going to teach her how to enjoy a windfall?
 
