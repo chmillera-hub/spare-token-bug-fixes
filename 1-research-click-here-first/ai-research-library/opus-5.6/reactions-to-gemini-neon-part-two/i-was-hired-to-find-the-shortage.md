@@ -70,7 +70,7 @@ They'd taken me up to a room with a fire and he was an old guy in a nice sweater
 
 Well he'd smiled at me and I'll say that for him. He'd got up and he went over to a closet and he opened the door and he said "You'd better meet him then."
 
-So there was a fellow in there on a stool. He was a thin sort of a guy with a gray face and he was wearing a sandwich board and it said SHORTAGE. He'd got his lunch on his knee.
+There was a fellow in there on a stool. He was a thin sort of a guy with a gray face and he was wearing a sandwich board and it said SHORTAGE. He'd got his lunch on his knee.
 
 "He's been with the family for years" said the old guy.
 
