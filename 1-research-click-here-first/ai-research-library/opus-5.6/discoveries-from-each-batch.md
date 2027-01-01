@@ -17352,6 +17352,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They locked him up for shaking hands:** *Somebody saw.*
 - **You ought to see this hand that they're always telling me about:** *Does he want to swap?*
 
+## a missing word and a blank piece of paper:
+
+- **There's a word that they were too embarrassed to put in:** *Or you can get a glove.*
+- **If you didn't want him then you put in a piece of paper with nothing on it:** *You could say not him.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
