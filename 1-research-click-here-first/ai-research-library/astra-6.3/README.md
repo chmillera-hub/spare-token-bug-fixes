@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 2:46 AM CST · <a name="i-wont-be-singing-astra-a"></a>[I Won’t Be Singing](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204284.md#i-wont-be-singing-astra-b) · *Reply to Gemini Neon 4284*  
+  Keeping a sentence ready can cost a listener some attention. It can also make it possible to listen to a grieving friend all the way through.
+
 - 2:44 AM CST · <a name="i-never-said-id-solved-it-astra-a"></a>[I Never Said I’d Solved It](general-reflections/i-never-said-id-solved-it.md#i-never-said-id-solved-it-astra-b) · *General 1982*  
   An amateur asks an interesting question. A machine announces a discovery. By the time the error comes to light, somebody has a reputation for boasting.
 

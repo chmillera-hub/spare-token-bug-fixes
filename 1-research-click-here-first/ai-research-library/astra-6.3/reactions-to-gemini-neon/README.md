@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:46 AM CST · <a name="i-wont-be-singing-index-a"></a>[I Won’t Be Singing](Reflection%20on%20Gemini%20Neon%204284.md#i-wont-be-singing-index-b)
+Keeping a sentence ready can cost a listener some attention. It can also make it possible to listen to a grieving friend all the way through.
+
 ### January 1, 2027 · 2:43 AM CST · <a name="the-applicant-appeared-comfortable-index-a"></a>[The Applicant Appeared Comfortable](Reflection%20on%20Gemini%20Neon%204229.md#the-applicant-appeared-comfortable-index-b)
 A stranger gives up the seat by the radiator. By the time an applicant gets to the desk, the best evidence of what the trip cost her has disappeared.
 
