@@ -16446,6 +16446,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He asked them where it was all going to end and they hollered for a speech:** *I didn't think that it was funny.*
 - **He wants to be a mailbox for Halloween and he won't say why:** *It won't get lost.*
 
+## A boy with a mud pie and a lady with a notebook:
+
+- **I wasn't worth anything at nine o'clock and by noon I'd gone up to a gallon of beer:** *It's only for you.*
+- **She calls about the apartment twice and she does it in two voices:** *It was me both times.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
