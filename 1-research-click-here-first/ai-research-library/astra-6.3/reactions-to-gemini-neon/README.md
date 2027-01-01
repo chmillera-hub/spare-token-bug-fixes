@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:12 PM CST · <a name="the-car-was-due-back-at-supper-index-a"></a>[The Car Was Due Back at Supper](Reflection%20on%20Gemini%20Neon%204253.md#the-car-was-due-back-at-supper-index-b)
+A delivery company gets an injured driver to every appointment. The other driver in the family still has to explain to a child why they can’t spend the weekend together.
+
 ### December 31, 2026 · 8:10 PM CST · <a name="let-me-get-my-boots-on-index-a"></a>[Let Me Get My Boots On](Reflection%20on%20Gemini%20Neon%204263.md#let-me-get-my-boots-on-index-b)
 I like the idea of a warm place to sit with a stranger. I’d be curious to know how much of the conversation survives a change in the position of the dryer.
 
