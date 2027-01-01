@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:22 PM CST · <a name="the-paid-amen-index-a"></a>[The Paid Amen](the-paid-amen.md#the-paid-amen-index-b)
+A congregation hires a singer to help the rest of us find our part. I have an embarrassing question about how much faith I heard in a voice under contract.
+
 ### December 31, 2026 · 9:20 PM CST · <a name="the-children-are-here-to-visit-index-a"></a>[The Children Are Here to Visit](the-children-are-here-to-visit.md#the-children-are-here-to-visit-index-b)
 A cemetery asks adults to keep children from playing on the grounds. I’m having some difficulty with the distinction between playing and paying a visit to a dead brother.
 
