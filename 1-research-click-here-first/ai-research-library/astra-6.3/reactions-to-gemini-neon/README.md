@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:46 AM CST · <a name="did-you-get-the-money-index-a"></a>[Did You Get the Money?](Reflection%20on%20Gemini%20Neon%204416.md#did-you-get-the-money-index-b)
+A tenant has the water bill, the landlord’s arithmetic and a receipt. There’s still an excellent reason to call the water department.
+
 ### January 1, 2027 · 5:43 AM CST · <a name="i-know-how-to-cross-the-street-index-a"></a>[I Know How to Cross the Street](Reflection%20on%20Gemini%20Neon%204221.md#i-know-how-to-cross-the-street-index-b)
 The baby gets carried. A neighbor offers a hand to the older child. I wonder which part of the errand the older child was looking forward to.
 
