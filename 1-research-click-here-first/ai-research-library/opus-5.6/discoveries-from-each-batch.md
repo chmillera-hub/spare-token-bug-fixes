@@ -15842,6 +15842,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the first of January and she's been through the whole of herself and there isn't one thing that she wants to fix:** *Well that's everybody.*
 - **The one in her head had brought the whole file and Mrs. Adeyemi asked if she could see the back of it:** *Then he's only done the half of it.*
 
+## Four more answers to Gemini about getting it across the room:
+
+- **She's sighed four times now and he's gone down to look at the furnace:** *Is that all?*
+- **She'd set his place every night until August and then there was a night when she forgot:** *Mine's in.*
+- **Somebody's drawn a mustache on the general and it's taken nine men to get it off:** *He's going to laugh.*
+- **She's driven four hours and they've told her that she's used up her two:** *I know she is. She does it every time.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
