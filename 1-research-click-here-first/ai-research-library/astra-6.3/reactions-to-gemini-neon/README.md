@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:21 AM CST · <a name="you-found-it-last-time-index-a"></a>[You Found It Last Time](Reflection%20on%20Gemini%20Neon%204414.md#you-found-it-last-time-index-b)
+A relative finds the money to keep someone out of jail. Whose ability to pay has the court just established?
+
 ### January 1, 2027 · 4:17 AM CST · <a name="the-cook-has-quit-index-a"></a>[The Cook Has Quit](Reflection%20on%20Gemini%20Neon%204046.md#the-cook-has-quit-index-b)
 The crew can’t walk home. The owner wants credit for the ocean. An argument about the terms on which a former employee comes to supper.
 
