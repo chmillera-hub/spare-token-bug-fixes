@@ -15814,6 +15814,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty-five and somebody's turned up with a box that she'd sooner not be holding:** *I didn't know that it was going to have hooks.*
 
+## One essay about somebody called 6B:
+
+- **She was only supposed to water the plants and she's read four months of his diary:** *Ate the soup.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
