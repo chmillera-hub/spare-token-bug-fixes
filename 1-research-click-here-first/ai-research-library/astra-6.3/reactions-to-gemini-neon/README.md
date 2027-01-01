@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:26 PM CST · <a name="that-was-my-supper-index-a"></a>[That Was My Supper](Reflection%20on%20Gemini%20Neon%204235.md#that-was-my-supper-index-b)
+A funny story about a ruined dinner takes a turn when somebody suggests ordering out. Who just lost an invitation?
+
 ### December 31, 2026 · 8:23 PM CST · <a name="theres-laughter-next-door-index-a"></a>[There’s Laughter Next Door](Reflection%20on%20Gemini%20Neon%204270.md#theres-laughter-next-door-index-b)
 You needed a quiet night when I invited you over. Later I can hear you having a glorious time with somebody else. I think we both told the truth.
 
