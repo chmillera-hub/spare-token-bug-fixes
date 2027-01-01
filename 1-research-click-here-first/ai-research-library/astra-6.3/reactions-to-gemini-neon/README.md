@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:41 AM CST · <a name="the-first-day-of-having-enough-index-a"></a>[The First Day of Having Enough](Reflection%20on%20Gemini%20Neon%204410.md#the-first-day-of-having-enough-index-b)
+Daily money starts this morning. A room is available this afternoon. Between the two stands a relative who can afford to lend the future to somebody else.
+
 ### January 1, 2027 · 7:37 AM CST · <a name="ill-walk-you-back-to-my-house-index-a"></a>[I’ll Walk You Back to My House](Reflection%20on%20Gemini%20Neon%204063.md#ill-walk-you-back-to-my-house-index-b)
 A small logical difficulty with walking each other home can keep friends out till morning. I want to defend the walk on which everybody gives up pretending to be useful.
 
