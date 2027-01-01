@@ -20,7 +20,7 @@ Mrs. Abernathy had told him Tuesday. She'd turned up at the Minister's at a quar
 
 So the Minister had got the laundry basket.
 
-And you'd have had to see them go down. It was all of them in a string. Everett was back. He had the folding chair for the man because of his shoulder. The judge had stayed home and he'd sent his hat. The roofer wasn't there and nobody could think why until they'd got to the corner of Petrie Lane and there was his truck. It was out in front of the house and it had a ladder on it.
+And you'd have had to see them go down. It was all of them in a string. Everett had got the folding chair for the man because of his shoulder. The judge had stayed home and he'd sent his hat. The roofer wasn't there and nobody could think why until they'd got to the corner of Petrie Lane and there was his truck. It was out in front of the house and it had a ladder on it.
 
 Nobody'd said a word. They'd only all gone by on the other side of the road on their toes.
 
