@@ -17387,6 +17387,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **We the undersigned would like to stop being told that the emperor looks nice:** *I said that my name's Paul sir.*
 - **A note that got left on top of the Constitution:** *I've gone all the way through and there's no supper in it.*
 
+## Four more answers to Gemini about being broken and bought back and watched:
+
+- **I used to break the windows for a man who sold glass:** *I said there'll be a bell.*
+- **The window where you buy people back:** *I can't take a ring. There isn't a place on the form.*
+- **There's a soldier asleep in the back bedroom:** *She's only got the one peg.*
+- **By the third week I'd quit hearing it:** *He said what kind?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
