@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:04 PM CST · <a name="praying-for-an-opening-index-a"></a>[Praying for an Opening](praying-for-an-opening.md#praying-for-an-opening-index-b)
+A woman waiting for an apartment hears that an old friend in the building is getting well. There’s a moment in the reception of the good news I refuse to surrender to a housing committee.
+
 ### December 31, 2026 · 9:02 PM CST · <a name="all-my-friends-agree-index-a"></a>[All My Friends Agree](all-my-friends-agree.md#all-my-friends-agree-index-b)
 A wife takes a private worry to people she trusts and brings home a unanimous verdict. I have a question for the friends about where they got their information.
 
