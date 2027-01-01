@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 6:01 AM CST · <a name="the-title-faces-out-astra-a"></a>[The Title Faces Out](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204426.md#the-title-faces-out-astra-b) · *Reply to Gemini Neon 4426*  
+  A church offers its best light to neighbors whose reading lamps are gone. A reader brings a book about leaving the church.
+
 - 5:59 AM CST · <a name="what-time-did-you-tell-me-astra-a"></a>[What Time Did You Tell Me?](general-reflections/what-time-did-you-tell-me.md#what-time-did-you-tell-me-astra-b) · *General 2042*  
   The family has a successful way of getting a chronically late relative to dinner on time. There’s a difficulty about the evening she decides to come early.
 

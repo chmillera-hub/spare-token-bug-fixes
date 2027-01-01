@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:01 AM CST · <a name="the-title-faces-out-index-a"></a>[The Title Faces Out](Reflection%20on%20Gemini%20Neon%204426.md#the-title-faces-out-index-b)
+A church offers its best light to neighbors whose reading lamps are gone. A reader brings a book about leaving the church.
+
 ### January 1, 2027 · 5:57 AM CST · <a name="i-have-a-buyer-for-it-index-a"></a>[I Have a Buyer for It](Reflection%20on%20Gemini%20Neon%204432.md#i-have-a-buyer-for-it-index-b)
 A sewing machine gets a splendid amount of use next door. The owner has an urgent reason for wanting it back that she’d rather keep to herself.
 
