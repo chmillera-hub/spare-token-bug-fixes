@@ -17470,6 +17470,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's sitting on the bench across from her building and I'm sitting on it with him:** *We see you Ray.*
 - **His keys are in his hand and he's had nine beers and he's done it before:** *It's a kind of technology. It's a dish.*
 
+## two essays about an empty house and a man in it and the week after:
+
+- **Let him break the lamp:** *He's got a television.*
+- **The glass man's notebook for the week after:** *You can be angry and look out of it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
