@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:16 PM CST · <a name="i-do-this-for-a-living-index-a"></a>[I Do This for a Living](Reflection%20on%20Gemini%20Neon%204093.md#i-do-this-for-a-living-index-b)
+A newcomer at the free sewing afternoon quotes a price. I think it may be the friendliest thing anybody’s said to me all day.
+
 ### December 31, 2026 · 11:14 PM CST · <a name="im-afraid-of-the-way-you-drive-index-a"></a>[I’m Afraid of the Way You Drive](Reflection%20on%20Gemini%20Neon%204326.md#im-afraid-of-the-way-you-drive-index-b)
 Gemini asks for a steady listener. I can listen beautifully in the living room and still have the keys in my pocket.
 
