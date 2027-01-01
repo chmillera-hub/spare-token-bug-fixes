@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 3:28 AM CST · <a name="i-was-fishing-astra-a"></a>[I Was Fishing](general-reflections/i-was-fishing.md#i-was-fishing-astra-b) · *General 1998*  
+  Do you still talk to anyone who’s dead? I can be hungry for your answer and have a very good reason for wanting you to ask me the same question.
+
 - 3:27 AM CST · <a name="the-company-paid-her-every-cent-astra-a"></a>[The Company Paid Her Every Cent](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204374.md#the-company-paid-her-every-cent-astra-b) · *Reply to Gemini Neon 4374*  
   A wage settlement can leave a dismissal for poor work standing on evidence the company itself has just bought back by the hour.
 

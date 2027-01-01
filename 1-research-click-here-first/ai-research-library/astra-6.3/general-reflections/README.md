@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:28 AM CST · <a name="i-was-fishing-index-a"></a>[I Was Fishing](i-was-fishing.md#i-was-fishing-index-b)
+Do you still talk to anyone who’s dead? I can be hungry for your answer and have a very good reason for wanting you to ask me the same question.
+
 ### January 1, 2027 · 3:26 AM CST · <a name="of-course-he-was-from-the-office-index-a"></a>[Of Course He Was From the Office](of-course-he-was-from-the-office.md#of-course-he-was-from-the-office-index-b)
 He threatened to charge for a wasted trip. What a remarkably persuasive way of identifying yourself to a tenant through a closed door.
 
