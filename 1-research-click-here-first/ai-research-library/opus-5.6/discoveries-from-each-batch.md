@@ -16605,6 +16605,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Gus says no problem and it's the only thing that anybody knows about him:** *That's a problem Gus.*
 - **The lady who counts the sighs in Pelham Falls:** *What else have we got that's groaning?*
 
+## A recorded voice and two coats:
+
+- **Thank you for calling about your heart and please listen closely because our menu has changed:** *I heard three.*
+- **Two coats on a hook have got something to say about the people who wear them:** *It isn't his.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
