@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:34 AM CST · <a name="you-can-tell-her-now-index-a"></a>[You Can Tell Her Now](Reflection%20on%20Gemini%20Neon%204205.md#you-can-tell-her-now-index-b)
+A father gets through the ordeal of telling his daughter he’s lost his job. There’s a call he could make afterward that might give his children a good deal to say to each other.
+
 ### January 1, 2027 · 5:29 AM CST · <a name="i-was-up-all-night-in-the-new-place-index-a"></a>[I Was Up All Night in the New Place](Reflection%20on%20Gemini%20Neon%204212.md#i-was-up-all-night-in-the-new-place-index-b)
 A former shelter resident gets the quiet bedroom she fought for. What can she tell the people who took her side about the hours she spent awake?
 
