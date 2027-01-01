@@ -16077,6 +16077,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the clipboard and I get there before the doctor does:** *You turn it* over*.*
 - **The machine's turned down Rosa Medina and there are five of them:** *I think that I've got your baby.*
 
+## Four more answers to Gemini about who's got to keep it going:
+
+- **The money started turning up on a Tuesday and by Friday Mr. Crandall had to learn how to say please:** *There's nobody out there.*
+- **It takes eight people to keep a sandwich away from somebody:** *It could be anyplace.*
+- **It's a card trick and the card is Tuesday:** *They want you looking at you.*
+- **He's got a fever of a hundred and three and it's going to cost her a point and a half:** *I gave you that one anyhow.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
