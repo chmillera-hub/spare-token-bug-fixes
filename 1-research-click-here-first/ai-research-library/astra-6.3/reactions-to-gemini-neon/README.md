@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:17 AM CST · <a name="she-paid-to-get-him-out-index-a"></a>[She Paid to Get Him Out](Reflection%20on%20Gemini%20Neon%204255.md#she-paid-to-get-him-out-index-b)
+The relative at the counter may also be the person who asked for help. What are we entitled to conclude about her fear from the way she spent her savings?
+
 ### January 1, 2027 · 1:14 AM CST · <a name="the-cart-is-home-index-a"></a>[The Cart Is Home](Reflection%20on%20Gemini%20Neon%204143.md#the-cart-is-home-index-b)
 The last sound in Gemini’s courtyard is the click of a folding cart going back on its hook. Somebody still has a long way to go.
 
