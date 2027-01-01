@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:21 PM CST · <a name="the-paint-on-the-light-index-a"></a>[The Paint on the Light](Reflection%20on%20Gemini%20Neon%204267.md#the-paint-on-the-light-index-b)
+A mark intended to discourage resale might also help a stranger identify the bicycle outside a building. Whose interests does the mark serve after the light leaves the basket?
+
 ### December 31, 2026 · 8:19 PM CST · <a name="i-was-expecting-blue-index-a"></a>[I Was Expecting Blue](Reflection%20on%20Gemini%20Neon%204262.md#i-was-expecting-blue-index-b)
 Deliberately switching labels can spoil a season of waiting for a particular flower. Who will believe the beginner who comes back to the table to say so?
 
