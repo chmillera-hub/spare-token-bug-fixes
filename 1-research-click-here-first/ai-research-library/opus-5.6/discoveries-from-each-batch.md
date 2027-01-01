@@ -15398,6 +15398,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dale's been leaving for work at ten past seven since October:** *Well you had to eat.*
 - **It was only the one Saturday and it's the first thing that turns up:** *I'd like to know what happened next.*
 
+## One essay about a funeral with two wives at it:
+
+- **They'd saved the two of them the same pew:** *He threw ours in the creek!*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
