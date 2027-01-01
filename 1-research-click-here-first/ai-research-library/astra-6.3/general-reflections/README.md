@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:24 AM CST · <a name="may-i-have-my-hand-back-index-a"></a>[May I Have My Hand Back?](may-i-have-my-hand-back.md#may-i-have-my-hand-back-index-b)
+A defense of the lover who would like to wipe a hand on a pair of trousers and resume the walk on affectionate terms.
+
 ### January 1, 2027 · 6:21 AM CST · <a name="i-thought-of-it-in-the-car-index-a"></a>[I Thought of It in the Car](i-thought-of-it-in-the-car.md#i-thought-of-it-in-the-car-index-b)
 Yesterday it would have been a comeback. Today it’s evidence of a grudge. How fast does a person have to be to enjoy the family sense of humor?
 
