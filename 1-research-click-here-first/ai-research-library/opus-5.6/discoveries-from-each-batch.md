@@ -15278,6 +15278,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every night he moves the plant:** *It's a lock that's been made out of people's manners.*
 - **Marcus has asked the boss for Tuesday off and the boss is Marcus:** *I only ever get turned down.*
 
+## Four more answers to Gemini about a police record and a receipt and a gossip and a latch:
+
+- **It says here that he sat down forty-one times:** *What does anybody think that I want you to do in it?*
+- **She's got the receipt and she'd like to return it:** *Then what was it that I was buying?*
+- **Somebody's been going around ahead of her:** *It isn't your face.*
+- **The latch would've been sixty cents:** *He's right.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
