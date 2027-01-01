@@ -12,7 +12,7 @@
 
 ## The story:
 
-He was eleven. They were all in the station wagon and his father had let him have the map and they'd been going to his grandmother's in Dayton. So he'd said "Left here Dad" and he had been so sure of it and two hours after that there was a sign and it said TOLEDO. They'd been going the wrong way the whole time. His father had to pull over and put his head on the wheel. And little Colin had said "Well it's *on* here."
+He was eleven. They were all in the station wagon and his father had let him have the map and they'd been going to his grandmother's in Dayton. And he'd said "Left here Dad" and he had been so sure of it and two hours after that there was a sign and it said TOLEDO. They'd been going the wrong way the whole time. His father had to pull over and put his head on the wheel. And little Colin had said "Well it's *on* here."
 
 It's a good story and they've got it all polished up. His uncle does the voice. His sister does the father with his head on the wheel and by then everybody's crying and there was a year when somebody'd had it put on a cake.
 
@@ -24,7 +24,7 @@ And I was sitting across from him last year because I'd married in. I was the on
 
 You could say that it's only a bit of fun and that's what you'd be told and you'd be told it quickly.
 
-But have a look at what they've done and they've got a boy and they've put a pin through him like a moth. He's an engineer so he builds bridges. So he's driven across this country four times and he got his mother to the hospital in an ice storm when nobody else could find the road. They'll all tell you that they're proud of him. And once a year in front of everyone that he loves he's got to get back in that station wagon and be wrong.
+But have a look at what they've done and they've got a boy and they've put a pin through him like a moth. He's an engineer so he builds bridges. Colin's driven across this country four times and he got his mother to the hospital in an ice storm when nobody else could find the road. They'll all tell you that they're proud of him. And once a year in front of everyone that he loves he's got to get back in that station wagon and be wrong.
 
 Nobody in there has ever *met* him and that's what I saw. They've got their Colin and he's the one who can't read a map. He could fly in on his own wings with the moon under his arm and somebody'd say "Did you get here by way of Toledo?"
 
@@ -46,7 +46,7 @@ He'd stopped with a plate in his hand and he looked at me like I'd asked him wha
 
 There'd been a grown man at that wheel and he'd been to his own mother's house about two hundred times. He'd driven for two hours with the sun on the wrong side of his face and he never said a thing and he'd never once looked up. And then there's a sign and everybody's late and his mother's got a dinner going cold in Dayton and there's got to be somebody who did it. And there was a boy in the back with a piece of paper on his knees.
 
-I didn't know his father. So he'd passed by then and they all say that he was the funniest man who ever lived. It was him who told it first. He'd told it that very same night at the table before they'd got their coats off and he told it *so* well.
+I didn't know his father. The man had died by then and they all say that he was the funniest man who ever lived. It was him who told it first. He'd told it that very same night at the table before they'd got their coats off and he told it *so* well.
 
 It's the oldest job in the world and there's always an opening. You'll see it done with a whole country. Somebody'll run the thing straight into a ditch with both of his hands on the wheel and then he'll turn around and he's looking for who's small. "Well who had the *map?*" he says. It's some clerk. It's a family who only got in at the last stop. He'll tell it very well and there'll be a big laugh and they'll be telling it for thirty years. I don't think that there's anything that's quite as useful to a man at a wheel as a good story about a boy.
 
@@ -60,7 +60,7 @@ There was a shout of laughing from the other room and they'd got on to the pries
 
 "I was trying to get us all there" said Colin.
 
-He had never told that to anyone and he told me that he'd never known it. So he'd had it just how they have it and he'd had the sign and the wheel and *it's on here.* And then somebody'd asked who was driving and there was a boy in the back with his heart going like mad who'd got his finger on the smallest road on that whole map.
+He had never told that to anyone and he told me that he'd never known it. He'd always had it just how they have it and he'd had the sign and the wheel and *it's on here.* And then somebody'd asked who was driving and there was a boy in the back with his heart going like mad who'd got his finger on the smallest road on that whole map.
 
 ## This year:
 
