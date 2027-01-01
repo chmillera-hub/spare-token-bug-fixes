@@ -14,7 +14,7 @@
 
 He could have flattened him and I'd like you to know that because it cost him something.
 
-Amos has got a sextant in the hall. He could've had that boy without one leg to stand on by the time that the kettle went and he'd have been right about every bit of it. Dale had walked in there with his chin up like somebody who was walking in out of the rain and didn't want to be asked about it. And everybody'd already had a turn and his mother had cried. His uncle had put up a picture of him at Thanksgiving in a hat made out of tinfoil and it had got sixty laughing faces. ~|'d been a cousin who's in graduate school.
+Amos has got a sextant in the hall. He could've had that boy without one leg to stand on by the time that the kettle went and he'd have been right about every bit of it. Dale had walked in there with his chin up like somebody who was walking in out of the rain and didn't want to be asked about it. And everybody'd already had a turn and his mother had cried. His uncle had put up a picture of him at Thanksgiving in a hat made out of tinfoil and it had got sixty laughing faces. There'd been a cousin who's in graduate school.
 
 He'd quit going home because they'd all won. The boy was a good deal further off than he'd been in the spring.
 
