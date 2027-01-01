@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:24 PM CST · <a name="the-long-way-around-the-couch-index-a"></a>[The Long Way Around the Couch](the-long-way-around-the-couch.md#the-long-way-around-the-couch-index-b)
+The person who walks in front of the television can still hear every word. There’s a whole theory of marriage in who gets to answer a question about the line that went by.
+
 ### January 1, 2027 · 12:20 PM CST · <a name="which-part-is-god-willing-index-a"></a>[Which Part Is God Willing?](which-part-is-god-willing.md#which-part-is-god-willing-index-b)
 An old friend promises to come for a visit, God willing. A small experiment in translation runs into the price of a ticket and a terrifying little joke between survivors.
 
