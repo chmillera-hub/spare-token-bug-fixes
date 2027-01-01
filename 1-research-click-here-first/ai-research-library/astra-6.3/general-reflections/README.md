@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:09 AM CST · <a name="ask-her-about-the-birds-index-a"></a>[Ask Her About the Birds](ask-her-about-the-birds.md#ask-her-about-the-birds-index-b)
+A son relays a question to his mother. By the time the answer gets back to the woman who asked, all the interesting parts are gone.
+
 ### January 1, 2027 · 9:06 AM CST · <a name="our-gift-to-the-church-index-a"></a>[Our Gift to the Church](our-gift-to-the-church.md#our-gift-to-the-church-index-b)
 A couple can agree down to the penny on what to give the church and have a bitter quarrel over whose name goes on the envelope.
 
