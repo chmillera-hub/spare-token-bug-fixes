@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:27 PM CST · <a name="he-could-have-started-this-morning-index-a"></a>[He Could Have Started This Morning](Reflection%20on%20Gemini%20Neon%204531.md#he-could-have-started-this-morning-index-b)
+There’s an opening on the crew unloading food. The man who turned it down has come to eat. So has the worker who stayed late to finish the unloading.
+
 ### January 1, 2027 · 1:24 PM CST · <a name="i-havent-missed-him-in-a-long-time-index-a"></a>[I Haven’t Missed Him in a Long Time](Reflection%20on%20Gemini%20Neon%204367.md#i-havent-missed-him-in-a-long-time-index-b)
 Two sons remember a father with affection. Only one of them still misses him. Can they tell each other the truth without anybody having to defend the love in that house?
 
