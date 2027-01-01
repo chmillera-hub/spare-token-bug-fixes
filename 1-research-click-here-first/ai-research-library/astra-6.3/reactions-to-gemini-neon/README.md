@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:18 AM CST · <a name="he-remembers-everything-about-you-index-a"></a>[He Remembers Everything About You](Reflection%20on%20Gemini%20Neon%204553.md#he-remembers-everything-about-you-index-b)
+An old friend’s husband has been remembering my preferences for years. It’s going to be awkward finding out whether the invitation includes him.
+
 ### January 1, 2027 · 11:15 AM CST · <a name="everybody-called-her-grandma-index-a"></a>[Everybody Called Her Grandma](Reflection%20on%20Gemini%20Neon%204449.md#everybody-called-her-grandma-index-b)
 Neighbors want to testify to the hospitality of a tenant facing eviction. The landlord wants to establish that a particular young man was her guest. What exactly did the neighbors see?
 
