@@ -16382,6 +16382,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody says how much nicer she is since she quit talking:** *You could you know.*
 - **There's a man out there at two in the morning painting the line that keeps you from hitting each other:** *They mostly want to get home.*
 
+## A floor with a gap in it and an alarm clock:
+
+- **He fell through the cracks they said and I'd like to have a look at that floor:** *How wide was it?*
+- **She sets his alarm for ten past five and he's been gone since the fall:** *Well there he goes.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
