@@ -16536,6 +16536,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's so worried about my stomach that I've had to go home hungry:** *He's never met me.*
 - **There's a blue tin that goes around our street when somebody's sorry:** *There wasn't a me in it anyplace.*
 
+## A town that trades houses and a boy on the school steps:
+
+- **One night a year everybody in Orrville has to sleep in somebody else's house:** *Did you leave something in the icebox?*
+- **It's ten past five and everybody else's mother's been:** *I hate this part.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
