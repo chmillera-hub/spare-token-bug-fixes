@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:43 PM CST · <a name="go-and-rescue-him-index-a"></a>[Go and Rescue Him](go-and-rescue-him.md#go-and-rescue-him-index-b)
+The best company at the party keeps getting sent to the loneliest guest. An inquiry into why the hosts have so little to say to each other.
+
 ### December 31, 2026 · 10:41 PM CST · <a name="the-part-i-wanted-to-keep-index-a"></a>[The Part I Wanted to Keep](the-part-i-wanted-to-keep.md#the-part-i-wanted-to-keep-index-b)
 An old love is easy to cut out of a photograph. What becomes of the expression on the face of the person who stayed in it?
 
