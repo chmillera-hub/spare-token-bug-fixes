@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:14 PM CST · <a name="will-you-write-to-my-brother-index-a"></a>[Will You Write to My Brother?](will-you-write-to-my-brother.md#will-you-write-to-my-brother-index-b)
+A school asks children to send letters of gratitude to soldiers. A sister has a much better idea of what would please the intended recipient.
+
 ### January 1, 2027 · 2:12 PM CST · <a name="the-service-entrance-index-a"></a>[The Service Entrance](the-service-entrance.md#the-service-entrance-index-b)
 The front door is finally open to everyone. The woman carrying the linen has a good reason to fight for the survival of the other door.
 
