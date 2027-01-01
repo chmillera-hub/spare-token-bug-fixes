@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:20 AM CST · <a name="he-wrote-that-in-mine-index-a"></a>[He Wrote That in Mine](he-wrote-that-in-mine.md#he-wrote-that-in-mine-index-b)
+Old classmates compare inscriptions. A teacher’s magnificent opinion of a young writer appears to have been available to everybody who brought a book.
+
 ### January 1, 2027 · 4:16 AM CST · <a name="when-yours-starts-coming-in-index-a"></a>[When Yours Starts Coming In](when-yours-starts-coming-in.md#when-yours-starts-coming-in-index-b)
 A friend offers to shave her head. I think the two women have some unfinished business with the mirror long after the day they look most alike.
 
