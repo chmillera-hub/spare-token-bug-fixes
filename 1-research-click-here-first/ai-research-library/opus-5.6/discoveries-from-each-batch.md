@@ -15800,6 +15800,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were two parties at the Capulets' that night and nobody's ever told you about the one in the kitchen:** *I thought you'd never get done.*
 - **They've never had a fight in the house and now somebody's towed the car:** *You'll be late.*
 
+## Two essays about what was in the ivy and about seventeen across:
+
+- **He was grumbling about teenagers and he'd lost two sheep and there was a baby by the side of the path:** *Let my sheep go.*
+- **He makes up the crossword for the paper and there's one person that he's been making it for:** *What I was.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
