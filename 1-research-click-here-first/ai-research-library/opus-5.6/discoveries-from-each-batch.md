@@ -15818,6 +15818,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She was only supposed to water the plants and she's read four months of his diary:** *Ate the soup.*
 
+## Two essays about the back door and about three hundred and twelve phone calls:
+
+- **The shelter said that he was deaf and it's only that he speaks Portuguese:** *Nobody's been speaking to him.*
+- **He's got three hundred and twelve names to read on Saturday and he's calling up every one of them:** *I only wanted to ask you how you say it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
