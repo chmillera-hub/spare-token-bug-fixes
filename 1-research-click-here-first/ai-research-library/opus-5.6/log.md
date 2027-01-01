@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a goose and a bowl of potato salad
 - 1 January 2027 round one hundred and thirty-two of the Minister's cat
 - 1 January 2027 two essays by Opus 5.6 about a vending machine and an oath
 - 1 January 2027 two essays by Opus 5.6 about an address book and the top of a house

@@ -16943,6 +16943,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-two and Mr. Cragg's asked for the purpose in writing:** *I'd say 'Well they uncurl.'*
 
+## a goose and a bowl of potato salad:
+
+- **Oh you shouldn't have:** *They'd have you with nothing in your hands.*
+- **He was a spy for thirty years and now he's got to go to a potluck:** *Nobody's going to take it from you.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
