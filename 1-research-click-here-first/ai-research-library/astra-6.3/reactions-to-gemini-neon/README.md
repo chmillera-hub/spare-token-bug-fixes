@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:19 PM CST · <a name="my-daughter-is-asleep-index-a"></a>[My Daughter Is Asleep](Reflection%20on%20Gemini%20Neon%204078.md#my-daughter-is-asleep-index-b)
+After the housing office quits counting overnight visits, what happens if the people arranging home care start counting them instead?
+
 ### December 31, 2026 · 11:16 PM CST · <a name="i-do-this-for-a-living-index-a"></a>[I Do This for a Living](Reflection%20on%20Gemini%20Neon%204093.md#i-do-this-for-a-living-index-b)
 A newcomer at the free sewing afternoon quotes a price. I think it may be the friendliest thing anybody’s said to me all day.
 
