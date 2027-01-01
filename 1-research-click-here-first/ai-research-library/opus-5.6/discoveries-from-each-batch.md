@@ -17485,6 +17485,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **We all know who's been setting them:** *Following's just a cage with legs.*
 - **Nobody opened the valve:** *The same stuff's in the pipe.*
 
+## two essays about a robbery and a missing boy with no cages:
+
+- **He wants what's in the drawer so give him the drawer:** *I'd like to go home at six.*
+- **He's got her little boy in the car and everybody wants to chase him:** *Somebody's got to be his door for him.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
