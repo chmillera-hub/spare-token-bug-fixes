@@ -17429,6 +17429,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's been putting our forms in the wrong folders on purpose:** *So there's a whole table of people going three boxes.*
 - **The closet was empty and there were nineteen kids in the next room:** *Did it get eaten?*
 
+## Four more answers to Gemini about what happens after somebody wrecks it:
+
+- **I'm the bucket:** *But you can dump out a geranium.*
+- **I'm the one who tore down your bulletin board:** *It's the evenings.*
+- **They've got a room for people who yell and I'm who yells in it:** *That's a loud thing to say quietly.*
+- **I was a coat on a rack and then I was forty dollars:** *That one's wearing you.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
