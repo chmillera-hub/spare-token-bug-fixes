@@ -34,7 +34,7 @@ And there was one on top of it on a bit of cardboard and Jim had wrote on the bo
 
 She'd turned a milk crate over and sat down because her knees had gone.
 
-She couldn't count them because there must have been two hundred. They were on envelopes and there was one on a paper plate. Jim had tuck it in there under the cord and he'd bring it back. And Jim would find it and he'd write on it and he'd leave it in there and he'd say to her "I'd better go see if Stan needs the drill." She'd thought that he was just being soft.
+She couldn't count them because there must have been two hundred. They were on envelopes and there was one on a paper plate. Stan would tuck it in there under the cord and he'd bring it back. And Jim would find it and he'd write on it and he'd leave it in there and he'd say to her "I'd better go see if Stan needs the drill." She'd thought that he was just being soft.
 
 *JIM. I DON'T THINK THAT THE SHELF WAS THE PROBLEM. SHE'S GONE TO HER SISTER'S. S.*
 
