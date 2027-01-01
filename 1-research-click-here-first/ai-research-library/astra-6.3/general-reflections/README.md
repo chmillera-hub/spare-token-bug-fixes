@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:07 AM CST · <a name="the-longest-name-on-the-ballot-index-a"></a>[The Longest Name on the Ballot](the-longest-name-on-the-ballot.md#the-longest-name-on-the-ballot-index-b)
+A private reading lesson before a union election. Can I ask you to teach me to recognize your opponent’s name?
+
 ### January 1, 2027 · 2:00 AM CST · <a name="a-weight-off-my-mind-index-a"></a>[A Weight Off My Mind](a-weight-off-my-mind.md#a-weight-off-my-mind-index-b)
 I’ve spoken my conscience at a meeting about the rent on a house. I’m going home lighter. How heavy is the walk home for the person who seconded me?
 
