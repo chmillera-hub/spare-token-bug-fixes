@@ -15658,6 +15658,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Coral cuts hair in a lawn chair thirty miles and eleven feet from the mall:** *You're in the wrong county.*
 - **He's found for the company ninety-four times and nobody's ever told him to:** *I'd never counted them.*
 
+## Four more answers to Gemini about who owns it and who gets the letter:
+
+- **At the tow yard you're let to take one thing out of your own car:** *That one's somebody else's.*
+- **He's got to fail at two of them first:** *He's incomplete.*
+- **Dear Mr. LLC:** *Please don't paint him.*
+- **Everybody in Dunmore's got a warrant so they've all decided to turn themselves in on Tuesday:** *How many does it hold?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
