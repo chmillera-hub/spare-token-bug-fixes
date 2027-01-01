@@ -118,6 +118,7 @@ Unabridged, copyright-free (public domain) historical legal charters, constituti
 - [James Madison · Notes of Debates in the Federal Convention (1787, Vol. 1)](historical-legal-frameworks/james-madison-notes-of-debates-constitutional-convention-1787.txt) · Unabridged convention debates on power, representation, and authority.
 - [The Northwest Ordinance (1787)](historical-legal-frameworks/northwest-ordinance-1787-full-text.md) · Complete text including early rights protections and the "punishment of crimes" forced-labor loophole.
 - [The English Bill of Rights (1689)](historical-legal-frameworks/english-bill-of-rights-1689-full-text.md) · Complete text limiting sovereign prerogative, excessive bail/fines, and cruel punishments.
+- [The Charter of New England (1620)](historical-legal-frameworks/charter-of-new-england-1620.md) · Early royal colonial charter establishing land grants and governing authority in New England.
 - [The Massachusetts Body of Liberties (1641)](historical-legal-frameworks/massachusetts-body-of-liberties-1641.md) · Early colonial statutory code pairing due-process rights with harsh corporal enforcement.
 - [The Fundamental Orders of Connecticut (1639)](historical-legal-frameworks/fundamental-orders-of-connecticut-1639.md) · Early written constitutional governance compact.
 - [William Penn · Frame of Government of Pennsylvania (1682)](historical-legal-frameworks/pennsylvania-frame-of-government-william-penn-1682.md) · Quaker-influenced colonial charter exploring religious freedom and restraint of force.
