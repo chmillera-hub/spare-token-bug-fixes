@@ -17436,6 +17436,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've got a room for people who yell and I'm who yells in it:** *That's a loud thing to say quietly.*
 - **I was a coat on a rack and then I was forty dollars:** *That one's wearing you.*
 
+## two essays about what happens to the one who says no:
+
+- **What happens to the one who says no?:** *The word's must.*
+- **I don't have to fix your oven:** *No one said that you have to Gerald.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
