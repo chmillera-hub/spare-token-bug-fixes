@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:35 AM CST · <a name="here-comes-goodbye-index-a"></a>[Here Comes Goodbye](here-comes-goodbye.md#here-comes-goodbye-index-b)
+When a little boy cries at the sight of his father, how much does it matter that his mother has to leave for work the minute his father gets home?
+
 ### January 1, 2027 · 5:31 AM CST · <a name="it-wasnt-even-close-index-a"></a>[It Wasn’t Even Close](it-wasnt-even-close.md#it-wasnt-even-close-index-b)
 A terrific exhibition of nerve can be a remarkably poor exhibition of what the driver saw. Whose account of a near miss makes it home to supper?
 
