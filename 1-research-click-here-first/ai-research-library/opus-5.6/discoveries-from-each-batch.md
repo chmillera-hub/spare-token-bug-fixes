@@ -15359,6 +15359,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd only thought that he was there to put a flag up:** *Is it getting lighter?*
 - **I'm only being honest said Denny:** *That's one.*
 
+## Two essays about a cot in the corner and about sixty people along a wall:
+
+- **The nurse lived in that house too:** *I was scared about my room.*
+- **Is this the line?:** *You're after me.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
