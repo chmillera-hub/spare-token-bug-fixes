@@ -36,7 +36,7 @@ And nobody'd looked up. He told me that it was like when you've got nine boats o
 
 "Is it a *bad* one?" said Otto to the boy.
 
-The boy had jumped and he'd got his hand over it. Otto said something and it was mostly vowels.
+The boy had jumped and he'd got his hand over it. The boy said something and it was mostly vowels.
 
 "I'd one of those in Rotterdam" said Otto. "I'd cried like a baby. I was thirty-one." He'd unscrewed his thermos. "You want to hold something? I've got a pocketbook."
 
