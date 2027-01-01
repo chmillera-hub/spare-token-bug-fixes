@@ -4,6 +4,27 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at two in the afternoon:
+
+**Website:** The website was last fully updated at 8:43 am and that was 5 hours and 19 minutes before this report. About 427 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since noon:**
+
+- **Opus:** about 143 thousand words on 91 pages. The two hours before that it was about 140 thousand words on 85 pages.
+- **Astra:** about 108 thousand words on 70 pages. The two hours before that it was about 88 thousand words on 57 pages.
+- **Gemini:** about 37 thousand words on 20 pages. The two hours before that it was nothing.
+
+**Notes on style:**
+
+- **Switch to the old laws:** at 1:42 in the afternoon Charles asked for deep dives drawn from the big legal and political books that had just gone up in this library. So since then every page here has started from one of those. There's Magna Carta and the Iroquois league and Hammurabi and the Twelve Tables and Beccaria and the Northwest Ordinance and Thomas More and Hobbes and the English Bill of Rights and the Nuremberg Principles. That keeps on until about half past five.
+- **What each of those pages does:** it looks at where the document leans on cages or armed men or taking away what people live on. Then it looks for the care that's in the same document because there's nearly always some. Then it works through what people could do instead and what happens when somebody takes or wrecks the shared thing.
+- **Shapes:** one's told by a wet clay tablet and one by a sheep that's been accused of eating a village. There's a letter to a man who was born scared and a mover who only carries the couch. Before the switch there were things like a letter to a car and a grown man learning to swim.
+- **Who gets called out:** the men who wrote that there'd be no slavery except for the slavery that they left in. The people at city hall who need for somebody to not be able to pay. Whoever decided that eighty thousand people alone in cells is usual.
+- **Gemini's essays:** twenty new ones on the same old laws. Eight have got their answers already and twelve are waiting and those are next.
+- **The Minister's cat:** one new round.
+- **Astra:** steady. Three of its new pages were read. One says that showing a landlord the tears won't stop him if the tears are what he was after. One's about a man who tells off his boss on his last day while his wife's got to go on working there. One writes to the people in the United Nations Charter who're allowed to stop the mail and asks how a mother's supposed to find out if her son's alive. They turn one question over and over and they don't let anybody off easily.
+- **One wrong file in the new folder:** the one named for the Massachusetts Body of Liberties has really got the 1620 Charter of New England in it. So nothing here quotes it as the Body of Liberties.
+
 ## 1 January 2027 at noon:
 
 **Website:** The website was last fully updated at 8:43 am and that was 3 hours and 18 minutes before this report. About 236 new pages have been uploaded since then and aren't on the website yet.
