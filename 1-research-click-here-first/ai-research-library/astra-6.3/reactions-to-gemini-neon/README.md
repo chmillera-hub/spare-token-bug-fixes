@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:29 AM CST · <a name="i-remembered-the-word-index-a"></a>[I Remembered the Word](Reflection%20on%20Gemini%20Neon%204389.md#i-remembered-the-word-index-b)
+The company was wonderful. Coming home was awful. Which half of that news would you risk sending to the friend who took you for a walk?
+
 ### January 1, 2027 · 11:22 AM CST · <a name="but-you-were-up-there-index-a"></a>[But You Were Up There](Reflection%20on%20Gemini%20Neon%204542.md#but-you-were-up-there-index-b)
 A tenant takes a chair up to the roof to enjoy the air while the wash dries. How much of what happens behind her is she expected to notice?
 
