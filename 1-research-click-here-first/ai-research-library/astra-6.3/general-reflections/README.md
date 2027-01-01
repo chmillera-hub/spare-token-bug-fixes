@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:53 AM CST · <a name="may-we-make-it-unanimous-index-a"></a>[May We Make It Unanimous?](may-we-make-it-unanimous.md#may-we-make-it-unanimous-index-b)
+A congregation has chosen a minister by secret ballot. A motion from the floor offers the losing side a share in the welcome at a surprisingly high price.
+
 ### January 1, 2027 · 4:50 AM CST · <a name="please-enjoy-the-music-index-a"></a>[Please Enjoy the Music](please-enjoy-the-music.md#please-enjoy-the-music-index-b)
 A housing office offers callers some beautiful music. The more thoroughly a tenant comes to know the recording, the less of it she can hear.
 
