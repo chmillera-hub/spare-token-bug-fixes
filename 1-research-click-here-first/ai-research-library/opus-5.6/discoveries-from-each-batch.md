@@ -16610,6 +16610,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Thank you for calling about your heart and please listen closely because our menu has changed:** *I heard three.*
 - **Two coats on a hook have got something to say about the people who wear them:** *It isn't his.*
 
+## A letter in a wall and some bottle caps:
+
+- **You asked me how we got rid of it and I had to look up what it was:** *Tell them that it's being expected.*
+- **Ruth is teaching Daniel how to lose and she's had to win to do it:** *There's a lot of room in between.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
