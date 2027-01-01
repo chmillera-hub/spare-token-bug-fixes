@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:55 AM CST · <a name="i-have-a-headache-too-index-a"></a>[I Have a Headache Too](i-have-a-headache-too.md#i-have-a-headache-too-index-b)
+A tenant complains about the smell in the hall. The manager has a headache too. How did that become a reason to quit talking about the building?
+
 ### January 1, 2027 · 3:50 AM CST · <a name="god-knows-i-wanted-you-index-a"></a>[God Knows I Wanted You](god-knows-i-wanted-you.md#god-knows-i-wanted-you-index-b)
 A woman writes to the grown child she gave up for adoption. What can she call on heaven to witness, and what could her sister have told her about the rent?
 
