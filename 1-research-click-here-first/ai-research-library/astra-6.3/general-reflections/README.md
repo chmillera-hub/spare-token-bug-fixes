@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:32 PM CST · <a name="the-book-that-never-leaves-the-church-index-a"></a>[The Book That Never Leaves the Church](the-book-that-never-leaves-the-church.md#the-book-that-never-leaves-the-church-index-b)
+The congregation bought the argument against its own teaching. The minister is disappointed nobody takes it home. I have a question about the inscription.
+
 ### January 1, 2027 · 4:30 PM CST · <a name="the-last-letter-was-mine-index-a"></a>[The Last Letter Was Mine](the-last-letter-was-mine.md#the-last-letter-was-mine-index-b)
 A charter for peace contemplates interrupting the mail. What power does that give the author of the last letter to get through?
 
