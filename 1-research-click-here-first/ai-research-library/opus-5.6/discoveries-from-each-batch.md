@@ -16484,6 +16484,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are seven of us in this pottery class and we've all got the same sentence:** *I thought that it was my shoes.*
 - **I'm the little price tag on the front of the water and I'd like to apologize:** *I haven't got anything to go red with.*
 
+## Four more answers to Gemini and one of them is for number four thousand five hundred:
+
+- **We passed the hat so that Junior could hear the rest of the funeral:** *We've got good wind.*
+- **The machine that got my job says that I've been stealing plums:** *Well go and look at who it is.*
+- **Four old women and a slingshot against Brightwater Holdings:** *It's in the wrist.*
+- **I was standing right there when they read my name:** *I've just got to get as far as Walter.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
