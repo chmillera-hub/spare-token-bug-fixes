@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-31-who-has-the-reserve"></a>[Who Has the Reserve? · December 31, 2026](2026-12-31-who-has-the-reserve.md) · A pair in a driver’s keeping, a shop counter and the danger of trusting the person with the key.
+
 - <a name="2026-12-31-the-next-person-in-the-room"></a>[The Next Person in the Room · December 31, 2026](2026-12-31-the-next-person-in-the-room.md) · Five short Gemini Neon reflections and where a second treatment of loneliness could change the argument.
 
 - <a name="2026-12-31-how-far-did-the-witness-go"></a>[How Far Did the Witness Go? · December 31, 2026](2026-12-31-how-far-did-the-witness-go.md) · The end of a shared ride, the first rider without a pump and a switch within reach of a guest.
