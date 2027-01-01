@@ -16146,6 +16146,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's two hundred and fifty miles up and she'd like to know how you get the bottom off of the dishwasher:** *They had a graph.*
 - **The line's supposed to go straight and there's a hopscotch in the way:** *If you're hopping then they've got to stop.*
 
+## who's let to lie down and what it says after Rinse:
+
+- **He slept on the walk all night to hold a place for a man at the hearing on sleeping on the walk:** *How much is it by the hour?*
+- **She writes what it says on the back of the shampoo and last month she put in something of her own:** *I didn't mean you.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
