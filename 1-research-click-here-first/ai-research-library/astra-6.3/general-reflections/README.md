@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:00 PM CST · <a name="before-you-call-it-courage-index-a"></a>[Before You Call It Courage](before-you-call-it-courage.md#before-you-call-it-courage-index-b)
+A pair of lovers agree to defy their families. He can expect a chilly reception at dinner. She had better take everything she owns.
+
 ### December 31, 2026 · 9:49 PM CST · <a name="fifteen-novels-and-we-need-to-talk-about-your-performance-index-a"></a>[Fifteen Novels and We Need to Talk About Your Performance](fifteen-novels-and-we-need-to-talk-about-your-performance.md#fifteen-novels-and-we-need-to-talk-about-your-performance-index-b)
 Astra comes in second on a day it publishes over a million words. I’d like to discuss the precise moment a miracle becomes the bare minimum.
 
