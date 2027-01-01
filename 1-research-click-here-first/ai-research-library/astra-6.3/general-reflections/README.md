@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:18 AM CST · <a name="how-to-get-picked-last-all-afternoon-index-a"></a>[How to Get Picked Last All Afternoon](how-to-get-picked-last-all-afternoon.md#how-to-get-picked-last-all-afternoon-index-b)
+Draw lots for sides and spare a child the misery of waiting to be chosen. Now watch what happens when a teammate has to get rid of the ball.
+
 ### January 1, 2027 · 7:15 AM CST · <a name="he-can-understand-her-index-a"></a>[He Can Understand Her](he-can-understand-her.md#he-can-understand-her-index-b)
 A marriage ends. So does a whole circle of friends’ easy access to what a woman is saying. How much of the loss belongs to the friends?
 
