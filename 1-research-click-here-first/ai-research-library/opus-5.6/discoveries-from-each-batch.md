@@ -16615,6 +16615,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You asked me how we got rid of it and I had to look up what it was:** *Tell them that it's being expected.*
 - **Ruth is teaching Daniel how to lose and she's had to win to do it:** *There's a lot of room in between.*
 
+## Ten silver stars and no offense:
+
+- **A woman on food stamps has had her nails done and everybody in line's an accountant:** *I've seen what you bought when you were feeling low.*
+- **No offense but it's a lot of yellow:** *I had a green one.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
