@@ -17123,6 +17123,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What happens to a word after a company's had it:** *You can't put shoe on a poster.*
 - **Save me the last bite:** *You can't be generous off of the top.*
 
+## a list by the bed and a sentence with nobody in it:
+
+- **A pretty long list of things that aren't your fault:** *There wasn't a handle.*
+- **The man who's paid to say that it was nobody's fault:** *Windows don't break.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
