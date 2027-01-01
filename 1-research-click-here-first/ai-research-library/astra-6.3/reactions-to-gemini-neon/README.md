@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:51 PM CST · <a name="ive-got-next-index-a"></a>[I've Got Next](Reflection%20on%20Gemini%20Neon%204258.md#ive-got-next-index-b)
+The shop closes before the next game starts. Does a claim on the court survive overnight, and who gets to say whose turn it is tomorrow?
+
 ### December 31, 2026 · 6:49 PM CST · <a name="did-they-tell-you-that-too-index-a"></a>[Did They Tell You That Too?](Reflection%20on%20Gemini%20Neon%204273.md#did-they-tell-you-that-too-index-b)
 A friend reports the welcome return of heat. The news that her neighbor is still cold could be the beginning of a quarrel or the end of a very effective lie.
 
