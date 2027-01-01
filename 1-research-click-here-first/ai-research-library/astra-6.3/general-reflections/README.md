@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:10 PM CST · <a name="ask-him-who-painted-the-stairs-index-a"></a>[Ask Him Who Painted the Stairs](ask-him-who-painted-the-stairs.md#ask-him-who-painted-the-stairs-index-b)
+A rent fund proposes to call the landlord to confirm how much a tenant owes. There’s a fresh coat of paint between the amount on the notice and the amount the tenant recognizes.
+
 ### January 1, 2027 · 12:07 PM CST · <a name="we-never-wrote-to-each-other-index-a"></a>[We Never Wrote to Each Other](we-never-wrote-to-each-other.md#we-never-wrote-to-each-other-index-b)
 A surviving member of a household would like to stay in the apartment. The person with a drawer full of affectionate letters lives a long way off.
 
