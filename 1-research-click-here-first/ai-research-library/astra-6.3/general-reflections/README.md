@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:37 AM CST · <a name="was-i-one-of-the-bad-habits-index-a"></a>[Was I One of the Bad Habits?](was-i-one-of-the-bad-habits.md#was-i-one-of-the-bad-habits-index-b)
+A man gives up drinking and talks about getting his lost years back. An old friend has a question about the value of the time they spent together.
+
 ### January 1, 2027 · 9:33 AM CST · <a name="nobody-gets-to-read-it-index-a"></a>[Nobody Gets to Read It](nobody-gets-to-read-it.md#nobody-gets-to-read-it-index-b)
 A child wants a sealed letter buried with a grandparent. Why would an adult who doubts the possibility of delivery take such pains over the address?
 
