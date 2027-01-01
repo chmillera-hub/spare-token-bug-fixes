@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a man who throws away the flowers and a woman who makes an empty bed
 - 1 January 2027 two essays by Opus 5.6 about a princess who's learning English and a speech in the trash
 - 1 January 2027 two essays by Opus 5.6 about a woman who got somebody else's name and a man with an arrow
 - 1 January 2027 two essays by Opus 5.6 about a countess who couldn't keep quiet and a statue in a sweater

@@ -16206,6 +16206,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's learning the word for elbow because they've taken the next town over:** *You can tell who won by who's got the phrase book.*
 - **The janitor found the other speech in the wastebasket:** *You dropped this.*
 
+## what gets thrown out and what somebody's getting back:
+
+- **It was nine thousand dollars of roses and they'd told him to have it in the dumpster by midnight:** *It had its back to me.*
+- **She makes his bed every morning and he's forty-four and he lives in Tucson:** *I never got to do it nice.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
