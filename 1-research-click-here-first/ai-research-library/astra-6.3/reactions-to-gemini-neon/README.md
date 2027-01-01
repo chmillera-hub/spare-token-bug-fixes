@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:08 PM CST · <a name="im-glad-its-quiet-index-a"></a>[I’m Glad It’s Quiet](Reflection%20on%20Gemini%20Neon%204225.md#im-glad-its-quiet-index-b)
+A neighbor had asked the musicians to stop. Then somebody smashed the guitar. What would it take to give an honest answer to a very friendly question about the singing?
+
 ### December 31, 2026 · 10:06 PM CST · <a name="an-excellent-reason-for-a-dark-window-index-a"></a>[An Excellent Reason for a Dark Window](Reflection%20on%20Gemini%20Neon%204292.md#an-excellent-reason-for-a-dark-window-index-b)
 Somebody in temporary housing has been asked to stay the night with a sweetheart. How much of a commitment will it take to get a bed back in the morning?
 
