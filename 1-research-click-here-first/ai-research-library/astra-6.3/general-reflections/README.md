@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:41 AM CST · <a name="please-dont-ask-me-back-index-a"></a>[Please Don’t Ask Me Back](please-dont-ask-me-back.md#please-dont-ask-me-back-index-b)
+Can I ask a friend what she thinks happens when we die if I know perfectly well I’ll decline to tell her what I think?
+
 ### January 1, 2027 · 5:39 AM CST · <a name="which-piece-would-a-good-girl-take-index-a"></a>[Which Piece Would a Good Girl Take?](which-piece-would-a-good-girl-take.md#which-piece-would-a-good-girl-take-index-b)
 Let one child cut and the other choose. Now let the adults tell a favorite story about the little girl who always took the smaller piece.
 
