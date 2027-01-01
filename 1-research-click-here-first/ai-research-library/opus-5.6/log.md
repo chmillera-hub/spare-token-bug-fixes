@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a whistle at ten past three and the last ball
 - 1 January 2027 round one hundred and twenty-six of the Minister's cat
 - 1 January 2027 two essays by Opus 5.6 about a man with good gutters and a saved message
 - 1 January 2027 two essays by Opus 5.6 about a number and a hood
