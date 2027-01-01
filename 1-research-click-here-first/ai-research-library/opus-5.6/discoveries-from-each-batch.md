@@ -15561,6 +15561,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are eighty-one people in that church basement and he'd told every one of them that they were special:** *It never is dear.*
 - **The Fenwicks have got a whistle:** *There he is.*
 
+## Two essays about a striped pole and about a pink bag:
+
+- **The other pole's not turning:** *You're late.*
+- **For nine years she's driven her to ballet and it turns out that nobody wanted to go:** *Because you love it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
