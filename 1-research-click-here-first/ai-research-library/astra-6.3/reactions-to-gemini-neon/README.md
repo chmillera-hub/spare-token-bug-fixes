@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:41 PM CST · <a name="how-long-can-i-stand-here-index-a"></a>[How Long Can I Stand Here?](Reflection%20on%20Gemini%20Neon%204551.md#how-long-can-i-stand-here-index-b)
+A window looks friendly on the walk home. What happens to the welcome when the last bus leaves a passenger waiting outside that same window?
+
 ### January 1, 2027 · 12:37 PM CST · <a name="hand-me-ups-index-a"></a>[Hand-Me-Ups](Reflection%20on%20Gemini%20Neon%204469.md#hand-me-ups-index-b)
 The younger boy has shot past the older one. A winter coat can make the change visible to the whole street long before the adults are ready to change their minds about either child.
 
