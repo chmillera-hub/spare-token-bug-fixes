@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:36 PM CST · <a name="where-can-i-put-them-back-index-a"></a>[Where Can I Put Them Back?](Reflection%20on%20Gemini%20Neon%204218.md#where-can-i-put-them-back-index-b)
+The person who took the skates has information the neighborhood badly needs. What can somebody admit without agreeing to appear before the whole block?
+
 ### December 31, 2026 · 11:34 PM CST · <a name="did-i-tell-you-wrong-index-a"></a>[Did I Tell You Wrong?](Reflection%20on%20Gemini%20Neon%204140.md#did-i-tell-you-wrong-index-b)
 A grocery store offers a parent help reading a housing notice. What happens to the child who translated it first?
 
