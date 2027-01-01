@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:05 AM CST · <a name="they-took-the-apprentice-away-index-a"></a>[They Took the Apprentice Away](Reflection%20on%20Gemini%20Neon%204244.md#they-took-the-apprentice-away-index-b)
+An experienced worker finally admits to being tired. Of all the duties a manager could take away, how did he settle on the one that made it worth coming in?
+
 ### January 1, 2027 · 1:57 AM CST · <a name="the-bus-goes-the-wrong-way-index-a"></a>[The Bus Goes the Wrong Way](Reflection%20on%20Gemini%20Neon%204349.md#the-bus-goes-the-wrong-way-index-b)
 From a window on the bus I get a brief view of the friend who saw me safely aboard. Now he’s got the whole walk to himself.
 
