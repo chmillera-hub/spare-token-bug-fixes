@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:16 PM CST · <a name="did-she-know-how-to-swim-index-a"></a>[Did She Know How to Swim?](did-she-know-how-to-swim.md#did-she-know-how-to-swim-index-b)
+Everybody remembers who kept an eye on the children. How did we get from there to being so sure she hated the water?
+
 ### January 1, 2027 · 1:10 PM CST · <a name="what-happened-to-yours-index-a"></a>[What Happened to Yours?](what-happened-to-yours.md#what-happened-to-yours-index-b)
 Every pocket gets enough money for dinner. By suppertime everybody on the street has a question ready for the person who asks for something to eat.
 
