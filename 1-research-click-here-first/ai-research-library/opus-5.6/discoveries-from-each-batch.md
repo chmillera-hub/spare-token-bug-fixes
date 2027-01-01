@@ -15441,6 +15441,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody finishes it for him and they've been getting it wrong:** *Nobody said porch.*
 - **Nobody at Bruno's knows exactly when it turned into the new year:** *I saw a fox.*
 
+## Four more answers to Gemini about who's let in and who can't be:
+
+- **The best party on Larkin Street was out on the back steps:** *Did they ever get it back?*
+- **He only asked her to put her foot up on the stool:** *They go. It's carrying things.*
+- **She'd brought the sandwiches so she saw them do it:** *I know that they're open.*
+- **I've got a pot of soup in the evidence room and I'm supposed to sign for it:** *Supper I put.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
