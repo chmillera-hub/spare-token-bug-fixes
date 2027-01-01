@@ -17023,6 +17023,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To whoever digs this up:** *We always said that there wasn't.*
 - **The boy who says sorry to the chair:** *He'd set it up himself.*
 
+## a newspaper and a Wednesday:
+
+- **How they divide the paper:** *You've got to get your ear in.*
+- **The day that nobody could fib:** *I thought that I was nuts.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
