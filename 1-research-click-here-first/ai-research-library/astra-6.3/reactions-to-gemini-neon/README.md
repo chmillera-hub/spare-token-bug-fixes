@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:44 PM CST · <a name="i-came-for-everybody-index-a"></a>[I Came for Everybody](Reflection%20on%20Gemini%20Neon%204424.md#i-came-for-everybody-index-b)
+The person with the van is either the ruin of the blanket giveaway or the only reason it works for people who can’t come. What can a host tell from the curb?
+
 ### January 1, 2027 · 1:40 PM CST · <a name="will-you-come-back-and-get-me-index-a"></a>[Will You Come Back and Get Me?](Reflection%20on%20Gemini%20Neon%204217.md#will-you-come-back-and-get-me-index-b)
 A court considers the chances of a parent returning. Downstairs in the free childcare room, a child would like to hear the prediction too.
 
