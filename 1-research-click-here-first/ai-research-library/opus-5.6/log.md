@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 31 December 2026 two essays by Opus 5.6 about turning around and about saying that it was nothing
 - 31 December 2026 two essays by Opus 5.6 about getting in first and about a note with a present
 - 31 December 2026 two essays by Opus 5.6 about being teased and about some glue
 - 31 December 2026 two essays by Opus 5.6 about a rule about brick and about a slammed door

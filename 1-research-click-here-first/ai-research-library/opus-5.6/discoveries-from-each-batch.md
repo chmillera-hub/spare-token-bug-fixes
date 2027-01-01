@@ -15531,6 +15531,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd told him that she was ugly so that he wouldn't have to:** *And you are what?*
 - **He gave her back the necklace and he couldn't leave it at that:** *To what?*
 
+## Two essays about a bowling alley and about a bus in a river:
+
+- **He bowled a strike and then he turned around:** *There's a chair.*
+- **Oh it was nothing said Marguerite and she'd gotten a whole bus out of a river:** *Go back.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
