@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a man who says sorry at the bank and a boy who reads the morning announcements
 - 1 January 2027 two essays by Opus 5.6 about a man who holds a place in line and a woman who writes the directions
 - 1 January 2027 two essays by Opus 5.6 about a dishwasher from a long way up and a man who paints the line down the road
 - 1 January 2027 two essays by Opus 5.6 about how far your feet go and a family who can't leave a mark

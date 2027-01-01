@@ -16151,6 +16151,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He slept on the walk all night to hold a place for a man at the hearing on sleeping on the walk:** *How much is it by the hour?*
 - **She writes what it says on the back of the shampoo and last month she put in something of her own:** *I didn't mean you.*
 
+## who's got to be sorry and who can't stand to wait:
+
+- **He said sorry fourteen times and it was our money:** *He just got the salt.*
+- **Good m m m:** *I was going to say pelican.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
