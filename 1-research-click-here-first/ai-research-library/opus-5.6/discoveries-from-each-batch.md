@@ -17232,6 +17232,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A field report on human beings by the crow on Third Street:** *Who's chasing them?*
 - **The mother of the bride's been asked to say a few words:** *There's a man on a boat in your kitchen.*
 
+## the word except and a cold walk:
+
+- **Look what's hiding behind the word except:** *A stomach has never once asked to see the judgment.*
+- **You walk over to his house and tell him:** *Who's going to do what he says?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
