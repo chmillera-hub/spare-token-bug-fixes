@@ -16220,6 +16220,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd got Grandpa stuck in the Apple Blossom parade and people were throwing him candy:** *He ran the scale.*
 - **There are five people at the gate at six in the morning and each one of them's got a clean shirt:** *I saw the creases.*
 
+## who'd be put out if you weren't there:
+
+- **I got somebody else's get well card and I think it's working:** *That's the one that goes up through the floor.*
+- **They've bought the whole street but Hattie's and now there's a highway with a porch in it:** *Which public?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
