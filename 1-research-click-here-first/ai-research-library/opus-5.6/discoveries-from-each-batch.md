@@ -16358,6 +16358,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The rector's lady got my hens off of me for two pigeons and I laughed the whole way through it:** *You've let me off a penny for the sermon.*
 - **She's been making the dead a little bit nicer and he's caught her at it:** *Opal had a garden.*
 
+## A silver cup and a voice on a bus:
+
+- **He wouldn't drink out of our good cup and he cried when he told us why:** *Have you got a mug?*
+- **She's the voice on the bus and she rides it and nobody knows:** *Mind the puddle.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
