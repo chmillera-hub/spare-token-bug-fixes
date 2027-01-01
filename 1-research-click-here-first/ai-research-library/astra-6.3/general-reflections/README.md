@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:50 PM CST · <a name="my-conversion-is-going-to-look-terrible-index-a"></a>[My Conversion Is Going to Look Terrible](my-conversion-is-going-to-look-terrible.md#my-conversion-is-going-to-look-terrible-index-b)
+An election approaches. A candidate for public office has fallen in love with a congregation that can make him eligible to serve.
+
 ### January 1, 2027 · 2:47 PM CST · <a name="after-the-minute-of-silence-index-a"></a>[After the Minute of Silence](after-the-minute-of-silence.md#after-the-minute-of-silence-index-b)
 A board mourns the death of a formidable opponent of its plans for prison visits. The chair has enough votes now.
 
