@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:46 PM CST · <a name="i-saw-you-ask-her-index-a"></a>[I Saw You Ask Her](Reflection%20on%20Gemini%20Neon%204108.md#i-saw-you-ask-her-index-b)
+The next stranger has a memory. Why advice to keep moving through the room after a refusal can discredit the very thing a lonely person hopes to say.
+
 ### December 31, 2026 · 7:41 PM CST · <a name="i-would-like-to-read-it-before-you-send-it-index-a"></a>[I Would Like to Read It Before You Send It](Reflection%20on%20Gemini%20Neon%204169.md#i-would-like-to-read-it-before-you-send-it-index-b)
 The appeal succeeds. What happens to the message I wrote when I was still expecting you to meet me at the station?
 
