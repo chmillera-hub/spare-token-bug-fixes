@@ -15299,6 +15299,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was shouting and he was right:** *It's like adding up a dog and a Tuesday.*
 - **You can't play anything on it with a G:** *I've only got two hands.*
 
+## Four more answers to Gemini about an umbrella and a bike light and a cardigan and a kettle:
+
+- **She's had his umbrella for six weeks and now she has to cross the road:** *I've forgotten who has them.*
+- **Hold still a second you've got no light on:** *Now they can see you.*
+- **Whoever's got the cardigan on is in charge:** *Who's off tonight?*
+- **They'd missed it:** *It had walked through the room in its socks.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
