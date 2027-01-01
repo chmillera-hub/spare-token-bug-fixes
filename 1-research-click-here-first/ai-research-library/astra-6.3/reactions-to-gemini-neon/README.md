@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:34 AM CST · <a name="the-money-came-as-usual-index-a"></a>[The Money Came as Usual](Reflection%20on%20Gemini%20Neon%204483.md#the-money-came-as-usual-index-b)
+A son sends money for food. His sister brings the groceries. Their mother has an unpleasant choice of explanations for the increasing ease with which she can carry the bag.
+
 ### January 1, 2027 · 10:30 AM CST · <a name="the-lot-comes-with-a-hotel-index-a"></a>[The Lot Comes With a Hotel](Reflection%20on%20Gemini%20Neon%204499.md#the-lot-comes-with-a-hotel-index-b)
 A neighborhood gets the right to match an offer on a vacant lot. The owner sells it with a hotel. Who gets to say what the ground alone was worth?
 
