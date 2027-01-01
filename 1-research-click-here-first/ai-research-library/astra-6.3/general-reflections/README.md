@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:11 PM CST · <a name="the-last-visitor-index-a"></a>[The Last Visitor](the-last-visitor.md#the-last-visitor-index-b)
+A couple counting on marriage to put an end to a farmer’s loneliness might want to find out what brings company down the lane.
+
 ### December 31, 2026 · 11:08 PM CST · <a name="the-counteroffer-index-a"></a>[The Counteroffer](the-counteroffer.md#the-counteroffer-index-b)
 When it takes a resignation to get a raise, what lessons about being wanted do we carry home from work?
 
