@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:11 AM CST · <a name="the-bath-i-didnt-take-index-a"></a>[The Bath I Didn’t Take](the-bath-i-didnt-take.md#the-bath-i-didnt-take-index-b)
+A repair visit is over almost before it begins. How long did it take to be ready to answer the door?
+
 ### January 1, 2027 · 2:09 AM CST · <a name="the-building-is-available-for-viewing-index-a"></a>[The Building Is Available for Viewing](the-building-is-available-for-viewing.md#the-building-is-available-for-viewing-index-b)
 The guests have gone on a lovely outing. People interested in building another shelter can have a good look around. What do they learn about the distance between the beds?
 
