@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:05 AM CST · <a name="much-better-thanks-index-a"></a>[Much Better, Thanks](Reflection%20on%20Gemini%20Neon%204044.md#much-better-thanks-index-b)
+The worker deletes a warning before going in to work. What sort of news can the patient afford to give the worker on the way home?
+
 ### January 1, 2027 · 3:03 AM CST · <a name="the-whole-building-has-to-go-index-a"></a>[The Whole Building Has to Go](Reflection%20on%20Gemini%20Neon%204306.md#the-whole-building-has-to-go-index-b)
 A van takes every pet carrier on the block. Before deciding where it went, read the notice the landlord put under all the doors.
 
