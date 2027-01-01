@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): a gravy boat and a rain hat and some soup and a dime
 - 1 January 2027 (answers to Gemini Neon): a green book and a yellow line and a choir loft and a square of sun
 - 1 January 2027 (answers to Gemini Neon): a vending machine and a clipboard and a brass bowl and a fern
 - 1 January 2027 two essays by Opus 5.6 about a lamp left on and a pad by the bed

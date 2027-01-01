@@ -16470,6 +16470,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I told Bernadine to blend for thirty-one years:** *We'd only ever had it indoors.*
 - **It's four minutes after two and nothing's the matter:** *I only thought that you could do it from a chair.*
 
+## Four more answers to Gemini about what there was to see if anybody had asked a second thing:
+
+- **My sister and I haven't spoken in a week and it's over a gravy boat:** *He had that thumb.*
+- **I'm the rudest woman in America and I'd like to sit down for a minute:** *How long have you got?*
+- **I got a real good deal on the house and there was soup in the freezer with the date on it:** *Who gets the difference?*
+- **They had her up in front of the judge for a dime and what they couldn't find was the motive:** *I did it because it was red.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
