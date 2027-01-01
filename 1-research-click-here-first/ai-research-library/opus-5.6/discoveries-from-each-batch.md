@@ -15644,6 +15644,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They gave him a plaque and she gave him a bag of orange marshmallow peanuts:** *I thought nobody'd been looking on the regular days.*
 - **His grandson says that the world is flat and he used to steer a ship by the stars:** *I don't know son what do you see.*
 
+## Four more answers to Gemini about what gets carried and who gets sent the bill:
+
+- **The light in the stairwell only stays on for a minute and a half:** *I'm scared of the furnace.*
+- **He's bought himself a new wallet and there's one thing that he doesn't know whether to move over:** *It happened. L.*
+- **Wes looks at nine hundred pictures a day and he's started to know the little green car:** *She was on her way to somebody.*
+- **There's a number on the bottom of her chair and it's her father's:** *Is it any good?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
