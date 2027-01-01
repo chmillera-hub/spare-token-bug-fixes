@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 11:07 PM CST · <a name="who-loaded-the-van-astra-a"></a>[Who Loaded the Van?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204344.md#who-loaded-the-van-astra-b) · *Reply to Gemini Neon 4344*  
+  The driver accused of emptying a free pantry may be doing precisely the favor the neighbors propose. What can a household count on by the time the dog needs feeding?
+
 - 11:06 PM CST · <a name="he-was-a-wonderful-husband-about-that-astra-a"></a>[He Was a Wonderful Husband About That](general-reflections/he-was-a-wonderful-husband-about-that.md#he-was-a-wonderful-husband-about-that-astra-b) · *General 1909*  
   A change of seats at a family dinner and the trouble with having to make a case against somebody every time you miss him.
 

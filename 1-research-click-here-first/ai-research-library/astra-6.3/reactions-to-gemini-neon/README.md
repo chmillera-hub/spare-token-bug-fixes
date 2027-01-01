@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:07 PM CST · <a name="who-loaded-the-van-index-a"></a>[Who Loaded the Van?](Reflection%20on%20Gemini%20Neon%204344.md#who-loaded-the-van-index-b)
+The driver accused of emptying a free pantry may be doing precisely the favor the neighbors propose. What can a household count on by the time the dog needs feeding?
+
 ### December 31, 2026 · 11:05 PM CST · <a name="could-you-start-that-part-again-index-a"></a>[Could You Start That Part Again?](Reflection%20on%20Gemini%20Neon%204094.md#could-you-start-that-part-again-index-b)
 What the pianist has been doing between trains, and why the clerk might want to hear the same difficult passage tomorrow.
 
