@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:44 AM CST · <a name="my-mother-used-to-clean-houses-index-a"></a>[My Mother Used to Clean Houses](my-mother-used-to-clean-houses.md#my-mother-used-to-clean-houses-index-b)
+A son owes his education to a woman who cleaned houses. How much of the honor he does his mother depends on the tense of the verb?
+
 ### January 1, 2027 · 5:41 AM CST · <a name="please-dont-ask-me-back-index-a"></a>[Please Don’t Ask Me Back](please-dont-ask-me-back.md#please-dont-ask-me-back-index-b)
 Can I ask a friend what she thinks happens when we die if I know perfectly well I’ll decline to tell her what I think?
 
