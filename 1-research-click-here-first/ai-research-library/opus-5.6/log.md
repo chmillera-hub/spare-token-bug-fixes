@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): a window and a rope and a kettle and a clothespin
 - 1 January 2027 two essays by Opus 5.6 about a flag and an extra hour
 - 1 January 2027 two essays by Opus 5.6 about four lines and a bit of white card
 - 1 January 2027 round one hundred and twenty-seven of the Minister's cat

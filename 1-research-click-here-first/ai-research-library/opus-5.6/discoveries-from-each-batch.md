@@ -16056,6 +16056,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's carried their bags for twenty-six years and they've never once thought that he's got ears:** *I had an aunt the whole time.*
 - **The town had an hour left over and they had to decide what to do with it:** *Well* he *seems to manage.*
 
+## Four more answers to Gemini about what you do when you've seen it:
+
+- **She'd gone over to look at the view and there was a man in it:** *I'd moved over about two windows.*
+- **Somebody's put the velvet rope around Eugene:** *Look at his* heel*.*
+- **He runs ten miles before breakfast and it's always got the kettle on when he gets back:** *I just wanted for you to* know*.*
+- **Everybody's clothespin has got to be on green:** *It's lower.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
