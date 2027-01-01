@@ -1,26 +1,26 @@
 # There's a man in the back of thirty years of weddings and nobody knows whose side he's on
 
-**Emotional energy:** *A table in a spare room with about nine shoeboxes on it. There's a lamp with a bendy neck and a woman's got a magnifying glass.*
+**Emotional energy:** *The coat room at a Legion hall. It's a long rail and a counter with a saucer on it for the quarters. There's a band going on the other side of the wall.*
 
-*Connie's taken pictures of weddings since 1994. She's putting them on the computer for her nephew.*
+*Connie's handing out numbers. It's what she does on a Saturday and she's done it at every hall in the county since 1994.*
 
-*She's stopped.*
+*A man in a brown suit's holding out his coat.*
 
-*She's got a picture from a Legion hall in one hand and a picture from a country club in the other. She's holding them up side by side.*
+*She's put out her hand for it. It's got a darn in the lining that looks like a little gray bird.*
 
-*"Well who the heck are* you*?" says Connie.*
+*"I* know *this coat" says Connie.*
 
-## Table nine:
+## The lining:
 
-The man's in a brown suit and he's got a carnation.
+You don't see faces when you do coats. You'd see a sleeve and you'd see a collar.
 
-She'd never seen it because she'd only had one box out at a time and she'd never have seen it if she hadn't been going through them all at once. In the one from 1997 he's over by the cake with a plate. The man's laughing at something that an uncle's said. And there he was in 2003 in the same brown suit at a wedding forty miles off where they were Greek and he'd got his arms up and he was in the line. The man was doing the steps.
+So that's how it'd got by her. It was a tan raincoat and it was nothing to look at. But whoever had mended it had done that bird and she'd hung it up with the bird to the wall and she'd thought *that's nice* and it wasn't the first time that she'd thought it. She'd had that coat at the country club. She'd had it at the Greek hall forty miles off on a night when they broke all the plates. She'd had it in the basement of Saint Anne's with the snow on it. The bird had got a bit more frayed each time.
 
-Connie had gone and got the other boxes.
+It was always by itself. You'd notice that because they mostly go up in twos.
 
-So it took her until two in the morning and she'd found him in fifty-one. The man's never in the middle. He's got somebody's baby on his knee in one of them and he's dancing with somebody's grandmother in about a dozen. The suit gets a bit bigger on him and he loses some hair and he's at the back of a garden and he's holding a door. There was one where the whole hall had got up to clap for the bride's father and everybody's looking at the father and he's looking right in the camera. His whole face is wet.
+Connie went and got the stubs. She keeps them in a cigar box because she can't throw out a thing with a number on it. He'd always ask for nine if she had it. She'd found fifty-one of those.
 
-She'd got it in her head what he was and she was thinking of the card box. You hear about that and there'd been a fellow who used to work the hotels and he'd got off with the envelopes. So she'd called up a few of them and she'd kept the numbers.
+She'd got it in her head what he was and she was thinking of the card box. You hear about that and there'd been a fellow who used to work the hotels and he'd got off with the envelopes. So she'd called up a few of the brides that she knew.
 
 "Was there anything missing?" said Connie.
 
@@ -34,7 +34,7 @@ I'll tell you what I thought when she told me and I'm not proud of it. I'd thoug
 
 And it turned out that I was right about that much. But I'd thought it with my nose up.
 
-His name's Warren and she'd found him at the one in June. It was a tent and she'd seen the suit go by. Connie had put down the camera and she'd gone over and stood next to him by the coffee and she told him that she had him in fifty-one pictures. She said that he'd turned about the color of the tablecloth and he'd put down his plate very slowly as if it might break.
+His name's Warren. She'd kept ahold of the coat. She told him that she had fifty-one of his stubs in a cigar box and she said that he'd turned about the color of a tablecloth. He'd put out both of his hands very slowly as if she might give it back to him.
 
 "I'll go" said Warren.
 
@@ -54,7 +54,7 @@ So he'd gone in. And he'd had the roast beef and there was an old lady with nobo
 
 He'd got rules about it.
 
-Warren had never go to a little one because they'd have counted. He won't sit until everybody's sat. Warren would take what was left at the end of the line and he'd never once had the fish since there's always just enough fish. He'd always bring something even in the bad years and he looks around for whoever's by themselves and that's who he goes and sits with. Warren told her that there's one at every wedding and it's an aunt or it's somebody's old roommate. It's the one that they'd put at nine.
+He'd never go to a little one because they'd have counted. He won't sit until everybody's sat. Warren would take what was left at the end of the line and he'd never once had the fish since there's always just enough fish. He'd always bring something even in the bad years and he looks around for whoever's by themselves and that's who he goes and sits with. Warren told her that there's one at every wedding and it's an aunt or it's somebody's old roommate. It's the one that they'd put at nine.
 
 "I'm good at it" said Warren. He'd gone a bit pink. "I've had a lot of practice at being at nine."
 
@@ -70,25 +70,29 @@ And here's what I'd ask you. How did it get fixed so that a man's got to put on 
 
 Connie had a thing that she hadn't said.
 
-Connie's been to about a thousand weddings. She's never been *at* one. You're not at it because you're working. You eat in the kitchen with the band. Connie had never had one herself and there was a fellow and there wasn't. She's stood there behind that camera for thirty years and watched people get kissed on the head by their fathers and she'd told them all to squeeze in. There isn't one picture in all of those shoeboxes with her in it.
+Connie's been to about a thousand weddings. She's never been *at* one. You're not at it because you're working. You can hear it through the wall. Connie had never had one herself and there was a fellow and there wasn't. She's stood there in back of that counter for thirty years with other people's coats up to her chin. She knows what they smell like going in and she knows what they smell like going home. Nobody's ever in her life asked her for a dance because you can't see a person in there for the sleeves.
 
-Connie had thought that it was only her who was looking.
+Connie had thought that it was only her who was listening.
 
-"You were crying in one" she said. "It was the Legion. 2006."
+"Your sleeve was wet in one" she said. "It was here. 2006."
 
 "That was a good one" said Warren. "That was the father with the limp." He'd got a paper napkin. "He'd practiced it. You could see him counting."
 
-"I *know*" said Connie. "I had to do that one out of focus."
+"I *know*" said Connie. "I could hear his shoe."
 
-The band had started up again with one of the slow ones. All of the couples were going out on the grass and there were a good many people who were looking into their cups.
+The band had started up again with one of the slow ones. You could see a bit of it through the door if you leaned. The couples were all going out on the floor and there were a good many people who were looking into their cups.
 
 "Are you on the clock?" said Warren.
 
-Connie had got the strap around her neck. She told me that she didn't know where you put it. I suppose it's because there isn't any place to put it down in a tent. And she looked around and there was a girl about nine years old in a flower crown who'd been following her around the whole day wanting to have a turn.
+Connie had got the tan coat over her arm yet. She told me that she didn't know how you'd leave. There's a hundred and forty coats and somebody's got to be there when they want them. And she looked around and there was a girl about nine years old in a flower crown who'd been under the counter since the soup because she liked it in there.
 
-Connie showed her which button.
+"You only give them the one that's got the same number" said Connie.
 
-It's number fifty-two. It's crooked. You can see a good deal of somebody's thumb. But there's the two of them over on the left and she's got her work shoes on. Warren's counting.
+"I *know*" said the girl. She'd got up on the stool already.
+
+I had that from the bride. She told me that her own aunt had gone to get her wrap at about ten and there was nobody back there but a child. And she'd looked out on the floor. There were the two of them way over on the left and the woman had got a whole row of safety pins down the front of her dress. He was counting.
+
+There was one coat that didn't get picked up until last. The girl had hung it with the bird out.
 
 ## Where the facts are from:
 
