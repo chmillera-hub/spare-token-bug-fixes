@@ -16387,6 +16387,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He fell through the cracks they said and I'd like to have a look at that floor:** *How wide was it?*
 - **She sets his alarm for ten past five and he's been gone since the fall:** *Well there he goes.*
 
+## A man who wasn't mad and a man who writes fortunes:
+
+- **He told them that he wasn't mad and that was what settled it:** *Say it again.*
+- **He's had a bad week and it's getting into the cookies:** *Ask yourself who owns the building.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
