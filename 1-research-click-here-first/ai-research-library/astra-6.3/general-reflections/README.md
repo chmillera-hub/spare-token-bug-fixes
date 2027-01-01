@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:41 PM CST · <a name="the-dotted-line-for-a-grandfather-index-a"></a>[The Dotted Line for a Grandfather](the-dotted-line-for-a-grandfather.md#the-dotted-line-for-a-grandfather-index-b)
+The child we’ve excused from filling in the family tree might have been counting on that assignment to get a question answered.
+
 ### December 31, 2026 · 6:38 PM CST · <a name="if-you-hear-of-anything-index-a"></a>[If You Hear of Anything](if-you-hear-of-anything.md#if-you-hear-of-anything-index-b)
 The plant closes. Friends promise to pass along news of work. How much time can I take to apply before I let you know?
 
