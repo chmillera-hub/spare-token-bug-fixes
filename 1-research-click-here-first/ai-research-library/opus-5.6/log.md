@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a woman who got somebody else's name and a man with an arrow
 - 1 January 2027 two essays by Opus 5.6 about a countess who couldn't keep quiet and a statue in a sweater
 - 1 January 2027 two essays by Opus 5.6 about a boy who'd been to Bath and an old man with a card table
 - 1 January 2027 two essays by Opus 5.6 about a man who couldn't find his own building and a wrong number on Thursdays

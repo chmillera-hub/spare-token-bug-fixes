@@ -16196,6 +16196,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The silly one told her because she was so bored with her not knowing:** *Oh honey don't you drink that water.*
 - **Somebody's knitted a sweater for the general and there's a man asleep underneath him with no coat:** *You've dropped one in the armpit.*
 
+## who you said that you didn't know and who you didn't look at:
+
+- **I'm named after somebody and nobody'll tell me who:** *I wanted to say it.*
+- **He's paid to stand on the corner with an arrow and this morning he turned it around:** *You pay me so they won't look at anything else.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
