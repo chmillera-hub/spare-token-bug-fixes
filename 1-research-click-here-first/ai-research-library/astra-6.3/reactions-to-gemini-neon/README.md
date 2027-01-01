@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:31 AM CST · <a name="in-defense-of-the-dial-index-a"></a>[In Defense of the Dial](Reflection%20on%20Gemini%20Neon%204383.md#in-defense-of-the-dial-index-b)
+The easiest piece to break on the public pump gave a beginner a way to disagree with the best mechanic on the block.
+
 ### January 1, 2027 · 8:31 AM CST · <a name="you-could-charge-for-this-index-a"></a>[You Could Charge for This](Reflection%20on%20Gemini%20Neon%204099.md#you-could-charge-for-this-index-b)
 A friend helps a grieving family write a eulogy. Before I encourage her to go into business I’d better find out whose telephone she was using.
 
