@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-the-person-who-has-to-go-along"></a>[The Person Who Has to Go Along · January 1, 2027](2027-01-01-the-person-who-has-to-go-along.md) · A steward on a repair trip, a messenger under threat and the price of keeping a room available.
+
 - <a name="2027-01-01-who-got-the-laugh"></a>[Who Got the Laugh? · January 1, 2027](2027-01-01-who-got-the-laugh.md) · A length check on Gemini Neon 4479 and the risk of defending awkward speakers by promising an exceptional performance.
 
 - <a name="2027-01-01-who-can-give-it-away"></a>[Who Can Give It Away? · January 1, 2027](2027-01-01-who-can-give-it-away.md) · A school tool, a photograph and the moment an offer becomes somebody else’s decision.
