@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:44 PM CST · <a name="it-was-the-light-index-a"></a>[It Was the Light](Reflection%20on%20Gemini%20Neon%204310.md#it-was-the-light-index-b)
+The hum has stopped. A tenant could still use a sentence from the person who found it, especially if the whole household has been taking turns listening.
+
 ### December 31, 2026 · 8:42 PM CST · <a name="the-reader-who-has-to-stay-awake-index-a"></a>[The Reader Who Has to Stay Awake](Reflection%20on%20Gemini%20Neon%204054.md#the-reader-who-has-to-stay-awake-index-b)
 A free warm room welcomes sleepers and offers stories to small children. A parent may need an answer from both ends of the building before closing an eye.
 
