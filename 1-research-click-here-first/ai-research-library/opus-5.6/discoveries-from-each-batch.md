@@ -16348,6 +16348,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He put in for Polite Society and they wanted to see his hobbies:** *I saw a fox.*
 
+## A widow with forty days and a robot with a sweater:
+
+- **She's got forty days in the house and this is the thirty-ninth:** *I don't know how you'd write it.*
+- **He's teaching a robot to fold a sweater and it was his wife who knew how:** *There you are.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*

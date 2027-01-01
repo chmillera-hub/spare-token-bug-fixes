@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a widow with forty days and a robot with a sweater
 - 1 January 2027 (answers to Gemini Neon): a rope and a form and a fox
 - 1 January 2027 two essays by Opus 5.6 about a bride who was a queen and two funerals at one corner
 - 1 January 2027 (answers to Gemini Neon): a bathroom and a can and a pickle jar and four chairs
