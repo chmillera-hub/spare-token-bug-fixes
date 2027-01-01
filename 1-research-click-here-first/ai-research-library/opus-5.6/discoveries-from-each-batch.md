@@ -17212,6 +17212,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can tell a town by its bathrooms:** *If you wanted to have people in a place then you were going to have people.*
 - **She's known since Tuesday:** *You had to set it down someplace.*
 
+## a matchbook and a pair of red trunks:
+
+- **What rich people do with an old door:** *They'd only sooner that we weren't there.*
+- **A grown man at the shallow end:** *Well do that one first.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
