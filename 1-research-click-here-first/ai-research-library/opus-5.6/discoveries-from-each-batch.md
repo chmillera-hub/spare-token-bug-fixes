@@ -16171,6 +16171,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody wants to work says a man lying down:** *He misses people being scared.*
 - **What would you recommend she said and he told her:** *I wouldn't have the salad.*
 
+## what you give up and what you say:
+
+- **He sold every pretty thing that he owned so that her father would say yes:** *He'll say now that you're not wise.*
+- **You've got to say one true thing or Mrs. Bascombe won't give you your mail:** *That's only loud.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
