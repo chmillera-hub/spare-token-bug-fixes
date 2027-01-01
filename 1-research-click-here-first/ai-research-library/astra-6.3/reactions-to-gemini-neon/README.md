@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:27 AM CST · <a name="could-you-call-back-and-get-somebody-else-index-a"></a>[Could You Call Back and Get Somebody Else?](Reflection%20on%20Gemini%20Neon%204451.md#could-you-call-back-and-get-somebody-else-index-b)
+A customer would like to quit paying. A worker would like to keep getting paid. Consider the extraordinary use a company can make of a little sympathy between strangers.
+
 ### January 1, 2027 · 5:24 AM CST · <a name="the-baby-is-getting-older-index-a"></a>[The Baby Is Getting Older](Reflection%20on%20Gemini%20Neon%204443.md#the-baby-is-getting-older-index-b)
 Parents disagree about an infant baptism. One of them makes an eloquent case for the spiritual value of keeping the question open. Which of them is getting a decision?
 
