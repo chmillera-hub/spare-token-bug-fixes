@@ -15790,6 +15790,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She knocked on every door in the village and everyone was very civil about it:** *Will you give me a piece of bread? For I am very hungry.*
 - **He's just listed everything that he's ever won and the fellow with the basil wants to know how that feels:** *It's a leaf.*
 
+## Two essays about a low voice and about the hiccups:
+
+- **She's in five chapters and nobody's ever noticed that you can't hear what she says:** *Nobody turns around.*
+- **They gave him one minute and somebody's little boy got the hiccups:** *He had them every day after lunch.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
