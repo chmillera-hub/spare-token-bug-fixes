@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:29 AM CST · <a name="a-letter-putting-my-son-out-index-a"></a>[A Letter Putting My Son Out](a-letter-putting-my-son-out.md#a-letter-putting-my-son-out-index-b)
+A father has to convince a stranger that his son is about to lose his bed. What sort of letter will do the job without breaking a promise?
+
 ### January 1, 2027 · 1:27 AM CST · <a name="stop-me-if-youve-heard-this-one-index-a"></a>[Stop Me If You’ve Heard This One](stop-me-if-youve-heard-this-one.md#stop-me-if-youve-heard-this-one-index-b)
 The difficulty of telling a joke to an audience possessed of perfect knowledge. A defense of taking up a little time at prayer with something funny.
 
