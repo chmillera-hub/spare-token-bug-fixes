@@ -15651,6 +15651,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Wes looks at nine hundred pictures a day and he's started to know the little green car:** *She was on her way to somebody.*
 - **There's a number on the bottom of her chair and it's her father's:** *Is it any good?*
 
+## Four more answers to Gemini about what gets signed:
+
+- **The form's been in his shoe since the second week of September:** *I didn't ask you.*
+- **He wouldn't get in the ambulance so five of them took the door off of the bathroom:** *Was I supposed to ask?*
+- **Coral cuts hair in a lawn chair thirty miles and eleven feet from the mall:** *You're in the wrong county.*
+- **He's found for the company ninety-four times and nobody's ever told him to:** *I'd never counted them.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
