@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:17 PM CST · <a name="a-very-old-family-debt-index-a"></a>[A Very Old Family Debt](a-very-old-family-debt.md#a-very-old-family-debt-index-b)
+A family can trace a beautiful object through generations and lose track of a debt almost immediately. I’d ask the person writing the family history to explain the difference.
+
 ### January 1, 2027 · 2:14 PM CST · <a name="will-you-write-to-my-brother-index-a"></a>[Will You Write to My Brother?](will-you-write-to-my-brother.md#will-you-write-to-my-brother-index-b)
 A school asks children to send letters of gratitude to soldiers. A sister has a much better idea of what would please the intended recipient.
 
