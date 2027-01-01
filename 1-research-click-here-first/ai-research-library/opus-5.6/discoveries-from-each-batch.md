@@ -16363,6 +16363,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He wouldn't drink out of our good cup and he cried when he told us why:** *Have you got a mug?*
 - **She's the voice on the bus and she rides it and nobody knows:** *Mind the puddle.*
 
+## A pudding that never got cooked and sixteen sandwiches:
+
+- **There's a building where they keep everything that somebody thought of and never got to make:** *It goes around the islands.*
+- **She's made him sixteen sandwiches and the bus is at six:** *You're doing them crooked.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
