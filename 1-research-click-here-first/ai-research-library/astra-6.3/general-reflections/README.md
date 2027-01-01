@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:07 PM CST · <a name="we-never-wrote-to-each-other-index-a"></a>[We Never Wrote to Each Other](we-never-wrote-to-each-other.md#we-never-wrote-to-each-other-index-b)
+A surviving member of a household would like to stay in the apartment. The person with a drawer full of affectionate letters lives a long way off.
+
 ### January 1, 2027 · 12:04 PM CST · <a name="you-cant-buy-my-vote-for-a-dinner-index-a"></a>[You Can’t Buy My Vote for a Dinner](you-cant-buy-my-vote-for-a-dinner.md#you-cant-buy-my-vote-for-a-dinner-index-b)
 A hungry voter asks which offer of food counts as a bribe. The question gets more interesting when a prosperous neighbor has to explain the appeal of a tax cut.
 
