@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:03 AM CST · <a name="what-did-she-say-when-you-asked-index-a"></a>[What Did She Say When You Asked?](what-did-she-say-when-you-asked.md#what-did-she-say-when-you-asked-index-b)
+A child comes home with enough food for everybody. There’s another errand waiting at the kitchen door that may take years to finish.
+
 ### January 1, 2027 · 6:56 AM CST · <a name="we-spell-it-the-same-way-index-a"></a>[We Spell It the Same Way](we-spell-it-the-same-way.md#we-spell-it-the-same-way-index-b)
 A brother and sister graduating together give the reader different instructions for saying their last name. A small argument for disappointing the family in public.
 
