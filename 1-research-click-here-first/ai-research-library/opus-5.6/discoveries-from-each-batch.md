@@ -17322,6 +17322,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd all worn their very best gold to a place where it's for the chamber pot:** *I think that's their clown.*
 - **Thirty thousand men who weren't even athletes:** *Arrest the well?*
 
+## a donkey and the last law on the stone:
+
+- **You got robbed so the town owes you a donkey:** *They'd only got tired of buying donkeys.*
+- **The very last thing on the stone is somebody saying no:** *And it didn't take.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
