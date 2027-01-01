@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:33 AM CST · <a name="nobody-gets-to-read-it-index-a"></a>[Nobody Gets to Read It](nobody-gets-to-read-it.md#nobody-gets-to-read-it-index-b)
+A child wants a sealed letter buried with a grandparent. Why would an adult who doubts the possibility of delivery take such pains over the address?
+
 ### January 1, 2027 · 9:29 AM CST · <a name="i-felt-nothing-index-a"></a>[I Felt Nothing](i-felt-nothing.md#i-felt-nothing-index-b)
 A believer reports a long silence in prayer and gets an unexpected promotion. On the loneliness of being congratulated for doing without an answer.
 
