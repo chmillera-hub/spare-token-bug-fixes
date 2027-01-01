@@ -17372,6 +17372,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I went out and I went back in and nobody saw me do either one:** *My name's Warren.*
 - **Dear New Jersey:** *What if it was the ruler?*
 
+## advice that does not help:
+
+- **He asked who you know and you told him how to stand:** *The help went the wrong way down the pipe.*
+- **I was only trying to help so what's the matter with you:** *You could look in the box.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
