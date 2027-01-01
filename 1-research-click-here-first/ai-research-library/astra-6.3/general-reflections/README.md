@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:51 PM CST · <a name="i-object-on-my-own-behalf-index-a"></a>[I Object on My Own Behalf](i-object-on-my-own-behalf.md#i-object-on-my-own-behalf-index-b)
+A worker wants a predictable evening off and can make a fine speech about the children of the other employees. What would it cost him to tell the boss he wants a date?
+
 ### December 31, 2026 · 8:49 PM CST · <a name="whose-hand-moved-index-a"></a>[Whose Hand Moved?](whose-hand-moved.md#whose-hand-moved-index-b)
 A cup trembles between the person offering it and the person receiving it. Which hand does a congregation train to hold still?
 
