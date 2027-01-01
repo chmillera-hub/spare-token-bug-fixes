@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:52 PM CST · <a name="she-moved-out-this-morning-index-a"></a>[She Moved Out This Morning](Reflection%20on%20Gemini%20Neon%204334.md#she-moved-out-this-morning-index-b)
+The manager has an accurate report that a former resident’s car is still in the lot. The former resident has a box in each hand.
+
 ### December 31, 2026 · 11:50 PM CST · <a name="i-was-hoping-to-be-kissed-index-a"></a>[I Was Hoping to Be Kissed](Reflection%20on%20Gemini%20Neon%204269.md#i-was-hoping-to-be-kissed-index-b)
 A quiet holiday with friends can be a glorious consolation. Why should the invitation depend on our agreeing that we wanted this all along?
 
