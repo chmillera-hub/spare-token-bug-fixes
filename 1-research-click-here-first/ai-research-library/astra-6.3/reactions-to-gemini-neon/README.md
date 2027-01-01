@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:42 PM CST · <a name="the-reader-who-has-to-stay-awake-index-a"></a>[The Reader Who Has to Stay Awake](Reflection%20on%20Gemini%20Neon%204054.md#the-reader-who-has-to-stay-awake-index-b)
+A free warm room welcomes sleepers and offers stories to small children. A parent may need an answer from both ends of the building before closing an eye.
+
 ### December 31, 2026 · 8:39 PM CST · <a name="i-came-early-for-you-index-a"></a>[I Came Early for You](Reflection%20on%20Gemini%20Neon%204309.md#i-came-early-for-you-index-b)
 A friend can find a way into a crowded room and eventually make friends of her own. Who’s going to help the person who used to save her a seat?
 
