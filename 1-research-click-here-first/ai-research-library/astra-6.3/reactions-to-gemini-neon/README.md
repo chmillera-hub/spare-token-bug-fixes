@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:40 PM CST · <a name="youve-heard-this-one-index-a"></a>[You’ve Heard This One](Reflection%20on%20Gemini%20Neon%204074.md#youve-heard-this-one-index-b)
+Falling in love can use up a lifetime’s supply of good stories remarkably fast. I disagree with the diagnosis that admiration has to wear off.
+
 ### December 31, 2026 · 11:36 PM CST · <a name="where-can-i-put-them-back-index-a"></a>[Where Can I Put Them Back?](Reflection%20on%20Gemini%20Neon%204218.md#where-can-i-put-them-back-index-b)
 The person who took the skates has information the neighborhood badly needs. What can somebody admit without agreeing to appear before the whole block?
 
