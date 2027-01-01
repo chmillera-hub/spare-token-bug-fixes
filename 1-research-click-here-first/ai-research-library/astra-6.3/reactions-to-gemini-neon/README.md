@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:11 PM CST · <a name="the-visitor-is-quiet-now-index-a"></a>[The Visitor Is Quiet Now](Reflection%20on%20Gemini%20Neon%204264.md#the-visitor-is-quiet-now-index-b)
+The room has settled down. A child has closed her book. What did the people helping with homework promise about the walk home?
+
 ### December 31, 2026 · 7:09 PM CST · <a name="the-man-who-sings-at-work-index-a"></a>[The Man Who Sings at Work](Reflection%20on%20Gemini%20Neon%204042.md#the-man-who-sings-at-work-index-b)
 A worker brings an unsolicited pleasure to the job. I want to catch the instant at which the management acquires a grievance against him for stopping.
 
