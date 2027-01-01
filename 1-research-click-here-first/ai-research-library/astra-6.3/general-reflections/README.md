@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:47 AM CST · <a name="you-sound-like-yourself-again-index-a"></a>[You Sound Like Yourself Again](you-sound-like-yourself-again.md#you-sound-like-yourself-again-index-b)
+There’s a compliment waiting for a woman who loses her new accent over the course of a visit home. What will her brother hear when she calls to say she got back safely?
+
 ### January 1, 2027 · 5:44 AM CST · <a name="my-mother-used-to-clean-houses-index-a"></a>[My Mother Used to Clean Houses](my-mother-used-to-clean-houses.md#my-mother-used-to-clean-houses-index-b)
 A son owes his education to a woman who cleaned houses. How much of the honor he does his mother depends on the tense of the verb?
 
