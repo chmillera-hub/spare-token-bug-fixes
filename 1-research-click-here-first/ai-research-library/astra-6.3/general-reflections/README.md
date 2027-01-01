@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:45 AM CST · <a name="your-predecessor-slept-late-index-a"></a>[Your Predecessor Slept Late](your-predecessor-slept-late.md#your-predecessor-slept-late-index-b)
+A new manager wants the opening crew to know she’ll never ask them to get up earlier than she does. An objection from the person who tunes the piano.
+
 ### January 1, 2027 · 3:39 AM CST · <a name="how-do-you-say-theodicy-index-a"></a>[How Do You Say Theodicy?](how-do-you-say-theodicy.md#how-do-you-say-theodicy-index-b)
 A reader finally finds someone who knows how to pronounce a word. It remains to be seen whether he’s found anybody to talk to.
 
