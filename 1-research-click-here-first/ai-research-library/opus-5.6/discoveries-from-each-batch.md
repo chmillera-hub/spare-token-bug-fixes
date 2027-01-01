@@ -15334,6 +15334,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty-two and there's a man here with a form:** *Nobody ever tells me about a crane.*
 
+## Two essays about somebody else's signature and about being told to be careful:
+
+- **He signs them and Ardith's the one who's sorry:** *I'm told that he whistled.*
+- **Be careful:** *It's only what it sounds like when somebody's got to let go of your sleeve.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
