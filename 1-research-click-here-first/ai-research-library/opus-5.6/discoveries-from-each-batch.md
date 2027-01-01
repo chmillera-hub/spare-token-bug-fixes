@@ -15271,6 +15271,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'd signed it on the hood of his car:** *How's your child's back?*
 - **They'd got a brand new roof and it was leaking on Coretta:** *It isn't for the roof.*
 
+## Four more answers to Gemini about a made up bed and a hand and a rubber plant and a meeting in a Corolla:
+
+- **She's making up a bed for somebody who hasn't done anything yet:** *Somebody did this nice.*
+- **It's two ninety-nine on my hand:** *They've taught the card to look back.*
+- **Every night he moves the plant:** *It's a lock that's been made out of people's manners.*
+- **Marcus has asked the boss for Tuesday off and the boss is Marcus:** *I only ever get turned down.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
