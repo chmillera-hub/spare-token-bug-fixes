@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:28 PM CST · <a name="can-the-model-go-home-index-a"></a>[Can the Model Go Home?](Reflection%20on%20Gemini%20Neon%204136.md#can-the-model-go-home-index-b)
+A practical exam could open a trade to a gifted worker. Consider the leverage an examiner acquires over the person in the chair.
+
 ### December 31, 2026 · 6:26 PM CST · <a name="when-the-advertiser-leaves-index-a"></a>[When the Advertiser Leaves](Reflection%20on%20Gemini%20Neon%204215.md#when-the-advertiser-leaves-index-b)
 A city turns down a bad deal for bus riders. Who gets to take the roof away, and what exactly did the city spend on the shelter it got for free?
 
