@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:45 AM CST · <a name="the-alphabet-has-been-doing-the-asking-index-a"></a>[The Alphabet Has Been Doing the Asking](the-alphabet-has-been-doing-the-asking.md#the-alphabet-has-been-doing-the-asking-index-b)
+For years a classmate has a standing engagement with the back of your head. Graduation raises a question that can come as a terrific surprise to close friends.
+
 ### January 1, 2027 · 7:42 AM CST · <a name="i-still-play-the-sermon-index-a"></a>[I Still Play the Sermon](i-still-play-the-sermon.md#i-still-play-the-sermon-index-b)
 A listener has an excellent reason to keep an old recording. The people deciding whether to invite the preacher back have a use for her gratitude.
 
