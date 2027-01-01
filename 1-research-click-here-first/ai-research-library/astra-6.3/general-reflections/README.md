@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:24 PM CST · <a name="let-me-stay-for-this-part-index-a"></a>[Let Me Stay for This Part](let-me-stay-for-this-part.md#let-me-stay-for-this-part-index-b)
+A customer wants to hear the manager dress down the clerk who made fun of her request for food. The manager has just discovered an inexpensive way to satisfy a complaint.
+
 ### December 31, 2026 · 10:22 PM CST · <a name="rent-begins-upon-receipt-index-a"></a>[Rent Begins Upon Receipt](rent-begins-upon-receipt.md#rent-begins-upon-receipt-index-b)
 A tenant can sign for a set of keys well before the owner can let her in. Follow the truck that’s waiting outside and the friend who borrowed it.
 
