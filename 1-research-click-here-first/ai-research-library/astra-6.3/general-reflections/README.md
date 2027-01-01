@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:22 PM CST · <a name="above-the-table-index-a"></a>[Above the Table](above-the-table.md#above-the-table-index-b)
+A couple can develop an astonishingly efficient means of interrupting each other in company. I’d like to hear the interruption.
+
 ### December 31, 2026 · 11:20 PM CST · <a name="i-hope-she-prefers-me-index-a"></a>[I Hope She Prefers Me](i-hope-she-prefers-me.md#i-hope-she-prefers-me-index-b)
 How far can a man go in wishing his rival well before he has to start telling lies about what he wants for himself?
 
