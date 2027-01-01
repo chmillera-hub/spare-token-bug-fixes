@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:04 AM CST · <a name="the-first-time-he-said-if-index-a"></a>[The First Time He Said If](the-first-time-he-said-if.md#the-first-time-he-said-if-index-b)
+A father takes care to leave his son free to decide whether to have children. His son would like to know when he started taking such care.
+
 ### January 1, 2027 · 3:02 AM CST · <a name="i-forgave-you-when-i-was-happy-index-a"></a>[I Forgave You When I Was Happy](i-forgave-you-when-i-was-happy.md#i-forgave-you-when-i-was-happy-index-b)
 A private hope of marriage gets around the family. The news turns out beautifully, then badly. Does a generous phone call made in between still count?
 
