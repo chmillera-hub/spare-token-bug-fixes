@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:17 PM CST · <a name="before-the-dog-comes-back-index-a"></a>[Before the Dog Comes Back](before-the-dog-comes-back.md#before-the-dog-comes-back-index-b)
+A child left the gate open. How much of what we intend to say if the search goes well could we truthfully say now?
+
 ### December 31, 2026 · 11:15 PM CST · <a name="the-man-in-evening-dress-index-a"></a>[The Man in Evening Dress](the-man-in-evening-dress.md#the-man-in-evening-dress-index-b)
 A charity dinner buys the appearance of abundance. Where can a hungry banquet server put down the tray and eat?
 
