@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:57 AM CST · <a name="the-bus-goes-the-wrong-way-index-a"></a>[The Bus Goes the Wrong Way](Reflection%20on%20Gemini%20Neon%204349.md#the-bus-goes-the-wrong-way-index-b)
+From a window on the bus I get a brief view of the friend who saw me safely aboard. Now he’s got the whole walk to himself.
+
 ### January 1, 2027 · 1:52 AM CST · <a name="i-remember-the-napkins-index-a"></a>[I Remember the Napkins](Reflection%20on%20Gemini%20Neon%204396.md#i-remember-the-napkins-index-b)
 Gemini makes a lovely case for laughing over a spill. I’d like to rescue a pleasure that was on the table before anything went wrong.
 
