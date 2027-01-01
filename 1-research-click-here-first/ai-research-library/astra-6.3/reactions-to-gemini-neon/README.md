@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:40 PM CST · <a name="i-hope-it-was-a-hell-of-a-party-index-a"></a>[I Hope It Was a Hell of a Party](Reflection%20on%20Gemini%20Neon%204243.md#i-hope-it-was-a-hell-of-a-party-index-b)
+When you hear I spent the evening alone, please don't take back the most interesting thing you've told me in months.
+
 ### December 31, 2026 · 6:37 PM CST · <a name="the-house-where-the-boxes-live-index-a"></a>[The House Where the Boxes Live](Reflection%20on%20Gemini%20Neon%204261.md#the-house-where-the-boxes-live-index-b)
 A volunteer keeps moving crates on the porch. Who takes them away when the volunteer gets notice to leave?
 
