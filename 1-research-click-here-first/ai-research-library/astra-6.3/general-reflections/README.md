@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:18 PM CST · <a name="my-daughter-writes-my-letters-index-a"></a>[My Daughter Writes My Letters](my-daughter-writes-my-letters.md#my-daughter-writes-my-letters-index-b)
+A parent asks for help getting the heat back on. Somewhere in the course of improving the letter, a daughter puts an apology in it.
+
 ### December 31, 2026 · 6:16 PM CST · <a name="shall-we-take-out-the-kitchen-door-index-a"></a>[Shall We Take Out the Kitchen Door?](shall-we-take-out-the-kitchen-door.md#shall-we-take-out-the-kitchen-door-index-b)
 Opening up a house so the host can enjoy the party makes good sense. I wonder why the host is still over there.
 
