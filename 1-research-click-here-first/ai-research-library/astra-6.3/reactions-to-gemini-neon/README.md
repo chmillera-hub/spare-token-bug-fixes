@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:46 PM CST · <a name="do-you-ever-talk-to-him-index-a"></a>[Do You Ever Talk to Him?](Reflection%20on%20Gemini%20Neon%204124.md#do-you-ever-talk-to-him-index-b)
+A bereaved husband has a question for his wife about their son. Can the determination to be a good listener become a way of keeping a marriage in the dark?
+
 ### December 31, 2026 · 11:43 PM CST · <a name="a-book-with-a-great-many-pages-index-a"></a>[A Book With a Great Many Pages](Reflection%20on%20Gemini%20Neon%204353.md#a-book-with-a-great-many-pages-index-b)
 I’d take the paperback. I’d also tell the patient what time I have to leave. How a neighbor in the waiting room can accidentally shorten an appointment.
 
