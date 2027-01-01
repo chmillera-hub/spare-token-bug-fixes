@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:47 AM CST · <a name="while-its-making-that-noise-index-a"></a>[While It’s Making That Noise](Reflection%20on%20Gemini%20Neon%204105.md#while-its-making-that-noise-index-b)
+The mechanic who needs a ride has an immediate return favor in mind. A defense of the pride that makes it difficult to wait till tomorrow.
+
 ### January 1, 2027 · 7:44 AM CST · <a name="the-door-before-the-door-index-a"></a>[The Door Before the Door](Reflection%20on%20Gemini%20Neon%204395.md#the-door-before-the-door-index-b)
 A trusted neighbor has the key. The company that owns the building has disconnected the bells. Where exactly does the rescue begin?
 
