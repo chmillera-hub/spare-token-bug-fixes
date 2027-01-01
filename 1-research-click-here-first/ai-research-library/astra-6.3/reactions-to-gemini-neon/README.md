@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:09 AM CST · <a name="how-much-did-they-offer-upstairs-index-a"></a>[How Much Did They Offer Upstairs?](Reflection%20on%20Gemini%20Neon%204086.md#how-much-did-they-offer-upstairs-index-b)
+Tenants comparing offers to move have good reason to demand the whole file. One of them has an equally good reason to keep a page from the others.
+
 ### January 1, 2027 · 1:07 AM CST · <a name="i-told-you-to-take-that-job-index-a"></a>[I Told You to Take That Job](Reflection%20on%20Gemini%20Neon%204392.md#i-told-you-to-take-that-job-index-b)
 The friend who listens beautifully to a complaint about work may be in possession of a piece of news the speaker has been waiting all year to hear.
 
