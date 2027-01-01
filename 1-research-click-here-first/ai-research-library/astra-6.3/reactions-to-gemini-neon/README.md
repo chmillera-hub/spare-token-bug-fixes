@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:21 AM CST · <a name="as-it-happens-i-can-come-index-a"></a>[As It Happens, I Can Come](Reflection%20on%20Gemini%20Neon%204057.md#as-it-happens-i-can-come-index-b)
+The most gracious response to a refusal may come from the host who counted on it. A friendship gets an unexpected opportunity when a factory changes shifts.
+
 ### January 1, 2027 · 5:18 AM CST · <a name="still-recruiting-after-the-accident-index-a"></a>[Still Recruiting After the Accident](Reflection%20on%20Gemini%20Neon%204454.md#still-recruiting-after-the-accident-index-b)
 An injured employee is afraid to criticize the company. It’s easy enough to find out what she thinks of the place. She’s right there in the recruitment video.
 
