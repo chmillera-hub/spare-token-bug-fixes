@@ -16988,6 +16988,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm a rumor and I got started on a Tuesday:** *You've already got their address.*
 - **The thermostat at 41 Pruitt Street:** *It's as good as a mailbox.*
 
+## a green ledger and a shoebox:
+
+- **The night clerk's log at the Starlite:** *He said where he'd be.*
+- **Things I've found in the books:** *If you're reading this then hi.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
