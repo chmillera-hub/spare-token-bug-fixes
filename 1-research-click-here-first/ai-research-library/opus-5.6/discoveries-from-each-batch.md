@@ -17003,6 +17003,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Small claims court for hurt feelings:** *You were worth going out in the snow for.*
 - **The chief executive's mother:** *I raised you. So I've got some of it.*
 
+## a green piece of paper and the ninth of June:
+
+- **A scavenger hunt for grown-ups:** *Have you got anything broken?*
+- **The woman who knows when everyone's birthday is:** *Nobody ever wonders if the lights are tired.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
