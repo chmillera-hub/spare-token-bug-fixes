@@ -15625,6 +15625,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and twenty-four and there are eleven people on the step with their own teapot:** *We've ate in yards.*
 
+## Two essays about a curb and about a cushion:
+
+- **She'd put his chair out on the curb at nine and by ten she was sitting in it:** *I didn't know if I ought to say.*
+- **For forty-six years she's sat in the chair by the door with her pocketbook until somebody was ready:** *They only asked if I was ready.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
