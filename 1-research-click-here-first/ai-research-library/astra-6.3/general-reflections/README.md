@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:44 PM CST · <a name="sleeping-distance-index-a"></a>[Sleeping Distance](sleeping-distance.md#sleeping-distance-index-b)
+A hospital can afford free rooms for families if it buys the boardinghouse next door. Somebody ought to find out why the people upstairs rented there.
+
 ### January 1, 2027 · 2:41 PM CST · <a name="when-the-hell-was-the-election-index-a"></a>[When the Hell Was the Election?](when-the-hell-was-the-election.md#when-the-hell-was-the-election-index-b)
 A bored adult announces how the rest of us feel about somebody’s company. I seem to have missed the opportunity to vote.
 
