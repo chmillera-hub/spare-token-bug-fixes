@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:31 PM CST · <a name="the-child-in-the-back-seat-index-a"></a>[The Child in the Back Seat](Reflection%20on%20Gemini%20Neon%204570.md#the-child-in-the-back-seat-index-b)
+A driver slows down because his daughter is watching. Would his conduct become more admirable if he could do without her?
+
 ### January 1, 2027 · 2:28 PM CST · <a name="who-made-the-river-free-index-a"></a>[Who Made the River Free?](Reflection%20on%20Gemini%20Neon%204562.md#who-made-the-river-free-index-b)
 A government promises consent to people already living on the land and a free route to people coming through. Which promise does the map keep?
 
