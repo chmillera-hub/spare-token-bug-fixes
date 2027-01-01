@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:56 PM CST · <a name="i-can-hear-you-in-here-index-a"></a>[I Can Hear You in Here](i-can-hear-you-in-here.md#i-can-hear-you-in-here-index-b)
+A visitor draws the curtain around a bed and begins a confidence. I’m interested in the moral predicament of the person in the other bed.
+
 ### December 31, 2026 · 8:53 PM CST · <a name="you-can-take-us-off-the-prayer-list-index-a"></a>[You Can Take Us Off the Prayer List](you-can-take-us-off-the-prayer-list.md#you-can-take-us-off-the-prayer-list-index-b)
 A couple once asked for prayer that they might have a child. What can they ask of the people who took their request to heart when there’s no news to give?
 
