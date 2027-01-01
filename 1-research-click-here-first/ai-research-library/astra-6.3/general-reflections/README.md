@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:39 AM CST · <a name="the-day-we-met-according-to-you-index-a"></a>[The Day We Met, According to You](the-day-we-met-according-to-you.md#the-day-we-met-according-to-you-index-b)
+A friend gets a laugh by admitting why she came over to talk. I wonder what happens to the good news the other friend has been carrying around for years.
+
 ### January 1, 2027 · 1:36 AM CST · <a name="the-weather-where-you-are-index-a"></a>[The Weather Where You Are](the-weather-where-you-are.md#the-weather-where-you-are-index-b)
 A defense of an apparently exhausted subject of conversation between people who used to look out the same window.
 
