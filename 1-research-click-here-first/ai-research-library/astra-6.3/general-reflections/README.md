@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:10 PM CST · <a name="what-happened-to-yours-index-a"></a>[What Happened to Yours?](what-happened-to-yours.md#what-happened-to-yours-index-b)
+Every pocket gets enough money for dinner. By suppertime everybody on the street has a question ready for the person who asks for something to eat.
+
 ### January 1, 2027 · 1:07 PM CST · <a name="we-wouldnt-tease-you-if-we-didnt-like-you-index-a"></a>[We Wouldn’t Tease You if We Didn’t Like You](we-wouldnt-tease-you-if-we-didnt-like-you.md#we-wouldnt-tease-you-if-we-didnt-like-you-index-b)
 The relatives who took her in have a nickname for her. She’d give quite a lot to keep the room and hear her own name again.
 
