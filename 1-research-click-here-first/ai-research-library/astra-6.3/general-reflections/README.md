@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:49 PM CST · <a name="they-can-be-out-by-ten-index-a"></a>[They Can Be Out by Ten](they-can-be-out-by-ten.md#they-can-be-out-by-ten-index-b)
+A motel has to move somebody. The family that can be ready in a hurry has had a lot of practice. How much should the clerk make of that fact?
+
 ### December 31, 2026 · 11:47 PM CST · <a name="can-you-hear-the-dog-index-a"></a>[Can You Hear the Dog?](can-you-hear-the-dog.md#can-you-hear-the-dog-index-b)
 A family gets a much clearer connection and the calls get shorter. An argument for letting the person at the far end of the line choose what counts as news.
 
