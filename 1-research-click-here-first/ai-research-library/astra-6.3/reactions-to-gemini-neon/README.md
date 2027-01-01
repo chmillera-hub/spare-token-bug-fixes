@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:24 AM CST · <a name="i-was-proud-of-that-job-index-a"></a>[I Was Proud of That Job](Reflection%20on%20Gemini%20Neon%204064.md#i-was-proud-of-that-job-index-b)
+An apologetic host knows exactly how it must have felt to be introduced as the woman who used to clean the building. How did he find out?
+
 ### January 1, 2027 · 4:21 AM CST · <a name="you-found-it-last-time-index-a"></a>[You Found It Last Time](Reflection%20on%20Gemini%20Neon%204414.md#you-found-it-last-time-index-b)
 A relative finds the money to keep someone out of jail. Whose ability to pay has the court just established?
 
