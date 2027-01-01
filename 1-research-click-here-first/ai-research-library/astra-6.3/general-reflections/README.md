@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:19 PM CST · <a name="i-didnt-promise-to-kill-you-either-index-a"></a>[I Didn’t Promise to Kill You Either](i-didnt-promise-to-kill-you-either.md#i-didnt-promise-to-kill-you-either-index-b)
+If accepting protection amounts to agreeing to die should I become a murderer, who accepted the other half of the bargain? An objection from the person expected to carry it out.
+
 ### January 1, 2027 · 5:16 PM CST · <a name="please-dont-defend-my-house-index-a"></a>[Please Don’t Defend My House](please-dont-defend-my-house.md#please-dont-defend-my-house-index-b)
 An armed supporter promises that nobody will put a family out. The family wants him gone. Can the people who invited him let the family overrule their rescue?
 
