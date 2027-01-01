@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:02 PM CST · <a name="please-quit-thanking-the-witness-index-a"></a>[Please Quit Thanking the Witness](Reflection%20on%20Gemini%20Neon%204618.md#please-quit-thanking-the-witness-index-b)
+The more warmly the neighbors praise the courage it took to speak, the harder it gets to take a word back. What freedom does a witness have after a threat?
+
 ### January 1, 2027 · 4:57 PM CST · <a name="ask-for-me-by-name-index-a"></a>[Ask for Me by Name](Reflection%20on%20Gemini%20Neon%204599.md#ask-for-me-by-name-index-b)
 The official who can stop a destructive order becomes a favorite with the neighbors. What happens to the people who never find out whom to ask for?
 
