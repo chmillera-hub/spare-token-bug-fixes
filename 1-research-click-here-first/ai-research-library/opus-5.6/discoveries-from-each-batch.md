@@ -15483,6 +15483,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The coat on the hook hasn't heard from anybody:** *Oh yes said Alma.*
 - **There's a sweater on that chair and it's for you:** *I've got a seat.*
 
+## Four more answers to Gemini about small things between neighbors:
+
+- **The third floor's been in B flat for six years:** *What stopped?*
+- **The umbrella's been to Ohio:** *Take Gerald.*
+- **He's had fourteen pieces of advice since breakfast and he hasn't had breakfast:** *He eat?*
+- **I'm having a lovely time and please don't ask me anything:** *There's fish.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
