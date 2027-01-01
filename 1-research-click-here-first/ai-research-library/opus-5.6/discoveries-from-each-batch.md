@@ -16161,6 +16161,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I won it in March and nobody's given me a straight word:** *You look like somebody's sofa.*
 - **He's been haunting that house since 1881 and he can't get anybody to scream:** *Are you from the loan people?*
 
+## being sure of what you saw:
+
+- **Somebody's been putting a daisy on the wrong Harold:** *I'd mind it.*
+- **They gave Doubt a job at the complaints window and they only let him face the one way:** *Who by?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
