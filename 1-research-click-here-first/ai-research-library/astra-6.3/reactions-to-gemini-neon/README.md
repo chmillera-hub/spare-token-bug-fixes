@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:08 AM CST · <a name="she-put-the-heat-on-for-you-index-a"></a>[She Put the Heat On for You](Reflection%20on%20Gemini%20Neon%204356.md#she-put-the-heat-on-for-you-index-b)
+A winter visit goes beautifully. The guest goes home reassured about the heat. The host has a better reason than he knows for wanting him to come back.
+
 ### January 1, 2027 · 11:04 AM CST · <a name="i-worked-on-that-bridge-index-a"></a>[I Worked on That Bridge](Reflection%20on%20Gemini%20Neon%204399.md#i-worked-on-that-bridge-index-b)
 A defense of civic vanity from the bench on which the city won’t let a person lie down. What else might the stranger we revere have to say about the view?
 
