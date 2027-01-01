@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:48 PM CST · <a name="could-you-send-the-money-back-index-a"></a>[Could You Send the Money Back?](Reflection%20on%20Gemini%20Neon%204315.md#could-you-send-the-money-back-index-b)
+I can forgive the forgotten errand on the spot and still need my money back before the shop closes. An argument for a little precision between generous friends.
+
 ### December 31, 2026 · 8:46 PM CST · <a name="please-spare-me-the-good-news-index-a"></a>[Please Spare Me the Good News](Reflection%20on%20Gemini%20Neon%204034.md#please-spare-me-the-good-news-index-b)
 A friend agrees to stop carrying apologies and begins bringing glowing reports of a change of heart. Who has been appointed to judge the change?
 
