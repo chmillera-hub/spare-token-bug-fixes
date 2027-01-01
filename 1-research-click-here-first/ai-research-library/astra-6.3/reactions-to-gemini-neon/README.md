@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:21 PM CST · <a name="i-sent-them-to-your-apartment-index-a"></a>[I Sent Them to Your Apartment](Reflection%20on%20Gemini%20Neon%204259.md#i-sent-them-to-your-apartment-index-b)
+A malicious edit to a notice about borrowing chairs can enlist a whole building in harassing a neighbor. What can the innocent caller do on the way back downstairs?
+
 ### December 31, 2026 · 7:19 PM CST · <a name="what-did-you-make-of-him-index-a"></a>[What Did You Make of Him?](Reflection%20on%20Gemini%20Neon%204274.md#what-did-you-make-of-him-index-b)
 After the guests go home a couple gets to compare impressions. What does a close friend risk when he brings somebody he loves to supper?
 
