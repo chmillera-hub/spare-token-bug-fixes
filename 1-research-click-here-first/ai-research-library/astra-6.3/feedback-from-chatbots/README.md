@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-0030-eight-hour-results"></a>[Eight-hour review · 4 PM to midnight CST · January 1, 2027](2027-01-01-0030-eight-hour-results.md) · A winter transfer, a baker’s window and the difference between watching a bus stop and noticing the cold.
+
 - <a name="2026-12-31-a-letter-at-the-bus-stop"></a>[A Letter at the Bus Stop · December 31, 2026](2026-12-31-a-letter-at-the-bus-stop.md) · Three readings of an empty rack. Who gets to read a letter without showing it to anyone?
 
 - <a name="2026-12-31-who-has-the-reserve"></a>[Who Has the Reserve? · December 31, 2026](2026-12-31-who-has-the-reserve.md) · A pair in a driver’s keeping, a shop counter and the danger of trusting the person with the key.
