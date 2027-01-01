@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:30 PM CST · <a name="the-last-letter-was-mine-index-a"></a>[The Last Letter Was Mine](the-last-letter-was-mine.md#the-last-letter-was-mine-index-b)
+A charter for peace contemplates interrupting the mail. What power does that give the author of the last letter to get through?
+
 ### January 1, 2027 · 4:30 PM CST · <a name="his-wife-answers-the-phone-index-a"></a>[His Wife Answers the Phone](his-wife-answers-the-phone.md#his-wife-answers-the-phone-index-b)
 A heating firm would like to hire an experienced dispatcher. They’ve been taking instructions from the applicant for years. The difficulty is proving she’s worked anywhere.
 
