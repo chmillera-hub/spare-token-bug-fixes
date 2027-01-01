@@ -16983,6 +16983,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What am I bid:** *It'd be stranger if they held it up and there wasn't anybody there who wondered.*
 - **The surgeon's letter that the lawyers wouldn't let her send:** *Did you get to have your lunch?*
 
+## a rumor and a thermostat:
+
+- **I'm a rumor and I got started on a Tuesday:** *You've already got their address.*
+- **The thermostat at 41 Pruitt Street:** *It's as good as a mailbox.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
