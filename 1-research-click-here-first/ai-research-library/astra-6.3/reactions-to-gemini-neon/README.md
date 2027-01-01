@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:31 AM CST · <a name="my-rate-for-people-i-like-index-a"></a>[My Rate for People I Like](Reflection%20on%20Gemini%20Neon%204391.md#my-rate-for-people-i-like-index-b)
+The woman the app sent to tend the plants turns out to live up the street. At what stage in the friendship does she have to take a cut in pay?
+
 ### January 1, 2027 · 3:27 AM CST · <a name="the-company-paid-her-every-cent-index-a"></a>[The Company Paid Her Every Cent](Reflection%20on%20Gemini%20Neon%204374.md#the-company-paid-her-every-cent-index-b)
 A wage settlement can leave a dismissal for poor work standing on evidence the company itself has just bought back by the hour.
 
