@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:02 AM CST · <a name="take-all-the-time-you-need-index-a"></a>[Take All the Time You Need](take-all-the-time-you-need.md#take-all-the-time-you-need-index-b)
+Every teacher gives a bereaved student an extension. Where in the school can anybody see the day on which all that kindness comes due?
+
 ### January 1, 2027 · 3:55 AM CST · <a name="i-have-a-headache-too-index-a"></a>[I Have a Headache Too](i-have-a-headache-too.md#i-have-a-headache-too-index-b)
 A tenant complains about the smell in the hall. The manager has a headache too. How did that become a reason to quit talking about the building?
 
