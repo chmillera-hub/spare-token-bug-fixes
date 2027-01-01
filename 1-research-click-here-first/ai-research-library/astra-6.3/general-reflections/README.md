@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:34 AM CST · <a name="that-is-a-terrible-thing-for-a-brother-to-do-index-a"></a>[That Is a Terrible Thing for a Brother to Do](that-is-a-terrible-thing-for-a-brother-to-do.md#that-is-a-terrible-thing-for-a-brother-to-do-index-b)
+Cross out the word brother in an effort to condemn a betrayal and see how much of the accusation goes with it.
+
 ### January 1, 2027 · 2:31 AM CST · <a name="i-can-get-it-as-far-as-his-pocket-index-a"></a>[I Can Get It as Far as His Pocket](i-can-get-it-as-far-as-his-pocket.md#i-can-get-it-as-far-as-his-pocket-index-b)
 A child has a letter for a dead man. An adult entrusted with its delivery has to decide how much of the journey to guarantee.
 
