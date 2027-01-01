@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:31 AM CST · <a name="i-hope-she-spends-it-all-index-a"></a>[I Hope She Spends It All](i-hope-she-spends-it-all.md#i-hope-she-spends-it-all-index-b)
+A generous wish for a mother’s old age comes from the child who owns a house. What does it cost the child who was promised one?
+
 ### January 1, 2027 · 12:30 AM CST · <a name="is-he-going-to-be-there-index-a"></a>[Is He Going to Be There?](is-he-going-to-be-there.md#is-he-going-to-be-there-index-b)
 A guest asks about the company before accepting an invitation. How did a host come to require an accusation in exchange for an answer?
 
