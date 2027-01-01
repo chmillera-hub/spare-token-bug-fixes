@@ -17063,6 +17063,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In favor of complaining:** *You can't complain down.*
 - **Which one of us had it worse:** *It's more like there's the one witness.*
 
+## one earring and a paper star:
+
+- **The joy of somebody calling it off:** *So you didn't have to be any good.*
+- **What's your dream:** *I had a real nice time.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
