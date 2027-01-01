@@ -17093,6 +17093,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got so much potential:** *You're what he's late from.*
 - **Nobody in particular:** *They do it to geese.*
 
+## a blue shirt and some cows:
+
+- **What a uniform does to whoever's in it:** *It's shirts talking to shirts.*
+- **That joke that they've both heard nine thousand times:** *Nobody's ever been able to sell them a thing.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
