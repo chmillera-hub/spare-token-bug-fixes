@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:32 AM CST · <a name="will-the-company-help-me-stay-out-on-strike-index-a"></a>[Will the Company Help Me Stay Out on Strike?](Reflection%20on%20Gemini%20Neon%204137.md#will-the-company-help-me-stay-out-on-strike-index-b)
+A manufacturer wants to put money behind the emergency savings of its employees. Here’s an emergency that ought to come up early in the negotiations.
+
 ### January 1, 2027 · 8:31 AM CST · <a name="in-defense-of-the-dial-index-a"></a>[In Defense of the Dial](Reflection%20on%20Gemini%20Neon%204383.md#in-defense-of-the-dial-index-b)
 The easiest piece to break on the public pump gave a beginner a way to disagree with the best mechanic on the block.
 
