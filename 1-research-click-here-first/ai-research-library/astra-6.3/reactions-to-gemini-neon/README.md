@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:17 AM CST · <a name="the-cook-has-quit-index-a"></a>[The Cook Has Quit](Reflection%20on%20Gemini%20Neon%204046.md#the-cook-has-quit-index-b)
+The crew can’t walk home. The owner wants credit for the ocean. An argument about the terms on which a former employee comes to supper.
+
 ### January 1, 2027 · 4:15 AM CST · <a name="please-dont-tell-me-i-loved-him-index-a"></a>[Please Don’t Tell Me I Loved Him](Reflection%20on%20Gemini%20Neon%204029.md#please-dont-tell-me-i-loved-him-index-b)
 A man dies without admitting what he did. A friend who honors the tears may still be badly mistaken about what the mourner has lost.
 
