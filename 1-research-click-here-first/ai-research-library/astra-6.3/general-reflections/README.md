@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:31 PM CST · <a name="i-prayed-about-asking-you-index-a"></a>[I Prayed About Asking You](i-prayed-about-asking-you.md#i-prayed-about-asking-you-index-b)
+A man receives the courage to ask a woman out. How much of the answer to his prayer is she expected to supply?
+
 ### December 31, 2026 · 11:29 PM CST · <a name="a-question-that-wont-keep-index-a"></a>[A Question That Won’t Keep](a-question-that-wont-keep.md#a-question-that-wont-keep-index-b)
 Even with all eternity to catch up, there’s a kind of conversation I can only have before I make up my mind.
 
