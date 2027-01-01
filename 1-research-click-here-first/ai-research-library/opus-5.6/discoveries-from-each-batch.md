@@ -17312,6 +17312,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were only two people until the elevator got there:** *Then somebody honks.*
 - **There was a pelican who couldn't see and it was fat:** *They were only birds and they knew better.*
 
+## twelve miles and three nights:
+
+- **She walked twelve miles so that he'd go to sleep:** *And then she had to get her arm out.*
+- **Three nights a year she'd go and stay at her mother's:** *Only to Mama's.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
