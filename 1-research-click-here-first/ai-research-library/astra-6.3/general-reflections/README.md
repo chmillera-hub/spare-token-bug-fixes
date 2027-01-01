@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:31 AM CST · <a name="praying-on-company-time-index-a"></a>[Praying on Company Time](praying-on-company-time.md#praying-on-company-time-index-b)
+An offer of more interesting work could put an end to a private devotion. Must a worker reveal what goes on during the dull job to be allowed to keep it?
+
 ### January 1, 2027 · 8:31 AM CST · <a name="tuition-index-a"></a>[Tuition](tuition.md#tuition-index-b)
 A trade school needs an old house for a class to work on. The people living there would like to know how much of the house goes into the lesson.
 
