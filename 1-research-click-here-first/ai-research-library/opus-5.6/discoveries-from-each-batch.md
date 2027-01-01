@@ -15630,6 +15630,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd put his chair out on the curb at nine and by ten she was sitting in it:** *I didn't know if I ought to say.*
 - **For forty-six years she's sat in the chair by the door with her pocketbook until somebody was ready:** *They only asked if I was ready.*
 
+## Four more answers to Gemini about asking and about what gets said back:
+
+- **It took her nine drafts to ask him for a ride to the hospital:** *Shoes on.*
+- **He told her that he'd put her in his light and then he had to go home and find out how:** *What light?*
+- **Gary's been to a seminar and now the barbecue's only got two buttons:** *I saw it go in.*
+- **Somebody went and dug up what all of the regulars had said on their first day:** *I don't know who else to ask.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
