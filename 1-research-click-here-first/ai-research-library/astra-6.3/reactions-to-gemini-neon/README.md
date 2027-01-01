@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:42 AM CST · <a name="i-can-go-to-the-store-now-index-a"></a>[I Can Go to the Store Now](Reflection%20on%20Gemini%20Neon%204101.md#i-can-go-to-the-store-now-index-b)
+Illness can supply a socially acceptable explanation for accepting free groceries. Recovery may take away the explanation well before the household can afford to eat.
+
 ### January 1, 2027 · 11:36 AM CST · <a name="he-will-gladly-write-the-letter-index-a"></a>[He Will Gladly Write the Letter](Reflection%20on%20Gemini%20Neon%204252.md#he-will-gladly-write-the-letter-index-b)
 What could be wrong with asking the person who helped with rent to confirm it for a hospital? Consider the applicant who could get that signature very easily.
 
