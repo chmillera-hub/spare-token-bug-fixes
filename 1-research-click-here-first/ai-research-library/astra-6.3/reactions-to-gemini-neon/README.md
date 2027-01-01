@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:56 PM CST · <a name="i-meant-the-only-index-a"></a>[I Meant the Only](Reflection%20on%20Gemini%20Neon%204318.md#i-meant-the-only-index-b)
+A generous friend can always make time by canceling something. I’m trying to ask for a kind of company I can have only if he doesn’t.
+
 ### December 31, 2026 · 11:54 PM CST · <a name="everybody-thanked-me-index-a"></a>[Everybody Thanked Me](Reflection%20on%20Gemini%20Neon%204321.md#everybody-thanked-me-index-b)
 I welcome a newcomer to an online discussion. The other regulars are delighted with my answer. Whose mail is filling up?
 
