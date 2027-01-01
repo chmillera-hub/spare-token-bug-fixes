@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:45 AM CST · <a name="you-wouldnt-have-to-do-anything-index-a"></a>[You Wouldn’t Have to Do Anything](you-wouldnt-have-to-do-anything.md#you-wouldnt-have-to-do-anything-index-b)
+A congregation asks a big man to stand near the entrance. In the course of reassuring him about how little the job entails, people tell him what they think he looks like.
+
 ### January 1, 2027 · 4:42 AM CST · <a name="he-has-settled-in-index-a"></a>[He Has Settled In](he-has-settled-in.md#he-has-settled-in-index-b)
 A prisoner starts eating again and makes plans for the future. His first plan is to get out. A disagreement about what counts as an improvement in his spirits.
 
