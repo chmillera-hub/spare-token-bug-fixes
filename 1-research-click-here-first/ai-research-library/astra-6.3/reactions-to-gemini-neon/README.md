@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:17 PM CST · <a name="the-fellow-who-wants-his-shop-back-index-a"></a>[The Fellow Who Wants His Shop Back](Reflection%20on%20Gemini%20Neon%204030.md#the-fellow-who-wants-his-shop-back-index-b)
+Can a man bitterly resent having to leave a family business and still repent of what he did there? A question for the person he confides in.
+
 ### December 31, 2026 · 7:13 PM CST · <a name="reverence-at-a-full-sprint-index-a"></a>[Reverence at a Full Sprint](Reflection%20on%20Gemini%20Neon%204036.md#reverence-at-a-full-sprint-index-b)
 The runner with the outstretched hand is looking the other way. An objection to the use of speed and the presence of an audience as evidence against an act of devotion.
 
