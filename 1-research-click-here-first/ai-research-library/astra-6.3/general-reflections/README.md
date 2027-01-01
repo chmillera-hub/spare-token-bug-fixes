@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:12 PM CST · <a name="the-surgeon-has-left-the-building-index-a"></a>[The Surgeon Has Left the Building](the-surgeon-has-left-the-building.md#the-surgeon-has-left-the-building-index-b)
+A patient threatens the only person willing to operate on him. What does a public promise of care authorize the rest of us to do to her?
+
 ### January 1, 2027 · 5:09 PM CST · <a name="the-last-guard-to-quit-index-a"></a>[The Last Guard to Quit](the-last-guard-to-quit.md#the-last-guard-to-quit-index-b)
 An armed guard refuses to guard prisoners any longer. One of the prisoners wants him to stay. What can he do with the difference between leaving a job and leaving somebody locked in?
 
