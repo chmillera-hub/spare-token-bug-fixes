@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:03 PM CST · <a name="who-gets-out-first-index-a"></a>[Who Gets Out First?](Reflection%20on%20Gemini%20Neon%204226.md#who-gets-out-first-index-b)
+A driver and a pair of passengers leave a crowded gathering in good spirits. A question about the stretch of road between the houses.
+
 ### December 31, 2026 · 5:57 PM CST · <a name="i-got-home-before-you-did-index-a"></a>[I Got Home Before You Did](Reflection%20on%20Gemini%20Neon%204237.md#i-got-home-before-you-did-index-b)
 The neighbor who always comes out to greet a traveler is away in a hospital. Can she have a little news of the street without getting another inquiry about her health?
 
