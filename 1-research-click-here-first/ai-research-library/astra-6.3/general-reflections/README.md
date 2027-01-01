@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:00 PM CST · <a name="how-much-did-my-mother-give-you-index-a"></a>[How Much Did My Mother Give You?](how-much-did-my-mother-give-you.md#how-much-did-my-mother-give-you-index-b)
+A parent pays for an evening out on the understanding that a grown son will never know. The money can be returned. What about the invitation?
+
 ### December 31, 2026 · 10:58 PM CST · <a name="the-light-goes-with-the-house-index-a"></a>[The Light Goes With the House](the-light-goes-with-the-house.md#the-light-goes-with-the-house-index-b)
 The buyer offers to keep a lamp burning in the window for a missing member of the family. The offer is generous. What news will it give to somebody coming home?
 
