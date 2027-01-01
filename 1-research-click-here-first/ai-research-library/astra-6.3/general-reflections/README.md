@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:08 AM CST · <a name="hell-eat-anything-index-a"></a>[He’ll Eat Anything](hell-eat-anything.md#hell-eat-anything-index-b)
+A child comes to live with relatives and quickly acquires an excellent reputation at the table. How does a family learn what to save him?
+
 ### January 1, 2027 · 1:06 AM CST · <a name="a-short-sermon-on-the-knee-index-a"></a>[A Short Sermon on the Knee](a-short-sermon-on-the-knee.md#a-short-sermon-on-the-knee-index-b)
 The hand that settles a bouncing knee during worship may belong to somebody who knows the tune. On sharing a bench with a child.
 
