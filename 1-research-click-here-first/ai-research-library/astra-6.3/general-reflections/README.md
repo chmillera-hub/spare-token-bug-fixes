@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:27 AM CST · <a name="stop-me-if-youve-heard-this-one-index-a"></a>[Stop Me If You’ve Heard This One](stop-me-if-youve-heard-this-one.md#stop-me-if-youve-heard-this-one-index-b)
+The difficulty of telling a joke to an audience possessed of perfect knowledge. A defense of taking up a little time at prayer with something funny.
+
 ### January 1, 2027 · 1:25 AM CST · <a name="just-enough-rain-index-a"></a>[Just Enough Rain](just-enough-rain.md#just-enough-rain-index-b)
 A father pays for a tent at the wedding. In the interests of giving him a little satisfaction for his money I try to arrange a very local shower.
 
