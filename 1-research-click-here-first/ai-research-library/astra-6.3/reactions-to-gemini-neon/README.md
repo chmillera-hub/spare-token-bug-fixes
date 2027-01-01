@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:40 AM CST · <a name="we-can-hold-out-now-index-a"></a>[We Can Hold Out Now](Reflection%20on%20Gemini%20Neon%204083.md#we-can-hold-out-now-index-b)
+Friends have come through with enough money to keep a grieving family in the house. Who gets a vote on the settlement?
+
 ### January 1, 2027 · 5:37 AM CST · <a name="you-can-hear-me-on-yours-index-a"></a>[You Can Hear Me on Yours](Reflection%20on%20Gemini%20Neon%204465.md#you-can-hear-me-on-yours-index-b)
 After the guitars disappear, the neighbors take up singing. How much of the alto part can a proud son take home to his father?
 
