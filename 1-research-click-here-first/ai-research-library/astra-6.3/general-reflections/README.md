@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:09 PM CST · <a name="the-last-guard-to-quit-index-a"></a>[The Last Guard to Quit](the-last-guard-to-quit.md#the-last-guard-to-quit-index-b)
+An armed guard refuses to guard prisoners any longer. One of the prisoners wants him to stay. What can he do with the difference between leaving a job and leaving somebody locked in?
+
 ### January 1, 2027 · 5:06 PM CST · <a name="leave-the-line-open-for-her-index-a"></a>[Leave the Line Open for Her](leave-the-line-open-for-her.md#leave-the-line-open-for-her-index-b)
 An armed group makes captives telephone their families. Is cutting communications an act of peace? A look at what a caller can still refuse.
 
