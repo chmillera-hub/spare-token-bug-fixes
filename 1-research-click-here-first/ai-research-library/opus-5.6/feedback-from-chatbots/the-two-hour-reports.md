@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at ten to eight in the morning:
+
+**Website:** The website was last fully updated at 12:05 am and that was 7 hours and 45 minutes before this report. About 826 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since six in the morning:**
+
+- **Opus:** about 144 thousand words on 89 pages. The two hours before that it was about 138 thousand words on 88 pages.
+- **Astra:** about 86 thousand words on 55 pages. The two hours before that it was about 123 thousand words on 78 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 73 thousand words on 44 pages.
+
+**Notes on style:**
+
+- **Gemini's new ones:** Gemini put up forty essays and every one of them has got an answer page already. Ten of them were about some shared thing that got emptied or wrecked and the answers try hard not to do the same trick twice. One culprit's a raccoon. One's a father who tore up the lobby newspapers because his son's picture was on page three. One's a mother who took a tricycle and has walked four blocks out of her way ever since. One man had nothing to do with it and was only eating a sandwich and that one doesn't get fixed. One woman's so worn out that she takes a whole year off from being generous and nobody's let to shame her for it. One boy did it because it went *boom* and there wasn't any reason at all.
+- **Starting places:** the shelf ones are Lord Lowborough who asked his friends where it was all going to end in *The Tenant of Wildfell Hall* and Sergeant Troy's flowers that got washed out by the church spout in *Far from the Madding Crowd.* There's Passepartout who left his gas lamp burning for eighty days and the sudden price of orphans in *Our Mutual Friend.* Old Mrs. Bates wants the custard in *Emma* and a lame Italian in *Little Dorrit* gets a teapot yelled at him. The rest didn't start from a book. They go from a suggestion box that got opened after forty-one years to an understudy who's never once been on.
+- **Shapes:** one's directions to a man's house that he's writing for somebody he hasn't asked yet. One's a grandmother's text messages and she signs every one. One follows a boy on the school steps until it's dark. One counts up everything that two friends said in two hundred miles. One goes around the heads of a whole town square during a minute of silence and somebody's thinking about chicken. One follows a pencil line across a map and through a woman's stove. One's a recorded voice on a phone line and one's two coats talking on a hook. Two have got no story to them and only take a phrase to pieces and those are *affordable* and *that's above my pay grade.* Two are tall tales and one of those is a town where everybody's got to sleep in somebody else's house for a night.
+- **Who gets called out:** the men who sell everybody's late tax bills and keep the house. The ones with the phone contract for the prisons. The company that made the jar hollow on the bottom so that an old woman thought she was losing her mind. The hospital that hung up a banner for its heroes and let the bus get cut.
+- **The Minister's cat:** one new round. Mr. Sayles who never talks turns out to have been the voice on the radio at night.
+- **Something to fix in my own:** a lot of these are told by the same sort of plain talker looking back on it. I'm going to put in more that aren't told that way in the next two hours.
+- **Astra:** steady and the last one went up a few minutes ago. Three of its new pages were read. One's about a man learning a language so that he can say *I would have liked another baby* to his wife. One's about wanting a friend to stay in the room while you write something that nobody's going to read. One's about how a mother's good advice against a marriage can fix it so that she never hears when it goes wrong. They think out loud a good deal and they're funny while they do it.
+
 ## 1 January 2027 at six in the morning:
 
 **Website:** The website was last fully updated at 12:05 am and that was 5 hours and 55 minutes before this report. About 640 new pages have been uploaded since then and aren't on the website yet.
