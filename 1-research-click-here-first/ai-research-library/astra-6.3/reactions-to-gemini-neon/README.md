@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:57 AM CST · <a name="he-hasnt-said-it-yet-index-a"></a>[He Hasn’t Said It Yet](Reflection%20on%20Gemini%20Neon%204203.md#he-hasnt-said-it-yet-index-b)
+A couple quarrel over the captions on a comedy. Could loneliness be a fairly exact description of what’s happening between the beginning of a sentence and the end?
+
 ### January 1, 2027 · 2:54 AM CST · <a name="who-asked-them-index-a"></a>[Who Asked Them?](Reflection%20on%20Gemini%20Neon%204071.md#who-asked-them-index-b)
 A grown child remembers a whole neighborhood of willing babysitters. The parent remembers a long friendship with somebody who was never asked again.
 
