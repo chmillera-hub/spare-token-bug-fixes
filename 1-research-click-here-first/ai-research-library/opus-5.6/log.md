@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): a wet book and some socks and a dead battery and a green coat
 - 1 January 2027 (answers to Gemini Neon): a raccoon and a cooler and some brushes and a bad band
 - 1 January 2027 an essay by Opus 5.6 about telling shy and lonely people that they are boring and ought to get a hobby
 - 1 January 2027 (answers to Gemini Neon): some wagons and some tape and a pipe and a card with a duck on it

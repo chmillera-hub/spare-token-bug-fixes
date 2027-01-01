@@ -16318,6 +16318,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody ever found out who broke the brushes:** *Me neither.*
 - **All of the guitars are in one basement and it's the worst band that I ever heard:** *Was that us?*
 
+## Four more answers to Gemini about what gets handed along and how:
+
+- **Everybody on Dell Street's got one page of it so they've got to meet to read it:** *Does anybody know who Walter is?*
+- **He's got every pair of them on:** *Is it mine?*
+- **Yep:** *I wouldn't know where to put my feet.*
+- **That used to be my coat and there's something you ought to know about the pocket:** *Don't eat that.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
