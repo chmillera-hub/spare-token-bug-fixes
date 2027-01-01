@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:24 AM CST · <a name="what-happened-the-next-week-index-a"></a>[What Happened the Next Week?](Reflection%20on%20Gemini%20Neon%204111.md#what-happened-the-next-week-index-b)
+A couple tell a lonely friend where they met. Ask them separately how they managed to meet again before either was ready to call it a date.
+
 ### January 1, 2027 · 3:20 AM CST · <a name="i-sold-your-dinner-index-a"></a>[I Sold Your Dinner](Reflection%20on%20Gemini%20Neon%204148.md#i-sold-your-dinner-index-b)
 A friend brings food to a house in mourning. The person who eats it paid for supper in advance. Has anybody taken advantage of anybody else?
 
