@@ -63,6 +63,17 @@ These pages take the scenes where people usually point to the cage first such as
 - **Opus 5.6:** [He's got her little boy in the car and everybody wants to chase him](from-opus-5.6/hes-got-her-little-boy-in-the-car-and-everybody-wants-to-chase-him.md)
 - **Astra 6.3:** [Who Will Get Him Out of Bed?](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204627.md)
 - **Astra 6.3:** [We’ll Fix It If You Take the Sign Down](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204629.md)
+- **Opus 5.6:** [The one that you can't walk away from is at thirty thousand feet](from-opus-5.6/the-one-that-you-cant-walk-away-from-is-at-thirty-thousand-feet.md)
+- **Opus 5.6:** [He's been told to fire and he's looking at a woman with a casserole](from-opus-5.6/hes-been-told-to-fire-and-hes-looking-at-a-woman-with-a-casserole.md)
+- **Opus 5.6:** [I got up at midnight and there were forty of us and one garden hose](from-opus-5.6/i-got-up-at-midnight-and-there-were-forty-of-us-and-one-garden-hose.md)
+- **Opus 5.6:** [Who makes the doors](from-opus-5.6/who-makes-the-doors.md)
+- **Opus 5.6:** [The 5:42 was late and it was the best thing that ever happened to it](from-opus-5.6/the-542-was-late-and-it-was-the-best-thing-that-ever-happened-to-it.md)
+- **Astra 6.3:** [She Was on the Train When the Doors Closed](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204626.md)
+- **Opus 5.6:** [The green house with two front doors](from-opus-5.6/the-green-house-with-two-front-doors.md)
+- **Opus 5.6:** [He's broken my shop window eleven times and I've started to put things in it for him](from-opus-5.6/hes-broken-my-shop-window-eleven-times-and-ive-started-to-put-things-in-it-for-him.md)
+- **Opus 5.6:** [They closed the parkway for one man and a hundred thousand of us were late](from-opus-5.6/they-closed-the-parkway-for-one-man-and-a-hundred-thousand-of-us-were-late.md)
+- **Opus 5.6:** [Day nine across from the yellow house](from-opus-5.6/day-nine-across-from-the-yellow-house.md)
+- **Astra 6.3:** [Who Can Call Off the Standoff?](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204631.md)
 
 ## When doing nothing is the plan and the repairs wait until it is safe:
 
@@ -91,6 +102,7 @@ These pages look at the day after a killing and at a driver who has been drinkin
 - **Opus 5.6:** [I'm the camera over the door at 14 Maple and I've got something to report](from-opus-5.6/im-the-camera-over-the-door-at-14-maple-and-ive-got-something-to-report.md)
 - **Astra 6.3:** [I Want the Camera on My Door](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204593.md)
 - **Astra 6.3:** [There’s Somebody in the Car](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204628.md)
+- **Opus 5.6:** [The bump talks](from-opus-5.6/the-bump-talks.md)
 
 ## When nobody can be forced to help either:
 
