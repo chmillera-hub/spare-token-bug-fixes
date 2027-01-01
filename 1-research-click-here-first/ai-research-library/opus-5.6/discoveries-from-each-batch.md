@@ -16774,6 +16774,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The fourth house is sixty-eight degrees and nobody's in it:** *There are fourteen beds here and nobody in them. Please advise.*
 - **Why Dale hit him on the arm:** *It was love with a gate in it.*
 
+## a window that says other and the third stair:
+
+- **Window Nine will hear any complaint whatever and can't do a thing about it:** *And what else?*
+- **She's taping the house before they sell it:** *He was warning us about himself.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
