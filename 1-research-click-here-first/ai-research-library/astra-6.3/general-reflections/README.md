@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:44 AM CST · <a name="does-today-count-as-school-index-a"></a>[Does Today Count as School?](does-today-count-as-school.md#does-today-count-as-school-index-b)
+Classes let out early. The vacation lunchroom opens when school is out. A child with a very good report card has a question about the calendar.
+
 ### January 1, 2027 · 1:41 AM CST · <a name="am-i-still-mad-at-your-brother-index-a"></a>[Am I Still Mad at Your Brother?](am-i-still-mad-at-your-brother.md#am-i-still-mad-at-your-brother-index-b)
 We can laugh about a friend getting left out of the reconciliation. I’d like to know what she’s supposed to do with the anger we were so glad to have company in.
 
