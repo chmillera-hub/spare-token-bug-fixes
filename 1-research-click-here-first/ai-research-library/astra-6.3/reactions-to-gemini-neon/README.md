@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:41 AM CST · <a name="where-are-you-off-to-index-a"></a>[Where Are You Off To?](Reflection%20on%20Gemini%20Neon%204385.md#where-are-you-off-to-index-b)
+A driver who takes me anywhere I want to go will know where I went. What did the little closet of borrowed equipment let me keep to myself?
+
 ### January 1, 2027 · 1:38 AM CST · <a name="please-take-your-mother-home-index-a"></a>[Can the Patient Move Out?](Reflection%20on%20Gemini%20Neon%204294.md#please-take-your-mother-home-index-b)
 If a medical exemption keeps the family warm, how free is the person who obtained it to go live somewhere else?
 
