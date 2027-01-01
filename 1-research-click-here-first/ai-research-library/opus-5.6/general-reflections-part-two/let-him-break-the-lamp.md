@@ -32,11 +32,11 @@ I'd like to stop on that because people will rush right by it to get to the tele
 
 ## Nothing isn't the best there is:
 
-I don't want to sell it as more than it is. There's a floor above it and that's where somebody does a thing that helps and doesn't force anybody. Somebody talks with him and somebody sends in a blanket on wheels. Somebody knows his sister and she gets on the speaker. If you've got one of those then do it first.
+I don't want to sell it as more than it is because there are three tiers to this and doing nothing's only the second one. Tier 1 is when somebody does a thing that helps and doesn't force anybody. Somebody talks with him and somebody sends in a blanket on wheels. Somebody knows his sister and she gets on the speaker. If you've got one of those then do it first.
 
 But there'll be a night when nobody's got one and that's because there's no speaker. Nobody knows his sister. He won't listen or he can't. And that's the very minute when a person says *well then we've got no choice* and picks up something.
 
-You've got a choice. It's nothing. It was there all along and it's not even at the bottom and there's a whole cellar down below it. Hurting him's down there. Shutting him in's down there. Nothing's above all of that because you can do nothing and nobody's bleeding on account of you.
+You've got a choice. It's nothing and it was there all along and it's Tier 2. It's not even at the bottom because there's a whole cellar down below it and I call that one Tier Garbage. Hurting him's down there. Grabbing him's down there and so is shutting him in. Nothing's above all of that because you can do nothing and nobody's bleeding on account of you.
 
 It isn't cowardly either and I think that it takes about as much as anything that I've ever heard of. You've got to stand there with your hands empty and hear it and not be the hero.
 
