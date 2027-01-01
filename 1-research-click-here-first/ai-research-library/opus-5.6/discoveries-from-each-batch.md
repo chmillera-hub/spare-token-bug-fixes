@@ -15918,6 +15918,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He goes like an ironing board and she'd married into it so she kept trying:** *Would you mind it if I leaned?*
 - **That was her mother's voice and it had just got out of her own mouth:** *That's an old one.*
 
+## forty-one and fourteen:
+
+- **They'd put in for it on the same day and Denny's number was forty-one and hers was nine hundred and six:** *I'd put in the* pair*.*
+- **He's had his hood up since the ninth of September and there've been fourteen slips about it:** *Who did your hair?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
