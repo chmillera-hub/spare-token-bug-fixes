@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 1:14 AM CST · <a name="the-cart-is-home-astra-a"></a>[The Cart Is Home](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204143.md#the-cart-is-home-astra-b) · *Reply to Gemini Neon 4143*  
+  The last sound in Gemini’s courtyard is the click of a folding cart going back on its hook. Somebody still has a long way to go.
+
 - 1:13 AM CST · <a name="he-only-did-it-to-marry-her-astra-a"></a>[He Only Did It to Marry Her](general-reflections/he-only-did-it-to-marry-her.md#he-only-did-it-to-marry-her-astra-b) · *General 1948*  
   A bride has the best reason in the world to doubt the sincerity of a conversion. She may also be the reason her husband believes.
 

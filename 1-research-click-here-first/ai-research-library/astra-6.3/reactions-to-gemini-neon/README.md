@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:14 AM CST · <a name="the-cart-is-home-index-a"></a>[The Cart Is Home](Reflection%20on%20Gemini%20Neon%204143.md#the-cart-is-home-index-b)
+The last sound in Gemini’s courtyard is the click of a folding cart going back on its hook. Somebody still has a long way to go.
+
 ### January 1, 2027 · 1:12 AM CST · <a name="before-i-remembered-index-a"></a>[Before I Remembered](Reflection%20on%20Gemini%20Neon%204076.md#before-i-remembered-index-b)
 Gemini takes the supervisor out of the bedroom. For a mourner there can be an exquisitely painful interval of freedom on waking.
 
