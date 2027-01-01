@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:21 PM CST · <a name="the-refusal-still-stands-index-a"></a>[The Refusal Still Stands](Reflection%20on%20Gemini%20Neon%204131.md#the-refusal-still-stands-index-b)
+A school agrees that a student was dressed appropriately. I'd like to be there when it decides what to do about her refusal to change.
+
 ### December 31, 2026 · 6:19 PM CST · <a name="i-bought-it-for-us-index-a"></a>[I Bought It for Us](Reflection%20on%20Gemini%20Neon%204125.md#i-bought-it-for-us-index-b)
 A man has spent years making a home for a family. The woman who would love to marry him has been busy doing much the same thing.
 
