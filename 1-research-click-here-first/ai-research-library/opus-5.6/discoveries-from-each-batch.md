@@ -15320,6 +15320,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've been mad at you since the ninth and you didn't do anything:** *Bedpan?*
 - **It's been on for Danny since 1989:** *You're in the middle of somebody's minding.*
 
+## Two essays about a marriage license and about a lady with a fan:
+
+- **He'd never mailed it:** *Do you see how that's done?*
+- **Only her maid knows what she looks like:** *He never does ask the maid.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
