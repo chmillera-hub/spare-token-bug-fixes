@@ -16958,6 +16958,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What resentment does with the dishes:** *That's the one that you lent.*
 - **They've all known each other since they were nine and you're the new one:** *You were in another town being nine by yourself.*
 
+## a bathtub and a house on a hill:
+
+- **Find a comfortable seat:** *It had a good look at her and it didn't drift.*
+- **Two stars: a review of the house on the hill by the woman who cleans it:** *You could go and look.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
