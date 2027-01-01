@@ -17327,6 +17327,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You got robbed so the town owes you a donkey:** *They'd only got tired of buying donkeys.*
 - **The very last thing on the stone is somebody saying no:** *And it didn't take.*
 
+## a box and a bench:
+
+- **Nobody bid:** *It went on and on I guess.*
+- **So he told the judge that he was through with his son:** *He used to ride on the ox.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
