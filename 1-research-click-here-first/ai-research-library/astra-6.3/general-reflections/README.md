@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:11 AM CST · <a name="the-marriage-has-to-be-happy-index-a"></a>[The Marriage Has to Be Happy](the-marriage-has-to-be-happy.md#the-marriage-has-to-be-happy-index-b)
+A mother advises her daughter against a marriage. The daughter goes ahead. How good a marriage will it take for her to be able to call home and complain about it?
+
 ### January 1, 2027 · 6:07 AM CST · <a name="ill-love-you-anyway-index-a"></a>[I’ll Love You Anyway](ill-love-you-anyway.md#ill-love-you-anyway-index-b)
 A woman considering a drastic haircut wants to know what her husband thinks. He assures her of the permanence of his love. She has a small objection to the last word.
 
