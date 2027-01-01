@@ -17068,6 +17068,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The joy of somebody calling it off:** *So you didn't have to be any good.*
 - **What's your dream:** *I had a real nice time.*
 
+## a hole in a laugh and a hall closet:
+
+- **The way that power laughs:** *That's not laughing. That's a salute.*
+- **Why you can't throw it out:** *So which pile's that?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
