@@ -17033,6 +17033,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mayor answers her own phone:** *It's the same wrench.*
 - **To the lady who gave me her seat on the 22:** *You only gave me some place to have it.*
 
+## a drawer and a legal pad:
+
+- **What's in the school nurse's drawer:** *She's going to be very well measured.*
+- **Things I never said to my wife out loud by Walter Pruitt:** *That's what the birdhouses are.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
