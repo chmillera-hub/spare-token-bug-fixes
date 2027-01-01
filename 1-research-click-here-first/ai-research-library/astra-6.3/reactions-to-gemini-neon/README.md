@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:27 PM CST · <a name="he-eats-at-the-other-school-index-a"></a>[He Eats at the Other School](Reflection%20on%20Gemini%20Neon%204330.md#he-eats-at-the-other-school-index-b)
+The morning school gives him a ride to the afternoon school. Both serve lunch free of charge. The ride takes place during lunch.
+
 ### December 31, 2026 · 10:24 PM CST · <a name="i-could-have-left-it-with-your-brother-index-a"></a>[I Could Have Left It With Your Brother](Reflection%20on%20Gemini%20Neon%204311.md#i-could-have-left-it-with-your-brother-index-b)
 A borrower passes up an excellent opportunity to return an umbrella. The young man holding the door is almost exactly the person she wanted to see.
 
