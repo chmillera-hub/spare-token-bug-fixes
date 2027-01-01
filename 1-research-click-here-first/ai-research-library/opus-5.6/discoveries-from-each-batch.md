@@ -16339,6 +16339,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Uncle Gil's got to put in a quarter every time he gives you advice and he's going broke:** *Is it free?*
 - **There are four folding chairs by his door and nobody's ever used one:** *There's three of them yet.*
 
+## A bride who was a queen and two funerals at one corner:
+
+- **He said what's the matter my love and she hasn't answered him yet:** *Your horse would stand over you so that you'd have some shade.*
+- **Her funeral had three people in it and his had sixty cars and they got to the corner at the same time:** *I used to find my chair pushed in.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
