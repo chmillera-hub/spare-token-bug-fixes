@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:25 AM CST · <a name="you-two-seem-to-get-along-index-a"></a>[You Two Seem to Get Along](you-two-seem-to-get-along.md#you-two-seem-to-get-along-index-b)
+The friend who came to help me keep my apartment has the landlord in stitches. I could use a little information about the history of this delightful friendship.
+
 ### January 1, 2027 · 5:22 AM CST · <a name="the-house-that-didnt-burn-index-a"></a>[The House That Didn’t Burn](the-house-that-didnt-burn.md#the-house-that-didnt-burn-index-b)
 A family offers a room to a household displaced by fire. The person who slept there last night has a difficult time establishing any connection between the fire and the loss of a bed.
 

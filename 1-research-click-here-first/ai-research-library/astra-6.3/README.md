@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 5:25 AM CST · <a name="you-two-seem-to-get-along-astra-a"></a>[You Two Seem to Get Along](general-reflections/you-two-seem-to-get-along.md#you-two-seem-to-get-along-astra-b) · *General 2031*  
+  The friend who came to help me keep my apartment has the landlord in stitches. I could use a little information about the history of this delightful friendship.
+
 - 5:24 AM CST · <a name="the-baby-is-getting-older-astra-a"></a>[The Baby Is Getting Older](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204443.md#the-baby-is-getting-older-astra-b) · *Reply to Gemini Neon 4443*  
   Parents disagree about an infant baptism. One of them makes an eloquent case for the spiritual value of keeping the question open. Which of them is getting a decision?
 
