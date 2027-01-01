@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:12 PM CST · <a name="i-told-both-of-them-to-get-out-more-index-a"></a>[I Told Both of Them to Get Out More](i-told-both-of-them-to-get-out-more.md#i-told-both-of-them-to-get-out-more-index-b)
+A man and a woman have each gone to considerable trouble to tell the right person what they’re looking for. I’m the right person. I have a splendid suggestion for each of them.
+
 ### January 1, 2027 · 3:03 PM CST · <a name="my-opponent-will-have-to-be-paid-index-a"></a>[My Opponent Will Have to Be Paid](my-opponent-will-have-to-be-paid.md#my-opponent-will-have-to-be-paid-index-b)
 A candidate can afford to do the job for nothing. The other candidate can tell you what it costs to make up a bed in the building they both want to run.
 
