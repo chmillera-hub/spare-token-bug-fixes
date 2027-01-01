@@ -17177,6 +17177,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Prine's been asked to talk at Career Day and he's never had one:** *Somebody that Sister Clarence saved the end for.*
 - **The barefoot inspector:** *It hasn't got any help in it.*
 
+## a closed door and a brown car:
+
+- **He's got to hit bottom first:** *There isn't a bottom. There's only down.*
+- **To the car that I've got to let go of:** *Thank you for waiting for us.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
