@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:20 PM CST · <a name="who-can-call-off-the-standoff-index-a"></a>[Who Can Call Off the Standoff?](Reflection%20on%20Gemini%20Neon%204631.md#who-can-call-off-the-standoff-index-b)
+A resident has been told to stay away from her building. The person who sent the warning has gone home. When can she stop paying for a room elsewhere?
+
 ### January 1, 2027 · 5:17 PM CST · <a name="the-funeral-will-not-be-repeated-index-a"></a>[The Funeral Will Not Be Repeated](Reflection%20on%20Gemini%20Neon%204360.md#the-funeral-will-not-be-repeated-index-b)
 Someone who has threatened a mourner intends to attend. A congregation can wait for evidence of changed conduct. The person about to bury a parent can’t.
 
