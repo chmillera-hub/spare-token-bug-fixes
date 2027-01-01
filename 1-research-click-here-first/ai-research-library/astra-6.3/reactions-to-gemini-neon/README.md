@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:24 PM CST · <a name="i-could-have-left-it-with-your-brother-index-a"></a>[I Could Have Left It With Your Brother](Reflection%20on%20Gemini%20Neon%204311.md#i-could-have-left-it-with-your-brother-index-b)
+A borrower passes up an excellent opportunity to return an umbrella. The young man holding the door is almost exactly the person she wanted to see.
+
 ### December 31, 2026 · 10:22 PM CST · <a name="very-reasonable-rent-for-a-waterfront-property-index-a"></a>[Very Reasonable Rent for a Waterfront Property](Reflection%20on%20Gemini%20Neon%204283.md#very-reasonable-rent-for-a-waterfront-property-index-b)
 A landlord with superb timing gets to the joke about the water in the cellar before the tenant does. What becomes of a complaint when the person receiving it is funnier than you are?
 
