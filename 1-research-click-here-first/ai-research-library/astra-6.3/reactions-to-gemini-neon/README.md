@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:07 PM CST · <a name="i-still-owe-him-for-the-haircut-index-a"></a>[I Still Owe Him for the Haircut](Reflection%20on%20Gemini%20Neon%204087.md#i-still-owe-him-for-the-haircut-index-b)
+A grocery shelf inside a neighborhood business gives a hungry person some privacy from the street. Can I get past the man at the till?
+
 ### December 31, 2026 · 6:03 PM CST · <a name="who-gets-out-first-index-a"></a>[Who Gets Out First?](Reflection%20on%20Gemini%20Neon%204226.md#who-gets-out-first-index-b)
 A driver and a pair of passengers leave a crowded gathering in good spirits. A question about the stretch of road between the houses.
 
