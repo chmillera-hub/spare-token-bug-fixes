@@ -15750,6 +15750,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've turned up to put her in prison and she's got somebody else's baby at home:** *She knows the birthday.*
 - **Six of them have gone up to the lake every August for eleven years and it's turned out that nobody's ever liked it:** *I didn't know how you'd ask.*
 
+## Two essays about a shawl and about a thumb:
+
+- **They all said she was a cabbage and not one of them had asked what she'd got in her lap:** *She was the only person in that whole book who you could count on to be sitting down.*
+- **He's been Greg at the plant for nine years and there's a woman on the phone who wants to know if they've got a Glenn:** *What else don't I know?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
