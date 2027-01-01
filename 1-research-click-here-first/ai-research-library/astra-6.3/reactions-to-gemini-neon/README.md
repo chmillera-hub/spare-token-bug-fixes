@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:58 PM CST · <a name="who-invited-the-man-with-the-apron-index-a"></a>[Who Invited the Man With the Apron?](Reflection%20on%20Gemini%20Neon%204035.md#who-invited-the-man-with-the-apron-index-b)
+A guest leaves the reception in search of an honest conversation in the kitchen. The people doing the washing up have a considerable advantage over the other guests. They can't leave.
+
 ### December 31, 2026 · 6:56 PM CST · <a name="i-was-much-happier-before-we-talked-index-a"></a>[I Was Much Happier Before We Talked](Reflection%20on%20Gemini%20Neon%204027.md#i-was-much-happier-before-we-talked-index-b)
 An intimate conversation makes a man want children. What kind of protection has he received if the woman he loves is quite sure she doesn't?
 
