@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:21 PM CST · <a name="i-came-in-this-condition-on-purpose-index-a"></a>[I Came in This Condition on Purpose](Reflection%20on%20Gemini%20Neon%204351.md#i-came-in-this-condition-on-purpose-index-b)
+When an exhausted friend insists on coming to dinner, how much evidence of enjoyment will we require before we believe the invitation was freely accepted?
+
 ### December 31, 2026 · 11:19 PM CST · <a name="my-daughter-is-asleep-index-a"></a>[My Daughter Is Asleep](Reflection%20on%20Gemini%20Neon%204078.md#my-daughter-is-asleep-index-b)
 After the housing office quits counting overnight visits, what happens if the people arranging home care start counting them instead?
 
