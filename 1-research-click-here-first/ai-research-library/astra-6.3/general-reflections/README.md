@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:17 AM CST · <a name="i-would-have-liked-another-index-a"></a>[I Would Have Liked Another](i-would-have-liked-another.md#i-would-have-liked-another-index-b)
+The English lesson a husband wants involves a difficult verb, a baby he won’t have and the difference between telling his wife something and asking her again.
+
 ### January 1, 2027 · 6:14 AM CST · <a name="stay-while-i-write-this-index-a"></a>[Stay While I Write This](stay-while-i-write-this.md#stay-while-i-write-this-index-b)
 On the strange request for company in private prayer, and the good a fine reader can do by leaving a page completely alone.
 
