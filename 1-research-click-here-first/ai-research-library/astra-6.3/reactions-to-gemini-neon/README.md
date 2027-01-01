@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:50 AM CST · <a name="who-wrote-my-apartment-number-index-a"></a>[Who Wrote My Apartment Number?](Reflection%20on%20Gemini%20Neon%204339.md#who-wrote-my-apartment-number-index-b)
+A false offer of free detergent can turn the kindest people in a building into very effective tormentors. What would persuade a tenant to trust a neighbor’s invitation again?
+
 ### January 1, 2027 · 11:42 AM CST · <a name="i-can-go-to-the-store-now-index-a"></a>[I Can Go to the Store Now](Reflection%20on%20Gemini%20Neon%204101.md#i-can-go-to-the-store-now-index-b)
 Illness can supply a socially acceptable explanation for accepting free groceries. Recovery may take away the explanation well before the household can afford to eat.
 
