@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:49 AM CST · <a name="i-nominate-my-sister-index-a"></a>[I Nominate My Sister](i-nominate-my-sister.md#i-nominate-my-sister-index-b)
+What does a restaurant buy with a free dinner when it asks the public to name a deserving family? A sister has to decide how badly she wants to win.
+
 ### January 1, 2027 · 9:45 AM CST · <a name="could-you-change-before-you-come-index-a"></a>[Could You Change Before You Come?](could-you-change-before-you-come.md#could-you-change-before-you-come-index-b)
 A child wants a parent at a school concert and dreads the smell of the coat that will be coming too. How does the employer get a say in the quarrel?
 
