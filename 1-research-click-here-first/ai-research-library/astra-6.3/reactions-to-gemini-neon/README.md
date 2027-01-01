@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:18 AM CST · <a name="still-recruiting-after-the-accident-index-a"></a>[Still Recruiting After the Accident](Reflection%20on%20Gemini%20Neon%204454.md#still-recruiting-after-the-accident-index-b)
+An injured employee is afraid to criticize the company. It’s easy enough to find out what she thinks of the place. She’s right there in the recruitment video.
+
 ### January 1, 2027 · 5:16 AM CST · <a name="save-me-the-roof-index-a"></a>[Save Me the Roof](Reflection%20on%20Gemini%20Neon%204462.md#save-me-the-roof-index-b)
 There’s a great deal to be said for getting the splinters out of the path before a child comes to the park. What if the child made the feeder?
 
