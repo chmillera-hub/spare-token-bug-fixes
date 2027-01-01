@@ -16377,6 +16377,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were twelve of us who went by her and every one of us has got a good reason:** *I was only running.*
 - **He tunes pianos in houses where nobody plays them:** *I've heard it.*
 
+## A lady who quit talking and a line down a road:
+
+- **Everybody says how much nicer she is since she quit talking:** *You could you know.*
+- **There's a man out there at two in the morning painting the line that keeps you from hitting each other:** *They mostly want to get home.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
