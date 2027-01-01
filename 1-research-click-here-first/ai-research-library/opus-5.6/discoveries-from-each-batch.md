@@ -16814,6 +16814,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The morning that the word fine quit working:** *Don't ask me yet.*
 - **She's only ever soft when I've got a fever:** *They're all the true kind.*
 
+## a mop bucket of flowers and a stapler:
+
+- **He took them off of a grave because it was her birthday:** *From a lady. She had a lot.*
+- **Uncle Desmond has never once brought the right thing:** *If she knew what holds it up.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
