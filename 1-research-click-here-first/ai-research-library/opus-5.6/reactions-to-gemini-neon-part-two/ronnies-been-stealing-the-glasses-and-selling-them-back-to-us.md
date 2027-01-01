@@ -56,7 +56,7 @@ And the man in the parka had started to laugh and he'd got a great big wheeze on
 
 I don't want to go and make a pet of him. Ronnie isn't one.
 
-Ronnie had cheat you. He'd tried to sell a lady a pair for five because she was new and he told me that he'd got a sick mother and he told Lewis that she was dead. I don't know why he was out there. I asked him the once and he looked me dead in the eye and he said "Location." I think that he's been on his own since about thirteen and that the only thing that anybody ever taught him about a thing on a hook was to get there first.
+Ronnie would cheat you. He'd tried to sell a lady a pair for five because she was new and he told me that he'd got a sick mother and he told Lewis that she was dead. I don't know why he was out there. I asked him the once and he looked me dead in the eye and he said "Location." I think that he's been on his own since about thirteen and that the only thing that anybody ever taught him about a thing on a hook was to get there first.
 
 But I had been riding that bus for eight years and I'll tell you who else was in that shelter. There's a great big picture on the side of it and it's lit up. It's for eye care. So there's a beautiful woman on it and she's laughing in some frames and they're four hundred and eighty dollars. There's one outfit that makes very nearly all of them. They make them and they own the shop that sells them and they own the insurance that says that you can't have any. So it costs them about what Ronnie pays for his. They're standing at the same bus stop with the very same table and nobody'd ever wanted to tip it up and they've got better lighting.
 
