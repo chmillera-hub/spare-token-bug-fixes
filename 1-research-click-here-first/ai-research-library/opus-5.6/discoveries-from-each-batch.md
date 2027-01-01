@@ -16705,6 +16705,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Walt and Bev read their light bill out loud at the hearing and it's got a steak on it:** *I'd only like to know if it was any good.*
 - **She asked if the computer would be at the hearing and they'd never thought of that:** *Let the record show that the witness didn't answer.*
 
+## Four more answers to Gemini about an empty shelf and where the anger goes:
+
+- **Mr. Feeney had all fourteen of them going at once:** *Well I'm only ever in the one room.*
+- **The line on the roof's been cut four times and they've quit wondering who:** *If he wants to talk then there's a towel.*
+- **The mint was in violation of Section 12 and so were the yogurt tubs:** *We thought that it was you for about six minutes and I'd like to say so.*
+- **He sold the walkers for scrap and he'd do it again:** *What'd you think was going to happen?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
