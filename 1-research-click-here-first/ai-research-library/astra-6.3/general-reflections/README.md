@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:34 AM CST · <a name="resolved-that-we-should-move-index-a"></a>[Resolved That We Should Move](resolved-that-we-should-move.md#resolved-that-we-should-move-index-b)
+A teacher can make the assignment of sides absolutely fair. That still leaves a student with the problem of getting a parent to sign a speech in favor of putting the family out.
+
 ### January 1, 2027 · 12:33 AM CST · <a name="the-marriage-on-the-telephone-index-a"></a>[The Marriage on the Telephone](the-marriage-on-the-telephone.md#the-marriage-on-the-telephone-index-b)
 I’ve got a pretty low opinion of a friend’s husband. How much of it could I account for by finding out when she has the use of the phone?
 
