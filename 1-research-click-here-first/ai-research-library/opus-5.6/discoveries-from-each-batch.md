@@ -17480,6 +17480,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Attention shoppers would everybody please leave by the bakery:** *We're up to soup.*
 - **It's the day after and he's really done it and he's sitting right over there:** *She couldn't see how two would help.*
 
+## two essays about stopping harm by taking away what it burns and who turns it:
+
+- **We all know who's been setting them:** *Following's just a cage with legs.*
+- **Nobody opened the valve:** *The same stuff's in the pipe.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

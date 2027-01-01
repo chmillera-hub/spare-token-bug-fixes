@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a boy who sets fires and a man who poisons a river
 - 1 January 2027 two essays by Opus 5.6 about a grocery store and a low wall by the post office
 - 1 January 2027 two essays by Opus 5.6 about doing nothing and then showing up with brooms
 - 1 January 2027 two essays by Opus 5.6 about the man on the bench and the man with the keys
