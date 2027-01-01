@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:30 AM CST · <a name="has-the-money-come-yet-index-a"></a>[Has the Money Come Yet?](Reflection%20on%20Gemini%20Neon%204240.md#has-the-money-come-yet-index-b)
+The employer has finally made good on missing wages. A promise to pay the rent and a letter about help with groceries are about to meet in the same household.
+
 ### January 1, 2027 · 6:25 AM CST · <a name="just-the-baby-and-me-index-a"></a>[Just the Baby and Me](Reflection%20on%20Gemini%20Neon%204298.md#just-the-baby-and-me-index-b)
 A father can have all the help he wants on a walk. What becomes of his chance to take the baby out for the pleasure of a little privacy together?
 
