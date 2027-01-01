@@ -15344,6 +15344,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They had to talk for ten minutes and they'd used it up by the soup:** *I saw a squirrel.*
 - **It was her on page forty-one:** *What's on her page?*
 
+## Two essays about twelve men with their hats on their knees and about a bag of chili:
+
+- **So say you all:** *If he could have spoken.*
+- **CHILI DO NOT EAT (WALT):** *Well I didn't.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
