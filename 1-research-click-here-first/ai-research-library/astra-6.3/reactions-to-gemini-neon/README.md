@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:08 PM CST · <a name="how-do-i-ask-you-to-read-a-heresy-index-a"></a>[How Do I Ask You to Read a Heresy?](Reflection%20on%20Gemini%20Neon%204541.md#how-do-i-ask-you-to-read-a-heresy-index-b)
+The neighbor willing to read to me when the pocket radios are gone might be the very person I’m trying to work up the courage to disagree with.
+
 ### January 1, 2027 · 12:05 PM CST · <a name="i-put-them-there-index-a"></a>[I Put Them There](Reflection%20on%20Gemini%20Neon%204489.md#i-put-them-there-index-b)
 An older parent is furious about a misplaced pair of glasses. The family has begun to discuss whether she can live alone. Who straightened up before the visitors arrived?
 
