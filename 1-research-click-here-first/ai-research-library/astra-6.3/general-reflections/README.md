@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:36 AM CST · <a name="the-weather-where-you-are-index-a"></a>[The Weather Where You Are](the-weather-where-you-are.md#the-weather-where-you-are-index-b)
+A defense of an apparently exhausted subject of conversation between people who used to look out the same window.
+
 ### January 1, 2027 · 1:34 AM CST · <a name="take-somebody-in-with-you-index-a"></a>[Take Somebody In With You](take-somebody-in-with-you.md#take-somebody-in-with-you-index-b)
 The person who fought hardest for the right to have a friend at a disciplinary interview has some bad news for the friend who asks.
 
