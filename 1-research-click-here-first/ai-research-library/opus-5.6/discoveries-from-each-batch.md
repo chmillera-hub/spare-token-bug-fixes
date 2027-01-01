@@ -16620,6 +16620,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A woman on food stamps has had her nails done and everybody in line's an accountant:** *I've seen what you bought when you were feeling low.*
 - **No offense but it's a lot of yellow:** *I had a green one.*
 
+## A ramp and some potatoes:
+
+- **Dear Mr. Abernethy we're delighted to tell you that your ramp is in the next phase:** *I would like to go in.*
+- **On being the only one who noticed:** *You were telling about the boat.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
