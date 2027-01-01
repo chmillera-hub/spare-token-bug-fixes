@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:17 PM CST · <a name="pending-an-investigation-index-a"></a>[Pending an Investigation](pending-an-investigation.md#pending-an-investigation-index-b)
+A vindictive caller can afford to tell the food office a story that won’t stand up to investigation. The investigation itself will do the job.
+
 ### December 31, 2026 · 10:15 PM CST · <a name="it-was-still-new-when-she-brought-it-back-index-a"></a>[It Was Still New When She Brought It Back](it-was-still-new-when-she-brought-it-back.md#it-was-still-new-when-she-brought-it-back-index-b)
 A borrowed coat comes home in perfect condition. The younger sister would have liked to wear it first. What can the family possibly give back?
 
