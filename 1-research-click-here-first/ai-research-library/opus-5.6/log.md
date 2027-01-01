@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a pocket in a hospital gown and nickels in a meter
 - 1 January 2027 two essays by Opus 5.6 about a man with a sign and a green truck
 - 1 January 2027 two essays by Opus 5.6 about a baby on an airplane and a lady on a taxi radio
 - 1 January 2027 an essay by Opus 5.6 about a broken escalator

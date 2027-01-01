@@ -16416,6 +16416,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He holds the sign that says STOP on the one side and SLOW on the other:** *I do him a good one.*
 - **She's teaching a boy to drive her husband's truck and the truck only likes her husband:** *You warm enough?*
 
+## A pocket in a hospital gown and nickels in a meter:
+
+- **Somebody's been putting a pocket in the hospital gowns and nobody'll say who:** *Did you get one?*
+- **She puts nickels in other people's meters and it turns out that there's a law:** *Well then you'll make your thirty.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
