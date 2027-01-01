@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:22 PM CST · <a name="if-he-asks-for-me-index-a"></a>[If He Asks for Me](if-he-asks-for-me.md#if-he-asks-for-me-index-b)
+A promise made at a deathbed turns on the difference between asking for a daughter and asking about her. Can a brother afford to get it wrong?
+
 ### December 31, 2026 · 7:20 PM CST · <a name="i-told-you-what-i-make-index-a"></a>[I Told You What I Make](i-told-you-what-i-make.md#i-told-you-what-i-make-index-b)
 The wages of the new hire are confidential. How did the boss get to hear what both of us make, and what happens to the pleasure I take in teaching you the trade?
 
