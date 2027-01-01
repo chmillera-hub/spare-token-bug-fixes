@@ -16260,6 +16260,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They washed her feet and they gave him a lantern:** *He owns the chandelier.*
 - **She saw the whole school play through a window with a hat on that said ASK ME ABOUT OUR FRIES:** *She made the sheet!*
 
+## when you'd thought that it was only you:
+
+- **They got it out of the king in 1215 that a cup's got to be a cup:** *They had me doing it for them.*
+- **We're all doing great at the thirtieth reunion and there are forty of us out in the parking lot:** *There isn't any lake.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
