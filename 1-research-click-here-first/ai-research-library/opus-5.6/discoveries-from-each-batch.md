@@ -16733,6 +16733,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're playing house under the table and somebody's got to say sorry:** *There wasn't a but on it.*
 - **The corkboard in the lobby used to say NO thirty-one times:** *I have a second chair.*
 
+## Four more answers to Gemini about letting somebody in:
+
+- **She's throwing out her pictures and she wants somebody there who won't talk her out of it:** *Because you didn't know yet.*
+- **Bernadette's in the bathtub with her clothes on because the doorbell rang:** *I'm going to tell you what's in my purse.*
+- **He's the most generous man on the block and nobody can stand him:** *He was letting her.*
+- **She drew a circle on the map with a saucer and by the nineteenth she'd quit:** *It's four blocks. I had to sit down on a hydrant.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
