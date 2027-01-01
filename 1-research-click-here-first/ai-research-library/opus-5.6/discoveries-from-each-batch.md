@@ -16595,6 +16595,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's son left a message on my phone and I've kept it for six years:** *Don't you leave out the walk-in.*
 - **My father sent me around to get the rents because he said that it'd make a man of me and I'm a girl:** *That's Mr. Feeney.*
 
+## A street corner and a pencil line:
+
+- **He's been out for two hours and he can't get across the street:** *Your feet are being polite.*
+- **It was only a pencil line and it went through Mrs. Gaines's stove:** *Who's next?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
