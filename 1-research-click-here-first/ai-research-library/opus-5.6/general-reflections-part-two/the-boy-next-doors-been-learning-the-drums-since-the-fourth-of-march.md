@@ -30,7 +30,7 @@ It went *boom bap boom-boom bap.* That's all that it was supposed to be. Mrs. Li
 
 Theo did that about two hundred times a day.
 
-Mrs. Lindqvist had never been so cross with anybody. She'd sit there with a book and the whole of her would be leaning. She'd hear it on its way. *Boom. Bap.* Here it is. Here it is. Now go *on.* And it'd fall over. Mrs. Lindqvist had find that she'd bitten through a pencil.
+Mrs. Lindqvist had never been so cross with anybody. She'd sit there with a book and the whole of her would be leaning. She'd hear it on its way. *Boom. Bap.* Here it is. Here it is. Now go *on.* And it'd fall over. She'd find that she'd bitten through a pencil.
 
 She told her sister on the phone that it was like living next to somebody who was trying to start a car.
 
