@@ -16929,6 +16929,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Rules for driving somebody who's crying in the back:** *If you have got to tell them something then tell them what street it is.*
 - **The day after everybody's gone home:** *What's left here's the one who does the towels.*
 
+## an address book and the top of a house:
+
+- **Who gets told first:** *You've got to pick whose afternoon's going to be over.*
+- **What a roofer knows about you:** *You look like a party where nobody's been told that there's anybody else there.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
