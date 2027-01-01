@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:10 AM CST · <a name="the-refund-came-to-me-index-a"></a>[The Refund Came to Me](Reflection%20on%20Gemini%20Neon%204475.md#the-refund-came-to-me-index-b)
+I’m happy to give up all interest in what happened to the groceries I gave away. The store has just credited my account for the contents of the bag.
+
 ### January 1, 2027 · 5:07 AM CST · <a name="turn-left-at-the-fish-index-a"></a>[Turn Left at the Fish](Reflection%20on%20Gemini%20Neon%204474.md#turn-left-at-the-fish-index-b)
 A tenant takes a ceramic fish along when she moves. Somebody who never met her has been counting on it to find the way back from a friend’s apartment.
 
