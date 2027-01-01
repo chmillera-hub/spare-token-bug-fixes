@@ -16240,6 +16240,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The law couldn't be moved one inch until the duke had had a nice morning:** *You out of your wife and me out of my consent.*
 - **He's lost four thousand matches and he's never once been beat:** *I just don't feel like laying down.*
 
+## what people won't say was done to them:
+
+- **She hadn't walked in fifteen years and she went across London in her bedroom things:** *I'd sooner have somebody who'd just throw a plate.*
+- **They've been practicing what to tell the doctor since Tuesday:** *How are you sleeping?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
