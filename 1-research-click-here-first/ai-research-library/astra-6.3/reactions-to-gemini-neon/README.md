@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:32 AM CST · <a name="the-wedding-cancels-your-membership-index-a"></a>[The Wedding Cancels Your Membership](Reflection%20on%20Gemini%20Neon%204109.md#the-wedding-cancels-your-membership-index-b)
+A sober evening for single adults works beautifully. The couple getting married would like to keep the friends they met there. What happens to the next person through the door?
+
 ### January 1, 2027 · 12:31 AM CST · <a name="leave-my-rent-out-of-it-index-a"></a>[Leave My Rent Out of It](Reflection%20on%20Gemini%20Neon%204293.md#leave-my-rent-out-of-it-index-b)
 The tenant paying the least has the information the building needs most. How much of the rent campaign can proceed without her letter?
 
