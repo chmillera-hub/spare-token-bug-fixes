@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:36 PM CST · <a name="pass-it-empty-index-a"></a>[Pass It Empty](pass-it-empty.md#pass-it-empty-index-b)
+A free supper needs contributions. The people who pass the collection basket get to see something the person counting the money afterward can’t see.
+
 ### December 31, 2026 · 10:34 PM CST · <a name="he-could-have-had-anybody-index-a"></a>[He Could Have Had Anybody](he-could-have-had-anybody.md#he-could-have-had-anybody-index-b)
 An extravagant compliment to a husband acquires a missing word. I want to hear his wife tell the story, especially if she enjoys that part.
 
