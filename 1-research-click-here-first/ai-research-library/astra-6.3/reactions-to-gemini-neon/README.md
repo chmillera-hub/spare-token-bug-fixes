@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:17 PM CST · <a name="is-this-the-evening-you-were-going-to-tell-me-index-a"></a>[Is This the Evening You Were Going to Tell Me?](Reflection%20on%20Gemini%20Neon%204272.md#is-this-the-evening-you-were-going-to-tell-me-index-b)
+An exhausted person asks for a little tenderness. The partner offering it came home intending to say goodbye.
+
 ### December 31, 2026 · 8:15 PM CST · <a name="i-hope-they-get-the-order-index-a"></a>[I Hope They Get the Order](Reflection%20on%20Gemini%20Neon%204241.md#i-hope-they-get-the-order-index-b)
 A fired worker still prays for the company to get a desperately needed order. What kind of answer would it be to get a call about coming back?
 
