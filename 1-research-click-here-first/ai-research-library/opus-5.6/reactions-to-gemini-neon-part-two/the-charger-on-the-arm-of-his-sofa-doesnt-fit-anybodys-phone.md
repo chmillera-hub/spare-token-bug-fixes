@@ -70,7 +70,7 @@ Her dad had got there in forty minutes. She'd fallen asleep by then because she'
 
 Al was in the chair and he hadn't put the TV on and he'd been sitting there listening to somebody breathe in that room. Al told me that he'd forgotten what it does to a house and you could feel it clear up in the attic.
 
-And her father had stood there in the door with the sleet on his shoulders. He's a big bald man. Al had looked at his girl with that brown thing pulled up to her ear and only her nose out and he couldn't say a word. He had just got ahold of Al's hand and hung on to it.
+And her father had stood there in the door with the sleet on his shoulders. He's a big bald man. He'd looked at his girl with that brown thing pulled up to her ear and only her nose out and he couldn't say a word. He had just got ahold of Al's hand and hung on to it.
 
 She's been back since then. Her name's Tess and she goes to the college and she'd brought over a pie.
 
