@@ -38,7 +38,7 @@ Lou's got the diner over the way. It doesn't open until six.
 
 Lou had been watching them through the glass. He's a big sour man and he'll tell you that he hates everybody. Lou had seen that box go up and he'd said that it wouldn't last. And on the Monday he had been standing at the window with his coffee and there was that row of backs. He could see that the boy had got his hands up inside of his own shirt to keep them warm and he was so ashamed of it.
 
-And it just walked in on him and it was his grandfather. Lou had had a farm in someplace with a lot of *z*s in it and it was three miles to the school and the old woman would put a hot potato in each of your pockets. You'd hold on to it the whole way there. And then it was your lunch.
+And it just walked in on him and it was his grandfather. He'd had a farm in someplace with a lot of *z*s in it and it was three miles to the school and the old woman would put a hot potato in each of your pockets. You'd hold on to it the whole way there. And then it was your lunch.
 
 He'd got a fifty-pound sack in the back.
 
@@ -54,11 +54,11 @@ Denny had got his in both hands and he'd shut his eyes. He told me that it went 
 
 It was about three weeks in that he'd showed up.
 
-There was a man in the line and he'd got no hat on. Lou was about forty and his one eye was swelled. He wasn't waiting for any bus. And Mrs. Baptiste had looked down because you do look down in that weather and there was the boot. It had got a big notch out of the heel. Mrs. Baptiste had seen that notch every morning for two days until it snowed again.
+There was a man in the line and he'd got no hat on. He was about forty and his one eye was swelled. He wasn't waiting for any bus. And Mrs. Baptiste had looked down because you do look down in that weather and there was the boot. It had got a big notch out of the heel. Mrs. Baptiste had seen that notch every morning for two days until it snowed again.
 
 She didn't say it out loud and she'd only looked at Lou.
 
-I'd like to be able to tell you that they were all so good about it. Well they weren't. It went down the line without a word like a cold draft and everybody'd got their backs up and that hat had been Denny's and there was one of them who'd spat. And the man had known. Denny had seen them see it. He'd got his chin stuck out and he was daring somebody to start. I don't know what his story was. Denny didn't offer one and nobody'd asked him and it may be that there wasn't any.
+I'd like to be able to tell you that they were all so good about it. Well they weren't. It went down the line without a word like a cold draft and everybody'd got their backs up and that hat had been Denny's and there was one of them who'd spat. And the man had known. He'd seen them see it. He'd got his chin stuck out and he was daring somebody to start. I don't know what his story was. He didn't offer one and nobody'd asked him and it may be that there wasn't any.
 
 And Lou had got the one potato left in the pail and he had looked at it for some time.
 
@@ -68,7 +68,7 @@ The man didn't say anything.
 
 "It's four below" said Lou. He'd held it out and he wasn't being sweet. Lou had held it out like you'd hand a man a wrench. "I'm not going to stand here and eat it in front of you. I'd look as dumb as you do."
 
-And he'd took it. He'd got it up against his chest with both his arms around it and he went off down the road like that with his bad boot going *clup* and he never said thanks. Lou's never been back.
+And he'd took it. He'd got it up against his chest with both his arms around it and he went off down the road like that with his bad boot going *clup* and he never said thanks. He's never been back.
 
 Mrs. Baptiste says that it was a waste of a good potato. Denny doesn't think so. They've been going at it since February.
 
