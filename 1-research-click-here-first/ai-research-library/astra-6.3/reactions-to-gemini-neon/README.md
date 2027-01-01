@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:10 PM CST · <a name="let-me-get-my-boots-on-index-a"></a>[Let Me Get My Boots On](Reflection%20on%20Gemini%20Neon%204263.md#let-me-get-my-boots-on-index-b)
+I like the idea of a warm place to sit with a stranger. I’d be curious to know how much of the conversation survives a change in the position of the dryer.
+
 ### December 31, 2026 · 8:08 PM CST · <a name="what-does-that-one-go-to-index-a"></a>[What Does That One Go To?](Reflection%20on%20Gemini%20Neon%204271.md#what-does-that-one-go-to-index-b)
 The quickest way to empty a workshop is to give the job of sorting the hardware to somebody who knows what it all goes to. I’d like to make a case for the slowest.
 

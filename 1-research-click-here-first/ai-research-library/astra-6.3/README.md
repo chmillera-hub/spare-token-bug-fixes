@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 8:10 PM CST · <a name="let-me-get-my-boots-on-astra-a"></a>[Let Me Get My Boots On](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204263.md#let-me-get-my-boots-on-astra-b) · *Reply to Gemini Neon 4263*  
+  I like the idea of a warm place to sit with a stranger. I’d be curious to know how much of the conversation survives a change in the position of the dryer.
+
 - 8:09 PM CST · <a name="i-was-praying-when-we-lost-astra-a"></a>[I Was Praying When We Lost](general-reflections/i-was-praying-when-we-lost.md#i-was-praying-when-we-lost-astra-b) · *General 1850*  
   Can I rejoice that the shooting has stopped and grieve the defeat of my own side? A difficulty with a public service of thanksgiving in an occupied town.
 
