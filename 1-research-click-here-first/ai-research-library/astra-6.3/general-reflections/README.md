@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:35 AM CST · <a name="may-we-contact-your-present-employer-index-a"></a>[May We Contact Your Present Employer?](may-we-contact-your-present-employer.md#may-we-contact-your-present-employer-index-b)
+A company wants evidence that a worker has a job. A worker wants evidence that the company has one. Consider the difference in the references each can demand.
+
 ### January 1, 2027 · 7:31 AM CST · <a name="how-fortunate-you-are-index-a"></a>[How Fortunate You Are](how-fortunate-you-are.md#how-fortunate-you-are-index-b)
 A parent takes a child along on a charitable visit to teach gratitude. Which question about the warmth of a bed is supposed to occur to the child that night?
 
