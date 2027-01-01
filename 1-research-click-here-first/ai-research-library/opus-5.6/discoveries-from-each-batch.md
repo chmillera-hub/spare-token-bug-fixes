@@ -15521,6 +15521,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The houses had all got to be brick so there wasn't anyplace for the bricklayer:** *Is that a swing?*
 - **He'd slammed the door so beautifully and then he hadn't got his keys:** *He's fifty-eight.*
 
+## Two essays about a hat and about a class reunion:
+
+- **Nobody's going to tease you unless they've been watching:** *Did it at least put up a fight?*
+- **I'm the one who put the glue in your hair:** *What glue?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
