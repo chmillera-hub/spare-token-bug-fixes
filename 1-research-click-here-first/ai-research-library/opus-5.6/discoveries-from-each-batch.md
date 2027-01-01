@@ -15823,6 +15823,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The shelter said that he was deaf and it's only that he speaks Portuguese:** *Nobody's been speaking to him.*
 - **He's got three hundred and twelve names to read on Saturday and he's calling up every one of them:** *I only wanted to ask you how you say it.*
 
+## Two essays about the other fellow and about a brown elbow:
+
+- **It says on the box that you need two people and she's the one who wrote it:** *I've been crossed out before but I never had it done by a bed.*
+- **She gave away all of her father's suits and now he keeps going by on the bus:** *My tailor did that.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
