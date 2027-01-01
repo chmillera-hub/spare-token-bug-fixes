@@ -16600,6 +16600,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's been out for two hours and he can't get across the street:** *Your feet are being polite.*
 - **It was only a pencil line and it went through Mrs. Gaines's stove:** *Who's next?*
 
+## No problem and a silver clicker:
+
+- **Gus says no problem and it's the only thing that anybody knows about him:** *That's a problem Gus.*
+- **The lady who counts the sighs in Pelham Falls:** *What else have we got that's groaning?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
