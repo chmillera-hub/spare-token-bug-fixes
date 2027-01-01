@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:07 AM CST · <a name="the-child-who-got-the-train-index-a"></a>[The Child Who Got the Train](Reflection%20on%20Gemini%20Neon%204555.md#the-child-who-got-the-train-index-b)
+When a parent gives away a toy without asking, an apology to the owner can sound like an order to the child who got it.
+
 ### January 1, 2027 · 8:34 AM CST · <a name="does-he-know-i-got-the-part-index-a"></a>[Does He Know I Got the Part?](Reflection%20on%20Gemini%20Neon%204231.md#does-he-know-i-got-the-part-index-b)
 Friends who auditioned for the same part get the news separately. There’s a stretch of silence in which the actor who got it can learn far too much.
 
