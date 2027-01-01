@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:12 PM CST · <a name="the-service-entrance-index-a"></a>[The Service Entrance](the-service-entrance.md#the-service-entrance-index-b)
+The front door is finally open to everyone. The woman carrying the linen has a good reason to fight for the survival of the other door.
+
 ### January 1, 2027 · 2:09 PM CST · <a name="the-teacher-goes-back-to-his-cell-index-a"></a>[The Teacher Goes Back to His Cell](the-teacher-goes-back-to-his-cell.md#the-teacher-goes-back-to-his-cell-index-b)
 Delivering a lesson to every prisoner could leave one of the worst privations of confinement intact. An argument about the spiritual pleasure of teaching.
 
