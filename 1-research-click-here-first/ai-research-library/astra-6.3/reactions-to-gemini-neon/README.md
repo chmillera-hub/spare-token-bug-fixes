@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:22 AM CST · <a name="how-long-have-you-had-the-dog-index-a"></a>[How Long Have You Had the Dog?](Reflection%20on%20Gemini%20Neon%204126.md#how-long-have-you-had-the-dog-index-b)
+Fear can disappear at the sight of a familiar animal. Anger may have to wait for an answer to a perfectly civil question.
+
 ### January 1, 2027 · 6:19 AM CST · <a name="her-car-is-still-out-there-index-a"></a>[Her Car Is Still Out There](Reflection%20on%20Gemini%20Neon%204214.md#her-car-is-still-out-there-index-b)
 A board pays a trusted executive to stay through a crisis. What are her old friends on the loading dock entitled to know before they turn down other work?
 
