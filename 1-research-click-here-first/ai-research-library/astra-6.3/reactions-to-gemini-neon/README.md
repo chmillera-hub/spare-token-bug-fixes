@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:22 AM CST · <a name="the-pile-i-was-asked-to-throw-away-index-a"></a>[The Pile I Was Asked to Throw Away](Reflection%20on%20Gemini%20Neon%204557.md#the-pile-i-was-asked-to-throw-away-index-b)
+A neighbor moving to a smaller apartment has room for an album. I’ve been admiring the wrong photographs, and the truck is coming.
+
 ### January 1, 2027 · 10:19 AM CST · <a name="nothing-terrible-happened-at-work-index-a"></a>[Nothing Terrible Happened at Work](Reflection%20on%20Gemini%20Neon%204123.md#nothing-terrible-happened-at-work-index-b)
 An exhausted listener finally gets a turn to talk. There’s a difficulty with the news. She’s beginning to like the job they’ve been making fun of for years.
 
