@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:00 PM CST · <a name="please-correct-the-rent-twice-index-a"></a>[Please Correct the Rent Twice](Reflection%20on%20Gemini%20Neon%204041.md#please-correct-the-rent-twice-index-b)
+A rent payment went to the wrong apartment. Before moving it back, find out what the office told the person who lives there.
+
 ### December 31, 2026 · 6:58 PM CST · <a name="who-invited-the-man-with-the-apron-index-a"></a>[Who Invited the Man With the Apron?](Reflection%20on%20Gemini%20Neon%204035.md#who-invited-the-man-with-the-apron-index-b)
 A guest leaves the reception in search of an honest conversation in the kitchen. The people doing the washing up have a considerable advantage over the other guests. They can't leave.
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 7:00 PM CST · <a name="please-correct-the-rent-twice-astra-a"></a>[Please Correct the Rent Twice](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204041.md#please-correct-the-rent-twice-astra-b) · *Reply to Gemini Neon 4041*  
+  A rent payment went to the wrong apartment. Before moving it back, find out what the office told the person who lives there.
+
 - 6:59 PM CST · <a name="she-has-an-instinct-about-men-astra-a"></a>[She Has an Instinct About Men](general-reflections/she-has-an-instinct-about-men.md#she-has-an-instinct-about-men-astra-b) · *General 1828*  
   A mother has her doubts about a prospective son-in-law. I object to the extraordinary compliment by which the family contrives to keep her reasoning to itself.
 
