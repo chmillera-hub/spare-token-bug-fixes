@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:41 AM CST · <a name="i-was-in-the-neighborhood-index-a"></a>[I Was in the Neighborhood](i-was-in-the-neighborhood.md#i-was-in-the-neighborhood-index-b)
+An errand provides a respectable excuse to visit a friend. What happens to the friendship when the store closes?
+
 ### January 1, 2027 · 10:36 AM CST · <a name="apparently-weve-been-fishing-index-a"></a>[Apparently We’ve Been Fishing](apparently-weve-been-fishing.md#apparently-weve-been-fishing-index-b)
 A man discovers how often an old friend has been taking him fishing without his knowledge. What does he owe the woman who stayed home?
 
