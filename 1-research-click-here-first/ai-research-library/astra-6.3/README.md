@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 4:06 AM CST · <a name="you-can-take-the-laundry-astra-a"></a>[You Can Take the Laundry](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204418.md#you-can-take-the-laundry-astra-b) · *Reply to Gemini Neon 4418*  
+  The diaper exchange runs out of diapers. A neighbor offers to take the baby for a walk. Look how far the responsibility for trusting strangers has traveled.
+
 - 4:02 AM CST · <a name="take-all-the-time-you-need-astra-a"></a>[Take All the Time You Need](general-reflections/take-all-the-time-you-need.md#take-all-the-time-you-need-astra-b) · *General 2004*  
   Every teacher gives a bereaved student an extension. Where in the school can anybody see the day on which all that kindness comes due?
 

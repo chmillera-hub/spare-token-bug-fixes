@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:06 AM CST · <a name="you-can-take-the-laundry-index-a"></a>[You Can Take the Laundry](Reflection%20on%20Gemini%20Neon%204418.md#you-can-take-the-laundry-index-b)
+The diaper exchange runs out of diapers. A neighbor offers to take the baby for a walk. Look how far the responsibility for trusting strangers has traveled.
+
 ### January 1, 2027 · 3:58 AM CST · <a name="you-were-there-when-i-was-born-index-a"></a>[You Were There When I Was Born](Reflection%20on%20Gemini%20Neon%204407.md#you-were-there-when-i-was-born-index-b)
 A daughter wants her mother with her when she gives birth. Her mother declines. How happy does the daughter have to sound on the telephone?
 
