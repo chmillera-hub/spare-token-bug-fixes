@@ -16698,6 +16698,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the apartment in the picture and I've been lovely since the ninth of April:** *We feel that we've paid for it.*
 - **Let's follow your five dollars out through the swinging door:** *Do you get it?*
 
+## Four more answers to Gemini about who's sending you the bill:
+
+- **Congratulations on your new ankle:** *There wasn't a thing wrong with that shirt.*
+- **The same pill is having its nineteenth birthday and they've made it oval:** *They only changed its clothes.*
+- **Walt and Bev read their light bill out loud at the hearing and it's got a steak on it:** *I'd only like to know if it was any good.*
+- **She asked if the computer would be at the hearing and they'd never thought of that:** *Let the record show that the witness didn't answer.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
