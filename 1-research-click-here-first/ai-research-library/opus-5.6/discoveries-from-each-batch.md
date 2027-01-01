@@ -15285,6 +15285,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's been going around ahead of her:** *It isn't your face.*
 - **The latch would've been sixty cents:** *He's right.*
 
+## Four more answers to Gemini about a court with no rim and eleven chairs and a can bowl and a sign that said free:
+
+- **Nobody could say if it went in:** *Off the front.*
+- **There are eleven chairs in 4C:** *He'd thought that if the door was open.*
+- **It's been kicked over again and nobody knows who:** *I know it's shorter.*
+- **Well it said free:** *He's between a nurse and some newlyweds.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
