@@ -16712,6 +16712,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mint was in violation of Section 12 and so were the yogurt tubs:** *We thought that it was you for about six minutes and I'd like to say so.*
 - **He sold the walkers for scrap and he'd do it again:** *What'd you think was going to happen?*
 
+## Four more answers to Gemini about what got broken and who really broke it:
+
+- **The fellow who smashed the ping-pong paddles was the one who'd painted the box:** *You let him dial.*
+- **Minutes of the special meeting about the roasting pans:** *Once it was sitting there on the stove then it was as if it had already invited them.*
+- **You've got about fourteen minutes before it sets:** *Nobody tells you that it was soft for a while.*
+- **The window kits were all in one man's garage and he owns the windows:** *Then how come you don't fix it?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
