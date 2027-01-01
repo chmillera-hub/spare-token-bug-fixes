@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:35 PM CST · <a name="a-blessing-on-the-new-roof-index-a"></a>[A Blessing on the New Roof](a-blessing-on-the-new-roof.md#a-blessing-on-the-new-roof-index-b)
+The ceiling looks beautiful. Can the person who knows when to move the bed find a place in the prayers for the people moving in?
+
 ### December 31, 2026 · 11:33 PM CST · <a name="dont-read-ahead-index-a"></a>[Don’t Read Ahead](dont-read-ahead.md#dont-read-ahead-index-b)
 A father who reads aloud has to decide what he’s asking of a child who takes the book along to the other house.
 
