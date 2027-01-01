@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a man who calls in sick to nobody and a statue who got down
 - 1 January 2027 two essays by Opus 5.6 about a dictionary that won't ever get done and a dress with beads on it
 - 1 January 2027 two essays by Opus 5.6 about a watch with three letters on it and two people practicing for the doctor
 - 1 January 2027 two essays by Opus 5.6 about a law that got moved on a nice morning and a wrestler who's paid to lose

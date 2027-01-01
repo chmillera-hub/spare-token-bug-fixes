@@ -16250,6 +16250,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'll take him sixteen hundred years and he's up to about D:** *It's cold to stand out there and lie.*
 - **She only put it on to see if the zipper worked:** *I'd try the kitchen.*
 
+## who's out sick and what the founder wanted:
+
+- **He called in sick to a place where he doesn't work:** *I don't think that it's the flu.*
+- **The founder's got down off of his block and he'd like to see what they've done with it:** *Do they use it?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
