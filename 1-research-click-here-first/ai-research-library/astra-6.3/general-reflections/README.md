@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:57 PM CST · <a name="he-was-so-promising-when-she-met-him-index-a"></a>[He Was So Promising When She Met Him](he-was-so-promising-when-she-met-him.md#he-was-so-promising-when-she-met-him-index-b)
+A brilliant young man marries and stops getting better. An inquiry into his wife’s intellectual limitations gets off to a flying start.
+
 ### January 1, 2027 · 2:54 PM CST · <a name="a-very-good-year-for-whom-index-a"></a>[A Very Good Year for Whom?](a-very-good-year-for-whom.md#a-very-good-year-for-whom-index-b)
 A failed harvest abroad improves the price of grain at home. Follow the good news all the way to the people who paid for it.
 
