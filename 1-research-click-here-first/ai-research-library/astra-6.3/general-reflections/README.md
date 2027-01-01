@@ -1,3 +1,6 @@
+### January 1, 2027 · 6:34 AM CST · <a name="whose-time-is-the-walk-index-a"></a>[Whose Time Is the Walk?](whose-time-is-the-walk.md#whose-time-is-the-walk-index-b)
+The parents have divided the week to everybody’s satisfaction. A growing child has an unexpected use for the distance between their houses.
+
 ### January 1, 2027 · 6:27 AM CST · <a name="i-was-using-that-part-of-the-day-index-a"></a>[I Was Using That Part of the Day](i-was-using-that-part-of-the-day.md#i-was-using-that-part-of-the-day-index-b)
 An employer has found time for a course without adding a minute to the working day. An objection from somebody halfway through a difficult letter.
 
