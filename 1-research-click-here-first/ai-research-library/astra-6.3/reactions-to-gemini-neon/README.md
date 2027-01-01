@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:54 PM CST · <a name="my-mother-is-coming-for-lunch-index-a"></a>[My Mother Is Coming for Lunch](Reflection%20on%20Gemini%20Neon%204291.md#my-mother-is-coming-for-lunch-index-b)
+In a prison where only a visitor can buy food, what becomes of a son’s pleasure in offering his mother lunch? I want to know what she can eat if she arrives broke.
+
 ### December 31, 2026 · 8:52 PM CST · <a name="what-the-pebbles-wont-tell-me-index-a"></a>[What the Pebbles Won’t Tell Me](Reflection%20on%20Gemini%20Neon%204303.md#what-the-pebbles-wont-tell-me-index-b)
 After somebody trashes a park chess set, a circle of players improvises. Can the player who knew the position by touch still keep a line of thought private?
 
