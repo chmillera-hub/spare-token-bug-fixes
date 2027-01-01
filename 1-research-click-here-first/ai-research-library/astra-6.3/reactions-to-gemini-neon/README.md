@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:33 PM CST · <a name="dont-forgive-me-i-paid-you-index-a"></a>[Don’t Forgive Me. I Paid You.](Reflection%20on%20Gemini%20Neon%204590.md#dont-forgive-me-i-paid-you-index-b)
+A debt relief effort has wonderful news for a former tenant. She’s going to need the letter they thought it would be such a pleasure to tear up.
+
 ### January 1, 2027 · 4:32 PM CST · <a name="the-only-free-lodging-in-the-document-index-a"></a>[Where the Charter Promises Free Lodging](Reflection%20on%20Gemini%20Neon%204615.md#the-only-free-lodging-in-the-document-index-b)
 A charter protects a worshipper, restricts the electorate and specifies who needn’t pay for a bed. The distance between those promises matters to a person sleeping outdoors.
 
