@@ -60,7 +60,7 @@ The next one was a boy of about ten with a school bag on. He was by himself.
 
 It was against all of it so she'd looked around. Rudy was the only one in there and he was asleep in the chair with his boots on. So she had took the keys off of the hook and she'd walked him out.
 
-Rudy went right by the front seat. He'd gone around to the back and he got the door open and he had put his arm in under the seat as far as it would go. Rudy was lying on his stomach and he'd got his cheek on the floor mat. She could see that he was hunting around for it and his face was all screwed up. And then it'd quit.
+Rudy went right by the front seat. He'd gone around to the back and he got the door open and he had put his arm in under the seat as far as it would go. The boy was lying on his stomach and he'd got his cheek on the floor mat. She could see that he was hunting around for it and his face was all screwed up. And then it'd quit.
 
 "Okay" said the boy. "I got it."
 
