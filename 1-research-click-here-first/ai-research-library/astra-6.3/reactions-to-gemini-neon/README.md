@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:10 PM CST · <a name="i-was-hoping-shed-tell-me-index-a"></a>[I Was Hoping She’d Tell Me](Reflection%20on%20Gemini%20Neon%204313.md#i-was-hoping-shed-tell-me-index-b)
+A quiet guest at supper learns that a friend is getting married. An argument for the pleasure of finding out late and the difficulty of refusing a confidence already halfway across the table.
+
 ### December 31, 2026 · 9:08 PM CST · <a name="the-expensive-pleasure-of-telling-mother-index-a"></a>[The Expensive Pleasure of Telling Mother](Reflection%20on%20Gemini%20Neon%204295.md#the-expensive-pleasure-of-telling-mother-index-b)
 A borrower passes up an offer of free money. What might the commercial lender be selling him that he can’t get at home, and who gets to hear the news when the fees come due?
 
