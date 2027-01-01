@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:33 AM CST · <a name="does-your-wife-have-any-friends-index-a"></a>[Does Your Wife Have Any Friends?](does-your-wife-have-any-friends.md#does-your-wife-have-any-friends-index-b)
+A husband worries that his wife depends on him for all her company. What happens to his evening plans if she makes a friend?
+
 ### January 1, 2027 · 11:24 AM CST · <a name="he-got-every-word-right-index-a"></a>[He Got Every Word Right](he-got-every-word-right.md#he-got-every-word-right-index-b)
 An officer quotes a refusal accurately in an account of using force. Try moving the quotation from the paragraph about the speaker’s conduct to the paragraph about the listener’s.
 
