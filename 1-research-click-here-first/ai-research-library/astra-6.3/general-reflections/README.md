@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:18 PM CST · <a name="the-morning-were-leaving-index-a"></a>[The Morning We’re Leaving](the-morning-were-leaving.md#the-morning-were-leaving-index-b)
+Somebody finally feels like going for a swim on the morning the bags are packed. A complaint about the way we arrange a vacation.
+
 ### December 31, 2026 · 8:16 PM CST · <a name="whose-name-did-she-keep-index-a"></a>[Whose Name Did She Keep?](whose-name-did-she-keep.md#whose-name-did-she-keep-index-b)
 After a divorce a woman keeps the name she took when she married. I’m interested in the length of time it took those letters to start spelling somebody else.
 
