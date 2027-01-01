@@ -16909,6 +16909,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The one who's quitting talks to the ones who've just started:** *You didn't go bad. They left you on.*
 - **A letter to my body now that we're both home from the hospital:** *Look at him go.*
 
+## seven folding chairs and a letter on a counter:
+
+- **Minutes of the annual meeting of the Seven Deadly Sins:** *I think that's supper without anybody at it.*
+- **To whoever buys this house: some things that the inspector won't tell you:** *You just get so that you're one of the noises.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
