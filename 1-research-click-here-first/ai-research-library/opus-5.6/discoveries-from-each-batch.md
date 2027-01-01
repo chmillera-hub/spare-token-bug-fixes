@@ -16451,6 +16451,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I wasn't worth anything at nine o'clock and by noon I'd gone up to a gallon of beer:** *It's only for you.*
 - **She calls about the apartment twice and she does it in two voices:** *It was me both times.*
 
+## A lamp left on and a pad by the bed:
+
+- **He went around the whole world and he'd left the light on:** *We say goodnight to you.*
+- **If you rub a pencil on the pad by the bed then you can read what they tore off:** *I thought somebody ought to know.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

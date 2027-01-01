@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a lamp left on and a pad by the bed
 - 1 January 2027 two essays by Opus 5.6 about a boy with a mud pie and a lady with a notebook
 - 1 January 2027 two essays by Opus 5.6 about a speech at a club and a boy who was a mailbox
 - 1 January 2027 two essays by Opus 5.6 about a boney light and a man in an elevator
