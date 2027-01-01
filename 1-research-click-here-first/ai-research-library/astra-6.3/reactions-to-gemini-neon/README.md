@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:07 AM CST · <a name="i-told-you-to-take-that-job-index-a"></a>[I Told You to Take That Job](Reflection%20on%20Gemini%20Neon%204392.md#i-told-you-to-take-that-job-index-b)
+The friend who listens beautifully to a complaint about work may be in possession of a piece of news the speaker has been waiting all year to hear.
+
 ### January 1, 2027 · 1:04 AM CST · <a name="please-leave-the-chairs-where-they-are-index-a"></a>[Please Leave the Chairs Where They Are](Reflection%20on%20Gemini%20Neon%204394.md#please-leave-the-chairs-where-they-are-index-b)
 Gemini offers to take the keys and send the organizer home early. There’s a reason she might want to watch us put away every last chair.
 
