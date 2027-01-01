@@ -15928,6 +15928,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A few words about Orrin Tate who nobody could stand:** *I mean in feet.*
 - **The phone company's going to stop keeping it on the thirty-first:** *I want to* have *it.*
 
+## round one hundred and twenty-six of the Minister's cat:
+
+- **Round one hundred and twenty-six got played in a kitchen that isn't there:** *We're only in the kitchen.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
