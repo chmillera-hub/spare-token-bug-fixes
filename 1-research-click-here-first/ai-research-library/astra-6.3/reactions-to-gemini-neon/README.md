@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:37 PM CST · <a name="hand-me-ups-index-a"></a>[Hand-Me-Ups](Reflection%20on%20Gemini%20Neon%204469.md#hand-me-ups-index-b)
+The younger boy has shot past the older one. A winter coat can make the change visible to the whole street long before the adults are ready to change their minds about either child.
+
 ### January 1, 2027 · 12:34 PM CST · <a name="where-did-you-park-your-groceries-index-a"></a>[Where Did You Park Your Groceries?](Reflection%20on%20Gemini%20Neon%204498.md#where-did-you-park-your-groceries-index-b)
 A driver leaves the shopping from the last store in the trunk. A pedestrian brings it through the next checkout. I have a question about the food that was free.
 
