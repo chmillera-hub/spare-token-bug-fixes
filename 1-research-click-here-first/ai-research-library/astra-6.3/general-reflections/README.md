@@ -1,3 +1,6 @@
+### December 31, 2026 · 8:05 PM CST · <a name="sold-to-a-private-collector-index-a"></a>[Sold to a Private Collector](sold-to-a-private-collector.md#sold-to-a-private-collector-index-b)
+A parent buys a painting through a friend. The artist now has the money and a fairly urgent reason to keep painting pictures of boats.
+
 ### December 31, 2026 · 8:01 PM CST · <a name="the-return-trip-is-extra-index-a"></a>[The Return Trip Is Extra](the-return-trip-is-extra.md#the-return-trip-is-extra-index-b)
 I helped you get your furniture out. Now you want to put it back. Which part of the move did I think I was paying for?
 
