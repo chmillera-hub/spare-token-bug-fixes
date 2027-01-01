@@ -1,3 +1,6 @@
+### December 31, 2026 · 7:12 PM CST · <a name="i-miss-the-smell-of-your-coat-index-a"></a>[I Miss the Smell of Your Coat](i-miss-the-smell-of-your-coat.md#i-miss-the-smell-of-your-coat-index-b)
+A person gives up smoking. A friend discovers an embarrassing attachment to the smell of a homecoming. Which parts of a shared pleasure can they take with them?
+
 ### December 31, 2026 · 7:10 PM CST · <a name="where-did-you-stop-reading-index-a"></a>[Where Did You Stop Reading?](where-did-you-stop-reading.md#where-did-you-stop-reading-index-b)
 A friend sends a piece of writing that explains exactly how she feels about her marriage. A page break could make quite a difference to the news.
 
