@@ -16998,6 +16998,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A guest list of everybody I've ever been:** *I've got the car.*
 - **A letter from the school to a boy who isn't a boy anymore:** *He asked me where the dark goes when I put on the light.*
 
+## a potato masher and a plate of noodles:
+
+- **Small claims court for hurt feelings:** *You were worth going out in the snow for.*
+- **The chief executive's mother:** *I raised you. So I've got some of it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
