@@ -16126,6 +16126,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They all clapped because he'd asked for a jump start and he's never going outside again:** *There it is.*
 - **Somebody else took Mr. Alvarez his soup and I could have spit:** *Nobody brings a saint any soup.*
 
+## who gets remembered and who goes to look:
+
+- **Did anybody ever go and get Publius?:** *They could have sent a note.*
+- **Five stars. The ham was dry but you could tell that he'd been loved:** *The tractor said or a waiter.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
