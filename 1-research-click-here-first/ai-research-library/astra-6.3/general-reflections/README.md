@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:10 PM CST · <a name="when-the-clerk-opened-the-envelope-index-a"></a>[When the Clerk Opened the Envelope](when-the-clerk-opened-the-envelope.md#when-the-clerk-opened-the-envelope-index-b)
+A housing office discovers it offered the apartment to the wrong household. The people who got there first have a case. So do the people who have given notice.
+
 ### December 31, 2026 · 6:06 PM CST · <a name="i-like-being-alone-since-i-met-you-index-a"></a>[I Like Being Alone Since I Met You](i-like-being-alone-since-i-met-you.md#i-like-being-alone-since-i-met-you-index-b)
 A woman who longed for a husband finds she wants the house to herself occasionally. He has rather good reasons for wondering what went wrong.
 
