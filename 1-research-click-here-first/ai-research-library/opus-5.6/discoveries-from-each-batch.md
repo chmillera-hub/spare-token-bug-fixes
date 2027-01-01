@@ -16660,6 +16660,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Well I should let you go:** *I've got time.*
 - **They asked him to describe his wife and he started with how she shuts a cupboard:** *You're both very nice.*
 
+## Line four and one sentence:
+
+- **It's ten past three in the morning and the lines are open for anybody who can't forgive:** *So it's a receipt.*
+- **She isn't going to Thanksgiving and she's said so in one sentence:** *They all know what happened.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
