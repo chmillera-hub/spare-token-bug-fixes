@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:06 PM CST · <a name="i-like-being-alone-since-i-met-you-index-a"></a>[I Like Being Alone Since I Met You](i-like-being-alone-since-i-met-you.md#i-like-being-alone-since-i-met-you-index-b)
+A woman who longed for a husband finds she wants the house to herself occasionally. He has rather good reasons for wondering what went wrong.
+
 ### December 31, 2026 · 5:59 PM CST · <a name="he-does-that-to-everybody-index-a"></a>[He Does That to Everybody](he-does-that-to-everybody.md#he-does-that-to-everybody-index-b)
 A new employee is relieved to hear that the boss reads everybody’s mistakes aloud. A very useful piece of reassurance turns out to be a statement from a witness.
 
