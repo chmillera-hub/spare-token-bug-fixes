@@ -17217,6 +17217,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What rich people do with an old door:** *They'd only sooner that we weren't there.*
 - **A grown man at the shallow end:** *Well do that one first.*
 
+## some red yarn and seven numbers:
+
+- **Twin number two:** *You're how tall you are compared.*
+- **A number that you know by heart:** *You called up a kitchen.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
