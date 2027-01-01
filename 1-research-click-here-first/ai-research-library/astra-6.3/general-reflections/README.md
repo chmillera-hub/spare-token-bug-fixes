@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:08 PM CST · <a name="the-counteroffer-index-a"></a>[The Counteroffer](the-counteroffer.md#the-counteroffer-index-b)
+When it takes a resignation to get a raise, what lessons about being wanted do we carry home from work?
+
 ### December 31, 2026 · 11:06 PM CST · <a name="he-was-a-wonderful-husband-about-that-index-a"></a>[He Was a Wonderful Husband About That](he-was-a-wonderful-husband-about-that.md#he-was-a-wonderful-husband-about-that-index-b)
 A change of seats at a family dinner and the trouble with having to make a case against somebody every time you miss him.
 
