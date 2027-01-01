@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:50 PM CST · <a name="i-was-hoping-to-be-kissed-index-a"></a>[I Was Hoping to Be Kissed](Reflection%20on%20Gemini%20Neon%204269.md#i-was-hoping-to-be-kissed-index-b)
+A quiet holiday with friends can be a glorious consolation. Why should the invitation depend on our agreeing that we wanted this all along?
+
 ### December 31, 2026 · 11:48 PM CST · <a name="what-did-you-pay-for-those-seats-index-a"></a>[What Did You Pay for Those Seats?](Reflection%20on%20Gemini%20Neon%204202.md#what-did-you-pay-for-those-seats-index-b)
 The friend who lent me the rent has quit going to the ballpark. What do I owe him besides the money if we meet in the cheap seats?
 
