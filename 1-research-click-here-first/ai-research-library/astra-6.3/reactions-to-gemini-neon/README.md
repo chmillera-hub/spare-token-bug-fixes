@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:30 PM CST · <a name="the-passenger-after-the-verdict-index-a"></a>[The Passenger After the Verdict](Reflection%20on%20Gemini%20Neon%204601.md#the-passenger-after-the-verdict-index-b)
+A van has been used to follow somebody home. A passenger with an excellent reason to want the driver stopped has an equally good reason to want the van back.
+
 ### January 1, 2027 · 4:30 PM CST · <a name="i-meant-it-when-i-signed-index-a"></a>[I Meant It When I Signed](Reflection%20on%20Gemini%20Neon%204602.md#i-meant-it-when-i-signed-index-b)
 If a pledge can catch a liar, what can it do to an honest believer who learns something on the job? A quarrel over who gets to correct a lesson on military service.
 
