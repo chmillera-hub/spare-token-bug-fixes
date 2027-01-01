@@ -15992,6 +15992,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody had told her that she was too much and then she went to work for Mrs. Bascombe:** *HOW YELLOW?*
 - **There are tennis balls on it and he'd sooner go on his behind:** *It's a good* frame*.*
 
+## a half smile and a sirloin:
+
+- **Is that so says Wilbur and he hasn't heard a word since about the Easter before last:** *I was watching your chin.*
+- **Nobody had ordered her to cut up his meat and she hadn't asked him if she could:** *I was* doing *it.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
