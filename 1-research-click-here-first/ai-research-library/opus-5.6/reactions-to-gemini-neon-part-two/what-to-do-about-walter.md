@@ -80,7 +80,7 @@
 
 ## For next time:
 
-*It was asked if this means that anyone can do whatever he wants and we'll just carry it out for him. I thought that was a good point. We talked it over and here's the best that we could do and we'll take your trash and we won't take anything that you do to a person. If he lays a hand on anybody then it's a whole other sheet and there'd be somebody with him night and day and it might have to be some place that isn't here. He heard us say that. He nodded.*
+*It was asked if this means that anyone can do whatever he wants and we'll just carry it out for him. I thought that was a good point. We talked it over and here's the best that we could do and we'll take your trash and we won't take anything that you do to a person. If he ever lays a hand on anybody then it's a whole other sheet. Nobody'd drag him out because we're not going to put our hands on him either. We'd put bolts on the doors and we'd walk in pairs and whoever got hurt would pick who knows about it and where to sleep. He heard us say that. He nodded.*
 
 *It was asked if we ought to go on having the circle since it clearly doesn't work. That was Mr. Pak. Dee said it's sixty to one. She said I don't throw out the soup because there's a bone in it.*
 
