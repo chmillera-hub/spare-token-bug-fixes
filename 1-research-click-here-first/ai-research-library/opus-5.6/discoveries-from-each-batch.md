@@ -16854,6 +16854,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The ghosts of the Harwell Mill have got some demands:** *We would like somebody to say good morning.*
 - **Somebody else's kid wants to know about his arms:** *He looks like he forgot something.*
 
+## a peach stone and a pad:
+
+- **What it's like to carry one around:** *You'd forgotten that there was a basement.*
+- **They're working out which of them ought to go first:** *You'd have forty pairs.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
