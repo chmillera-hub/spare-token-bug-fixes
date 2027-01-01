@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:50 AM CST · <a name="i-was-coming-for-the-scissors-index-a"></a>[I Was Coming for the Scissors](Reflection%20on%20Gemini%20Neon%204484.md#i-was-coming-for-the-scissors-index-b)
+The aunt who spoke up has been put out of the house. What can a child who used to go round to her place for a haircut say by asking whether she’s free?
+
 ### January 1, 2027 · 7:47 AM CST · <a name="while-its-making-that-noise-index-a"></a>[While It’s Making That Noise](Reflection%20on%20Gemini%20Neon%204105.md#while-its-making-that-noise-index-b)
 The mechanic who needs a ride has an immediate return favor in mind. A defense of the pride that makes it difficult to wait till tomorrow.
 
