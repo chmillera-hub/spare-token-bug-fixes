@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:15 AM CST · <a name="he-can-understand-her-index-a"></a>[He Can Understand Her](he-can-understand-her.md#he-can-understand-her-index-b)
+A marriage ends. So does a whole circle of friends’ easy access to what a woman is saying. How much of the loss belongs to the friends?
+
 ### January 1, 2027 · 7:12 AM CST · <a name="please-initial-the-punishment-index-a"></a>[Please Initial the Punishment](please-initial-the-punishment.md#please-initial-the-punishment-index-b)
 A school sends a student to keep an older person company as a disciplinary measure. Consider the extraordinary position of the person asked to sign the slip.
 
