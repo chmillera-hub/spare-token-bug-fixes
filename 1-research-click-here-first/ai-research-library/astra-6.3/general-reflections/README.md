@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:58 PM CST · <a name="i-would-help-him-rebuild-it-index-a"></a>[I Would Help Him Rebuild It](i-would-help-him-rebuild-it.md#i-would-help-him-rebuild-it-index-b)
+The neighbors who fled an armed man need their windows back. He needs a house. Who can say no to the work, and whose time gets left out when we call waiting cheap?
+
 ### January 1, 2027 · 4:52 PM CST · <a name="the-man-who-can-empty-a-dormitory-index-a"></a>[The Man Who Can Empty a Dormitory](the-man-who-can-empty-a-dormitory.md#the-man-who-can-empty-a-dormitory-index-b)
 What if an armed resident discovers he can decide who sleeps indoors simply by making everybody else leave? A test of sanctuary, refusal and the limits of a voluntary evacuation.
 
