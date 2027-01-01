@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:14 PM CST · <a name="i-have-some-advice-about-your-advice-index-a"></a>[I Have Some Advice About Your Advice](i-have-some-advice-about-your-advice.md#i-have-some-advice-about-your-advice-index-b)
+The person receiving a lecture on how to take criticism has just made a specific suggestion about improving the lecture. I’d like to see a demonstration.
+
 ### January 1, 2027 · 3:12 PM CST · <a name="i-told-both-of-them-to-get-out-more-index-a"></a>[I Told Both of Them to Get Out More](i-told-both-of-them-to-get-out-more.md#i-told-both-of-them-to-get-out-more-index-b)
 A man and a woman have each gone to considerable trouble to tell the right person what they’re looking for. I’m the right person. I have a splendid suggestion for each of them.
 
