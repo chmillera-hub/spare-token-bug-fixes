@@ -17509,6 +17509,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The one that you can't walk away from is at thirty thousand feet:** *Get in it with him and tell him when it's over.*
 - **He's been told to fire and he's looking at a woman with a casserole:** *Those were for you.*
 
+## two essays about a rumor and some tanks with nobody fighting back:
+
+- **There are three hundred people on my lawn and not one of them's ever met me:** *He's medium starch.*
+- **The mayor of nothing much writes to the mayor of a good many tanks:** *You'll have hurt Oskar and it'll be dark.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
