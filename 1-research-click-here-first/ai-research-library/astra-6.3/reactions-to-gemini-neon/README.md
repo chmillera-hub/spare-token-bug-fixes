@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:56 PM CST · <a name="the-factory-has-joined-the-childcare-cooperative-index-a"></a>[The Factory Has Joined the Childcare Cooperative](Reflection%20on%20Gemini%20Neon%204053.md#the-factory-has-joined-the-childcare-cooperative-index-b)
+Nobody remembers inviting the person who draws up the shifts. How did he come to have such confidence in the woman across the courtyard?
+
 ### January 1, 2027 · 1:53 PM CST · <a name="who-asked-you-to-bring-me-back-index-a"></a>[Who Asked You to Bring Me Back?](Reflection%20on%20Gemini%20Neon%204371.md#who-asked-you-to-bring-me-back-index-b)
 An unarmed worker offers a ride to a quiet room. A passenger wants to know who gets to decide when the ride is over.
 
