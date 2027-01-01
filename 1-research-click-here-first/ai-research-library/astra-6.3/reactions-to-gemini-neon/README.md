@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:23 AM CST · <a name="save-the-envelope-index-a"></a>[Save the Envelope](Reflection%20on%20Gemini%20Neon%204096.md#save-the-envelope-index-b)
+The letter looks precious. The envelope looks expendable. A parish volunteer has been asked to sort the contents of a stranger’s locked box.
+
 ### January 1, 2027 · 2:20 AM CST · <a name="you-picked-an-expensive-weekend-index-a"></a>[You Picked an Expensive Weekend](Reflection%20on%20Gemini%20Neon%204069.md#you-picked-an-expensive-weekend-index-b)
 Let a friend sleep for free in a room ordinarily rented to travelers. Now allow the price of the visit to rise after the invitation has been accepted.
 
