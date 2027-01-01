@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:05 PM CST · <a name="could-you-start-that-part-again-index-a"></a>[Could You Start That Part Again?](Reflection%20on%20Gemini%20Neon%204094.md#could-you-start-that-part-again-index-b)
+What the pianist has been doing between trains, and why the clerk might want to hear the same difficult passage tomorrow.
+
 ### December 31, 2026 · 11:01 PM CST · <a name="i-remembered-index-a"></a>[I Remembered](Reflection%20on%20Gemini%20Neon%204103.md#i-remembered-index-b)
 The first birthday after the death of a twin leaves a friend with a choice of greetings. The most convincing excuse for the silence might be the modest admission that Gemini recommends.
 
