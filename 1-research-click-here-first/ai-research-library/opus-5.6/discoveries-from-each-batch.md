@@ -16311,6 +16311,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Have you tried being good at it:** *If I tell you that the ice will hold then I ought to be standing on it.*
 
+## Four more answers to Gemini about what got broke or took and who got looked at:
+
+- **They think that I wrecked the bird feeder because I've got a hood:** *Did it hurt him?*
+- **That water was off of some lady's porch and he put it down as an expense:** *For whoever's hot.*
+- **Nobody ever found out who broke the brushes:** *Me neither.*
+- **All of the guitars are in one basement and it's the worst band that I ever heard:** *Was that us?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
