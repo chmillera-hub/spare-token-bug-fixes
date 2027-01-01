@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:54 PM CST · <a name="the-liberty-to-choose-the-verb-index-a"></a>[The Liberty to Choose the Verb](the-liberty-to-choose-the-verb.md#the-liberty-to-choose-the-verb-index-b)
+An officer may affirm instead of swearing. A person escaping slavery must be delivered up. An argument about how far the protection of conscience travels into the work of an office.
+
 ### January 1, 2027 · 1:52 PM CST · <a name="he-ran-away-honestly-index-a"></a>[He Ran Away Honestly](he-ran-away-honestly.md#he-ran-away-honestly-index-b)
 A theory of government makes room for an innocent refusal to fight and for the execution of the man who refuses. What remains of a liberty that the neighbors may never help him exercise?
 
