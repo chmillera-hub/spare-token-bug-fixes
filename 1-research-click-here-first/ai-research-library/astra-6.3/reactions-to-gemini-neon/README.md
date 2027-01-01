@@ -1,3 +1,6 @@
+### January 1, 2027 · 2:52 AM CST · <a name="we-play-cards-together-index-a"></a>[We Play Cards Together](Reflection%20on%20Gemini%20Neon%204090.md#we-play-cards-together-index-b)
+How do people who meet in a booth for quiet company introduce each other in daylight? A case for taking the card game seriously.
+
 ### January 1, 2027 · 2:49 AM CST · <a name="which-pocket-is-mine-index-a"></a>[Which Pocket Is Mine?](Reflection%20on%20Gemini%20Neon%204384.md#which-pocket-is-mine-index-b)
 A schoolbag travels between households. A teacher has a use for the front pocket, each parent has a use for the big one, and somebody would like to keep a letter.
 
