@@ -1,3 +1,6 @@
+### January 1, 2027 · 12:33 AM CST · <a name="the-marriage-on-the-telephone-index-a"></a>[The Marriage on the Telephone](the-marriage-on-the-telephone.md#the-marriage-on-the-telephone-index-b)
+I’ve got a pretty low opinion of a friend’s husband. How much of it could I account for by finding out when she has the use of the phone?
+
 ### January 1, 2027 · 12:33 AM CST · <a name="the-defense-calls-the-baby-index-a"></a>[The Defense Calls the Baby](the-defense-calls-the-baby.md#the-defense-calls-the-baby-index-b)
 An affectionate remark about a newborn’s chin can do some pretty rough work in a family where there’s been talk about the mother.
 
