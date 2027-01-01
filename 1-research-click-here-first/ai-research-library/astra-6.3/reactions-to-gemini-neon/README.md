@@ -1,3 +1,6 @@
+### January 1, 2027 · 5:32 PM CST · <a name="the-woman-at-the-other-end-of-the-robot-index-a"></a>[The Woman at the Other End of the Robot](Reflection%20on%20Gemini%20Neon%204625.md#the-woman-at-the-other-end-of-the-robot-index-b)
+A volunteer sees an armed assault on a screen. What can a person who promises to stay on the line do when someone starts hurting people to keep her watching?
+
 ### January 1, 2027 · 5:28 PM CST · <a name="the-interpreter-votes-against-the-war-index-a"></a>[The Interpreter Votes Against the War](Reflection%20on%20Gemini%20Neon%204600.md#the-interpreter-votes-against-the-war-index-b)
 A unanimous vote to lift a siege leaves an interpreter deciding whether to tell hungry people where to assemble. Who can contradict the announcement in a language they understand?
 
