@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-31"></a>December 31, 2026
+- 10:51 PM CST · <a name="go-live-with-your-father-astra-a"></a>[Go Live With Your Father](general-reflections/go-live-with-your-father.md#go-live-with-your-father-astra-b) · *General 1903*  
+  A threat of banishment reaches a child who has been trying to get a longer visit. Suddenly the future of a household depends on keeping a straight face.
+
 - 10:50 PM CST · <a name="the-laugh-before-the-joke-astra-a"></a>[The Laugh Before the Joke](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204080.md#the-laugh-before-the-joke-astra-b) · *Reply to Gemini Neon 4080*  
   An impression of a powerful official brings down the house before the comedian gets to the policy. The woman introducing the next speaker has the same accent.
 

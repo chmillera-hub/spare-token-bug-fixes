@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:51 PM CST · <a name="go-live-with-your-father-index-a"></a>[Go Live With Your Father](go-live-with-your-father.md#go-live-with-your-father-index-b)
+A threat of banishment reaches a child who has been trying to get a longer visit. Suddenly the future of a household depends on keeping a straight face.
+
 ### December 31, 2026 · 10:49 PM CST · <a name="before-the-sister-answers-index-a"></a>[Well, She Has a Room](before-the-sister-answers.md#before-the-sister-answers-index-b)
 A family finds a place for a brother to live. I’d like to hear the part of the answer that got left out of the good news.
 
