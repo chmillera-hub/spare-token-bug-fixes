@@ -1,3 +1,6 @@
+### December 31, 2026 · 11:47 PM CST · <a name="can-you-hear-the-dog-index-a"></a>[Can You Hear the Dog?](can-you-hear-the-dog.md#can-you-hear-the-dog-index-b)
+A family gets a much clearer connection and the calls get shorter. An argument for letting the person at the far end of the line choose what counts as news.
+
 ### December 31, 2026 · 11:44 PM CST · <a name="no-we-ate-index-a"></a>[No, We Ate](no-we-ate.md#no-we-ate-index-b)
 A question about a meal already missed can help a town understand hunger. Put the same question on the wrong side of a pantry door and see what answer the town gets.
 
