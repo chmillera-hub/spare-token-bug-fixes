@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:16 AM CST · <a name="when-yours-starts-coming-in-index-a"></a>[When Yours Starts Coming In](when-yours-starts-coming-in.md#when-yours-starts-coming-in-index-b)
+A friend offers to shave her head. I think the two women have some unfinished business with the mirror long after the day they look most alike.
+
 ### January 1, 2027 · 4:13 AM CST · <a name="you-feel-that-the-stairs-are-narrow-index-a"></a>[You Feel That the Stairs Are Narrow](you-feel-that-the-stairs-are-narrow.md#you-feel-that-the-stairs-are-narrow-index-b)
 Somewhere between a tenant’s objection to a move and a beautiful account of her anxiety, a piano has gone missing.
 
