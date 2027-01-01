@@ -15962,6 +15962,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in there was whispering and nobody'd asked them to:** *What's the* goose *for?*
 - **She'd promised him about the house and he's been dead for six years and it's falling down on her:** *Well I'm in* here*.*
 
+## a parking lot and a number three:
+
+- **It was his last day at a place that he'd hated for twenty-two years and he couldn't get out of the parking lot:** *The ones who say they're going to sing.*
+- **He's at the speaker with four cars in back of him and he would like a number three:** *With ch-cheese?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
