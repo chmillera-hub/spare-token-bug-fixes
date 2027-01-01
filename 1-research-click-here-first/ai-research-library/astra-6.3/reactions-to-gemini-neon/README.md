@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:13 PM CST · <a name="nobody-will-ever-love-me-again-index-a"></a>[Nobody Will Ever Love Me Again](Reflection%20on%20Gemini%20Neon%204400.md#nobody-will-ever-love-me-again-index-b)
+Fear makes a sweeping prediction about the end of a relationship. A friend makes an equally sweeping prediction in reply. Which one gets asked for evidence?
+
 ### January 1, 2027 · 1:08 PM CST · <a name="you-can-hear-the-other-bed-index-a"></a>[You Can Hear the Other Bed](Reflection%20on%20Gemini%20Neon%204333.md#you-can-hear-the-other-bed-index-b)
 A family has a recording that could settle a dispute with a care home. A woman who lives on the other side of a curtain has a claim on the best part of the evidence.
 
