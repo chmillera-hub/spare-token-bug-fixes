@@ -20,7 +20,7 @@ Nobody's rude to Tildy because nobody's anything. They read her the bill of fare
 
 One morning Aileen turned up with a black eye because a man had followed her and she'd told him no. And Tildy was so sorry for her and she'd fussed over it. And she'd thought too how it must be to have somebody *follow* you. Tildy could walk home at any hour there was since she was as safe as a mailbox.
 
-I'd like to stop there for a minute and there are two girls with the same apron on. One of them can't get down the street and the other one can't get a good morning. And it's the same men.
+I'd like to stop there for a minute. There are two girls with the same apron on. One of them can't get down the street and the other one can't get a good morning. And it's the same men.
 
 ## What he did:
 
