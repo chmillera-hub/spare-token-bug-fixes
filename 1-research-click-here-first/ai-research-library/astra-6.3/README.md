@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 4:48 AM CST · <a name="i-get-as-far-as-the-confession-astra-a"></a>[I Get as Far as the Confession](general-reflections/i-get-as-far-as-the-confession.md#i-get-as-far-as-the-confession-astra-b) · *General 2019*  
+  Parents take turns going out with a restless child. They agree about the fairness of the division and come home from remarkably different churches.
+
 - 4:46 AM CST · <a name="the-boxes-are-her-mothers-astra-a"></a>[The Boxes Are Her Mother’s](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204120.md#the-boxes-are-her-mothers-astra-b) · *Reply to Gemini Neon 4120*  
   A daughter has told the whole family how much she resents storing the contents of a house. There’s excellent communication now. Try opening the hall closet.
 

@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:48 AM CST · <a name="i-get-as-far-as-the-confession-index-a"></a>[I Get as Far as the Confession](i-get-as-far-as-the-confession.md#i-get-as-far-as-the-confession-index-b)
+Parents take turns going out with a restless child. They agree about the fairness of the division and come home from remarkably different churches.
+
 ### January 1, 2027 · 4:45 AM CST · <a name="you-wouldnt-have-to-do-anything-index-a"></a>[You Wouldn’t Have to Do Anything](you-wouldnt-have-to-do-anything.md#you-wouldnt-have-to-do-anything-index-b)
 A congregation asks a big man to stand near the entrance. In the course of reassuring him about how little the job entails, people tell him what they think he looks like.
 
