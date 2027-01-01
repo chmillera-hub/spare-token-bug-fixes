@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:32 AM CST · <a name="if-were-both-still-single-index-a"></a>[If We’re Both Still Single](if-were-both-still-single.md#if-were-both-still-single-index-b)
+The trouble with joking about marrying a friend in the distant future is the possibility of an enthusiastic amendment to the date.
+
 ### January 1, 2027 · 8:31 AM CST · <a name="praying-on-company-time-index-a"></a>[Praying on Company Time](praying-on-company-time.md#praying-on-company-time-index-b)
 An offer of more interesting work could put an end to a private devotion. Must a worker reveal what goes on during the dull job to be allowed to keep it?
 
