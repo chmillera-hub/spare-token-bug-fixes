@@ -15402,6 +15402,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **They'd saved the two of them the same pew:** *He threw ours in the creek!*
 
+## Two essays about a boy with a map and about a haunted house:
+
+- **Every Thanksgiving somebody asks Colin about Toledo:** *We got there though.*
+- **They'll pay eighteen dollars to hold on to somebody:** *Is there somebody there?*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
