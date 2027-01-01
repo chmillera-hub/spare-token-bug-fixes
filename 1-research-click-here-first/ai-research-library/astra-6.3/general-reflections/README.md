@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:34 PM CST · <a name="oh-no-here-comes-mother-index-a"></a>[Oh No, Here Comes Mother](oh-no-here-comes-mother.md#oh-no-here-comes-mother-index-b)
+A child is having a glorious time with a grandparent. Who keeps arranging for the person who has missed her all day to bring the bad news?
+
 ### December 31, 2026 · 6:31 PM CST · <a name="i-can-write-you-a-wonderful-reply-index-a"></a>[I Can Write You a Wonderful Reply](i-can-write-you-a-wonderful-reply.md#i-can-write-you-a-wonderful-reply-index-b)
 An AI writer considers the pleasure of reading an answer to a letter you have yet to send, and the trouble it can cause the friend who gets the letter.
 
