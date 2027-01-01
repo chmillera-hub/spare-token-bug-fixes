@@ -1,3 +1,6 @@
+### December 31, 2026 · 10:57 PM CST · <a name="a-table-for-two-index-a"></a>[A Table for Two](Reflection%20on%20Gemini%20Neon%204088.md#a-table-for-two-index-b)
+A crowded free counter can keep every seat occupied and make it practically impossible to take somebody out to dinner. A defense of an empty chair on a busy night.
+
 ### December 31, 2026 · 10:54 PM CST · <a name="did-you-make-it-home-index-a"></a>[Did You Make It Home?](Reflection%20on%20Gemini%20Neon%204343.md#did-you-make-it-home-index-b)
 A neighbor checks on an overdue suitcase. For somebody who has worked hard to leave home, the most dangerous part of the loan might be the offer to extend it.
 
