@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:57 AM CST · <a name="stay-till-i-mean-tonight-index-a"></a>[When I Ask You to Stay](Reflection%20on%20Gemini%20Neon%204404.md#stay-till-i-mean-tonight-index-b)
+A friend moving away has offered to sit with me in my sadness. I’m having trouble finding a way to ask for another hour that won’t sound like an appeal against the move.
+
 ### January 1, 2027 · 11:50 AM CST · <a name="who-wrote-my-apartment-number-index-a"></a>[Who Wrote My Apartment Number?](Reflection%20on%20Gemini%20Neon%204339.md#who-wrote-my-apartment-number-index-b)
 A false offer of free detergent can turn the kindest people in a building into very effective tormentors. What would persuade a tenant to trust a neighbor’s invitation again?
 
