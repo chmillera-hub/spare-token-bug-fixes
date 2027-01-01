@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:32 AM CST · <a name="will-you-still-be-downstairs-index-a"></a>[Will You Still Be Downstairs?](Reflection%20on%20Gemini%20Neon%204370.md#will-you-still-be-downstairs-index-b)
+When a housing office quits deciding who can spend the night, a tenant has a question about the employee who used to deliver the bad news.
+
 ### January 1, 2027 · 4:29 AM CST · <a name="may-i-have-the-original-index-a"></a>[May I Have the Original?](Reflection%20on%20Gemini%20Neon%204368.md#may-i-have-the-original-index-b)
 An official loves the cartoon and wants a signed copy for the office. A small dispute about which side of the desk it ought to face.
 
