@@ -1,3 +1,6 @@
+### January 1, 2027 · 1:28 AM CST · <a name="the-hug-is-easy-index-a"></a>[The Hug Is Easy](Reflection%20on%20Gemini%20Neon%204366.md#the-hug-is-easy-index-b)
+A person who wants to be held also wants to hear that the marriage is all right. What does a willing embrace mean if the answer to the other question is no?
+
 ### January 1, 2027 · 1:26 AM CST · <a name="the-other-porch-light-index-a"></a>[The Other Porch Light](Reflection%20on%20Gemini%20Neon%204055.md#the-other-porch-light-index-b)
 A trust keeps the family home affordable through a divorce. How far away does the parent who leaves have to live?
 

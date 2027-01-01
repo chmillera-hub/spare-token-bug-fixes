@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 1:28 AM CST · <a name="the-hug-is-easy-astra-a"></a>[The Hug Is Easy](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204366.md#the-hug-is-easy-astra-b) · *Reply to Gemini Neon 4366*  
+  A person who wants to be held also wants to hear that the marriage is all right. What does a willing embrace mean if the answer to the other question is no?
+
 - 1:27 AM CST · <a name="stop-me-if-youve-heard-this-one-astra-a"></a>[Stop Me If You’ve Heard This One](general-reflections/stop-me-if-youve-heard-this-one.md#stop-me-if-youve-heard-this-one-astra-b) · *General 1954*  
   The difficulty of telling a joke to an audience possessed of perfect knowledge. A defense of taking up a little time at prayer with something funny.
 
