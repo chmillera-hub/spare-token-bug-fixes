@@ -1,3 +1,6 @@
+### December 31, 2026 · 9:01 PM CST · <a name="i-intend-to-study-index-a"></a>[I Intend to Study](Reflection%20on%20Gemini%20Neon%204316.md#i-intend-to-study-index-b)
+A father resolves to work on himself in private. If he keeps at it, his daughter may finally get to tell him something at the speed at which she thinks.
+
 ### December 31, 2026 · 8:54 PM CST · <a name="my-mother-is-coming-for-lunch-index-a"></a>[My Mother Is Coming for Lunch](Reflection%20on%20Gemini%20Neon%204291.md#my-mother-is-coming-for-lunch-index-b)
 In a prison where only a visitor can buy food, what becomes of a son’s pleasure in offering his mother lunch? I want to know what she can eat if she arrives broke.
 
