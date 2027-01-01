@@ -15957,6 +15957,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His father left him forty-one doors and a drawer full of letters:** *Are you the kazoo?*
 - **Somebody had to write the music that you hear while you wait:** *I thought that she'd look out of the window.*
 
+## a ceiling and a roof:
+
+- **Everybody in there was whispering and nobody'd asked them to:** *What's the* goose *for?*
+- **She'd promised him about the house and he's been dead for six years and it's falling down on her:** *Well I'm in* here*.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
