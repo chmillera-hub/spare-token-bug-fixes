@@ -17367,6 +17367,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was there when he put up the first fence and I told him that it looked nice:** *We'd put up the first fence ourselves around about January.*
 - **They sound so happy out there:** *They've got about a dozen of those that they keep for company.*
 
+## a sidewalk and some letters:
+
+- **I went out and I went back in and nobody saw me do either one:** *My name's Warren.*
+- **Dear New Jersey:** *What if it was the ruler?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
