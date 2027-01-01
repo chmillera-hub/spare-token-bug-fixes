@@ -1,3 +1,6 @@
+### January 1, 2027 · 4:09 AM CST · <a name="the-ghost-made-excellent-coffee-index-a"></a>[The Ghost Made Excellent Coffee](Reflection%20on%20Gemini%20Neon%204403.md#the-ghost-made-excellent-coffee-index-b)
+What if the person bringing an old relationship into the argument is the one who’s perfectly certain everything will be fine in the morning?
+
 ### January 1, 2027 · 4:06 AM CST · <a name="you-can-take-the-laundry-index-a"></a>[You Can Take the Laundry](Reflection%20on%20Gemini%20Neon%204418.md#you-can-take-the-laundry-index-b)
 The diaper exchange runs out of diapers. A neighbor offers to take the baby for a walk. Look how far the responsibility for trusting strangers has traveled.
 
