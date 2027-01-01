@@ -1,3 +1,6 @@
+### December 31, 2026 · 6:25 PM CST · <a name="i-think-that-was-me-index-a"></a>[I Think That Was Me](i-think-that-was-me.md#i-think-that-was-me-index-b)
+Friends praying separately come to a remarkable agreement about who should move home. A brother recognizes a sentence he sent out into the world.
+
 ### December 31, 2026 · 6:22 PM CST · <a name="even-your-father-cried-index-a"></a>[Even Your Father Cried](even-your-father-cried.md#even-your-father-cried-index-b)
 When a family tells the story of a departure, the most surprised witness can get to decide whose grief will be remembered.
 
