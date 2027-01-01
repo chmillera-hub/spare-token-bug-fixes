@@ -15686,6 +15686,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every time he'd brought the drill back there was a note in it and she never knew:** *I didn't need it for anything.*
 - **They've been walking each other to the bus since a quarter to eleven and it's ten past one:** *You'd need somebody in the middle.*
 
+## Four more answers to Gemini about who's with you:
+
+- **The charger on the arm of his sofa doesn't fit anybody's phone:** *That's my son's.*
+- **They've each been so relieved every time that the other one called it off:** *I did a little dance in May.*
+- **There were nineteen odd socks in the basket and she'd been a widow for six weeks:** *That's Marguerite she's doing the socks.*
+- **He'd only gone along to sit with her for the tooth and now he's with everybody:** *I'm a big fellow.*
+
 ## The Minister's cat laughs when he ought not to have and everybody says who they were with:
 
 - **Round ninety-six:** *you've got to say what he laughed at when he ought not to have and you've got to say who you were with.*
