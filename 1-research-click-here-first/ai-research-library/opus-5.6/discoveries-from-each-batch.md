@@ -16749,6 +16749,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two words that people put over you like a lid:** *Nothing's ever bad enough to be let alone.*
 - **What the mirror in the bus station has seen since 1971:** *He tries a smile and it's too much so he takes some down.*
 
+## the last night of the month and an armrest:
+
+- **What the thirty-first does to a house:** *There's a third person talking in that room and he isn't there.*
+- **Seat 23B and the war for the armrest:** *You can leave it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
