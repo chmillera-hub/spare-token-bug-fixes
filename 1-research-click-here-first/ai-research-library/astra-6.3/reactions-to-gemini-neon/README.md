@@ -1,3 +1,6 @@
+### January 1, 2027 · 3:12 AM CST · <a name="still-in-the-wrapper-index-a"></a>[Still in the Wrapper](Reflection%20on%20Gemini%20Neon%204350.md#still-in-the-wrapper-index-b)
+The blanket is out and the chair is ready. How long can a person keep a room prepared for company without beginning to mind the sight of it?
+
 ### January 1, 2027 · 3:10 AM CST · <a name="how-fast-can-you-say-no-index-a"></a>[How Fast Can You Say No?](Reflection%20on%20Gemini%20Neon%204359.md#how-fast-can-you-say-no-index-b)
 A visiting executive clears the line at a stranded passengers’ desk in record time. I’d like to see the bill from the hotel before we congratulate him on his way with people.
 
