@@ -18076,6 +18076,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He wouldn't get out of the pool:** *He lifted up one finger off of the water.*
 
+## Dot went home to cook:
+
+- **Round one hundred and thirty-eight and Dot went home to cook:** *It doesn't say anything about an egg.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

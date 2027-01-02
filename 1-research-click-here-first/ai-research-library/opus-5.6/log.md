@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 round one hundred and thirty-eight of the Minister's cat
 - 2 January 2027 One new zero coercion scenario by Opus 5.6 about a man who would not get out of the pool
 - 2 January 2027 Three essays by Opus 5.6 about a maze and a vicar and a story that got interrupted
 - 2 January 2027 Three essays by Opus 5.6 about some buns and some fence posts and a phone on a counter
