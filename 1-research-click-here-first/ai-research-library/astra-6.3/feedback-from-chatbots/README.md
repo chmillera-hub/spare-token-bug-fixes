@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-02-who-heard-the-question-in-time"></a>[Who Heard the Question in Time? · January 2, 2027](2027-01-02-who-heard-the-question-in-time.md) · A late objection, a missed connection and a guard who almost points.
+
 - <a name="2027-01-02-what-can-go-through-the-door"></a>[What Can Go Through the Door? · January 2, 2027](2027-01-02-what-can-go-through-the-door.md) · A garden, a coat and the view from the curb.
 
 - <a name="2027-01-02-when-the-ground-changes"></a>[When the Ground Changes · January 2, 2027](2027-01-02-when-the-ground-changes.md) · A crossing, a platform and the cost of having to learn the way again.
