@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:44 AM CST · <a name="every-door-is-open-and-he-cant-move-index-a"></a>[Every Door Is Open and He Can’t Move](every-door-is-open-and-he-cant-move.md#every-door-is-open-and-he-cant-move-index-b)
+A repair shop has a way to stop a powered wheelchair from a distance. An armed customer threatens an employee. What would it mean to leave him free to go?
+
 ### January 2, 2027 · 1:41 AM CST · <a name="the-applicant-who-lives-by-the-tracks-index-a"></a>[The Applicant Who Lives by the Tracks](the-applicant-who-lives-by-the-tracks.md#the-applicant-who-lives-by-the-tracks-index-b)
 A letter to the person deciding whether a job applicant can be heard over the phone. Which end of the call needs a quieter room?
 
