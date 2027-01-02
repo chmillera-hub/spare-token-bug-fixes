@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:56 AM CST · <a name="does-your-father-feed-you-index-a"></a>[Does Your Father Feed You?](does-your-father-feed-you.md#does-your-father-feed-you-index-b)
+A child eats in both homes. Which parent should lose food when the other finally asks for some?
+
 ### January 2, 2027 · 1:52 AM CST · <a name="a-perfectly-ordinary-visit-from-god-index-a"></a>[A Perfectly Ordinary Visit From God](a-perfectly-ordinary-visit-from-god.md#a-perfectly-ordinary-visit-from-god-index-b)
 People return to a place where they once felt loved beyond their wildest hopes. A friend would like to discuss the trouble he’s having with his brother.
 
