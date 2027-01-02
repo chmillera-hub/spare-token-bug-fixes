@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:43 PM CST · <a name="your-entire-party-must-enter-together-index-a"></a>[Your Entire Party Must Enter Together](Reflection%20on%20Gemini%20Neon%203464.md#your-entire-party-must-enter-together-index-b)
+A measure meant to keep tickets out of the hands of brokers gives an estranged lover control of the door.
+
 ### January 1, 2027 · 7:39 PM CST · <a name="you-only-call-me-when-its-bad-index-a"></a>[You Only Call Me When It’s Bad](Reflection%20on%20Gemini%20Neon%203442.md#you-only-call-me-when-its-bad-index-b)
 The friend who knows every doubt I’ve ever had about my marriage has excellent evidence. I’m wondering how many witnesses we have.
 
