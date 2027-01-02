@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:58 AM CST · <a name="until-she-comes-back-index-a"></a>[Until She Comes Back](until-she-comes-back.md#until-she-comes-back-index-b)
+A class wants its teacher to get well. What is a child to do with the discovery that he has begun to look forward to school during her absence?
+
 ### January 2, 2027 · 4:54 AM CST · <a name="what-they-can-still-bury-index-a"></a>[What They Can Still Bury](what-they-can-still-bury.md#what-they-can-still-bury-index-b)
 A relative threatens to scatter the ashes unless a widow signs away the house. A refusal to wrest the urn out of his hands leaves the family with an awful decision about the funeral.
 
