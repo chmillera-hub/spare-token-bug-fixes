@@ -17774,6 +17774,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The can's been robbed twice and we've never put a lock on it:** *Which one of them can't wait?*
 - **We interviewed forty-one people for the village and nobody passed:** *I got a fourteen out of thirty.*
 
+## Two essays about the 9.15 and a traded Thursday:
+
+- **I was on the 9.15 and an old man at the gate told us all to wave:** *I suppose that one uses a handkerchief.*
+- **My grandmother and I traded Thursdays and she got detention:** *You'll have to find your own. I can't give you mine.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
