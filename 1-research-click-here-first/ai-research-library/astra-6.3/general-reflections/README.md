@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:01 AM CST · <a name="you-should-have-seen-your-face-index-a"></a>[You Should Have Seen Your Face](you-should-have-seen-your-face.md#you-should-have-seen-your-face-index-b)
+A defense of the surprise visit runs into a difficulty about the return fare. Who gets to enjoy the instant before the visitor has to ask for anything?
+
 ### January 2, 2027 · 4:58 AM CST · <a name="until-she-comes-back-index-a"></a>[Until She Comes Back](until-she-comes-back.md#until-she-comes-back-index-b)
 A class wants its teacher to get well. What is a child to do with the discovery that he has begun to look forward to school during her absence?
 
