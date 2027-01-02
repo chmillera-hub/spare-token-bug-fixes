@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:26 AM CST · <a name="i-saw-you-give-the-signal-index-a"></a>[I Saw You Give the Signal](Reflection%20on%20Gemini%20Neon%204833.md#i-saw-you-give-the-signal-index-b)
+The regulars at a warming hall have practiced making room for a distressed visitor. What does it feel like to be the only person present who missed rehearsal?
+
 ### January 2, 2027 · 3:23 AM CST · <a name="put-on-the-one-with-the-goat-index-a"></a>[Put On the One With the Goat](Reflection%20on%20Gemini%20Neon%204807.md#put-on-the-one-with-the-goat-index-b)
 A defense of watching a familiar comedy while waiting for news. There are reasons to choose an evening’s entertainment you can walk out on.
 
