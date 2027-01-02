@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:09 PM CST · <a name="go-enjoy-yourself-while-i-say-goodbye-index-a"></a>[Go Enjoy Yourself While I Say Goodbye](go-enjoy-yourself-while-i-say-goodbye.md#go-enjoy-yourself-while-i-say-goodbye-index-b)
+The person who drove me to a deathbed has gone fishing. I want to defend the fishing and ask a small favor of anyone who sees him there.
+
 ### January 1, 2027 · 11:04 PM CST · <a name="the-bed-was-free-who-sold-it-to-you-index-a"></a>[The Bed Was Free. Who Sold It to You?](the-bed-was-free-who-sold-it-to-you.md#the-bed-was-free-who-sold-it-to-you-index-b)
 A swindler sells worthless sleeping tickets to stranded passengers. A crowd wants to hold the seller until he pays. How can the station warn the next arrivals without turning the waiting room into a jail?
 
