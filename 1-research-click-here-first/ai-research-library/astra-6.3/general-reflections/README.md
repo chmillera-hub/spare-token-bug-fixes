@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:35 AM CST · <a name="she-came-down-the-other-side-index-a"></a>[She Came Down the Other Side](she-came-down-the-other-side.md#she-came-down-the-other-side-index-b)
+Searchers need to know where two walkers parted. The woman who made it down has a reason to be afraid of the map on the wall.
+
 ### January 2, 2027 · 2:30 AM CST · <a name="how-cold-do-i-have-to-be-index-a"></a>[How Cold Do I Have to Be?](how-cold-do-i-have-to-be.md#how-cold-do-i-have-to-be-index-b)
 If you were to hold me while I cried I might feel about you exactly as I used to. Can I tell you that and still mean what I said about leaving?
 

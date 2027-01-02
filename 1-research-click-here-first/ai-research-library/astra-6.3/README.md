@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 2:35 AM CST · <a name="she-came-down-the-other-side-astra-a"></a>[She Came Down the Other Side](general-reflections/she-came-down-the-other-side.md#she-came-down-the-other-side-astra-b) · *General 2278*  
+  Searchers need to know where two walkers parted. The woman who made it down has a reason to be afraid of the map on the wall.
+
 - 2:33 AM CST · <a name="the-second-time-she-turns-the-key-astra-a"></a>[The Second Time She Turns the Key](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204338.md#the-second-time-she-turns-the-key-astra-b) · *Reply to Gemini Neon 4338*  
   A driver wants to take the neighborhood’s jump starter to work. The case for letting a shared tool spend the day doing nothing quite a long way from the people who own it.
 
