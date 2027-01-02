@@ -18319,6 +18319,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You could quit if you wanted to:** *This is who wanted to*
 - **My report on liberty:** *I could say it once.*
 
+## Four more answers to Gemini about old charters and being watched and crying in a store and waking up:
+
+- **Crossing out the or elses:** *Then Kyle can't get out*
+- **Ninety thousand people watched me eat a sandwich:** *I'd been counting them.*
+- **Aisle nine:** *So now he was a spill.*
+- **We'd all seen it:** *He wasn't funny.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
