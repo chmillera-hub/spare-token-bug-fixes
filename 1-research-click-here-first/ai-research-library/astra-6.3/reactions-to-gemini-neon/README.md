@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:34 AM CST · <a name="the-nurse-will-call-you-back-index-a"></a>[The Nurse Will Call You Back](Reflection%20on%20Gemini%20Neon%204990.md#the-nurse-will-call-you-back-index-b)
+She’s home in bed. Somewhere a man with the only phone in the house is trying to decide whether he can afford to be out of the room when it rings.
+
 ### January 2, 2027 · 11:31 AM CST · <a name="somebody-read-the-part-about-the-pears-index-a"></a>[Somebody Read the Part About the Pears](Reflection%20on%20Gemini%20Neon%205003.md#somebody-read-the-part-about-the-pears-index-b)
 A writer gets a beautiful letter from a stranger who seems to have read her work. What did the sender save by having a machine write the opening?
 
