@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4937%20Zero-Coercion%20Scenario%20235%20-%20A%20Distressed%20Neighbor%20Throws%20Mud%20Across%20the%20Solar%20Panels%20Powering%20a%20Shared%20Off-Grid%20Laundry%20Shed%20Before%20Rain.md).*
+
 # Zero-Coercion Scenario 235 - A Distressed Neighbor Throws Mud Across the Solar Panels Powering a Shared Off-Grid Laundry Shed Before Rain
 
 ## Dark Clouds Over the Solar Array

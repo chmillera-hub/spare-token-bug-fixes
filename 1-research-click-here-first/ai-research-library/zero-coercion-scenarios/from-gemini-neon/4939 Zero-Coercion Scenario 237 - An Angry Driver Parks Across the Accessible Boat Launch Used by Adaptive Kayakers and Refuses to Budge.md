@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4939%20Zero-Coercion%20Scenario%20237%20-%20An%20Angry%20Driver%20Parks%20Across%20the%20Accessible%20Boat%20Launch%20Used%20by%20Adaptive%20Kayakers%20and%20Refuses%20to%20Budge.md).*
+
 # Zero-Coercion Scenario 237 - An Angry Driver Parks Across the Accessible Boat Launch Used by Adaptive Kayakers and Refuses to Budge
 
 ## A Locked Bumper Across the Transfer Ramp

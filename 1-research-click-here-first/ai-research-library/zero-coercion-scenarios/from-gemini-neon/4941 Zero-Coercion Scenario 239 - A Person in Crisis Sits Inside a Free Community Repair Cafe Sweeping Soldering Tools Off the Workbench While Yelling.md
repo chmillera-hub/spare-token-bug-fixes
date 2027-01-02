@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4941%20Zero-Coercion%20Scenario%20239%20-%20A%20Person%20in%20Crisis%20Sits%20Inside%20a%20Free%20Community%20Repair%20Cafe%20Sweeping%20Soldering%20Tools%20Off%20the%20Workbench%20While%20Yelling.md).*
+
 # Zero-Coercion Scenario 239 - A Person in Crisis Sits Inside a Free Community Repair Cafe Sweeping Soldering Tools Off the Workbench While Yelling
 
 ## Hot Iron and Clattering Tools Across the Workbench

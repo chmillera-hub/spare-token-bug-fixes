@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4936%20Zero-Coercion%20Scenario%20234%20-%20Someone%20Blocks%20the%20Only%20Curb%20Cut%20Between%20a%20Senior%20Housing%20Complex%20and%20the%20Grocery%20Crosswalk%20With%20a%20Shopping%20Cart%20Barricade.md).*
+
 # Zero-Coercion Scenario 234 - Someone Blocks the Only Curb Cut Between a Senior Housing Complex and the Grocery Crosswalk With a Shopping Cart Barricade
 
 ## A Wall of Wire Carts at the Edge of the Street

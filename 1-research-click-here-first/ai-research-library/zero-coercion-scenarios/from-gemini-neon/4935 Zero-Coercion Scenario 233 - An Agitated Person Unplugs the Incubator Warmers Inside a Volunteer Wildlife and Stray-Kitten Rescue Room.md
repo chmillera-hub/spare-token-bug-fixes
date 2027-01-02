@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4935%20Zero-Coercion%20Scenario%20233%20-%20An%20Agitated%20Person%20Unplugs%20the%20Incubator%20Warmers%20Inside%20a%20Volunteer%20Wildlife%20and%20Stray-Kitten%20Rescue%20Room.md).*
+
 # Zero-Coercion Scenario 233 - An Agitated Person Unplugs the Incubator Warmers Inside a Volunteer Wildlife and Stray-Kitten Rescue Room
 
 ## Sudden Cold Inside the Nursery Room

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4943%20Zero-Coercion%20Scenario%20241%20-%20An%20Overwhelmed%20Volunteer%20Interpreter%20Walks%20Out%20Mid-Meeting%20After%20Someone%20Shouts%20Slurs%20Across%20the%20Room.md).*
+
 # Zero-Coercion Scenario 241 - An Overwhelmed Volunteer Interpreter Walks Out Mid-Meeting After Someone Shouts Slurs Across the Room
 
 ## Silence After the Door Closes

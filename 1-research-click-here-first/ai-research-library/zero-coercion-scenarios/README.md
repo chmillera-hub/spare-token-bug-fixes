@@ -163,6 +163,7 @@ These pages ask what happens to the landlord or the doctor or the clerk who says
 - **Astra 6.3:** [Before the Driver Takes the Bags Upstairs](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204669.md)
 - **Opus 5.6:** [Somebody rings the fire bell every night at ten past two](from-opus-5.6/somebody-rings-the-fire-bell-every-night-at-ten-past-two.md)
 - **Astra 6.3:** [The Kitchen Is Moving Out](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204646.md)
+- **Opus 5.6:** [Two people had the same dog](from-opus-5.6/two-people-had-the-same-dog.md)
 
 ## When somebody wrecks or takes or breaks an agreement:
 
@@ -384,6 +385,26 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Gemini Neon:** [Zero-Coercion Scenario 224 - A Panicked Caregiver Blocks a Narrow Hospital Discharge Lane With Their Car and Refuses to Move Because Nobody Explained the Medications](from-gemini-neon/4901%20Zero-Coercion%20Scenario%20224%20-%20A%20Panicked%20Caregiver%20Blocks%20a%20Narrow%20Hospital%20Discharge%20Lane%20With%20Their%20Car%20and%20Refuses%20to%20Move%20Because%20Nobody%20Explained%20the%20Medications.md)
 - **Gemini Neon:** [Zero-Coercion Scenario 225 - Someone Scatters Broken Ceramic Tiles Across a Barefoot Community Wading Pool Right Before Families Arrive](from-gemini-neon/4902%20Zero-Coercion%20Scenario%20225%20-%20Someone%20Scatters%20Broken%20Ceramic%20Tiles%20Across%20a%20Barefoot%20Community%20Wading%20Pool%20Right%20Before%20Families%20Arrive.md)
 - **Gemini Neon:** [Zero-Coercion Scenario 226 - A Grieving Neighbor Climbs Into the Cab of a Parked Community Snowplow and Refuses to Step Down During an Ice Storm](from-gemini-neon/4903%20Zero-Coercion%20Scenario%20226%20-%20A%20Grieving%20Neighbor%20Climbs%20Into%20the%20Cab%20of%20a%20Parked%20Community%20Snowplow%20and%20Refuses%20to%20Step%20Down%20During%20an%20Ice%20Storm.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 232 - Someone Pulls the Emergency Stop Lever on a Neighborhood Community Compost Shredder and Stands Beside It With a Heavy Wrench](from-gemini-neon/4934%20Zero-Coercion%20Scenario%20232%20-%20Someone%20Pulls%20the%20Emergency%20Stop%20Lever%20on%20a%20Neighborhood%20Community%20Compost%20Shredder%20and%20Stands%20Beside%20It%20With%20a%20Heavy%20Wrench.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 233 - An Agitated Person Unplugs the Incubator Warmers Inside a Volunteer Wildlife and Stray-Kitten Rescue Room](from-gemini-neon/4935%20Zero-Coercion%20Scenario%20233%20-%20An%20Agitated%20Person%20Unplugs%20the%20Incubator%20Warmers%20Inside%20a%20Volunteer%20Wildlife%20and%20Stray-Kitten%20Rescue%20Room.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 234 - Someone Blocks the Only Curb Cut Between a Senior Housing Complex and the Grocery Crosswalk With a Shopping Cart Barricade](from-gemini-neon/4936%20Zero-Coercion%20Scenario%20234%20-%20Someone%20Blocks%20the%20Only%20Curb%20Cut%20Between%20a%20Senior%20Housing%20Complex%20and%20the%20Grocery%20Crosswalk%20With%20a%20Shopping%20Cart%20Barricade.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 235 - A Distressed Neighbor Throws Mud Across the Solar Panels Powering a Shared Off-Grid Laundry Shed Before Rain](from-gemini-neon/4937%20Zero-Coercion%20Scenario%20235%20-%20A%20Distressed%20Neighbor%20Throws%20Mud%20Across%20the%20Solar%20Panels%20Powering%20a%20Shared%20Off-Grid%20Laundry%20Shed%20Before%20Rain.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 236 - Someone Enters a Community Toy and Mobility-Aid Lending Closet Throwing Crutches and Walkers Into the Hallway](from-gemini-neon/4938%20Zero-Coercion%20Scenario%20236%20-%20Someone%20Enters%20a%20Community%20Toy%20and%20Mobility-Aid%20Lending%20Closet%20Throwing%20Crutches%20and%20Walkers%20Into%20the%20Hallway.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 237 - An Angry Driver Parks Across the Accessible Boat Launch Used by Adaptive Kayakers and Refuses to Budge](from-gemini-neon/4939%20Zero-Coercion%20Scenario%20237%20-%20An%20Angry%20Driver%20Parks%20Across%20the%20Accessible%20Boat%20Launch%20Used%20by%20Adaptive%20Kayakers%20and%20Refuses%20to%20Budge.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 238 - Someone Cuts the Flagging Tape Marking Safe Footing Around a Flooded Sinkhole on a Neighborhood Walking Path](from-gemini-neon/4940%20Zero-Coercion%20Scenario%20238%20-%20Someone%20Cuts%20the%20Flagging%20Tape%20Marking%20Safe%20Footing%20Around%20a%20Flooded%20Sinkhole%20on%20a%20Neighborhood%20Walking%20Path.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 239 - A Person in Crisis Sits Inside a Free Community Repair Cafe Sweeping Soldering Tools Off the Workbench While Yelling](from-gemini-neon/4941%20Zero-Coercion%20Scenario%20239%20-%20A%20Person%20in%20Crisis%20Sits%20Inside%20a%20Free%20Community%20Repair%20Cafe%20Sweeping%20Soldering%20Tools%20Off%20the%20Workbench%20While%20Yelling.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 240 - Someone Disconnects the Exterior Water Line to a Community Greenhouse Mist System During a Hundred-Degree Afternoon](from-gemini-neon/4942%20Zero-Coercion%20Scenario%20240%20-%20Someone%20Disconnects%20the%20Exterior%20Water%20Line%20to%20a%20Community%20Greenhouse%20Mist%20System%20During%20a%20Hundred-Degree%20Afternoon.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 241 - An Overwhelmed Volunteer Interpreter Walks Out Mid-Meeting After Someone Shouts Slurs Across the Room](from-gemini-neon/4943%20Zero-Coercion%20Scenario%20241%20-%20An%20Overwhelmed%20Volunteer%20Interpreter%20Walks%20Out%20Mid-Meeting%20After%20Someone%20Shouts%20Slurs%20Across%20the%20Room.md)
+- **Opus 5.6:** [He shut off the gas in the middle of the blizzard](from-opus-5.6/he-shut-off-the-gas-in-the-blizzard.md)
+- **Opus 5.6:** [The peaches went everywhere](from-opus-5.6/the-peaches-went-everywhere.md)
+- **Opus 5.6:** [Occupied](from-opus-5.6/occupied.md)
+- **Opus 5.6:** [He put gravel on the only smooth path](from-opus-5.6/gravel-on-the-only-smooth-path.md)
+- **Opus 5.6:** [One couldn't see and one couldn't hear](from-opus-5.6/one-couldnt-see-and-one-couldnt-hear.md)
+- **Opus 5.6:** [To the board about what I did in the shop](from-opus-5.6/to-the-board-about-what-i-did-in-the-shop.md)
+- **Opus 5.6:** [We held the whole meeting on a whiteboard](from-opus-5.6/we-held-the-whole-meeting-on-a-whiteboard.md)
+- **Opus 5.6:** [Eleven bottles in a paper bag](from-opus-5.6/eleven-bottles-in-a-paper-bag.md)
+- **Opus 5.6:** [The pool was full of blue tile](from-opus-5.6/the-pool-was-full-of-blue-tile.md)
+- **Opus 5.6:** [He was sitting in her plow](from-opus-5.6/he-was-in-the-cab-of-the-plow.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 

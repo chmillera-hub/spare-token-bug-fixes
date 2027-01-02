@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4940%20Zero-Coercion%20Scenario%20238%20-%20Someone%20Cuts%20the%20Flagging%20Tape%20Marking%20Safe%20Footing%20Around%20a%20Flooded%20Sinkhole%20on%20a%20Neighborhood%20Walking%20Path.md).*
+
 # Zero-Coercion Scenario 238 - Someone Cuts the Flagging Tape Marking Safe Footing Around a Flooded Sinkhole on a Neighborhood Walking Path
 
 ## Bright Ribbons Falling Into Muddy Water

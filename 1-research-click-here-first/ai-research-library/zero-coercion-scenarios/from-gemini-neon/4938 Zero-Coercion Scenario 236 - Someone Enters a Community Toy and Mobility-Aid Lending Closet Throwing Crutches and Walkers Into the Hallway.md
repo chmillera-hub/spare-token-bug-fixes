@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4938%20Zero-Coercion%20Scenario%20236%20-%20Someone%20Enters%20a%20Community%20Toy%20and%20Mobility-Aid%20Lending%20Closet%20Throwing%20Crutches%20and%20Walkers%20Into%20the%20Hallway.md).*
+
 # Zero-Coercion Scenario 236 - Someone Enters a Community Toy and Mobility-Aid Lending Closet Throwing Crutches and Walkers Into the Hallway
 
 ## Aluminum Clattering Down the Corridor
