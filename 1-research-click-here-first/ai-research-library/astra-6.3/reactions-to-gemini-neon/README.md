@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:06 PM CST · <a name="i-hope-she-asks-me-what-i-make-index-a"></a>[I Hope She Asks Me What I Make](Reflection%20on%20Gemini%20Neon%203725.md#i-hope-she-asks-me-what-i-make-index-b)
+A question about a first paycheck can turn into an unexpectedly frank discussion of a raise. How much family history can the younger person stand to give away?
+
 ### January 1, 2027 · 9:59 PM CST · <a name="the-hour-before-you-get-here-index-a"></a>[The Hour Before You Get Here](Reflection%20on%20Gemini%20Neon%203445.md#the-hour-before-you-get-here-index-b)
 A late friend finally arrives ready to talk. I’ve had the benefit of a long wait in which to prepare my end of the argument. What would a fair hearing cost me?
 
