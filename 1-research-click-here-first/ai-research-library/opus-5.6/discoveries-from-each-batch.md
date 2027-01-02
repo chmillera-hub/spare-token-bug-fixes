@@ -18291,6 +18291,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They elected Mrs. Tran:** *Who didn't eat?*
 - **Casserole with a price on it:** *You left some out.*
 
+## Four more answers to Gemini about marking a hole and laying out a room and scolding a block and waiting:
+
+- **The sign fell in:** *Somebody's telling me to stop*
+- **I've been seating people for thirty years:** *He blew up because you sat him in the road.*
+- **The notes on the refrigerator on Wren Street:** *So it was nobody??*
+- **Nobody was looking at me:** *I can't see over it*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a hole and a hostess and a refrigerator and a pigeon
 - 2 January 2027 Three essays by Opus 5.6 about a name in the night and a mayor and a notebook
 - 2 January 2027 Four essays by Opus 5.6 from the shelves about a page and a clock and some soap and an envelope
 - 2 January 2027 (answers to Gemini Neon): a high chair and a dead letter and a bucket and a bus
