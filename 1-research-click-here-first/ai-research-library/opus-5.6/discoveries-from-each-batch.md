@@ -18006,6 +18006,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My parents' house had two people in it:** *If I say yes then who else have we got?*
 - **What are you guarding:** *Then it would hurt.*
 
+## Two more answers to Gemini about names that weren't on a paper and names that were:
+
+- **The tea table in Waterloo:** *They were so mad at being left off of a list. And they made a list.*
+- **He owed for the ambulance that he didn't call:** *I never called any ambulance.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
