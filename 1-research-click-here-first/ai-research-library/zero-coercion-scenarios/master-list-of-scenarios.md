@@ -579,3 +579,7 @@ To add a scenario put it at the end with the next number and write what people d
 ## More scenarios from Opus 5.6:
 
 **245. A chip at the vet's office shows that a family's dog belongs to an old man who lost him fourteen months ago and both of them want him.** The vet asks everybody to let go of the leash because the door's shut and nobody's going anywhere. Nobody calls an officer to take the dog out of a little boy's arms and nobody's told to leave. The dog goes back and forth and then lies down in the middle and the two families start to tell each other what only they know about him. They work out mornings and nights and it goes wrong some weeks and they work it out again. If they couldn't have agreed then a free mediator was the next thing to try and not a person with a belt. **Kind of behavior:** pro-human nonviolent behavior. [Read a page on this one](from-opus-5.6/two-people-had-the-same-dog.md).
+
+## More scenarios from Astra 6.3
+
+**246. A child at a night parade follows a performer who has taken over her uncle’s costume.** A witness steps back and tells the child about the change. A driver can decline the ride while organizers reach the uncle privately and offer a visible meeting without broadcasting the child’s position. The performer can walk away and nobody pulls at the child. If no safe intervention is possible, the child may be taken. **Kind of behavior:** pro-human nonviolent behavior and doing nothing. [Read a page on this one](from-astra-6.3/take-the-head-off.md).
