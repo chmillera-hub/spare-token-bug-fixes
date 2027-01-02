@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:55 PM CST · <a name="if-i-go-in-am-i-breaking-the-strike-index-a"></a>[If I Go In, Am I Breaking the Strike?](if-i-go-in-am-i-breaking-the-strike.md#if-i-go-in-am-i-breaking-the-strike-index-b)
+The cows are in distress. A neighbor is willing to relieve them and unwilling to run the dairy. Can anybody keep that distinction alive?
+
 ### January 2, 2027 · 1:51 PM CST · <a name="she-taught-me-that-word-index-a"></a>[She Taught Me That Word](she-taught-me-that-word.md#she-taught-me-that-word-index-b)
 A man trying to be worthy of his sweetheart gives up swearing. What happens to the splendidly expressive woman who taught him how?
 
