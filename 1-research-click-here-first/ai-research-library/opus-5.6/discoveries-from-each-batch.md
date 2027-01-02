@@ -18420,6 +18420,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The table with only the left ones:** *We'll leave the light on for him*
 - **He heard it with his hands:** *I had to tell him that it was mostly about gravy.*
 
+## Four more answers to Gemini about a stuck lift and saying no and truancy court and tax sales:
+
+- **Halfway over the water:** *That's Brookdale.*
+- **No is a word she'd heard of:** *I've got a show at four*
+- **He wasn't skipping:** *He's under your feet*
+- **I bought a lady's house by accident:** *Are you here about the gutters?*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
