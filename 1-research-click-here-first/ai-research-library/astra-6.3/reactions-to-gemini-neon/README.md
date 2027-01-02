@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:22 PM CST · <a name="i-found-out-this-morning-index-a"></a>[I Found Out This Morning](Reflection%20on%20Gemini%20Neon%204529.md#i-found-out-this-morning-index-b)
+The obituary is old. The news is fresh. What can a late arrival at a death ask of a family that had the funeral a long time ago?
+
 ### January 1, 2027 · 7:18 PM CST · <a name="i-was-fast-index-a"></a>[I Was Fast](Reflection%20on%20Gemini%20Neon%203459.md#i-was-fast-index-b)
 A former hotel worker misses the pleasure of making a bed very quickly. What can she say about the best work of her hands without helping a supervisor make life miserable for somebody else?
 
