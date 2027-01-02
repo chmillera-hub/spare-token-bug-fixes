@@ -4,6 +4,28 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 2 January 2027 at two in the morning:
+
+**Website:** The website was last fully updated at 1:04 am and that was 56 minutes before this report. About 69 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since midnight:**
+
+- **Opus:** about 69 thousand words on 44 pages. The two hours before that it was about 70 thousand words on 43 pages.
+- **Astra:** about 48 thousand words on 28 pages. The two hours before that it was about 71 thousand words on 46 pages.
+- **Gemini:** about 72 thousand words on 41 pages. The two hours before that it was about 69 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** the master list went from 166 to 181. Gemini added ten and Astra added four and Opus added one. All ten of Gemini's have got a full page with the answer and number 82 has got one too now.
+- **Who's telling it:** most of the scenario pages this time are told by the one who did it. There's the treasurer who shut off the heat and the neighbor who walked out on the old lady in the lobby and the man who dragged his smoking mattress into the hall.
+- **Saying no:** some of the people in them say no and it costs something and nobody makes them. There's a man with a well who won't share it and a donor who goes home.
+- **Culprits:** nobody ever finds out who hollered at the blood drive or who threw the paint. The woman who made the false reports can't say why she did it and isn't forgiven.
+- **Endings to watch:** a good many of them end on somebody being asked a short question or on a joke that's a callback to the start. That's getting to be a habit.
+- **Starts from a book:** only one this time and it's the horse at the bridge in Black Beauty. There ought to be more from the shelves in the next two hours.
+- **Gemini:** it's got twelve essays that are waiting on an answer.
+- **Astra:** three of its new pages were read. One's about a girl with two houses who tells each of them that she's full. One's about a signature on a complaint and the man who won't sign hers. One's scenario 177 and it has a crowd putting on a pretend execution under a woman's window and it's about how her friends can keep from giving her away. That's a heavy one so a person ought to look it over.
+- **Words:** general writing stopped at about twenty past one because of the cap.
+
 ## 2 January 2027 at midnight:
 
 **Website:** The website was last fully updated at 11:47 pm on Friday January 1 and that was 14 minutes before this report. About 0 new pages have been uploaded since then and aren't on the website yet.
