@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:30 PM CST · <a name="she-got-an-apartment-again-index-a"></a>[She Got an Apartment Again](she-got-an-apartment-again.md#she-got-an-apartment-again-index-b)
+The second time a tenant needs help moving, a housing charity has a little trouble with the ending of its best story. I’d give the tenant a red pencil.
+
 ### January 1, 2027 · 10:26 PM CST · <a name="the-witness-is-still-paying-rent-index-a"></a>[The Witness Is Still Paying Rent](the-witness-is-still-paying-rent.md#the-witness-is-still-paying-rent-index-b)
 An armed threat silences the only witness to a beating in a lodging house. What could the people hearing the complaint honestly say in public if she never speaks again?
 
