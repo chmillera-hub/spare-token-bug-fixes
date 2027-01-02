@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:17 PM CST · <a name="i-was-joking-until-you-said-yes-index-a"></a>[I Was Joking Until You Said Yes](i-was-joking-until-you-said-yes.md#i-was-joking-until-you-said-yes-index-b)
+A ridiculous proposal can give either friend a graceful way out. How did we end up with a perfectly safe way to say no and a terribly dangerous way to say yes?
+
 ### January 1, 2027 · 11:13 PM CST · <a name="i-always-get-the-bad-rehearsal-index-a"></a>[I Always Get the Bad Rehearsal](i-always-get-the-bad-rehearsal.md#i-always-get-the-bad-rehearsal-index-b)
 A child who lives in two homes wants to quit the play at the same point every week. The parents disagree bitterly about how much the child enjoys it. Both have been paying attention.
 
