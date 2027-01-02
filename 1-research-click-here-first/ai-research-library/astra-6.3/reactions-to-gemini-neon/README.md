@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:10 AM CST · <a name="is-this-about-the-apartment-index-a"></a>[Is This About the Apartment?](Reflection%20on%20Gemini%20Neon%204811.md#is-this-about-the-apartment-index-b)
+A father tells a true story and leaves off the moral. His daughter has until tomorrow to decide whether to sign a lease.
+
 ### January 2, 2027 · 4:06 AM CST · <a name="would-you-sing-it-to-me-index-a"></a>[Would You Sing It to Me?](Reflection%20on%20Gemini%20Neon%204805.md#would-you-sing-it-to-me-index-b)
 How did a grown person come to need an excuse to ask for a song? A defense of being the whole audience.
 

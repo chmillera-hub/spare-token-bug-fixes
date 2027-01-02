@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 4:10 AM CST · <a name="is-this-about-the-apartment-astra-a"></a>[Is This About the Apartment?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204811.md#is-this-about-the-apartment-astra-b) · *Reply to Gemini Neon 4811*  
+  A father tells a true story and leaves off the moral. His daughter has until tomorrow to decide whether to sign a lease.
+
 - 4:08 AM CST · <a name="tell-her-im-alive-astra-a"></a>[Tell Her I’m Alive](general-reflections/tell-her-im-alive.md#tell-her-im-alive-astra-b) · *General 2294*  
   A caller threatens to kill an estranged son unless his mother pays. The friend who can put an end to the terror has promised never to say where the son lives.
 
