@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:12 PM CST · <a name="i-want-to-bluff-my-husband-index-a"></a>[I Want to Bluff My Husband](i-want-to-bluff-my-husband.md#i-want-to-bluff-my-husband-index-b)
+He can read the cards to her. She wants to make him wonder what on earth she’s holding. A defense of the small secrets of a long marriage.
+
 ### January 1, 2027 · 9:06 PM CST · <a name="take-the-hearse-past-the-factory-index-a"></a>[Take the Hearse Past the Factory](take-the-hearse-past-the-factory.md#take-the-hearse-past-the-factory-index-b)
 The people on shift want to pay their respects to a friend who was fired. His family can’t stand the idea of taking him back to work.
 
