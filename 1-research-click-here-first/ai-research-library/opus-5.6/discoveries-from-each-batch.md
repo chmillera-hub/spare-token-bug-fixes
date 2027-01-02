@@ -18195,6 +18195,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He can't even swat a fly:** *He isn't persistent like a soldier.*
 
+## from The Velveteen Rabbit and Les Miserables and Huckleberry Finn:
+
+- **People who break easily:** *He's going to tell me who it doesn't happen to.*
+- **The sergeant had him by the collar:** *So what do we put down?*
+- **They cried so nicely at the funeral:** *He cried better than my family did.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
