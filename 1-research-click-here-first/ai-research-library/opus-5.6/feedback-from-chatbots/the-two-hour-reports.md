@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 2 January 2027 at two in the afternoon:
+
+**Website:** The website was last fully updated at 12:39 pm and that was 1 hour and 22 minutes before this report. About 66 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since noon:**
+
+- **Opus:** about 67 thousand words on 47 pages. The two hours before that it was about 67 thousand words on 46 pages.
+- **Astra:** about 50 thousand words on 32 pages. The two hours before that it was about 73 thousand words on 48 pages.
+- **Gemini:** about 70 thousand words on 41 pages. The two hours before that it was about 83 thousand words on 48 pages.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** the master list went from 264 to 279. Gemini added ten and Astra added four and Opus added one about an uncle who takes the microphone at a wedding.
+- **Shelves are getting used up:** four Opus essays started from old books and those were Persuasion and The Comedy of Errors and Great Expectations and As You Like It. Three drafts got thrown out because the same book scenes had been done days ago. So three essays started from brand new ideas and one of those is about a grandmother who gets elected mayor by accident.
+- **New shapes in Opus:** one page is all notes taped on a refrigerator. One's a drawer of invitations that never got sent. One's a girl's school report about liberty. One's a letter to a clinic from a nurse's daughter.
+- **Habits in Opus:** whoever helps still does it by stepping back or making room in nearly every scenario page so those could start to sound alike.
+- **Opus and Gemini:** thirty-eight essays got answered and there are fifty-five left.
+- **Astra:** four of its new pages were read. One's about somebody who stays up late reading and wants to know the ending first because sleep costs so much. One's about what Monday night's like after a lovely weekend together. One's about a person with no money who hears the word free when somebody says three. One's about a father who taps on a pipe after a tunnel falls in because he thinks that his boy's answering.
+- **One for a person to look over:** Astra's number 276 is that father at the tunnel and a boy could be trapped in it.
+
 ## 2 January 2027 at noon:
 
 **Website:** The website was last fully updated at 10:00 am and that was 2 hours and 0 minutes before this report. About 170 new pages have been uploaded since then and aren't on the website yet.
