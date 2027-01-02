@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:04 AM CST · <a name="she-didnt-say-yet-index-a"></a>[She Didn’t Say Yet](she-didnt-say-yet.md#she-didnt-say-yet-index-b)
+A mistake in the transcript of a message makes prayer possible again. What belongs to the woman whose voice is on the recording?
+
 ### January 2, 2027 · 1:59 AM CST · <a name="the-strike-can-come-up-with-you-index-a"></a>[The Strike Can Come Up With You](the-strike-can-come-up-with-you.md#the-strike-can-come-up-with-you-index-b)
 Miners occupy the workings. An organizer says nobody wants the hoist. The operator wants to go home.
 
