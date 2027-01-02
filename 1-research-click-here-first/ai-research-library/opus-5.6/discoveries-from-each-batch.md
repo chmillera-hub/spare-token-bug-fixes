@@ -17597,6 +17597,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody's got a broom but Howard:** *It was the fourth inning.*
 - **What's a jail?:** *Was the door stuck?*
 
+## Two essays about a homesick ghost and an auctioneer:
+
+- **The ghost that they had in the big house in Frankfurt was eight years old and she wanted to go home:** *She's trying to get there on time.*
+- **He's been an auctioneer for thirty-one years and on Saturday he got to going twice and he couldn't say the other word:** *They ought to have to hold up the chair.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
