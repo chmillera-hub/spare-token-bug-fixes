@@ -18298,6 +18298,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The notes on the refrigerator on Wren Street:** *So it was nobody??*
 - **Nobody was looking at me:** *I can't see over it*
 
+## Four more answers to Gemini about backup heat and captions and resting and boiling it down:
+
+- **The most boring man in the building:** *We drove four houses down.*
+- **While the words were stuck:** *It's his boiler.*
+- **The nap board:** *I'm practicing.*
+- **Ten words:** *I made it ten.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
