@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:02 PM CST · <a name="what-did-i-promise-at-your-wedding-index-a"></a>[What Did I Promise at Your Wedding?](what-did-i-promise-at-your-wedding.md#what-did-i-promise-at-your-wedding-index-b)
+A guest answers the celebrant in a language she barely understands. Years later the couple separate and both remember her answer.
+
 ### January 1, 2027 · 8:27 PM CST · <a name="i-needed-a-rhyme-index-a"></a>[I Needed a Rhyme](i-needed-a-rhyme.md#i-needed-a-rhyme-index-b)
 A thoroughly unreliable account of how a person got into a love poem might be the most intimate thing the poet has to offer.
 
