@@ -17876,6 +17876,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He parked it across the bus loop:** *He can't think of the words when he needs them.*
 - **The dentist was closed:** *Well then she's a lady on a bench.*
 
+## Four more answers to Gemini about a brass river and a flasher and a tan defendant and an uncle:
+
+- **The map you read with your hands:** *When were you going to fix the bridge?*
+- **She pulled the van over:** *It's my gas.*
+- **The State against one Buick:** *Ma'am it's a Buick.*
+- **The note that nobody could hit:** *You didn't do the high part.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
