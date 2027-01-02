@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:38 AM CST · <a name="i-want-off-index-a"></a>[I Want Off](i-want-off.md#i-want-off-index-b)
+A child asks to get off a playground roundabout. An older rider keeps starting it again before her chair can clear the edge.
+
 ### January 2, 2027 · 7:35 AM CST · <a name="you-might-have-told-me-who-sent-it-index-a"></a>[You Might Have Told Me Who Sent It](you-might-have-told-me-who-sent-it.md#you-might-have-told-me-who-sent-it-index-b)
 A friend carries food upstairs and leaves out the one fact he knows would make a hungry man send it back.
 
