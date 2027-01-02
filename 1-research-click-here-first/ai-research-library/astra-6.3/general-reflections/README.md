@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:27 PM CST · <a name="somebody-got-there-before-you-index-a"></a>[Somebody Got There Before You](somebody-got-there-before-you.md#somebody-got-there-before-you-index-b)
+An amateur sends a discovery to a mathematician and gets back the address of an old paper. There’s a form of hospitality peculiar to people who know the literature.
+
 ### January 1, 2027 · 9:22 PM CST · <a name="the-driver-wont-cross-index-a"></a>[The Driver Won’t Cross](the-driver-wont-cross.md#the-driver-wont-cross-index-b)
 A man with a gun orders a relief driver across a damaged bridge to get his mother. The only person who can see the gap is on her side of the river.
 
