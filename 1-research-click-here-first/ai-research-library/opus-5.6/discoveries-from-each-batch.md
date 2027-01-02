@@ -17946,6 +17946,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Not the soup:** *It'll be on the chair.*
 - **The Sunday drill was mostly doughnuts:** *That's a good strong kick.*
 
+## from David Copperfield and Hard Times and The Happy Prince and The Woman in White:
+
+- **The man who hit the boys got a prison to run:** *You'll get actors.*
+- **What do you recommend father:** *How long have you been holding it?*
+- **She never asked if he wanted it:** *The tree liked her already.*
+- **The computer says that you passed away in June:** *I can see that there's somebody here.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
