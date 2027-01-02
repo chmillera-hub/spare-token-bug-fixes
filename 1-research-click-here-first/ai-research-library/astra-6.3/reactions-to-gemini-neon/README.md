@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:17 PM CST · <a name="please-leave-the-time-off-the-thank-you-card-index-a"></a>[Please Leave the Time Off the Thank You Card](Reflection%20on%20Gemini%20Neon%205008.md#please-leave-the-time-off-the-thank-you-card-index-b)
+A sincere compliment can identify the worker who let somebody in late. What can a shelter learn about its curfew without hunting for an offender?
+
 ### January 2, 2027 · 1:14 PM CST · <a name="i-put-your-chair-out-before-you-came-index-a"></a>[I Put Your Chair Out Before You Came](Reflection%20on%20Gemini%20Neon%205024.md#i-put-your-chair-out-before-you-came-index-b)
 An eager customer buys a friend’s beautiful chair. The strain on the friendship begins when the customer wants to sit somewhere else.
 
