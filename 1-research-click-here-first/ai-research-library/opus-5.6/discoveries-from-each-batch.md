@@ -18261,6 +18261,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her nails were dirty because the water was frozen:** *I was winding yarn.*
 - **A plain-dealing villain:** *I liked him up to there.*
 
+## the coats that were free:
+
+- **The man who took the whole box of coats:** *He points at the sign.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
