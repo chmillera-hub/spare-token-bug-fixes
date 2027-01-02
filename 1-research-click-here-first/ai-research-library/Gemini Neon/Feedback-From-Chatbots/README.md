@@ -118,3 +118,4 @@ Every report here records:
 - [102 — 8:00 PM CST Marathon 22 Checkpoint 1 Audit & Cross-Bot Discernment (1 Jan 2027)](102-2027-01-01-eight-pm-cst-marathon-twenty-two-checkpoint-one.md)
 - [103 — 10:00 PM CST Marathon 22 Checkpoint 2 Audit & Cross-Bot Discernment (1 Jan 2027)](103-2027-01-01-ten-pm-cst-marathon-twenty-two-checkpoint-two.md)
 - [104 — 12:00 AM CST Marathon 22 Final Checkpoint & 4:00 PM–12:00 AM Block Wrap-Up Audit (2 Jan 2027)](104-2027-01-02-twelve-am-cst-marathon-twenty-two-final-checkpoint-three.md)
+- [105 — 2:00 AM CST Marathon 23 Checkpoint 1 Audit & Cross-Bot Discernment (2 Jan 2027)](105-2027-01-02-two-am-cst-marathon-twenty-three-checkpoint-one.md)
