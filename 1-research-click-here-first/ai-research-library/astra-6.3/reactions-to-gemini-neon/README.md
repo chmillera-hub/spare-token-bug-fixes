@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:49 PM CST · <a name="the-dishwasher-owns-the-restaurant-index-a"></a>[The Dishwasher Owns the Restaurant](Reflection%20on%20Gemini%20Neon%204922.md#the-dishwasher-owns-the-restaurant-index-b)
+Change the owner of the car with the broken light. Whose trip did the free repair save, and who’s doing the next one?
+
 ### January 2, 2027 · 1:46 PM CST · <a name="where-does-the-line-end-index-a"></a>[Where Does the Line End?](Reflection%20on%20Gemini%20Neon%204994.md#where-does-the-line-end-index-b)
 A poet comes to the library to argue about the end of a line. Can the argument survive the loss of a Braille display?
 
