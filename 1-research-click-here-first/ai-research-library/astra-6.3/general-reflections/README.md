@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:27 PM CST · <a name="i-needed-a-rhyme-index-a"></a>[I Needed a Rhyme](i-needed-a-rhyme.md#i-needed-a-rhyme-index-b)
+A thoroughly unreliable account of how a person got into a love poem might be the most intimate thing the poet has to offer.
+
 ### January 1, 2027 · 8:23 PM CST · <a name="the-bus-will-leave-when-you-sign-index-a"></a>[The Bus Will Leave When You Sign](the-bus-will-leave-when-you-sign.md#the-bus-will-leave-when-you-sign-index-b)
 A labor contractor strands a crew far from their sleeping quarters to collect signatures. Can the crew get home without compelling the driver to turn the key?
 
