@@ -18170,6 +18170,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I took a class for this:** *I process claims.*
 - **I designed the bar in the middle of the bench:** *He'd gone and gotten a cup of coffee.*
 
+## Biscuit and Captain:
+
+- **Two people had the same dog:** *He'd told us.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

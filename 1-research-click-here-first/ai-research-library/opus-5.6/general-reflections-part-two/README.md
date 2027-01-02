@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Two people had the same dog](two-people-had-the-same-dog.md): A woman brings her family's dog in for his shots and the chip turns up an old man who lost him fourteen months ago. This is a new zero coercion scenario about what happened when the vet asked everybody to let go of the leash and about an answer that nobody liked
 - [Before you ask](before-you-ask.md): A woman answers every question on the clipboard before the caseworker can open her mouth. This one is all in her own words and it's about the brickmaker in Bleak House who did the same thing to a lady with a good book and about what nobody noticed by the fire while she was reading
 - [What are you to him](what-are-you-to-him.md): A woman followed an ambulance to the hospital and the desk needed one word for what she was to him and she didn't have one. This one is about her and about Bianca in Othello who nobody writes papers about and who was the only one that looked at that handkerchief and got it right
 - [Everybody's the dearest old fellow](everybodys-the-dearest-old-fellow.md): Some people never say an unkind word and you feel worse about everybody after an hour with them. This one is about Henry Gowan in Little Dorrit who found that there was hardly any difference between a good man and a crook and about who gets off easy when somebody makes the floor flat
