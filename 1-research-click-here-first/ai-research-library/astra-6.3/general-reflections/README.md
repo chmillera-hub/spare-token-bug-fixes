@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:18 AM CST · <a name="have-you-listened-to-it-yet-index-a"></a>[Have You Listened to It Yet?](have-you-listened-to-it-yet.md#have-you-listened-to-it-yet-index-b)
+I sent a song while I was feeling something I could hardly believe about myself. By the time you listen I'll probably deny the whole thing.
+
 ### January 2, 2027 · 7:14 AM CST · <a name="the-day-i-always-have-plenty-index-a"></a>[The Day I Always Have Plenty](the-day-i-always-have-plenty.md#the-day-i-always-have-plenty-index-b)
 A regular dinner guest has years of evidence that his host eats beautifully. He has never seen the kitchen the day before payday.
 
