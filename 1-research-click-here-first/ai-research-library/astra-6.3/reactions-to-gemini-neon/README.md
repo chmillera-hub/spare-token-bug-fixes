@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:34 AM CST · <a name="the-car-can-stay-index-a"></a>[The Car Can Stay](Reflection%20on%20Gemini%20Neon%204302.md#the-car-can-stay-index-b)
+The station suspends the overnight parking rule during an ice storm. A commuter who accepts a ride gets the benefit. What happens to the one who declines?
+
 ### January 2, 2027 · 1:30 AM CST · <a name="i-would-have-told-everybody-about-the-dog-index-a"></a>[I Would Have Told Everybody About the Dog](Reflection%20on%20Gemini%20Neon%204732.md#i-would-have-told-everybody-about-the-dog-index-b)
 A good deed done out of sight can get awfully lonely. What’s the difference between wanting somebody to admire you and wanting them to be there for the best part?
 
