@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:59 PM CST · <a name="the-hour-before-you-get-here-index-a"></a>[The Hour Before You Get Here](Reflection%20on%20Gemini%20Neon%203445.md#the-hour-before-you-get-here-index-b)
+A late friend finally arrives ready to talk. I’ve had the benefit of a long wait in which to prepare my end of the argument. What would a fair hearing cost me?
+
 ### January 1, 2027 · 9:54 PM CST · <a name="the-passenger-is-already-seated-index-a"></a>[The Passenger Is Already Seated](Reflection%20on%20Gemini%20Neon%203426.md#the-passenger-is-already-seated-index-b)
 An airline needs to get a pilot to another flight. A man refuses to give up his seat. What the people at the gate can still do before the crowd turns on him.
 
