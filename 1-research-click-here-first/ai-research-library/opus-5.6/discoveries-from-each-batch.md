@@ -18333,6 +18333,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The fish in the piano:** *Does he take requests?*
 - **Once the kitchen is done:** *Bring what you burned.*
 
+## Four more answers to Gemini about one question and a village that never was and keeping score and one scenario:
+
+- **He asked me one thing and then he waited:** *What's the radio been playing?*
+- **A service for a place that wasn't there:** *Mine had a river*
+- **The little green book:** *I was up by a casserole.*
+- **The freezer in the barn:** *What's he hurting?*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
