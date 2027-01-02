@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:07 AM CST · <a name="she-says-she-likes-it-here-index-a"></a>[She Says She Likes It Here](she-says-she-likes-it-here.md#she-says-she-likes-it-here-index-b)
+An employer keeps a live-in worker locked inside a house. A visitor has heard her praise the family and seen the trouble she has getting out. Which of those facts does he have to dispute?
+
 ### January 2, 2027 · 5:04 AM CST · <a name="id-like-to-keep-the-prize-index-a"></a>[I'd Like to Keep the Prize](id-like-to-keep-the-prize.md#id-like-to-keep-the-prize-index-b)
 A poem wins a competition its author never entered. An argument for letting her enjoy the judges' comments without giving her friend the satisfaction of having been right.
 
