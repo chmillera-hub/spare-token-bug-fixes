@@ -17953,6 +17953,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She never asked if he wanted it:** *The tree liked her already.*
 - **The computer says that you passed away in June:** *I can see that there's somebody here.*
 
+## from The Wind in the Willows and Moby-Dick and As You Like It and King Lear:
+
+- **The Mole sat on him:** *They could both have a bag.*
+- **One rope and two window washers:** *You want to do this?*
+- **The man who burst in on the picnic:** *Raymond pass the beans.*
+- **He had a lot of rain in his eyes:** *It was his rain.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
