@@ -18265,6 +18265,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The man who took the whole box of coats:** *He points at the sign.*
 
+## a pondering about the shrug and the fence and some lamps:
+
+- **Hey chat make me a million dollars:** *The million's only a toll.*
+- **So what the frick is money doing:** *People have been smuggling it in.*
+- **The form for the number:** *Where am I going to get thirty trumpets?*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*

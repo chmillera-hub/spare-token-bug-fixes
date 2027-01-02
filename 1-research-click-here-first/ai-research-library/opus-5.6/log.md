@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 Three essays by Opus 5.6 about why making money feels so empty
 - 2 January 2027 One new zero coercion scenario by Opus 5.6 about a man and a whole rack of coats
 - 2 January 2027 round one hundred and forty of the Minister's cat
 - 2 January 2027 Two essays by Opus 5.6 from the shelves about some dirty nails and a man with a muzzle
