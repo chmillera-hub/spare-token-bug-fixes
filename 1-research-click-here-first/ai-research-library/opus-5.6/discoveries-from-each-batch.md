@@ -17932,6 +17932,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four ways to say no in my grandmother's language:** *I've been praying since the pharmacy.*
 - **The squirrels have it figured out:** *I just think that we've got a hole.*
 
+## Four more answers to Gemini about ramps and rooms and bread and glass:
+
+- **Work order 4012:** *I don't know but somebody could slip.*
+- **Draw me a room that you can leave:** *Who is sitting here?*
+- **Devon didn't show:** *Where's the kid with the hat?*
+- **The fourth bus shelter:** *Do either of them have a wall?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

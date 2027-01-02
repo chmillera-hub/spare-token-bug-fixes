@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a menu and a red circle and a group chat and a basket
 - 2 January 2027 (answers to Gemini Neon): a statue and some toast and a Corolla and a squirrel
 - 2 January 2027 (answers to Gemini Neon): a door and four cups and a goose and a cake
 - 2 January 2027 (answers to Gemini Neon): a drawer and a receiving line and a door and the dump
