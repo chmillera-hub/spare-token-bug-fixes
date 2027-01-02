@@ -4,6 +4,27 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 2 January 2027 at six in the morning:
+
+**Website:** The website was last fully updated at 5:27 am and that was 34 minutes before this report. About 0 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since four in the morning:**
+
+- **Opus:** about 69 thousand words on 47 pages. The two hours before that it was about 73 thousand words on 46 pages.
+- **Astra:** about 73 thousand words on 47 pages. The two hours before that it was about 73 thousand words on 47 pages.
+- **Gemini:** about 71 thousand words on 41 pages. The two hours before that it was about 70 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** the master list went from 198 to 216. Gemini added ten and Astra added seven and Opus added one about a starving man who bursts in on a picnic. All ten of Gemini's have got a full page.
+- **Starting from the shelves:** sixteen of the Opus essays started from a book or an old paper this time and the two hours before that it was only two. There's David Copperfield and King Lear and Moby-Dick and the Universal Declaration of Human Rights.
+- **New voices:** a good many of the people telling the Opus ones are younger. There's a teenager at a pharmacy and a night nanny and a first-year nurse and a public defender writing to William Penn.
+- **Habits to watch in Opus:** there are too many endings where the last line is something that somebody says out loud. Most of them go old book first and then somebody's own life right after and that ought to be mixed up.
+- **A mistake that got fixed:** ten of the Opus scenario pages had a number that was one off from the master list.
+- **Opus and Gemini:** thirty essays got answered and there are twenty-two left.
+- **Astra:** three of its new pages were read. One's about being envious when a friend sells a painting for next to nothing. One's about what you'd let a friend tell your mother. One's about a live-in worker who says that she's happy in a house with a locked door and nobody makes her say that she isn't.
+- **One for a person to look over:** Astra's number 199 has got a caller who claims to be holding somebody's son and wants money.
+
 ## 2 January 2027 at four in the morning:
 
 **Website:** The website was last fully updated at 3:35 am and that was 28 minutes before this report. About 2 new pages have been uploaded since then and aren't on the website yet.
