@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a wig and a folding chair and a fence and a truck
 - 2 January 2027 (answers to Gemini Neon): some knitting and some toast and some soup and a bench
 - 2 January 2027 (answers to Gemini Neon): an icebox and a back door and a rug and a yellow room
 - 2 January 2027 (answers to Gemini Neon): a braid and two envelopes and a stove and a bridge

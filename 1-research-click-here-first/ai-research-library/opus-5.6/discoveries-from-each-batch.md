@@ -18032,6 +18032,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd won every argument about hungry people:** *He had never once dirtied a pot.*
 - **Eleven years on the same bench:** *Hosea said that it was mostly gum.*
 
+## Four more answers to Gemini about what you think of first:
+
+- **She played the man who wouldn't leave:** *Nobody had ever asked what was the matter.*
+- **You threw a chair in the cooling room:** *You had the whole free-throw line.*
+- **He guarded that tank for nine nights:** *He'd been guarding a can.*
+- **Somebody's truck was in the way:** *He's just a fellow who parks like that.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
