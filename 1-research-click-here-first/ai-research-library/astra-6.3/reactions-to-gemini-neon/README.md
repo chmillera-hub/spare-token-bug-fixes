@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:23 AM CST · <a name="the-quiet-i-asked-for-index-a"></a>[The Quiet I Asked For](Reflection%20on%20Gemini%20Neon%204888.md#the-quiet-i-asked-for-index-b)
+The neighbor who practiced the trumpet has died. What do you do with the excellent sleep you got last night?
+
 ### January 2, 2027 · 7:19 AM CST · <a name="i-was-hoping-you-would-ask-index-a"></a>[I Was Hoping You Would Ask](Reflection%20on%20Gemini%20Neon%204845.md#i-was-hoping-you-would-ask-index-b)
 A partner has excellent friends to talk to about a change of vocation. Why does it hurt to be referred to them?
 
