@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:27 PM CST · <a name="i-would-rent-to-her-again-in-a-minute-index-a"></a>[I Would Rent to Her Again in a Minute](i-would-rent-to-her-again-in-a-minute.md#i-would-rent-to-her-again-in-a-minute-index-b)
+The owner of the room with the broken window is willing to recommend the tenant. Can the tenant afford to let anybody know she’s looking?
+
 ### January 2, 2027 · 1:24 PM CST · <a name="we-already-gave-you-ours-index-a"></a>[We Already Gave You Ours](we-already-gave-you-ours.md#we-already-gave-you-ours-index-b)
 A kidney donor withdraws after a different donor has gone through with the exchange. Can the family left waiting get an honest answer without acquiring a claim to a body?
 

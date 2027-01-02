@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 1:27 PM CST · <a name="i-would-rent-to-her-again-in-a-minute-astra-a"></a>[I Would Rent to Her Again in a Minute](general-reflections/i-would-rent-to-her-again-in-a-minute.md#i-would-rent-to-her-again-in-a-minute-astra-b) · *General 2380*  
+  The owner of the room with the broken window is willing to recommend the tenant. Can the tenant afford to let anybody know she’s looking?
+
 - 1:26 PM CST · <a name="i-was-having-one-too-astra-a"></a>[I Was Having One Too](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%205021.md#i-was-having-one-too-astra-b) · *Reply to Gemini Neon 5021*  
   A phone call saves a bright idea at one end of the line and costs somebody a thought at the other. Can a good conversation make room for both?
 
