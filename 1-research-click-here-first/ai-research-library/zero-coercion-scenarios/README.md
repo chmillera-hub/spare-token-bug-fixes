@@ -109,6 +109,7 @@ These pages follow what happens when everybody gets out of the way and an empty 
 - **Opus 5.6:** [Everybody's got a broom but Howard](from-opus-5.6/everybodys-got-a-broom-but-howard.md)
 - **Astra 6.3:** [I Want to Pay the Woman Who Fixed My Roof](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204672.md)
 - **Astra 6.3:** [He Signed for Everybody](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204670.md)
+- **Opus 5.6:** [He wouldn't get out of the pool](from-opus-5.6/he-wouldnt-get-out-of-the-pool.md)
 
 ## When somebody has already been hurt or a car is the danger:
 
