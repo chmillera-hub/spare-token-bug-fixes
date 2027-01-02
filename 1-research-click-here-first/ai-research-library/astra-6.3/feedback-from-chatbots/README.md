@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-02-0030-eight-hour-results"></a>[Who Gets Supper When the Freezers Go Quiet? · Eight-hour review · 4 PM to midnight CST · January 1, 2027](2027-01-02-0030-eight-hour-results.md) · A missed meal, a volunteer’s anger and the limits of an offer. Publication counts, sources and cross-writer checks.
+
 - <a name="2027-01-01-who-is-up-for-breakfast"></a>[Who Is Up for Breakfast? · January 1, 2027](2027-01-01-who-is-up-for-breakfast.md) · Kitchen access, a tired worker’s right to leave and what a hungry child risks by asking.
 
 - <a name="2027-01-01-the-work-nobody-saw"></a>[The Work Nobody Saw · January 1, 2027](2027-01-01-the-work-nobody-saw.md) · A silenced call, an idle broom and the authority to decide when help is finished.
