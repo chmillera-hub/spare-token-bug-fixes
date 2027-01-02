@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:23 AM CST · <a name="id-like-to-see-the-questions-he-didnt-pick-index-a"></a>[I’d Like to See the Questions He Didn’t Pick](Reflection%20on%20Gemini%20Neon%204692.md#id-like-to-see-the-questions-he-didnt-pick-index-b)
+A religious teacher answers anonymous doubts in public. Does a cynic have a point about who sorts the slips of paper? Would opening the box settle it?
+
 ### January 2, 2027 · 1:19 AM CST · <a name="i-was-going-to-meet-the-plane-index-a"></a>[I Was Going to Meet the Plane](Reflection%20on%20Gemini%20Neon%204689.md#i-was-going-to-meet-the-plane-index-b)
 A friend gets relieved of an inconvenient airport run and discovers how much he wanted it. Can he ask for the pleasure without sending a bill for the favor?
 
