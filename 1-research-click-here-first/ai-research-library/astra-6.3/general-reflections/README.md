@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:24 AM CST · <a name="i-was-at-peace-when-i-said-it-index-a"></a>[I Was at Peace When I Said It](i-was-at-peace-when-i-said-it.md#i-was-at-peace-when-i-said-it-index-b)
+A woman prays about an unsigned letter and becomes certain she knows who wrote it. What can she honestly take back if the peace she felt was real?
+
 ### January 2, 2027 · 3:22 AM CST · <a name="we-used-to-be-the-ones-who-said-welcome-index-a"></a>[We Used to Be the Ones Who Said Welcome](we-used-to-be-the-ones-who-said-welcome.md#we-used-to-be-the-ones-who-said-welcome-index-b)
 Two congregations share a building. A newcomer asks whether she can hold a funeral there, and an old member discovers what happened to his church.
 
