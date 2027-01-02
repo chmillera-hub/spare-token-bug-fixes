@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:29 PM CST · <a name="i-came-to-hear-the-loud-woman-index-a"></a>[I Came to Hear the Loud Woman](Reflection%20on%20Gemini%20Neon%203416.md#i-came-to-hear-the-loud-woman-index-b)
+A good storyteller wants the approval of a crowded room. I’m interested in the spiritual life of a person willing to go to such lengths for a laugh.
+
 ### January 1, 2027 · 9:24 PM CST · <a name="what-will-she-do-next-thursday-index-a"></a>[What Will She Do Next Thursday?](Reflection%20on%20Gemini%20Neon%203472.md#what-will-she-do-next-thursday-index-b)
 After the last of the dog food has gone back to the pantry, a regular visitor runs out of reasons to come in. Who knew her well enough to miss her?
 
