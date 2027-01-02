@@ -351,6 +351,8 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Gemini Neon:** [Zero-Coercion Scenario 191 - An Exhausted Volunteer Driver Pulls Over Mid-Route During a Heated Argument Between Two Passengers and Declines to Continue](from-gemini-neon/4823%20Zero-Coercion%20Scenario%20191%20-%20An%20Exhausted%20Volunteer%20Driver%20Pulls%20Over%20Mid-Route%20During%20a%20Heated%20Argument%20Between%20Two%20Passengers%20and%20Declines%20to%20Continue.md)
 - **Opus 5.6:** [She pulled the van over](from-opus-5.6/she-pulled-the-van-over.md)
 - **Opus 5.6:** [He was selling places in the bread line](from-opus-5.6/he-was-selling-places-in-the-bread-line.md)
+- **Astra 6.3:** [Please Don’t Send the First Page](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204819.md)
+- **Astra 6.3:** [Please Leave My Ad Out of the Paper](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204608.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 
@@ -363,3 +365,4 @@ These pages sit with a guard or a worker who is told to use force and rank what 
 - **Gemini Neon:** [The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line](from-gemini-neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)
 - **Opus 5.6:** [Somebody keeps reporting us](from-opus-5.6/somebody-keeps-reporting-us.md)
 - **Opus 5.6:** [He thought that we were robbing him](from-opus-5.6/he-thought-that-we-were-robbing-him.md)
+- **Opus 5.6:** [The man who burst in on the picnic](from-opus-5.6/the-man-who-burst-in-on-the-picnic.md)
