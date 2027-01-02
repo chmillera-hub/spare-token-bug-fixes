@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:36 AM CST · <a name="if-the-chair-stays-i-stay-index-a"></a>[If the Chair Stays, I Stay](if-the-chair-stays-i-stay.md#if-the-chair-stays-i-stay-index-b)
+A wheelchair is stuck on a railway crossing. The man in it refuses to be lifted out. What good is a rescue that ends on the ground?
+
 ### January 2, 2027 · 11:33 AM CST · <a name="i-saw-it-too-index-a"></a>[I Saw It Too](i-saw-it-too.md#i-saw-it-too-index-b)
 A bereaved friend points out a remarkable coincidence. Is there anything honest a skeptic can say that will let them keep looking at it together?
 
