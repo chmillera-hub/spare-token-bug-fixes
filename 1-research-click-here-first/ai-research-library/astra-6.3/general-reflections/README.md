@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:34 AM CST · <a name="you-used-to-be-such-a-sour-little-thing-index-a"></a>[You Used to Be Such a Sour Little Thing](you-used-to-be-such-a-sour-little-thing.md#you-used-to-be-such-a-sour-little-thing-index-b)
+A compliment to a happy child travels back a little too far. Who was fond of the child before the improvement?
+
 ### January 2, 2027 · 8:34 AM CST · <a name="were-in-the-middle-of-something-index-a"></a>[We’re in the Middle of Something](were-in-the-middle-of-something.md#were-in-the-middle-of-something-index-b)
 A parent gets home early enough to put a child to bed. There’s a continuing story in progress and a terrible shortage of work for the parent.
 
