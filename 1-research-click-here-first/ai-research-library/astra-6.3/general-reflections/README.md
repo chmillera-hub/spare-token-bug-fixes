@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:12 AM CST · <a name="the-part-she-likes-is-the-wrong-note-index-a"></a>[The Part She Likes Is the Wrong Note](the-part-she-likes-is-the-wrong-note.md#the-part-she-likes-is-the-wrong-note-index-b)
+A family knows exactly which recording to play. How much does that tell a congregation about what a woman believes?
+
 ### January 1, 2027 · 11:41 PM CST · <a name="show-me-how-you-voted-before-you-get-on-the-bus-index-a"></a>[Show Me How You Voted Before You Get on the Bus](show-me-how-you-voted-before-you-get-on-the-bus.md#show-me-how-you-voted-before-you-get-on-the-bus-index-b)
 An armed organizer demands proof of a vote from residents who depend on him for the trip home. What if the people running the election can make it impossible to supply proof?
 
