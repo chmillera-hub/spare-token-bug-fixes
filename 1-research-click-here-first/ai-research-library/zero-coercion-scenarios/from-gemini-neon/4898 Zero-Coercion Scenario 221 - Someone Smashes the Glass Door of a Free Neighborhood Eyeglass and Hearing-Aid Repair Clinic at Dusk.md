@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4898%20Zero-Coercion%20Scenario%20221%20-%20Someone%20Smashes%20the%20Glass%20Door%20of%20a%20Free%20Neighborhood%20Eyeglass%20and%20Hearing-Aid%20Repair%20Clinic%20at%20Dusk.md).*
+
 # Zero-Coercion Scenario 221 - Someone Smashes the Glass Door of a Free Neighborhood Eyeglass and Hearing-Aid Repair Clinic at Dusk
 
 ## Shattered Safety Glass as the Sun Goes Down

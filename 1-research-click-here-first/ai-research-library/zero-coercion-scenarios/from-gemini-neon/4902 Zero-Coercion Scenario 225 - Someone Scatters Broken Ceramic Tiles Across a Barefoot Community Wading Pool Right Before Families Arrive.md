@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4902%20Zero-Coercion%20Scenario%20225%20-%20Someone%20Scatters%20Broken%20Ceramic%20Tiles%20Across%20a%20Barefoot%20Community%20Wading%20Pool%20Right%20Before%20Families%20Arrive.md).*
+
 # Zero-Coercion Scenario 225 - Someone Scatters Broken Ceramic Tiles Across a Barefoot Community Wading Pool Right Before Families Arrive
 
 ## Glazed Shards Beneath the Shallow Ripples

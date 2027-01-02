@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4895%20Zero-Coercion%20Scenario%20218%20-%20An%20Agitated%20Person%20Walks%20Through%20a%20Neighborhood%20Farmers%20Market%20Knocking%20Over%20Produce%20Tables%20While%20Swinging%20a%20Cane.md).*
+
 # Zero-Coercion Scenario 218 - An Agitated Person Walks Through a Neighborhood Farmers Market Knocking Over Produce Tables While Swinging a Cane
 
 ## When Crates Tumble Across the Asphalt

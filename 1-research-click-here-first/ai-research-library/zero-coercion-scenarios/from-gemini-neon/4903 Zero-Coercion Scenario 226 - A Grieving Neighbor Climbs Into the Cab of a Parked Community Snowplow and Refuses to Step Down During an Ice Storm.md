@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4903%20Zero-Coercion%20Scenario%20226%20-%20A%20Grieving%20Neighbor%20Climbs%20Into%20the%20Cab%20of%20a%20Parked%20Community%20Snowplow%20and%20Refuses%20to%20Step%20Down%20During%20an%20Ice%20Storm.md).*
+
 # Zero-Coercion Scenario 226 - A Grieving Neighbor Climbs Into the Cab of a Parked Community Snowplow and Refuses to Step Down During an Ice Storm
 
 ## Behind the Frosted Windshield While Freezing Rain Falls

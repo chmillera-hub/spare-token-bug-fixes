@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4896%20Zero-Coercion%20Scenario%20219%20-%20Someone%20Locks%20the%20Public%20Restroom%20Wing%20of%20a%20Transit%20Hub%20From%20Inside%20and%20Refuses%20to%20Come%20Out%20While%20Travelers%20Wait.md).*
+
 # Zero-Coercion Scenario 219 - Someone Locks the Public Restroom Wing of a Transit Hub From Inside and Refuses to Come Out While Travelers Wait
 
 ## Behind the Latched Corridor Door

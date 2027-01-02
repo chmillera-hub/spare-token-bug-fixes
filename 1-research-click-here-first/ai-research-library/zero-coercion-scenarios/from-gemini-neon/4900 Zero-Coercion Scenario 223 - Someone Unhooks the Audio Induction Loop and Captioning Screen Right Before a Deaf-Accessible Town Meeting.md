@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4900%20Zero-Coercion%20Scenario%20223%20-%20Someone%20Unhooks%20the%20Audio%20Induction%20Loop%20and%20Captioning%20Screen%20Right%20Before%20a%20Deaf-Accessible%20Town%20Meeting.md).*
+
 # Zero-Coercion Scenario 223 - Someone Unhooks the Audio Induction Loop and Captioning Screen Right Before a Deaf-Accessible Town Meeting
 
 ## Silence on the Screen Before the Gavel Falls

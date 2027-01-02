@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4897%20Zero-Coercion%20Scenario%20220%20-%20A%20Distressed%20Neighbor%20Dumps%20Crushed%20Gravel%20Across%20the%20Only%20Smooth%20Path%20Into%20a%20Community%20Wheelchair%20Garden.md).*
+
 # Zero-Coercion Scenario 220 - A Distressed Neighbor Dumps Crushed Gravel Across the Only Smooth Path Into a Community Wheelchair Garden
 
 ## When the Only Smooth Path Vanishes Under Stone

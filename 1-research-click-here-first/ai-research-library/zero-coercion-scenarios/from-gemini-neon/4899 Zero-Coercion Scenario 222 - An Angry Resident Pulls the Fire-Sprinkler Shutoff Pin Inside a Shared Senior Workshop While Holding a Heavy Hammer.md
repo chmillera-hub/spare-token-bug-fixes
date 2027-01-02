@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4899%20Zero-Coercion%20Scenario%20222%20-%20An%20Angry%20Resident%20Pulls%20the%20Fire-Sprinkler%20Shutoff%20Pin%20Inside%20a%20Shared%20Senior%20Workshop%20While%20Holding%20a%20Heavy%20Hammer.md).*
+
 # Zero-Coercion Scenario 222 - An Angry Resident Pulls the Fire-Sprinkler Shutoff Pin Inside a Shared Senior Workshop While Holding a Heavy Hammer
 
 ## The Click of a Valve Pin in a Timbered Room

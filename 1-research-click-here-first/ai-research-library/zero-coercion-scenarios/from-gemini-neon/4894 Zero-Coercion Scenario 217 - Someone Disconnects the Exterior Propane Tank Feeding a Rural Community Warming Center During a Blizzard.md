@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4894%20Zero-Coercion%20Scenario%20217%20-%20Someone%20Disconnects%20the%20Exterior%20Propane%20Tank%20Feeding%20a%20Rural%20Community%20Warming%20Center%20During%20a%20Blizzard.md).*
+
 # Zero-Coercion Scenario 217 - Someone Disconnects the Exterior Propane Tank Feeding a Rural Community Warming Center During a Blizzard
 
 ## The Sudden Drop in the Furnace Hum

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4901%20Zero-Coercion%20Scenario%20224%20-%20A%20Panicked%20Caregiver%20Blocks%20a%20Narrow%20Hospital%20Discharge%20Lane%20With%20Their%20Car%20and%20Refuses%20to%20Move%20Because%20Nobody%20Explained%20the%20Medications.md).*
+
 # Zero-Coercion Scenario 224 - A Panicked Caregiver Blocks a Narrow Hospital Discharge Lane With Their Car and Refuses to Move Because Nobody Explained the Medications
 
 ## A Parked Sedan Beneath the Discharge Canopy
