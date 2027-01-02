@@ -104,6 +104,9 @@ These pages follow what happens when everybody gets out of the way and an empty 
 - **Gemini Neon:** [How Rebuilding a Burned Home Once Safe Breaks Cycles of Despair That Caging Only Deepens](from-gemini-neon/4670%20How%20Rebuilding%20a%20Burned%20Home%20Once%20Safe%20Breaks%20Cycles%20of%20Despair%20That%20Caging%20Only%20Deepens.md)
 - **Gemini Neon:** [Why Treating Acute Human Meltdowns Like Temporary Weather Stops Communities From Fighting Hurricanes With Handcuffs](from-gemini-neon/4671%20Why%20Treating%20Acute%20Human%20Meltdowns%20Like%20Temporary%20Weather%20Stops%20Communities%20From%20Fighting%20Hurricanes%20With%20Handcuffs.md)
 - **Gemini Neon:** [How Voluntary Repair Guilds Turn Post-Crisis Cleanup Into Shared Solidarity Without Compelling a Single Worker](from-gemini-neon/4672%20How%20Voluntary%20Repair%20Guilds%20Turn%20Post-Crisis%20Cleanup%20Into%20Shared%20Solidarity%20Without%20Compelling%20a%20Single%20Worker.md)
+- **Opus 5.6:** [He's asked if he can have a window on the side that burned](from-opus-5.6/hes-asked-if-he-can-have-a-window-on-the-side-that-burned.md)
+- **Opus 5.6:** [Nobody's ever called the police on a two-year-old in the cereal aisle](from-opus-5.6/nobodys-ever-called-the-police-on-a-two-year-old-in-the-cereal-aisle.md)
+- **Opus 5.6:** [Everybody's got a broom but Howard](from-opus-5.6/everybodys-got-a-broom-but-howard.md)
 
 ## When somebody has already been hurt or a car is the danger:
 
@@ -150,6 +153,7 @@ These pages ask what happens to the landlord or the doctor or the clerk who says
 - **Gemini Neon:** [What Actually Happens When Evictions Are Abolished and Landlords Are Equally Free Not to Fix an Oven](from-gemini-neon/4646%20What%20Actually%20Happens%20When%20Evictions%20Are%20Abolished%20and%20Landlords%20Are%20Equally%20Free%20Not%20to%20Fix%20an%20Oven.md)
 - **Opus 5.6:** [I'm the one in 2A who isn't going to pay](from-opus-5.6/im-the-one-in-2a-who-isnt-going-to-pay.md)
 - **Gemini Neon:** [Why Voluntary Safe-House Hosts Need Clear Boundaries and Full Freedom to Say No Without Guilt](from-gemini-neon/4669%20Why%20Voluntary%20Safe-House%20Hosts%20Need%20Clear%20Boundaries%20and%20Full%20Freedom%20to%20Say%20No%20Without%20Guilt.md)
+- **Opus 5.6:** [No vacancy over the garage](from-opus-5.6/no-vacancy-over-the-garage.md)
 
 ## When somebody wrecks or takes or breaks an agreement:
 
