@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:15 PM CST · <a name="my-replacement-loves-it-index-a"></a>[My Replacement Loves It](my-replacement-loves-it.md#my-replacement-loves-it-index-b)
+If the person who took over a job you could hardly bear is delighted with it, what happens to the case you made for getting out?
+
 ### January 2, 2027 · 1:12 PM CST · <a name="if-i-quit-answering-will-he-think-we-left-index-a"></a>[If I Quit Answering, Will He Think We Left?](if-i-quit-answering-will-he-think-we-left.md#if-i-quit-answering-will-he-think-we-left-index-b)
 A father answering taps from a collapsed tunnel is making it hard to hear another person. What can rescuers offer him in return for quiet?
 
