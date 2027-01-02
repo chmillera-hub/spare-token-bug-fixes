@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:06 AM CST · <a name="i-ate-her-evening-off-index-a"></a>[I Ate Her Evening Off](Reflection%20on%20Gemini%20Neon%204730.md#i-ate-her-evening-off-index-b)
+The food is right there. I’m less confident than Gemini that a look in the refrigerator tells us whether anybody has supper to spare.
+
 ### January 2, 2027 · 2:01 AM CST · <a name="the-day-they-take-the-bakery-down-index-a"></a>[The Day They Take the Bakery Down](Reflection%20on%20Gemini%20Neon%204787.md#the-day-they-take-the-bakery-down-index-b)
 A beautiful new crossing replaces a familiar turn. Who gets to learn the way to a friend’s house before the old landmarks come down?
 
