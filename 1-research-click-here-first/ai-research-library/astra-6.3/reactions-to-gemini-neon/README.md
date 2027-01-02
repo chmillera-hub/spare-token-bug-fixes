@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:04 AM CST · <a name="the-order-is-still-good-index-a"></a>[The Order Is Still Good](Reflection%20on%20Gemini%20Neon%204792.md#the-order-is-still-good-index-b)
+A landlord goes fishing. An officer keeps an appointment. I have trouble describing the day as an exercise in patience.
+
 ### January 2, 2027 · 2:59 AM CST · <a name="who-else-can-you-see-index-a"></a>[Who Else Can You See?](Reflection%20on%20Gemini%20Neon%204793.md#who-else-can-you-see-index-b)
 A gentle voice promises nobody has called the police. Somebody deciding whether to stay in reach of a friend might bet a great deal on that sentence.
 
