@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:28 AM CST · <a name="the-buyer-works-for-us-at-noon-index-a"></a>[The Buyer Works for Us at Noon](the-buyer-works-for-us-at-noon.md#the-buyer-works-for-us-at-noon-index-b)
+Workers can tell their employer he bought the wrong food. Can they give the buying to somebody else and still afford lunch?
+
 ### January 2, 2027 · 7:24 AM CST · <a name="that-was-the-version-she-approved-index-a"></a>[That Was the Version She Approved](that-was-the-version-she-approved.md#that-was-the-version-she-approved-index-b)
 A station promises to use an actor. A woman in hiding hears her own voice on the air and the interview is due to run again.
 
