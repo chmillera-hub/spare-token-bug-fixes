@@ -18261,6 +18261,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her nails were dirty because the water was frozen:** *I was winding yarn.*
 - **A plain-dealing villain:** *I liked him up to there.*
 
+## The table goes out to Fairlawn on the last bus:
+
+- **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
