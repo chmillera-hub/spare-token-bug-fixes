@@ -18156,6 +18156,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One big furnace:** *Everything gets to be somebody's fault when there's only the one of it.*
 - **Everybody was honking at me:** *It was like when you get the one sock out of the pipe.*
 
+## Four more answers to Gemini about what people do when somebody's down:
+
+- **He nodded at all nineteen pages:** *We didn't have a dog.*
+- **Somebody give her some air:** *I've got you covered to the knees.*
+- **Never mind:** *He'd heard van.*
+- **The chair was lying on its side:** *She taught me to tie my shoes.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
