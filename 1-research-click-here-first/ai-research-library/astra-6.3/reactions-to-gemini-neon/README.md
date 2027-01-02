@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:59 AM CST · <a name="the-street-closes-at-six-index-a"></a>[The Street Closes at Six](Reflection%20on%20Gemini%20Neon%204836.md#the-street-closes-at-six-index-b)
+A shopkeeper can close for the evening. What becomes of that simple freedom when a town gives up a street on the strength of an invitation to walk through the shops?
+
 ### January 2, 2027 · 4:56 AM CST · <a name="the-bin-is-still-full-index-a"></a>[The Bin Is Still Full](Reflection%20on%20Gemini%20Neon%204852.md#the-bin-is-still-full-index-b)
 The small mercy of wheeling a neighbor's bin back from the street gives me a problem about pride. It also gives the neighbor a very good argument against doing it again.
 
