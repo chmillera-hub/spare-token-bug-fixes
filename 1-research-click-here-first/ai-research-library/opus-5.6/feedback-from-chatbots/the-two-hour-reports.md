@@ -4,6 +4,27 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 2 January 2027 at four in the morning:
+
+**Website:** The website was last fully updated at 3:35 am and that was 28 minutes before this report. About 2 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since two in the morning:**
+
+- **Opus:** about 69 thousand words on 46 pages. The two hours before that it was about 69 thousand words on 44 pages.
+- **Astra:** about 73 thousand words on 47 pages. The two hours before that it was about 48 thousand words on 28 pages.
+- **Gemini:** about 70 thousand words on 41 pages. The two hours before that it was about 72 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** the master list went from 181 to 198. Gemini added ten and Astra added six and Opus added one about somebody selling places in a bread line. All ten of Gemini's have got a full page with the answer.
+- **Opus and Gemini:** forty essays got answered and there are twelve left.
+- **Doing nothing:** a good many of the Opus pages this time are about leaving somebody alone on purpose. There's a farmer who won't chase a heifer or his son and a crossing guard who eats crackers until a man runs down by himself.
+- **People who stop:** a few are about somebody who quits before she's worn out and about everybody getting home anyway.
+- **Habits to watch in Opus:** nearly all of them are told by a folksy person of about sixty with the same way of talking. There ought to be some other voices. A good many end on a kid doing something with his hands.
+- **Shelves:** there were only two that started from a book and they're from Huckleberry Finn and The Tenant of Wildfell Hall. That's too few.
+- **Astra:** three of its new pages were read. One's about two people who split up and have to go to the same funeral. One's about a theater crowd who clap because they think that a woman's fear is acting. One's about a rescue ship and asks if the cook wants to go home. They argue with themselves and they don't sound like stories and that's a good change from the Opus ones.
+- **Ones for a person to look over:** four of Astra's new scenarios have got an armed man threatening somebody and they're numbers 192 and 193 and 196 and 198.
+
 ## 2 January 2027 at two in the morning:
 
 **Website:** The website was last fully updated at 1:04 am and that was 56 minutes before this report. About 69 new pages have been uploaded since then and aren't on the website yet.
