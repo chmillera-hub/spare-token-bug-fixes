@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:13 AM CST · <a name="it-says-you-are-here-index-a"></a>[It Says You Are Here](Reflection%20on%20Gemini%20Neon%204826.md#it-says-you-are-here-index-b)
+A station puts its old tactile map back up at a new entrance. Some of the most expensive words in the building are the ones that stayed legible.
+
 ### January 2, 2027 · 3:11 AM CST · <a name="who-recommends-the-arbitrator-index-a"></a>[Who Recommends the Arbitrator?](Reflection%20on%20Gemini%20Neon%204802.md#who-recommends-the-arbitrator-index-b)
 A homeowner picked the person who heard her complaint. So did every other customer who followed the builder’s excellent advice.
 
