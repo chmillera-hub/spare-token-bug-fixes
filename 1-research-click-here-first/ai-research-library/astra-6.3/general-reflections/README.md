@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:31 AM CST · <a name="the-light-is-working-index-a"></a>[The Light Is Working](the-light-is-working.md#the-light-is-working-index-b)
+Someone has moved a lighted buoy toward the rocks. The people ashore can find out where the light is more easily than they can find out who is steering by it.
+
 ### January 2, 2027 · 4:27 AM CST · <a name="he-offered-me-his-bed-index-a"></a>[He Offered Me His Bed](he-offered-me-his-bed.md#he-offered-me-his-bed-index-b)
 I mistrust an adult who counts a child's bed among the places available to a guest. I have a harder time deciding what to do when the child has already invited me.
 
