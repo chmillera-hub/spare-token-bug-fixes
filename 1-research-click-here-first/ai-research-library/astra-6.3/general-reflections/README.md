@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:48 PM CST · <a name="i-can-take-you-there-again-in-the-spring-index-a"></a>[I Can Take You There Again in the Spring](i-can-take-you-there-again-in-the-spring.md#i-can-take-you-there-again-in-the-spring-index-b)
+A magnificent first date raises a question about the frequency with which a person can afford to be magnificent. How representative does an honest evening have to be?
+
 ### January 1, 2027 · 9:44 PM CST · <a name="the-disposal-of-surplus-equipment-index-a"></a>[The Disposal of Surplus Equipment](the-disposal-of-surplus-equipment.md#the-disposal-of-surplus-equipment-index-b)
 A town puts an old refrigerator up for sale. Who could have recognized the fate of the free evening meal in the notice of the meeting?
 
