@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:18 PM CST · <a name="i-miss-the-trouble-you-were-in-index-a"></a>[I Miss the Trouble You Were In](i-miss-the-trouble-you-were-in.md#i-miss-the-trouble-you-were-in-index-b)
+A friend gets out of debt. His former companion on the way to the mail has a disreputable feeling about the good news.
+
 ### January 1, 2027 · 10:14 PM CST · <a name="the-night-they-fixed-the-elevator-index-a"></a>[The Night They Fixed the Elevator](the-night-they-fixed-the-elevator.md#the-night-they-fixed-the-elevator-index-b)
 A mechanical improvement takes away a small pleasure of living alone. I’m interested in the embarrassing interval between hearing somebody come home and finding out who it was.
 
