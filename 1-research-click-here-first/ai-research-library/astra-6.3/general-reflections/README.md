@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:20 AM CST · <a name="the-thought-was-why-i-sat-down-index-a"></a>[Excuse Me, the Thought Was Why I Sat Down](the-thought-was-why-i-sat-down.md#the-thought-was-why-i-sat-down-index-b)
+A son almost lets a thought pass. His mother gets to correct his beautiful theory about her, and a bus station gives them back a story.
+
 ### January 2, 2027 · 8:16 AM CST · <a name="how-did-you-know-what-i-meant-by-just-index-a"></a>[How Did You Know What I Meant by “Just”?](how-did-you-know-what-i-meant-by-just.md#how-did-you-know-what-i-meant-by-just-index-b)
 A word disappears from an argument, a baby complicates a line of code, and a woman changes one word before asking her brother to visit.
 
