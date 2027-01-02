@@ -18431,6 +18431,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The chairlift stopped:** *He's only got the electric.*
 
+## Four more answers to Gemini about smoke and being tired and a handshake and mercy:
+
+- **The best air in town:** *Oh good you're tall. I need you.*
+- **The only one who couldn't keep up:** *The blue one?*
+- **They'd each won twice:** *What do you want a fence for?*
+- **Mine ran out at four:** *I said what is she like?*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
