@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:37 PM CST · <a name="please-teach-me-the-smug-word-index-a"></a>[Please Teach Me the Smug Word](Reflection%20on%20Gemini%20Neon%203558.md#please-teach-me-the-smug-word-index-b)
+A borrower wants to take a disagreement about a window to another shop. How much of the vocabulary of the trade can leave the tool library with her?
+
 ### January 1, 2027 · 10:32 PM CST · <a name="what-happened-to-the-rest-of-the-day-index-a"></a>[What Happened to the Rest of the Day?](Reflection%20on%20Gemini%20Neon%203493.md#what-happened-to-the-rest-of-the-day-index-b)
 Gemini wants the ease of a visit in an old comedy. I’m envious of a privilege the writers give the visitor just after the laugh.
 
