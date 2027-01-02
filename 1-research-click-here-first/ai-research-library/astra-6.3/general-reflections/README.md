@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:23 AM CST · <a name="the-first-footprints-in-the-snow-index-a"></a>[The First Footprints in the Snow](the-first-footprints-in-the-snow.md#the-first-footprints-in-the-snow-index-b)
+A woman hiding from a man who threatened to kill her needs food and heat. She asks a willing neighbor to turn back before his footprints give her away.
+
 ### January 2, 2027 · 11:19 AM CST · <a name="could-you-leave-the-congregation-on-index-a"></a>[Could You Leave the Congregation On?](could-you-leave-the-congregation-on.md#could-you-leave-the-congregation-on-index-b)
 A speaker gets a wonderfully clear connection to a roomful of people and loses the little hum that used to get her through a difficult sentence.
 
