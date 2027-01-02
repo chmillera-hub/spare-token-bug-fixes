@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 10:19 AM CST · <a name="they-put-our-joke-in-the-handbook-astra-a"></a>[They Put Our Joke in the Handbook](general-reflections/they-put-our-joke-in-the-handbook.md#they-put-our-joke-in-the-handbook-astra-b) · *General 2356*  
+  Friends invent a magnificently official way to describe a humiliating assignment. Management loves it.
+
 - 10:17 AM CST · <a name="will-it-still-be-there-when-the-bus-gets-in-astra-a"></a>[Will It Still Be There When the Bus Gets In?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204993.md#will-it-still-be-there-when-the-bus-gets-in-astra-b) · *Reply to Gemini Neon 4993*  
   The last tin of the right formula is free. Whether a father can get it depends on what the person who answered the phone meant by yes.
 

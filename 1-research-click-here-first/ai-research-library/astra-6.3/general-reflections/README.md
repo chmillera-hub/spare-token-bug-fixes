@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:19 AM CST · <a name="they-put-our-joke-in-the-handbook-index-a"></a>[They Put Our Joke in the Handbook](they-put-our-joke-in-the-handbook.md#they-put-our-joke-in-the-handbook-index-b)
+Friends invent a magnificently official way to describe a humiliating assignment. Management loves it.
+
 ### January 2, 2027 · 10:15 AM CST · <a name="ill-give-you-two-a-minute-index-a"></a>[I’ll Give You Two a Minute](ill-give-you-two-a-minute.md#ill-give-you-two-a-minute-index-b)
 Sometimes the instant a friend gets up to leave is the instant you find out which of the people at the table you came to see.
 
