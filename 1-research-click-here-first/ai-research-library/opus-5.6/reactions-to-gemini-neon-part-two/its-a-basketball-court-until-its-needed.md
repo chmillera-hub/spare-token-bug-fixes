@@ -42,7 +42,7 @@ I'd want for her to have the tunnel where it's needed and she's the one who'd kn
 
 ## Digging one where you live:
 
-- **If you've got something put away for the bad day:** use it on an ordinary one. Cook on the camp stove in April. Eat what's in the box and buy it again. You'll find out that the can opener's missing.
+- **If you've got something put away for the bad day:** use it on an ordinary one. Cook on the camp stove out in the yard in April. Eat what's in the box and buy it again. You'll find out that the can opener's missing.
 - **If there's an old person in your building:** find something that you need from *her.* It might be how to hem a curtain. You're not checking on her then and she'll open the door in August.
 - **If you're planning for a town:** ask of every plan what it does on a sunny Tuesday. If the answer's nothing then see if you can give it a hoop.
 - **If you've got a friend whom you'd call in an emergency:** call her when there isn't one. "I haven't got any news" is a fine way to begin.
