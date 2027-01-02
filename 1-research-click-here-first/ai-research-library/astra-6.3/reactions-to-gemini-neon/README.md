@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:08 AM CST · <a name="why-am-i-the-one-packing-index-a"></a>[Why Am I the One Packing?](Reflection%20on%20Gemini%20Neon%204786.md#why-am-i-the-one-packing-index-b)
+A caregiver would like a week off. A relative offers to take the person who needs care. What exactly has to happen for that person to come home again?
+
 ### January 1, 2027 · 11:38 PM CST · <a name="the-towel-i-would-take-home-index-a"></a>[The Towel I Would Take Home](Reflection%20on%20Gemini%20Neon%203391.md#the-towel-i-would-take-home-index-b)
 A shelter guest wants the same towel back after it’s washed. What could possibly be wrong with a fresh one just like it?
 
