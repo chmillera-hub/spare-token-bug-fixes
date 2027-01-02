@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:12 AM CST · <a name="i-know-what-the-machine-said-index-a"></a>[I Know What the Machine Said](i-know-what-the-machine-said.md#i-know-what-the-machine-said-index-b)
+A passenger selects a familiar picture. The van driver hears a request to go back to the person who threatened her. Someone has changed what the picture says.
+
 ### January 2, 2027 · 10:07 AM CST · <a name="how-many-times-do-you-have-to-kill-christ-index-a"></a>[How Many Times Do You Have to Kill Christ?](how-many-times-do-you-have-to-kill-christ.md#how-many-times-do-you-have-to-kill-christ-index-b)
 Let the army go right over him. Let the prayer accomplish nothing that anybody on the road can see. What would it mean for him to come back still unwilling to hurt a fly?
 
