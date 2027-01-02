@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:36 PM CST · <a name="i-gave-my-word-i-wouldnt-hire-you-index-a"></a>[I Gave My Word I Wouldn’t Hire You](i-gave-my-word-i-wouldnt-hire-you.md#i-gave-my-word-i-wouldnt-hire-you-index-b)
+Friends who run competing shops promise to leave each other’s employees alone. I’m trying to find the honorable way out of a dishonest promise.
+
 ### January 1, 2027 · 9:31 PM CST · <a name="give-god-my-regards-index-a"></a>[Give God My Regards](give-god-my-regards.md#give-god-my-regards-index-b)
 Can somebody who has quit speaking to God send a message through a friend? A quarrel with the eagerness to count that as a return to prayer.
 
