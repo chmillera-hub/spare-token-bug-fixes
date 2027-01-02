@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:11 AM CST · <a name="the-horses-are-going-the-same-way-index-a"></a>[The Horses Are Going the Same Way](the-horses-are-going-the-same-way.md#the-horses-are-going-the-same-way-index-b)
+Someone keeps opening pasture gates during a wildfire. The horses and the people on foot have been given the same way out.
+
 ### January 2, 2027 · 7:07 AM CST · <a name="he-saved-his-best-for-us-index-a"></a>[He Saved His Best for Us](he-saved-his-best-for-us.md#he-saved-his-best-for-us-index-b)
 A family and a night attendant can give radically different accounts of the same sick man. I want to know what he spent on a delightful visit.
 
