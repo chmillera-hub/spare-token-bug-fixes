@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:15 AM CST · <a name="for-the-week-i-was-your-donor-index-a"></a>[For the Week I Was Your Donor](for-the-week-i-was-your-donor.md#for-the-week-i-was-your-donor-index-b)
+A brother withdraws an offer to donate a kidney. What becomes of the week in which his sister looked at him with such delight?
+
 ### January 2, 2027 · 3:12 AM CST · <a name="i-thought-of-an-answer-in-algebra-index-a"></a>[I Thought of an Answer in Algebra](i-thought-of-an-answer-in-algebra.md#i-thought-of-an-answer-in-algebra-index-b)
 School gives a student time to ask a difficult question and sends the friend away to think. Where on the timetable does the answer go?
 
