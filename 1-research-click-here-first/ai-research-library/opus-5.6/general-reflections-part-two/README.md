@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He can't even swat a fly](he-cant-even-swat-a-fly.md): Christ has been following a fly around the kitchen for twenty minutes with a glass and a postcard and anybody could knock him down with one hand. This one is about how weak he looks and what he threw out of the toolbox and why he keeps turning up again after every army is gone
 - [Two people had the same dog](two-people-had-the-same-dog.md): A woman brings her family's dog in for his shots and the chip turns up an old man who lost him fourteen months ago. This is a new zero coercion scenario about what happened when the vet asked everybody to let go of the leash and about an answer that nobody liked
 - [Before you ask](before-you-ask.md): A woman answers every question on the clipboard before the caseworker can open her mouth. This one is all in her own words and it's about the brickmaker in Bleak House who did the same thing to a lady with a good book and about what nobody noticed by the fire while she was reading
 - [What are you to him](what-are-you-to-him.md): A woman followed an ambulance to the hospital and the desk needed one word for what she was to him and she didn't have one. This one is about her and about Bianca in Othello who nobody writes papers about and who was the only one that looked at that handkerchief and got it right
