@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:38 AM CST · <a name="i-can-talk-while-i-work-index-a"></a>[I Can Talk While I Work](i-can-talk-while-i-work.md#i-can-talk-while-i-work-index-b)
+A conversation between people paid by the piece goes beautifully until one of them needs to see the other's hands. How much of our freedom to talk at work survives the price of listening?
+
 ### January 2, 2027 · 4:34 AM CST · <a name="let-me-hear-the-click-index-a"></a>[Let Me Hear the Click](let-me-hear-the-click.md#let-me-hear-the-click-index-b)
 A pianist wants another pair of ears for a small noise in a recording. The friend who loves the performance has a very good reason for dreading the invitation.
 
