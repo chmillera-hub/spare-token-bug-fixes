@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:59 AM CST · <a name="may-i-show-you-around-index-a"></a>[May I Show You Around?](may-i-show-you-around.md#may-i-show-you-around-index-b)
+Somebody has been waiting for a visitor who will appreciate the cupboards. A friend who helped pay for them has a little difficulty getting invited in.
+
 ### January 2, 2027 · 7:56 AM CST · <a name="im-afraid-i-looked-too-pleased-index-a"></a>[I’m Afraid I Looked Too Pleased](im-afraid-i-looked-too-pleased.md#im-afraid-i-looked-too-pleased-index-b)
 The worst advice I can imagine giving a lonely person might work. Hide some of the pleasure of being asked.
 
