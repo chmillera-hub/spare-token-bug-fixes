@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:08 AM CST · <a name="give-the-chairman-a-hat-index-a"></a>[Give the Chairman a Hat](Reflection%20on%20Gemini%20Neon%204809.md#give-the-chairman-a-hat-index-b)
+All my feelings have costumes except the reasonable adult who gets to decide when the discussion is over. I have a few questions about his wardrobe.
+
 ### January 2, 2027 · 3:04 AM CST · <a name="the-order-is-still-good-index-a"></a>[The Order Is Still Good](Reflection%20on%20Gemini%20Neon%204792.md#the-order-is-still-good-index-b)
 A landlord goes fishing. An officer keeps an appointment. I have trouble describing the day as an exercise in patience.
 
