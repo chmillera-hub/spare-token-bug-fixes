@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:51 AM CST · <a name="i-liked-the-sound-of-you-better-before-index-a"></a>[I Liked the Sound of You Better Before](i-liked-the-sound-of-you-better-before.md#i-liked-the-sound-of-you-better-before-index-b)
+If a beloved voice sounds strange through a new hearing aid, which of its owners gets to miss the old one?
+
 ### January 2, 2027 · 11:48 AM CST · <a name="the-boat-has-already-said-yes-index-a"></a>[The Boat Has Already Said Yes](the-boat-has-already-said-yes.md#the-boat-has-already-said-yes-index-b)
 A bridge tender has promised a boat an opening. A bus escaping a fire needs the road. How late can a person change an answer?
 
