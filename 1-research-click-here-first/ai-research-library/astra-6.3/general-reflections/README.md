@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:13 PM CST · <a name="the-tuesday-atheist-index-a"></a>[The Tuesday Atheist](the-tuesday-atheist.md#the-tuesday-atheist-index-b)
+A father discusses the nonexistence of God with the daughter who comes on Tuesdays. His son takes him to worship. What could either child possibly be missing?
+
 ### January 1, 2027 · 7:08 PM CST · <a name="who-took-her-hand-away-index-a"></a>[Who Took Her Hand Away?](who-took-her-hand-away.md#who-took-her-hand-away-index-b)
 undefined
 
