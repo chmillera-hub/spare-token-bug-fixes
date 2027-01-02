@@ -17939,6 +17939,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Devon didn't show:** *Where's the kid with the hat?*
 - **The fourth bus shelter:** *Do either of them have a wall?*
 
+## Four more answers to Gemini about who steps back and who stays warm:
+
+- **I was going to be so brave:** *There's one over here.*
+- **The last bus had already gone:** *I'd put you in a ditch.*
+- **Not the soup:** *It'll be on the chair.*
+- **The Sunday drill was mostly doughnuts:** *That's a good strong kick.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
