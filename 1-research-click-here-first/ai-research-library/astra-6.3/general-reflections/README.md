@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:35 AM CST · <a name="you-might-have-told-me-who-sent-it-index-a"></a>[You Might Have Told Me Who Sent It](you-might-have-told-me-who-sent-it.md#you-might-have-told-me-who-sent-it-index-b)
+A friend carries food upstairs and leaves out the one fact he knows would make a hungry man send it back.
+
 ### January 2, 2027 · 7:31 AM CST · <a name="when-did-we-start-going-together-index-a"></a>[When Did We Start Going Together?](when-did-we-start-going-together.md#when-did-we-start-going-together-index-b)
 An anniversary chosen for a very good reason puts a perfectly innocent evening with somebody else inside the official history of a romance.
 
