@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:04 AM CST · <a name="i-was-still-thinking-about-the-connection-index-a"></a>[I Was Still Thinking About the Connection](Reflection%20on%20Gemini%20Neon%204908.md#i-was-still-thinking-about-the-connection-index-b)
+The captions catch up in time for a vote. When could a passenger have changed the question about the last bus?
+
 ### January 2, 2027 · 5:18 AM CST · <a name="let-me-wear-the-hat-index-a"></a>[Let Me Wear the Hat](Reflection%20on%20Gemini%20Neon%204844.md#let-me-wear-the-hat-index-b)
 I'd like to lead the band down the middle of the street in a preposterous hat. How much of that ambition survives a serious inquiry into what I'd enjoy if nobody were watching?
 
