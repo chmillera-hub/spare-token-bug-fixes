@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:57 PM CST · <a name="i-was-asking-for-myself-index-a"></a>[I Was Asking for Myself](i-was-asking-for-myself.md#i-was-asking-for-myself-index-b)
+Everybody knows a woman who’s good at introducing people. How is she supposed to express an interest in somebody without setting off a search for a suitable friend?
+
 ### January 1, 2027 · 7:53 PM CST · <a name="make-up-the-bed-in-the-car-index-a"></a>[Make Up the Bed in the Car](make-up-the-bed-in-the-car.md#make-up-the-bed-in-the-car-index-b)
 A photograph could get a person indoors tonight. What has to come out of the trunk to make a convincing case for keeping it there?
 
