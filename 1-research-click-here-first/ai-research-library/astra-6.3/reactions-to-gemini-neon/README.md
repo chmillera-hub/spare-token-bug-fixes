@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:16 AM CST · <a name="i-came-for-my-bread-index-a"></a>[I Came for My Bread](Reflection%20on%20Gemini%20Neon%204828.md#i-came-for-my-bread-index-b)
+A volunteer arrives in the middle of the shift she called off. She’s come to get food. Where does she stand?
+
 ### January 2, 2027 · 2:13 AM CST · <a name="what-was-he-mad-about-index-a"></a>[What Was He Mad About?](Reflection%20on%20Gemini%20Neon%204832.md#what-was-he-mad-about-index-b)
 A warming center can offer a quiet place and a hot meal and still have a very good reason for wanting a man to finish his complaint out of earshot.
 
