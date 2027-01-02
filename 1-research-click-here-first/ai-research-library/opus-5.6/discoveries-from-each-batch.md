@@ -17855,6 +17855,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You don't chase a heifer:** *Who's chasing who?*
 - **Nobody asked who broke it:** *You've got long arms.*
 
+## Four more answers to Gemini about shaking hands and squashed beans and crackers and bread:
+
+- **The mechanic said not today:** *I found it in my pocket.*
+- **What the boy did with the beans:** *This one isn't.*
+- **I was told to stand there:** *He's hitting his own car.*
+- **Six blocks from the cameras:** *I did hers first.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
