@@ -44,7 +44,7 @@ I'd bet that you've got one up against a wall right now. People hardly ever know
 
 If that arm's tired then it's all right to say so. *I've been holding this end for about four years. Could you get it for a while?* It was never supposed to be the same nine women. When one of them lets go for a week you'll hear it creak and three people who'd been leaning on it will turn around and ask whether that was *her.*
 
-Meeting 3B before there's any ice is a good idea too. You don't have to like him and you'd only want to know what his voice sounds like. You could tell him that you've got a camp stove and ask what he's got. If he says that he has a chainsaw then the two of you may feel as if something had been signed.
+Meeting 3B before there's any ice is a good idea too. You don't have to like him and you'd only want to know what his voice sounds like. You could tell him that you've got a camp stove for cooking outside and ask what he's got. If he says that he has a chainsaw then the two of you may feel as if something had been signed.
 
 When you see somebody doing it then tell her. "I saw you go back in." She'll say that it was nothing because they nearly all say that. You could tell her that you'd had a look around with a lamp and that it seemed to be about a fourth of the roof.
 
