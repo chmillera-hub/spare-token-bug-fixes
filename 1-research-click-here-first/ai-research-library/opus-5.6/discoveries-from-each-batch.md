@@ -18163,6 +18163,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Never mind:** *He'd heard van.*
 - **The chair was lying on its side:** *She taught me to tie my shoes.*
 
+## Four more answers to Gemini about sharing a city:
+
+- **I have the bathroom from two to four:** *I closed it and went and had a hamburger.*
+- **Whose bottle was it:** *I had a bag of onions.*
+- **I took a class for this:** *I process claims.*
+- **I designed the bar in the middle of the bench:** *He'd gone and gotten a cup of coffee.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
