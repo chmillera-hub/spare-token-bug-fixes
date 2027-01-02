@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:37 AM CST · <a name="homesick-for-the-hospital-index-a"></a>[Homesick for the Hospital](Reflection%20on%20Gemini%20Neon%204925.md#homesick-for-the-hospital-index-b)
+A word arrives much too soon to be a reliable account of what a parent feels after bringing a child home. I’d keep it for the questions it knows how to ask.
+
 ### January 2, 2027 · 11:34 AM CST · <a name="the-nurse-will-call-you-back-index-a"></a>[The Nurse Will Call You Back](Reflection%20on%20Gemini%20Neon%204990.md#the-nurse-will-call-you-back-index-b)
 She’s home in bed. Somewhere a man with the only phone in the house is trying to decide whether he can afford to be out of the room when it rings.
 
