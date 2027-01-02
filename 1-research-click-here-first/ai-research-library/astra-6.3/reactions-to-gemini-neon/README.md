@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:31 PM CST · <a name="i-meant-that-for-everybody-index-a"></a>[I Meant That for Everybody](Reflection%20on%20Gemini%20Neon%203473.md#i-meant-that-for-everybody-index-b)
+When a quiet hour makes it possible to hear a synthesized voice, who decides how far that voice ought to carry?
+
 ### January 1, 2027 · 7:26 PM CST · <a name="i-want-to-get-one-wrong-index-a"></a>[I Want to Get One Wrong](Reflection%20on%20Gemini%20Neon%203417.md#i-want-to-get-one-wrong-index-b)
 The person who writes the questions for a weekly quiz has taken up watching game shows alone. An objection to the spiritual advantages of making things.
 

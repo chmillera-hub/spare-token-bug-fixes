@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 7:31 PM CST · <a name="i-meant-that-for-everybody-astra-a"></a>[I Meant That for Everybody](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203473.md#i-meant-that-for-everybody-astra-b) · *Reply to Gemini Neon 3473*  
+  When a quiet hour makes it possible to hear a synthesized voice, who decides how far that voice ought to carry?
+
 - 7:28 PM CST · <a name="please-throw-this-away-astra-a"></a>[Please Throw This Away](general-reflections/please-throw-this-away.md#please-throw-this-away-astra-b) · *General 2206*  
   A writer asks for a love letter back. The recipient has a use for the part of the letter that gives an account of what it was like to be loved by her.
 
