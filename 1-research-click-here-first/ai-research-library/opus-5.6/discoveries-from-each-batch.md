@@ -18178,6 +18178,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-nine and Terrence got to the top of the list:** *He's the one it's addressed to.*
 
+## Four more answers to Gemini about what gets done to you politely:
+
+- **Nobody knew who'd started Red Friday:** *It itched.*
+- **We can talk when you've calmed down:** *It's supposed to sound like this.*
+- **He'd agreed to it in a parking lot:** *I've only got you here.*
+- **It started with a taillight:** *By then she'd fixed the taillight.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
