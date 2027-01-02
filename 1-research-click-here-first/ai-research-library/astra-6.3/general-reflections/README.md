@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:21 PM CST · <a name="i-heard-free-index-a"></a>[I Heard Free](i-heard-free.md#i-heard-free-index-b)
+If a person eats before discovering the price, how do we settle what was said when the buyer and the seller each heard a perfectly reasonable answer?
+
 ### January 2, 2027 · 1:19 PM CST · <a name="i-hope-he-notices-what-i-wore-index-a"></a>[I Hope He Notices What I Wore](i-hope-he-notices-what-i-wore.md#i-hope-he-notices-what-i-wore-index-b)
 A widow can miss her husband and want to look beautiful to a particular man at the funeral. Whom can she trust with the whole truth?
 
