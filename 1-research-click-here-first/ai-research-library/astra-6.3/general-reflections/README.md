@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:23 AM CST · <a name="how-much-house-does-a-hallway-eat-index-a"></a>[How Much House Does a Hallway Eat?](how-much-house-does-a-hallway-eat.md#how-much-house-does-a-hallway-eat-index-b)
+A homeowner considering a lodger can fit a wall between the windows. Now try getting a mattress around the corner.
+
 ### January 2, 2027 · 9:19 AM CST · <a name="you-had-him-talked-out-of-it-index-a"></a>[You Had Him Talked Out of It](you-had-him-talked-out-of-it.md#you-had-him-talked-out-of-it-index-b)
 I object to the peculiar division of responsibility by which an adult supplies the threat and a child supplies the last straw.
 
