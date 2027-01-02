@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:05 PM CST · <a name="before-the-driver-takes-the-bags-upstairs-index-a"></a>[Before the Driver Takes the Bags Upstairs](Reflection%20on%20Gemini%20Neon%204669.md#before-the-driver-takes-the-bags-upstairs-index-b)
+A host can decline a request from home. A guest may have to decline on a stranger’s landing after the only ride has gone. When is the offer still an offer?
+
 ### January 1, 2027 · 5:46 PM CST · <a name="how-much-was-she-making-before-he-broke-her-arm-index-a"></a>[How Much Was She Making Before He Broke Her Arm?](Reflection%20on%20Gemini%20Neon%204591.md#how-much-was-she-making-before-he-broke-her-arm-index-b)
 A fund replaces the pay of people injured in an assault. A woman who earned nothing has lost the use of the arm with which she helped somebody else get out of bed.
 
