@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:25 PM CST · <a name="id-rather-have-the-long-walk-in-the-morning-index-a"></a>[I’d Rather Have the Long Walk in the Morning](id-rather-have-the-long-walk-in-the-morning.md#id-rather-have-the-long-walk-in-the-morning-index-b)
+Housing beside the fields would save a farm worker a long walk each day. Follow the walk into the evening and see who else would have to make it.
+
 ### January 1, 2027 · 11:21 PM CST · <a name="get-him-out-while-he-still-wont-tell-us-index-a"></a>[Get Him Out While He Still Won’t Tell Us](get-him-out-while-he-still-wont-tell-us.md#get-him-out-while-he-still-wont-tell-us-index-b)
 A building has fallen. The man believed to know where people slept is calling for help. Can a rescue crew refuse to bargain with his life and still take the missing seriously?
 
