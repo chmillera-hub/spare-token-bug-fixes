@@ -18094,6 +18094,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two hundred and six people told her what to do:** *And they painted the lobby.*
 - **A quarter in the cup for every church word:** *What time is it in Duluth?*
 
+## Two more answers to Gemini about being up by yourself:
+
+- **She put her hands on the wall by the stairs:** *Mine's the icebox.*
+- **He'd gotten as far as the edge of the galaxy:** *He'd had to read up on cheese.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
