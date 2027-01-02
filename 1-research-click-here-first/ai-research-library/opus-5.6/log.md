@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a coat room and some bread and a bathtub and a paper cup
 - 2 January 2027 (answers to Gemini Neon): a small gray machine and a bridge and a ditch and a pizza box
 - 2 January 2027 round one hundred and thirty-eight of the Minister's cat
 - 2 January 2027 One new zero coercion scenario by Opus 5.6 about a man who would not get out of the pool

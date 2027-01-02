@@ -18087,6 +18087,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The ditch was older than the country:** *So would Tomás.*
 - **We wrote it on the lid of a pizza box:** *There was peanut butter.*
 
+## Four more answers to Gemini about what somebody says to you:
+
+- **I carried the shrimp:** *There wasn't any over.*
+- **He said sure and then he was gone:** *It was the sure.*
+- **Two hundred and six people told her what to do:** *And they painted the lobby.*
+- **A quarter in the cup for every church word:** *What time is it in Duluth?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
