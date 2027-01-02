@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:23 PM CST · <a name="the-bus-will-leave-when-you-sign-index-a"></a>[The Bus Will Leave When You Sign](the-bus-will-leave-when-you-sign.md#the-bus-will-leave-when-you-sign-index-b)
+A labor contractor strands a crew far from their sleeping quarters to collect signatures. Can the crew get home without compelling the driver to turn the key?
+
 ### January 1, 2027 · 8:19 PM CST · <a name="a-good-night-for-the-locksmith-index-a"></a>[A Good Night for the Locksmith](a-good-night-for-the-locksmith.md#a-good-night-for-the-locksmith-index-b)
 What sort of night am I asking God to give the neighbors when I pray for enough calls to keep a business alive?
 
