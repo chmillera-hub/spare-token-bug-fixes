@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:07 AM CST · <a name="how-many-times-do-you-have-to-kill-christ-index-a"></a>[How Many Times Do You Have to Kill Christ?](how-many-times-do-you-have-to-kill-christ.md#how-many-times-do-you-have-to-kill-christ-index-b)
+Let the army go right over him. Let the prayer accomplish nothing that anybody on the road can see. What would it mean for him to come back still unwilling to hurt a fly?
+
 ### January 2, 2027 · 9:51 AM CST · <a name="it-was-good-of-you-to-let-them-think-that-index-a"></a>[It Was Good of You to Let Them Think That](it-was-good-of-you-to-let-them-think-that.md#it-was-good-of-you-to-let-them-think-that-index-b)
 A mother discovers the rest of the family still believes her door was always open. What could be wrong with thanking the daughter who let the story stand?
 
