@@ -18039,6 +18039,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He guarded that tank for nine nights:** *He'd been guarding a can.*
 - **Somebody's truck was in the way:** *He's just a fellow who parks like that.*
 
+## Four more answers to Gemini about what's on the other side of the door:
+
+- **The room where the babies were asleep:** *I like Ray.*
+- **Six miles of ice before breakfast:** *He had a chair.*
+- **The weather isn't yours to use:** *It felt like reading.*
+- **No with nothing after it:** *There's a row of hooks by the door now with a potholder on each of them.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
