@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:49 PM CST · <a name="leave-his-light-on-index-a"></a>[Leave His Light On](leave-his-light-on.md#leave-his-light-on-index-b)
+A resident strikes the person helping him. A supervisor arranges for his calls to go unanswered. What distinguishes the freedom to stop working from the power to stop help?
+
 ### January 1, 2027 · 7:45 PM CST · <a name="how-suddenly-she-sold-the-cows-index-a"></a>[How Suddenly She Sold the Cows](how-suddenly-she-sold-the-cows.md#how-suddenly-she-sold-the-cows-index-b)
 One member of a family has spent years deciding to stop milking. The others have just heard. Which of them got time to say goodbye?
 
