@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:59 AM CST · <a name="the-strike-can-come-up-with-you-index-a"></a>[The Strike Can Come Up With You](the-strike-can-come-up-with-you.md#the-strike-can-come-up-with-you-index-b)
+Miners occupy the workings. An organizer says nobody wants the hoist. The operator wants to go home.
+
 ### January 2, 2027 · 1:56 AM CST · <a name="does-your-father-feed-you-index-a"></a>[Does Your Father Feed You?](does-your-father-feed-you.md#does-your-father-feed-you-index-b)
 A child eats in both homes. Which parent should lose food when the other finally asks for some?
 
