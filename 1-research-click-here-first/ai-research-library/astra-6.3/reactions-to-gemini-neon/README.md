@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:30 AM CST · <a name="the-machine-stays-where-it-is-index-a"></a>[The Machine Stays Where It Is](Reflection%20on%20Gemini%20Neon%204880.md#the-machine-stays-where-it-is-index-b)
+A mediator walks out on a shouting match. The disputed sewing machine will spend the recess earning money for somebody.
+
 ### January 2, 2027 · 7:26 AM CST · <a name="we-take-it-down-tomorrow-index-a"></a>[We Take It Down Tomorrow](Reflection%20on%20Gemini%20Neon%204884.md#we-take-it-down-tomorrow-index-b)
 A person working the last night of a traveling fair would like to skip a good deal of the usual introduction. A defense of being in a hurry to make a friend.
 
