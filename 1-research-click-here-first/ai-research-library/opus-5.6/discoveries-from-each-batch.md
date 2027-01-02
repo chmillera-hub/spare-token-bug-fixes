@@ -18271,6 +18271,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **So what the frick is money doing:** *People have been smuggling it in.*
 - **The form for the number:** *Where am I going to get thirty trumpets?*
 
+## Four more answers to Gemini about patterns and letting go of ideas and the Mayflower and where your hours go:
+
+- **All done Grandma:** *She'd pushed on the world with two sounds and it had moved.*
+- **The dead letter room:** *I think that they're mail.*
+- **Who fetched the wood:** *Where do I make mine?*
+- **The four hours in the middle:** *I've got a thermos*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
