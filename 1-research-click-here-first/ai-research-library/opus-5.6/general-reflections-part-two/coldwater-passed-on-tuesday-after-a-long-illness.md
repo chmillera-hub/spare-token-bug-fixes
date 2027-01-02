@@ -32,7 +32,7 @@ And a dollar store had walked in and sat down on the edge of the bed like a neph
 
 The old girl had got so that she couldn't say much but she was still in there.
 
-You'd see it if you were there. There was a night in the big snow of '19 when the lights were off and all that was left of them were in the Methodist basement with a camp stove. It was forty-some then. Teague had got his accordion. And somebody'd begun to sing and I looked up because I'd have sworn that there were more voices in it than there were people and there was a *weight* to it. It was as if she'd got up on her elbow.
+You'd see it if you were there. There was a night in the big snow of '19 when the lights were off and all that was left of them were in the Methodist basement with the old furnace going. It was forty-some then. Teague had got his accordion. And somebody'd begun to sing and I looked up because I'd have sworn that there were more voices in it than there were people and there was a *weight* to it. It was as if she'd got up on her elbow.
 
 I heard a man from the state say once that you can't be sentimental. It's only buildings he said and they can move. The man had got a chart that showed where the jobs were and I'd wondered if he'd ever had a mother.
 
