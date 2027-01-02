@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4734%20Zero-Coercion%20Scenario%20150%20-%20Someone%20Smashes%20the%20Ground-Floor%20Elevator%20Controls%20While%20a%20Wheelchair%20User%20Lives%20Upstairs.md).*
+
 # Zero-Coercion Scenario 150 - Someone Smashes the Ground-Floor Elevator Controls While a Wheelchair User Lives Upstairs
 
 ## The Vertical Bottleneck When Steel Meets Frustration

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4739%20Zero-Coercion%20Scenario%20155%20-%20An%20Angry%20Driver%20Repeatedly%20Circles%20a%20Neighborhood%20Playground%20Honking%20and%20Revving%20Close%20to%20the%20Curb.md).*
+
 # Zero-Coercion Scenario 155 - An Angry Driver Repeatedly Circles a Neighborhood Playground Honking and Revving Close to the Curb
 
 ## Engine Roar Beside the Swings

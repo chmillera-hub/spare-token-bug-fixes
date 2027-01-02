@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4737%20Zero-Coercion%20Scenario%20153%20-%20A%20Distressed%20Neighbor%20Cuts%20the%20Exterior%20Power%20Drop%20to%20a%20Home%20Running%20an%20Oxygen%20Concentrator.md).*
+
 # Zero-Coercion Scenario 153 - A Distressed Neighbor Cuts the Exterior Power Drop to a Home Running an Oxygen Concentrator
 
 ## Silence in the Bedroom When the Wall Outlets Go Dead

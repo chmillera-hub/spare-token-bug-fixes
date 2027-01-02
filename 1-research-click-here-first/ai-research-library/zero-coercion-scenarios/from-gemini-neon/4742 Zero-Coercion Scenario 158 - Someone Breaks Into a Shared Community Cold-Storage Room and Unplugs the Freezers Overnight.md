@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4742%20Zero-Coercion%20Scenario%20158%20-%20Someone%20Breaks%20Into%20a%20Shared%20Community%20Cold-Storage%20Room%20and%20Unplugs%20the%20Freezers%20Overnight.md).*
+
 # Zero-Coercion Scenario 158 - Someone Breaks Into a Shared Community Cold-Storage Room and Unplugs the Freezers Overnight
 
 ## Thawing Frost in the Morning Silence

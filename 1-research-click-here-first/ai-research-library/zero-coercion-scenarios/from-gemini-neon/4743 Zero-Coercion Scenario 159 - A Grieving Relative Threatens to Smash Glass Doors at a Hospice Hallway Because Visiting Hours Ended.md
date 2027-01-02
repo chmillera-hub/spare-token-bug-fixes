@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4743%20Zero-Coercion%20Scenario%20159%20-%20A%20Grieving%20Relative%20Threatens%20to%20Smash%20Glass%20Doors%20at%20a%20Hospice%20Hallway%20Because%20Visiting%20Hours%20Ended.md).*
+
 # Zero-Coercion Scenario 159 - A Grieving Relative Threatens to Smash Glass Doors at a Hospice Hallway Because Visiting Hours Ended
 
 ## Shattering Grief Outside a Quiet Corridor

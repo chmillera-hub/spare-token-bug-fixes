@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4741%20Zero-Coercion%20Scenario%20157%20-%20A%20Person%20in%20Crisis%20Refuses%20to%20Step%20Off%20a%20Community%20Ferry%20Ramp%20as%20Rising%20Tide%20Approaches.md).*
+
 # Zero-Coercion Scenario 157 - A Person in Crisis Refuses to Step Off a Community Ferry Ramp as Rising Tide Approaches
 
 ## Salt Spray, Steel Hinges, and a Rising Harbor

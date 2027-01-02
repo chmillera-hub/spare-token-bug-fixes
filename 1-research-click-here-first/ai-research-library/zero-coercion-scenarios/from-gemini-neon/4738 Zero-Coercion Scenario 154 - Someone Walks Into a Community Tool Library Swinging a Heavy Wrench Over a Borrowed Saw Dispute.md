@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4738%20Zero-Coercion%20Scenario%20154%20-%20Someone%20Walks%20Into%20a%20Community%20Tool%20Library%20Swinging%20a%20Heavy%20Wrench%20Over%20a%20Borrowed%20Saw%20Dispute.md).*
+
 # Zero-Coercion Scenario 154 - Someone Walks Into a Community Tool Library Swinging a Heavy Wrench Over a Borrowed Saw Dispute
 
 ## Heavy Iron in a Neighborhood Workshop

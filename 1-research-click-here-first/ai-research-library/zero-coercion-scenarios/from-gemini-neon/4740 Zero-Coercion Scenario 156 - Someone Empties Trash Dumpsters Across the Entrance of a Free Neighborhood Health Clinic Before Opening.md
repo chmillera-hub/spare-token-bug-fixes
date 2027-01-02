@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4740%20Zero-Coercion%20Scenario%20156%20-%20Someone%20Empties%20Trash%20Dumpsters%20Across%20the%20Entrance%20of%20a%20Free%20Neighborhood%20Health%20Clinic%20Before%20Opening.md).*
+
 # Zero-Coercion Scenario 156 - Someone Empties Trash Dumpsters Across the Entrance of a Free Neighborhood Health Clinic Before Opening
 
 ## Broken Glass and Wet Cardboard on the Clinic Threshold

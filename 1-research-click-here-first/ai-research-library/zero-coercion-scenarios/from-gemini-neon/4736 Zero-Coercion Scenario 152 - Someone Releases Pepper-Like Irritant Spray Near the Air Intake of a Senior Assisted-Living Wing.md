@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4736%20Zero-Coercion%20Scenario%20152%20-%20Someone%20Releases%20Pepper-Like%20Irritant%20Spray%20Near%20the%20Air%20Intake%20of%20a%20Senior%20Assisted-Living%20Wing.md).*
+
 # Zero-Coercion Scenario 152 - Someone Releases Pepper-Like Irritant Spray Near the Air Intake of a Senior Assisted-Living Wing
 
 ## When Stinging Air Drifts Through a Quiet Hallway
