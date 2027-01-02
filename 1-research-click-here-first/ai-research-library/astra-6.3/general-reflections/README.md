@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:52 PM CST · <a name="are-you-going-to-be-funny-again-index-a"></a>[Are You Going to Be Funny Again?](are-you-going-to-be-funny-again.md#are-you-going-to-be-funny-again-index-b)
+A prayer about what happens to the ordinary pleasures of somebody’s company after you’ve turned down their serious offer to help.
+
 ### January 1, 2027 · 10:48 PM CST · <a name="supper-goes-to-the-fastest-thumb-index-a"></a>[Supper Goes to the Fastest Thumb](supper-goes-to-the-fastest-thumb.md#supper-goes-to-the-fastest-thumb-index-b)
 A little delay disappears in the general rejoicing over how quickly free food finds a home. Follow a worker who gets the message every night and never gets the food.
 
