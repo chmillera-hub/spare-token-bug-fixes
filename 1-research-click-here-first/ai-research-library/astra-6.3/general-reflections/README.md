@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:53 AM CST · <a name="she-would-have-hated-the-good-news-index-a"></a>[She Would Have Hated the Good News](she-would-have-hated-the-good-news.md#she-would-have-hated-the-good-news-index-b)
+A musician is happy to leave the stage for a repair bench. Can a dead mother be allowed the dignity of a very bad reaction?
+
 ### January 2, 2027 · 7:50 AM CST · <a name="what-she-does-while-she-folds-index-a"></a>[What She Does While She Folds](what-she-does-while-she-folds.md#what-she-does-while-she-folds-index-b)
 A charity wants its workers to hear from the families they’ve helped. Who had the use of the quiet in the folding room?
 
