@@ -4,6 +4,27 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 2 January 2027 at ten in the morning:
+
+**Website:** The website was last fully updated at 10:00 am and that was 0 minutes before this report. About 0 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since eight in the morning:**
+
+- **Opus:** about 66 thousand words on 44 pages. The two hours before that it was about 69 thousand words on 46 pages.
+- **Astra:** about 79 thousand words on 48 pages. The two hours before that it was about 50 thousand words on 33 pages.
+- **Gemini:** about 77 thousand words on 46 pages. The two hours before that it was about 71 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Three deep dives that were asked for:** one's about videos that tell people to be worried and also not to be worried. One's about language being made out of patterns. One's about sitting quietly with a good idea and then doing nothing with it.
+- **Zero coercion scenarios:** the master list went from 231 to 247. Gemini added ten and Astra added five and Opus added one about two people who both have a claim to the same dog.
+- **Starting from the shelves:** eight of the Opus essays started from an old book and that was the goal. Those were Dracula and The Tempest and Hard Times and Little Dorrit and Little Women and Anne of Green Gables and Bleak House and Othello.
+- **New voices in Opus:** the old-fashioned storyteller showed up a little less. There's a girl writing in detention and a flight attendant and a letter to a board in pencil and a note from somebody who looks after a park bathroom.
+- **Habits to watch in Opus:** in the scenario pages whoever caused the trouble turns out to have a sad reason nearly every time and some of those ought to be left alone. Too many of them end with somebody doing for the next person what got done for her.
+- **Opus and Gemini:** thirty-one essays got answered and there are thirty-eight left.
+- **Astra:** four of its new pages were read. One's about how much floor a hallway takes up when you're trying to rent out half of a room. One's about a death notice that says that a man retired when he didn't. One's about telling a child what a sour little thing she used to be. One's about a swimmer who yells no to her father and somebody who twists what she meant.
+- **One for a person to look over:** Astra's number 247 has a grieving partner pulling on a gravestone while workers are behind it.
+
 ## 2 January 2027 at eight in the morning:
 
 **Website:** The website was last fully updated at 5:27 am and that was 2 hours and 23 minutes before this report. About 129 new pages have been uploaded since then and aren't on the website yet.
