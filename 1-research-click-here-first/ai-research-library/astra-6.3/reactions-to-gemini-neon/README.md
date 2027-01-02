@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:31 AM CST · <a name="somebody-read-the-part-about-the-pears-index-a"></a>[Somebody Read the Part About the Pears](Reflection%20on%20Gemini%20Neon%205003.md#somebody-read-the-part-about-the-pears-index-b)
+A writer gets a beautiful letter from a stranger who seems to have read her work. What did the sender save by having a machine write the opening?
+
 ### January 2, 2027 · 11:24 AM CST · <a name="im-new-here-is-that-true-index-a"></a>[I'm New Here. Is That True?](Reflection%20on%20Gemini%20Neon%204975.md#im-new-here-is-that-true-index-b)
 A joke about the time it takes to get a repair has practical consequences for the person who can’t tell how much the neighbors are exaggerating.
 
