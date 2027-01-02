@@ -1,3 +1,9 @@
+### January 2, 2027 · 10:54 AM CST · <a name="what-if-the-customer-never-needs-you-again-index-a"></a>[What If the Customer Never Needs You Again?](what-if-the-customer-never-needs-you-again.md#what-if-the-customer-never-needs-you-again-index-b)
+A room for lonely people finally produces a group of friends. They start meeting at home. What does the person who rented the room do now?
+
+### January 2, 2027 · 10:53 AM CST · <a name="the-million-dollar-shrug-index-a"></a>[The Million-Dollar Shrug](the-million-dollar-shrug.md#the-million-dollar-shrug-index-b)
+A chatbot can help me earn enough to hire a writer. How did I get talked out of the part I wanted to do?
+
 ### January 2, 2027 · 10:28 AM CST · <a name="the-sea-makes-a-very-good-wall-index-a"></a>[The Sea Makes a Very Good Wall](the-sea-makes-a-very-good-wall.md#the-sea-makes-a-very-good-wall-index-b)
 After a serious assault on an island, the injured pilot refuses to carry the attacker home. Where does that refusal end and a sentence of exile begin?
 
