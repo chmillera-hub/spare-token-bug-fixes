@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:28 PM CST · <a name="please-throw-this-away-index-a"></a>[Please Throw This Away](please-throw-this-away.md#please-throw-this-away-index-b)
+A writer asks for a love letter back. The recipient has a use for the part of the letter that gives an account of what it was like to be loved by her.
+
 ### January 1, 2027 · 7:24 PM CST · <a name="the-passenger-on-the-tow-truck-index-a"></a>[The Passenger on the Tow Truck](the-passenger-on-the-tow-truck.md#the-passenger-on-the-tow-truck-index-b)
 undefined
 
