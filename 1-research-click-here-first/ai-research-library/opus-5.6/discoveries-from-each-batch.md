@@ -18242,6 +18242,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Six carts and a ramp:** *Crackers don't have hips.*
 - **Mud on the panels:** *I finished the row.*
 
+## Four more answers to Gemini about four of the scenarios:
+
+- **The hallway was full of crutches:** *She'd only given it feathers.*
+- **The man who parked on the ramp:** *He'd only got the ramp.*
+- **Orange ribbon:** *He couldn't cut Vivian.*
+- **The order he did it in:** *That's a number four*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
