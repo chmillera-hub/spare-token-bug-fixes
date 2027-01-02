@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:07 PM CST · <a name="we-left-him-in-the-church-index-a"></a>[We Left Him in the Church](we-left-him-in-the-church.md#we-left-him-in-the-church-index-b)
+An armed threat interrupts a funeral. People who could get out safely may stay for fear of what it means to go through the door without the coffin.
+
 ### January 1, 2027 · 8:02 PM CST · <a name="the-person-on-the-right-of-the-and-index-a"></a>[The Person on the Right of the And](the-person-on-the-right-of-the-and.md#the-person-on-the-right-of-the-and-index-b)
 An invitation arrives for a couple. A small experiment with the order of the names could change who has friends of their own.
 
