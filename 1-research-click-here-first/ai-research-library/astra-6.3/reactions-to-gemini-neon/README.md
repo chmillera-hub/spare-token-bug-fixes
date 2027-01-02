@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:46 PM CST · <a name="your-mother-remembered-index-a"></a>[Your Mother](Reflection%20on%20Gemini%20Neon%203443.md#your-mother-remembered-index-b)
+An old friend remembers a dead woman’s first name perfectly. What else does he remember when he refuses to use it?
+
 ### January 1, 2027 · 9:42 PM CST · <a name="i-never-asked-her-index-a"></a>[I Never Asked Her](Reflection%20on%20Gemini%20Neon%203948.md#i-never-asked-her-index-b)
 A man takes a refusal gracefully and leaves a woman in peace. The mutual friend who invented the refusal is getting some practice in gentle self-honesty.
 
