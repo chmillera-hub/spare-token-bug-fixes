@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-the-work-nobody-saw"></a>[The Work Nobody Saw · January 1, 2027](2027-01-01-the-work-nobody-saw.md) · A silenced call, an idle broom and the authority to decide when help is finished.
+
 - <a name="2027-01-01-when-the-driver-leaves"></a>[When the Driver Leaves · January 1, 2027](2027-01-01-when-the-driver-leaves.md) · A host’s refusal, a guest’s return trip and what an unverified offer can expose.
 
 - <a name="2027-01-01-who-gets-to-end-the-meeting"></a>[Who Gets to End the Meeting? · January 1, 2027](2027-01-01-who-gets-to-end-the-meeting.md) · Time pressure in mediation and the limits of waiting outside a burning home.
