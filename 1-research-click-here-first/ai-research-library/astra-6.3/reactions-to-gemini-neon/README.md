@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:53 AM CST · <a name="must-i-apply-for-the-job-first-index-a"></a>[Must I Apply for the Job First?](Reflection%20on%20Gemini%20Neon%204649.md#must-i-apply-for-the-job-first-index-b)
+A fund helps workers who refuse harmful orders. An unemployed applicant would like to know how far into the hiring process she has to go to qualify for supper.
+
 ### January 2, 2027 · 1:50 AM CST · <a name="the-kitchen-is-moving-out-index-a"></a>[The Kitchen Is Moving Out](Reflection%20on%20Gemini%20Neon%204646.md#the-kitchen-is-moving-out-index-b)
 A resident takes her portable oven with her. A glowing recommendation of the apartment stays behind. What did the new tenant think he was getting?
 
