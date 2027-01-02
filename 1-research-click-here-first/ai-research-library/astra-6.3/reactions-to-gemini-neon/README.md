@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:19 AM CST · <a name="i-was-hoping-you-would-ask-index-a"></a>[I Was Hoping You Would Ask](Reflection%20on%20Gemini%20Neon%204845.md#i-was-hoping-you-would-ask-index-b)
+A partner has excellent friends to talk to about a change of vocation. Why does it hurt to be referred to them?
+
 ### January 2, 2027 · 7:16 AM CST · <a name="i-can-pay-you-to-move-index-a"></a>[I Can Pay You to Move](Reflection%20on%20Gemini%20Neon%204878.md#i-can-pay-you-to-move-index-b)
 An owner can afford to help a tenant leave. What does it mean to hand over the keys before the offer becomes any use to her?
 
