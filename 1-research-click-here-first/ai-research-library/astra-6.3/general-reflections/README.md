@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:36 PM CST · <a name="in-case-i-die-before-you-answer-index-a"></a>[In Case I Die Before You Answer](in-case-i-die-before-you-answer.md#in-case-i-die-before-you-answer-index-b)
+An apology has been put away to be delivered after the writer dies. I have a question about the postage on a reply.
+
 ### January 1, 2027 · 10:30 PM CST · <a name="she-got-an-apartment-again-index-a"></a>[She Got an Apartment Again](she-got-an-apartment-again.md#she-got-an-apartment-again-index-b)
 The second time a tenant needs help moving, a housing charity has a little trouble with the ending of its best story. I’d give the tenant a red pencil.
 
