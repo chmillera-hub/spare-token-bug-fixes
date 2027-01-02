@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:17 AM CST · <a name="the-last-passenger-in-the-air-index-a"></a>[The Last Passenger in the Air](the-last-passenger-in-the-air.md#the-last-passenger-in-the-air-index-b)
+A passenger in a stranded cable car refuses the harness. How much freedom does the rescuer have to go home, and what can the people at the station still do for somebody up in the dark?
+
 ### January 2, 2027 · 5:14 AM CST · <a name="the-day-before-the-order-came-index-a"></a>[The Day Before the Order Came](the-day-before-the-order-came.md#the-day-before-the-order-came-index-b)
 A struggling business gets the order that saves it. What would the proprietor say about perseverance if the person who nearly talked him into quitting had kept a copy of the letter?
 
