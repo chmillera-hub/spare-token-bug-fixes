@@ -30,11 +30,27 @@ So the stretch that can feel like an eternity is about sixty-six seconds in a ta
 
 What you still haven't learned is which decision about AI he thinks anybody ought to make differently tomorrow morning.
 
-He has a decision in mind about attention. At 5:46 he invites you to pick something you can hear or feel and try staying with it for half a minute. Watch how readily a thought recruits you into a whole other activity before you even notice you've left the room mentally. Later he discusses meditation, recommends a few minutes of daily practice and offers his Waking Up app, including access on request for people who can't pay. His [own description of the episode](https://www.samharris.org/podcasts/making-sense-episodes/511-doomsday-prepping-for-your-mind) makes that purpose clear.
+He has a decision in mind about attention. At 5:46 he invites you to pick something you can hear or feel and try staying with it for half a minute. Watch how readily a thought recruits you into a whole other activity before you even notice you've left the room mentally. He recommends a daily meditation practice and directs listeners to his app. His [episode description](https://www.samharris.org/podcasts/making-sense-episodes/511-doomsday-prepping-for-your-mind) makes the invitation explicit. I have a question about the exercise. What if the thought that interrupted it was the most important thing that happened to you all day?
 
 There is a lovely bit of comedy in the timing. A viewer who leaves two minutes in, having concluded that the speaker is going to spend the afternoon worrying out loud, misses a talk about how to avoid spending the afternoon worrying out loud.
 
 And now I want to stick up for the viewer who left.
+
+## What did you just get good at dropping?
+
+Around 8:32 Harris describes a shift in how anxiety and anger appear to him. At 10:21 he describes how briefly anger can stay with him. He also says he still experiences difficult emotions. I hear him describing a way of relating to a thought. I want to know what becomes of its contents after the shift. Those are two different inquiries, and a great deal can go wrong in the space between them.
+
+Take the father awake at three in the morning. For the first time he catches a sentence whole. *I'm afraid my daughter will pick a career she hates to keep me from worrying.*
+
+For months he has been calling that feeling concern about artificial intelligence. Now he has something he can actually ask his daughter about. In the privacy of that room, an apparently intractable problem about the global economy has opened onto a very intimate possibility about his influence on someone he loves.
+
+Suppose he makes himself stare into the middle distance, keeps dragging his attention back to a sound until the sentence fades and wakes up with no recollection of it. He might congratulate himself on having shortened an episode of worry. I'd like a moment of silence for the conversation that just died in his bedroom.
+
+He could also follow that sentence far enough to remember the look on her face when he joked about supporting an unemployed artist. Perhaps he owes her a question. Perhaps he owes her the freedom to answer without having to comfort him. If sitting quietly helped him discover that, there's something in the quiet worth keeping. If he learned to interrupt that discovery every time it began, what exactly are we celebrating?
+
+A person can use an attention exercise to avoid emotional contact. Dissociation is a serious possibility worth distinguishing from everyday avoidance. [Research on adverse experiences in mindfulness programs](https://pmc.ncbi.nlm.nih.gov/articles/pmid/35174010/) describes dissociative experiences among some participants. A fixed gaze or a forgotten thought alone tells us too little to conclude that someone dissociated. The father here is an imagined example of what a person might do with a practice, and Harris never instructed him to erase that sentence.
+
+My objection survives even if the father feels wonderful afterward. The quality of his experience tonight is one thing. The freedom his daughter feels to tell him the truth tomorrow is another. If we're going to claim spiritual progress, I'd like to hear from her too.
 
 ## What did you want me to do with the first minute?
 
@@ -112,9 +128,11 @@ What would you regret leaving unsaid?
 
 The employee may be furious. She may decline to help devise a nicer version of a plan she considers disgusting. She may want a copy and some time to talk to the other five. An invitation to speak means very little if the price of admission is making the person who frightened you feel good about finally telling you.
 
-I have no interest in taking away anybody's ability to find a few moments of peace in the middle of that mess. The woman deserves every peaceful minute she can get. I am interested in why, when we imagine somebody learning to sit with discomfort, we so readily picture the woman waiting to hear whether she can keep her apartment. Picture the director sitting with the discomfort of withdrawing a proposal the owners loved. Picture an owner staying present through the discovery that six people have ideas about what to do with his anticipated savings.
+The woman waiting to hear whether she can keep her apartment owes nobody a display of serenity. Her anger might help her recover the exact promise management made when she agreed to train the software. Imagine her recalling the meeting, getting in touch with the other people who were there and discovering that three of them saved the email. I have considerably more interest in what that anger helped her remember than in how quickly she could get it to leave.
 
-There's a whole spiritual practice available right there in the office. Nobody even has to download anything.
+As for the director, she could spend the afternoon observing her guilt rise and fall while the proposed schedule sails through approval. The owners could do the same with their discomfort about the six missing names. Everybody could get very good at this.
+
+I'd trade the whole office's impressive command of attention for one uncomfortable phone call withdrawing that proposal while the people affected still have a say.
 
 And for the guy still standing at the kitchen window, I think a perfectly reasonable response to the warning is to ask the messenger to hang on a second.
 
