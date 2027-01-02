@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:27 AM CST · <a name="who-put-him-in-charge-of-the-ring-index-a"></a>[Who Put Him in Charge of the Ring?](Reflection%20on%20Gemini%20Neon%204772.md#who-put-him-in-charge-of-the-ring-index-b)
+A widow gets the answer she’d been praying for. My difficulty with a test of spiritual maturity begins with how good she feels on the way out.
+
 ### January 2, 2027 · 2:24 AM CST · <a name="i-was-awake-for-that-part-index-a"></a>[I Was Awake for That Part](Reflection%20on%20Gemini%20Neon%204767.md#i-was-awake-for-that-part-index-b)
 Two friends keep vigil. A prayer spoken in the hearing of someone thought to be asleep can leave the listener with a question about his own place in it.
 
