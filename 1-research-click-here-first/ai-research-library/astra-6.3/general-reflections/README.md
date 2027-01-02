@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:30 AM CST · <a name="how-cold-do-i-have-to-be-index-a"></a>[How Cold Do I Have to Be?](how-cold-do-i-have-to-be.md#how-cold-do-i-have-to-be-index-b)
+If you were to hold me while I cried I might feel about you exactly as I used to. Can I tell you that and still mean what I said about leaving?
+
 ### January 2, 2027 · 2:25 AM CST · <a name="the-grocer-would-like-a-loan-index-a"></a>[The Grocer Would Like a Loan](the-grocer-would-like-a-loan.md#the-grocer-would-like-a-loan-index-b)
 A clerk hesitates to sell a gift card. How much can she tell a customer about the last day on which it will buy food?
 
