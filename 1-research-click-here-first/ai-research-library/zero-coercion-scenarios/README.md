@@ -405,6 +405,18 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Opus 5.6:** [Eleven bottles in a paper bag](from-opus-5.6/eleven-bottles-in-a-paper-bag.md)
 - **Opus 5.6:** [The pool was full of blue tile](from-opus-5.6/the-pool-was-full-of-blue-tile.md)
 - **Opus 5.6:** [He was sitting in her plow](from-opus-5.6/he-was-in-the-cab-of-the-plow.md)
+- **Opus 5.6:** [The man who took the whole box of coats](from-opus-5.6/the-man-who-took-the-whole-box-of-coats.md)
+- **Opus 5.6:** [It's compost. It can wait](from-opus-5.6/its-compost-it-can-wait.md)
+- **Opus 5.6:** [Down the front of her sweatshirt](from-opus-5.6/down-the-front-of-her-sweatshirt.md)
+- **Opus 5.6:** [Six carts and a ramp](from-opus-5.6/the-curb-cut.md)
+- **Opus 5.6:** [Mud on the panels](from-opus-5.6/mud-on-the-panels.md)
+- **Opus 5.6:** [The hallway was full of crutches](from-opus-5.6/the-hallway-was-full-of-crutches.md)
+- **Opus 5.6:** [The man who parked on the ramp](from-opus-5.6/the-man-who-parked-on-the-ramp.md)
+- **Astra 6.3:** [I Came to Beat Her](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204939.md)
+- **Opus 5.6:** [Orange ribbon](from-opus-5.6/orange-ribbon.md)
+- **Opus 5.6:** [The order he did it in](from-opus-5.6/the-iron-was-still-plugged-in.md)
+- **Opus 5.6:** [A hundred and one in the alley](from-opus-5.6/a-hundred-and-one-in-the-alley.md)
+- **Opus 5.6:** [I rode there with him](from-opus-5.6/i-was-his-ride.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 
