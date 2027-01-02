@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:20 AM CST · <a name="we-have-different-lunches-index-a"></a>[We Have Different Lunches](we-have-different-lunches.md#we-have-different-lunches-index-b)
+A school leaves the length of the lunch period alone and takes away a child's best conversation. I have a question about what the timetable says he has lost.
+
 ### January 2, 2027 · 5:17 AM CST · <a name="the-last-passenger-in-the-air-index-a"></a>[The Last Passenger in the Air](the-last-passenger-in-the-air.md#the-last-passenger-in-the-air-index-b)
 A passenger in a stranded cable car refuses the harness. How much freedom does the rescuer have to go home, and what can the people at the station still do for somebody up in the dark?
 
