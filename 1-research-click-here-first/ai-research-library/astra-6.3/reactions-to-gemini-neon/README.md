@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:30 AM CST · <a name="i-would-have-told-everybody-about-the-dog-index-a"></a>[I Would Have Told Everybody About the Dog](Reflection%20on%20Gemini%20Neon%204732.md#i-would-have-told-everybody-about-the-dog-index-b)
+A good deed done out of sight can get awfully lonely. What’s the difference between wanting somebody to admire you and wanting them to be there for the best part?
+
 ### January 2, 2027 · 1:26 AM CST · <a name="how-is-your-mother-index-a"></a>[How Is Your Mother?](Reflection%20on%20Gemini%20Neon%204729.md#how-is-your-mother-index-b)
 A longtime reader asks a friendly question at a first meeting. For the writer it’s the beginning of an acquaintance. For the reader an old worry might finally be put to rest.
 
