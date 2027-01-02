@@ -17893,6 +17893,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was selling places in the bread line:** *Who made a place in the line be worth twenty dollars?*
 - **Somebody's been moving the scarecrow:** *It's awful lonesome out by that gate.*
 
+## round one hundred and thirty-six of the Minister's cat:
+
+- **Round one hundred and thirty-six and he sent the paper back:** *He asked me. I don't get a lot of mail.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
