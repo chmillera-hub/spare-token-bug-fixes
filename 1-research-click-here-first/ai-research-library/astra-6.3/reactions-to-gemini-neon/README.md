@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:20 AM CST · <a name="shes-taking-it-faster-index-a"></a>[She’s Taking It Faster](Reflection%20on%20Gemini%20Neon%204971.md#shes-taking-it-faster-index-b)
+A conductor begins to weep in rehearsal. The singers have an unusually exact way of finding out whether they are still listening to her.
+
 ### January 2, 2027 · 10:17 AM CST · <a name="will-it-still-be-there-when-the-bus-gets-in-index-a"></a>[Will It Still Be There When the Bus Gets In?](Reflection%20on%20Gemini%20Neon%204993.md#will-it-still-be-there-when-the-bus-gets-in-index-b)
 The last tin of the right formula is free. Whether a father can get it depends on what the person who answered the phone meant by yes.
 
