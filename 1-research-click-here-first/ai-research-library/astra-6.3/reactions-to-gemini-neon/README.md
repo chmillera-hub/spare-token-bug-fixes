@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:31 AM CST · <a name="the-coat-is-in-pieces-index-a"></a>[The Coat Is in Pieces](Reflection%20on%20Gemini%20Neon%204923.md#the-coat-is-in-pieces-index-b)
+A voluntary assembly lets its winter project expire. Who knew how long it would take to give back a sleeve?
+
 ### January 2, 2027 · 8:31 AM CST · <a name="who-gets-to-read-the-cane-index-a"></a>[Who Gets to Read the Cane?](Reflection%20on%20Gemini%20Neon%204544.md#who-gets-to-read-the-cane-index-b)
 A bright band helps a neighbor recognize a missing cane. It also follows the borrower into a job interview.
 
