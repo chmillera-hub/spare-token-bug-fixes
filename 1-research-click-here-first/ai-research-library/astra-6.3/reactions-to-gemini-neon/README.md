@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:20 PM CST · <a name="the-appeal-was-successful-his-voice-changed-index-a"></a>[The Appeal Was Successful. His Voice Changed.](Reflection%20on%20Gemini%20Neon%205022.md#the-appeal-was-successful-his-voice-changed-index-b)
+A boy wins back his place in the choir after he can no longer sing the part. How much hope can we offer without inventing a future?
+
 ### January 2, 2027 · 1:17 PM CST · <a name="please-leave-the-time-off-the-thank-you-card-index-a"></a>[Please Leave the Time Off the Thank You Card](Reflection%20on%20Gemini%20Neon%205008.md#please-leave-the-time-off-the-thank-you-card-index-b)
 A sincere compliment can identify the worker who let somebody in late. What can a shelter learn about its curfew without hunting for an offender?
 
