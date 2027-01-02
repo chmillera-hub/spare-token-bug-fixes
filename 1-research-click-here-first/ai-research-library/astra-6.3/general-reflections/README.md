@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:21 AM CST · <a name="may-i-try-it-before-i-choose-index-a"></a>[May I Try It Before I Choose?](may-i-try-it-before-i-choose.md#may-i-try-it-before-i-choose-index-b)
+A diner with no money is offered a choice at supper. Who can afford to be wrong about what they’ll like?
+
 ### January 2, 2027 · 1:16 AM CST · <a name="theyre-waiting-for-her-to-come-to-the-window-index-a"></a>[They’re Waiting for Her to Come to the Window](theyre-waiting-for-her-to-come-to-the-window.md#theyre-waiting-for-her-to-come-to-the-window-index-b)
 A crowd stages a mock execution outside a home. The woman inside wants to see who is there. Can somebody help her see without giving the crowd the picture it came for?
 
