@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:22 PM CST · <a name="the-driver-wont-cross-index-a"></a>[The Driver Won’t Cross](the-driver-wont-cross.md#the-driver-wont-cross-index-b)
+A man with a gun orders a relief driver across a damaged bridge to get his mother. The only person who can see the gap is on her side of the river.
+
 ### January 1, 2027 · 9:17 PM CST · <a name="show-me-how-you-turn-somebody-away-index-a"></a>[Show Me How You Turn Somebody Away](show-me-how-you-turn-somebody-away.md#show-me-how-you-turn-somebody-away-index-b)
 The man who wrote the rule comes to wash dishes at the free kitchen. I have another job in mind for him, and a reason to hope he refuses it.
 
