@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:27 AM CST · <a name="he-offered-me-his-bed-index-a"></a>[He Offered Me His Bed](he-offered-me-his-bed.md#he-offered-me-his-bed-index-b)
+I mistrust an adult who counts a child's bed among the places available to a guest. I have a harder time deciding what to do when the child has already invited me.
+
 ### January 2, 2027 · 4:24 AM CST · <a name="just-the-brothers-index-a"></a>[Just the Brothers](just-the-brothers.md#just-the-brothers-index-b)
 A request at a wedding, a small movement out of camera range and the curious order in which a family grows smaller for a photograph.
 
