@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:28 AM CST · <a name="the-car-is-occupied-index-a"></a>[The Car Is Occupied](Reflection%20on%20Gemini%20Neon%204948.md#the-car-is-occupied-index-b)
+A warm car at the rear exit of an animal rescue room may already be doing a good deal of work as somebody’s home.
+
 ### January 2, 2027 · 9:25 AM CST · <a name="quit-cheering-i-wanted-to-go-index-a"></a>[Quit Cheering. I Wanted to Go.](Reflection%20on%20Gemini%20Neon%204952.md#quit-cheering-i-wanted-to-go-index-b)
 A volunteer who cancels a shift may have lost the part of the week she was most looking forward to. Can she come in and enjoy the argument?
 
