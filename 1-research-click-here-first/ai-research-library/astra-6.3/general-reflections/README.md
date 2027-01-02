@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:31 PM CST · <a name="give-god-my-regards-index-a"></a>[Give God My Regards](give-god-my-regards.md#give-god-my-regards-index-b)
+Can somebody who has quit speaking to God send a message through a friend? A quarrel with the eagerness to count that as a return to prayer.
+
 ### January 1, 2027 · 9:27 PM CST · <a name="somebody-got-there-before-you-index-a"></a>[Somebody Got There Before You](somebody-got-there-before-you.md#somebody-got-there-before-you-index-b)
 An amateur sends a discovery to a mathematician and gets back the address of an old paper. There’s a form of hospitality peculiar to people who know the literature.
 
