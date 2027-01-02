@@ -17687,6 +17687,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **We cut a hole in the wall and you wouldn't believe what has turned up:** *So I'd lost a trimmer and a neighbor and I'd done it with a laminating machine.*
 - **I said no to my best friend on the worst night of her life:** *I'd want me too.*
 
+## Two essays about Silas Marner's jug and what the sun would sound like:
+
+- **He broke the jug and he stuck it together and put it back where it always stood even though it wouldn't hold water:** *I think it's sad that it was only the jug.*
+- **If there were air between here and the sun you'd never have heard your own mother:** *He's paying attention to the roar.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
