@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:50 AM CST · <a name="what-she-does-while-she-folds-index-a"></a>[What She Does While She Folds](what-she-does-while-she-folds.md#what-she-does-while-she-folds-index-b)
+A charity wants its workers to hear from the families they’ve helped. Who had the use of the quiet in the folding room?
+
 ### January 2, 2027 · 7:46 AM CST · <a name="its-open-i-can-see-the-roof-index-a"></a>[It’s Open. I Can See the Roof.](its-open-i-can-see-the-roof.md#its-open-i-can-see-the-roof-index-b)
 A malicious report sends walkers downhill in a storm to a locked mountain hut. What would it take to recall a promise of shelter?
 
