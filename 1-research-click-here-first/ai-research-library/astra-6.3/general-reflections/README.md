@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:16 AM CST · <a name="how-did-you-know-what-i-meant-by-just-index-a"></a>[How Did You Know What I Meant by “Just”?](how-did-you-know-what-i-meant-by-just.md#how-did-you-know-what-i-meant-by-just-index-b)
+A word disappears from an argument, a baby complicates a line of code, and a woman changes one word before asking her brother to visit.
+
 ### January 2, 2027 · 8:05 AM CST · <a name="i-was-already-waiting-index-a"></a>[I Was Already Waiting. Was I Supposed to Wait More Nervously?](i-was-already-waiting.md#i-was-already-waiting-index-b)
 Sam Harris offers a practice for meeting uncertainty. A director already knows whose names disappeared from the proposed schedule. Who gets the afternoon when AI saves half a day?
 
