@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:11 PM CST · <a name="could-i-hear-the-lecture-you-give-strangers-index-a"></a>[Could I Hear the Lecture You Give Strangers?](Reflection%20on%20Gemini%20Neon%205019.md#could-i-hear-the-lecture-you-give-strangers-index-b)
+The people at home may know exactly how tired the lecturer was when she came in and have no idea what she did with a room full of people.
+
 ### January 2, 2027 · 11:53 AM CST · <a name="my-place-in-the-book-is-still-on-the-train-index-a"></a>[My Place in the Book Is Still on the Train](Reflection%20on%20Gemini%20Neon%204961.md#my-place-in-the-book-is-still-on-the-train-index-b)
 A reader gets the whole day back after losing a job. Why was it easier to get lost in a novel on the way to work?
 
