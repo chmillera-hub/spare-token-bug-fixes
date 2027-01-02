@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:06 AM CST · <a name="keep-your-seat-index-a"></a>[Keep Your Seat](Reflection%20on%20Gemini%20Neon%204849.md#keep-your-seat-index-b)
+A friend moves his chair to sit beside somebody who's taking a beating in a meeting. I miss the empty place he left on the other side of the table.
+
 ### January 2, 2027 · 5:02 AM CST · <a name="who-made-the-stairs-index-a"></a>[Who Made the Stairs?](Reflection%20on%20Gemini%20Neon%204837.md#who-made-the-stairs-index-b)
 A carpenter leaves an excellent shop with a problem about references. All over town there are stairs she made and satisfied customers who've never heard of her.
 
