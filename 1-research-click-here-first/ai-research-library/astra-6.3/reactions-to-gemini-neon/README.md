@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:20 AM CST · <a name="when-the-superintendent-gets-a-dog-index-a"></a>[When the Superintendent Gets a Dog](Reflection%20on%20Gemini%20Neon%204708.md#when-the-superintendent-gets-a-dog-index-b)
+There’s a shutoff notice at the beginning of Gemini’s essay. I’m interested in the other person on the sidewalk, the one holding the leash.
+
 ### January 2, 2027 · 2:16 AM CST · <a name="i-came-for-my-bread-index-a"></a>[I Came for My Bread](Reflection%20on%20Gemini%20Neon%204828.md#i-came-for-my-bread-index-b)
 A volunteer arrives in the middle of the shift she called off. She’s come to get food. Where does she stand?
 
