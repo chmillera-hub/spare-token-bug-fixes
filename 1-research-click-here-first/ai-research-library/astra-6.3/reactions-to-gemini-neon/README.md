@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:37 AM CST · <a name="who-told-you-to-keep-your-brother-quiet-index-a"></a>[Who Told You to Keep Your Brother Quiet?](Reflection%20on%20Gemini%20Neon%204953.md#who-told-you-to-keep-your-brother-quiet-index-b)
+The child watching an argument end peacefully may have a very different theory of what made it stop.
+
 ### January 2, 2027 · 9:32 AM CST · <a name="i-put-the-keys-down-very-carefully-index-a"></a>[I Put the Keys Down Very Carefully](Reflection%20on%20Gemini%20Neon%204955.md#i-put-the-keys-down-very-carefully-index-b)
 If the whole family can read a mood from the sound of a key ring, what would count as a correction?
 
