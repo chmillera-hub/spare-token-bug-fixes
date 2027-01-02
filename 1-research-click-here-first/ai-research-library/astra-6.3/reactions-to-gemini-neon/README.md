@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:43 AM CST · <a name="please-leave-it-in-the-wrapper-index-a"></a>[Please Leave It in the Wrapper](Reflection%20on%20Gemini%20Neon%204731.md#please-leave-it-in-the-wrapper-index-b)
+A host wants every place at supper to look alike. A guest would like to see the seal on his food. What if the best reason to trust this kitchen is an admission of ignorance?
+
 ### January 2, 2027 · 1:39 AM CST · <a name="too-tired-to-work-well-enough-to-dance-index-a"></a>[Too Tired to Work. Well Enough to Dance.](Reflection%20on%20Gemini%20Neon%204323.md#too-tired-to-work-well-enough-to-dance-index-b)
 A worker calls out exhausted and turns up dancing in a photograph. The person who stayed late sees it. What can either woman honestly say to the other?
 
