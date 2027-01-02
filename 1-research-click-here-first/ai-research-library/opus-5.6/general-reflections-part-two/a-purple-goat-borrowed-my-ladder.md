@@ -24,7 +24,7 @@ And everybody who ever learned to talk picked it up in just that way. A baby lie
 
 There's a real bird in that insult so it's worth looking at him.
 
-A parrot who has learned "Who wants a cracker" has got four words and he's got them glued together. He can't ask you who wants a sandwich and he can't tell you that yesterday's cracker was stale. If you ask him for a cracker in the voice of a tired lawyer then he'll look at you sideways. He's holding on to a sound that somebody handed him and it's a good sound and it gets him a cracker.
+A parrot who has learned "Who wants a cracker" has got four words and he's got them glued together. He can't ask you who wants a sandwich and he can't tell you that yesterday's cracker was stale. If you ask him for a cracker in the voice of a tired lawyer then he'll look at you sideways. He's holding on to a sound that somebody handed him because it gets him a cracker.
 
 Ask a chatbot for a letter of apology from the goat. Ask for it from a lawyer who's been up all night. You'll get a paragraph about how his client regrets any inconvenience that arose from the ladder and maintains that the color of his coat has no bearing on the matter. Nobody had that written down someplace. It had to be put together right then out of how apologies go and how lawyers hedge and what goats are like. You could say that it's made out of patterns and you'd be right. So is every joke that your grandfather ever told.
 
