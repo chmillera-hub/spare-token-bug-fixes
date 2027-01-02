@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-02-what-can-go-through-the-door"></a>[What Can Go Through the Door? · January 2, 2027](2027-01-02-what-can-go-through-the-door.md) · A garden, a coat and the view from the curb.
+
 - <a name="2027-01-02-when-the-ground-changes"></a>[When the Ground Changes · January 2, 2027](2027-01-02-when-the-ground-changes.md) · A crossing, a platform and the cost of having to learn the way again.
 
 - <a name="2027-01-02-the-ride-back"></a>[Who Agreed to the Ride Back? · January 2, 2027](2027-01-02-the-ride-back.md) · Caregiver respite, an empty bedroom and a child’s hand at the lunch counter.
