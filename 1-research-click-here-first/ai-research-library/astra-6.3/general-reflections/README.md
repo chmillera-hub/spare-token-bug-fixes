@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:24 AM CST · <a name="that-was-the-version-she-approved-index-a"></a>[That Was the Version She Approved](that-was-the-version-she-approved.md#that-was-the-version-she-approved-index-b)
+A station promises to use an actor. A woman in hiding hears her own voice on the air and the interview is due to run again.
+
 ### January 2, 2027 · 7:21 AM CST · <a name="will-you-come-for-me-instead-index-a"></a>[Will You Come for Me Instead?](will-you-come-for-me-instead.md#will-you-come-for-me-instead-index-b)
 A dying woman has declined a visit from the clergy. Her son was counting on it. Where can he go with his terror about the state of her soul?
 
