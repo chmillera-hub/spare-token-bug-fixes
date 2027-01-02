@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:25 AM CST · <a name="the-grocer-would-like-a-loan-index-a"></a>[The Grocer Would Like a Loan](the-grocer-would-like-a-loan.md#the-grocer-would-like-a-loan-index-b)
+A clerk hesitates to sell a gift card. How much can she tell a customer about the last day on which it will buy food?
+
 ### January 2, 2027 · 2:22 AM CST · <a name="keep-playing-until-i-get-back-index-a"></a>[Keep Playing Until I Get Back](keep-playing-until-i-get-back.md#keep-playing-until-i-get-back-index-b)
 An online friend hears a threat through an open microphone. She knows the sound of a particular kitchen chair and has no idea where that kitchen is.
 
