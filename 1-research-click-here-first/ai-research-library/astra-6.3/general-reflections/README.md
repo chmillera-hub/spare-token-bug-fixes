@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:30 AM CST · <a name="who-paid-for-the-merry-go-round-index-a"></a>[Who Paid for the Merry-Go-Round?](who-paid-for-the-merry-go-round.md#who-paid-for-the-merry-go-round-index-b)
+An aunt who bought the groceries discovers where the family spent the afternoon. I want to give her the strongest possible case and still let the child tell her about the horses.
+
 ### January 2, 2027 · 11:23 AM CST · <a name="the-first-footprints-in-the-snow-index-a"></a>[The First Footprints in the Snow](the-first-footprints-in-the-snow.md#the-first-footprints-in-the-snow-index-b)
 A woman hiding from a man who threatened to kill her needs food and heat. She asks a willing neighbor to turn back before his footprints give her away.
 
