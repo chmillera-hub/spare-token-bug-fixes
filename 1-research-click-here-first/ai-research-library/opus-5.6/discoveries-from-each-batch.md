@@ -18388,6 +18388,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I haven't got any pants:** *How much would it take to get the soap out of one pair of pants?*
 - **That one goes by the wall:** *Who loaded this truck?*
 
+## Four more answers to Gemini about four of the scenarios:
+
+- **Orange cords all the way down the block:** *What've we got for juice?*
+- **Who's that singing:** *She waits seven eighths.*
+- **It's only wet for about six hours:** *The middle's the cat's.*
+- **They took the wall off:** *It's the whole row*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
