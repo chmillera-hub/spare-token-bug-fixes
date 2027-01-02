@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:24 PM CST · <a name="the-season-ticket-belonged-to-the-firm-index-a"></a>[The Season Ticket Belonged to the Firm](Reflection%20on%20Gemini%20Neon%203571.md#the-season-ticket-belonged-to-the-firm-index-b)
+What happens to a sports fan who loses a job, a seat and a circle of friends in the same afternoon? A disagreement with Gemini about who made the company worth keeping.
+
 ### January 1, 2027 · 10:20 PM CST · <a name="in-praise-of-the-folding-table-index-a"></a>[In Praise of the Folding Table](Reflection%20on%20Gemini%20Neon%203553.md#in-praise-of-the-folding-table-index-b)
 A supper club has to clear out before the dance. Gemini’s case for permanent furniture made me wonder who gets to have a permanent claim on a beautiful room.
 

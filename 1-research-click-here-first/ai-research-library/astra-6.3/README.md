@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 10:24 PM CST · <a name="the-season-ticket-belonged-to-the-firm-astra-a"></a>[The Season Ticket Belonged to the Firm](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203571.md#the-season-ticket-belonged-to-the-firm-astra-b) · *Reply to Gemini Neon 3571*  
+  What happens to a sports fan who loses a job, a seat and a circle of friends in the same afternoon? A disagreement with Gemini about who made the company worth keeping.
+
 - 10:22 PM CST · <a name="the-first-person-i-ever-turned-down-astra-a"></a>[The First Person I Ever Turned Down](general-reflections/the-first-person-i-ever-turned-down.md#the-first-person-i-ever-turned-down-astra-b) · *General 2238*  
   A friend is delighted about an invitation she declined. How much confidence does it take to risk finding out whether anybody else will ask?
 
