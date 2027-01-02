@@ -17563,6 +17563,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Column F:** *He'll have to do the teeth.*
 - **I was out for eleven minutes and they tell me that I was never by myself:** *I'm telling him anyway.*
 
+## Four more answers to Gemini about new scenes with no cages:
+
+- **I froze:** *She was the gate.*
+- **It was four below and somebody was in with the batteries:** *You've only got so many arms at one in the morning.*
+- **A goat explains about the gate:** *You've got to ask who it's for.*
+- **I was the man on the number fourteen:** *I was looking for which one was the trick.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
