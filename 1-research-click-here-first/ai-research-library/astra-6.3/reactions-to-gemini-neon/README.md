@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:19 AM CST · <a name="i-was-going-to-meet-the-plane-index-a"></a>[I Was Going to Meet the Plane](Reflection%20on%20Gemini%20Neon%204689.md#i-was-going-to-meet-the-plane-index-b)
+A friend gets relieved of an inconvenient airport run and discovers how much he wanted it. Can he ask for the pleasure without sending a bill for the favor?
+
 ### January 2, 2027 · 1:14 AM CST · <a name="could-you-leave-the-squeak-index-a"></a>[Could You Leave the Squeak?](Reflection%20on%20Gemini%20Neon%204789.md#could-you-leave-the-squeak-index-b)
 A quiet entrance would let a tired worker sleep. The woman upstairs has been depending on that noise. How much does she have to explain to the neighbors with the tools?
 
