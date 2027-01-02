@@ -2,7 +2,13 @@
 
 The Jesus blood vial story follows a glass artist who has just watched thieves drain his creative life through tubes. When Jesus offers him a drink, the artist worries that the thieves will come back for Jesus too.
 
-## Four versions for readers and chatbots
+## Author-supplied prompt and video script
+
+[Original Story Prompt (User’s Words)](original-story-prompt.md) preserves the text the author supplied as the likely original, including the masked words. It closely matches the Claude recovery below. Keep both for reference when comparing wording.
+
+[Three 45-second video prompts](video-3x45.md) divide the scene into the offer, the draining and the prayer with the Divine Spark. The full prayer falls in the final clip.
+
+## Four related versions for readers and chatbots
 
 - [The scene recovered through Claude](claude-recovered.md) gives the artist a specific objection to the offer. “It won't fix the system.” Jesus explicitly respects his refusal. The thieves empty the cup and celebrate. One thief feels the Divine Spark after the prayer.
 - [The ChatGPT retelling](chatgpt-retelling.md) was reconstructed from passages of an April 2026 conversation. The narrator calls Jesus “the man” and follows the artist as he tries to understand what he has witnessed.

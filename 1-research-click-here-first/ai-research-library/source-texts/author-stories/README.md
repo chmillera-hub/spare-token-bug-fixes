@@ -4,7 +4,7 @@
 
 ## Related source texts
 
-[Jesus, the glass artist and the infinite cup](jesus-blood-vial/README.md) collects four versions of the Jesus blood vial story, including two layouts of the expanded retelling.
+[Jesus, the glass artist and the infinite cup](jesus-blood-vial/README.md) collects the [author-supplied prompt](jesus-blood-vial/original-story-prompt.md), four related versions and [three 45-second video prompts](jesus-blood-vial/video-3x45.md).
 
 ## The stories:
 
