@@ -17612,6 +17612,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Boffin has hired a man with a wooden leg to read him the fall of Rome because nobody ever taught him how:** *So I'd be careful about who you call illiterate.*
 - **I wrote the fortunes for the cookies for twenty-two years and I've quit and here are the ones that they wouldn't print:** *You're not too much. You were at a small table.*
 
+## Two new scenario essays about something catching and a missing Sunday:
+
+- **The man upstairs has got something catching and he says that he's going to the wedding:** *They had told him no about thirty times and nobody'd said because.*
+- **He was supposed to have her back on Sunday at six and it's Wednesday:** *Do you want him sitting in a booth eating pie or do you want him looking at the door?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
