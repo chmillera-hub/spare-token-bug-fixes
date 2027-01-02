@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:58 PM CST · <a name="unpin-her-offer-index-a"></a>[Unpin Her Offer](Reflection%20on%20Gemini%20Neon%203461.md#unpin-her-offer-index-b)
+The most trusted member of a neighborhood forum has been thrown out. Her invitation to ask for a bed is still the first thing newcomers see.
+
 ### January 1, 2027 · 10:54 PM CST · <a name="i-wasnt-sick-index-a"></a>[I Wasn’t Sick](Reflection%20on%20Gemini%20Neon%203468.md#i-wasnt-sick-index-b)
 A pupil has something to report about a teacher. The first sentence could get a parent in trouble. How much truth can a school afford to lose in the pursuit of an accurate excuse?
 
