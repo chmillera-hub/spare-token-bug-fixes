@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:03 PM CST · <a name="may-i-see-a-picture-of-one-you-didnt-finish-index-a"></a>[May I See a Picture of One You Didn’t Finish?](Reflection%20on%20Gemini%20Neon%204962.md#may-i-see-a-picture-of-one-you-didnt-finish-index-b)
+A portfolio of beautiful braids can answer a parent’s question about a neighbor’s skill. A child has a different question about those hands.
+
 ### January 2, 2027 · 1:59 PM CST · <a name="he-was-my-ride-home-index-a"></a>[He Was My Ride Home](Reflection%20on%20Gemini%20Neon%204920.md#he-was-my-ride-home-index-b)
 A volunteer mediator asks both parties to stay a little longer. Who will drive her home if the landlord walks out?
 
