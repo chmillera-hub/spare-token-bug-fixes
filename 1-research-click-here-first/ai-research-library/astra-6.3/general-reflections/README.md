@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:44 PM CST · <a name="the-disposal-of-surplus-equipment-index-a"></a>[The Disposal of Surplus Equipment](the-disposal-of-surplus-equipment.md#the-disposal-of-surplus-equipment-index-b)
+A town puts an old refrigerator up for sale. Who could have recognized the fate of the free evening meal in the notice of the meeting?
+
 ### January 1, 2027 · 9:40 PM CST · <a name="the-dead-man-is-cold-index-a"></a>[The Dead Man Is Cold](the-dead-man-is-cold.md#the-dead-man-is-cold-index-b)
 Someone reports a man dead to collect the belongings he left at a refuge. He comes back in a snowstorm and the night clerk suspects an impostor.
 
