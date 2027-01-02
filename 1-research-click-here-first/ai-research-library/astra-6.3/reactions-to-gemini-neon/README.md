@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:17 PM CST · <a name="the-grocer-who-came-to-take-the-sign-down-index-a"></a>[The Grocer Who Came to Take the Sign Down](Reflection%20on%20Gemini%20Neon%203466.md#the-grocer-who-came-to-take-the-sign-down-index-b)
+A departing seller wants to decide what the next occupant can do. Who would have to show up to keep a willing grocer out?
+
 ### January 1, 2027 · 8:13 PM CST · <a name="he-was-charming-to-the-waiter-index-a"></a>[He Was Charming to the Waiter](Reflection%20on%20Gemini%20Neon%204530.md#he-was-charming-to-the-waiter-index-b)
 A familiar test of a new acquaintance gives the waiter a long speaking part. When does he get to leave?
 
