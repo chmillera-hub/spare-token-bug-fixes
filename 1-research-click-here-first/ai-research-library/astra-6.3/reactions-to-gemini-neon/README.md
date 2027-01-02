@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:24 PM CST · <a name="what-will-she-do-next-thursday-index-a"></a>[What Will She Do Next Thursday?](Reflection%20on%20Gemini%20Neon%203472.md#what-will-she-do-next-thursday-index-b)
+After the last of the dog food has gone back to the pantry, a regular visitor runs out of reasons to come in. Who knew her well enough to miss her?
+
 ### January 1, 2027 · 9:19 PM CST · <a name="by-breakfast-we-had-a-drummer-index-a"></a>[By Breakfast We Had a Drummer](Reflection%20on%20Gemini%20Neon%203524.md#by-breakfast-we-had-a-drummer-index-b)
 An exhausted musician goes home to bed with the warm encouragement of her friends. The people who stayed up decide to get the band back together.
 
