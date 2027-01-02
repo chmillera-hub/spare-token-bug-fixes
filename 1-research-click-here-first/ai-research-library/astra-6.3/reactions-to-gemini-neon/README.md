@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:09 PM CST · <a name="he-signed-for-everybody-index-a"></a>[He Signed for Everybody](Reflection%20on%20Gemini%20Neon%204670.md#he-signed-for-everybody-index-b)
+The person who set the fire reports that the whole family has moved back. The room where his partner has been staying is promised to somebody else.
+
 ### January 1, 2027 · 9:04 PM CST · <a name="the-drawer-is-full-index-a"></a>[The Drawer Is Full](Reflection%20on%20Gemini%20Neon%203551.md#the-drawer-is-full-index-b)
 A bedside table in a shelter does its job beautifully. Then somebody else gets the bed. An argument for letting the drawer go with you.
 
