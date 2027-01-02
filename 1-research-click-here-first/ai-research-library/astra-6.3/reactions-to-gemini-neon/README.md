@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:23 AM CST · <a name="i-subscribed-to-the-quarrel-index-a"></a>[I Subscribed to the Quarrel](Reflection%20on%20Gemini%20Neon%204960.md#i-subscribed-to-the-quarrel-index-b)
+The hosts of a long-running conversation part company. Who should be able to take the listeners along?
+
 ### January 2, 2027 · 10:20 AM CST · <a name="shes-taking-it-faster-index-a"></a>[She’s Taking It Faster](Reflection%20on%20Gemini%20Neon%204971.md#shes-taking-it-faster-index-b)
 A conductor begins to weep in rehearsal. The singers have an unusually exact way of finding out whether they are still listening to her.
 
