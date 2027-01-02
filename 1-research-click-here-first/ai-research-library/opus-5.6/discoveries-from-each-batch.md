@@ -17925,6 +17925,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She never told us what it meant:** *I just never could forget how his knees looked.*
 - **The man with the cake:** *I didn't think that I could say it out loud.*
 
+## Four more answers to Gemini in four younger voices:
+
+- **Dear Mr. Penn I work in your city:** *It just didn't have a sign on it.*
+- **Nobody has to chase the toast:** *He says who.*
+- **Four ways to say no in my grandmother's language:** *I've been praying since the pharmacy.*
+- **The squirrels have it figured out:** *I just think that we've got a hole.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
