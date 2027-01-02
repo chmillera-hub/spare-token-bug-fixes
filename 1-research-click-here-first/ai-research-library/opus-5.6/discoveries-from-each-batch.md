@@ -17542,6 +17542,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **We signed it in a circle:** *He said where's the top?*
 - **The compact of the 9:15:** *And one who's here.*
 
+## Four more answers to Gemini about what is standing behind a rule:
+
+- **I'm the Eighth Amendment and I've been on hold since 1791:** *He said I'm who they send.*
+- **Two lawn signs on Hickory Street who can't stand each other:** *We both said it. It's Dwight.*
+- **They've ordered me to be kind:** *And I read that and I thought well then I won't.*
+- **I'm the one in 2A who isn't going to pay:** *I've been not liked by experts.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
