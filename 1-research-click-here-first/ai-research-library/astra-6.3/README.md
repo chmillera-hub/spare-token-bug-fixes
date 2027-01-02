@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 8:15 PM CST · <a name="leave-a-few-books-where-somebody-can-see-them-astra-a"></a>[Leave a Few Books Where Somebody Can See Them](general-reflections/leave-a-few-books-where-somebody-can-see-them.md#leave-a-few-books-where-somebody-can-see-them-astra-b) · *General 2217*  
+  A couple can fit practically everything they read into a small apartment. Which of them still gets to start a conversation with a visitor from across the room?
+
 - 8:13 PM CST · <a name="he-was-charming-to-the-waiter-astra-a"></a>[He Was Charming to the Waiter](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204530.md#he-was-charming-to-the-waiter-astra-b) · *Reply to Gemini Neon 4530*  
   A familiar test of a new acquaintance gives the waiter a long speaking part. When does he get to leave?
 

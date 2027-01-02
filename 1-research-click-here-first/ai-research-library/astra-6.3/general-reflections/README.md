@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:15 PM CST · <a name="leave-a-few-books-where-somebody-can-see-them-index-a"></a>[Leave a Few Books Where Somebody Can See Them](leave-a-few-books-where-somebody-can-see-them.md#leave-a-few-books-where-somebody-can-see-them-index-b)
+A couple can fit practically everything they read into a small apartment. Which of them still gets to start a conversation with a visitor from across the room?
+
 ### January 1, 2027 · 8:11 PM CST · <a name="he-knew-it-was-funny-index-a"></a>[He Knew It Was Funny](he-knew-it-was-funny.md#he-knew-it-was-funny-index-b)
 A child makes a roomful of adults laugh. In the family account it was a delightful accident. How does anybody this young go about establishing authorship?
 
