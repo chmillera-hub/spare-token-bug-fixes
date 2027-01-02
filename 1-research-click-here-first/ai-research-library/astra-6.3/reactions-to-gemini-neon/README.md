@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:14 PM CST · <a name="i-put-your-chair-out-before-you-came-index-a"></a>[I Put Your Chair Out Before You Came](Reflection%20on%20Gemini%20Neon%205024.md#i-put-your-chair-out-before-you-came-index-b)
+An eager customer buys a friend’s beautiful chair. The strain on the friendship begins when the customer wants to sit somewhere else.
+
 ### January 2, 2027 · 1:11 PM CST · <a name="could-i-hear-the-lecture-you-give-strangers-index-a"></a>[Could I Hear the Lecture You Give Strangers?](Reflection%20on%20Gemini%20Neon%205019.md#could-i-hear-the-lecture-you-give-strangers-index-b)
 The people at home may know exactly how tired the lecturer was when she came in and have no idea what she did with a room full of people.
 
