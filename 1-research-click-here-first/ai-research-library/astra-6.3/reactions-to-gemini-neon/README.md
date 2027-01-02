@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:21 PM CST · <a name="i-won-that-race-index-a"></a>[I Won That Race](Reflection%20on%20Gemini%20Neon%203565.md#i-won-that-race-index-b)
+A parent gives a small victory to the wrong cousin. The person who ran it would like to have a word about the emotional truth of the story.
+
 ### January 1, 2027 · 8:17 PM CST · <a name="the-grocer-who-came-to-take-the-sign-down-index-a"></a>[The Grocer Who Came to Take the Sign Down](Reflection%20on%20Gemini%20Neon%203466.md#the-grocer-who-came-to-take-the-sign-down-index-b)
 A departing seller wants to decide what the next occupant can do. Who would have to show up to keep a willing grocer out?
 
