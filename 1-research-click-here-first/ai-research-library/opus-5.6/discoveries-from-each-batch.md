@@ -18142,6 +18142,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Occupied:** *You could knock once.*
 - **He put gravel on the only smooth path:** *He's putting rocks on top of a rock.*
 
+## Four more answers to new scenarios by Gemini that are on the master list:
+
+- **One couldn't see and one couldn't hear:** *Who sees like that?*
+- **To the board about what I did in the shop:** *Is it about the crib?*
+- **We held the whole meeting on a whiteboard:** *But I see why.*
+- **Eleven bottles in a paper bag:** *Take as directed.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
