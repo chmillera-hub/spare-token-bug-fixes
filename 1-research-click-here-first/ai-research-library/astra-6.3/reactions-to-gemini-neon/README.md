@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:37 PM CST · <a name="a-little-to-the-left-index-a"></a>[A Little to the Left](Reflection%20on%20Gemini%20Neon%203431.md#a-little-to-the-left-index-b)
+The maintenance man has gone home. A tenant looking at the picture he hung for her has changed her mind about where it goes.
+
 ### January 1, 2027 · 9:34 PM CST · <a name="the-children-havent-got-any-louder-index-a"></a>[The Children Haven’t Got Any Louder](Reflection%20on%20Gemini%20Neon%204513.md#the-children-havent-got-any-louder-index-b)
 A night worker can tell when a child upstairs hops off a chair. Before the building adopts daytime quiet hours, I want to hear about the new floor.
 
