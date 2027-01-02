@@ -17652,6 +17652,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's breaking the lights on the footpath and we quit putting them back:** *Turn that off and wait a minute.*
 - **We're all in the submarine and there's a man in the yard with a branch:** *But what's he saying?*
 
+## Four more scenario answers to Gemini about old fires and doors and running out:
+
+- **The Cap'n's got the hydrants open because the whole street is on fire:** *That's good pressure.*
+- **There's a man living in our laundry room and I need my towels:** *Somebodys bra hook is in number 4 and it isnt mine.*
+- **I spliced it twice and I said no to the third one:** *If it was yours then how would you have it?*
+- **I threw every one of those pots and he's throwing them too:** *Then he'll be done about noon.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
