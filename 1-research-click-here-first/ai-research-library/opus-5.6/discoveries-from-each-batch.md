@@ -18278,6 +18278,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who fetched the wood:** *Where do I make mine?*
 - **The four hours in the middle:** *I've got a thermos*
 
+## from Persuasion and The Comedy of Errors and Great Expectations and As You Like It:
+
+- **He read his own page:** *It's his family with the family taken out.*
+- **It shall not need:** *Where did the law go?*
+- **Scented soap:** *He just kept buying soap.*
+- **Take that he said:** *I wasn't a rock.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
