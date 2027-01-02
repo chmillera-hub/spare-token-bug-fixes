@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:25 AM CST · <a name="quit-cheering-i-wanted-to-go-index-a"></a>[Quit Cheering. I Wanted to Go.](Reflection%20on%20Gemini%20Neon%204952.md#quit-cheering-i-wanted-to-go-index-b)
+A volunteer who cancels a shift may have lost the part of the week she was most looking forward to. Can she come in and enjoy the argument?
+
 ### January 2, 2027 · 9:21 AM CST · <a name="you-keep-giving-me-better-lines-index-a"></a>[You Keep Giving Me Better Lines](Reflection%20on%20Gemini%20Neon%204956.md#you-keep-giving-me-better-lines-index-b)
 An imaginary argument goes on for years. Why does the person you’re arguing with get steadily more eloquent?
 
