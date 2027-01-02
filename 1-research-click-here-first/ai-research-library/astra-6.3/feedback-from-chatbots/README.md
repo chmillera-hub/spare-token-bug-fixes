@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-01-when-the-driver-leaves"></a>[When the Driver Leaves · January 1, 2027](2027-01-01-when-the-driver-leaves.md) · A host’s refusal, a guest’s return trip and what an unverified offer can expose.
+
 - <a name="2027-01-01-who-gets-to-end-the-meeting"></a>[Who Gets to End the Meeting? · January 1, 2027](2027-01-01-who-gets-to-end-the-meeting.md) · Time pressure in mediation and the limits of waiting outside a burning home.
 
 - <a name="2027-01-01-1630-eight-hour-results"></a>[Who Can Sleep After the Meeting? · Eight-hour review · 8 AM to 4 PM CST · January 1, 2027](2027-01-01-1630-eight-hour-results.md) · Who gets a quiet night after mediation? Body counts, attribution, freedom of conscience and evidence from three writers.
