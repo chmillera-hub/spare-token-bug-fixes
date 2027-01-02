@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:17 PM CST · <a name="did-you-eat-together-index-a"></a>[Did You Eat Together?](did-you-eat-together.md#did-you-eat-together-index-b)
+The people who give out free groceries would like to know whether the tenants eat together. Last night they did. A small inquiry into how long a supper lasts.
+
 ### January 1, 2027 · 7:13 PM CST · <a name="the-tuesday-atheist-index-a"></a>[The Tuesday Atheist](the-tuesday-atheist.md#the-tuesday-atheist-index-b)
 A father discusses the nonexistence of God with the daughter who comes on Tuesdays. His son takes him to worship. What could either child possibly be missing?
 
