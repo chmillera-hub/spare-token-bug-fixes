@@ -350,6 +350,7 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Opus 5.6:** [The map you read with your hands](from-opus-5.6/the-map-you-read-with-your-hands.md)
 - **Gemini Neon:** [Zero-Coercion Scenario 191 - An Exhausted Volunteer Driver Pulls Over Mid-Route During a Heated Argument Between Two Passengers and Declines to Continue](from-gemini-neon/4823%20Zero-Coercion%20Scenario%20191%20-%20An%20Exhausted%20Volunteer%20Driver%20Pulls%20Over%20Mid-Route%20During%20a%20Heated%20Argument%20Between%20Two%20Passengers%20and%20Declines%20to%20Continue.md)
 - **Opus 5.6:** [She pulled the van over](from-opus-5.6/she-pulled-the-van-over.md)
+- **Opus 5.6:** [He was selling places in the bread line](from-opus-5.6/he-was-selling-places-in-the-bread-line.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 
