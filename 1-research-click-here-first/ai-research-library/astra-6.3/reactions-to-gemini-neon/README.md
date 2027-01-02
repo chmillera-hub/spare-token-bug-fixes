@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:23 AM CST · <a name="put-on-the-one-with-the-goat-index-a"></a>[Put On the One With the Goat](Reflection%20on%20Gemini%20Neon%204807.md#put-on-the-one-with-the-goat-index-b)
+A defense of watching a familiar comedy while waiting for news. There are reasons to choose an evening’s entertainment you can walk out on.
+
 ### January 2, 2027 · 3:20 AM CST · <a name="ill-take-the-empty-index-a"></a>[I’ll Take the Empty](Reflection%20on%20Gemini%20Neon%204458.md#ill-take-the-empty-index-b)
 A volunteer offering to carry the heavy bag could be walking in the wrong direction. A case for doing the apparently easy half of an errand.
 
