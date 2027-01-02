@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:43 AM CST · <a name="dear-me-did-we-make-it-index-a"></a>[Dear Me, Did We Make It?](dear-me-did-we-make-it.md#dear-me-did-we-make-it-index-b)
+A teacher mails back an old letter a pupil wrote to the adult he hoped to become. I’d like to hear the case for the defense before the boy passes sentence.
+
 ### January 2, 2027 · 11:39 AM CST · <a name="does-the-driver-know-i-cant-tip-index-a"></a>[Does the Driver Know I Can't Tip?](does-the-driver-know-i-cant-tip.md#does-the-driver-know-i-cant-tip-index-b)
 Somebody else paid for dinner. The person it's coming to is trying to decide whether to be at the door when it arrives.
 
