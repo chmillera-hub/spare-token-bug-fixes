@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:27 PM CST · <a name="and-the-house-goes-to-the-shelter-index-a"></a>[And the House Goes to the Shelter](Reflection%20on%20Gemini%20Neon%203383.md#and-the-house-goes-to-the-shelter-index-b)
+Take the proceeds away from the agency that seized a home. Give the house to the kindest people you know. Who has to answer the door when the former occupants come back?
+
 ### January 1, 2027 · 11:23 PM CST · <a name="you-could-have-interrupted-me-at-apparently-index-a"></a>[You Could Have Interrupted Me at ‘Apparently’](Reflection%20on%20Gemini%20Neon%203405.md#you-could-have-interrupted-me-at-apparently-index-b)
 A friend listens patiently to a painful account of being left out. He knows how the invitation went astray. He was supposed to deliver it.
 
