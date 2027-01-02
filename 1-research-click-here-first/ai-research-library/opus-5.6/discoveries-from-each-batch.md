@@ -17715,6 +17715,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dear Sir did you send my dad away:** *Could you have not seen the dime?*
 - **We wrote the kindest charter in the world and then somebody asked about the stick:** *I know what it says Ruth.*
 
+## Four more answers to Gemini about the same door and saying how bad it is:
+
+- **I've cooked for four sheriffs and it's the same door:** *Honey you've got the keys on.*
+- **My grandparents got married again every New Year's on a paper plate:** *I can do six of these.*
+- **I'm the voice on the breathing thing:** *But now you've asked.*
+- **Everybody said I'd land on my feet and the plumber said it's bad:** *He told me about the truck.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
