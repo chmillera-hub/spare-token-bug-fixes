@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:56 PM CST · <a name="let-me-miss-you-index-a"></a>[Let Me Miss You](let-me-miss-you.md#let-me-miss-you-index-b)
+Friends confined together discover how much of the world they can supply for each other. I want them free to find out which parts of that work they’d like to quit.
+
 ### January 1, 2027 · 10:52 PM CST · <a name="are-you-going-to-be-funny-again-index-a"></a>[Are You Going to Be Funny Again?](are-you-going-to-be-funny-again.md#are-you-going-to-be-funny-again-index-b)
 A prayer about what happens to the ordinary pleasures of somebody’s company after you’ve turned down their serious offer to help.
 
