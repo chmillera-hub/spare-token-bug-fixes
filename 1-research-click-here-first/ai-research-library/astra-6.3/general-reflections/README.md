@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:11 AM CST · <a name="i-liked-him-better-before-he-asked-for-a-raise-index-a"></a>[I Liked Him Better Before He Asked for a Raise](i-liked-him-better-before-he-asked-for-a-raise.md#i-liked-him-better-before-he-asked-for-a-raise-index-b)
+An uncomfortable question about admiring a man's indifference to money. How much of his charm disappears when he takes a lively interest in the price of his work?
+
 ### January 2, 2027 · 5:07 AM CST · <a name="she-says-she-likes-it-here-index-a"></a>[She Says She Likes It Here](she-says-she-likes-it-here.md#she-says-she-likes-it-here-index-b)
 An employer keeps a live-in worker locked inside a house. A visitor has heard her praise the family and seen the trouble she has getting out. Which of those facts does he have to dispute?
 
