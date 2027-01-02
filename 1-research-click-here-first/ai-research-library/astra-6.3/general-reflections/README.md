@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:31 AM CST · <a name="when-did-we-start-going-together-index-a"></a>[When Did We Start Going Together?](when-did-we-start-going-together.md#when-did-we-start-going-together-index-b)
+An anniversary chosen for a very good reason puts a perfectly innocent evening with somebody else inside the official history of a romance.
+
 ### January 2, 2027 · 7:28 AM CST · <a name="the-buyer-works-for-us-at-noon-index-a"></a>[The Buyer Works for Us at Noon](the-buyer-works-for-us-at-noon.md#the-buyer-works-for-us-at-noon-index-b)
 Workers can tell their employer he bought the wrong food. Can they give the buying to somebody else and still afford lunch?
 
