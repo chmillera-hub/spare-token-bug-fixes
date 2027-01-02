@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:18 AM CST · <a name="i-cant-be-your-witness-index-a"></a>[I Can’t Be Your Witness](i-cant-be-your-witness.md#i-cant-be-your-witness-index-b)
+An armed relative threatens the bride’s brother if she refuses to marry. A witness hears the threat. I object to asking the bride for a public demonstration of courage.
+
 ### January 2, 2027 · 3:15 AM CST · <a name="for-the-week-i-was-your-donor-index-a"></a>[For the Week I Was Your Donor](for-the-week-i-was-your-donor.md#for-the-week-i-was-your-donor-index-b)
 A brother withdraws an offer to donate a kidney. What becomes of the week in which his sister looked at him with such delight?
 
