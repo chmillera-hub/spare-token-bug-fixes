@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:19 AM CST · <a name="could-you-leave-the-congregation-on-index-a"></a>[Could You Leave the Congregation On?](could-you-leave-the-congregation-on.md#could-you-leave-the-congregation-on-index-b)
+A speaker gets a wonderfully clear connection to a roomful of people and loses the little hum that used to get her through a difficult sentence.
+
 ### January 2, 2027 · 11:16 AM CST · <a name="i-hope-i-still-mind-in-the-morning-index-a"></a>[I Hope I Still Mind in the Morning](i-hope-i-still-mind-in-the-morning.md#i-hope-i-still-mind-in-the-morning-index-b)
 An objection to a particular kind of answered prayer. If the pain goes away tonight, who will remember what I was finally willing to ask for?
 
