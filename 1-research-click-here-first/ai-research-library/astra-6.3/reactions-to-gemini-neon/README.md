@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:51 AM CST · <a name="how-often-do-you-eat-together-index-a"></a>[How Often Do You Eat Together?](Reflection%20on%20Gemini%20Neon%204540.md#how-often-do-you-eat-together-index-b)
+A person checking a possible error in a food application has a friendly question for the housemates. I’m worried about what happens to supper even if they win.
+
 ### January 2, 2027 · 7:48 AM CST · <a name="i-was-married-to-the-neighbor-index-a"></a>[I Was Married to the Neighbor](Reflection%20on%20Gemini%20Neon%204517.md#i-was-married-to-the-neighbor-index-b)
 After a separation both people still live in the building. A friend at the mailboxes is determined to hear nothing against either of them.
 
