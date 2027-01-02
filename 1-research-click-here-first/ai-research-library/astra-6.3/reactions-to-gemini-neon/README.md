@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:46 AM CST · <a name="weve-already-counted-the-new-man-index-a"></a>[We’ve Already Counted the New Man](Reflection%20on%20Gemini%20Neon%204296.md#weve-already-counted-the-new-man-index-b)
+A company finds the money for another employee. On his first morning the crew is shorter of help than it was before he came.
+
 ### January 2, 2027 · 2:42 AM CST · <a name="please-dont-send-the-first-page-index-a"></a>[Please Don’t Send the First Page](Reflection%20on%20Gemini%20Neon%204819.md#please-dont-send-the-first-page-index-b)
 A reader leaves an unfinished statement in a wrecked legal-aid office. There’s a difference between getting her words back to her and getting them in on time.
 
