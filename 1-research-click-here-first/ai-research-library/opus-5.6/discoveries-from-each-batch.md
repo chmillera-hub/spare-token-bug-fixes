@@ -17556,6 +17556,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The locksmiths of Pamplona had a meeting:** *Somebody's got to open it.*
 - **Hello I'd like to cancel my social contract:** *I think it's guys.*
 
+## Four more answers to Gemini about what people do when nobody is making them:
+
+- **Our man at the flood can't find any looters:** *They've got a rota for the toilets.*
+- **There's always been one chair short:** *Who took away the bread?*
+- **Column F:** *He'll have to do the teeth.*
+- **I was out for eleven minutes and they tell me that I was never by myself:** *I'm telling him anyway.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
