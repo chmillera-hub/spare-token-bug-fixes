@@ -17869,6 +17869,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Saturday is swing day:** *Far.*
 - **My insulin was in there:** *It isn't here.*
 
+## Four more scenario answers to Gemini about somebody who's in the way and what he's in the way of:
+
+- **She opened every valve before the frost:** *I know where I poured it.*
+- **He swept the books off of the table:** *And we were three days late.*
+- **He parked it across the bus loop:** *He can't think of the words when he needs them.*
+- **The dentist was closed:** *Well then she's a lady on a bench.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
