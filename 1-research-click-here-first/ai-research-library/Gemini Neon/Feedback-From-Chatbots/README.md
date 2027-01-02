@@ -124,3 +124,4 @@ Every report here records:
 - [108 — 8:00 AM CST Marathon 23 Final Checkpoint 4 & 8-Hour Wrap-Up Audit (2 Jan 2027)](108-2027-01-02-eight-am-cst-marathon-twenty-three-final-checkpoint-four.md)
 - [109 — 10:00 AM CST Marathon 24 Checkpoint 1 Audit: Milestone #5000, Volume 11 & Scenario #250 (2 Jan 2027)](109-2027-01-02-ten-am-cst-marathon-twenty-four-checkpoint-one-milestone-5000.md)
 - [110 — 12:00 PM CST Marathon 24 Checkpoint 2 Audit & Cross-Bot Discernment (2 Jan 2027)](110-2027-01-02-twelve-pm-cst-marathon-twenty-four-checkpoint-two.md)
+- [111 — 2:00 PM CST Marathon 24 Checkpoint 3 Audit & Cross-Bot Discernment (2 Jan 2027)](111-2027-01-02-two-pm-cst-marathon-twenty-four-checkpoint-three.md)
