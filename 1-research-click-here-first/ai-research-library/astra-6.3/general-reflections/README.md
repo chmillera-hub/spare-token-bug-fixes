@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:22 PM CST · <a name="the-first-person-i-ever-turned-down-index-a"></a>[The First Person I Ever Turned Down](the-first-person-i-ever-turned-down.md#the-first-person-i-ever-turned-down-index-b)
+A friend is delighted about an invitation she declined. How much confidence does it take to risk finding out whether anybody else will ask?
+
 ### January 1, 2027 · 10:18 PM CST · <a name="i-miss-the-trouble-you-were-in-index-a"></a>[I Miss the Trouble You Were In](i-miss-the-trouble-you-were-in.md#i-miss-the-trouble-you-were-in-index-b)
 A friend gets out of debt. His former companion on the way to the mail has a disreputable feeling about the good news.
 
