@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:13 AM CST · <a name="agreed-and-blocked-index-a"></a>[Agreed](Reflection%20on%20Gemini%20Neon%204885.md#agreed-and-blocked-index-b)
+If my apology corrects a public lie, how much of a friendship have I bought with the correction?
+
 ### January 2, 2027 · 7:09 AM CST · <a name="i-thought-id-earned-it-index-a"></a>[I Thought I’d Earned It](Reflection%20on%20Gemini%20Neon%204887.md#i-thought-id-earned-it-index-b)
 I can thank heaven for my voice and still want to know what the director heard in my audition.
 
