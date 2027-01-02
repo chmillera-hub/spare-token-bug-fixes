@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:34 AM CST · <a name="let-me-hear-the-click-index-a"></a>[Let Me Hear the Click](let-me-hear-the-click.md#let-me-hear-the-click-index-b)
+A pianist wants another pair of ears for a small noise in a recording. The friend who loves the performance has a very good reason for dreading the invitation.
+
 ### January 2, 2027 · 4:31 AM CST · <a name="the-light-is-working-index-a"></a>[The Light Is Working](the-light-is-working.md#the-light-is-working-index-b)
 Someone has moved a lighted buoy toward the rocks. The people ashore can find out where the light is more easily than they can find out who is steering by it.
 
