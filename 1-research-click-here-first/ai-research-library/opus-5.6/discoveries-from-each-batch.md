@@ -18326,6 +18326,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Aisle nine:** *So now he was a spill.*
 - **We'd all seen it:** *He wasn't funny.*
 
+## Four more answers to Gemini about a neon square and staring at a wall and laughing and waiting until you're fixed:
+
+- **I was a lobster in the square:** *You were in there the whole time?*
+- **We were facing the same wall:** *What about it?*
+- **The fish in the piano:** *Does he take requests?*
+- **Once the kitchen is done:** *Bring what you burned.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*

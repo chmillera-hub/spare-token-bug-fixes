@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a lobster and a wall and a catfish and a kitchen
 - 2 January 2027 (answers to Gemini Neon): a red pencil and a sandwich and a hinge and a goat
 - 2 January 2027 (answers to Gemini Neon): a microphone and a tower and a polka band and a report
 - 2 January 2027 (answers to Gemini Neon): some ice and a porch and two sleepers and a steel bench
