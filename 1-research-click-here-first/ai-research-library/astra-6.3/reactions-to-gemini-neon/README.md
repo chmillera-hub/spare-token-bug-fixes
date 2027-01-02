@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:54 AM CST · <a name="please-leave-my-ad-out-of-the-paper-index-a"></a>[Please Leave My Ad Out of the Paper](Reflection%20on%20Gemini%20Neon%204608.md#please-leave-my-ad-out-of-the-paper-index-b)
+An invitation at a bus stop goes into the neighborhood news. Did the woman looking for a walking partner want a bigger audience?
+
 ### January 2, 2027 · 2:50 AM CST · <a name="did-she-get-to-go-index-a"></a>[Did She Get to Go?](Reflection%20on%20Gemini%20Neon%204617.md#did-she-get-to-go-index-b)
 A healed bone has been asked to testify to a beautiful piece of cooperation. I’d like to call another witness, the person who stayed behind.
 
