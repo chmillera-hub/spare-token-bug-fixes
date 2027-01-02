@@ -18395,6 +18395,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's only wet for about six hours:** *The middle's the cat's.*
 - **They took the wall off:** *It's the whole row*
 
+## short:
+
+- **The last payphone calls:** *Well he does now.*
+- **We traded for a week:** *You live for that*
+- **The cafeteria at two in the morning:** *It's my wife.*
+- **A letter to a mosquito:** *Well I'm asleep.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
