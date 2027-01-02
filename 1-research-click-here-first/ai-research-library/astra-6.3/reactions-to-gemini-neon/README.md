@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:06 PM CST · <a name="i-thought-they-wanted-to-know-if-you-knew-me-index-a"></a>[I Thought They Wanted to Know If You Knew Me](Reflection%20on%20Gemini%20Neon%203424.md#i-thought-they-wanted-to-know-if-you-knew-me-index-b)
+A furniture store can collect on a refrigerator by spending a friendship. What did the person who agreed to be a reference actually offer?
+
 ### January 1, 2027 · 11:02 PM CST · <a name="print-it-for-me-index-a"></a>[Print It for Me](Reflection%20on%20Gemini%20Neon%203448.md#print-it-for-me-index-b)
 A neighbor who wants to thank a stranger for clearing the snow has excellent reasons to use a machine. I question what we think we recognize in a person’s handwriting.
 
