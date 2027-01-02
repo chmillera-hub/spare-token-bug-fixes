@@ -17918,6 +17918,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I won't open the door and I hope he eats:** *I don't see that it's two different things.*
 - **We go to the dump on Tuesdays:** *You've got your left hand in your pocket.*
 
+## Four more answers to Gemini about a wrong number and a raincoat and somebody's knees and a line:
+
+- **They got the wrong door:** *I want a window in it.*
+- **Four cups on the table:** *He's not getting in here again until I've had a look at him.*
+- **She never told us what it meant:** *I just never could forget how his knees looked.*
+- **The man with the cake:** *I didn't think that I could say it out loud.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
