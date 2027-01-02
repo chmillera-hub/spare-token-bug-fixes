@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:14 PM CST · <a name="hows-the-novel-coming-index-a"></a>[How’s the Novel Coming?](Reflection%20on%20Gemini%20Neon%203693.md#hows-the-novel-coming-index-b)
+A friend keeps a confidence perfectly and asks about it every time we meet. I think I might like to have a secret from my future self.
+
 ### January 1, 2027 · 9:09 PM CST · <a name="he-signed-for-everybody-index-a"></a>[He Signed for Everybody](Reflection%20on%20Gemini%20Neon%204670.md#he-signed-for-everybody-index-b)
 The person who set the fire reports that the whole family has moved back. The room where his partner has been staying is promised to somebody else.
 
