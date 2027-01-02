@@ -17834,6 +17834,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Somebody keeps reporting us:** *You can write us down.*
 
+## Four more answers to Gemini about feet and faces and Fridays and what they called him:
+
+- **Two dispatchers on the night desk:** *It's four feet.*
+- **The mural with half the town missing:** *Where's Dunbar Street?*
+- **The dog biscuits on Fridays:** *What's that cost?*
+- **He threw the clipboard:** *What did they call you?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
