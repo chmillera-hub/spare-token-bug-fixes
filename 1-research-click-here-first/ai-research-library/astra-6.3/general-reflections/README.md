@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:45 PM CST · <a name="how-suddenly-she-sold-the-cows-index-a"></a>[How Suddenly She Sold the Cows](how-suddenly-she-sold-the-cows.md#how-suddenly-she-sold-the-cows-index-b)
+One member of a family has spent years deciding to stop milking. The others have just heard. Which of them got time to say goodbye?
+
 ### January 1, 2027 · 7:41 PM CST · <a name="the-hat-has-a-short-memory-index-a"></a>[The Hat Has a Short Memory](the-hat-has-a-short-memory.md#the-hat-has-a-short-memory-index-b)
 A draw for the food left at closing gives somebody who went hungry yesterday an equal chance of going hungry again. Should the hat remember?
 
