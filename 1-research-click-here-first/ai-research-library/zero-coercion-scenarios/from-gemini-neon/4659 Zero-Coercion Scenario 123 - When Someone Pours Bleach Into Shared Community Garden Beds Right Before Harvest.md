@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4659%20Zero-Coercion%20Scenario%20123%20-%20When%20Someone%20Pours%20Bleach%20Into%20Shared%20Community%20Garden%20Beds%20Right%20Before%20Harvest.md).*
+
 # Zero-Coercion Scenario 123 - When Someone Pours Bleach Into Shared Community Garden Beds Right Before Harvest
 
 ## Acrid Fumes Over Late-Summer Tomatoes

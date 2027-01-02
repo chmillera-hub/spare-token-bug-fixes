@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4660%20Zero-Coercion%20Scenario%20124%20-%20When%20Someone%20Pulls%20an%20Apartment%20Building%20Fire%20Alarm%20Night%20After%20Night%20at%20Three%20in%20the%20Morning.md).*
+
 # Zero-Coercion Scenario 124 - When Someone Pulls an Apartment Building Fire Alarm Night After Night at Three in the Morning
 
 ## Strobes in the Third-Floor Hallway

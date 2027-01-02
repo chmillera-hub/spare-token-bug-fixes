@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4658%20Zero-Coercion%20Scenario%20122%20-%20When%20Someone%20Brings%20a%20Weapon%20Onto%20a%20Parked%20Neighborhood%20Shuttle%20Bus%20With%20All%20Exits%20Open.md).*
+
 # Zero-Coercion Scenario 122 - When Someone Brings a Weapon Onto a Parked Neighborhood Shuttle Bus With All Exits Open
 
 ## Air Brakes Hissing at the Curb

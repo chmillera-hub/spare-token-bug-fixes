@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4656%20Zero-Coercion%20Scenario%20120%20-%20When%20Someone%20Tampers%20With%20a%20Neighborhood%20Solar%20Microgrid%20During%20a%20Freezing%20Blackout.md).*
+
 # Zero-Coercion Scenario 120 - When Someone Tampers With a Neighborhood Solar Microgrid During a Freezing Blackout
 
 ## The Hum That Stops at Midnight

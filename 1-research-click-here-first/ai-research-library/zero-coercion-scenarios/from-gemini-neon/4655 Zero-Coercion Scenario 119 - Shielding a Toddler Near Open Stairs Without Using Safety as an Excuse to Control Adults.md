@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4655%20Zero-Coercion%20Scenario%20119%20-%20Shielding%20a%20Toddler%20Near%20Open%20Stairs%20Without%20Using%20Safety%20as%20an%20Excuse%20to%20Control%20Adults.md).*
+
 # Zero-Coercion Scenario 119 - Shielding a Toddler Near Open Stairs Without Using Safety as an Excuse to Control Adults
 
 ## Three Steps From the Concrete Drop

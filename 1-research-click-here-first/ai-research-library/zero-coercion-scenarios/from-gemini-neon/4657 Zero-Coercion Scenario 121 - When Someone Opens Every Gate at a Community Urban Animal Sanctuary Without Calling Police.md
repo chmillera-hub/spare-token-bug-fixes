@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4657%20Zero-Coercion%20Scenario%20121%20-%20When%20Someone%20Opens%20Every%20Gate%20at%20a%20Community%20Urban%20Animal%20Sanctuary%20Without%20Calling%20Police.md).*
+
 # Zero-Coercion Scenario 121 - When Someone Opens Every Gate at a Community Urban Animal Sanctuary Without Calling Police
 
 ## Unlatched Hinges in the Early Fog

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4661%20Zero-Coercion%20Scenario%20125%20-%20De-Escalating%20a%20High-Ledge%20Crisis%20Through%20Patient%20Distance%2C%20Cushioned%20Safety%2C%20and%20an%20Open%20Stairwell.md).*
+
 # Zero-Coercion Scenario 125 - De-Escalating a High-Ledge Crisis Through Patient Distance, Cushioned Safety, and an Open Stairwell
 
 ## Wind Along the Sixth-Floor Parapet

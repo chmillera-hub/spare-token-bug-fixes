@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4662%20Zero-Coercion%20Scenario%20126%20-%20Warning%20Neighbors%20About%20Immediate%20Danger%20Tonight%20Without%20Banishing%20Anyone%20From%20Food%20or%20Shelter.md).*
+
 # Zero-Coercion Scenario 126 - Warning Neighbors About Immediate Danger Tonight Without Banishing Anyone From Food or Shelter
 
 ## The Quiet Text Chain at Dusk

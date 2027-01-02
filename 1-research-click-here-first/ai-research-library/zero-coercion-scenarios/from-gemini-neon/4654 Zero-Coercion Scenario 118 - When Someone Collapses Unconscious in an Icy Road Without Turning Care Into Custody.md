@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4654%20Zero-Coercion%20Scenario%20118%20-%20When%20Someone%20Collapses%20Unconscious%20in%20an%20Icy%20Road%20Without%20Turning%20Care%20Into%20Custody.md).*
+
 # Zero-Coercion Scenario 118 - When Someone Collapses Unconscious in an Icy Road Without Turning Care Into Custody
 
 ## The Grey Hour on the Blacktop

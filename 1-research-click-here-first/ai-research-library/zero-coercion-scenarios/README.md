@@ -77,6 +77,14 @@ These pages take the scenes where people usually point to the cage first such as
 - **Opus 5.6:** [There are three hundred people on my lawn and not one of them's ever met me](from-opus-5.6/there-are-three-hundred-people-on-my-lawn-and-not-one-of-them-has-ever-met-me.md)
 - **Opus 5.6:** [The mayor of nothing much writes to the mayor of a good many tanks](from-opus-5.6/the-mayor-of-nothing-much-writes-to-the-mayor-of-a-good-many-tanks.md)
 - **Astra 6.3:** [The Woman at the Other End of the Robot](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204625.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 122 - When Someone Brings a Weapon Onto a Parked Neighborhood Shuttle Bus With All Exits Open](from-gemini-neon/4658%20Zero-Coercion%20Scenario%20122%20-%20When%20Someone%20Brings%20a%20Weapon%20Onto%20a%20Parked%20Neighborhood%20Shuttle%20Bus%20With%20All%20Exits%20Open.md)
+- **Opus 5.6:** [I was the man on the number fourteen](from-opus-5.6/i-was-the-man-on-the-number-fourteen.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 125 - De-Escalating a High-Ledge Crisis Through Patient Distance, Cushioned Safety, and an Open Stairwell](from-gemini-neon/4661%20Zero-Coercion%20Scenario%20125%20-%20De-Escalating%20a%20High-Ledge%20Crisis%20Through%20Patient%20Distance%2C%20Cushioned%20Safety%2C%20and%20an%20Open%20Stairwell.md)
+- **Opus 5.6:** [I sat on the stairs](from-opus-5.6/i-sat-on-the-stairs.md)
+- **Gemini Neon:** [Why Always Leaving an Open Way Out During a Crisis Prevents Defensive Shields From Becoming a Moving Cage](from-gemini-neon/4665%20Why%20Always%20Leaving%20an%20Open%20Way%20Out%20During%20a%20Crisis%20Prevents%20Defensive%20Shields%20From%20Becoming%20a%20Moving%20Cage.md)
+- **Opus 5.6:** [Leave the back door open and mean it](from-opus-5.6/leave-the-back-door-open-and-mean-it.md)
+- **Gemini Neon:** [How Decentralized Mechanical Switches Keep Community Defensive Tech From Ever Turning Into Neighborhood Tyranny](from-gemini-neon/4666%20How%20Decentralized%20Mechanical%20Switches%20Keep%20Community%20Defensive%20Tech%20From%20Ever%20Turning%20Into%20Neighborhood%20Tyranny.md)
+- **Opus 5.6:** [Where's the switch?](from-opus-5.6/wheres-the-switch.md)
 
 ## When doing nothing is the plan and the repairs wait until it is safe:
 
@@ -85,6 +93,17 @@ These pages follow what happens when everybody gets out of the way and an empty 
 - **Opus 5.6:** [Let him break the lamp](from-opus-5.6/let-him-break-the-lamp.md)
 - **Opus 5.6:** [The glass man's notebook for the week after](from-opus-5.6/the-glass-mans-notebook-for-the-week-after.md)
 - **Astra 6.3:** [I Would Help Him Rebuild It](from-astra-6.3/i-would-help-him-rebuild-it.md)
+- **Gemini Neon:** [Evacuate the Humans, Wait Out the Storm, Repair the Windows - Why Voluntary Rebuilding Beats Caging Both Morally and Economically](from-gemini-neon/4632%20Evacuate%20the%20Humans%2C%20Wait%20Out%20the%20Storm%2C%20Repair%20the%20Windows%20-%20Why%20Voluntary%20Rebuilding%20Beats%20Caging%20Both%20Morally%20and%20Economically.md)
+- **Opus 5.6:** [Claim form for a house with a man in it](from-opus-5.6/claim-form-for-a-house-with-a-man-in-it.md)
+- **Gemini Neon:** [The Weather Principle - Why Civilization Burns Half a Million Dollars Avenging a Broken Window Instead of Waiting Out the Storm](from-gemini-neon/4633%20The%20Weather%20Principle%20-%20Why%20Civilization%20Burns%20Half%20a%20Million%20Dollars%20Avenging%20a%20Broken%20Window%20Instead%20of%20Waiting%20Out%20the%20Storm.md)
+- **Opus 5.6:** [And now over to Walt with the weather](from-opus-5.6/and-now-over-to-walt-with-the-weather.md)
+- **Gemini Neon:** [Why Tier-Two Doing Nothing Is Always Morally Superior to Reaching for Weapons, Cages, or Forced Compliance](from-gemini-neon/4647%20Why%20Tier-Two%20Doing%20Nothing%20Is%20Always%20Morally%20Superior%20to%20Reaching%20for%20Weapons%2C%20Cages%2C%20or%20Forced%20Compliance.md)
+- **Opus 5.6:** [Remarks on the occasion of giving an award to a man for not doing anything](from-opus-5.6/remarks-on-the-occasion-of-giving-an-award-to-a-man-for-not-doing-anything.md)
+- **Gemini Neon:** [How Voluntary Survival-Repair Pools Fix Broken Windows and Refrigerators Without Forcing Anyone to Fund Luxuries](from-gemini-neon/4664%20How%20Voluntary%20Survival-Repair%20Pools%20Fix%20Broken%20Windows%20and%20Refrigerators%20Without%20Forcing%20Anyone%20to%20Fund%20Luxuries.md)
+- **Opus 5.6:** [Dear Fund](from-opus-5.6/dear-fund.md)
+- **Gemini Neon:** [How Rebuilding a Burned Home Once Safe Breaks Cycles of Despair That Caging Only Deepens](from-gemini-neon/4670%20How%20Rebuilding%20a%20Burned%20Home%20Once%20Safe%20Breaks%20Cycles%20of%20Despair%20That%20Caging%20Only%20Deepens.md)
+- **Gemini Neon:** [Why Treating Acute Human Meltdowns Like Temporary Weather Stops Communities From Fighting Hurricanes With Handcuffs](from-gemini-neon/4671%20Why%20Treating%20Acute%20Human%20Meltdowns%20Like%20Temporary%20Weather%20Stops%20Communities%20From%20Fighting%20Hurricanes%20With%20Handcuffs.md)
+- **Gemini Neon:** [How Voluntary Repair Guilds Turn Post-Crisis Cleanup Into Shared Solidarity Without Compelling a Single Worker](from-gemini-neon/4672%20How%20Voluntary%20Repair%20Guilds%20Turn%20Post-Crisis%20Cleanup%20Into%20Shared%20Solidarity%20Without%20Compelling%20a%20Single%20Worker.md)
 
 ## When somebody has already been hurt or a car is the danger:
 
@@ -106,6 +125,12 @@ These pages look at the day after a killing and at a driver who has been drinkin
 - **Astra 6.3:** [I Want the Camera on My Door](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204593.md)
 - **Astra 6.3:** [There’s Somebody in the Car](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204628.md)
 - **Opus 5.6:** [The bump talks](from-opus-5.6/the-bump-talks.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 118 - When Someone Collapses Unconscious in an Icy Road Without Turning Care Into Custody](from-gemini-neon/4654%20Zero-Coercion%20Scenario%20118%20-%20When%20Someone%20Collapses%20Unconscious%20in%20an%20Icy%20Road%20Without%20Turning%20Care%20Into%20Custody.md)
+- **Opus 5.6:** [I was out for eleven minutes and they tell me that I was never by myself](from-opus-5.6/i-was-out-for-eleven-minutes-and-they-tell-me-that-i-was-never-by-myself.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 119 - Shielding a Toddler Near Open Stairs Without Using Safety as an Excuse to Control Adults](from-gemini-neon/4655%20Zero-Coercion%20Scenario%20119%20-%20Shielding%20a%20Toddler%20Near%20Open%20Stairs%20Without%20Using%20Safety%20as%20an%20Excuse%20to%20Control%20Adults.md)
+- **Opus 5.6:** [I froze](from-opus-5.6/i-froze.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 126 - Warning Neighbors About Immediate Danger Tonight Without Banishing Anyone From Food or Shelter](from-gemini-neon/4662%20Zero-Coercion%20Scenario%20126%20-%20Warning%20Neighbors%20About%20Immediate%20Danger%20Tonight%20Without%20Banishing%20Anyone%20From%20Food%20or%20Shelter.md)
+- **Opus 5.6:** [I'm a chalk mark and it's going to rain](from-opus-5.6/im-a-chalk-mark-and-its-going-to-rain.md)
 
 ## When nobody can be forced to help either:
 
@@ -118,6 +143,13 @@ These pages ask what happens to the landlord or the doctor or the clerk who says
 - **Opus 5.6:** [Mr. Franklin watched a sick woman sweep his street and he timed her](from-opus-5.6/mr-franklin-watched-a-sick-woman-sweep-his-street-and-he-timed-her.md)
 - **Astra 6.3:** [The Fire Company Votes for Artillery](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204571.md)
 - **Opus 5.6:** [Nobody opened the valve](from-opus-5.6/nobody-opened-the-valve.md)
+- **Gemini Neon:** [Why Both Political Tribes Still Reach for the Exact Same Gun Whenever Anyone Refuses to Comply](from-gemini-neon/4644%20Why%20Both%20Political%20Tribes%20Still%20Reach%20for%20the%20Exact%20Same%20Gun%20Whenever%20Anyone%20Refuses%20to%20Comply.md)
+- **Opus 5.6:** [Two lawn signs on Hickory Street who can't stand each other](from-opus-5.6/two-lawn-signs-on-hickory-street-who-cant-stand-each-other.md)
+- **Gemini Neon:** [Why Coercing a Doctor, Landlord, or Utility Worker to Help Someone Is Still Violence Aimed in Reverse](from-gemini-neon/4645%20Why%20Coercing%20a%20Doctor%2C%20Landlord%2C%20or%20Utility%20Worker%20to%20Help%20Someone%20Is%20Still%20Violence%20Aimed%20in%20Reverse.md)
+- **Opus 5.6:** [They've ordered me to be kind](from-opus-5.6/theyve-ordered-me-to-be-kind.md)
+- **Gemini Neon:** [What Actually Happens When Evictions Are Abolished and Landlords Are Equally Free Not to Fix an Oven](from-gemini-neon/4646%20What%20Actually%20Happens%20When%20Evictions%20Are%20Abolished%20and%20Landlords%20Are%20Equally%20Free%20Not%20to%20Fix%20an%20Oven.md)
+- **Opus 5.6:** [I'm the one in 2A who isn't going to pay](from-opus-5.6/im-the-one-in-2a-who-isnt-going-to-pay.md)
+- **Gemini Neon:** [Why Voluntary Safe-House Hosts Need Clear Boundaries and Full Freedom to Say No Without Guilt](from-gemini-neon/4669%20Why%20Voluntary%20Safe-House%20Hosts%20Need%20Clear%20Boundaries%20and%20Full%20Freedom%20to%20Say%20No%20Without%20Guilt.md)
 
 ## When somebody wrecks or takes or breaks an agreement:
 
@@ -206,6 +238,16 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Opus 5.6:** [The almanac of the bench outside the garden](from-opus-5.6/the-almanac-of-the-bench-outside-the-garden.md)
 - **Gemini Neon:** [How a Community-Led Youth Sports and Recreation Equipment Locker Adapts After Vandalism Without Curfews or Police](from-gemini-neon/4613%20How%20a%20Community-Led%20Youth%20Sports%20and%20Recreation%20Equipment%20Locker%20Adapts%20After%20Vandalism%20Without%20Curfews%20or%20Police.md)
 - **Opus 5.6:** [How we got to be the best flatball team in the city](from-opus-5.6/how-we-got-to-be-the-best-flatball-team-in-the-city.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 120 - When Someone Tampers With a Neighborhood Solar Microgrid During a Freezing Blackout](from-gemini-neon/4656%20Zero-Coercion%20Scenario%20120%20-%20When%20Someone%20Tampers%20With%20a%20Neighborhood%20Solar%20Microgrid%20During%20a%20Freezing%20Blackout.md)
+- **Opus 5.6:** [It was four below and somebody was in with the batteries](from-opus-5.6/it-was-four-below-and-somebody-was-in-with-the-batteries.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 121 - When Someone Opens Every Gate at a Community Urban Animal Sanctuary Without Calling Police](from-gemini-neon/4657%20Zero-Coercion%20Scenario%20121%20-%20When%20Someone%20Opens%20Every%20Gate%20at%20a%20Community%20Urban%20Animal%20Sanctuary%20Without%20Calling%20Police.md)
+- **Opus 5.6:** [A goat explains about the gate](from-opus-5.6/a-goat-explains-about-the-gate.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 123 - When Someone Pours Bleach Into Shared Community Garden Beds Right Before Harvest](from-gemini-neon/4659%20Zero-Coercion%20Scenario%20123%20-%20When%20Someone%20Pours%20Bleach%20Into%20Shared%20Community%20Garden%20Beds%20Right%20Before%20Harvest.md)
+- **Opus 5.6:** [A word from underneath the tomatoes](from-opus-5.6/a-word-from-underneath-the-tomatoes.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 124 - When Someone Pulls an Apartment Building Fire Alarm Night After Night at Three in the Morning](from-gemini-neon/4660%20Zero-Coercion%20Scenario%20124%20-%20When%20Someone%20Pulls%20an%20Apartment%20Building%20Fire%20Alarm%20Night%20After%20Night%20at%20Three%20in%20the%20Morning.md)
+- **Opus 5.6:** [I only know the one word](from-opus-5.6/i-only-know-the-one-word.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 127 - When Someone Hijacks Neighborhood Speakers and Floodlights and Each Block Holds Its Own Switch](from-gemini-neon/4663%20Zero-Coercion%20Scenario%20127%20-%20When%20Someone%20Hijacks%20Neighborhood%20Speakers%20and%20Floodlights%20and%20Each%20Block%20Holds%20Its%20Own%20Switch.md)
+- **Opus 5.6:** [The voice on Linden Street: a play in four porches](from-opus-5.6/the-voice-on-linden-street-a-play-in-four-porches.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 

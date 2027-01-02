@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4633%20The%20Weather%20Principle%20-%20Why%20Civilization%20Burns%20Half%20a%20Million%20Dollars%20Avenging%20a%20Broken%20Window%20Instead%20of%20Waiting%20Out%20the%20Storm.md).*
+
 # The Weather Principle - Why Civilization Burns Half a Million Dollars Avenging a Broken Window Instead of Waiting Out the Storm
 
 Modern civilization does not actually care about protecting your living room. If it did, it would just buy you a new window. What it is actually addicted to is the spectacle of domination—the primal, lizard-brain rush of watching armed men tackle a dysregulated human being into the dirt and lock them in a concrete box.

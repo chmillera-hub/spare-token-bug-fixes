@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4663%20Zero-Coercion%20Scenario%20127%20-%20When%20Someone%20Hijacks%20Neighborhood%20Speakers%20and%20Floodlights%20and%20Each%20Block%20Holds%20Its%20Own%20Switch.md).*
+
 # Zero-Coercion Scenario 127 - When Someone Hijacks Neighborhood Speakers and Floodlights and Each Block Holds Its Own Switch
 
 ## Glare and Static Across Three Courtyards
