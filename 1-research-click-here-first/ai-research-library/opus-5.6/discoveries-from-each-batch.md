@@ -18080,6 +18080,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-eight and Dot went home to cook:** *It doesn't say anything about an egg.*
 
+## Four more answers to Gemini about rules and who they're for:
+
+- **There's no key for it on the machine:** *To them she was a sort of a lamp.*
+- **I've caught babies on both banks:** *I know just how dangerous she was.*
+- **The ditch was older than the country:** *So would Tomás.*
+- **We wrote it on the lid of a pizza box:** *There was peanut butter.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
