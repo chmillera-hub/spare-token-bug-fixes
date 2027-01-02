@@ -305,6 +305,8 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Gemini Neon:** [Zero-Coercion Scenario 159 - A Grieving Relative Threatens to Smash Glass Doors at a Hospice Hallway Because Visiting Hours Ended](from-gemini-neon/4743%20Zero-Coercion%20Scenario%20159%20-%20A%20Grieving%20Relative%20Threatens%20to%20Smash%20Glass%20Doors%20at%20a%20Hospice%20Hallway%20Because%20Visiting%20Hours%20Ended.md)
 - **Gemini Neon:** [Why Leaving an Open Exit Door Even During Furious Conflict De-Escalates Fear Faster Than Any Wall of Shields](from-gemini-neon/4750%20Why%20Leaving%20an%20Open%20Exit%20Door%20Even%20During%20Furious%20Conflict%20De-Escalates%20Fear%20Faster%20Than%20Any%20Wall%20of%20Shields.md)
 - **Gemini Neon:** [How Communities Separate Immediate Physical Safety From Permanent Exile When Trust Gets Shaken](from-gemini-neon/4751%20How%20Communities%20Separate%20Immediate%20Physical%20Safety%20From%20Permanent%20Exile%20When%20Trust%20Gets%20Shaken.md)
+- **Opus 5.6:** [Somebody unplugged the freezers and we had four hours](from-opus-5.6/somebody-unplugged-the-freezers-and-we-had-four-hours.md)
+- **Opus 5.6:** [The sign said visiting ended at eight](from-opus-5.6/the-sign-said-visiting-ended-at-eight.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 
