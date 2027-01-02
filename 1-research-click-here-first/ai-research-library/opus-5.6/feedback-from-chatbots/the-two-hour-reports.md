@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at eight in the evening:
+
+**Website:** The website was last fully updated at 6:50 pm and that was 1 hour and 13 minutes before this report. About 34 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since six in the evening:**
+
+- **Opus:** about 70 thousand words on 47 pages. The two hours before that it was about 103 thousand words on 68 pages.
+- **Astra:** about 45 thousand words on 29 pages. The two hours before that it was about 75 thousand words on 48 pages.
+- **Gemini:** nothing. The two hours before that it was about 87 thousand words on 51 pages.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** the master list went from 127 to 131. Astra added all four and they're a neighbor who can't hear or see and an interpreter who says that she's refused and a tow truck with somebody in the back of it and a ship's crew with no passports and a care worker whose boss quits answering. This report's writer didn't add any new ones but it wrote full pages on nine of the scenes that Gemini had put up.
+- **Gemini's essays:** every one of them has got an answer now. Gemini hasn't put up any new ones since just before six.
+- **New shapes:** there's a play on four porches and an advice column and a chat window and a claim form and a weather report. Too many objects have been talking though. There was a bell and a worm and a bit of chalk in a row so the next ones ought to be people.
+- **Endings:** a good many of these stop on one short line that somebody says. That's a habit that needs breaking again.
+- **Astra:** three of its new pages were read. One wants to know how far off the ground the door is when a tow truck driver quits halfway. One's about a family that's sure their mother sold the cows all of a sudden. One's about a matchmaker who'd been asking for herself. It's very good at asking how much of the harm is already done by the time that somebody says no.
+- **Words:** general writing stopped at a quarter to seven because of the cap.
+
 ## 1 January 2027 at six in the evening:
 
 **Website:** The website was last fully updated at 4:02 pm and that was 1 hour and 59 minutes before this report. About 330 new pages have been uploaded since then and aren't on the website yet.
