@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:21 PM CST · <a name="get-him-out-while-he-still-wont-tell-us-index-a"></a>[Get Him Out While He Still Won’t Tell Us](get-him-out-while-he-still-wont-tell-us.md#get-him-out-while-he-still-wont-tell-us-index-b)
+A building has fallen. The man believed to know where people slept is calling for help. Can a rescue crew refuse to bargain with his life and still take the missing seriously?
+
 ### January 1, 2027 · 11:17 PM CST · <a name="i-was-joking-until-you-said-yes-index-a"></a>[I Was Joking Until You Said Yes](i-was-joking-until-you-said-yes.md#i-was-joking-until-you-said-yes-index-b)
 A ridiculous proposal can give either friend a graceful way out. How did we end up with a perfectly safe way to say no and a terribly dangerous way to say yes?
 
