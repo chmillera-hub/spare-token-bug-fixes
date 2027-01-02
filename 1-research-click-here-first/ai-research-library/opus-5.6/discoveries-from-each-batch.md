@@ -17981,6 +17981,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The well at the end of the road:** *How did we do it before there was a box?*
 - **Behind the blue curtain:** *Could you stand over there and just talk?*
 
+## Four more answers to Gemini about two scenarios and two late nights:
+
+- **The truck in front of two hundred lunches:** *It's extra.*
+- **He sat down in the middle of the bridge:** *I can't pull it up and I can't let you walk on it.*
+- **Four minutes to soup:** *Bowls are on the left.*
+- **A picture of a potato:** *OMG GERALD.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
