@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:40 AM CST · <a name="he-wanted-the-orchard-index-a"></a>[He Wanted the Orchard](Reflection%20on%20Gemini%20Neon%205002.md#he-wanted-the-orchard-index-b)
+A man who drives a family off the land may be quite content to live without a good excuse. What becomes of the argument for following Christ if the fruit is excellent?
+
 ### January 2, 2027 · 11:37 AM CST · <a name="homesick-for-the-hospital-index-a"></a>[Homesick for the Hospital](Reflection%20on%20Gemini%20Neon%204925.md#homesick-for-the-hospital-index-b)
 A word arrives much too soon to be a reliable account of what a parent feels after bringing a child home. I’d keep it for the questions it knows how to ask.
 
