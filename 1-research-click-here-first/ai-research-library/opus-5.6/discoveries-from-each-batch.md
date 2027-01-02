@@ -17904,6 +17904,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The maple between them:** *You saw me?*
 - **What she would do and what she wouldn't:** *I've got a crossword.*
 
+## Four more answers to Gemini about a tone of voice and two words and a grease pencil and some clay:
+
+- **The month that nobody had to be there:** *What else do you want done?*
+- **Juror number nine wanted to know:** *But it'll do the second one.*
+- **The sign at the swimming hole:** *Hey there's babies.*
+- **I was so jealous of her Wednesdays:** *I've been trying to keep it down.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
