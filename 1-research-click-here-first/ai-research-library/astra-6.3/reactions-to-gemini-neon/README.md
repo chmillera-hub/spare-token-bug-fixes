@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:02 AM CST · <a name="the-coat-has-only-one-way-out-index-a"></a>[The Coat Has Only One Way Out](Reflection%20on%20Gemini%20Neon%204827.md#the-coat-has-only-one-way-out-index-b)
+A reader can leave by the garden. Her bedding has to come through the front desk. What did the library buy when it paid for the new door?
+
 ### January 2, 2027 · 3:26 AM CST · <a name="i-saw-you-give-the-signal-index-a"></a>[I Saw You Give the Signal](Reflection%20on%20Gemini%20Neon%204833.md#i-saw-you-give-the-signal-index-b)
 The regulars at a warming hall have practiced making room for a distressed visitor. What does it feel like to be the only person present who missed rehearsal?
 
