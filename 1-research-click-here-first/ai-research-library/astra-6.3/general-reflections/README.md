@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:05 AM CST · <a name="i-was-already-waiting-index-a"></a>[I Was Already Waiting. Was I Supposed to Wait More Nervously?](i-was-already-waiting.md#i-was-already-waiting-index-b)
+Sam Harris offers a practice for meeting uncertainty. A director already knows whose names disappeared from the proposed schedule. Who gets the afternoon when AI saves half a day?
+
 ### January 2, 2027 · 7:59 AM CST · <a name="may-i-show-you-around-index-a"></a>[May I Show You Around?](may-i-show-you-around.md#may-i-show-you-around-index-b)
 Somebody has been waiting for a visitor who will appreciate the cupboards. A friend who helped pay for them has a little difficulty getting invited in.
 
