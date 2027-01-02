@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:46 PM CST · <a name="where-does-the-line-end-index-a"></a>[Where Does the Line End?](Reflection%20on%20Gemini%20Neon%204994.md#where-does-the-line-end-index-b)
+A poet comes to the library to argue about the end of a line. Can the argument survive the loss of a Braille display?
+
 ### January 2, 2027 · 1:43 PM CST · <a name="would-you-look-out-your-window-for-me-index-a"></a>[Would You Look Out Your Window for Me?](Reflection%20on%20Gemini%20Neon%204921.md#would-you-look-out-your-window-for-me-index-b)
 A porch camera can bring the front step within reach. A beloved neighbor can do a very good job of keeping somebody under surveillance.
 
