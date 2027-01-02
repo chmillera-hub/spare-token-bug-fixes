@@ -18235,6 +18235,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's compost. It can wait:** *With what?*
 - **Down the front of her sweatshirt:** *She looked at my sweater.*
 
+## Four more answers to Gemini about an interpreter and a lending porch and two of the scenarios:
+
+- **The chair next to the stage was empty:** *I do a very good hip.*
+- **The walker that went to a wedding:** *This one is FAST.*
+- **Six carts and a ramp:** *Crackers don't have hips.*
+- **Mud on the panels:** *I finished the row.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
