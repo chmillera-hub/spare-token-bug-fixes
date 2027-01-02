@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:05 AM CST · <a name="the-empty-seats-are-in-the-wrong-car-index-a"></a>[The Empty Seats Are in the Wrong Car](the-empty-seats-are-in-the-wrong-car.md#the-empty-seats-are-in-the-wrong-car-index-b)
+The road out is about to flood. A blind passenger needs her guide dog and another passenger says riding with the dog could cost him his life.
+
 ### January 2, 2027 · 11:01 AM CST · <a name="before-you-give-notice-index-a"></a>[Before You Give Notice](before-you-give-notice.md#before-you-give-notice-index-b)
 How sure do I have to be that I want to back out of living together before I tell you to keep your apartment?
 
