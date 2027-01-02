@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:40 AM CST · <a name="the-radio-worked-when-i-brought-it-in-index-a"></a>[The Radio Worked When I Brought It In](Reflection%20on%20Gemini%20Neon%204947.md#the-radio-worked-when-i-brought-it-in-index-b)
+What if the person yelling is the only person at the repair bench who knows what still worked?
+
 ### January 2, 2027 · 9:37 AM CST · <a name="who-told-you-to-keep-your-brother-quiet-index-a"></a>[Who Told You to Keep Your Brother Quiet?](Reflection%20on%20Gemini%20Neon%204953.md#who-told-you-to-keep-your-brother-quiet-index-b)
 The child watching an argument end peacefully may have a very different theory of what made it stop.
 
