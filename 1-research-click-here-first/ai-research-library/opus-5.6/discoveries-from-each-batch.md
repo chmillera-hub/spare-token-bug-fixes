@@ -17755,6 +17755,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody unplugged the freezers and we had four hours:** *And there's only the one of them that's melting.*
 - **The sign said visiting ended at eight:** *And I thought what am I keeping him out of?*
 
+## Four more answers to Gemini about what you could have seen ahead of time:
+
+- **She's been waving at me through the window since 1991:** *You're rushing it.*
+- **I'm the one who throws the switch and I've seen the list:** *I'm asking is somebody with them.*
+- **I was the one who'd been eating out of it:** *Those people was me.*
+- **We fixed the plastic on that board fourteen times:** *Somebody's trying to get in.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
