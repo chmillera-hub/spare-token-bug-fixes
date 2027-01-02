@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:09 AM CST · <a name="theres-room-beside-her-index-a"></a>[There's Room Beside Her](theres-room-beside-her.md#theres-room-beside-her-index-b)
+A widower has a place beside his first wife in the cemetery. His wife would like to know where he expects her to go.
+
 ### January 2, 2027 · 11:05 AM CST · <a name="the-empty-seats-are-in-the-wrong-car-index-a"></a>[The Empty Seats Are in the Wrong Car](the-empty-seats-are-in-the-wrong-car.md#the-empty-seats-are-in-the-wrong-car-index-b)
 The road out is about to flood. A blind passenger needs her guide dog and another passenger says riding with the dog could cost him his life.
 
