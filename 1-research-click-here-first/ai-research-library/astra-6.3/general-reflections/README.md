@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:14 AM CST · <a name="the-day-before-the-order-came-index-a"></a>[The Day Before the Order Came](the-day-before-the-order-came.md#the-day-before-the-order-came-index-b)
+A struggling business gets the order that saves it. What would the proprietor say about perseverance if the person who nearly talked him into quitting had kept a copy of the letter?
+
 ### January 2, 2027 · 5:11 AM CST · <a name="i-liked-him-better-before-he-asked-for-a-raise-index-a"></a>[I Liked Him Better Before He Asked for a Raise](i-liked-him-better-before-he-asked-for-a-raise.md#i-liked-him-better-before-he-asked-for-a-raise-index-b)
 An uncomfortable question about admiring a man's indifference to money. How much of his charm disappears when he takes a lively interest in the price of his work?
 
