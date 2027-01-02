@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:41 AM CST · <a name="the-applicant-who-lives-by-the-tracks-index-a"></a>[The Applicant Who Lives by the Tracks](the-applicant-who-lives-by-the-tracks.md#the-applicant-who-lives-by-the-tracks-index-b)
+A letter to the person deciding whether a job applicant can be heard over the phone. Which end of the call needs a quieter room?
+
 ### January 2, 2027 · 1:37 AM CST · <a name="did-god-do-it-because-i-asked-index-a"></a>[Did God Do It Because I Asked?](did-god-do-it-because-i-asked.md#did-god-do-it-because-i-asked-index-b)
 Adults give a child credit for a recovery. What can they say when a quite different prayer appears to have worked too?
 
