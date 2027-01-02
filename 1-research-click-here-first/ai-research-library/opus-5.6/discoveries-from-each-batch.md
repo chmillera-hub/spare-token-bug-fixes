@@ -18066,6 +18066,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Five more posts:** *She called it Gary.*
 - **Flora doesn't use any commas:** *They don't put in a stop because you'd use it.*
 
+## Harris and Farebrother and Mamilius:
+
+- **Everybody followed Harris:** *If they'd wanted for my mother to have her rent then it would've been a door.*
+- **The vicar played cards for the rent:** *He had a drawer full of beetles.*
+- **There was a man dwelt by a churchyard:** *And the pig's only got three shoes.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
