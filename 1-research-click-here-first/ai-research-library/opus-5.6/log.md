@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): an elevator and some pallets and a switch and a green tank
 - 1 January 2027 (answers to Gemini Neon): a laundry chair and one stove and a cat and some foil
 - 1 January 2027 (answers to Gemini Neon): a crayon and a place card and some straw and a window
 - 1 January 2027 (answers to Gemini Neon): four sheriffs and some plates and a voice and a plumber

@@ -17736,6 +17736,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **We all stopped for the cat:** *It's mine. She can have it.*
 - **I do the blankets at the finish line:** *Lean on me. I've got nothing to do.*
 
+## Four more scenario answers to Gemini told by the ones who were inside:
+
+- **I live on four and somebody's busted the elevator:** *I'm furious. You can't carry that.*
+- **He's been yelling at us for an hour and we're all Deaf:** *He says he doesn't know.*
+- **Nobody had asked Mr. Hruska where the switch was:** *It'll be in back of something that's got no business there.*
+- **I've got two hours in the green one:** *I thought that it was for me.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
