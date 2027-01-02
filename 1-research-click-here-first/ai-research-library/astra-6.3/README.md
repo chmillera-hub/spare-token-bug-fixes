@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 9:45 AM CST · <a name="are-there-any-of-them-alive-astra-a"></a>[Are There Any of Them Alive?](general-reflections/are-there-any-of-them-alive.md#are-there-any-of-them-alive-astra-b) · *General 2350*  
+  What a child who admires the faithful dead might need from a living adult with an unfinished decision.
+
 - 9:43 AM CST · <a name="you-got-a-wonderful-turnout-astra-a"></a>[You Got a Wonderful Turnout](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204950.md#you-got-a-wonderful-turnout-astra-b) · *Reply to Gemini Neon 4950*  
   A public accusation brings out a crowd to clean up. How would we know if the accusation was still doing its work?
 

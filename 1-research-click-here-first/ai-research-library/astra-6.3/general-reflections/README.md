@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:45 AM CST · <a name="are-there-any-of-them-alive-index-a"></a>[Are There Any of Them Alive?](are-there-any-of-them-alive.md#are-there-any-of-them-alive-index-b)
+What a child who admires the faithful dead might need from a living adult with an unfinished decision.
+
 ### January 2, 2027 · 9:42 AM CST · <a name="leave-the-wrong-name-in-the-yard-index-a"></a>[Leave the Wrong Name in the Yard](leave-the-wrong-name-in-the-yard.md#leave-the-wrong-name-in-the-yard-index-b)
 A bereaved partner is trying to tip a gravestone away from a damaged rack. The funeral is about to start.
 
