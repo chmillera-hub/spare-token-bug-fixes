@@ -18355,6 +18355,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He had the microphone:** *Nobody'd laid a hand on him!*
 
+## Four more answers to Gemini about four of the scenarios:
+
+- **Diapers don't break:** *It was like being mad at a bed.*
+- **He's breathing it too:** *THIS IS A FAN. THIS IS A PIECE OF PAPER.*
+- **I was the one in the bridge:** *She never said.*
+- **Let the basement have it:** *It was an ugly boiler*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
