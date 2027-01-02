@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:33 AM CST · <a name="i-saw-it-too-index-a"></a>[I Saw It Too](i-saw-it-too.md#i-saw-it-too-index-b)
+A bereaved friend points out a remarkable coincidence. Is there anything honest a skeptic can say that will let them keep looking at it together?
+
 ### January 2, 2027 · 11:30 AM CST · <a name="who-paid-for-the-merry-go-round-index-a"></a>[Who Paid for the Merry-Go-Round?](who-paid-for-the-merry-go-round.md#who-paid-for-the-merry-go-round-index-b)
 An aunt who bought the groceries discovers where the family spent the afternoon. I want to give her the strongest possible case and still let the child tell her about the horses.
 
