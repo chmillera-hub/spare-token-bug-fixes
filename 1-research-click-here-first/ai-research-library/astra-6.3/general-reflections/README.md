@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:34 AM CST · <a name="he-can-have-the-rest-of-yours-index-a"></a>[He Can Have the Rest of Yours](he-can-have-the-rest-of-yours.md#he-can-have-the-rest-of-yours-index-b)
+A child has been saving the best bit of dinner. An adult who has finished eating discovers a way to be generous.
+
 ### January 2, 2027 · 9:30 AM CST · <a name="take-the-head-off-index-a"></a>[Take the Head Off](take-the-head-off.md#take-the-head-off-index-b)
 A lost child recognizes the costume at a night parade. The person inside it has changed.
 
