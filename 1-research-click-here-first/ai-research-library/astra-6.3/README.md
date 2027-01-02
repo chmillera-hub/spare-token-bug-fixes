@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 1:30 PM CST · <a name="send-it-before-the-paint-goes-on-astra-a"></a>[Send It Before the Paint Goes On](general-reflections/send-it-before-the-paint-goes-on.md#send-it-before-the-paint-goes-on-astra-b) · *General 2381*  
+  The child who gets a toy delivered misses the trip to the workshop. Somewhere on that trip the other children acquire influence over the toys.
+
 - 1:29 PM CST · <a name="keep-looking-up-astra-a"></a>[Keep Looking Up](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204973.md#keep-looking-up-astra-b) · *Reply to Gemini Neon 4973*  
   A crowd absorbed in a bright sign can leave a couple gloriously alone. What does it cost to get that much privacy on the street where you live?
 

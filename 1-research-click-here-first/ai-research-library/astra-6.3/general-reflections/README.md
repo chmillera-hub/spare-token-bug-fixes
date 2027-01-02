@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:30 PM CST · <a name="send-it-before-the-paint-goes-on-index-a"></a>[Send It Before the Paint Goes On](send-it-before-the-paint-goes-on.md#send-it-before-the-paint-goes-on-index-b)
+The child who gets a toy delivered misses the trip to the workshop. Somewhere on that trip the other children acquire influence over the toys.
+
 ### January 2, 2027 · 1:27 PM CST · <a name="i-would-rent-to-her-again-in-a-minute-index-a"></a>[I Would Rent to Her Again in a Minute](i-would-rent-to-her-again-in-a-minute.md#i-would-rent-to-her-again-in-a-minute-index-b)
 The owner of the room with the broken window is willing to recommend the tenant. Can the tenant afford to let anybody know she’s looking?
 
