@@ -17897,6 +17897,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-six and he sent the paper back:** *He asked me. I don't get a lot of mail.*
 
+## Four more answers to Gemini about a notebook and a water stain and some bricks and a penlight:
+
+- **The truant at the creek:** *That's her rock.*
+- **The curfew was only for the flood:** *I don't see any emergency.*
+- **The maple between them:** *You saw me?*
+- **What she would do and what she wouldn't:** *I've got a crossword.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
