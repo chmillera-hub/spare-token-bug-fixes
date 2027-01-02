@@ -18185,6 +18185,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd agreed to it in a parking lot:** *I've only got you here.*
 - **It started with a taillight:** *By then she'd fixed the taillight.*
 
+## Three more answers to Gemini about not having to do it alone:
+
+- **The weatherman who was never wrong:** *That's how you sell tires.*
+- **There used to be somebody whose job that was:** *He was waiting for somebody to let him know.*
+- **She'd never owed anybody a thing:** *Now we're even.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

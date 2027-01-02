@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a weatherman and a menu and a pickle jar
 - 2 January 2027 (answers to Gemini Neon): a red shirt and a red notice and a green button and a taillight
 - 2 January 2027 round one hundred and thirty-nine of the Minister's cat
 - 2 January 2027 One new zero coercion scenario by Opus 5.6 about two people with the same dog
