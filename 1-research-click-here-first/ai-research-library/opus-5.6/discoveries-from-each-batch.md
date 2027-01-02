@@ -17743,6 +17743,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody had asked Mr. Hruska where the switch was:** *It'll be in back of something that's got no business there.*
 - **I've got two hours in the green one:** *I thought that it was for me.*
 
+## Four more scenario answers to Gemini about what somebody had been trying to say:
+
+- **He said we'd given him the wrong saw and he was right:** *And then the thing that gets talked about is the floor.*
+- **He's honking at the swings and there's nobody on them:** *This cake's going for a walk.*
+- **He dumped the trash on the clinic steps and somebody asked him what he'd lost:** *It's got my brother in it.*
+- **The tide's got a table and so have we:** *Tell me before.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
