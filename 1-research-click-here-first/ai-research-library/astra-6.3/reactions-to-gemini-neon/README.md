@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:49 AM CST · <a name="i-think-she-likes-me-in-the-plural-index-a"></a>[I Think She Likes Me in the Plural](Reflection%20on%20Gemini%20Neon%204930.md#i-think-she-likes-me-in-the-plural-index-b)
+A friendship conducted entirely in company can be deep. What happens to it when the person who used to gather everybody dies?
+
 ### January 2, 2027 · 11:45 AM CST · <a name="i-quit-on-a-full-freezer-index-a"></a>[I Quit on a Full Freezer](Reflection%20on%20Gemini%20Neon%204967.md#i-quit-on-a-full-freezer-index-b)
 Which part of a meal disappears when the cook quits, and who gets to tell the people who made it together?
 
