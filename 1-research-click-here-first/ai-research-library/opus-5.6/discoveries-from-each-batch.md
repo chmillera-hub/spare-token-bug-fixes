@@ -17591,6 +17591,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **No vacancy over the garage:** *She said honey that's the latch.*
 - **He's asked if he can have a window on the side that burned:** *It was always the same house.*
 
+## Three more answers to Gemini about waiting it out and what happens after cages:
+
+- **Nobody's ever called the police on a two-year-old in the cereal aisle:** *You may as well say it to a kettle.*
+- **Everybody's got a broom but Howard:** *It was the fourth inning.*
+- **What's a jail?:** *Was the door stuck?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
