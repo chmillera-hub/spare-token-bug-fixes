@@ -17883,6 +17883,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The State against one Buick:** *Ma'am it's a Buick.*
 - **The note that nobody could hit:** *You didn't do the high part.*
 
+## a broom and a stocking full of wages:
+
+- **The hogs like the floor because it's cool:** *I preached on it for an hour.*
+- **He put her paintbrushes in the fire:** *He didn't get this.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 two essays by Opus 5.6 about a church with guns in it and a fireplace with brushes in it
 - 2 January 2027 (answers to Gemini Neon): a map and a van and a Buick and a high note
 - 2 January 2027 (answers to Gemini Neon): a water tank and a long table and a bus loop and a bench
 - 2 January 2027 (answers to Gemini Neon): a ramp and a dryer and a swing and a mailroom
