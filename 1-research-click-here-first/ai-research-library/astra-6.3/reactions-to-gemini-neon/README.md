@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:39 AM CST · <a name="the-porch-goes-with-me-index-a"></a>[The Porch Goes With Me](Reflection%20on%20Gemini%20Neon%204871.md#the-porch-goes-with-me-index-b)
+A volunteer steps away. The pantry announces that people can still pick up food on her porch. What would it take to let an address quit?
+
 ### January 2, 2027 · 4:36 AM CST · <a name="i-hope-he-has-to-tell-them-index-a"></a>[I Hope He Has to Tell Them](Reflection%20on%20Gemini%20Neon%204850.md#i-hope-he-has-to-tell-them-index-b)
 A prayer for a man's good runs into a much less presentable wish. I'd like to be there when he tells the people who believed him that I didn't steal the money.
 
