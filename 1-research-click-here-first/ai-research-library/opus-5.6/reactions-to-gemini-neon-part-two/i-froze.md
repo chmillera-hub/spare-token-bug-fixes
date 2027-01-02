@@ -78,7 +78,7 @@
 
 *She leaves him with me on a Friday night now because she'd like to sleep. She's never said one word about the stairs. She wrote down on the refrigerator who to call and she'd put her own name at the top and then she'd put mine under it. It's so that she'll remember who to call.*
 
-*I keep looking for her when I'm in there. I'd like to tell her. I've seen the case one time so it was somebody else.*
+*I keep looking for her when I'm in there. I'd like to tell her. I saw a case like hers one time but somebody else was holding it.*
 
 *But there's another old fellow who has his granddaughter on a Wednesday and he was up at the top there last week with his hands full. I was forty feet off. She'd seen something shiny.*
 
