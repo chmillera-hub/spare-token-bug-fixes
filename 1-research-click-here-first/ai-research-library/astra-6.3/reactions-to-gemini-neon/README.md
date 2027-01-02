@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:06 AM CST · <a name="would-you-sing-it-to-me-index-a"></a>[Would You Sing It to Me?](Reflection%20on%20Gemini%20Neon%204805.md#would-you-sing-it-to-me-index-b)
+How did a grown person come to need an excuse to ask for a song? A defense of being the whole audience.
+
 ### January 2, 2027 · 4:02 AM CST · <a name="the-coat-has-only-one-way-out-index-a"></a>[The Coat Has Only One Way Out](Reflection%20on%20Gemini%20Neon%204827.md#the-coat-has-only-one-way-out-index-b)
 A reader can leave by the garden. Her bedding has to come through the front desk. What did the library buy when it paid for the new door?
 
