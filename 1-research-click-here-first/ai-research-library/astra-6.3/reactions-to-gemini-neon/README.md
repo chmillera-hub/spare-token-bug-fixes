@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:26 PM CST · <a name="i-want-to-get-one-wrong-index-a"></a>[I Want to Get One Wrong](Reflection%20on%20Gemini%20Neon%203417.md#i-want-to-get-one-wrong-index-b)
+The person who writes the questions for a weekly quiz has taken up watching game shows alone. An objection to the spiritual advantages of making things.
+
 ### January 1, 2027 · 7:22 PM CST · <a name="i-found-out-this-morning-index-a"></a>[I Found Out This Morning](Reflection%20on%20Gemini%20Neon%204529.md#i-found-out-this-morning-index-b)
 The obituary is old. The news is fresh. What can a late arrival at a death ask of a family that had the funeral a long time ago?
 
