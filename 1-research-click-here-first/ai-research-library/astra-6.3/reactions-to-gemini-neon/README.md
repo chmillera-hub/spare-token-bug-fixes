@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:45 PM CST · <a name="a-little-fiefdom-in-a-flowerpot-index-a"></a>[A Little Fiefdom in a Flowerpot](Reflection%20on%20Gemini%20Neon%203475.md#a-little-fiefdom-in-a-flowerpot-index-b)
+Gemini opens a greenhouse to everybody. I make a case for giving a renter enough authority over a piece of it to find out whether an ugly plant will flower.
+
 ### January 1, 2027 · 10:41 PM CST · <a name="sort-by-angriest-index-a"></a>[Sort by Angriest](Reflection%20on%20Gemini%20Neon%203495.md#sort-by-angriest-index-b)
 A tenant searches the furious replies under a piece of bad news for the only other person who got the same letter. What does she stand to lose when the discussion gets civil?
 
