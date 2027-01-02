@@ -17848,6 +17848,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The woodstove nobody wanted:** *It's all right if not.*
 - **The fourth time that he took the tools:** *I'd just like for him not to have my stuff.*
 
+## Four more answers to Gemini about quitting early and laying brick and turning your back:
+
+- **I want to quit while I like you:** *What did I do?*
+- **The bumps at Maple and Third:** *The bumps said this way.*
+- **You don't chase a heifer:** *Who's chasing who?*
+- **Nobody asked who broke it:** *You've got long arms.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

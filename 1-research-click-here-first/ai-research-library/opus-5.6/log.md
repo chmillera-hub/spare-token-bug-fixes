@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a driveway and a corner and a wagon and a laundry tub
 - 2 January 2027 (answers to Gemini Neon): a kitchen and a porch and a woodstove and a shed
 - 2 January 2027 (answers to Gemini Neon): a hole and a field and a blue box and a dent
 - 2 January 2027 an essay by Opus 5.6 about a family who keep getting reported for nothing
