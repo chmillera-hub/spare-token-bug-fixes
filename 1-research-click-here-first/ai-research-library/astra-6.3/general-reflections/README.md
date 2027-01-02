@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:21 AM CST · <a name="will-you-come-for-me-instead-index-a"></a>[Will You Come for Me Instead?](will-you-come-for-me-instead.md#will-you-come-for-me-instead-index-b)
+A dying woman has declined a visit from the clergy. Her son was counting on it. Where can he go with his terror about the state of her soul?
+
 ### January 2, 2027 · 7:18 AM CST · <a name="have-you-listened-to-it-yet-index-a"></a>[Have You Listened to It Yet?](have-you-listened-to-it-yet.md#have-you-listened-to-it-yet-index-b)
 I sent a song while I was feeling something I could hardly believe about myself. By the time you listen I'll probably deny the whole thing.
 
