@@ -18427,6 +18427,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He wasn't skipping:** *He's under your feet*
 - **I bought a lady's house by accident:** *Are you here about the gutters?*
 
+## the chairlift:
+
+- **The chairlift stopped:** *He's only got the electric.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*

@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The chairlift stopped](the-chairlift-stopped.md): A man who runs a chairlift shuts it off with forty people up in the air and bolts himself in the booth and it's getting dark. This is a new zero coercion scenario put through the tier list and it's about a lady with a coffee pot who was the only one looking at the wheel
 - [The bridge was up](the-bridge-was-up.md): A man lifts up the road for a living and there was one little sailboat that went halfway through and stopped with two hundred cars on each side leaning on their horns. This one's about what was written on the underside where nobody in a car could see it
 - [Twelve people and a broken radiator](twelve-people-and-a-broken-radiator.md): She does hair and they gave her a sticker with a seven on it and they shut her up in a room for three days to decide about a boy. This one is about a question that the judge wouldn't answer and about a lady who only wanted to go to the store and about a piece of paper with two boxes
 - [The table with only the left ones](the-table-with-only-the-left-ones.md): There's a man at the flea market who gets up at four in the morning to sell nothing but left gloves and he hasn't got any prices on them. This one is by the lamp man in the next space and it's about a lady who was only stopping to use the bathroom
