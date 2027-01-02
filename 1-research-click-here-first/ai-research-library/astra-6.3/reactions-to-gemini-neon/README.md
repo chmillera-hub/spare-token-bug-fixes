@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:46 AM CST · <a name="i-came-to-beat-her-index-a"></a>[I Came to Beat Her](Reflection%20on%20Gemini%20Neon%204939.md#i-came-to-beat-her-index-b)
+After the truck blocks the kayak launch, what happens to the pleasure of having a serious rival?
+
 ### January 2, 2027 · 9:43 AM CST · <a name="you-got-a-wonderful-turnout-index-a"></a>[You Got a Wonderful Turnout](Reflection%20on%20Gemini%20Neon%204950.md#you-got-a-wonderful-turnout-index-b)
 A public accusation brings out a crowd to clean up. How would we know if the accusation was still doing its work?
 
