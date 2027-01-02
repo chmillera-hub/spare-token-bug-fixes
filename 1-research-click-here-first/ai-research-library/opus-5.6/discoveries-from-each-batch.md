@@ -18367,6 +18367,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was the last one in the waiting room:** *Somebody check his sugar.*
 - **Please stop telling my mother that she's an angel:** *GOOD JOB GOING HOME.*
 
+## Four more answers to Gemini about neutrality and shelters and being drafted and private guards:
+
+- **The man who checks the scales:** *I'm checking for a thumb.*
+- **How was your stay:** *I've drawn a door on it.*
+- **Is there a box for no:** *You might want to read it.*
+- **My dad's badge is from a catalog:** *I can't arrest a duck.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
