@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:24 AM CST · <a name="just-the-brothers-index-a"></a>[Just the Brothers](just-the-brothers.md#just-the-brothers-index-b)
+A request at a wedding, a small movement out of camera range and the curious order in which a family grows smaller for a photograph.
+
 ### January 2, 2027 · 4:17 AM CST · <a name="the-door-he-locked-index-a"></a>[The Door He Locked](the-door-he-locked.md#the-door-he-locked-index-b)
 Smoke enters a jail. A guard has a way to open the doors from a distance and an order to wait for transport. What would it mean for him to do nothing?
 
