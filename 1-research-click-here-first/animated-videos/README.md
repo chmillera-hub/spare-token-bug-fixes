@@ -1,6 +1,24 @@
 # Animated videos
 
-This folder holds eleven animated videos with voices, music and subtitles. Now can we please sit down and the prayer in the garden and the two versions of the one who lifted the cross and the four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+This folder holds twelve animated videos with voices, music and subtitles. The glass artist and Now can we please sit down and the prayer in the garden and the two versions of the one who lifted the cross and the four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+
+## The glass artist and the cup that filled again
+
+- [glass-artist.mp4](glass-artist.mp4) runs 2 minutes 9 seconds in anime style. Three figures in dark cloaks walk past a man made of cracked glass and wipe his red essence off the floor and leave. Jesus offers him a cup with a soft gold glow around it and the man says no because he's worried about the thieves and Jesus respects his boundary. The thieves return and drink from the cup and from the light in the chest of Jesus until both are empty. Jesus prays for them as they walk away. A spark lights up inside the ribs of one of them and the empty cup fills with gold light. The subtitles are part of the video. [Download the video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/glass-artist.mp4)
+
+The scene is the author's. [The original story prompt](../ai-research-library/source-texts/author-stories/jesus-blood-vial/original-story-prompt.md) and [the three 45-second video prompts](../ai-research-library/source-texts/author-stories/jesus-blood-vial/video-3x45.md) and [four written versions of the story](../ai-research-library/source-texts/author-stories/jesus-blood-vial/README.md) are in the library.
+
+### The spoken words:
+
+- **Jesus:** You look thirsty.
+- **The glass artist:** Oh, no, I'm good. Thank you. I'm just... I'm trying to figure out how to stop those thieves. They took everything. Your cup isn't gonna stop them from coming back for more. It won't fix the system.
+- **Jesus:** Okay. I respect your boundary.
+- **The glass artist:** Watch out, though. They're still around. They'll come back and take your s\*\*\* too if you just stand there like that. You gotta protect yourself, man.
+- **Jesus:** Oh. Okay.
+- **The glass artist:** Bro, what are you doing? They're like literally draining you, bro! Say something! Call the cops! Do something!
+- **A thief:** Good. He's all drained. Let's move.
+- **Jesus:** Father, by your hands I am free. The work you sent me to do is completed. Bless them, Father, in your mighty name. My life has always and will always belong to you. Save them with the fruits of the work you sent me to do. Give them what you gave me, so that they may be one as we are one.
+- **The glass artist:** What the actual f\*\*\* is going on?
 
 ## Now can we please sit down?
 
