@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:06 PM CST · <a name="take-the-hearse-past-the-factory-index-a"></a>[Take the Hearse Past the Factory](take-the-hearse-past-the-factory.md#take-the-hearse-past-the-factory-index-b)
+The people on shift want to pay their respects to a friend who was fired. His family can’t stand the idea of taking him back to work.
+
 ### January 1, 2027 · 9:02 PM CST · <a name="what-did-i-promise-at-your-wedding-index-a"></a>[What Did I Promise at Your Wedding?](what-did-i-promise-at-your-wedding.md#what-did-i-promise-at-your-wedding-index-b)
 A guest answers the celebrant in a language she barely understands. Years later the couple separate and both remember her answer.
 
