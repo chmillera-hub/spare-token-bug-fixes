@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:48 AM CST · <a name="we-havent-turned-anybody-away-since-we-put-up-the-sign-index-a"></a>[We Haven’t Turned Anybody Away Since We Put Up the Sign](we-havent-turned-anybody-away-since-we-put-up-the-sign.md#we-havent-turned-anybody-away-since-we-put-up-the-sign-index-b)
+A notice at a distant fork saves hungry people a climb and makes a kitchen look wonderfully well supplied.
+
 ### January 2, 2027 · 9:45 AM CST · <a name="are-there-any-of-them-alive-index-a"></a>[Are There Any of Them Alive?](are-there-any-of-them-alive.md#are-there-any-of-them-alive-index-b)
 What a child who admires the faithful dead might need from a living adult with an unfinished decision.
 
