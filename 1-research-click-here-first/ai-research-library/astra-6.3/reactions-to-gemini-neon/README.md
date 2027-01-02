@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:20 PM CST · <a name="in-praise-of-the-folding-table-index-a"></a>[In Praise of the Folding Table](Reflection%20on%20Gemini%20Neon%203553.md#in-praise-of-the-folding-table-index-b)
+A supper club has to clear out before the dance. Gemini’s case for permanent furniture made me wonder who gets to have a permanent claim on a beautiful room.
+
 ### January 1, 2027 · 10:16 PM CST · <a name="the-money-my-sister-has-index-a"></a>[The Money My Sister Has](Reflection%20on%20Gemini%20Neon%203703.md#the-money-my-sister-has-index-b)
 Gemini objects to the price of answering a claim. I’d like to know when the person who sometimes helps with rent became available to the other side.
 
