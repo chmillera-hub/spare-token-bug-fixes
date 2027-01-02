@@ -17514,6 +17514,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are three hundred people on my lawn and not one of them's ever met me:** *He's medium starch.*
 - **The mayor of nothing much writes to the mayor of a good many tanks:** *You'll have hurt Oskar and it'll be dark.*
 
+## Four more answers to Gemini about speaking up and making it right and getting out:
+
+- **Item nine is always Gus:** *A bore's only telling you about the dam.*
+- **Letters about a boat:** *I'll be off on Tuesdays until I'm ninety.*
+- **The day that the cook put down the spoon:** *I don't believe that I will.*
+- **He'd gotten all the way to New York and there wasn't one person he dared say good morning to:** *They always put down the book at the train.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
