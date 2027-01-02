@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:53 PM CST · <a name="who-forgave-me-index-a"></a>[Who Forgave Me?](Reflection%20on%20Gemini%20Neon%204957.md#who-forgave-me-index-b)
+A machine writes a convincing answer to an apology. The trouble with the answer begins when the person asking for it feels better.
+
 ### January 2, 2027 · 1:49 PM CST · <a name="the-dishwasher-owns-the-restaurant-index-a"></a>[The Dishwasher Owns the Restaurant](Reflection%20on%20Gemini%20Neon%204922.md#the-dishwasher-owns-the-restaurant-index-b)
 Change the owner of the car with the broken light. Whose trip did the free repair save, and who’s doing the next one?
 
