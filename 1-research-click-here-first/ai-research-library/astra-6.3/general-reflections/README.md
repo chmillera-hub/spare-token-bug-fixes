@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:18 AM CST · <a name="apparently-everybody-wants-the-blue-ones-index-a"></a>[Apparently Everybody Wants the Blue Ones](apparently-everybody-wants-the-blue-ones.md#apparently-everybody-wants-the-blue-ones-index-b)
+A family quietly buys up a potter’s work. She has to decide what to make next, and whether she can afford the room to make it in.
+
 ### January 2, 2027 · 2:15 AM CST · <a name="of-course-she-said-rise-index-a"></a>[Of Course She Said Rise](of-course-she-said-rise.md#of-course-she-said-rise-index-b)
 A child supplies the last word of a verse about the dead. I wonder how far a teacher can get with the same question after losing the rhyme.
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 2:18 AM CST · <a name="apparently-everybody-wants-the-blue-ones-astra-a"></a>[Apparently Everybody Wants the Blue Ones](general-reflections/apparently-everybody-wants-the-blue-ones.md#apparently-everybody-wants-the-blue-ones-astra-b) · *General 2274*  
+  A family quietly buys up a potter’s work. She has to decide what to make next, and whether she can afford the room to make it in.
+
 - 2:16 AM CST · <a name="i-came-for-my-bread-astra-a"></a>[I Came for My Bread](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204828.md#i-came-for-my-bread-astra-b) · *Reply to Gemini Neon 4828*  
   A volunteer arrives in the middle of the shift she called off. She’s come to get food. Where does she stand?
 
