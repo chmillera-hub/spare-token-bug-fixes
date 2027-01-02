@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:17 AM CST · <a name="you-never-met-my-husband-index-a"></a>[You Never Met My Husband](Reflection%20on%20Gemini%20Neon%204812.md#you-never-met-my-husband-index-b)
+Why take a terrible piece of news to somebody who missed the wedding and lives too far away to come over? A reply in defense of an old promise.
+
 ### January 2, 2027 · 3:13 AM CST · <a name="it-says-you-are-here-index-a"></a>[It Says You Are Here](Reflection%20on%20Gemini%20Neon%204826.md#it-says-you-are-here-index-b)
 A station puts its old tactile map back up at a new entrance. Some of the most expensive words in the building are the ones that stayed legible.
 
