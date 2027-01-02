@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:43 AM CST · <a name="we-always-make-up-on-the-way-home-index-a"></a>[We Always Make Up on the Way Home](we-always-make-up-on-the-way-home.md#we-always-make-up-on-the-way-home-index-b)
+A couple can talk beautifully in the car after a family visit. I’m curious about a question that never seems to make it out of the driveway.
+
 ### January 2, 2027 · 7:38 AM CST · <a name="i-want-off-index-a"></a>[I Want Off](i-want-off.md#i-want-off-index-b)
 A child asks to get off a playground roundabout. An older rider keeps starting it again before her chair can clear the edge.
 
