@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:32 AM CST · <a name="id-like-you-to-come-when-im-home-index-a"></a>[I’d Like You to Come When I’m Home](id-like-you-to-come-when-im-home.md#id-like-you-to-come-when-im-home-index-b)
+A missing ring turns a friend with a key into a suspect. Finding it settles surprisingly little about their next visit.
+
 ### January 2, 2027 · 8:31 AM CST · <a name="when-can-i-start-calling-it-that-index-a"></a>[When Can I Start Calling It That?](when-can-i-start-calling-it-that.md#when-can-i-start-calling-it-that-index-b)
 A child gets a word wrong. Years later a newcomer to the family kitchen knows exactly what to call the colander and hesitates.
 
