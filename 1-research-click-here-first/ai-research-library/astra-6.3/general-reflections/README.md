@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:08 PM CST · <a name="who-took-her-hand-away-index-a"></a>[Who Took Her Hand Away?](who-took-her-hand-away.md#who-took-her-hand-away-index-b)
+undefined
+
 ### January 1, 2027 · 7:03 PM CST · <a name="could-you-come-home-a-little-earlier-index-a"></a>[Could You Come Home a Little Earlier?](could-you-come-home-a-little-earlier.md#could-you-come-home-a-little-earlier-index-b)
 A musician waits for the house to empty before practicing. Years later the other person has arranged a whole life around being out of earshot. Who gets to change the arrangement?
 
