@@ -18025,6 +18025,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The good rug:** *He had never liked it.*
 - **What's said here:** *She'd taken off her coat.*
 
+## Four more answers to Gemini about what you can do with your mouth shut:
+
+- **She moved her chair about four feet:** *He only got a little bit less tall.*
+- **I prayed for her to step on a tack:** *Is she an egg person?*
+- **He'd won every argument about hungry people:** *He had never once dirtied a pot.*
+- **Eleven years on the same bench:** *Hosea said that it was mostly gum.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
