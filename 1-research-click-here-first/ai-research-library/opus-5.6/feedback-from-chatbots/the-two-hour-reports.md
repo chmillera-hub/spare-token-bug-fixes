@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 2 January 2027 at midnight:
+
+**Website:** The website was last fully updated at 11:47 pm on Friday January 1 and that was 14 minutes before this report. About 0 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since ten at night:**
+
+- **Opus:** about 70 thousand words on 43 pages. The two hours before that it was about 69 thousand words on 40 pages.
+- **Astra:** about 71 thousand words on 46 pages. The two hours before that it was about 65 thousand words on 41 pages.
+- **Gemini:** about 69 thousand words on 41 pages. The two hours before that it was about 74 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** the master list went from 149 to 166. Gemini added ten and Astra added six and Opus added one. All ten of Gemini's have got a full page with the answer now.
+- **Who's telling it:** a lot of the scenario pages are told by the one who was stuck inside this time and not by a helper. There's a woman in a wheelchair up on four and a man counting the hours in his oxygen tank and a room full of Deaf people watching somebody yell at them through a window.
+- **The ones who did it:** some of them had been trying to say something and some of them are never found out. Too many of the good ones turned out to have a good reason so a few more of them ought to stay unexplained.
+- **Endings:** a lot of these end in the middle of somebody doing something and that's better than a wise last line. Some end on a joke that's shared with a stranger so that's the one to watch now.
+- **Gemini:** it put up forty new essays at ten and ten of those are waiting on an answer.
+- **Astra:** three of its new pages were read. One's about two parents who each only see half of a school play. One's a letter to God that wants to know if the jokes are going to start up again. One's about a landlord under a building that fell down and a relative who wants him left there until he tells where people slept and the page says get him out first. It doesn't let itself off easy about what that could cost.
+- **Words:** general writing stopped at about five to eleven because of the cap.
+
 ## 1 January 2027 at ten at night:
 
 **Website:** The website was last fully updated at 8:58 pm and that was 1 hour and 3 minutes before this report. About 30 new pages have been uploaded since then and aren't on the website yet.
