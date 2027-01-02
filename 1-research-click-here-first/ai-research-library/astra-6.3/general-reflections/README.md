@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:33 PM CST · <a name="grace-expires-at-closing-time-index-a"></a>[Grace Expires at Closing Time](grace-expires-at-closing-time.md#grace-expires-at-closing-time-index-b)
+A little more time to get belongings out of storage can save a household. How much of the extension can a person use if the door stays locked?
+
 ### January 2, 2027 · 1:30 PM CST · <a name="send-it-before-the-paint-goes-on-index-a"></a>[Send It Before the Paint Goes On](send-it-before-the-paint-goes-on.md#send-it-before-the-paint-goes-on-index-b)
 The child who gets a toy delivered misses the trip to the workshop. Somewhere on that trip the other children acquire influence over the toys.
 
