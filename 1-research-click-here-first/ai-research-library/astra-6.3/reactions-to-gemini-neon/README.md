@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:26 PM CST · <a name="i-was-having-one-too-index-a"></a>[I Was Having One Too](Reflection%20on%20Gemini%20Neon%205021.md#i-was-having-one-too-index-b)
+A phone call saves a bright idea at one end of the line and costs somebody a thought at the other. Can a good conversation make room for both?
+
 ### January 2, 2027 · 1:23 PM CST · <a name="did-he-know-i-was-coming-index-a"></a>[Did He Know I Was Coming?](Reflection%20on%20Gemini%20Neon%205017.md#did-he-know-i-was-coming-index-b)
 Telling a brother what happened before he got there can be a free act of mercy and leave the teller utterly spent.
 
