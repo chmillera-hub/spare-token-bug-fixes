@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:11 AM CST · <a name="she-was-serving-her-wages-index-a"></a>[She Was Serving Her Wages](she-was-serving-her-wages.md#she-was-serving-her-wages-index-b)
+An inn pays part of the staff in meals. Can the woman carrying the plates get anything to eat, and what happens when she asks to take her pay home?
+
 ### January 2, 2027 · 4:08 AM CST · <a name="tell-her-im-alive-index-a"></a>[Tell Her I’m Alive](tell-her-im-alive.md#tell-her-im-alive-index-b)
 A caller threatens to kill an estranged son unless his mother pays. The friend who can put an end to the terror has promised never to say where the son lives.
 
