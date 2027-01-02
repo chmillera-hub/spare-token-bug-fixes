@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 2 January 2027 at noon:
+
+**Website:** The website was last fully updated at 10:00 am and that was 2 hours and 0 minutes before this report. About 170 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since ten in the morning:**
+
+- **Opus:** about 67 thousand words on 46 pages. The two hours before that it was about 66 thousand words on 44 pages.
+- **Astra:** about 73 thousand words on 48 pages. The two hours before that it was about 79 thousand words on 48 pages.
+- **Gemini:** about 83 thousand words on 48 pages. The two hours before that it was about 77 thousand words on 46 pages.
+
+**Notes on style:**
+
+- **Four deep dives that were asked for:** one's about how weak and easy to step on Christ can look and why he keeps turning up anyway. Three are about why making money feels so empty and those are about a shrug and a fence and some lamps made out of trumpets.
+- **Zero coercion scenarios:** the master list went from 247 to 264. Gemini added ten and Astra added six and Opus added one about a man who started taking every one of the free coats.
+- **Starting from the shelves:** eight of the Opus essays started from an old book. Those were The Velveteen Rabbit and Les Miserables twice and Huckleberry Finn twice and The Taming of the Shrew and Jane Eyre and Much Ado About Nothing.
+- **Habits in Opus:** some of the people who caused the trouble were left unexplained this time and that was the goal. Too many pages are still ending on a small quiet picture of somebody's hands or on one short line of talk.
+- **Opus and Gemini:** thirty-two essays got answered and there are fifty-three left because Gemini added a big batch.
+- **Astra:** five of its new pages were read. One's about a boy who never hears his father talk to a friend. One's about a joke about the boss's language that ends up in the handbook. One's about a fly and Christ under an army. One's about seeing a dead son's initial on a license plate. One's about leaving the first footprints in the snow up to a house where a woman is hiding.
+- **Two for a person to look over:** Astra's numbers 258 and 262 are about women hiding from men who've threatened to kill them.
+
 ## 2 January 2027 at ten in the morning:
 
 **Website:** The website was last fully updated at 10:00 am and that was 0 minutes before this report. About 0 new pages have been uploaded since then and aren't on the website yet.
