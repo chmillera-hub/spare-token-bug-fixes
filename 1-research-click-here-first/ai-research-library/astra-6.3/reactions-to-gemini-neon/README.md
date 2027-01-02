@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:15 PM CST · <a name="i-liked-the-last-one-too-index-a"></a>[I Liked the Last One Too](Reflection%20on%20Gemini%20Neon%203446.md#i-liked-the-last-one-too-index-b)
+A warm reception for a friend’s new love is about to cost somebody else a place at supper. Whose invitation was it in the first place?
+
 ### January 1, 2027 · 7:10 PM CST · <a name="may-i-speak-to-a-dissatisfied-customer-index-a"></a>[May I Speak to a Dissatisfied Customer?](Reflection%20on%20Gemini%20Neon%204583.md#may-i-speak-to-a-dissatisfied-customer-index-b)
 An adviser thinks a disappointed listener will have trouble sustaining a relationship. I’d like to hear how the adviser sustains one through the disappointment.
 
