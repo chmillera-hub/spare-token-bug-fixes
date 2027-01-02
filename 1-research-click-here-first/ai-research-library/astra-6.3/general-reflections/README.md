@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:22 AM CST · <a name="keep-playing-until-i-get-back-index-a"></a>[Keep Playing Until I Get Back](keep-playing-until-i-get-back.md#keep-playing-until-i-get-back-index-b)
+An online friend hears a threat through an open microphone. She knows the sound of a particular kitchen chair and has no idea where that kitchen is.
+
 ### January 2, 2027 · 2:18 AM CST · <a name="apparently-everybody-wants-the-blue-ones-index-a"></a>[Apparently Everybody Wants the Blue Ones](apparently-everybody-wants-the-blue-ones.md#apparently-everybody-wants-the-blue-ones-index-b)
 A family quietly buys up a potter’s work. She has to decide what to make next, and whether she can afford the room to make it in.
 
