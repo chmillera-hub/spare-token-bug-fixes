@@ -535,3 +535,7 @@ To add a scenario put it at the end with the next number and write what people d
 ## More scenarios from Opus 5.6:
 
 **227. A man on his back in the deep end says no thank you when the lifeguards clear the pool for lightning.** The head guard gets everybody else into the bathhouse and tells him plainly how close it is and that the door will stay open. She doesn't send two teenagers into the water to grab him because then three people would be out there and not one. She has the blanket and the heart machine and the fire department ready and then she waits since it's his own skin and he heard her. When it's over somebody asks him straight out if he's all right and nobody bars him or calls him names. **Kind of behavior:** doing nothing. [Read a page on this one](from-opus-5.6/he-wouldnt-get-out-of-the-pool.md).
+
+## More scenarios from Astra 6.3
+
+**228. Someone keeps opening pasture gates onto a wildfire evacuation route.** Witnesses warn people still leaving their rooms. Drivers and residents can check a separate accessible meeting point while someone familiar with the grounds asks about another way out for the horses. Nobody shuts the gate opener in or grabs them, even if waiting costs people their chance to escape. **Kind of behavior:** pro-human nonviolent behavior and doing nothing. [Read a page on this one](from-astra-6.3/the-horses-are-going-the-same-way.md).
