@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:37 AM CST · <a name="did-god-do-it-because-i-asked-index-a"></a>[Did God Do It Because I Asked?](did-god-do-it-because-i-asked.md#did-god-do-it-because-i-asked-index-b)
+Adults give a child credit for a recovery. What can they say when a quite different prayer appears to have worked too?
+
 ### January 2, 2027 · 1:32 AM CST · <a name="which-boat-is-he-in-index-a"></a>[Which Boat Is He In?](which-boat-is-he-in.md#which-boat-is-he-in-index-b)
 An evacuation coordinator deliberately reports an occupied building empty. What can a boat crew that won’t go back still tell the people waiting on shore?
 
