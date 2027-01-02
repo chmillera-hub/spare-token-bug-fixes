@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:02 AM CST · <a name="we-prayed-her-home-index-a"></a>[We Prayed Her Home](we-prayed-her-home.md#we-prayed-her-home-index-b)
+A daughter comes back to sing with her mother. Why does the congregation know so much more about the prayers of the people who stayed?
+
 ### January 2, 2027 · 2:56 AM CST · <a name="i-sleep-in-that-room-too-index-a"></a>[I Sleep in That Room Too](i-sleep-in-that-room-too.md#i-sleep-in-that-room-too-index-b)
 A brother wants to tell a teacher how cold his bedroom gets. The other person in the room goes to the same school.
 
