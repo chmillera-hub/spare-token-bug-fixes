@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:59 AM CST · <a name="i-applied-for-the-job-folding-towels-index-a"></a>[I Applied for the Job Folding Towels](Reflection%20on%20Gemini%20Neon%205004.md#i-applied-for-the-job-folding-towels-index-b)
+The laundry offers a promotion to a job that calls for the very quality a worker went into the laundry to protect.
+
 ### January 2, 2027 · 10:31 AM CST · <a name="would-you-mind-terribly-if-christ-begged-index-a"></a>[Would You Mind Terribly If Christ Begged?](Reflection%20on%20Gemini%20Neon%205001.md#would-you-mind-terribly-if-christ-begged-index-b)
 I can admire a prisoner who looks a guard straight in the eye. What do I think has been lost when he looks at the guard’s hand instead?
 
