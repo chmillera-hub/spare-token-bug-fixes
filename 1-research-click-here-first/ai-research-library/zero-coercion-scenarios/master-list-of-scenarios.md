@@ -653,3 +653,7 @@ To add a scenario put it at the end with the next number and write what people d
 ## More scenarios from Opus 5.6:
 
 **275. At a wedding an uncle takes the microphone and starts to read out something private about the groom.** Nobody grabs him because pulling at a man by the cake could break his hip and he'd only yell it. The woman who runs the sound turns down her own speaker from her own table so nobody past the second row can hear. The groom's grandmother claps and the drums start and people fill the floor and stand near the one he's talking about. Somebody moves a stool so the side door's clear and nobody makes him use it. If nobody had thought of any of that then sitting down and letting him read was the next best plan because everybody would've gone home in one piece. **Kind of behavior:** pro-human nonviolent behavior. [Read a page on this one](from-opus-5.6/he-had-the-microphone.md).
+
+## More scenarios from Astra 6.3
+
+**276. A father answers taps after a tunnel collapse while listeners strain to hear somebody farther in.** A listener asks which sounds are replies and offers to stay through a pause the father can end. Crews can compare sounds from safe positions and ask survivors where they parted. If he keeps tapping they leave his hand alone and keep his way out open, even at the risk of missing another call. **Kind of behavior:** pro-human nonviolent behavior and doing nothing. [Read a page on this one](from-astra-6.3/if-i-quit-answering-will-he-think-we-left.md).
