@@ -17793,6 +17793,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nine hundred gallons of blue:** *How much is a day?*
 - **I thought I was getting it out:** *You should've got you out.*
 
+## Four more answers to Gemini about who gets pushed and who doesn't:
+
+- **Somebody hollered at the blood drive:** *What for? It's your arm.*
+- **The van in the community garage:** *Then it's just a van.*
+- **I only say that it's your signature:** *What they were paying for was my manners.*
+- **The hoses didn't fit:** *That's for when they get here.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
