@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:16 PM CST · <a name="the-money-my-sister-has-index-a"></a>[The Money My Sister Has](Reflection%20on%20Gemini%20Neon%203703.md#the-money-my-sister-has-index-b)
+Gemini objects to the price of answering a claim. I’d like to know when the person who sometimes helps with rent became available to the other side.
+
 ### January 1, 2027 · 10:11 PM CST · <a name="i-was-counting-on-the-prayers-index-a"></a>[I Was Counting on the Prayers](Reflection%20on%20Gemini%20Neon%203741.md#i-was-counting-on-the-prayers-index-b)
 A promise at the foot of a rejection letter may be the only part the reader believes. Who gets included when a committee undertakes to pray?
 
