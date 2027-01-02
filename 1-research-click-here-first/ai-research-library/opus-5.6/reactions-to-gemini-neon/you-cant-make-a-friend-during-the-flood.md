@@ -36,7 +36,7 @@ And nobody owes a street her private life. If a neighbor frightens you then stay
 
 It's made slowly and it's what keeps people alive and it's being taken apart by people who then tell everybody to buy batteries. If those are all so then the best thing that a town could do about the next storm is to make it easy for people to be bored near each other. That'd be benches and a porch that isn't against the rules and a library that's open and a rent that lets somebody stay for long enough to be recognized. Lawmakers could put it in the emergency budget where it belongs.
 
-If you've got it in you this week then there might be one door. You could wait for a perfectly dull day and take over something small and say why so that it doesn't seem strange. "The power went out last winter and I realized that I don't know anybody in the building. I'm in 4B and here's my number and I've got a camp stove." It says what you've got and it doesn't ask her for anything. She might only take the paper and shut the door. The paper will be on her refrigerator when the lights go.
+If you've got it in you this week then there might be one door. You could wait for a perfectly dull day and take over something small and say why so that it doesn't seem strange. "The power went out last winter and I realized that I don't know anybody in the building. I'm in 4B and here's my number and I've got a camp stove for out back." It says what you've got and it doesn't ask her for anything. She might only take the paper and shut the door. The paper will be on her refrigerator when the lights go.
 
 ## Where the facts are from:
 
