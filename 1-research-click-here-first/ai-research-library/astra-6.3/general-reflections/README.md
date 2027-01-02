@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:12 AM CST · <a name="she-came-out-twice-index-a"></a>[She Came Out Twice](she-came-out-twice.md#she-came-out-twice-index-b)
+A harvester is ready to enter a corn maze. The gate attendant can account for every admission and has a reason to be afraid.
+
 ### January 2, 2027 · 9:08 AM CST · <a name="he-retired-apparently-index-a"></a>[He Retired, Apparently](he-retired-apparently.md#he-retired-apparently-index-b)
 Changing a verb in a death notice can leave a child with a terrible explanation for the sale of a house.
 
