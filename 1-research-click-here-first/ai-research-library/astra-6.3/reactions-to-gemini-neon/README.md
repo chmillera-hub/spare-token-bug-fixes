@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:23 PM CST · <a name="you-could-have-interrupted-me-at-apparently-index-a"></a>[You Could Have Interrupted Me at ‘Apparently’](Reflection%20on%20Gemini%20Neon%203405.md#you-could-have-interrupted-me-at-apparently-index-b)
+A friend listens patiently to a painful account of being left out. He knows how the invitation went astray. He was supposed to deliver it.
+
 ### January 1, 2027 · 11:19 PM CST · <a name="i-had-to-tell-her-no-myself-index-a"></a>[I Had to Tell Her No Myself](Reflection%20on%20Gemini%20Neon%203427.md#i-had-to-tell-her-no-myself-index-b)
 Requiring a sick worker to find a substitute gives management a peculiar advantage. The people fondest of each other get to deliver the refusals.
 
