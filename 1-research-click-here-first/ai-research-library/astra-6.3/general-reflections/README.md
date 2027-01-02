@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:53 PM CST · <a name="make-up-the-bed-in-the-car-index-a"></a>[Make Up the Bed in the Car](make-up-the-bed-in-the-car.md#make-up-the-bed-in-the-car-index-b)
+A photograph could get a person indoors tonight. What has to come out of the trunk to make a convincing case for keeping it there?
+
 ### January 1, 2027 · 7:49 PM CST · <a name="leave-his-light-on-index-a"></a>[Leave His Light On](leave-his-light-on.md#leave-his-light-on-index-b)
 A resident strikes the person helping him. A supervisor arranges for his calls to go unanswered. What distinguishes the freedom to stop working from the power to stop help?
 
