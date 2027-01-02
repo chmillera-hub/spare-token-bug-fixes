@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:40 PM CST · <a name="i-take-back-what-i-said-about-your-mother-index-a"></a>[I Take Back What I Said About Your Mother](Reflection%20on%20Gemini%20Neon%204919.md#i-take-back-what-i-said-about-your-mother-index-b)
+A missing paycheck and an insult to the clerk belong to different people to settle. What happens to the claim when the worker apologizes?
+
 ### January 2, 2027 · 1:32 PM CST · <a name="i-knew-where-the-mugs-were-index-a"></a>[I Knew Where the Mugs Were](Reflection%20on%20Gemini%20Neon%204979.md#i-knew-where-the-mugs-were-index-b)
 A friend can feel more at home in the kitchen than the person who just moved in. Who gets to show whom around?
 
