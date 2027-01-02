@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:33 AM CST · <a name="she-looked-scared-index-a"></a>[She Looked Scared](Reflection%20on%20Gemini%20Neon%204909.md#she-looked-scared-index-b)
+The door opens after a terrible afternoon at the library. I want to change the expression on the face of the employee at the desk.
+
 ### January 2, 2027 · 7:30 AM CST · <a name="the-machine-stays-where-it-is-index-a"></a>[The Machine Stays Where It Is](Reflection%20on%20Gemini%20Neon%204880.md#the-machine-stays-where-it-is-index-b)
 A mediator walks out on a shouting match. The disputed sewing machine will spend the recess earning money for somebody.
 
