@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:46 AM CST · <a name="i-was-counting-on-the-noise-index-a"></a>[I Was Counting on the Noise](Reflection%20on%20Gemini%20Neon%204285.md#i-was-counting-on-the-noise-index-b)
+An old friend has a reason to call that will expire in the morning. How much help can a thoroughly conventional greeting give two people who miss each other?
+
 ### January 2, 2027 · 1:43 AM CST · <a name="please-leave-it-in-the-wrapper-index-a"></a>[Please Leave It in the Wrapper](Reflection%20on%20Gemini%20Neon%204731.md#please-leave-it-in-the-wrapper-index-b)
 A host wants every place at supper to look alike. A guest would like to see the seal on his food. What if the best reason to trust this kitchen is an admission of ignorance?
 
