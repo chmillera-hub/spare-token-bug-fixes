@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:28 AM CST · <a name="now-you-sign-mine-index-a"></a>[Now You Sign Mine](now-you-sign-mine.md#now-you-sign-mine-index-b)
+A worker is told a signature only means the warning was received. An easy way to find out what that means is to hand the supervisor a pen.
+
 ### January 2, 2027 · 1:25 AM CST · <a name="we-grew-up-in-the-same-bed-index-a"></a>[We Grew Up in the Same Bed](we-grew-up-in-the-same-bed.md#we-grew-up-in-the-same-bed-index-b)
 Children from different households share a room on alternate weekends. Why would a parent who loves them both resist letting their visits overlap?
 
