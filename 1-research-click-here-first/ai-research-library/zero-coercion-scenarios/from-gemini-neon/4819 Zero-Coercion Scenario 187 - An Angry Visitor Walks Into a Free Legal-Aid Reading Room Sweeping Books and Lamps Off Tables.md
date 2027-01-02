@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4819%20Zero-Coercion%20Scenario%20187%20-%20An%20Angry%20Visitor%20Walks%20Into%20a%20Free%20Legal-Aid%20Reading%20Room%20Sweeping%20Books%20and%20Lamps%20Off%20Tables.md).*
+
 # Zero-Coercion Scenario 187 - An Angry Visitor Walks Into a Free Legal-Aid Reading Room Sweeping Books and Lamps Off Tables
 
 ## Shattering Glass Across Wooden Tables

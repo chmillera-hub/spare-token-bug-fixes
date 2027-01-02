@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4818%20Zero-Coercion%20Scenario%20186%20-%20Someone%20Opens%20All%20the%20Valves%20on%20a%20Neighborhood%20Community%20Compost%20and%20Rainwater%20Irrigation%20Tank%20Before%20Frost.md).*
+
 # Zero-Coercion Scenario 186 - Someone Opens All the Valves on a Neighborhood Community Compost and Rainwater Irrigation Tank Before Frost
 
 ## Cold Water Spreading Toward an Overnight Freeze

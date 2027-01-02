@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4815%20Zero-Coercion%20Scenario%20183%20-%20An%20Agitated%20Person%20Stands%20Inside%20a%20Neighborhood%20Laundromat%20Unplugging%20Dryers%20While%20Gripping%20a%20Metal%20Pipe.md).*
+
 # Zero-Coercion Scenario 183 - An Agitated Person Stands Inside a Neighborhood Laundromat Unplugging Dryers While Gripping a Metal Pipe
 
 ## Heat, Noise, and a Heavy Pipe Between the Aisles

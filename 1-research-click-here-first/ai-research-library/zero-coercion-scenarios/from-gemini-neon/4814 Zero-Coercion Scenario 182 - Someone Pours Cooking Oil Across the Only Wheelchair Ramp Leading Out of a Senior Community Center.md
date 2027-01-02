@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4814%20Zero-Coercion%20Scenario%20182%20-%20Someone%20Pours%20Cooking%20Oil%20Across%20the%20Only%20Wheelchair%20Ramp%20Leading%20Out%20of%20a%20Senior%20Community%20Center.md).*
+
 # Zero-Coercion Scenario 182 - Someone Pours Cooking Oil Across the Only Wheelchair Ramp Leading Out of a Senior Community Center
 
 ## The Sudden Hazard at the Threshold

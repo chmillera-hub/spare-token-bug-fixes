@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4822%20Zero-Coercion%20Scenario%20190%20-%20Someone%20Smashes%20the%20Glass%20Bulletin%20Board%20and%20Braille%20Map%20at%20a%20Neighborhood%20Trailhead%20Kiosk.md).*
+
 # Zero-Coercion Scenario 190 - Someone Smashes the Glass Bulletin Board and Braille Map at a Neighborhood Trailhead Kiosk
 
 ## Shattered Glass Across a Shared Starting Point

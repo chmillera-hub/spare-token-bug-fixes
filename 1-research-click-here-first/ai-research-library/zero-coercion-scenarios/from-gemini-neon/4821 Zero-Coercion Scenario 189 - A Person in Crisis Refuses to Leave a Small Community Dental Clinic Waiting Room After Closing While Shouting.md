@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4821%20Zero-Coercion%20Scenario%20189%20-%20A%20Person%20in%20Crisis%20Refuses%20to%20Leave%20a%20Small%20Community%20Dental%20Clinic%20Waiting%20Room%20After%20Closing%20While%20Shouting.md).*
+
 # Zero-Coercion Scenario 189 - A Person in Crisis Refuses to Leave a Small Community Dental Clinic Waiting Room After Closing While Shouting
 
 ## Echoing Voices Beneath Dimming Fluorescent Lights

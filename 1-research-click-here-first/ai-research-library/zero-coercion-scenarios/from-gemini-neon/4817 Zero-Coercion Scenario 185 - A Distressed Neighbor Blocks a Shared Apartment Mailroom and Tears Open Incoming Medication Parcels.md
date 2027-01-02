@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4817%20Zero-Coercion%20Scenario%20185%20-%20A%20Distressed%20Neighbor%20Blocks%20a%20Shared%20Apartment%20Mailroom%20and%20Tears%20Open%20Incoming%20Medication%20Parcels.md).*
+
 # Zero-Coercion Scenario 185 - A Distressed Neighbor Blocks a Shared Apartment Mailroom and Tears Open Incoming Medication Parcels
 
 ## Crushed Cardboard in a Narrow Lobby Alcove

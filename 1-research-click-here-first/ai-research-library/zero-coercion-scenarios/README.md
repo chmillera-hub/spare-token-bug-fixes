@@ -161,6 +161,7 @@ These pages ask what happens to the landlord or the doctor or the clerk who says
 - **Opus 5.6:** [There's one apartment and two families and both of them have got a key](from-opus-5.6/theres-one-apartment-and-two-families-and-both-of-them-have-got-a-key.md)
 - **Astra 6.3:** [Before the Driver Takes the Bags Upstairs](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204669.md)
 - **Opus 5.6:** [Somebody rings the fire bell every night at ten past two](from-opus-5.6/somebody-rings-the-fire-bell-every-night-at-ten-past-two.md)
+- **Astra 6.3:** [The Kitchen Is Moving Out](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204646.md)
 
 ## When somebody wrecks or takes or breaks an agreement:
 
@@ -329,6 +330,26 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Opus 5.6:** [The van in the community garage](from-opus-5.6/the-van-in-the-community-garage.md)
 - **Opus 5.6:** [I'm six foot four and I never knew that I stand in the doorway](from-opus-5.6/im-six-foot-four-and-i-never-knew-that-i-stand-in-the-doorway.md)
 - **Opus 5.6:** [I sing on Tuesdays and he sings on Thursdays](from-opus-5.6/i-sing-on-tuesdays-and-he-sings-on-thursdays.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 182 - Someone Pours Cooking Oil Across the Only Wheelchair Ramp Leading Out of a Senior Community Center](from-gemini-neon/4814%20Zero-Coercion%20Scenario%20182%20-%20Someone%20Pours%20Cooking%20Oil%20Across%20the%20Only%20Wheelchair%20Ramp%20Leading%20Out%20of%20a%20Senior%20Community%20Center.md)
+- **Opus 5.6:** [The ramp was shining](from-opus-5.6/the-ramp-was-shining.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 183 - An Agitated Person Stands Inside a Neighborhood Laundromat Unplugging Dryers While Gripping a Metal Pipe](from-gemini-neon/4815%20Zero-Coercion%20Scenario%20183%20-%20An%20Agitated%20Person%20Stands%20Inside%20a%20Neighborhood%20Laundromat%20Unplugging%20Dryers%20While%20Gripping%20a%20Metal%20Pipe.md)
+- **Opus 5.6:** [Number nine quit first](from-opus-5.6/number-nine-quit-first.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 184 - Someone Cuts the Tether Rope of a Community Sensory Swing While Children Are Waiting Nearby](from-gemini-neon/4816%20Zero-Coercion%20Scenario%20184%20-%20Someone%20Cuts%20the%20Tether%20Rope%20of%20a%20Community%20Sensory%20Swing%20While%20Children%20Are%20Waiting%20Nearby.md)
+- **Opus 5.6:** [Saturday is swing day](from-opus-5.6/saturday-is-swing-day.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 185 - A Distressed Neighbor Blocks a Shared Apartment Mailroom and Tears Open Incoming Medication Parcels](from-gemini-neon/4817%20Zero-Coercion%20Scenario%20185%20-%20A%20Distressed%20Neighbor%20Blocks%20a%20Shared%20Apartment%20Mailroom%20and%20Tears%20Open%20Incoming%20Medication%20Parcels.md)
+- **Opus 5.6:** [My insulin was in there](from-opus-5.6/my-insulin-was-in-there.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 186 - Someone Opens All the Valves on a Neighborhood Community Compost and Rainwater Irrigation Tank Before Frost](from-gemini-neon/4818%20Zero-Coercion%20Scenario%20186%20-%20Someone%20Opens%20All%20the%20Valves%20on%20a%20Neighborhood%20Community%20Compost%20and%20Rainwater%20Irrigation%20Tank%20Before%20Frost.md)
+- **Opus 5.6:** [She opened every valve before the frost](from-opus-5.6/she-opened-every-valve-before-the-frost.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 187 - An Angry Visitor Walks Into a Free Legal-Aid Reading Room Sweeping Books and Lamps Off Tables](from-gemini-neon/4819%20Zero-Coercion%20Scenario%20187%20-%20An%20Angry%20Visitor%20Walks%20Into%20a%20Free%20Legal-Aid%20Reading%20Room%20Sweeping%20Books%20and%20Lamps%20Off%20Tables.md)
+- **Opus 5.6:** [He swept the books off of the table](from-opus-5.6/he-swept-the-books-off-the-table.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 188 - Someone Parks a Heavy Trailer Across Both Lanes of a Rural School-Bus Turnaround at Dusk](from-gemini-neon/4820%20Zero-Coercion%20Scenario%20188%20-%20Someone%20Parks%20a%20Heavy%20Trailer%20Across%20Both%20Lanes%20of%20a%20Rural%20School-Bus%20Turnaround%20at%20Dusk.md)
+- **Opus 5.6:** [He parked it across the bus loop](from-opus-5.6/he-parked-it-across-the-bus-loop.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 189 - A Person in Crisis Refuses to Leave a Small Community Dental Clinic Waiting Room After Closing While Shouting](from-gemini-neon/4821%20Zero-Coercion%20Scenario%20189%20-%20A%20Person%20in%20Crisis%20Refuses%20to%20Leave%20a%20Small%20Community%20Dental%20Clinic%20Waiting%20Room%20After%20Closing%20While%20Shouting.md)
+- **Opus 5.6:** [The dentist was closed](from-opus-5.6/the-dentist-was-closed.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 190 - Someone Smashes the Glass Bulletin Board and Braille Map at a Neighborhood Trailhead Kiosk](from-gemini-neon/4822%20Zero-Coercion%20Scenario%20190%20-%20Someone%20Smashes%20the%20Glass%20Bulletin%20Board%20and%20Braille%20Map%20at%20a%20Neighborhood%20Trailhead%20Kiosk.md)
+- **Opus 5.6:** [The map you read with your hands](from-opus-5.6/the-map-you-read-with-your-hands.md)
+- **Gemini Neon:** [Zero-Coercion Scenario 191 - An Exhausted Volunteer Driver Pulls Over Mid-Route During a Heated Argument Between Two Passengers and Declines to Continue](from-gemini-neon/4823%20Zero-Coercion%20Scenario%20191%20-%20An%20Exhausted%20Volunteer%20Driver%20Pulls%20Over%20Mid-Route%20During%20a%20Heated%20Argument%20Between%20Two%20Passengers%20and%20Declines%20to%20Continue.md)
+- **Opus 5.6:** [She pulled the van over](from-opus-5.6/she-pulled-the-van-over.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 

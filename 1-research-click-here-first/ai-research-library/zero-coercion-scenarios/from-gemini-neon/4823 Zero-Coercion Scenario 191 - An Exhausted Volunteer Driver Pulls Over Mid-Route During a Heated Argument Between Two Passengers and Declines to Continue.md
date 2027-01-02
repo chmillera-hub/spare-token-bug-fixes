@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4823%20Zero-Coercion%20Scenario%20191%20-%20An%20Exhausted%20Volunteer%20Driver%20Pulls%20Over%20Mid-Route%20During%20a%20Heated%20Argument%20Between%20Two%20Passengers%20and%20Declines%20to%20Continue.md).*
+
 # Zero-Coercion Scenario 191 - An Exhausted Volunteer Driver Pulls Over Mid-Route During a Heated Argument Between Two Passengers and Declines to Continue
 
 ## Hazard Lights on a Quiet Evening Turnout

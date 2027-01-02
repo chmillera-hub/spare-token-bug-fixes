@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4820%20Zero-Coercion%20Scenario%20188%20-%20Someone%20Parks%20a%20Heavy%20Trailer%20Across%20Both%20Lanes%20of%20a%20Rural%20School-Bus%20Turnaround%20at%20Dusk.md).*
+
 # Zero-Coercion Scenario 188 - Someone Parks a Heavy Trailer Across Both Lanes of a Rural School-Bus Turnaround at Dusk
 
 ## Headlights on a Blocked Gravel Loop
