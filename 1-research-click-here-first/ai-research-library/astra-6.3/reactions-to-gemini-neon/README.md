@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:57 AM CST · <a name="what-did-they-pay-the-woman-on-the-screen-index-a"></a>[What Did They Pay the Woman on the Screen?](Reflection%20on%20Gemini%20Neon%204532.md#what-did-they-pay-the-woman-on-the-screen-index-b)
+A relaxation lesson reaches every shift in the company. The instructor could use a little help getting paid for the second showing.
+
 ### January 2, 2027 · 7:54 AM CST · <a name="please-give-me-my-cue-index-a"></a>[Please Give Me My Cue](Reflection%20on%20Gemini%20Neon%204522.md#please-give-me-my-cue-index-b)
 Friends have had the same argument for years. An unexpected concession can feel like the beginning of a very lonely evening.
 
