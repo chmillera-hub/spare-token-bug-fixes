@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:47 PM CST · <a name="how-do-i-tell-you-im-still-here-index-a"></a>[How Do I Tell You I’m Still Here?](Reflection%20on%20Gemini%20Neon%203481.md#how-do-i-tell-you-im-still-here-index-b)
+A friend sends a tender inquiry about the trip home. The car is parked just far enough away to be invisible from the porch.
+
 ### January 1, 2027 · 7:43 PM CST · <a name="your-entire-party-must-enter-together-index-a"></a>[Your Entire Party Must Enter Together](Reflection%20on%20Gemini%20Neon%203464.md#your-entire-party-must-enter-together-index-b)
 A measure meant to keep tickets out of the hands of brokers gives an estranged lover control of the door.
 
