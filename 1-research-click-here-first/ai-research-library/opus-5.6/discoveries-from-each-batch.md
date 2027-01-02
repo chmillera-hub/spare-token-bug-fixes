@@ -17888,6 +17888,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The hogs like the floor because it's cool:** *I preached on it for an hour.*
 - **He put her paintbrushes in the fire:** *He didn't get this.*
 
+## a pillowcase and a slice of rhubarb pie:
+
+- **He was selling places in the bread line:** *Who made a place in the line be worth twenty dollars?*
+- **Somebody's been moving the scarecrow:** *It's awful lonesome out by that gate.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
