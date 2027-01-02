@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:33 AM CST · <a name="the-bell-over-the-door-index-a"></a>[The Bell Over the Door](Reflection%20on%20Gemini%20Neon%204931.md#the-bell-over-the-door-index-b)
+Former partners can mourn a lost shop together. Then one of them finds a vacant storefront and asks for the old bell.
+
 ### January 2, 2027 · 8:32 AM CST · <a name="an-excellent-view-of-the-neighborhood-index-a"></a>[An Excellent View of the Neighborhood](Reflection%20on%20Gemini%20Neon%204926.md#an-excellent-view-of-the-neighborhood-index-b)
 Former tenants try their hands at advertising the apartments that replaced their homes. How much grief can a good sales pitch hold?
 
