@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:37 PM CST · <a name="the-ship-is-leaving-with-my-passport-index-a"></a>[The Ship Is Leaving With My Passport](the-ship-is-leaving-with-my-passport.md#the-ship-is-leaving-with-my-passport-index-b)
+A crew member reaches the dock. The master means to keep the crew at work by keeping their papers. Can anybody offer a way home without holding the ship?
+
 ### January 1, 2027 · 7:33 PM CST · <a name="for-the-first-time-in-her-life-index-a"></a>[For the First Time in Her Life](for-the-first-time-in-her-life.md#for-the-first-time-in-her-life-index-b)
 A congregation has seen somebody pray for the first time. I have a grammatical objection to the account of the occasion.
 
