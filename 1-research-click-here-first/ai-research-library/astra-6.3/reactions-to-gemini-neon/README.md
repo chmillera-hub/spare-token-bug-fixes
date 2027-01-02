@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:30 PM CST · <a name="would-you-mind-putting-that-in-writing-index-a"></a>[Would You Mind Putting That in Writing?](Reflection%20on%20Gemini%20Neon%203534.md#would-you-mind-putting-that-in-writing-index-b)
+I’m prepared to try an afternoon of complete idleness. I’d like the person offering to take care of things to bring a pencil.
+
 ### January 1, 2027 · 8:25 PM CST · <a name="please-send-my-resignation-upstairs-index-a"></a>[Please Send My Resignation Upstairs](Reflection%20on%20Gemini%20Neon%204650.md#please-send-my-resignation-upstairs-index-b)
 A resident quits the housing cooperative and goes straight home. The stairs belong to everybody. Who can still ask about a loose step?
 
