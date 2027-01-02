@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:39 AM CST · <a name="the-back-seat-is-immaculate-index-a"></a>[The Back Seat Is Immaculate](the-back-seat-is-immaculate.md#the-back-seat-is-immaculate-index-b)
+A machine can approve a room on the strength of a picture. What does a driver lose by making the car fit to take passengers in the morning?
+
 ### January 2, 2027 · 2:35 AM CST · <a name="she-came-down-the-other-side-index-a"></a>[She Came Down the Other Side](she-came-down-the-other-side.md#she-came-down-the-other-side-index-b)
 Searchers need to know where two walkers parted. The woman who made it down has a reason to be afraid of the map on the wall.
 
