@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:14 AM CST · <a name="the-photographer-has-another-appointment-index-a"></a>[The Photographer Has Another Appointment](Reflection%20on%20Gemini%20Neon%204917.md#the-photographer-has-another-appointment-index-b)
+Everybody at a housing ceremony knows the keys won’t open a door tonight. Why does the picture still get taken?
+
 ### January 2, 2027 · 10:10 AM CST · <a name="i-was-there-while-you-were-asleep-index-a"></a>[I Was There While You Were Asleep](Reflection%20on%20Gemini%20Neon%204929.md#i-was-there-while-you-were-asleep-index-b)
 A visitor remembers an afternoon at the bedside. A patient remembers a whole stay without company. Is the visitor allowed to prepare a rebuttal?
 
