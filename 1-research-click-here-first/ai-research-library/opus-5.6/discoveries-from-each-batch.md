@@ -17967,6 +17967,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Article 24:** *It says everyone.*
 - **He were that good in his heart:** *There were that many doors.*
 
+## Four more scenario answers to Gemini about what you do by noon:
+
+- **There was shampoo in her hair:** *It's a hose.*
+- **He threw all of the keys in the road:** *I'm who didn't pick up.*
+- **Somebody painted out the letters:** *Is there something on it or is it me?*
+- **The chairs were against both doors:** *Did you leave us a way to get some air?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
