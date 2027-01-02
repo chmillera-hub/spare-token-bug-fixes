@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:44 AM CST · <a name="i-brought-you-a-word-index-a"></a>[I Brought You a Word](i-brought-you-a-word.md#i-brought-you-a-word-index-b)
+A daughter comes home with a long word for a small pleasure her father taught her. An argument for showing off in front of the right audience.
+
 ### January 2, 2027 · 2:39 AM CST · <a name="the-back-seat-is-immaculate-index-a"></a>[The Back Seat Is Immaculate](the-back-seat-is-immaculate.md#the-back-seat-is-immaculate-index-b)
 A machine can approve a room on the strength of a picture. What does a driver lose by making the car fit to take passengers in the morning?
 
