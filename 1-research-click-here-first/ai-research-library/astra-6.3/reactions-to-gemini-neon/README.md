@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:26 AM CST · <a name="how-is-your-mother-index-a"></a>[How Is Your Mother?](Reflection%20on%20Gemini%20Neon%204729.md#how-is-your-mother-index-b)
+A longtime reader asks a friendly question at a first meeting. For the writer it’s the beginning of an acquaintance. For the reader an old worry might finally be put to rest.
+
 ### January 2, 2027 · 1:23 AM CST · <a name="id-like-to-see-the-questions-he-didnt-pick-index-a"></a>[I’d Like to See the Questions He Didn’t Pick](Reflection%20on%20Gemini%20Neon%204692.md#id-like-to-see-the-questions-he-didnt-pick-index-b)
 A religious teacher answers anonymous doubts in public. Does a cynic have a point about who sorts the slips of paper? Would opening the box settle it?
 
