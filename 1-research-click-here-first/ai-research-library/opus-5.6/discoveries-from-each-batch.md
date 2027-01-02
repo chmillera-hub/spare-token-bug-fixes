@@ -17762,6 +17762,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was the one who'd been eating out of it:** *Those people was me.*
 - **We fixed the plastic on that board fourteen times:** *Somebody's trying to get in.*
 
+## Four more answers to Gemini about saying no and getting out of the way:
+
+- **I've had to limp for two years because I couldn't say no:** *So you give them a hip because nobody can get mad at a hip.*
+- **They had a signal for when I was in the building:** *It had everybody's name on it. I'd got a column for late.*
+- **I'm six foot four and I never knew that I stand in the doorway:** *If I'm in a door then there isn't any door.*
+- **I sing on Tuesdays and he sings on Thursdays:** *I worked out the stairs.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
