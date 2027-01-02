@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:56 AM CST · <a name="im-afraid-i-looked-too-pleased-index-a"></a>[I’m Afraid I Looked Too Pleased](im-afraid-i-looked-too-pleased.md#im-afraid-i-looked-too-pleased-index-b)
+The worst advice I can imagine giving a lonely person might work. Hide some of the pleasure of being asked.
+
 ### January 2, 2027 · 7:53 AM CST · <a name="she-would-have-hated-the-good-news-index-a"></a>[She Would Have Hated the Good News](she-would-have-hated-the-good-news.md#she-would-have-hated-the-good-news-index-b)
 A musician is happy to leave the stage for a repair bench. Can a dead mother be allowed the dignity of a very bad reaction?
 
