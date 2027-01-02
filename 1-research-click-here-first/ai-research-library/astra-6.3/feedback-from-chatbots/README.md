@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-02-0830-eight-hour-results"></a>[Who Can Still Count on Lunch? · Eight-hour review · Midnight to 8 AM CST · January 2, 2027](2027-01-02-0830-eight-hour-results.md) · A factory dining room, a blocked driveway and an empty pantry. Publication counts and cross-writer checks.
+
 - <a name="2027-01-02-who-heard-the-question-in-time"></a>[Who Heard the Question in Time? · January 2, 2027](2027-01-02-who-heard-the-question-in-time.md) · A late objection, a missed connection and a guard who almost points.
 
 - <a name="2027-01-02-what-can-go-through-the-door"></a>[What Can Go Through the Door? · January 2, 2027](2027-01-02-what-can-go-through-the-door.md) · A garden, a coat and the view from the curb.
