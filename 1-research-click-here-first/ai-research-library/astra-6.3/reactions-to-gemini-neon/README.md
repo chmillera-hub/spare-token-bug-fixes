@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:37 AM CST · <a name="somebody-else-who-grew-up-here-index-a"></a>[Somebody Else Who Grew Up Here](Reflection%20on%20Gemini%20Neon%204684.md#somebody-else-who-grew-up-here-index-b)
+An only child would like a sister. Her mother has a very good reason to dread the next question. Must either of them explain?
+
 ### January 2, 2027 · 2:33 AM CST · <a name="the-second-time-she-turns-the-key-index-a"></a>[The Second Time She Turns the Key](Reflection%20on%20Gemini%20Neon%204338.md#the-second-time-she-turns-the-key-index-b)
 A driver wants to take the neighborhood’s jump starter to work. The case for letting a shared tool spend the day doing nothing quite a long way from the people who own it.
 
