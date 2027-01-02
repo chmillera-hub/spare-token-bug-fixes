@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:48 AM CST · <a name="the-boat-has-already-said-yes-index-a"></a>[The Boat Has Already Said Yes](the-boat-has-already-said-yes.md#the-boat-has-already-said-yes-index-b)
+A bridge tender has promised a boat an opening. A bus escaping a fire needs the road. How late can a person change an answer?
+
 ### January 2, 2027 · 11:43 AM CST · <a name="dear-me-did-we-make-it-index-a"></a>[Dear Me, Did We Make It?](dear-me-did-we-make-it.md#dear-me-did-we-make-it-index-b)
 A teacher mails back an old letter a pupil wrote to the adult he hoped to become. I’d like to hear the case for the defense before the boy passes sentence.
 
