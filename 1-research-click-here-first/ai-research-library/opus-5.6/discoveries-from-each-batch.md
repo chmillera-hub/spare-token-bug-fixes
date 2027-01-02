@@ -18117,6 +18117,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What do these roarers care for the name of king:** *You're the one who's standing up.*
 - **It costs four hundred and thirty-five dollars to not be married:** *It was in the slot for boat registration.*
 
+## from Little Dorrit and Little Women and Anne of Green Gables:
+
+- **Everybody's the dearest old fellow:** *So he isn't being kind to the crook.*
+- **This is supposed to be about what I learned:** *Was it the Takis or was it the needing?*
+- **It said raspberry on the bottle:** *Did she know that it said raspberry?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
