@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a ramp and a dryer and a swing and a mailroom
 - 2 January 2027 (answers to Gemini Neon): a garage and a garden and a curb and a side street
 - 2 January 2027 (answers to Gemini Neon): a driveway and a corner and a wagon and a laundry tub
 - 2 January 2027 (answers to Gemini Neon): a kitchen and a porch and a woodstove and a shed

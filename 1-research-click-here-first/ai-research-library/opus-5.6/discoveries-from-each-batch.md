@@ -17862,6 +17862,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was told to stand there:** *He's hitting his own car.*
 - **Six blocks from the cameras:** *I did hers first.*
 
+## Four more scenario answers to Gemini about getting out of the road first:
+
+- **The ramp was shining:** *If you go down then I've got two things to carry.*
+- **Number nine quit first:** *What did you pay for that one?*
+- **Saturday is swing day:** *Far.*
+- **My insulin was in there:** *It isn't here.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
