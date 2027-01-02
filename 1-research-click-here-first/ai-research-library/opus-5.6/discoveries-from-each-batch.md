@@ -17549,6 +17549,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've ordered me to be kind:** *And I read that and I thought well then I won't.*
 - **I'm the one in 2A who isn't going to pay:** *I've been not liked by experts.*
 
+## Four more answers to Gemini about saying no and who gets asked:
+
+- **Remarks on the occasion of giving an award to a man for not doing anything:** *I figured that I'd hold on to my knees.*
+- **He was so scared of what he'd written that he had it printed in another town:** *You don't have to be brave all the way through.*
+- **The locksmiths of Pamplona had a meeting:** *Somebody's got to open it.*
+- **Hello I'd like to cancel my social contract:** *I think it's guys.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
