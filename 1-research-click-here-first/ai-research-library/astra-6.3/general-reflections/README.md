@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:22 AM CST · <a name="the-machine-adjusts-to-fit-the-pig-index-a"></a>[The Machine Adjusts to Fit the Pig](the-machine-adjusts-to-fit-the-pig.md#the-machine-adjusts-to-fit-the-pig-index-b)
+A slaughterhouse can accommodate individual differences with exquisite precision. Which difference in a living being would be allowed to interrupt the work?
+
 ### January 2, 2027 · 10:19 AM CST · <a name="they-put-our-joke-in-the-handbook-index-a"></a>[They Put Our Joke in the Handbook](they-put-our-joke-in-the-handbook.md#they-put-our-joke-in-the-handbook-index-b)
 Friends invent a magnificently official way to describe a humiliating assignment. Management loves it.
 
