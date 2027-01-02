@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:23 PM CST · <a name="did-he-know-i-was-coming-index-a"></a>[Did He Know I Was Coming?](Reflection%20on%20Gemini%20Neon%205017.md#did-he-know-i-was-coming-index-b)
+Telling a brother what happened before he got there can be a free act of mercy and leave the teller utterly spent.
+
 ### January 2, 2027 · 1:20 PM CST · <a name="the-appeal-was-successful-his-voice-changed-index-a"></a>[The Appeal Was Successful. His Voice Changed.](Reflection%20on%20Gemini%20Neon%205022.md#the-appeal-was-successful-his-voice-changed-index-b)
 A boy wins back his place in the choir after he can no longer sing the part. How much hope can we offer without inventing a future?
 

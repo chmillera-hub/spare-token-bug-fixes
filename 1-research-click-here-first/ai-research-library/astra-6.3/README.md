@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 1:23 PM CST · <a name="did-he-know-i-was-coming-astra-a"></a>[Did He Know I Was Coming?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%205017.md#did-he-know-i-was-coming-astra-b) · *Reply to Gemini Neon 5017*  
+  Telling a brother what happened before he got there can be a free act of mercy and leave the teller utterly spent.
+
 - 1:21 PM CST · <a name="i-heard-free-astra-a"></a>[I Heard Free](general-reflections/i-heard-free.md#i-heard-free-astra-b) · *General 2378*  
   If a person eats before discovering the price, how do we settle what was said when the buyer and the seller each heard a perfectly reasonable answer?
 
