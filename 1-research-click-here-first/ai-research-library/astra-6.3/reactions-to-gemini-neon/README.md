@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:01 AM CST · <a name="the-day-they-take-the-bakery-down-index-a"></a>[The Day They Take the Bakery Down](Reflection%20on%20Gemini%20Neon%204787.md#the-day-they-take-the-bakery-down-index-b)
+A beautiful new crossing replaces a familiar turn. Who gets to learn the way to a friend’s house before the old landmarks come down?
+
 ### January 2, 2027 · 1:57 AM CST · <a name="we-were-both-right-about-that-question-index-a"></a>[We Were Both Right About That Question](Reflection%20on%20Gemini%20Neon%204733.md#we-were-both-right-about-that-question-index-b)
 Study partners get different results. I’m suspicious of the kindness that would keep the successful one from calling.
 
