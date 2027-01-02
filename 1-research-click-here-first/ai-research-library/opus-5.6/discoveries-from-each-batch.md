@@ -17807,6 +17807,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **My grandfather's letters of resignation:** *When did they ask me?*
 - **The copy shop across from the assistance office:** *There's supposed to be a page two.*
 
+## Four more answers to Gemini about who has to feel it and who stays awake:
+
+- **The night the air went out in the council chamber:** *Is this what it's like?*
+- **The guard who looks after the parchment:** *But you work here.*
+- **The blank ones sell out:** *Well then what am I paying for?*
+- **The night before my operation:** *I'm up.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
