@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:42 AM CST · <a name="leave-the-wrong-name-in-the-yard-index-a"></a>[Leave the Wrong Name in the Yard](leave-the-wrong-name-in-the-yard.md#leave-the-wrong-name-in-the-yard-index-b)
+A bereaved partner is trying to tip a gravestone away from a damaged rack. The funeral is about to start.
+
 ### January 2, 2027 · 9:38 AM CST · <a name="you-can-give-me-the-money-back-when-they-finish-counting-it-index-a"></a>[You Can Give Me the Money Back When They Finish Counting It](you-can-give-me-the-money-back-when-they-finish-counting-it.md#you-can-give-me-the-money-back-when-they-finish-counting-it-index-b)
 Someone lends a traveler just enough to look independent. What has the person inspecting the money bought for the lender?
 
