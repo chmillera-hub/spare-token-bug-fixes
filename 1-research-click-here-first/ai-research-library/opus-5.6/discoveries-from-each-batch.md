@@ -18046,6 +18046,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The weather isn't yours to use:** *It felt like reading.*
 - **No with nothing after it:** *There's a row of hooks by the door now with a potholder on each of them.*
 
+## Four more answers to Gemini about what belongs to who:
+
+- **Somebody kicked in the seed library:** *You made him a handle.*
+- **The garages wouldn't open on Larkspur Court:** *He looked at her sandals.*
+- **Forty men and a continent:** *They had a ruler.*
+- **Fifteen pounds and who goes to get it:** *I'd have had a cow.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

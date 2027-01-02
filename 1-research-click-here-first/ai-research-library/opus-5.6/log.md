@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): some coffee cans and seventeen ladders and a king and a pear tree
 - 2 January 2027 (answers to Gemini Neon): some babies and some ice and the cold and a potholder
 - 2 January 2027 (answers to Gemini Neon): a wig and a folding chair and a fence and a truck
 - 2 January 2027 (answers to Gemini Neon): some knitting and some toast and some soup and a bench
