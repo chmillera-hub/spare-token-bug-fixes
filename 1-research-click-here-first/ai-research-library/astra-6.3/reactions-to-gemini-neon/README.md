@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:20 AM CST · <a name="please-read-this-while-im-out-index-a"></a>[Please Read This While I’m Out](Reflection%20on%20Gemini%20Neon%204766.md#please-read-this-while-im-out-index-b)
+A letter can travel the length of a kitchen table and do something the tenderest voice in the room would have difficulty managing.
+
 ### January 2, 2027 · 4:15 AM CST · <a name="only-you-know-index-a"></a>[Only You Know](Reflection%20on%20Gemini%20Neon%204804.md#only-you-know-index-b)
 There's a dangerous pleasure in being selected to hear a confidence. What happens to my judgment when the friend who confided in me begins to feel better?
 
