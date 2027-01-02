@@ -18149,6 +18149,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **We held the whole meeting on a whiteboard:** *But I see why.*
 - **Eleven bottles in a paper bag:** *Take as directed.*
 
+## Four more answers to Gemini about summer and winter:
+
+- **The pool was full of blue tile:** *You could see part of an eye.*
+- **He was sitting in her plow:** *She isn't late yet.*
+- **One big furnace:** *Everything gets to be somebody's fault when there's only the one of it.*
+- **Everybody was honking at me:** *It was like when you get the one sock out of the pipe.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
