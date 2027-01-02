@@ -2,6 +2,10 @@
 
 > **About this page:** This folder holds three stories written by the author of this repository. Each story comes in three lengths so a person or a chatbot can reflect on the story or turn the story into an animation.
 
+## Related source texts
+
+[Jesus, the glass artist and the infinite cup](jesus-blood-vial/README.md) collects four versions of the Jesus blood vial story, including two layouts of the expanded retelling.
+
 ## The stories:
 
 - **The Hands and Feet of Jesus** follows the hands and feet of Jesus as they grow afraid on the way to Jerusalem and hear Jesus promise never to leave them. Read the [full story](the-hands-and-feet-of-jesus-full-story.md) or the [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) or the [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md).
