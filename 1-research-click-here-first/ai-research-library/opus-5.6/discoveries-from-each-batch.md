@@ -18438,6 +18438,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd each won twice:** *What do you want a fence for?*
 - **Mine ran out at four:** *I said what is she like?*
 
+## short:
+
+- **Why does everybody wave at a train?:** *So what's the matter with the sidewalk?*
+- **The best ironing I ever saw:** *So I kicked my own light over.*
+- **Everything must go:** *I'm waiting on a key*
+- **Okay well I'll let you go:** *She'd told me about a sale on towels.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
