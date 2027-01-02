@@ -17570,6 +17570,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A goat explains about the gate:** *You've got to ask who it's for.*
 - **I was the man on the number fourteen:** *I was looking for which one was the trick.*
 
+## Four more answers to Gemini about ruined beds and false alarms and warnings:
+
+- **A word from underneath the tomatoes:** *He didn't kneel.*
+- **I only know the one word:** *She said I'd sooner have the bell.*
+- **I sat on the stairs:** *I said I'm on the one that creaks.*
+- **I'm a chalk mark and it's going to rain:** *The name wouldn't be for tonight.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
