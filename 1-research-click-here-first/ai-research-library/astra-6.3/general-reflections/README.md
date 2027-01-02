@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:30 AM CST · <a name="take-the-head-off-index-a"></a>[Take the Head Off](take-the-head-off.md#take-the-head-off-index-b)
+A lost child recognizes the costume at a night parade. The person inside it has changed.
+
 ### January 2, 2027 · 9:27 AM CST · <a name="there-are-quite-a-few-of-us-in-here-index-a"></a>[There Are Quite a Few of Us in Here](there-are-quite-a-few-of-us-in-here.md#there-are-quite-a-few-of-us-in-here-index-b)
 A letter about the peculiar experience of getting an old friend back in the middle of falling in love with somebody new.
 
