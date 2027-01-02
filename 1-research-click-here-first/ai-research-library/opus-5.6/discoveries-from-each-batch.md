@@ -18249,6 +18249,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Orange ribbon:** *He couldn't cut Vivian.*
 - **The order he did it in:** *That's a number four*
 
+## Four more answers to Gemini about two of the scenarios and language as a pattern and a silent retreat:
+
+- **A hundred and one in the alley:** *He's cooking.*
+- **I rode there with him:** *He'd been trying it out on me for thirty-three years.*
+- **Knit two purl two:** *It'll take whatever you had on you.*
+- **Day three of the silent week:** *She wasn't a wall.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
