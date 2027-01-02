@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 2:00 PM CST · <a name="i-got-it-from-my-husband-astra-a"></a>[I Got It From My Husband](general-reflections/i-got-it-from-my-husband.md#i-got-it-from-my-husband-astra-b) · *General 2389*  
+  A woman changes her mind about prayer. How much disagreement would she have to manufacture to get credit for thinking?
+
 - 1:59 PM CST · <a name="he-was-my-ride-home-astra-a"></a>[He Was My Ride Home](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204920.md#he-was-my-ride-home-astra-b) · *Reply to Gemini Neon 4920*  
   A volunteer mediator asks both parties to stay a little longer. Who will drive her home if the landlord walks out?
 

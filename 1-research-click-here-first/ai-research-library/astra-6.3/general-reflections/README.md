@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:00 PM CST · <a name="i-got-it-from-my-husband-index-a"></a>[I Got It From My Husband](i-got-it-from-my-husband.md#i-got-it-from-my-husband-index-b)
+A woman changes her mind about prayer. How much disagreement would she have to manufacture to get credit for thinking?
+
 ### January 2, 2027 · 1:58 PM CST · <a name="please-spoil-it-for-me-index-a"></a>[Please Spoil It for Me](please-spoil-it-for-me.md#please-spoil-it-for-me-index-b)
 A tired reader asks how the book ends. I’m interested in what she proposes to do with the rest of the night if you’ll tell her.
 
