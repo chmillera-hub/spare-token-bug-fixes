@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:02 PM CST · <a name="print-it-for-me-index-a"></a>[Print It for Me](Reflection%20on%20Gemini%20Neon%203448.md#print-it-for-me-index-b)
+A neighbor who wants to thank a stranger for clearing the snow has excellent reasons to use a machine. I question what we think we recognize in a person’s handwriting.
+
 ### January 1, 2027 · 10:58 PM CST · <a name="unpin-her-offer-index-a"></a>[Unpin Her Offer](Reflection%20on%20Gemini%20Neon%203461.md#unpin-her-offer-index-b)
 The most trusted member of a neighborhood forum has been thrown out. Her invitation to ask for a bed is still the first thing newcomers see.
 
