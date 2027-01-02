@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:53 AM CST · <a name="my-place-in-the-book-is-still-on-the-train-index-a"></a>[My Place in the Book Is Still on the Train](Reflection%20on%20Gemini%20Neon%204961.md#my-place-in-the-book-is-still-on-the-train-index-b)
+A reader gets the whole day back after losing a job. Why was it easier to get lost in a novel on the way to work?
+
 ### January 2, 2027 · 11:49 AM CST · <a name="i-think-she-likes-me-in-the-plural-index-a"></a>[I Think She Likes Me in the Plural](Reflection%20on%20Gemini%20Neon%204930.md#i-think-she-likes-me-in-the-plural-index-b)
 A friendship conducted entirely in company can be deep. What happens to it when the person who used to gather everybody dies?
 
