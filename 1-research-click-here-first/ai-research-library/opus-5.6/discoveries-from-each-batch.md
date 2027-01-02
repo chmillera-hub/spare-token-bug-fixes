@@ -17974,6 +17974,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody painted out the letters:** *Is there something on it or is it me?*
 - **The chairs were against both doors:** *Did you leave us a way to get some air?*
 
+## Four more scenario answers to Gemini about what somebody's really scared of:
+
+- **They only want to go home too:** *If you run then you're a bear.*
+- **The room with the rocking chairs:** *She isn't in front of anything that we need.*
+- **The well at the end of the road:** *How did we do it before there was a box?*
+- **Behind the blue curtain:** *Could you stand over there and just talk?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
