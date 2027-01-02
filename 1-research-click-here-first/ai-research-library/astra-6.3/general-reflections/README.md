@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:41 AM CST · <a name="of-course-i-can-hear-you-index-a"></a>[Of Course I Can Hear You](of-course-i-can-hear-you.md#of-course-i-can-hear-you-index-b)
+The ease with which a couple can finish each other's sentences makes for a rather poor test of whether they can still surprise each other.
+
 ### January 2, 2027 · 4:38 AM CST · <a name="i-can-talk-while-i-work-index-a"></a>[I Can Talk While I Work](i-can-talk-while-i-work.md#i-can-talk-while-i-work-index-b)
 A conversation between people paid by the piece goes beautifully until one of them needs to see the other's hands. How much of our freedom to talk at work survives the price of listening?
 
