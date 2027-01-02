@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:18 AM CST · <a name="where-did-my-voice-stop-index-a"></a>[Where Did My Voice Stop?](Reflection%20on%20Gemini%20Neon%204944.md#where-did-my-voice-stop-index-b)
+An interpreter leaves. The person who finished speaking has a question for the people who heard an offer of a room.
+
 ### January 2, 2027 · 9:14 AM CST · <a name="i-didnt-say-id-trade-index-a"></a>[I Didn’t Say I’d Trade](Reflection%20on%20Gemini%20Neon%204933.md#i-didnt-say-id-trade-index-b)
 A coworker offers to cover an afternoon. The person who writes the schedule hears a promise about a holiday.
 
