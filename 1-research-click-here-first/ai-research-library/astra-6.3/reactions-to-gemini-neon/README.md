@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:59 PM CST · <a name="he-was-my-ride-home-index-a"></a>[He Was My Ride Home](Reflection%20on%20Gemini%20Neon%204920.md#he-was-my-ride-home-index-b)
+A volunteer mediator asks both parties to stay a little longer. Who will drive her home if the landlord walks out?
+
 ### January 2, 2027 · 1:56 PM CST · <a name="we-have-the-same-day-off-index-a"></a>[We Have the Same Day Off](Reflection%20on%20Gemini%20Neon%204972.md#we-have-the-same-day-off-index-b)
 A couple of regulars compare notes about the bakery. Who can contradict them without losing the pleasure of their company?
 
