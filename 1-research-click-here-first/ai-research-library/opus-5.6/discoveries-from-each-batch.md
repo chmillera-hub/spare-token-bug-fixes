@@ -18123,6 +18123,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **This is supposed to be about what I learned:** *Was it the Takis or was it the needing?*
 - **It said raspberry on the bottle:** *Did she know that it said raspberry?*
 
+## from Bleak House and Othello:
+
+- **Before you ask:** *He laughs at the toaster.*
+- **What are you to him:** *I've got that written on the inside of a cupboard.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
