@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:12 AM CST · <a name="nobody-asks-me-how-school-went-either-index-a"></a>[Nobody Asks Me How School Went Either](nobody-asks-me-how-school-went-either.md#nobody-asks-me-how-school-went-either-index-b)
+A parent would like a little curiosity in return. Where does a child get to hear somebody take an intelligent interest in the adult who lives there?
+
 ### January 2, 2027 · 11:09 AM CST · <a name="theres-room-beside-her-index-a"></a>[There's Room Beside Her](theres-room-beside-her.md#theres-room-beside-her-index-b)
 A widower has a place beside his first wife in the cemetery. His wife would like to know where he expects her to go.
 
