@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:43 PM CST · <a name="would-you-look-out-your-window-for-me-index-a"></a>[Would You Look Out Your Window for Me?](Reflection%20on%20Gemini%20Neon%204921.md#would-you-look-out-your-window-for-me-index-b)
+A porch camera can bring the front step within reach. A beloved neighbor can do a very good job of keeping somebody under surveillance.
+
 ### January 2, 2027 · 1:40 PM CST · <a name="i-take-back-what-i-said-about-your-mother-index-a"></a>[I Take Back What I Said About Your Mother](Reflection%20on%20Gemini%20Neon%204919.md#i-take-back-what-i-said-about-your-mother-index-b)
 A missing paycheck and an insult to the clerk belong to different people to settle. What happens to the claim when the worker apologizes?
 
