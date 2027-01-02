@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4696%20Zero-Coercion%20Scenario%20135%20-%20Someone%20Smashes%20Solar%20Streetlights%20Along%20a%20Dark%20Footpath%20Every%20Night%20for%20a%20Week.md).*
+
 # Zero-Coercion Scenario 135 - Someone Smashes Solar Streetlights Along a Dark Footpath Every Night for a Week
 
 ## Shattered Glass Along the Evening Commute

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4699%20Zero-Coercion%20Scenario%20138%20-%20A%20Former%20Tenant%20Changes%20the%20Locks%20on%20a%20Shared%20Laundry%20Room%20and%20Refuses%20to%20Come%20Out.md).*
+
 # Zero-Coercion Scenario 138 - A Former Tenant Changes the Locks on a Shared Laundry Room and Refuses to Come Out
 
 ## A Brass Deadbolt on a Basement Door

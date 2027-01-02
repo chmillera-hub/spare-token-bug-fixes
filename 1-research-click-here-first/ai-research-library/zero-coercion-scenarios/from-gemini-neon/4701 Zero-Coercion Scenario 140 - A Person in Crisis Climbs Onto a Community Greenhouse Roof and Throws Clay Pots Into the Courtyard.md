@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4701%20Zero-Coercion%20Scenario%20140%20-%20A%20Person%20in%20Crisis%20Climbs%20Onto%20a%20Community%20Greenhouse%20Roof%20and%20Throws%20Clay%20Pots%20Into%20the%20Courtyard.md).*
+
 # Zero-Coercion Scenario 140 - A Person in Crisis Climbs Onto a Community Greenhouse Roof and Throws Clay Pots Into the Courtyard
 
 ## Terracotta Shards Against the Cobblestones

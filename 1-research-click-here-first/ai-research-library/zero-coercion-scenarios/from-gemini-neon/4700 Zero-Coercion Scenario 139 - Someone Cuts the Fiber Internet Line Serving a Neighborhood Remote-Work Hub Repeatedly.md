@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4700%20Zero-Coercion%20Scenario%20139%20-%20Someone%20Cuts%20the%20Fiber%20Internet%20Line%20Serving%20a%20Neighborhood%20Remote-Work%20Hub%20Repeatedly.md).*
+
 # Zero-Coercion Scenario 139 - Someone Cuts the Fiber Internet Line Serving a Neighborhood Remote-Work Hub Repeatedly
 
 ## Dark Routers and Silent Video Calls

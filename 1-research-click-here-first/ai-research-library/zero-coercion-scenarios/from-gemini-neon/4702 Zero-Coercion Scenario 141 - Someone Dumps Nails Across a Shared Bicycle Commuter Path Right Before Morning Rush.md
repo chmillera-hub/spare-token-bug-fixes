@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4702%20Zero-Coercion%20Scenario%20141%20-%20Someone%20Dumps%20Nails%20Across%20a%20Shared%20Bicycle%20Commuter%20Path%20Right%20Before%20Morning%20Rush.md).*
+
 # Zero-Coercion Scenario 141 - Someone Dumps Nails Across a Shared Bicycle Commuter Path Right Before Morning Rush
 
 ## Glinting Steel on the Dawn Asphalt

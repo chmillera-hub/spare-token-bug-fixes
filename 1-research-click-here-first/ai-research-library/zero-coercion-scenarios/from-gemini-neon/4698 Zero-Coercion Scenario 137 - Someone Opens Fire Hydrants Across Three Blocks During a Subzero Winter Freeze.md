@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4698%20Zero-Coercion%20Scenario%20137%20-%20Someone%20Opens%20Fire%20Hydrants%20Across%20Three%20Blocks%20During%20a%20Subzero%20Winter%20Freeze.md).*
+
 # Zero-Coercion Scenario 137 - Someone Opens Fire Hydrants Across Three Blocks During a Subzero Winter Freeze
 
 ## Black Ice Spreading Beneath the Streetlamps

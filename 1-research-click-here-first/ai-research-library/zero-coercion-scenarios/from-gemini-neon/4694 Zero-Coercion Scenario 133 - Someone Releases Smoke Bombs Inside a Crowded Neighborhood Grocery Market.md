@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4694%20Zero-Coercion%20Scenario%20133%20-%20Someone%20Releases%20Smoke%20Bombs%20Inside%20a%20Crowded%20Neighborhood%20Grocery%20Market.md).*
+
 # Zero-Coercion Scenario 133 - Someone Releases Smoke Bombs Inside a Crowded Neighborhood Grocery Market
 
 ## The First Seconds Beneath the Fluorescent Aisles

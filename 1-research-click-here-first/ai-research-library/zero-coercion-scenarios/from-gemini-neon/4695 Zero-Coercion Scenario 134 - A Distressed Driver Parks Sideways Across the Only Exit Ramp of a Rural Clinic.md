@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4695%20Zero-Coercion%20Scenario%20134%20-%20A%20Distressed%20Driver%20Parks%20Sideways%20Across%20the%20Only%20Exit%20Ramp%20of%20a%20Rural%20Clinic.md).*
+
 # Zero-Coercion Scenario 134 - A Distressed Driver Parks Sideways Across the Only Exit Ramp of a Rural Clinic
 
 ## A Quiet Gravel Lot Suddenly Sealed Off

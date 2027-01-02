@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4703%20Zero-Coercion%20Scenario%20142%20-%20An%20Angry%20Visitor%20Refuses%20to%20Leave%20a%20Night%20Shelter%20Kitchen%20After%20Closing%20While%20Staff%20Are%20Exhausted.md).*
+
 # Zero-Coercion Scenario 142 - An Angry Visitor Refuses to Leave a Night Shelter Kitchen After Closing While Staff Are Exhausted
 
 ## Fluorescent Quiet After the Last Soup Pot

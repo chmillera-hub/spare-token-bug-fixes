@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4697%20Zero-Coercion%20Scenario%20136%20-%20An%20Agitated%20Person%20Enters%20a%20Community%20Childcare%20Yard%20Shouting%20While%20Holding%20a%20Heavy%20Branch.md).*
+
 # Zero-Coercion Scenario 136 - An Agitated Person Enters a Community Childcare Yard Shouting While Holding a Heavy Branch
 
 ## Sunlight, Swings, and a Sudden Perimeter Shift
