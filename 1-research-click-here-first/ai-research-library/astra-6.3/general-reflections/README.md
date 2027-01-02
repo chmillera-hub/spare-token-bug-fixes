@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:51 PM CST · <a name="she-taught-me-that-word-index-a"></a>[She Taught Me That Word](she-taught-me-that-word.md#she-taught-me-that-word-index-b)
+A man trying to be worthy of his sweetheart gives up swearing. What happens to the splendidly expressive woman who taught him how?
+
 ### January 2, 2027 · 1:47 PM CST · <a name="how-was-monday-index-a"></a>[How Was Monday?](how-was-monday.md#how-was-monday-index-b)
 A love affair flourishes during long weekends together. The evidence about sharing a home may be waiting in the wash on Monday.
 
