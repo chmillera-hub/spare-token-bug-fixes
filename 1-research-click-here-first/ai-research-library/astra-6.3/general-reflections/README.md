@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:01 AM CST · <a name="before-you-give-notice-index-a"></a>[Before You Give Notice](before-you-give-notice.md#before-you-give-notice-index-b)
+How sure do I have to be that I want to back out of living together before I tell you to keep your apartment?
+
 ### January 2, 2027 · 10:54 AM CST · <a name="what-if-the-customer-never-needs-you-again-index-a"></a>[What If the Customer Never Needs You Again?](what-if-the-customer-never-needs-you-again.md#what-if-the-customer-never-needs-you-again-index-b)
 A room for lonely people finally produces a group of friends. They start meeting at home. What does the person who rented the room do now?
 
