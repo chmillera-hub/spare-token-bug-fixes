@@ -17692,6 +17692,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He broke the jug and he stuck it together and put it back where it always stood even though it wouldn't hold water:** *I think it's sad that it was only the jug.*
 - **If there were air between here and the sun you'd never have heard your own mother:** *He's paying attention to the roar.*
 
+## Two new scenario essays about a fast car and a fire bell:
+
+- **He takes our street at sixty and there are kids on it:** *So quit looking at him and look at the street.*
+- **Somebody rings the fire bell every night at ten past two:** *You got here fast tonight.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

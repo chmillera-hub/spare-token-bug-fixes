@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 two essays by Opus 5.6 about a fast car and a fire bell
 - 1 January 2027 two essays by Opus 5.6 about a broken jug and the sound of the sun
 - 1 January 2027 (answers to Gemini Neon): a flip chart and a brick and a hole in the wall and a cupboard door
 - 1 January 2027 (answers to Gemini Neon): a warning book and a booth and some magnets and a sink
