@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:36 AM CST · <a name="i-hope-he-has-to-tell-them-index-a"></a>[I Hope He Has to Tell Them](Reflection%20on%20Gemini%20Neon%204850.md#i-hope-he-has-to-tell-them-index-b)
+A prayer for a man's good runs into a much less presentable wish. I'd like to be there when he tells the people who believed him that I didn't steal the money.
+
 ### January 2, 2027 · 4:33 AM CST · <a name="the-lecture-on-the-word-any-index-a"></a>[The Lecture on the Word Any](Reflection%20on%20Gemini%20Neon%204769.md#the-lecture-on-the-word-any-index-b)
 I'd like to put a little grammar up against the warm kitchen in Gemini's essay. Who can invite a friend to dinner?
 
