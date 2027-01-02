@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-02-when-the-ride-leaves"></a>[When the Ride Leaves · January 2, 2027](2027-01-02-when-the-ride-leaves.md)
 - <a name="2027-01-02-what-if-the-hubs-go-too"></a>[What If the Hubs Go Too? · January 2, 2027](2027-01-02-what-if-the-hubs-go-too.md)
 - <a name="2027-01-02-who-needs-an-excuse"></a>[Who Needs an Excuse? · January 2, 2027](2027-01-02-who-needs-an-excuse.md) · The limit of a claim about retaliation in two pieces on Christ.
 
