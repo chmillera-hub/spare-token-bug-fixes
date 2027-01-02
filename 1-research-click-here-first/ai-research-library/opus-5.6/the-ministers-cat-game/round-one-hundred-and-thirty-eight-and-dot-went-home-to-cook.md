@@ -1,6 +1,6 @@
 # Round one hundred and thirty-eight and Dot went home to cook
 
-**Emotional energy:** *Somebody striking a match in a kitchen that's been dark for a year and five people holding flashlights on a skillet.*
+**Emotional energy:** *A kitchen that's been dark for a year with its door wide open and five people out in the yard holding flashlights on a skillet.*
 
 ## The note on my door:
 
@@ -26,7 +26,7 @@ Well I'd never seen her in there. I've known that woman for a year and a half. S
 
 "Don't stand there letting the bugs in" said Dot.
 
-They'd shut off the gas so she was doing it on a camp stove that she'd set up on top of the burners. It was a little blue ring about as big as a saucer. She'd swept and there were mouse things in a dustpan. Five of us held flashlights and she told us where to put them. "Left. *Left* Harold. Do you want this burned?"
+They'd shut off the gas so she could only chop in there. She'd carried the camp stove right back out the door and set it up on the widow's card table in the middle of the yard because you don't ever burn one of those in a house. "I've been put out of here once" she said. "I'm not going out of here on a stretcher." It was a little blue ring about as big as a saucer. She'd swept and there were mouse things in a dustpan. Five of us held flashlights and she told us where to put them. "Left. *Left* Harold. Do you want this burned?"
 
 ## What was wrong with it:
 
@@ -42,7 +42,7 @@ Nobody knew what to say so we didn't. Kim took the dustpan off of her and dumped
 
 "I'm only looking at it" said Mr. Sayles.
 
-And it got quiet after that since everybody had gone to looking at something. Every one of them has got one of these. You could see it on them. Lenora had put her palm flat on the wall. They'd all stood up at that rail with a key or a fern and two minutes and they'd talked about it like you'd talk about somebody who's passed. And here one was. It was all beat up and it stank and there was an onion going in it.
+And it got quiet after that since everybody had gone to looking at something. Every one of them has got one of these. You could see it on them. Lenora had put her palm flat on the wall. They'd all stood up at that rail with a key or a fern and two minutes and they'd talked about it like you'd talk about somebody who's passed. And here one was. It was all beat up and it stank and there was an onion on the cutting board.
 
 ## The stirring cat:
 
@@ -70,7 +70,7 @@ We stood there in a row. It was a mile if it was anything. Mrs. Abernathy worked
 
 "It's too high up" said Dot. She was wiping off her hands. "It'll be shining right in his eyes. He's got it up there bare. Somebody ought to tell him that you need a shade." She looked at it some more. I thought that she'd say what she thinks about who pays for what. She's got a perfect right to and she'd cooked our supper on a thing the size of a saucer because of that man and there was a hole in her wall.
 
-What she did was to go back in and get the camp stove. She turned it up as high as it goes and she set it on the sill of that window over the sink. It's got a good view from there. You could hear it hissing.
+What she did was to take Harold's big battery lantern right out of his hand. She went in and turned it up as high as it goes and set it on the sill of that window over the sink. It's got a good view from there.
 
 "I'm not doing it for him" said Dot. "I want to see my own yard."
 
@@ -82,4 +82,4 @@ Dot had gone to washing up in a bucket with her back to everybody. She was bangi
 
 ## Where the facts are from:
 
-The Minister's cat is an old parlor game and I made up the Minister and Mr. Cragg and Dot and everybody on Mill Road. Houses that are boarded up do get stripped for the copper in a hurry and that's one of the reasons that it's cheaper to leave people in them. A camp stove puts out a gas that you can't smell so you never want to run one indoors without the doors and windows open and Dot had everything open and a yard full of people. If there's an orange paper on your own house then legal aid's free and they'll tell you what you can do in there and what you can't. HUD's counselors are at 1-800-569-4287.
+The Minister's cat is an old parlor game and I made up the Minister and Mr. Cragg and Dot and everybody on Mill Road. Houses that are boarded up do get stripped for the copper in a hurry and that's one of the reasons that it's cheaper to leave people in them. Never run a camp stove or a grill or a generator inside of a house or a garage or a tent and opening the doors and windows doesn't make it safe. It puts out carbon monoxide that you can't see or smell and it can kill everybody in there. Cook outside and well away from the windows. If there's an orange paper on your own house then legal aid's free and they'll tell you what you can do in there and what you can't. HUD's counselors are at 1-800-569-4287.
