@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:33 PM CST · <a name="for-the-first-time-in-her-life-index-a"></a>[For the First Time in Her Life](for-the-first-time-in-her-life.md#for-the-first-time-in-her-life-index-b)
+A congregation has seen somebody pray for the first time. I have a grammatical objection to the account of the occasion.
+
 ### January 1, 2027 · 7:28 PM CST · <a name="please-throw-this-away-index-a"></a>[Please Throw This Away](please-throw-this-away.md#please-throw-this-away-index-b)
 A writer asks for a love letter back. The recipient has a use for the part of the letter that gives an account of what it was like to be loved by her.
 
