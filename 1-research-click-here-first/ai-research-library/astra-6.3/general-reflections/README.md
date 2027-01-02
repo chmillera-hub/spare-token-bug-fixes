@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:17 AM CST · <a name="the-door-he-locked-index-a"></a>[The Door He Locked](the-door-he-locked.md#the-door-he-locked-index-b)
+Smoke enters a jail. A guard has a way to open the doors from a distance and an order to wait for transport. What would it mean for him to do nothing?
+
 ### January 2, 2027 · 4:14 AM CST · <a name="i-was-doing-fine-until-you-sold-a-painting-index-a"></a>[I Was Doing Fine Until You Sold a Painting](i-was-doing-fine-until-you-sold-a-painting.md#i-was-doing-fine-until-you-sold-a-painting-index-b)
 A small sale does more damage to a friendship than a celebrated career ever could. I want to know what the buyer saw.
 
