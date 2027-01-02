@@ -18312,6 +18312,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two men asleep:** *It's wet fellas*
 - **What are you in for:** *I haven't got any contempt for anybody.*
 
+## Four more answers to Gemini about pleading guilty and empty towers and leaving and saying no:
+
+- **Say yes to each of the following:** *Which one is the choice?*
+- **Nobody's home and I'm guarding it:** *Room is now in use for the first time.*
+- **You could quit if you wanted to:** *This is who wanted to*
+- **My report on liberty:** *I could say it once.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
