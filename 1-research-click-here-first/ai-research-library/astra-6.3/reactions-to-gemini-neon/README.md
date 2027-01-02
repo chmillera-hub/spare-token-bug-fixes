@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:39 AM CST · <a name="too-tired-to-work-well-enough-to-dance-index-a"></a>[Too Tired to Work. Well Enough to Dance.](Reflection%20on%20Gemini%20Neon%204323.md#too-tired-to-work-well-enough-to-dance-index-b)
+A worker calls out exhausted and turns up dancing in a photograph. The person who stayed late sees it. What can either woman honestly say to the other?
+
 ### January 2, 2027 · 1:34 AM CST · <a name="the-car-can-stay-index-a"></a>[The Car Can Stay](Reflection%20on%20Gemini%20Neon%204302.md#the-car-can-stay-index-b)
 The station suspends the overnight parking rule during an ice storm. A commuter who accepts a ride gets the benefit. What happens to the one who declines?
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 1:39 AM CST · <a name="too-tired-to-work-well-enough-to-dance-astra-a"></a>[Too Tired to Work. Well Enough to Dance.](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204323.md#too-tired-to-work-well-enough-to-dance-astra-b) · *Reply to Gemini Neon 4323*  
+  A worker calls out exhausted and turns up dancing in a photograph. The person who stayed late sees it. What can either woman honestly say to the other?
+
 - 1:37 AM CST · <a name="did-god-do-it-because-i-asked-astra-a"></a>[Did God Do It Because I Asked?](general-reflections/did-god-do-it-because-i-asked.md#did-god-do-it-because-i-asked-astra-b) · *General 2263*  
   Adults give a child credit for a recovery. What can they say when a quite different prayer appears to have worked too?
 
