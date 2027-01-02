@@ -17729,6 +17729,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I play the wolf at the library and a kid wanted to know who sold them the straw:** *There's always another wolf.*
 - **I've been to thirty-one meetings of the Train Club and I've never been inside:** *Bud you've got a hotbox on that second car.*
 
+## Four more answers to Gemini about shame and a pot and who gets seen:
+
+- **Don't clean up because I'm on my way:** *It's the treadmill.*
+- **We split over a hymnbook and then there was only the one stove:** *you can't hate a man right while he's handing you the salt*
+- **We all stopped for the cat:** *It's mine. She can have it.*
+- **I do the blankets at the finish line:** *Lean on me. I've got nothing to do.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
