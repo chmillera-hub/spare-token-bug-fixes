@@ -17722,6 +17722,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm the voice on the breathing thing:** *But now you've asked.*
 - **Everybody said I'd land on my feet and the plumber said it's bad:** *He told me about the truck.*
 
+## Four more answers to Gemini about shades and chairs and wolves:
+
+- **My daughter drew me and she left off the mouth:** *I didn't know which one to put.*
+- **They've had me down as a maybe since 2009:** *They say that you're doing real well.*
+- **I play the wolf at the library and a kid wanted to know who sold them the straw:** *There's always another wolf.*
+- **I've been to thirty-one meetings of the Train Club and I've never been inside:** *Bud you've got a hotbox on that second car.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
