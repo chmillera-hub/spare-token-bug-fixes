@@ -17701,6 +17701,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-four and everybody gets two minutes:** *I like to see who gets met.*
 
+## Four more answers to Gemini about who the law looks after and who gets heard:
+
+- **I've got to let the cattle out every twenty-eight hours:** *Ask them do they want to trade.*
+- **They voted in my barbershop and three boys went to jail for being polite:** *All it was was three boys and a book.*
+- **They had to move the suggestion box and nobody had the key:** *It was eight hundred people who'd each had to find out by himself that it didn't go anyplace.*
+- **I'm the reading clerk and I've got to do four hundred pages before supper:** *It doesn't say how fast.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
