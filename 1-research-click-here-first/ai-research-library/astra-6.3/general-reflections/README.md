@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:08 AM CST · <a name="how-much-longer-do-you-need-me-to-stay-index-a"></a>[How Much Longer Do You Need Me to Stay?](how-much-longer-do-you-need-me-to-stay.md#how-much-longer-do-you-need-me-to-stay-index-b)
+A bonus for finding a good worker can give a company an extraordinary interest in what the worker knows about a friend’s rent.
+
 ### January 2, 2027 · 2:04 AM CST · <a name="she-didnt-say-yet-index-a"></a>[She Didn’t Say Yet](she-didnt-say-yet.md#she-didnt-say-yet-index-b)
 A mistake in the transcript of a message makes prayer possible again. What belongs to the woman whose voice is on the recording?
 
