@@ -17659,6 +17659,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I spliced it twice and I said no to the third one:** *If it was yours then how would you have it?*
 - **I threw every one of those pots and he's throwing them too:** *Then he'll be done about noon.*
 
+## Four more answers to Gemini about nails and a kitchen and who gets a vote:
+
+- **To the man with the bucket:** *I'd have sooner had my wrist.*
+- **We gave him the kitchen and went to bed:** *All it wanted was for nobody to have to be a saint until breakfast.*
+- **The fellow who kicked in the piano gets one vote:** *But I don't see how come he gets forty-two.*
+- **Remarks by Walt Pruski on the occasion of his quitting:** *And I couldn't find how you got out.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
