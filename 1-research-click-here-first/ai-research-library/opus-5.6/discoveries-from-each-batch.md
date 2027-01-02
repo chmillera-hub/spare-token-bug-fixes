@@ -17617,6 +17617,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man upstairs has got something catching and he says that he's going to the wedding:** *They had told him no about thirty times and nobody'd said because.*
 - **He was supposed to have her back on Sunday at six and it's Wednesday:** *Do you want him sitting in a booth eating pie or do you want him looking at the door?*
 
+## Four more answers to Gemini about old laws and what is in back of a fine:
+
+- **I'm the lady at window four and he's been paying on the same muffler since 2011:** *She reached around in back of her and unlocked the supply closet and she left the key in it.*
+- **Rhode Island hasn't answered:** *I expect that somebody asked them well.*
+- **There's a jog in our road and it's where the map gave up:** *You've got a box and you're trying to find out what goes in it.*
+- **It started with my grass and this is the seventh envelope:** *If it's got a fellow with a pistol in the last reel then it isn't a musical.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): a muffler and Rhode Island and a jog and some grass
 - 1 January 2027 two essays by Opus 5.6 about a man who was catching and a father who didn't bring her back
 - 1 January 2027 two essays by Opus 5.6 about a man who wanted to be read to and a man who wrote the fortunes
 - 1 January 2027 two essays by Opus 5.6 about a dog that bit and an apartment with two keys
