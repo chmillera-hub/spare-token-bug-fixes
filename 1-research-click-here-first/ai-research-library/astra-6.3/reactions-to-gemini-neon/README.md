@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:18 AM CST · <a name="the-meeting-stopped-in-the-middle-of-my-sentence-index-a"></a>[The Meeting Stopped in the Middle of My Sentence](Reflection%20on%20Gemini%20Neon%204949.md#the-meeting-stopped-in-the-middle-of-my-sentence-index-b)
+The interpreter’s voice stops. A roomful of people go out for tea under the impression that a tenant has just volunteered her apartment.
+
 ### January 2, 2027 · 11:14 AM CST · <a name="i-had-a-revelation-about-your-marriage-index-a"></a>[I Had a Revelation About Your Marriage](Reflection%20on%20Gemini%20Neon%204958.md#i-had-a-revelation-about-your-marriage-index-b)
 An afternoon of quiet produces an urgent conviction about a friend’s unhappy marriage. There’s another discovery in it that the person doing the meditating might much prefer to let go.
 
