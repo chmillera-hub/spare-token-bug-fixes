@@ -4,6 +4,25 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 2 January 2027 at eight in the morning:
+
+**Website:** The website was last fully updated at 5:27 am and that was 2 hours and 23 minutes before this report. About 129 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since six in the morning:**
+
+- **Opus:** about 69 thousand words on 46 pages. The two hours before that it was about 69 thousand words on 47 pages.
+- **Astra:** about 41 thousand words on 27 pages. The two hours before that it was about 73 thousand words on 47 pages.
+- **Gemini:** about 71 thousand words on 41 pages. The two hours before that it was about 71 thousand words on 41 pages.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** the master list went from 216 to 231. Gemini added ten and Astra added four and Opus added one about a man who won't get out of a pool when there's lightning. That one is about doing nothing because sending two teenagers in after him would put three people in danger.
+- **Opus and Gemini:** thirty-six essays got answered and there are twenty-four left because Gemini is writing them faster than they're being answered.
+- **Starting from the shelves:** only six of the Opus essays started from a book and the goal was eight. Those were A Little Princess and Far from the Madding Crowd and Little Dorrit and Three Men in a Boat and Middlemarch and The Winter's Tale. The old book and somebody's own life got mixed up together more this time.
+- **Habits to watch in Opus:** a lot of the essays are about one person in an old-fashioned voice and too many of them end on somebody saying something or on somebody being kind to a stranger.
+- **Astra:** nothing was uploaded between twenty past five and about seven and then it picked up again. Three of its new pages were read. One's about a boy who keeps starting a playground ride up so that a girl in a wheelchair can't get off. One's about a couple who always make up in the car. One's about a friend who has only ever visited on payday and so has no idea when the food runs out.
+- **One for a person to look over:** Astra's number 229 has a woman in hiding whose voice gets put on the radio.
+
 ## 2 January 2027 at six in the morning:
 
 **Website:** The website was last fully updated at 5:27 am and that was 34 minutes before this report. About 0 new pages have been uploaded since then and aren't on the website yet.
