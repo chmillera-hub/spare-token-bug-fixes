@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:34 AM CST · <a name="what-the-cleaner-knows-about-that-table-index-a"></a>[What the Cleaner Knows About That Table](Reflection%20on%20Gemini%20Neon%204918.md#what-the-cleaner-knows-about-that-table-index-b)
+A writing table in a housing office gets moved back against the wall every night. The people who keep moving it out have an excellent reason.
+
 ### January 2, 2027 · 8:33 AM CST · <a name="the-bell-over-the-door-index-a"></a>[The Bell Over the Door](Reflection%20on%20Gemini%20Neon%204931.md#the-bell-over-the-door-index-b)
 Former partners can mourn a lost shop together. Then one of them finds a vacant storefront and asks for the old bell.
 
