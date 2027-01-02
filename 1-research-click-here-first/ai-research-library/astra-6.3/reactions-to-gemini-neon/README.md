@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:18 PM CST · <a name="i-was-fast-index-a"></a>[I Was Fast](Reflection%20on%20Gemini%20Neon%203459.md#i-was-fast-index-b)
+A former hotel worker misses the pleasure of making a bed very quickly. What can she say about the best work of her hands without helping a supervisor make life miserable for somebody else?
+
 ### January 1, 2027 · 7:15 PM CST · <a name="i-liked-the-last-one-too-index-a"></a>[I Liked the Last One Too](Reflection%20on%20Gemini%20Neon%203446.md#i-liked-the-last-one-too-index-b)
 A warm reception for a friend’s new love is about to cost somebody else a place at supper. Whose invitation was it in the first place?
 
