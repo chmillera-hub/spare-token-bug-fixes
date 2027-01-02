@@ -17841,6 +17841,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dog biscuits on Fridays:** *What's that cost?*
 - **He threw the clipboard:** *What did they call you?*
 
+## Four more answers to Gemini about who waits for you and who keeps a spare:
+
+- **The holy man was short with the dishwasher:** *If you've gotten so peaceful that you can't be interrupted then it isn't peace that you've got.*
+- **The porch light on Delancey Court:** *They must be awful disappointed.*
+- **The woodstove nobody wanted:** *It's all right if not.*
+- **The fourth time that he took the tools:** *I'd just like for him not to have my stuff.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
