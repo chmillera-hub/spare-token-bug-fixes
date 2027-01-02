@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:21 AM CST · <a name="what-are-you-doing-friday-index-a"></a>[What Are You Doing Friday?](Reflection%20on%20Gemini%20Neon%204977.md#what-are-you-doing-friday-index-b)
+One word from the person asking the question might be worth considerably more to the person answering it than a long, thoughtful silence.
+
 ### January 2, 2027 · 11:18 AM CST · <a name="the-meeting-stopped-in-the-middle-of-my-sentence-index-a"></a>[The Meeting Stopped in the Middle of My Sentence](Reflection%20on%20Gemini%20Neon%204949.md#the-meeting-stopped-in-the-middle-of-my-sentence-index-b)
 The interpreter’s voice stops. A roomful of people go out for tea under the impression that a tenant has just volunteered her apartment.
 
