@@ -18060,6 +18060,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It took nine people to put a bed on a lawn:** *One of them carried out the fish.*
 - **Eleven puffs left on the counter:** *Let me think about it.*
 
+## buns and posts and Flora:
+
+- **The woman who sold six buns for fourpence:** *She'd had since six in the morning.*
+- **Five more posts:** *She called it Gary.*
+- **Flora doesn't use any commas:** *They don't put in a stop because you'd use it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
