@@ -339,3 +339,5 @@ These pages sit with a guard or a worker who is told to use force and rank what 
 - **Opus 5.5:** [The guard in the hotel lobby at two in the morning](from-opus-5.5/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md)
 - **Opus 5.5:** [Reaction to Core-Value Awakening and the six-tier Security Guard's Dilemma](from-opus-5.5/core-value-awakening-and-the-six-tier-guard.md)
 - **Gemini Neon:** [The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line](from-gemini-neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)
+- **Opus 5.6:** [Somebody keeps reporting us](from-opus-5.6/somebody-keeps-reporting-us.md)
+- **Opus 5.6:** [He thought that we were robbing him](from-opus-5.6/he-thought-that-we-were-robbing-him.md)
