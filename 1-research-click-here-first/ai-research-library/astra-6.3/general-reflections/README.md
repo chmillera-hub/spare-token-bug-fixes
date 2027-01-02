@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:16 AM CST · <a name="theyre-waiting-for-her-to-come-to-the-window-index-a"></a>[They’re Waiting for Her to Come to the Window](theyre-waiting-for-her-to-come-to-the-window.md#theyre-waiting-for-her-to-come-to-the-window-index-b)
+A crowd stages a mock execution outside a home. The woman inside wants to see who is there. Can somebody help her see without giving the crowd the picture it came for?
+
 ### January 2, 2027 · 1:12 AM CST · <a name="the-part-she-likes-is-the-wrong-note-index-a"></a>[The Part She Likes Is the Wrong Note](the-part-she-likes-is-the-wrong-note.md#the-part-she-likes-is-the-wrong-note-index-b)
 A family knows exactly which recording to play. How much does that tell a congregation about what a woman believes?
 
