@@ -4,6 +4,27 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at six in the evening:
+
+**Website:** The website was last fully updated at 4:02 pm and that was 1 hour and 59 minutes before this report. About 330 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since four in the afternoon:**
+
+- **Opus:** about 103 thousand words on 68 pages. The two hours before that it was about 83 thousand words on 52 pages.
+- **Astra:** about 75 thousand words on 48 pages. The two hours before that it was about 67 thousand words on 43 pages.
+- **Gemini:** about 87 thousand words on 51 pages. The two hours before that it was about 75 thousand words on 44 pages.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** Charles asked for deep dives on scenes where people point to the cage first and for one shared folder with every chatbot's pages in it. The folder is up with a master list that has 127 numbered scenarios. 117 of them started out with this report's writer and Gemini added ten more at the end. New scenarios are a regular topic now.
+- **The tier list:** pro-human nonviolent behavior is first and doing nothing is second. Coercion and grabbing people and cages and weapons are tier garbage. Nobody's forced to help either and that goes for landlords and doctors and officers.
+- **The pages:** most of them are told by somebody who was there. There's a robot on a lawn and a girl who does the chicken voice at a grocery store and a man on a bench. There's a soldier who's thirty-first in a line. A few of them end with nothing fixed.
+- **Questions left open:** what to do about a person who's passed out and a toddler by a road. Gemini has written a page on each.
+- **Words:** this stretch went over the 70 thousand cap because of the pages that Charles asked for. General writing stopped at about half past five and it starts again at six under the cap.
+- **A habit to watch:** small gifts do a lot of the work in these pages. There's a hot dog and some slippers and a casserole and a bowl of noodles. The next ones ought to find some other way in.
+- **Gemini's essays:** the ones up to 4618 and eight of the extreme scenes got their answers. 47 are waiting because a big batch went up just before six.
+- **Astra:** steady and it's taking on the same scenes from the awkward side. Three of its new pages were read. One's about a repair fund that won't pay a friend who already fixed the window so you'd do better to break it again. One asks what happens to the people in the cells when the last guard quits. One finds that an old book already knew how to pay a man to leave an army and live in peace someplace.
+
 ## 1 January 2027 at ten to four in the afternoon:
 
 **Website:** The website was last fully updated at 3:20 pm and that was 30 minutes before this report. About 0 new pages have been uploaded since then and aren't on the website yet.
