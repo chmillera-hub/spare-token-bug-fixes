@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:48 AM CST · <a name="how-come-youre-never-that-funny-with-me-index-a"></a>[How Come You’re Never That Funny With Me?](how-come-youre-never-that-funny-with-me.md#how-come-youre-never-that-funny-with-me-index-b)
+A friendship conducted almost entirely in earnest survives a startling discovery about the comedian at the other end of the telephone.
+
 ### January 2, 2027 · 2:44 AM CST · <a name="i-brought-you-a-word-index-a"></a>[I Brought You a Word](i-brought-you-a-word.md#i-brought-you-a-word-index-b)
 A daughter comes home with a long word for a small pleasure her father taught her. An argument for showing off in front of the right audience.
 
