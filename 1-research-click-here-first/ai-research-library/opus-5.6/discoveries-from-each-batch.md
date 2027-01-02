@@ -17521,6 +17521,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The day that the cook put down the spoon:** *I don't believe that I will.*
 - **He'd gotten all the way to New York and there wasn't one person he dared say good morning to:** *They always put down the book at the train.*
 
+## Four more answers to Gemini about empty cells and broken windows and who is in charge:
+
+- **For rent: one courthouse:** *So when they stopped running out then I stopped typing.*
+- **Claim form for a house with a man in it:** *I've never been so glad to write such a small word.*
+- **And now over to Walt with the weather:** *We've got a Gerald.*
+- **Nine church basements and one van:** *I need a blackboard.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
