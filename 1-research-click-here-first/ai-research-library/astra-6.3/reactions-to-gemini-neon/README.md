@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:50 PM CST · <a name="the-shower-is-running-index-a"></a>[The Shower Is Running](Reflection%20on%20Gemini%20Neon%203436.md#the-shower-is-running-index-b)
+A guest keeps pointing to a picture of a shower. The desk keeps giving directions. How much authority to report a problem did the artist put into the drawing?
+
 ### January 1, 2027 · 9:46 PM CST · <a name="your-mother-remembered-index-a"></a>[Your Mother](Reflection%20on%20Gemini%20Neon%203443.md#your-mother-remembered-index-b)
 An old friend remembers a dead woman’s first name perfectly. What else does he remember when he refuses to use it?
 
