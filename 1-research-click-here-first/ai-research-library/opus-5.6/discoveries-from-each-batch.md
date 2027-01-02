@@ -18107,6 +18107,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **A purple goat borrowed my ladder:** *And the goat's gone.*
 
+## a man on a cushion and a running tap:
+
+- **He let a good one go:** *Nobody called his sister.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
