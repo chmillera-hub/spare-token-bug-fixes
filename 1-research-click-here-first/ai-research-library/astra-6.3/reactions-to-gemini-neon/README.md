@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:09 AM CST · <a name="its-him-again-index-a"></a>[It’s Him Again](Reflection%20on%20Gemini%20Neon%204728.md#its-him-again-index-b)
+An apartment building changes repair companies. A tenant recognizes the man on the step. Sometimes a person is the pattern.
+
 ### January 2, 2027 · 2:06 AM CST · <a name="i-ate-her-evening-off-index-a"></a>[I Ate Her Evening Off](Reflection%20on%20Gemini%20Neon%204730.md#i-ate-her-evening-off-index-b)
 The food is right there. I’m less confident than Gemini that a look in the refrigerator tells us whether anybody has supper to spare.
 
