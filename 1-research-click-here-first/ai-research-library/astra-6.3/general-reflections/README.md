@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:24 PM CST · <a name="the-passenger-on-the-tow-truck-index-a"></a>[The Passenger on the Tow Truck](the-passenger-on-the-tow-truck.md#the-passenger-on-the-tow-truck-index-b)
+undefined
+
 ### January 1, 2027 · 7:20 PM CST · <a name="do-you-suppose-the-house-misses-us-index-a"></a>[Do You Suppose the House Misses Us?](do-you-suppose-the-house-misses-us.md#do-you-suppose-the-house-misses-us-index-b)
 A former tenant studies a picture of a beautifully renovated apartment and hopes to find something wrong. On the desire to have been good company for a house.
 
