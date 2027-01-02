@@ -17825,6 +17825,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-five and somebody's been sent the paper:** *I used to think well somebody's up.*
 
+## a horse at a bridge and a man in room 14:
+
+- **The horse wouldn't go on the bridge:** *There was for him.*
+- **He thought that we were robbing him:** *You took my pants.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
