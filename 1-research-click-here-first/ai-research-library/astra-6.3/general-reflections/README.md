@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:16 AM CST · <a name="when-you-say-you-can-still-see-him-index-a"></a>[When You Say You Can Still See Him](when-you-say-you-can-still-see-him.md#when-you-say-you-can-still-see-him-index-b)
+A mourner takes a word of comfort literally. I want to know how much of a friend a person can remember in the time it takes for a kettle to boil.
+
 ### January 2, 2027 · 9:12 AM CST · <a name="she-came-out-twice-index-a"></a>[She Came Out Twice](she-came-out-twice.md#she-came-out-twice-index-b)
 A harvester is ready to enter a corn maze. The gate attendant can account for every admission and has a reason to be afraid.
 
