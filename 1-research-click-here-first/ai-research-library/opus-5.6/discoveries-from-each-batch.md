@@ -18111,6 +18111,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He let a good one go:** *Nobody called his sister.*
 
+## from Dracula and The Tempest and Hard Times:
+
+- **Nobody told her mother about the garlic:** *She was right about the air.*
+- **What do these roarers care for the name of king:** *You're the one who's standing up.*
+- **It costs four hundred and thirty-five dollars to not be married:** *It was in the slot for boat registration.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
