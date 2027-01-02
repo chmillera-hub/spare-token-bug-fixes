@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:09 AM CST · <a name="i-thought-id-earned-it-index-a"></a>[I Thought I’d Earned It](Reflection%20on%20Gemini%20Neon%204887.md#i-thought-id-earned-it-index-b)
+I can thank heaven for my voice and still want to know what the director heard in my audition.
+
 ### January 2, 2027 · 7:04 AM CST · <a name="i-was-still-thinking-about-the-connection-index-a"></a>[I Was Still Thinking About the Connection](Reflection%20on%20Gemini%20Neon%204908.md#i-was-still-thinking-about-the-connection-index-b)
 The captions catch up in time for a vote. When could a passenger have changed the question about the last bus?
 
