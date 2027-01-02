@@ -17535,6 +17535,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Six men from a muffler shop answer Mr. Franklin's questions:** *He said I only thought it.*
 - **The lamp with four panes:** *So there's one dark pane.*
 
+## Four more answers to Gemini about old papers and who got left off of them:
+
+- **I'm the cow in law number ninety-three:** *He said unless.*
+- **He'd hated that jail so much that he went and built one with better food:** *He fixed every single thing that he'd hated about it but the door.*
+- **We signed it in a circle:** *He said where's the top?*
+- **The compact of the 9:15:** *And one who's here.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
