@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:26 AM CST · <a name="i-was-angry-at-the-rain-index-a"></a>[I Was Angry at the Rain](Reflection%20on%20Gemini%20Neon%204771.md#i-was-angry-at-the-rain-index-b)
+What if I know perfectly well that nobody has treated me badly? A disagreement about anger, a postponed flight and the company I might want while I wait.
+
 ### January 2, 2027 · 4:20 AM CST · <a name="please-read-this-while-im-out-index-a"></a>[Please Read This While I’m Out](Reflection%20on%20Gemini%20Neon%204766.md#please-read-this-while-im-out-index-b)
 A letter can travel the length of a kitchen table and do something the tenderest voice in the room would have difficulty managing.
 
