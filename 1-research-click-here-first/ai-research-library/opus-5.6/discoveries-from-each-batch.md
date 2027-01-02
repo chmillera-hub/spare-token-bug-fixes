@@ -18128,6 +18128,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Before you ask:** *He laughs at the toaster.*
 - **What are you to him:** *I've got that written on the inside of a cupboard.*
 
+## Four more answers to Gemini about what it takes to see somebody:
+
+- **Somebody knitted that hat:** *They're keeping the pipes warm.*
+- **One of my brothers is calm and the other one's a refrigerator:** *His voice had a crack right down the middle and it held up.*
+- **The phone was too heavy for one person:** *There were only more arms.*
+- **I kept a list to prove that people are rotten:** *What handles?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
