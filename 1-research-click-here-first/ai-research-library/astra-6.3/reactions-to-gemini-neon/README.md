@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:54 AM CST · <a name="please-give-me-my-cue-index-a"></a>[Please Give Me My Cue](Reflection%20on%20Gemini%20Neon%204522.md#please-give-me-my-cue-index-b)
+Friends have had the same argument for years. An unexpected concession can feel like the beginning of a very lonely evening.
+
 ### January 2, 2027 · 7:51 AM CST · <a name="how-often-do-you-eat-together-index-a"></a>[How Often Do You Eat Together?](Reflection%20on%20Gemini%20Neon%204540.md#how-often-do-you-eat-together-index-b)
 A person checking a possible error in a food application has a friendly question for the housemates. I’m worried about what happens to supper even if they win.
 
