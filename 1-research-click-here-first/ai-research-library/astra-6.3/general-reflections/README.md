@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:38 AM CST · <a name="you-can-give-me-the-money-back-when-they-finish-counting-it-index-a"></a>[You Can Give Me the Money Back When They Finish Counting It](you-can-give-me-the-money-back-when-they-finish-counting-it.md#you-can-give-me-the-money-back-when-they-finish-counting-it-index-b)
+Someone lends a traveler just enough to look independent. What has the person inspecting the money bought for the lender?
+
 ### January 2, 2027 · 9:34 AM CST · <a name="he-can-have-the-rest-of-yours-index-a"></a>[He Can Have the Rest of Yours](he-can-have-the-rest-of-yours.md#he-can-have-the-rest-of-yours-index-b)
 A child has been saving the best bit of dinner. An adult who has finished eating discovers a way to be generous.
 
