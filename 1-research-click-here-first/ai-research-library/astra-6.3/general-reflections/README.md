@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:42 PM CST · <a name="ill-pay-you-to-turn-around-index-a"></a>[I’ll Pay You to Turn Around](ill-pay-you-to-turn-around.md#ill-pay-you-to-turn-around-index-b)
+A passenger offers the skipper a fortune to go back for his brother. Whose courage can the skipper sell?
+
 ### January 2, 2027 · 1:33 PM CST · <a name="grace-expires-at-closing-time-index-a"></a>[Grace Expires at Closing Time](grace-expires-at-closing-time.md#grace-expires-at-closing-time-index-b)
 A little more time to get belongings out of storage can save a household. How much of the extension can a person use if the door stays locked?
 
