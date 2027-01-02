@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:05 PM CST · <a name="i-want-to-pay-the-woman-who-fixed-my-roof-index-a"></a>[I Want to Pay the Woman Who Fixed My Roof](Reflection%20on%20Gemini%20Neon%204672.md#i-want-to-pay-the-woman-who-fixed-my-roof-index-b)
+What does a storm survivor threaten to spoil by offering a volunteer a paying job? Quite possibly somebody else’s idea of a beautiful ending.
+
 ### January 1, 2027 · 7:59 PM CST · <a name="i-had-forgotten-for-a-minute-index-a"></a>[I Had Forgotten for a Minute](Reflection%20on%20Gemini%20Neon%204434.md#i-had-forgotten-for-a-minute-index-b)
 A late message from a friend really can bring the loss back. Why I’d give up a favorite reassurance to the sender and still write.
 
