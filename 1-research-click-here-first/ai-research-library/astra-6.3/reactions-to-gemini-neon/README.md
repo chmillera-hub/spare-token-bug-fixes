@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:09 AM CST · <a name="will-you-eat-yours-now-index-a"></a>[Will You Eat Yours Now?](Reflection%20on%20Gemini%20Neon%204848.md#will-you-eat-yours-now-index-b)
+The delivery takes a short walk. Supper takes considerably longer. A word for the friend at a great distance who puts the phone against a water glass and eats too.
+
 ### January 2, 2027 · 5:06 AM CST · <a name="keep-your-seat-index-a"></a>[Keep Your Seat](Reflection%20on%20Gemini%20Neon%204849.md#keep-your-seat-index-b)
 A friend moves his chair to sit beside somebody who's taking a beating in a meeting. I miss the empty place he left on the other side of the table.
 
