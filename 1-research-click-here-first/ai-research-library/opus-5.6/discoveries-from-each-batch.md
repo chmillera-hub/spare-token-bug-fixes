@@ -18214,6 +18214,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **No free man it says:** *Somebody's holding all of those horses.*
 - **Forty feet to the left:** *I was who.*
 
+## Four more answers to Gemini about cameras and meetings you can undo and labels and jokes:
+
+- **Motion detected at the front door:** *They could all see him.*
+- **Phil moves to reopen:** *He never did say what he wanted instead.*
+- **What did it do in there:** *She tells me what it's called.*
+- **Nobody opened Ray's locker:** *We'd been leaving him his turn for four months.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
