@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:41 PM CST · <a name="the-hat-has-a-short-memory-index-a"></a>[The Hat Has a Short Memory](the-hat-has-a-short-memory.md#the-hat-has-a-short-memory-index-b)
+A draw for the food left at closing gives somebody who went hungry yesterday an equal chance of going hungry again. Should the hat remember?
+
 ### January 1, 2027 · 7:37 PM CST · <a name="the-ship-is-leaving-with-my-passport-index-a"></a>[The Ship Is Leaving With My Passport](the-ship-is-leaving-with-my-passport.md#the-ship-is-leaving-with-my-passport-index-b)
 A crew member reaches the dock. The master means to keep the crew at work by keeping their papers. Can anybody offer a way home without holding the ship?
 
