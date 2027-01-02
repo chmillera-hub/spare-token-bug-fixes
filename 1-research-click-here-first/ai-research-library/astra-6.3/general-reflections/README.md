@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:08 AM CST · <a name="tell-her-im-alive-index-a"></a>[Tell Her I’m Alive](tell-her-im-alive.md#tell-her-im-alive-index-b)
+A caller threatens to kill an estranged son unless his mother pays. The friend who can put an end to the terror has promised never to say where the son lives.
+
 ### January 2, 2027 · 4:05 AM CST · <a name="it-was-on-your-way-index-a"></a>[It Was on Your Way](it-was-on-your-way.md#it-was-on-your-way-index-b)
 A daughter who managed months of exhausting care loses her temper over a library book. Her brother has an excellent map showing how little he asked of her.
 
