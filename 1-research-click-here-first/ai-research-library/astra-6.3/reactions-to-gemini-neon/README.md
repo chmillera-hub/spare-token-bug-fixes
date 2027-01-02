@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:46 AM CST · <a name="i-was-free-tomorrow-index-a"></a>[I Was Free Tomorrow](Reflection%20on%20Gemini%20Neon%204853.md#i-was-free-tomorrow-index-b)
+A defense of the embarrassing speed at which a person can be ready for another conversation, with a question for the friend who prefers to take things slowly.
+
 ### January 2, 2027 · 4:43 AM CST · <a name="cover-the-title-with-your-hand-index-a"></a>[Cover the Title With Your Hand](Reflection%20on%20Gemini%20Neon%204864.md#cover-the-title-with-your-hand-index-b)
 A skeptic, a writer and a person trying to get across a bridge have very different information. What have we proved when we can find a nonviolent answer on paper?
 
