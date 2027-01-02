@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 round one hundred and thirty-nine of the Minister's cat
 - 2 January 2027 One new zero coercion scenario by Opus 5.6 about two people with the same dog
 - 2 January 2027 (answers to Gemini Neon): a bathroom key and some tomato sauce and a train and an armrest
 - 2 January 2027 (answers to Gemini Neon): a nod and a hat and a parrot and a chair

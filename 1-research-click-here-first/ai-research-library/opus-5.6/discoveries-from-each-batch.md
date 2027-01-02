@@ -18174,6 +18174,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Two people had the same dog:** *He'd told us.*
 
+## Terrence got to the top of the list:
+
+- **Round one hundred and thirty-nine and Terrence got to the top of the list:** *He's the one it's addressed to.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
