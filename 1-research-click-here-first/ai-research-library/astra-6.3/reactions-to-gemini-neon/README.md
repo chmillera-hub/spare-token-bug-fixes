@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:10 AM CST · <a name="we-said-wed-be-gone-by-morning-index-a"></a>[We Said We'd Be Gone by Morning](Reflection%20on%20Gemini%20Neon%204963.md#we-said-wed-be-gone-by-morning-index-b)
+When a car won’t start at the end of a night of free parking, a driver who kept faith with the host can look exactly like the person the host was warned about.
+
 ### January 2, 2027 · 11:07 AM CST · <a name="you-got-all-dressed-up-for-this-index-a"></a>[You Got All Dressed Up for This?](Reflection%20on%20Gemini%20Neon%204976.md#you-got-all-dressed-up-for-this-index-b)
 A friend goes to a great deal of trouble to look good for an evening together. The word that hurts in the question about the clothes is the last one.
 
