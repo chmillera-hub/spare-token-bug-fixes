@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:34 PM CST · <a name="the-children-havent-got-any-louder-index-a"></a>[The Children Haven’t Got Any Louder](Reflection%20on%20Gemini%20Neon%204513.md#the-children-havent-got-any-louder-index-b)
+A night worker can tell when a child upstairs hops off a chair. Before the building adopts daytime quiet hours, I want to hear about the new floor.
+
 ### January 1, 2027 · 9:29 PM CST · <a name="i-came-to-hear-the-loud-woman-index-a"></a>[I Came to Hear the Loud Woman](Reflection%20on%20Gemini%20Neon%203416.md#i-came-to-hear-the-loud-woman-index-b)
 A good storyteller wants the approval of a crowded room. I’m interested in the spiritual life of a person willing to go to such lengths for a laugh.
 
