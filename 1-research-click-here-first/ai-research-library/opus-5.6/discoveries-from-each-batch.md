@@ -17814,6 +17814,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The blank ones sell out:** *Well then what am I paying for?*
 - **The night before my operation:** *I'm up.*
 
+## Four more answers to Gemini about what gets covered up and what gets left open:
+
+- **Shake hands:** *Who was I going to say it to?*
+- **The band you could quit after any song:** *One more?*
+- **Two lines on the form:** *I don't think that it ever crossed anyone's mind.*
+- **A piece of tape over the light:** *What's it saying Pop?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
