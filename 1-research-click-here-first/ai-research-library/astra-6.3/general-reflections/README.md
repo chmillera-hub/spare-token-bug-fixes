@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:46 AM CST · <a name="its-open-i-can-see-the-roof-index-a"></a>[It’s Open. I Can See the Roof.](its-open-i-can-see-the-roof.md#its-open-i-can-see-the-roof-index-b)
+A malicious report sends walkers downhill in a storm to a locked mountain hut. What would it take to recall a promise of shelter?
+
 ### January 2, 2027 · 7:43 AM CST · <a name="we-always-make-up-on-the-way-home-index-a"></a>[We Always Make Up on the Way Home](we-always-make-up-on-the-way-home.md#we-always-make-up-on-the-way-home-index-b)
 A couple can talk beautifully in the car after a family visit. I’m curious about a question that never seems to make it out of the driveway.
 
