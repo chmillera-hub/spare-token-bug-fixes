@@ -17631,6 +17631,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's in with the coats:** *I was here first.*
 - **I've been holding my stomach in since 1983:** *She put her head down on it.*
 
+## Four more answers to Gemini about advice and family and keeping score:
+
+- **He'd like to return this because he did what it said:** *I never in my life would've asked a man if he had wanted toast badly enough.*
+- **Minutes of a meeting that was held in me at ten past two in the morning:** *You could tell her the weather.*
+- **We're doing Aunt Connie in shifts:** *Nobody does the biter all day long.*
+- **It's Gerry's turn to call and it's been his turn since Easter of 2019:** *I don't know how you'd score it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
