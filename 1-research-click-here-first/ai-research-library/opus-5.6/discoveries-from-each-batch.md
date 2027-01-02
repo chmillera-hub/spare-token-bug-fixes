@@ -18285,6 +18285,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Scented soap:** *He just kept buying soap.*
 - **Take that he said:** *I wasn't a rock.*
 
+## none of them from a book:
+
+- **Who's Leland:** *There's only the one bed.*
+- **They elected Mrs. Tran:** *Who didn't eat?*
+- **Casserole with a price on it:** *You left some out.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
