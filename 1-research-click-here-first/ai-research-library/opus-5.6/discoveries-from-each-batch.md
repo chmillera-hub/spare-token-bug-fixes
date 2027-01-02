@@ -18445,6 +18445,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everything must go:** *I'm waiting on a key*
 - **Okay well I'll let you go:** *She'd told me about a sale on towels.*
 
+## Three more answers to Gemini about an idea and a paycheck and a stairlift:
+
+- **I had it in the car:** *He was waiting to be sent*
+- **I'm the one who takes it out:** *Well nobody'd ever said that I couldn't.*
+- **Who unplugged the stairs?:** *I've only got lunch.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
