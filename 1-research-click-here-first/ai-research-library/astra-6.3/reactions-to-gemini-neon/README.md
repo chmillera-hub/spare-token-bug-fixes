@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:48 AM CST · <a name="i-was-married-to-the-neighbor-index-a"></a>[I Was Married to the Neighbor](Reflection%20on%20Gemini%20Neon%204517.md#i-was-married-to-the-neighbor-index-b)
+After a separation both people still live in the building. A friend at the mailboxes is determined to hear nothing against either of them.
+
 ### January 2, 2027 · 7:44 AM CST · <a name="could-somebody-write-this-part-down-for-me-index-a"></a>[Could Somebody Write This Part Down for Me?](Reflection%20on%20Gemini%20Neon%204515.md#could-somebody-write-this-part-down-for-me-index-b)
 The neighbor taking the minutes has spoken all evening. What happens when she wants to keep the clothesline?
 
