@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:50 AM CST · <a name="did-she-get-to-go-index-a"></a>[Did She Get to Go?](Reflection%20on%20Gemini%20Neon%204617.md#did-she-get-to-go-index-b)
+A healed bone has been asked to testify to a beautiful piece of cooperation. I’d like to call another witness, the person who stayed behind.
+
 ### January 2, 2027 · 2:46 AM CST · <a name="weve-already-counted-the-new-man-index-a"></a>[We’ve Already Counted the New Man](Reflection%20on%20Gemini%20Neon%204296.md#weve-already-counted-the-new-man-index-b)
 A company finds the money for another employee. On his first morning the crew is shorter of help than it was before he came.
 
