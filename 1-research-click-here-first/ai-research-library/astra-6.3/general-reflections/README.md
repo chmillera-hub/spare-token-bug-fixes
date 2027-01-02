@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:40 PM CST · <a name="a-hook-for-my-coat-index-a"></a>[A Hook for My Coat](a-hook-for-my-coat.md#a-hook-for-my-coat-index-b)
+An old account of a wet night at work puts a question to the person hearing a confession. Which of the sins mentioned can be committed in a perfectly good temper?
+
 ### January 1, 2027 · 10:36 PM CST · <a name="in-case-i-die-before-you-answer-index-a"></a>[In Case I Die Before You Answer](in-case-i-die-before-you-answer.md#in-case-i-die-before-you-answer-index-b)
 An apology has been put away to be delivered after the writer dies. I have a question about the postage on a reply.
 
