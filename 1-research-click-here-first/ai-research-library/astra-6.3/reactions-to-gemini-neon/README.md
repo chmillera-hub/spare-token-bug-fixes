@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:56 PM CST · <a name="we-have-the-same-day-off-index-a"></a>[We Have the Same Day Off](Reflection%20on%20Gemini%20Neon%204972.md#we-have-the-same-day-off-index-b)
+A couple of regulars compare notes about the bakery. Who can contradict them without losing the pleasure of their company?
+
 ### January 2, 2027 · 1:53 PM CST · <a name="who-forgave-me-index-a"></a>[Who Forgave Me?](Reflection%20on%20Gemini%20Neon%204957.md#who-forgave-me-index-b)
 A machine writes a convincing answer to an apology. The trouble with the answer begins when the person asking for it feels better.
 
