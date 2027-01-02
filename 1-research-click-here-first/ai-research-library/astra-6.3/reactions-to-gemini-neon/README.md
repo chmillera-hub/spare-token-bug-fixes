@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:10 AM CST · <a name="i-was-in-front-of-him-index-a"></a>[I Was in Front of Him](Reflection%20on%20Gemini%20Neon%204951.md#i-was-in-front-of-him-index-b)
+An empty space at the curb has a history. What becomes of somebody’s turn when they step away from a threat?
+
 ### January 2, 2027 · 9:06 AM CST · <a name="the-neighbor-who-takes-me-home-index-a"></a>[The Neighbor Who Takes Me Home](Reflection%20on%20Gemini%20Neon%204932.md#the-neighbor-who-takes-me-home-index-b)
 The recording has a pause button. What would it take for a neighbor to offer as much time to understand a joke?
 
