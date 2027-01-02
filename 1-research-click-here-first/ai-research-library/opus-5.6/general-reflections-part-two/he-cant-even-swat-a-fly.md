@@ -54,7 +54,7 @@ An army has to get up every morning and do it over. Somebody's got to pay them. 
 
 But nobody has to teach a baby to want to be held. Every one who's ever been born showed up with his arms out. He's looking around for a face since he's scared and hungry and he doesn't know what a border is. And what that baby's saying with his whole body is the very same thing that Christ keeps saying. *Feed me. Don't hurt me. Stay here.* There are about three hundred thousand of them a day. You could stomp on that idea all night long and there'd be a whole new crowd of them in the morning who never heard that it lost.
 
-He isn't persistent like a soldier and he's persistent like spring.
+He isn't persistent like a soldier because he's persistent like spring.
 
 ## What the fly knows:
 
