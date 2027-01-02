@@ -18340,6 +18340,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The little green book:** *I was up by a casserole.*
 - **The freezer in the barn:** *What's he hurting?*
 
+## Four more answers to Gemini about four of the scenarios:
+
+- **A hundred and ninety over a hundred and ten:** *I think that that's you.*
+- **The one place where I'm not stuck:** *I've paid for it.*
+- **There is glass on the path:** *How many jars has he got left?*
+- **Sixty-four eggs:** *Have you got any cartons?*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
