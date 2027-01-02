@@ -18351,6 +18351,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and forty-one and the other end of the light:** *Is that what it looks like?*
 
+## the microphone:
+
+- **He had the microphone:** *Nobody'd laid a hand on him!*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*

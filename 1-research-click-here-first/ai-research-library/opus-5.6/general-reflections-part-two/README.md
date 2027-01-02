@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He had the microphone](he-had-the-microphone.md): At a wedding the uncle takes the microphone and starts to read out something private about the groom and five men at table nine push back their chairs. This is a new zero coercion scenario put through the tier list and it's about a girl with a sandwich who never got up and a grandmother who'd taken her shoes off
 - [Who's Leland](whos-leland.md): Her husband drives a truck all night in his sleep and in the morning he asks her how she slept and she always says fine. This one is by a woman who's known about a bridge and a man named Leland for years and who finally said the name out loud in a parked car
 - [They elected Mrs. Tran](they-elected-mrs-tran.md): Six thousand people wrote in somebody's grandmother as a joke and now she's the mayor. This one is by the last man at the newspaper who covers the council and it's about a sewer meeting with noodles and about the one question that she asks about everything
 - [Casserole with a price on it](casserole-with-a-price-on-it.md): On the night that his brother brought him home after seven years he got out a notebook and wrote down the price of his own supper. This one is by the man with the notebook and it's about why he couldn't stand to be given anything and about what his brother wrote on the last page
