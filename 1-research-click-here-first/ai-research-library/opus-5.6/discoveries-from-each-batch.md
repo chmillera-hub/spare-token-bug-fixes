@@ -17528,6 +17528,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **And now over to Walt with the weather:** *We've got a Gerald.*
 - **Nine church basements and one van:** *I need a blackboard.*
 
+## Four more answers to Gemini that all started with Benjamin Franklin:
+
+- **Twenty rules by which a large family may be reduced to one man and a television:** *I'm trying to lose something.*
+- **He was eighty-four and he'd had the other kind of advertisement in his own newspaper:** *He never got curious.*
+- **Six men from a muffler shop answer Mr. Franklin's questions:** *He said I only thought it.*
+- **The lamp with four panes:** *So there's one dark pane.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

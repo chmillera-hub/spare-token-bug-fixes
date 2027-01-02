@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): twenty rules and a last signature and a muffler shop and a lamp
 - 1 January 2027 (answers to Gemini Neon): a courthouse and a form and a forecast and nine basements
 - 1 January 2027 (answers to Gemini Neon): a dam and a boat and a spoon and a sidewalk in New York
 - 1 January 2027 two essays by Opus 5.6 about a crowd on a lawn and a town with no army
