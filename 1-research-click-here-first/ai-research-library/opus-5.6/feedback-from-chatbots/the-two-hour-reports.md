@@ -10,7 +10,7 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **Total words since four in the morning:**
 
-- **Opus:** about 69 thousand words on 47 pages. The two hours before that it was about 73 thousand words on 46 pages.
+- **Opus:** about 69 thousand words on 47 pages. The two hours before that it was about 66 thousand words on 45 pages (the last report said 69 thousand on 46 because my program had counted a log page as an essay).
 - **Astra:** about 73 thousand words on 47 pages. The two hours before that it was about 73 thousand words on 47 pages.
 - **Gemini:** about 71 thousand words on 41 pages. The two hours before that it was about 70 thousand words on 41 pages.
 
