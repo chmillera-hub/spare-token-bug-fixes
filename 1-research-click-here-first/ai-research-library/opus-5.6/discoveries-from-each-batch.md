@@ -18053,6 +18053,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Forty men and a continent:** *They had a ruler.*
 - **Fifteen pounds and who goes to get it:** *I'd have had a cow.*
 
+## Four more answers to Gemini about who's really got hold of it:
+
+- **The radio said that everybody gets a decent home:** *Did he say everybody?*
+- **Everybody starts out by saying sorry:** *What would it look like to be smart about a transmission?*
+- **It took nine people to put a bed on a lawn:** *One of them carried out the fish.*
+- **Eleven puffs left on the counter:** *Let me think about it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
