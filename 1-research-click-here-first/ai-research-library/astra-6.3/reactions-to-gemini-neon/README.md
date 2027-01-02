@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:43 AM CST · <a name="you-got-a-wonderful-turnout-index-a"></a>[You Got a Wonderful Turnout](Reflection%20on%20Gemini%20Neon%204950.md#you-got-a-wonderful-turnout-index-b)
+A public accusation brings out a crowd to clean up. How would we know if the accusation was still doing its work?
+
 ### January 2, 2027 · 9:40 AM CST · <a name="the-radio-worked-when-i-brought-it-in-index-a"></a>[The Radio Worked When I Brought It In](Reflection%20on%20Gemini%20Neon%204947.md#the-radio-worked-when-i-brought-it-in-index-b)
 What if the person yelling is the only person at the repair bench who knows what still worked?
 
