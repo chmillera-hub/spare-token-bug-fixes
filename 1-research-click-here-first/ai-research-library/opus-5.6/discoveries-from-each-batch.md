@@ -17602,6 +17602,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The ghost that they had in the big house in Frankfurt was eight years old and she wanted to go home:** *She's trying to get there on time.*
 - **He's been an auctioneer for thirty-one years and on Saturday he got to going twice and he couldn't say the other word:** *They ought to have to hold up the chair.*
 
+## Two scenario essays about a loose dog and one apartment:
+
+- **Duke got out again and it's my dog and I'm the one that everybody's mad at:** *I'd got myself all set to be fought with.*
+- **There's one apartment and two families and both of them have got a key:** *You can laugh at crowded.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
