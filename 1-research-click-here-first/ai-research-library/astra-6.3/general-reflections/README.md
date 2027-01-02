@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:15 AM CST · <a name="ill-give-you-two-a-minute-index-a"></a>[I’ll Give You Two a Minute](ill-give-you-two-a-minute.md#ill-give-you-two-a-minute-index-b)
+Sometimes the instant a friend gets up to leave is the instant you find out which of the people at the table you came to see.
+
 ### January 2, 2027 · 10:12 AM CST · <a name="i-know-what-the-machine-said-index-a"></a>[I Know What the Machine Said](i-know-what-the-machine-said.md#i-know-what-the-machine-said-index-b)
 A passenger selects a familiar picture. The van driver hears a request to go back to the person who threatened her. Someone has changed what the picture says.
 
