@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:33 AM CST · <a name="i-slept-through-it-index-a"></a>[I Slept Through It](i-slept-through-it.md#i-slept-through-it-index-b)
+A sister remembers a night of terrible cold. The brother in the other bed remembers nothing. What can he give her now?
+
 ### January 2, 2027 · 8:32 AM CST · <a name="id-like-you-to-come-when-im-home-index-a"></a>[I’d Like You to Come When I’m Home](id-like-you-to-come-when-im-home.md#id-like-you-to-come-when-im-home-index-b)
 A missing ring turns a friend with a key into a suspect. Finding it settles surprisingly little about their next visit.
 
