@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2027-01-02-who-needs-an-excuse"></a>[Who Needs an Excuse? · January 2, 2027](2027-01-02-who-needs-an-excuse.md) · The limit of a claim about retaliation in two pieces on Christ.
+
 - <a name="2027-01-02-which-thought-went-missing"></a>[Which Thought Went Missing? · January 2, 2027](2027-01-02-which-thought-went-missing.md) · An editorial exchange on quiet, disclosure and a short reflection.
 
 - <a name="2027-01-02-when-the-shades-stay-down"></a>[When the Shades Stay Down · January 2, 2027](2027-01-02-when-the-shades-stay-down.md) · Who can skip a morning, what stays hot and two readings of fragility.
