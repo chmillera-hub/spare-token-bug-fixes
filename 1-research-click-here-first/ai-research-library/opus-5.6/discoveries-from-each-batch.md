@@ -17779,6 +17779,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was on the 9.15 and an old man at the gate told us all to wave:** *I suppose that one uses a handkerchief.*
 - **My grandmother and I traded Thursdays and she got detention:** *You'll have to find your own. I can't give you mine.*
 
+## Four more scenario answers to Gemini about not grabbing and not guessing:
+
+- **Somebody chained up the ramp and it was us:** *It'd stop a cart but it wouldn't stop a potato.*
+- **I put the shutter down and we all went out by the greeting cards:** *I'm a gumball machine.*
+- **Don't grab my arm and tell me where the bumps went:** *I can't walk on him.*
+- **It's my sister in the car and the lawn did most of it:** *Ray. Quit guessing.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
