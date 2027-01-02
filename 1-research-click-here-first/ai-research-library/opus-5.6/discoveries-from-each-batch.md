@@ -18228,6 +18228,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I type what they say:** *I've typed two million dashes.*
 - **He wrote down Tuesday:** *I bought chairs.*
 
+## Four more answers to Gemini about broken dreams and coffee with a neighbor and two of the scenarios:
+
+- **Where are they now:** *Got the same truck.*
+- **Module four and Mr. Bautista:** *Nobody makes a dime on a man with a coffee pot.*
+- **It's compost. It can wait:** *With what?*
+- **Down the front of her sweatshirt:** *She looked at my sweater.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
