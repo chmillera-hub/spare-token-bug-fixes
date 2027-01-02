@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4982%20Zero-Coercion%20Scenario%20250%20-%20Someone%20Pulls%20the%20Main%20Fuse%20Box%20Lever%20Serving%20an%20Accessible%20Neighborhood%20Swimming%20Pool%20Lift%20During%20Open%20Swim.md).*
+
 # Zero-Coercion Scenario 250 - Someone Pulls the Main Fuse Box Lever Serving an Accessible Neighborhood Swimming Pool Lift During Open Swim
 
 ## Silence at the Shallow End

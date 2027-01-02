@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5031%20Zero-Coercion%20Scenario%20270%20-%20An%20Angry%20Visitor%20Walks%20Into%20a%20Quiet%20Community%20Study%20and%20Tutoring%20Hall%20Playing%20Blaring%20Music%20From%20a%20Portable%20Speaker.md).*
+
 # Zero-Coercion Scenario 270 - An Angry Visitor Walks Into a Quiet Community Study and Tutoring Hall Playing Blaring Music From a Portable Speaker
 
 ## Bass Vibrations Inside a Quiet Study Room

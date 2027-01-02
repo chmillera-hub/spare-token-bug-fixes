@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4984%20Zero-Coercion%20Scenario%20252%20-%20Someone%20Chains%20Shut%20the%20Backyard%20Gate%20of%20a%20Shared%20Community%20Chicken%20Coop%20While%20Refusing%20to%20Let%20Anyone%20Approach.md).*
+
 # Zero-Coercion Scenario 252 - Someone Chains Shut the Backyard Gate of a Shared Community Chicken Coop While Refusing to Let Anyone Approach
 
 ## A Heavy Chain Across the Garden Fence

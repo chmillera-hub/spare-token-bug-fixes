@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5028%20Zero-Coercion%20Scenario%20267%20-%20Someone%20Turns%20Off%20the%20Exterior%20Water%20Main%20Serving%20a%20Neighborhood%20Mobile%20Laundry%20Bus%20Mid-Cycle.md).*
+
 # Zero-Coercion Scenario 267 - Someone Turns Off the Exterior Water Main Serving a Neighborhood Mobile Laundry Bus Mid-Cycle
 
 ## Sudden Silence in the Wash Bay

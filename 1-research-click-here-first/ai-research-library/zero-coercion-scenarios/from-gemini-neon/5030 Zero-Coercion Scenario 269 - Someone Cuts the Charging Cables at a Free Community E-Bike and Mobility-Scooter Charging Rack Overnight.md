@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5030%20Zero-Coercion%20Scenario%20269%20-%20Someone%20Cuts%20the%20Charging%20Cables%20at%20a%20Free%20Community%20E-Bike%20and%20Mobility-Scooter%20Charging%20Rack%20Overnight.md).*
+
 # Zero-Coercion Scenario 269 - Someone Cuts the Charging Cables at a Free Community E-Bike and Mobility-Scooter Charging Rack Overnight
 
 ## Dawn Discovery Beside Severed Copper

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5033%20Zero-Coercion%20Scenario%20272%20-%20A%20Panicked%20Resident%20Locks%20Themselves%20Inside%20a%20Shared%20Community%20Tool%20Shed%20With%20a%20Running%20Gas%20Generator.md).*
+
 # Zero-Coercion Scenario 272 - A Panicked Resident Locks Themselves Inside a Shared Community Tool Shed With a Running Gas Generator
 
 ## Exhaust Fumes Behind a Latched Wooden Door

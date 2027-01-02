@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4983%20Zero-Coercion%20Scenario%20251%20-%20A%20Distressed%20Neighbor%20Throws%20Glass%20Jars%20Across%20the%20Only%20Paved%20Entryway%20to%20a%20Community%20Braille%20and%20Audio%20Library.md).*
+
 # Zero-Coercion Scenario 251 - A Distressed Neighbor Throws Glass Jars Across the Only Paved Entryway to a Community Braille and Audio Library
 
 ## Shattered Glass on the Tactile Path

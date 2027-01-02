@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4986%20Zero-Coercion%20Scenario%20254%20-%20Someone%20Cuts%20the%20Power%20Cord%20to%20the%20Portable%20Air%20Purifiers%20Inside%20a%20Wildfire-Smoke%20Community%20Shelter.md).*
+
 # Zero-Coercion Scenario 254 - Someone Cuts the Power Cord to the Portable Air Purifiers Inside a Wildfire-Smoke Community Shelter
 
 ## When the Hum of Clean Air Dies in a Gray Gym

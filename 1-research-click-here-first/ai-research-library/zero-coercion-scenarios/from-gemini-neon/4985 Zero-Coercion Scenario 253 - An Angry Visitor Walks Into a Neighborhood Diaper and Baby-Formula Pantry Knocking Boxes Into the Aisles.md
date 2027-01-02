@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4985%20Zero-Coercion%20Scenario%20253%20-%20An%20Angry%20Visitor%20Walks%20Into%20a%20Neighborhood%20Diaper%20and%20Baby-Formula%20Pantry%20Knocking%20Boxes%20Into%20the%20Aisles.md).*
+
 # Zero-Coercion Scenario 253 - An Angry Visitor Walks Into a Neighborhood Diaper and Baby-Formula Pantry Knocking Boxes Into the Aisles
 
 ## Cardboard Tumbling Between the Shelves

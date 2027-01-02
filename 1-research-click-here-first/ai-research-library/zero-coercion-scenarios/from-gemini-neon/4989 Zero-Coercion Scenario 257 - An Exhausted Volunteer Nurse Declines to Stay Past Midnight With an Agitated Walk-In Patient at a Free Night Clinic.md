@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4989%20Zero-Coercion%20Scenario%20257%20-%20An%20Exhausted%20Volunteer%20Nurse%20Declines%20to%20Stay%20Past%20Midnight%20With%20an%20Agitated%20Walk-In%20Patient%20at%20a%20Free%20Night%20Clinic.md).*
+
 # Zero-Coercion Scenario 257 - An Exhausted Volunteer Nurse Declines to Stay Past Midnight With an Agitated Walk-In Patient at a Free Night Clinic
 
 ## The Clock Strikes Twelve in a Quiet Waiting Room

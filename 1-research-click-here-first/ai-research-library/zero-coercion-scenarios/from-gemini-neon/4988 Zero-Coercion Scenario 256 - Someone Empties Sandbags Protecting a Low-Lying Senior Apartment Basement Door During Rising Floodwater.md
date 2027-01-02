@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4988%20Zero-Coercion%20Scenario%20256%20-%20Someone%20Empties%20Sandbags%20Protecting%20a%20Low-Lying%20Senior%20Apartment%20Basement%20Door%20During%20Rising%20Floodwater.md).*
+
 # Zero-Coercion Scenario 256 - Someone Empties Sandbags Protecting a Low-Lying Senior Apartment Basement Door During Rising Floodwater
 
 ## Muddy Water Against the Lower Steps

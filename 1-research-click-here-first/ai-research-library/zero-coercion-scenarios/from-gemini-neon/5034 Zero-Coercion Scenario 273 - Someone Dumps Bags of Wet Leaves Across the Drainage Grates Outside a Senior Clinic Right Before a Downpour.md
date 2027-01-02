@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5034%20Zero-Coercion%20Scenario%20273%20-%20Someone%20Dumps%20Bags%20of%20Wet%20Leaves%20Across%20the%20Drainage%20Grates%20Outside%20a%20Senior%20Clinic%20Right%20Before%20a%20Downpour.md).*
+
 # Zero-Coercion Scenario 273 - Someone Dumps Bags of Wet Leaves Across the Drainage Grates Outside a Senior Clinic Right Before a Downpour
 
 ## Heavy Rainclouds Over Clogged Curb Grates

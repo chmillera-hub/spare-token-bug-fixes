@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5029%20Zero-Coercion%20Scenario%20268%20-%20A%20Distressed%20Neighbor%20Throws%20Lawn%20Chairs%20Into%20the%20Only%20Shaded%20Courtyard%20Outside%20an%20Elder%20Day%20Program.md).*
+
 # Zero-Coercion Scenario 268 - A Distressed Neighbor Throws Lawn Chairs Into the Only Shaded Courtyard Outside an Elder Day Program
 
 ## Flying Plastic and Aluminum in a Sanctuary of Shade

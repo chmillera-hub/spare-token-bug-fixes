@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5035%20Zero-Coercion%20Scenario%20274%20-%20An%20Overwhelmed%20Volunteer%20Meal%20Coordinator%20Cancels%20Evening%20Dinner%20Service%20Mid-Prep%20and%20Walks%20Out%20in%20Tears.md).*
+
 # Zero-Coercion Scenario 274 - An Overwhelmed Volunteer Meal Coordinator Cancels Evening Dinner Service Mid-Prep and Walks Out in Tears
 
 ## Steam Rising Over Half-Chopped Vegetables

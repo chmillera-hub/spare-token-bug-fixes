@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4987%20Zero-Coercion%20Scenario%20255%20-%20A%20Panicked%20Driver%20Stops%20Crosswise%20Inside%20a%20Single-Lane%20Covered%20Bridge%20and%20Refuses%20to%20Back%20Out%20While%20Cars%20Wait.md).*
+
 # Zero-Coercion Scenario 255 - A Panicked Driver Stops Crosswise Inside a Single-Lane Covered Bridge and Refuses to Back Out While Cars Wait
 
 ## Headlights Trapped Between Timber Walls

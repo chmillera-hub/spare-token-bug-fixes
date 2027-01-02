@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5027%20Zero-Coercion%20Scenario%20266%20-%20An%20Agitated%20Person%20Blocks%20the%20Narrow%20Stairs%20Leading%20Down%20to%20a%20Basement%20Community%20Food%20Co-Op%20During%20Closing.md).*
+
 # Zero-Coercion Scenario 266 - An Agitated Person Blocks the Narrow Stairs Leading Down to a Basement Community Food Co-Op During Closing
 
 ## Closing Time at a Single Narrow Stairwell

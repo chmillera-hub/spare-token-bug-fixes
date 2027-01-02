@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4980%20Zero-Coercion%20Scenario%20248%20-%20Someone%20Unplugs%20the%20Shared%20Community%20Chest%20Freezer%20Inside%20a%20Rural%20Mutual-Aid%20Barn%20While%20Holding%20a%20Heavy%20Iron%20Rod.md).*
+
 # Zero-Coercion Scenario 248 - Someone Unplugs the Shared Community Chest Freezer Inside a Rural Mutual-Aid Barn While Holding a Heavy Iron Rod
 
 ## The Hum That Stops in the Cold Barn

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/5001-5500/5026%20Zero-Coercion%20Scenario%20265%20-%20Someone%20Unfastens%20the%20Wheelchair%20Tie-Down%20Straps%20Inside%20a%20Parked%20Community%20Paratransit%20Van%20While%20Shouting.md).*
+
 # Zero-Coercion Scenario 265 - Someone Unfastens the Wheelchair Tie-Down Straps Inside a Parked Community Paratransit Van While Shouting
 
 ## When a Parked Cabin Becomes a Pressure Chamber
