@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:59 AM CST · <a name="who-else-can-you-see-index-a"></a>[Who Else Can You See?](Reflection%20on%20Gemini%20Neon%204793.md#who-else-can-you-see-index-b)
+A gentle voice promises nobody has called the police. Somebody deciding whether to stay in reach of a friend might bet a great deal on that sentence.
+
 ### January 2, 2027 · 2:54 AM CST · <a name="please-leave-my-ad-out-of-the-paper-index-a"></a>[Please Leave My Ad Out of the Paper](Reflection%20on%20Gemini%20Neon%204608.md#please-leave-my-ad-out-of-the-paper-index-b)
 An invitation at a bus stop goes into the neighborhood news. Did the woman looking for a walking partner want a bigger audience?
 
