@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:11 AM CST · <a name="she-knows-why-the-dog-wont-come-index-a"></a>[She Knows Why the Dog Won’t Come](she-knows-why-the-dog-wont-come.md#she-knows-why-the-dog-wont-come-index-b)
+An armed man threatens to kill the dog unless his former partner comes home. Even a genuine offer to let the animal go may leave her the only person he’ll follow.
+
 ### January 2, 2027 · 2:08 AM CST · <a name="how-much-longer-do-you-need-me-to-stay-index-a"></a>[How Much Longer Do You Need Me to Stay?](how-much-longer-do-you-need-me-to-stay.md#how-much-longer-do-you-need-me-to-stay-index-b)
 A bonus for finding a good worker can give a company an extraordinary interest in what the worker knows about a friend’s rent.
 
