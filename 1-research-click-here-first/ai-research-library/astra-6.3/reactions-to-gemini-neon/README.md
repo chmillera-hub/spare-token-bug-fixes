@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:26 AM CST · <a name="we-take-it-down-tomorrow-index-a"></a>[We Take It Down Tomorrow](Reflection%20on%20Gemini%20Neon%204884.md#we-take-it-down-tomorrow-index-b)
+A person working the last night of a traveling fair would like to skip a good deal of the usual introduction. A defense of being in a hurry to make a friend.
+
 ### January 2, 2027 · 7:23 AM CST · <a name="the-quiet-i-asked-for-index-a"></a>[The Quiet I Asked For](Reflection%20on%20Gemini%20Neon%204888.md#the-quiet-i-asked-for-index-b)
 The neighbor who practiced the trumpet has died. What do you do with the excellent sleep you got last night?
 
