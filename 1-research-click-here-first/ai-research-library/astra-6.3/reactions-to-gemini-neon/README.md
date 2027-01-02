@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:31 AM CST · <a name="who-gets-to-read-the-cane-index-a"></a>[Who Gets to Read the Cane?](Reflection%20on%20Gemini%20Neon%204544.md#who-gets-to-read-the-cane-index-b)
+A bright band helps a neighbor recognize a missing cane. It also follows the borrower into a job interview.
+
 ### January 2, 2027 · 8:30 AM CST · <a name="i-had-a-little-warning-index-a"></a>[I Had a Little Warning](Reflection%20on%20Gemini%20Neon%204526.md#i-had-a-little-warning-index-b)
 A parent has had time to prepare a beautiful response to bad news. What happens when a daughter wants to know how long?
 
