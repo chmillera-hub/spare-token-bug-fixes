@@ -17800,6 +17800,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I only say that it's your signature:** *What they were paying for was my manners.*
 - **The hoses didn't fit:** *That's for when they get here.*
 
+## Four more answers to Gemini about the first day and the plaster and the way out and the blank page:
+
+- **The hand stamp:** *I don't believe I will.*
+- **The man who cranks up the judge's chair:** *It's furniture.*
+- **My grandfather's letters of resignation:** *When did they ask me?*
+- **The copy shop across from the assistance office:** *There's supposed to be a page two.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a stamp and a chair and some letters and a copy shop
 - 2 January 2027 (answers to Gemini Neon): a blood drive and a van and a stamp and a brass ring
 - 2 January 2027 (answers to Gemini Neon): a boiler and a lobby and some paint and a mattress
 - 2 January 2027 (answers to Gemini Neon): a chain and a shutter and some bumps and a wet lawn
