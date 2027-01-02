@@ -18362,6 +18362,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was the one in the bridge:** *She never said.*
 - **Let the basement have it:** *It was an ugly boiler*
 
+## Two more answers to Gemini about a nurse who went home at midnight:
+
+- **I was the last one in the waiting room:** *Somebody check his sugar.*
+- **Please stop telling my mother that she's an angel:** *GOOD JOB GOING HOME.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
