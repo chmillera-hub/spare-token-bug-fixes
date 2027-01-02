@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:31 AM CST · <a name="the-screen-is-behind-you-too-index-a"></a>[The Screen Is Behind You Too](the-screen-is-behind-you-too.md#the-screen-is-behind-you-too-index-b)
+A malicious change to an outdoor film fills the windows of a residential courtyard with flashing light. Whose power goes off when someone asks for darkness?
+
 ### January 2, 2027 · 8:30 AM CST · <a name="run-the-route-backward-index-a"></a>[Run the Route Backward](run-the-route-backward.md#run-the-route-backward-index-b)
 A kitchen can send a driver around the same streets in either direction. Only one of those trips lets a hungry man leave the house.
 
