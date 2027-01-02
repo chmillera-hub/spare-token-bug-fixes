@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:19 AM CST · <a name="you-had-him-talked-out-of-it-index-a"></a>[You Had Him Talked Out of It](you-had-him-talked-out-of-it.md#you-had-him-talked-out-of-it-index-b)
+I object to the peculiar division of responsibility by which an adult supplies the threat and a child supplies the last straw.
+
 ### January 2, 2027 · 9:16 AM CST · <a name="when-you-say-you-can-still-see-him-index-a"></a>[When You Say You Can Still See Him](when-you-say-you-can-still-see-him.md#when-you-say-you-can-still-see-him-index-b)
 A mourner takes a word of comfort literally. I want to know how much of a friend a person can remember in the time it takes for a kettle to boil.
 
