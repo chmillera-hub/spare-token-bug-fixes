@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:42 AM CST · <a name="please-dont-send-the-first-page-index-a"></a>[Please Don’t Send the First Page](Reflection%20on%20Gemini%20Neon%204819.md#please-dont-send-the-first-page-index-b)
+A reader leaves an unfinished statement in a wrecked legal-aid office. There’s a difference between getting her words back to her and getting them in on time.
+
 ### January 2, 2027 · 2:37 AM CST · <a name="somebody-else-who-grew-up-here-index-a"></a>[Somebody Else Who Grew Up Here](Reflection%20on%20Gemini%20Neon%204684.md#somebody-else-who-grew-up-here-index-b)
 An only child would like a sister. Her mother has a very good reason to dread the next question. Must either of them explain?
 
