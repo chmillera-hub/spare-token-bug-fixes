@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:45 AM CST · <a name="i-quit-on-a-full-freezer-index-a"></a>[I Quit on a Full Freezer](Reflection%20on%20Gemini%20Neon%204967.md#i-quit-on-a-full-freezer-index-b)
+Which part of a meal disappears when the cook quits, and who gets to tell the people who made it together?
+
 ### January 2, 2027 · 11:40 AM CST · <a name="he-wanted-the-orchard-index-a"></a>[He Wanted the Orchard](Reflection%20on%20Gemini%20Neon%205002.md#he-wanted-the-orchard-index-b)
 A man who drives a family off the land may be quite content to live without a good excuse. What becomes of the argument for following Christ if the fruit is excellent?
 
