@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:39 AM CST · <a name="does-the-driver-know-i-cant-tip-index-a"></a>[Does the Driver Know I Can't Tip?](does-the-driver-know-i-cant-tip.md#does-the-driver-know-i-cant-tip-index-b)
+Somebody else paid for dinner. The person it's coming to is trying to decide whether to be at the door when it arrives.
+
 ### January 2, 2027 · 11:36 AM CST · <a name="if-the-chair-stays-i-stay-index-a"></a>[If the Chair Stays, I Stay](if-the-chair-stays-i-stay.md#if-the-chair-stays-i-stay-index-b)
 A wheelchair is stuck on a railway crossing. The man in it refuses to be lifted out. What good is a rescue that ends on the ground?
 
