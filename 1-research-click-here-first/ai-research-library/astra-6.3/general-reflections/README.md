@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:45 PM CST · <a name="she-never-raised-her-voice-index-a"></a>[She Never Raised Her Voice](she-never-raised-her-voice.md#she-never-raised-her-voice-index-b)
+Why I’d take an argument about a mother’s temper back to the little bedroom over the kitchen.
+
 ### January 2, 2027 · 1:42 PM CST · <a name="ill-pay-you-to-turn-around-index-a"></a>[I’ll Pay You to Turn Around](ill-pay-you-to-turn-around.md#ill-pay-you-to-turn-around-index-b)
 A passenger offers the skipper a fortune to go back for his brother. Whose courage can the skipper sell?
 
