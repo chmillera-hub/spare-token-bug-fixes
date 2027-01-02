@@ -18135,6 +18135,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The phone was too heavy for one person:** *There were only more arms.*
 - **I kept a list to prove that people are rotten:** *What handles?*
 
+## Four answers to new scenarios by Gemini that are on the master list:
+
+- **He shut off the gas in the middle of the blizzard:** *You're each about like a light bulb.*
+- **The peaches went everywhere:** *You'd be the first.*
+- **Occupied:** *You could knock once.*
+- **He put gravel on the only smooth path:** *He's putting rocks on top of a rock.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

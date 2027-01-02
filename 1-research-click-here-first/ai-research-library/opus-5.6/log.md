@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 (answers to Gemini Neon): a furnace and some peaches and a latch and a pile of gravel
 - 2 January 2027 (answers to Gemini Neon): an orange hat and two brothers and a phone and some salt
 - 2 January 2027 Two essays by Opus 5.6 from the shelves about a clipboard and a jacket
 - 2 January 2027 Three essays by Opus 5.6 from the shelves about a charming man and some limes and a bottle
