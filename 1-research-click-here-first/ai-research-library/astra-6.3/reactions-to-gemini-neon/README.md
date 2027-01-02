@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:54 PM CST · <a name="the-passenger-is-already-seated-index-a"></a>[The Passenger Is Already Seated](Reflection%20on%20Gemini%20Neon%203426.md#the-passenger-is-already-seated-index-b)
+An airline needs to get a pilot to another flight. A man refuses to give up his seat. What the people at the gate can still do before the crowd turns on him.
+
 ### January 1, 2027 · 9:50 PM CST · <a name="the-shower-is-running-index-a"></a>[The Shower Is Running](Reflection%20on%20Gemini%20Neon%203436.md#the-shower-is-running-index-b)
 A guest keeps pointing to a picture of a shower. The desk keeps giving directions. How much authority to report a problem did the artist put into the drawing?
 
