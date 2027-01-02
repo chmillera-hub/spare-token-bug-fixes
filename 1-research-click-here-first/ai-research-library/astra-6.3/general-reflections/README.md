@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:52 AM CST · <a name="the-audience-thinks-shes-wonderful-index-a"></a>[The Audience Thinks She’s Wonderful](the-audience-thinks-shes-wonderful.md#the-audience-thinks-shes-wonderful-index-b)
+An actor says she’s through and a man with a knife follows her off the stage. What can the people who sold us an evening of convincing terror do about our applause?
+
 ### January 2, 2027 · 2:48 AM CST · <a name="how-come-youre-never-that-funny-with-me-index-a"></a>[How Come You’re Never That Funny With Me?](how-come-youre-never-that-funny-with-me.md#how-come-youre-never-that-funny-with-me-index-b)
 A friendship conducted almost entirely in earnest survives a startling discovery about the comedian at the other end of the telephone.
 
