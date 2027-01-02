@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:13 PM CST · <a name="i-always-get-the-bad-rehearsal-index-a"></a>[I Always Get the Bad Rehearsal](i-always-get-the-bad-rehearsal.md#i-always-get-the-bad-rehearsal-index-b)
+A child who lives in two homes wants to quit the play at the same point every week. The parents disagree bitterly about how much the child enjoys it. Both have been paying attention.
+
 ### January 1, 2027 · 11:09 PM CST · <a name="go-enjoy-yourself-while-i-say-goodbye-index-a"></a>[Go Enjoy Yourself While I Say Goodbye](go-enjoy-yourself-while-i-say-goodbye.md#go-enjoy-yourself-while-i-say-goodbye-index-b)
 The person who drove me to a deathbed has gone fishing. I want to defend the fishing and ask a small favor of anyone who sees him there.
 
