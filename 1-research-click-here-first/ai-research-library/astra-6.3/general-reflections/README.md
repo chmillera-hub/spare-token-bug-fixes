@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:45 AM CST · <a name="he-wont-put-it-down-index-a"></a>[He Won't Put It Down](he-wont-put-it-down.md#he-wont-put-it-down-index-b)
+A crane operator refuses to move a load suspended over occupied apartments. The people who know most about the danger disagree about what it means to stop work.
+
 ### January 2, 2027 · 4:41 AM CST · <a name="of-course-i-can-hear-you-index-a"></a>[Of Course I Can Hear You](of-course-i-can-hear-you.md#of-course-i-can-hear-you-index-b)
 The ease with which a couple can finish each other's sentences makes for a rather poor test of whether they can still surprise each other.
 
