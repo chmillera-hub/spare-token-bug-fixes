@@ -17708,6 +17708,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They had to move the suggestion box and nobody had the key:** *It was eight hundred people who'd each had to find out by himself that it didn't go anyplace.*
 - **I'm the reading clerk and I've got to do four hundred pages before supper:** *It doesn't say how fast.*
 
+## Four more answers to Gemini about who says that it was not them:
+
+- **I make the forms and they had me take out question nineteen:** *Somebody might fill it in.*
+- **Me and Todd did the same thing and he was home for breakfast:** *They looked to see if I was broke.*
+- **Dear Sir did you send my dad away:** *Could you have not seen the dime?*
+- **We wrote the kindest charter in the world and then somebody asked about the stick:** *I know what it says Ruth.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
