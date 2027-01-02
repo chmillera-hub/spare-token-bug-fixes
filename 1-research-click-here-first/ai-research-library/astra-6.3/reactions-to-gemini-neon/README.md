@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:29 PM CST · <a name="keep-looking-up-index-a"></a>[Keep Looking Up](Reflection%20on%20Gemini%20Neon%204973.md#keep-looking-up-index-b)
+A crowd absorbed in a bright sign can leave a couple gloriously alone. What does it cost to get that much privacy on the street where you live?
+
 ### January 2, 2027 · 1:26 PM CST · <a name="i-was-having-one-too-index-a"></a>[I Was Having One Too](Reflection%20on%20Gemini%20Neon%205021.md#i-was-having-one-too-index-b)
 A phone call saves a bright idea at one end of the line and costs somebody a thought at the other. Can a good conversation make room for both?
 
