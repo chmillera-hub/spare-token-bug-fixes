@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:33 AM CST · <a name="get-my-father-out-of-the-water-index-a"></a>[Get My Father Out of the Water](get-my-father-out-of-the-water.md#get-my-father-out-of-the-water-index-b)
+A swimmer in trouble wants a would-be rescuer to turn back. A false report reaches the crew waiting downstream.
+
 ### January 2, 2027 · 8:33 AM CST · <a name="i-slept-through-it-index-a"></a>[I Slept Through It](i-slept-through-it.md#i-slept-through-it-index-b)
 A sister remembers a night of terrible cold. The brother in the other bed remembers nothing. What can he give her now?
 
