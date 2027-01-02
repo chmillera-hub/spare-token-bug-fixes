@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:22 AM CST · <a name="we-used-to-be-the-ones-who-said-welcome-index-a"></a>[We Used to Be the Ones Who Said Welcome](we-used-to-be-the-ones-who-said-welcome.md#we-used-to-be-the-ones-who-said-welcome-index-b)
+Two congregations share a building. A newcomer asks whether she can hold a funeral there, and an old member discovers what happened to his church.
+
 ### January 2, 2027 · 3:18 AM CST · <a name="i-cant-be-your-witness-index-a"></a>[I Can’t Be Your Witness](i-cant-be-your-witness.md#i-cant-be-your-witness-index-b)
 An armed relative threatens the bride’s brother if she refuses to marry. A witness hears the threat. I object to asking the bride for a public demonstration of courage.
 
