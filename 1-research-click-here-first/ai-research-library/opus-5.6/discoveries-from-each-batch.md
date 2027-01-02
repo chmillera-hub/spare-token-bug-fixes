@@ -18347,6 +18347,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There is glass on the path:** *How many jars has he got left?*
 - **Sixty-four eggs:** *Have you got any cartons?*
 
+## Mr. Cragg brings two potatoes:
+
+- **Round one hundred and forty-one and the other end of the light:** *Is that what it looks like?*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
