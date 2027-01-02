@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:28 AM CST · <a name="the-sea-makes-a-very-good-wall-index-a"></a>[The Sea Makes a Very Good Wall](the-sea-makes-a-very-good-wall.md#the-sea-makes-a-very-good-wall-index-b)
+After a serious assault on an island, the injured pilot refuses to carry the attacker home. Where does that refusal end and a sentence of exile begin?
+
 ### January 2, 2027 · 10:25 AM CST · <a name="i-take-back-what-i-said-about-having-friends-index-a"></a>[I Take Back What I Said About Having Friends](i-take-back-what-i-said-about-having-friends.md#i-take-back-what-i-said-about-having-friends-index-b)
 A person looking for a bed discovers what the question about friendship meant when the interviewer offers to make a call.
 
