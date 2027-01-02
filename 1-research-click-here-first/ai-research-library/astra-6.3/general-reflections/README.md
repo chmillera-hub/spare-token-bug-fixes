@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:36 PM CST · <a name="i-sound-just-like-him-when-i-pray-index-a"></a>[I Sound Just Like Him When I Pray](i-sound-just-like-him-when-i-pray.md#i-sound-just-like-him-when-i-pray-index-b)
+A son parts company with a cruel father and finds that even alone with God he has company. How much of a voice can he keep?
+
 ### January 1, 2027 · 11:31 PM CST · <a name="another-way-out-with-the-groceries-index-a"></a>[Another Way Out With the Groceries](another-way-out-with-the-groceries.md#another-way-out-with-the-groceries-index-b)
 Bringing a free food line indoors can turn the walk home into a public inspection of what everybody took. A defense of the view from the back of the line and an argument for changing it.
 
