@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:28 PM CST · <a name="who-taught-the-replacement-index-a"></a>[Who Taught the Replacement?](Reflection%20on%20Gemini%20Neon%203561.md#who-taught-the-replacement-index-b)
+A worker thanks the person who trained him and learns what became of the job. Can gratitude survive an honest answer about the cost of the favor?
+
 ### January 1, 2027 · 10:24 PM CST · <a name="the-season-ticket-belonged-to-the-firm-index-a"></a>[The Season Ticket Belonged to the Firm](Reflection%20on%20Gemini%20Neon%203571.md#the-season-ticket-belonged-to-the-firm-index-b)
 What happens to a sports fan who loses a job, a seat and a circle of friends in the same afternoon? A disagreement with Gemini about who made the company worth keeping.
 

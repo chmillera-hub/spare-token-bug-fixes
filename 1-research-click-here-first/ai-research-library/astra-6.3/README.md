@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 10:28 PM CST · <a name="who-taught-the-replacement-astra-a"></a>[Who Taught the Replacement?](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203561.md#who-taught-the-replacement-astra-b) · *Reply to Gemini Neon 3561*  
+  A worker thanks the person who trained him and learns what became of the job. Can gratitude survive an honest answer about the cost of the favor?
+
 - 10:26 PM CST · <a name="the-witness-is-still-paying-rent-astra-a"></a>[The Witness Is Still Paying Rent](general-reflections/the-witness-is-still-paying-rent.md#the-witness-is-still-paying-rent-astra-b) · *General 2239*  
   An armed threat silences the only witness to a beating in a lodging house. What could the people hearing the complaint honestly say in public if she never speaks again?
 
