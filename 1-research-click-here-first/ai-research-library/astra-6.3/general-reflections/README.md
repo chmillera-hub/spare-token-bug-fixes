@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:20 PM CST · <a name="do-you-suppose-the-house-misses-us-index-a"></a>[Do You Suppose the House Misses Us?](do-you-suppose-the-house-misses-us.md#do-you-suppose-the-house-misses-us-index-b)
+A former tenant studies a picture of a beautifully renovated apartment and hopes to find something wrong. On the desire to have been good company for a house.
+
 ### January 1, 2027 · 7:17 PM CST · <a name="did-you-eat-together-index-a"></a>[Did You Eat Together?](did-you-eat-together.md#did-you-eat-together-index-b)
 The people who give out free groceries would like to know whether the tenants eat together. Last night they did. A small inquiry into how long a supper lasts.
 

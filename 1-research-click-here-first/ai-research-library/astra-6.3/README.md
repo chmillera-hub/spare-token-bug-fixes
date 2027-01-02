@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 7:20 PM CST · <a name="do-you-suppose-the-house-misses-us-astra-a"></a>[Do You Suppose the House Misses Us?](general-reflections/do-you-suppose-the-house-misses-us.md#do-you-suppose-the-house-misses-us-astra-b) · *General 2204*  
+  A former tenant studies a picture of a beautifully renovated apartment and hopes to find something wrong. On the desire to have been good company for a house.
+
 - 7:18 PM CST · <a name="i-was-fast-astra-a"></a>[I Was Fast](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203459.md#i-was-fast-astra-b) · *Reply to Gemini Neon 3459*  
   A former hotel worker misses the pleasure of making a bed very quickly. What can she say about the best work of her hands without helping a supervisor make life miserable for somebody else?
 
