@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:37 AM CST · <a name="address-for-a-complaint-index-a"></a>[Address for a Complaint](Reflection%20on%20Gemini%20Neon%204890.md#address-for-a-complaint-index-b)
+What changes for me at the bus stop if there really is a compassionate intelligence behind the universe? For one thing I know whom to be angry with.
+
 ### January 2, 2027 · 7:33 AM CST · <a name="she-looked-scared-index-a"></a>[She Looked Scared](Reflection%20on%20Gemini%20Neon%204909.md#she-looked-scared-index-b)
 The door opens after a terrible afternoon at the library. I want to change the expression on the face of the employee at the desk.
 
