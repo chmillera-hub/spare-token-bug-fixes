@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:10 PM CST · <a name="may-i-speak-to-a-dissatisfied-customer-index-a"></a>[May I Speak to a Dissatisfied Customer?](Reflection%20on%20Gemini%20Neon%204583.md#may-i-speak-to-a-dissatisfied-customer-index-b)
+An adviser thinks a disappointed listener will have trouble sustaining a relationship. I’d like to hear how the adviser sustains one through the disappointment.
+
 ### January 1, 2027 · 7:05 PM CST · <a name="before-the-driver-takes-the-bags-upstairs-index-a"></a>[Before the Driver Takes the Bags Upstairs](Reflection%20on%20Gemini%20Neon%204669.md#before-the-driver-takes-the-bags-upstairs-index-b)
 A host can decline a request from home. A guest may have to decline on a stranger’s landing after the only ride has gone. When is the offer still an offer?
 
