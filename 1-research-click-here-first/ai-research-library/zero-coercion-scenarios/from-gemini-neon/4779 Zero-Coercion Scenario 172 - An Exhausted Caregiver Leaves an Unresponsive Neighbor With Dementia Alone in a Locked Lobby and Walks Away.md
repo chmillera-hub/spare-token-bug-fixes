@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4779%20Zero-Coercion%20Scenario%20172%20-%20An%20Exhausted%20Caregiver%20Leaves%20an%20Unresponsive%20Neighbor%20With%20Dementia%20Alone%20in%20a%20Locked%20Lobby%20and%20Walks%20Away.md).*
+
 # Zero-Coercion Scenario 172 - An Exhausted Caregiver Leaves an Unresponsive Neighbor With Dementia Alone in a Locked Lobby and Walks Away
 
 ## Quiet Glass and a Disappearing Coat

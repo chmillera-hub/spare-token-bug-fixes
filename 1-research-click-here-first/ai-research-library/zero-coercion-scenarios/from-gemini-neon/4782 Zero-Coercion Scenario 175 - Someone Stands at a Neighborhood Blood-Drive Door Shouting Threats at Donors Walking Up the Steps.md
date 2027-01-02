@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4782%20Zero-Coercion%20Scenario%20175%20-%20Someone%20Stands%20at%20a%20Neighborhood%20Blood-Drive%20Door%20Shouting%20Threats%20at%20Donors%20Walking%20Up%20the%20Steps.md).*
+
 # Zero-Coercion Scenario 175 - Someone Stands at a Neighborhood Blood-Drive Door Shouting Threats at Donors Walking Up the Steps
 
 ## Shouting on the Front Steps of the Community Hall

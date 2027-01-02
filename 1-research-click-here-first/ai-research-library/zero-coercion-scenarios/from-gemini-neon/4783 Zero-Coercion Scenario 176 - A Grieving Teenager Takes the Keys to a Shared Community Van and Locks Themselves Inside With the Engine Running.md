@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4783%20Zero-Coercion%20Scenario%20176%20-%20A%20Grieving%20Teenager%20Takes%20the%20Keys%20to%20a%20Shared%20Community%20Van%20and%20Locks%20Themselves%20Inside%20With%20the%20Engine%20Running.md).*
+
 # Zero-Coercion Scenario 176 - A Grieving Teenager Takes the Keys to a Shared Community Van and Locks Themselves Inside With the Engine Running
 
 ## Exhaust Plumes in a Quiet Parking Bay

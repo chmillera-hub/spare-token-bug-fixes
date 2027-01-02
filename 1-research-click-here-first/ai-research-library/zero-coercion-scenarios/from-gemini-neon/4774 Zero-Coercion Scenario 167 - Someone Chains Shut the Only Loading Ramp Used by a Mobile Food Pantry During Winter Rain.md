@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4774%20Zero-Coercion%20Scenario%20167%20-%20Someone%20Chains%20Shut%20the%20Only%20Loading%20Ramp%20Used%20by%20a%20Mobile%20Food%20Pantry%20During%20Winter%20Rain.md).*
+
 # Zero-Coercion Scenario 167 - Someone Chains Shut the Only Loading Ramp Used by a Mobile Food Pantry During Winter Rain
 
 ## The Cold Wet Morning at the Curbs

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4781%20Zero-Coercion%20Scenario%20174%20-%20A%20Panicked%20Tenant%20Pulls%20a%20Smoke-Filled%20Mattress%20Into%20the%20Only%20Hallway%20Outside%20Three%20Ground-Floor%20Apartments.md).*
+
 # Zero-Coercion Scenario 174 - A Panicked Tenant Pulls a Smoke-Filled Mattress Into the Only Hallway Outside Three Ground-Floor Apartments
 
 ## Acrid Smoke in a Single Corridor

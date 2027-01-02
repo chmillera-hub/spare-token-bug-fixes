@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4780%20Zero-Coercion%20Scenario%20173%20-%20Someone%20Throws%20Paint%20Cans%20Into%20a%20Community%20Drinking-Water%20Rain%20Cistern%20Before%20a%20Dry%20Week.md).*
+
 # Zero-Coercion Scenario 173 - Someone Throws Paint Cans Into a Community Drinking-Water Rain Cistern Before a Dry Week
 
 ## Swirling Pigment in the Reserve Tank

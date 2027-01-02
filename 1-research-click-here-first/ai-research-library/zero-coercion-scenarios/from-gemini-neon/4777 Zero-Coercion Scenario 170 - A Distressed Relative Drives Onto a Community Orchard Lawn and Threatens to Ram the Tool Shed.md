@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4777%20Zero-Coercion%20Scenario%20170%20-%20A%20Distressed%20Relative%20Drives%20Onto%20a%20Community%20Orchard%20Lawn%20and%20Threatens%20to%20Ram%20the%20Tool%20Shed.md).*
+
 # Zero-Coercion Scenario 170 - A Distressed Relative Drives Onto a Community Orchard Lawn and Threatens to Ram the Tool Shed
 
 ## Tire Tracks Across the Clover

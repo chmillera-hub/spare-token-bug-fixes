@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4778%20Zero-Coercion%20Scenario%20171%20-%20Someone%20Turns%20Off%20the%20Main%20Heating%20Boiler%20Valve%20of%20a%20Twenty-Unit%20Cooperative%20Building%20at%20Midnight.md).*
+
 # Zero-Coercion Scenario 171 - Someone Turns Off the Main Heating Boiler Valve of a Twenty-Unit Cooperative Building at Midnight
 
 ## Radiators Clicking Cold in the Dark

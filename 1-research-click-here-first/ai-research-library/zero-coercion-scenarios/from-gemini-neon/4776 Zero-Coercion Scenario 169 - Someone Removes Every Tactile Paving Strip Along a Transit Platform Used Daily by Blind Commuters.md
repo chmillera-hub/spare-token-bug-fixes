@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4776%20Zero-Coercion%20Scenario%20169%20-%20Someone%20Removes%20Every%20Tactile%20Paving%20Strip%20Along%20a%20Transit%20Platform%20Used%20Daily%20by%20Blind%20Commuters.md).*
+
 # Zero-Coercion Scenario 169 - Someone Removes Every Tactile Paving Strip Along a Transit Platform Used Daily by Blind Commuters
 
 ## Smooth Concrete Above a Live Track

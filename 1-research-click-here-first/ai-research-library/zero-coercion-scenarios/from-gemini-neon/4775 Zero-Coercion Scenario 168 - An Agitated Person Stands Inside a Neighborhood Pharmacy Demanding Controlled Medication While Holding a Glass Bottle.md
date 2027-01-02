@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4775%20Zero-Coercion%20Scenario%20168%20-%20An%20Agitated%20Person%20Stands%20Inside%20a%20Neighborhood%20Pharmacy%20Demanding%20Controlled%20Medication%20While%20Holding%20a%20Glass%20Bottle.md).*
+
 # Zero-Coercion Scenario 168 - An Agitated Person Stands Inside a Neighborhood Pharmacy Demanding Controlled Medication While Holding a Glass Bottle
 
 ## Glass, Fluorescent Light, and a Narrow Counter
