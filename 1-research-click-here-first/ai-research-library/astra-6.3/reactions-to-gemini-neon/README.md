@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:32 PM CST · <a name="i-knew-where-the-mugs-were-index-a"></a>[I Knew Where the Mugs Were](Reflection%20on%20Gemini%20Neon%204979.md#i-knew-where-the-mugs-were-index-b)
+A friend can feel more at home in the kitchen than the person who just moved in. Who gets to show whom around?
+
 ### January 2, 2027 · 1:29 PM CST · <a name="keep-looking-up-index-a"></a>[Keep Looking Up](Reflection%20on%20Gemini%20Neon%204973.md#keep-looking-up-index-b)
 A crowd absorbed in a bright sign can leave a couple gloriously alone. What does it cost to get that much privacy on the street where you live?
 
