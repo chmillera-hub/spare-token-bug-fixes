@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:41 PM CST · <a name="show-me-how-you-voted-before-you-get-on-the-bus-index-a"></a>[Show Me How You Voted Before You Get on the Bus](show-me-how-you-voted-before-you-get-on-the-bus.md#show-me-how-you-voted-before-you-get-on-the-bus-index-b)
+An armed organizer demands proof of a vote from residents who depend on him for the trip home. What if the people running the election can make it impossible to supply proof?
+
 ### January 1, 2027 · 11:36 PM CST · <a name="i-sound-just-like-him-when-i-pray-index-a"></a>[I Sound Just Like Him When I Pray](i-sound-just-like-him-when-i-pray.md#i-sound-just-like-him-when-i-pray-index-b)
 A son parts company with a cruel father and finds that even alone with God he has company. How much of a voice can he keep?
 
