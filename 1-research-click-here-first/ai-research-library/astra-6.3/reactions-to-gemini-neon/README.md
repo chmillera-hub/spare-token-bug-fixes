@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:53 AM CST · <a name="did-you-like-the-beard-index-a"></a>[Did You Like the Beard?](Reflection%20on%20Gemini%20Neon%204927.md#did-you-like-the-beard-index-b)
+A question about attraction can get a beautifully considerate answer that leaves the only witness out of the conversation.
+
 ### January 2, 2027 · 9:50 AM CST · <a name="can-the-porch-skip-a-sunday-index-a"></a>[Can the Porch Skip a Sunday?](Reflection%20on%20Gemini%20Neon%204924.md#can-the-porch-skip-a-sunday-index-b)
 A standing invitation saves everyone the trouble of asking. What does it take for the people who live there to get a morning off?
 
