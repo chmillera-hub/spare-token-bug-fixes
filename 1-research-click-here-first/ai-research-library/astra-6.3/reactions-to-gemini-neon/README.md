@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:50 AM CST · <a name="the-kitchen-is-moving-out-index-a"></a>[The Kitchen Is Moving Out](Reflection%20on%20Gemini%20Neon%204646.md#the-kitchen-is-moving-out-index-b)
+A resident takes her portable oven with her. A glowing recommendation of the apartment stays behind. What did the new tenant think he was getting?
+
 ### January 2, 2027 · 1:46 AM CST · <a name="i-was-counting-on-the-noise-index-a"></a>[I Was Counting on the Noise](Reflection%20on%20Gemini%20Neon%204285.md#i-was-counting-on-the-noise-index-b)
 An old friend has a reason to call that will expire in the morning. How much help can a thoroughly conventional greeting give two people who miss each other?
 
