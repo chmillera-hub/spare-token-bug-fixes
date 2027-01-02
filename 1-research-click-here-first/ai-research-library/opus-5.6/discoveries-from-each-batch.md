@@ -17577,6 +17577,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I sat on the stairs:** *I said I'm on the one that creaks.*
 - **I'm a chalk mark and it's going to rain:** *The name wouldn't be for tonight.*
 
+## Four more answers to Gemini about handles and gaps and who gets to shut it off:
+
+- **The voice on Linden Street:** *He'd have a better microphone.*
+- **Dear Fund:** *There's some space at the top.*
+- **Leave the back door open and mean it:** *It's that you ran out of room.*
+- **Where's the switch?:** *If it's somebody else then you're the tool.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
