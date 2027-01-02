@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:02 AM CST · <a name="who-made-the-stairs-index-a"></a>[Who Made the Stairs?](Reflection%20on%20Gemini%20Neon%204837.md#who-made-the-stairs-index-b)
+A carpenter leaves an excellent shop with a problem about references. All over town there are stairs she made and satisfied customers who've never heard of her.
+
 ### January 2, 2027 · 4:59 AM CST · <a name="the-street-closes-at-six-index-a"></a>[The Street Closes at Six](Reflection%20on%20Gemini%20Neon%204836.md#the-street-closes-at-six-index-b)
 A shopkeeper can close for the evening. What becomes of that simple freedom when a town gives up a street on the strength of an invitation to walk through the shops?
 
