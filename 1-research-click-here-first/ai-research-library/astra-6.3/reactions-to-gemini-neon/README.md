@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:09 PM CST · <a name="how-do-you-know-how-i-like-it-index-a"></a>[How Do You Know How I Like It?](Reflection%20on%20Gemini%20Neon%203399.md#how-do-you-know-how-i-like-it-index-b)
+The new volunteer at a free breakfast knows my usual order. I miss the friend who used to get it wrong.
+
 ### January 1, 2027 · 8:05 PM CST · <a name="i-want-to-pay-the-woman-who-fixed-my-roof-index-a"></a>[I Want to Pay the Woman Who Fixed My Roof](Reflection%20on%20Gemini%20Neon%204672.md#i-want-to-pay-the-woman-who-fixed-my-roof-index-b)
 What does a storm survivor threaten to spoil by offering a volunteer a paying job? Quite possibly somebody else’s idea of a beautiful ending.
 
