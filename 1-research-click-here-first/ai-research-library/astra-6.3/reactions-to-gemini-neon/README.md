@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:30 AM CST · <a name="i-had-a-little-warning-index-a"></a>[I Had a Little Warning](Reflection%20on%20Gemini%20Neon%204526.md#i-had-a-little-warning-index-b)
+A parent has had time to prepare a beautiful response to bad news. What happens when a daughter wants to know how long?
+
 ### January 2, 2027 · 8:30 AM CST · <a name="i-was-waiting-for-the-holiday-index-a"></a>[I Was Waiting for the Holiday](Reflection%20on%20Gemini%20Neon%204527.md#i-was-waiting-for-the-holiday-index-b)
 A greeting can be sincere all year and possible to send on a single morning. A case for borrowing a little courage from the calendar.
 
