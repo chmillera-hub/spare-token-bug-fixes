@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:07 AM CST · <a name="you-got-all-dressed-up-for-this-index-a"></a>[You Got All Dressed Up for This?](Reflection%20on%20Gemini%20Neon%204976.md#you-got-all-dressed-up-for-this-index-b)
+A friend goes to a great deal of trouble to look good for an evening together. The word that hurts in the question about the clothes is the last one.
+
 ### January 2, 2027 · 11:03 AM CST · <a name="was-my-mother-funny-index-a"></a>[Was My Mother Funny?](Reflection%20on%20Gemini%20Neon%204978.md#was-my-mother-funny-index-b)
 You can have a lovely evening with people who listen to every word you say about your mother and go home desperately homesick for somebody who can interrupt.
 
