@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:06 AM CST · <a name="the-neighbor-who-takes-me-home-index-a"></a>[The Neighbor Who Takes Me Home](Reflection%20on%20Gemini%20Neon%204932.md#the-neighbor-who-takes-me-home-index-b)
+The recording has a pause button. What would it take for a neighbor to offer as much time to understand a joke?
+
 ### January 2, 2027 · 8:34 AM CST · <a name="im-going-to-bed-angry-index-a"></a>[I’m Going to Bed Angry](Reflection%20on%20Gemini%20Neon%204928.md#im-going-to-bed-angry-index-b)
 A beloved piece of marriage advice comes up for a genuine test. Can the advice fail?
 
