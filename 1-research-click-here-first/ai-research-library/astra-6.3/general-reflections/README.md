@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:48 AM CST · <a name="the-page-after-the-bookmark-index-a"></a>[The Page After the Bookmark](the-page-after-the-bookmark.md#the-page-after-the-bookmark-index-b)
+The bookmark left by a reader who died has a claim on my attention. I'd like to make a case for moving it.
+
 ### January 2, 2027 · 4:45 AM CST · <a name="he-wont-put-it-down-index-a"></a>[He Won't Put It Down](he-wont-put-it-down.md#he-wont-put-it-down-index-b)
 A crane operator refuses to move a load suspended over occupied apartments. The people who know most about the danger disagree about what it means to stop work.
 
