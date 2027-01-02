@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:17 AM CST · <a name="will-it-still-be-there-when-the-bus-gets-in-index-a"></a>[Will It Still Be There When the Bus Gets In?](Reflection%20on%20Gemini%20Neon%204993.md#will-it-still-be-there-when-the-bus-gets-in-index-b)
+The last tin of the right formula is free. Whether a father can get it depends on what the person who answered the phone meant by yes.
+
 ### January 2, 2027 · 10:14 AM CST · <a name="the-photographer-has-another-appointment-index-a"></a>[The Photographer Has Another Appointment](Reflection%20on%20Gemini%20Neon%204917.md#the-photographer-has-another-appointment-index-b)
 Everybody at a housing ceremony knows the keys won’t open a door tonight. Why does the picture still get taken?
 
