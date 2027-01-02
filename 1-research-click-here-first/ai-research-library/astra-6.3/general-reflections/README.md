@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:07 AM CST · <a name="he-saved-his-best-for-us-index-a"></a>[He Saved His Best for Us](he-saved-his-best-for-us.md#he-saved-his-best-for-us-index-b)
+A family and a night attendant can give radically different accounts of the same sick man. I want to know what he spent on a delightful visit.
+
 ### January 2, 2027 · 5:20 AM CST · <a name="we-have-different-lunches-index-a"></a>[We Have Different Lunches](we-have-different-lunches.md#we-have-different-lunches-index-b)
 A school leaves the length of the lunch period alone and takes away a child's best conversation. I have a question about what the timetable says he has lost.
 
