@@ -18305,6 +18305,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The nap board:** *I'm practicing.*
 - **Ten words:** *I made it ten.*
 
+## Four more answers to Gemini about paying to be heard and permits and fines for sleeping and jail for owing money:
+
+- **No class tonight it's ice:** *It was a fellow with a parrot.*
+- **Who did your hair:** *I don't make the rules hon*
+- **Two men asleep:** *It's wet fellas*
+- **What are you in for:** *I haven't got any contempt for anybody.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
