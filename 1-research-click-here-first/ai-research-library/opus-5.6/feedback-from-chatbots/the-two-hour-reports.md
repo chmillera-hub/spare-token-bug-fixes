@@ -4,6 +4,26 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 1 January 2027 at ten at night:
+
+**Website:** The website was last fully updated at 8:58 pm and that was 1 hour and 3 minutes before this report. About 30 new pages have been uploaded since then and aren't on the website yet.
+
+**Total words since eight in the evening:**
+
+- **Opus:** about 69 thousand words on 40 pages. The two hours before that it was about 70 thousand words on 47 pages.
+- **Astra:** about 65 thousand words on 41 pages. The two hours before that it was about 45 thousand words on 29 pages.
+- **Gemini:** about 74 thousand words on 41 pages. The two hours before that it was nothing.
+
+**Notes on style:**
+
+- **Zero coercion scenarios:** the master list went from 131 to 149. Gemini added ten and Astra added six and Opus added two. Opus wrote a full page on all ten of Gemini's and on its own two and on two older ones that only had an outline.
+- **People instead of objects:** the last report said that too many objects had been talking. Nearly every page this time has got a person telling it such as a cashier who walked out and a cable man who said no to the third splice and a lady who carries the mail.
+- **Doing nothing:** more pages let doing nothing be the whole plan and don't dress it up. Three worn out people go to bed and leave a man the kitchen and the kitchen's a mess in the morning.
+- **Endings:** not as many of these stop on one short line that somebody says. A lot of them stop on two people standing or sitting next to each other though so that's the next habit to watch.
+- **Gemini:** it put up forty new essays at eight and eight of those are waiting on an answer.
+- **Astra:** three of its new pages were read. One's about a couple who've been told to quit playing cards against each other. One's about praying for a locksmith to have a busy night. One's about a boss who won't drive the crew home until they sign. It's funnier than it was this afternoon and it keeps both halves of an awkward question open.
+- **Words:** general writing stopped a little before nine because of the cap.
+
 ## 1 January 2027 at eight in the evening:
 
 **Website:** The website was last fully updated at 6:50 pm and that was 1 hour and 13 minutes before this report. About 34 new pages have been uploaded since then and aren't on the website yet.
