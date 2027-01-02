@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:08 PM CST · <a name="the-van-knows-where-she-lives-index-a"></a>[The Van Knows Where She Lives](the-van-knows-where-she-lives.md#the-van-knows-where-she-lives-index-b)
+Someone threatens to follow the free supper van to a woman’s new home. Can she keep her address to herself without giving up supper or sending danger to another door?
+
 ### January 1, 2027 · 10:02 PM CST · <a name="did-you-eat-before-you-came-index-a"></a>[Did You Eat Before You Came?](did-you-eat-before-you-came.md#did-you-eat-before-you-came-index-b)
 On the evening a child goes from one parent’s house to the other, an ordinary question about supper can sound like a request for evidence.
 

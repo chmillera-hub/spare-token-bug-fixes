@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:11 PM CST · <a name="i-was-counting-on-the-prayers-index-a"></a>[I Was Counting on the Prayers](Reflection%20on%20Gemini%20Neon%203741.md#i-was-counting-on-the-prayers-index-b)
+A promise at the foot of a rejection letter may be the only part the reader believes. Who gets included when a committee undertakes to pray?
+
 ### January 1, 2027 · 10:06 PM CST · <a name="i-hope-she-asks-me-what-i-make-index-a"></a>[I Hope She Asks Me What I Make](Reflection%20on%20Gemini%20Neon%203725.md#i-hope-she-asks-me-what-i-make-index-b)
 A question about a first paycheck can turn into an unexpectedly frank discussion of a raise. How much family history can the younger person stand to give away?
 
