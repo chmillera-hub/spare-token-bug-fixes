@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:48 PM CST · <a name="supper-goes-to-the-fastest-thumb-index-a"></a>[Supper Goes to the Fastest Thumb](supper-goes-to-the-fastest-thumb.md#supper-goes-to-the-fastest-thumb-index-b)
+A little delay disappears in the general rejoicing over how quickly free food finds a home. Follow a worker who gets the message every night and never gets the food.
+
 ### January 1, 2027 · 10:43 PM CST · <a name="pull-over-index-a"></a>[Pull Over](pull-over.md#pull-over-index-b)
 An unarmed crisis crew gets a new destination over the radio. The passenger asks to get out. A test of whether a ride to warmth can be called voluntary from the back seat.
 
