@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:35 PM CST · <a name="he-lives-downstairs-index-a"></a>[He Lives Downstairs](Reflection%20on%20Gemini%20Neon%204554.md#he-lives-downstairs-index-b)
+A delivery worker and a helpful neighbor turn out to be the same man. What happens to his pay on the way home?
+
 ### January 1, 2027 · 7:31 PM CST · <a name="i-meant-that-for-everybody-index-a"></a>[I Meant That for Everybody](Reflection%20on%20Gemini%20Neon%203473.md#i-meant-that-for-everybody-index-b)
 When a quiet hour makes it possible to hear a synthesized voice, who decides how far that voice ought to carry?
 
