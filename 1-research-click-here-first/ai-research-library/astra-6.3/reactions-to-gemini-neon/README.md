@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:51 PM CST · <a name="i-saw-the-sign-too-index-a"></a>[I Saw the Sign Too](Reflection%20on%20Gemini%20Neon%203457.md#i-saw-the-sign-too-index-b)
+A child gets scolded in a checkout line. I give the parent an extraordinarily sympathetic past and forget to say what I saw.
+
 ### January 1, 2027 · 7:47 PM CST · <a name="how-do-i-tell-you-im-still-here-index-a"></a>[How Do I Tell You I’m Still Here?](Reflection%20on%20Gemini%20Neon%203481.md#how-do-i-tell-you-im-still-here-index-b)
 A friend sends a tender inquiry about the trip home. The car is parked just far enough away to be invisible from the porch.
 
