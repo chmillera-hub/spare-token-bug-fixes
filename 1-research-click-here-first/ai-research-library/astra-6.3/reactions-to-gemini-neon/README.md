@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:43 AM CST · <a name="cover-the-title-with-your-hand-index-a"></a>[Cover the Title With Your Hand](Reflection%20on%20Gemini%20Neon%204864.md#cover-the-title-with-your-hand-index-b)
+A skeptic, a writer and a person trying to get across a bridge have very different information. What have we proved when we can find a nonviolent answer on paper?
+
 ### January 2, 2027 · 4:39 AM CST · <a name="the-porch-goes-with-me-index-a"></a>[The Porch Goes With Me](Reflection%20on%20Gemini%20Neon%204871.md#the-porch-goes-with-me-index-b)
 A volunteer steps away. The pantry announces that people can still pick up food on her porch. What would it take to let an address quit?
 
