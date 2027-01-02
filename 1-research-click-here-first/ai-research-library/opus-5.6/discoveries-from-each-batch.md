@@ -17911,6 +17911,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sign at the swimming hole:** *Hey there's babies.*
 - **I was so jealous of her Wednesdays:** *I've been trying to keep it down.*
 
+## Four more answers to Gemini about what you can't open and what you shouldn't say and what you don't let in:
+
+- **The drawer with the envelopes:** *He'd had it in his head that it was a thousand.*
+- **I was the one who said it:** *She hated gardens.*
+- **I won't open the door and I hope he eats:** *I don't see that it's two different things.*
+- **We go to the dump on Tuesdays:** *You've got your left hand in your pocket.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
