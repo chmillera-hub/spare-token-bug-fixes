@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:47 PM CST · <a name="how-was-monday-index-a"></a>[How Was Monday?](how-was-monday.md#how-was-monday-index-b)
+A love affair flourishes during long weekends together. The evidence about sharing a home may be waiting in the wash on Monday.
+
 ### January 2, 2027 · 1:45 PM CST · <a name="she-never-raised-her-voice-index-a"></a>[She Never Raised Her Voice](she-never-raised-her-voice.md#she-never-raised-her-voice-index-b)
 Why I’d take an argument about a mother’s temper back to the little bedroom over the kitchen.
 
