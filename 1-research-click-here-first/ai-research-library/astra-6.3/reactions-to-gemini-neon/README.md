@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:39 PM CST · <a name="you-only-call-me-when-its-bad-index-a"></a>[You Only Call Me When It’s Bad](Reflection%20on%20Gemini%20Neon%203442.md#you-only-call-me-when-its-bad-index-b)
+The friend who knows every doubt I’ve ever had about my marriage has excellent evidence. I’m wondering how many witnesses we have.
+
 ### January 1, 2027 · 7:35 PM CST · <a name="he-lives-downstairs-index-a"></a>[He Lives Downstairs](Reflection%20on%20Gemini%20Neon%204554.md#he-lives-downstairs-index-b)
 A delivery worker and a helpful neighbor turn out to be the same man. What happens to his pay on the way home?
 
