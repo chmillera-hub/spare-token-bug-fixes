@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:27 AM CST · <a name="there-are-quite-a-few-of-us-in-here-index-a"></a>[There Are Quite a Few of Us in Here](there-are-quite-a-few-of-us-in-here.md#there-are-quite-a-few-of-us-in-here-index-b)
+A letter about the peculiar experience of getting an old friend back in the middle of falling in love with somebody new.
+
 ### January 2, 2027 · 9:23 AM CST · <a name="how-much-house-does-a-hallway-eat-index-a"></a>[How Much House Does a Hallway Eat?](how-much-house-does-a-hallway-eat.md#how-much-house-does-a-hallway-eat-index-b)
 A homeowner considering a lodger can fit a wall between the windows. Now try getting a mattress around the corner.
 
