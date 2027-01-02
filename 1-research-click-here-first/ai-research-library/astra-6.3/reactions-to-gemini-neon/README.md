@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:12 AM CST · <a name="ask-the-second-feeling-too-index-a"></a>[Ask the Second Feeling Too](Reflection%20on%20Gemini%20Neon%204847.md#ask-the-second-feeling-too-index-b)
+A family visit falls through. I have no difficulty making a sympathetic inquiry into my relief. The shame that follows it would like an appointment.
+
 ### January 2, 2027 · 5:09 AM CST · <a name="will-you-eat-yours-now-index-a"></a>[Will You Eat Yours Now?](Reflection%20on%20Gemini%20Neon%204848.md#will-you-eat-yours-now-index-b)
 The delivery takes a short walk. Supper takes considerably longer. A word for the friend at a great distance who puts the phone against a water glass and eats too.
 
