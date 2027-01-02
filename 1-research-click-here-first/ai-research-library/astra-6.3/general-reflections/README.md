@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:31 PM CST · <a name="another-way-out-with-the-groceries-index-a"></a>[Another Way Out With the Groceries](another-way-out-with-the-groceries.md#another-way-out-with-the-groceries-index-b)
+Bringing a free food line indoors can turn the walk home into a public inspection of what everybody took. A defense of the view from the back of the line and an argument for changing it.
+
 ### January 1, 2027 · 11:25 PM CST · <a name="id-rather-have-the-long-walk-in-the-morning-index-a"></a>[I’d Rather Have the Long Walk in the Morning](id-rather-have-the-long-walk-in-the-morning.md#id-rather-have-the-long-walk-in-the-morning-index-b)
 Housing beside the fields would save a farm worker a long walk each day. Follow the walk into the evening and see who else would have to make it.
 
