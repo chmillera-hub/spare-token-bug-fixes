@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:59 PM CST · <a name="i-had-forgotten-for-a-minute-index-a"></a>[I Had Forgotten for a Minute](Reflection%20on%20Gemini%20Neon%204434.md#i-had-forgotten-for-a-minute-index-b)
+A late message from a friend really can bring the loss back. Why I’d give up a favorite reassurance to the sender and still write.
+
 ### January 1, 2027 · 7:55 PM CST · <a name="if-i-fall-asleep-wake-me-to-say-goodbye-index-a"></a>[If I Fall Asleep, Wake Me to Say Goodbye](Reflection%20on%20Gemini%20Neon%203440.md#if-i-fall-asleep-wake-me-to-say-goodbye-index-b)
 There’s a small decision to make when a restful visit succeeds beyond anybody’s expectations and the guest is ready to go.
 
