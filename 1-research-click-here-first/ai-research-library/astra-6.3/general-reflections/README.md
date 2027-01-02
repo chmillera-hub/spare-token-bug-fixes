@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:14 AM CST · <a name="i-was-doing-fine-until-you-sold-a-painting-index-a"></a>[I Was Doing Fine Until You Sold a Painting](i-was-doing-fine-until-you-sold-a-painting.md#i-was-doing-fine-until-you-sold-a-painting-index-b)
+A small sale does more damage to a friendship than a celebrated career ever could. I want to know what the buyer saw.
+
 ### January 2, 2027 · 4:11 AM CST · <a name="she-was-serving-her-wages-index-a"></a>[She Was Serving Her Wages](she-was-serving-her-wages.md#she-was-serving-her-wages-index-b)
 An inn pays part of the staff in meals. Can the woman carrying the plates get anything to eat, and what happens when she asks to take her pay home?
 
