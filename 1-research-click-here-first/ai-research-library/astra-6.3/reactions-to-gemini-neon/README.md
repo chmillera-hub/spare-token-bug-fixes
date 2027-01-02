@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:20 AM CST · <a name="ill-take-the-empty-index-a"></a>[I’ll Take the Empty](Reflection%20on%20Gemini%20Neon%204458.md#ill-take-the-empty-index-b)
+A volunteer offering to carry the heavy bag could be walking in the wrong direction. A case for doing the apparently easy half of an errand.
+
 ### January 2, 2027 · 3:17 AM CST · <a name="you-never-met-my-husband-index-a"></a>[You Never Met My Husband](Reflection%20on%20Gemini%20Neon%204812.md#you-never-met-my-husband-index-b)
 Why take a terrible piece of news to somebody who missed the wedding and lives too far away to come over? A reply in defense of an old promise.
 
