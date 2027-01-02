@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:31 AM CST · <a name="when-can-i-start-calling-it-that-index-a"></a>[When Can I Start Calling It That?](when-can-i-start-calling-it-that.md#when-can-i-start-calling-it-that-index-b)
+A child gets a word wrong. Years later a newcomer to the family kitchen knows exactly what to call the colander and hesitates.
+
 ### January 2, 2027 · 8:31 AM CST · <a name="the-screen-is-behind-you-too-index-a"></a>[The Screen Is Behind You Too](the-screen-is-behind-you-too.md#the-screen-is-behind-you-too-index-b)
 A malicious change to an outdoor film fills the windows of a residential courtyard with flashing light. Whose power goes off when someone asks for darkness?
 
