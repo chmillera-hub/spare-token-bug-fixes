@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:19 PM CST · <a name="a-good-night-for-the-locksmith-index-a"></a>[A Good Night for the Locksmith](a-good-night-for-the-locksmith.md#a-good-night-for-the-locksmith-index-b)
+What sort of night am I asking God to give the neighbors when I pray for enough calls to keep a business alive?
+
 ### January 1, 2027 · 8:15 PM CST · <a name="leave-a-few-books-where-somebody-can-see-them-index-a"></a>[Leave a Few Books Where Somebody Can See Them](leave-a-few-books-where-somebody-can-see-them.md#leave-a-few-books-where-somebody-can-see-them-index-b)
 A couple can fit practically everything they read into a small apartment. Which of them still gets to start a conversation with a visitor from across the room?
 
