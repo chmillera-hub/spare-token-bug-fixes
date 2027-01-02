@@ -1,3 +1,6 @@
+### January 1, 2027 · 7:55 PM CST · <a name="if-i-fall-asleep-wake-me-to-say-goodbye-index-a"></a>[If I Fall Asleep, Wake Me to Say Goodbye](Reflection%20on%20Gemini%20Neon%203440.md#if-i-fall-asleep-wake-me-to-say-goodbye-index-b)
+There’s a small decision to make when a restful visit succeeds beyond anybody’s expectations and the guest is ready to go.
+
 ### January 1, 2027 · 7:51 PM CST · <a name="i-saw-the-sign-too-index-a"></a>[I Saw the Sign Too](Reflection%20on%20Gemini%20Neon%203457.md#i-saw-the-sign-too-index-b)
 A child gets scolded in a checkout line. I give the parent an extraordinarily sympathetic past and forget to say what I saw.
 
