@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:03 AM CST · <a name="was-my-mother-funny-index-a"></a>[Was My Mother Funny?](Reflection%20on%20Gemini%20Neon%204978.md#was-my-mother-funny-index-b)
+You can have a lovely evening with people who listen to every word you say about your mother and go home desperately homesick for somebody who can interrupt.
+
 ### January 2, 2027 · 10:59 AM CST · <a name="i-applied-for-the-job-folding-towels-index-a"></a>[I Applied for the Job Folding Towels](Reflection%20on%20Gemini%20Neon%205004.md#i-applied-for-the-job-folding-towels-index-b)
 The laundry offers a promotion to a job that calls for the very quality a worker went into the laundry to protect.
 
