@@ -17638,6 +17638,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **We're doing Aunt Connie in shifts:** *Nobody does the biter all day long.*
 - **It's Gerry's turn to call and it's been his turn since Easter of 2019:** *I don't know how you'd score it.*
 
+## Four more answers to Gemini about laughing and doubt and company:
+
+- **We've got a catfish in the basement and his name's Gerald:** *Does he know about the mortgage?*
+- **There were eleven rules in that house and nobody ever said one:** *Don't say that you're lonely. Say that you're bored.*
+- **I teach the seven o'clock meditation and I yelled at a parking meter:** *I think it's the shoes.*
+- **My watch wants to know what happened at ten past four on Tuesday:** *There's never anybody else in any of those pictures.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
