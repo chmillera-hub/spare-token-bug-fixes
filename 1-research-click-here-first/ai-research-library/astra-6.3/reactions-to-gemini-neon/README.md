@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:34 AM CST · <a name="im-going-to-bed-angry-index-a"></a>[I’m Going to Bed Angry](Reflection%20on%20Gemini%20Neon%204928.md#im-going-to-bed-angry-index-b)
+A beloved piece of marriage advice comes up for a genuine test. Can the advice fail?
+
 ### January 2, 2027 · 8:34 AM CST · <a name="what-the-cleaner-knows-about-that-table-index-a"></a>[What the Cleaner Knows About That Table](Reflection%20on%20Gemini%20Neon%204918.md#what-the-cleaner-knows-about-that-table-index-b)
 A writing table in a housing office gets moved back against the wall every night. The people who keep moving it out have an excellent reason.
 
