@@ -18072,6 +18072,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The vicar played cards for the rent:** *He had a drawer full of beetles.*
 - **There was a man dwelt by a churchyard:** *And the pig's only got three shoes.*
 
+## lightning at the pool:
+
+- **He wouldn't get out of the pool:** *He lifted up one finger off of the water.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
