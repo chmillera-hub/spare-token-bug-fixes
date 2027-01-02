@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:16 AM CST · <a name="i-hope-i-still-mind-in-the-morning-index-a"></a>[I Hope I Still Mind in the Morning](i-hope-i-still-mind-in-the-morning.md#i-hope-i-still-mind-in-the-morning-index-b)
+An objection to a particular kind of answered prayer. If the pain goes away tonight, who will remember what I was finally willing to ask for?
+
 ### January 2, 2027 · 11:12 AM CST · <a name="nobody-asks-me-how-school-went-either-index-a"></a>[Nobody Asks Me How School Went Either](nobody-asks-me-how-school-went-either.md#nobody-asks-me-how-school-went-either-index-b)
 A parent would like a little curiosity in return. Where does a child get to hear somebody take an intelligent interest in the adult who lives there?
 
