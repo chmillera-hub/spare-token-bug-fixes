@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:15 AM CST · <a name="of-course-she-said-rise-index-a"></a>[Of Course She Said Rise](of-course-she-said-rise.md#of-course-she-said-rise-index-b)
+A child supplies the last word of a verse about the dead. I wonder how far a teacher can get with the same question after losing the rhyme.
+
 ### January 2, 2027 · 2:11 AM CST · <a name="she-knows-why-the-dog-wont-come-index-a"></a>[She Knows Why the Dog Won’t Come](she-knows-why-the-dog-wont-come.md#she-knows-why-the-dog-wont-come-index-b)
 An armed man threatens to kill the dog unless his former partner comes home. Even a genuine offer to let the animal go may leave her the only person he’ll follow.
 
