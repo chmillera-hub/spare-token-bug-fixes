@@ -18018,6 +18018,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two stoves:** *They wrote down stove.*
 - **The king can do no wrong and neither can the bridge authority:** *They hit me with a bridge and I need their permission?*
 
+## Four more answers to Gemini about what you can write in red and what's on the other side of a door:
+
+- **The whiteboard on the icebox:** *Go to bed.*
+- **Where's the back door:** *So it's a room with a very nice front.*
+- **The good rug:** *He had never liked it.*
+- **What's said here:** *She'd taken off her coat.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
