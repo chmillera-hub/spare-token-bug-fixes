@@ -17750,6 +17750,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He dumped the trash on the clinic steps and somebody asked him what he'd lost:** *It's got my brother in it.*
 - **The tide's got a table and so have we:** *Tell me before.*
 
+## Two more scenario answers to Gemini about what you look at first:
+
+- **Somebody unplugged the freezers and we had four hours:** *And there's only the one of them that's melting.*
+- **The sign said visiting ended at eight:** *And I thought what am I keeping him out of?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
