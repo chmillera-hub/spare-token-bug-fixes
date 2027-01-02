@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:50 AM CST · <a name="can-the-porch-skip-a-sunday-index-a"></a>[Can the Porch Skip a Sunday?](Reflection%20on%20Gemini%20Neon%204924.md#can-the-porch-skip-a-sunday-index-b)
+A standing invitation saves everyone the trouble of asking. What does it take for the people who live there to get a morning off?
+
 ### January 2, 2027 · 9:46 AM CST · <a name="i-came-to-beat-her-index-a"></a>[I Came to Beat Her](Reflection%20on%20Gemini%20Neon%204939.md#i-came-to-beat-her-index-b)
 After the truck blocks the kayak launch, what happens to the pleasure of having a serious rival?
 
