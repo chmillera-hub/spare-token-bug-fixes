@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:42 PM CST · <a name="i-never-asked-her-index-a"></a>[I Never Asked Her](Reflection%20on%20Gemini%20Neon%203948.md#i-never-asked-her-index-b)
+A man takes a refusal gracefully and leaves a woman in peace. The mutual friend who invented the refusal is getting some practice in gentle self-honesty.
+
 ### January 1, 2027 · 9:37 PM CST · <a name="a-little-to-the-left-index-a"></a>[A Little to the Left](Reflection%20on%20Gemini%20Neon%203431.md#a-little-to-the-left-index-b)
 The maintenance man has gone home. A tenant looking at the picture he hung for her has changed her mind about where it goes.
 
