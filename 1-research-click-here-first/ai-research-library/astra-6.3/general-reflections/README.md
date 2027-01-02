@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:08 PM CST · <a name="would-you-mind-taking-your-wheels-off-index-a"></a>[Would You Mind Taking Your Wheels Off?](would-you-mind-taking-your-wheels-off.md#would-you-mind-taking-your-wheels-off-index-b)
+A family takes its shoes off at the door. An invitation across a muddy yard exposes a disagreement about who will be down on the floor afterward.
+
 ### January 2, 2027 · 11:51 AM CST · <a name="i-liked-the-sound-of-you-better-before-index-a"></a>[I Liked the Sound of You Better Before](i-liked-the-sound-of-you-better-before.md#i-liked-the-sound-of-you-better-before-index-b)
 If a beloved voice sounds strange through a new hearing aid, which of its owners gets to miss the old one?
 
