@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:32 AM CST · <a name="i-put-the-keys-down-very-carefully-index-a"></a>[I Put the Keys Down Very Carefully](Reflection%20on%20Gemini%20Neon%204955.md#i-put-the-keys-down-very-carefully-index-b)
+If the whole family can read a mood from the sound of a key ring, what would count as a correction?
+
 ### January 2, 2027 · 9:28 AM CST · <a name="the-car-is-occupied-index-a"></a>[The Car Is Occupied](Reflection%20on%20Gemini%20Neon%204948.md#the-car-is-occupied-index-b)
 A warm car at the rear exit of an animal rescue room may already be doing a good deal of work as somebody’s home.
 
