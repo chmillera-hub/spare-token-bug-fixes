@@ -17999,6 +17999,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I was not the mother you would have picked:** *It was raining.*
 - **Count to twenty-five Tattycoram:** *It never crosses his mind that she might be mad about something.*
 
+## Four more answers to Gemini about where a person's allowed to sit down and what he's guarding:
+
+- **The officer stood by the bread:** *Nobody stands over people's supper.*
+- **You have to buy something:** *Honey where do you sit?*
+- **My parents' house had two people in it:** *If I say yes then who else have we got?*
+- **What are you guarding:** *Then it would hurt.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
