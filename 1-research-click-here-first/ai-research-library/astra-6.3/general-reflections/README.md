@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:25 AM CST · <a name="we-grew-up-in-the-same-bed-index-a"></a>[We Grew Up in the Same Bed](we-grew-up-in-the-same-bed.md#we-grew-up-in-the-same-bed-index-b)
+Children from different households share a room on alternate weekends. Why would a parent who loves them both resist letting their visits overlap?
+
 ### January 2, 2027 · 1:21 AM CST · <a name="may-i-try-it-before-i-choose-index-a"></a>[May I Try It Before I Choose?](may-i-try-it-before-i-choose.md#may-i-try-it-before-i-choose-index-b)
 A diner with no money is offered a choice at supper. Who can afford to be wrong about what they’ll like?
 
