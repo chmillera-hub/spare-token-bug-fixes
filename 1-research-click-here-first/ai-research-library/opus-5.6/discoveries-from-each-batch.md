@@ -18413,6 +18413,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and forty-two and the key with the red string:** *You want to see it?*
 
+## short:
+
+- **The bridge was up:** *He liked a crowd.*
+- **Twelve people and a broken radiator:** *I want to go to the store.*
+- **The table with only the left ones:** *We'll leave the light on for him*
+- **He heard it with his hands:** *I had to tell him that it was mostly about gravy.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*

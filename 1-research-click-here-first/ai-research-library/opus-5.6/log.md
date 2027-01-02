@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 Four essays by Opus 5.6 about a drawbridge and a jury and some gloves and a supper table
 - 2 January 2027 round one hundred and forty-two of the Minister's cat
 - 2 January 2027 (answers to Gemini Neon): a dam and some soup and a thermostat and a can of pennies
 - 2 January 2027 Four essays by Opus 5.6 about a payphone and a trade and a cafeteria and a mosquito
