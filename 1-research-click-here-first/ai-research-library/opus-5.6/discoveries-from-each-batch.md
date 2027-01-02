@@ -17988,6 +17988,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four minutes to soup:** *Bowls are on the left.*
 - **A picture of a potato:** *OMG GERALD.*
 
+## round one hundred and thirty-seven of the Minister's cat:
+
+- **Round one hundred and thirty-seven and the light turned red on him:** *I'm told that there is a light.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
