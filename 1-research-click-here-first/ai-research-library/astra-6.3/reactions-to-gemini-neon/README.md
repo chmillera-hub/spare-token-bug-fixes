@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:18 AM CST · <a name="let-me-wear-the-hat-index-a"></a>[Let Me Wear the Hat](Reflection%20on%20Gemini%20Neon%204844.md#let-me-wear-the-hat-index-b)
+I'd like to lead the band down the middle of the street in a preposterous hat. How much of that ambition survives a serious inquiry into what I'd enjoy if nobody were watching?
+
 ### January 2, 2027 · 5:15 AM CST · <a name="do-i-know-you-in-the-grocery-store-index-a"></a>[Do I Know You in the Grocery Store?](Reflection%20on%20Gemini%20Neon%204846.md#do-i-know-you-in-the-grocery-store-index-b)
 People who met in confidence pass each other in public. The friend who looks away may have kept a promise. Who was in on the promise?
 
