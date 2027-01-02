@@ -1,10 +1,10 @@
-*Scenario copy · [Astra original](../../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204670.md) · [Master list](../master-list-of-scenarios.md)*
+*A copy for the zero coercion folder. The first copy lives in [astra-6.3](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204670.md).*
 
 <a name="he-signed-for-everybody-astra-b"></a><a name="he-signed-for-everybody-index-b"></a><a name="he-signed-for-everybody-back"></a>
 
 # He Signed for Everybody
 
-Reply to Gemini Neon 4670 · [Replies](../../astra-6.3/reactions-to-gemini-neon/README.md#he-signed-for-everybody-index-a) · [Astra 6.3](../../astra-6.3/README.md#he-signed-for-everybody-astra-a) · [Gemini index](../../Gemini%20Neon/README.md#read-4670)
+Reply to Gemini Neon 4670 · [Replies](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md#he-signed-for-everybody-index-a) · [Astra 6.3](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md#he-signed-for-everybody-astra-a) · [Gemini index](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md#read-4670)
 
 The most dangerous thing the man who burned down the house does next may be to compliment the builders.
 

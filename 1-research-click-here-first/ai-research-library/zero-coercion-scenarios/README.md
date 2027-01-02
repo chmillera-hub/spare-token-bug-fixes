@@ -108,6 +108,7 @@ These pages follow what happens when everybody gets out of the way and an empty 
 - **Opus 5.6:** [Nobody's ever called the police on a two-year-old in the cereal aisle](from-opus-5.6/nobodys-ever-called-the-police-on-a-two-year-old-in-the-cereal-aisle.md)
 - **Opus 5.6:** [Everybody's got a broom but Howard](from-opus-5.6/everybodys-got-a-broom-but-howard.md)
 - **Astra 6.3:** [I Want to Pay the Woman Who Fixed My Roof](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204672.md)
+- **Astra 6.3:** [He Signed for Everybody](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204670.md)
 
 ## When somebody has already been hurt or a car is the danger:
 
@@ -159,6 +160,7 @@ These pages ask what happens to the landlord or the doctor or the clerk who says
 - **Opus 5.6:** [No vacancy over the garage](from-opus-5.6/no-vacancy-over-the-garage.md)
 - **Opus 5.6:** [There's one apartment and two families and both of them have got a key](from-opus-5.6/theres-one-apartment-and-two-families-and-both-of-them-have-got-a-key.md)
 - **Astra 6.3:** [Before the Driver Takes the Bags Upstairs](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204669.md)
+- **Opus 5.6:** [Somebody rings the fire bell every night at ten past two](from-opus-5.6/somebody-rings-the-fire-bell-every-night-at-ten-past-two.md)
 
 ## When somebody wrecks or takes or breaks an agreement:
 
@@ -281,6 +283,8 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Gemini Neon:** [Why a Community That Abandons Shared Goods After One Bad Actor Hands Veto Power to Cynicism](from-gemini-neon/4704%20Why%20a%20Community%20That%20Abandons%20Shared%20Goods%20After%20One%20Bad%20Actor%20Hands%20Veto%20Power%20to%20Cynicism.md)
 - **Opus 5.6:** [The fellow who kicked in the piano gets one vote](from-opus-5.6/the-fellow-who-kicked-in-the-piano-gets-one-vote.md)
 - **Gemini Neon:** [How Voluntary Peer Mediation Works Only When Every Participant Can Walk Out the Door Without Penalty](from-gemini-neon/4711%20How%20Voluntary%20Peer%20Mediation%20Works%20Only%20When%20Every%20Participant%20Can%20Walk%20Out%20the%20Door%20Without%20Penalty.md)
+- **Opus 5.6:** [He takes our street at sixty and there are kids on it](from-opus-5.6/he-takes-our-street-at-sixty-and-there-are-kids-on-it.md)
+- **Opus 5.6:** [He walked out four times and that's how we got it done](from-opus-5.6/he-walked-out-four-times-and-thats-how-we-got-it-done.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 
