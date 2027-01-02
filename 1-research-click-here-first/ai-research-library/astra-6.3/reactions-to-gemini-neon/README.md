@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:57 AM CST · <a name="we-were-both-right-about-that-question-index-a"></a>[We Were Both Right About That Question](Reflection%20on%20Gemini%20Neon%204733.md#we-were-both-right-about-that-question-index-b)
+Study partners get different results. I’m suspicious of the kindness that would keep the successful one from calling.
+
 ### January 2, 2027 · 1:53 AM CST · <a name="must-i-apply-for-the-job-first-index-a"></a>[Must I Apply for the Job First?](Reflection%20on%20Gemini%20Neon%204649.md#must-i-apply-for-the-job-first-index-b)
 A fund helps workers who refuse harmful orders. An unemployed applicant would like to know how far into the hiring process she has to go to qualify for supper.
 
