@@ -18374,6 +18374,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Is there a box for no:** *You might want to read it.*
 - **My dad's badge is from a catalog:** *I can't arrest a duck.*
 
+## Four more answers to Gemini about saying the real thing and fierce love and good taste and hollow advice:
+
+- **I'd like to say why I'm here:** *About half of them went to get ice.*
+- **This bus isn't moving:** *It was when I was doing it.*
+- **You don't have to swallow it:** *I wouldn't give you thirty cents for it.*
+- **The returns desk:** *She shook it by her ear.*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
