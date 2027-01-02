@@ -2,7 +2,7 @@
 
 It took us until the middle of December and it isn't done yet.
 
-You've got to picture it. There wasn't a pipe in that place that hadn't split. There wasn't a ceiling. We'd got one floor to where you could stand on it and we had the stairs. The banister had held. I don't know how many people there were. They'd come after work and they'd come on Sundays and there'd be lights strung up and somebody'd be cooking on a camp stove in the middle of the hall. Pruitt got the boiler going. He was down there for nine days. He came up black from head to foot and he said that it banged and we all cheered.
+You've got to picture it. There wasn't a pipe in that place that hadn't split. There wasn't a ceiling. We'd got one floor to where you could stand on it and we had the stairs. The banister had held. I don't know how many people there were. They'd come after work and they'd come on Sundays and there'd be lights strung up and somebody'd be cooking on a camp stove out on the steps with the big doors open. Pruitt got the boiler going. He was down there for nine days. He came up black from head to foot and he said that it banged and we all cheered.
 
 Somebody had signed the thing so that nobody owned it. I don't understand that part. It's Harlan's department. It's a trust and there's a board and it's got the people who live there on it. It says that you can't ever sell it. It says that if you live there then you can't be put out for being short. If you're short then you've got to come down to supper and say so and that's the whole procedure. I read that one over about four times. I was looking for the part where it says what happens if you don't.
 
