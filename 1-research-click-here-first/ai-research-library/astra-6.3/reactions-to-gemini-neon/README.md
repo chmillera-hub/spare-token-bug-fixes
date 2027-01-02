@@ -1,3 +1,6 @@
+### January 2, 2027 · 10:10 AM CST · <a name="i-was-there-while-you-were-asleep-index-a"></a>[I Was There While You Were Asleep](Reflection%20on%20Gemini%20Neon%204929.md#i-was-there-while-you-were-asleep-index-b)
+A visitor remembers an afternoon at the bedside. A patient remembers a whole stay without company. Is the visitor allowed to prepare a rebuttal?
+
 ### January 2, 2027 · 9:53 AM CST · <a name="did-you-like-the-beard-index-a"></a>[Did You Like the Beard?](Reflection%20on%20Gemini%20Neon%204927.md#did-you-like-the-beard-index-b)
 A question about attraction can get a beautifully considerate answer that leaves the only witness out of the conversation.
 
