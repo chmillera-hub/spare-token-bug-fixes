@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4862%20Zero-Coercion%20Scenario%20208%20-%20Someone%20Blocks%20the%20Driveway%20of%20a%20Volunteer%20Meals-on-Wheels%20Kitchen%20With%20a%20Broken-Down%20Truck%20and%20Refuses%20to%20Move%20It.md).*
+
 # Zero-Coercion Scenario 208 - Someone Blocks the Driveway of a Volunteer Meals-on-Wheels Kitchen With a Broken-Down Truck and Refuses to Move It
 
 ## Hot Insulated Totes and a Dead Pickup Across the Apron

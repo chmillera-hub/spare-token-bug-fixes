@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4861%20Zero-Coercion%20Scenario%20207%20-%20A%20Panicked%20Resident%20Pulls%20Down%20the%20Emergency%20Curtain%20Inside%20an%20Open%20Community%20Vaccination%20Tent%20While%20Holding%20Scissors.md).*
+
 # Zero-Coercion Scenario 207 - A Panicked Resident Pulls Down the Emergency Curtain Inside an Open Community Vaccination Tent While Holding Scissors
 
 ## Clattering Aluminum and Sharp Metal in an Open Plaza

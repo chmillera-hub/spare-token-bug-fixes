@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4855%20Zero-Coercion%20Scenario%20201%20-%20An%20Agitated%20Person%20Enters%20a%20Community%20Dialysis%20Transport%20Hub%20Throwing%20Keys%20Into%20the%20Street%20During%20a%20Storm.md).*
+
 # Zero-Coercion Scenario 201 - An Agitated Person Enters a Community Dialysis Transport Hub Throwing Keys Into the Street During a Storm
 
 ## Storm Rain, Missing Keys, and Rising Stakes

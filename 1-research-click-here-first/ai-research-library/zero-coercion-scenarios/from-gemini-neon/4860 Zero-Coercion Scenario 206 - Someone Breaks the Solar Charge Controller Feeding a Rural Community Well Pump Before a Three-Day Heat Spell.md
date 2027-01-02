@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4860%20Zero-Coercion%20Scenario%20206%20-%20Someone%20Breaks%20the%20Solar%20Charge%20Controller%20Feeding%20a%20Rural%20Community%20Well%20Pump%20Before%20a%20Three-Day%20Heat%20Spell.md).*
+
 # Zero-Coercion Scenario 206 - Someone Breaks the Solar Charge Controller Feeding a Rural Community Well Pump Before a Three-Day Heat Spell
 
 ## Sparks in the Pump Shed on the Eve of Heat

@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4857%20Zero-Coercion%20Scenario%20203%20-%20A%20Distressed%20Tenant%20Places%20Heavy%20Chairs%20Behind%20Both%20Doors%20of%20a%20Shared%20Apartment%20Cooling%20Room%20During%20a%20Heatwave.md).*
+
 # Zero-Coercion Scenario 203 - A Distressed Tenant Places Heavy Chairs Behind Both Doors of a Shared Apartment Cooling Room During a Heatwave
 
 ## Sweltering Hallways and Two Barricaded Doors

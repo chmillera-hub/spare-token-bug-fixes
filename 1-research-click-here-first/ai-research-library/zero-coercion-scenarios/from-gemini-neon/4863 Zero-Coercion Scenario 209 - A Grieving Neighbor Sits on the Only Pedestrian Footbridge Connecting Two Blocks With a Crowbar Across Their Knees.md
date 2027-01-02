@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4863%20Zero-Coercion%20Scenario%20209%20-%20A%20Grieving%20Neighbor%20Sits%20on%20the%20Only%20Pedestrian%20Footbridge%20Connecting%20Two%20Blocks%20With%20a%20Crowbar%20Across%20Their%20Knees.md).*
+
 # Zero-Coercion Scenario 209 - A Grieving Neighbor Sits on the Only Pedestrian Footbridge Connecting Two Blocks With a Crowbar Across Their Knees
 
 ## Heavy Steel Over Still Water

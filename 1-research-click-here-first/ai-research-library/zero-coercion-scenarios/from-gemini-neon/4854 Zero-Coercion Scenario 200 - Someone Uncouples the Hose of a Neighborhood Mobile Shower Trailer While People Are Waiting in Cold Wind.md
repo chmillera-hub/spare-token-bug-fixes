@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4854%20Zero-Coercion%20Scenario%20200%20-%20Someone%20Uncouples%20the%20Hose%20of%20a%20Neighborhood%20Mobile%20Shower%20Trailer%20While%20People%20Are%20Waiting%20in%20Cold%20Wind.md).*
+
 # Zero-Coercion Scenario 200 - Someone Uncouples the Hose of a Neighborhood Mobile Shower Trailer While People Are Waiting in Cold Wind
 
 ## The Cold Gust and the Sudden Drop in Pressure

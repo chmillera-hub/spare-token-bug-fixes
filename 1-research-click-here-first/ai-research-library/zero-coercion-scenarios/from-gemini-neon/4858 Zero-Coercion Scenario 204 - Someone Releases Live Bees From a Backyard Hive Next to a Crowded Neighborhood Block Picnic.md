@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4858%20Zero-Coercion%20Scenario%20204%20-%20Someone%20Releases%20Live%20Bees%20From%20a%20Backyard%20Hive%20Next%20to%20a%20Crowded%20Neighborhood%20Block%20Picnic.md).*
+
 # Zero-Coercion Scenario 204 - Someone Releases Live Bees From a Backyard Hive Next to a Crowded Neighborhood Block Picnic
 
 ## A Sudden Hum Across the Fence Line

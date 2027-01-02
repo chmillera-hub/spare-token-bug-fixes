@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4859%20Zero-Coercion%20Scenario%20205%20-%20An%20Angry%20Visitor%20Refuses%20to%20Leave%20a%20Community%20Breastfeeding%20and%20Infant-Care%20Lounge%20While%20Shouting%20at%20Parents.md).*
+
 # Zero-Coercion Scenario 205 - An Angry Visitor Refuses to Leave a Community Breastfeeding and Infant-Care Lounge While Shouting at Parents
 
 ## A Quiet Sanctuary Interrupted by Shouting

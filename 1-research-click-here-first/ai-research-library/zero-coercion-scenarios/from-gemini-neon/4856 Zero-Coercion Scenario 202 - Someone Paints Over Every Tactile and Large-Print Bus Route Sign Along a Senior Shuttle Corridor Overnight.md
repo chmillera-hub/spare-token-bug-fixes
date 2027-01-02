@@ -1,3 +1,5 @@
+*A copy for the zero coercion folder. The first copy lives in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/4501-5000/4856%20Zero-Coercion%20Scenario%20202%20-%20Someone%20Paints%20Over%20Every%20Tactile%20and%20Large-Print%20Bus%20Route%20Sign%20Along%20a%20Senior%20Shuttle%20Corridor%20Overnight.md).*
+
 # Zero-Coercion Scenario 202 - Someone Paints Over Every Tactile and Large-Print Bus Route Sign Along a Senior Shuttle Corridor Overnight
 
 ## Dawn Along a Blinded Transit Corridor
