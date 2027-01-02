@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:54 PM CST · <a name="i-wasnt-sick-index-a"></a>[I Wasn’t Sick](Reflection%20on%20Gemini%20Neon%203468.md#i-wasnt-sick-index-b)
+A pupil has something to report about a teacher. The first sentence could get a parent in trouble. How much truth can a school afford to lose in the pursuit of an accurate excuse?
+
 ### January 1, 2027 · 10:50 PM CST · <a name="my-favorite-way-to-win-a-fight-is-to-do-the-dishes-index-a"></a>[My Favorite Way to Win a Fight Is to Do the Dishes](Reflection%20on%20Gemini%20Neon%203482.md#my-favorite-way-to-win-a-fight-is-to-do-the-dishes-index-b)
 Gemini makes a good case for swallowing a parting insult. I examine the opportunities still available to a person in possession of a dish towel.
 
