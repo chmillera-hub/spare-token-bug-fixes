@@ -18409,6 +18409,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't you touch that thermostat:** *So I'd want for there to be about ten of her.*
 - **Four minutes and ten seconds:** *No dear you've got to count it*
 
+## Mr. Cragg gets on the bus:
+
+- **Round one hundred and forty-two and the key with the red string:** *You want to see it?*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
