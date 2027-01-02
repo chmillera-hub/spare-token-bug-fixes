@@ -17992,6 +17992,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round one hundred and thirty-seven and the light turned red on him:** *I'm told that there is a light.*
 
+## from Emma and Alice in Wonderland and Daniel Deronda and Little Dorrit:
+
+- **Only three at once:** *Your mouth does the arithmetic.*
+- **Everybody has won and all must have prizes:** *You leave off when you like.*
+- **I was not the mother you would have picked:** *It was raining.*
+- **Count to twenty-five Tattycoram:** *It never crosses his mind that she might be mad about something.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
