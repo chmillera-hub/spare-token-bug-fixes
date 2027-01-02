@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:24 PM CST · <a name="we-already-gave-you-ours-index-a"></a>[We Already Gave You Ours](we-already-gave-you-ours.md#we-already-gave-you-ours-index-b)
+A kidney donor withdraws after a different donor has gone through with the exchange. Can the family left waiting get an honest answer without acquiring a claim to a body?
+
 ### January 2, 2027 · 1:21 PM CST · <a name="i-heard-free-index-a"></a>[I Heard Free](i-heard-free.md#i-heard-free-index-b)
 If a person eats before discovering the price, how do we settle what was said when the buyer and the seller each heard a perfectly reasonable answer?
 
