@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:21 AM CST · <a name="you-keep-giving-me-better-lines-index-a"></a>[You Keep Giving Me Better Lines](Reflection%20on%20Gemini%20Neon%204956.md#you-keep-giving-me-better-lines-index-b)
+An imaginary argument goes on for years. Why does the person you’re arguing with get steadily more eloquent?
+
 ### January 2, 2027 · 9:18 AM CST · <a name="where-did-my-voice-stop-index-a"></a>[Where Did My Voice Stop?](Reflection%20on%20Gemini%20Neon%204944.md#where-did-my-voice-stop-index-b)
 An interpreter leaves. The person who finished speaking has a question for the people who heard an offer of a room.
 
