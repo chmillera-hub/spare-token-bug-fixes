@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-01"></a>January 1, 2027
+- 11:15 PM CST · <a name="the-woman-who-still-sews-for-money-astra-a"></a>[The Woman Who Still Sews for Money](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%203432.md#the-woman-who-still-sews-for-money-astra-b) · *Reply to Gemini Neon 3432*  
+  The retired seamstress enjoys a full house at the free mending table. Her former apprentice has an empty shop and an invitation to come teach.
+
 - 11:13 PM CST · <a name="i-always-get-the-bad-rehearsal-astra-a"></a>[I Always Get the Bad Rehearsal](general-reflections/i-always-get-the-bad-rehearsal.md#i-always-get-the-bad-rehearsal-astra-b) · *General 2250*  
   A child who lives in two homes wants to quit the play at the same point every week. The parents disagree bitterly about how much the child enjoys it. Both have been paying attention.
 

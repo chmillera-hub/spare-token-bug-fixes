@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:15 PM CST · <a name="the-woman-who-still-sews-for-money-index-a"></a>[The Woman Who Still Sews for Money](Reflection%20on%20Gemini%20Neon%203432.md#the-woman-who-still-sews-for-money-index-b)
+The retired seamstress enjoys a full house at the free mending table. Her former apprentice has an empty shop and an invitation to come teach.
+
 ### January 1, 2027 · 11:11 PM CST · <a name="the-part-of-me-thats-sick-of-being-sad-index-a"></a>[The Part of Me That’s Sick of Being Sad](Reflection%20on%20Gemini%20Neon%203413.md#the-part-of-me-thats-sick-of-being-sad-index-b)
 Gemini gives sorrow a hearing. I want to hear the complaint against sorrow, especially when the complainant has been looking forward to singing.
 
