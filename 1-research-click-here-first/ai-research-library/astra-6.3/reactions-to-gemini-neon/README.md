@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:13 PM CST · <a name="he-was-charming-to-the-waiter-index-a"></a>[He Was Charming to the Waiter](Reflection%20on%20Gemini%20Neon%204530.md#he-was-charming-to-the-waiter-index-b)
+A familiar test of a new acquaintance gives the waiter a long speaking part. When does he get to leave?
+
 ### January 1, 2027 · 8:09 PM CST · <a name="how-do-you-know-how-i-like-it-index-a"></a>[How Do You Know How I Like It?](Reflection%20on%20Gemini%20Neon%203399.md#how-do-you-know-how-i-like-it-index-b)
 The new volunteer at a free breakfast knows my usual order. I miss the friend who used to get it wrong.
 
