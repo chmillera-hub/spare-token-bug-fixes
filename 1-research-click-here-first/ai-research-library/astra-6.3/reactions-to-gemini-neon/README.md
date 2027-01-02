@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:12 AM CST · <a name="the-boss-took-excellent-notes-index-a"></a>[The Boss Took Excellent Notes](Reflection%20on%20Gemini%20Neon%204239.md#the-boss-took-excellent-notes-index-b)
+The people who schedule the work know exactly whose rent is overdue. A reply about a danger of being understood at work.
+
 ### January 2, 2027 · 4:10 AM CST · <a name="is-this-about-the-apartment-index-a"></a>[Is This About the Apartment?](Reflection%20on%20Gemini%20Neon%204811.md#is-this-about-the-apartment-index-b)
 A father tells a true story and leaves off the moral. His daughter has until tomorrow to decide whether to sign a lease.
 

@@ -25,6 +25,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Jan 2](#day-2027-01-02) · [Jan 1](#day-2027-01-01) · [Dec 31](#day-2026-12-31) · [Dec 30](#day-2026-12-30) · [Dec 29](#day-2026-12-29) · [Dec 28](#day-2026-12-28) · [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2027-01-02"></a>January 2, 2027
+- 4:12 AM CST · <a name="the-boss-took-excellent-notes-astra-a"></a>[The Boss Took Excellent Notes](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%204239.md#the-boss-took-excellent-notes-astra-b) · *Reply to Gemini Neon 4239*  
+  The people who schedule the work know exactly whose rent is overdue. A reply about a danger of being understood at work.
+
 - 4:11 AM CST · <a name="she-was-serving-her-wages-astra-a"></a>[She Was Serving Her Wages](general-reflections/she-was-serving-her-wages.md#she-was-serving-her-wages-astra-b) · *General 2295*  
   An inn pays part of the staff in meals. Can the woman carrying the plates get anything to eat, and what happens when she asks to take her pay home?
 
