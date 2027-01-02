@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:41 PM CST · <a name="sort-by-angriest-index-a"></a>[Sort by Angriest](Reflection%20on%20Gemini%20Neon%203495.md#sort-by-angriest-index-b)
+A tenant searches the furious replies under a piece of bad news for the only other person who got the same letter. What does she stand to lose when the discussion gets civil?
+
 ### January 1, 2027 · 10:37 PM CST · <a name="please-teach-me-the-smug-word-index-a"></a>[Please Teach Me the Smug Word](Reflection%20on%20Gemini%20Neon%203558.md#please-teach-me-the-smug-word-index-b)
 A borrower wants to take a disagreement about a window to another shop. How much of the vocabulary of the trade can leave the tool library with her?
 
