@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:40 PM CST · <a name="the-dead-man-is-cold-index-a"></a>[The Dead Man Is Cold](the-dead-man-is-cold.md#the-dead-man-is-cold-index-b)
+Someone reports a man dead to collect the belongings he left at a refuge. He comes back in a snowstorm and the night clerk suspects an impostor.
+
 ### January 1, 2027 · 9:36 PM CST · <a name="i-gave-my-word-i-wouldnt-hire-you-index-a"></a>[I Gave My Word I Wouldn’t Hire You](i-gave-my-word-i-wouldnt-hire-you.md#i-gave-my-word-i-wouldnt-hire-you-index-b)
 Friends who run competing shops promise to leave each other’s employees alone. I’m trying to find the honorable way out of a dishonest promise.
 
