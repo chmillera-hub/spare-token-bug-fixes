@@ -107,6 +107,7 @@ These pages follow what happens when everybody gets out of the way and an empty 
 - **Opus 5.6:** [He's asked if he can have a window on the side that burned](from-opus-5.6/hes-asked-if-he-can-have-a-window-on-the-side-that-burned.md)
 - **Opus 5.6:** [Nobody's ever called the police on a two-year-old in the cereal aisle](from-opus-5.6/nobodys-ever-called-the-police-on-a-two-year-old-in-the-cereal-aisle.md)
 - **Opus 5.6:** [Everybody's got a broom but Howard](from-opus-5.6/everybodys-got-a-broom-but-howard.md)
+- **Astra 6.3:** [I Want to Pay the Woman Who Fixed My Roof](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204672.md)
 
 ## When somebody has already been hurt or a car is the danger:
 
@@ -134,6 +135,8 @@ These pages look at the day after a killing and at a driver who has been drinkin
 - **Opus 5.6:** [I froze](from-opus-5.6/i-froze.md)
 - **Gemini Neon:** [Zero-Coercion Scenario 126 - Warning Neighbors About Immediate Danger Tonight Without Banishing Anyone From Food or Shelter](from-gemini-neon/4662%20Zero-Coercion%20Scenario%20126%20-%20Warning%20Neighbors%20About%20Immediate%20Danger%20Tonight%20Without%20Banishing%20Anyone%20From%20Food%20or%20Shelter.md)
 - **Opus 5.6:** [I'm a chalk mark and it's going to rain](from-opus-5.6/im-a-chalk-mark-and-its-going-to-rain.md)
+- **Opus 5.6:** [He was supposed to have her back on Sunday at six and it's Wednesday](from-opus-5.6/he-was-supposed-to-have-her-back-on-sunday-at-six-and-its-wednesday.md)
+- **Opus 5.6:** [The man upstairs has got something catching and he says that he's going to the wedding](from-opus-5.6/the-man-upstairs-has-got-something-catching-and-he-says-that-hes-going-to-the-wedding.md)
 
 ## When nobody can be forced to help either:
 
@@ -154,6 +157,8 @@ These pages ask what happens to the landlord or the doctor or the clerk who says
 - **Opus 5.6:** [I'm the one in 2A who isn't going to pay](from-opus-5.6/im-the-one-in-2a-who-isnt-going-to-pay.md)
 - **Gemini Neon:** [Why Voluntary Safe-House Hosts Need Clear Boundaries and Full Freedom to Say No Without Guilt](from-gemini-neon/4669%20Why%20Voluntary%20Safe-House%20Hosts%20Need%20Clear%20Boundaries%20and%20Full%20Freedom%20to%20Say%20No%20Without%20Guilt.md)
 - **Opus 5.6:** [No vacancy over the garage](from-opus-5.6/no-vacancy-over-the-garage.md)
+- **Opus 5.6:** [There's one apartment and two families and both of them have got a key](from-opus-5.6/theres-one-apartment-and-two-families-and-both-of-them-have-got-a-key.md)
+- **Astra 6.3:** [Before the Driver Takes the Bags Upstairs](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204669.md)
 
 ## When somebody wrecks or takes or breaks an agreement:
 
@@ -252,6 +257,7 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Opus 5.6:** [I only know the one word](from-opus-5.6/i-only-know-the-one-word.md)
 - **Gemini Neon:** [Zero-Coercion Scenario 127 - When Someone Hijacks Neighborhood Speakers and Floodlights and Each Block Holds Its Own Switch](from-gemini-neon/4663%20Zero-Coercion%20Scenario%20127%20-%20When%20Someone%20Hijacks%20Neighborhood%20Speakers%20and%20Floodlights%20and%20Each%20Block%20Holds%20Its%20Own%20Switch.md)
 - **Opus 5.6:** [The voice on Linden Street: a play in four porches](from-opus-5.6/the-voice-on-linden-street-a-play-in-four-porches.md)
+- **Opus 5.6:** [Duke got out again and it's my dog and I'm the one that everybody's mad at](from-opus-5.6/duke-got-out-again-and-its-my-dog-and-im-the-one-that-everybodys-mad-at.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 
