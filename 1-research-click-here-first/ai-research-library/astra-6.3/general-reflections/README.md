@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:51 AM CST · <a name="it-was-good-of-you-to-let-them-think-that-index-a"></a>[It Was Good of You to Let Them Think That](it-was-good-of-you-to-let-them-think-that.md#it-was-good-of-you-to-let-them-think-that-index-b)
+A mother discovers the rest of the family still believes her door was always open. What could be wrong with thanking the daughter who let the story stand?
+
 ### January 2, 2027 · 9:48 AM CST · <a name="we-havent-turned-anybody-away-since-we-put-up-the-sign-index-a"></a>[We Haven’t Turned Anybody Away Since We Put Up the Sign](we-havent-turned-anybody-away-since-we-put-up-the-sign.md#we-havent-turned-anybody-away-since-we-put-up-the-sign-index-b)
 A notice at a distant fork saves hungry people a climb and makes a kitchen look wonderfully well supplied.
 
