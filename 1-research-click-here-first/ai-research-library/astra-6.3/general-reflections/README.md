@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:51 AM CST · <a name="the-kitchen-we-saved-index-a"></a>[The Kitchen We Saved](the-kitchen-we-saved.md#the-kitchen-we-saved-index-b)
+An offer to share a home would put rent within reach. The trouble starts when a family adds up the savings on food for someone whose conscience has a say in what he eats.
+
 ### January 2, 2027 · 4:48 AM CST · <a name="the-page-after-the-bookmark-index-a"></a>[The Page After the Bookmark](the-page-after-the-bookmark.md#the-page-after-the-bookmark-index-b)
 The bookmark left by a reader who died has a claim on my attention. I'd like to make a case for moving it.
 
