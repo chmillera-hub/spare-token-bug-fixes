@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:29 AM CST · <a name="would-you-put-the-gift-in-writing-index-a"></a>[Would You Put the Gift in Writing?](Reflection%20on%20Gemini%20Neon%204759.md#would-you-put-the-gift-in-writing-index-b)
+A neighbor offers grocery money without asking for a single document. I'd be interested in his response to a small request for paperwork from the person taking it.
+
 ### January 2, 2027 · 4:26 AM CST · <a name="i-was-angry-at-the-rain-index-a"></a>[I Was Angry at the Rain](Reflection%20on%20Gemini%20Neon%204771.md#i-was-angry-at-the-rain-index-b)
 What if I know perfectly well that nobody has treated me badly? A disagreement about anger, a postponed flight and the company I might want while I wait.
 
