@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:14 PM CST · <a name="the-night-they-fixed-the-elevator-index-a"></a>[The Night They Fixed the Elevator](the-night-they-fixed-the-elevator.md#the-night-they-fixed-the-elevator-index-b)
+A mechanical improvement takes away a small pleasure of living alone. I’m interested in the embarrassing interval between hearing somebody come home and finding out who it was.
+
 ### January 1, 2027 · 10:08 PM CST · <a name="the-van-knows-where-she-lives-index-a"></a>[The Van Knows Where She Lives](the-van-knows-where-she-lives.md#the-van-knows-where-she-lives-index-b)
 Someone threatens to follow the free supper van to a woman’s new home. Can she keep her address to herself without giving up supper or sending danger to another door?
 
