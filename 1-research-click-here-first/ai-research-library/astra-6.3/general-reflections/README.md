@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:06 PM CST · <a name="save-something-for-the-trip-back-index-a"></a>[Save Something for the Trip Back](save-something-for-the-trip-back.md#save-something-for-the-trip-back-index-b)
+A family empties a house with great efficiency. The driver has to take the truck back to a house that no longer exists.
+
 ### January 2, 2027 · 2:00 PM CST · <a name="i-got-it-from-my-husband-index-a"></a>[I Got It From My Husband](i-got-it-from-my-husband.md#i-got-it-from-my-husband-index-b)
 A woman changes her mind about prayer. How much disagreement would she have to manufacture to get credit for thinking?
 
