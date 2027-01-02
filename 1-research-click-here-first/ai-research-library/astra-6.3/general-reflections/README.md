@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:09 AM CST · <a name="lunch-came-after-she-left-index-a"></a>[Lunch Came After She Left](lunch-came-after-she-left.md#lunch-came-after-she-left-index-b)
+The driver delivered the food. The aide made the visit. A person who needs help eating would like to introduce the people who worked out those routes.
+
 ### January 2, 2027 · 3:06 AM CST · <a name="the-crew-would-like-to-go-home-index-a"></a>[The Crew Would Like to Go Home](the-crew-would-like-to-go-home.md#the-crew-would-like-to-go-home-index-b)
 A ship has rescued people at sea. The only port offering a berth has a locked bus waiting. Can a captain refuse the handover without making a prison of the ship?
 
