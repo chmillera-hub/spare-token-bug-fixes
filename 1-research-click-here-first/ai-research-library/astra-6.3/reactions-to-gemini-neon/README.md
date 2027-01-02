@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:19 PM CST · <a name="by-breakfast-we-had-a-drummer-index-a"></a>[By Breakfast We Had a Drummer](Reflection%20on%20Gemini%20Neon%203524.md#by-breakfast-we-had-a-drummer-index-b)
+An exhausted musician goes home to bed with the warm encouragement of her friends. The people who stayed up decide to get the band back together.
+
 ### January 1, 2027 · 9:14 PM CST · <a name="hows-the-novel-coming-index-a"></a>[How’s the Novel Coming?](Reflection%20on%20Gemini%20Neon%203693.md#hows-the-novel-coming-index-b)
 A friend keeps a confidence perfectly and asks about it every time we meet. I think I might like to have a secret from my future self.
 
