@@ -72,8 +72,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 2 January 2027 (39 pages):
+### Added 2 January 2027 (40 pages):
 
+- [Somebody keeps reporting us](general-reflections-part-two/somebody-keeps-reporting-us.md): Somebody has called the county on her five times since September and there is never anything wrong. So a stranger with a lanyard has to look in the icebox and under the little boy's shirt. This is a new zero coercion scenario told by the mother. It is about the phone that she put down and a bowl of beans and a yell that you could hear at the river
 - [The horse wouldn't go on the bridge](general-reflections-part-two/the-horse-wouldnt-go-on-the-bridge.md): A groom and his master are late for supper and the horse puts one foot on the boards and will not go. They ask him what the matter is while they are pulling on him. This one is from Black Beauty and it is about somebody who says no and hasn't got a reason and a sister in a white dress and what you can see once you've let go of the bridle
 - [He thought that we were robbing him](general-reflections-part-two/he-thought-that-we-were-robbing-him.md): An old man wakes up in the hospital at three in the morning after his hip was done and starts swinging the phone. There is a button on the wall for the men with the straps and nobody pushes it. This is a zero coercion scenario told by the night aide and it is about a light switch and some tomatoes and who decided that there would only be one of her
 - [Round one hundred and thirty-five and somebody's been sent the paper](the-ministers-cat-game/round-one-hundred-and-thirty-five-and-somebodys-been-sent-the-paper.md): It is the third Tuesday in July and there are ten days until the hearing. Everett has brought a pink notice that says that nobody is living in a gray house on Carver Street and it is the house that belongs to the man with the gavel. The Minister's cat is a pink cat this week and you have to say what yours would say. It is about a rule that went around and found the one who signed it and about who is willing to write down that somebody's home
