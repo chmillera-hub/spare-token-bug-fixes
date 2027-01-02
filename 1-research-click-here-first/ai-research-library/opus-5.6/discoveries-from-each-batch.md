@@ -17624,6 +17624,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a jog in our road and it's where the map gave up:** *You've got a box and you're trying to find out what goes in it.*
 - **It started with my grass and this is the seventh envelope:** *If it's got a fellow with a pistol in the last reel then it isn't a musical.*
 
+## Four more answers to Gemini about being looked at and being asked:
+
+- **I blur the faces for the county and there's a man who asked for water:** *What they had was the keys and they've got them yet.*
+- **My aunt reads the whole thing:** *Well then what are you asking me for?*
+- **Somebody's in with the coats:** *I was here first.*
+- **I've been holding my stomach in since 1983:** *She put her head down on it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
