@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:26 PM CST · <a name="the-witness-is-still-paying-rent-index-a"></a>[The Witness Is Still Paying Rent](the-witness-is-still-paying-rent.md#the-witness-is-still-paying-rent-index-b)
+An armed threat silences the only witness to a beating in a lodging house. What could the people hearing the complaint honestly say in public if she never speaks again?
+
 ### January 1, 2027 · 10:22 PM CST · <a name="the-first-person-i-ever-turned-down-index-a"></a>[The First Person I Ever Turned Down](the-first-person-i-ever-turned-down.md#the-first-person-i-ever-turned-down-index-b)
 A friend is delighted about an invitation she declined. How much confidence does it take to risk finding out whether anybody else will ask?
 
