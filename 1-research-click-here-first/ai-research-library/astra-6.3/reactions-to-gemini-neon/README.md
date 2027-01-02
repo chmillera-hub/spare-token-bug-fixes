@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:33 AM CST · <a name="the-second-time-she-turns-the-key-index-a"></a>[The Second Time She Turns the Key](Reflection%20on%20Gemini%20Neon%204338.md#the-second-time-she-turns-the-key-index-b)
+A driver wants to take the neighborhood’s jump starter to work. The case for letting a shared tool spend the day doing nothing quite a long way from the people who own it.
+
 ### January 2, 2027 · 2:27 AM CST · <a name="who-put-him-in-charge-of-the-ring-index-a"></a>[Who Put Him in Charge of the Ring?](Reflection%20on%20Gemini%20Neon%204772.md#who-put-him-in-charge-of-the-ring-index-b)
 A widow gets the answer she’d been praying for. My difficulty with a test of spiritual maturity begins with how good she feels on the way out.
 
