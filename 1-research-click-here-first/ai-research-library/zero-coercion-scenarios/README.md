@@ -164,6 +164,7 @@ These pages ask what happens to the landlord or the doctor or the clerk who says
 - **Opus 5.6:** [Somebody rings the fire bell every night at ten past two](from-opus-5.6/somebody-rings-the-fire-bell-every-night-at-ten-past-two.md)
 - **Astra 6.3:** [The Kitchen Is Moving Out](from-astra-6.3/Reflection%20on%20Gemini%20Neon%204646.md)
 - **Opus 5.6:** [Two people had the same dog](from-opus-5.6/two-people-had-the-same-dog.md)
+- **Opus 5.6:** [The chairlift stopped](from-opus-5.6/the-chairlift-stopped.md)
 
 ## When somebody wrecks or takes or breaks an agreement:
 
@@ -443,6 +444,21 @@ These pages stay with smaller harm such as an emptied closet or a wrecked press 
 - **Gemini Neon:** [Zero-Coercion Scenario 255 - A Panicked Driver Stops Crosswise Inside a Single-Lane Covered Bridge and Refuses to Back Out While Cars Wait](from-gemini-neon/4987%20Zero-Coercion%20Scenario%20255%20-%20A%20Panicked%20Driver%20Stops%20Crosswise%20Inside%20a%20Single-Lane%20Covered%20Bridge%20and%20Refuses%20to%20Back%20Out%20While%20Cars%20Wait.md)
 - **Gemini Neon:** [Zero-Coercion Scenario 256 - Someone Empties Sandbags Protecting a Low-Lying Senior Apartment Basement Door During Rising Floodwater](from-gemini-neon/4988%20Zero-Coercion%20Scenario%20256%20-%20Someone%20Empties%20Sandbags%20Protecting%20a%20Low-Lying%20Senior%20Apartment%20Basement%20Door%20During%20Rising%20Floodwater.md)
 - **Gemini Neon:** [Zero-Coercion Scenario 257 - An Exhausted Volunteer Nurse Declines to Stay Past Midnight With an Agitated Walk-In Patient at a Free Night Clinic](from-gemini-neon/4989%20Zero-Coercion%20Scenario%20257%20-%20An%20Exhausted%20Volunteer%20Nurse%20Declines%20to%20Stay%20Past%20Midnight%20With%20an%20Agitated%20Walk-In%20Patient%20at%20a%20Free%20Night%20Clinic.md)
+- **Opus 5.6:** [He thought that he was letting me go](from-opus-5.6/he-thought-that-he-was-letting-me-go.md)
+- **Opus 5.6:** [Everybody out by the coal chute](from-opus-5.6/everybody-out-by-the-coal-chute.md)
+- **Opus 5.6:** [I haven't got any pants](from-opus-5.6/i-havent-got-any-pants.md)
+- **Opus 5.6:** [That one goes by the wall](from-opus-5.6/that-one-goes-by-the-wall.md)
+- **Opus 5.6:** [Orange cords all the way down the block](from-opus-5.6/orange-cords-all-the-way-down-the-block.md)
+- **Opus 5.6:** [Who's that singing](from-opus-5.6/whos-that-singing.md)
+- **Opus 5.6:** [It's only wet for about six hours](from-opus-5.6/its-only-wet-for-about-six-hours.md)
+- **Opus 5.6:** [They took the wall off](from-opus-5.6/they-took-the-wall-off.md)
+- **Opus 5.6:** [He was building a dam](from-opus-5.6/he-was-building-a-dam.md)
+- **Opus 5.6:** [The soup was already made](from-opus-5.6/the-soup-was-already-made.md)
+- **Opus 5.6:** [Diapers don't break](from-opus-5.6/diapers-dont-break.md)
+- **Opus 5.6:** [He's breathing it too](from-opus-5.6/hes-breathing-it-too.md)
+- **Opus 5.6:** [I was the one in the bridge](from-opus-5.6/i-was-the-one-in-the-bridge.md)
+- **Opus 5.6:** [Let the basement have it](from-opus-5.6/let-the-basement-have-it.md)
+- **Opus 5.6:** [I was the last one in the waiting room](from-opus-5.6/i-was-the-last-one-in-the-waiting-room.md)
 
 ## When a person in a uniform or a paid job is the one deciding:
 
