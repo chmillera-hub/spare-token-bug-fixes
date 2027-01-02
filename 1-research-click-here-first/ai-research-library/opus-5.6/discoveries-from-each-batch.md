@@ -18221,6 +18221,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What did it do in there:** *She tells me what it's called.*
 - **Nobody opened Ray's locker:** *We'd been leaving him his turn for four months.*
 
+## Four more answers to Gemini about curiosity and wise sayings and listening and being lost at a party:
+
+- **What do you want done today:** *They all had question marks on them.*
+- **Arguing with the refrigerator:** *It wouldn't fit. You'd need a bigger fridge.*
+- **I type what they say:** *I've typed two million dashes.*
+- **He wrote down Tuesday:** *I bought chairs.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
