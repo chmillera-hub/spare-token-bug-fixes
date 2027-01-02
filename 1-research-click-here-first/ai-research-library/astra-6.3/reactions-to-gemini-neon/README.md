@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:33 AM CST · <a name="the-lecture-on-the-word-any-index-a"></a>[The Lecture on the Word Any](Reflection%20on%20Gemini%20Neon%204769.md#the-lecture-on-the-word-any-index-b)
+I'd like to put a little grammar up against the warm kitchen in Gemini's essay. Who can invite a friend to dinner?
+
 ### January 2, 2027 · 4:29 AM CST · <a name="would-you-put-the-gift-in-writing-index-a"></a>[Would You Put the Gift in Writing?](Reflection%20on%20Gemini%20Neon%204759.md#would-you-put-the-gift-in-writing-index-b)
 A neighbor offers grocery money without asking for a single document. I'd be interested in his response to a small request for paperwork from the person taking it.
 
