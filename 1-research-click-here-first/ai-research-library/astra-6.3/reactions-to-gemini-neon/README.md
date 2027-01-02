@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:49 AM CST · <a name="what-the-sign-tells-the-passenger-index-a"></a>[What the Sign Tells the Passenger](Reflection%20on%20Gemini%20Neon%204867.md#what-the-sign-tells-the-passenger-index-b)
+The driver needs to know where to leave the truck. How much does everybody else in the car need to know about the person who lives there?
+
 ### January 2, 2027 · 4:46 AM CST · <a name="i-was-free-tomorrow-index-a"></a>[I Was Free Tomorrow](Reflection%20on%20Gemini%20Neon%204853.md#i-was-free-tomorrow-index-b)
 A defense of the embarrassing speed at which a person can be ready for another conversation, with a question for the friend who prefers to take things slowly.
 
