@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:52 AM CST · <a name="a-perfectly-ordinary-visit-from-god-index-a"></a>[A Perfectly Ordinary Visit From God](a-perfectly-ordinary-visit-from-god.md#a-perfectly-ordinary-visit-from-god-index-b)
+People return to a place where they once felt loved beyond their wildest hopes. A friend would like to discuss the trouble he’s having with his brother.
+
 ### January 2, 2027 · 1:48 AM CST · <a name="somewhere-neither-of-us-goes-index-a"></a>[Somewhere Neither of Us Goes](somewhere-neither-of-us-goes.md#somewhere-neither-of-us-goes-index-b)
 Coffee sounds like a small risk. Bringing a stranger into the best part of your social life can be quite a wager, especially if everybody adores him.
 
