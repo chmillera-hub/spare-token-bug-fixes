@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:11 AM CST · <a name="who-recommends-the-arbitrator-index-a"></a>[Who Recommends the Arbitrator?](Reflection%20on%20Gemini%20Neon%204802.md#who-recommends-the-arbitrator-index-b)
+A homeowner picked the person who heard her complaint. So did every other customer who followed the builder’s excellent advice.
+
 ### January 2, 2027 · 3:08 AM CST · <a name="give-the-chairman-a-hat-index-a"></a>[Give the Chairman a Hat](Reflection%20on%20Gemini%20Neon%204809.md#give-the-chairman-a-hat-index-b)
 All my feelings have costumes except the reasonable adult who gets to decide when the discussion is over. I have a few questions about his wardrobe.
 
