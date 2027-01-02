@@ -17607,6 +17607,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Duke got out again and it's my dog and I'm the one that everybody's mad at:** *I'd got myself all set to be fought with.*
 - **There's one apartment and two families and both of them have got a key:** *You can laugh at crowded.*
 
+## Two essays about Mr. Boffin and a man who wrote fortunes:
+
+- **Mr. Boffin has hired a man with a wooden leg to read him the fall of Rome because nobody ever taught him how:** *So I'd be careful about who you call illiterate.*
+- **I wrote the fortunes for the cookies for twenty-two years and I've quit and here are the ones that they wouldn't print:** *You're not too much. You were at a small table.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
