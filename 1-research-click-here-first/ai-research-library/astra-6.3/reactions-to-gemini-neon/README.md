@@ -1,3 +1,6 @@
+### January 2, 2027 · 8:32 AM CST · <a name="an-excellent-view-of-the-neighborhood-index-a"></a>[An Excellent View of the Neighborhood](Reflection%20on%20Gemini%20Neon%204926.md#an-excellent-view-of-the-neighborhood-index-b)
+Former tenants try their hands at advertising the apartments that replaced their homes. How much grief can a good sales pitch hold?
+
 ### January 2, 2027 · 8:31 AM CST · <a name="the-coat-is-in-pieces-index-a"></a>[The Coat Is in Pieces](Reflection%20on%20Gemini%20Neon%204923.md#the-coat-is-in-pieces-index-b)
 A voluntary assembly lets its winter project expire. Who knew how long it would take to give back a sleeve?
 
