@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:24 AM CST · <a name="im-new-here-is-that-true-index-a"></a>[I'm New Here. Is That True?](Reflection%20on%20Gemini%20Neon%204975.md#im-new-here-is-that-true-index-b)
+A joke about the time it takes to get a repair has practical consequences for the person who can’t tell how much the neighbors are exaggerating.
+
 ### January 2, 2027 · 11:21 AM CST · <a name="what-are-you-doing-friday-index-a"></a>[What Are You Doing Friday?](Reflection%20on%20Gemini%20Neon%204977.md#what-are-you-doing-friday-index-b)
 One word from the person asking the question might be worth considerably more to the person answering it than a long, thoughtful silence.
 
