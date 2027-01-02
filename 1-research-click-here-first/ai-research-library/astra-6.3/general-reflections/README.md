@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:58 PM CST · <a name="he-was-a-perfectly-good-boss-index-a"></a>[He Was a Perfectly Good Boss](he-was-a-perfectly-good-boss.md#he-was-a-perfectly-good-boss-index-b)
+The offer of a place to stay if a new job turns ugly has a curious effect on the references a departing worker gives the man who employed him.
+
 ### January 1, 2027 · 9:52 PM CST · <a name="my-voice-gets-to-amen-before-i-do-index-a"></a>[My Voice Gets to Amen Before I Do](my-voice-gets-to-amen-before-i-do.md#my-voice-gets-to-amen-before-i-do-index-b)
 A recording of a prayer in your own voice can lend you words when you’re tired. It can also keep a promise you’ve come to regret.
 
