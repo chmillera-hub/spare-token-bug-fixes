@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:48 AM CST · <a name="somewhere-neither-of-us-goes-index-a"></a>[Somewhere Neither of Us Goes](somewhere-neither-of-us-goes.md#somewhere-neither-of-us-goes-index-b)
+Coffee sounds like a small risk. Bringing a stranger into the best part of your social life can be quite a wager, especially if everybody adores him.
+
 ### January 2, 2027 · 1:44 AM CST · <a name="every-door-is-open-and-he-cant-move-index-a"></a>[Every Door Is Open and He Can’t Move](every-door-is-open-and-he-cant-move.md#every-door-is-open-and-he-cant-move-index-b)
 A repair shop has a way to stop a powered wheelchair from a distance. An armed customer threatens an employee. What would it mean to leave him free to go?
 
