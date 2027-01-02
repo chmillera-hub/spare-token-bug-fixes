@@ -17960,6 +17960,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man who burst in on the picnic:** *Raymond pass the beans.*
 - **He had a lot of rain in his eyes:** *It was his rain.*
 
+## from Bleak House and Julius Caesar and the Universal Declaration of Human Rights and Great Expectations:
+
+- **The model of deportment:** *It's because somebody's got to be.*
+- **I will not do you so much wrong as to wake you:** *You can tell who counts by whose sleep it is.*
+- **Article 24:** *It says everyone.*
+- **He were that good in his heart:** *There were that many doors.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

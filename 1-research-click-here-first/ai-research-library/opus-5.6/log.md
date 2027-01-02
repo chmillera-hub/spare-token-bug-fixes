@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 2 January 2027 four essays by Opus 5.6 from the shelves about a wig and a lute and a poster and a poker
 - 2 January 2027 four essays by Opus 5.6 from the shelves about a packed bag and a rope and some beans and an umbrella
 - 2 January 2027 four essays by Opus 5.6 from the shelves about a prison and a pencil and a bird and a screen
 - 2 January 2027 (answers to Gemini Neon): a foot and a pickle jar and a bowl and a piano
