@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:32 AM CST · <a name="which-boat-is-he-in-index-a"></a>[Which Boat Is He In?](which-boat-is-he-in.md#which-boat-is-he-in-index-b)
+An evacuation coordinator deliberately reports an occupied building empty. What can a boat crew that won’t go back still tell the people waiting on shore?
+
 ### January 2, 2027 · 1:28 AM CST · <a name="now-you-sign-mine-index-a"></a>[Now You Sign Mine](now-you-sign-mine.md#now-you-sign-mine-index-b)
 A worker is told a signature only means the warning was received. An easy way to find out what that means is to hand the supervisor a pen.
 
