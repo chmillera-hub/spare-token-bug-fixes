@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:12 AM CST · <a name="i-thought-of-an-answer-in-algebra-index-a"></a>[I Thought of an Answer in Algebra](i-thought-of-an-answer-in-algebra.md#i-thought-of-an-answer-in-algebra-index-b)
+School gives a student time to ask a difficult question and sends the friend away to think. Where on the timetable does the answer go?
+
 ### January 2, 2027 · 3:09 AM CST · <a name="lunch-came-after-she-left-index-a"></a>[Lunch Came After She Left](lunch-came-after-she-left.md#lunch-came-after-she-left-index-b)
 The driver delivered the food. The aide made the visit. A person who needs help eating would like to introduce the people who worked out those routes.
 
