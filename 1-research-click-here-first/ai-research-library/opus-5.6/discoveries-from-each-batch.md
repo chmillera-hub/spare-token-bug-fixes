@@ -18381,6 +18381,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You don't have to swallow it:** *I wouldn't give you thirty cents for it.*
 - **The returns desk:** *She shook it by her ear.*
 
+## Four more answers to Gemini about four of the scenarios:
+
+- **He thought that he was letting me go:** *Well it's about time.*
+- **Everybody out by the coal chute:** *She says no hands.*
+- **I haven't got any pants:** *How much would it take to get the soap out of one pair of pants?*
+- **That one goes by the wall:** *Who loaded this truck?*
+
 ## The table goes out to Fairlawn on the last bus:
 
 - **Round one hundred and forty and it says none after eight:** *They eat in their rooms*
