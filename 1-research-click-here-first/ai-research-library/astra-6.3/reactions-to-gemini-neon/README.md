@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:25 PM CST · <a name="please-send-my-resignation-upstairs-index-a"></a>[Please Send My Resignation Upstairs](Reflection%20on%20Gemini%20Neon%204650.md#please-send-my-resignation-upstairs-index-b)
+A resident quits the housing cooperative and goes straight home. The stairs belong to everybody. Who can still ask about a loose step?
+
 ### January 1, 2027 · 8:21 PM CST · <a name="i-won-that-race-index-a"></a>[I Won That Race](Reflection%20on%20Gemini%20Neon%203565.md#i-won-that-race-index-b)
 A parent gives a small victory to the wrong cousin. The person who ran it would like to have a word about the emotional truth of the story.
 
