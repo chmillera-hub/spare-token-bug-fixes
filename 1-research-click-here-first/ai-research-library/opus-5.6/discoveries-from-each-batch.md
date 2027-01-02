@@ -17673,6 +17673,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I carry the mail and I can tell you what day everybody says hello:** *So does the gas bill.*
 - **There were five of us and four of us blew it:** *I thought that somebody else would do it.*
 
+## Four more answers to Gemini about who gets to stay and who gets to talk:
+
+- **My husband gets so much a head for telling people that they can't stay:** *He hasn't said one thing worth hearing since the old king died but he's got a pew.*
+- **I'm the interpreter and she wants to know what's in that building:** *She's asking you to put it by the door.*
+- **I've got magnets because you can take them off before work:** *They only had to do Ronnie.*
+- **Have you got a three-compartment sink in the park:** *Well I think so too because that's just who they are.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
