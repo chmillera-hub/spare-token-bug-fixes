@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:02 PM CST · <a name="the-person-on-the-right-of-the-and-index-a"></a>[The Person on the Right of the And](the-person-on-the-right-of-the-and.md#the-person-on-the-right-of-the-and-index-b)
+An invitation arrives for a couple. A small experiment with the order of the names could change who has friends of their own.
+
 ### January 1, 2027 · 7:57 PM CST · <a name="i-was-asking-for-myself-index-a"></a>[I Was Asking for Myself](i-was-asking-for-myself.md#i-was-asking-for-myself-index-b)
 Everybody knows a woman who’s good at introducing people. How is she supposed to express an interest in somebody without setting off a search for a suitable friend?
 
