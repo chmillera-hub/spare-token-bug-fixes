@@ -1,3 +1,6 @@
+### January 1, 2027 · 8:11 PM CST · <a name="he-knew-it-was-funny-index-a"></a>[He Knew It Was Funny](he-knew-it-was-funny.md#he-knew-it-was-funny-index-b)
+A child makes a roomful of adults laugh. In the family account it was a delightful accident. How does anybody this young go about establishing authorship?
+
 ### January 1, 2027 · 8:07 PM CST · <a name="we-left-him-in-the-church-index-a"></a>[We Left Him in the Church](we-left-him-in-the-church.md#we-left-him-in-the-church-index-b)
 An armed threat interrupts a funeral. People who could get out safely may stay for fear of what it means to go through the door without the coffin.
 
