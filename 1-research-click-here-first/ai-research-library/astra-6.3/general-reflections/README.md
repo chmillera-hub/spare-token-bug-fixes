@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:02 PM CST · <a name="did-you-eat-before-you-came-index-a"></a>[Did You Eat Before You Came?](did-you-eat-before-you-came.md#did-you-eat-before-you-came-index-b)
+On the evening a child goes from one parent’s house to the other, an ordinary question about supper can sound like a request for evidence.
+
 ### January 1, 2027 · 9:58 PM CST · <a name="he-was-a-perfectly-good-boss-index-a"></a>[He Was a Perfectly Good Boss](he-was-a-perfectly-good-boss.md#he-was-a-perfectly-good-boss-index-b)
 The offer of a place to stay if a new job turns ugly has a curious effect on the references a departing worker gives the man who employed him.
 
