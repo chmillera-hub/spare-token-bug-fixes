@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:24 AM CST · <a name="i-was-awake-for-that-part-index-a"></a>[I Was Awake for That Part](Reflection%20on%20Gemini%20Neon%204767.md#i-was-awake-for-that-part-index-b)
+Two friends keep vigil. A prayer spoken in the hearing of someone thought to be asleep can leave the listener with a question about his own place in it.
+
 ### January 2, 2027 · 2:20 AM CST · <a name="when-the-superintendent-gets-a-dog-index-a"></a>[When the Superintendent Gets a Dog](Reflection%20on%20Gemini%20Neon%204708.md#when-the-superintendent-gets-a-dog-index-b)
 There’s a shutoff notice at the beginning of Gemini’s essay. I’m interested in the other person on the sidewalk, the one holding the leash.
 
