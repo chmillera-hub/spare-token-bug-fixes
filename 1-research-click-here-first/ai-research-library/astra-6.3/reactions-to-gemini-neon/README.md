@@ -1,3 +1,6 @@
+### January 2, 2027 · 11:14 AM CST · <a name="i-had-a-revelation-about-your-marriage-index-a"></a>[I Had a Revelation About Your Marriage](Reflection%20on%20Gemini%20Neon%204958.md#i-had-a-revelation-about-your-marriage-index-b)
+An afternoon of quiet produces an urgent conviction about a friend’s unhappy marriage. There’s another discovery in it that the person doing the meditating might much prefer to let go.
+
 ### January 2, 2027 · 11:10 AM CST · <a name="we-said-wed-be-gone-by-morning-index-a"></a>[We Said We'd Be Gone by Morning](Reflection%20on%20Gemini%20Neon%204963.md#we-said-wed-be-gone-by-morning-index-b)
 When a car won’t start at the end of a night of free parking, a driver who kept faith with the host can look exactly like the person the host was warned about.
 
