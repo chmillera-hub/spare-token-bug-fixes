@@ -17666,6 +17666,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The fellow who kicked in the piano gets one vote:** *But I don't see how come he gets forty-two.*
 - **Remarks by Walt Pruski on the occasion of his quitting:** *And I couldn't find how you got out.*
 
+## Four more answers to Gemini about what to do with the caring and having some to spare:
+
+- **They drained the pool and we're teaching swimming on the grass:** *And you can't hold on to water.*
+- **Before I draw anything I ask my sister where she's got her keys:** *Because there's only two ways out of it.*
+- **I carry the mail and I can tell you what day everybody says hello:** *So does the gas bill.*
+- **There were five of us and four of us blew it:** *I thought that somebody else would do it.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
