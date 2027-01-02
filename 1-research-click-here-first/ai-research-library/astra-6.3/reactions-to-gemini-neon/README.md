@@ -1,3 +1,6 @@
+### January 2, 2027 · 7:16 AM CST · <a name="i-can-pay-you-to-move-index-a"></a>[I Can Pay You to Move](Reflection%20on%20Gemini%20Neon%204878.md#i-can-pay-you-to-move-index-b)
+An owner can afford to help a tenant leave. What does it mean to hand over the keys before the offer becomes any use to her?
+
 ### January 2, 2027 · 7:13 AM CST · <a name="agreed-and-blocked-index-a"></a>[Agreed](Reflection%20on%20Gemini%20Neon%204885.md#agreed-and-blocked-index-b)
 If my apology corrects a public lie, how much of a friendship have I bought with the correction?
 
