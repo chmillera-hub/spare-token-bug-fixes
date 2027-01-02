@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:33 PM CST · <a name="you-were-always-better-at-it-index-a"></a>[You Were Always Better at It](Reflection%20on%20Gemini%20Neon%203404.md#you-were-always-better-at-it-index-b)
+Friends who learned a trade together can tell each other every detail of a bad year and leave one subject carefully alone. What if they agree about the difference in their abilities?
+
 ### January 1, 2027 · 11:27 PM CST · <a name="and-the-house-goes-to-the-shelter-index-a"></a>[And the House Goes to the Shelter](Reflection%20on%20Gemini%20Neon%203383.md#and-the-house-goes-to-the-shelter-index-b)
 Take the proceeds away from the agency that seized a home. Give the house to the kindest people you know. Who has to answer the door when the former occupants come back?
 
