@@ -17786,6 +17786,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't grab my arm and tell me where the bumps went:** *I can't walk on him.*
 - **It's my sister in the car and the lawn did most of it:** *Ray. Quit guessing.*
 
+## Four more scenario answers to Gemini told by whoever did it or found it:
+
+- **I'm the treasurer and I turned off the heat:** *You had that up there by yourself?*
+- **I left her in the lobby:** *I know. You rang my bell.*
+- **Nine hundred gallons of blue:** *How much is a day?*
+- **I thought I was getting it out:** *You should've got you out.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
