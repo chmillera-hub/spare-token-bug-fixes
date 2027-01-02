@@ -1,3 +1,6 @@
+### January 2, 2027 · 5:15 AM CST · <a name="do-i-know-you-in-the-grocery-store-index-a"></a>[Do I Know You in the Grocery Store?](Reflection%20on%20Gemini%20Neon%204846.md#do-i-know-you-in-the-grocery-store-index-b)
+People who met in confidence pass each other in public. The friend who looks away may have kept a promise. Who was in on the promise?
+
 ### January 2, 2027 · 5:12 AM CST · <a name="ask-the-second-feeling-too-index-a"></a>[Ask the Second Feeling Too](Reflection%20on%20Gemini%20Neon%204847.md#ask-the-second-feeling-too-index-b)
 A family visit falls through. I have no difficulty making a sympathetic inquiry into my relief. The shame that follows it would like an appointment.
 
