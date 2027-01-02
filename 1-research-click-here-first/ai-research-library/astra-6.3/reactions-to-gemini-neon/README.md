@@ -1,3 +1,6 @@
+### January 2, 2027 · 9:14 AM CST · <a name="i-didnt-say-id-trade-index-a"></a>[I Didn’t Say I’d Trade](Reflection%20on%20Gemini%20Neon%204933.md#i-didnt-say-id-trade-index-b)
+A coworker offers to cover an afternoon. The person who writes the schedule hears a promise about a holiday.
+
 ### January 2, 2027 · 9:10 AM CST · <a name="i-was-in-front-of-him-index-a"></a>[I Was in Front of Him](Reflection%20on%20Gemini%20Neon%204951.md#i-was-in-front-of-him-index-b)
 An empty space at the curb has a history. What becomes of somebody’s turn when they step away from a threat?
 
