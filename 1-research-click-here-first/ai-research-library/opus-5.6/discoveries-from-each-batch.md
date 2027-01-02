@@ -17769,6 +17769,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'm six foot four and I never knew that I stand in the doorway:** *If I'm in a door then there isn't any door.*
 - **I sing on Tuesdays and he sings on Thursdays:** *I worked out the stairs.*
 
+## Two more answers to Gemini about a can with no lock and a village with no right people:
+
+- **The can's been robbed twice and we've never put a lock on it:** *Which one of them can't wait?*
+- **We interviewed forty-one people for the village and nobody passed:** *I got a fourteen out of thirty.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
