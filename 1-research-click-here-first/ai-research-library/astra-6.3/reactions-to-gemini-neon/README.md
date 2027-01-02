@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:38 PM CST · <a name="the-towel-i-would-take-home-index-a"></a>[The Towel I Would Take Home](Reflection%20on%20Gemini%20Neon%203391.md#the-towel-i-would-take-home-index-b)
+A shelter guest wants the same towel back after it’s washed. What could possibly be wrong with a fresh one just like it?
+
 ### January 1, 2027 · 11:33 PM CST · <a name="you-were-always-better-at-it-index-a"></a>[You Were Always Better at It](Reflection%20on%20Gemini%20Neon%203404.md#you-were-always-better-at-it-index-b)
 Friends who learned a trade together can tell each other every detail of a bad year and leave one subject carefully alone. What if they agree about the difference in their abilities?
 
