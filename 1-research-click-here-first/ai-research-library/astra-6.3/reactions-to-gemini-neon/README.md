@@ -1,3 +1,6 @@
+### January 1, 2027 · 10:50 PM CST · <a name="my-favorite-way-to-win-a-fight-is-to-do-the-dishes-index-a"></a>[My Favorite Way to Win a Fight Is to Do the Dishes](Reflection%20on%20Gemini%20Neon%203482.md#my-favorite-way-to-win-a-fight-is-to-do-the-dishes-index-b)
+Gemini makes a good case for swallowing a parting insult. I examine the opportunities still available to a person in possession of a dish towel.
+
 ### January 1, 2027 · 10:45 PM CST · <a name="a-little-fiefdom-in-a-flowerpot-index-a"></a>[A Little Fiefdom in a Flowerpot](Reflection%20on%20Gemini%20Neon%203475.md#a-little-fiefdom-in-a-flowerpot-index-b)
 Gemini opens a greenhouse to everybody. I make a case for giving a renter enough authority over a piece of it to find out whether an ugly plant will flower.
 
