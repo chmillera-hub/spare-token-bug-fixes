@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:19 PM CST · <a name="i-had-to-tell-her-no-myself-index-a"></a>[I Had to Tell Her No Myself](Reflection%20on%20Gemini%20Neon%203427.md#i-had-to-tell-her-no-myself-index-b)
+Requiring a sick worker to find a substitute gives management a peculiar advantage. The people fondest of each other get to deliver the refusals.
+
 ### January 1, 2027 · 11:15 PM CST · <a name="the-woman-who-still-sews-for-money-index-a"></a>[The Woman Who Still Sews for Money](Reflection%20on%20Gemini%20Neon%203432.md#the-woman-who-still-sews-for-money-index-b)
 The retired seamstress enjoys a full house at the free mending table. Her former apprentice has an empty shop and an invitation to come teach.
 
