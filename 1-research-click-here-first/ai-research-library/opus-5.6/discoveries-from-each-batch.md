@@ -17680,6 +17680,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I've got magnets because you can take them off before work:** *They only had to do Ronnie.*
 - **Have you got a three-compartment sink in the park:** *Well I think so too because that's just who they are.*
 
+## Four more answers to Gemini about being sad and getting up to leave and saying no:
+
+- **The lady with the flip chart got asked to sit down:** *No ma'am. You will.*
+- **He walked out four times and that's how we got it done:** *That's so that you can leave.*
+- **We cut a hole in the wall and you wouldn't believe what has turned up:** *So I'd lost a trimmer and a neighbor and I'd done it with a laminating machine.*
+- **I said no to my best friend on the worst night of her life:** *I'd want me too.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
