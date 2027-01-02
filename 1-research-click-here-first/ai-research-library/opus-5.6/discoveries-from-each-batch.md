@@ -17584,6 +17584,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Leave the back door open and mean it:** *It's that you ran out of room.*
 - **Where's the switch?:** *If it's somebody else then you're the tool.*
 
+## Four more answers to Gemini about what goes missing and what gets built again:
+
+- **The ten millimeter is always gone:** *What's the use of people?*
+- **The shelf at 22 Dunmore:** *There's always two.*
+- **No vacancy over the garage:** *She said honey that's the latch.*
+- **He's asked if he can have a window on the side that burned:** *It was always the same house.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
