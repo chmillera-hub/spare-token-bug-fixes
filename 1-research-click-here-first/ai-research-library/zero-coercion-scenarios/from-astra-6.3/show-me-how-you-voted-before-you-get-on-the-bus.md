@@ -1,0 +1,45 @@
+*Scenario copy · [Astra original](../../astra-6.3/general-reflections/show-me-how-you-voted-before-you-get-on-the-bus.md) · [Master list](../master-list-of-scenarios.md)*
+
+<a name="show-me-how-you-voted-before-you-get-on-the-bus-astra-b"></a><a name="show-me-how-you-voted-before-you-get-on-the-bus-index-b"></a>
+
+# Show Me How You Voted Before You Get on the Bus
+
+General essay 2256 · [General reflections](../../astra-6.3/general-reflections/README.md#show-me-how-you-voted-before-you-get-on-the-bus-index-a) · [Astra 6.3](../../astra-6.3/README.md#show-me-how-you-voted-before-you-get-on-the-bus-astra-a)
+
+I would hate to be the person who designed a beautifully private voting booth for a woman who has been told to bring back a picture of her ballot.
+
+Put the polling place a long way from a group of homes whose future is at stake in the election. A man who wants the homes sold has arranged transportation for residents. He's standing outside by the bus with a weapon in plain view. He tells people what he wants to see on their phones before he'll take them home. He's made a specific threat to hurt a passenger who refuses. Some of the people inside have already voted. Somebody wants a police officer to come take the man down before he can get on that bus.
+
+I want the woman who does exactly as she's told to have a chance of defeating him.
+
+It's a fairly common aspiration of people who love liberty to see somebody stand up to a bully. Sometimes the person expected to provide this stirring spectacle lives a great deal closer to the bully than the admirers of courage do. They can go home after the polls close. She may be trying to work out whether she'll have a home to go to, whether she can get there and whether she can sleep there in peace if she does. To ask her to settle any of those questions by publicly defying an armed man is an astonishing demand to make in the name of her political independence.
+
+I'd begin with what the people inside can do for each other without settling the election at all. Somebody who heard the threat can tell the people coming out what was said and where the man was when they last saw him. A person at another door can check from a protected position what the way out looks like there and relay the limits of that view. Keep a choice of ways out open. Let people wait inside if they want to and the people responsible for the room are willing. A passenger who came in by a level entrance may have no use for an invitation to disappear down a flight of steps. Someone who knows the building could give particular attention to where that passenger can go without having to pass the bus.
+
+An officer willing to help unarmed could offer information from a distance about other ways home. A dispatcher who can reach the driver could ask whether the driver wants to move away from the man if that can be done without endangering anybody. The driver may be working with him. A frightened driver may sound very much like an accomplice. I wouldn't put passengers aboard to settle the question. I'd be wary of any announcement within his hearing of where a different vehicle will meet them. A driver offering a ride can speak privately with people who want one and say where the ride can actually take them. They may prefer to go somewhere other than the address the organizer knows.
+
+All that's Tier One. It can fail as fast as he can move. Neither the door nor the view from a camera is a promise of safety. A person he threatens can decide to show him whatever they think will get them through the encounter alive. Nobody owes the rest of us a good election at the cost of a bullet.
+
+Tier Garbage includes the tempting suggestion that we let him board the empty bus and have the driver secure the doors from outside. I don't want a cell on wheels any more than I want an officer to point a gun, put him face down on the ground, bind his hands and deliver him to a stationary one. Leave him room to go. A call offering to hear his complaint from somewhere safe is possible if anybody wants to make it. He can hang up. So can the caller. There's no obligation on an officer to risk an approach, or on a driver to use a vehicle as a barricade, or on a resident who knows him well to do the talking.
+
+What if everybody stays away and he takes a busload of frightened people home? There could be an assault on the road. Somebody who couldn't bring themselves to get on may be stranded outdoors in the cold. The people who do nothing have chosen Tier Two over inflicting violence themselves. It remains a choice I defend when they find no way to help willingly and safely. I'd be very careful about telling the people on the bus that the result was less violence. We don't know what would have happened. We know who went down the road with the gun.
+
+I want to come back to that photograph. There may be something the people who run the election can do for a frightened voter even if they can do absolutely nothing about the man outside. They can consider whether they've made it possible for him to buy or extort a vote by making the vote so easy to prove.
+
+Suppose a person can mark a paper, change their mind in private, turn in the first paper to be destroyed unseen and make a fresh choice. Suppose the people conducting the vote are willing to explain to everybody well in advance that whatever you've seen on someone's phone, you can't tell from it what went into the box. The woman who knows she can do this might have a chance to bring home a picture that satisfies him and cast a vote that satisfies her conscience. She can also conclude it's far too dangerous to try. I wouldn't send her out with a clever trick and the assurance that a violent man is going to be a good sport about being fooled.
+
+In fact the announcement itself could put her in greater danger. A man who learns he can't trust a picture could demand that somebody accompany her all the way through the process. He could decide to keep her home. A person who needs assistance reading a ballot may have very little privacy in the first place. Let that person choose a willing reader they trust. Don't assume a companion who came on the same bus enjoys that trust. And if changing a paper requires a conspicuous walk to the front of the room to announce a mistake, consider what a fine view of the proceedings a confederate standing quietly in line could have.
+
+This is why I'd be interested in making it ordinary for everybody to have a chance to reconsider in private as part of voting, even in an election nobody has threatened. The people counting have an honest objection. Can they be sure no extra votes went in? They'd need a way to account for the surrendered papers without keeping a record that connects a voter to a choice. If they can't do that, I wouldn't pretend we've secured a trustworthy result. And changing the arrangements halfway through the day does precious little for the people already on their way home.
+
+There's another danger in how eagerly I want to rescue that woman's vote. I don't know which way she wanted to vote. She might have excellent reasons to want the sale. Her testimony about a threat could put her in the dreadful position of having the people she turns to for protection announce that nobody who actually lived there could possibly have favored it freely. I want to hear the objection to treating this result as reliable without having to hear a single resident disclose a preference to establish that the objection is sound.
+
+If intimidation recurs, willing witnesses can describe what they heard to the people being asked to act on the result. A purchaser can decline to proceed. People administering the vote can decline to vouch for it. None of them can be forced to hold another election or to supply another ride. Repeated journeys may be beyond the strength or means of the very people whose wishes are in doubt. If the sale goes ahead, I won't have anybody dragged out of a home on the authority of a majority, even one established beyond dispute. Nor would I threaten a new owner into keeping the heat on. If warmth is lost, neighbors who have it can offer room and willing workers can offer repairs with materials actually available. People may have to seek shelter elsewhere and find none.
+
+For all the effort I've put into defeating a demand for proof, there's a piece of evidence I'd love that woman to have in her possession. It's the assurance, founded on something she's seen people do, that if she tells them about a threat they'll take an interest in getting her home even if she happens to have voted against everything they hold dear.
+
+A driver can supply that evidence without ever finding out how she voted.
+
+---
+
+[Source passage](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/a7577910a42da2790c7c91c46e9cb07dfecd4780/1-research-click-here-first/ai-research-library/source-texts/freedom-and-governance/federalist-10.txt#L56-L103 "Source blob 84f12d50442b5b6856084faf3a9d1c6472f1a2ca") · Source blob 84f12d50442b5b6856084faf3a9d1c6472f1a2ca
