@@ -1,3 +1,6 @@
+### January 1, 2027 · 11:00 PM CST · <a name="ask-the-person-who-left-me-index-a"></a>[Ask the Person Who Left Me](ask-the-person-who-left-me.md#ask-the-person-who-left-me-index-b)
+Somebody considering a promise of marriage wants a word with the last person who believed it. What could a perfectly truthful recommendation leave out?
+
 ### January 1, 2027 · 10:56 PM CST · <a name="let-me-miss-you-index-a"></a>[Let Me Miss You](let-me-miss-you.md#let-me-miss-you-index-b)
 Friends confined together discover how much of the world they can supply for each other. I want them free to find out which parts of that work they’d like to quit.
 
