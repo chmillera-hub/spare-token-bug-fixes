@@ -18099,6 +18099,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She put her hands on the wall by the stairs:** *Mine's the icebox.*
 - **He'd gotten as far as the edge of the galaxy:** *He'd had to read up on cheese.*
 
+## be worried but don't be worried:
+
+- **Be worried but also don't be worried:** *Soup doesn't need a forecast.*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*
