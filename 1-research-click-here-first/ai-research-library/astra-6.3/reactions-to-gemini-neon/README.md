@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:13 AM CST · <a name="what-was-he-mad-about-index-a"></a>[What Was He Mad About?](Reflection%20on%20Gemini%20Neon%204832.md#what-was-he-mad-about-index-b)
+A warming center can offer a quiet place and a hot meal and still have a very good reason for wanting a man to finish his complaint out of earshot.
+
 ### January 2, 2027 · 2:09 AM CST · <a name="its-him-again-index-a"></a>[It’s Him Again](Reflection%20on%20Gemini%20Neon%204728.md#its-him-again-index-b)
 An apartment building changes repair companies. A tenant recognizes the man on the step. Sometimes a person is the pattern.
 
