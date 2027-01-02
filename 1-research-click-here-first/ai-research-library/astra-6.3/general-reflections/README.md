@@ -1,3 +1,6 @@
+### January 2, 2027 · 3:06 AM CST · <a name="the-crew-would-like-to-go-home-index-a"></a>[The Crew Would Like to Go Home](the-crew-would-like-to-go-home.md#the-crew-would-like-to-go-home-index-b)
+A ship has rescued people at sea. The only port offering a berth has a locked bus waiting. Can a captain refuse the handover without making a prison of the ship?
+
 ### January 2, 2027 · 3:02 AM CST · <a name="we-prayed-her-home-index-a"></a>[We Prayed Her Home](we-prayed-her-home.md#we-prayed-her-home-index-b)
 A daughter comes back to sing with her mother. Why does the congregation know so much more about the prayers of the people who stayed?
 
