@@ -1,3 +1,6 @@
+### January 2, 2027 · 2:56 AM CST · <a name="i-sleep-in-that-room-too-index-a"></a>[I Sleep in That Room Too](i-sleep-in-that-room-too.md#i-sleep-in-that-room-too-index-b)
+A brother wants to tell a teacher how cold his bedroom gets. The other person in the room goes to the same school.
+
 ### January 2, 2027 · 2:52 AM CST · <a name="the-audience-thinks-shes-wonderful-index-a"></a>[The Audience Thinks She’s Wonderful](the-audience-thinks-shes-wonderful.md#the-audience-thinks-shes-wonderful-index-b)
 An actor says she’s through and a man with a knife follows her off the stage. What can the people who sold us an evening of convincing terror do about our applause?
 
