@@ -36,7 +36,7 @@ He didn't know either.
 
 That word had been in somebody else's slides and he'd gotten it from there. He had been saying that word for four years and he had been hoping that no one was ever going to do that to him. The one who he got it from had gotten it from a fellow in a much better suit and *he* knew. It's worked out to be forty million dollars that would've gone to the schools and that's what the first thing he said was.
 
-I don't believe that they always do it to hide something. Often it's just a scared man in a borrowed word. But I've noticed that if you'd like to take something away from people then you'd hardly ever need to raise your voice. You'd only need a word that's so dull and so shiny that x You could carry a whole hospital out of the front door as long as you called it *rightsizing.* They'd hold the door.
+I don't believe that they always do it to hide something. Often it's just a scared man in a borrowed word. But I've noticed that if you'd like to take something away from people then you'd hardly ever need to raise your voice. You'd only need a word that's so dull and so shiny that nobody wants to be the one to ask. You could carry a whole hospital out of the front door as long as you called it *rightsizing.* They'd hold the door.
 
 ## You can't stop for everyone:
 

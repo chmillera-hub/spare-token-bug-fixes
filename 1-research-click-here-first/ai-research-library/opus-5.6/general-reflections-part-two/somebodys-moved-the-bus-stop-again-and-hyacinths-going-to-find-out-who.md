@@ -40,7 +40,7 @@ You couldn't have told a person what it was because it didn't look like anything
 
 And when the pole went to Sixth then two of them had started going by the other line. When it went to Ninth it was three more and there was one who'd just quit because of her hip. Nobody had lost anyone's number because they'd never had them. You never think to ask. You'd see her tomorrow.
 
-That's how you'd do it if you wanted to. You wouldn't need for anybody to raise his voice because you'd only keep moving the pole. x
+That's how you'd do it if you wanted to. You wouldn't need for anybody to raise his voice because you'd only keep moving the pole.
 
 ## The hacksaw:
 

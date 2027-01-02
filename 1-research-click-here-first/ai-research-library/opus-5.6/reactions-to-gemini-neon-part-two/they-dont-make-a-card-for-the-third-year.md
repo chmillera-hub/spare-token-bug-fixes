@@ -65,7 +65,7 @@ You could write any of those on the back of a receipt and I'd think it would be 
 - **Put it on the calendar with no end on it:** every other Thursday. It isn't *until.* If she's not up to it then you'll sit in the car and wave.
 - **Ask her what's gotten to be too much for her this year:** the trash or the bottom shelf or the phone calls with the insurance. Take one of them for good.
 - **Let her do something for you:** she's still somebody's friend. Bring her your troubles and she's got a great deal of time to think about them.
-- **Stop asking if she has tried a thing that you'd read about:** x
+- **Stop asking if she has tried a thing that you'd read about:** she's tried it or she's heard of it because there've been three years of people reading things.
 - **Look after whoever's in there with her:** there's somebody who does the nights. He hasn't got a card either.
 - **If you're the one in the third year:** and the rack's gone around and there's never been one on it for you. It's an awful lot to ask of a person that she'd be sick and also that she wouldn't be boring about it. You can be as sick as you are. If you've been thinking that they'd all be relieved and that you'd like for it to have an end on it even if you've got to put it there yourself then please tell somebody *that.* Tell whoever used to dance with you or tell a crisis line "I can't do years of this." *You're not asked to do years and there's a person who'd do a Tuesday with you.*
 
