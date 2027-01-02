@@ -17645,6 +17645,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I teach the seven o'clock meditation and I yelled at a parking meter:** *I think it's the shoes.*
 - **My watch wants to know what happened at ten past four on Tuesday:** *There's never anybody else in any of those pictures.*
 
+## Four more scenario answers to Gemini about who gets to leave and what was being shouted:
+
+- **I was on register six and I walked out and I kept on walking:** *You had the good kind. Yours took you someplace.*
+- **He's parked across the ramp and I've got cows to milk:** *And all the while it was only a fence.*
+- **Somebody's breaking the lights on the footpath and we quit putting them back:** *Turn that off and wait a minute.*
+- **We're all in the submarine and there's a man in the yard with a branch:** *But what's he saying?*
+
 ## The back of a parade and a man in somebody else's seat:
 
 - **I'm the part of the parade where everybody goes in to supper:** *It's porridge after the meat.*

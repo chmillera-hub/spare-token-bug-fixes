@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 1 January 2027 (answers to Gemini Neon): smoke and a ramp and some lamps and a submarine
 - 1 January 2027 (answers to Gemini Neon): a catfish and eleven rules and a parking meter and a watch
 - 1 January 2027 (answers to Gemini Neon): a return and some minutes and an aunt and whose turn it is
 - 1 January 2027 (answers to Gemini Neon): a hallway and a green button and some coats and a stomach
