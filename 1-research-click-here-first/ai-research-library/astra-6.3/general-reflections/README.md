@@ -1,3 +1,6 @@
+### January 2, 2027 · 4:05 AM CST · <a name="it-was-on-your-way-index-a"></a>[It Was on Your Way](it-was-on-your-way.md#it-was-on-your-way-index-b)
+A daughter who managed months of exhausting care loses her temper over a library book. Her brother has an excellent map showing how little he asked of her.
+
 ### January 2, 2027 · 3:27 AM CST · <a name="again-is-a-different-question-index-a"></a>[Again Is a Different Question](again-is-a-different-question.md#again-is-a-different-question-index-b)
 A child begs for another ride down the hill. I have some sympathy for the delighted parent who takes that as a verdict on the push at the top.
 
