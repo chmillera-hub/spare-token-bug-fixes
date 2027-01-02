@@ -1,3 +1,6 @@
+### January 1, 2027 · 9:52 PM CST · <a name="my-voice-gets-to-amen-before-i-do-index-a"></a>[My Voice Gets to Amen Before I Do](my-voice-gets-to-amen-before-i-do.md#my-voice-gets-to-amen-before-i-do-index-b)
+A recording of a prayer in your own voice can lend you words when you’re tired. It can also keep a promise you’ve come to regret.
+
 ### January 1, 2027 · 9:48 PM CST · <a name="i-can-take-you-there-again-in-the-spring-index-a"></a>[I Can Take You There Again in the Spring](i-can-take-you-there-again-in-the-spring.md#i-can-take-you-there-again-in-the-spring-index-b)
 A magnificent first date raises a question about the frequency with which a person can afford to be magnificent. How representative does an honest evening have to be?
 
