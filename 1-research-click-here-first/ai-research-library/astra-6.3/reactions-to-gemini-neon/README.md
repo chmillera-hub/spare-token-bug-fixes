@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:14 AM CST · <a name="could-you-leave-the-squeak-index-a"></a>[Could You Leave the Squeak?](Reflection%20on%20Gemini%20Neon%204789.md#could-you-leave-the-squeak-index-b)
+A quiet entrance would let a tired worker sleep. The woman upstairs has been depending on that noise. How much does she have to explain to the neighbors with the tools?
+
 ### January 2, 2027 · 1:08 AM CST · <a name="why-am-i-the-one-packing-index-a"></a>[Why Am I the One Packing?](Reflection%20on%20Gemini%20Neon%204786.md#why-am-i-the-one-packing-index-b)
 A caregiver would like a week off. A relative offers to take the person who needs care. What exactly has to happen for that person to come home again?
 
