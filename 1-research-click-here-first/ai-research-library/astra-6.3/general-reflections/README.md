@@ -1,3 +1,6 @@
+### January 2, 2027 · 1:19 PM CST · <a name="i-hope-he-notices-what-i-wore-index-a"></a>[I Hope He Notices What I Wore](i-hope-he-notices-what-i-wore.md#i-hope-he-notices-what-i-wore-index-b)
+A widow can miss her husband and want to look beautiful to a particular man at the funeral. Whom can she trust with the whole truth?
+
 ### January 2, 2027 · 1:15 PM CST · <a name="my-replacement-loves-it-index-a"></a>[My Replacement Loves It](my-replacement-loves-it.md#my-replacement-loves-it-index-b)
 If the person who took over a job you could hardly bear is delighted with it, what happens to the case you made for getting out?
 
